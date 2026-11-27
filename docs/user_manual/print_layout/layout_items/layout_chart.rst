@@ -24,7 +24,6 @@ has the following functionalities (:numref:`figure_layout_chart_prop`):
 
 .. figure:: img/chart_itemproperties.png
    :align: center
-   :width: 20em
 
    Chart Item Properties
 
@@ -41,7 +40,6 @@ panel provides the following functionalities (see :numref:`figure_layout_chart_p
 
 .. figure:: img/chart_mainproperties.png
    :align: center
-   :width: 20em
 
    Chart Main Properties group
 
@@ -77,6 +75,13 @@ and :guilabel:`Maximum Y axis` are set to 10.
 You can adjust these values to fit your data range and improve the chart's readability.
 For pie charts, these options are not available.
 
+.. _figure_layout_chart_ranges:
+
+.. figure:: img/chart_chartranges.png
+   :align: center
+
+   Chart Ranges Properties group
+
 .. _layout_chart_symbols:
 
 Symbols List
@@ -86,6 +91,13 @@ The :guilabel:`Symbols List` allows you to customize the appearance of each data
 series in the chart. You can change the color, shape, pattern, or
 other visual properties for individual series to improve readability
 and match your layout style.
+
+.. _figure_layout_chart_symbols:
+
+.. figure:: img/chart_symbolslist.png
+   :align: center
+
+   Configuring list of symbols for chart series
 
 .. note:: **Symbol and color assignment**
 
@@ -122,6 +134,13 @@ For the :guilabel:`X Axis` and :guilabel:`Y Axis`, the following can be set:
 * :guilabel:`Label font`: sets the font style and size for axis labels.
 * :guilabel:`Label placement`: determines where labels are positioned relative to the axis.
 
+.. _figure_layout_chart_axes:
+
+.. figure:: img/chart_axes.png
+   :align: center
+
+   Configuring axes properties for chart series
+
 .. _layout_chart_area:
 
 Chart Area
@@ -141,6 +160,13 @@ It can be set to:
 - **Value label**: displays the numerical value associated with each category.
 
 Configure the margin to adjust the spacing around the pie chart.
+
+.. _figure_layout_chart_area:
+
+.. figure:: img/chart_chartarea.png
+   :align: center
+
+   Chart Area Properties group
 
 .. _layout_chart_datasource:
 
@@ -176,7 +202,6 @@ In this section, select and configure the layer and fields you want to display i
 
 .. figure:: img/chart_datasource.png
    :align: center
-   :width: 20em
 
    Chart Data Source group
 
