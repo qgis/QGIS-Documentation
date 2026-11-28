@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,6 +33,79 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:38
+msgid "Using Raster Layers"
+msgstr "Korišćenje rasterskih slojeva"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:40
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Za primere koda na ovoj stranici potrebni su sledeći uvozi modula ako radite"
+" izvan PyQGIS konzole:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:68
+msgid "Layer Details"
+msgstr "Detalji o sloju"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:70
+msgid ""
+"A raster layer consists of one or more raster bands --- referred to as "
+"single band and multi band rasters. One band represents a matrix of values. "
+"A color image (e.g. aerial photo) is a raster consisting of red, blue and "
+"green bands. Single band rasters typically represent either continuous "
+"variables (e.g. elevation) or discrete variables (e.g. land use). In some "
+"cases, a raster layer comes with a palette and the raster values refer to "
+"the colors stored in the palette."
+msgstr ""
+"Rasterski sloj sastoji se od jednog ili više rasterskih kanala --- pa se "
+"razlikuju jednokanalni i višekanalni rasteri. Jedan kanal predstavlja "
+"matricu vrednosti. Slika u boji (npr. aerofotografski snimak) predstavlja "
+"raster koji se sastoji od crvenog, plavog i zelenog kanala. Jednokanalni "
+"rasteri obično predstavljaju kontinualne promenljive (npr. nadmorsku visinu)"
+" ili diskretne promenljive (npr. namenu zemljišta). U nekim slučajevima "
+"rasterski sloj sadrži paletu, a vrednosti rastera odnose se na boje sačuvane"
+" u toj paleti."
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:78
+msgid ""
+"The following code assumes ``rlayer`` is a :class:`QgsRasterLayer "
+"<qgis.core.QgsRasterLayer>` object."
+msgstr ""
+"U sledećem kodu podrazumeva se da je ``rlayer`` objekat klase "
+":class:`QgsRasterLayer <qgis.core.QgsRasterLayer>`."
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:149
+msgid "Renderer"
+msgstr "Mehanizam za iscrtavanje"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:151
+msgid ""
+"When a raster layer is loaded, it gets a default renderer based on its type."
+" It can be altered either in the layer properties or programmatically."
+msgstr ""
+"Kada se rasterski sloj učita, dodeljuje mu se podrazumevani mehanizam za "
+"iscrtavanje na osnovu tipa sloja. On se može promeniti u svojstvima sloja "
+"ili programski."
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:154
+msgid "To query the current renderer:"
+msgstr "Za dobijanje podataka o trenutnom mehanizmu za iscrtavanje:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:173
+msgid ""
+"To set a renderer, use the :meth:`setRenderer() "
+"<qgis.core.QgsRasterLayer.setRenderer>` method of :class:`QgsRasterLayer "
+"<qgis.core.QgsRasterLayer>`. There are a number of renderer classes (derived"
+" from :class:`QgsRasterRenderer <qgis.core.QgsRasterRenderer>`):"
+msgstr ""
+"Za postavljanje mehanizma za iscrtavanje koristite metodu "
+":meth:`setRenderer() <qgis.core.QgsRasterLayer.setRenderer>` klase "
+":class:`QgsRasterLayer <qgis.core.QgsRasterLayer>`. Postoji više klasa za "
+"iscrtavanje (izvedenih iz klase :class:`QgsRasterRenderer "
+"<qgis.core.QgsRasterRenderer>`):"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:178
 msgid ":class:`QgsHillshadeRenderer <qgis.core.QgsHillshadeRenderer>`"
@@ -75,3 +149,194 @@ msgid ""
 msgstr ""
 ":class:`QgsSingleBandPseudoColorRenderer "
 "<qgis.core.QgsSingleBandPseudoColorRenderer>`"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:186
+msgid ""
+"Single band raster layers can be drawn either in gray colors (low values = "
+"black, high values = white) or with a pseudocolor algorithm that assigns "
+"colors to the values. Single band rasters with a palette can also be drawn "
+"using the palette. Multiband layers are typically drawn by mapping the bands"
+" to RGB colors. Another possibility is to use just one band for drawing."
+msgstr ""
+"Jednokanalni rasterski slojevi mogu se iscrtavati u nijansama sive (niske "
+"vrednosti = crna, visoke vrednosti = bela) ili pomoću algoritma pseudoboja "
+"koji vrednostima dodeljuje boje. Jednokanalni rasteri sa paletom mogu se "
+"iscrtavati i pomoću te palete. Višekanalni slojevi obično se iscrtavaju "
+"dodeljivanjem kanala RGB bojama. Druga mogućnost je korišćenje samo jednog "
+"kanala za iscrtavanje."
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:197
+msgid "Single Band Rasters"
+msgstr "Jednokanalni rasteri"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:199
+msgid ""
+"Let's say we want a render single band raster layer with colors ranging from"
+" green to yellow (corresponding to pixel values from 0 to 255). In the first"
+" stage we will prepare a :class:`QgsRasterShader "
+"<qgis.core.QgsRasterShader>` object and configure its shader function:"
+msgstr ""
+"Pretpostavimo da želimo da iscrtamo jednokanalni rasterski sloj bojama u "
+"rasponu od zelene do žute (koje odgovaraju vrednostima piksela od 0 do 255)."
+" U prvom koraku pripremićemo objekat klase :class:`QgsRasterShader "
+"<qgis.core.QgsRasterShader>` i podesiti njegovu funkciju šejdera:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:215
+msgid ""
+"The shader maps the colors as specified by its color map. The color map is "
+"provided as a list of pixel values with associated colors. There are three "
+"modes of interpolation:"
+msgstr ""
+"Šejder dodeljuje boje u skladu sa svojom mapom boja. Mapa boja zadata je kao"
+" lista vrednosti piksela sa pripadajućim bojama. Postoje tri režima "
+"interpolacije:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:219
+msgid ""
+"linear (``Interpolated``): the color is linearly interpolated from the color"
+" map entries above and below the pixel value"
+msgstr ""
+"linearni (``Interpolated``): boja se dobija linearnom interpolacijom između "
+"boja iz mape boja čije su vrednosti neposredno iznad i ispod vrednosti "
+"piksela"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:221
+msgid ""
+"discrete (``Discrete``): the color is taken from the closest color map entry"
+" with equal or higher value"
+msgstr ""
+"diskretni (``Discrete``): boja se preuzima iz najbližeg unosa u mapi boja "
+"čija je vrednost jednaka vrednosti piksela ili veća od nje"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:223
+msgid ""
+"exact (``Exact``): the color is not interpolated, only pixels with values "
+"equal to color map entries will be drawn"
+msgstr ""
+"tačni (``Exact``): boja se ne interpolira; iscrtavaju se samo pikseli čije "
+"se vrednosti podudaraju sa vrednostima iz mape boja"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:226
+msgid ""
+"In the second step we will associate this shader with the raster layer:"
+msgstr "U drugom koraku povezaćemo ovaj šejder sa rasterskim slojem:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:233
+msgid ""
+"The number ``1`` in the code above is the band number (raster bands are "
+"indexed from one)."
+msgstr ""
+"Broj ``1`` u prethodnom kodu predstavlja broj kanala (indeksiranje "
+"rasterskih kanala počinje od broja 1)."
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:236
+msgid ""
+"Finally we have to use the :meth:`triggerRepaint() "
+"<qgis.core.QgsMapLayer.triggerRepaint>` method to see the results:"
+msgstr ""
+"Na kraju je potrebno pozvati metodu :meth:`triggerRepaint() "
+"<qgis.core.QgsMapLayer.triggerRepaint>` da bismo videli rezultate:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:248
+msgid "Multi Band Rasters"
+msgstr "Višekanalni rasteri"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:250
+msgid ""
+"By default, QGIS maps the first three bands to red, green and blue to create"
+" a color image (this is the ``MultiBandColor`` drawing style). In some cases"
+" you might want to override these setting. The following code interchanges "
+"red band (1) and green band (2):"
+msgstr ""
+"QGIS podrazumevano dodeljuje prva tri kanala crvenoj, zelenoj i plavoj boji "
+"kako bi se dobila slika u boji (to je stil iscrtavanja ``MultiBandColor``). "
+"U nekim slučajevima možda ćete želeti da promenite ova podešavanja. Sledeći "
+"kod zamenjuje mesta crvenom (1) i zelenom (2) kanalu:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:261
+msgid ""
+"In case only one band is necessary for visualization of the raster, single "
+"band drawing can be chosen, either gray levels or pseudocolor."
+msgstr ""
+"Ako je za vizuelizaciju rastera potreban samo jedan kanal, može se izabrati "
+"jednokanalno iscrtavanje, u nijansama sive ili u pseudobojama."
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:264
+msgid ""
+"We have to use :meth:`triggerRepaint() "
+"<qgis.core.QgsMapLayer.triggerRepaint>` to update the map and see the "
+"result:"
+msgstr ""
+"Potrebno je pozvati metodu :meth:`triggerRepaint() "
+"<qgis.core.QgsMapLayer.triggerRepaint>` da bismo ažurirali mapu i videli "
+"rezultat:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:278
+msgid "Query Values"
+msgstr "Očitavanje vrednosti"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:280
+msgid ""
+"Raster values can be queried using the :meth:`sample() "
+"<qgis.core.QgsRasterDataProvider.sample>` method of the "
+":class:`QgsRasterDataProvider <qgis.core.QgsRasterDataProvider>` class. You "
+"have to specify a :class:`QgsPointXY <qgis.core.QgsPointXY>` and the band "
+"number of the raster layer you want to query. The method returns a tuple "
+"with the value and :const:`True` or :const:`False` depending on the results:"
+msgstr ""
+"Vrednosti rastera mogu se očitati pomoću metode :meth:`sample() "
+"<qgis.core.QgsRasterDataProvider.sample>` klase "
+":class:`QgsRasterDataProvider <qgis.core.QgsRasterDataProvider>`. Potrebno "
+"je navesti objekat klase :class:`QgsPointXY <qgis.core.QgsPointXY>` i broj "
+"kanala rasterskog sloja čije vrednosti želite da očitate. Metoda vraća torku"
+" koja sadrži vrednost i :const:`True` ili :const:`False`, u zavisnosti od "
+"rezultata:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:291
+msgid ""
+"Another method to query raster values is using the :meth:`identify() "
+"<qgis.core.QgsRasterDataProvider.identify>` method that returns a "
+":class:`QgsRasterIdentifyResult <qgis.core.QgsRasterIdentifyResult>` object."
+msgstr ""
+"Drugi način za očitavanje vrednosti rastera jeste korišćenje metode "
+":meth:`identify() <qgis.core.QgsRasterDataProvider.identify>`, koja vraća "
+"objekat klase :class:`QgsRasterIdentifyResult "
+"<qgis.core.QgsRasterIdentifyResult>`."
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:306
+#, python-brace-format
+msgid ""
+"In this case, the :meth:`results() "
+"<qgis.core.QgsRasterIdentifyResult.results>` method returns a dictionary, "
+"with band indices as keys, and band values as values. For instance, "
+"something like ``{1: 323.0}``"
+msgstr ""
+"U ovom slučaju metoda :meth:`results() "
+"<qgis.core.QgsRasterIdentifyResult.results>` vraća rečnik u kojem su indeksi"
+" kanala ključevi, a vrednosti kanala odgovarajuće vrednosti rečnika. Na "
+"primer, ``{1: 323.0}``"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:313
+msgid "Editing raster data"
+msgstr "Uređivanje rasterskih podataka"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:315
+msgid ""
+"You can create a raster layer using the :class:`QgsRasterBlock "
+"<qgis.core.QgsRasterBlock>` class. For example, to create a 2x2 raster block"
+" with one byte per pixel:"
+msgstr ""
+"Rasterski sloj možete kreirati pomoću klase :class:`QgsRasterBlock "
+"<qgis.core.QgsRasterBlock>`. Na primer, za kreiranje rasterskog bloka "
+"dimenzija 2x2 sa jednim bajtom po pikselu:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:323
+msgid ""
+"Raster pixels can be overwritten thanks to the :meth:`writeBlock() "
+"<qgis.core.QgsRasterDataProvider.writeBlock>` method. To overwrite existing "
+"raster data at position 0,0 by the 2x2 block:"
+msgstr ""
+"Vrednosti piksela rastera mogu se prepisati pomoću metode "
+":meth:`writeBlock() <qgis.core.QgsRasterDataProvider.writeBlock>`. Za "
+"prepisivanje postojećih rasterskih podataka na poziciji 0,0 blokom dimenzija"
+" 2x2:"
