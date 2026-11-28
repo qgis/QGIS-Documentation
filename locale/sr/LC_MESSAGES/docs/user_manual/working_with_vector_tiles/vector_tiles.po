@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,41 +35,373 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:6
+msgid "Working with Vector Tiles"
+msgstr "Rad sa vektorskim pločicama"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:14
+msgid "What are Vector Tiles?"
+msgstr "Šta su vektorske pločice?"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:16
+msgid ""
+"Vector tiles are packets of geographic data, packaged into pre-defined "
+"roughly-square shaped \"tiles\" for transfer over the web. They combine pre-"
+"rendered raster map tiles and vector map tiles. The vector tile server "
+"returns vector map data, which has been clipped to the boundaries of each "
+"tile, instead of a pre-rendered map image. The clipped tiles represent the "
+"zoom-levels of the vector tile service, derived from a pyramid approach. "
+"Using this structure, the data-transfer is reduced in comparison to un-tiled"
+" vector maps. Only data within the current map view, and at the current zoom"
+" level need to be transferred. Also, compared to a tiled raster map, data "
+"transfer is also greatly reduced, as vector data is typically much smaller "
+"than a rendered bitmap. Vector tiles do not have any styling information "
+"assigned so QGIS needs to apply a cartographic style in order to display the"
+" data."
+msgstr ""
+"Vektorske pločice su paketi geografskih podataka organizovani u unapred "
+"definisane pločice približno kvadratnog oblika radi prenosa preko veba. One "
+"objedinjuju pristup unapred iscrtanih rasterskih pločica i vektorskih "
+"pločica karte. Server vektorskih pločica, umesto unapred iscrtane slike "
+"karte, vraća vektorske kartografske podatke isečene prema granicama svake "
+"pločice. Isečene pločice predstavljaju nivoe zumiranja servisa vektorskih "
+"pločica, zasnovane na piramidalnoj strukturi. Ovakva struktura smanjuje "
+"količinu podataka koji se prenose u poređenju sa vektorskim kartama koje "
+"nisu podeljene na pločice. Potrebno je preneti samo podatke unutar trenutnog"
+" prikaza karte i na trenutnom nivou zumiranja. U poređenju sa rasterskom "
+"kartom podeljenom na pločice, količina prenetih podataka takođe je znatno "
+"manja, jer su vektorski podaci obično mnogo manji od iscrtane bitmape. "
+"Vektorske pločice nemaju dodeljene informacije o stilu, pa QGIS mora da "
+"primeni kartografski stil kako bi prikazao podatke."
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:36
+msgid "Pyramid structure of vector tiles with zoom-levels"
+msgstr "Piramidalna struktura vektorskih pločica sa nivoima zumiranja"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:40
+msgid "Supported Formats"
+msgstr "Podržani formati"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:42
+msgid "There is support for vector tiles through:"
+msgstr "Vektorske pločice su podržane putem:"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:44
+#, python-brace-format
+msgid ""
+"remote sources (HTTP/S) - with XYZ template - "
+"``type=xyz&url=http://example.com/{z}/{x}/{y}.pbf``"
+msgstr ""
+"udaljenih izvora (HTTP/S) – sa XYZ šablonom – "
+"``type=xyz&url=http://example.com/{z}/{x}/{y}.pbf``"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:45
+#, python-brace-format
+msgid ""
+"local files - with XYZ template - e.g. "
+"``type=xyz&url=file:///path/to/tiles/{z}/{x}/{y}.pbf``"
+msgstr ""
+"lokalnih datoteka – sa XYZ šablonom – npr. "
+"``type=xyz&url=file:///path/to/tiles/{z}/{x}/{y}.pbf``"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:46
+msgid ""
+"local MBTiles database - e.g. "
+"``type=mbtiles&url=file:///path/to/file.mbtiles``"
+msgstr ""
+"lokalne MBTiles baze podataka – npr. "
+"``type=mbtiles&url=file:///path/to/file.mbtiles``"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:48
+msgid ""
+"To load a vector tiles dataset into QGIS, use the |addVectorTileLayer| "
+":guilabel:`Vector Tile` tab in the :guilabel:`Data Source Manager` dialog. "
+"Read :ref:`vector_tiles` for more details."
+msgstr ""
+"Da biste učitali skup podataka vektorskih pločica u QGIS, koristite karticu "
+"|addVectorTileLayer| :guilabel:`Vektorske pločice` u dijalogu "
+":guilabel:`Upravljač izvorima podataka`. Za više detalja pogledajte "
+":ref:`vector_tiles`."
+
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:260
 msgid "addVectorTileLayer"
 msgstr "addVectorTileLayer"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:55
+msgid "Vector Tiles Dataset Properties"
+msgstr "Svojstva skupa podataka vektorskih pločica"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:57
+msgid ""
+"The vector tiles :guilabel:`Layer Properties` dialog provides the following "
+"sections:"
+msgstr ""
+"Dijalog :guilabel:`Svojstva sloja` za vektorske pločice sadrži sledeće "
+"odeljke:"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:61
+msgid "|metadata| :ref:`Information <vectortilesinformationmenu>`"
+msgstr "|metadata| :ref:`Informacije <vectortilesinformationmenu>`"
 
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:268
 msgid "metadata"
 msgstr "metadata"
 
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:62
+msgid "|system| :ref:`Source <vectortilessourcemenu>`"
+msgstr "|system| :ref:`Izvor <vectortilessourcemenu>`"
+
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:286
 msgid "system"
 msgstr "system"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:63
+msgid "|symbology| :ref:`Symbology <vectortilesstylesmenu>` ([1]_)"
+msgstr "|symbology| :ref:`Simbologija <vectortilesstylesmenu>` ([1]_)"
 
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:278
 msgid "symbology"
 msgstr "symbology"
 
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:64
+msgid "|labelingSingle| :ref:`Labels <vectortilesstylesmenu>` ([1]_)"
+msgstr "|labelingSingle| :ref:`Oznake <vectortilesstylesmenu>` ([1]_)"
+
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:264
 msgid "labelingSingle"
 msgstr "labelingSingle"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:65
+msgid "|rendering| :ref:`Rendering <vectortilesrenderingmenu>`"
+msgstr "|rendering| :ref:`Iscrtavanje <vectortilesrenderingmenu>`"
 
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:272
 msgid "rendering"
 msgstr "rendering"
 
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:66
+msgid "|editMetadata| :ref:`Metadata <vectortilesmetadatamenu>`"
+msgstr "|editMetadata| :ref:`Metapodaci <vectortilesmetadatamenu>`"
+
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:262
 msgid "editMetadata"
 msgstr "editMetadata"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:67
+msgid "|overlay| :ref:`QGIS Server <vectortilesservermenu>`"
+msgstr "|overlay| :ref:`QGIS Server <vectortilesservermenu>`"
 
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:270
 msgid "overlay"
 msgstr "overlay"
 
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:71
+msgid "Also available in the :ref:`Layer styling panel <layer_styling_panel>`"
+msgstr ""
+"Dostupno i u :ref:`panelu za stilizovanje slojeva <layer_styling_panel>`"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:77
+msgid "Information Properties"
+msgstr "Svojstva – Informacije"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:79
+msgid ""
+"The :guilabel:`Information` tab is read-only and represents an interesting "
+"place to quickly grab summarized information and metadata on the current "
+"layer. Provided information are:"
+msgstr ""
+"Kartica :guilabel:`Informacije` namenjena je samo za čitanje i omogućava brz"
+" uvid u sažete informacije i metapodatke o trenutnom sloju. Dostupne su "
+"sledeće informacije:"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:83
+msgid ""
+"based on the provider of the layer: name, URI, source type and path, number "
+"of zoom levels"
+msgstr ""
+"podaci koje obezbeđuje pružalac podataka sloja: naziv, URI, tip i putanja "
+"izvora, broj nivoa zumiranja"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:85
+msgid ""
+"custom properties, used to store in the active project additional "
+"information about the layer. More properties can be created and managed "
+"using PyQGIS, specifically through the :pyqgis:`setCustomProperty() "
+"<qgis.core.QgsMapLayer.setCustomProperty>` method."
+msgstr ""
+"prilagođena svojstva koja se koriste za čuvanje dodatnih informacija o sloju"
+" u aktivnom projektu. Dodatna svojstva mogu se kreirati i njima se može "
+"upravljati pomoću PyQGIS-a, konkretno metodom :pyqgis:`setCustomProperty() "
+"<qgis.core.QgsMapLayer.setCustomProperty>`."
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:88
+msgid ""
+"the Coordinate Reference System: name, units, method, accuracy, reference "
+"(i.e., whether it is static or dynamic)"
+msgstr ""
+"koordinatni referentni sistem: naziv, jedinice, metoda, tačnost, referenca "
+"(odnosno da li je statički ili dinamički)"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:90
+msgid ""
+"picked from the :ref:`filled metadata <vectortilesmetadatamenu>`: access, "
+"extents, links, contacts, history..."
+msgstr ""
+"podaci preuzeti iz :ref:`popunjenih metapodataka <vectortilesmetadatamenu>`:"
+" pristup, prostorni obuhvati, veze, kontakti, istorija..."
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:96
+msgid "Source Properties"
+msgstr "Svojstva – Izvor"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:98
+msgid ""
+"The |system| :guilabel:`Source` tab displays basic information about the "
+"selected vector tile, including:"
+msgstr ""
+"Kartica |system| :guilabel:`Izvor` prikazuje osnovne informacije o izabranim"
+" vektorskim pločicama, uključujući:"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:101
+msgid "the :guilabel:`Layer name` to display in the :guilabel:`Layers Panel`;"
+msgstr ""
+":guilabel:`Naziv sloja` koji će biti prikazan u :guilabel:`Panelu slojeva`;"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:102
+msgid ""
+"the :guilabel:`Coordinate Reference System`: Displays the layer's "
+":ref:`Coordinate Reference System (CRS) <layer_crs>`. You can change the "
+"layer's CRS, by selecting a recently used one in the drop-down list or "
+"clicking on the |setProjection| :sup:`Select CRS` button (see "
+":ref:`crs_selector`). Use this process only if the layer CRS is wrong or not"
+" specified."
+msgstr ""
+":guilabel:`Koordinatni referentni sistem`: prikazuje :ref:`koordinatni "
+"referentni sistem (CRS) <layer_crs>` sloja. CRS sloja možete promeniti "
+"izborom nedavno korišćenog sistema iz padajuće liste ili klikom na dugme "
+"|setProjection| :sup:`Izaberi CRS` (pogledajte :ref:`crs_selector`). Ovaj "
+"postupak koristite samo ako je CRS sloja pogrešan ili nije definisan."
+
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:276
 msgid "setProjection"
 msgstr "setProjection"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:108
+msgid ""
+"For file based vector tiles (:file:`.vtpk` or :file:`.mbtiles`), a "
+":guilabel:`Layer source` group indicates the path to the source of the "
+"dataset and allows for replacing the loaded layer. Edit the path shown in "
+"the text box or press :guilabel:`...` :sup:`Browse` to select another file "
+"on the disk."
+msgstr ""
+"Za vektorske pločice zasnovane na datotekama (:file:`.vtpk` ili "
+":file:`.mbtiles`), grupa :guilabel:`Izvor sloja` prikazuje putanju do izvora"
+" skupa podataka i omogućava zamenu učitanog sloja. Izmenite putanju "
+"prikazanu u polju za unos teksta ili pritisnite :guilabel:`...` "
+":sup:`Pregledaj` da biste izabrali drugu datoteku na disku."
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:119
+msgid "Vector Tiles Properties - Source Dialog"
+msgstr "Svojstva vektorskih pločica – dijalog Izvor"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:125
+msgid "Symbology and Labels Properties"
+msgstr "Svojstva simbologije i oznaka"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:133
+msgid "Vector Tile Layer Symbology"
+msgstr "Simbologija sloja vektorskih pločica"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:136
+msgid "Setting rules"
+msgstr "Podešavanje pravila"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:138
+msgid ""
+"As vector tiles consist of point, line and polygon geometries, the "
+"respective symbols are available. To apply a cartographic style (with "
+"symbology and/or labels), you can either:"
+msgstr ""
+"Pošto se vektorske pločice sastoje od tačkastih, linijskih i poligonskih "
+"geometrija, dostupni su odgovarajući simboli. Da biste primenili "
+"kartografski stil (sa simbologijom i/ili oznakama), možete:"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:141
+msgid ""
+"Use a :guilabel:`Style URL` when creating the :ref:`Vector Tiles Connection "
+"<vector_tiles>`. The symbology will be shown immediately in the |symbology| "
+":guilabel:`Symbology` tab after the layer is loaded in QGIS."
+msgstr ""
+"Koristiti :guilabel:`URL stila` prilikom kreiranja :ref:`veze sa vektorskim "
+"pločicama <vector_tiles>`. Simbologija će biti prikazana odmah na kartici "
+"|symbology| :guilabel:`Simbologija` nakon učitavanja sloja u QGIS."
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:144
+msgid ""
+"Or build your own symbology and labeling in the corresponding tabs of the "
+"layer properties. By default, QGIS assigns an identical symbol to the "
+"features based on their geometry type."
+msgstr ""
+"Ili kreirati sopstvenu simbologiju i označavanje na odgovarajućim karticama "
+"svojstava sloja. QGIS podrazumevano dodeljuje isti simbol objektima istog "
+"tipa geometrije."
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:147
+msgid ""
+"In both cases, setting a style for a vector tile relies on a set of "
+":ref:`rules <rule_based_rendering>` applied to the features, indicating:"
+msgstr ""
+"U oba slučaja, podešavanje stila vektorskih pločica zasniva se na skupu "
+":ref:`pravila <rule_based_rendering>` koja se primenjuju na objekte i kojima"
+" se definišu:"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:150
+msgid "a vector :ref:`symbol <symbol-selector>` or :ref:`label <showlabels>`"
+msgstr ""
+"vektorski :ref:`simbol <symbol-selector>` ili :ref:`oznaka <showlabels>`"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:151
+msgid ""
+"a :guilabel:`Label`, a title for comprehensive identification of the rule"
+msgstr ":guilabel:`Oznaka`, odnosno naziv za jasno prepoznavanje pravila"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:152
+msgid ""
+"the name of a particular :guilabel:`Layer` the rule should apply to, if not "
+"applied to ``(all layers)``"
+msgstr ""
+"naziv određenog :guilabel:`Sloja` na koji pravilo treba da se primeni, ako "
+"se ne primenjuje na ``(sve slojeve)``"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:153
+msgid ""
+"a :guilabel:`Min. Zoom` and a :guilabel:`Max. Zoom`, for the range of "
+"display. Symbology and labeling can be dependent on the zoom level."
+msgstr ""
+":guilabel:`Min. zumiranje` i :guilabel:`Maks. zumiranje`, koji određuju "
+"opseg prikaza. Simbologija i označavanje mogu zavisiti od nivoa zumiranja."
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:155
+msgid ""
+"a :guilabel:`Filter`, a QGIS expression to identify the features to apply "
+"the style to"
+msgstr ""
+":guilabel:`Filter`, QGIS izraz za identifikovanje objekata na koje treba "
+"primeniti stil"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:157
+msgid ""
+"Each rule is added pressing the |symbologyAdd| :sup:`Add rule` button and "
+"selecting the type of symbols (:guilabel:`Marker`, :guilabel:`Line`, "
+":guilabel:`Fill`) corresponding to the features geometry type. You can as "
+"well |symbologyRemove| :sup:`Remove selected rules` or |symbologyEdit| "
+":sup:`Edit current rule`."
+msgstr ""
+"Svako pravilo dodaje se pritiskom na dugme |symbologyAdd| :sup:`Dodaj "
+"pravilo` i izborom tipa simbola (:guilabel:`Marker`, :guilabel:`Linija`, "
+":guilabel:`Ispuna`) koji odgovara tipu geometrije objekata. Takođe možete "
+"koristiti |symbologyRemove| :sup:`Ukloni izabrana pravila` ili "
+"|symbologyEdit| :sup:`Izmeni trenutno pravilo`."
 
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:280
 msgid "symbologyAdd"
@@ -83,6 +415,25 @@ msgstr "symbologyRemove"
 msgid "symbologyEdit"
 msgstr "symbologyEdit"
 
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:162
+msgid ""
+"At the bottom the :guilabel:`Current Zoom` is shown. Check the |unchecked| "
+":guilabel:`Visible rules only` option at the top of the dialog to filter the"
+" list of rules to only those that are visible at the current zoom level. "
+"This makes it easier to work with complex vector styling and to locate "
+"troublesome rules. The |search| :guilabel:`Filter rules` text box also helps"
+" you easily find a rule, by searching the :guilabel:`Label`, "
+":guilabel:`Layer` and :guilabel:`Filter` fields."
+msgstr ""
+"Na dnu je prikazan :guilabel:`Trenutni nivo zumiranja`. Označite opciju "
+"|unchecked| :guilabel:`Samo vidljiva pravila` na vrhu dijaloga da biste "
+"filtrirali listu pravila tako da prikazuje samo ona koja su vidljiva na "
+"trenutnom nivou zumiranja. Time se olakšava rad sa složenim stilovima "
+"vektorskih podataka i pronalaženje problematičnih pravila. Polje za unos "
+"teksta |search| :guilabel:`Filtriraj pravila` takođe omogućava lako "
+"pronalaženje pravila pretragom polja :guilabel:`Oznaka`, :guilabel:`Sloj` i "
+":guilabel:`Filter`."
+
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:288
 msgid "unchecked"
 msgstr "unchecked"
@@ -91,10 +442,174 @@ msgstr "unchecked"
 msgid "search"
 msgstr "search"
 
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:169
+msgid ""
+"In :numref:`figure_vector_tile_symbology` we set up style for the "
+"OpenStreetMap ``landuse`` layer. For better visibility most of the rules are"
+" deselected."
+msgstr ""
+"Na slici :numref:`figure_vector_tile_symbology` podešen je stil za "
+"OpenStreetMap sloj ``landuse``. Radi bolje preglednosti, većina pravila je "
+"deaktivirana."
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:173
+msgid "Layer rendering"
+msgstr "Iscrtavanje sloja"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:175
+msgid ""
+"From the :guilabel:`Symbology` tab, you can also set some options that "
+"invariably act on all features of the layer:"
+msgstr ""
+"Na kartici :guilabel:`Simbologija` možete podesiti i određene opcije koje se"
+" primenjuju na sve objekte sloja:"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:178
+msgid ""
+":guilabel:`Opacity`: You can make the underlying layer in the map canvas "
+"visible with this tool. Use the slider to adapt the visibility of your "
+"vector layer to your needs. You can also make a precise definition of the "
+"percentage of visibility in the menu beside the slider."
+msgstr ""
+":guilabel:`Neprozirnost`: ovom alatkom možete učiniti vidljivim sloj koji se"
+" nalazi ispod trenutnog sloja na prikazu karte. Pomoću klizača prilagodite "
+"vidljivost vektorskog sloja svojim potrebama. Procenat vidljivosti možete "
+"precizno definisati i u meniju pored klizača."
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:181
+msgid ""
+":guilabel:`Blending mode`: You can achieve special rendering effects with "
+"these tools that you may previously only know from graphics programs. The "
+"pixels of your overlaying and underlying layers are mixed through the "
+"settings described in :ref:`blend-modes`."
+msgstr ""
+":guilabel:`Režim mešanja`: pomoću ovih alatki možete postići posebne efekte "
+"iscrtavanja koje možda poznajete iz programa za obradu grafike. Pikseli "
+"gornjih i donjih slojeva mešaju se prema podešavanjima opisanim u "
+":ref:`blend-modes`."
+
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:187
 msgid "Styles"
 msgstr "Stilovi"
 
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:189
+msgid ""
+"Available at the bottom of most of the tabs, the :menuselection:`Styles -->`"
+" menu provides shortcuts to save, load, create, switch styles to apply to "
+"the vector tiles. Vector tiles can have their style saved from QGIS as "
+":guilabel:`QML` files and they can be imported as:"
+msgstr ""
+"Meni :menuselection:`Stilovi -->`, dostupan na dnu većine kartica, omogućava"
+" brz pristup opcijama za čuvanje, učitavanje, kreiranje i promenu stilova "
+"koji se primenjuju na vektorske pločice. Stil vektorskih pločica može se "
+"sačuvati iz QGIS-a u obliku :guilabel:`QML` datoteka, a stilovi se mogu "
+"uvesti kao:"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:194
+msgid ":guilabel:`QML` files (:ref:`qgisstylefile`)"
+msgstr ":guilabel:`QML` datoteke (:ref:`qgisstylefile`)"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:195
+msgid ":guilabel:`MapBox GL Json` style configuration files"
+msgstr "konfiguracione datoteke stilova formata :guilabel:`MapBox GL Json`"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:197
+msgid "More details at :ref:`save_layer_property`."
+msgstr "Više detalja potražite u :ref:`save_layer_property`."
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:202
+msgid "Rendering Properties"
+msgstr "Svojstva iscrtavanja"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:204
+msgid ""
+"Under |unchecked| :guilabel:`Scale dependent visibility`, you can set the "
+":guilabel:`Maximum (inclusive)` and :guilabel:`Minimum (exclusive)` scales, "
+"defining a range of scales in which features will be visible. Out of this "
+"range, they are hidden. The |mapIdentification| :sup:`Set to current canvas "
+"scale` button helps you use the current map canvas scale as boundary of the "
+"range visibility. See :ref:`label_scaledepend` for more information."
+msgstr ""
+"U okviru opcije |unchecked| :guilabel:`Vidljivost zavisna od razmere` možete"
+" podesiti razmere :guilabel:`Maksimalna (uključivo)` i :guilabel:`Minimalna "
+"(isključivo)`, čime se definiše opseg razmera u kojem će objekti biti "
+"vidljivi. Izvan ovog opsega objekti su skriveni. Dugme |mapIdentification| "
+":sup:`Postavi na trenutnu razmeru prikaza` omogućava korišćenje trenutne "
+"razmere prikaza karte kao granice opsega vidljivosti. Za više informacija "
+"pogledajte :ref:`label_scaledepend`."
+
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:266
 msgid "mapIdentification"
 msgstr "mapIdentification"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:218
+msgid "Vector Tiles Properties - Rendering Dialog"
+msgstr "Svojstva vektorskih pločica – dijalog Iscrtavanje"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:225
+msgid "Metadata Properties"
+msgstr "Svojstva metapodataka"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:227
+msgid ""
+"The |editMetadata| :guilabel:`Metadata` tab provides you with options to "
+"create and edit a metadata report on your layer. See :ref:`metadatamenu` for"
+" more information."
+msgstr ""
+"Kartica |editMetadata| :guilabel:`Metapodaci` pruža opcije za kreiranje i "
+"uređivanje izveštaja o metapodacima sloja. Za više informacija pogledajte "
+":ref:`metadatamenu`."
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:235
+msgid "QGIS Server Properties"
+msgstr "Svojstva QGIS Servera"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:237
+msgid ""
+"The |overlay| :guilabel:`QGIS Server` tab helps you configure settings of "
+"the data when published by :ref:`QGIS Server <QGIS-Server-manual>`. The "
+"configuration concerns:"
+msgstr ""
+"Kartica |overlay| :guilabel:`QGIS Server` omogućava konfigurisanje "
+"podešavanja podataka pri njihovom objavljivanju putem :ref:`QGIS Servera "
+"<QGIS-Server-manual>`. Podešavanja obuhvataju:"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:241
+msgid ""
+":guilabel:`Description`: provides information to describe the data, such as "
+":guilabel:`Short name`, :guilabel:`Title`, :guilabel:`Abstract`, a "
+":guilabel:`Keyword list`,  and a :guilabel:`Data URL` whose "
+":guilabel:`Format` can be in ``text/html``, ``text/plain`` or "
+"``application/pdf``."
+msgstr ""
+":guilabel:`Opis`: pruža informacije za opis podataka, kao što su "
+":guilabel:`Kratak naziv`, :guilabel:`Naslov`, :guilabel:`Sažetak`, "
+":guilabel:`Lista ključnih reči` i :guilabel:`URL podataka`, čiji "
+":guilabel:`Format` može biti ``text/html``, ``text/plain`` ili "
+"``application/pdf``."
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:245
+msgid ""
+":guilabel:`Attribution`: a :guilabel:`Title` and :guilabel:`URL` to identify"
+" who provides the data"
+msgstr ""
+":guilabel:`Navođenje izvora`: :guilabel:`Naslov` i :guilabel:`URL` za "
+"identifikovanje pružaoca podataka"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:247
+msgid ""
+":guilabel:`Metadata URL`: a list of :guilabel:`URL` for the metadata that "
+"can be of ``FGDC`` or ``TC211`` :guilabel:`Type`, and in ``text/plain`` or "
+"``text/xml`` :guilabel:`Format`"
+msgstr ""
+":guilabel:`URL metapodataka`: lista :guilabel:`URL` adresa metapodataka, "
+"koji mogu biti :guilabel:`Tipa` ``FGDC`` ili ``TC211`` i u "
+":guilabel:`Formatu` ``text/plain`` ili ``text/xml``"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:250
+msgid ""
+":guilabel:`Legend URL`: a :guilabel:`URL` for the legend, in either "
+"``image/png`` or ``image/jpeg`` :guilabel:`Format`"
+msgstr ""
+":guilabel:`URL legende`: :guilabel:`URL` legende, u :guilabel:`Formatu` "
+"``image/png`` ili ``image/jpeg``"
