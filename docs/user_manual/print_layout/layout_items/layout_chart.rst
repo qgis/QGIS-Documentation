@@ -43,15 +43,41 @@ panel provides the following functionalities (see :numref:`figure_layout_chart_p
 
    Chart Main Properties group
 
-In the :guilabel:`Main Properties` you can select the :guilabel:`Chart type` from the drop-down list.
-Available types are:
-
-* :guilabel:`Bar chart`,
-* :guilabel:`Line chart`,
-* and :guilabel:`Pie chart`.
-
-Modify the chart through the :guilabel:`Modify Chart Properties...` button.
+You can select the :guilabel:`Chart type` from the drop-down list.
+Available types are :guilabel:`Bar chart`, :guilabel:`Line chart` and :guilabel:`Pie chart`.
+Use the :guilabel:`Modify Chart Properties...` button to adjust the global rendering of the plot.
 Depending on the selected type, available options may vary.
+
+.. list-table:: Chart properties by plot type
+   :header-rows: 1
+   :widths: 40 20 20 20
+   :class: longtable
+   :align: center
+
+   * - Property
+     - Bar Chart
+     - Line Chart
+     - Pie Chart
+   * - :ref:`Chart Ranges <layout_chart_ranges>`
+     - |checkbox|
+     - |checkbox|
+     -
+   * - :ref:`Symbols list <layout_chart_symbols>`
+     - |checkbox|
+     - |checkbox|
+     - |checkbox|
+   * - :ref:`X axis <layout_chart_axes>`
+     - |checkbox|
+     - |checkbox|
+     -
+   * - :ref:`Y axis <layout_chart_axes>`
+     - |checkbox|
+     - |checkbox|
+     -
+   * - :ref:`Chart area <layout_chart_area>`
+     - |checkbox|
+     - |checkbox|
+     - |checkbox|
 
 The |checkbox| :guilabel:`Flip Axes` option allows reversing the direction of the X or Y axis
 for charts such as bar charts, line charts, and XY plots. This can be useful
