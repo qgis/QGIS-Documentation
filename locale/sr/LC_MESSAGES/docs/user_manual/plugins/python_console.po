@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-22 20:55+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,38 +35,180 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/plugins/python_console.rst:8
+msgid "QGIS Python console"
+msgstr "QGIS Python konzola"
+
+#: ../../docs/user_manual/plugins/python_console.rst:15
+msgid ""
+"As you will see later in this chapter, QGIS has been designed with a plugin "
+"architecture. Plugins can be written in Python, a very famous language in "
+"the geospatial world."
+msgstr ""
+"Kao što ćete videti kasnije u ovom poglavlju, QGIS je osmišljen sa "
+"arhitekturom dodataka. Dodaci se mogu pisati na Python-u, veoma poznatom "
+"jeziku u geoprostornoj oblasti."
+
+#: ../../docs/user_manual/plugins/python_console.rst:18
+msgid ""
+"QGIS brings a Python API (see :ref:`PyQGIS Developer Cookbook <PyQGIS-"
+"Developer-Cookbook>` for some code sample) to let the user interact with its"
+" objects (layers, feature or interface). QGIS also has a Python console."
+msgstr ""
+"QGIS pruža Python API (primere koda pogledajte u :ref:`Zbirci primera za "
+"PyQGIS programere <PyQGIS-Developer-Cookbook>`) koji korisniku omogućava rad"
+" sa njegovim objektima (slojevima, geografskim objektima ili interfejsom). "
+"QGIS ima i Python konzolu."
+
+#: ../../docs/user_manual/plugins/python_console.rst:22
+msgid ""
+"The QGIS Python Console is an interactive shell for Python command "
+"executions. It also has a Python file editor that allows you to edit and "
+"save your Python scripts. Both console and editor are based on PyQScintilla2"
+" package. To open the console go to :menuselection:`Plugins --> Python "
+"Console` (:kbd:`Ctrl+Alt+P`) or click on the |pythonFile| :sup:`Python "
+"Console` icon in the :guilabel:`Plugins` toolbar."
+msgstr ""
+"QGIS Python konzola je interaktivna ljuska za izvršavanje Python naredbi. "
+"Ima i uređivač Python datoteka za menjanje i čuvanje Python skripti. I "
+"konzola i uređivač zasnovani su na paketu PyQScintilla2. Da otvorite "
+"konzolu, izaberite :menuselection:`Dodaci --> Python konzola` "
+"(:kbd:`Ctrl+Alt+P`) ili kliknite na ikonu |pythonFile| :sup:`Python konzola`"
+" na traci sa alatkama :guilabel:`Dodaci`."
+
 #: ../../docs/user_manual/plugins/python_console.rst:284
 msgid "pythonFile"
 msgstr "pythonFile"
+
+#: ../../docs/user_manual/plugins/python_console.rst:31
+msgid "The Interactive Console"
+msgstr "Interaktivna konzola"
+
+#: ../../docs/user_manual/plugins/python_console.rst:33
+msgid ""
+"The console is a Python interpreter that allows you to execute Python "
+"commands. Modules from QGIS (analysis, core, gui, server, processing, 3d) "
+"and Qt (QtCore, QtGui, QtNetwork, QtWidgets, QtXml) as well as Python's "
+"math, os, re and sys modules are already imported and can be used directly."
+msgstr ""
+"Konzola je Python interpreter koji omogućava izvršavanje Python naredbi. "
+"Moduli QGIS-a (analysis, core, gui, server, processing, 3d) i Qt-a (QtCore, "
+"QtGui, QtNetwork, QtWidgets, QtXml), kao i Python moduli math, os, re i sys "
+"već su uvezeni i mogu se neposredno koristiti."
+
+#: ../../docs/user_manual/plugins/python_console.rst:39
+msgid ""
+"The interactive console is composed of a toolbar, an input area and an "
+"output one."
+msgstr ""
+"Interaktivna konzola sastoji se od trake sa alatkama, oblasti za unos i "
+"izlazne oblasti."
+
+#: ../../docs/user_manual/plugins/python_console.rst:46
+msgid "The Python Console"
+msgstr "Python konzola"
 
 #: ../../docs/user_manual/plugins/python_console.rst:49
 #: ../../docs/user_manual/plugins/python_console.rst:176
 msgid "Toolbar"
 msgstr "Traka sa alatkama"
 
+#: ../../docs/user_manual/plugins/python_console.rst:51
+msgid "The toolbar proposes the following tools:"
+msgstr "Traka sa alatkama nudi sledeće alatke:"
+
+#: ../../docs/user_manual/plugins/python_console.rst:53
+msgid "|clearConsole| :sup:`Clear Console` to wipe the output area;"
+msgstr "|clearConsole| :sup:`Očisti konzolu` za brisanje izlazne oblasti;"
+
 #: ../../docs/user_manual/plugins/python_console.rst:260
 msgid "clearConsole"
 msgstr "clearConsole"
+
+#: ../../docs/user_manual/plugins/python_console.rst:54
+msgid ""
+"|start| :sup:`Run Command` available in the input area: same as pressing "
+":kbd:`Enter`;"
+msgstr ""
+"|start| :sup:`Pokreni naredbu` dostupno u oblasti za unos: isto kao pritisak"
+" na :kbd:`Enter`;"
 
 #: ../../docs/user_manual/plugins/python_console.rst:300
 msgid "start"
 msgstr "start"
 
+#: ../../docs/user_manual/plugins/python_console.rst:56
+msgid ""
+"|showEditorConsole| :sup:`Show Editor`: toggles :ref:`console_editor` "
+"visibility;"
+msgstr ""
+"|showEditorConsole| :sup:`Prikaži uređivač`: uključuje/isključuje vidljivost"
+" :ref:`console_editor`;"
+
 #: ../../docs/user_manual/plugins/python_console.rst:298
 msgid "showEditorConsole"
 msgstr "showEditorConsole"
+
+#: ../../docs/user_manual/plugins/python_console.rst:58
+msgid ""
+"|options| :sup:`Options...`: opens a dialog to configure :ref:`console "
+"properties <console_options>`;"
+msgstr ""
+"|options| :sup:`Opcije...`: otvara dijalog za podešavanje :ref:`svojstava "
+"konzole <console_options>`;"
 
 #: ../../docs/user_manual/plugins/python_console.rst:282
 msgid "options"
 msgstr "options"
 
+#: ../../docs/user_manual/plugins/python_console.rst:60
+msgid ""
+"|helpContents| :sup:`Help...` provides a menu to access various "
+"documentation:"
+msgstr ""
+"|helpContents| :sup:`Pomoć...` pruža meni za pristup različitoj "
+"dokumentaciji:"
+
 #: ../../docs/user_manual/plugins/python_console.rst:280
 msgid "helpContents"
 msgstr "helpContents"
 
+#: ../../docs/user_manual/plugins/python_console.rst:62
+msgid ":ref:`Python Console Help <console>` (the current page)"
+msgstr ":ref:`Pomoć za Python konzolu <console>` (trenutna stranica)"
+
+#: ../../docs/user_manual/plugins/python_console.rst:63
+msgid ":pyqgis:`PyQGIS API documentation <>`"
+msgstr ":pyqgis:`PyQGIS API dokumentacija <>`"
+
+#: ../../docs/user_manual/plugins/python_console.rst:64
+msgid ":ref:`PyQGIS Cookbook <PyQGIS-Developer-Cookbook>`"
+msgstr ":ref:`Zbirka primera za PyQGIS <PyQGIS-Developer-Cookbook>`"
+
+#: ../../docs/user_manual/plugins/python_console.rst:65
+msgid ""
+"|dock| :sup:`Dock Code Editor` to dock or undock the panel in QGIS interface"
+msgstr ""
+"|dock| :sup:`Usidri uređivač koda` za usidravanje ili izdvajanje panela u "
+"QGIS interfejsu"
+
 #: ../../docs/user_manual/plugins/python_console.rst:266
 msgid "dock"
 msgstr "dock"
+
+#: ../../docs/user_manual/plugins/python_console.rst:68
+msgid "Input area"
+msgstr "Oblast za unos"
+
+#: ../../docs/user_manual/plugins/python_console.rst:70
+msgid "The Console input area main features are:"
+msgstr "Glavne mogućnosti oblasti za unos konzole su:"
+
+#: ../../docs/user_manual/plugins/python_console.rst:72
+msgid ""
+"Code completion, highlighting syntax and calltips for the following APIs:"
+msgstr ""
+"Dovršavanje koda, isticanje sintakse i saveti za pozive sledećih API-ja:"
 
 #: ../../docs/user_manual/plugins/python_console.rst:74
 msgid "Python"
@@ -88,42 +230,539 @@ msgstr "QScintilla2"
 msgid "osgeo-gdal-ogr"
 msgstr "osgeo-gdal-ogr"
 
+#: ../../docs/user_manual/plugins/python_console.rst:79
+msgid "osgeo-geos"
+msgstr "osgeo-geos"
+
+#: ../../docs/user_manual/plugins/python_console.rst:81
+msgid ""
+":kbd:`Ctrl+Alt+Space` to view the auto-completion list if enabled in the "
+":ref:`console_options`;"
+msgstr ""
+":kbd:`Ctrl+Alt+Space` za prikaz liste automatskog dovršavanja ako je "
+"uključeno u :ref:`console_options`;"
+
+#: ../../docs/user_manual/plugins/python_console.rst:83
+msgid ""
+"Execute code snippets from the input area by typing and pressing "
+":kbd:`Enter` or :guilabel:`Run Command`;"
+msgstr ""
+"Izvršavanje isečaka koda iz oblasti za unos kucanjem i pritiskom na "
+":kbd:`Enter` ili :guilabel:`Pokreni naredbu`;"
+
+#: ../../docs/user_manual/plugins/python_console.rst:85
+msgid ""
+"Execute code snippets from the output area using the :guilabel:`Enter "
+"Selected` from the contextual menu or pressing :kbd:`Ctrl+E`;"
+msgstr ""
+"Izvršavanje isečaka koda iz izlazne oblasti pomoću :guilabel:`Unesi "
+"izabrano` u kontekstnom meniju ili pritiskom na :kbd:`Ctrl+E`;"
+
+#: ../../docs/user_manual/plugins/python_console.rst:87
+msgid ""
+"Browse the command history from the input area using the :kbd:`Up` and "
+":kbd:`Down` arrow keys and execute the command you want;"
+msgstr ""
+"Pregled istorije naredbi iz oblasti za unos pomoću strelica :kbd:`Up` i "
+":kbd:`Down` i izvršavanje željene naredbe;"
+
+#: ../../docs/user_manual/plugins/python_console.rst:89
+msgid ""
+":kbd:`Ctrl+Shift+Space` to view the command history: double-clicking a row "
+"will execute the command. The :guilabel:`Command History` dialog can also be"
+" accessed from context menu of input area;"
+msgstr ""
+":kbd:`Ctrl+Shift+Space` za prikaz istorije naredbi: dvostruki klik na red "
+"izvršava naredbu. Dijalog :guilabel:`Istorija naredbi` dostupan je i iz "
+"kontekstnog menija oblasti za unos;"
+
+#: ../../docs/user_manual/plugins/python_console.rst:92
+msgid ""
+"Save and clear the command history. The history will be saved into the "
+":file:`console_history.txt` file under the active :ref:`user profile "
+"<user_profiles>` folder;"
+msgstr ""
+"Čuvanje i brisanje istorije naredbi. Istorija se čuva u datoteci "
+":file:`console_history.txt` u fascikli aktivnog :ref:`korisničkog profila "
+"<user_profiles>`;"
+
+#: ../../docs/user_manual/plugins/python_console.rst:96
+msgid "Type the following special commands:"
+msgstr "Unos sledećih posebnih naredbi:"
+
+#: ../../docs/user_manual/plugins/python_console.rst:98
+msgid "``?`` to show a help of the Python Console"
+msgstr "``?`` za prikaz pomoći za Python konzolu"
+
+#: ../../docs/user_manual/plugins/python_console.rst:99
+msgid ""
+"``_api`` to open :api:`QGIS C++ API <>` documentation or ``_api(object)`` "
+"for a specific object documentation (in QGIS C++ API or Qt API "
+"documentation)"
+msgstr ""
+"``_api`` za otvaranje dokumentacije :api:`QGIS C++ API <>` ili "
+"``_api(object)`` za dokumentaciju određenog objekta (u QGIS C++ API ili Qt "
+"API dokumentaciji)"
+
+#: ../../docs/user_manual/plugins/python_console.rst:102
+msgid ""
+"``_pyqgis`` to open :pyqgis:`QGIS Python API <>` documentation or "
+"``_pyqgis(object)`` for a specific object documentation (in QGIS Python API "
+"or Qt API documentation)"
+msgstr ""
+"``_pyqgis`` za otvaranje dokumentacije :pyqgis:`QGIS Python API <>` ili "
+"``_pyqgis(object)`` za dokumentaciju određenog objekta (u QGIS Python API "
+"ili Qt API dokumentaciji)"
+
+#: ../../docs/user_manual/plugins/python_console.rst:105
+msgid ""
+"``_cookbook`` to open :ref:`PyQGIS Cookbook <PyQGIS-Developer-Cookbook>`."
+msgstr ""
+"``_cookbook`` za otvaranje :ref:`Zbirke primera za PyQGIS <PyQGIS-Developer-"
+"Cookbook>`."
+
+#: ../../docs/user_manual/plugins/python_console.rst:106
+msgid ""
+"``!`` followed by a command to execute Shell commands from the Python "
+"Console. The console will start a subprocess, and forward its output to the "
+"Python Console Output. While the subprocess is running, the Python Console "
+"Input switches to STDIN mode and forwards entered character to the child "
+"process. This makes it possible to send confirmation when the child program "
+"asks for it. When the Console is in STDIN mode, pressing :kbd:`Ctrl+C` kills"
+" the subprocess. It is also possible to affect the result of a command to a "
+"variable with the syntax ``var = !cmd``"
+msgstr ""
+"``!`` praćeno naredbom za izvršavanje naredbi ljuske iz Python konzole. "
+"Konzola pokreće potproces i prosleđuje njegov izlaz u svoju izlaznu oblast. "
+"Dok potproces radi, oblast za unos prelazi u režim STDIN i prosleđuje unete "
+"znakove podređenom procesu. Tako možete poslati potvrdu kada je podređeni "
+"program zatraži. Kada je konzola u režimu STDIN, :kbd:`Ctrl+C` prekida "
+"potproces. Rezultat naredbe može se dodeliti i promenljivoj sintaksom ``var "
+"= !cmd``"
+
+#: ../../docs/user_manual/plugins/python_console.rst:130
+msgid "**Reuse executed commands from the output panel**"
+msgstr "**Ponovna upotreba izvršenih naredbi iz izlaznog panela**"
+
+#: ../../docs/user_manual/plugins/python_console.rst:132
+msgid ""
+"You can execute code snippets from the output panel by selecting some text "
+"and pressing :kbd:`Ctrl+E`. No matter if selected text contains the "
+"interpreter prompt (``>>>``, ``...``)."
+msgstr ""
+"Isečke koda iz izlaznog panela možete izvršiti izborom teksta i pritiskom na"
+" :kbd:`Ctrl+E`, čak i ako izabrani tekst sadrži odzivnik interpretera "
+"(``>>>``, ``...``)."
+
+#: ../../docs/user_manual/plugins/python_console.rst:140
+msgid "The Code Editor"
+msgstr "Uređivač koda"
+
+#: ../../docs/user_manual/plugins/python_console.rst:142
+msgid ""
+"Use the |showEditorConsole| :sup:`Show Editor` button in the Interactive "
+"Console to enable the editor widget. It allows editing and saving Python "
+"scripts and offers advanced functionalities to manage your code. Depending "
+"on the :ref:`enabled settings <console_options>`, it provides various "
+"capabilities for easier code writing, such as code completion, highlighting "
+"syntax and calltips for supported APIs. Automatic indentation, parenthesis "
+"insertion, code commenting and syntax checking are also available."
+msgstr ""
+"Dugmetom |showEditorConsole| :sup:`Prikaži uređivač` u interaktivnoj konzoli"
+" uključite kontrolu uređivača. Ona omogućava uređivanje i čuvanje Python "
+"skripti i nudi napredne funkcije upravljanja kodom. U zavisnosti od "
+":ref:`uključenih podešavanja <console_options>`, pruža različite mogućnosti "
+"za lakše pisanje koda, kao što su dovršavanje koda, isticanje sintakse i "
+"saveti za pozive podržanih API-ja. Dostupni su i automatsko uvlačenje, "
+"umetanje zagrada, komentarisanje koda i provera sintakse."
+
+#: ../../docs/user_manual/plugins/python_console.rst:155
+msgid "The Python Console editor"
+msgstr "Uređivač Python konzole"
+
+#: ../../docs/user_manual/plugins/python_console.rst:157
+msgid ""
+"The code editor area allows to simultaneously work on different scripts, "
+"each in a specific tab. Press |symbologyAdd| :sup:`New editor` to add a new "
+"tab. You can run partially or totally a script from the :guilabel:`Code "
+"Editor` and output the result in the Interactive Console output area."
+msgstr ""
+"Oblast uređivača koda omogućava istovremeni rad na različitim skriptama, "
+"svakoj na zasebnoj kartici. Pritisnite |symbologyAdd| :sup:`Novi uređivač` "
+"da dodate karticu. Iz :guilabel:`Uređivača koda` možete pokrenuti deo ili "
+"celu skriptu i prikazati rezultat u izlaznoj oblasti interaktivne konzole."
+
 #: ../../docs/user_manual/plugins/python_console.rst:302
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
+
+#: ../../docs/user_manual/plugins/python_console.rst:163
+msgid "Press :kbd:`Ctrl+Space` to view the auto-completion list."
+msgstr ""
+"Pritisnite :kbd:`Ctrl+Space` da prikažete listu automatskog dovršavanja."
+
+#: ../../docs/user_manual/plugins/python_console.rst:165
+msgid ""
+"At the top of the dialog, a toolbar provides access to a few commands. "
+"Right-clicking the editor area provides some more options. All available "
+"tools are described in the following table."
+msgstr ""
+"Na vrhu dijaloga traka sa alatkama omogućava pristup nekim naredbama. Desni "
+"klik na oblast uređivača pruža dodatne opcije. Sve dostupne alatke opisane "
+"su u sledećoj tabeli."
+
+#: ../../docs/user_manual/plugins/python_console.rst:169
+msgid "Python Console Editor Tools"
+msgstr "Alatke uređivača Python konzole"
+
+#: ../../docs/user_manual/plugins/python_console.rst:174
+msgid "Tool name"
+msgstr "Naziv alatke"
+
+#: ../../docs/user_manual/plugins/python_console.rst:174
+msgid "Function"
+msgstr "Funkcija"
+
+#: ../../docs/user_manual/plugins/python_console.rst:174
+msgid "Location"
+msgstr "Lokacija"
+
+#: ../../docs/user_manual/plugins/python_console.rst:176
+msgid "|scriptOpen| :guilabel:`Open script…`"
+msgstr "|scriptOpen| :guilabel:`Otvori skriptu…`"
+
+#: ../../docs/user_manual/plugins/python_console.rst:292
+msgid "scriptOpen"
+msgstr "scriptOpen"
+
+#: ../../docs/user_manual/plugins/python_console.rst:176
+msgid "Loads a Python file in the code editor dialog, as a new tab"
+msgstr "Učitava Python datoteku na novu karticu dijaloga uređivača koda"
+
+#: ../../docs/user_manual/plugins/python_console.rst:178
+msgid "|showEditorConsole| :guilabel:`Open in external editor…`"
+msgstr "|showEditorConsole| :guilabel:`Otvori u spoljašnjem uređivaču…`"
+
+#: ../../docs/user_manual/plugins/python_console.rst:178
+msgid ""
+"Opens a saved Python script in the default external program set for Python "
+"file editing"
+msgstr ""
+"Otvara sačuvanu Python skriptu u podrazumevanom spoljašnjem programu za "
+"uređivanje Python datoteka"
+
+#: ../../docs/user_manual/plugins/python_console.rst:181
+msgid "|fileSave| :guilabel:`Save` (:kbd:`Ctrl+S`)"
+msgstr "|fileSave| :guilabel:`Sačuvaj` (:kbd:`Ctrl+S`)"
 
 #: ../../docs/user_manual/plugins/python_console.rst:274
 msgid "fileSave"
 msgstr "fileSave"
 
+#: ../../docs/user_manual/plugins/python_console.rst:181
+msgid "Saves the current script"
+msgstr "Čuva trenutnu skriptu"
+
+#: ../../docs/user_manual/plugins/python_console.rst:183
+msgid "|fileSaveAs| :guilabel:`Save as…` (:kbd:`Ctrl+Shift+S`)"
+msgstr "|fileSaveAs| :guilabel:`Sačuvaj kao…` (:kbd:`Ctrl+Shift+S`)"
+
 #: ../../docs/user_manual/plugins/python_console.rst:276
 msgid "fileSaveAs"
 msgstr "fileSaveAs"
+
+#: ../../docs/user_manual/plugins/python_console.rst:183
+msgid "Saves the current script as a new file"
+msgstr "Čuva trenutnu skriptu kao novu datoteku"
+
+#: ../../docs/user_manual/plugins/python_console.rst:186
+msgid "|start| :guilabel:`Run script` (:kbd:`Ctrl+Shift+E`)"
+msgstr "|start| :guilabel:`Pokreni skriptu` (:kbd:`Ctrl+Shift+E`)"
+
+#: ../../docs/user_manual/plugins/python_console.rst:186
+msgid ""
+"Executes the whole script in the Interactive console (this creates a byte-"
+"compiled file with the extension :file:`.pyc`)"
+msgstr ""
+"Izvršava celu skriptu u interaktivnoj konzoli (time se pravi datoteka "
+"prevedena u bajt-kod sa ekstenzijom :file:`.pyc`)"
+
+#: ../../docs/user_manual/plugins/python_console.rst:186
+#: ../../docs/user_manual/plugins/python_console.rst:192
+msgid "Toolbar & Contextual menu"
+msgstr "Traka sa alatkama i kontekstni meni"
+
+#: ../../docs/user_manual/plugins/python_console.rst:189
+msgid "|helpContents| :guilabel:`Context help` (:kbd:`F1`)"
+msgstr "|helpContents| :guilabel:`Kontekstna pomoć` (:kbd:`F1`)"
+
+#: ../../docs/user_manual/plugins/python_console.rst:189
+msgid ""
+"Attempts to display help on the selected string (class, method, object,...) "
+"in its corresponding API documentation"
+msgstr ""
+"Pokušava da prikaže pomoć za izabranu nisku (klasu, metod, objekat...) u "
+"odgovarajućoj API dokumentaciji"
+
+#: ../../docs/user_manual/plugins/python_console.rst:189
+#: ../../docs/user_manual/plugins/python_console.rst:232
+msgid "Contextual menu"
+msgstr "Kontekstualni meni"
+
+#: ../../docs/user_manual/plugins/python_console.rst:192
+msgid "|runConsole| :guilabel:`Run selected` (:kbd:`Ctrl+E`)"
+msgstr "|runConsole| :guilabel:`Pokreni izabrano` (:kbd:`Ctrl+E`)"
 
 #: ../../docs/user_manual/plugins/python_console.rst:290
 msgid "runConsole"
 msgstr "runConsole"
 
+#: ../../docs/user_manual/plugins/python_console.rst:192
+msgid "Executes in the Interactive console the lines selected in the script"
+msgstr "Izvršava redove izabrane u skripti u interaktivnoj konzoli"
+
+#: ../../docs/user_manual/plugins/python_console.rst:194
+msgid "|editCut| :guilabel:`Cut` (:kbd:`Ctrl+X`)"
+msgstr "|editCut| :guilabel:`Iseci` (:kbd:`Ctrl+X`)"
+
 #: ../../docs/user_manual/plugins/python_console.rst:270
 msgid "editCut"
 msgstr "editCut"
+
+#: ../../docs/user_manual/plugins/python_console.rst:194
+msgid "Cuts selected text to the clipboard"
+msgstr "Iseca izabrani tekst u ostavu"
+
+#: ../../docs/user_manual/plugins/python_console.rst:196
+msgid "|editCopy| :guilabel:`Copy` (:kbd:`Ctrl+C`)"
+msgstr "|editCopy| :guilabel:`Kopiraj` (:kbd:`Ctrl+C`)"
 
 #: ../../docs/user_manual/plugins/python_console.rst:268
 msgid "editCopy"
 msgstr "editCopy"
 
+#: ../../docs/user_manual/plugins/python_console.rst:196
+msgid "Copies selected text to the clipboard"
+msgstr "Kopira izabrani tekst u ostavu"
+
+#: ../../docs/user_manual/plugins/python_console.rst:198
+msgid "|editPaste| :guilabel:`Paste` (:kbd:`Ctrl+V`)"
+msgstr "|editPaste| :guilabel:`Nalepi` (:kbd:`Ctrl+V`)"
+
 #: ../../docs/user_manual/plugins/python_console.rst:272
 msgid "editPaste"
 msgstr "editPaste"
+
+#: ../../docs/user_manual/plugins/python_console.rst:198
+msgid "Pastes a cut or copied text"
+msgstr "Lepi isečen ili kopiran tekst"
+
+#: ../../docs/user_manual/plugins/python_console.rst:200
+msgid "|searchEditorConsole| :guilabel:`Find text`"
+msgstr "|searchEditorConsole| :guilabel:`Pronađi tekst`"
+
+#: ../../docs/user_manual/plugins/python_console.rst:294
+msgid "searchEditorConsole"
+msgstr "searchEditorConsole"
+
+#: ../../docs/user_manual/plugins/python_console.rst:200
+msgid "Allows to search and replace a text in the script."
+msgstr "Omogućava traženje i zamenu teksta u skripti."
+
+#: ../../docs/user_manual/plugins/python_console.rst:202
+msgid ""
+"Use the default Desktop Environment shortcut to find next/previous "
+"(:kbd:`Ctrl+G` and :kbd:`Shift+Ctrl+G`);"
+msgstr ""
+"Koristite podrazumevanu prečicu okruženja radne površine za "
+"sledeće/prethodno pojavljivanje (:kbd:`Ctrl+G` i :kbd:`Shift+Ctrl+G`);"
+
+#: ../../docs/user_manual/plugins/python_console.rst:204
+msgid "Automatically find first match when typing in find box;"
+msgstr "Automatski pronalazi prvo podudaranje dok kucate u polju za pretragu;"
+
+#: ../../docs/user_manual/plugins/python_console.rst:205
+msgid "Set initial find string to selection when opening find;"
+msgstr ""
+"Postavlja početnu nisku pretrage na izabrani tekst pri otvaranju pretrage;"
+
+#: ../../docs/user_manual/plugins/python_console.rst:206
+msgid ""
+"Enable the |searchRegex| :guilabel:`Use Regular Expressions` option in the "
+"search bar to use regular expressions instead of plain text matching;"
+msgstr ""
+"Uključite opciju |searchRegex| :guilabel:`Koristi regularne izraze` na traci"
+" za pretragu da umesto običnog tekstualnog podudaranja koristite regularne "
+"izraze;"
+
+#: ../../docs/user_manual/plugins/python_console.rst:296
+msgid "searchRegex"
+msgstr "searchRegex"
+
+#: ../../docs/user_manual/plugins/python_console.rst:209
+msgid ""
+"|replace| :sup:`Replace` the matching text with the text in the replace box."
+" When using a regular expression, you can reference captured groups (e.g. "
+"via ``\\1``) in the replacement text. Use :guilabel:`Replace All` to replace"
+" all matches at once."
+msgstr ""
+"|replace| :sup:`Zameni` odgovarajući tekst tekstom iz polja za zamenu. Pri "
+"korišćenju regularnog izraza možete navesti uhvaćene grupe (npr. pomoću "
+"``\\1``) u tekstu zamene. Pomoću :guilabel:`Zameni sve` zamenite sva "
+"podudaranja odjednom."
 
 #: ../../docs/user_manual/plugins/python_console.rst:288
 msgid "replace"
 msgstr "replace"
 
+#: ../../docs/user_manual/plugins/python_console.rst:213
+msgid "Pressing :kbd:`Esc` closes the find bar."
+msgstr "Pritisak na :kbd:`Esc` zatvara traku za pretragu."
+
+#: ../../docs/user_manual/plugins/python_console.rst:215
+msgid "|commentEditorConsole| :guilabel:`Toggle comment` (:kbd:`Ctrl+:`)"
+msgstr ""
+"|commentEditorConsole| :guilabel:`Uključi/isključi komentar` (:kbd:`Ctrl+:`)"
+
+#: ../../docs/user_manual/plugins/python_console.rst:264
+msgid "commentEditorConsole"
+msgstr "commentEditorConsole"
+
+#: ../../docs/user_manual/plugins/python_console.rst:215
+msgid ""
+"Comments out or uncomment selected lines, by adding or removing ``#`` "
+"character (potentially followed by a space) at the start of the lines. If "
+"the selection contains both comments and actual commands, adds ``#`` at the "
+"start of each non empty line. Pressing again the button reverts to the "
+"initial state."
+msgstr ""
+"Pretvara izabrane redove u komentare ili uklanja komentar dodavanjem ili "
+"uklanjanjem znaka ``#`` (moguće praćenog razmakom) na početku redova. Ako "
+"izbor sadrži i komentare i stvarne naredbe, dodaje ``#`` na početak svakog "
+"nepraznog reda. Ponovni pritisak na dugme vraća početno stanje."
+
+#: ../../docs/user_manual/plugins/python_console.rst:221
+msgid "|formatCode| :guilabel:`Reformat code` (:kbd:`Ctrl+Alt+F`)"
+msgstr "|formatCode| :guilabel:`Preoblikuj kod` (:kbd:`Ctrl+Alt+F`)"
+
+#: ../../docs/user_manual/plugins/python_console.rst:278
+msgid "formatCode"
+msgstr "formatCode"
+
+#: ../../docs/user_manual/plugins/python_console.rst:221
+msgid ""
+"Allows to manually apply various formatting rules (sort imports, "
+"indentation, line length,…) to the code, following :ref:`user-defined "
+"settings <python_code_formatting>`. This may require installation of "
+"additional Python modules."
+msgstr ""
+"Omogućava ručnu primenu različitih pravila formatiranja (sortiranje uvoza, "
+"uvlačenje, dužina reda...) prema :ref:`korisničkim podešavanjima "
+"<python_code_formatting>`. Može zahtevati instaliranje dodatnih Python "
+"modula."
+
+#: ../../docs/user_manual/plugins/python_console.rst:226
+msgid "|classBrowserConsole| :guilabel:`Object inspector…`"
+msgstr "|classBrowserConsole| :guilabel:`Preglednik objekata…`"
+
+#: ../../docs/user_manual/plugins/python_console.rst:258
+msgid "classBrowserConsole"
+msgstr "classBrowserConsole"
+
+#: ../../docs/user_manual/plugins/python_console.rst:226
+msgid ""
+"Shows and hides a dedicated browser with a tree structure for classes and "
+"functions available in the script. Click an item for a quick access to its "
+"definition. The tool requires an activation from the :ref:`Python settings -"
+" Run and Debug <python_debugger>`."
+msgstr ""
+"Prikazuje i skriva poseban pregledač sa stablom klasa i funkcija dostupnih u"
+" skripti. Kliknite na stavku za brz pristup njenoj definiciji. Alatku treba "
+"uključiti u :ref:`Python podešavanjima — Pokretanje i otklanjanje grešaka "
+"<python_debugger>`."
+
+#: ../../docs/user_manual/plugins/python_console.rst:232
+msgid ":guilabel:`Hide editor`"
+msgstr ":guilabel:`Sakrij uređivač`"
+
+#: ../../docs/user_manual/plugins/python_console.rst:232
+msgid ""
+"Hides the Python code editor block. To make it visible again, press "
+"|showEditorConsole| :sup:`Show editor button` from the interactive console "
+"toolbar."
+msgstr ""
+"Skriva oblast uređivača Python koda. Da je ponovo prikažete, pritisnite "
+"|showEditorConsole| :sup:`Dugme Prikaži uređivač` na traci sa alatkama "
+"interaktivne konzole."
+
+#: ../../docs/user_manual/plugins/python_console.rst:236
+msgid "|syntaxErrorConsole| :guilabel:`Check syntax` (:kbd:`Ctrl+4`)"
+msgstr "|syntaxErrorConsole| :guilabel:`Proveri sintaksu` (:kbd:`Ctrl+4`)"
+
+#: ../../docs/user_manual/plugins/python_console.rst:304
+msgid "syntaxErrorConsole"
+msgstr "syntaxErrorConsole"
+
+#: ../../docs/user_manual/plugins/python_console.rst:236
+msgid ""
+"Browses the code and reports syntax errors, such as missing parenthesis, "
+"colons, wrong indentation,…"
+msgstr ""
+"Pregleda kod i prijavljuje sintaksne greške, kao što su nedostajuće zagrade,"
+" dvotačke, pogrešno uvlačenje..."
+
+#: ../../docs/user_manual/plugins/python_console.rst:239
+msgid "|undo| :guilabel:`Undo` (:kbd:`Ctrl+Z`)"
+msgstr "|undo| :guilabel:`Opozovi` (:kbd:`Ctrl+Z`)"
+
 #: ../../docs/user_manual/plugins/python_console.rst:306
 msgid "undo"
 msgstr "undo"
 
+#: ../../docs/user_manual/plugins/python_console.rst:239
+msgid "Undoes the latest action"
+msgstr "Opoziva poslednju radnju"
+
+#: ../../docs/user_manual/plugins/python_console.rst:241
+msgid "|redo| :guilabel:`Redo` (:kbd:`Ctrl+Shift+Z`)"
+msgstr "|redo| :guilabel:`Ponovi` (:kbd:`Ctrl+Shift+Z`)"
+
 #: ../../docs/user_manual/plugins/python_console.rst:286
 msgid "redo"
 msgstr "redo"
+
+#: ../../docs/user_manual/plugins/python_console.rst:241
+msgid "Reverts undone actions to a more recent"
+msgstr "Vraća opozvane radnje na novije stanje"
+
+#: ../../docs/user_manual/plugins/python_console.rst:243
+msgid ":guilabel:`Select all` (:kbd:`Ctrl+A`)"
+msgstr ":guilabel:`Izaberi sve` (:kbd:`Ctrl+A`)"
+
+#: ../../docs/user_manual/plugins/python_console.rst:243
+msgid "Selects the whole script"
+msgstr "Bira celu skriptu"
+
+#: ../../docs/user_manual/plugins/python_console.rst:245
+msgid "|codepadConsole| :guilabel:`Share on GitHub`"
+msgstr "|codepadConsole| :guilabel:`Podeli na GitHub-u`"
+
+#: ../../docs/user_manual/plugins/python_console.rst:262
+msgid "codepadConsole"
+msgstr "codepadConsole"
+
+#: ../../docs/user_manual/plugins/python_console.rst:245
+msgid ""
+"Shares the script as a :guilabel:`Secret Gist` or :guilabel:`Public Gist` on"
+" GitHub, provided a :ref:`GitHub access token <github_token>`."
+msgstr ""
+"Deli skriptu kao :guilabel:`Tajni Gist` ili :guilabel:`Javni Gist` na "
+"GitHub-u uz :ref:`GitHub pristupni token <github_token>`."
+
+#: ../../docs/user_manual/plugins/python_console.rst:248
+msgid "|options| :guilabel:`Options…`"
+msgstr "|options| :guilabel:`Opcije…`"
+
+#: ../../docs/user_manual/plugins/python_console.rst:248
+msgid "Opens the :ref:`console_options` dialog."
+msgstr "Otvara dijalog :ref:`console_options`."
