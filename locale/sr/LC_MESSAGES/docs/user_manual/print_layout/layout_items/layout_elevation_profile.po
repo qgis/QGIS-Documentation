@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-10 13:34+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,22 +35,272 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:5
+msgid "The Elevation Profile Item"
+msgstr "Stavka visinskog profila"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:13
+msgid ""
+"The Elevation Profile item is used to display an :ref:`elevation profile "
+"view <label_elevation_profile_view>` in a layout. Use the |elevationProfile|"
+" :guilabel:`Add Elevation Profile` button, and follow :ref:`items creation "
+"instructions <create_layout_item>` to add a new elevation profile item that "
+"you can later manipulate the same way as demonstrated in "
+":ref:`interact_layout_item`."
+msgstr ""
+"Stavka visinskog profila koristi se za prikaz :ref:`visinskog profila "
+"<label_elevation_profile_view>` u rasporedu. Pomoću dugmeta "
+"|elevationProfile| :guilabel:`Dodaj visinski profil` i :ref:`uputstava za "
+"pravljenje stavki <create_layout_item>` dodajte novu stavku visinskog "
+"profila kojom možete rukovati kao što je prikazano u "
+":ref:`interact_layout_item`."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:136
 msgid "elevationProfile"
 msgstr "elevationProfile"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:18
+msgid ""
+"A new elevation profile item has default settings that make it render an "
+"empty chart. You can customize its properties in the :guilabel:`Item "
+"Properties` panel. In addition to the :ref:`common properties "
+"<item_common_properties>`, this feature has the following functionalities:"
+msgstr ""
+"Nova stavka visinskog profila ima podrazumevana podešavanja koja prikazuju "
+"prazan grafikon. Njena svojstva možete prilagoditi na panelu "
+":guilabel:`Svojstva stavke`. Pored :ref:`zajedničkih svojstava "
+"<item_common_properties>`, ima sledeće funkcije:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:28
+msgid "Elevation Profile Item Properties"
+msgstr "Svojstva stavke visinskog profila"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:31
+msgid ""
+"The Elevation profile :guilabel:`Item Properties` panel embeds a top toolbar"
+" with the following functionalities:"
+msgstr ""
+"Panel :guilabel:`Svojstva stavke` visinskog profila ima gornju alatnu traku "
+"sa sledećim funkcijama:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:34
+msgid ""
+"|refresh| :sup:`Update elevation profile` to refresh the item rendering"
+msgstr ""
+"|refresh| :sup:`Ažuriraj visinski profil` za osvežavanje prikaza stavke"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:138
 msgid "refresh"
 msgstr "refresh"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:35
+msgid ""
+"|copyProfileSettings| :sup:`Copy from elevation profile`: a drop-down menu "
+"to select an elevation profile view from. The view settings are applied to "
+"the layout elevation profile item, and can be later modified."
+msgstr ""
+"|copyProfileSettings| :sup:`Kopiraj iz visinskog profila`: padajući meni za "
+"izbor prikaza visinskog profila. Podešavanja prikaza primenjuju se na stavku"
+" visinskog profila u rasporedu i kasnije se mogu promeniti."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:134
 msgid "copyProfileSettings"
 msgstr "copyProfileSettings"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:39
+msgid "Layers"
+msgstr "Slojevi"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:41
+msgid ""
+"Under the :guilabel:`Layers` group, check in the tree view the layers you "
+"would like to render in the profile item. Remember to properly configure the"
+" :guilabel:`Elevation` properties of the selected layers."
+msgstr ""
+"U grupi :guilabel:`Slojevi`, u stablu uključite slojeve koje želite da "
+"prikažete u stavci profila. Ne zaboravite da pravilno podesite svojstva "
+":guilabel:`Visina` izabranih slojeva."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:46
+msgid "Profile curve and subsection indicators"
+msgstr "Kriva profila i pokazatelji pododeljaka"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:53
+msgid "Elevation Profile Curve and Subsections Properties"
+msgstr "Svojstva krive i pododeljaka visinskog profila"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:55
+msgid "Under the :guilabel:`Profile curve` group, you can:"
+msgstr "U grupi :guilabel:`Kriva profila` možete:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:57
+msgid ""
+"Toggle |unchecked| :guilabel:`Controlled by atlas`: the :ref:`profile curve "
+"<elevation_profile_create>` will be taken from the current atlas feature and"
+" the elevation profile view updated as you walk through the atlas features. "
+"This is currently supported for an active layout atlas or report, using a "
+"line geometry type coverage layer."
+msgstr ""
+"Uključiti ili isključiti |unchecked| :guilabel:`Upravlja atlas`: :ref:`kriva"
+" profila <elevation_profile_create>` preuzima se iz trenutnog objekta "
+"atlasa, a prikaz visinskog profila ažurira se dok prolazite kroz objekte "
+"atlasa. Ovo je trenutno podržano za aktivni atlas rasporeda ili izveštaj sa "
+"linijskim slojem obuhvata."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:140
 msgid "unchecked"
 msgstr "unchecked"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:61
+msgid ""
+"The :guilabel:`Tolerance` distance, which can be data-defined, helps you "
+"control how far a feature of the visible layers should be from the profile "
+"curve in order to display in the layout elevation view. Only point features "
+"are currently returned."
+msgstr ""
+"Rastojanje :guilabel:`Tolerancija`, koje se može definisati podacima, "
+"određuje koliko objekat vidljivih slojeva sme da bude udaljen od krive "
+"profila da bi se prikazao u visinskom prikazu rasporeda. Trenutno se "
+"prikazuju samo tačkasti objekti."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:65
+msgid ""
+"Under the :guilabel:`Show Subsections Indicator` group, It is possible to "
+"highlight the position of the vertices of the curve on the Elevation "
+"Profile. Activate |checkbox| :guilabel:`Show Subsections Indicator` to "
+"display vertical lines at the distances of the vertices. Use the "
+":guilabel:`Lines` drop-down list to set the symbol, color, opacity and width"
+" of the Subsections Indicator lines."
+msgstr ""
+"U grupi :guilabel:`Prikaži pokazatelje pododeljaka` možete istaći položaje "
+"temena krive na visinskom profilu. Uključite |checkbox| :guilabel:`Prikaži "
+"pokazatelje pododeljaka` da prikažete uspravne linije na rastojanjima "
+"temena. Pomoću padajuće liste :guilabel:`Linije` podesite simbol, boju, "
+"neprozirnost i širinu linija pokazatelja pododeljaka."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:132
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:71
+msgid "Chart ranges"
+msgstr "Rasponi grafikona"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:78
+msgid "Elevation Profile Chart Ranges Properties"
+msgstr "Svojstva raspona grafikona visinskog profila"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:80
+msgid ""
+"A layout elevation profile item does not necessarily display the full extent"
+" of the elevation profile view it is based on. You can limit the area to "
+"render, providing:"
+msgstr ""
+"Stavka visinskog profila u rasporedu ne mora prikazivati ceo obuhvat prikaza"
+" visinskog profila na kome se zasniva. Područje prikaza možete ograničiti "
+"navođenjem:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:83
+msgid ""
+"on the X axis, the :guilabel:`Minimum distance` and :guilabel:`Maximum "
+"distance` from the profile curve starting point"
+msgstr ""
+"na osi X, :guilabel:`Minimalnog rastojanja` i :guilabel:`Maksimalnog "
+"rastojanja` od početne tačke krive profila"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:84
+msgid ""
+"On the Y axis, the :guilabel:`Minimum elevation` and :guilabel:`Maximum "
+"elevation`"
+msgstr ""
+"na osi Y, :guilabel:`Minimalne visine` i :guilabel:`Maksimalne visine`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:87
+msgid "Distance and elevation axes"
+msgstr "Ose rastojanja i visine"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:94
+msgid "Elevation Profile Distance and Elevation Axes Properties"
+msgstr "Svojstva osa rastojanja i visine visinskog profila"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:96
+msgid ""
+"The :guilabel:`Distance axis` and :guilabel:`Elevation axis` groups give "
+"options to tweak the grid over the elevation profile item, respectively on "
+"the X and Y axes:"
+msgstr ""
+"Grupe :guilabel:`Osa rastojanja` i :guilabel:`Osa visine` pružaju opcije za "
+"prilagođavanje mreže preko stavke visinskog profila, redom po osama X i Y:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:99
+msgid ""
+"the distance display :guilabel:`Unit`, allowing to override the map canvas "
+"unit"
+msgstr ""
+":guilabel:`Jedinicu` prikaza rastojanja, kojom se može zameniti jedinica "
+"platna karte"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:100
+msgid ""
+"the graduation on the axis with both a :guilabel:`Major interval` and "
+":guilabel:`Minor interval`"
+msgstr ""
+"podelu ose sa :guilabel:`Glavnim intervalom` i :guilabel:`Sporednim "
+"intervalom`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:101
+msgid ""
+"the line symbols to apply to the corresponding :guilabel:`Major grid lines` "
+"and :guilabel:`Minor grid lines`"
+msgstr ""
+"linijske simbole za odgovarajuće :guilabel:`Glavne linije mreže` i "
+":guilabel:`Sporedne linije mreže`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:102
+msgid ""
+"how regular the graduation items should be labeled (:guilabel:`Label "
+"interval`) as well as their :guilabel:`Label format` and :guilabel:`Label "
+"font`"
+msgstr ""
+"učestalost označavanja podeljaka (:guilabel:`Interval oznaka`), kao i "
+":guilabel:`Format oznaka` i :guilabel:`Font oznaka`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:104
+msgid ""
+"the :guilabel:`Distance labels`: configures whether the distance unit symbol"
+" should be placed next to :guilabel:`Every value`, :guilabel:`First value`, "
+":guilabel:`Last value`, :guilabel:`First and last values`, or skipped "
+"(:guilabel:`None`)"
+msgstr ""
+":guilabel:`Oznake rastojanja`: određuje da li se simbol jedinice rastojanja "
+"navodi uz :guilabel:`Svaku vrednost`, :guilabel:`Prvu vrednost`, "
+":guilabel:`Poslednju vrednost`, :guilabel:`Prvu i poslednju vrednost` ili se"
+" izostavlja (:guilabel:`Nijedna`)"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:109
+msgid "Chart area"
+msgstr "Područje grafikona"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:116
+msgid "Elevation Profile Chart Area Properties"
+msgstr "Svojstva područja grafikona visinskog profila"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:118
+msgid ""
+"Under :guilabel:`Chart area`, you can configure the rendering of the area in"
+" which the elevation profile plot is actually displayed:"
+msgstr ""
+"U odeljku :guilabel:`Područje grafikona` možete podesiti prikaz područja u "
+"kome se zapravo iscrtava grafikon visinskog profila:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:121
+msgid "a :guilabel:`Background` fill symbol"
+msgstr "simbol popune :guilabel:`Pozadine`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:122
+msgid "a :guilabel:`Border` line symbol"
+msgstr "linijski simbol :guilabel:`Ivice`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_elevation_profile.rst:123
+msgid "the margins from the elevation profile item border"
+msgstr "margine od ivice stavke visinskog profila"
