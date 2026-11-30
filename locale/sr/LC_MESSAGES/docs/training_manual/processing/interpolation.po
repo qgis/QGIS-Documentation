@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -37,3 +37,139 @@ msgstr ""
 #: ../../docs/training_manual/processing/interpolation.rst:2
 msgid "Interpolation"
 msgstr "Interpolacija"
+
+#: ../../docs/training_manual/processing/interpolation.rst:4
+msgid ""
+"This chapter shows how to interpolate point data, and will show you another "
+"real example of performing spatial analysis"
+msgstr ""
+"Ovo poglavlje pokazuje interpolaciju tačkastih podataka kroz još jedan "
+"praktičan primer prostorne analize"
+
+#: ../../docs/training_manual/processing/interpolation.rst:7
+msgid ""
+"In this lesson, we are going to interpolate points data to obtain a raster "
+"layer. Before doing it, we will have to do some data preparation, and after "
+"interpolating we will add some extra processing to modify the resulting "
+"layer, so we will have a complete analysis routine."
+msgstr ""
+"U ovoj lekciji interpoliraćemo tačkaste podatke da bismo dobili rasterski "
+"sloj. Pre toga pripremićemo podatke, a posle interpolacije dodatnom obradom "
+"izmeniti rezultat, tako da dobijemo celovit postupak analize."
+
+#: ../../docs/training_manual/processing/interpolation.rst:12
+msgid "Open the example data for this lesson, which should look like this."
+msgstr ""
+"Otvorite primere podataka ove lekcije, koji bi trebalo da izgledaju ovako."
+
+#: ../../docs/training_manual/processing/interpolation.rst:16
+msgid ""
+"The data correspond to crop yield data, as produced by a modern harvester, "
+"and we will use it to get a raster layer of crop yield. We do not plan to do"
+" any further analysis with that layer, but just to use it as a background "
+"layer for easily identifying the most productive areas and also those where "
+"productivity can be improved."
+msgstr ""
+"Podaci predstavljaju prinos useva zabeležen savremenim kombajnom i "
+"koristićemo ih za rasterski sloj prinosa. Ne planiramo dalju analizu tog "
+"sloja, već samo upotrebu kao podloge za lako prepoznavanje najproduktivnijih"
+" područja i onih gde se produktivnost može poboljšati."
+
+#: ../../docs/training_manual/processing/interpolation.rst:22
+msgid ""
+"The first thing to do is to clean--up the layer, since it contains redundant"
+" points. These are caused by the movement of the harvester, in places where "
+"it has to do a turn or it changes its speed for some reason. The "
+":guilabel:`Points filter` algorithm will be useful for this. We will use it "
+"twice, to remove points that can be considered outliers both in the upper "
+"and lower part of the distribution."
+msgstr ""
+"Najpre očistite sloj od suvišnih tačaka nastalih pri okretanju ili promeni "
+"brzine kombajna. Za to koristimo algoritam :guilabel:`Filter tačaka` dva "
+"puta, radi uklanjanja tačaka koje se smatraju odstupajućim i u gornjem i u "
+"donjem delu raspodele."
+
+#: ../../docs/training_manual/processing/interpolation.rst:28
+msgid "For the first execution, use the following parameter values."
+msgstr "Za prvo izvršavanje koristite sledeće vrednosti parametara."
+
+#: ../../docs/training_manual/processing/interpolation.rst:32
+msgid "Now for the next one, use the configuration shown below."
+msgstr "Za sledeće koristite podešavanja prikazana ispod."
+
+#: ../../docs/training_manual/processing/interpolation.rst:36
+msgid ""
+"Notice that we are not using the original layer as input, but the output of "
+"the previous run instead."
+msgstr ""
+"Primetite da ulaz nije izvorni sloj, već izlaz prethodnog izvršavanja."
+
+#: ../../docs/training_manual/processing/interpolation.rst:39
+msgid ""
+"The final filter layer, with a reduced set of points, should look similar to"
+" the original one, but it contains a smaller number of points. You can check"
+" that by comparing their attribute tables."
+msgstr ""
+"Konačni filtrirani sloj trebalo bi da liči na izvorni, ali sadrži manje "
+"tačaka. To možete proveriti poređenjem atributskih tabela."
+
+#: ../../docs/training_manual/processing/interpolation.rst:43
+msgid ""
+"Now let's rasterize the layer using the :guilabel:`Rasterize` algorithm."
+msgstr "Sada rasterizujmo sloj algoritmom :guilabel:`Rasterizuj`."
+
+#: ../../docs/training_manual/processing/interpolation.rst:47
+msgid ""
+"The ``Filtered points`` layer refers to the resulting one of the second "
+"filter. It has the same name as the one produced by the first filter, since "
+"the name is assigned by the algorithm, but you should not use the first one."
+" Since we will not be using it for anything else, you can safely remove it "
+"from your project to avoid confusion, and leave just the last filtered "
+"layer."
+msgstr ""
+"Sloj ``Filtered points`` odnosi se na rezultat drugog filtriranja. Ima isti "
+"naziv kao prvi rezultat jer naziv dodeljuje algoritam, ali prvi ne treba "
+"koristiti. Pošto nam više ne treba, možete ga ukloniti iz projekta radi "
+"izbegavanja zabune i ostaviti samo poslednji filtrirani sloj."
+
+#: ../../docs/training_manual/processing/interpolation.rst:53
+msgid "The resulting raster layer looks like this."
+msgstr "Dobijeni rasterski sloj izgleda ovako."
+
+#: ../../docs/training_manual/processing/interpolation.rst:57
+msgid ""
+"It is already a raster layer, but it is missing data in some of its cells. "
+"It only contain valid values in those cells that contained a point from the "
+"vector layer that we have just rasterized, and a no--data value in all the "
+"other ones. To fill the missing values, we can use the :guilabel:`Close "
+"gaps` algorithm."
+msgstr ""
+"Sloj je već rasterski, ali nekim ćelijama nedostaju podaci. Ispravne "
+"vrednosti imaju samo ćelije koje su sadržale tačku upravo rasterizovanog "
+"vektorskog sloja, a sve ostale imaju vrednost bez podataka. Nedostajuće "
+"vrednosti možemo popuniti algoritmom :guilabel:`Popuni praznine`."
+
+#: ../../docs/training_manual/processing/interpolation.rst:64
+msgid "The layer without no--data values looks like this."
+msgstr "Sloj bez ćelija kojima nedostaju podaci izgleda ovako."
+
+#: ../../docs/training_manual/processing/interpolation.rst:68
+msgid ""
+"To restrict the area covered by the data to just the region where crop yield"
+" was measured, we can clip the raster layer with the provided limits layer."
+msgstr ""
+"Da bismo područje podataka ograničili na region u kom je meren prinos useva,"
+" možemo opseći raster priloženim slojem granica."
+
+#: ../../docs/training_manual/processing/interpolation.rst:73
+msgid ""
+"And for a smoother result (less accurate but better for rendering in the "
+"background as a support layer), we can apply a :guilabel:`Gaussian filter` "
+"to the layer."
+msgstr ""
+"Za glađi rezultat, manje tačan ali pogodniji kao pomoćna podloga, možemo "
+"primeniti :guilabel:`Gausov filter`."
+
+#: ../../docs/training_manual/processing/interpolation.rst:78
+msgid "With the above parameters you will get the following result"
+msgstr "Navedeni parametri daju sledeći rezultat"
