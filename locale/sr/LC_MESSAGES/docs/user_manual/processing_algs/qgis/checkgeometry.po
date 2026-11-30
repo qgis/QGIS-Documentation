@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-19 21:53+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,6 +34,14 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:4
+msgid "Check Geometry"
+msgstr "Provera geometrije"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:17
+msgid "Dangle-end lines"
+msgstr "Linije sa visećim krajem"
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:18
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:146
@@ -57,6 +65,20 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2518
 msgid "``Added in 3.42``"
 msgstr "``Dodato u 3.42``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:20
+msgid ""
+"Detects dangle-end lines in line geometries and reports them as errors. A "
+"dangle-end line is a line feature that terminates at a vertex connected to "
+"only one segment, resulting in an endpoint without a proper connection."
+msgstr ""
+"Otkriva linije sa visećim krajem u linijskim geometrijama i prijavljuje ih "
+"kao greške. To su linijski objekti koji se završavaju u temenu povezanom sa "
+"samo jednim segmentom, pa krajnja tačka nema odgovarajuću vezu."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:27
+msgid "Identifying dangle-end features (in red) and vertices (yellow)."
+msgstr "Prepoznavanje objekata sa visećim krajem (crveno) i temena (žuto)."
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:30
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:159
@@ -413,6 +435,71 @@ msgstr "``INPUT``"
 msgid "[vector: line]"
 msgstr "[vektor: linija]"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:47
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:176
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:552
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:808
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:933
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1066
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1195
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1323
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1435
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1557
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1838
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1982
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2102
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2240
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2412
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2543
+msgid "Layer with the geometries to check."
+msgstr "Sloj sa geometrijama za proveru."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:48
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:177
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:298
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:423
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:553
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:684
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:809
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:934
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1067
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1196
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1324
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1436
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1558
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1695
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1839
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1983
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2103
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2241
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2413
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2544
+msgid "**Unique feature identifier**"
+msgstr "**Jedinstveni identifikator objekta**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:49
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:178
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:299
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:424
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:554
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:685
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:810
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:935
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1068
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1197
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1325
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1437
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1559
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1696
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1840
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1984
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2104
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2242
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2414
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2545
+msgid "``UNIQUE_ID``"
+msgstr "``UNIQUE_ID``"
+
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:50
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:179
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:300
@@ -435,6 +522,73 @@ msgstr "[vektor: linija]"
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2546
 msgid "[tablefield: any]"
 msgstr "[polje tabele: bilo koji]"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:51
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:180
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:556
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:812
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:937
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1070
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1199
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1327
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1439
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1561
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1842
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1986
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2106
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2244
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2416
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2547
+msgid "Field storing unique values for feature identification."
+msgstr "Polje sa jedinstvenim vrednostima za identifikaciju objekata."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:52
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:110
+msgid "**Dangle-end errors**"
+msgstr "**Greške visećih krajeva**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:53
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:111
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:182
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:240
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:303
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:363
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:428
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:487
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:562
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:620
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:689
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:747
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:814
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:872
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:943
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1001
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1072
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1130
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1206
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1264
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1333
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1378
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1445
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1490
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1563
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1621
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1700
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1758
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1859
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1917
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1993
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2038
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2115
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2173
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2283
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2348
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2424
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2483
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2549
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2608
+msgid "``ERRORS``"
+msgstr "``ERRORS``"
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:54
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:112
@@ -505,6 +659,21 @@ msgstr "[vektor: tačka]"
 msgid "Default: ``[Create temporary layer]``"
 msgstr "Podrazumevano: ``[Create temporary layer]``"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:57
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:307
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:432
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:693
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1076
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1567
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1704
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1997
+msgid ""
+"Specification of the output layer containing the errors location. :ref:`One "
+"of <output_parameter_widget>`:"
+msgstr ""
+"Podešavanje izlaznog sloja sa lokacijama grešaka. :ref:`Jedno od "
+"<output_parameter_widget>`:"
+
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 #: ../../docs/user_manual/processing_algs/algs_include.rst:4
 msgid "Create Temporary Layer (``TEMPORARY_OUTPUT``)"
@@ -529,6 +698,11 @@ msgstr "Sačuvaj u tabelu baze podataka…"
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "The file encoding can also be changed here."
 msgstr "Ovde se može promeniti i kodiranje datoteke."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:63
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:125
+msgid "**Dangle-end features**"
+msgstr "**Objekti sa visećim krajem**"
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:65
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:194
@@ -608,6 +782,14 @@ msgstr "``OUTPUT``"
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2565
 msgid "Default: ``[Skip output]``"
 msgstr "Podrazumevano: ``[Skip output]``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:70
+msgid ""
+"Line layer containing the identified dangle-end line features. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Linijski sloj sa otkrivenim objektima sa visećim krajem. :ref:`Jedno od "
+"<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Skip Output"
@@ -728,6 +910,35 @@ msgstr "[numerički: ceo broj]"
 msgid "Default: 8"
 msgstr "Podrazumevano: 8"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:94
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:223
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:346
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:470
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:603
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:730
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:855
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:984
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1113
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1247
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1361
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1473
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1604
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1741
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1900
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2021
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2156
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2323
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2466
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2591
+msgid ""
+"Numerical precision of geometric operations, given as an integer n, meaning "
+"that two vertices less than 10\\ :sup:`-n` apart (in map units) are "
+"considered to be merged."
+msgstr ""
+"Brojčana preciznost geometrijskih operacija, zadata celim brojem n: dva "
+"temena na rastojanju manjem od 10 :sup:`-n` u jedinicama karte smatraju se "
+"spojenim."
+
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:99
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:228
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:351
@@ -750,6 +961,137 @@ msgstr "Podrazumevano: 8"
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2596
 msgid "Outputs"
 msgstr "Izlazi"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:113
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:242
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:365
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:489
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:622
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:749
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:874
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1132
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1266
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1380
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1492
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1623
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1760
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1919
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2040
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2175
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2350
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2485
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2610
+msgid ""
+"Output point layer representing the error locations and information. The "
+"output layer contains the following fields:"
+msgstr ""
+"Izlazni tačkasti sloj sa lokacijama i informacijama o greškama. Sadrži "
+"sledeća polja:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:116
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:245
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:368
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:492
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:625
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:752
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:877
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1006
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1135
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1269
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1383
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1495
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1626
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1763
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1922
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2043
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2178
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2353
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2488
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2613
+msgid "``gc_layerid``: the ID of the input layer."
+msgstr "``gc_layerid``: identifikator ulaznog sloja."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:117
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:246
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:369
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:493
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:626
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:753
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:878
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1007
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1136
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1270
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1384
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1496
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1627
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1764
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1923
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2044
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2179
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2354
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2489
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2614
+msgid "``gc_layername``: the name of the input layer."
+msgstr "``gc_layername``: naziv ulaznog sloja."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:118
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part containing the "
+"dangle-end."
+msgstr ""
+"``gc_partidx``: indeks dela geometrije objekta koji sadrži viseći kraj."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:119
+msgid ""
+"``gc_ringidx``: the index of the feature's geometry ring containing the "
+"dangle-end."
+msgstr ""
+"``gc_ringidx``: indeks prstena geometrije objekta koji sadrži viseći kraj."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:120
+msgid ""
+"``gc_vertidx``: the vertex index of the dangle-end in the feature's geometry"
+" ring."
+msgstr ""
+"``gc_vertidx``: indeks temena visećeg kraja u prstenu geometrije objekta."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:121
+msgid "``gc_errorx``: the x coordinate of the dangle-end."
+msgstr "``gc_errorx``: x koordinata visećeg kraja."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:122
+msgid "``gc_errory``: the y coordinate of the dangle-end."
+msgstr "``gc_errory``: y koordinata visećeg kraja."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:123
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:252
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:499
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:759
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1142
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1390
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1502
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1633
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1770
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2620
+msgid "``gc_error``"
+msgstr "``gc_error``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:124
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature with the dangle-end."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni identifikator ulaznog objekta sa visećim "
+"krajem."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:128
+msgid ""
+"Output line layer containing the input dangle-end features. If no dangle-end"
+" features are found, the output layer will be empty. Available fields are "
+"the same as in the ``ERRORS`` output."
+msgstr ""
+"Izlazni linijski sloj sa ulaznim objektima koji imaju viseći kraj. Ako takvi"
+" objekti nisu pronađeni, sloj je prazan. Dostupna polja ista su kao u izlazu"
+" ``ERRORS``."
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:133
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:262
@@ -774,6 +1116,10 @@ msgstr "Izlazi"
 msgid "Python code"
 msgstr "Python kod"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:135
+msgid "**Algorithm ID**: ``native:checkgeometrydangle``"
+msgstr "**ID algoritma**: ``native:checkgeometrydangle``"
+
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid ""
 "The *algorithm id* is displayed when you hover over the algorithm in the "
@@ -785,6 +1131,32 @@ msgstr ""
 "alatkama Obrade. *Rečnik parametara* daje NAZIVe i vrednosti parametara. "
 "Pogledajte :ref:`processing_console` za detalje o pokretanju algoritama "
 "obrade iz Python konzole."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:145
+msgid "Degenerate polygons"
+msgstr "Degenerisani poligoni"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:148
+msgid ""
+"Checks the polygons with less than 3 points, which are degenerate polygons. "
+"Degenerate polygons are errors."
+msgstr ""
+"Proverava poligone sa manje od 3 tačke, odnosno degenerisane poligone, i "
+"smatra ih greškama."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:153
+msgid ""
+"This algorithm detects invalid polygon geometries (degenerate polygons). To "
+"ensure these invalid features are not filtered out before processing, open "
+"|options|:sup:`Advanced options` next to the :guilabel:`Input layer` and set"
+" :guilabel:`Invalid feature filtering` to ``Do not Filter (Better "
+"Performance)``."
+msgstr ""
+"Algoritam otkriva neispravne poligonske geometrije, odnosno degenerisane "
+"poligone. Da ih obrada ne bi unapred filtrirala, otvorite "
+"|options|:sup:`Napredne opcije` uz :guilabel:`Ulazni sloj` i postavite "
+":guilabel:`Filtriranje neispravnih objekata` na ``Do not Filter (Better "
+"Performance)``."
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2644
 msgid "options"
@@ -815,11 +1187,129 @@ msgstr "options"
 msgid "[vector: polygon]"
 msgstr "[vektor: poligon]"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:181
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:239
+msgid "**Degenerate polygons errors**"
+msgstr "**Greške degenerisanih poligona**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:186
+msgid ""
+"Specification of the output layer containing the centroid of the degenerate "
+"polygons. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Podešavanje izlaznog sloja sa centroidima degenerisanih poligona. "
+":ref:`Jedno od <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:192
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:254
+msgid "**Degenerate polygons features**"
+msgstr "**Objekti degenerisanih poligona**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:199
+msgid ""
+"Specification of the output layer containing the degenerate polygons. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Podešavanje izlaznog sloja sa degenerisanim poligonima. :ref:`Jedno od "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:247
+msgid ""
+"``gc_partidx``: the index of the geometry part of the degenerate polygon."
+msgstr "``gc_partidx``: indeks dela geometrije degenerisanog poligona."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:248
+msgid "``gc_ringidx``: the index of the ring of the degenerate polygon."
+msgstr "``gc_ringidx``: indeks prstena degenerisanog poligona."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:249
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:372
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:629
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:756
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:881
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1010
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1139
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1387
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1499
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1767
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1926
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2182
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2357
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2617
+msgid "``gc_vertidx``"
+msgstr "``gc_vertidx``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:250
+msgid ""
+"``gc_errorx``: the x coordinate of the centroid of the degenerate polygon"
+msgstr "``gc_errorx``: x koordinata centroida degenerisanog poligona"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:251
+msgid ""
+"``gc_errory``: the y coordinate of the centroid of the degenerate polygon"
+msgstr "``gc_errory``: y koordinata centroida degenerisanog poligona"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:253
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is degenerate."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni identifikator degenerisanog ulaznog "
+"objekta."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:257
+msgid ""
+"Output polygon layer with features containing the degenerate polygons. If no"
+" degenerate polygon features are found, the output layer will be empty. "
+"Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Izlazni poligonski sloj sa degenerisanim poligonima. Ako nisu pronađeni, "
+"sloj je prazan. Dostupna polja ista su kao u izlazu ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:264
+msgid "**Algorithm ID**: ``native:checkgeometrydegeneratepolygon``"
+msgstr "**ID algoritma**: ``native:checkgeometrydegeneratepolygon``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:274
+msgid "Duplicated geometries"
+msgstr "Duplirane geometrije"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:277
+msgid ""
+"Checks for duplicated geometries in a vector layer, and reports them as "
+"errors."
+msgstr ""
+"Proverava duplirane geometrije u vektorskom sloju i prijavljuje ih kao "
+"greške."
+
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:296
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:551
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2542
 msgid "[vector: geometry]"
 msgstr "[vektor: geometrija]"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:297
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:422
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:683
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1694
+msgid "Layer with the geometries to check"
+msgstr "Sloj sa geometrijama za proveru"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:301
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:426
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:687
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1698
+msgid "Field storing unique values for feature identification"
+msgstr "Polje sa jedinstvenim vrednostima za identifikaciju objekata"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:302
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:362
+msgid "**Duplicate geometries errors**"
+msgstr "**Greške dupliranih geometrija**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:313
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:377
+msgid "**Duplicate geometries**"
+msgstr "**Duplirane geometrije**"
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:317
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:379
@@ -835,6 +1325,92 @@ msgstr "[vektor: geometrija]"
 msgid "[vector: same as input]"
 msgstr "[vektor: isto kao ulaz]"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:320
+msgid ""
+"Specification of the output layer containing the geometries that were found "
+"to be duplicated. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Podešavanje izlaznog sloja sa otkrivenim dupliranim geometrijama. "
+":ref:`Jedno od <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:370
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:627
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1137
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1385
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1497
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1924
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2180
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2355
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2615
+msgid "``gc_partidx``"
+msgstr "``gc_partidx``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:371
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:628
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:880
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1009
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1138
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1386
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1498
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1925
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2181
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2356
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2616
+msgid "``gc_ringidx``"
+msgstr "``gc_ringidx``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:373
+msgid ""
+"``gc_errorx``: the x coordinate of the centroid of the duplicate geometry."
+msgstr "``gc_errorx``: x koordinata centroida duplirane geometrije."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:374
+msgid ""
+"``gc_errory``: the y coordinate of the centroid of the duplicate geometry."
+msgstr "``gc_errory``: y koordinata centroida duplirane geometrije."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:375
+msgid ""
+"``gc_error``: the indices of the duplicate geometry (all except the highest "
+"index)."
+msgstr "``gc_error``: indeksi duplirane geometrije, svi osim najvećeg."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:376
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is a duplicate."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni identifikator dupliranog ulaznog objekta."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:380
+msgid ""
+"Output layer containing the geometries that were found to be duplicated. "
+"Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Izlazni sloj sa otkrivenim dupliranim geometrijama. Dostupna polja ista su "
+"kao u izlazu ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:386
+msgid "**Algorithm ID**: ``native:checkgeometryduplicate``"
+msgstr "**ID algoritma**: ``native:checkgeometryduplicate``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:396
+msgid "Duplicated vertices"
+msgstr "Duplirana temena"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:399
+msgid ""
+"Checks for duplicated vertices in line or polygon geometries, and reports "
+"them as errors."
+msgstr ""
+"Proverava duplirana temena u linijskim ili poligonskim geometrijama i "
+"prijavljuje ih kao greške."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:402
+msgid ""
+":ref:`qgisfixgeometryduplicatenodes`, :ref:`qgisremoveduplicatevertices`"
+msgstr ""
+":ref:`qgisfixgeometryduplicatenodes`, :ref:`qgisremoveduplicatevertices`"
+
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:421
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:940
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1556
@@ -845,10 +1421,538 @@ msgstr "[vektor: isto kao ulaz]"
 msgid "[vector: line, polygon]"
 msgstr "[vektor: linija, poligon]"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:427
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:486
+msgid "**Duplicated vertices errors**"
+msgstr "**Greške dupliranih temena**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:438
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:501
+msgid "**Duplicated vertices features**"
+msgstr "**Objekti sa dupliranim temenima**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:445
+msgid ""
+"Specification of the output layer containing the features with duplicated "
+"vertices. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Podešavanje izlaznog sloja sa objektima koji imaju duplirana temena. "
+":ref:`Jedno od <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:494
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part containing the "
+"duplicate vertex."
+msgstr ""
+"``gc_partidx``: indeks dela geometrije objekta koji sadrži duplirano teme."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:495
+msgid ""
+"``gc_ringidx``: the index of the feature's geometry ring containing the "
+"duplicate vertex."
+msgstr ""
+"``gc_ringidx``: indeks prstena geometrije objekta koji sadrži duplirano "
+"teme."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:496
+msgid ""
+"``gc_vertidx``: the index of the duplicate vertex in the feature's geometry "
+"ring."
+msgstr ""
+"``gc_vertidx``: indeks dupliranog temena u prstenu geometrije objekta."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:497
+msgid "``gc_errorx``: the x coordinate of the duplicate vertex."
+msgstr "``gc_errorx``: x koordinata dupliranog temena."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:498
+msgid "``gc_errory``: the y coordinate of the duplicate vertex."
+msgstr "``gc_errory``: y koordinata dupliranog temena."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:500
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that has duplicate "
+"vertices."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni identifikator ulaznog objekta sa dupliranim"
+" temenima."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:504
+msgid ""
+"Output layer containing the features with duplicated vertices. Available "
+"fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Izlazni sloj sa objektima koji imaju duplirana temena. Dostupna polja ista "
+"su kao u izlazu ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:510
+msgid "**Algorithm ID**: ``native:checkgeometryduplicatenodes``"
+msgstr "**ID algoritma**: ``native:checkgeometryduplicatenodes``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:520
+msgid "Features inside polygon"
+msgstr "Objekti unutar poligona"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:523
+msgid ""
+"Checks the input geometries contained in the polygons from the polygon "
+"layers list. A polygon layer can be checked against itself. Any contained "
+"features are reported as errors."
+msgstr ""
+"Proverava ulazne geometrije sadržane u poligonima iz spiska poligonskih "
+"slojeva. Sloj se može proveravati i u odnosu na samog sebe. Svi sadržani "
+"objekti prijavljuju se kao greške."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:530
+msgid "Reporting errors on features inside a polygon."
+msgstr "Prijavljivanje grešaka objekata unutar poligona."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:532
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2392
+msgid ":ref:`qgisfixgeometrydeletefeatures`"
+msgstr ":ref:`qgisfixgeometrydeletefeatures`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:557
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1440
+msgid "**Polygon layers**"
+msgstr "**Poligonski slojevi**"
+
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:558
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1441
 msgid "``POLYGONS``"
 msgstr "``POLYGONS``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:559
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1442
+msgid "[vector: polygon][list]"
+msgstr "[vector: polygon][list]"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:560
+msgid "List of polygon layers to check against."
+msgstr "Spisak poligonskih slojeva za poređenje."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:561
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:619
+msgid "**Errors from contained features**"
+msgstr "**Greške sadržanih objekata**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:566
+msgid ""
+"Point layer representing the contained features. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Tačkasti sloj koji predstavlja sadržane objekte. :ref:`Jedno od "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:572
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:634
+msgid "**Contained features**"
+msgstr "**Sadržani objekti**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:579
+msgid ""
+"Specification of the output layer containing features within the checked "
+"polygons. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Podešavanje izlaznog sloja sa objektima unutar proverenih poligona. "
+":ref:`Jedno od <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:630
+msgid ""
+"``gc_errorx``: the x coordinate of the centroid of the contained feature."
+msgstr "``gc_errorx``: x koordinata centroida sadržanog objekta."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:631
+msgid ""
+"``gc_errory``: the y coordinate of the centroid of the contained feature."
+msgstr "``gc_errory``: y koordinata centroida sadržanog objekta."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:632
+msgid ""
+"``gc_error``: the layer name and feature ID of a polygon that contains the "
+"feature."
+msgstr ""
+"``gc_error``: naziv sloja i identifikator poligona koji sadrži objekat."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:633
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is contained "
+"within another."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni identifikator ulaznog objekta sadržanog u "
+"drugom objektu."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:637
+msgid ""
+"Output layer containing features within the checked polygons. Available "
+"fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Izlazni sloj sa objektima unutar proverenih poligona. Dostupna polja ista su"
+" kao u izlazu ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:643
+msgid "**Algorithm ID**: ``native:checkgeometrycontained``"
+msgstr "**ID algoritma**: ``native:checkgeometrycontained``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:653
+msgid "Holes"
+msgstr "Rupe"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:656
+msgid "Detects holes in polygon geometries and reports them as errors."
+msgstr "Otkriva rupe u poligonskim geometrijama i prijavljuje ih kao greške."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:661
+msgid "Reporting errors for holes on a polygon feature."
+msgstr "Prijavljivanje grešaka rupa u poligonskom objektu."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:663
+msgid ":ref:`qgisfixgeometryhole`"
+msgstr ":ref:`qgisfixgeometryhole`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:688
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:746
+msgid "**Holes errors**"
+msgstr "**Greške rupa**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:699
+msgid "**Polygons with holes**"
+msgstr "**Poligoni sa rupama**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:706
+msgid ""
+"Polygon layer with the features containing holes. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Poligonski sloj sa objektima koji sadrže rupe. :ref:`Jedno od "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:754
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part containing the "
+"hole."
+msgstr "``gc_partidx``: indeks dela geometrije objekta koji sadrži rupu."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:755
+msgid ""
+"``gc_ringidx``: the index of the feature's geometry ring containing the "
+"hole."
+msgstr "``gc_ringidx``: indeks prstena geometrije objekta koji sadrži rupu."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:757
+msgid "``gc_errorx``: the x coordinate of the centroid of the hole."
+msgstr "``gc_errorx``: x koordinata centroida rupe."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:758
+msgid "``gc_errory``: the y coordinate of the centroid of the hole."
+msgstr "``gc_errory``: y koordinata centroida rupe."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:760
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that has a hole."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni identifikator ulaznog objekta sa rupom."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:761
+msgid "**Polygon with holes**"
+msgstr "**Poligon sa rupama**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:764
+msgid ""
+"Output polygon layer with features containing holes. If no holes are found, "
+"the output layer will be empty. Available fields are the same as in the "
+"``ERRORS`` output."
+msgstr ""
+"Izlazni poligonski sloj sa objektima koji sadrže rupe. Ako rupe nisu "
+"pronađene, sloj je prazan. Dostupna polja ista su kao u izlazu ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:771
+msgid "**Algorithm ID**: ``native:checkgeometryhole``"
+msgstr "**ID algoritma**: ``native:checkgeometryhole``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:781
+msgid "Lines intersecting each other"
+msgstr "Linije koje se međusobno presecaju"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:784
+msgid ""
+"Checks intersections between line geometries within a layer. Intersections "
+"between two different lines are errors."
+msgstr ""
+"Proverava preseke linijskih geometrija unutar sloja. Preseci dve različite "
+"linije smatraju se greškama."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:787
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:912
+msgid ""
+":ref:`qgislineintersections`, :ref:`qgisintersection`, "
+":ref:`qgischeckgeometryselfintersection`"
+msgstr ""
+":ref:`qgislineintersections`, :ref:`qgisintersection`, "
+":ref:`qgischeckgeometryselfintersection`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:813
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:871
+msgid "**Intersection errors**"
+msgstr "**Greške presecanja**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:818
+msgid ""
+"Specification of the output layer containing the intersections location. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Podešavanje izlaznog sloja sa lokacijama preseka. :ref:`Jedno od "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:824
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:886
+msgid "**Intersecting feature**"
+msgstr "**Objekat koji se preseca**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:831
+msgid ""
+"Specification of the output layer for features intersecting each other. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Podešavanje izlaznog sloja sa objektima koji se međusobno presecaju. "
+":ref:`Jedno od <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:879
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1008
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part where the "
+"intersection occurs."
+msgstr ""
+"``gc_partidx``: indeks dela geometrije objekta u kom dolazi do preseka."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:882
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1011
+msgid "``gc_errorx``: the x coordinate of the intersection point."
+msgstr "``gc_errorx``: x koordinata tačke preseka."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:883
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1012
+msgid "``gc_errory``: the y coordinate of the intersection point."
+msgstr "``gc_errory``: y koordinata tačke preseka."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:884
+msgid "``UNIQUE_ID`` field: the unique ID of an intersecting input feature."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni identifikator ulaznog objekta koji se "
+"preseca."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:885
+msgid ""
+"``gc_error``: the layer name and index of the other intersecting feature."
+msgstr ""
+"``gc_error``: naziv sloja i indeks drugog objekta koji učestvuje u preseku."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:889
+msgid ""
+"Output layer containing, for each identified intersection, the feature (with"
+" same ``UNIQUE_ID`` value) it belongs to. If no intersections are found, the"
+" output layer will be empty. Available fields are the same as in the "
+"``ERRORS`` output."
+msgstr ""
+"Izlazni sloj koji za svaki otkriveni presek sadrži objekat kome presek "
+"pripada, sa istom vrednošću ``UNIQUE_ID``. Ako preseci nisu pronađeni, sloj "
+"je prazan. Dostupna polja ista su kao u izlazu ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:896
+msgid "**Algorithm ID**: ``native:checkgeometrylineintersection``"
+msgstr "**ID algoritma**: ``native:checkgeometrylineintersection``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:906
+msgid "Lines intersecting other layer"
+msgstr "Linije koje presecaju drugi sloj"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:909
+msgid ""
+"Checks if the input line layer features intersect with the check layer "
+"features. An input feature that intersects with a check layer feature is an "
+"error."
+msgstr ""
+"Proverava da li objekti ulaznog linijskog sloja presecaju objekte sloja za "
+"poređenje. Ulazni objekat koji preseca objekat tog sloja smatra se greškom."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:938
+msgid "**Check layer**"
+msgstr "**Sloj za poređenje**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:939
+msgid "``CHECK_LAYER``"
+msgstr "``CHECK_LAYER``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:941
+msgid "Layer with the geometries to check against."
+msgstr "Sloj sa geometrijama za poređenje."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:942
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1000
+msgid "**Line intersecting other layer errors**"
+msgstr "**Greške linija koje presecaju drugi sloj**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:947
+msgid ""
+"Specification of the output point layer containing the locations of "
+"intersection errors. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Podešavanje izlaznog tačkastog sloja sa lokacijama grešaka presecanja. "
+":ref:`Jedno od <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:953
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1015
+msgid "**Line intersecting other layer features**"
+msgstr "**Linijski objekti koji presecaju drugi sloj**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:957
+msgid "[line]"
+msgstr "[line]"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:960
+msgid ""
+"Line layer with the input features that intersect features in the check "
+"layer. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Linijski sloj sa ulaznim objektima koji presecaju objekte sloja za "
+"poređenje. :ref:`Jedno od <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1003
+msgid ""
+"Output point layer representing the error location and information. The "
+"output layer contains the following fields:"
+msgstr ""
+"Izlazni tačkasti sloj sa lokacijom i informacijama o grešci. Sadrži sledeća "
+"polja:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1013
+msgid "``UNIQUE_ID`` field: the unique ID of the intersecting input feature."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni identifikator ulaznog objekta koji se "
+"preseca."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1014
+msgid ""
+"``gc_error``: the index of the check layer where the intersection occurs."
+msgstr "``gc_error``: indeks sloja za poređenje u kom dolazi do preseka."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1018
+msgid ""
+"Output layer containing, for each identified intersection, the input feature"
+" it belongs to. If no intersections are found, the output layer will be "
+"empty. Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Izlazni sloj koji za svaki otkriveni presek sadrži odgovarajući ulazni "
+"objekat. Ako preseci nisu pronađeni, sloj je prazan. Dostupna polja ista su "
+"kao u izlazu ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1025
+msgid "**Algorithm ID**: ``native:checkgeometrylinelayerintersection``"
+msgstr "**ID algoritma**: ``native:checkgeometrylinelayerintersection``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1034
+msgid "Missing vertices along borders"
+msgstr "Nedostajuća temena duž granica"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1037
+msgid ""
+"Checks for missing vertices along polygon borders. To be topologically "
+"correct, a vertex at the junction of two polygons must be present on both "
+"polygons. Missing vertices are errors."
+msgstr ""
+"Proverava nedostajuća temena duž granica poligona. Za topološku ispravnost, "
+"teme na spoju dva poligona mora postojati u oba. Nedostajuća temena smatraju"
+" se greškama."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1044
+msgid "Reporting errors for missing vertices on polygon features."
+msgstr "Prijavljivanje grešaka nedostajućih temena poligonskih objekata."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1046
+msgid ":ref:`qgisfixgeometrymissingvertex`"
+msgstr ":ref:`qgisfixgeometrymissingvertex`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1071
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1129
+msgid "**Missing vertices errors**"
+msgstr "**Greške nedostajućih temena**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1082
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1144
+msgid "**Missing vertices features**"
+msgstr "**Objekti sa nedostajućim temenima**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1089
+msgid ""
+"Polygon layer with the features whose vertices are missing. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Poligonski sloj sa objektima kojima nedostaju temena. :ref:`Jedno od "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1140
+msgid "``gc_errorx``: the x coordinate of the missing vertex."
+msgstr "``gc_errorx``: x koordinata nedostajućeg temena."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1141
+msgid "``gc_errory``: the y coordinate of the missing vertex."
+msgstr "``gc_errory``: y koordinata nedostajućeg temena."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1143
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that has a missing "
+"vertex."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni identifikator ulaznog objekta sa "
+"nedostajućim temenom."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1147
+msgid ""
+"Output polygon layer with features whose vertices are missing. There will be"
+" as many (duplicate) features as there are missing vertices in each "
+"geometry. If no vertices are missing, the output layer will be empty. "
+"Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Izlazni poligonski sloj sa objektima kojima nedostaju temena. Za svaku "
+"geometriju postoji onoliko ponovljenih objekata koliko joj temena nedostaje."
+" Ako temena ne nedostaju, sloj je prazan. Dostupna polja ista su kao u "
+"izlazu ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1155
+msgid "**Algorithm ID**: ``native:checkgeometrymissingvertex``"
+msgstr "**ID algoritma**: ``native:checkgeometrymissingvertex``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1165
+msgid "Overlaps"
+msgstr "Preklapanja"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1168
+msgid ""
+"Calculates overlapping areas in polygon geometries, and reports areas "
+"smaller than a given minimum as errors."
+msgstr ""
+"Računa područja preklapanja poligonskih geometrija i prijavljuje kao greške "
+"ona manja od zadatog minimuma."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1173
+msgid ""
+"Hashed polygons indicate overlapping areas smaller than the specified "
+"minimum."
+msgstr ""
+"Šrafirani poligoni označavaju područja preklapanja manja od zadatog "
+"minimuma."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1175
+msgid ":ref:`qgisfixgeometryoverlap`, :ref:`qgiscoveragevalidate`"
+msgstr ":ref:`qgisfixgeometryoverlap`, :ref:`qgiscoveragevalidate`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1200
+msgid "**Minimum overlap area**"
+msgstr "**Najmanja površina preklapanja**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1201
+msgid "``MIN_OVERLAP_AREA``"
+msgstr "``MIN_OVERLAP_AREA``"
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1202
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1845
@@ -861,14 +1965,483 @@ msgstr "``POLYGONS``"
 msgid "[numeric: double]"
 msgstr "[numerički: decimalni]"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1203
+msgid ""
+"Minimum area of the overlap to be reported as an error. If set to 0, all "
+"overlaps are reported."
+msgstr ""
+"Najmanja površina preklapanja koja se prijavljuje kao greška. Vrednost 0 "
+"prijavljuje sva preklapanja."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1205
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1263
+msgid "**Overlap errors**"
+msgstr "**Greške preklapanja**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1210
+msgid ""
+"Specification of the output layer containing centroid points of the "
+"overlapping areas. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Podešavanje izlaznog sloja sa centroidnim tačkama područja preklapanja. "
+":ref:`Jedno od <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1216
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1276
+msgid "**Overlap features**"
+msgstr "**Objekti koji se preklapaju**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1223
+msgid ""
+"Specification of the output layer for features containing overlaps. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Podešavanje izlaznog sloja sa objektima koji sadrže preklapanja. :ref:`Jedno"
+" od <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1271
+msgid ""
+"``gc_errorx``: the x coordinate of the centroid of the overlapping area."
+msgstr "``gc_errorx``: x koordinata centroida područja preklapanja."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1272
+msgid ""
+"``gc_errory``: the y coordinate of the centroid of the overlapping area."
+msgstr "``gc_errory``: y koordinata centroida područja preklapanja."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1273
+msgid "``gc_error``: the area of the overlapping geometry."
+msgstr "``gc_error``: površina preklopljene geometrije."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1274
+msgid "``UNIQUE_ID`` field: the unique ID of an overlapped input feature."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni identifikator ulaznog objekta koji se "
+"preklapa."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1275
+#, python-brace-format
+msgid ""
+"``gc_overlap_feature_{unique_id}``: the ``UNIQUE_ID`` field value for the "
+"other overlapping feature."
+msgstr ""
+"``gc_overlap_feature_{unique_id}``: vrednost polja ``UNIQUE_ID`` drugog "
+"objekta koji učestvuje u preklapanju."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1279
+msgid ""
+"Output layer containing the overlapping areas. Available fields are the same"
+" as in the ``ERRORS`` output."
+msgstr ""
+"Izlazni sloj sa područjima preklapanja. Dostupna polja ista su kao u izlazu "
+"``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1285
+msgid "**Algorithm ID**: ``native:checkgeometryoverlap``"
+msgstr "**ID algoritma**: ``native:checkgeometryoverlap``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1294
+msgid "Points outside lines"
+msgstr "Tačke van linija"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1297
+msgid ""
+"Checks if the points in the input layer are covered by a line in the "
+"selected line layers. A point not covered by a line is an error."
+msgstr ""
+"Proverava da li tačke ulaznog sloja leže na liniji iz izabranih linijskih "
+"slojeva. Tačka koja ne leži ni na jednoj liniji smatra se greškom."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1303
+msgid "Reporting errors on points not covered by a line."
+msgstr "Prijavljivanje grešaka tačaka koje ne leže na liniji."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1328
+msgid "**Line layers**"
+msgstr "**Linijski slojevi**"
+
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1329
 msgid "``LINES``"
 msgstr "``LINES``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1330
+msgid "[vector: line][list]"
+msgstr "[vector: line][list]"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1331
+msgid "Layer(s) with the lines to check against."
+msgstr "Slojevi sa linijama za poređenje."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1332
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1377
+msgid "**Points not covered by a line**"
+msgstr "**Tačke koje ne leže na liniji**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1337
+msgid ""
+"Specification of the output layer containing points not covered by a line. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Podešavanje izlaznog sloja sa tačkama koje ne leže na liniji. :ref:`Jedno od"
+" <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1388
+msgid "``gc_errorx``: the x coordinate of point outside the lines."
+msgstr "``gc_errorx``: x koordinata tačke van linija."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1389
+msgid "``gc_errory``: the y coordinate of point outside the lines."
+msgstr "``gc_errory``: y koordinata tačke van linija."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1391
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is outside the "
+"lines."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni identifikator ulaznog objekta van linija."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1396
+msgid "**Algorithm ID**: ``native:checkgeometrypointcoveredbyline``"
+msgstr "**ID algoritma**: ``native:checkgeometrypointcoveredbyline``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1406
+msgid "Points outside polygons"
+msgstr "Tačke van poligona"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1409
+msgid ""
+"Checks if points from the input layer are in polygons from the selected "
+"polygon layers. Points that are not fully inside polygons are errors."
+msgstr ""
+"Proverava da li tačke ulaznog sloja leže u poligonima izabranih poligonskih "
+"slojeva. Tačke koje nisu potpuno unutar poligona smatraju se greškama."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1415
+msgid "Reporting errors on points outside polygons."
+msgstr "Prijavljivanje grešaka tačaka van poligona."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1443
+msgid "Layer(s) with the polygons to check against."
+msgstr "Slojevi sa poligonima za poređenje."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1444
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1489
+msgid "**Points outside polygons errors**"
+msgstr "**Greške tačaka van poligona**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1449
+msgid ""
+"Specification of the output layer containing points outside the polygons. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Podešavanje izlaznog sloja sa tačkama van poligona. :ref:`Jedno od "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1500
+msgid "``gc_errorx``: the x coordinate of point outside the polygons."
+msgstr "``gc_errorx``: x koordinata tačke van poligona."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1501
+msgid "``gc_errory``: the y coordinate of point outside the polygons."
+msgstr "``gc_errory``: y koordinata tačke van poligona."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1503
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is outside the "
+"polygons."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni identifikator ulaznog objekta van poligona."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1508
+msgid "**Algorithm ID**: ``native:checkgeometrypointinpolygon``"
+msgstr "**ID algoritma**: ``native:checkgeometrypointinpolygon``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1518
+msgid "Self-contacts"
+msgstr "Samododiri"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1521
+msgid ""
+"Checks if the geometry has self contact points (in line or polygon), i.e., a"
+" vertex that touches more than two segments of the same ring. Self contacts "
+"are errors."
+msgstr ""
+"Proverava da li linijska ili poligonska geometrija ima tačke samododira, "
+"odnosno teme koje dodiruje više od dva segmenta istog prstena. Samododiri se"
+" smatraju greškama."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1527
+msgid ""
+"This algorithm detects invalid polygon geometries (self-contacts). To ensure"
+" these invalid features are not filtered out before processing, open "
+"|options|:sup:`Advanced options` next to the :guilabel:`Input layer` and set"
+" :guilabel:`Invalid feature filtering` to ``Do not Filter (Better "
+"Performance)``."
+msgstr ""
+"Algoritam otkriva neispravne poligonske geometrije sa samododirima. Da ih "
+"obrada ne bi unapred filtrirala, otvorite |options|:sup:`Napredne opcije` uz"
+" :guilabel:`Ulazni sloj` i postavite :guilabel:`Filtriranje neispravnih "
+"objekata` na ``Do not Filter (Better Performance)``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1535
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1672
+msgid "Self-intersection vs self-contact."
+msgstr "Samopreseci i samododiri."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1537
+msgid ":ref:`qgischeckgeometryselfintersection`"
+msgstr ":ref:`qgischeckgeometryselfintersection`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1562
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1620
+msgid "**Self contact error points**"
+msgstr "**Tačke grešaka samododira**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1573
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1635
+msgid "**Self contact features**"
+msgstr "**Objekti sa samododirima**"
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1577
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1714
 msgid "[same as input]"
 msgstr "[isto kao ulaz]"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1580
+msgid ""
+"Line or polygon layer containing self-contact features. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Linijski ili poligonski sloj sa objektima koji dodiruju sami sebe. "
+":ref:`Jedno od <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1628
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part where the self-"
+"contact occurs."
+msgstr ""
+"``gc_partidx``: indeks dela geometrije objekta u kom dolazi do samododira."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1629
+msgid "``gc_ringidx``: the index of the ring where the self-contact occurs."
+msgstr "``gc_ringidx``: indeks prstena u kom dolazi do samododira."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1630
+msgid "``gc_vertidx``: the index of the vertex where the self-contact occurs."
+msgstr "``gc_vertidx``: indeks temena u kom dolazi do samododira."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1631
+msgid "``gc_errorx``: the x coordinate of the self-contact."
+msgstr "``gc_errorx``: x koordinata samododira."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1632
+msgid "``gc_errory``: the y coordinate of the self-contact."
+msgstr "``gc_errory``: y koordinata samododira."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1634
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the self-contacting input feature."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni identifikator ulaznog objekta sa "
+"samododirom."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1638
+msgid ""
+"Output polygon or line layer with features containing the self-contact "
+"features. If no self-contact features are found, the output layer will be "
+"empty. Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Izlazni poligonski ili linijski sloj sa objektima koji imaju samododire. Ako"
+" nisu pronađeni, sloj je prazan. Dostupna polja ista su kao u izlazu "
+"``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1645
+msgid "**Algorithm ID**: ``native:checkgeometryselfcontact``"
+msgstr "**ID algoritma**: ``native:checkgeometryselfcontact``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1655
+msgid "Self-intersections"
+msgstr "Samopreseci"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1658
+msgid ""
+"Detects self-intersections in line or polygon geometries, and reports them "
+"as errors. Self-intersections occur when the segments of a geometry cross "
+"over each other without having a common vertex."
+msgstr ""
+"Otkriva samopreseke linijskih ili poligonskih geometrija i prijavljuje ih "
+"kao greške. Nastaju kada se segmenti geometrije ukrštaju bez zajedničkog "
+"temena."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1664
+msgid ""
+"This algorithm detects invalid polygon geometries (self-intersections). To "
+"ensure these invalid features are not filtered out before processing, open "
+"|options|:sup:`Advanced options` next to the :guilabel:`Input layer` and set"
+" :guilabel:`Invalid feature filtering` to ``Do not Filter (Better "
+"Performance)``."
+msgstr ""
+"Algoritam otkriva neispravne poligonske geometrije sa samopresecima. Da ih "
+"obrada ne bi unapred filtrirala, otvorite |options|:sup:`Napredne opcije` uz"
+" :guilabel:`Ulazni sloj` i postavite :guilabel:`Filtriranje neispravnih "
+"objekata` na ``Do not Filter (Better Performance)``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1674
+msgid ""
+":ref:`qgisfixgeometryselfintersection`, :ref:`qgischeckgeometryselfcontact`"
+msgstr ""
+":ref:`qgisfixgeometryselfintersection`, :ref:`qgischeckgeometryselfcontact`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1699
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1757
+msgid "**Self-intersecting errors**"
+msgstr "**Greške samopreseka**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1710
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1774
+msgid "**Self-intersecting features**"
+msgstr "**Objekti sa samopresecima**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1717
+msgid ""
+"Line or polygon layer containing self-intersected features. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Linijski ili poligonski sloj sa objektima koji presecaju sami sebe. "
+":ref:`Jedno od <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1765
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part where the self-"
+"intersection occurs."
+msgstr ""
+"``gc_partidx``: indeks dela geometrije objekta u kom dolazi do samopreseka."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1766
+msgid ""
+"``gc_ringidx``: the index of the feature's geometry ring where the self-"
+"intersection occurs."
+msgstr ""
+"``gc_ringidx``: indeks prstena geometrije objekta u kom dolazi do "
+"samopreseka."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1768
+msgid "``gc_errorx``: the x coordinate of the self-intersection."
+msgstr "``gc_errorx``: x koordinata samopreseka."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1769
+msgid "``gc_errory``: the y coordinate of the self-intersection."
+msgstr "``gc_errory``: y koordinata samopreseka."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1771
+msgid ""
+"``gc_segment_1``: the index of the first segment involved in the "
+"intersection."
+msgstr "``gc_segment_1``: indeks prvog segmenta koji učestvuje u preseku."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1772
+msgid ""
+"``gc_segment_2``: the index of the second segment involved in the "
+"intersection."
+msgstr "``gc_segment_2``: indeks drugog segmenta koji učestvuje u preseku."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1773
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the self-intersecting input feature."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni identifikator ulaznog objekta sa "
+"samopresekom."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1777
+msgid ""
+"Output polygon or line layer with features containing the self-intersecting "
+"features. If no self-intersecting features are found, the output layer will "
+"be empty. Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Izlazni poligonski ili linijski sloj sa objektima koji imaju samopreseke. "
+"Ako nisu pronađeni, sloj je prazan. Dostupna polja ista su kao u izlazu "
+"``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1784
+msgid "**Algorithm ID**: ``native:checkgeometryselfintersection``"
+msgstr "**ID algoritma**: ``native:checkgeometryselfintersection``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1793
+msgid "Sliver polygons"
+msgstr "Uski poligoni"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1796
+msgid ""
+"Detects sliver polygons in a polygon layer, i.e., polygons with a thinness "
+"greater than a specified value."
+msgstr ""
+"Otkriva uske poligone u poligonskom sloju, odnosno one čija je izduženost "
+"veća od zadate vrednosti."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1799
+msgid ""
+"The thinness is the ratio between the area of the minimum square containing "
+"the polygon and the area of the polygon itself (a square has a thinness "
+"value of 1). The thinness value is between 1 and +infinity. A maximum area "
+"can be set for limiting the checks to polygons of a lower area. Polygons "
+"having a thinness higher than the maximum thinness are errors. To fix sliver"
+" polygons, use the :ref:`qgisfixgeometryarea` algorithm."
+msgstr ""
+"Izduženost je odnos površine najmanjeg kvadrata koji sadrži poligon i "
+"površine samog poligona. Kvadrat ima vrednost 1, a raspon je od 1 do "
+"+beskonačno. Možete zadati najveću površinu da biste proveravali samo manje "
+"poligone. Poligoni koji premašuju najveću izduženost smatraju se greškama. "
+"Za ispravku uskih poligona koristite algoritam :ref:`qgisfixgeometryarea`."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1808
+msgid ""
+"This algorithm detects invalid polygon geometries (sliver polygons). To "
+"ensure these invalid features are not filtered out before processing, open "
+"|options|:sup:`Advanced options` next to the :guilabel:`Input layer` and set"
+" :guilabel:`Invalid feature filtering` to ``Do not Filter (Better "
+"Performance)``."
+msgstr ""
+"Algoritam otkriva neispravne poligonske geometrije, odnosno uske poligone. "
+"Da ih obrada ne bi unapred filtrirala, otvorite |options|:sup:`Napredne "
+"opcije` uz :guilabel:`Ulazni sloj` i postavite :guilabel:`Filtriranje "
+"neispravnih objekata` na ``Do not Filter (Better Performance)``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1816
+msgid "Reporting errors on features with sliver polygons."
+msgstr "Prijavljivanje grešaka objekata sa uskim poligonima."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1818
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2082
+msgid ":ref:`qgisfixgeometryarea`"
+msgstr ":ref:`qgisfixgeometryarea`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1843
+msgid "**Maximum thinness**"
+msgstr "**Najveća izduženost**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1844
+msgid "``MAX_THINNESS``"
+msgstr "``MAX_THINNESS``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1847
+msgid "Default: 20.0"
+msgstr "Podrazumevano: 20.0"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1848
+msgid ""
+"Maximum thinness value of a polygon to be considered valid. Any polygon with"
+" a thinness value above this threshold is reported as error."
+msgstr ""
+"Najveća izduženost pri kojoj se poligon smatra ispravnim. Poligoni sa "
+"vrednošću iznad praga prijavljuju se kao greške."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1850
+msgid "**Maximum area (map units squared)**"
+msgstr "**Najveća površina (kvadratne jedinice karte)**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1851
+msgid "``MAX_AREA``"
+msgstr "``MAX_AREA``"
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1854
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2249
@@ -877,9 +2450,354 @@ msgstr "[isto kao ulaz]"
 msgid "Default: 0.0"
 msgstr "Podrazumevano: 0.0"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1855
+msgid ""
+"Maximum area of a polygon to be checked (in map units). Any polygon with an "
+"area above this threshold is skipped. A value of 0 means all polygons are "
+"checked."
+msgstr ""
+"Najveća površina poligona za proveru, u jedinicama karte. Poligoni iznad "
+"praga se preskaču. Vrednost 0 znači proveru svih poligona."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1858
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1916
+msgid "**Sliver polygon errors**"
+msgstr "**Greške uskih poligona**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1863
+msgid ""
+"Specification of the output layer containing the centroid points of sliver "
+"polygon features. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Podešavanje izlaznog sloja sa centroidnim tačkama uskih poligona. "
+":ref:`Jedno od <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1869
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1931
+msgid "**Sliver polygon features**"
+msgstr "**Objekti uskih poligona**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1876
+msgid ""
+"Polygon layer containing sliver polygon features. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Poligonski sloj sa uskim poligonima. :ref:`Jedno od "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1927
+msgid ""
+"``gc_errorx``: the x coordinate of the centroid of the sliver polygon "
+"feature."
+msgstr "``gc_errorx``: x koordinata centroida uskog poligonskog objekta."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1928
+msgid ""
+"``gc_errory``: the y coordinate of the centroid of the sliver polygon "
+"feature."
+msgstr "``gc_errory``: y koordinata centroida uskog poligonskog objekta."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1929
+msgid "``gc_error``: the thinness value of the sliver polygon feature."
+msgstr "``gc_error``: izduženost uskog poligonskog objekta."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1930
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is a sliver "
+"polygon."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni identifikator ulaznog objekta koji je uski "
+"poligon."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1934
+msgid ""
+"Output layer with features containing the sliver polygons. If no sliver "
+"polygon features are found, the output layer will be empty. Available fields"
+" are the same as in the ``ERRORS`` output."
+msgstr ""
+"Izlazni sloj sa uskim poligonima. Ako nisu pronađeni, sloj je prazan. "
+"Dostupna polja ista su kao u izlazu ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1941
+msgid "**Algorithm ID**: ``native:checkgeometrysliverpolygon``"
+msgstr "**ID algoritma**: ``native:checkgeometrysliverpolygon``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1951
+msgid "Small angles"
+msgstr "Mali uglovi"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1954
+msgid ""
+"Compares the angles within line or polygon geometries to a specified "
+"threshold, and reports as error any angle below that value."
+msgstr ""
+"Poredi uglove unutar linijskih ili poligonskih geometrija sa zadatim pragom "
+"i prijavljuje svaki manji ugao kao grešku."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1960
+msgid "Reporting errors on a line feature for angles lower than 15°."
+msgstr "Prijava grešaka linijskog objekta za uglove manje od 15°."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1962
+msgid ":ref:`qgisfixgeometryangle`"
+msgstr ":ref:`qgisfixgeometryangle`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1987
+msgid "**Minimum angle**"
+msgstr "**Najmanji ugao**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1988
+msgid "``MIN_ANGLE``"
+msgstr "``MIN_ANGLE``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1990
+msgid ""
+"Allowed minimum angle between adjacent segments in a feature's geometry. Any"
+" angle below this threshold is reported as error."
+msgstr ""
+"Najmanji dozvoljeni ugao između susednih segmenata geometrije objekta. Svaki"
+" manji ugao prijavljuje se kao greška."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1992
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2037
+msgid "**Small angle errors**"
+msgstr "**Greške malih uglova**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2045
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part containing the "
+"small angle."
+msgstr "``gc_partidx``: indeks dela geometrije objekta koji sadrži mali ugao."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2046
+msgid ""
+"``gc_ringidx``: the index of the feature's geometry ring containing the "
+"small angle."
+msgstr ""
+"``gc_ringidx``: indeks prstena geometrije objekta koji sadrži mali ugao."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2047
+msgid ""
+"``gc_vertidx``: the index of the vertex with the small angle in the "
+"feature's geometry ring."
+msgstr ""
+"``gc_vertidx``: indeks temena sa malim uglom u prstenu geometrije objekta."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2048
+msgid "``gc_errorx``: the x coordinate of the vertex with the small angle."
+msgstr "``gc_errorx``: x koordinata temena sa malim uglom."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2049
+msgid "``gc_errory``: the y coordinate of the vertex with the small angle."
+msgstr "``gc_errory``: y koordinata temena sa malim uglom."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2050
+msgid "``gc_error``: the error angle value."
+msgstr "``gc_error``: vrednost ugla greške."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2051
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature with the small "
+"angle."
+msgstr "Polje ``UNIQUE_ID``: jedinstveni ID ulaznog objekta sa malim uglom."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2056
+msgid "**Algorithm ID**: ``native:checkgeometryangle``"
+msgstr "**ID algoritma**: ``native:checkgeometryangle``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2065
+msgid "Small polygons"
+msgstr "Mali poligoni"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2068
+msgid ""
+"Detects polygon features whose area is below a specified value as errors."
+msgstr ""
+"Otkriva poligonske objekte čija je površina ispod zadate vrednosti i "
+"prijavljuje ih kao greške."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2072
+msgid ""
+"This algorithm detects invalid polygon geometries (small polygons). To "
+"ensure these invalid features are not filtered out before processing, open "
+"|options|:sup:`Advanced options` next to the :guilabel:`Input layer` and set"
+" :guilabel:`Invalid feature filtering` to ``Do not Filter (Better "
+"Performance)``."
+msgstr ""
+"Ovaj algoritam otkriva neispravne poligonske geometrije (male poligone). Da "
+"se ti objekti ne bi isključili pre obrade, otvorite |options|:sup:`Napredne "
+"opcije` pored :guilabel:`Ulaznog sloja` i postavite :guilabel:`Filtriranje "
+"neispravnih objekata` na ``Do not Filter (Better Performance)``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2080
+msgid ""
+"Reporting errors on features with small polygons (below given area "
+"threshold)."
+msgstr ""
+"Prijava grešaka objekata sa malim poligonima (ispod zadatog praga površine)."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2107
+msgid "**Area threshold**"
+msgstr "**Prag površine**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2108
+msgid "``AREATHRESHOLD``"
+msgstr "``AREATHRESHOLD``"
+
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2111
 msgid "Default: 0"
 msgstr "Podrazumevano: 0"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2112
+msgid ""
+"Minimum area of a polygon to be considered valid, in selected units. Any "
+"polygon with an area below this threshold is reported as error."
+msgstr ""
+"Najmanja površina ispravnog poligona, u izabranim jedinicama. Svaki poligon "
+"manje površine prijavljuje se kao greška."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2114
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2172
+msgid "**Small polygons errors**"
+msgstr "**Greške malih poligona**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2119
+msgid ""
+"Specification of the output layer containing centroid points of small "
+"polygons. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Izlazni sloj sa centroidima malih poligona. :ref:`Jedno od "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2125
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2187
+msgid "**Small polygons features**"
+msgstr "**Objekti malih poligona**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2132
+msgid ""
+"Specification of the output layer for features containing small polygon "
+"features. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Izlazni sloj objekata koji sadrže male poligone. :ref:`Jedno od "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2183
+msgid "``gc_errorx``: the x coordinate of the centroid of the small polygon."
+msgstr "``gc_errorx``: x koordinata centroida malog poligona."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2184
+msgid "``gc_errory``: the y coordinate of the centroid of the small polygon."
+msgstr "``gc_errory``: y koordinata centroida malog poligona."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2185
+msgid "``gc_error``: the area of the small polygon."
+msgstr "``gc_error``: površina malog poligona."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2186
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is a small "
+"polygon."
+msgstr "Polje ``UNIQUE_ID``: jedinstveni ID malog poligona iz ulaza."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2190
+msgid ""
+"Output polygon layer with features containing the small polygon features. If"
+" no small polygon features are found, the output layer will be empty. "
+"Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Izlazni poligonski sloj sa objektima koji sadrže male poligone. Ako mali "
+"poligoni nisu pronađeni, sloj je prazan. Dostupna polja ista su kao u izlazu"
+" ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2197
+msgid "**Algorithm ID**: ``native:checkgeometryarea``"
+msgstr "**ID algoritma**: ``native:checkgeometryarea``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2207
+msgid "Small gaps"
+msgstr "Male praznine"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2210
+msgid ""
+"Checks for gaps between polygons in the input layer. Gaps with an area "
+"smaller than the gap threshold are reported as errors. If an allowed gaps "
+"layer is provided, the algorithm ignores gaps that fall entirely within "
+"polygons from this layer. An optional buffer can be applied to the allowed "
+"gaps."
+msgstr ""
+"Proverava praznine između poligona ulaznog sloja. Praznine čija je površina "
+"manja od praga prijavljuju se kao greške. Ako je zadat sloj dozvoljenih "
+"praznina, algoritam zanemaruje one koje u potpunosti pripadaju njegovim "
+"poligonima. Na dozvoljene praznine može se primeniti opcioni bafer."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2218
+msgid ""
+"Reporting errors on polygon features for gaps smaller than the specified "
+"threshold."
+msgstr ""
+"Prijava grešaka poligonskih objekata za praznine manje od zadatog praga."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2220
+msgid ":ref:`qgisfixgeometrygap`, :ref:`qgiscoveragevalidate`"
+msgstr ":ref:`qgisfixgeometrygap`, :ref:`qgiscoveragevalidate`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2245
+msgid "**Gap threshold**"
+msgstr "**Prag praznine**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2246
+msgid "``GAP_THRESHOLD``"
+msgstr "``GAP_THRESHOLD``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2250
+msgid ""
+"Maximum area of gaps to be reported as errors, in map units. If set to 0, "
+"all the gaps are reported."
+msgstr ""
+"Najveća površina praznina koje se prijavljuju kao greške, u jedinicama "
+"karte. Ako je 0, prijavljuju se sve praznine."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2252
+msgid "**Allowed gaps layer**"
+msgstr "**Sloj dozvoljenih praznina**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2255
+msgid "``ALLOWED_GAPS_LAYER``"
+msgstr "``ALLOWED_GAPS_LAYER``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2257
+msgid ""
+"Optional layer specifying polygons whose areas should be ignored during the "
+"gap check. Gaps that fall entirely within these polygons will not be "
+"reported as errors."
+msgstr ""
+"Opcioni sloj poligona čija se područja zanemaruju pri proveri praznina. "
+"Praznine potpuno unutar tih poligona ne prijavljuju se kao greške."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2259
+msgid "**Allowed gaps buffer**"
+msgstr "**Bafer dozvoljenih praznina**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2262
+msgid "``ALLOWED_GAPS_BUFFER``"
+msgstr "``ALLOWED_GAPS_BUFFER``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2266
+msgid ""
+"Buffer distance to apply to the allowed gaps layer, in selected units. Gaps "
+"located within this buffered area are ignored. Allows adding a spatial "
+"tolerance around allowed gaps to avoid reporting near-boundary gaps as "
+"errors."
+msgstr ""
+"Rastojanje bafera za sloj dozvoljenih praznina, u izabranim jedinicama. "
+"Praznine unutar bafera zanemaruju se. Dodaje prostornu toleranciju oko "
+"dozvoljenih praznina da se one blizu granice ne prijavljuju kao greške."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2269
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2339
+msgid "**Neighbors layer**"
+msgstr "**Sloj suseda**"
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2270
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2340
@@ -890,3 +2808,269 @@ msgstr "``NEIGHBORS``"
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2341
 msgid "[vector: table]"
 msgstr "[vektor: tabela]"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2274
+msgid ""
+"Specification of the output table representing the gap ID and the unique ID "
+"of its neighbor features. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Izlazna tabela sa ID-jem praznine i jedinstvenim ID-jevima susednih "
+"objekata. :ref:`Jedno od <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2280
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2347
+msgid "**Gap errors**"
+msgstr "**Greške praznina**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2287
+msgid ""
+"Specification of the output layer containing the centroid points of the "
+"gaps. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Izlazni sloj sa centroidima praznina. :ref:`Jedno od "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2293
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2362
+msgid "**Gap features**"
+msgstr "**Objekti praznina**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2298
+msgid ""
+"Specification of the output layer containing the gap geometries. :ref:`One "
+"of <output_parameter_widget>`:"
+msgstr ""
+"Izlazni sloj sa geometrijama praznina. :ref:`Jedno od "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2342
+msgid ""
+"A 1–N relational table, meaning that one gap can be associated with multiple"
+" neighboring polygons. The output table contains the following fields:"
+msgstr ""
+"Relaciona tabela 1–N: jedna praznina može biti povezana sa više susednih "
+"poligona. Izlazna tabela sadrži polja:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2345
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2361
+msgid "``gc_errorid``: the ID of the gap."
+msgstr "``gc_errorid``: ID praznine."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2346
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of an input feature that is a neighbor of"
+" the gap."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni ID ulaznog objekta koji je sused praznine."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2358
+msgid "``gc_errorx``: the x coordinate of the centroid of the gap."
+msgstr "``gc_errorx``: x koordinata centroida praznine."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2359
+msgid "``gc_errory``: the y coordinate of the centroid of the gap."
+msgstr "``gc_errory``: y koordinata centroida praznine."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2360
+msgid "``gc_error``: the area of the gap."
+msgstr "``gc_error``: površina praznine."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2365
+msgid ""
+"Output layer containing the gap geometries. Available fields are the same as"
+" in the ``ERRORS`` output."
+msgstr ""
+"Izlazni sloj sa geometrijama praznina. Dostupna polja ista su kao u izlazu "
+"``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2371
+msgid "**Algorithm ID**: ``native:checkgeometrygap``"
+msgstr "**ID algoritma**: ``native:checkgeometrygap``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2381
+msgid "Small segments"
+msgstr "Kratki segmenti"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2384
+msgid ""
+"Calculates length of individual segments in line or polygon geometries, and "
+"reports segments shorter than a minimum length as errors."
+msgstr ""
+"Izračunava dužinu pojedinačnih segmenata linijskih ili poligonskih "
+"geometrija i prijavljuje segmente kraće od najmanje dužine kao greške."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2390
+msgid ""
+"Reporting errors (in red) on single line segments shorter than the given "
+"threshold."
+msgstr ""
+"Prijava grešaka (crveno) pojedinačnih linijskih segmenata kraćih od zadatog "
+"praga."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2417
+msgid "**Minimum segment length**"
+msgstr "**Najmanja dužina segmenta**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2418
+msgid "``MIN_SEGMENT_LENGTH``"
+msgstr "``MIN_SEGMENT_LENGTH``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2422
+msgid "Minimum length of segments to be considered valid, in map units."
+msgstr "Najmanja dužina ispravnog segmenta, u jedinicama karte."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2423
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2482
+msgid "**Short segments errors**"
+msgstr "**Greške kratkih segmenata**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2428
+msgid ""
+"Specification of the output layer containing centroid of short segments. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Izlazni sloj sa centroidima kratkih segmenata. :ref:`Jedno od "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2434
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2497
+msgid "**Short segments features**"
+msgstr "**Objekti kratkih segmenata**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2441
+msgid ""
+"Specification of the output layer for features containing short segments. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Izlazni sloj objekata koji sadrže kratke segmente. :ref:`Jedno od "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2490
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part containing the "
+"small segment."
+msgstr ""
+"``gc_partidx``: indeks dela geometrije objekta koji sadrži kratki segment."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2491
+msgid ""
+"``gc_ringidx``: the index of the feature's geometry ring containing the "
+"small segment."
+msgstr ""
+"``gc_ringidx``: indeks prstena geometrije objekta koji sadrži kratki "
+"segment."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2492
+msgid ""
+"``gc_vertidx``: the index of the end vertex of the small segment in the "
+"feature's geometry ring."
+msgstr ""
+"``gc_vertidx``: indeks krajnjeg temena kratkog segmenta u prstenu geometrije"
+" objekta."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2493
+msgid "``gc_errorx``: the x coordinate of the centroid of the small segment."
+msgstr "``gc_errorx``: x koordinata centroida kratkog segmenta."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2494
+msgid "``gc_errory``: the y coordinate of the centroid of the small segment."
+msgstr "``gc_errory``: y koordinata centroida kratkog segmenta."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2495
+msgid "``gc_error``: the error segment length."
+msgstr "``gc_error``: dužina pogrešnog segmenta."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2496
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature with the small "
+"segment."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni ID ulaznog objekta sa kratkim segmentom."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2500
+msgid ""
+"Output layer containing, for each identified short segment, the feature it "
+"belongs to. Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Izlazni sloj koji za svaki pronađeni kratki segment sadrži objekat kome "
+"pripada. Dostupna polja ista su kao u izlazu ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2506
+msgid "**Algorithm ID**: ``native:checkgeometrysegmentlength``"
+msgstr "**ID algoritma**: ``native:checkgeometrysegmentlength``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2517
+msgid "Strictly multipart"
+msgstr "Isključivo višedelno"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2520
+msgid ""
+"Checks if multipart geometries have more than one part. Multipart geometries"
+" with only one part are errors."
+msgstr ""
+"Proverava da li višedelne geometrije imaju više od jednog dela. Višedelne "
+"geometrije sa jednim delom predstavljaju greške."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2523
+msgid ":ref:`qgisfixgeometrymultipart`"
+msgstr ":ref:`qgisfixgeometrymultipart`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2548
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2607
+msgid "**One-part geometry errors**"
+msgstr "**Greške geometrija sa jednim delom**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2553
+msgid ""
+"Specification of the output layer containing centroid of the multipart "
+"geometries that have only one part. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Izlazni sloj sa centroidima višedelnih geometrija koje imaju samo jedan deo."
+" :ref:`Jedno od <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2559
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2622
+msgid "**One-part geometry features**"
+msgstr "**Objekti geometrija sa jednim delom**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2566
+msgid ""
+"Specification of the output layer for features containing multipart "
+"geometries that have only one part. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Izlazni sloj objekata sa višedelnim geometrijama koje imaju samo jedan deo. "
+":ref:`Jedno od <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2618
+msgid ""
+"``gc_errorx``: the x coordinate of the centroid of the multipart geometry "
+"that has only one part."
+msgstr ""
+"``gc_errorx``: x koordinata centroida višedelne geometrije sa jednim delom."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2619
+msgid ""
+"``gc_errory``: the y coordinate of the centroid of the multipart geometry "
+"that has only one part."
+msgstr ""
+"``gc_errory``: y koordinata centroida višedelne geometrije sa jednim delom."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2621
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is multipart "
+"but has only one part."
+msgstr ""
+"Polje ``UNIQUE_ID``: jedinstveni ID ulaznog višedelnog objekta sa samo "
+"jednim delom."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2625
+msgid ""
+"Output layer containing features that are multipart but have only one part. "
+"Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Izlazni sloj sa višedelnim objektima koji imaju samo jedan deo. Dostupna "
+"polja ista su kao u izlazu ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2631
+msgid "**Algorithm ID**: ``native:checkgeometrymultipart``"
+msgstr "**ID algoritma**: ``native:checkgeometrymultipart``"
