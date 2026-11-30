@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,10 +34,405 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/grass/grass_tools.rst:2
+msgid "Lesson: GRASS Tools"
+msgstr "Lekcija: GRASS alati"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:4
+msgid ""
+"In this lesson we will present a selection of tools to give you an idea of "
+"the capabilities of GRASS."
+msgstr ""
+"U ovoj lekciji predstavićemo izbor alata da steknete predstavu o "
+"mogućnostima GRASS-a."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:11
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Create an aspect map"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Izrada karte ekspozicije"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:13
+#: ../../docs/training_manual/grass/grass_tools.rst:36
+msgid "Open the :guilabel:`GRASS Tools` tab"
+msgstr "Otvorite karticu :guilabel:`GRASS alati`"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:14
+#: ../../docs/training_manual/grass/grass_tools.rst:37
+msgid ""
+"Load the ``g_dem`` raster layer from the :guilabel:`grass_mapset` Mapset"
+msgstr ""
+"Učitajte rasterski sloj ``g_dem`` iz skupa karata :guilabel:`grass_mapset`"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:15
+msgid ""
+"Look for the :guilabel:`r.aspect` module by searching for it in the "
+":guilabel:`Filter` field of the :guilabel:`Modules List` tab"
+msgstr ""
+"Pronađite modul :guilabel:`r.aspect` pretragom u polju :guilabel:`Filter` "
+"kartice :guilabel:`Spisak modula`"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:17
+msgid ""
+"Open the tool and set it up like this and click on the :guilabel:`Run` "
+"button:"
+msgstr ""
+"Otvorite alat, podesite ga ovako i kliknite na dugme :guilabel:`Pokreni`:"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:22
+msgid ""
+"When the process is finished click on :guilabel:`View Output` to load the "
+"resulting layer in the canvas:"
+msgstr ""
+"Kada se postupak završi, kliknite na :guilabel:`Prikaži izlaz` da učitate "
+"dobijeni sloj na platno:"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:28
+msgid ""
+"The :file:`g_aspect` layer is stored within the :guilabel:`grass_mapset` "
+"Mapset so you can remove the layer from the canvas and reload it whenever "
+"you want."
+msgstr ""
+"Sloj :file:`g_aspect` čuva se u skupu karata :guilabel:`grass_mapset`, pa ga"
+" možete ukloniti sa platna i ponovo učitati kad god poželite."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:32
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Get basic statistic of raster layer"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Osnovna statistika rasterskog "
+"sloja"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:34
+msgid "We want to know some basic statistics of the ``g_dem`` raster layer."
+msgstr "Želimo da saznamo osnovne statistike rasterskog sloja ``g_dem``."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:38
+msgid ""
+"Look for the :guilabel:`r.info` module by searching for it in the "
+":guilabel:`Filter` field of the :guilabel:`Modules List` tab"
+msgstr ""
+"Pronađite modul :guilabel:`r.info` pretragom u polju :guilabel:`Filter` "
+"kartice :guilabel:`Spisak modula`"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:40
+msgid "Set up the tool like this and click on :guilabel:`Run`:"
+msgstr "Podesite alat ovako i kliknite na :guilabel:`Pokreni`:"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:45
+msgid ""
+"Within the Output tab you will see some raster information printed, like the"
+" path of the file, the number of rows and columns and other useful "
+"information:"
+msgstr ""
+"Na kartici Izlaz videćete ispisane informacije o rasteru, poput putanje "
+"datoteke, broja redova i kolona i drugih korisnih podataka:"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:53
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: The Reclass Tool"
+msgstr ":abbr:`★★☆ (Srednji nivo)` Pratite primer: Alat za reklasifikaciju"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:55
+msgid ""
+"Reclassifying a raster layer is a very useful task. We just created the "
+":file:`g_aspect` layer from the :file:`g_dem` one. The value range gets from"
+" 0 (North) passing through 90 (East), 180 (South), 270 (West) and finally to"
+" 360 (North again). We can reclassify the :file:`g_aspect` layer to have "
+"just 4 **categories** following specific *rules* (North = 1, East = 2, South"
+" = 3 and West = 4)."
+msgstr ""
+"Reklasifikacija rasterskog sloja veoma je koristan postupak. Upravo smo "
+"napravili sloj :file:`g_aspect` od sloja :file:`g_dem`. Opseg vrednosti ide "
+"od 0 (sever), preko 90 (istok), 180 (jug) i 270 (zapad), do 360 (ponovo "
+"sever). Sloj :file:`g_aspect` možemo reklasifikovati tako da ima samo 4 "
+"**kategorije**, prema određenim *pravilima* (sever = 1, istok = 2, jug = 3 i"
+" zapad = 4)."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:62
+msgid ""
+"Grass reclassify tool accepts a ``txt`` file with the defined rules. Writing"
+" the rules is very simple and the GRASS Manual contains very good "
+"description."
+msgstr ""
+"GRASS alat za reklasifikaciju prihvata datoteku ``txt`` sa definisanim "
+"pravilima. Pisanje pravila je veoma jednostavno, a GRASS priručnik sadrži "
+"veoma dobar opis."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:65
+msgid ""
+"Each GRASS tool has its own Manual tab. Take the time to read the "
+"description of the tool you are using to don't miss some useful parameters"
+msgstr ""
+"Svaki GRASS alat ima sopstvenu karticu Priručnik. Odvojite vreme da "
+"pročitate opis alata koji koristite kako ne biste propustili korisne "
+"parametre"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:69
+msgid ""
+"Load the :file:`g_aspect` layer or, if you don't have create it, go back to "
+"the :ref:`grass_aspect` section."
+msgstr ""
+"Učitajte sloj :file:`g_aspect` ili, ako ga niste napravili, vratite se na "
+"odeljak :ref:`grass_aspect`."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:71
+msgid ""
+"Look for the :guilabel:`r.reclass` module by searching for it in the "
+":guilabel:`Filter` field of the :guilabel:`Modules List` tab"
+msgstr ""
+"Pronađite modul :guilabel:`r.reclass` pretragom u polju :guilabel:`Filter` "
+"kartice :guilabel:`Spisak modula`"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:73
+msgid ""
+"Open the tool and set it up like the following picture. The file containing "
+"the rules is in the :file:`exercise_data/grass/` folder, named "
+":file:`reclass_aspect.txt`."
+msgstr ""
+"Otvorite alat i podesite ga kao na sledećoj slici. Datoteka sa pravilima "
+"nalazi se u fascikli :file:`exercise_data/grass/`, pod nazivom "
+":file:`reclass_aspect.txt`."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:75
+msgid "Click on :guilabel:`Run` and wait until the process is finished:"
+msgstr "Kliknite na :guilabel:`Pokreni` i sačekajte da se postupak završi:"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:80
+msgid ""
+"Click on :guilabel:`View Output` to load the reclassified raster in the "
+"canvas"
+msgstr ""
+"Kliknite na :guilabel:`Prikaži izlaz` da učitate reklasifikovani raster na "
+"platno"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:82
+msgid ""
+"The new layer is made up by just 4 values (1, 2, 3, and 4) and it is easier "
+"to manage and to process."
+msgstr ""
+"Novi sloj sadrži samo 4 vrednosti (1, 2, 3 i 4), pa je lakši za upravljanje "
+"i obradu."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:88
+msgid ""
+"Open the :file:`reclass_aspect.txt` with a text editor to see the rules and "
+"to start becoming used to them. Moreover, take a deep look at the GRASS "
+"manual: a lot of different examples are pointed out."
+msgstr ""
+"Otvorite :file:`reclass_aspect.txt` u uređivaču teksta da vidite pravila i "
+"počnete da se upoznajete sa njima. Detaljno pogledajte i GRASS priručnik: "
+"sadrži mnogo različitih primera."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:94
+msgid ":abbr:`★★☆ (Moderate level)` Try Yourself: Reclassify with your rules"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pokušajte sami: Reklasifikacija prema sopstvenim "
+"pravilima"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:96
+msgid "Try to reclassify the ``g_dem`` layer into 3 new categories:"
+msgstr "Pokušajte da reklasifikujete sloj ``g_dem`` u 3 nove kategorije:"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:98
+msgid "from 0 to 1000, new value = 1"
+msgstr "od 0 do 1000, nova vrednost = 1"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:99
+msgid "from 1000 to 1400, new value = 2"
+msgstr "od 1000 do 1400, nova vrednost = 2"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:100
+msgid "from 1400 to the maximum raster value, new value = 3"
+msgstr "od 1400 do najveće vrednosti rastera, nova vrednost = 3"
+
 #: ../../docs/training_manual/grass/grass_tools.rst:102
 msgid "Answer"
 msgstr "Odgovor"
 
+#: ../../docs/training_manual/grass/grass_tools.rst:105
+msgid ""
+"To discover the maximum value of the raster run the ``r.info`` tool: in the "
+"console you will see that the maximum value is 1699. You are now ready to "
+"write the rules."
+msgstr ""
+"Da biste otkrili najveću vrednost rastera, pokrenite alat ``r.info``: na "
+"konzoli ćete videti da je najveća vrednost 1699. Sada ste spremni da "
+"napišete pravila."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:109
+msgid "Open a text editor and add the following rules::"
+msgstr "Otvorite uređivač teksta i dodajte sledeća pravila::"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:115
+msgid "Save the file as ``my_rules.txt`` file and close the text editor."
+msgstr "Sačuvajte datoteku kao ``my_rules.txt`` i zatvorite uređivač teksta."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:116
+msgid ""
+"Run the ``r.reclass`` tool: choose the ``g_dem`` layer and load the file "
+"containing the rules you just have saved."
+msgstr ""
+"Pokrenite alat ``r.reclass``: izaberite sloj ``g_dem`` i učitajte upravo "
+"sačuvanu datoteku sa pravilima."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:118
+msgid ""
+"Click on :guilabel:`Run` and then on :guilabel:`View Output`. You can change"
+" the colors and the final result should look like the following picture:"
+msgstr ""
+"Kliknite na :guilabel:`Pokreni`, a zatim na :guilabel:`Prikaži izlaz`. "
+"Možete promeniti boje, a konačni rezultat treba da izgleda kao na sledećoj "
+"slici:"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:126
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: The Mapcalc Tool"
+msgstr ":abbr:`★★☆ (Srednji nivo)` Pratite primer: Alat Mapcalc"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:128
+msgid ""
+"The Mapcalc tools is similar to the Raster Calculator of QGIS. You can "
+"perform mathematical operation on one or more raster layers and the final "
+"result will be a new layer with the calculated values."
+msgstr ""
+"Alat Mapcalc sličan je QGIS Rasterskom kalkulatoru. Možete obavljati "
+"matematičke operacije nad jednim ili više rasterskih slojeva, a konačni "
+"rezultat biće novi sloj sa izračunatim vrednostima."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:132
+msgid ""
+"The aim of the next exercise is to extract the values greater than 1000 from"
+" the ``g_dem`` raster layer."
+msgstr ""
+"Cilj sledeće vežbe je izdvajanje vrednosti većih od 1000 iz rasterskog sloja"
+" ``g_dem``."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:135
+msgid ""
+"Look for the :guilabel:`r.mapcalc` module by searching for it in the "
+":guilabel:`Filter` field of the :guilabel:`Modules List` tab."
+msgstr ""
+"Pronađite modul :guilabel:`r.mapcalc` pretragom u polju :guilabel:`Filter` "
+"kartice :guilabel:`Spisak modula`."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:137
+msgid "Start the tool."
+msgstr "Pokrenite alat."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:139
+msgid ""
+"The :guilabel:`Mapcalc` dialog allows you to construct a sequence of "
+"analyses to be performed on a raster, or collection of rasters. You will use"
+" these tools to do so:"
+msgstr ""
+"Dijalog :guilabel:`Mapcalc` omogućava sastavljanje niza analiza koje se "
+"izvršavaju nad jednim rasterom ili skupom rastera. Za to ćete koristiti "
+"sledeće alate:"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:146
+msgid "In order, they are:"
+msgstr "Redom, to su:"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:148
+msgid ":guilabel:`Add map`: Add a raster file from your current GRASS mapset."
+msgstr ""
+":guilabel:`Dodaj kartu`: Dodaje rastersku datoteku iz trenutnog GRASS skupa "
+"karata."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:149
+msgid ""
+":guilabel:`Add constant value`: Add a constant value to be used in "
+"functions, 1000 in this case"
+msgstr ""
+":guilabel:`Dodaj konstantnu vrednost`: Dodaje konstantnu vrednost za "
+"upotrebu u funkcijama, u ovom slučaju 1000"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:151
+msgid ""
+":guilabel:`Add operator or function`: Add an operator or function to be "
+"connected to inputs and outputs, we will use the operator ``greater equals "
+"than``"
+msgstr ""
+":guilabel:`Dodaj operator ili funkciju`: Dodaje operator ili funkciju koja "
+"će biti povezana sa ulazima i izlazima; koristićemo operator ``greater "
+"equals than``"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:153
+msgid ""
+":guilabel:`Add connection`: Connect elements. Using this tool, click and "
+"drag from the red dot on one item to the red dot on another item. Dots that "
+"are correctly connected to a connector line will turn gray. If the line or "
+"dot is red, it is not properly connected!"
+msgstr ""
+":guilabel:`Dodaj vezu`: Povezuje elemente. Ovim alatom kliknite na crvenu "
+"tačku jedne stavke i prevucite do crvene tačke druge stavke. Tačke koje su "
+"pravilno povezane linijom veze postaće sive. Ako su linija ili tačka crvene,"
+" veza nije pravilna!"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:157
+msgid ":guilabel:`Select item`: Select an item and move selected items."
+msgstr ":guilabel:`Izaberi stavku`: Bira stavku i pomera izabrane stavke."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:158
+msgid ""
+":guilabel:`Delete selected item`: Removes the selected item from the current"
+" mapcalc sheet, but not from the mapset (if it is an existing raster)"
+msgstr ""
+":guilabel:`Obriši izabranu stavku`: Uklanja izabranu stavku sa trenutnog "
+"lista mapcalc, ali ne i iz skupa karata (ako je u pitanju postojeći raster)"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:160
+msgid ":guilabel:`Open`: Open an existing file with the operation defined"
+msgstr ""
+":guilabel:`Otvori`: Otvara postojeću datoteku sa definisanom operacijom"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:161
+msgid ":guilabel:`Save`: Save all the operation in a file"
+msgstr ":guilabel:`Sačuvaj`: Čuva sve operacije u datoteci"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:162
+msgid ""
+":guilabel:`Save as`: Save all the operations as a new file on the disk."
+msgstr ""
+":guilabel:`Sačuvaj kao`: Čuva sve operacije kao novu datoteku na disku."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:164
+msgid "Using these tools, construct the following algorithm:"
+msgstr "Pomoću ovih alata sastavite sledeći algoritam:"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:169
+msgid ""
+"Click on :guilabel:`Run` and then on :guilabel:`View output` to see the "
+"output displayed in your map:"
+msgstr ""
+"Kliknite na :guilabel:`Pokreni`, a zatim na :guilabel:`Prikaži izlaz` da "
+"vidite izlaz na karti:"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:175
+msgid "This shows all the areas where the terrain is higher than 1000 meters."
+msgstr ""
+"Ovo prikazuje sva područja gde je nadmorska visina terena veća od 1000 "
+"metara."
+
+#: ../../docs/training_manual/grass/grass_tools.rst:177
+msgid ""
+"You can also save the formula you have created and load it in another QGIS "
+"project by clicking on the last button on the GRASS Mapcalc toolbar."
+msgstr ""
+"Možete sačuvati i napravljenu formulu i učitati je u drugom QGIS projektu "
+"klikom na poslednje dugme na alatnoj traci GRASS Mapcalc."
+
 #: ../../docs/training_manual/grass/grass_tools.rst:181
 msgid "In Conclusion"
 msgstr "Zaključak"
+
+#: ../../docs/training_manual/grass/grass_tools.rst:183
+msgid ""
+"In this lesson, we have covered only a few of the many tools GRASS offers. "
+"To explore the capabilities of GRASS for yourself, open the :guilabel:`GRASS"
+" Tools` dialog and scroll down the :guilabel:`Modules List`. Or for a more "
+"structured approach, look under the :guilabel:`Modules Tree` tab, which "
+"organizes tools by type."
+msgstr ""
+"U ovoj lekciji obradili smo samo nekoliko od brojnih GRASS alata. Da biste "
+"samostalno istražili njegove mogućnosti, otvorite dijalog :guilabel:`GRASS "
+"alati` i pregledajte :guilabel:`Spisak modula`. Za uređeniji pristup "
+"pogledajte karticu :guilabel:`Stablo modula`, koja alate raspoređuje prema "
+"tipu."
