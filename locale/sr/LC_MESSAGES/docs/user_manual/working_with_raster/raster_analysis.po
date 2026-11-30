@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,10 +34,293 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:6
+msgid "Raster Analysis"
+msgstr "Rasterska analiza"
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:17
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:29
+msgid "Raster Calculator"
+msgstr "Rasterski kalkulator"
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:19
+msgid ""
+"The :menuselection:`Raster Calculator` in the :menuselection:`Raster` menu "
+"allows you to perform calculations on the basis of existing raster pixel "
+"values (see :numref:`figure_raster_calculator`). The results are written to "
+"a new raster layer in a GDAL-supported format."
+msgstr ""
+":menuselection:`Rasterski kalkulator` u meniju :menuselection:`Raster` "
+"omogućava proračune na osnovu postojećih vrednosti piksela rastera "
+"(pogledajte :numref:`figure_raster_calculator`). Rezultati se upisuju u novi"
+" rasterski sloj u formatu koji GDAL podržava."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:32
+msgid ""
+"The :guilabel:`Raster bands` list contains all loaded raster layers that can"
+" be used. To add a raster to the raster calculator expression field, double "
+"click its name in the Fields list. You can then use the operators to "
+"construct calculation expressions, or you can just type them into the box."
+msgstr ""
+"Lista :guilabel:`Kanali rastera` sadrži sve učitane rasterske slojeve koji "
+"se mogu koristiti. Da biste dodali raster u polje izraza rasterskog "
+"kalkulatora, dvaput kliknite na njegov naziv na listi polja. Zatim možete "
+"koristiti operatore za sastavljanje računskih izraza ili ih jednostavno "
+"uneti u okvir."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:37
+msgid ""
+"In the :guilabel:`Result layer` section, you will need to define an output "
+"layer. You can:"
+msgstr ""
+"U odeljku :guilabel:`Rezultujući sloj` potrebno je definisati izlazni sloj. "
+"Možete:"
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:40
+msgid ""
+"|checkbox| :guilabel:`Create on-the-fly raster instead of writing layer to "
+"disk`:"
+msgstr ""
+"|checkbox| :guilabel:`Napravi raster u hodu umesto upisivanja sloja na "
+"disk`:"
+
 #: ../../docs/user_manual/working_with_raster/raster_analysis.rst:163
 msgid "checkbox"
 msgstr "checkbox"
 
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:42
+msgid ""
+"If unchecked, the output is stored on the disk as a new plain file. An "
+":guilabel:`Output layer` path and an :guilabel:`Output format` are required."
+msgstr ""
+"Ako nije označeno, izlaz se čuva na disku kao nova obična datoteka. Potrebni"
+" su putanja :guilabel:`Izlaznog sloja` i :guilabel:`Izlazni format`."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:44
+msgid ""
+"If checked, a virtual raster layer, i.e. a raster layer defined by its URI "
+"and whose pixels are calculated on-the-fly, is created. It's not a new file "
+"on disk; the virtual layer is still connected to the rasters used in the "
+"calculation meaning that deleting or moving these rasters would break it. A "
+":guilabel:`Layer name` can be provided, otherwise the calculation expression"
+" is used as such. Removing the virtual layer from the project deletes it, "
+"and it can be made persistent in file using the layer :menuselection:`Export"
+" --> Save as...` contextual menu."
+msgstr ""
+"Ako je označeno, pravi se virtuelni rasterski sloj, tj. rasterski sloj "
+"definisan svojim URI-jem, čiji se pikseli izračunavaju u hodu. To nije nova "
+"datoteka na disku; virtuelni sloj ostaje povezan sa rasterima korišćenim u "
+"proračunu, pa bi njihovo brisanje ili premeštanje narušilo njegov rad. Može "
+"se navesti :guilabel:`Naziv sloja`, a u suprotnom se kao naziv koristi "
+"računski izraz. Uklanjanje virtuelnog sloja iz projekta briše ga, a trajno "
+"se može sačuvati u datoteci pomoću kontekstnog menija sloja "
+":menuselection:`Izvoz --> Sačuvaj kao...`."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:53
+msgid ""
+"Define the :guilabel:`Spatial extent` of the calculation using the "
+":ref:`extent selector <extent_selector>` widget."
+msgstr ""
+"Definišite :guilabel:`Prostorni obuhvat` proračuna pomoću kontrole :ref:`za "
+"izbor obuhvata <extent_selector>`."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:54
+msgid ""
+"Set the :guilabel:`Resolution` of the layer using columns and rows number. "
+"If the input layer has a different resolution, the values will be resampled "
+"with the nearest neighbor algorithm."
+msgstr ""
+"Podesite :guilabel:`Rezoluciju` sloja pomoću broja kolona i redova. Ako "
+"ulazni sloj ima drugačiju rezoluciju, vrednosti se ponovo uzorkuju "
+"algoritmom najbližeg suseda."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:57
+msgid ""
+"Enable the |checkbox| :guilabel:`Create Options` to define additional raster"
+" creation options. These options let you control how the output file is "
+"structured and compressed, including format, compression method, and other "
+"driver-specific settings. See more at :ref:`Raster driver options "
+"<gdal_createoptions>`."
+msgstr ""
+"Omogućite |checkbox| :guilabel:`Opcije pravljenja` da biste definisali "
+"dodatne opcije pravljenja rastera. Ove opcije omogućavaju upravljanje "
+"strukturom i komprimovanjem izlazne datoteke, uključujući format, metod "
+"komprimovanja i druga podešavanja specifična za upravljački program. Više "
+"pogledajte u :ref:`Opcije upravljačkih programa za rastere "
+"<gdal_createoptions>`."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:61
+msgid ""
+"With the |checkbox| :guilabel:`Add result to project` checkbox, the result "
+"layer will automatically be added to the legend area and can be visualized. "
+"Checked by default for virtual rasters."
+msgstr ""
+"Kada je označeno polje |checkbox| :guilabel:`Dodaj rezultat u projekat`, "
+"rezultujući sloj se automatski dodaje u oblast legende i može se prikazati. "
+"Podrazumevano je označeno za virtuelne rastere."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:65
+msgid ""
+"The :guilabel:`Operators` section contains all available operators. To add "
+"an operator to the raster calculator expression box, click the appropriate "
+"button. Mathematical calculations (``+``, ``-``, ``*``, ... ) and "
+"trigonometric functions (``sin``, ``cos``, ``tan``, ... ) are available. "
+"Conditional expressions (``=``, ``!=``, ``<``, ``>=``, ... ) return either 0"
+" for false or 1 for true, and therefore can be used with other operators and"
+" functions."
+msgstr ""
+"Odeljak :guilabel:`Operatori` sadrži sve dostupne operatore. Da biste dodali"
+" operator u okvir izraza rasterskog kalkulatora, kliknite na odgovarajuće "
+"dugme. Dostupni su matematički proračuni (``+``, ``-``, ``*``, ... ) i "
+"trigonometrijske funkcije (``sin``, ``cos``, ``tan``, ... ). Uslovni izrazi "
+"(``=``, ``!=``, ``<``, ``>=``, ... ) vraćaju 0 za netačno ili 1 za tačno i "
+"zato se mogu koristiti sa drugim operatorima i funkcijama."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:73
+msgid ":ref:`qgisrastercalc` and :ref:`qgisvirtualrastercalc` algorithms"
+msgstr "Algoritmi :ref:`qgisrastercalc` i :ref:`qgisvirtualrastercalc`"
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:79
+msgid "Raster calculator expression"
+msgstr "Izraz rasterskog kalkulatora"
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:82
+msgid "The dialog"
+msgstr "Dijalog"
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:84
+msgid ""
+"The :guilabel:`Raster calculator expression` dialog provides means to write "
+"expressions for pixels calculations between a set of raster layers."
+msgstr ""
+"Dijalog :guilabel:`Izraz rasterskog kalkulatora` pruža mogućnosti za pisanje"
+" izraza za proračune piksela između skupa rasterskih slojeva."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:92
+msgid "Raster Expression Calculator"
+msgstr "Kalkulator rasterskih izraza"
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:95
+msgid ""
+":guilabel:`Layers`: Shows the list of all raster layers loaded in the "
+"legend. These can be used to fill the expression box (double click to add). "
+"Raster layers are referred by their name and the number of the band: "
+"``layer_name@band_number``. For instance, the first band from a layer named "
+"``DEM`` will be referred as ``DEM@1``."
+msgstr ""
+":guilabel:`Slojevi`: prikazuje listu svih rasterskih slojeva učitanih u "
+"legendu. Oni se mogu koristiti za popunjavanje okvira izraza (dvaput "
+"kliknite da biste ih dodali). Rasterski slojevi navode se svojim nazivom i "
+"brojem kanala: ``layer_name@band_number``. Na primer, prvi kanal sloja "
+"nazvanog ``DEM`` navodi se kao ``DEM@1``."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:99
+msgid ""
+":guilabel:`Operators`: contains a number of calculation operators for pixels"
+" manipulation:"
+msgstr ""
+":guilabel:`Operatori`: sadrži više računskih operatora za rad sa pikselima:"
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:101
+msgid "Arithmetical: ``+``, ``-``, ``*``, ``sqrt``, ``abs``, ``ln``, ..."
+msgstr "Aritmetički: ``+``, ``-``, ``*``, ``sqrt``, ``abs``, ``ln``, ..."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:102
+msgid "Trigonometric: ``sin``, ``cos``, ``tan``, ..."
+msgstr "Trigonometrijski: ``sin``, ``cos``, ``tan``, ..."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:103
+msgid "Comparison: ``=``, ``!=``, ``<``, ``>=``, ..."
+msgstr "Poređenje: ``=``, ``!=``, ``<``, ``>=``, ..."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:104
+msgid "Logical: ``IF``, ``AND``, ``OR``, ``(``, ``)``"
+msgstr "Logički: ``IF``, ``AND``, ``OR``, ``(``, ``)``"
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:105
+msgid "Statistical: ``min``, ``max``"
+msgstr "Statistički: ``min``, ``max``"
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:107
+msgid ""
+"To add an operator to the raster calculator expression box, click the "
+"appropriate button."
+msgstr ""
+"Da biste dodali operator u okvir izraza rasterskog kalkulatora, kliknite na "
+"odgovarajuće dugme."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:108
+msgid ""
+":guilabel:`Raster calculator expression` is the area in which the expression"
+" is composed"
+msgstr ""
+":guilabel:`Izraz rasterskog kalkulatora` jeste oblast u kojoj se sastavlja "
+"izraz"
+
 #: ../../docs/user_manual/working_with_raster/raster_analysis.rst:111
 msgid "Examples"
 msgstr "Primeri"
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:113
+msgid "**Convert elevation values from meters to feet**"
+msgstr "**Pretvaranje vrednosti visine iz metara u stope**"
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:115
+msgid ""
+"Creating an elevation raster in feet from a raster in meters, you need to "
+"use the conversion factor for meters to feet: 3.28. The expression is:"
+msgstr ""
+"Da biste od rastera u metrima napravili raster visina u stopama, morate "
+"upotrebiti faktor pretvaranja metara u stope: 3.28. Izraz glasi:"
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:122
+msgid "**Using a mask**"
+msgstr "**Korišćenje maske**"
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:124
+msgid ""
+"If you want to mask out parts of a raster -- say, for instance, because you "
+"are only interested in elevations above 0 meters -- you can use the "
+"following expression to create a mask and apply the result to a raster in "
+"one step."
+msgstr ""
+"Ako želite da maskirate delove rastera, na primer zato što vas zanimaju samo"
+" nadmorske visine iznad 0 metara, možete koristiti sledeći izraz da u jednom"
+" koraku napravite masku i primenite rezultat na raster."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:132
+msgid ""
+"In other words, for every cell greater than or equal to 0 the conditional "
+"expression evaluates to 1, which keeps the original value by multiplying it "
+"by 1. Otherwise the conditional expression evaluates to 0, which sets the "
+"raster value to 0. This creates the mask on the fly."
+msgstr ""
+"Drugim rečima, za svaku ćeliju veću ili jednaku 0 uslovni izraz daje 1, čime"
+" se izvorna vrednost čuva množenjem sa 1. U suprotnom, uslovni izraz daje 0,"
+" čime se vrednost rastera postavlja na 0. Tako se maska pravi u hodu."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:137
+msgid "**Classify a Raster**"
+msgstr "**Klasifikacija rastera**"
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:139
+msgid ""
+"If you want to classify a raster -- say, for instance into two elevation "
+"classes, you can use the following expression to create a raster with two "
+"values 1 and 2 in one step."
+msgstr ""
+"Ako želite da klasifikujete raster, na primer u dve visinske klase, možete "
+"koristiti sledeći izraz da u jednom koraku napravite raster sa dve "
+"vrednosti, 1 i 2."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:147
+msgid ""
+"In other words, for every cell less than 50 set its value to 1. For every "
+"cell greater than or equal 50 set its value to 2."
+msgstr ""
+"Drugim rečima, svakoj ćeliji manjoj od 50 postavite vrednost na 1. Svakoj "
+"ćeliji većoj ili jednakoj 50 postavite vrednost na 2."
+
+#: ../../docs/user_manual/working_with_raster/raster_analysis.rst:150
+msgid "Or you can use the ``IF`` operator."
+msgstr "Ili možete koristiti operator ``IF``."
