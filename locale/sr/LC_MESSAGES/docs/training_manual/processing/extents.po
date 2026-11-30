@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,196 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/training_manual/processing/extents.rst:2
+msgid "Defining extents"
+msgstr "Definisanje prostornih obuhvata"
+
+#: ../../docs/training_manual/processing/extents.rst:4
+msgid ""
+"In this lesson we will see how to define extents, which are needed by some "
+"algorithms, especially raster ones."
+msgstr ""
+"U ovoj lekciji videćemo kako se definišu prostorni obuhvati potrebni nekim "
+"algoritmima, posebno rasterskim."
+
+#: ../../docs/training_manual/processing/extents.rst:7
+msgid ""
+"Some algorithms require an extent to define the area to be covered by the "
+"analysis they perform, and usually to define the extent of the resulting "
+"layer."
+msgstr ""
+"Neki algoritmi zahtevaju prostorni obuhvat da odrede područje analize, a "
+"obično i prostorni obuhvat rezultujućeg sloja."
+
+#: ../../docs/training_manual/processing/extents.rst:10
+msgid ""
+"When an extent is required, it can be defined manually by entering the four "
+"values that define it (min X, min Y, max X, max Y), but there are other more"
+" practical and more interesting ways of doing it as well. We will see all of"
+" them in this lesson."
+msgstr ""
+"Kada je potreban prostorni obuhvat, možete ga ručno definisati unosom četiri"
+" vrednosti (min X, min Y, max X, max Y), ali postoje i praktičniji i "
+"zanimljiviji načini. Sve ćemo ih razmotriti u ovoj lekciji."
+
+#: ../../docs/training_manual/processing/extents.rst:15
+msgid ""
+"First, let's open an algorithm that requires an extent to be defined. Open "
+"the :guilabel:`Rasterize (vector to raster)` algorithm, which creates a "
+"raster layer from a vector layer."
+msgstr ""
+"Najpre otvorimo algoritam koji zahteva definisan prostorni obuhvat. Otvorite"
+" :guilabel:`Rasterizuj (vektor u raster)`, koji pravi rasterski sloj od "
+"vektorskog."
+
+#: ../../docs/training_manual/processing/extents.rst:20
+msgid ""
+"All the parameters, except for the last two ones, are used to define which "
+"layer is to be rasterized, and configure how the rasterization process "
+"should work. The two last parameters, on the other hand, define the "
+"characteristics of the output layer. That means that they define the area "
+"that is covered (which is not necessarily the same area covered by the input"
+" vector layer), and the resolution/cellsize (which cannot be inferred from "
+"the vector layer, since vector layers do not have a cellsize)."
+msgstr ""
+"Svi parametri osim poslednja dva određuju sloj za rasterizaciju i način rada"
+" postupka rasterizacije. Poslednja dva definišu osobine izlaznog sloja: "
+"područje koje pokriva (koje ne mora biti isto kao područje ulaznog "
+"vektorskog sloja) i rezoluciju/veličinu ćelije (koja se ne može izvesti iz "
+"vektorskog sloja jer on nema veličinu ćelije)."
+
+#: ../../docs/training_manual/processing/extents.rst:28
+msgid ""
+"The first thing you can do is to type the 4 defining values explained "
+"before, separated by commas."
+msgstr ""
+"Prvo možete uneti prethodno objašnjene 4 vrednosti, odvojene zarezima."
+
+#: ../../docs/training_manual/processing/extents.rst:33
+msgid ""
+"That doesn't need any extra explanation. While this is the most flexible "
+"option, it is also the less practical in some cases, and that's why other "
+"options are implemented. To access them, you have to click on the button on "
+"the right--hand side of the extent text box."
+msgstr ""
+"To ne zahteva dodatno objašnjenje. Iako je ovo najfleksibilnija opcija, u "
+"nekim slučajevima je najmanje praktična, pa su uvedene i druge. Pristupate "
+"im klikom na dugme desno od tekstualnog polja prostornog obuhvata."
+
+#: ../../docs/training_manual/processing/extents.rst:40
+msgid "Let's see what each one of them does."
+msgstr "Pogledajmo šta svaka od njih radi."
+
+#: ../../docs/training_manual/processing/extents.rst:42
+msgid ""
+"The first option is :guilabel:`Use layer/canvas extent`, which will show the"
+" selection dialog shown below."
+msgstr ""
+"Prva opcija je :guilabel:`Koristi prostorni obuhvat sloja/platna`, koja "
+"otvara dijalog izbora prikazan ispod."
+
+#: ../../docs/training_manual/processing/extents.rst:47
+msgid ""
+"Here you can select the extent of the canvas (the extent covered by the "
+"current zoom), or the extension any of the available layers. Select it and "
+"click on *OK*, and the text box will be automatically filled with the "
+"corresponding values."
+msgstr ""
+"Ovde možete izabrati prostorni obuhvat platna (područje trenutnog prikaza) "
+"ili bilo kog dostupnog sloja. Izaberite ga i kliknite na *U redu*, pa će se "
+"tekstualno polje automatski popuniti odgovarajućim vrednostima."
+
+#: ../../docs/training_manual/processing/extents.rst:51
+msgid ""
+"The second option is :guilabel:`Select extent on canvas`. In this case, the "
+"algorithm dialog disappears and you can click and drag on the QGIS canvas to"
+" define the desired extent."
+msgstr ""
+"Druga opcija je :guilabel:`Izaberi prostorni obuhvat na platnu`. Dijalog "
+"algoritma tada nestaje i možete prevlačenjem na QGIS platnu definisati "
+"željeni obuhvat."
+
+#: ../../docs/training_manual/processing/extents.rst:57
+msgid ""
+"Once you release the mouse button, the dialog will reappear and the text box"
+" will already have the values corresponding to the defined extent."
+msgstr ""
+"Kada otpustite taster miša, dijalog se ponovo pojavljuje, a tekstualno polje"
+" već sadrži vrednosti definisanog obuhvata."
+
+#: ../../docs/training_manual/processing/extents.rst:60
+msgid ""
+"The last option is :guilabel:`Use min covering extent from input layers`, "
+"which is the default option. This will compute the min covering extent of "
+"all layers used to run the algorithm, and there is no need to enter any "
+"value in the text box. In the case of a single input layer, as in the "
+"algorithm we are running, the same extent can be obtained by selecting that "
+"same input layer in the :guilabel:`Use layer/canvas extent` that we already "
+"saw. However, when there are several input layers, the min covering extent "
+"does not correspond to any of the input layer extent, since it is computed "
+"from all of them together."
+msgstr ""
+"Poslednja opcija je :guilabel:`Koristi najmanji obuhvat ulaznih slojeva`, "
+"koja je podrazumevana. Računa najmanji prostorni obuhvat svih slojeva "
+"korišćenih za algoritam, bez potrebe da unosite vrednosti u tekstualno "
+"polje. Za jedan ulazni sloj, kao u našem algoritmu, isti obuhvat dobija se "
+"izborom tog sloja u već prikazanoj opciji :guilabel:`Koristi prostorni "
+"obuhvat sloja/platna`. Međutim, kada ima više ulaznih slojeva, najmanji "
+"zajednički obuhvat ne odgovara obuhvatu pojedinačnog sloja jer se računa iz "
+"svih zajedno."
+
+#: ../../docs/training_manual/processing/extents.rst:69
+msgid "We will use this last method to execute our rasterization algorithm."
+msgstr ""
+"Ovaj poslednji metod koristićemo za izvršavanje algoritma rasterizacije."
+
+#: ../../docs/training_manual/processing/extents.rst:71
+msgid "Fill the parameters dialog as shown next, and press :guilabel:`OK`."
+msgstr ""
+"Popunite dijalog parametara kao što je prikazano ispod i pritisnite "
+":guilabel:`U redu`."
+
+#: ../../docs/training_manual/processing/extents.rst:75
+msgid ""
+"In this case, better use an ``Integer (1 byte)`` instead of a ``Floating "
+"point (4 byte)``, since the ``NAME`` is an integer with maximum value=64. "
+"This will result in a smaller file size and faster computations."
+msgstr ""
+"Ovde je bolje koristiti ``Integer (1 byte)`` umesto ``Floating point (4 "
+"byte)`` jer je ``NAME`` ceo broj sa maksimalnom vrednošću 64. Time dobijate "
+"manju datoteku i brža izračunavanja."
+
+#: ../../docs/training_manual/processing/extents.rst:79
+msgid ""
+"You will get a rasterized layer that covers exactly the area covered by the "
+"original vector layer."
+msgstr ""
+"Dobićete rasterizovan sloj koji pokriva tačno isto područje kao izvorni "
+"vektorski sloj."
+
+#: ../../docs/training_manual/processing/extents.rst:84
+msgid ""
+"In some cases, the last option, :guilabel:`Use min covering extent from "
+"input layers`, might not be available. This will happen in those algorithm "
+"that do not have input layers, but just parameters of other types. In that "
+"case, you will have to enter the value manually or use any of the other "
+"options."
+msgstr ""
+"U nekim slučajevima poslednja opcija, :guilabel:`Koristi najmanji obuhvat "
+"ulaznih slojeva`, možda neće biti dostupna. To se dešava kod algoritama bez "
+"ulaznih slojeva, sa parametrima samo drugih tipova. Tada morate ručno uneti "
+"vrednost ili koristiti neku drugu opciju."
+
+#: ../../docs/training_manual/processing/extents.rst:89
+msgid ""
+"Notice that, when a selection exist, the extent of the layer is that of the "
+"whole set of features, and the selection is not used to compute the extent, "
+"even though the rasterization is executed on the selected items only. In "
+"that case, you might want to actually create a new layer from the selection,"
+" and then use it as input."
+msgstr ""
+"Imajte u vidu da, kada postoji izbor, prostorni obuhvat sloja ostaje obuhvat"
+" celog skupa objekata; izbor se ne koristi za njegovo računanje, iako se "
+"rasterizuju samo izabrane stavke. Tada možete napraviti novi sloj od izbora "
+"i koristiti ga kao ulaz."
