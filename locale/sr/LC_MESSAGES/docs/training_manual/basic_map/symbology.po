@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,18 +35,248 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/basic_map/symbology.rst:2
+msgid "Lesson: Symbology"
+msgstr "Lekcija: Simbologija"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:4
+msgid ""
+"The symbology of a layer is its visual appearance on the map. The basic "
+"strength of GIS over other ways of representing data with spatial aspects is"
+" that with GIS, you have a dynamic visual representation of the data you're "
+"working with."
+msgstr ""
+"Simbologija sloja određuje njegov vizuelni izgled na karti. Osnovna prednost"
+" GIS-a u odnosu na druge načine prikazivanja podataka sa prostornim "
+"svojstvima jeste dinamički vizuelni prikaz podataka sa kojima radite."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:9
+msgid ""
+"Therefore, the visual appearance of the map (which depends on the symbology "
+"of the individual layers) is very important. The end user of the maps you "
+"produce will need to be able to easily see what the map represents. Equally "
+"as important, you need to be able to explore the data as you're working with"
+" it, and good symbology helps a lot."
+msgstr ""
+"Zato je vizuelni izgled karte (koji zavisi od simbologije pojedinačnih "
+"slojeva) veoma važan. Krajnji korisnik karata koje pravite mora lako da "
+"razume šta karta predstavlja. Jednako je važno da tokom rada možete "
+"istraživati podatke, a dobra simbologija u tome mnogo pomaže."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:15
+msgid ""
+"In other words, having proper symbology is not a luxury or just nice to "
+"have. In fact, it's essential for you to use a GIS properly and produce maps"
+" and information that people will be able to use."
+msgstr ""
+"Drugim rečima, odgovarajuća simbologija nije luksuz ili samo poželjan "
+"dodatak. Ona je neophodna za pravilnu upotrebu GIS-a i izradu karata i "
+"informacija koje ljudi mogu koristiti."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:19
+msgid ""
+"**The goal for this lesson:** To be able to create any symbology you want "
+"for any vector layer."
+msgstr ""
+"**Cilj ove lekcije:** Osposobiti se za izradu željene simbologije za bilo "
+"koji vektorski sloj."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:23
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Changing Colors"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Promena boja"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:25
+msgid ""
+"To change a layer's symbology, open its :guilabel:`Layer Properties`. Let's "
+"begin by changing the color of the ``landuse`` layer."
+msgstr ""
+"Da biste promenili simbologiju sloja, otvorite njegova :guilabel:`Svojstva "
+"sloja`. Počnimo promenom boje sloja ``landuse``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:28
+msgid "Right-click on the ``landuse`` layer in the layers list."
+msgstr "Desnim tasterom miša kliknite na sloj ``landuse`` na spisku slojeva."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:29
+msgid ""
+"Select the menu item :guilabel:`Properties...` in the menu that appears."
+msgstr "U meniju koji se pojavi izaberite stavku :guilabel:`Svojstva...`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:31
+msgid ""
+"By default, you can also access a layer's properties by double-clicking on "
+"the layer in the Layers list."
+msgstr ""
+"Podrazumevano, svojstvima sloja možete pristupiti i dvostrukim klikom na "
+"sloj na spisku slojeva."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:34
+msgid ""
+"The |symbology| button at the top of the :guilabel:`Layers` panel will open "
+"the :guilabel:`Layer Styling` panel. You can use this panel to change some "
+"properties of the layer: by default, changes will be applied immediately!"
+msgstr ""
+"Dugme |symbology| pri vrhu panela :guilabel:`Slojevi` otvara panel "
+":guilabel:`Stilizovanje sloja`. Pomoću ovog panela možete menjati neka "
+"svojstva sloja: izmene se podrazumevano primenjuju odmah!"
+
 #: ../../docs/training_manual/basic_map/symbology.rst:814
 msgid "symbology"
 msgstr "symbology"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:39
+msgid ""
+"In the :guilabel:`Layer Properties` window, select the |symbology| "
+":guilabel:`Symbology` tab:"
+msgstr ""
+"U prozoru :guilabel:`Svojstva sloja` izaberite karticu |symbology| "
+":guilabel:`Simbologija`:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:45
+msgid ""
+"Click the color select button next to the :guilabel:`Color` label. A "
+"standard color dialog will appear."
+msgstr ""
+"Kliknite na dugme za izbor boje pored oznake :guilabel:`Boja`. Pojaviće se "
+"standardni dijalog za izbor boje."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:47
+msgid "Choose a gray color and click :guilabel:`OK`."
+msgstr "Izaberite sivu boju i kliknite na :guilabel:`U redu`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:48
+msgid ""
+"Click :guilabel:`OK` again in the :guilabel:`Layer Properties` window, and "
+"you will see the color change being applied to the layer."
+msgstr ""
+"Ponovo kliknite na :guilabel:`U redu` u prozoru :guilabel:`Svojstva sloja` i"
+" videćete promenu boje sloja."
 
 #: ../../docs/training_manual/basic_map/symbology.rst:52
 #: ../../docs/training_manual/basic_map/symbology.rst:102
 msgid ":abbr:`★☆☆ (Basic level)` Try Yourself:"
 msgstr ":abbr:`★☆☆ (Osnovni nivo)` Probajte sami:"
 
+#: ../../docs/training_manual/basic_map/symbology.rst:54
+msgid ""
+"Change the color of the ``water`` layer to light blue. Try to use the "
+":guilabel:`Layer Styling` panel instead of the :guilabel:`Layer Properties` "
+"menu."
+msgstr ""
+"Promenite boju sloja ``water`` u svetloplavu. Pokušajte da koristite panel "
+":guilabel:`Stilizovanje sloja` umesto menija :guilabel:`Svojstva sloja`."
+
 #: ../../docs/training_manual/basic_map/symbology.rst:57
 msgid "Solution"
 msgstr "Solution"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:60
+msgid "Verify that the colors are changing as you expect them to change."
+msgstr "Proverite da li se boje menjaju onako kako očekujete."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:61
+msgid ""
+"It is enough to select the ``water`` layer in the legend and then click on "
+"the |symbology| :sup:`Open the Layer Styling panel` button. Change the color"
+" to one that fits the water layer."
+msgstr ""
+"Dovoljno je da izaberete sloj ``water`` u legendi, a zatim kliknete na dugme"
+" |symbology| :sup:`Otvori panel za stilizovanje sloja`. Promenite boju u onu"
+" koja odgovara sloju vode."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:68
+msgid ""
+"If you want to work on only one layer at a time and don't want the other "
+"layers to distract you, you can hide a layer by clicking in the checkbox "
+"next to its name in the layers list. If the box is blank, then the layer is "
+"hidden."
+msgstr ""
+"Ako želite da radite samo na jednom sloju i ne želite da vas drugi slojevi "
+"ometaju, sloj možete sakriti klikom na polje za potvrdu pored njegovog "
+"naziva na spisku slojeva. Ako je polje prazno, sloj je skriven."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:75
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Changing Symbol Structure"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Promena strukture simbola"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:77
+msgid ""
+"This is good stuff so far, but there's more to a layer's symbology than just"
+" its color. Next we want to eliminate the lines between the different land "
+"use areas so as to make the map less visually cluttered."
+msgstr ""
+"Za sada sve izgleda dobro, ali simbologija sloja obuhvata više od njegove "
+"boje. Zatim želimo da uklonimo linije između različitih područja namene "
+"zemljišta kako bi karta bila manje vizuelno pretrpana."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:81
+msgid ""
+"Open the :guilabel:`Layer Properties` window for the ``landuse`` layer."
+msgstr "Otvorite prozor :guilabel:`Svojstva sloja` za sloj ``landuse``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:84
+msgid ""
+"Under the |symbology| :guilabel:`Symbology` tab, you will see the same kind "
+"of dialog as before. This time, however, you're doing more than just quickly"
+" changing the color."
+msgstr ""
+"Na kartici |symbology| :guilabel:`Simbologija` videćete dijalog sličan "
+"prethodnom. Ovog puta ćete, međutim, uraditi više od brze promene boje."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:87
+msgid ""
+"In the symbol layers tree, expand the :guilabel:`Fill` dropdown and select "
+"the :guilabel:`Simple fill` option."
+msgstr ""
+"U stablu slojeva simbola proširite padajući meni :guilabel:`Ispuna` i "
+"izaberite opciju :guilabel:`Jednostavna ispuna`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:89
+msgid ""
+"Click on the :guilabel:`Stroke style` dropdown. At the moment, it should be "
+"showing a short line and the words :guilabel:`Solid Line`."
+msgstr ""
+"Kliknite na padajući meni :guilabel:`Stil poteza`. Trenutno bi trebalo da "
+"prikazuje kratku liniju i reči :guilabel:`Puna linija`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:91
+msgid "Change this to :guilabel:`No Line`."
+msgstr "Promenite to u :guilabel:`Bez linije`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:96
+#: ../../docs/training_manual/basic_map/symbology.rst:161
+#: ../../docs/training_manual/basic_map/symbology.rst:217
+msgid "Click :guilabel:`OK`."
+msgstr "Kliknite na :guilabel:`U redu`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:98
+msgid "Now the ``landuse`` layer won't have any lines between areas."
+msgstr "Sloj ``landuse`` sada neće imati linije između područja."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:104
+msgid ""
+"Change the ``water`` layer's symbology again so that it has a darker blue "
+"outline."
+msgstr ""
+"Ponovo promenite simbologiju sloja ``water`` tako da ima tamnoplavu konturu."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:106
+msgid ""
+"Change the ``rivers`` layer's symbology to a sensible representation of "
+"waterways."
+msgstr ""
+"Promenite simbologiju sloja ``rivers`` tako da prikladno predstavlja "
+"vodotokove."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:109
+msgid ""
+"Remember: you can use the |symbology| :sup:`Open the Layer Styling panel` "
+"button and see all the changes instantly. That panel also allows you to undo"
+" individual changes while symbolizing a layer."
+msgstr ""
+"Zapamtite: pomoću dugmeta |symbology| :sup:`Otvori panel za stilizovanje "
+"sloja` možete odmah videti sve izmene. Ovaj panel omogućava i poništavanje "
+"pojedinačnih izmena tokom podešavanja simbologije sloja."
 
 #: ../../docs/training_manual/basic_map/symbology.rst:113
 #: ../../docs/training_manual/basic_map/symbology.rst:236
@@ -57,9 +287,113 @@ msgstr "Solution"
 msgid "Answer"
 msgstr "Odgovor"
 
+#: ../../docs/training_manual/basic_map/symbology.rst:116
+msgid "Your map should now look like this:"
+msgstr "Vaša karta sada bi trebalo da izgleda ovako:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:121
+msgid "If you are a Beginner-level user, you may stop here."
+msgstr "Ako ste početnik, možete se zaustaviti ovde."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:123
+msgid ""
+"Use the method above to change the colors and styles for all the remaining "
+"layers."
+msgstr ""
+"Primenite prethodni postupak da biste promenili boje i stilove svih "
+"preostalih slojeva."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:125
+msgid ""
+"Try using natural colors for the objects. For example, a road should not be "
+"red or blue, but can be gray or black."
+msgstr ""
+"Pokušajte da koristite prirodne boje za objekte. Na primer, put ne bi "
+"trebalo da bude crven ili plav, ali može biti siv ili crn."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:127
+msgid ""
+"Also feel free to experiment with different :guilabel:`Fill style` and "
+":guilabel:`Stroke style` settings for the polygons."
+msgstr ""
+"Slobodno isprobajte i različita podešavanja :guilabel:`Stil ispune` i "
+":guilabel:`Stil poteza` za poligone."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:135
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Scale-Based Visibility"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pratite korake: Vidljivost zavisna od razmere"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:137
+msgid ""
+"Sometimes you will find that a layer is not suitable for a given scale. For "
+"example, a dataset of all the continents may have low detail, and not be "
+"very accurate at street level. When that happens, you want to be able to "
+"hide the dataset at inappropriate scales."
+msgstr ""
+"Ponekad ćete primetiti da sloj nije prikladan za određenu razmeru. Na "
+"primer, skup podataka o svim kontinentima može imati malo detalja i biti "
+"nedovoljno precizan na nivou ulice. U tom slučaju treba omogućiti skrivanje "
+"skupa podataka pri neprikladnim razmerama."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:142
+msgid ""
+"In our case, we may decide to hide the buildings from view at small scales. "
+"This map, for example..."
+msgstr ""
+"U našem slučaju možemo odlučiti da sakrijemo zgrade pri sitnim razmerama. "
+"Ova karta, na primer..."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:148
+msgid ""
+"... is not very useful. The buildings are hard to distinguish at that scale."
+msgstr ""
+"... nije naročito korisna. Pri toj razmeri zgrade je teško razlikovati."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:150
+msgid "To enable scale-based rendering:"
+msgstr "Da biste omogućili prikaz u zavisnosti od razmere:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:152
+msgid ""
+"Open the :guilabel:`Layer Properties` dialog for the ``buildings`` layer."
+msgstr "Otvorite dijalog :guilabel:`Svojstva sloja` za sloj ``buildings``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:153
+msgid "Activate the |rendering| :guilabel:`Rendering` tab."
+msgstr "Otvorite karticu |rendering| :guilabel:`Prikaz`."
+
 #: ../../docs/training_manual/basic_map/symbology.rst:812
 msgid "rendering"
 msgstr "rendering"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:154
+msgid ""
+"Enable scale-based rendering by clicking on the checkbox labeled "
+":guilabel:`Scale dependent visibility`:"
+msgstr ""
+"Omogućite prikaz u zavisnosti od razmere tako što ćete označiti polje "
+":guilabel:`Vidljivost u zavisnosti od razmere`:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:156
+msgid "Change the :guilabel:`Minimum` value to ``1:10000``."
+msgstr "Promenite vrednost :guilabel:`Minimum` na ``1:10000``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:163
+msgid ""
+"Test the effects of this by zooming in and out in your map, noting when the "
+"``buildings`` layer disappears and reappears."
+msgstr ""
+"Isprobajte efekat ovog podešavanja uvećavanjem i umanjivanjem prikaza karte "
+"i pratite kada sloj ``buildings`` nestaje i ponovo se pojavljuje."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:166
+msgid ""
+"You can use your mouse wheel to zoom in increments. Alternatively, use the "
+"zoom tools to zoom to a window:"
+msgstr ""
+"Za postepeno uvećavanje i umanjivanje možete koristiti točkić miša. Možete "
+"koristiti i alate za uvećavanje da biste uvećali pravougaonu oblast:"
 
 #: ../../docs/training_manual/basic_map/symbology.rst:169
 msgid "|zoomIn| |zoomOut|"
@@ -73,9 +407,113 @@ msgstr "zoomIn"
 msgid "zoomOut"
 msgstr "zoomOut"
 
+#: ../../docs/training_manual/basic_map/symbology.rst:172
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Adding Symbol Layers"
+msgstr ":abbr:`★★☆ (Srednji nivo)` Pratite primer: Dodavanje slojeva simbola"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:174
+msgid ""
+"Now that you know how to change simple symbology for layers, the next step "
+"is to create more complex symbology. QGIS allows you to do this using symbol"
+" layers."
+msgstr ""
+"Sada kada znate kako da menjate jednostavnu simbologiju slojeva, sledeći "
+"korak je pravljenje složenije simbologije. QGIS to omogućava pomoću slojeva "
+"simbola."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:178
+msgid ""
+"Go back to the ``landuse`` layer's symbol properties panel (by clicking "
+":guilabel:`Simple fill` in the symbol layers tree)."
+msgstr ""
+"Vratite se na panel svojstava simbola sloja ``landuse`` (klikom na "
+":guilabel:`Jednostavna ispuna` u stablu slojeva simbola)."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:181
+msgid ""
+"In this example, the current symbol has no outline (i.e., it uses the "
+":guilabel:`No Line` border style)."
+msgstr ""
+"U ovom primeru trenutni simbol nema konturu (odnosno koristi stil ivice "
+":guilabel:`Bez linije`)."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:187
+msgid ""
+"Select the :guilabel:`Fill` level in the tree and click the |symbologyAdd| "
+":sup:`Add symbol layer` button. The dialog will change to look something "
+"like this, with a new symbol layer added:"
+msgstr ""
+"Izaberite nivo :guilabel:`Ispuna` u stablu i kliknite na dugme "
+"|symbologyAdd| :sup:`Dodaj sloj simbola`. Dijalog će se promeniti i "
+"izgledati otprilike ovako, sa dodatim novim slojem simbola:"
+
 #: ../../docs/training_manual/basic_map/symbology.rst:816
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:195
+msgid ""
+"It may appear somewhat different in color, for example, but you're going to "
+"change that anyway."
+msgstr ""
+"Na primer, boja može biti donekle drugačija, ali nju ćete svakako promeniti."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:198
+msgid ""
+"Now there's a second symbol layer. Being a solid color, it will of course "
+"completely hide the previous kind of symbol. Plus, it has a :guilabel:`Solid"
+" Line` border style, which we don't want. Clearly this symbol has to be "
+"changed."
+msgstr ""
+"Sada postoji i drugi sloj simbola. Pošto je jednobojan, naravno da će "
+"potpuno prekriti prethodni simbol. Osim toga, koristi stil ivice "
+":guilabel:`Puna linija`, što ne želimo. Ovaj simbol očigledno treba "
+"promeniti."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:202
+msgid ""
+"It's important not to get confused between a map layer and a symbol layer. A"
+" map layer is a vector (or raster) that has been loaded into the map. A "
+"symbol layer is part of the symbol used to represent a map layer. This "
+"course will usually refer to a map layer as just a layer, but a symbol layer"
+" will always be called a symbol layer, to prevent confusion."
+msgstr ""
+"Važno je da ne pomešate sloj karte i sloj simbola. Sloj karte je vektorski "
+"(ili rasterski) sloj učitan na kartu. Sloj simbola je deo simbola kojim se "
+"predstavlja sloj karte. U ovom kursu sloj karte obično ćemo nazivati samo "
+"slojem, dok ćemo sloj simbola uvek nazivati slojem simbola da bismo izbegli "
+"zabunu."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:208
+msgid "With the new :guilabel:`Simple Fill` symbol layer selected:"
+msgstr "Dok je izabran novi sloj simbola :guilabel:`Jednostavna ispuna`:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:210
+msgid "Set the border style to :guilabel:`No Line`, as before."
+msgstr "Postavite stil ivice na :guilabel:`Bez linije`, kao i ranije."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:211
+msgid ""
+"Change the fill style to something other than :guilabel:`Solid` or "
+":guilabel:`No brush`. For example:"
+msgstr ""
+"Promenite stil ispune tako da ne bude :guilabel:`Puna` ili :guilabel:`Bez "
+"četkice`. Na primer:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:219
+msgid ""
+"Now you can see your results and tweak them as needed. You can even add "
+"multiple extra symbol layers and create a kind of texture for your layer "
+"that way."
+msgstr ""
+"Sada možete da vidite rezultate i prilagodite ih po potrebi. Možete čak "
+"dodati više dodatnih slojeva simbola i tako napraviti neku vrstu teksture za"
+" svoj sloj."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:226
+msgid "It's fun! But it probably has too many colors to use in a real map..."
+msgstr ""
+"Zabavno je! Ipak, verovatno ima previše boja za upotrebu na pravoj karti..."
 
 #: ../../docs/training_manual/basic_map/symbology.rst:230
 #: ../../docs/training_manual/basic_map/symbology.rst:319
@@ -83,25 +521,843 @@ msgstr "symbologyAdd"
 msgid ":abbr:`★★☆ (Moderate level)` Try Yourself:"
 msgstr ":abbr:`★★☆ (Srednji nivo)` Probajte sami:"
 
+#: ../../docs/training_manual/basic_map/symbology.rst:232
+msgid ""
+"Remembering to zoom in if necessary, create a simple, but not distracting "
+"texture for the ``buildings`` layer using the methods above."
+msgstr ""
+"Po potrebi uvećajte prikaz, pa prethodnim metodama napravite jednostavnu, "
+"nenametljivu teksturu za sloj ``buildings``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:239
+msgid ""
+"Customize your ``buildings`` layer as you like, but remember that it has to "
+"be easy to tell different layers apart on the map."
+msgstr ""
+"Prilagodite sloj ``buildings`` kako želite, ali imajte na umu da različiti "
+"slojevi na karti moraju lako da se razlikuju."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:242
+msgid "Here's an example:"
+msgstr "Evo jednog primera:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:249
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Ordering Symbol Levels"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pratite primer: Podešavanje redosleda nivoa "
+"simbola"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:251
+msgid ""
+"When symbol layers are rendered, they are also rendered in a sequence, "
+"similar to the way the different map layers are rendered. This means that in"
+" some cases, having many symbol layers in one symbol can cause unexpected "
+"results."
+msgstr ""
+"Pri iscrtavanju slojevi simbola takođe prate određeni redosled, slično kao "
+"različiti slojevi karte. To znači da u nekim slučajevima veliki broj slojeva"
+" u jednom simbolu može dati neočekivane rezultate."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:255
+msgid ""
+"Give the ``roads`` layer an extra symbol layer (using the method for adding "
+"symbol layers demonstrated above)."
+msgstr ""
+"Dodajte još jedan sloj simbola sloju ``roads`` (prethodno prikazanim "
+"postupkom za dodavanje slojeva simbola)."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:257
+msgid ""
+"Give the base line a :guilabel:`Stroke width` of ``1.5`` and a black color."
+msgstr ""
+"Za osnovnu liniju postavite :guilabel:`Debljina poteza` na ``1.5`` i "
+"izaberite crnu boju."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:258
+msgid ""
+"Give the new, uppermost layer a thickness of ``0.8`` and a white color."
+msgstr ""
+"Za novi, najviši sloj postavite debljinu na ``0.8`` i izaberite belu boju."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:260
+msgid "You'll notice that this happens:"
+msgstr "Primetićete sledeće:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:265
+msgid ""
+"Well, roads have now a *street* like symbology, but you see that lines are "
+"overlapping each others at each cross. That's not what we want at all!"
+msgstr ""
+"Putevi sada imaju simbologiju nalik *ulicama*, ali vidite da se linije "
+"međusobno preklapaju na svakoj raskrsnici. To nikako nije ono što želimo!"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:268
+msgid ""
+"To prevent this from happening, you can sort the symbol levels and thereby "
+"control the order in which the different symbol layers are rendered."
+msgstr ""
+"Da biste to sprečili, možete urediti nivoe simbola i tako kontrolisati "
+"redosled iscrtavanja različitih slojeva simbola."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:271
+msgid "To change the order of the symbol layers:"
+msgstr "Da biste promenili redosled slojeva simbola:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:273
+msgid "Select the topmost ``Line`` layer in the symbol layers tree."
+msgstr "Izaberite najviši sloj ``Line`` u stablu slojeva simbola."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:274
+msgid ""
+"Click :menuselection:`Advanced --> Symbol levels...` in the bottom right-"
+"hand corner of the window."
+msgstr ""
+"Kliknite na :menuselection:`Napredno --> Nivoi simbola...` u donjem desnom "
+"uglu prozora."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:280
+msgid "This will open a dialog like this:"
+msgstr "Otvoriće se dijalog poput ovog:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:285
+msgid ""
+"Check |checkbox| :guilabel:`Enable symbol levels`. You can then set the "
+"layer order of each symbol by entering the corresponding level number. 0 is "
+"the bottom layer."
+msgstr ""
+"Označite |checkbox| :guilabel:`Omogući nivoe simbola`. Zatim možete zadati "
+"redosled slojeva svakog simbola unosom odgovarajućeg broja nivoa. Nivo 0 je "
+"najniži sloj."
+
 #: ../../docs/training_manual/basic_map/symbology.rst:805
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:289
+msgid "In our case, we just want to activate the option, like this:"
+msgstr "U našem slučaju dovoljno je da uključimo opciju, ovako:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:294
+msgid "This will render the white line above the thick black line borders:"
+msgstr "Time će bela linija biti iscrtana preko debelih crnih ivica linija:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:296
+msgid "Click :guilabel:`OK` twice to return to the map."
+msgstr "Kliknite na :guilabel:`U redu` dvaput da biste se vratili na kartu."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:298
+msgid "The map will now look like this:"
+msgstr "Karta će sada izgledati ovako:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:303
+msgid ""
+"When you're done, remember to save the symbol itself so as not to lose your "
+"work if you change the symbol again in the future. You can save your current"
+" symbol style by clicking the :guilabel:`Save Style...` button at the bottom"
+" of the :guilabel:`Layer Properties` dialog. We will be using the "
+":guilabel:`QGIS QML Style File` format."
+msgstr ""
+"Kada završite, sačuvajte i sam simbol da ne biste izgubili svoj rad ako ga "
+"ubuduće ponovo promenite. Trenutni stil simbola možete sačuvati klikom na "
+"dugme :guilabel:`Sačuvaj stil...` pri dnu dijaloga :guilabel:`Svojstva "
+"sloja`. Koristićemo format :guilabel:`QGIS QML datoteka stila`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:312
+msgid ""
+"Save your style in the :file:`solution/styles/better_roads.qml` folder. You "
+"can load a previously saved style at any time by clicking the "
+":guilabel:`Load Style...` button. Before you change a style, keep in mind "
+"that any unsaved style you are replacing will be lost."
+msgstr ""
+"Sačuvajte stil na putanji :file:`solution/styles/better_roads.qml`. "
+"Prethodno sačuvan stil možete učitati u bilo kom trenutku klikom na dugme "
+":guilabel:`Učitaj stil...`. Pre nego što promenite stil, imajte na umu da će"
+" svaki nesačuvan stil koji zamenjujete biti izgubljen."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:321
+msgid "Change the appearance of the ``roads`` layer again."
+msgstr "Ponovo promenite izgled sloja ``roads``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:323
+msgid ""
+"Make the roads narrow and yellow, with a thin, pale gray outline and a thin "
+"black line in the middle. Remember that you may need to change the layer "
+"rendering order via the :menuselection:`Advanced --> Symbol levels...` "
+"dialog."
+msgstr ""
+"Neka putevi budu uski i žuti, sa tankom svetlosivom konturom i tankom crnom "
+"linijom po sredini. Imajte na umu da ćete možda morati da promenite redosled"
+" iscrtavanja slojeva preko dijaloga :menuselection:`Napredno --> Nivoi "
+"simbola...`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:334
+msgid "To make the required symbol, you need three symbol layers:"
+msgstr "Da biste napravili traženi simbol, potrebna su vam tri sloja simbola:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:339
+msgid ""
+"The lowest symbol layer is a broad, solid gray line. On top of it there is a"
+" slightly thinner solid yellow line and finally another thinner solid black "
+"line."
+msgstr ""
+"Najniži sloj simbola je široka, puna siva linija. Preko nje je nešto tanja "
+"puna žuta linija, a na kraju još tanja puna crna linija."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:342
+msgid ""
+"If your symbol layers resemble the above but you're not getting the result "
+"you want:"
+msgstr ""
+"Ako vaši slojevi simbola liče na prethodno prikazane, ali ne dobijate "
+"željeni rezultat:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:345
+msgid "Check that your symbol levels look something like this:"
+msgstr "Proverite da li vaši nivoi simbola izgledaju otprilike ovako:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:350
+msgid "Now your map should look like this:"
+msgstr "Sada bi vaša karta trebalo da izgleda ovako:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:357
+#: ../../docs/training_manual/basic_map/symbology.rst:553
+msgid ":abbr:`★★★ (Advanced level)` Try Yourself:"
+msgstr ":abbr:`★★★ (Napredni nivo)` Pokušajte sami:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:359
+msgid ""
+"Symbol levels also work for classified layers (i.e., layers having multiple "
+"symbols). Since we haven't covered classification yet, you will work with "
+"some rudimentary pre-classified data."
+msgstr ""
+"Nivoi simbola rade i sa klasifikovanim slojevima (odnosno slojevima sa više "
+"simbola). Pošto još nismo obradili klasifikaciju, radićete sa jednostavnim, "
+"unapred klasifikovanim podacima."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:363
+msgid "Create a new project and add only the ``roads`` dataset."
+msgstr "Napravite novi projekat i dodajte samo skup podataka ``roads``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:364
+msgid ""
+"Apply the style file :file:`advanced_levels_demo.qml` provided in "
+":file:`exercise_data/styles` to the layer. This can be done through the "
+":menuselection:`Style --> Load Style...` combobox at the bottom of the "
+":guilabel:`Layer Properties` dialog."
+msgstr ""
+"Primenite na sloj datoteku stila :file:`advanced_levels_demo.qml` priloženu "
+"u :file:`exercise_data/styles`. To možete uraditi pomoću kombinovanog polja "
+":menuselection:`Stil --> Učitaj stil...` pri dnu dijaloga "
+":guilabel:`Svojstva sloja`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:368
+msgid "Zoom in to the |majorUrbanName| area."
+msgstr "Uvećajte prikaz područja |majorUrbanName|."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:369
+msgid ""
+"Using symbol layers, ensure that the outlines of layers flow into one "
+"another as per the image below:"
+msgstr ""
+"Pomoću slojeva simbola podesite konture slojeva tako da se nadovezuju jedne "
+"na druge, kao na sledećoj slici:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:379
+msgid "Adjust your symbol levels to these values:"
+msgstr "Postavite nivoe simbola na ove vrednosti:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:384
+msgid "Experiment with different values to get different results."
+msgstr "Isprobajte različite vrednosti da biste dobili različite rezultate."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:385
+msgid "Open your original map again before continuing with the next exercise."
+msgstr ""
+"Ponovo otvorite svoju prvobitnu kartu pre nego što pređete na sledeću vežbu."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:389
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Symbol layer types"
+msgstr ":abbr:`★★☆ (Srednji nivo)` Pratite primer: Tipovi slojeva simbola"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:391
+msgid ""
+"In addition to setting fill colors and using predefined patterns, you can "
+"use different symbol layer types entirely. The only type we've been using up"
+" to now was the :guilabel:`Simple Fill` type. The more advanced symbol layer"
+" types allow you to customize your symbols even further."
+msgstr ""
+"Pored podešavanja boja ispune i korišćenja unapred definisanih šara, možete "
+"koristiti i sasvim drugačije tipove slojeva simbola. Jedini tip koji smo "
+"dosad koristili bio je :guilabel:`Jednostavna ispuna`. Napredniji tipovi "
+"slojeva simbola omogućavaju dodatno prilagođavanje simbola."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:396
+msgid ""
+"Each type of vector (point, line and polygon) has its own set of symbol "
+"layer types. First we will look at the types available for points."
+msgstr ""
+"Svaki tip vektorskih podataka (tačke, linije i poligoni) ima sopstveni skup "
+"tipova slojeva simbola. Najpre ćemo pogledati tipove dostupne za tačke."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:400
+msgid "Point Symbol Layer Types"
+msgstr "Tipovi slojeva tačkastih simbola"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:402
+msgid "Uncheck all the layers except for ``places``."
+msgstr "Isključite sve slojeve osim ``places``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:403
+msgid "Change the symbol properties for the ``places`` layer:"
+msgstr "Promenite svojstva simbola sloja ``places``:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:408
+msgid ""
+"You can access the various symbol layer types by selecting the "
+":guilabel:`Simple marker` layer in the symbol layers tree, then click the "
+":guilabel:`Symbol layer type` dropdown:"
+msgstr ""
+"Različitim tipovima slojeva simbola možete pristupiti tako što u stablu "
+"slojeva simbola izaberete sloj :guilabel:`Jednostavan marker`, a zatim "
+"kliknete na padajući meni :guilabel:`Tip sloja simbola`:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:415
+msgid ""
+"Investigate the various options available to you, and choose a symbol with "
+"styling you think is appropriate."
+msgstr ""
+"Istražite različite dostupne opcije i izaberite simbol čiji stil smatrate "
+"prikladnim."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:417
+msgid ""
+"If in doubt, use a round :guilabel:`Simple marker` with a white border and "
+"pale green fill, with a :guilabel:`Size` of ``3.00`` and a :guilabel:`Stroke"
+" width` of ``0.5``."
+msgstr ""
+"Ako niste sigurni, koristite okrugli :guilabel:`Jednostavan marker` sa belom"
+" ivicom i svetlozelenom ispunom, sa vrednošću :guilabel:`Veličina` od "
+"``3.00`` i vrednošću :guilabel:`Debljina poteza` od ``0.5``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:423
+msgid "Line Symbol Layer Types"
+msgstr "Tipovi slojeva linijskih simbola"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:425
+msgid "To see the various options available for line data:"
+msgstr "Da biste videli različite opcije dostupne za linijske podatke:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:427
+msgid ""
+"Change the :guilabel:`Symbol layer type` for the ``roads`` layer's topmost "
+"symbol layer to :guilabel:`Marker line`:"
+msgstr ""
+"Promenite :guilabel:`Tip sloja simbola` za najviši sloj simbola sloja "
+"``roads`` na :guilabel:`Linija markera`:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:433
+msgid ""
+"Select the :guilabel:`Simple marker` layer in the symbol layers tree. Change"
+" the symbol properties to match this dialog:"
+msgstr ""
+"Izaberite sloj :guilabel:`Jednostavan marker` u stablu slojeva simbola. "
+"Promenite svojstva simbola tako da odgovaraju ovom dijalogu:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:439
+msgid ""
+"Select the :guilabel:`Marker line` layer and change the interval to "
+"``1.00``:"
+msgstr ""
+"Izaberite sloj :guilabel:`Linija markera` i promenite interval na ``1.00``:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:444
+msgid ""
+"Ensure that the symbol levels are correct (via the :menuselection:`Advanced "
+"--> Symbol levels` dialog we used earlier) before applying the style."
+msgstr ""
+"Proverite da li su nivoi simbola ispravni (pomoću dijaloga "
+":menuselection:`Napredno --> Nivoi simbola` koji smo ranije koristili) pre "
+"nego što primenite stil."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:448
+msgid ""
+"Once you have applied the style, take a look at its results on the map. As "
+"you can see, these symbols change direction along with the road but don't "
+"always bend along with it. This is useful for some purposes, but not for "
+"others. If you prefer, you can change the symbol layer in question back to "
+"the way it was before."
+msgstr ""
+"Kada primenite stil, pogledajte rezultate na karti. Kao što vidite, ovi "
+"simboli menjaju smer zajedno sa putem, ali ne prate uvek njegove krivine. To"
+" je korisno za neke namene, a za druge nije. Ako želite, možete vratiti dati"
+" sloj simbola na prethodni izgled."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:455
+msgid "Polygon Symbol Layer Types"
+msgstr "Tipovi slojeva poligonskih simbola"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:457
+msgid "To see the various options available for polygon data:"
+msgstr "Da biste videli različite opcije dostupne za poligonske podatke:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:459
+msgid ""
+"Change the :guilabel:`Symbol layer type` for the ``water`` layer, as before "
+"for the other layers."
+msgstr ""
+"Promenite :guilabel:`Tip sloja simbola` za sloj ``water``, kao ranije za "
+"druge slojeve."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:461
+msgid "Investigate what the different options on the list can do."
+msgstr "Istražite šta omogućavaju različite opcije na spisku."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:462
+msgid "Choose one of them that you find suitable."
+msgstr "Izaberite onu koju smatrate prikladnom."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:463
+msgid ""
+"If in doubt, use the :guilabel:`Point pattern fill` with the following "
+"options:"
+msgstr ""
+"Ako niste sigurni, koristite :guilabel:`Ispuna tačkastom šarom` sa sledećim "
+"opcijama:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:472
+msgid "Add a new symbol layer with a normal :guilabel:`Simple fill`."
+msgstr ""
+"Dodajte novi sloj simbola sa običnom :guilabel:`Jednostavnom ispunom`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:473
+msgid "Make it the same light blue with a darker blue border."
+msgstr "Dodelite mu istu svetloplavu boju sa tamnijom plavom ivicom."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:474
+msgid ""
+"Move it underneath the point pattern symbol layer with the :guilabel:`Move "
+"down` button:"
+msgstr ""
+"Pomerite ga ispod sloja simbola sa tačkastom šarom pomoću dugmeta "
+":guilabel:`Pomeri nadole`:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:480
+msgid ""
+"As a result, you have a textured symbol for the water layer, with the added "
+"benefit that you can change the size, shape and distance of the individual "
+"dots that make up the texture."
+msgstr ""
+"Kao rezultat dobijate simbol sa teksturom za sloj vode, uz dodatnu mogućnost"
+" promene veličine, oblika i rastojanja pojedinačnih tačaka koje čine "
+"teksturu."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:490
+msgid ""
+"Apply a green transparent fill color to the ``protected_areas`` layer, and "
+"change the outline to look like this:"
+msgstr ""
+"Primenite providnu zelenu ispunu na sloj ``protected_areas`` i promenite "
+"konturu tako da izgleda ovako:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:500
+msgid "Here are examples of the symbol structure:"
+msgstr "Evo primera strukture simbola:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:510
+msgid ""
+":abbr:`★★★ (Advanced level)` Follow Along: Geometry generator symbology"
+msgstr ""
+":abbr:`★★★ (Napredni nivo)` Pratite primer: Simbologija generatora "
+"geometrije"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:512
+msgid ""
+"You can use the Geometry generator symbology with all layer types (points, "
+"lines and polygons). The resulting symbol depends directly on the layer "
+"type."
+msgstr ""
+"Simbologiju generatora geometrije možete koristiti sa svim tipovima slojeva "
+"(tačke, linije i poligoni). Dobijeni simbol neposredno zavisi od tipa sloja."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:515
+msgid ""
+"Very briefly, the Geometry generator symbology allows you to run some "
+"spatial operations within the symbology itself. For example you can run a "
+"real centroid spatial operation on a polygon layer without creating a point "
+"layer."
+msgstr ""
+"Ukratko, simbologija generatora geometrije omogućava izvršavanje određenih "
+"prostornih operacija unutar same simbologije. Na primer, nad poligonskim "
+"slojem možete izvršiti prostornu operaciju izračunavanja centroida bez "
+"pravljenja tačkastog sloja."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:519
+msgid ""
+"Moreover, you have all the styling options to change the appearance of the "
+"resulting symbol."
+msgstr ""
+"Uz to, dostupne su vam sve opcije stilizovanja za promenu izgleda dobijenog "
+"simbola."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:522
+msgid "Let's give it a try!"
+msgstr "Hajde da probamo!"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:524
+msgid "Select the ``water`` layer."
+msgstr "Izaberite sloj ``water``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:525
+msgid ""
+"Click on :guilabel:`Simple fill` and change the :guilabel:`Symbol layer "
+"type` to :guilabel:`Geometry generator`."
+msgstr ""
+"Kliknite na :guilabel:`Jednostavna ispuna` i promenite :guilabel:`Tip sloja "
+"simbola` na :guilabel:`Generator geometrije`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:531
+msgid ""
+"Before to start writing the spatial query we have to choose the Geometry "
+"Type in output. In this example we are going to create centroids for each "
+"feature, so change the Geometry Type to :guilabel:`Point / Multipoint`."
+msgstr ""
+"Pre nego što počnemo da pišemo prostorni upit, moramo izabrati tip izlazne "
+"geometrije. U ovom primeru napravićemo centroide svih objekata, pa promenite"
+" tip geometrije na :guilabel:`Tačka / Multitačka`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:534
+msgid "Now let's write the query in the query panel::"
+msgstr "Sada unesimo upit u panel za upite::"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:541
+msgid ""
+"When you click on :guilabel:`OK` you will see that the ``water`` layer is "
+"rendered as a point layer! We have just run a spatial operation within the "
+"layer symbology itself, isn't that amazing?"
+msgstr ""
+"Kada kliknete na :guilabel:`U redu`, videćete da se sloj ``water`` prikazuje"
+" kao tačkasti sloj! Upravo smo izvršili prostornu operaciju unutar same "
+"simbologije sloja, zar to nije sjajno?"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:548
+msgid ""
+"With the Geometry generator symbology you can really go over the edge of "
+"*normal* symbology."
+msgstr ""
+"Sa simbologijom generatora geometrije zaista možete otići daleko izvan "
+"granica *uobičajene* simbologije."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:555
+msgid ""
+"Geometry generator are just another symbol level. Try to add another "
+":guilabel:`Simple fill` underneath the :guilabel:`Geometry generator` one."
+msgstr ""
+"Generator geometrije je samo još jedan nivo simbola. Pokušajte da dodate još"
+" jednu :guilabel:`Jednostavnu ispunu` ispod :guilabel:`Generatora "
+"geometrije`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:558
+msgid ""
+"Change also the appearance of the Simple marker of the Geometry generator "
+"symbology."
+msgstr ""
+"Promenite i izgled jednostavnog markera u simbologiji generatora geometrije."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:560
+msgid "The final result should look like this:"
+msgstr "Konačni rezultat treba da izgleda ovako:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:569
+msgid "Click on the |symbologyAdd| button to add another Symbol level."
+msgstr ""
+"Kliknite na dugme |symbologyAdd| da biste dodali još jedan nivo simbola."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:570
+msgid ""
+"Move the new symbol at the bottom of the list clicking the |arrowDown| "
+"button."
+msgstr "Pomerite novi simbol na dno spiska klikom na dugme |arrowDown|."
 
 #: ../../docs/training_manual/basic_map/symbology.rst:801
 msgid "arrowDown"
 msgstr "arrowDown"
 
+#: ../../docs/training_manual/basic_map/symbology.rst:571
+msgid "Choose a good color to fill the water polygons."
+msgstr "Izaberite odgovarajuću boju ispune za poligone vode."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:572
+msgid ""
+"Click on :guilabel:`Marker` of the Geometry generator symbology and change "
+"the circle with another shape as your wish."
+msgstr ""
+"Kliknite na :guilabel:`Marker` u simbologiji generatora geometrije i "
+"zamenite krug nekim drugim oblikom po želji."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:574
+msgid "Try experimenting other options to get more useful results."
+msgstr "Isprobajte i druge opcije da biste dobili korisnije rezultate."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:578
+msgid ":abbr:`★★★ (Advanced level)` Follow Along: Creating a Custom SVG Fill"
+msgstr ""
+":abbr:`★★★ (Napredni nivo)` Pratite primer: Izrada prilagođene SVG ispune"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:580
+msgid ""
+"To do this exercise, you will need to have the free vector editing software "
+"`Inkscape <https://inkscape.org/>`_ installed."
+msgstr ""
+"Za ovu vežbu potrebno je da imate instaliran besplatan program za uređivanje"
+" vektorske grafike `Inkscape <https://inkscape.org/>`_."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:583
+msgid "Start the Inkscape program. You will see the following interface:"
+msgstr "Pokrenite program Inkscape. Videćete sledeći interfejs:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:589
+msgid ""
+"You should find this familiar if you have used other vector image editing "
+"programs, like Corel."
+msgstr ""
+"Trebalo bi da vam deluje poznato ako ste koristili druge programe za "
+"uređivanje vektorskih slika, poput programa Corel."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:592
+msgid ""
+"First, we'll change the canvas to a size appropriate for a small texture."
+msgstr ""
+"Najpre ćemo promeniti veličinu platna tako da odgovara maloj teksturi."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:594
+msgid ""
+"Click on the menu item :menuselection:`File --> Document Properties`. This "
+"will give you the :guilabel:`Document Properties` dialog."
+msgstr ""
+"Kliknite na stavku menija :menuselection:`Datoteka --> Svojstva dokumenta`. "
+"Otvoriće se dijalog :guilabel:`Svojstva dokumenta`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:596
+msgid "Change the :guilabel:`Units` to :guilabel:`px`."
+msgstr "Promenite :guilabel:`Jedinice` na :guilabel:`px`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:597
+msgid "Change the :guilabel:`Width` and :guilabel:`Height` to ``100``."
+msgstr "Promenite :guilabel:`Širina` i :guilabel:`Visina` na ``100``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:598
+msgid "Close the dialog when you are done."
+msgstr "Zatvorite dijalog kada završite."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:599
+msgid ""
+"Click on the menu item :menuselection:`View --> Zoom --> Page` to see the "
+"page you are working with."
+msgstr ""
+"Kliknite na stavku menija :menuselection:`Prikaz --> Uvećanje --> Stranica` "
+"da biste videli stranicu na kojoj radite."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:601
+msgid "Select the :guilabel:`Circle` tool:"
+msgstr "Izaberite alat :guilabel:`Krug`:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:606
+msgid ""
+"Click and drag on the page to draw an ellipse. To make the ellipse turn into"
+" a circle, hold the :kbd:`Ctrl` button while you're drawing it."
+msgstr ""
+"Kliknite i prevucite po stranici da biste nacrtali elipsu. Da biste umesto "
+"elipse dobili krug, držite pritisnut taster :kbd:`Ctrl` dok crtate."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:608
+msgid ""
+"Right-click on the circle you just created and open its :guilabel:`Fill and "
+"Stroke` options. You can modify its rendering, such as:"
+msgstr ""
+"Kliknite desnim tasterom miša na upravo napravljeni krug i otvorite njegove "
+"opcije :guilabel:`Ispuna i potez`. Možete promeniti njegov prikaz, na "
+"primer:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:611
+msgid "Change the :guilabel:`Fill` color to a somehow pale grey-blue,"
+msgstr "Promenite boju :guilabel:`Ispuna` u svetlu sivoplavu,"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:612
+msgid "Assign to the border a darker color in :guilabel:`Stroke paint` tab,"
+msgstr "Dodelite ivici tamniju boju na kartici :guilabel:`Boja poteza`,"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:613
+msgid "And reduce the border thickness under :guilabel:`Stroke style` tab."
+msgstr "I smanjite debljinu ivice na kartici :guilabel:`Stil poteza`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:618
+msgid "Draw a line using the :guilabel:`Pencil` tool:"
+msgstr "Nacrtajte liniju pomoću alata :guilabel:`Olovka`:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:620
+msgid ""
+"Click once to start the line. Hold :kbd:`Ctrl` to make it snap to increments"
+" of 15 degrees."
+msgstr ""
+"Kliknite jednom da započnete liniju. Držite :kbd:`Ctrl` da biste ugao "
+"ograničili na korake od 15 stepeni."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:622
+msgid "Move the pointer horizontally and place a point with a simple click."
+msgstr "Pomerite pokazivač vodoravno i postavite tačku jednim klikom."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:623
+msgid ""
+"Click and snap to the vertex of the line and trace a vertical line, ended by"
+" a simple click."
+msgstr ""
+"Kliknite uz naleganje na teme linije i povucite uspravnu liniju, koju "
+"završavate jednim klikom."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:625
+msgid "Now join the two end vertices."
+msgstr "Sada spojite dva krajnja temena."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:626
+msgid ""
+"Change the color and width of the triangle symbol to match the circle's "
+"stroke and move it around as necessary, so that you end up with a symbol "
+"like this one:"
+msgstr ""
+"Promenite boju i debljinu trouglastog simbola tako da odgovaraju potezu "
+"kruga i po potrebi ga pomerite da biste dobili simbol poput ovog:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:632
+msgid ""
+"If the symbol you get satisfies you, then save it as ``landuse_symbol`` "
+"under the directory that the course is in, under "
+":file:`exercise_data/symbols`, as SVG file."
+msgstr ""
+"Ako ste zadovoljni dobijenim simbolom, sačuvajte ga kao SVG datoteku pod "
+"nazivom ``landuse_symbol`` u direktorijumu kursa, u "
+":file:`exercise_data/symbols`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:636
+msgid "In QGIS:"
+msgstr "U QGIS-u:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:638
+msgid "Open the :guilabel:`Layer Properties` for the ``landuse`` layer."
+msgstr "Otvorite :guilabel:`Svojstva sloja` za sloj ``landuse``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:639
+msgid ""
+"In the |symbology| :guilabel:`Symbology` tab, change the symbol structure by"
+" changing the :guilabel:`Symbol Layer Type` to :guilabel:`SVG Fill` shown "
+"below."
+msgstr ""
+"Na kartici |symbology| :guilabel:`Simbologija` promenite strukturu simbola "
+"tako što ćete postaviti :guilabel:`Tip sloja simbola` na :guilabel:`SVG "
+"ispuna`, kao što je prikazano ispod."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:642
+msgid ""
+"Click the :guilabel:`...` button and then :guilabel:`Select File...` to "
+"select your SVG image."
+msgstr ""
+"Kliknite na dugme :guilabel:`...`, a zatim na :guilabel:`Izaberi "
+"datoteku...` da biste izabrali svoju SVG sliku."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:645
+msgid ""
+"It's added to the symbol tree and you can now customize its different "
+"characteristics (colors, angle, effects, units...)."
+msgstr ""
+"Ona se dodaje u stablo simbola i sada možete prilagođavati njene različite "
+"karakteristike (boje, ugao, efekte, jedinice...)."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:651
+msgid ""
+"Once you validate the dialog, features in ``landuse`` layer should now be "
+"covered by a set of symbols, showing a texture like the one on the following"
+" map. If textures are not visible, you may need to zoom in the map canvas or"
+" set in the layer properties a bigger :guilabel:`Texture width`."
+msgstr ""
+"Kada potvrdite dijalog, objekti sloja ``landuse`` trebalo bi da budu "
+"prekriveni skupom simbola koji daje teksturu kao na sledećoj karti. Ako "
+"teksture nisu vidljive, možda treba da uvećate prikaz platna karte ili da u "
+"svojstvima sloja postavite veću :guilabel:`Širinu teksture`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:660
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Masking"
+msgstr ":abbr:`★★☆ (Srednji nivo)` Pratite primer: Maskiranje"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:662
+msgid ""
+"Masking feature allows you to mask some symbol layer using another symbol "
+"layer or label."
+msgstr ""
+"Funkcija maskiranja omogućava maskiranje jednog sloja simbola drugim slojem "
+"simbola ili oznakom."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:664
+msgid ""
+"In the following exercise, we want to configure rendering so that polygon "
+"labels will mask the black part of lines layer."
+msgstr ""
+"U sledećoj vežbi želimo da podesimo prikaz tako da oznake poligona maskiraju"
+" crni deo linijskog sloja."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:667
+msgid ""
+"Load the :file:`selective_masking.qgs` from dataset in directory "
+":file:`exercise_data/masking`."
+msgstr ""
+"Učitajte :file:`selective_masking.qgs` iz skupa podataka u direktorijumu "
+":file:`exercise_data/masking`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:669
+msgid "Open the :guilabel:`Layer Properties` window for the ``polys`` layer."
+msgstr "Otvorite prozor :guilabel:`Svojstva sloja` za sloj ``polys``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:672
+msgid ""
+"Under the |labelingSingle| :guilabel:`Labels` tab, you will see that "
+"|labelingSingle| :guilabel:`Single Labels` have already been defined."
+msgstr ""
+"Na kartici |labelingSingle| :guilabel:`Oznake` videćete da su "
+"|labelingSingle| :guilabel:`Pojedinačne oznake` već definisane."
+
 #: ../../docs/training_manual/basic_map/symbology.rst:807
 msgid "labelingSingle"
 msgstr "labelingSingle"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:675
+msgid ""
+"From the :guilabel:`Labels` tab, select the |labelmask| :guilabel:`Mask` "
+"(and not :guilabel:`Masks` in general category list)"
+msgstr ""
+"Na kartici :guilabel:`Oznake` izaberite |labelmask| :guilabel:`Maska` (a ne "
+":guilabel:`Maske` u opštem spisku kategorija)"
 
 #: ../../docs/training_manual/basic_map/symbology.rst:809
 msgid "labelmask"
 msgstr "labelmask"
 
+#: ../../docs/training_manual/basic_map/symbology.rst:677
+msgid ""
+"Enable label mask by checking the |unchecked| :guilabel:`Enable mask` option"
+msgstr ""
+"Omogućite masku oznake tako što ćete označiti opciju |unchecked| "
+":guilabel:`Omogući masku`"
+
 #: ../../docs/training_manual/basic_map/symbology.rst:818
 msgid "unchecked"
 msgstr "unchecked"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:679
+msgid ""
+"A message tells you that the now defined label mask shape can be later "
+"selected as a mask source to mask other symbol layers. Let's do that."
+msgstr ""
+"Poruka vas obaveštava da se upravo definisani oblik maske oznake kasnije "
+"može izabrati kao izvor maske za maskiranje drugih slojeva simbola. Uradimo "
+"to."
 
 #: ../../docs/training_manual/basic_map/symbology.rst:682
 #: ../../docs/training_manual/basic_map/symbology.rst:700
@@ -110,14 +1366,219 @@ msgstr "unchecked"
 msgid "Click :guilabel:`OK`"
 msgstr "Kliknite na :guilabel:`OK`"
 
+#: ../../docs/training_manual/basic_map/symbology.rst:683
+#: ../../docs/training_manual/basic_map/symbology.rst:751
+msgid "Open the :guilabel:`Layer Properties` window for the ``lines`` layer."
+msgstr "Otvorite prozor :guilabel:`Svojstva sloja` za sloj ``lines``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:686
+msgid "Go to the |labelmask| :guilabel:`Masks` tab"
+msgstr "Pređite na karticu |labelmask| :guilabel:`Maske`"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:688
+msgid ""
+"Click on the black line part of lines checkbox from masked symbol layers"
+msgstr ""
+"U maskiranim slojevima simbola označite polje za crni deo linije sloja lines"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:690
+msgid ""
+"A message warns you that you have to select both masking and masked symbol "
+"layers to be able to save masking configuration. Again, let's do that."
+msgstr ""
+"Poruka upozorava da morate izabrati i slojeve simbola koji maskiraju i one "
+"koji se maskiraju da biste mogli sačuvati konfiguraciju maskiranja. Uradimo "
+"i to."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:693
+msgid "Click on ``polys`` :guilabel:`Label mask` checkbox"
+msgstr "Označite polje :guilabel:`Maska oznake` za ``polys``"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:695
+msgid "The message disappears, you can now safely save your configuration."
+msgstr "Poruka nestaje i sada možete sačuvati konfiguraciju."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:703
+msgid ""
+"You can see now that labels are masking the black part of lines, leaving "
+"only the yellow part."
+msgstr ""
+"Sada vidite da oznake maskiraju crni deo linija, ostavljajući vidljivim samo"
+" žuti deo."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:710
+msgid ""
+":abbr:`★★☆ (Moderate level)` Follow Along: Masking using points symbols"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pratite primer: Maskiranje pomoću tačkastih "
+"simbola"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:712
+msgid ""
+"We want now to mask the black part of lines using only black planes that "
+"represent the ``points`` layer (i.e. ``B52`` and ``Jet`` points categories)."
+" For the sake of visibility, you can switch off ``polys`` layer visibility."
+msgstr ""
+"Sada želimo da maskiramo crni deo linija koristeći samo crne avione koji "
+"predstavljaju sloj ``points`` (odnosno kategorije tačaka ``B52`` i ``Jet``)."
+" Radi bolje preglednosti možete isključiti vidljivost sloja ``polys``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:715
+msgid "Open the :guilabel:`Layer Properties` window for the ``points`` layer."
+msgstr "Otvorite prozor :guilabel:`Svojstva sloja` za sloj ``points``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:718
+msgid ""
+"Under the |symbology| :guilabel:`Symbology` tab, you will see that a "
+"|categorizedSymbol| :guilabel:`Categorized` renderer has been defined with 3"
+" different symbols depending on the ``Class`` field value."
+msgstr ""
+"Na kartici |symbology| :guilabel:`Simbologija` videćete da je definisan "
+"|categorizedSymbol| :guilabel:`Kategorisani` prikaz sa 3 različita simbola, "
+"u zavisnosti od vrednosti polja ``Class``."
+
 #: ../../docs/training_manual/basic_map/symbology.rst:803
 msgid "categorizedSymbol"
 msgstr "categorizedSymbol"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:721
+msgid ""
+"Double click on ``B52`` plane icon, within the :guilabel:`Symbol` column"
+msgstr "Dvaput kliknite na ikonu aviona ``B52`` u koloni :guilabel:`Simbol`"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:726
+msgid ""
+"Click the |symbologyAdd| :sup:`Add symbol layer` button and select the "
+"``Mask`` :guilabel:`Symbol layer type`"
+msgstr ""
+"Kliknite na dugme |symbologyAdd| :sup:`Dodaj sloj simbola` i izaberite "
+"``Mask`` kao :guilabel:`Tip sloja simbola`"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:728
+msgid ""
+"A new hierarchy ``Mask`` (`symbol layer`) > ``Marker`` (`symbol`) > ``Simple"
+" Marker`` (`symbol layer`) appear below the root symbol ``Marker``."
+msgstr ""
+"Ispod korenskog simbola ``Marker`` pojavljuje se nova hijerarhija ``Mask`` "
+"(`sloj simbola`) > ``Marker`` (`simbol`) > ``Simple Marker`` (`sloj "
+"simbola`)."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:733
+msgid ""
+"Now, let's define a mask that is identical to our plane marker but a little "
+"bit bigger."
+msgstr ""
+"Sada definišimo masku koja je istovetna našem markeru aviona, ali je malo "
+"veća."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:735
+msgid ""
+"Select the newly created ``Simple Marker`` symbol layer and change its "
+":guilabel:`Symbol layer type` to ``SVG marker``"
+msgstr ""
+"Izaberite novonapravljeni sloj simbola ``Simple Marker`` i promenite njegov "
+":guilabel:`Tip sloja simbola` na ``SVG marker``"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:737
+msgid ""
+"Set the SVG file path to be the same as the already existing SVG marker, and"
+" the size to be bigger (24 millimeters is a pretty good choice for this use "
+"case)."
+msgstr ""
+"Postavite putanju do SVG datoteke na istu putanju kao kod već postojećeg SVG"
+" markera, a veličinu povećajte (24 milimetra je prilično dobar izbor za ovaj"
+" primer)."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:740
+msgid ""
+"Mask color doesn't matter here, only the shape is used in masking. Symbol "
+"layer order is also irrelevant in that situation."
+msgstr ""
+"Boja maske ovde nije bitna, pri maskiranju se koristi samo oblik. Redosled "
+"slojeva simbola takođe nije bitan u ovom slučaju."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:743
+msgid "You should get something like that:"
+msgstr "Trebalo bi da dobijete nešto poput ovoga:"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:748
+msgid "Repeat the same operations on ``Jet`` symbol."
+msgstr "Ponovite iste postupke za simbol ``Jet``."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:754
+msgid "Go to the |labelmask| :guilabel:`Masks` tab."
+msgstr "Pređite na karticu |labelmask| :guilabel:`Maske`."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:756
+msgid ""
+"The black line part of lines checkbox from masked symbol layers is already "
+"checked from our previous configuration."
+msgstr ""
+"Polje za crni deo linije sloja lines u maskiranim slojevima simbola već je "
+"označeno u prethodnoj konfiguraciji."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:759
+msgid ""
+"Uncheck the :guilabel:`Label mask` ``polys`` checkbox and check both ``B52``"
+" and ``Jet`` :guilabel:`Mask symbol layer`"
+msgstr ""
+"Uklonite oznaku sa polja :guilabel:`Maska oznake` za ``polys`` i označite "
+":guilabel:`Sloj simbola maske` i za ``B52`` i za ``Jet``"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:763
+msgid ""
+"You now see that black planes are masking the black part of lines, with only"
+" the yellow part visible."
+msgstr ""
+"Sada vidite da crni avioni maskiraju crni deo linija, tako da je vidljiv "
+"samo žuti deo."
 
 #: ../../docs/training_manual/basic_map/symbology.rst:770
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/basic_map/symbology.rst:772
+msgid ""
+"Changing the symbology for the different layers has transformed a collection"
+" of vector files into a legible map. Not only can you see what's happening, "
+"it's even nice to look at!"
+msgstr ""
+"Promenom simbologije različitih slojeva pretvorili smo zbirku vektorskih "
+"datoteka u čitljivu kartu. Ne samo da možete razumeti prikaz, već i lepo "
+"izgleda!"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:777
+msgid "Further Reading"
+msgstr "Dodatna literatura"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:779
+msgid ""
+"`Examples of Beautiful Maps "
+"<https://gis.stackexchange.com/questions/3083/seeking-examples-of-beautiful-"
+"maps>`_"
+msgstr ""
+"`Primeri lepih karata <https://gis.stackexchange.com/questions/3083/seeking-"
+"examples-of-beautiful-maps>`_"
+
 #: ../../docs/training_manual/basic_map/symbology.rst:783
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/basic_map/symbology.rst:785
+msgid ""
+"Changing symbols for whole layers is useful, but the information contained "
+"within each layer is not yet available to someone reading these maps. What "
+"are the streets called? Which administrative regions do certain areas belong"
+" to? What are the relative surface areas of the farms? All of this "
+"information is still hidden. The next lesson will explain how to represent "
+"this data on your map."
+msgstr ""
+"Promena simbola za čitave slojeve je korisna, ali informacije sadržane u "
+"svakom sloju još nisu dostupne čitaocu karte. Kako se zovu ulice? Kojim "
+"administrativnim regionima pripadaju određena područja? Kolike su relativne "
+"površine poljoprivrednih gazdinstava? Sve te informacije još su skrivene. "
+"Sledeća lekcija objasniće kako da te podatke prikažete na karti."
+
+#: ../../docs/training_manual/basic_map/symbology.rst:792
+msgid "Did you remember to save your map recently?"
+msgstr "Da li ste se setili da nedavno sačuvate kartu?"
