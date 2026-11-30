@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,15 +35,466 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/appendix/preparing_data.rst:4
+msgid "Preparing Exercise Data"
+msgstr "Priprema podataka za vežbe"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:6
+msgid ""
+"This process is intended for course conveners, or more experienced QGIS "
+"users who wish to create localised sample data sets for their course. "
+"Default data sets are provided with the Training Manual, but you may follow "
+"these instructions if you wish to replace the default data sets."
+msgstr ""
+"Ovaj postupak namenjen je organizatorima kurseva ili iskusnijim korisnicima "
+"QGIS-a koji žele da naprave lokalizovane skupove podataka za svoj kurs. "
+"Podrazumevani skupovi podataka priloženi su uz Priručnik za obuku, ali "
+"možete pratiti ova uputstva ako želite da ih zamenite."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:11
+msgid ""
+"The :ref:`sample data provided <data_downloadlink>` with the Training Manual"
+" refers to the town of |majorUrbanName| and its surroundings. "
+"|majorUrbanName| is located about 2 hours' east of Cape Town in the Western "
+"Cape of South Africa. The dataset contains feature names in both English and"
+" Afrikaans."
+msgstr ""
+":ref:`Primer podataka priloženih <data_downloadlink>` uz Priručnik za obuku "
+"odnosi se na grad |majorUrbanName| i njegovu okolinu. |majorUrbanName| se "
+"nalazi oko dva sata vožnje istočno od Kejptauna, u južnoafričkoj pokrajini "
+"Zapadni Kejp. Skup podataka sadrži nazive objekata na engleskom i afrikansu."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:16
+msgid ""
+"Anyone can use this dataset without difficulty, but you may prefer to use "
+"data from your own country or home town. If you choose to do so, your "
+"localised data will be used in all lessons from Module 3 to Module 7.2. "
+"Later modules use more complex data sources which may or may not be "
+"available for your region."
+msgstr ""
+"Svako može bez poteškoća da koristi ovaj skup podataka, ali možda biste "
+"radije koristili podatke iz svoje zemlje ili grada. Ako se za to odlučite, "
+"vaši lokalizovani podaci koristiće se u svim lekcijama od modula 3 do modula"
+" 7.2. Kasniji moduli koriste složenije izvore podataka koji mogu, ali ne "
+"moraju, biti dostupni za vaše područje."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:21
+msgid ""
+"These instructions assume you have a good knowledge of QGIS and are not "
+"intended to be used as teaching material."
+msgstr ""
+"Ova uputstva podrazumevaju dobro poznavanje QGIS-a i nisu namenjena za "
+"upotrebu kao nastavni materijal."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:25
+msgid "Create OSM based vector files"
+msgstr "Izrada vektorskih datoteka na osnovu OSM-a"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:27
+msgid ""
+"If you wish to replace the default data set with localised data for your "
+"course, this can easily be done with tools built into QGIS. The region you "
+"choose to use should have a good mix of urban and rural areas, containing "
+"roads of differing significance, area boundaries (such as nature reserves or"
+" farms) and surface water, such as streams and rivers."
+msgstr ""
+"Ako želite da podrazumevani skup podataka zamenite lokalizovanim podacima za"
+" svoj kurs, to možete lako uraditi pomoću alata ugrađenih u QGIS. Izabrano "
+"područje treba da sadrži dobru kombinaciju urbanih i ruralnih sredina, "
+"puteve različitog značaja, granice područja (poput rezervata prirode ili "
+"poljoprivrednih gazdinstava) i površinske vode, poput potoka i reka."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:33
+msgid "Open a new QGIS project"
+msgstr "Otvorite novi QGIS projekat"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:34
+msgid ""
+"Select :menuselection:`Layer --> Data Source Manager` to open the "
+":guilabel:`Data Source Manager` dialog"
+msgstr ""
+"Izaberite :menuselection:`Sloj --> Upravljač izvorima podataka` da biste "
+"otvorili dijalog :guilabel:`Upravljač izvorima podataka`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:36
+msgid ""
+"In the :guilabel:`Browser` tab, expand the :guilabel:`XYZ Tiles` drop-down "
+"menu and double-click the :guilabel:`OpenStreetMap` item."
+msgstr ""
+"Na kartici :guilabel:`Pregledač` proširite padajući meni :guilabel:`XYZ "
+"pločice` i dvaput kliknite na stavku :guilabel:`OpenStreetMap`."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:43
+msgid "A map of the world is now visible on the map canvas."
+msgstr "Karta sveta sada je vidljiva na platnu karte."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:44
+msgid "Close the :guilabel:`Data Source Manager` dialog"
+msgstr "Zatvorite dijalog :guilabel:`Upravljač izvorima podataka`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:45
+msgid "Move to the area you'd like to use as study area"
+msgstr ""
+"Pređite na područje koje želite da koristite kao područje istraživanja"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:51
+msgid ""
+"Now that we have the area we'll extract the data from, let's enable the "
+"extraction tools."
+msgstr ""
+"Sada kada smo odredili područje iz kog ćemo izdvajati podatke, uključimo "
+"alate za izdvajanje."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:54
+msgid "Go to :menuselection:`Plugins --> Manage/Install Plugins...`"
+msgstr ""
+"Idite na :menuselection:`Dodaci --> Upravljanje i instaliranje dodataka...`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:55
+msgid "In the :guilabel:`All` tab, type ``QuickOSM`` in the search box"
+msgstr "Na kartici :guilabel:`Svi` unesite ``QuickOSM`` u polje za pretragu"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:56
+msgid ""
+"Select the QuickOSM plugin, press :guilabel:`Install Plugin` and then "
+":guilabel:`Close` the dialog."
+msgstr ""
+"Izaberite dodatak QuickOSM, pritisnite :guilabel:`Instaliraj dodatak`, a "
+"zatim :guilabel:`Zatvori` da biste zatvorili dijalog."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:62
+msgid ""
+"Execute the new plugin from :menuselection:`Vector --> QuickOSM --> "
+"QuickOSM...` menu"
+msgstr ""
+"Pokrenite novi dodatak iz menija :menuselection:`Vektor --> QuickOSM --> "
+"QuickOSM...`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:63
+msgid ""
+"In the :guilabel:`Quick query` tab, select ``building`` in the "
+":guilabel:`Key` drop-down menu"
+msgstr ""
+"Na kartici :guilabel:`Brzi upit` izaberite ``building`` iz padajućeg menija "
+":guilabel:`Ključ`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:65
+msgid ""
+"Leave the :guilabel:`Value` field empty, meaning that you are querying all "
+"buildings."
+msgstr ""
+"Ostavite polje :guilabel:`Vrednost` prazno, što znači da upitom tražite sve "
+"zgrade."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:67
+msgid "Select :guilabel:`Canvas Extent` in the next drop-down menu"
+msgstr ""
+"Izaberite :guilabel:`Prostorni obuhvat platna` iz sledećeg padajućeg menija"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:68
+msgid ""
+"Expand the :guilabel:`Advanced` group below and uncheck all geometry types "
+"on the right except :guilabel:`Multipolygons`."
+msgstr ""
+"Proširite grupu :guilabel:`Napredno` ispod i uklonite oznake sa svih tipova "
+"geometrije na desnoj strani osim :guilabel:`Multipoligoni`."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:70
+msgid "Press :guilabel:`Run query`"
+msgstr "Pritisnite :guilabel:`Pokreni upit`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:75
+msgid ""
+"A new ``building`` layer is added to the :guilabel:`Layers` panel, showing "
+"buildings in the selected extent."
+msgstr ""
+"Novi sloj ``building`` dodaje se na panel :guilabel:`Slojevi` i prikazuje "
+"zgrade u izabranom prostornom obuhvatu."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:77
+msgid "Proceed as above to extract other data:"
+msgstr "Na isti način izdvojite ostale podatke:"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:79
+msgid "``Key = landuse`` and ``Multipolygons`` geometry type."
+msgstr "``Key = landuse`` i tip geometrije ``Multipolygons``."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:80
+msgid ""
+"``Key = boundary``, ``Value = protected_area`` and ``Multipolygons`` "
+"geometry type."
+msgstr ""
+"``Key = boundary``, ``Value = protected_area`` i tip geometrije "
+"``Multipolygons``."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:82
+msgid ""
+"``Key = natural``, ``Value = water`` and ``Multipolygons`` geometry type."
+msgstr ""
+"``Key = natural``, ``Value = water`` i tip geometrije ``Multipolygons``."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:83
+msgid ""
+"``Key = highway`` and check ``Lines`` and ``Multilines`` geometry types."
+msgstr ""
+"``Key = highway`` i označite tipove geometrije ``Lines`` i ``Multilines``."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:84
+msgid ""
+"``Key = waterway``, ``Value = river`` and check ``Lines`` and ``Multilines``"
+" geometry types."
+msgstr ""
+"``Key = waterway``, ``Value = river`` i označite tipove geometrije ``Lines``"
+" i ``Multilines``."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:86
+msgid "``Key = place`` and ``Points`` geometry type."
+msgstr "``Key = place`` i tip geometrije ``Points``."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:88
+msgid ""
+"This process adds the layers as temporary files (indicated by the "
+"|indicatorMemory| icon next to their name)."
+msgstr ""
+"Ovim postupkom slojevi se dodaju kao privremene datoteke (što označava ikona"
+" |indicatorMemory| pored njihovog naziva)."
+
 #: ../../docs/training_manual/appendix/preparing_data.rst:243
 msgid "indicatorMemory"
 msgstr "indicatorMemory"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:94
+msgid ""
+"You can sample the data your region contains in order to see what kind of "
+"results your region will yield."
+msgstr ""
+"Možete uzorkovati podatke sa svog područja da biste videli kakve rezultate "
+"možete dobiti."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:97
+msgid ""
+"We now need to save the resulting data to use during your course. We'll be "
+"using ESRI Shapefile, GeoPackage and SpatiaLite formats depending on the "
+"data."
+msgstr ""
+"Sada moramo sačuvati dobijene podatke kako bismo ih koristili tokom kursa. "
+"Koristićemo formate ESRI Shapefile, GeoPackage i SpatiaLite, u zavisnosti od"
+" podataka."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:101
+msgid "To convert the ``place`` temporary layer to another format:"
+msgstr "Da biste pretvorili privremeni sloj ``place`` u drugi format:"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:103
+msgid ""
+"Click the |indicatorMemory| icon next to the ``place`` layer to open the "
+":guilabel:`Save Scratch Layer` dialog."
+msgstr ""
+"Kliknite na ikonu |indicatorMemory| pored sloja ``place`` da biste otvorili "
+"dijalog :guilabel:`Sačuvaj privremeni sloj`."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:106
+msgid ""
+"If you need to change any of the temporary layer's properties (CRS, extent, "
+"fields...), use the :menuselection:`Export --> Save Features as...` "
+"contextual menu instead, and ensure the :guilabel:`Add saved file to map` "
+"option is checked. This adds a new layer."
+msgstr ""
+"Ako treba da promenite neko svojstvo privremenog sloja (CRS, prostorni "
+"obuhvat, polja...), koristite kontekstni meni :menuselection:`Izvoz --> "
+"Sačuvaj objekte kao...` i proverite da li je označena opcija "
+":guilabel:`Dodaj sačuvanu datoteku na kartu`. Time se dodaje novi sloj."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:111
+msgid "Select the :guilabel:`ESRI Shapefile` format"
+msgstr "Izaberite format :guilabel:`ESRI Shapefile`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:112
+msgid ""
+"Use the :guilabel:`...` button to browse to the "
+":file:`exercise_data/shapefile/` folder and save the file as "
+":file:`places.shp`."
+msgstr ""
+"Pomoću dugmeta :guilabel:`...` pronađite fasciklu "
+":file:`exercise_data/shapefile/` i sačuvajte datoteku kao "
+":file:`places.shp`."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:118
 #: ../../docs/training_manual/appendix/preparing_data.rst:149
 #: ../../docs/training_manual/appendix/preparing_data.rst:165
 msgid "Press :guilabel:`OK`"
 msgstr "Pritisnite :guilabel:`OK`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:120
+msgid ""
+"In the :guilabel:`Layers` panel, the temporary ``place`` layer is replaced "
+"with the saved ``places`` shapefile layer and the temporary icon next to it "
+"removed."
+msgstr ""
+"Na panelu :guilabel:`Slojevi` privremeni sloj ``place`` zamenjuje se "
+"sačuvanim shapefile slojem ``places``, a ikona privremenog sloja pored njega"
+" se uklanja."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:123
+msgid ""
+"Double-click the layer to open its :menuselection:`Layer Properties --> "
+"Source` tab and update the :guilabel:`Layer name` property to match the file"
+" name."
+msgstr ""
+"Dvaput kliknite na sloj da biste otvorili njegovu karticu "
+":menuselection:`Svojstva sloja --> Izvor` i promenite svojstvo "
+":guilabel:`Naziv sloja` tako da odgovara nazivu datoteke."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:127
+msgid "Repeat the process for other layers, renaming them as follows:"
+msgstr ""
+"Ponovite postupak za ostale slojeve, menjajući njihove nazive na sledeći "
+"način:"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:129
+msgid "``natural_water`` into ``water``"
+msgstr "``natural_water`` u ``water``"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:130
+msgid "``waterway_river`` into ``rivers``"
+msgstr "``waterway_river`` u ``rivers``"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:131
+msgid "``boundary_protected_area`` into ``protected_areas``"
+msgstr "``boundary_protected_area`` u ``protected_areas``"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:133
+msgid ""
+"Each resulting data set should be saved in the "
+":file:`exercise_data/shapefile/` directory."
+msgstr ""
+"Svaki dobijeni skup podataka treba sačuvati u direktorijumu "
+":file:`exercise_data/shapefile/`."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:136
+msgid ""
+"The next step is to create a GeoPackage file from the ``building`` layer to "
+"use during the course:"
+msgstr ""
+"Sledeći korak je pravljenje GeoPackage datoteke od sloja ``building`` za "
+"upotrebu tokom kursa:"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:139
+msgid "Click the |indicatorMemory| icon next to the ``building`` layer"
+msgstr "Kliknite na ikonu |indicatorMemory| pored sloja ``building``"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:140
+msgid "Select the :guilabel:`GeoPackage` format"
+msgstr "Izaberite format :guilabel:`GeoPackage`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:141
+msgid ""
+"Save the file as :file:`training_data.gpkg` under the :file:`exercise_data/`"
+" folder"
+msgstr ""
+"Sačuvajte datoteku kao :file:`training_data.gpkg` u fascikli "
+":file:`exercise_data/`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:143
+msgid ""
+"By default, the :guilabel:`Layer name` is filled as the file name. Replace "
+"it with ``buildings``."
+msgstr ""
+"Podrazumevano se :guilabel:`Naziv sloja` popunjava nazivom datoteke. "
+"Zamenite ga nazivom ``buildings``."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:150
+msgid "Rename the layer in its properties dialog"
+msgstr "Promenite naziv sloja u njegovom dijalogu sa svojstvima"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:151
+msgid ""
+"Repeat the process with the ``highway`` layer, saving it as ``roads`` in the"
+" same GeoPackage database."
+msgstr ""
+"Ponovite postupak sa slojem ``highway`` i sačuvajte ga kao ``roads`` u istoj"
+" GeoPackage bazi podataka."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:154
+msgid ""
+"The last step is to save the remaining temporary file as a SpatiaLite file."
+msgstr ""
+"Poslednji korak je čuvanje preostale privremene datoteke kao SpatiaLite "
+"datoteke."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:156
+msgid "Click the |indicatorMemory| icon next to the ``landuse`` layer"
+msgstr "Kliknite na ikonu |indicatorMemory| pored sloja ``landuse``"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:157
+msgid "Select the :guilabel:`SpatiaLite` format"
+msgstr "Izaberite format :guilabel:`SpatiaLite`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:158
+msgid ""
+"Save the file as :file:`landuse.sqlite` under the :file:`exercise_data/` "
+"folder. By default, the :guilabel:`Layer name` is filled as the file name. "
+"Do not change it."
+msgstr ""
+"Sačuvajte datoteku kao :file:`landuse.sqlite` u fascikli "
+":file:`exercise_data/`. Podrazumevano se :guilabel:`Naziv sloja` popunjava "
+"nazivom datoteke. Nemojte ga menjati."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:167
+msgid ""
+"You should now have a map which looks something like this (the symbology "
+"will certainly be very different, because QGIS randomly assigns colors when "
+"layers are added to the map):"
+msgstr ""
+"Sada bi trebalo da imate kartu koja izgleda otprilike ovako (simbologija će "
+"sigurno biti znatno drugačija, jer QGIS nasumično dodeljuje boje prilikom "
+"dodavanja slojeva na kartu):"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:174
+msgid ""
+"The important thing is that you have 7 vector layers matching those shown "
+"above and that all those layers have some data."
+msgstr ""
+"Važno je da imate 7 vektorskih slojeva koji odgovaraju prethodno prikazanim "
+"slojevima i da svi ti slojevi sadrže podatke."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:178
+msgid "Create SRTM DEM tiff files"
+msgstr "Izrada SRTM DEM datoteka u formatu tiff"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:180
+msgid ""
+"For modules :ref:`tm_create_vector_data` and :ref:`tm_rasters`, you'll also "
+"need raster images (SRTM DEM) which cover the region you have selected for "
+"your course."
+msgstr ""
+"Za module :ref:`tm_create_vector_data` i :ref:`tm_rasters` biće vam potrebne"
+" i rasterske slike (SRTM DEM) koje pokrivaju područje izabrano za kurs."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:184
+msgid ""
+"The `CGIAR-CGI <https://srtm.csi.cgiar.org/>`_ provides some SRTM DEM you "
+"can download from https://srtm.csi.cgiar.org/srtmdata/."
+msgstr ""
+"`CGIAR-CGI <https://srtm.csi.cgiar.org/>`_ nudi neke SRTM DEM podatke koje "
+"možete preuzeti sa https://srtm.csi.cgiar.org/srtmdata/."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:187
+msgid ""
+"You'll need images which cover the entire region you have chosen to use. To "
+"find the extent coordinates, in QGIS , |zoomToLayer| zoom to the extent of "
+"the largest layer and pick the values in the |extents| :guilabel:`Extents` "
+"box of the status bar. Keep the :file:`GeoTiff` format. Once the form is "
+"filled, click on the :guilabel:`Click here to Begin Search >>` button and "
+"download the file(s)."
+msgstr ""
+"Biće vam potrebne slike koje pokrivaju čitavo područje koje ste odabrali. Da"
+" biste pronašli koordinate prostornog obuhvata, u QGIS-u pomoću "
+"|zoomToLayer| uvećajte prikaz na prostorni obuhvat najvećeg sloja i "
+"preuzmite vrednosti iz polja |extents| :guilabel:`Prostorni obuhvat` na "
+"statusnoj traci. Zadržite format :file:`GeoTiff`. Kada popunite obrazac, "
+"kliknite na dugme :guilabel:`Kliknite ovde da započnete pretragu >>` i "
+"preuzmite datoteke."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:246
 msgid "zoomToLayer"
@@ -52,3 +503,93 @@ msgstr "zoomToLayer"
 #: ../../docs/training_manual/appendix/preparing_data.rst:241
 msgid "extents"
 msgstr "extents"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:194
+msgid ""
+"Once you have downloaded the required file(s), they should be saved in the "
+":file:`exercise_data` directory, under :file:`raster/SRTM` subfolders."
+msgstr ""
+"Kada preuzmete potrebne datoteke, sačuvajte ih u direktorijumu "
+":file:`exercise_data`, u potfasciklama :file:`raster/SRTM`."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:198
+msgid "Create imagery tiff files"
+msgstr "Izrada datoteka snimaka u formatu tiff"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:201
+msgid ""
+"In Module :ref:`tm_create_vector_data`, :ref:`tm_datasources` lesson shows "
+"close-up images of three school sports fields which students are asked to "
+"digitize. You'll therefore need to reproduce these images using your new "
+"SRTM DEM tiff file(s). There is no obligation to use school sports fields: "
+"any three school land-use types can be used (e.g. different school "
+"buildings, playgrounds or car parks)."
+msgstr ""
+"U modulu :ref:`tm_create_vector_data`, lekcija :ref:`tm_datasources` "
+"prikazuje detaljne snimke tri školska sportska terena koje polaznici treba "
+"da digitalizuju. Zato ćete morati ponovo da napravite ove slike pomoću "
+"svojih novih SRTM DEM datoteka u formatu tiff. Ne morate koristiti školske "
+"sportske terene: mogu se koristiti bilo koja tri tipa namene zemljišta u "
+"okviru škole (npr. različite školske zgrade, igrališta ili parkirališta)."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:208
+msgid "For reference, the image in the example data is:"
+msgstr "Radi poređenja, slika u primeru podataka izgleda ovako:"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:215
+msgid "Replace tokens"
+msgstr "Zamena oznaka"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:217
+msgid ""
+"Having created your localized dataset, the final step is to replace the "
+"tokens in the :file:`substitutions.txt` file so that the appropriate names "
+"will appear in your localized version of the Training Manual."
+msgstr ""
+"Kada napravite lokalizovani skup podataka, poslednji korak je zamena oznaka "
+"u datoteci :file:`substitutions.txt`, tako da se odgovarajući nazivi "
+"pojavljuju u vašoj lokalizovanoj verziji Priručnika za obuku."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:221
+msgid "The tokens you need to replace are as follows:"
+msgstr "Oznake koje treba da zamenite su sledeće:"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:223
+msgid ""
+"``majorUrbanName``: this defaults to \"Swellendam\". Replace with the name "
+"of the major town in your region."
+msgstr ""
+"``majorUrbanName``: podrazumevana vrednost je \"Swellendam\". Zamenite je "
+"nazivom najvećeg grada u svom području."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:225
+msgid ""
+"``schoolAreaType1``: this defaults to \"athletics field\". Replace with the "
+"name of the largest school area type in your region."
+msgstr ""
+"``schoolAreaType1``: podrazumevana vrednost je \"athletics field\". Zamenite"
+" je nazivom tipa najveće školske površine u svom području."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:227
+msgid ""
+"``largeLandUseArea``: this defaults to \"Bontebok National Park\". Replace "
+"with the name of a large landuse polygon in your region."
+msgstr ""
+"``largeLandUseArea``: podrazumevana vrednost je \"Bontebok National Park\". "
+"Zamenite je nazivom velikog poligona namene zemljišta u svom području."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:229
+msgid ""
+"``srtmFileName``: this defaults to :file:`srtm_41_19.tif`. Replace this with"
+" the filename of your SRTM DEM file."
+msgstr ""
+"``srtmFileName``: podrazumevana vrednost je :file:`srtm_41_19.tif`. Zamenite"
+" je nazivom datoteke svog SRTM DEM-a."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:231
+msgid ""
+"``localCRS``: this defaults to ``WGS 84 / UTM 34S``. You should replace this"
+" with the correct CRS for your region."
+msgstr ""
+"``localCRS``: podrazumevana vrednost je ``WGS 84 / UTM 34S``. Treba da je "
+"zamenite odgovarajućim koordinatnim referentnim sistemom za svoje područje."
