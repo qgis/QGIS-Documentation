@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,38 +35,451 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:7
+msgid "Geometry Checker Plugin"
+msgstr "Dodatak za proveru geometrije"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:9
+msgid ""
+"Geometry Checker is a powerful core plugin to check and fix the geometry "
+"validity of a layer. It is available from the :menuselection:`Vector` menu "
+"(|geometryChecker| :menuselection:`Check Geometries...`)."
+msgstr ""
+"Provera geometrije je moćan osnovni dodatak za proveru i ispravljanje "
+"geometrije sloja. Dostupan je u meniju :menuselection:`Vektor` "
+"(|geometryChecker| :menuselection:`Proveri geometrije...`)."
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:168
 msgid "geometryChecker"
 msgstr "geometryChecker"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:14
+msgid "Configuring the checks"
+msgstr "Podešavanje provera"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:16
+msgid ""
+"The :guilabel:`Check Geometries` dialog shows different grouped settings in "
+"the first tab (:guilabel:`Setup`):"
+msgstr ""
+"Dijalog :guilabel:`Provera geometrija` prikazuje različite grupe podešavanja"
+" na prvoj kartici (:guilabel:`Podešavanje`):"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:19
+msgid ""
+":guilabel:`Input vector layers`: to select the layers to check. A |checkbox|"
+" :guilabel:`Only selected features` checkbox can be used to restrict the "
+"checking to the geometries of the selected features."
+msgstr ""
+":guilabel:`Ulazni vektorski slojevi`: za izbor slojeva koje treba proveriti."
+" Polje |checkbox| :guilabel:`Samo izabrani objekti` omogućava ograničavanje "
+"provere na geometrije izabranih objekata."
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:164
 msgid "checkbox"
 msgstr "checkbox"
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:22
+msgid ""
+":guilabel:`Allowed geometry types` gives the chance to restrict the geometry"
+" type of the input layer(s) to:"
+msgstr ""
+":guilabel:`Dozvoljeni tipovi geometrije` omogućava ograničavanje tipa "
+"geometrije ulaznih slojeva na:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:25
+msgid "|checkbox| Point"
+msgstr "|checkbox| Tačka"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:26
+msgid "|checkbox| Multipoint"
+msgstr "|checkbox| Multitačka"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:27
+msgid "|checkbox| Line"
+msgstr "|checkbox| Linija"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:28
+msgid "|checkbox| Multiline"
+msgstr "|checkbox| Multilinija"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:29
+msgid "|checkbox| Polygon"
+msgstr "|checkbox| Poligon"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:30
+msgid "|checkbox| Multipolygon"
+msgstr "|checkbox| Multipoligon"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:32
+msgid ""
+":guilabel:`Geometry validity`. Depending on geometry types you can choose "
+"between:"
+msgstr ""
+":guilabel:`Ispravnost geometrije`. U zavisnosti od tipa geometrije možete "
+"izabrati:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:35
+msgid "|checkbox| :guilabel:`Self intersections`"
+msgstr "|checkbox| :guilabel:`Samopreseci`"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:36
+msgid "|checkbox| :guilabel:`Duplicate nodes`"
+msgstr "|checkbox| :guilabel:`Duplirani čvorovi`"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:37
+msgid "|checkbox| :guilabel:`Self contacts`"
+msgstr "|checkbox| :guilabel:`Samododiri`"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:38
+msgid "|checkbox| :guilabel:`Polygon with less than 3 nodes`."
+msgstr "|checkbox| :guilabel:`Poligon sa manje od 3 čvora`."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:40
+msgid ""
+":guilabel:`Geometry properties`. Depending on geometry types, different "
+"options are available:"
+msgstr ""
+":guilabel:`Svojstva geometrije`. U zavisnosti od tipa geometrije dostupne su"
+" različite opcije:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:43
+msgid ""
+"|checkbox| :guilabel:`Polygons and multipolygons may not contain any holes`"
+msgstr ""
+"|checkbox| :guilabel:`Poligoni i multipoligoni ne smeju da sadrže rupe`"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:44
+msgid ""
+"|checkbox| :guilabel:`Multipart objects must consist of more than one part`"
+msgstr ""
+"|checkbox| :guilabel:`Višedelni objekti moraju imati više od jednog dela`"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:45
+msgid "|checkbox| :guilabel:`Lines must not have dangles`"
+msgstr "|checkbox| :guilabel:`Linije ne smeju imati viseće krajeve`"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:47
+msgid ""
+":guilabel:`Geometry conditions`. Allows you to add some condition to "
+"validate the geometries with:"
+msgstr ""
+":guilabel:`Uslovi geometrije`. Omogućava dodavanje uslova za proveru "
+"ispravnosti geometrija:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:50
+msgid ""
+"|checkbox| :guilabel:`Minimal segment length (map units)` |selectNumber|"
+msgstr ""
+"|checkbox| :guilabel:`Najmanja dužina segmenta (jedinice karte)` "
+"|selectNumber|"
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:176
 msgid "selectNumber"
 msgstr "selectNumber"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:51
+msgid ""
+"|checkbox| :guilabel:`Minimum angle between segment (deg)` |selectNumber|"
+msgstr ""
+"|checkbox| :guilabel:`Najmanji ugao između segmenata (stepeni)` "
+"|selectNumber|"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:52
+msgid ""
+"|checkbox| :guilabel:`Minimal polygon area (map units sqr.)` |selectNumber|"
+msgstr ""
+"|checkbox| :guilabel:`Najmanja površina poligona (kvadratne jedinice karte)`"
+" |selectNumber|"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:53
+msgid ""
+"|checkbox| :guilabel:`No sliver polygons` with a :guilabel:`Maximum "
+"thinness` |selectNumber| and a |checkbox| :guilabel:`Max. area (map units "
+"sqr.)` |selectNumber|"
+msgstr ""
+"|checkbox| :guilabel:`Bez tankih izduženih poligona` sa vrednošću "
+":guilabel:`Najveća tankoća` |selectNumber| i |checkbox| :guilabel:`Najveća "
+"površina (kvadratne jedinice karte)` |selectNumber|"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:57
+msgid ""
+":guilabel:`Topology checks`. Depending on geometry types, many different "
+"options are available:"
+msgstr ""
+":guilabel:`Topološke provere`. U zavisnosti od tipa geometrije dostupno je "
+"mnogo različitih opcija:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:60
+msgid "|checkbox| :guilabel:`Checks for duplicates`"
+msgstr "|checkbox| :guilabel:`Provera duplikata`"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:61
+msgid "|checkbox| :guilabel:`Checks for features within other features`"
+msgstr "|checkbox| :guilabel:`Provera objekata unutar drugih objekata`"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:62
+msgid "|checkbox| :guilabel:`Checks for overlaps smaller than` |selectNumber|"
+msgstr "|checkbox| :guilabel:`Provera preklapanja manjih od` |selectNumber|"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:63
+msgid "|checkbox| :guilabel:`Checks for gaps smaller than` |selectNumber|"
+msgstr "|checkbox| :guilabel:`Provera praznina manjih od` |selectNumber|"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:64
+msgid "|checkbox| :guilabel:`Points must be covered by lines`"
+msgstr "|checkbox| :guilabel:`Tačke moraju biti pokrivene linijama`"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:65
+msgid "|checkbox| :guilabel:`Points must properly lie inside a polygon`"
+msgstr "|checkbox| :guilabel:`Tačke moraju biti strogo unutar poligona`"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:66
+msgid "|checkbox| :guilabel:`Lines must not intersect any other lines`"
+msgstr "|checkbox| :guilabel:`Linije ne smeju da se seku sa drugim linijama`"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:67
+msgid ""
+"|checkbox| :guilabel:`Lines must not intersect with features of layer` "
+"|selectString|"
+msgstr ""
+"|checkbox| :guilabel:`Linije ne smeju da se seku sa objektima sloja` "
+"|selectString|"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:178
 msgid "selectString"
 msgstr "selectString"
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:69
+msgid ""
+"|checkbox| :guilabel:`Polygons must follow boundaries of layer` "
+"|selectString|"
+msgstr ""
+"|checkbox| :guilabel:`Poligoni moraju pratiti granice sloja` |selectString|"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:71
+msgid ""
+":guilabel:`Tolerance`. You can define the tolerance of the check in map "
+"layer units."
+msgstr ""
+":guilabel:`Tolerancija`. Možete definisati toleranciju provere u jedinicama "
+"sloja karte."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:73
+msgid ":guilabel:`Output vector layer` gives the choice to:"
+msgstr ":guilabel:`Izlazni vektorski sloj` omogućava izbor:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:75
+msgid "|radioButtonOn| :guilabel:`Modify input layer`"
+msgstr "|radioButtonOn| :guilabel:`Izmeni ulazni sloj`"
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:174
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:76
+msgid "|radioButtonOn| :guilabel:`Create new layers`"
+msgstr "|radioButtonOn| :guilabel:`Napravi nove slojeve`"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:78
+msgid ""
+"When you are happy with the configuration, you can click on the "
+":guilabel:`Run` button."
+msgstr ""
+"Kada ste zadovoljni podešavanjima, kliknite na dugme :guilabel:`Pokreni`."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:87
+msgid "The Geometry Checker Plugin"
+msgstr "Dodatak za proveru geometrije"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:90
+msgid "The *Geometry Checker Plugin* can find the following errors:"
+msgstr "*Dodatak za proveru geometrije* može pronaći sledeće greške:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:92
+msgid "Self intersections: a polygon with a self intersection"
+msgstr "Samopreseci: poligon koji se sam preseca"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:93
+msgid "Duplicate nodes: two duplicates nodes in a segment"
+msgstr "Duplirani čvorovi: dva ista čvora u segmentu"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:94
+msgid "Holes: hole in a polygon"
+msgstr "Rupe: rupa u poligonu"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:95
+msgid "Segment length: a segment length lower than a threshold"
+msgstr "Dužina segmenta: dužina segmenta manja od zadate granične vrednosti"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:96
+msgid "Minimum angle: two segments with an angle lower than a threshold"
+msgstr ""
+"Najmanji ugao: dva segmenta sa uglom manjim od zadate granične vrednosti"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:97
+msgid "Minimum area: polygon area lower than a threshold"
+msgstr ""
+"Najmanja površina: površina poligona manja od zadate granične vrednosti"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:98
+msgid ""
+"Silver polygon: this error come from very small polygon (with small area) "
+"with a large perimeter"
+msgstr ""
+"Tanak izduženi poligon: ova greška se odnosi na veoma mali poligon (male "
+"površine) sa velikim obimom"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:100
+msgid "Duplicates features"
+msgstr "Duplirani objekti"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:101
+msgid "Feature within feature"
+msgstr "Objekat unutar objekta"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:102
+msgid "Overlaps: polygon overlapping"
+msgstr "Preklapanja: preklapanje poligona"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:103
+msgid "Gaps: gaps between polygons"
+msgstr "Praznine: praznine između poligona"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:105
+msgid "The following figure shows the different checks made by the plugin."
+msgstr "Sledeća slika prikazuje različite provere koje dodatak obavlja."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:112
+msgid "Some checks supported by the plugin"
+msgstr "Neke provere koje dodatak podržava"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:115
+msgid "Analysing the results"
+msgstr "Analiza rezultata"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:117
+msgid ""
+"The results appear in the second tab (:guilabel:`Result`) and as an overview"
+" layer of the errors in the canvas (its name has the default prefix "
+":file:`checked_`). A table lists the :guilabel:`Geometry check result` with "
+"one error per row and columns containing: the layer name, an ID, the error "
+"type, then the coordinates of the error, a value (depending on the type of "
+"the error) and finally the resolution column which indicates the resolution "
+"of the error. At the bottom of this table, you can :guilabel:`Export` the "
+"error into different file formats. You also have a counter with the number "
+"of total errors and fixed ones."
+msgstr ""
+"Rezultati se pojavljuju na drugoj kartici (:guilabel:`Rezultat`) i kao "
+"pregledni sloj grešaka na platnu (njegov naziv podrazumevano ima prefiks "
+":file:`checked_`). Tabela prikazuje :guilabel:`Rezultat provere geometrije`,"
+" sa jednom greškom u svakom redu i kolonama koje sadrže: naziv sloja, ID, "
+"tip greške, zatim koordinate greške, vrednost (u zavisnosti od tipa greške) "
+"i na kraju kolonu rešavanja, koja pokazuje način rešavanja greške. Pri dnu "
+"ove tabele pomoću :guilabel:`Izvoz` možete izvesti greške u različite "
+"formate datoteka. Dostupan je i brojač ukupnih i ispravljenih grešaka."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:127
+msgid ""
+"You can select a row to see the location of the error. You can change this "
+"behavior by selecting another action between |radioButtonOn| "
+":guilabel:`Error` (default), |radioButtonOff| :guilabel:`Feature`, "
+"|radioButtonOff| :guilabel:`Don't move`, and |checkbox| :guilabel:`Highlight"
+" selected features`."
+msgstr ""
+"Možete izabrati red da biste videli lokaciju greške. Ovo ponašanje možete "
+"promeniti izborom druge radnje: |radioButtonOn| :guilabel:`Greška` "
+"(podrazumevano), |radioButtonOff| :guilabel:`Objekat`, |radioButtonOff| "
+":guilabel:`Ne pomeraj` i |checkbox| :guilabel:`Istakni izabrane objekte`."
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:172
 msgid "radioButtonOff"
 msgstr "radioButtonOff"
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:132
+msgid "Below the zoom action when clicking on the table row, you can:"
+msgstr "Ispod podešavanja uvećavanja pri kliku na red tabele možete:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:134
+msgid ""
+"|fromSelectedFeature| :guilabel:`Show selected features in attribute table`"
+msgstr ""
+"|fromSelectedFeature| :guilabel:`Prikaži izabrane objekte u atributnoj "
+"tabeli`"
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:166
 msgid "fromSelectedFeature"
 msgstr "fromSelectedFeature"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:135
+msgid "|success| :guilabel:`Fix selected errors using default resolution`"
+msgstr ""
+"|success| :guilabel:`Ispravi izabrane greške podrazumevanim postupkom`"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:180
 msgid "success"
 msgstr "success"
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:136
+msgid ""
+"|success| :guilabel:`Fix selected errors, prompt for resolution method` You "
+"will see a window to choose the resolution's method among which:"
+msgstr ""
+"|success| :guilabel:`Ispravi izabrane greške uz izbor postupka rešavanja` "
+"Prikazaće se prozor za izbor postupka rešavanja, među kojima su:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:139
+msgid "Merge with neighboring polygon with longest shared edge"
+msgstr "Spoji sa susednim poligonom sa najdužom zajedničkom ivicom"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:140
+msgid "Merge with neighboring polygon with largest area"
+msgstr "Spoji sa susednim poligonom najveće površine"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:141
+msgid ""
+"Merge with neighboring polygon with identical attribute value, if any, or "
+"leave as is"
+msgstr ""
+"Spoji sa susednim poligonom sa istom vrednošću atributa, ako postoji, ili "
+"ostavi neizmenjeno"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:143
+msgid "Delete feature"
+msgstr "Obriši objekat"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:144
+msgid "No action"
+msgstr "Bez radnje"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:146
+msgid ""
+"|options| :guilabel:`Error resolution settings` allows you to change the "
+"default resolution method depending on the error type"
+msgstr ""
+"|options| :guilabel:`Podešavanja rešavanja grešaka` omogućava promenu "
+"podrazumevanog postupka rešavanja u zavisnosti od tipa greške"
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:170
 msgid "options"
 msgstr "options"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:149
+msgid "**Fix multiple errors**"
+msgstr "**Ispravljanje više grešaka**"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:151
+msgid ""
+"You can fix multiple errors by selecting more than one row in the table with"
+" the *CTRL + click* action."
+msgstr ""
+"Više grešaka možete ispraviti tako što u tabeli izaberete više redova pomoću"
+" *CTRL + klik*."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:154
+msgid ""
+"Finally, you can choose which :guilabel:`Attribute to use when merging "
+"features by attribute value`."
+msgstr ""
+"Na kraju možete izabrati :guilabel:`Atribut za spajanje objekata prema "
+"vrednosti atributa`."
