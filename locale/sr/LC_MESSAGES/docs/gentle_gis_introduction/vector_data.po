@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +34,10 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/gentle_gis_introduction/vector_data.rst:5
+msgid "Vector Data"
+msgstr "Vektorski podaci"
+
 #: ../../docs/gentle_gis_introduction/vector_data.rst:8
 msgid "|gentleLogo|"
 msgstr "|gentleLogo|"
@@ -40,3 +45,832 @@ msgstr "|gentleLogo|"
 #: ../../docs/gentle_gis_introduction/vector_data.rst:452
 msgid "gentleLogo"
 msgstr "gentleLogo"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:8
+msgid "Objectives:"
+msgstr "Ciljevi:"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:8
+msgid "Understanding of vector data models as used in GIS."
+msgstr "Razumevanje modela vektorskih podataka koji se koriste u GIS-u."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:10
+msgid "Keywords:"
+msgstr "Ključne reči:"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:10
+msgid ""
+"Vector, Point, Polyline, Polygon, Vertex, Geometry, Scale, Data Quality, "
+"Symbology, Data Sources"
+msgstr ""
+"Vektor, tačka, polilinija, poligon, teme, geometrija, razmera, kvalitet "
+"podataka, simbologija, izvori podataka"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:14
+msgid "Overview"
+msgstr "Pregled"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:16
+msgid ""
+"**Vector** data provide a way to represent real world **features** within "
+"the GIS environment. A feature is anything you can see on the landscape. "
+"Imagine you are standing on the top of a hill. Looking down you can see "
+"houses, roads, trees, rivers, and so on (see "
+":numref:`figure_vector_landscape`). Each one of these things would be a "
+"**feature** when we represent them in a GIS Application. Vector features "
+"have **attributes**, which consist of text or numerical information that "
+"**describe** the features."
+msgstr ""
+"**Vektorski** podaci omogućavaju predstavljanje **objekata** iz stvarnog "
+"sveta u GIS okruženju. Objekat je sve što možete videti u predelu. Zamislite"
+" da stojite na vrhu brda. Posmatrajući okolinu, vidite kuće, puteve, drveće,"
+" reke i slično (pogledajte :numref:`figure_vector_landscape`). Svaka od tih "
+"stvari bila bi **objekat** kada je predstavimo u GIS aplikaciji. Vektorski "
+"objekti imaju **atribute**, koji su tekstualne ili brojčane informacije koje"
+" ih **opisuju**."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:30
+msgid ""
+"Looking over a landscape you can see the main features, such as roads, "
+"houses and trees."
+msgstr ""
+"Posmatrajući predeo, možete videti glavne objekte, kao što su putevi, kuće i"
+" drveće."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:33
+msgid ""
+"A vector feature has its shape represented using **geometry**. The geometry "
+"is made up of one or more interconnected **vertices**. A vertex describes a "
+"position in space using an **X**, **Y** and optionally **Z** axis. "
+"Geometries which have vertices with a ``Z`` axis are often referred to as "
+"**2.5D** since they describe height or depth at each vertex, but not both."
+msgstr ""
+"Oblik vektorskog objekta predstavlja se **geometrijom**. Geometrija se "
+"sastoji od jednog ili više međusobno povezanih **temena**. Teme opisuje "
+"položaj u prostoru pomoću osa **X**, **Y** i opciono **Z**. Geometrije čija "
+"temena imaju osu ``Z`` često se nazivaju **2.5D** jer opisuju visinu ili "
+"dubinu u svakom temenu, ali ne obe istovremeno."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:39
+msgid ""
+"When a feature's geometry consists of only a single vertex, it is referred "
+"to as a **point** feature (see illustration "
+":numref:`figure_geometry_point`). Where the geometry consists of two or more"
+" vertices and the first and last vertex are not equal, a **polyline** "
+"feature is formed (see illustration :numref:`figure_geometry_polyline`). "
+"Where three or more vertices are present, and the last vertex is equal to "
+"the first, an enclosed **polygon** feature is formed (see illustration "
+":numref:`figure_geometry_polygon`)."
+msgstr ""
+"Kada se geometrija objekta sastoji od samo jednog temena, reč je o "
+"**tačkastom** objektu (pogledajte :numref:`figure_geometry_point`). Kada se "
+"geometrija sastoji od dva ili više temena, a prvo i poslednje nisu ista, "
+"nastaje **polilinijski** objekat (pogledajte "
+":numref:`figure_geometry_polyline`). Kada postoje tri ili više temena, a "
+"poslednje se poklapa sa prvim, nastaje zatvoren **poligonski** objekat "
+"(pogledajte :numref:`figure_geometry_polygon`)."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:52
+msgid ""
+"A point feature is described by its X, Y and optionally Z coordinate. The "
+"point attributes describe the point e.g. if it is a tree or a lamp post."
+msgstr ""
+"Tačkasti objekat opisan je koordinatama X, Y i opciono Z. Atributi opisuju "
+"tačku, na primer da li je drvo ili stub rasvete."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:61
+msgid ""
+"A polyline is a sequence of joined vertices. Each vertex has an X, Y (and "
+"optionally Z) coordinate. Attributes describe the polyline."
+msgstr ""
+"Polilinija je niz povezanih temena. Svako teme ima koordinate X, Y (i "
+"opciono Z). Atributi opisuju poliliniju."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:70
+msgid ""
+"A polygon, like a polyline, is a sequence of vertices. However in a polygon,"
+" the first and last vertices are always at the same position."
+msgstr ""
+"Poligon je, kao i polilinija, niz temena. Međutim, kod poligona prvo i "
+"poslednje teme uvek su na istom mestu."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:73
+msgid ""
+"Looking back at the picture of a landscape we showed you further up, you "
+"should be able to see the different types of features in the way that a GIS "
+"represents them now (see illustration :numref:`figure_geometry_landscape`)."
+msgstr ""
+"Ako se vratite na ranije prikazanu sliku predela, sada bi trebalo da "
+"prepoznate različite tipove objekata na način na koji ih GIS predstavlja "
+"(pogledajte :numref:`figure_geometry_landscape`)."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:83
+msgid ""
+"Landscape features as we would present them in a GIS. Rivers (blue) and "
+"roads (green) can be represented as lines, trees as points (red) and houses "
+"as polygons (white)."
+msgstr ""
+"Objekti predela prikazani onako kako bismo ih predstavili u GIS-u. Reke "
+"(plavo) i putevi (zeleno) mogu se predstaviti linijama, drveće tačkama "
+"(crveno), a kuće poligonima (belo)."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:88
+msgid "Point features in detail"
+msgstr "Detaljnije o tačkastim objektima"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:90
+msgid ""
+"The first thing we need to realise when talking about point features is that"
+" what we describe as a point in GIS is a matter of opinion, and often "
+"dependent on scale. let's look at cities for example. If you have a small "
+"scale map (which covers a large area), it may make sense to represent a city"
+" using a point feature. However as you zoom in to the map, moving towards a "
+"larger scale, it makes more sense to show the city limits as a polygon."
+msgstr ""
+"Prvo treba razumeti da je ono što u GIS-u opisujemo kao tačku stvar izbora i"
+" često zavisi od razmere. Uzmimo gradove kao primer. Na karti sitne razmere "
+"(koja pokriva veliko područje) može imati smisla prikazati grad tačkastim "
+"objektom. Međutim, kako približavate kartu i prelazite na krupniju razmeru, "
+"smislenije je prikazati granice grada poligonom."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:97
+msgid ""
+"When you choose to use points to represent a feature is mostly a matter of "
+"scale (how far away are you from the feature), convenience (it takes less "
+"time and effort to create point features than polygon features), and the "
+"type of feature (some things like telephone poles just don't make sense to "
+"be stored as polygons)."
+msgstr ""
+"Odluka da li ćete za predstavljanje objekta koristiti tačke uglavnom zavisi "
+"od razmere (koliko ste udaljeni od objekta), praktičnosti (pravljenje "
+"tačkastih objekata zahteva manje vremena i truda od poligonskih) i tipa "
+"objekta (neke pojave, kao što su telefonski stubovi, jednostavno nema smisla"
+" čuvati kao poligone)."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:102
+msgid ""
+"As we show in illustration :numref:`figure_geometry_point`, a point feature "
+"has an X, Y and optionally, Z value. The X and Y values will depend on the "
+"**Coordinate Reference System** (CRS) being used. We are going to go into "
+"more detail about Coordinate Reference Systems in a later tutorial. For now "
+"let's simply say that a CRS is a way to accurately describe where a "
+"particular place is on the earth's surface. One of the most common reference"
+" systems is **Longitude and Latitude**. Lines of Longitude run from the "
+"North Pole to the South Pole. Lines of Latitude run from the East to West. "
+"You can describe precisely where you are at any place on the earth by giving"
+" someone your Longitude (X) and Latitude (Y). If you make a similar "
+"measurement for a tree or a telephone pole and marked it on a map, you will "
+"have created a point feature."
+msgstr ""
+"Kao što prikazujemo u :numref:`figure_geometry_point`, tačkasti objekat ima "
+"vrednosti X, Y i opciono Z. Vrednosti X i Y zavise od korišćenog "
+"**koordinatnog referentnog sistema** (CRS). O koordinatnim referentnim "
+"sistemima detaljnije ćemo govoriti u kasnijem vodiču. Za sada je dovoljno "
+"reći da CRS omogućava precizan opis položaja određenog mesta na Zemljinoj "
+"površini. Jedan od najčešćih referentnih sistema koristi **geografsku dužinu"
+" i širinu**. Linije geografske dužine pružaju se od Severnog do Južnog pola."
+" Linije geografske širine pružaju se od istoka ka zapadu. Svoj položaj bilo "
+"gde na Zemlji možete precizno opisati navođenjem geografske dužine (X) i "
+"širine (Y). Ako na isti način izmerite položaj drveta ili telefonskog stuba "
+"i označite ga na karti, napravili ste tačkasti objekat."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:114
+msgid ""
+"Since we know the earth is not flat, it is often useful to add a Z value to "
+"a point feature. This describes how high above sea level you are."
+msgstr ""
+"Pošto znamo da Zemlja nije ravna, tačkastom objektu često je korisno dodati "
+"vrednost Z. Ona opisuje koliko ste visoko iznad nivoa mora."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:118
+msgid "Polyline features in detail"
+msgstr "Detaljnije o polilinijskim objektima"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:120
+msgid ""
+"Where a point feature is a single vertex, **a polyline has two or more "
+"vertices**. The polyline is a continuous path drawn through each vertex, as "
+"shown in :numref:`figure_geometry_polyline`. When two vertices are joined, a"
+" line is created. When more than two are joined, they form a 'line of "
+"lines', or **polyline**."
+msgstr ""
+"Dok je tačkasti objekat jedno teme, **polilinija ima dva ili više temena**. "
+"Polilinija je neprekidna putanja koja prolazi kroz svako teme, kao što je "
+"prikazano u :numref:`figure_geometry_polyline`. Spajanjem dva temena nastaje"
+" linija. Kada se spoji više od dva temena, nastaje „linija od linija“, "
+"odnosno **polilinija**."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:125
+msgid ""
+"A polyline is used to show the geometry of **linear features** such as "
+"roads, rivers, contours, footpaths, flight paths and so on. Sometimes we "
+"have special rules for polylines in addition to their basic geometry. For "
+"example contour lines may touch (e.g. at a cliff face) but should never "
+"cross over each other. Similarly, polylines used to store a road network "
+"should be connected at intersections. In some GIS applications you can set "
+"these special rules for a feature type (e.g. roads) and the GIS will ensure "
+"that these polylines always comply to these rules."
+msgstr ""
+"Polilinija prikazuje geometriju **linijskih objekata**, kao što su putevi, "
+"reke, izohipse, pešačke staze, putanje leta i slično. Ponekad, pored osnovne"
+" geometrije, za polilinije postoje posebna pravila. Na primer, izohipse mogu"
+" da se dodiruju (npr. na litici), ali ne smeju da se ukrštaju. Slično tome, "
+"polilinije putne mreže treba da budu povezane na raskrsnicama. U nekim GIS "
+"aplikacijama možete zadati takva pravila za tip objekta (npr. puteve), a GIS"
+" će obezbediti da polilinije uvek poštuju ta pravila."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:134
+msgid ""
+"If a curved polyline has very large distances between vertices, it may "
+"appear **angular** or jagged, depending on the scale at which it is viewed "
+"(see :numref:`figure_polyline_jagged`). Because of this it is important that"
+" polylines are digitised (captured into the computer) with distances between"
+" vertices that are small enough for the scale at which you want to use the "
+"data."
+msgstr ""
+"Ako su rastojanja između temena zakrivljene polilinije veoma velika, ona "
+"može izgledati **uglasto** ili nazubljeno, u zavisnosti od razmere prikaza "
+"(pogledajte :numref:`figure_polyline_jagged`). Zato je važno digitalizovati "
+"polilinije (uneti ih u računar) sa dovoljno malim rastojanjima između temena"
+" za razmeru u kojoj želite da koristite podatke."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:146
+msgid ""
+"Polylines viewed at a smaller scale (1:20 000 to the left) may appear smooth"
+" and curved. When zoomed in to a larger scale (1:500 to the right) polylines"
+" may look very angular."
+msgstr ""
+"Polilinije posmatrane u sitnijoj razmeri (1:20 000 levo) mogu izgledati "
+"glatko i zakrivljeno. Kada se prikaz približi na krupniju razmeru (1:500 "
+"desno), mogu izgledati veoma uglasto."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:150
+msgid ""
+"The **attributes** of a polyline describe its properties or characteristics."
+" For example a road polyline may have attributes that describe whether it is"
+" surfaced with gravel or tar, how many lanes it has, whether it is a one way"
+" street, and so on. The GIS can use these attributes to symbolise the "
+"polyline feature with a suitable colour or line style."
+msgstr ""
+"**Atributi** polilinije opisuju njene osobine ili karakteristike. Na primer,"
+" polilinija puta može imati atribute koji opisuju da li je podloga makadam "
+"ili asfalt, koliko ima traka, da li je ulica jednosmerna i slično. GIS može "
+"koristiti te atribute za prikaz polilinijskog objekta odgovarajućom bojom "
+"ili stilom linije."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:157
+msgid "Polygon features in detail"
+msgstr "Detaljnije o poligonskim objektima"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:159
+msgid ""
+"Polygon features are **enclosed areas** like dams, islands, country "
+"boundaries and so on. Like polyline features, polygons are created from a "
+"series of vertices that are connected with a continuous line. However "
+"because a polygon always describes an enclosed area, the first and last "
+"vertices should always be at the same place! Polygons often have **shared "
+"geometry** --- boundaries that are in common with a neighbouring polygon. "
+"Many GIS applications have the capability to ensure that the boundaries of "
+"neighbouring polygons exactly coincide. We will explore this in the "
+":ref:`gentle_gis_topology` topic later in this tutorial."
+msgstr ""
+"Poligonski objekti su **zatvorene površine**, poput akumulacija, ostrva, "
+"državnih teritorija i slično. Kao i polilinijski objekti, poligoni nastaju "
+"od niza temena povezanih neprekidnom linijom. Međutim, pošto poligon uvek "
+"opisuje zatvorenu površinu, prvo i poslednje teme moraju biti na istom "
+"mestu! Poligoni često imaju **zajedničku geometriju**, odnosno granice "
+"zajedničke sa susednim poligonom. Mnoge GIS aplikacije mogu obezbediti "
+"potpuno poklapanje granica susednih poligona. To ćemo istražiti kasnije u "
+"temi :ref:`gentle_gis_topology` ovog uputstva."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:168
+msgid ""
+"As with points and polylines, polygons have **attributes**. The attributes "
+"describe each polygon. For example a dam may have attributes for depth and "
+"water quality."
+msgstr ""
+"Kao i tačke i polilinije, poligoni imaju **atribute** koji opisuju svaki "
+"poligon. Na primer, akumulacija može imati atribute za dubinu i kvalitet "
+"vode."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:173
+msgid "Vector data in layers"
+msgstr "Vektorski podaci u slojevima"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:175
+msgid ""
+"Now that we have described what vector data is, let's look at how vector "
+"data is managed and used in a GIS environment. Most GIS applications group "
+"vector features into **layers**. Features in a layer have the same geometry "
+"type (e.g. they will all be points) and the same kinds of attributes (e.g. "
+"information about what species a tree is for a trees layer). For example if "
+"you have recorded the positions of all the footpaths in your school, they "
+"will usually be stored together on the computer hard disk and shown in the "
+"GIS as a single layer. This is convenient because it allows you to hide or "
+"show all of the features for that layer in your GIS application with a "
+"single mouse click."
+msgstr ""
+"Sada kada smo opisali vektorske podatke, pogledajmo kako se njima upravlja i"
+" kako se koriste u GIS okruženju. Većina GIS aplikacija grupiše vektorske "
+"objekte u **slojeve**. Objekti istog sloja imaju isti tip geometrije (npr. "
+"svi su tačke) i iste vrste atributa (npr. podatak o vrsti drveta u sloju "
+"drveća). Na primer, ako ste zabeležili položaje svih pešačkih staza u školi,"
+" oni će obično biti zajedno sačuvani na disku računara i prikazani u GIS-u "
+"kao jedan sloj. To je praktično jer jednim klikom miša možete sakriti ili "
+"prikazati sve objekte tog sloja u GIS aplikaciji."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:186
+msgid "Editing vector data"
+msgstr "Uređivanje vektorskih podataka"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:188
+msgid ""
+"The GIS application will allow you to create and modify the geometry data in"
+" a layer --- a process called **digitising** --- which we will look at more "
+"closely in a later tutorial. If a layer contains polygons (e.g. farm dams), "
+"the GIS application will only allow you to create new polygons in that "
+"layer. Similarly if you want to change the shape of a feature, the "
+"application will only allow you to do it if the changed shape is correct. "
+"For example it won't allow you to edit a line in such a way that it has only"
+" one vertex --- remember in our discussion of lines above that all lines "
+"must have at least two vertices."
+msgstr ""
+"GIS aplikacija omogućava pravljenje i menjanje geometrijskih podataka u "
+"sloju, što se naziva **digitalizacija** i što ćemo detaljnije razmotriti "
+"kasnije. Ako sloj sadrži poligone (npr. poljoprivredne akumulacije), "
+"aplikacija će u njemu dozvoliti pravljenje samo novih poligona. Slično tome,"
+" ako želite da promenite oblik objekta, aplikacija će to dozvoliti samo ako "
+"je izmenjeni oblik ispravan. Na primer, neće dozvoliti da uredite liniju "
+"tako da ima samo jedno teme; setite se prethodnog objašnjenja da svaka "
+"linija mora imati najmanje dva temena."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:197
+msgid ""
+"Creating and editing vector data is an important function of a GIS since it "
+"is one of the main ways in which you can create personal data for things you"
+" are interested in. Say for example you are monitoring pollution in a river."
+" You could use the GIS to digitise all outfalls for storm water drains (as "
+"point features). You could also digitise the river itself (as a polyline "
+"feature). Finally you could take readings of pH levels along the course of "
+"the river and digitise the places where you made these readings (as a point "
+"layer)."
+msgstr ""
+"Pravljenje i uređivanje vektorskih podataka važna je funkcija GIS-a jer "
+"predstavlja jedan od glavnih načina pravljenja sopstvenih podataka o "
+"stvarima koje vas zanimaju. Recimo da pratite zagađenje reke. Pomoću GIS-a "
+"možete digitalizovati sve ispuste atmosferske kanalizacije kao tačkaste "
+"objekte. Možete digitalizovati i samu reku kao polilinijski objekat. Na "
+"kraju možete meriti pH duž rečnog toka i digitalizovati mesta merenja kao "
+"tačkasti sloj."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:205
+msgid ""
+"As well as creating your own data, there is a lot of free vector data that "
+"you can obtain and use. For example, you can obtain vector data that appears"
+" on the 1:50 000 map sheets from the Chief Directorate: Surveys and Mapping."
+msgstr ""
+"Pored sopstvenih podataka, postoji mnogo besplatnih vektorskih podataka koje"
+" možete dobiti i koristiti. Na primer, možete nabaviti vektorske podatke sa "
+"listova karata razmere 1:50 000 od Glavne uprave za geodetska merenja i "
+"kartografiju."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:210
+msgid "Scale and vector data"
+msgstr "Razmera i vektorski podaci"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:212
+msgid ""
+"Map **scale** is an important issue to consider when working with vector "
+"data in a GIS. When data is captured, it is usually digitised from existing "
+"maps, or by taking information from surveyor records and global positioning "
+"system devices. Maps have different scales, so if you import vector data "
+"from a map into a GIS environment (for example by digitising paper maps), "
+"the digital vector data will have the same scale issues as the original map."
+" This effect can be seen in illustrations "
+":numref:`figure_vector_small_scale` and :numref:`figure_vector_large_scale`."
+" Many issues can arise from making a poor choice of map scale. For example "
+"using the vector data in illustration :numref:`figure_vector_small_scale` to"
+" plan a wetland conservation area could result in important parts of the "
+"wetland being left out of the reserve! On the other hand if you are trying "
+"to create a regional map, using data captured at 1:1000 000 might be just "
+"fine and will save you a lot of time and effort capturing the data."
+msgstr ""
+"**Razmera** karte je važno pitanje pri radu sa vektorskim podacima u GIS-u. "
+"Podaci se obično prikupljaju digitalizacijom postojećih karata ili "
+"preuzimanjem informacija iz geodetskih zapisa i uređaja za globalno "
+"pozicioniranje. Karte imaju različite razmere, pa ako vektorske podatke sa "
+"karte uvezete u GIS okruženje (na primer digitalizacijom papirnih karata), "
+"digitalni podaci imaće iste probleme povezane sa razmerom kao izvorna karta."
+" To se može videti na ilustracijama :numref:`figure_vector_small_scale` i "
+":numref:`figure_vector_large_scale`. Loš izbor razmere može izazvati brojne "
+"probleme. Na primer, korišćenje vektorskih podataka sa ilustracije "
+":numref:`figure_vector_small_scale` za planiranje zaštićenog močvarnog "
+"područja može dovesti do izostavljanja važnih delova močvare iz rezervata! S"
+" druge strane, za regionalnu kartu podaci prikupljeni u razmeri 1:1000 000 "
+"mogu biti sasvim odgovarajući i uštedeti mnogo vremena i truda pri "
+"prikupljanju."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:232
+msgid ""
+"Vector data (red lines) that was digitised from a small scale (1:1000 000) "
+"map."
+msgstr ""
+"Vektorski podaci (crvene linije) digitalizovani sa karte sitne razmere "
+"(1:1000 000)."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:240
+msgid ""
+"Vector data (green lines) that was digitised from a large scale (1:50 000) "
+"map."
+msgstr ""
+"Vektorski podaci (zelene linije) digitalizovani sa karte krupne razmere "
+"(1:50 000)."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:243
+msgid "Symbology"
+msgstr "Simbologija"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:245
+msgid ""
+"When you add vector layers to the map view in a GIS application, they will "
+"be drawn with random colours and basic symbols. One of the great advantages "
+"of using a GIS is that you can create personalised maps very easily. The GIS"
+" program will let you choose colours to suite the feature type (e.g. you can"
+" tell it to draw a water bodies vector layer in blue). The GIS will also let"
+" you adjust the symbol used. So if you have a trees point layer, you can "
+"show each tree position with a small picture of a tree, rather than the "
+"basic circle marker that the GIS uses when you first load the layer (see "
+"illustrations :numref:`figure_vector_symbology`, "
+":numref:`figure_generic_symbology` and :numref:`figure_custom_symbology`)."
+msgstr ""
+"Kada dodate vektorske slojeve u prikaz karte u GIS aplikaciji, biće iscrtani"
+" nasumičnim bojama i osnovnim simbolima. Jedna od velikih prednosti GIS-a "
+"jeste lako pravljenje prilagođenih karata. GIS program omogućava izbor boja "
+"prikladnih tipu objekta (npr. možete zadati da vektorski sloj vodenih "
+"površina iscrta plavom bojom). Možete prilagoditi i korišćeni simbol. Ako "
+"imate tačkasti sloj drveća, položaj svakog drveta možete prikazati malom "
+"slikom drveta umesto osnovnog kružnog markera koji se koristi pri prvom "
+"učitavanju sloja (pogledajte ilustracije :numref:`figure_vector_symbology`, "
+":numref:`figure_generic_symbology` i :numref:`figure_custom_symbology`)."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:261
+msgid ""
+"In the GIS, you can use a panel (like the one above) to adjust how features "
+"in your layer should be drawn."
+msgstr ""
+"U GIS-u možete koristiti panel poput gornjeg da biste podesili način "
+"iscrtavanja objekata sloja."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:270
+msgid ""
+"When a layer (for example the trees layer above) is first loaded, a GIS "
+"application will give it a generic symbol."
+msgstr ""
+"Kada se sloj prvi put učita (na primer gornji sloj drveća), GIS aplikacija "
+"mu dodeljuje opšti simbol."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:279
+msgid ""
+"After making our adjustments it is much easier to see that our points "
+"represent trees."
+msgstr ""
+"Posle prilagođavanja mnogo je lakše videti da naše tačke predstavljaju "
+"drveće."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:282
+msgid ""
+"Symbology is a powerful feature, making maps come to life and the data in "
+"your GIS easier to understand. In the topic that follows "
+"(:ref:`gentle_gis_attributes`) we will explore more deeply how symbology can"
+" help the user to understand vector data."
+msgstr ""
+"Simbologija je moćna mogućnost koja oživljava karte i olakšava razumevanje "
+"podataka u GIS-u. U sledećoj temi (:ref:`gentle_gis_attributes`) detaljnije "
+"ćemo istražiti kako simbologija pomaže korisniku da razume vektorske "
+"podatke."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:288
+msgid "What can we do with vector data in a GIS?"
+msgstr "Šta možemo raditi sa vektorskim podacima u GIS-u?"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:290
+msgid ""
+"At the simplest level we can use vector data in a GIS Application in much "
+"the same way you would use a normal topographic map. The real power of GIS "
+"starts to show itself when you start to ask questions like 'which houses are"
+" within the 100 year flood level of a river?'; 'where is the best place to "
+"put a hospital so that it is easily accessible to as many people as "
+"possible?'; 'which learners live in a particular suburb?'. A GIS is a great "
+"tool for answering these types of questions with the help of vector data. "
+"Generally we refer to the process of answering these types of questions as "
+"**spatial analysis**. In later topics of this tutorial we will look at "
+"spatial analysis in more detail."
+msgstr ""
+"Na najjednostavnijem nivou vektorske podatke u GIS aplikaciji koristimo "
+"slično običnoj topografskoj karti. Prava moć GIS-a pokazuje se kada "
+"postavimo pitanja poput: „Koje su kuće u zoni stogodišnjih velikih voda "
+"reke?“, „Gde je najbolje postaviti bolnicu da bude lako dostupna što većem "
+"broju ljudi?“ ili „Koji učenici žive u određenom naselju?“. GIS je odlična "
+"alatka za odgovaranje na takva pitanja pomoću vektorskih podataka. Postupak "
+"odgovaranja na ovakva pitanja uopšteno nazivamo **prostornom analizom**. U "
+"kasnijim temama uputstva detaljnije ćemo se baviti prostornom analizom."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:301
+msgid "Common problems with vector data"
+msgstr "Uobičajeni problemi sa vektorskim podacima"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:303
+msgid ""
+"Working with vector data does have some problems. We already mentioned the "
+"issues that can arise with vectors captured at different scales. Vector data"
+" also needs a lot of work and maintenance to ensure that it is accurate and "
+"reliable. Inaccurate vector data can occur when the instruments used to "
+"capture the data are not properly set up, when the people capturing the data"
+" aren't being careful, when time or money don't allow for enough detail in "
+"the collection process, and so on."
+msgstr ""
+"Rad sa vektorskim podacima ima određene probleme. Već smo pomenuli poteškoće"
+" sa vektorima prikupljenim u različitim razmerama. Vektorski podaci "
+"zahtevaju i mnogo rada i održavanja kako bi bili tačni i pouzdani. Netačni "
+"podaci mogu nastati zbog nepravilno podešenih instrumenata, nepažnje pri "
+"prikupljanju, nedostatka vremena ili novca za dovoljan nivo detalja i "
+"slično."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:311
+msgid ""
+"If you have poor quality vector data, you can often detect this when viewing"
+" the data in a GIS. For example **slivers** can occur when the edges of two "
+"polygon areas don't meet properly (see :numref:`figure_vector_slivers`)."
+msgstr ""
+"Ako su vektorski podaci lošeg kvaliteta, to se često može primetiti pri "
+"pregledu u GIS-u. Na primer, **uski poligonski fragmenti** mogu nastati kada"
+" se ivice dva poligonska područja ne poklapaju pravilno (pogledajte "
+":numref:`figure_vector_slivers`)."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:321
+msgid ""
+"Slivers occur when the vertices of two polygons do not match up on their "
+"borders. At a small scale (e.g. 1 on left) you may not be able to see these "
+"errors. At a large scale they are visible as thin strips between two "
+"polygons (2 on right)."
+msgstr ""
+"Uski poligonski fragmenti nastaju kada se temena dva poligona ne poklapaju "
+"na njihovim granicama. U sitnoj razmeri (npr. 1 levo) možda nećete videti te"
+" greške. U krupnoj razmeri vide se kao uske trake između dva poligona (2 "
+"desno)."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:326
+msgid ""
+"**Overshoots** can occur when a line feature such as a road does not meet "
+"another road exactly at an intersection. **Undershoots** can occur when a "
+"line feature (e.g. a river) does not exactly meet another feature to which "
+"it should be connected. Figure :numref:`figure_vector_shoots` demonstrates "
+"what undershoots and overshoots look like."
+msgstr ""
+"**Prebačaji** mogu nastati kada se linijski objekat, poput puta, ne završava"
+" tačno na raskrsnici sa drugim putem. **Podbačaji** mogu nastati kada "
+"linijski objekat (npr. reka) ne dopire do drugog objekta sa kojim treba da "
+"bude povezan. Slika :numref:`figure_vector_shoots` prikazuje podbačaje i "
+"prebačaje."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:338
+msgid ""
+"Undershoots (1) occur when digitised vector lines that should connect to "
+"each other don’t quite touch. Overshoots (2) happen if a line ends beyond "
+"the line it should connect to."
+msgstr ""
+"Podbačaji (1) nastaju kada se digitalizovane vektorske linije koje treba "
+"povezati ne dodiruju. Prebačaji (2) nastaju kada se linija završava iza "
+"linije sa kojom treba da bude povezana."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:342
+msgid ""
+"Because of these types of errors, it is very important to digitise data "
+"carefully and accurately. In the upcoming topic on **topology**, we will "
+"examine some of these types of errors in more detail."
+msgstr ""
+"Zbog ovih grešaka veoma je važno pažljivo i precizno digitalizovati podatke."
+" U narednoj temi o **topologiji** detaljnije ćemo razmotriti neke od tih "
+"grešaka."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:347
+msgid "What have we learned?"
+msgstr "Šta smo naučili?"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:349
+msgid "Let's wrap up what we covered in this worksheet:"
+msgstr "Podsetimo se onoga što smo obradili u ovom radnom listu:"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:351
+msgid "**Vector data** is used to represent real world **features** in a GIS."
+msgstr ""
+"**Vektorski podaci** koriste se za predstavljanje **objekata** iz stvarnog "
+"sveta u GIS-u."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:352
+msgid ""
+"A vector feature can have a **geometry** type of **point**, **line** or a "
+"**polygon**."
+msgstr ""
+"Vektorski objekat može imati **geometriju** tipa **tačka**, **linija** ili "
+"**poligon**."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:354
+msgid "Each vector feature has **attribute data** that describes it."
+msgstr "Svaki vektorski objekat ima **atributske podatke** koji ga opisuju."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:355
+msgid "Feature geometry is described in terms of **vertices.**"
+msgstr "Geometrija objekta opisuje se pomoću **temena.**"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:356
+msgid ""
+"Point geometries are made up of a **single vertex** (X,Y and optionally Z)."
+msgstr ""
+"Tačkaste geometrije sastoje se od **jednog temena** (X,Y i opciono Z)."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:357
+msgid ""
+"Polyline geometries are made up of **two or more** vertices forming a "
+"connected line."
+msgstr ""
+"Polilinijske geometrije sastoje se od **dva ili više** temena koja čine "
+"povezanu liniju."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:359
+msgid ""
+"Polygon geometries are made up of **at least four vertices** forming an "
+"enclosed area. The first and last vertices are always in the same place."
+msgstr ""
+"Poligonske geometrije sastoje se od **najmanje četiri temena** koja čine "
+"zatvorenu površinu. Prvo i poslednje teme uvek su na istom mestu."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:361
+msgid ""
+"Choosing which geometry type to use depends on scale, convenience and what "
+"you want to do with the data in the GIS."
+msgstr ""
+"Izbor tipa geometrije zavisi od razmere, praktičnosti i onoga što želite da "
+"radite sa podacima u GIS-u."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:363
+msgid ""
+"Most GIS applications do not allow you to mix more than one geometry type in"
+" a single layer."
+msgstr ""
+"Većina GIS aplikacija ne dozvoljava mešanje više tipova geometrije u jednom "
+"sloju."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:365
+msgid ""
+"Digitising is the process of creating digital vector data by drawing it in a"
+" GIS application."
+msgstr ""
+"Digitalizacija je postupak pravljenja digitalnih vektorskih podataka "
+"crtanjem u GIS aplikaciji."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:367
+msgid ""
+"Vector data can have quality issues such as **undershoots**, **overshoots** "
+"and **slivers** which you need to be aware of."
+msgstr ""
+"Vektorski podaci mogu imati probleme sa kvalitetom, poput **podbačaja**, "
+"**prebačaja** i **uskih poligonskih fragmenata**, na koje treba obratiti "
+"pažnju."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:369
+msgid ""
+"Vector data can be used for **spatial analysis** in a GIS application, for "
+"example to find the nearest hospital to a school."
+msgstr ""
+"Vektorski podaci mogu se koristiti za **prostornu analizu** u GIS "
+"aplikaciji, na primer za pronalaženje bolnice najbliže školi."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:372
+msgid ""
+"We have summarised the GIS Vector Data concept in Figure "
+":numref:`figure_vector_summary`."
+msgstr ""
+"Pojam vektorskih podataka u GIS-u saželi smo na slici "
+":numref:`figure_vector_summary`."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:380
+msgid "This diagram shows how GIS applications deal with vector data."
+msgstr ""
+"Ovaj dijagram pokazuje kako GIS aplikacije rade sa vektorskim podacima."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:383
+msgid "Now you try!"
+msgstr "Sada pokušajte sami!"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:385
+msgid "Here are some ideas for you to try with your learners:"
+msgstr "Evo nekoliko ideja koje možete isprobati sa polaznicima:"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:387
+msgid ""
+"Using a copy of a toposheet map for your local area (like the one shown in "
+":numref:`figure_sample_map`), see if your learners can identify examples of "
+"the different types of vector data by highlighting them on the map."
+msgstr ""
+"Na kopiji topografske karte vašeg kraja (poput one na slici "
+":numref:`figure_sample_map`) proverite mogu li polaznici prepoznati primere "
+"različitih tipova vektorskih podataka tako što će ih istaknuti na karti."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:390
+msgid ""
+"Think of how you would create vector features in a GIS to represent real "
+"world features on your school grounds. Create a table of different features "
+"in and around your school and then task your learners to decide whether they"
+" would be best represented in the GIS as a point, line or polygon. See "
+":numref:`table_vector_geometry` for an example."
+msgstr ""
+"Razmislite kako biste u GIS-u napravili vektorske objekte koji predstavljaju"
+" stvarne objekte u školskom prostoru. Napravite tabelu različitih objekata u"
+" školi i oko nje, pa zadajte polaznicima da odluče da li ih u GIS-u treba "
+"prikazati tačkom, linijom ili poligonom. Primer pogledajte u "
+":numref:`table_vector_geometry`."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:402
+msgid ""
+"Can you identify two point features and one polygon feature on this map?"
+msgstr ""
+"Možete li na ovoj karti prepoznati dva tačkasta i jedan poligonski objekat?"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:407
+msgid "Vector data and geometry types"
+msgstr "Vektorski podaci i tipovi geometrije"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:410
+msgid "Real world feature"
+msgstr "Objekat iz stvarnog sveta"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:410
+msgid "Suitable Geometry Type"
+msgstr "Odgovarajući tip geometrije"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:412
+msgid "The school flagpole"
+msgstr "Školski jarbol za zastavu"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:414
+msgid "The soccer field"
+msgstr "Fudbalski teren"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:416
+msgid "The footpaths in and around the school"
+msgstr "Pešačke staze u školi i njenoj okolini"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:418
+msgid "Places where taps are located"
+msgstr "Mesta na kojima se nalaze česme"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:420
+msgid "Etc."
+msgstr "Itd."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:423
+msgid ""
+"Create a table like :numref:`table_vector_geometry` (leaving the \"geometry "
+"type\" column empty) and ask your learners to decide on suitable geometry "
+"types."
+msgstr ""
+"Napravite tabelu poput :numref:`table_vector_geometry` (ostavite kolonu „tip"
+" geometrije“ praznu) i zamolite polaznike da odrede odgovarajuće tipove "
+"geometrije."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:428
+msgid "Something to think about"
+msgstr "Za razmišljanje"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:430
+msgid ""
+"If you don't have a computer available, you can use a toposheet and "
+"transparency sheets to show your learners about vector data."
+msgstr ""
+"Ako nemate računar, možete koristiti topografsku kartu i providne folije da "
+"polaznicima objasnite vektorske podatke."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:434
+msgid "Further reading"
+msgstr "Dodatna literatura"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:436
+msgid ""
+"The QGIS User Guide also has more detailed information on working with "
+"vector data in QGIS."
+msgstr ""
+"QGIS Korisnički priručnik takođe sadrži detaljnije informacije o radu sa "
+"vektorskim podacima u QGIS-u."
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:440
+msgid "What's next?"
+msgstr "Šta sledi?"
+
+#: ../../docs/gentle_gis_introduction/vector_data.rst:442
+msgid ""
+"In the section that follows we will take a closer look at **attribute data**"
+" to see how it can be used to describe vector features."
+msgstr ""
+"U sledećem odeljku detaljnije ćemo razmotriti **atributske podatke** da "
+"bismo videli kako se njima opisuju vektorski objekti."
