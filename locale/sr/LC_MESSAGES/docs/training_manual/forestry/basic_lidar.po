@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,10 +34,443 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/forestry/basic_lidar.rst:2
+msgid "Lesson: DEM from LiDAR Data"
+msgstr "Lekcija: DEM iz LiDAR podataka"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:4
+msgid ""
+"You can improve the look of your maps by using different background images. "
+"You could use the basic map or the aerial image you have been using before, "
+"but a hillshade raster of the terrain will look nicer in some situations."
+msgstr ""
+"Izgled karata možete poboljšati različitim pozadinskim slikama. Možete "
+"koristiti osnovnu kartu ili avionski snimak koji ste ranije koristili, ali "
+"rasterski osenčeni prikaz terena u nekim situacijama izgledaće lepše."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:8
+msgid ""
+"You will use LAStools to extract a DEM from a LiDAR dataset and then create "
+"a hillshade raster to use in your map presentation later."
+msgstr ""
+"Pomoću LAStools-a izdvojićete DEM iz LiDAR skupa podataka, a zatim napraviti"
+" raster senčenog reljefa koji ćete kasnije koristiti u kartografskom "
+"prikazu."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:11
+msgid ""
+"**The goal for this lesson:** Install LAStools and calculate a DEM from "
+"LiDAR data and a hillshade raster."
+msgstr ""
+"**Cilj ove lekcije:** Instalirati LAStools i iz LiDAR podataka izračunati "
+"DEM i raster senčenog reljefa."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:16
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Installing Lastools"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Instaliranje Lastools-a"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:18
+msgid ""
+"Managing LiDAR data within QGIS is possible using the Processing framework "
+"and the algorithms provided by `LAStools <https://rapidlasso.de/how-to-"
+"install-lastools-toolbox-in-qgis/>`_."
+msgstr ""
+"Upravljanje LiDAR podacima u QGIS-u moguće je pomoću radnog okvira za obradu"
+" i algoritama koje obezbeđuje `LAStools <https://rapidlasso.de/how-to-"
+"install-lastools-toolbox-in-qgis/>`_."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:21
+msgid ""
+"You can obtain a digital elevation model (DEM) from a LiDAR point cloud and "
+"then create a hillshade raster that is visually more intuitive for "
+"presentation purposes. First you will have to set up the "
+":guilabel:`Processing` framework settings to properly work with LAStools:"
+msgstr ""
+"Iz LiDAR oblaka tačaka možete dobiti digitalni model visina (DEM), a zatim "
+"napraviti raster senčenog reljefa koji je vizuelno jasniji za potrebe "
+"prikazivanja. Prvo morate podesiti radni okvir :guilabel:`Obrada` da bi "
+"pravilno radio sa LAStools-om:"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:26
+msgid "Close QGIS, if you have already started it."
+msgstr "Zatvorite QGIS ako ste ga već pokrenuli."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:27
+msgid ""
+"An old lidar plugin might be installed by default in your system in the "
+"folder :file:`C:/Program Files/QGIS "
+"Valmiera/apps/qgis/python/plugins/processing/`."
+msgstr ""
+"U vašem sistemu je možda podrazumevano instaliran stari lidar dodatak u "
+"fascikli :file:`C:/Program Files/QGIS "
+"Valmiera/apps/qgis/python/plugins/processing/`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:29
+msgid ""
+"If you have a folder named :file:`lidar`, delete it. This is valid for some "
+"installations of QGIS 2.2 and 2.4."
+msgstr ""
+"Ako imate fasciklu pod nazivom :file:`lidar`, obrišite je. Ovo važi za neke "
+"instalacije QGIS-a 2.2 i 2.4."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:35
+msgid ""
+"Go to the :file:`exercise_data\\\\forestry\\\\lidar\\\\` folder, there you "
+"can find the file :file:`QGIS_2_2_toolbox.zip`. Open it and extract the "
+":file:`lidar` folder to replace the one you just deleted."
+msgstr ""
+"Otvorite fasciklu :file:`exercise_data\\\\forestry\\\\lidar\\\\`, gde se "
+"nalazi datoteka :file:`QGIS_2_2_toolbox.zip`. Otvorite je i raspakujte "
+"fasciklu :file:`lidar` na mesto one koju ste upravo obrisali."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:38
+msgid ""
+"If you are using a different QGIS version, you can see more installation "
+"instructions in `this tutorial <https://rapidlasso.de/how-to-install-"
+"lastools-toolbox-in-qgis/>`_."
+msgstr ""
+"Ako koristite drugu verziju QGIS-a, dodatna uputstva za instalaciju možete "
+"pronaći u `ovom vodiču <https://rapidlasso.de/how-to-install-lastools-"
+"toolbox-in-qgis/>`_."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:41
+msgid ""
+"Now you need to install the LAStools to your computer. Get the newest "
+"*lastools* version `here "
+"<https://lastools.github.io/download/LAStools.zip>`_ and extract the content"
+" of the :file:`lastools.zip` file into a folder in your system, for example,"
+" :file:`C:\\\\lastools\\\\`. The path to the :file:`lastools` folder cannot "
+"have spaces or special characters."
+msgstr ""
+"Sada treba da instalirate LAStools na računar. Preuzmite najnoviju verziju "
+"*lastools* `ovde <https://lastools.github.io/download/LAStools.zip>`_ i "
+"raspakujte sadržaj datoteke :file:`lastools.zip` u fasciklu na svom sistemu,"
+" na primer :file:`C:\\\\lastools\\\\`. Putanja do fascikle :file:`lastools` "
+"ne sme da sadrži razmake ili posebne znakove."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:47
+msgid ""
+"Read the :file:`LICENSE.txt` file inside the :file:`lastools` folder. Some "
+"of the LAStools are open source and other are closed source and require "
+"licensing for most commercial and governmental use.  For education and "
+"evaluation purposes you can use and test LAStools as much as you need to."
+msgstr ""
+"Pročitajte datoteku :file:`LICENSE.txt` u fascikli :file:`lastools`. Neke "
+"LAStools alatke imaju otvoreni kod, dok su druge zatvorenog koda i zahtevaju"
+" licencu za većinu komercijalnih i državnih primena. Za obrazovanje i "
+"procenu možete koristiti i isprobavati LAStools koliko vam je potrebno."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:52
+msgid ""
+"The plugin and the actual algorithms are now installed in your computer and "
+"almost ready to use, you just need to set up the Processing framework to "
+"start using them:"
+msgstr ""
+"Dodatak i sami algoritmi sada su instalirani na vašem računaru i gotovo su "
+"spremni za upotrebu; potrebno je samo da podesite radni okvir za obradu da "
+"biste počeli da ih koristite:"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:55
+msgid "Open a new project in QGIS."
+msgstr "Otvorite novi projekat u QGIS-u."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:56
+msgid "Set the project's CRS to :guilabel:`ETRS89 / ETRS-TM35FIN`."
+msgstr "Postavite CRS projekta na :guilabel:`ETRS89 / ETRS-TM35FIN`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:57
+msgid "Save the project as :file:`forest_lidar.qgs`."
+msgstr "Sačuvajte projekat kao :file:`forest_lidar.qgs`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:59
+msgid "To setup the LAStools in QGIS:"
+msgstr "Da biste podesili LAStools u QGIS-u:"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:61
+msgid "Go to :menuselection:`Processing --> Options and configuration`."
+msgstr "Otvorite :menuselection:`Obrada --> Opcije i podešavanja`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:62
+msgid ""
+"In the :guilabel:`Processing options` dialog, go to :guilabel:`Providers` "
+"and then to :guilabel:`Tools for LiDAR data`."
+msgstr ""
+"U dijalogu :guilabel:`Opcije obrade` otvorite :guilabel:`Dobavljači`, a "
+"zatim :guilabel:`Alatke za LiDAR podatke`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:64
+msgid "Check :guilabel:`Activate`."
+msgstr "Uključite :guilabel:`Aktiviraj`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:65
+msgid ""
+"For :guilabel:`LAStools folder` set :file:`c:\\\\lastools\\\\` (or the "
+"folder you extracted LAStools to)."
+msgstr ""
+"Za :guilabel:`LAStools fasciklu` postavite :file:`c:\\\\lastools\\\\` (ili "
+"fasciklu u koju ste raspakovali LAStools)."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:72
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Calculating a DEM with LAStools"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Izračunavanje DEM-a pomoću "
+"LAStools-a"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:74
+msgid ""
+"You have already used the :menuselection:`Processing` toolbox in "
+":doc:`../vector_analysis/spatial_statistics` to run some SAGA algorithms. "
+"Now you are going to use it to run LAStools programs:"
+msgstr ""
+"Već ste koristili panel sa alatkama :menuselection:`Obrada` u "
+":doc:`../vector_analysis/spatial_statistics` za pokretanje nekih SAGA "
+"algoritama. Sada ćete ga koristiti za pokretanje LAStools programa:"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:77
+msgid "Open :menuselection:`Processing --> Toolbox`."
+msgstr "Otvorite :menuselection:`Obrada --> Panel sa alatkama`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:78
+msgid ""
+"In the dropdown menu at the bottom, select :guilabel:`Advanced interface`."
+msgstr "U padajućem meniju na dnu izaberite :guilabel:`Napredni interfejs`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:79
+msgid "You should see the :guilabel:`Tools for LiDAR data` category."
+msgstr "Trebalo bi da vidite kategoriju :guilabel:`Alatke za LiDAR podatke`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:84
+msgid ""
+"Expand it to see the tools available, and expand also the "
+":guilabel:`LAStools` category (the number of algorithms may vary)."
+msgstr ""
+"Proširite je da vidite dostupne alatke, a proširite i kategoriju "
+":guilabel:`LAStools` (broj algoritama može da se razlikuje)."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:86
+msgid ""
+"Scroll down until you find the :guilabel:`lasview` algorithm, double click "
+"it to open."
+msgstr ""
+"Pomerajte prikaz nadole dok ne pronađete algoritam :guilabel:`lasview`, pa "
+"ga otvorite dvostrukim klikom."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:87
+msgid ""
+"At :guilabel:`Input LAS/LAZ file`, browse to "
+":file:`exercise_data\\\\forestry\\\\lidar\\\\` and select the "
+":file:`rautjarvi_lidar.laz` file."
+msgstr ""
+"Za :guilabel:`Ulaznu LAS/LAZ datoteku` otvorite "
+":file:`exercise_data\\\\forestry\\\\lidar\\\\` i izaberite datoteku "
+":file:`rautjarvi_lidar.laz`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:93
+msgid "Click :guilabel:`Run`."
+msgstr "Kliknite na :guilabel:`Pokreni`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:95
+msgid ""
+"Now you can see the LiDAR data in the :guilabel:`just a little LAS and LAZ "
+"viewer` dialog window:"
+msgstr ""
+"Sada možete videti LiDAR podatke u prozoru dijaloga :guilabel:`mali LAS i "
+"LAZ pregledač`:"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:100
+msgid ""
+"There are many things you can do within this viewer, but for now you can "
+"just click and drag on the viewer to pan the LiDAR point cloud to see what "
+"it looks like."
+msgstr ""
+"U ovom pregledaču možete raditi mnogo toga, ali za sada samo kliknite i "
+"prevlačite da biste pomerali LiDAR oblak tačaka i videli kako izgleda."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:103
+msgid ""
+"If you want to know further details on how the LAStools work, you can read "
+"the :file:`README` text files about each of the tools, in the "
+":file:`C:\\\\lastools\\\\bin\\\\` folder. Tutorials and other materials are "
+"available at the `Rapidlasso webpage <https://rapidlasso.de/>`_."
+msgstr ""
+"Ako želite više detalja o radu LAStools-a, možete pročitati tekstualne "
+"datoteke :file:`README` za svaku alatku u fascikli "
+":file:`C:\\\\lastools\\\\bin\\\\`. Vodiči i drugi materijali dostupni su na "
+"`veb stranici Rapidlasso <https://rapidlasso.de/>`_."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:107
+msgid "Close the viewer when you are ready."
+msgstr "Zatvorite pregledač kada budete spremni."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:109
+msgid ""
+"Creating a DEM with LAStools can be done in two steps, first one to classify"
+" the point cloud into :guilabel:`ground` and :guilabel:`no ground` points "
+"and then calculating a DEM using only the :guilabel:`ground` points."
+msgstr ""
+"Pravljenje DEM-a pomoću LAStools-a može se obaviti u dva koraka: prvo se "
+"oblak tačaka klasifikuje na tačke :guilabel:`terena` i :guilabel:`van "
+"terena`, a zatim se DEM izračunava koristeći samo tačke :guilabel:`terena`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:113
+msgid "Go back to the :guilabel:`Processing Toolbox`."
+msgstr "Vratite se na :guilabel:`Panel sa alatkama za obradu`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:114
+msgid "Note the :guilabel:`Search...` box, write ``lasground``."
+msgstr "Pronađite polje :guilabel:`Pretraži...` i upišite ``lasground``."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:115
+msgid ""
+"Double click to open the :guilabel:`lasground` tool and set it as shown in "
+"this image:"
+msgstr ""
+"Dvaput kliknite da otvorite alatku :guilabel:`lasground` i podesite je kao "
+"što je prikazano na slici:"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:120
+msgid ""
+"The output file is saved to the same folder where the "
+":file:`rautjarvi_lidar.laz` is located and it is named "
+":file:`rautjarvi_lidar_1.las`."
+msgstr ""
+"Izlazna datoteka čuva se u istoj fascikli kao i :file:`rautjarvi_lidar.laz` "
+"i zove se :file:`rautjarvi_lidar_1.las`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:123
+msgid "You can open it with :guilabel:`lasview` if you want to check it."
+msgstr ""
+"Možete je otvoriti pomoću :guilabel:`lasview` ako želite da je proverite."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:128
+msgid ""
+"The brown points are the points classified as ground and the gray ones are "
+"the rest, you can click the letter :kbd:`g` to visualize only the ground "
+"points or the letter :kbd:`u` to see only the unclassified points. Click the"
+" letter :kbd:`a` to see all the points again. Check the "
+":file:`lasview_README.txt` file for more commands. If you are interested, "
+"also this `tutorial <https://rapidlasso.de/tutorial-manual-lidar-editing/>`_"
+" about editing LiDAR points manually will show you different operations "
+"within the viewer."
+msgstr ""
+"Smeđe tačke su klasifikovane kao teren, a sive su ostale tačke. Pritisnite "
+"slovo :kbd:`g` da prikažete samo tačke terena ili slovo :kbd:`u` da vidite "
+"samo neklasifikovane tačke. Pritisnite slovo :kbd:`a` da ponovo vidite sve "
+"tačke. Više naredbi potražite u datoteci :file:`lasview_README.txt`. Ako vas"
+" zanima ručno uređivanje LiDAR tačaka, ovaj `vodič "
+"<https://rapidlasso.de/tutorial-manual-lidar-editing/>`_ prikazuje različite"
+" operacije u pregledaču."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:136
+msgid "Close the viewer again."
+msgstr "Ponovo zatvorite pregledač."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:137
+msgid "In the :guilabel:`Processing Toolbox`, search for ``las2dem``."
+msgstr "U :guilabel:`Panelu sa alatkama za obradu` potražite ``las2dem``."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:138
+msgid "Open the :guilabel:`las2dem` tool and set it as shown in this image:"
+msgstr ""
+"Otvorite alatku :guilabel:`las2dem` i podesite je kao što je prikazano na "
+"slici:"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:143
+msgid ""
+"The result DEM is added to your map with the generic name :guilabel:`Output "
+"raster file`."
+msgstr ""
+"Dobijeni DEM dodaje se na kartu pod opštim nazivom :guilabel:`Izlazna "
+"rasterska datoteka`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:145
+msgid ""
+"The :guilabel:`lasground` and :guilabel:`las2dem` tools require licensing. "
+"You can use the unlicensed tool as indicated in the license file, but you "
+"get the diagonals you can appreciate in the image results."
+msgstr ""
+"Za alatke :guilabel:`lasground` i :guilabel:`las2dem` potrebne su licence. "
+"Nelicenciranu alatku možete koristiti u skladu sa licencnom datotekom, ali "
+"ćete dobiti dijagonalne linije koje se vide na rezultatima na slici."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:150
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Creating a Terrain Hillshade"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Pravljenje senčenog reljefa "
+"terena"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:152
+msgid ""
+"For visualization purposes, a hillshade generated from a DEM gives a better"
+msgstr ""
+"Za potrebe vizuelizacije, senčeni reljef napravljen iz DEM-a omogućava bolji"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:153
+msgid "visualization of the terrain:"
+msgstr "prikaz terena:"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:155
+msgid "Open :menuselection:`Raster --> Terrain analysis --> Hillshade`."
+msgstr ""
+"Otvorite :menuselection:`Raster --> Analiza terena --> Senčeni reljef`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:156
+msgid ""
+"As the :guilabel:`Output layer`, browse to "
+":file:`exercise_data\\\\forestry\\\\lidar\\\\` and name the file "
+":file:`hillshade.tif`."
+msgstr ""
+"Za :guilabel:`Izlazni sloj` otvorite "
+":file:`exercise_data\\\\forestry\\\\lidar\\\\` i nazovite datoteku "
+":file:`hillshade.tif`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:158
+msgid "Leave the rest of parameters with the default settings."
+msgstr "Za ostale parametre ostavite podrazumevana podešavanja."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:163
+msgid "Select :guilabel:`ETRS89 / ETRS-TM35FIN` as the CRS when prompted."
+msgstr "Kada se zatraži, izaberite :guilabel:`ETRS89 / ETRS-TM35FIN` kao CRS."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:165
+msgid ""
+"Despite the diagonal lines remaining in the hillshade raster result, you can"
+" clearly see an accurate relief of the area. You can even see the different "
+"soil drains that have been dug in the forests."
+msgstr ""
+"Iako su dijagonalne linije ostale u dobijenom rasteru senčenog reljefa, "
+"jasno se vidi precizan reljef područja. Mogu se videti čak i različiti "
+"odvodni kanali iskopani u šumama."
+
 #: ../../docs/training_manual/forestry/basic_lidar.rst:174
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/forestry/basic_lidar.rst:176
+msgid ""
+"Using LiDAR data to get a DEM, specially in forested areas, gives good "
+"results with not much effort. You could also use ready LiDAR derived DEMs or"
+" other sources like the `SRTM 9m resolution DEMs "
+"<https://srtm.csi.cgiar.org/srtmdata/>`_. Either way, you can use them to "
+"create a hillshade raster to use in your map presentations."
+msgstr ""
+"Korišćenje LiDAR podataka za dobijanje DEM-a daje dobre rezultate uz malo "
+"truda, naročito u šumovitim područjima. Možete koristiti i gotove DEM-ove "
+"dobijene iz LiDAR-a ili druge izvore, kao što su `SRTM DEM-ovi rezolucije 9 "
+"m <https://srtm.csi.cgiar.org/srtmdata/>`_. U svakom slučaju, pomoću njih "
+"možete napraviti raster senčenog reljefa za kartografske prikaze."
+
 #: ../../docs/training_manual/forestry/basic_lidar.rst:183
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:185
+msgid ""
+"In the next, and final step in this module, lesson you will use the "
+"hillshade raster and the forest inventory results to create a map "
+"presentation of the results."
+msgstr ""
+"U sledećoj lekciji, koja je završni korak ovog modula, upotrebićete raster "
+"senčenog reljefa i rezultate inventure šuma da napravite kartografski prikaz"
+" rezultata."
