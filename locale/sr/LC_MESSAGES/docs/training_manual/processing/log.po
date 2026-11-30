@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,163 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/training_manual/processing/log.rst:2
+msgid "The processing log"
+msgstr "Dnevnik obrade"
+
+#: ../../docs/training_manual/processing/log.rst:4
+msgid "This lesson describes the processing log."
+msgstr "Ova lekcija opisuje dnevnik obrade."
+
+#: ../../docs/training_manual/processing/log.rst:6
+msgid ""
+"All the analysis performed with the processing framework is logged in QGIS "
+"logging system. This allows you to know more about what has been done with "
+"the processing tools, to solve problems when they happen, and also to re--"
+"run previous operations, since the logging system also implements some "
+"interactivity."
+msgstr ""
+"Sve analize okvira obrade beleže se u QGIS sistemu dnevnika. Tako možete "
+"saznati više o obavljenim postupcima, rešavati probleme i ponavljati "
+"prethodne operacije, jer dnevnik omogućava i interakciju."
+
+#: ../../docs/training_manual/processing/log.rst:11
+msgid ""
+"To open the log, click on the balloon at the bottom right, on the QGIS "
+"status bar. Some algorithms might leave here information about their "
+"execution. For instance, those algorithms that call an external application "
+"usually log the console output of that application to this entry. If you "
+"have a look at it, you will see that the output of the SAGA algorithm that "
+"we just run (and that fails to execute because input data was not correct) "
+"is stored here."
+msgstr ""
+"Da otvorite dnevnik, kliknite na oblačić u donjem desnom uglu QGIS statusne "
+"trake. Neki algoritmi ovde ostavljaju informacije o izvršavanju. Na primer, "
+"algoritmi koji pozivaju spoljnu aplikaciju obično ovde beleže njen izlaz "
+"konzole. Ako pogledate, videćete da je ovde sačuvan izlaz SAGA algoritma "
+"koji smo upravo pokrenuli (i koji nije uspeo zbog neispravnih ulaza)."
+
+#: ../../docs/training_manual/processing/log.rst:18
+msgid ""
+"This is helpful to understand what is going on. Advanced users will be able "
+"to analyze that output to find out why the algorithm failed. If you are not "
+"an advanced user, this will be useful for others to help you diagnose the "
+"problem you are having, which might be a problem in the installation of the "
+"external software or an issue with the data you provided."
+msgstr ""
+"To pomaže da razumete šta se dešava. Napredni korisnici mogu analizirati "
+"izlaz i otkriti uzrok neuspeha. Ako niste napredni korisnik, drugi vam "
+"pomoću njega mogu pomoći u dijagnozi problema, bilo da je u instalaciji "
+"spoljnog softvera ili u zadatim podacima."
+
+#: ../../docs/training_manual/processing/log.rst:23
+msgid ""
+"Even if the algorithm could be executed, some algorithms might leave "
+"warnings in case the result might not be right. For instance, when executing"
+" an interpolation algorithm with a very small amount of points, the "
+"algorithm can run and will produce a result, but it is likely that it will "
+"not be correct, since more points should be used. It's a good idea to "
+"regularly check for this type of warnings if you are not sure about some "
+"aspect of a given algorithm."
+msgstr ""
+"Čak i uspešno izvršeni algoritmi mogu ostaviti upozorenja da rezultat možda "
+"nije ispravan. Na primer, interpolacija sa veoma malo tačaka može se "
+"izvršiti i dati rezultat, ali on verovatno neće biti tačan jer je potrebno "
+"više tačaka. Dobro je redovno proveravati takva upozorenja kada niste "
+"sigurni u neki aspekt algoritma."
+
+#: ../../docs/training_manual/processing/log.rst:28
+msgid ""
+"From the :menuselection:`Processing --> History...` menu, you'll find "
+"*algorithms* that are executed, regardless of they are executed from the GUI"
+" or from the console (which will be explained later in this manual). The "
+"execution is stored in this dialog as a console call. That means that every "
+"time you run an algorithm, a console command is added to the log, and you "
+"have the full history of your working session. Here is how that history "
+"looks like:"
+msgstr ""
+"U meniju :menuselection:`Obrada --> Istorija...` nalaze se izvršeni "
+"*algoritmi*, bez obzira na pokretanje iz interfejsa ili konzole (što ćemo "
+"objasniti kasnije). Izvršavanje se čuva u dijalogu kao poziv konzole. Dakle,"
+" svaki put kada izvršite algoritam, naredba konzole dodaje se u dnevnik i "
+"imate potpunu istoriju radne sesije. Ona izgleda ovako:"
+
+#: ../../docs/training_manual/processing/log.rst:37
+msgid ""
+"This can be very useful when starting working with the console, to learn "
+"about the syntax of algorithms. We will use it when we discuss how to run "
+"analysis commands from the console."
+msgstr ""
+"To je korisno pri počinjanju rada u konzoli za učenje sintakse algoritama. "
+"Koristićemo je pri objašnjenju pokretanja analiza iz konzole."
+
+#: ../../docs/training_manual/processing/log.rst:41
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite primer"
+
+#: ../../docs/training_manual/processing/log.rst:43
+msgid ""
+"The history is also interactive, and you can run any previous algorithm just"
+" by double-clicking on its entry. This is an easy way of replicating the "
+"work we already did before."
+msgstr ""
+"Istorija je i interaktivna: prethodni algoritam možete pokrenuti dvostrukim "
+"klikom na njegovu stavku. Tako lako ponavljate raniji rad."
+
+#: ../../docs/training_manual/processing/log.rst:46
+msgid "For instance, try the following:"
+msgstr "Na primer, pokušajte sledeće:"
+
+#: ../../docs/training_manual/processing/log.rst:48
+msgid ""
+"Open the data corresponding to the first chapter of this manual and run the "
+"algorithm explained there."
+msgstr ""
+"Otvorite podatke prvog poglavlja priručnika i pokrenite tamo objašnjeni "
+"algoritam."
+
+#: ../../docs/training_manual/processing/log.rst:50
+msgid ""
+"Now go to the History dialog and locate the last algorithm in the list, "
+"which corresponds to the algorithm you have just run."
+msgstr ""
+"Otvorite dijalog Istorija i pronađite poslednji algoritam na spisku, koji "
+"odgovara upravo pokrenutom."
+
+#: ../../docs/training_manual/processing/log.rst:52
+msgid ""
+"Double-click on it and a new result should be produced, just like when you "
+"run it using the normal dialog and calling it from the toolbox."
+msgstr ""
+"Dvaput kliknite na njega i trebalo bi da dobijete novi rezultat, kao pri "
+"pokretanju u uobičajenom dijalogu iz alatnice."
+
+#: ../../docs/training_manual/processing/log.rst:56
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along"
+msgstr ":abbr:`★★☆ (Srednji nivo)` Pratite primer"
+
+#: ../../docs/training_manual/processing/log.rst:58
+msgid "You can also modify the algorithm."
+msgstr "Algoritam možete i izmeniti."
+
+#: ../../docs/training_manual/processing/log.rst:60
+msgid "Copy the algorithm call"
+msgstr "Kopirajte poziv algoritma"
+
+#: ../../docs/training_manual/processing/log.rst:61
+msgid "Open the :menuselection:`Plugins --> Python console`"
+msgstr "Otvorite :menuselection:`Dodaci --> Python konzola`"
+
+#: ../../docs/training_manual/processing/log.rst:62
+msgid "Paste your copy to run the analysis; change the parameters at will."
+msgstr ""
+"Nalepite kopirani tekst da pokrenete analizu; parametre menjajte po želji."
+
+#: ../../docs/training_manual/processing/log.rst:63
+msgid ""
+"To display the resulting file, you may want to replace ``processing.run`` in"
+" the pasted command with ``processing.runAndLoadResults``."
+msgstr ""
+"Za prikaz rezultujuće datoteke možete zameniti ``processing.run`` u "
+"nalepljenoj naredbi sa ``processing.runAndLoadResults``."
