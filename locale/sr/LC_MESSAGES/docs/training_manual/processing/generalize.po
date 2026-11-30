@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,75 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/training_manual/processing/generalize.rst:2
+msgid "Vector simplification and smoothing"
+msgstr "Pojednostavljivanje i uglačavanje vektora"
+
+#: ../../docs/training_manual/processing/generalize.rst:4
+msgid ""
+"Module contributed by Paolo Cavallini - `Faunalia "
+"<https://www.faunalia.eu/en>`_"
+msgstr ""
+"Autor modula je Paolo Cavallini – `Faunalia <https://www.faunalia.eu/en>`_"
+
+#: ../../docs/training_manual/processing/generalize.rst:6
+msgid "This chapter shows how simplify vectors, and smooth out sharp corners."
+msgstr ""
+"Ovo poglavlje pokazuje kako se vektori pojednostavljuju i kako se uglačavaju"
+" oštri uglovi."
+
+#: ../../docs/training_manual/processing/generalize.rst:8
+msgid ""
+"Sometimes we need a simplified version of a vector, to have a smaller file "
+"size and get rid of unnecessary details. Many tools do this in a very rough "
+"way, and miss the adjacency and sometimes the topological correctness of "
+"polygons. GRASS is the ideal tool for this: being a topological GIS, "
+"adjacency and correctness are preserved even at very high simplification "
+"levels. In our case, we have a vector resulting from a raster, thus showing "
+"a \"saw\" pattern at borders. Applying a simplification results in straight "
+"lines:"
+msgstr ""
+"Ponekad nam je potrebna pojednostavljena verzija vektora kako bismo smanjili"
+" veličinu datoteke i uklonili nepotrebne detalje. Mnoge alatke to rade veoma"
+" grubo, pri čemu se gubi susednost, a ponekad i topološka ispravnost "
+"poligona. GRASS je idealna alatka za ovaj zadatak: kao topološki GIS, čuva "
+"susednost i ispravnost čak i pri veoma visokom stepenu pojednostavljivanja. "
+"U našem slučaju vektor je dobijen iz rastera, pa su njegove granice "
+"testeraste. Primenom pojednostavljivanja dobijaju se prave linije:"
+
+#: ../../docs/training_manual/processing/generalize.rst:16
+msgid ""
+":menuselection:`GRASS --> v.generalize` [Maximal tolerance value: 30 m]"
+msgstr ""
+":menuselection:`GRASS --> v.generalize` [Maksimalna vrednost tolerancije: 30"
+" m]"
+
+#: ../../docs/training_manual/processing/generalize.rst:18
+msgid ""
+"We can also do the reverse, and make a layer more complex, smoothing out "
+"sharp corners:"
+msgstr ""
+"Možemo uraditi i suprotno: povećati složenost sloja uglačavanjem oštrih "
+"uglova:"
+
+#: ../../docs/training_manual/processing/generalize.rst:20
+msgid ":menuselection:`GRASS --> v.generalize` [method: chaiken]"
+msgstr ":menuselection:`GRASS --> v.generalize` [metoda: chaiken]"
+
+#: ../../docs/training_manual/processing/generalize.rst:22
+msgid ""
+"Try to apply this second command both to original vector and to the one from"
+" the first analysis, and see the difference. Note that adjacency is not "
+"lost."
+msgstr ""
+"Pokušajte da drugu komandu primenite i na izvorni vektor i na rezultat prve "
+"analize i uočite razliku. Obratite pažnju na to da se susednost ne gubi."
+
+#: ../../docs/training_manual/processing/generalize.rst:25
+msgid ""
+"This second option can be applied e.g. to contour lines resulting from a "
+"coarse raster, to GPS tracks with sparse vertices, etc."
+msgstr ""
+"Druga opcija može se primeniti, na primer, na izohipse dobijene iz rastera "
+"grube rezolucije, GPS tragove sa retkim temenima i slično."
