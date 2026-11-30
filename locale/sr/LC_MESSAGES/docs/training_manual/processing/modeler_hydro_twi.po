@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,129 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:2
+msgid "A model within a model"
+msgstr "Model unutar modela"
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:4
+msgid ""
+"Beware, this chapter is not well tested, please report any issue; images are"
+" missing"
+msgstr ""
+"Pažnja, ovo poglavlje nije dovoljno testirano; prijavite sve probleme. Slike"
+" nedostaju."
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:6
+msgid "In this lesson we will see how to use a model within a bigger model."
+msgstr "U ovoj lekciji videćemo kako se model koristi unutar većeg modela."
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:8
+msgid ""
+"We have already created a few models, and in this lesson we are going to see"
+" how we can combine them on a single bigger one. A model behaves like any "
+"other algorithm, which means that you can add a model that you have already "
+"created as part of another one that you create after that."
+msgstr ""
+"Već smo napravili nekoliko modela, a sada ćemo videti kako ih kombinujemo u "
+"jedan veći. Model se ponaša kao bilo koji drugi algoritam, pa već "
+"napravljeni model možete dodati kao deo novog."
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:10
+msgid ""
+"In this case, we are going to expand our hydrological model, by adding the "
+"mean TWI value in each of the basins that it generates as result. To do "
+"that, we need to calculate the TWI, and to compute the statistics. Since we "
+"have already created a model to calculate TWI from a DEM, it is a good idea "
+"to reuse that model instead of adding the algorithms it contains "
+"individually."
+msgstr ""
+"Ovde ćemo proširiti hidrološki model dodavanjem srednje TWI vrednosti svakom"
+" slivu koji daje kao rezultat. Za to treba izračunati TWI i statistiku. "
+"Pošto već imamo model za računanje TWI-ja iz DEM-a, dobro je ponovo ga "
+"upotrebiti umesto pojedinačnog dodavanja njegovih algoritama."
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:12
+msgid ""
+"Let's start with the model we used as starting point for the last lesson."
+msgstr "Počnimo od modela koji je bio polazna tačka prethodne lekcije."
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:14
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:22
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:28
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:32
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:36
+msgid "todo: Add image"
+msgstr "Zadatak: Dodati sliku"
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:16
+msgid ""
+"First, we will add the TWI model. For it to be available, it should have "
+"been saved on the models folder, since otherwise it will not be shown in the"
+" toolbox or the algorithms list in the modeler. Make sure you have it "
+"available."
+msgstr ""
+"Najpre ćemo dodati TWI model. Da bi bio dostupan, mora biti sačuvan u "
+"fascikli modela; inače se neće prikazati u panelu sa alatkama ili listi "
+"algoritama modelara. Proverite da li je dostupan."
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:18
+msgid ""
+"Add it to the current model and use the input DEM as its input. The output "
+"is a temporary one, since we just want the TWI layer to compute the "
+"statistics. The only output of this model we are creating will still be the "
+"vector layer with the watersheds."
+msgstr ""
+"Dodajte ga u trenutni model i koristite ulazni DEM kao njegov ulaz. Izlaz je"
+" privremen jer nam TWI sloj treba samo za statistiku. Jedini izlaz modela "
+"koji pravimo i dalje će biti vektorski sloj slivova."
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:20
+msgid "Here is the corresponding parameters dialog:"
+msgstr "Evo odgovarajućeg dijaloga parametara:"
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:24
+msgid ""
+"Now we have a TWI layer that we can use along with the watersheds vector "
+"layer, to generate a new one which contains the values of the TWI "
+"corresponding to each watershed."
+msgstr ""
+"Sada imamo TWI sloj koji zajedno sa vektorskim slojem slivova možemo "
+"koristiti za pravljenje novog sloja sa TWI vrednostima za svaki sliv."
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:26
+msgid ""
+"This calculation is done using the :guilabel:`Grid statistics in polygons` "
+"algorithm. Use the layers mentioned above as input, to create the final "
+"result."
+msgstr ""
+"Ovo izračunavanje obavlja algoritam :guilabel:`Statistika rastera u "
+"poligonima`. Koristite pomenute slojeve kao ulaze da napravite konačni "
+"rezultat."
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:30
+msgid ""
+"The output of the :guilabel:`Vectorize grid classes` algorithm was "
+"originally our final output, but now we just want it as an intermediate "
+"result. To change that, we have to edit the algorithm. Just double--click on"
+" it to see its parameters dialog, and delete the name of the output. That "
+"will make it a temporary output, as it is by default."
+msgstr ""
+"Izlaz algoritma :guilabel:`Vektorizuj klase rastera` prvobitno je bio "
+"konačni izlaz, ali nam sada treba samo kao međurezultat. Da to promenimo, "
+"uredimo algoritam. Dvaput kliknite da otvorite dijalog parametara i obrišite"
+" naziv izlaza. Time postaje privremeni izlaz, što je podrazumevano."
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:34
+msgid "This is how the final model should look like:"
+msgstr "Ovako bi trebalo da izgleda konačni model:"
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:38
+msgid ""
+"As you see, using a model in another model is nothing special, and you can "
+"add it just like you add another algorithm, as long as the model is saved in"
+" the models folder and is available in the toolbox."
+msgstr ""
+"Kao što vidite, korišćenje modela u drugom modelu nije ništa posebno: "
+"dodajete ga kao svaki drugi algoritam, ako je sačuvan u fascikli modela i "
+"dostupan u panelu sa alatkama."
