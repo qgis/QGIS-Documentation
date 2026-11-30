@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,222 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/training_manual/processing/crs.rst:2
+msgid "CRSs. Reprojecting"
+msgstr "CRS-ovi. Reprojekcija"
+
+#: ../../docs/training_manual/processing/crs.rst:5
+msgid ""
+"In this lesson we will discuss how Processing uses CRSs. We will also see a "
+"very useful algorithm: reprojecting."
+msgstr ""
+"U ovoj lekciji razmatramo kako obrada koristi CRS-ove. Upoznaćemo i veoma "
+"koristan algoritam: reprojekciju."
+
+#: ../../docs/training_manual/processing/crs.rst:9
+msgid ""
+"CRS's are a great source of confusion for QGIS Processing users, so here are"
+" some general rules about how they are handled by geoalgorithms when "
+"creating a new layer."
+msgstr ""
+"CRS-ovi često zbunjuju korisnike QGIS obrade, pa navodimo opšta pravila "
+"njihovog korišćenja u geoalgoritmima pri pravljenju novog sloja."
+
+#: ../../docs/training_manual/processing/crs.rst:12
+msgid ""
+"If there are input layers, it will use the CRS of the first layer. This is "
+"assumed to be the CRS of all input layers, since they should have the same "
+"one. If you use layers with unmatching CRS's, QGIS will warn you about it. "
+"Notice that the CRS of input layers is shown along with its name in the "
+"parameters dialog."
+msgstr ""
+"Ako postoje ulazni slojevi, koristi se CRS prvog sloja. Pretpostavlja se da "
+"je to CRS svih ulaza, jer treba da imaju isti sistem. Ako koristite slojeve "
+"sa različitim CRS-ovima, QGIS će vas upozoriti. CRS ulaznog sloja prikazan "
+"je uz njegov naziv u dijalogu parametara."
+
+#: ../../docs/training_manual/processing/crs.rst:19
+msgid ""
+"If there are no input layer, it will use the project CRS, unless the "
+"algorithm contains a specific CRS field (as it happened in the last lesson "
+"with the graticule algorithm)"
+msgstr ""
+"Ako nema ulaznih slojeva, koristi se CRS projekta, osim ako algoritam ima "
+"posebno CRS polje (kao u prethodnoj lekciji sa algoritmom koordinatne mreže)"
+
+#: ../../docs/training_manual/processing/crs.rst:23
+msgid ""
+"Open the project corresponding to this lesson and you will see two layers "
+"named ``23030`` and ``4326``. They both contain the same points, but in "
+"different CRSs (``EPSG:23030`` and ``EPSG:4326``). They appear in the same "
+"place because QGIS is reprojecting on the fly to the project CRS "
+"(``EPSG:4326``), but they are not actually the same layer."
+msgstr ""
+"Otvorite projekat ove lekcije i videćete slojeve ``23030`` i ``4326``. Oba "
+"sadrže iste tačke, ali u različitim CRS-ovima (``EPSG:23030`` i "
+"``EPSG:4326``). Prikazani su na istom mestu jer ih QGIS u hodu reprojektuje "
+"u CRS projekta (``EPSG:4326``), ali zapravo nisu isti sloj."
+
+#: ../../docs/training_manual/processing/crs.rst:29
+msgid "Open the :guilabel:`Add geometry attributes` algorithm."
+msgstr "Otvorite algoritam :guilabel:`Dodaj atribute geometrije`."
+
+#: ../../docs/training_manual/processing/crs.rst:33
+msgid ""
+"This algorithm add new columns to the attributes table of a vector layer. "
+"The content of the columns depend on the type of geometry of the layer. In "
+"the case of points, it adds new columns with the X and Y coordinates of each"
+" point."
+msgstr ""
+"Ovaj algoritam dodaje kolone u atributnu tabelu vektorskog sloja. Njihov "
+"sadržaj zavisi od tipa geometrije sloja. Za tačke dodaje kolone sa X i Y "
+"koordinatama svake tačke."
+
+#: ../../docs/training_manual/processing/crs.rst:38
+msgid ""
+"In the list of available layers that you will find in the input layer field,"
+" you will see each one with its corresponding CRS. That means that, although"
+" they appear in the same place in your canvas, they will be treated "
+"differently. Select the 4326 layer."
+msgstr ""
+"Na spisku dostupnih slojeva u polju ulaznog sloja svaki sloj ima naveden "
+"odgovarajući CRS. To znači da će biti obrađeni različito, iako se na platnu "
+"prikazuju na istom mestu. Izaberite sloj 4326."
+
+#: ../../docs/training_manual/processing/crs.rst:43
+msgid ""
+"The other parameter of the algorithm allows to set how the algorithm uses "
+"coordinates to calculate the new value that it will add to the resulting "
+"layers. Most algorithms do not have an option like that, and just use the "
+"coordinates directly. Select the :guilabel:`Layer CRS` option to just use "
+"coordinates as they are. This is how almost all geoalgorithms work."
+msgstr ""
+"Drugi parametar određuje kako algoritam koristi koordinate za izračunavanje "
+"novih vrednosti koje dodaje izlaznom sloju. Većina algoritama nema takvu "
+"opciju i neposredno koristi koordinate. Izaberite opciju :guilabel:`CRS "
+"sloja` da koristite neizmenjene koordinate. Tako radi gotovo svaki "
+"geoalgoritam."
+
+#: ../../docs/training_manual/processing/crs.rst:49
+msgid ""
+"You should get a new layer with exactly the same points as the other two "
+"layers. If you right click on the name of the layer and open its properties,"
+" you will see that it shares the same CRS of the input layer, that is, "
+"EPSG:4326. When the layer is loaded into QGIS, you will not be asked to "
+"enter the CRS of the layer, since QGIS already knows about it."
+msgstr ""
+"Dobićete novi sloj sa potpuno istim tačkama kao u druga dva sloja. Desnim "
+"klikom na naziv i otvaranjem svojstava videćete da ima isti CRS kao ulazni "
+"sloj, odnosno EPSG:4326. Pri učitavanju u QGIS ne traži se unos CRS-a, jer "
+"ga QGIS već poznaje."
+
+#: ../../docs/training_manual/processing/crs.rst:55
+msgid ""
+"If you open the attributes table of the new layer you will see that it "
+"contains two new fields with the X and Y coordinates of each point."
+msgstr ""
+"Ako otvorite atributnu tabelu novog sloja, videćete dva nova polja sa X i Y "
+"koordinatama svake tačke."
+
+#: ../../docs/training_manual/processing/crs.rst:60
+msgid ""
+"Those coordinate values are given in the layer CRS, since we chose that "
+"option. However, even if you choose another option, the output CRS of the "
+"layer would have been the same, since the input CRS is used to set the CRS "
+"of the output layer. Choosing another option will cause the values to be "
+"different, but not the resulting point to change or the CRS of the output "
+"layer to be different to the CRS of the input one."
+msgstr ""
+"Koordinate su date u CRS-u sloja jer smo izabrali tu opciju. Ipak, čak i da "
+"ste izabrali drugu opciju, izlazni CRS bio bi isti, jer se CRS ulaza koristi"
+" za postavljanje CRS-a izlaznog sloja. Druga opcija menja vrednosti, ali ne "
+"i položaj rezultujuće tačke niti čini CRS izlaza različitim od ulaza."
+
+#: ../../docs/training_manual/processing/crs.rst:68
+msgid ""
+"Now do the same calculation using the other layer. You should find the "
+"resulting layer rendered exactly in the same place as the other ones, and it"
+" will have the EPSG:23030 CRS, since that was the one of the input layer."
+msgstr ""
+"Sada ponovite proračun sa drugim slojem. Rezultujući sloj prikazivaće se "
+"tačno na istom mestu kao ostali i imaće CRS EPSG:23030, jer ga ima ulazni "
+"sloj."
+
+#: ../../docs/training_manual/processing/crs.rst:72
+msgid ""
+"If you go to its attribute table, you will see values that are different to "
+"the ones in the first layer that we created."
+msgstr ""
+"U njegovoj atributnoj tabeli videćete vrednosti različite od onih u prvom "
+"napravljenom sloju."
+
+#: ../../docs/training_manual/processing/crs.rst:77
+msgid ""
+"This is because the original data is different (it uses a different CRS), "
+"and those coordinates are taken from it."
+msgstr ""
+"To je zato što su izvorni podaci drugačiji (koriste drugi CRS), a koordinate"
+" se preuzimaju iz njih."
+
+#: ../../docs/training_manual/processing/crs.rst:80
+msgid ""
+"What should you learn from this? The main idea behind these examples is that"
+" geoalgorithms use the layer as it is in its original data source, and "
+"completely ignore the reprojections that QGIS might be doing before "
+"rendering. In other words, do not trust what you see in the canvas, but "
+"always have in mind that the original data will be used. That is not so "
+"important in this case, since we are just using one single layer at a time, "
+"but in an algorithm that needs several of them (such as a clip algorithm), "
+"layers that appear to match or overlay might be very far one from each "
+"other, since they might have different CRSs."
+msgstr ""
+"Šta treba naučiti iz ovoga? Glavna poruka je da geoalgoritmi koriste sloj "
+"onakav kakav je u izvornom izvoru podataka i potpuno zanemaruju reprojekcije"
+" koje QGIS možda obavlja pre prikaza. Drugim rečima, ne oslanjajte se samo "
+"na platno, već imajte na umu da se koriste izvorni podaci. To ovde nije "
+"presudno jer obrađujemo jedan sloj odjednom, ali u algoritmu koji zahteva "
+"više slojeva (poput odsecanja), slojevi koji se prividno podudaraju mogu "
+"zapravo biti veoma udaljeni jer imaju različite CRS-ove."
+
+#: ../../docs/training_manual/processing/crs.rst:89
+msgid ""
+"Algorithms performs no reprojection (except in the reprojection algorithm "
+"that we will see next), so it is up to you to make sure that layers have "
+"matching CRS's."
+msgstr ""
+"Algoritmi ne obavljaju reprojekciju (osim algoritma za reprojekciju koji "
+"sledi), pa morate obezbediti podudaranje CRS-ova slojeva."
+
+#: ../../docs/training_manual/processing/crs.rst:93
+msgid ""
+"An interesting module that deals with CRS's is the reprojection one. It "
+"represents a particular case, since it has an input layer (the one to "
+"reproject), but it will not use its CRS for the output one."
+msgstr ""
+"Zanimljiv modul za rad sa CRS-ovima jeste reprojekcija. To je poseban "
+"slučaj: ima ulazni sloj (za reprojekciju), ali njegov CRS ne koristi za "
+"izlaz."
+
+#: ../../docs/training_manual/processing/crs.rst:97
+msgid "Open the :guilabel:`Reproject layer` algorithm."
+msgstr "Otvorite algoritam :guilabel:`Reprojektuj sloj`."
+
+#: ../../docs/training_manual/processing/crs.rst:101
+msgid ""
+"Select any of the layers as input, and select EPSG:23029 as the destination "
+"CRS. Run the algorithm and you will get a new layer, identical to the input "
+"one, but with a different CRS. It will appear on the same region of the "
+"canvas, like the other ones, since QGIS will reproject it on the fly, but "
+"its original coordinates are different. You can see that by running the "
+":guilabel:`Add geometry attributes` algorithm using this new layer as input,"
+" and verifying that the added coordinates are different to the ones in the "
+"attribute tables of both of the two layers that we had computed before."
+msgstr ""
+"Izaberite bilo koji sloj kao ulaz i EPSG:23029 kao ciljni CRS. Pokrenite "
+"algoritam i dobićete novi sloj jednak ulaznom, ali sa drugim CRS-om. "
+"Prikazaće se u istom području platna kao ostali jer ga QGIS reprojektuje u "
+"hodu, ali su mu izvorne koordinate drugačije. Proverite to algoritmom "
+":guilabel:`Dodaj atribute geometrije`, koristeći novi sloj kao ulaz, i "
+"videćete da se dodate koordinate razlikuju od atributnih tabela oba "
+"prethodno obrađena sloja."
