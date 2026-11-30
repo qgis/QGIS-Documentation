@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-22 20:55+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,245 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/training_manual/processing/second_alg.rst:2
+msgid "More algorithms and data types"
+msgstr "Više algoritama i tipova podataka"
+
+#: ../../docs/training_manual/processing/second_alg.rst:5
+msgid ""
+"In this lesson we will run three more algorithms, learn how to use other "
+"input types, and configure outputs to be saved to a given folder "
+"automatically."
+msgstr ""
+"U ovoj lekciji pokrećemo još tri algoritma, učimo druge tipove ulaza i "
+"podešavamo automatsko čuvanje izlaza u zadatu fasciklu."
+
+#: ../../docs/training_manual/processing/second_alg.rst:7
+msgid ""
+"For this lessons we will need a table and a polygons layer. We are going to "
+"create a points layer based on coordinates in the table, and then count the "
+"number of points in each polygon. If you open the QGIS project corresponding"
+" to this lesson, you will find a table with X and Y coordinates, but you "
+"will find no polygons layer. Don't worry, we will create it using a "
+"processing geoalgorithm."
+msgstr ""
+"Potrebni su nam tabela i poligonski sloj. Napravićemo tačkasti sloj iz "
+"koordinata u tabeli, pa prebrojati tačke u svakom poligonu. Ako otvorite "
+"QGIS projekat lekcije, naći ćete tabelu sa X i Y koordinatama, ali ne i "
+"poligonski sloj. Njega ćemo napraviti geoalgoritmom obrade."
+
+#: ../../docs/training_manual/processing/second_alg.rst:9
+msgid ""
+"The first thing we are going to do is to create a points layer from the "
+"coordinates in the table, using the :guilabel:`Create points layer from "
+"table` algorithm. You now know how to use the search box, so it should not "
+"be hard for you to find it. Double-click on it to run it and get to its "
+"following dialog."
+msgstr ""
+"Najpre pravimo tačkasti sloj iz koordinata tabele algoritmom "
+":guilabel:`Napravi tačkasti sloj iz tabele`. Već znate da koristite polje za"
+" pretragu, pa ćete ga lako pronaći. Dvaput kliknite na njega da otvorite "
+"sledeći dijalog."
+
+#: ../../docs/training_manual/processing/second_alg.rst:11
+msgid ""
+"This algorithm, like the one from the previous lesson, just generates a "
+"single output, and it has three inputs:"
+msgstr ""
+"Ovaj algoritam, kao i onaj iz prethodne lekcije, generiše jedan izlaz i ima "
+"tri ulaza:"
+
+#: ../../docs/training_manual/processing/second_alg.rst:13
+msgid ""
+"*Table*: the table with the coordinates. You should select here the table "
+"from the lesson data."
+msgstr ""
+"*Tabela*: tabela sa koordinatama. Izaberite tabelu iz podataka lekcije."
+
+#: ../../docs/training_manual/processing/second_alg.rst:14
+msgid ""
+"*X and Y fields*: these two parameters are linked to the first one. The "
+"corresponding selector will show the name of those fields that are available"
+" in the selected table. Select the ``XCOORD`` field for the *X* parameter, "
+"and the ``YCOORD`` field for the *Y* parameter."
+msgstr ""
+"*X i Y polja*: ova dva parametra povezana su sa prvim. Birači prikazuju "
+"nazive polja dostupnih u izabranoj tabeli. Izaberite ``XCOORD`` za parametar"
+" *X* i ``YCOORD`` za *Y*."
+
+#: ../../docs/training_manual/processing/second_alg.rst:15
+msgid ""
+"*CRS*: Since this algorithm takes no input layers, it cannot assign a CRS to"
+" the output layer based on them. Instead, it asks you to manually select the"
+" CRS that the coordinates in the table use. Click on the button on the left"
+"--hand side to open the QGIS CRS selector, and select EPSG:4326 as the "
+"output CRS. We are using this CRS because the coordinates in the table are "
+"in that CRS."
+msgstr ""
+"*CRS*: pošto algoritam nema ulazne slojeve, ne može na osnovu njih dodeliti "
+"CRS izlazu. Zato morate ručno izabrati CRS koordinata tabele. Kliknite na "
+"dugme sa leve strane da otvorite QGIS birač CRS-a i izaberite EPSG:4326. "
+"Koristimo ga jer su koordinate tabele u tom sistemu."
+
+#: ../../docs/training_manual/processing/second_alg.rst:17
+msgid "Your dialog should look like this."
+msgstr "Dijalog treba da izgleda ovako."
+
+#: ../../docs/training_manual/processing/second_alg.rst:21
+msgid ""
+"Now press the :guilabel:`Run` button to get the following layer (you may "
+"need to zoom full to reenter the map around the newly created points):"
+msgstr ""
+"Pritisnite dugme :guilabel:`Pokreni` da dobijete sledeći sloj (možda treba "
+"uvećati na puni obuhvat da ponovo centrirate prikaz oko novih tačaka):"
+
+#: ../../docs/training_manual/processing/second_alg.rst:25
+msgid ""
+"The next thing we need is the polygon layer. We are going to create a "
+"regular grid of polygons using the :guilabel:`Create grid` algorithm, which "
+"has the following parameters dialog."
+msgstr ""
+"Zatim nam treba poligonski sloj. Napravićemo pravilnu mrežu poligona "
+"algoritmom :guilabel:`Napravi mrežu`, sa sledećim dijalogom parametara."
+
+#: ../../docs/training_manual/processing/second_alg.rst:29
+msgid ""
+"The options are simpler in recent versions of QGIS; you just need to enter "
+"min and max for X and Y (suggested values: "
+"-5.696226,-5.695122,40.24742,40.248171)"
+msgstr ""
+"U novijim verzijama QGIS-a opcije su jednostavnije; samo unesite najmanju i "
+"najveću X i Y vrednost (predložene vrednosti: "
+"-5.696226,-5.695122,40.24742,40.248171)"
+
+#: ../../docs/training_manual/processing/second_alg.rst:31
+msgid ""
+"The inputs required to create the grid are all numbers. When you have to "
+"enter a numerical value, you have two options: typing it directly on the "
+"corresponding box or clicking the button on the right--hand side to get to a"
+" dialog like the one shown next."
+msgstr ""
+"Svi ulazi za pravljenje mreže su brojevi. Numeričku vrednost možete uneti "
+"neposredno u polje ili klikom na dugme desno otvoriti dijalog poput "
+"sledećeg."
+
+#: ../../docs/training_manual/processing/second_alg.rst:35
+msgid ""
+"The dialog contains a simple calculator, so you can type expressions such as"
+" ``11 * 34.7 + 4.6``, and the result will be computed and put in the "
+"corresponding text box in the parameters dialog. Also, it contains constants"
+" that you can use, and values from other layers available."
+msgstr ""
+"Dijalog sadrži jednostavan kalkulator, pa možete uneti izraz poput ``11 * "
+"34.7 + 4.6``, čiji se rezultat izračunava i upisuje u odgovarajuće polje "
+"dijaloga parametara. Sadrži i konstante i vrednosti drugih dostupnih slojeva"
+" koje možete koristiti."
+
+#: ../../docs/training_manual/processing/second_alg.rst:37
+msgid ""
+"In this case, we want to create a grid that covers the extent of the input "
+"points layer, so we should use its coordinates to calculate the center "
+"coordinate of the grid and its width and height, since those are the "
+"parameters that the algorithm takes to create the grid. With a little bit of"
+" math, try to do that yourself using the calculator dialog and the constants"
+" from the input points layer."
+msgstr ""
+"Želimo mrežu koja pokriva obuhvat ulaznog tačkastog sloja, pa iz njegovih "
+"koordinata treba izračunati koordinate centra, širinu i visinu mreže, jer "
+"algoritam koristi te parametre. Uz malo matematike pokušajte sami pomoću "
+"kalkulatora i konstanti ulaznog sloja."
+
+#: ../../docs/training_manual/processing/second_alg.rst:39
+msgid ""
+"Select :guilabel:`Rectangles (polygons)` in the :guilabel:`Grid type` field."
+msgstr ""
+"Izaberite :guilabel:`Pravougaonici (poligoni)` u polju :guilabel:`Tip "
+"mreže`."
+
+#: ../../docs/training_manual/processing/second_alg.rst:41
+msgid ""
+"As in the case of the last algorithm, we have to enter the CRS here as well."
+" Select EPSG:4326 as the target CRS, as we did before."
+msgstr ""
+"Kao i kod prethodnog algoritma, i ovde moramo uneti CRS. Izaberite EPSG:4326"
+" kao ciljni sistem."
+
+#: ../../docs/training_manual/processing/second_alg.rst:43
+msgid "In the end, you should have a parameters dialog like this:"
+msgstr "Na kraju treba da imate dijalog parametara poput ovog:"
+
+#: ../../docs/training_manual/processing/second_alg.rst:47
+msgid ""
+"(Better add one spacing on the width and height: :guilabel:`Horizontal "
+"spacing`: ``0.0001``, :guilabel:`Vertical spacing`: ``0.0001``, "
+":guilabel:`Width`: ``0.001004``, :guilabel:`Height`: ``0.000651``, "
+":guilabel:`Center X`: ``-5.695674``, :guilabel:`Center Y`: ``40.2477955``) "
+"The case of X center is a bit tricky, see: -5.696126+(( -5.695222+ "
+"5.696126)/2)"
+msgstr ""
+"(Bolje dodajte jedan razmak širini i visini: :guilabel:`Vodoravni razmak`: "
+"``0.0001``, :guilabel:`Uspravni razmak`: ``0.0001``, :guilabel:`Širina`: "
+"``0.001004``, :guilabel:`Visina`: ``0.000651``, :guilabel:`Centar X`: "
+"``-5.695674``, :guilabel:`Centar Y`: ``40.2477955``) Centar X je malo "
+"nezgodan, pogledajte: -5.696126+(( -5.695222+ 5.696126)/2)"
+
+#: ../../docs/training_manual/processing/second_alg.rst:50
+msgid "Press :guilabel:`Run` and you will get the graticule layer."
+msgstr "Pritisnite :guilabel:`Pokreni` i dobićete sloj koordinatne mreže."
+
+#: ../../docs/training_manual/processing/second_alg.rst:54
+msgid ""
+"The last step is to count the points in each one of the rectangles of that "
+"graticule. We will use the :guilabel:`Count points in polygons` algorithm."
+msgstr ""
+"Poslednji korak je brojanje tačaka u svakom pravougaoniku mreže. Koristimo "
+"algoritam :guilabel:`Prebroj tačke u poligonima`."
+
+#: ../../docs/training_manual/processing/second_alg.rst:58
+msgid "Now we have the result we were looking for."
+msgstr "Sada imamo željeni rezultat."
+
+#: ../../docs/training_manual/processing/second_alg.rst:60
+msgid ""
+"Before finishing this lesson, here is a quick tip to make your life easier "
+"in case you want to persistently save your data. If you want all your output"
+" files to be saved in a given folder, you do not have to type the folder "
+"name each time. Instead, go to the processing menu and select the *Options "
+"and configuration* item. It will open the configuration dialog."
+msgstr ""
+"Pre kraja lekcije, evo kratkog saveta za trajno čuvanje podataka. Ako želite"
+" sve izlazne datoteke u određenoj fascikli, ne morate svaki put unositi njen"
+" naziv. U meniju obrade izaberite stavku *Opcije i podešavanja*. Otvoriće se"
+" dijalog podešavanja."
+
+#: ../../docs/training_manual/processing/second_alg.rst:64
+msgid ""
+"In the :guilabel:`Output folder` entry that you will find in the "
+":guilabel:`General` group, type the path to your destination folder."
+msgstr ""
+"U stavci :guilabel:`Izlazna fascikla` grupe :guilabel:`Opšte` unesite "
+"putanju odredišne fascikle."
+
+#: ../../docs/training_manual/processing/second_alg.rst:68
+msgid ""
+"Now when you run an algorithm, just use the filename instead of the full "
+"path. For instance, with the configuration shown above, if you enter "
+":file:`graticule.shp` as the output path for the algorithm that we have just"
+" used, the result will be saved in "
+":file:`D:\\processing_output\\graticule.shp`. You can still enter a full "
+"path in case you want a result to be saved in a different folder."
+msgstr ""
+"Sada pri izvršavanju algoritma koristite samo naziv datoteke umesto pune "
+"putanje. Na primer, sa prethodnim podešavanjem, ako unesete "
+":file:`graticule.shp` kao izlaznu putanju algoritma koji smo koristili, "
+"rezultat se čuva u :file:`D:\\processing_output\\graticule.shp`. I dalje "
+"možete uneti punu putanju ako želite drugu fasciklu."
+
+#: ../../docs/training_manual/processing/second_alg.rst:71
+msgid ""
+"Try yourself the :guilabel:`Create grid` algorithm with different grid "
+"sizes, and also with different types of grids."
+msgstr ""
+"Samostalno isprobajte algoritam :guilabel:`Napravi mrežu` sa različitim "
+"veličinama i tipovima mreže."
