@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,30 +35,372 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/rasters/changing_symbology.rst:2
+msgid "Lesson: Changing Raster Symbology"
+msgstr "Lekcija: Promena rasterske simbologije"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:4
+msgid ""
+"Not all raster data are aerial photos. There are many other forms of raster "
+"data, and in many of those cases, it is essential to symbolize the them so "
+"that they becomes properly visible and useful."
+msgstr ""
+"Nisu svi rasterski podaci aerosnimci. Postoje mnogi drugi oblici rasterskih "
+"podataka, a u mnogim slučajevima neophodno je pravilno podesiti simbologiju "
+"kako bi bili vidljivi i korisni."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:9
+msgid ""
+"**The goal for this lesson:** To change the symbology for a raster layer."
+msgstr "**Cilj ove lekcije:** Promeniti simbologiju rasterskog sloja."
+
 #: ../../docs/training_manual/rasters/changing_symbology.rst:13
 msgid ":abbr:`★☆☆ (Basic level)` Try Yourself:"
 msgstr ":abbr:`★☆☆ (Osnovni nivo)` Probajte sami:"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:15
+msgid ""
+"Use the :guilabel:`Browser` Panel to load :file:`srtm_41_19.tif`, found "
+"under :file:`exercise_data/raster/SRTM/`"
+msgstr ""
+"Pomoću panela :guilabel:`Pregledač` učitajte :file:`srtm_41_19.tif` iz "
+":file:`exercise_data/raster/SRTM/`"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:17
+msgid ""
+"Zoom to the extent of this layer by right-clicking on it in the "
+":guilabel:`Layers panel` and selecting :guilabel:`Zoom to Layer`."
+msgstr ""
+"Zumirajte na prostorni obuhvat sloja desnim klikom na njega u "
+":guilabel:`Panelu Slojevi` i izborom :guilabel:`Zumiraj na sloj`."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:20
+msgid ""
+"This dataset is a *Digital Elevation Model (DEM)*. It is a map of the "
+"elevation (altitude) of the terrain, allowing us to see where the mountains "
+"and valleys are, for example."
+msgstr ""
+"Ovaj skup je *digitalni model visina (DEM)*. Predstavlja kartu nadmorskih "
+"visina terena koja, na primer, pokazuje položaje planina i dolina."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:24
+msgid ""
+"While each pixel of the dataset of the previous section contained color "
+"information, in a *DEM*, each pixel contains elevation values."
+msgstr ""
+"Dok je svaki piksel prethodnog skupa sadržao informacije o boji, u *DEM-u* "
+"svaki piksel sadrži vrednosti visine."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:27
+msgid ""
+"Once the DEM is loaded, you will notice that it is a grayscale "
+"representation:"
+msgstr "Kada učitate DEM, primetićete da je prikazan u sivim tonovima:"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:33
+msgid ""
+"QGIS has automatically applied a stretch to the pixel values of the image "
+"for visualization purposes, and we will learn more about how this works as "
+"we continue."
+msgstr ""
+"QGIS je automatski rastegao opseg vrednosti piksela radi prikaza. U nastavku"
+" ćemo detaljnije upoznati taj postupak."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:38
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Changing Raster Layer Symbology"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Promena simbologije rasterskog "
+"sloja"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:40
+msgid "You have two different options to change the raster symbology:"
+msgstr "Simbologiju rastera možete menjati na dva načina:"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:42
+msgid ""
+"Within the :guilabel:`Layer Properties` dialog, by right-clicking on the "
+"layer in the Layer tree and selecting the :guilabel:`Properties` option. "
+"Then switch to the :guilabel:`Symbology` tab"
+msgstr ""
+"U dijalogu :guilabel:`Svojstva sloja`, koji otvarate desnim klikom na sloj u"
+" stablu i izborom :guilabel:`Svojstva`. Zatim pređite na karticu "
+":guilabel:`Simbologija`"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:46
+msgid ""
+"By clicking on the |symbology| :sup:`Open the Layer Styling panel` button "
+"right above the :guilabel:`Layers` panel (shortcut :kbd:`F7`). This will "
+"open the :guilabel:`Layer Styling` panel, where you can switch to the "
+"|symbology| :sup:`Symbology` tab."
+msgstr ""
+"Klikom na dugme |symbology| :sup:`Otvori panel za stilizovanje sloja` iznad "
+"panela :guilabel:`Slojevi` (prečica :kbd:`F7`). Otvara se panel "
+":guilabel:`Stilizovanje sloja`, na kom možete izabrati karticu |symbology| "
+":sup:`Simbologija`."
 
 #: ../../docs/training_manual/rasters/changing_symbology.rst:201
 msgid "symbology"
 msgstr "symbology"
 
+#: ../../docs/training_manual/rasters/changing_symbology.rst:52
+msgid "Choose the method you prefer to work with."
+msgstr "Izaberite način rada koji vam odgovara."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:55
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Singleband gray"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Jednokanalni sivi prikaz"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:57
+msgid ""
+"When you load a raster file, if it is not a photo image like the ones of the"
+" previous section, the default style is set to a grayscale gradient."
+msgstr ""
+"Kada učitate rastersku datoteku koja nije fotografija poput onih iz "
+"prethodnog odeljka, podrazumevani stil je gradijent sivih tonova."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:61
+msgid "Let's explore some of the features of this renderer."
+msgstr "Istražimo mogućnosti ovog načina iscrtavanja."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:66
+msgid ""
+"The default :guilabel:`Color gradient` is set to ``Black to white``, meaning"
+" that low pixel values are black and while high values are white. Try to "
+"invert this setting to ``White to black`` and see the results."
+msgstr ""
+"Podrazumevani :guilabel:`Gradijent boja` je ``Black to white``: male "
+"vrednosti piksela su crne, a velike bele. Promenite u ``White to black`` i "
+"pogledajte rezultat."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:71
+msgid ""
+"Very important is the :guilabel:`Contrast enhancement` parameter: by default"
+" it is set to ``Stretch to MinMax`` meaning that the pixel values are "
+"stretched to the minimum and maximum values."
+msgstr ""
+"Važan je parametar :guilabel:`Poboljšanje kontrasta`, podrazumevano "
+"``Stretch to MinMax``, koji rasteže vrednosti piksela na raspon između "
+"minimuma i maksimuma."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:75
+msgid ""
+"Look at the difference with the enhancement (left) and without (right):"
+msgstr ""
+"Pogledajte razliku između poboljšanog prikaza (levo) i prikaza bez "
+"poboljšanja (desno):"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:80
+msgid ""
+"But what are the minimum and maximum values that should be used for the "
+"stretch? The ones that are currently under :guilabel:`Min / Max Value "
+"Settings`. There are many ways to calculate the minimum and maximum values "
+"and use them for the stretch:"
+msgstr ""
+"Koje minimalne i maksimalne vrednosti se koriste za rastezanje? One navedene"
+" u :guilabel:`Podešavanja minimalne/maksimalne vrednosti`. Mogu se "
+"izračunati na više načina:"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:87
+msgid ""
+"**User Defined**: you enter the :guilabel:`Min` and :guilabel:`Max` values "
+"manually"
+msgstr ""
+"**Korisnički definisano**: ručno unosite vrednosti :guilabel:`Min` i "
+":guilabel:`Maks`"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:89
+msgid ""
+"**Cumulative count cut**: this is useful when you have some extreme low or "
+"high values. It *cuts* the ``2%`` (or the value you choose) of these values"
+msgstr ""
+"**Kumulativno odsecanje**: korisno kada postoje ekstremno male ili velike "
+"vrednosti. *Odseca* ``2%`` ili izabrani procenat tih vrednosti"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:92
+msgid ""
+"**Min / max**: the *Real* or *Estimated* minimum and maximum values of the "
+"raster"
+msgstr ""
+"**Min / maks**: *Stvarne* ili *Procenjene* minimalne i maksimalne vrednosti "
+"rastera"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:94
+msgid ""
+"**Mean +/- standard deviation**: the values will be calculated according to "
+"the mean value and the standard deviation"
+msgstr ""
+"**Srednja vrednost +/- standardna devijacija**: vrednosti se računaju prema "
+"srednjoj vrednosti i standardnoj devijaciji"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:99
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Singleband pseudocolor"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Jednokanalne pseudoboje"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:101
+msgid ""
+"Grayscales are not always great styles for raster layers. Let's try to make "
+"the DEM more colorful."
+msgstr ""
+"Sivi tonovi nisu uvek najbolji stil rastera. Pokušajmo da DEM učinimo "
+"šarenijim."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:104
+msgid ""
+"Change the :guilabel:`Render type` to :guilabel:`Singleband pseudocolor`. If"
+" you don't like the default colors loaded, select another :guilabel:`Color "
+"ramp`"
+msgstr ""
+"Promenite :guilabel:`Tip iscrtavanja` na :guilabel:`Jednokanalne "
+"pseudoboje`. Ako vam podrazumevane boje ne odgovaraju, izaberite drugi "
+":guilabel:`Gradijent boja`"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:108
+msgid ""
+"Click the :guilabel:`Classify` button to generate a new color classification"
+msgstr ""
+"Kliknite na :guilabel:`Klasifikuj` da biste generisali novu klasifikaciju "
+"boja"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:110
+msgid ""
+"If it is not generated automatically click on the :guilabel:`OK` button to "
+"apply this classification to the DEM"
+msgstr ""
+"Ako se ne generiše automatski, kliknite na :guilabel:`U redu` da biste "
+"primenili klasifikaciju na DEM"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:116
+msgid "You'll see the raster looking like this:"
+msgstr "Raster će izgledati ovako:"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:121
+msgid ""
+"This is an interesting way of looking at the DEM. You will now see that the "
+"values of the raster are again properly displayed, going from blue for the "
+"lower areas to red for the higher ones."
+msgstr ""
+"Ovo je zanimljiv prikaz DEM-a. Vrednosti rastera ponovo se pravilno "
+"prikazuju, od plave za niža do crvene za viša područja."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:128
+msgid "Follow Along: Changing the transparency"
+msgstr "Pratite korake: Promena providnosti"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:130
+msgid ""
+"Sometimes changing the transparency of the whole raster layer can help you "
+"to see other layers covered by the raster itself and better understand the "
+"study area."
+msgstr ""
+"Promena providnosti celog rastera ponekad omogućava pregled slojeva koje on "
+"prekriva i bolje razumevanje istraživanog područja."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:134
+msgid ""
+"To change the transparency of the whole raster switch to the "
+":guilabel:`Transparency` tab and use the slider of the :guilabel:`Global "
+"Opacity` to lower the opacity:"
+msgstr ""
+"Za promenu providnosti celog rastera otvorite karticu :guilabel:`Providnost`"
+" i smanjite :guilabel:`Opštu neprozirnost` klizačem:"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:141
+msgid ""
+"More interesting is changing the transparency for some pixel values. For "
+"example in the raster we used you can see a homogeneous color at the "
+"corners. To set these pixels as transparent, go to :guilabel:`Custom "
+"Transparency Options` in the :guilabel:`Transparency` tab."
+msgstr ""
+"Još zanimljivija je promena providnosti pojedinih vrednosti piksela. Na "
+"primer, uglovi korišćenog rastera imaju jednoličnu boju. Da biste ih učinili"
+" providnim, otvorite :guilabel:`Prilagođene opcije providnosti` na kartici "
+":guilabel:`Providnost`."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:148
+msgid ""
+"By clicking on the |symbologyAdd| :sup:`Add values manually` button, you can"
+" add a range of values and set their transparency percentage"
+msgstr ""
+"Dugmetom |symbologyAdd| :sup:`Ručno dodaj vrednosti` možete dodati opseg i "
+"postaviti procenat providnosti"
+
 #: ../../docs/training_manual/rasters/changing_symbology.rst:203
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:150
+msgid ""
+"For single values the |contextHelp| :sup:`Add values from display` button is"
+" more useful"
+msgstr ""
+"Za pojedinačne vrednosti korisnije je dugme |contextHelp| :sup:`Dodaj "
+"vrednosti iz prikaza`"
 
 #: ../../docs/training_manual/rasters/changing_symbology.rst:199
 msgid "contextHelp"
 msgstr "contextHelp"
 
+#: ../../docs/training_manual/rasters/changing_symbology.rst:152
+msgid ""
+"Click on the |contextHelp| :sup:`Add values from display` button. The dialog"
+" disappears, and you can interact with the map."
+msgstr ""
+"Kliknite na |contextHelp| :sup:`Dodaj vrednosti iz prikaza`. Dijalog nestaje"
+" i možete raditi sa kartom."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:154
+msgid "Click on the homogeneous color in a corner of the DEM"
+msgstr "Kliknite na jednoličnu boju u uglu DEM-a"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:155
+msgid ""
+"You will see that the transparency table will be filled with the clicked "
+"values:"
+msgstr "Tabela providnosti popuniće se izabranim vrednostima:"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:161
+msgid "Click on :guilabel:`OK` to close the dialog and see the changes."
+msgstr ""
+"Kliknite na :guilabel:`U redu` da biste zatvorili dijalog i videli izmene."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:166
+msgid "See? The corners are now 100% transparent."
+msgstr "Vidite? Uglovi su sada potpuno providni."
+
 #: ../../docs/training_manual/rasters/changing_symbology.rst:170
 msgid "In Conclusion"
 msgstr "Zaključak"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:172
+msgid ""
+"These are some the basic functions to get you started with raster symbology."
+" QGIS also gives you many other options, such as symbolizing a layer using "
+"paletted/unique values, representing different bands with different colors "
+"in a multispectral image, or making an automatic hillshade effect (useful "
+"only with DEM raster files)."
+msgstr ""
+"Ovo su osnovne funkcije za početak rada sa simbologijom rastera. QGIS pruža "
+"i mnoge druge: prikaz pomoću palete ili jedinstvenih vrednosti, različite "
+"boje za kanale multispektralnog snimka ili automatski efekat senčenog "
+"reljefa, koristan samo za DEM rastere."
 
 #: ../../docs/training_manual/rasters/changing_symbology.rst:180
 msgid "Reference"
 msgstr "Referenca"
 
+#: ../../docs/training_manual/rasters/changing_symbology.rst:182
+msgid "The SRTM dataset was obtained from `CGIAR CSI`_ website."
+msgstr "SRTM skup podataka preuzet je sa sajta `CGIAR CSI`_."
+
 #: ../../docs/training_manual/rasters/changing_symbology.rst:187
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:189
+msgid ""
+"Now that we can see our data displayed properly, let's investigate how we "
+"can analyze it further."
+msgstr ""
+"Sada kada su podaci pravilno prikazani, istražimo kako ih možemo dalje "
+"analizirati."
