@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,166 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:12
+msgid "Projections Support"
+msgstr "Podrška za projekcije"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:14
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Za primere koda na ovoj stranici potrebni su sledeći uvozi modula ako radite"
+" izvan PyQGIS konzole:"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:33
+msgid "Coordinate reference systems"
+msgstr "Koordinatni referentni sistemi"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:35
+msgid ""
+"Coordinate reference systems (CRS) are encapsulated by the "
+":class:`QgsCoordinateReferenceSystem "
+"<qgis.core.QgsCoordinateReferenceSystem>` class. Instances of this class can"
+" be created in several different ways:"
+msgstr ""
+"Koordinatne referentne sisteme (CRS) predstavlja klasa "
+":class:`QgsCoordinateReferenceSystem "
+"<qgis.core.QgsCoordinateReferenceSystem>`. Njene instance mogu se napraviti "
+"na više načina:"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:39
+msgid "specify CRS by its ID"
+msgstr "zadavanjem ID-ja CRS-a"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:51
+msgid "QGIS supports different CRS identifiers with the following formats:"
+msgstr "QGIS podržava različite CRS identifikatore sa sledećim formatima:"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:53
+msgid ""
+"``EPSG:<code>`` --- ID assigned by the EPSG organization - handled with "
+":meth:`createFromOgcWms() "
+"<qgis.core.QgsCoordinateReferenceSystem.createFromOgcWmsCrs>`"
+msgstr ""
+"``EPSG:<code>`` — ID koji dodeljuje organizacija EPSG — obrađuje se metodom "
+":meth:`createFromOgcWms() "
+"<qgis.core.QgsCoordinateReferenceSystem.createFromOgcWmsCrs>`"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:54
+msgid ""
+"``POSTGIS:<srid>``--- ID used in PostGIS databases - handled with "
+":meth:`createFromSrid() "
+"<qgis.core.QgsCoordinateReferenceSystem.createFromSrid>`"
+msgstr ""
+"``POSTGIS:<srid>`` — ID korišćen u PostGIS bazama — obrađuje se metodom "
+":meth:`createFromSrid() "
+"<qgis.core.QgsCoordinateReferenceSystem.createFromSrid>`"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:55
+msgid ""
+"``INTERNAL:<srsid>`` --- ID used in the internal QGIS database - handled "
+"with :meth:`createFromSrsId() "
+"<qgis.core.QgsCoordinateReferenceSystem.createFromSrsId>`"
+msgstr ""
+"``INTERNAL:<srsid>`` — ID iz unutrašnje QGIS baze — obrađuje se metodom "
+":meth:`createFromSrsId() "
+"<qgis.core.QgsCoordinateReferenceSystem.createFromSrsId>`"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:56
+msgid ""
+"``PROJ:<proj>`` - handled with :meth:`createFromProj() "
+"<qgis.core.QgsCoordinateReferenceSystem.createFromProj>`"
+msgstr ""
+"``PROJ:<proj>`` — obrađuje se metodom :meth:`createFromProj() "
+"<qgis.core.QgsCoordinateReferenceSystem.createFromProj>`"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:57
+msgid ""
+"``WKT:<wkt>`` - handled with :meth:`createFromWkt() "
+"<qgis.core.QgsCoordinateReferenceSystem.createFromWkt>`"
+msgstr ""
+"``WKT:<wkt>`` — obrađuje se metodom :meth:`createFromWkt() "
+"<qgis.core.QgsCoordinateReferenceSystem.createFromWkt>`"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:59
+msgid "If no prefix is specified, WKT definition is assumed."
+msgstr "Ako prefiks nije naveden, pretpostavlja se WKT definicija."
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:61
+msgid "specify CRS by its well-known text (WKT)"
+msgstr "zadavanjem CRS-a u dobro poznatom tekstualnom formatu (WKT)"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:75
+msgid ""
+"create an invalid CRS and then use one of the ``create*`` functions to "
+"initialize it. In the following example we use a Proj string to initialize "
+"the projection."
+msgstr ""
+"pravljenjem neispravnog CRS-a i inicijalizacijom jednom od funkcija "
+"``create*``. U sledećem primeru koristimo Proj niz za inicijalizaciju "
+"projekcije."
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:89
+msgid ""
+"It's wise to check whether creation (i.e. lookup in the database) of the CRS"
+" has been successful: :meth:`isValid() "
+"<qgis.core.QgsCoordinateReferenceSystem.isValid>` must return :const:`True`."
+msgstr ""
+"Dobro je proveriti da li je pravljenje CRS-a (odnosno traženje u bazi) "
+"uspelo: :meth:`isValid() <qgis.core.QgsCoordinateReferenceSystem.isValid>` "
+"mora vratiti :const:`True`."
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:93
+msgid ""
+"Note that for initialization of spatial reference systems QGIS needs to look"
+" up appropriate values in its internal database :file:`srs.db`. Thus in case"
+" you create an independent application you need to set paths correctly with "
+":meth:`QgsApplication.setPrefixPath() "
+"<qgis.core.QgsApplication.setPrefixPath>`, otherwise it will fail to find "
+"the database. If you are running the commands from the QGIS Python console "
+"or developing a plugin you do not care: everything is already set up for "
+"you."
+msgstr ""
+"Za inicijalizaciju prostornih referentnih sistema QGIS mora pronaći "
+"odgovarajuće vrednosti u svojoj unutrašnjoj bazi :file:`srs.db`. Zato u "
+"samostalnoj aplikaciji morate pravilno postaviti putanje pomoću "
+":meth:`QgsApplication.setPrefixPath() "
+"<qgis.core.QgsApplication.setPrefixPath>`, inače baza neće biti pronađena. "
+"Ako naredbe izvršavate iz QGIS Python konzole ili razvijate dodatak, sve je "
+"već podešeno."
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:101
+msgid "Accessing spatial reference system information:"
+msgstr "Pristup informacijama prostornog referentnog sistema:"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:118
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:160
+msgid "Output:"
+msgstr "Izlaz:"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:134
+msgid "CRS Transformation"
+msgstr "Transformacija CRS-a"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:136
+msgid ""
+"You can do transformation between different spatial reference systems by "
+"using the :class:`QgsCoordinateTransform <qgis.core.QgsCoordinateTransform>`"
+" class. The easiest way to use it is to create a source and destination CRS "
+"and construct a :class:`QgsCoordinateTransform "
+"<qgis.core.QgsCoordinateTransform>` instance with them and the current "
+"project. Then just repeatedly call :meth:`transform() "
+"<qgis.core.QgsCoordinateTransform.transform>` function to do the "
+"transformation. By default it does forward transformation, but it is capable"
+" to do also inverse transformation."
+msgstr ""
+"Transformaciju između različitih prostornih referentnih sistema možete "
+"obaviti klasom :class:`QgsCoordinateTransform "
+"<qgis.core.QgsCoordinateTransform>`. Najlakše je napraviti izvorni i ciljni "
+"CRS i sa njima i trenutnim projektom konstruisati instancu "
+":class:`QgsCoordinateTransform <qgis.core.QgsCoordinateTransform>`. Zatim "
+"ponavljano pozivajte funkciju :meth:`transform() "
+"<qgis.core.QgsCoordinateTransform.transform>`. Podrazumevano obavlja "
+"direktnu transformaciju, ali podržava i inverznu."
