@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,379 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:13
+msgid "Using the Map Canvas"
+msgstr "Korišćenje platna karte"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:15
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Za primere koda na ovoj stranici potrebni su sledeći uvozi modula ako radite"
+" izvan PyQGIS konzole:"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:50
+msgid ""
+"The Map canvas widget is probably the most important widget within QGIS "
+"because it shows the map composed from overlaid map layers and allows "
+"interaction with the map and layers. The canvas always shows a part of the "
+"map defined by the current canvas extent. The interaction is done through "
+"the use of **map tools**: there are tools for panning, zooming, identifying "
+"layers, measuring, vector editing and others. Similar to other graphics "
+"programs, there is always one tool active and the user can switch between "
+"the available tools."
+msgstr ""
+"Vidžet platna karte verovatno je najvažniji u QGIS-u jer prikazuje kartu od "
+"preklopljenih slojeva i omogućava rad sa kartom i slojevima. Platno uvek "
+"prikazuje deo karte određen trenutnim prostornim obuhvatom. Rad se obavlja "
+"pomoću **alatki karte** za pomeranje, zumiranje, identifikaciju slojeva, "
+"merenje, uređivanje vektora i drugo. Kao u drugim grafičkim programima, uvek"
+" je aktivna jedna alatka, a korisnik može menjati izbor."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:58
+msgid ""
+"The map canvas is implemented with the :class:`QgsMapCanvas "
+"<qgis.gui.QgsMapCanvas>` class in the :pyqgis:`qgis.gui <gui>` module. The "
+"implementation is based on the Qt Graphics View framework. This framework "
+"generally provides a surface and a view where custom graphics items are "
+"placed and user can interact with them.  We will assume that you are "
+"familiar enough with Qt to understand the concepts of the graphics scene, "
+"view and items. If not, please read the `overview of the framework "
+"<https://doc.qt.io/archives/qt-5.15/graphicsview.html>`_."
+msgstr ""
+"Platno karte implementirano je klasom :class:`QgsMapCanvas "
+"<qgis.gui.QgsMapCanvas>` u modulu :pyqgis:`qgis.gui <gui>`. Zasniva se na Qt"
+" Graphics View okruženju, koje pruža površinu i prikaz za smeštanje "
+"prilagođenih grafičkih stavki i rad sa njima. Pretpostavljamo da dovoljno "
+"poznajete Qt da biste razumeli grafičku scenu, prikaz i stavke. Ako ne, "
+"pročitajte `pregled okruženja "
+"<https://doc.qt.io/archives/qt-5.15/graphicsview.html>`_."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:67
+msgid ""
+"Whenever the map has been panned, zoomed in/out (or some other action that "
+"triggers a refresh), the map is rendered again within the current extent. "
+"The layers are rendered to an image (using the :class:`QgsMapRendererJob "
+"<qgis.core.QgsMapRendererJob>` class) and that image is displayed on the "
+"canvas. The :class:`QgsMapCanvas <qgis.gui.QgsMapCanvas>` class also "
+"controls refreshing of the rendered map. Besides this item which acts as a "
+"background, there may be more **map canvas items**."
+msgstr ""
+"Pri pomeranju ili zumiranju karte i drugim radnjama koje pokreću "
+"osvežavanje, karta se ponovo iscrtava u trenutnom obuhvatu. Slojevi se "
+"iscrtavaju u sliku klasom :class:`QgsMapRendererJob "
+"<qgis.core.QgsMapRendererJob>`, a slika se prikazuje na platnu. Klasa "
+":class:`QgsMapCanvas <qgis.gui.QgsMapCanvas>` upravlja i osvežavanjem. Pored"
+" ove pozadinske stavke mogu postojati i druge **stavke platna karte**."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:73
+msgid ""
+"Typical map canvas items are rubber bands (used for measuring, vector "
+"editing etc.) or vertex markers. The canvas items are usually used to give "
+"visual feedback for map tools, for example, when creating a new polygon, the"
+" map tool creates a rubber band canvas item that shows the current shape of "
+"the polygon. All map canvas items are subclasses of :class:`QgsMapCanvasItem"
+" <qgis.gui.QgsMapCanvasItem>`  which adds some more functionality to the "
+"basic ``QGraphicsItem`` objects."
+msgstr ""
+"Tipične stavke platna su elastične trake za merenje i uređivanje vektora, "
+"ili markeri temena. Uglavnom pružaju vizuelne povratne informacije alatkama."
+" Na primer, pri pravljenju poligona alatka pravi elastičnu traku koja "
+"prikazuje trenutni oblik. Sve stavke platna izvedene su iz "
+":class:`QgsMapCanvasItem <qgis.gui.QgsMapCanvasItem>`, koja proširuje "
+"osnovne objekte ``QGraphicsItem``."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:82
+msgid "To summarize, the map canvas architecture consists of three concepts:"
+msgstr "Arhitektura platna karte obuhvata tri pojma:"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:84
+msgid "map canvas --- for viewing of the map"
+msgstr "platno karte – za prikaz karte"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:85
+msgid ""
+"map canvas items --- additional items that can be displayed on the map "
+"canvas"
+msgstr ""
+"stavke platna karte – dodatni elementi koji se mogu prikazati na platnu"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:86
+msgid "map tools --- for interaction with the map canvas"
+msgstr "alatke karte – za rad sa platnom karte"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:91
+msgid "Embedding Map Canvas"
+msgstr "Ugrađivanje platna karte"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:93
+msgid ""
+"Map canvas is a widget like any other Qt widget, so using it is as simple as"
+" creating and showing it."
+msgstr ""
+"Platno karte je vidžet kao i svaki drugi Qt vidžet, pa je dovoljno da ga "
+"napravite i prikažete."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:101
+msgid ""
+"This produces a standalone window with map canvas. It can be also embedded "
+"into an existing widget or window. When using :file:`.ui` files and Qt "
+"Designer, place a ``QWidget`` on the form and promote it to a new class: set"
+" ``QgsMapCanvas`` as class name and set ``qgis.gui`` as header file. The "
+"``pyuic5`` utility will take care of it. This is a very convenient way of "
+"embedding the canvas. The other possibility is to manually write the code to"
+" construct map canvas and other widgets (as children of a main window or "
+"dialog) and create a layout."
+msgstr ""
+"Time nastaje zaseban prozor sa platnom karte. Možete ga ugraditi i u "
+"postojeći vidžet ili prozor. Uz datoteke :file:`.ui` i Qt Designer postavite"
+" ``QWidget`` na obrazac i unapredite ga u novu klasu: kao naziv klase "
+"zadajte ``QgsMapCanvas``, a kao datoteku zaglavlja ``qgis.gui``. Alatka "
+"``pyuic5`` obaviće ostalo. To je praktičan način ugrađivanja platna. Druga "
+"mogućnost je ručno pisanje koda za pravljenje platna i drugih vidžeta kao "
+"podređenih glavnom prozoru ili dijalogu i postavljanje rasporeda."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:109
+msgid ""
+"By default, map canvas has black background and does not use anti-aliasing. "
+"To set white background and enable anti-aliasing for smooth rendering"
+msgstr ""
+"Platno podrazumevano ima crnu pozadinu i ne koristi umekšavanje ivica. Za "
+"belu pozadinu i glatko iscrtavanje sa umekšanim ivicama"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:117
+msgid ""
+"(In case you are wondering, ``Qt`` comes from ``PyQt.QtCore`` module and "
+"``Qt.white`` is one of the predefined ``QColor`` instances.)"
+msgstr ""
+"Ako se pitate, ``Qt`` potiče iz modula ``PyQt.QtCore``, a ``Qt.white`` je "
+"jedna od unapred definisanih instanci ``QColor``."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:120
+msgid ""
+"Now it is time to add some map layers. We will first open a layer and add it"
+" to the current project. Then we will set the canvas extent and set the list"
+" of layers for the canvas."
+msgstr ""
+"Sada dodajmo slojeve karte. Najpre ćemo otvoriti sloj i dodati ga trenutnom "
+"projektu, pa postaviti obuhvat platna i spisak slojeva."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:139
+msgid ""
+"After executing these commands, the canvas should show the layer you have "
+"loaded."
+msgstr "Posle izvršavanja ovih komandi platno treba da prikaže učitani sloj."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:145
+msgid "Rubber Bands and Vertex Markers"
+msgstr "Elastične trake i markeri temena"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:147
+msgid ""
+"To show some additional data on top of the map in canvas, use map canvas "
+"items. It is possible to create custom canvas item classes (covered below), "
+"however there are two useful canvas item classes for convenience: "
+":class:`QgsRubberBand <qgis.gui.QgsRubberBand>` for drawing polylines or "
+"polygons, and :class:`QgsVertexMarker <qgis.gui.QgsVertexMarker>` for "
+"drawing points. They both work with map coordinates, so the shape is "
+"moved/scaled automatically when the canvas is being panned or zoomed."
+msgstr ""
+"Za dodatne podatke preko karte koristite stavke platna. Možete praviti "
+"sopstvene klase stavki, što je opisano kasnije, ali postoje i dve praktične "
+"klase: :class:`QgsRubberBand <qgis.gui.QgsRubberBand>` za crtanje polilinija"
+" i poligona i :class:`QgsVertexMarker <qgis.gui.QgsVertexMarker>` za tačke. "
+"Obe rade sa koordinatama karte, pa se oblik automatski pomera i skalira pri "
+"pomeranju ili zumiranju platna."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:155
+msgid "To show a polyline:"
+msgstr "Za prikaz polilinije:"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:163
+msgid "To show a polygon"
+msgstr "Za prikaz poligona"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:171
+msgid ""
+"Note that points for polygon is not a plain list: in fact, it is a list of "
+"rings containing linear rings of the polygon: first ring is the outer "
+"border, further (optional) rings correspond to holes in the polygon."
+msgstr ""
+"Tačke poligona nisu običan spisak: reč je o spisku linearnih prstenova. Prvi"
+" prsten je spoljna granica, a ostali, opcioni, odgovaraju rupama u poligonu."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:175
+msgid ""
+"Rubber bands allow some customization, namely to change their color and line"
+" width"
+msgstr "Elastične trake mogu se prilagoditi promenom boje i širine linije"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:183
+msgid ""
+"The canvas items are bound to the canvas scene. To temporarily hide them "
+"(and show them again), use the :func:`hide` and :func:`show` combo. To "
+"completely remove the item, you have to remove it from the scene of the "
+"canvas"
+msgstr ""
+"Stavke platna povezane su sa njegovom scenom. Za privremeno skrivanje i "
+"ponovno prikazivanje koristite :func:`hide` i :func:`show`. Za potpuno "
+"uklanjanje stavke morate je ukloniti sa scene platna"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:191
+msgid ""
+"(in C++ it's possible to just delete the item, however in Python ``del r`` "
+"would just delete the reference and the object will still exist as it is "
+"owned by the canvas)"
+msgstr ""
+"U C++ jeziku možete jednostavno izbrisati stavku, ali u Python-u ``del r`` "
+"briše samo referencu; objekat i dalje postoji jer pripada platnu."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:195
+msgid ""
+"Rubber band can be also used for drawing points, but the "
+":class:`QgsVertexMarker <qgis.gui.QgsVertexMarker>` class is better suited "
+"for this (:class:`QgsRubberBand <qgis.gui.QgsRubberBand>` would only draw a "
+"rectangle around the desired point)."
+msgstr ""
+"Elastična traka može crtati i tačke, ali je za to pogodnija klasa "
+":class:`QgsVertexMarker <qgis.gui.QgsVertexMarker>`, jer bi "
+":class:`QgsRubberBand <qgis.gui.QgsRubberBand>` samo nacrtao pravougaonik "
+"oko željene tačke."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:199
+msgid "You can use the vertex marker like this:"
+msgstr "Marker temena možete koristiti ovako:"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:206
+msgid ""
+"This will draw a red cross on position **[10,45]**. It is possible to "
+"customize the icon type, size, color and pen width"
+msgstr ""
+"Time se crta crveni krstić na položaju **[10,45]**. Mogu se prilagoditi tip "
+"ikone, veličina, boja i širina poteza"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:216
+msgid ""
+"For temporary hiding of vertex markers and removing them from canvas, use "
+"the same methods as for rubber bands."
+msgstr ""
+"Za privremeno skrivanje markera temena i uklanjanje sa platna koristite iste"
+" metode kao za elastične trake."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:222
+msgid "Using Map Tools with Canvas"
+msgstr "Korišćenje alatki karte sa platnom"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:224
+msgid ""
+"The following example constructs a window that contains a map canvas and "
+"basic map tools for map panning and zooming. Actions are created for "
+"activation of each tool: panning is done with :class:`QgsMapToolPan "
+"<qgis.gui.QgsMapToolPan>`, zooming in/out with a pair of "
+":class:`QgsMapToolZoom <qgis.gui.QgsMapToolZoom>` instances. The actions are"
+" set as checkable and later assigned to the tools to allow automatic "
+"handling of checked/unchecked state of the actions -- when a map tool gets "
+"activated, its action is marked as selected and the action of the previous "
+"map tool is deselected. The map tools are activated using "
+":meth:`setMapTool() <qgis.gui.QgsMapCanvas.setMapTool>` method."
+msgstr ""
+"Sledeći primer pravi prozor sa platnom karte i osnovnim alatkama za "
+"pomeranje i zumiranje. Za aktiviranje svake alatke prave se radnje: "
+"pomeranje koristi :class:`QgsMapToolPan <qgis.gui.QgsMapToolPan>`, a "
+"uvećavanje i umanjivanje par instanci :class:`QgsMapToolZoom "
+"<qgis.gui.QgsMapToolZoom>`. Radnje se postavljaju tako da mogu biti označene"
+" i dodeljuju alatkama radi automatskog upravljanja stanjem: aktiviranje "
+"alatke označava njenu radnju i poništava izbor prethodne. Alatke se "
+"aktiviraju metodom :meth:`setMapTool() <qgis.gui.QgsMapCanvas.setMapTool>`."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:288
+msgid ""
+"You can try the above code in the Python console editor. To invoke the "
+"canvas window, add the following lines to instantiate the ``MyWnd`` class. "
+"They will render the currently selected layer on the newly created canvas"
+msgstr ""
+"Kod možete isprobati u uređivaču Python konzole. Za otvaranje prozora platna"
+" dodajte sledeće redove koji prave instancu ``MyWnd``. Na novom platnu "
+"iscrtava se trenutno izabrani sloj"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:300
+msgid "Select a feature using QgsMapToolIdentifyFeature"
+msgstr "Izbor objekta pomoću QgsMapToolIdentifyFeature"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:302
+msgid ""
+"You can use the map tool :class:`QgsMapToolIdentifyFeature "
+"<qgis.gui.QgsMapToolIdentifyFeature>` for asking to the user to select a "
+"feature that will be sent to a callback function."
+msgstr ""
+"Alatkom :class:`QgsMapToolIdentifyFeature "
+"<qgis.gui.QgsMapToolIdentifyFeature>` možete zatražiti od korisnika da "
+"izabere objekat koji će biti prosleđen povratnoj funkciji."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:324
+msgid "Add items to map canvas contextual menu"
+msgstr "Dodavanje stavki u kontekstualni meni platna karte"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:326
+msgid ""
+"Interaction with map canvas can also be done through entries you may add to "
+"its contextual menu using the :attr:`contextMenuAboutToShow "
+"<qgis.gui.QgsMapCanvas.contextMenuAboutToShow>` signal."
+msgstr ""
+"Rad sa platnom moguć je i kroz stavke koje dodate u njegov kontekstualni "
+"meni pomoću signala :attr:`contextMenuAboutToShow "
+"<qgis.gui.QgsMapCanvas.contextMenuAboutToShow>`."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:330
+msgid ""
+"The following code adds :menuselection:`My menu --> My Action` action next "
+"to default entries when you right-click over the map canvas."
+msgstr ""
+"Sledeći kod dodaje radnju :menuselection:`Moj meni --> Moja radnja` uz "
+"podrazumevane stavke pri desnom kliku na platno karte."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:349
+msgid "Writing Custom Map Tools"
+msgstr "Pisanje prilagođenih alatki karte"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:351
+msgid ""
+"You can write your custom tools, to implement a custom behavior to actions "
+"performed by users on the canvas."
+msgstr ""
+"Možete pisati sopstvene alatke sa prilagođenim ponašanjem za korisničke "
+"radnje na platnu."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:354
+msgid ""
+"Map tools should inherit from the :class:`QgsMapTool <qgis.gui.QgsMapTool>`,"
+" class or any derived class, and selected as active tools in the canvas "
+"using the :meth:`setMapTool() <qgis.gui.QgsMapCanvas.setMapTool>` method as "
+"we have already seen."
+msgstr ""
+"Alatke treba da nasleđuju :class:`QgsMapTool <qgis.gui.QgsMapTool>` ili neku"
+" izvedenu klasu i da se postave kao aktivne metodom :meth:`setMapTool() "
+"<qgis.gui.QgsMapCanvas.setMapTool>`, kao što smo već videli."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:359
+msgid ""
+"Here is an example of a map tool that allows to define a rectangular extent "
+"by clicking and dragging on the canvas. When the rectangle is defined, it "
+"prints its boundary coordinates in the console. It uses the rubber band "
+"elements described before to show the selected rectangle as it is being "
+"defined."
+msgstr ""
+"Sledi primer alatke koja definiše pravougaoni obuhvat klikom i prevlačenjem "
+"po platnu. Kada se pravougaonik definiše, u konzolu ispisuje koordinate "
+"njegovih granica. Koristi prethodno opisane elastične trake za prikaz "
+"pravougaonika tokom izbora."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:433
+msgid "Writing Custom Map Canvas Items"
+msgstr "Pisanje prilagođenih stavki platna karte"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:435
+msgid "Here is an example of a custom canvas item that draws a circle:"
+msgstr "Sledi primer prilagođene stavke platna koja crta krug:"
