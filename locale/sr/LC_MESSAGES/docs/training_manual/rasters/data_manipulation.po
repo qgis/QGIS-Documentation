@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,6 +35,61 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/rasters/data_manipulation.rst:2
+msgid "Lesson: Working with Raster Data"
+msgstr "Lekcija: Rad sa rasterskim podacima"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:4
+msgid ""
+"Raster data is quite different from vector data. Vector data has discrete "
+"features with geometries constructed out of vertices, and perhaps connected "
+"with lines and/or areas. Raster data, however, is like any image. Although "
+"it may portray various properties of objects in the real world, these "
+"objects don't exist as separate objects. Rather, they are represented using "
+"pixels with different values."
+msgstr ""
+"Rasterski podaci znatno se razlikuju od vektorskih. Vektori imaju zasebne "
+"objekte sa geometrijama od temena, povezanih u linije i/ili površine. Raster"
+" je poput slike. Iako prikazuje različita svojstva stvarnih objekata, oni "
+"nisu zasebni objekti, već su predstavljeni pikselima različitih vrednosti."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:12
+msgid ""
+"During this module you are going to use raster data to supplement your "
+"existing GIS analysis."
+msgstr ""
+"U ovom modulu koristićete rasterske podatke za dopunu postojeće GIS analize."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:15
+msgid ""
+"**The goal for this lesson:** To learn how to work with raster data in QGIS."
+msgstr "**Cilj ove lekcije:** Naučiti rad sa rasterskim podacima u QGIS-u."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:19
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Loading Raster Data"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Učitavanje rasterskih podataka"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:21
+msgid ""
+"Raster data can be loaded with the same methods we used for vector data. "
+"However we suggest to use the :guilabel:`Browser` Panel."
+msgstr ""
+"Rasteri se učitavaju istim metodama kao vektori. Ipak, preporučujemo panel "
+":guilabel:`Pregledač`."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:25
+msgid ""
+"Open the :guilabel:`Browser` Panel and expand the "
+":file:`exercise_data/raster` folder."
+msgstr ""
+"Otvorite panel :guilabel:`Pregledač` i proširite fasciklu "
+":file:`exercise_data/raster`."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:27
+msgid "Load all the data in this folder:"
+msgstr "Učitajte sve podatke iz fascikle:"
+
 #: ../../docs/training_manual/rasters/data_manipulation.rst:29
 msgid ":file:`3320C_2010_314_RGB_LATLNG.tif`"
 msgstr ":file:`3320C_2010_314_RGB_LATLNG.tif`"
@@ -51,10 +106,225 @@ msgstr ":file:`3420B_2010_328_RGB_LATLNG.tif`"
 msgid ":file:`3420C_2010_327_RGB_LATLNG.tif`"
 msgstr ":file:`3420C_2010_327_RGB_LATLNG.tif`"
 
+#: ../../docs/training_manual/rasters/data_manipulation.rst:34
+msgid "You should see the following map:"
+msgstr "Trebalo bi da vidite sledeću kartu:"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:39
+msgid "There we have it - four aerial images covering our study area."
+msgstr ""
+"Sada imamo četiri aerofoto snimka koja pokrivaju istraživano područje."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:44
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Create a Virtual Raster"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Pravljenje virtuelnog rastera"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:46
+msgid ""
+"Now as you can see from this, your solution layer lies across all four "
+"images. What this means is that you are going to have to work with four "
+"rasters all the time. That's not ideal. It would be better to have one file "
+"to work with."
+msgstr ""
+"Kao što vidite, sloj rešenja prostire se preko sva četiri snimka, pa biste "
+"stalno morali da radite sa četiri rastera. Praktičnije bi bilo imati jednu "
+"datoteku."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:52
+msgid ""
+"Luckily, QGIS allows you to do exactly this, and without needing to actually"
+" create a new raster file. You can create a **Virtual Raster**. This is also"
+" often called a *Catalog*, which explains its function. It's not really a "
+"new raster. Rather, it is a way to organize your existing rasters into one "
+"catalog: one file for easy access."
+msgstr ""
+"QGIS to omogućava bez pravljenja nove stvarne rasterske datoteke. Možete "
+"napraviti **Virtuelni raster**, često nazvan i *Katalog*. To nije novi "
+"raster, već organizacija postojećih rastera u jedan katalog, odnosno "
+"datoteku za lak pristup."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:60
+msgid ""
+"To make a catalog we will use the :menuselection:`Processing --> Toolbox`."
+msgstr ""
+"Za pravljenje kataloga koristimo :menuselection:`Obrada --> Kutija alatki`."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:63
+msgid ""
+"Open the :guilabel:`Build virtual raster` algorithm from the "
+":menuselection:`GDAL --> Raster miscellaneous`;"
+msgstr ""
+"Otvorite algoritam :guilabel:`Napravi virtuelni raster` iz "
+":menuselection:`GDAL --> Razne rasterske alatke`;"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:65
+msgid ""
+"In the dialog that appears, click on the :guilabel:`...` button next to the "
+":guilabel:`Input layers` parameter and check all the layers or use the "
+":guilabel:`Select All` button;"
+msgstr ""
+"U dijalogu kliknite na dugme :guilabel:`...` pored parametra "
+":guilabel:`Ulazni slojevi` i označite sve slojeve ili pritisnite "
+":guilabel:`Izaberi sve`;"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:68
+msgid ""
+"Uncheck :guilabel:`Place each input file into a separate band`. Notice the "
+"code that is generated at the bottom of the dialog under :guilabel:`GDAL/OGR"
+" console call`. This is the command that will be executed when you click "
+":guilabel:`Run`. The text updates as you change different options in the "
+"dialog."
+msgstr ""
+"Isključite :guilabel:`Smesti svaku ulaznu datoteku u poseban kanal`. "
+"Obratite pažnju na kod pri dnu, pod :guilabel:`GDAL/OGR poziv konzole`. To "
+"je komanda koja se izvršava klikom na :guilabel:`Pokreni`. Tekst se ažurira "
+"pri promeni opcija."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:74
+msgid ""
+"Keep in mind that you can copy and paste the text in the ``OSGeo Shell`` "
+"(Windows user) or ``Terminal`` (Linux and OSX users) to run the command. You"
+" can also create a script for each GDAL command. This is very handy when the"
+" procedure is taking a long time or when you want to schedule specific "
+"tasks. Use the :guilabel:`Help` button to get more help on the syntax of the"
+" command."
+msgstr ""
+"Tekst možete kopirati u ``OSGeo Shell`` na Windowsu ili ``Terminal`` na "
+"Linuxu i OSX-u da biste izvršili komandu. Za svaku GDAL komandu možete "
+"napraviti i skriptu, što je praktično za duge postupke ili zakazivanje "
+"zadataka. Dugme :guilabel:`Pomoć` pruža dodatna objašnjenja sintakse."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:83
+msgid "Finally click on :guilabel:`Run`."
+msgstr "Na kraju kliknite na :guilabel:`Pokreni`."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:85
+msgid ""
+"As you know from the previous modules, :guilabel:`Processing` creates "
+"temporary layers by default. To save the file, click on the :guilabel:`...` "
+"button under :guilabel:`Virtual`."
+msgstr ""
+"Kao što znate, :guilabel:`Obrada` podrazumevano pravi privremene slojeve. Za"
+" čuvanje kliknite na :guilabel:`...` pod :guilabel:`Virtuelni raster`."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:93
+msgid ""
+"You can now remove the original four rasters from the :guilabel:`Layers` "
+"Panel and leave only the output virtual catalog raster."
+msgstr ""
+"Sada možete ukloniti četiri izvorna rastera sa panela :guilabel:`Slojevi` i "
+"ostaviti samo izlazni virtuelni katalog."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:99
+msgid ":abbr:`★★★ (Advanced level)` Transforming Raster Data"
+msgstr ":abbr:`★★★ (Napredni nivo)` Transformisanje rasterskih podataka"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:101
+msgid ""
+"The above methods allow you to virtually merge datasets using a catalog, and"
+" to reproject them \"on the fly\". However, if you are setting up data that "
+"you'll be using for quite a while, it may be more efficient to create new "
+"rasters that are already merged and reprojected. This improves performance "
+"while using the rasters in a map, but it may take some time to set up "
+"initially."
+msgstr ""
+"Prethodni postupci virtuelno spajaju skupove katalogom i reprojektuju ih „u "
+"letu“. Ipak, za dugotrajnu upotrebu podataka efikasnije je napraviti nove, "
+"već spojene i reprojektovane rastere. Oni ubrzavaju rad u karti, ali početna"
+" priprema može potrajati."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:110
+msgid "Reprojecting rasters"
+msgstr "Reprojekcija rastera"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:112
+msgid ""
+"Open :guilabel:`Warp (reproject)` from :menuselection:`GDAL --> Raster "
+"projections`."
+msgstr ""
+"Otvorite :guilabel:`Transformiši (reprojektuj)` iz :menuselection:`GDAL --> "
+"Rasterske projekcije`."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:115
+msgid ""
+"You can also reproject virtual rasters (catalogs), enable multithreaded "
+"processing, and more."
+msgstr ""
+"Možete reprojektovati i virtuelne rastere, uključiti obradu u više niti i "
+"drugo."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:122
+msgid "Merging rasters"
+msgstr "Spajanje rastera"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:124
+msgid ""
+"If you need to create a new raster layer and save it to disk you can use the"
+" merge algorithm."
+msgstr ""
+"Ako treba da napravite novi rasterski sloj i sačuvate ga na disku, koristite"
+" algoritam spajanja."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:127
+msgid ""
+"Depending on how many raster files you are merging and their resolution, the"
+" new raster file created can be really big. Consider instead to create a "
+"raster catalog as described in the :ref:`Create a Virtual Raster "
+"<tm_virtual_raster>` section."
+msgstr ""
+"U zavisnosti od broja i rezolucije ulaznih rastera, nova datoteka može biti "
+"veoma velika. Razmotrite katalog kao u odeljku :ref:`Pravljenje virtuelnog "
+"rastera <tm_virtual_raster>`."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:132
+msgid ""
+"Click on the :guilabel:`Merge` algorithm from the :menuselection:`GDAL --> "
+"Raster miscellaneous` menu."
+msgstr ""
+"Kliknite na algoritam :guilabel:`Spoji` u meniju :menuselection:`GDAL --> "
+"Razne rasterske alatke`."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:134
+msgid ""
+"As we did for the :ref:`Create a Virtual raster <tm_virtual_raster>`, use "
+"the :guilabel:`...` button to choose which layers you want to merge."
+msgstr ""
+"Kao pri :ref:`pravljenju virtuelnog rastera <tm_virtual_raster>`, dugmetom "
+":guilabel:`...` izaberite slojeve za spajanje."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:138
+msgid ""
+"You can also specify a Virtual raster as input, and then all of the rasters "
+"that it consists of will be processed."
+msgstr ""
+"Kao ulaz možete navesti i virtuelni raster, pa će biti obrađeni svi rasteri "
+"od kojih se sastoji."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:140
+msgid ""
+"If you know the GDAL library, you can also add your own options by opening "
+"the :guilabel:`Advanced parameters` menu."
+msgstr ""
+"Ako poznajete GDAL biblioteku, možete dodati sopstvene opcije u meniju "
+":guilabel:`Napredni parametri`."
+
 #: ../../docs/training_manual/rasters/data_manipulation.rst:147
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/rasters/data_manipulation.rst:149
+msgid "QGIS makes it easy to include raster data into your existing projects."
+msgstr "QGIS olakšava uključivanje rasterskih podataka u postojeće projekte."
+
 #: ../../docs/training_manual/rasters/data_manipulation.rst:152
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:154
+msgid ""
+"Next, we'll use raster data that isn't aerial imagery, and see how "
+"symbolization is useful in the case of rasters as well."
+msgstr ""
+"Zatim koristimo rasterske podatke koji nisu aerofoto snimci i pokazujemo "
+"korisnost simbologije i za rastere."
