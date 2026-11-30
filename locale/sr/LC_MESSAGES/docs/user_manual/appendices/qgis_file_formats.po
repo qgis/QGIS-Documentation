@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,6 +35,175 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:5
+msgid "Appendix C: QGIS File Formats"
+msgstr "Dodatak C: QGIS formati datoteka"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:14
+msgid "QGS/QGZ - The QGIS Project File Format"
+msgstr "QGS/QGZ – format datoteke QGIS projekta"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:16
+msgid ""
+"The **QGS** format is an XML format for storing QGIS projects. The **QGZ** "
+"format is a compressed (zip) archive containing a QGS file and a QGD file. "
+"The **QGD** file is the associated sqlite database of the qgis project that "
+"contain auxiliary data for the project. If there are no auxiliary data, the "
+"QGD file will be empty."
+msgstr ""
+"Format **QGS** je XML format za čuvanje QGIS projekata. Format **QGZ** je "
+"komprimovana (zip) arhiva koja sadrži datoteke QGS i QGD. Datoteka **QGD** "
+"je pridružena sqlite baza podataka QGIS projekta koja sadrži pomoćne podatke"
+" projekta. Ako nema pomoćnih podataka, datoteka QGD biće prazna."
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:23
+msgid ""
+"A QGIS file contains everything that is needed for storing a QGIS project, "
+"including:"
+msgstr ""
+"QGIS datoteka sadrži sve što je potrebno za čuvanje QGIS projekta, "
+"uključujući:"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:26
+msgid "project title"
+msgstr "naslov projekta"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:27
+msgid "project CRS"
+msgstr "CRS projekta"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:28
+msgid "the layer tree"
+msgstr "stablo slojeva"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:29
+msgid "snapping settings"
+msgstr "podešavanja prianjanja"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:30
+msgid "relations"
+msgstr "relations"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:31
+msgid "the map canvas extent"
+msgstr "prostorni obuhvat platna karte"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:32
+msgid "project models"
+msgstr "modele projekta"
+
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:33
 msgid "legend"
 msgstr "legend"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:34
+msgid "mapview docks (2D and 3D)"
+msgstr "usidrene panele sa prikazima karte (2D i 3D)"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:35
+msgid ""
+"the layers with links to the underlying datasets (data sources) and other "
+"layer properties including extent, SRS, joins, styles, renderer, blend mode,"
+" opacity and more."
+msgstr ""
+"slojeve sa vezama ka osnovnim skupovima podataka (izvorima podataka) i "
+"drugim svojstvima slojeva, uključujući prostorni obuhvat, SRS, spojeve, "
+"stilove, način iscrtavanja, režim stapanja, neprozirnost i drugo."
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:38
+msgid "project properties"
+msgstr "svojstva projekta"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:40
+msgid ""
+"The figures below show the top level tags in a QGS file and the expanded "
+"``ProjectLayers`` tag."
+msgstr ""
+"Slike u nastavku prikazuju oznake najvišeg nivoa u datoteci QGS i proširenu "
+"oznaku ``ProjectLayers``."
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:48
+msgid "The top level tags in a QGS file"
+msgstr "Oznake najvišeg nivoa u datoteci QGS"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:55
+msgid "The expanded top level ProjectLayers tag of a QGS file"
+msgstr "Proširena oznaka najvišeg nivoa ProjectLayers u datoteci QGS"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:63
+msgid "QLR - The QGIS Layer Definition file"
+msgstr "QLR – datoteka definicije QGIS sloja"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:65
+msgid ""
+"A Layer Definition file (QLR) is an XML file that contains a pointer to the "
+"layer data source in addition to QGIS style information for the layer."
+msgstr ""
+"Datoteka definicije sloja (QLR) je XML datoteka koja, pored QGIS informacija"
+" o stilu sloja, sadrži i pokazivač na izvor podataka sloja."
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:69
+msgid ""
+"The use case for this file is simple: To have a single file for opening a "
+"data source and bringing in all the related style information. QLR files "
+"also allow you to mask the underlying datasource in an easy to open file."
+msgstr ""
+"Namena ove datoteke je jednostavna: jedna datoteka za otvaranje izvora "
+"podataka i učitavanje svih pripadajućih informacija o stilu. Datoteke QLR "
+"omogućavaju i da sakrijete osnovni izvor podataka unutar datoteke koja se "
+"lako otvara."
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:75
+msgid ""
+"An example of QLR usage is for opening MS SQL layers. Rather than having to "
+"go to the MS SQL connection dialog, connect, select, load and finally style,"
+" you can simply add a .qlr file that points to the correct MS SQL layer with"
+" all the necessary style included."
+msgstr ""
+"Primer upotrebe datoteke QLR jeste otvaranje MS SQL slojeva. Umesto da "
+"otvarate dijalog za MS SQL vezu, povezujete se, birate, učitavate i na kraju"
+" stilizujete sloj, možete jednostavno dodati datoteku .qlr koja upućuje na "
+"odgovarajući MS SQL sloj i sadrži sav potreban stil."
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:81
+msgid "In the future a .qlr file may hold a reference to more than one layer."
+msgstr ""
+"U budućnosti bi datoteka .qlr mogla da sadrži referencu na više slojeva."
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:88
+msgid "The top level tags of a QLR file"
+msgstr "Oznake najvišeg nivoa u datoteci QLR"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:96
+msgid "QML - The QGIS Style File Format"
+msgstr "QML – format datoteke QGIS stila"
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:98
+msgid "QML is an XML format for storing layer styling."
+msgstr "QML je XML format za čuvanje stilova slojeva."
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:100
+msgid ""
+"A QML file contains all the information QGIS can handle for the rendering of"
+" feature geometries including symbol definitions, sizes and rotations, "
+"labelling, opacity and blend mode and more."
+msgstr ""
+"Datoteka QML sadrži sve informacije koje QGIS može da koristi za iscrtavanje"
+" geometrija objekata, uključujući definicije simbola, veličine i rotacije, "
+"označavanje, neprozirnost, režim stapanja i drugo."
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:104
+msgid ""
+"The figure below shows the top level tags of a QML file (with only "
+"``renderer_v2`` and its ``symbol`` tag expanded)."
+msgstr ""
+"Slika u nastavku prikazuje oznake najvišeg nivoa u datoteci QML (proširene "
+"su samo oznaka ``renderer_v2`` i njena oznaka ``symbol``)."
+
+#: ../../docs/user_manual/appendices/qgis_file_formats.rst:112
+msgid ""
+"The top level tags of a QML file (only the renderer_v2 tag with its symbol "
+"tag is expanded)"
+msgstr ""
+"Oznake najvišeg nivoa u datoteci QML (proširena je samo oznaka renderer_v2 "
+"sa svojom oznakom symbol)"
