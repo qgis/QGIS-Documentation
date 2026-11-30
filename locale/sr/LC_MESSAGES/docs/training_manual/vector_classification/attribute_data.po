@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,26 +35,403 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:4
+msgid "Lesson: Vector Attribute Data"
+msgstr "Lekcija: Podaci o atributima vektorskih objekata"
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:6
+msgid ""
+"Vector data is arguably the most common kind of data in the daily use of "
+"GIS. The vector model represents the location and shape of geographic "
+"features using points, lines and polygons (and for 3D data also surfaces and"
+" volumes), while their other properties are included as attributes (often "
+"presented as a table in QGIS)."
+msgstr ""
+"Vektorski podaci verovatno su najčešći tip u svakodnevnoj GIS upotrebi. "
+"Vektorski model predstavlja položaj i oblik geografskih objekata tačkama, "
+"linijama i poligonima (a za 3D podatke i površima i zapreminama), dok su "
+"ostale osobine uključene kao atributi, često prikazani tabelom u QGIS-u."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:12
+msgid ""
+"Up to now, none of the changes we have made to the map have been influenced "
+"by the objects that are being shown. In other words, all the land use areas "
+"look alike, and all the roads look alike. When looking at the map, the "
+"viewers don't know anything about the roads they are seeing; only that there"
+" is a road of a certain shape in a certain area."
+msgstr ""
+"Do sada nijedna promena karte nije zavisila od prikazanih objekata. Drugim "
+"rečima, sva područja namene zemljišta izgledaju isto, kao i svi putevi. "
+"Posmatrači karte ne znaju ništa o putevima koje vide osim da put određenog "
+"oblika postoji na određenom području."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:18
+msgid ""
+"But the whole strength of GIS is that all the objects that are visible on "
+"the map also have attributes. Maps in a GIS aren't just pictures. They "
+"represent not only objects in locations, but also information about those "
+"objects."
+msgstr ""
+"Ali snaga GIS-a je u tome što svi vidljivi objekti imaju i atribute. GIS "
+"karte nisu samo slike. Ne predstavljaju samo objekte na lokacijama, već i "
+"informacije o njima."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:23
+msgid ""
+"**The goal for this lesson:** To learn about the structure of vector data "
+"and explore the attribute data of an object"
+msgstr ""
+"**Cilj ove lekcije:** Upoznati strukturu vektorskih podataka i istražiti "
+"podatke o atributima objekta"
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:27
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Viewing Layer Attributes"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Pregled atributa sloja"
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:29
+msgid ""
+"It's important to know that the data you will be working with does not only "
+"represent **where** objects are in space, but also tells you **what** those "
+"objects are."
+msgstr ""
+"Važno je znati da podaci sa kojima radite ne predstavljaju samo **gde** se "
+"objekti nalaze, već govore i **šta** su ti objekti."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:33
+msgid ""
+"From the previous exercise, you should have the ``protected_areas`` layer "
+"loaded in your map. If it is not loaded, then you can find the "
+":file:`protected_areas.shp` *ESRI Shapefile* format dataset in directory "
+":file:`exercise_data/shapefile`."
+msgstr ""
+"Iz prethodne vežbe trebalo bi da imate učitan sloj ``protected_areas``. Ako "
+"ga nemate, skup :file:`protected_areas.shp` u formatu *ESRI Shapefile* "
+"nalazi se u direktorijumu :file:`exercise_data/shapefile`."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:38
+msgid ""
+"The polygons representing the protected areas constitute the **spatial "
+"data**, but we can learn more about the protected areas by exploring the "
+"**attribute table**."
+msgstr ""
+"Poligoni zaštićenih područja čine **prostorne podatke**, ali više o "
+"područjima možemo saznati istraživanjem **tabele atributa**."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:42
+msgid ""
+"In the :guilabel:`Layers` panel, click on the ``protected_areas`` layer to "
+"select it."
+msgstr ""
+"U panelu :guilabel:`Slojevi` kliknite na ``protected_areas`` da ga "
+"izaberete."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:44
+msgid ""
+"In the :menuselection:`Layer` menu, click the |openTable| :sup:`Open "
+"Attribute Table` button (also accessible from top toolbars buttons). This "
+"will open a new window showing the attribute table of the "
+"``protected_areas`` layer."
+msgstr ""
+"U meniju :menuselection:`Sloj` kliknite na dugme |openTable| :sup:`Otvori "
+"tabelu atributa`, dostupno i na gornjim trakama sa alatkama. Otvara se novi "
+"prozor sa tabelom sloja ``protected_areas``."
+
 #: ../../docs/training_manual/vector_classification/attribute_data.rst:191
 msgid "openTable"
 msgstr "openTable"
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:51
+msgid ""
+"A row is called a **record** and is associated with a **feature** in the "
+"Canvas Map, such as a polygon. A column is called a **field** (or an "
+"**attribute**), and has a name that helps describe it, such as ``name`` or "
+"``id``. Values in the cells are known as **attribute values**. These "
+"definitions are commonly used in GIS, so it is good to become familiar with "
+"them."
+msgstr ""
+"Red se naziva **zapis** i povezan je sa **objektom** na platnu karte, poput "
+"poligona. Kolona je **polje** (ili **atribut**) i ima opisni naziv, kao "
+"``name`` ili ``id``. Vrednosti ćelija nazivaju se **vrednosti atributa**. "
+"Ovi pojmovi često se koriste u GIS-u, pa je dobro da ih upoznate."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:59
+msgid ""
+"In the ``protected_areas`` layer, there are two **features**, which are "
+"represented by the two polygons we see on the Map Canvas."
+msgstr ""
+"Sloj ``protected_areas`` ima dva **objekta**, predstavljena dvama poligonima"
+" na platnu karte."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:62
+msgid ""
+"In order to understand what the **fields** and **attribute values** "
+"represent, one may need to find documentation (or metadata) describing the "
+"meaning of the attribute values. This is usually available from the creator "
+"of the data set."
+msgstr ""
+"Za razumevanje **polja** i **vrednosti atributa** možda treba pronaći "
+"dokumentaciju ili metapodatke koji objašnjavaju njihovo značenje. Obično ih "
+"pruža autor skupa podataka."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:67
+msgid ""
+"Next, let's see how a record in the attribute table is linked to a polygon "
+"feature that we see on the Map Canvas."
+msgstr ""
+"Sada pogledajmo kako je zapis tabele atributa povezan sa poligonskim "
+"objektom na platnu karte."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:70
+msgid "Go back to the main QGIS window."
+msgstr "Vratite se u glavni QGIS prozor."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:71
+msgid ""
+"In the :menuselection:`Edit --> Select` menu, click on the |selectRectangle|"
+" :guilabel:`Select Feature(s)` button."
+msgstr ""
+"U meniju :menuselection:`Uređivanje --> Izaberi` kliknite na dugme "
+"|selectRectangle| :guilabel:`Izaberi objekte`."
 
 #: ../../docs/training_manual/vector_classification/attribute_data.rst:193
 msgid "selectRectangle"
 msgstr "selectRectangle"
 
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:72
+msgid ""
+"Make sure the ``protected_areas`` layer is still selected in the "
+":guilabel:`Layers` panel."
+msgstr ""
+"Proverite da li je sloj ``protected_areas`` i dalje izabran u panelu "
+":guilabel:`Slojevi`."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:73
+msgid ""
+"Move your mouse to the Map Canvas and left click on the smaller of the two "
+"polygons. The polygon will turn yellow indicating it is selected."
+msgstr ""
+"Pomerite miš na platno karte i levim tasterom kliknite na manji poligon. On "
+"će postati žut, što označava izbor."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:79
+msgid ""
+"Go back to the :guilabel:`Attribute Table` window, and you should see a "
+"record (row) highlighted. These are the attribute values of the selected "
+"polygon."
+msgstr ""
+"Vratite se u prozor :guilabel:`Tabela atributa` i videćete istaknut zapis "
+"(red). To su vrednosti atributa izabranog poligona."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:86
+msgid "You can also select a feature using the Attribute Table."
+msgstr "Objekat možete izabrati i pomoću tabele atributa."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:88
+msgid ""
+"In the :guilabel:`Attribute Table` window, on the far left, click on the row"
+" number of the record that is currently not selected."
+msgstr ""
+"U prozoru :guilabel:`Tabela atributa`, sasvim levo, kliknite na broj reda "
+"zapisa koji trenutno nije izabran."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:94
+msgid ""
+"Go back to the main QGIS window and look at the Map Canvas. You should see "
+"the larger of the two polygons colored yellow."
+msgstr ""
+"Vratite se u glavni QGIS prozor i pogledajte platno karte. Veći poligon "
+"trebalo bi da bude žut."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:96
+msgid ""
+"To deselect the feature, go to the :guilabel:`Attribute Table` window and "
+"click on |deselectActiveLayer| :sup:`Deselect all features from the layer` "
+"button."
+msgstr ""
+"Za poništavanje izbora otvorite prozor :guilabel:`Tabela atributa` i "
+"kliknite na dugme |deselectActiveLayer| :sup:`Poništi izbor svih objekata "
+"sloja`."
+
 #: ../../docs/training_manual/vector_classification/attribute_data.rst:189
 msgid "deselectActiveLayer"
 msgstr "deselectActiveLayer"
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:99
+msgid ""
+"Sometimes there are many features shown on the Map Canvas and it might be "
+"difficult to see which feature is selected from the Attribute Table.  "
+"Another way to identify the location of a feature is to use the "
+":guilabel:`Flash Feature` tool."
+msgstr ""
+"Ponekad se na platnu prikazuje mnogo objekata, pa je teško videti koji je "
+"izabran u tabeli. Drugi način pronalaženja objekta jeste alatka "
+":guilabel:`Zatreperi objektom`."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:104
+msgid ""
+"In the :guilabel:`Attribute Table`, right-click on any cell in the row that "
+"has the attribute value ``r2855697`` for the field ``full_id``."
+msgstr ""
+"U :guilabel:`Tabeli atributa` kliknite desnim tasterom na bilo koju ćeliju "
+"reda čije polje ``full_id`` ima vrednost ``r2855697``."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:106
+msgid ""
+"In the context menu, click on :guilabel:`Flash Feature` and watch the Map "
+"Canvas."
+msgstr ""
+"U kontekstnom meniju kliknite na :guilabel:`Zatreperi objektom` i "
+"posmatrajte platno karte."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:112
+msgid ""
+"You should see the polygon flash red a few times.  If you missed it, try it "
+"again."
+msgstr ""
+"Poligon bi trebalo nekoliko puta da zatreperi crveno. Ako ste propustili, "
+"pokušajte ponovo."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:115
+msgid ""
+"Another useful tool is the :guilabel:`Zoom to Feature` tool, that tells QGIS"
+" to zoom to the feature of interest."
+msgstr ""
+"Korisna je i alatka :guilabel:`Zumiraj na objekat`, koja približava prikaz "
+"željenog objekta."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:118
+msgid ""
+"In the :guilabel:`Attribute Table`, right-click on  any cell in the row that"
+" has the attribute value ``r2855697`` for the field ``full_id``."
+msgstr ""
+"U :guilabel:`Tabeli atributa` kliknite desnim tasterom na bilo koju ćeliju "
+"reda čije polje ``full_id`` ima vrednost ``r2855697``."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:120
+msgid "In the context menu, click on :guilabel:`Zoom to Feature`"
+msgstr "U kontekstnom meniju kliknite na :guilabel:`Zumiraj na objekat`"
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:125
+msgid ""
+"Look at the Map Canvas. The polygon should now occupy the extent of the Map "
+"Canvas area."
+msgstr ""
+"Pogledajte platno karte. Poligon bi sada trebalo da zauzima njegov prostorni"
+" obuhvat."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:128
+msgid "You may now close the attribute table."
+msgstr "Sada možete zatvoriti tabelu atributa."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:133
+msgid ""
+":abbr:`★☆☆ (Basic level)` Try Yourself: Exploring Vector Data Attributes"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pokušajte sami: Istraživanje atributa vektorskih "
+"podataka"
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:135
+msgid "How many fields are available in the ``rivers`` layer?"
+msgstr "Koliko je polja dostupno u sloju ``rivers``?"
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:136
+msgid "Tell us a bit about the ``town`` places in your dataset."
+msgstr "Recite nešto o mestima tipa ``town`` u skupu podataka."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:137
+msgid ""
+"Open the attribute table for the ``places`` layer. Which field would be the "
+"most useful to represent in label form, and why?"
+msgstr ""
+"Otvorite tabelu atributa sloja ``places``. Koje polje bi bilo najkorisnije "
+"prikazati kao oznake i zašto?"
 
 #: ../../docs/training_manual/vector_classification/attribute_data.rst:140
 msgid "Answer"
 msgstr "Odgovor"
 
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:143
+msgid "There should be 9 fields in the ``rivers`` layer:"
+msgstr "Sloj ``rivers`` trebalo bi da ima 9 polja:"
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:145
+msgid "Select the layer in the :guilabel:`Layers` panel."
+msgstr "Izaberite sloj u panelu :guilabel:`Slojevi`."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:146
+msgid ""
+"Right-click and choose :guilabel:`Open Attribute Table`, or press the "
+"|openTable| button on the :guilabel:`Attributes Toolbar` (it can be enabled "
+"from :menuselection:`View --> Toolbars` menu)."
+msgstr ""
+"Kliknite desnim tasterom i izaberite :guilabel:`Otvori tabelu atributa` ili "
+"pritisnite dugme |openTable| na :guilabel:`Traci sa alatkama za atribute` "
+"(uključuje se u meniju :menuselection:`Prikaz --> Trake sa alatkama`)."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:149
+msgid "Count the number of columns."
+msgstr "Prebrojte kolone."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:151
+msgid ""
+"A quicker approach could be to double-click the ``rivers`` layer, open the "
+":menuselection:`Layer properties --> Fields` tab, where you will find a "
+"numbered list of the table's fields."
+msgstr ""
+"Brže je dvaput kliknuti na sloj ``rivers`` i otvoriti karticu "
+":menuselection:`Svojstva sloja --> Polja`, gde se nalazi numerisana lista "
+"polja tabele."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:155
+msgid ""
+"Information about towns is available in the ``places`` layer. Open its "
+"attribute table as you did with the ``rivers`` layer: there are two features"
+" whose :guilabel:`place` attribute is set to ``town``: *Swellendam* and "
+"*Buffeljagsrivier*. You can add comment on other fields from these two "
+"records, if you like."
+msgstr ""
+"Informacije o gradovima dostupne su u sloju ``places``. Otvorite njegovu "
+"tabelu atributa kao za ``rivers``: dva objekta imaju atribut "
+":guilabel:`place` postavljen na ``town``: *Swellendam* i *Buffeljagsrivier*."
+" Po želji možete komentarisati i ostala polja tih zapisa."
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:161
+msgid ""
+"The ``name`` field is the most useful to show as labels. This is because all"
+" its values are unique for every object and are very unlikely to contain "
+"*NULL* values. If your data contains some *NULL* values, do not worry as "
+"long as most of your places have names."
+msgstr ""
+"Polje ``name`` najkorisnije je za oznake jer je svaka vrednost jedinstvena "
+"za objekat i malo je verovatno da sadrži *NULL*. Ako podaci ipak sadrže neke"
+" *NULL* vrednosti, to nije problem dok većina mesta ima nazive."
+
 #: ../../docs/training_manual/vector_classification/attribute_data.rst:167
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:169
+msgid ""
+"You now know how to use the attribute table to see what is actually in the "
+"data you're using. Any dataset will only be useful to you if it has the "
+"attributes that you care about. If you know which attributes you need, you "
+"can quickly decide if you're able to use a given dataset, or if you need to "
+"look for another one that has the required attribute data."
+msgstr ""
+"Sada znate da pomoću tabele atributa vidite šta podaci zaista sadrže. Skup "
+"podataka koristan je samo ako ima atribute koji su vam potrebni. Ako znate "
+"koji su to atributi, brzo ćete odlučiti da li možete koristiti dati skup ili"
+" treba potražiti drugi."
+
 #: ../../docs/training_manual/vector_classification/attribute_data.rst:176
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/vector_classification/attribute_data.rst:178
+msgid ""
+"Different attributes are useful for different purposes. Some of them can be "
+"represented directly as text for the map user to see. You'll learn how to do"
+" this in the next lesson."
+msgstr ""
+"Različiti atributi korisni su za različite namene. Neki se mogu neposredno "
+"prikazati kao tekst na karti. To ćete naučiti u sledećoj lekciji."
