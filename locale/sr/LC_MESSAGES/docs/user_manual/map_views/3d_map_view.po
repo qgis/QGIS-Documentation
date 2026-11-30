@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,85 +35,1057 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/map_views/3d_map_view.rst:6
+msgid "3D Map View"
+msgstr "3D prikaz karte"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:14
+msgid ""
+"3D visualization support is offered through the 3D map view. You can create,"
+" manage and open 3D map views via :menuselection:`View --> 3D Map Views -->`"
+" menu:"
+msgstr ""
+"3D vizuelizacija dostupna je kroz 3D prikaz karte. Ove prikaze možete "
+"praviti, uređivati i otvarati preko menija :menuselection:`Prikaz --> 3D "
+"prikazi karte -->`:"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:17
+msgid ""
+"By clicking on |new3DMap| :menuselection:`New 3D Map View` you can create a "
+"new 3D map view. A floating and dockable QGIS panel will appear (see "
+":ref:`figure_3dmapview`). It has the same extent and view as the 2D main map"
+" canvas and provides a set of navigation tools to turn the view into 3D."
+msgstr ""
+"Klikom na |new3DMap| :menuselection:`Novi 3D prikaz karte` pravite novi "
+"prikaz. Pojaviće se plutajući QGIS panel koji se može usidriti (pogledajte "
+":ref:`figure_3dmapview`). Ima isti prostorni obuhvat i prikaz kao glavno 2D "
+"platno i pruža navigacione alate za prelazak u 3D."
+
 #: ../../docs/user_manual/map_views/3d_map_view.rst:518
 msgid "new3DMap"
 msgstr "new3DMap"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:21
+msgid ""
+"By clicking on :menuselection:`Manage 3D Map Views` you get in the 3D Map "
+"Views Manager. Here you get the ability to open, duplicate, remove and "
+"rename 3D map views."
+msgstr ""
+"Klikom na :menuselection:`Upravljaj 3D prikazima karte` otvarate Upravljač "
+"3D prikazima. Tu možete otvarati, duplirati, uklanjati i preimenovati 3D "
+"prikaze karte."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:23
+msgid ""
+"If you created one or more 3D map views, you see them listed in "
+":menuselection:`3D Map Views`. You can turn them on and off by clicking on. "
+"They will be saved by saving the project, even if they are turned off."
+msgstr ""
+"Ako ste napravili jedan ili više 3D prikaza, oni su navedeni u "
+":menuselection:`3D prikazi karte`. Klikom ih možete uključivati i "
+"isključivati. Čuvaju se sa projektom čak i kada su isključeni."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:33
+msgid "The 3D Map View dialog"
+msgstr "Dijalog 3D prikaza karte"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:35
+msgid "The following tools are provided at the top of the 3D map view panel:"
+msgstr "Pri vrhu panela 3D prikaza dostupni su sledeći alati:"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:37
+msgid ""
+"|pan| :sup:`Camera Control`: moves the view, keeping the same angle and "
+"direction of the camera"
+msgstr ""
+"|pan| :sup:`Kontrola kamere`: pomera prikaz zadržavajući isti ugao i smer "
+"kamere"
 
 #: ../../docs/user_manual/map_views/3d_map_view.rst:522
 msgid "pan"
 msgstr "pan"
 
+#: ../../docs/user_manual/map_views/3d_map_view.rst:39
+msgid ""
+"|zoomFullExtent| :sup:`Zoom Full`: resizes the view to the whole layers' "
+"extent, or the :ref:`reference extent <scene_extent>` if set"
+msgstr ""
+"|zoomFullExtent| :sup:`Uvećaj na puni obuhvat`: prilagođava prikaz "
+"prostornom obuhvatu svih slojeva ili :ref:`referentnom obuhvatu "
+"<scene_extent>` ako je zadat"
+
 #: ../../docs/user_manual/map_views/3d_map_view.rst:542
 msgid "zoomFullExtent"
 msgstr "zoomFullExtent"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:41
+msgid ""
+"|3dNavigation| :sup:`Toggle On-Screen Notification`: shows/hides the "
+"navigation widget (that is meant to ease controlling of the map view)"
+msgstr ""
+"|3dNavigation| :sup:`Uključi/isključi obaveštenje na ekranu`: "
+"prikazuje/skriva navigacioni vidžet (koji olakšava upravljanje prikazom "
+"karte)"
 
 #: ../../docs/user_manual/map_views/3d_map_view.rst:498
 msgid "3dNavigation"
 msgstr "3dNavigation"
 
+#: ../../docs/user_manual/map_views/3d_map_view.rst:43
+msgid ""
+"|identify| :sup:`Identify`: returns information on the clicked point of the "
+"terrain or the clicked 3D feature(s) -- More details at :ref:`identify`"
+msgstr ""
+"|identify| :sup:`Identifikuj`: vraća informacije o izabranoj tački terena "
+"ili 3D objektima — više detalja u :ref:`identify`"
+
 #: ../../docs/user_manual/map_views/3d_map_view.rst:514
 msgid "identify"
 msgstr "identify"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:45
+msgid ""
+"|measure| :sup:`Measurement Line`: measures the horizontal, vertical, and "
+"total 3D distance between points"
+msgstr ""
+"|measure| :sup:`Merna linija`: meri vodoravno, uspravno i ukupno 3D "
+"rastojanje između tačaka"
 
 #: ../../docs/user_manual/map_views/3d_map_view.rst:516
 msgid "measure"
 msgstr "measure"
 
+#: ../../docs/user_manual/map_views/3d_map_view.rst:47
+msgid "Click to add points"
+msgstr "Kliknite da dodate tačke"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:48
+msgid "Right-click to finish the measurement"
+msgstr "Kliknite desnim tasterom da završite merenje"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:49
+msgid "Right-clicking twice or pressing :guilabel:`New` will reset the table"
+msgstr "Dva desna klika ili pritisak na :guilabel:`Novo` resetuju tabelu"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:50
+msgid ""
+"|play| :sup:`Animations`: shows/hides the :ref:`animation player "
+"<create_animation>` widget"
+msgstr ""
+"|play| :sup:`Animacije`: prikazuje/skriva vidžet :ref:`plejera animacije "
+"<create_animation>`"
+
 #: ../../docs/user_manual/map_views/3d_map_view.rst:524
 msgid "play"
 msgstr "play"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:52
+msgid ""
+"|sharingExport| :sup:`Export` menu allows to export the scene to various "
+"formats:"
+msgstr ""
+"Meni |sharingExport| :sup:`Izvoz` omogućava izvoz scene u različite formate:"
 
 #: ../../docs/user_manual/map_views/3d_map_view.rst:530
 msgid "sharingExport"
 msgstr "sharingExport"
 
+#: ../../docs/user_manual/map_views/3d_map_view.rst:54
+msgid ""
+"|saveMapAsImage| :sup:`Save as Image...`: exports the current view to an "
+"image file format"
+msgstr ""
+"|saveMapAsImage| :sup:`Sačuvaj kao sliku...`: izvozi trenutni prikaz u "
+"format slikovne datoteke"
+
 #: ../../docs/user_manual/map_views/3d_map_view.rst:526
 msgid "saveMapAsImage"
 msgstr "saveMapAsImage"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:56
+msgid ""
+"|3d| :sup:`Export 3D Scene`: exports the current view as a 3D scene "
+"(:file:`.obj` file), allowing post-processing in applications like "
+"Blender... The terrain and vector features are exported as 3D objects. The "
+"export settings, overriding the layers :ref:`properties <sec_3_d_view>` or "
+"map view :ref:`configuration <scene_configuration>`, include:"
+msgstr ""
+"|3d| :sup:`Izvezi 3D scenu`: izvozi trenutni prikaz kao 3D scenu (datoteka "
+":file:`.obj`), što omogućava naknadnu obradu u aplikacijama poput "
+"Blender-a... Teren i vektorski objekti izvoze se kao 3D objekti. Podešavanja"
+" izvoza, koja nadjačavaju :ref:`svojstva <sec_3_d_view>` slojeva ili "
+":ref:`podešavanja <scene_configuration>` prikaza, uključuju:"
 
 #: ../../docs/user_manual/map_views/3d_map_view.rst:496
 msgid "3d"
 msgstr "3d"
 
+#: ../../docs/user_manual/map_views/3d_map_view.rst:62
+msgid ":guilabel:`Scene name` and destination :guilabel:`Folder`"
+msgstr ":guilabel:`Naziv scene` i odredišnu :guilabel:`Fasciklu`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:63
+msgid ":guilabel:`Terrain resolution`"
+msgstr ":guilabel:`Rezoluciju terena`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:64
+msgid ":guilabel:`Terrain texture resolution`"
+msgstr ":guilabel:`Rezoluciju teksture terena`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:65
+msgid ":guilabel:`Model scale`"
+msgstr ":guilabel:`Razmeru modela`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:66
+msgid "|checkbox| :guilabel:`Smooth edges`"
+msgstr "|checkbox| :guilabel:`Zagladi ivice`"
+
 #: ../../docs/user_manual/map_views/3d_map_view.rst:502
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:67
+msgid "|checkbox| :guilabel:`Export normals`"
+msgstr "|checkbox| :guilabel:`Izvezi normale`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:68
+msgid "|checkbox| :guilabel:`Export textures`"
+msgstr "|checkbox| :guilabel:`Izvezi teksture`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:69
+msgid ""
+"|showPresets| :sup:`Set View Theme`: Allows you to select the set of layers "
+"to display in the map view from predefined :ref:`map themes <map_themes>`."
+msgstr ""
+"|showPresets| :sup:`Postavi temu prikaza`: omogućava izbor skupa slojeva za "
+"prikaz iz unapred definisanih :ref:`tema karte <map_themes>`."
 
 #: ../../docs/user_manual/map_views/3d_map_view.rst:532
 msgid "showPresets"
 msgstr "showPresets"
 
+#: ../../docs/user_manual/map_views/3d_map_view.rst:71
+msgid ""
+"The |camera| :sup:`Camera` menu helps you control relation between the 2D "
+"and 3D views:"
+msgstr ""
+"Meni |camera| :sup:`Kamera` pomaže pri upravljanju odnosom između 2D i 3D "
+"prikaza:"
+
 #: ../../docs/user_manual/map_views/3d_map_view.rst:500
 msgid "camera"
 msgstr "camera"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:73
+msgid ""
+"Synchronize the views (:guilabel:`2D map view follows 3D camera` and/or "
+":guilabel:`3D camera follows 2D Map view`)"
+msgstr ""
+"Sinhronizovanje prikaza (:guilabel:`2D prikaz karte prati 3D kameru` i/ili "
+":guilabel:`3D kamera prati 2D prikaz karte`)"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:75
+msgid ":guilabel:`Show visible camera area in 2D map view`"
+msgstr ":guilabel:`Prikaži vidljivo područje kamere u 2D prikazu karte`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:76
+msgid ""
+":guilabel:`Set 3D scene on 2D map view`: allows to clip the 3D scene and "
+"display only the terrain and features intersecting an extent drawn on the 2D"
+" map canvas. More options are available in the :ref:`General configuration "
+"<scene_extent>` tab."
+msgstr ""
+":guilabel:`Postavi 3D scenu na 2D prikaz karte`: omogućava odsecanje 3D "
+"scene i prikaz samo terena i objekata koji presecaju obuhvat nacrtan na 2D "
+"platnu karte. Više opcija dostupno je na kartici :ref:`Opšta podešavanja "
+"<scene_extent>`."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:79
+msgid ""
+"|editCut| :sup:`Cross Section Tool` creates a cross section in 3D scene by "
+"defining an area on the terrain in the 2D map canvas. Click to set the start"
+" point, move the mouse to define the line direction and click again to set "
+"the end point. You can adjust the size of the section by moving the mouse "
+"after selecting the start and end points. Press :kbd:`Esc` or right-click to"
+" reset the selection."
+msgstr ""
+"|editCut| :sup:`Alat za poprečni presek` pravi presek 3D scene definisanjem "
+"područja terena na 2D platnu karte. Kliknite da postavite početnu tačku, "
+"pomerite miš da definišete smer linije i ponovo kliknite za krajnju tačku. "
+"Veličinu preseka možete prilagoditi pomeranjem miša nakon izbora obe tačke. "
+"Pritisnite :kbd:`Esc` ili kliknite desnim tasterom da resetujete izbor."
 
 #: ../../docs/user_manual/map_views/3d_map_view.rst:506
 msgid "editCut"
 msgstr "editCut"
 
+#: ../../docs/user_manual/map_views/3d_map_view.rst:83
+msgid ""
+"Use |editCutDisabled| :sup:`Disable Cross Section` to remove the cross "
+"section."
+msgstr ""
+"Koristite |editCutDisabled| :sup:`Isključi poprečni presek` da uklonite "
+"presek."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:508
+msgid "editCutDisabled"
+msgstr "editCutDisabled"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:84
+msgid ""
+"|shadow| :sup:`Effects` adds visual effects to the 3D rendering, such as "
+"showing :ref:`shadows <shadows>`, :ref:`eye dome lighting "
+"<eye_dome_lighting>` or :ref:`ambient occlusion <ambient_occlusion>`."
+msgstr ""
+"|shadow| :sup:`Efekti` dodaje vizuelne efekte 3D prikazu, poput :ref:`senki "
+"<shadows>`, :ref:`eye-dome osvetljenja <eye_dome_lighting>` ili "
+":ref:`ambijentalne okluzije <ambient_occlusion>`."
+
 #: ../../docs/user_manual/map_views/3d_map_view.rst:528
 msgid "shadow"
 msgstr "shadow"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:87
+msgid ""
+"The |options| :sup:`Configure...` button opens the dialog to configure the "
+"3D map view :ref:`settings <scene_configuration>`."
+msgstr ""
+"Dugme |options| :sup:`Podesi...` otvara dijalog za :ref:`podešavanja "
+"<scene_configuration>` 3D prikaza karte."
 
 #: ../../docs/user_manual/map_views/3d_map_view.rst:520
 msgid "options"
 msgstr "options"
 
+#: ../../docs/user_manual/map_views/3d_map_view.rst:89
+msgid ""
+"|dock| :sup:`Dock 3D Map View`: switch from docked widget to top level "
+"window"
+msgstr ""
+"|dock| :sup:`Usidri 3D prikaz karte`: prelazi sa usidrenog vidžeta na "
+"samostalni prozor"
+
 #: ../../docs/user_manual/map_views/3d_map_view.rst:504
 msgid "dock"
 msgstr "dock"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:94
+msgid "Scene Configuration"
+msgstr "Podešavanje scene"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:96
+msgid ""
+"The 3D map view opens with some default settings you can customize. To do "
+"so, press the |options| :sup:`Configure...` button at the top of the 3D "
+"canvas panel to open the :guilabel:`3D configuration` window."
+msgstr ""
+"3D prikaz karte otvara se sa podrazumevanim podešavanjima koja možete "
+"prilagoditi. Pritisnite dugme |options| :sup:`Podesi...` pri vrhu panela 3D "
+"platna da otvorite prozor :guilabel:`3D podešavanja`."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:100
+msgid ""
+"In the 3D Configuration window there are various options to fine-tune the 3D"
+" scene:"
+msgstr ""
+"U prozoru 3D podešavanja dostupne su različite opcije za precizno "
+"prilagođavanje scene:"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:106
+msgid "General"
+msgstr "Opšte"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:113
+msgid "The 3D Map General Configuration dialog"
+msgstr "Dijalog opštih podešavanja 3D karte"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:115
+msgid "Under the |general| :guilabel:`General` tab, you can:"
+msgstr "Na kartici |general| :guilabel:`Opšte` možete:"
 
 #: ../../docs/user_manual/map_views/3d_map_view.rst:512
 msgid "general"
 msgstr "general"
 
+#: ../../docs/user_manual/map_views/3d_map_view.rst:117
+msgid ""
+"Limit the 3D scene's contents to a 2D map extent, using the :ref:`spatial "
+"extent selector <extent_selector>`: terrain and features are clipped at the "
+"specified extent and only the parts falling within the extent are loaded in "
+"the scene. Elevation range of the terrain, mesh and pointcloud layers is "
+"also taken into account so that the camera is not positioned below the "
+"scene's contents, particularly when using the terrain's vertical scale "
+"setting to exaggerate the elevation differences."
+msgstr ""
+"Ograničiti sadržaj 3D scene na 2D prostorni obuhvat karte pomoću "
+":ref:`birača prostornog obuhvata <extent_selector>`: teren i objekti "
+"odsecaju se na zadati obuhvat i učitavaju se samo delovi unutar njega. Uzima"
+" se u obzir i visinski opseg terena, mreža i oblaka tačaka kako kamera ne bi"
+" bila postavljena ispod sadržaja scene, naročito kada vertikalnom razmerom "
+"terena naglašavate visinske razlike."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:125
+msgid ""
+"The set extent is also used as reference extent when pressing the "
+"|zoomFullExtent| :sup:`Zoom full` button in 3D map view."
+msgstr ""
+"Zadati obuhvat koristi se i kao referentni kada pritisnete dugme "
+"|zoomFullExtent| :sup:`Uvećaj na puni obuhvat` u 3D prikazu karte."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:127
+msgid ""
+"Check |checkbox| :guilabel:`Show in 2D map view` to display in the main map "
+"canvas a rubberband corresponding to the current extent of the 3D scene."
+msgstr ""
+"Označite |checkbox| :guilabel:`Prikaži u 2D prikazu karte` da na glavnom "
+"platnu prikažete elastičnu liniju koja odgovara trenutnom obuhvatu 3D scene."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:131
+msgid "Terrain"
+msgstr "Teren"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:139
+msgid "The 3D Map Terrain Configuration dialog"
+msgstr "Dijalog podešavanja terena 3D karte"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:141
+msgid ""
+":guilabel:`Terrain`: Before diving into the details, it is worth noting that"
+" the terrain in a 3D view is represented by a hierarchy of terrain tiles and"
+" as the camera moves closer to the terrain, existing tiles that do not have "
+"sufficient details are replaced by smaller tiles with more details. Each "
+"tile has mesh geometry derived from the elevation raster layer and texture "
+"from 2D map layers."
+msgstr ""
+":guilabel:`Teren`: pre detalja, treba znati da teren u 3D prikazu "
+"predstavlja hijerarhija pločica. Kako se kamera približava terenu, postojeće"
+" pločice sa nedovoljno detalja zamenjuju se manjim i detaljnijim. Svaka "
+"pločica ima geometriju mreže izvedenu iz rasterskog sloja nadmorske visine i"
+" teksturu iz 2D slojeva karte."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:149
+msgid "The elevation terrain :guilabel:`Type` can be:"
+msgstr ":guilabel:`Tip` visinskog terena može biti:"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:151
+msgid "a :guilabel:`Flat terrain`"
+msgstr ":guilabel:`Ravan teren`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:152
+msgid "a loaded :guilabel:`DEM (Raster Layer)`"
+msgstr "učitani :guilabel:`DEM (rasterski sloj)`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:153
+msgid ""
+"an :guilabel:`Online` service, loading `elevation tiles "
+"<http://s3.amazonaws.com/elevation-tiles-prod/>`_ produced by Mapzen tools "
+"-- more details at https://registry.opendata.aws/terrain-tiles/"
+msgstr ""
+":guilabel:`Onlajn` servis koji učitava `visinske pločice "
+"<http://s3.amazonaws.com/elevation-tiles-prod/>`_ napravljene alatima Mapzen"
+" — više detalja na https://registry.opendata.aws/terrain-tiles/"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:156
+msgid "a loaded :guilabel:`Mesh` dataset"
+msgstr "učitani skup podataka :guilabel:`Mreža`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:157
+msgid "a :guilabel:`Quantized Mesh` layer from the project"
+msgstr "sloj :guilabel:`Kvantizovana mreža` iz projekta"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:158
+msgid ""
+":guilabel:`Elevation`: Raster or mesh layer to be used for generation of the"
+" terrain. The raster layer must contain a band that represents elevation. "
+"For a mesh layer, the Z values of the vertices are used."
+msgstr ""
+":guilabel:`Nadmorska visina`: rasterski sloj ili sloj mreže za generisanje "
+"terena. Rasterski sloj mora sadržati kanal koji predstavlja nadmorsku "
+"visinu. Za sloj mreže koriste se Z vrednosti temena."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:162
+msgid ""
+":guilabel:`Vertical scale`: Scale factor for vertical axis. Increasing the "
+"scale will exaggerate the height of the landforms."
+msgstr ""
+":guilabel:`Vertikalna razmera`: faktor skaliranja uspravne ose. Povećavanje "
+"razmere naglašava visinu reljefnih oblika."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:164
+msgid ""
+":guilabel:`Tile resolution`: How many samples from the terrain raster layer "
+"to use for each tile. A value of 16px means that the geometry of each tile "
+"will consist of 16x16 elevation samples. Higher numbers create more detailed"
+" terrain tiles at the expense of increased rendering complexity."
+msgstr ""
+":guilabel:`Rezolucija pločice`: broj uzoraka iz rasterskog sloja terena za "
+"svaku pločicu. Vrednost 16px znači da će geometrija svake pločice imati "
+"16x16 visinskih uzoraka. Veće vrednosti daju detaljnije pločice terena uz "
+"složenije iscrtavanje."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:170
+msgid ""
+":guilabel:`Skirt height`: Sometimes it is possible to see small cracks "
+"between tiles of the terrain. Raising this value will add vertical walls "
+"(\"skirts\") around terrain tiles to hide the cracks."
+msgstr ""
+":guilabel:`Visina bočnih zidova`: ponekad su između pločica terena vidljive "
+"male pukotine. Povećavanje ove vrednosti dodaje uspravne zidove oko pločica "
+"terena koji skrivaju pukotine."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:175
+msgid ""
+":guilabel:`Offset`: moves the terrain up or down, e.g. to adjust its "
+"elevation with respect to the ground level of other objects in the scene."
+msgstr ""
+":guilabel:`Pomeraj`: pomera teren nagore ili nadole, npr. radi usklađivanja "
+"njegove visine sa nivoom tla drugih objekata scene."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:178
+msgid ""
+"This can be useful when there is a discrepancy between the height of the "
+"terrain and the height of layers in your scene (e.g. point clouds which use "
+"a relative vertical height only). In this case adjusting the terrain "
+"elevation manually to coincide with the elevation of objects in your scene "
+"can improve the navigation experience."
+msgstr ""
+"Ovo može biti korisno kada se visina terena ne podudara sa visinom slojeva "
+"scene (npr. oblaka tačaka koji koriste samo relativnu visinu). Ručno "
+"podešavanje visine terena da se poklopi sa visinom objekata scene može "
+"poboljšati navigaciju."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:184
+msgid ""
+"When a mesh layer is used as terrain, you can configure the "
+":guilabel:`Triangles settings` (wireframe display, smooth triangles, level "
+"of detail) and the :guilabel:`Rendering colors settings` (as a uniform color"
+" or :ref:`color ramp based <color_ramp_shader>`). More details in the "
+":ref:`Mesh layer 3D properties <mesh3dview>` section."
+msgstr ""
+"Kada se mrežni sloj koristi kao teren, možete podesiti "
+":guilabel:`Podešavanja trouglova` (žičani prikaz, glatke trouglove, nivo "
+"detalja) i :guilabel:`Podešavanja boja prikaza` (jednobojno ili :ref:`na "
+"osnovu rampe boja <color_ramp_shader>`). Više detalja u odeljku :ref:`3D "
+"svojstva mrežnog sloja <mesh3dview>`."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:189
+msgid ""
+"|unchecked| :guilabel:`Terrain shading`: Allows you to choose how the "
+"terrain should be rendered:"
+msgstr ""
+"|unchecked| :guilabel:`Senčenje terena`: omogućava izbor načina prikaza "
+"terena:"
+
 #: ../../docs/user_manual/map_views/3d_map_view.rst:540
 msgid "unchecked"
 msgstr "unchecked"
 
+#: ../../docs/user_manual/map_views/3d_map_view.rst:192
+msgid "Shading disabled - terrain color is determined only from map texture"
+msgstr "Senčenje isključeno — boja terena određuje se samo teksturom karte"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:193
+msgid ""
+"Shading enabled - terrain color is determined using Phong's shading model, "
+"taking into account map texture, the terrain normal vector, scene light(s) "
+"and the terrain material's :guilabel:`Ambient` and :guilabel:`Specular` "
+"colors and :guilabel:`Shininess`"
+msgstr ""
+"Senčenje uključeno — boja terena određuje se Fongovim modelom senčenja, "
+"uzimajući u obzir teksturu karte, vektor normale terena, svetla scene i boje"
+" :guilabel:`Ambijentalne` i :guilabel:`Spekularne` komponente i "
+":guilabel:`Sjaj` materijala terena"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:199
+msgid "Lights"
+msgstr "Svetla"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:201
+msgid "From the :guilabel:`Lights` tab, press the |symbologyAdd| menu to add"
+msgstr "Na kartici :guilabel:`Svetla` otvorite meni |symbologyAdd| da dodate"
+
 #: ../../docs/user_manual/map_views/3d_map_view.rst:534
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:203
+msgid ""
+"up to eight :guilabel:`Point lights`: emits light in all directions, like a "
+"sphere of light filling an area. Objects closer to the light will be "
+"brighter, and objects further away will be darker. A point light has a set "
+"position (:guilabel:`X`, :guilabel:`Y` and :guilabel:`Z`), a "
+":guilabel:`Color`, an :guilabel:`Intensity` and an :guilabel:`Attenuation`"
+msgstr ""
+"najviše osam :guilabel:`Tačkastih svetala`: emituju svetlost u svim "
+"pravcima, poput svetlosne sfere koja ispunjava područje. Objekti bliži "
+"svetlu biće svetliji, a udaljeniji tamniji. Tačkasto svetlo ima zadat "
+"položaj (:guilabel:`X`, :guilabel:`Y` i :guilabel:`Z`), :guilabel:`Boju`, "
+":guilabel:`Intenzitet` i :guilabel:`Slabljenje`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:208
+msgid ""
+"up to four :guilabel:`Directional lights`: mimics the lighting that you "
+"would get from a giant flash light very far away from your objects, always "
+"centered and that never dies off (e.g. the sun). It emits parallel light "
+"rays in a single direction but the light reaches out into infinity. A "
+"directional light can be rotated given an  :guilabel:`Azimuth`, have an "
+":guilabel:`Altitude`, a :guilabel:`Color` and an :guilabel:`Intensity`."
+msgstr ""
+"najviše četiri :guilabel:`Usmerena svetla`: oponašaju osvetljenje ogromne "
+"lampe veoma daleko od objekata, uvek centrirano i bez slabljenja (npr. "
+"Sunce). Emituju paralelne zrake u jednom pravcu, ali svetlost doseže u "
+"beskonačnost. Usmereno svetlo može se rotirati zadavanjem "
+":guilabel:`Azimuta` i imati :guilabel:`Visinski ugao`, :guilabel:`Boju` i "
+":guilabel:`Intenzitet`."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:220
+msgid "The 3D Map Lights Configuration dialog"
+msgstr "Dijalog za podešavanje svetala 3D karte"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:225
+msgid "Effects"
+msgstr "Efekti"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:232
+msgid "The 3D Map Effects Configuration dialog"
+msgstr "Dijalog za podešavanje efekata 3D karte"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:236
+msgid ""
+"Check |unchecked| :guilabel:`Show shadows` to display shadows within your "
+"scene, given:"
+msgstr ""
+"Uključite |unchecked| :guilabel:`Prikaži senke` da prikažete senke u sceni, "
+"uz zadavanje:"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:239
+msgid "a :guilabel:`Directional light`"
+msgstr ":guilabel:`Usmerenog svetla`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:240
+msgid ""
+"a :guilabel:`Shadow rendering maximum distance`: to avoid rendering shadow "
+"of too distant objects, particularly when the camera looks up along the "
+"horizon"
+msgstr ""
+":guilabel:`Maksimalnog rastojanja iscrtavanja senki`: sprečava iscrtavanje "
+"senki previše udaljenih objekata, posebno kada je kamera usmerena nagore duž"
+" horizonta"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:242
+msgid ""
+"a :guilabel:`Shadow bias`: to avoid self-shadowing effects that could make "
+"some areas darker than others, due to differences between map sizes. The "
+"lower the better"
+msgstr ""
+":guilabel:`Pomeraja senke`: sprečava efekte samosenčenja koji zbog razlika u"
+" veličinama mapa mogu učiniti neka područja tamnijim od drugih. Što je niži,"
+" to bolje"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:245
+msgid ""
+"a :guilabel:`Shadow map resolution`: to make shadows look sharper. It may "
+"result in less performance if the resolution parameter is too high."
+msgstr ""
+":guilabel:`Rezolucije mape senki`: čini senke oštrijim. Previsoka rezolucija"
+" može umanjiti performanse."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:250
+msgid ""
+"|unchecked| :guilabel:`Show Eye Dome Lighting` (EDL): a post processing "
+"effect which enhances depth perception. Each pixel's depth (distance off the"
+" camera) is compared to its neighboring pixels' depth and gets highlighted "
+"according to that depth difference, making the edges stand out. Affects the "
+"whole scene and can be combined with :ref:`Screen Space Ambient Occlusion "
+"<ambient_occlusion>`. Following parameters can be controlled:"
+msgstr ""
+"|unchecked| :guilabel:`Prikaži Eye Dome osvetljenje` (EDL): efekat naknadne "
+"obrade koji poboljšava opažanje dubine. Dubina svakog piksela (rastojanje od"
+" kamere) poredi se sa dubinom susednih piksela, a piksel se ističe prema toj"
+" razlici, čime ivice postaju izraženije. Utiče na celu scenu i može se "
+"kombinovati sa :ref:`zaklanjanjem ambijentalnog svetla u prostoru ekrana "
+"<ambient_occlusion>`. Mogu se podesiti sledeći parametri:"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:257
+msgid ""
+":guilabel:`Lighting strength`: increases the contrast, allowing for better "
+"depth perception"
+msgstr ""
+":guilabel:`Jačina osvetljenja`: povećava kontrast i omogućava bolje opažanje"
+" dubine"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:258
+msgid ""
+":guilabel:`Lighting distance`: represents the distance of the used pixels "
+"off the center pixel and has the effect of making edges thicker."
+msgstr ""
+":guilabel:`Rastojanje osvetljenja`: predstavlja udaljenost korišćenih "
+"piksela od centralnog piksela i čini ivice debljim."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:263
+msgid ""
+"Add screen-space |unchecked| :guilabel:`Ambient Occlusion` (SSAO): a post "
+"processing effect which also enhances depth perception by applying a darker "
+"shading to areas which are less exposed to ambient lighting. Affects the "
+"whole scene and can be combined with :ref:`Eye dome Lighting "
+"<eye_dome_lighting>`. Following parameters can be controlled:"
+msgstr ""
+"Dodajte |unchecked| :guilabel:`Zaklanjanje ambijentalnog svetla` u prostoru "
+"ekrana (SSAO): efekat naknadne obrade koji takođe poboljšava opažanje dubine"
+" primenom tamnijeg senčenja na područja manje izložena ambijentalnom svetlu."
+" Utiče na celu scenu i može se kombinovati sa :ref:`Eye Dome osvetljenjem "
+"<eye_dome_lighting>`. Mogu se podesiti sledeći parametri:"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:269
+msgid ""
+":guilabel:`Radius`: how far we will reach to calculate ambient occlusion"
+msgstr ""
+":guilabel:`Poluprečnik`: dokle se računa zaklanjanje ambijentalnog svetla"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:270
+msgid ""
+":guilabel:`Intensity`: how strong the effect should be (higher values make "
+"things darker)"
+msgstr ""
+":guilabel:`Intenzitet`: jačina efekta (veće vrednosti daju tamniji prikaz)"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:271
+msgid ""
+":guilabel:`Occlusion threshold`: how many neighboring points need to be "
+"occluded for the effect to appear (lower values than 50% will make the "
+"output darker, but possibly providing greater range of occlusion)"
+msgstr ""
+":guilabel:`Prag zaklanjanja`: koliko susednih tačaka mora biti zaklonjeno da"
+" bi se efekat pojavio (vrednosti ispod 50% daju tamniji rezultat, ali mogu "
+"obezbediti širi raspon zaklanjanja)"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:279
+msgid ""
+"Rendering Point clouds in 3D map using Eye Dome Lighting (EDL) and/or "
+"Screen-Space Ambient Occlusion (SSAO)"
+msgstr ""
+"Prikaz oblaka tačaka na 3D karti pomoću Eye Dome osvetljenja (EDL) i/ili "
+"zaklanjanja ambijentalnog svetla u prostoru ekrana (SSAO)"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:281
+msgid ""
+"From top, left to right: No effect -- SSAO only -- EDL only -- SSAO and EDL"
+msgstr "Odozgo, sleva nadesno: bez efekta — samo SSAO — samo EDL — SSAO i EDL"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:285
+msgid "Camera & Skybox"
+msgstr "Kamera i nebeska pozadina"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:287
+msgid ""
+"In this tab, you can control different parameters like camera, 3D axis, "
+"navigation synchronization and skybox."
+msgstr ""
+"Na ovoj kartici upravljate različitim parametrima, kao što su kamera, 3D "
+"ose, sinhronizacija navigacije i nebeska pozadina."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:295
+msgid "The 3D Map Camera Configuration dialog"
+msgstr "Dijalog za podešavanje kamere 3D karte"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:297
+msgid ""
+"The :guilabel:`Camera` parameter group overrides some :ref:`default camera "
+"settings <3d_options>` made in the :menuselection:`Settings --> Options --> "
+"3D` dialog."
+msgstr ""
+"Grupa parametara :guilabel:`Kamera` zamenjuje neka :ref:`podrazumevana "
+"podešavanja kamere <3d_options>` iz dijaloga :menuselection:`Podešavanja -->"
+" Opcije --> 3D`."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:300
+msgid ""
+"Check |unchecked| :guilabel:`Show 3D Axis` to enable 3D axis tool. This "
+"parameter group allows to set the axis type and its position."
+msgstr ""
+"Uključite |unchecked| :guilabel:`Prikaži 3D ose` da omogućite alatku 3D osa."
+" Ova grupa parametara omogućava izbor tipa osa i njihovog položaja."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:303
+msgid ""
+"With the :guilabel:`Coordinate Reference System` type an orthogonal axis "
+"will be represented."
+msgstr ""
+"Tip :guilabel:`Koordinatni referentni sistem` prikazuje međusobno normalne "
+"ose."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:305
+msgid ""
+"With the :guilabel:`Cube` type, a 3D cube will be represented. The cube "
+"faces can be used to change the camera view: for example, click on the "
+":guilabel:`north` face to set the camera to see from the north."
+msgstr ""
+"Tip :guilabel:`Kocka` prikazuje 3D kocku. Stranice kocke mogu se koristiti "
+"za promenu pogleda kamere: na primer, kliknite na stranicu :guilabel:`sever`"
+" da postavite kameru tako da gleda sa severa."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:309
+msgid ""
+"Right-click the 3D axis to quickly set its position and type, and the camera"
+" view."
+msgstr ""
+"Kliknite desnim tasterom miša na 3D ose da brzo podesite njihov položaj i "
+"tip i pogled kamere."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:316
+msgid "The 3D Axis context menu"
+msgstr "Kontekstni meni 3D osa"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:318
+msgid ""
+"The :guilabel:`Navigation Synchronization` parameter group adds options to "
+"synchronize 2D view with 3D camera position or 3D camera position with 2D "
+"view or bi directional synchronization. The last option displays the extent "
+"visible from the 3D camera over the 2D map view."
+msgstr ""
+"Grupa parametara :guilabel:`Sinhronizacija navigacije` dodaje opcije za "
+"usklađivanje 2D prikaza sa položajem 3D kamere, položaja 3D kamere sa 2D "
+"prikazom ili dvosmernu sinhronizaciju. Poslednja opcija prikazuje prostorni "
+"obuhvat vidljiv iz 3D kamere preko 2D prikaza karte."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:323
+msgid ""
+"Check |unchecked| :guilabel:`Show skybox` to enable skybox rendering in the "
+"scene. The skybox type can be:"
+msgstr ""
+"Uključite |unchecked| :guilabel:`Prikaži nebesku pozadinu` da omogućite "
+"njeno iscrtavanje u sceni. Tip nebeske pozadine može biti:"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:326
+msgid ""
+":guilabel:`Panoramic texture`, with a single file providing sight on 360\\°"
+msgstr ""
+":guilabel:`Panoramska tekstura`, sa jednom datotekom koja pruža pogled od "
+"360\\°"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:327
+msgid ""
+":guilabel:`Distinct faces`, with a texture file for each of the six sides of"
+" a box containing the scene"
+msgstr ""
+":guilabel:`Zasebne strane`, sa datotekom teksture za svaku od šest strana "
+"kutije koja obuhvata scenu"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:330
+msgid ""
+"Texture image files of the skybox can be files on the disk, remote URLs or "
+"embedded in the project (:ref:`more details <embedded_file_selector>`)."
+msgstr ""
+"Slike tekstura nebeske pozadine mogu biti datoteke na disku, udaljeni URL-"
+"ovi ili ugrađene u projekat (:ref:`više detalja <embedded_file_selector>`)."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:334
+msgid "Advanced"
+msgstr "Napredno"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:341
+msgid "The 3D Map Advanced Configuration dialog"
+msgstr "Dijalog naprednih podešavanja 3D karte"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:343
+msgid ""
+":guilabel:`Map tile resolution`: Width and height of the 2D map images used "
+"as textures for the terrain tiles. 256px means that each tile will be "
+"rendered into an image of 256x256 pixels. Higher numbers create more "
+"detailed terrain tiles at the expense of increased rendering complexity."
+msgstr ""
+":guilabel:`Rezolucija pločica karte`: širina i visina 2D slika karte koje se"
+" koriste kao teksture pločica terena. 256px znači da se svaka pločica "
+"iscrtava u sliku od 256x256 piksela. Veće vrednosti daju detaljnije pločice "
+"terena uz složenije iscrtavanje."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:349
+msgid ""
+":guilabel:`Max. screen error`: Determines the threshold for swapping terrain"
+" tiles with more detailed ones (and vice versa) - i.e. how soon the 3D view "
+"will use higher quality tiles. Lower numbers mean more details in the scene "
+"at the expense of increased rendering complexity."
+msgstr ""
+":guilabel:`Maksimalna greška na ekranu`: određuje prag zamene pločica terena"
+" detaljnijim (i obrnuto), odnosno koliko brzo 3D prikaz koristi kvalitetnije"
+" pločice. Niže vrednosti daju više detalja u sceni uz složenije iscrtavanje."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:354
+msgid ""
+":guilabel:`Max. ground error`: The resolution of the terrain tiles at which "
+"dividing tiles into more detailed ones will stop (splitting them would not "
+"introduce any extra detail anyway). This value limits the depth of the "
+"hierarchy of tiles: lower values make the hierarchy deep, increasing "
+"rendering complexity."
+msgstr ""
+":guilabel:`Maksimalna greška na terenu`: rezolucija pločica terena na kojoj "
+"prestaje podela na detaljnije pločice (jer dodatna podela ne bi donela nove "
+"detalje). Ova vrednost ograničava dubinu hijerarhije pločica: niže vrednosti"
+" produbljuju hijerarhiju i povećavaju složenost iscrtavanja."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:359
+msgid ""
+":guilabel:`Zoom levels`: Shows the number of zoom levels (depends on the map"
+" tile resolution and max. ground error)."
+msgstr ""
+":guilabel:`Nivoi uvećanja`: prikazuje broj nivoa uvećanja (zavisi od "
+"rezolucije pločica karte i maksimalne greške na terenu)."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:361
+msgid "|unchecked| :guilabel:`Show labels`: Toggles map labels on/off"
+msgstr ""
+"|unchecked| :guilabel:`Prikaži oznake`: uključuje/isključuje oznake karte"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:362
+msgid "|unchecked| :guilabel:`Show frames per second (FPS)`"
+msgstr "|unchecked| :guilabel:`Prikaži broj kadrova u sekundi (FPS)`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:363
+msgid ""
+"|unchecked| :guilabel:`Show debug panel`: allows to show or hide a panel "
+"next to the 3D map view displaying options to better control map navigation "
+"and debug information:"
+msgstr ""
+"|unchecked| :guilabel:`Prikaži panel za otklanjanje grešaka`: prikazuje ili "
+"skriva panel pored 3D karte sa opcijama za preciznije upravljanje "
+"navigacijom i informacijama za otklanjanje grešaka:"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:367
+msgid ""
+"|unchecked| :guilabel:`Show map tile info`: Include border and tile numbers "
+"for the terrain tiles (useful for troubleshooting terrain issues)"
+msgstr ""
+"|unchecked| :guilabel:`Prikaži informacije o pločicama karte`: dodaje ivice "
+"i brojeve pločica terena (korisno za otklanjanje problema sa terenom)"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:369
+msgid ""
+"|unchecked| :guilabel:`Show bounding boxes`: Show 3D bounding boxes of the "
+"terrain tiles (useful for troubleshooting terrain issues)"
+msgstr ""
+"|unchecked| :guilabel:`Prikaži granične kutije`: prikazuje 3D granične "
+"kutije pločica terena (korisno za otklanjanje problema sa terenom)"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:371
+msgid "|unchecked| :guilabel:`Show camera's view center`"
+msgstr "|unchecked| :guilabel:`Prikaži centar pogleda kamere`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:372
+msgid "|unchecked| :guilabel:`Show camera's rotation center`"
+msgstr "|unchecked| :guilabel:`Prikaži centar rotacije kamere`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:373
+msgid ""
+"|unchecked| :guilabel:`Show light sources`: shows a sphere at light source "
+"origins, allowing easier repositioning and placement of light sources "
+"relative to the scene contents"
+msgstr ""
+"|unchecked| :guilabel:`Prikaži izvore svetlosti`: prikazuje sferu u "
+"ishodištima izvora svetlosti, što olakšava njihovo pomeranje i postavljanje "
+"u odnosu na sadržaj scene"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:375
+msgid "|unchecked| :guilabel:`Stop scene updates`"
+msgstr "|unchecked| :guilabel:`Zaustavi ažuriranje scene`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:376
+msgid ""
+"|unchecked| :guilabel:`Show debug overlay`: visual overlay which displays "
+"some useful debugging and profiling information. This allows in particular "
+"to quickly see the frame graph and the scene graph"
+msgstr ""
+"|unchecked| :guilabel:`Prikaži sloj za otklanjanje grešaka`: vizuelni sloj "
+"sa korisnim informacijama za otklanjanje grešaka i profilisanje. Posebno "
+"omogućava brz pregled grafa kadra i grafa scene"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:378
+msgid ""
+"|unchecked| :guilabel:`Debug Shadow Map`: renders the scene as a red-black "
+"image from the point of view of the light used for shadows (for "
+"troubleshooting). The widget is set with a proportional :guilabel:`Size` to "
+"the 3D map view's, and docked in a :guilabel:`Corner`."
+msgstr ""
+"|unchecked| :guilabel:`Provera mape senki`: iscrtava scenu kao crveno-crnu "
+"sliku iz ugla svetla koje se koristi za senke (radi otklanjanja problema). "
+"Kontrola ima :guilabel:`Veličinu` proporcionalnu 3D prikazu karte i smešta "
+"se u izabrani :guilabel:`Ugao`."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:382
+msgid ""
+"|unchecked| :guilabel:`Debug Depth Map`: renders the scene's depth map as an"
+"  image with nearer pixels being darker (for troubleshooting). The widget is"
+" set with a proportional :guilabel:`Size` to the 3D map view's, and docked "
+"in a :guilabel:`Corner`."
+msgstr ""
+"|unchecked| :guilabel:`Provera mape dubine`: prikazuje mapu dubine scene kao"
+" sliku na kojoj su bliži pikseli tamniji (radi otklanjanja problema). "
+"Kontrola ima :guilabel:`Veličinu` proporcionalnu 3D prikazu karte i smešta "
+"se u izabrani :guilabel:`Ugao`."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:386
+msgid ":guilabel:`Show camera info`:"
+msgstr ":guilabel:`Prikaži informacije o kameri`:"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:388
+msgid ""
+"|unchecked| :guilabel:`Far plane`: controls how far from the camera "
+"rendering stops"
+msgstr ""
+"|unchecked| :guilabel:`Daleka ravan`: određuje udaljenost od kamere na kojoj"
+" se iscrtavanje završava"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:389
+msgid ""
+"|unchecked| :guilabel:`Near plane`: controls how close to the camera "
+"rendering starts"
+msgstr ""
+"|unchecked| :guilabel:`Bliska ravan`: određuje udaljenost od kamere na kojoj"
+" iscrtavanje počinje"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:390
+msgid ""
+"|unchecked| :guilabel:`Camera X/Y/Z pos`: sets the camera’s position in 3D "
+"space"
+msgstr ""
+"|unchecked| :guilabel:`Položaj kamere X/Y/Z`: postavlja položaj kamere u 3D "
+"prostoru"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:391
+msgid ""
+"|unchecked| :guilabel:`Looking at X/Y/Z`: sets the target point the camera "
+"is looking at"
+msgstr ""
+"|unchecked| :guilabel:`Tačka pogleda X/Y/Z`: postavlja ciljnu tačku u koju "
+"kamera gleda"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:393
+msgid ""
+"When your 3D map view is open in a standalone window, you can use "
+":kbd:`Ctrl+Shift+d` keyboard shortcut to access the debug panel."
+msgstr ""
+"Kada je 3D prikaz karte otvoren u zasebnom prozoru, prečicom "
+":kbd:`Ctrl+Shift+d` možete pristupiti panelu za otklanjanje grešaka."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:399
+msgid "Navigation options"
+msgstr "Opcije navigacije"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:401
+msgid "To explore the map view in 3D:"
+msgstr "Za istraživanje prikaza karte u 3D:"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:403
+msgid ""
+"Tilt the terrain (rotating it around a horizontal axis that goes through the"
+" center of the window)"
+msgstr "Nagnite teren (rotirajte ga oko vodoravne ose kroz centar prozora)"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:406
+msgid ""
+"Press the |tiltUp| :sup:`Tilt up` and |tiltDown| :sup:`Tilt down` tools"
+msgstr ""
+"Pritisnite alatke |tiltUp| :sup:`Nagni nagore` i |tiltDown| :sup:`Nagni "
+"nadole`"
 
 #: ../../docs/user_manual/map_views/3d_map_view.rst:538
 msgid "tiltUp"
@@ -122,6 +1095,114 @@ msgstr "tiltUp"
 msgid "tiltDown"
 msgstr "tiltDown"
 
+#: ../../docs/user_manual/map_views/3d_map_view.rst:407
+msgid "Press :kbd:`Shift` and use the up/down keys"
+msgstr "Držite :kbd:`Shift` i koristite tastere nagore/nadole"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:408
+msgid "Drag the mouse forward/backward with the middle mouse button pressed"
+msgstr "Prevlačite miša napred/nazad sa pritisnutim srednjim tasterom"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:409
+msgid ""
+"Press :kbd:`Shift` and drag the mouse forward/backward with the left mouse "
+"button pressed"
+msgstr ""
+"Držite :kbd:`Shift` i prevlačite miša napred/nazad sa pritisnutim levim "
+"tasterom"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:412
+msgid ""
+"Rotate the terrain (around a vertical axis that goes through the center of "
+"the window)"
+msgstr "Rotirajte teren (oko uspravne ose koja prolazi kroz centar prozora)"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:415
+msgid "Turn the compass of the navigation widget to the watching direction"
+msgstr "Okrenite kompas kontrole za navigaciju u pravcu gledanja"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:416
+msgid "Press :kbd:`Shift` and use the left/right keys"
+msgstr "Držite :kbd:`Shift` i koristite tastere nalevo/nadesno"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:417
+msgid "Drag the mouse right/left with the middle mouse button pressed"
+msgstr "Prevlačite miša desno/levo sa pritisnutim srednjim tasterom"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:418
+msgid ""
+"Press :kbd:`Shift` and drag the mouse right/left with the left mouse button "
+"pressed"
+msgstr ""
+"Držite :kbd:`Shift` i prevlačite miša desno/levo sa pritisnutim levim "
+"tasterom"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:421
+msgid ""
+"Change the camera position (and the view center), moving it around in a "
+"horizontal plan"
+msgstr ""
+"Promenite položaj kamere (i centar prikaza) pomeranjem u vodoravnoj ravni"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:424
+msgid ""
+"Drag the mouse with the left mouse button pressed, and the |pan| "
+":sup:`Camera control` button enabled"
+msgstr ""
+"Prevlačite miša sa pritisnutim levim tasterom i uključenim dugmetom |pan| "
+":sup:`Upravljanje kamerom`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:426
+msgid "Press the directional arrows of the navigation widget"
+msgstr "Pritisnite strelice pravca na kontroli za navigaciju"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:427
+msgid ""
+"Use the up/down/left/right keys to move the camera forward, backward, right "
+"and left, respectively"
+msgstr ""
+"Koristite tastere nagore/nadole/nalevo/nadesno da pomerate kameru redom "
+"napred, nazad, desno i levo"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:430
+msgid ""
+"Change the camera altitude: press the :kbd:`Page Up`/:kbd:`Page Down` keys"
+msgstr ""
+"Promenite visinu kamere: pritisnite tastere :kbd:`Page Up`/:kbd:`Page Down`"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:431
+msgid ""
+"Change the camera orientation (the camera is kept at its position but the "
+"view center point moves)"
+msgstr ""
+"Promenite usmerenje kamere (kamera ostaje na istom mestu, ali se pomera "
+"centralna tačka prikaza)"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:434
+msgid ""
+"Press :kbd:`Ctrl` and use the arrow keys to turn the camera up, down, left "
+"and right"
+msgstr ""
+"Držite :kbd:`Ctrl` i strelicama okrenite kameru nagore, nadole, nalevo i "
+"nadesno"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:436
+msgid ""
+"Press :kbd:`Ctrl` and drag the mouse with the left mouse button pressed"
+msgstr "Držite :kbd:`Ctrl` i prevlačite miša sa pritisnutim levim tasterom"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:439
+msgid "Zoom in and out"
+msgstr "Približite i udaljite prikaz"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:441
+msgid ""
+"Press the corresponding |zoomIn| :sup:`Zoom In` and |zoomOut| :sup:`Zoom "
+"Out` tools of the navigation widget"
+msgstr ""
+"Pritisnite odgovarajuće alatke |zoomIn| :sup:`Uvećaj` i |zoomOut| "
+":sup:`Umanji` kontrole za navigaciju"
+
 #: ../../docs/user_manual/map_views/3d_map_view.rst:544
 msgid "zoomIn"
 msgstr "zoomIn"
@@ -130,6 +1211,130 @@ msgstr "zoomIn"
 msgid "zoomOut"
 msgstr "zoomOut"
 
+#: ../../docs/user_manual/map_views/3d_map_view.rst:443
+msgid ""
+"Scroll the mouse wheel (keep :kbd:`Ctrl` pressed results in finer zooms)"
+msgstr "Okrećite točkić miša (držanje :kbd:`Ctrl` omogućava finije zumiranje)"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:444
+msgid ""
+"Drag the mouse with the right mouse button pressed to zoom in (drag down) "
+"and out (drag up)"
+msgstr ""
+"Prevlačite miša sa pritisnutim desnim tasterom da približite (nadole) ili "
+"udaljite prikaz (nagore)"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:447
+msgid ""
+"To reset the camera view, click the |zoomFullExtent| :sup:`Zoom Full` button"
+" on the top of the 3D canvas panel."
+msgstr ""
+"Da biste vratili pogled kamere na početno stanje, kliknite na dugme "
+"|zoomFullExtent| :sup:`Prikaži ceo obuhvat` na vrhu panela 3D platna."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:453
+msgid "Creating an animation"
+msgstr "Pravljenje animacije"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:455
+msgid ""
+"An animation is based on a set of keyframes - camera positions at particular"
+" times. To create an animation:"
+msgstr ""
+"Animacija se zasniva na skupu ključnih kadrova, odnosno položaja kamere u "
+"određenim trenucima. Da biste napravili animaciju:"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:458
+msgid ""
+"Toggle on the |play| :sup:`Animations` tool, displaying the animation player"
+" widget"
+msgstr ""
+"Uključite alatku |play| :sup:`Animacije` da prikažete kontrolu za "
+"reprodukciju animacije"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:460
+msgid ""
+"Click the |symbologyAdd| :sup:`Add keyframe` button and enter a "
+":guilabel:`Keyframe time` in seconds. The :guilabel:`Keyframe` combo box now"
+" displays the time set."
+msgstr ""
+"Kliknite na dugme |symbologyAdd| :sup:`Dodaj ključni kadar` i unesite "
+":guilabel:`Vreme ključnog kadra` u sekundama. Kombinovano polje "
+":guilabel:`Ključni kadar` sada prikazuje zadato vreme."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:462
+msgid ""
+"Using the navigation tools, move the camera to the position to associate "
+"with the current keyframe time."
+msgstr ""
+"Pomoću alatki za navigaciju pomerite kameru na položaj koji želite da "
+"povežete sa trenutnim vremenom ključnog kadra."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:464
+msgid ""
+"Repeat the previous steps to add as many keyframes (with time and position) "
+"as necessary."
+msgstr ""
+"Ponovite prethodne korake da dodate onoliko ključnih kadrova (sa vremenom i "
+"položajem) koliko je potrebno."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:465
+msgid ""
+"Click the |play| button to preview the animation. QGIS will generate scenes "
+"using the camera positions/rotations at set times, and interpolating them in"
+" between these keyframes. Various :guilabel:`Interpolation` modes for "
+"animations are available (eg, linear, inQuad, outQuad, inCirc... -- more "
+"details at "
+"https://doc.qt.io/archives/qt-5.15/qeasingcurve.html#EasingFunction-"
+"typedef)."
+msgstr ""
+"Kliknite na dugme |play| da pregledate animaciju. QGIS generiše scene "
+"koristeći položaje/rotacije kamere u zadatim trenucima i interpolira ih "
+"između ključnih kadrova. Dostupni su različiti režimi "
+":guilabel:`Interpolacije` animacije (npr. linear, inQuad, outQuad, inCirc..."
+" — više detalja na "
+"https://doc.qt.io/archives/qt-5.15/qeasingcurve.html#EasingFunction-"
+"typedef)."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:471
+msgid ""
+"The animation can also be previewed by moving the time slider. Keeping the "
+":guilabel:`Loop` box checked will repeatedly run the animation while "
+"clicking |play| stops a running animation."
+msgstr ""
+"Animaciju možete pregledati i pomeranjem vremenskog klizača. Ako je polje "
+":guilabel:`Ponavljaj` uključeno, animacija će se neprekidno ponavljati, a "
+"klik na |play| zaustavlja reprodukciju."
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:475
+msgid ""
+"Click |fileSave| :sup:`Export animation frames` to generate a series of "
+"images representing the scene. Other than the filename :guilabel:`Template` "
+"and the :guilabel:`Output directory`, you can set the number of "
+":guilabel:`Frames per second`, the :guilabel:`Output width` and "
+":guilabel:`Output height`."
+msgstr ""
+"Kliknite na |fileSave| :sup:`Izvezi kadrove animacije` da generišete niz "
+"slika scene. Pored :guilabel:`Šablona` naziva datoteke i :guilabel:`Izlaznog"
+" direktorijuma`, možete zadati :guilabel:`Broj kadrova u sekundi`, "
+":guilabel:`Izlaznu širinu` i :guilabel:`Izlaznu visinu`."
+
 #: ../../docs/user_manual/map_views/3d_map_view.rst:510
 msgid "fileSave"
 msgstr "fileSave"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:481
+msgid "3D vector layers"
+msgstr "3D vektorski slojevi"
+
+#: ../../docs/user_manual/map_views/3d_map_view.rst:483
+msgid ""
+"A vector layer with elevation values can be shown in the 3D map view by "
+"checking :guilabel:`Enable 3D Renderer` in the :guilabel:`3D View` section "
+"of the vector layer properties. A number of options are available for "
+"controlling the rendering of the 3D vector layer."
+msgstr ""
+"Vektorski sloj sa vrednostima visine može se prikazati na 3D karti "
+"uključivanjem :guilabel:`Omogući 3D prikazivač` u odeljku :guilabel:`3D "
+"prikaz` svojstava sloja. Dostupno je više opcija za upravljanje prikazom 3D "
+"vektorskog sloja."
