@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,6 +35,84 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/online_resources/wms.rst:4
+msgid "Lesson: Web Mapping Services"
+msgstr "Lekcija: Veb servisi karata"
+
+#: ../../docs/training_manual/online_resources/wms.rst:6
+msgid ""
+"A Web Mapping Service (WMS) is a service hosted on a remote server. Similar "
+"to a website, you can access it as long as you have a connection to the "
+"server. Using QGIS, you can load a WMS directly into your existing map."
+msgstr ""
+"Veb servis karata (WMS) nalazi se na udaljenom serveru. Kao i veb sajtu, "
+"možete mu pristupiti dok imate vezu sa serverom. Pomoću QGIS-a možete "
+"učitati WMS direktno u postojeću kartu."
+
+#: ../../docs/training_manual/online_resources/wms.rst:10
+msgid ""
+"From the lesson on plugins, you will remember that it's possible to load a "
+"new raster image from Google, for example.  However, this is a once-off "
+"transaction: once you have downloaded the image, it doesn't change. A WMS is"
+" different in that it's a live service that will automatically refresh its "
+"view if you pan or zoom on the map."
+msgstr ""
+"Iz lekcije o dodacima sećate se da je moguće učitati novu rastersku sliku, "
+"na primer sa Google-a. Međutim, to je jednokratan postupak: preuzeta slika "
+"se ne menja. WMS je aktivan servis koji automatski osvežava prikaz pri "
+"pomeranju ili zumiranju karte."
+
+#: ../../docs/training_manual/online_resources/wms.rst:16
+msgid ""
+"**The goal for this lesson:** To use a WMS and understand its limitations."
+msgstr "**Cilj ove lekcije:** Koristiti WMS i razumeti njegova ograničenja."
+
+#: ../../docs/training_manual/online_resources/wms.rst:19
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Loading a WMS Layer"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Učitavanje WMS sloja"
+
+#: ../../docs/training_manual/online_resources/wms.rst:21
+msgid ""
+"For this exercise, you can either use the basic map you made at the start of"
+" the course, or just start a new map and load some existing layers into it. "
+"For this example, we used a new map and loaded the original ``places``, "
+"``landuse`` and ``protected_areas`` layers and adjusted the symbology:"
+msgstr ""
+"Za ovu vežbu možete koristiti osnovnu kartu sa početka kursa ili napraviti "
+"novu i učitati postojeće slojeve. U ovom primeru koristili smo novu kartu, "
+"učitali izvorne slojeve ``places``, ``landuse`` i ``protected_areas`` i "
+"prilagodili simbologiju:"
+
+#: ../../docs/training_manual/online_resources/wms.rst:31
+msgid ""
+"Load these layers into a new map, or use your original map with only these "
+"layers visible."
+msgstr ""
+"Učitajte te slojeve u novu kartu ili koristite prvobitnu kartu na kojoj su "
+"samo oni vidljivi."
+
+#: ../../docs/training_manual/online_resources/wms.rst:33
+msgid ""
+"Before starting to add the WMS layer, deactivate \"on the fly\" projection "
+"(:menuselection:`Project --> Properties... --> CRS` tab, check :guilabel:`No"
+" CRS (or unknown/non-Earth projection)`. This may cause the layers to no "
+"longer overlap properly, but don't worry: we'll fix that later."
+msgstr ""
+"Pre dodavanja WMS sloja isključite projekciju „u letu“ (kartica "
+":menuselection:`Projekat --> Svojstva... --> CRS`, označite :guilabel:`Bez "
+"CRS-a (ili nepoznata/vanzemaljska projekcija)`). Slojevi možda više neće "
+"pravilno nalegati, ali to ćemo kasnije ispraviti."
+
+#: ../../docs/training_manual/online_resources/wms.rst:38
+msgid ""
+"To add WMS layers, click on the |dataSourceManager| button to open the "
+":guilabel:`Data Source Manager` dialog and enable the |addWmsLayer| "
+":guilabel:`WMS/WMTS` tab."
+msgstr ""
+"Za dodavanje WMS slojeva kliknite na dugme |dataSourceManager| da biste "
+"otvorili dijalog :guilabel:`Upravljač izvorima podataka` i aktivirajte "
+"karticu |addWmsLayer| :guilabel:`WMS/WMTS`."
+
 #: ../../docs/training_manual/online_resources/wms.rst:276
 msgid "dataSourceManager"
 msgstr "dataSourceManager"
@@ -43,17 +121,288 @@ msgstr "dataSourceManager"
 msgid "addWmsLayer"
 msgstr "addWmsLayer"
 
+#: ../../docs/training_manual/online_resources/wms.rst:45
+msgid ""
+"Remember how you connected to a SpatiaLite or GeoPackage database at the "
+"beginning of the course. The ``landuse``, ``buildings``, and ``roads`` "
+"layers are stored in a database. To use those layers, you first needed to "
+"connect to the database. Using a WMS is similar, with the exception that the"
+" layers are on a remote server."
+msgstr ""
+"Setite se povezivanja sa SpatiaLite ili GeoPackage bazom na početku kursa. "
+"Slojevi ``landuse``, ``buildings`` i ``roads`` čuvaju se u bazi. Da biste ih"
+" koristili, najpre ste morali da se povežete sa bazom. WMS se koristi "
+"slično, ali su slojevi na udaljenom serveru."
+
+#: ../../docs/training_manual/online_resources/wms.rst:51
+msgid ""
+"To create a new connection to a WMS, click on the :guilabel:`New` button."
+msgstr "Za novu vezu sa WMS-om kliknite na dugme :guilabel:`Novo`."
+
+#: ../../docs/training_manual/online_resources/wms.rst:53
+msgid ""
+"You'll need a WMS address to continue. There are several free WMS servers "
+"available on the Internet. One of these is `terrestris "
+"<https://ows.terrestris.de/osm/service>`_, which makes use of the "
+"`OpenStreetMap <https://wiki.openstreetmap.org/wiki/Main_Page>`_ dataset."
+msgstr ""
+"Za nastavak vam treba WMS adresa. Na internetu postoji više besplatnih WMS "
+"servera. Jedan je `terrestris <https://ows.terrestris.de/osm/service>`_, "
+"koji koristi skup podataka `OpenStreetMap "
+"<https://wiki.openstreetmap.org/wiki/Main_Page>`_."
+
+#: ../../docs/training_manual/online_resources/wms.rst:58
+msgid "To make use of this WMS, set it up in your current dialog, like this:"
+msgstr "Za korišćenje ovog WMS-a podesite trenutni dijalog ovako:"
+
+#: ../../docs/training_manual/online_resources/wms.rst:63
+msgid "The value of the :guilabel:`Name` field should be ``terrestris``."
+msgstr "Vrednost polja :guilabel:`Naziv` treba da bude ``terrestris``."
+
+#: ../../docs/training_manual/online_resources/wms.rst:64
+msgid ""
+"The value of the :guilabel:`URL` field should be "
+"``https://ows.terrestris.de/osm/service``."
+msgstr ""
+"Vrednost polja :guilabel:`URL` treba da bude "
+"``https://ows.terrestris.de/osm/service``."
+
+#: ../../docs/training_manual/online_resources/wms.rst:66
+msgid "Click :guilabel:`OK`. You should see the new WMS server listed:"
+msgstr ""
+"Kliknite na :guilabel:`U redu`. Novi WMS server trebalo bi da se pojavi na "
+"spisku:"
+
+#: ../../docs/training_manual/online_resources/wms.rst:71
+msgid ""
+"Click :guilabel:`Connect`. In the list below, you should now see these new "
+"entries loaded:"
+msgstr ""
+"Kliknite na :guilabel:`Poveži`. Na spisku ispod sada bi trebalo da se "
+"učitaju ove stavke:"
+
+#: ../../docs/training_manual/online_resources/wms.rst:77
+msgid "These are all the layers hosted by this WMS server."
+msgstr "To su svi slojevi dostupni na ovom WMS serveru."
+
+#: ../../docs/training_manual/online_resources/wms.rst:79
+msgid ""
+"Click once on the ``OSM-WMS`` layer. This will display the default "
+":guilabel:`Coordinate Reference System` in use and the number of CRSes "
+"supported by the dataset:"
+msgstr ""
+"Kliknite jednom na sloj ``OSM-WMS``. Prikazaće se korišćeni podrazumevani "
+":guilabel:`Koordinatni referentni sistem` i broj CRS-ova koje skup podržava:"
+
+#: ../../docs/training_manual/online_resources/wms.rst:86
+msgid ""
+"Since we're not using ``EPSG:4326 - WGS 84`` for our map, let's find one "
+"that meets our needs."
+msgstr ""
+"Pošto za kartu ne koristimo ``EPSG:4326 - WGS 84``, pronađimo CRS koji "
+"odgovara našim potrebama."
+
+#: ../../docs/training_manual/online_resources/wms.rst:89
+msgid ""
+"Click the |setProjection|:sup:`Select CRS` button. You will see a standard "
+":guilabel:`Coordinate Reference System Selector` dialog showing all the CRS "
+"the data is published with."
+msgstr ""
+"Kliknite na dugme |setProjection|:sup:`Izaberi CRS`. Otvara se standardni "
+"dijalog :guilabel:`Birač koordinatnog referentnog sistema` sa svim CRS-ovima"
+" u kojima su podaci objavljeni."
+
 #: ../../docs/training_manual/online_resources/wms.rst:281
 msgid "setProjection"
 msgstr "setProjection"
+
+#: ../../docs/training_manual/online_resources/wms.rst:92
+msgid ""
+"We want a *projected* CRS, so let's choose :guilabel:`WGS 84 / Pseudo-"
+"Mercator` with ``EPSG:3857``. You can use the top |search| "
+":guilabel:`Filter` widget."
+msgstr ""
+"Želimo *projektovani* CRS, pa izaberimo :guilabel:`WGS 84 / Pseudo-Mercator`"
+" sa oznakom ``EPSG:3857``. Možete koristiti gornji vidžet |search| "
+":guilabel:`Filter`."
 
 #: ../../docs/training_manual/online_resources/wms.rst:279
 msgid "search"
 msgstr "search"
 
+#: ../../docs/training_manual/online_resources/wms.rst:98
+msgid ""
+"Click :guilabel:`OK`. The Coordinate Reference System associated with the "
+"entry has changed."
+msgstr ""
+"Kliknite na :guilabel:`U redu`. Koordinatni referentni sistem pridružen "
+"stavci je promenjen."
+
+#: ../../docs/training_manual/online_resources/wms.rst:101
+msgid ""
+"Click :guilabel:`Add` to load the layer in your project using "
+":guilabel:`Layer name` (default is ``OpenStreetMap WMS - by terrestris``)."
+msgstr ""
+"Kliknite na :guilabel:`Dodaj` da biste učitali sloj u projekat sa vrednošću "
+":guilabel:`Naziv sloja` (podrazumevano ``OpenStreetMap WMS - by "
+"terrestris``)."
+
+#: ../../docs/training_manual/online_resources/wms.rst:103
+msgid ""
+"Close the :guilabel:`Data Source Manager` dialog if not done automatically"
+msgstr ""
+"Zatvorite dijalog :guilabel:`Upravljač izvorima podataka` ako se nije "
+"automatski zatvorio"
+
+#: ../../docs/training_manual/online_resources/wms.rst:104
+msgid ""
+"In the :guilabel:`Layers` panel, click and drag it to the bottom of the "
+"list."
+msgstr "Na panelu :guilabel:`Slojevi` prevucite ga na dno spiska."
+
+#: ../../docs/training_manual/online_resources/wms.rst:105
+msgid ""
+"Zoom out in order to get a global view of the layers. You will notice that "
+"your layers aren't located correctly (near west of Africa). This is because "
+"\"on the fly\" projection is disabled."
+msgstr ""
+"Umanjite prikaz da biste videli sve slojeve. Primetićete da slojevi nisu "
+"pravilno smešteni (nalaze se zapadno od Afrike). Razlog je isključena "
+"projekcija „u letu“."
+
+#: ../../docs/training_manual/online_resources/wms.rst:113
+msgid ""
+"Let's enable the reprojection again, but using the same projection as the "
+"``OpenStreetMap WMS`` layer, which is :guilabel:`WGS 84 / Pseudo Mercator`."
+msgstr ""
+"Ponovo uključimo reprojekciju, ali uz projekciju sloja ``OpenStreetMap "
+"WMS``, odnosno :guilabel:`WGS 84 / Pseudo Mercator`."
+
+#: ../../docs/training_manual/online_resources/wms.rst:116
+msgid "Open the :menuselection:`Project --> Properties... --> CRS` tab"
+msgstr "Otvorite karticu :menuselection:`Projekat --> Svojstva... --> CRS`"
+
+#: ../../docs/training_manual/online_resources/wms.rst:117
+msgid "Uncheck :guilabel:`No CRS (or unknown/non-Earth projection)`"
+msgstr ""
+"Isključite :guilabel:`Bez CRS-a (ili nepoznata/vanzemaljska projekcija)`"
+
+#: ../../docs/training_manual/online_resources/wms.rst:118
+msgid "Choose :guilabel:`WGS 84 / Pseudo Mercator` from the list."
+msgstr "Sa spiska izaberite :guilabel:`WGS 84 / Pseudo Mercator`."
+
+#: ../../docs/training_manual/online_resources/wms.rst:123
+msgid "Click :guilabel:`OK`."
+msgstr "Kliknite na :guilabel:`U redu`."
+
+#: ../../docs/training_manual/online_resources/wms.rst:124
+msgid ""
+"Now right-click on one of your own layers in the :guilabel:`Layers` panel "
+"and click :guilabel:`Zoom to layer(s)`. You should see the |majorUrbanName| "
+"area:"
+msgstr ""
+"Sada desnim klikom na jedan od svojih slojeva na panelu :guilabel:`Slojevi` "
+"izaberite :guilabel:`Uvećaj na slojeve`. Trebalo bi da vidite područje "
+"|majorUrbanName|:"
+
+#: ../../docs/training_manual/online_resources/wms.rst:132
+msgid ""
+"Note how the WMS layer's streets and our own streets overlap. That's a good "
+"sign!"
+msgstr ""
+"Primetite da se ulice WMS sloja poklapaju sa našim ulicama. To je dobar "
+"znak!"
+
+#: ../../docs/training_manual/online_resources/wms.rst:136
+msgid "The nature and limitations of WMS"
+msgstr "Priroda i ograničenja WMS-a"
+
+#: ../../docs/training_manual/online_resources/wms.rst:138
+msgid ""
+"By now you may have noticed that this WMS layer actually has many features "
+"in it. It has streets, rivers, nature reserves, and so on. What's more, even"
+" though it looks like it's made up of vectors, it seems to be a raster, but "
+"you can't change its symbology. Why is that?"
+msgstr ""
+"Možda ste primetili da ovaj WMS sloj sadrži mnogo objekata: ulice, reke, "
+"prirodne rezervate i drugo. Iako izgleda kao da je sastavljen od vektora, "
+"deluje kao raster, ali mu ne možete menjati simbologiju. Zašto?"
+
+#: ../../docs/training_manual/online_resources/wms.rst:143
+msgid ""
+"This is how a WMS works: it's a map, similar to a normal map on paper, that "
+"you receive as an image. What usually happens is that you have vector "
+"layers, which QGIS renders as a map. But using a WMS, those vector layers "
+"are on the WMS server, which renders it as a map and sends that map to you "
+"as an image.  QGIS can display this image, but can't change its symbology, "
+"because all that is handled on the server."
+msgstr ""
+"WMS radi ovako: dobijate kartu u obliku slike, sličnu običnoj papirnoj "
+"karti. Uobičajeno imate vektorske slojeve koje QGIS iscrtava kao kartu. Kod "
+"WMS-a ti slojevi nalaze se na serveru, koji ih iscrtava i šalje vam kartu "
+"kao sliku. QGIS može prikazati sliku, ali joj ne može promeniti simbologiju "
+"jer se to obrađuje na serveru."
+
+#: ../../docs/training_manual/online_resources/wms.rst:150
+msgid ""
+"This has several advantages, because you don't need to worry about the "
+"symbology. It's already worked out, and should be nice to look at on any "
+"competently designed WMS."
+msgstr ""
+"To ima više prednosti jer ne morate brinuti o simbologiji. Ona je već "
+"pripremljena i na dobro osmišljenom WMS-u trebalo bi da izgleda lepo."
+
+#: ../../docs/training_manual/online_resources/wms.rst:154
+msgid ""
+"On the other hand, you can't change the symbology if you don't like it, and "
+"if things change on the WMS server, then they'll change on your map as well."
+" This is why you sometimes want to use a Web Feature Service (WFS) instead, "
+"which gives you vector layers separately, and not as part of a WMS-style "
+"map."
+msgstr ""
+"S druge strane, ne možete promeniti simbologiju ako vam ne odgovara, a "
+"promene na WMS serveru odraziće se i na vašoj karti. Zato ponekad želite veb"
+" servis objekata (WFS), koji pruža zasebne vektorske slojeve, umesto slike "
+"karte poput WMS-a."
+
+#: ../../docs/training_manual/online_resources/wms.rst:159
+msgid ""
+"This will be covered in the next lesson, however. First, let's add another "
+"WMS layer."
+msgstr ""
+"To ćemo obraditi u sledećoj lekciji. Najpre dodajmo još jedan WMS sloj."
+
 #: ../../docs/training_manual/online_resources/wms.rst:164
 msgid ":abbr:`★☆☆ (Basic level)` Try Yourself:"
 msgstr ":abbr:`★☆☆ (Osnovni nivo)` Probajte sami:"
+
+#: ../../docs/training_manual/online_resources/wms.rst:166
+msgid ""
+"Add the ``eAtlas`` WMS server at this URL: "
+"``https://maps.eatlas.org.au/maps/wms``"
+msgstr ""
+"Dodajte WMS server ``eAtlas`` sa URL adresom "
+"``https://maps.eatlas.org.au/maps/wms``"
+
+#: ../../docs/training_manual/online_resources/wms.rst:167
+msgid "Load a ``World: Hillshading`` layer into the map."
+msgstr "Učitajte sloj ``World: Hillshading`` na kartu."
+
+#: ../../docs/training_manual/online_resources/wms.rst:168
+msgid ""
+"You might want to set its :guilabel:`Encoding` to :guilabel:`JPEG` and its "
+":guilabel:`Tile size` option to ``200`` by ``200``, so that it loads faster."
+msgstr ""
+"Radi bržeg učitavanja možete postaviti :guilabel:`Kodiranje` na "
+":guilabel:`JPEG`, a :guilabel:`Veličinu pločice` na ``200`` puta ``200``."
+
+#: ../../docs/training_manual/online_resources/wms.rst:170
+msgid ""
+"Your map should look like this (you may need to re-order the layers, and "
+"apply some transparency):"
+msgstr ""
+"Karta bi trebalo da izgleda ovako (možda ćete morati da promenite redosled "
+"slojeva i primenite providnost):"
 
 #: ../../docs/training_manual/online_resources/wms.rst:176
 #: ../../docs/training_manual/online_resources/wms.rst:203
@@ -61,10 +410,174 @@ msgstr ":abbr:`★☆☆ (Osnovni nivo)` Probajte sami:"
 msgid "Answer"
 msgstr "Odgovor"
 
+#: ../../docs/training_manual/online_resources/wms.rst:179
+msgid ""
+"Go to the Data Source Manager, WMS / WMTS tab and create a new connection "
+"entry"
+msgstr ""
+"Otvorite Upravljač izvorima podataka, karticu WMS / WMTS, i napravite novu "
+"vezu"
+
+#: ../../docs/training_manual/online_resources/wms.rst:180
+msgid ""
+"Use the |search| text box to filter the list of layers and select the "
+"corresponding layer"
+msgstr ""
+"Pomoću tekstualnog polja |search| filtrirajte spisak i izaberite "
+"odgovarajući sloj"
+
+#: ../../docs/training_manual/online_resources/wms.rst:181
+msgid ""
+"Remember to check/turn its CRS into :guilabel:`EPSG:3857 - WGS 84 / Pseudo "
+"Mercator` as the rest of the map."
+msgstr ""
+"Ne zaboravite da proverite i postavite njegov CRS na :guilabel:`EPSG:3857 - "
+"WGS 84 / Pseudo Mercator`, kao za ostatak karte."
+
+#: ../../docs/training_manual/online_resources/wms.rst:188
+msgid ""
+"After the layer is loaded, you can modify its :guilabel:`Opacity` value "
+"(under the :guilabel:`Transparency` properties tab)"
+msgstr ""
+"Nakon učitavanja sloja možete promeniti :guilabel:`Neprozirnost` na kartici "
+"svojstava :guilabel:`Providnost`"
+
+#: ../../docs/training_manual/online_resources/wms.rst:192
+#: ../../docs/training_manual/online_resources/wms.rst:223
+msgid ":abbr:`★★★ (Advanced level)` Try Yourself:"
+msgstr ":abbr:`★★★ (Napredni nivo)` Pokušajte sami:"
+
+#: ../../docs/training_manual/online_resources/wms.rst:194
+msgid "Part of the difficulty of using WMS is finding a good (free) server."
+msgstr ""
+"Jedan izazov pri korišćenju WMS-a je pronalaženje dobrog besplatnog servera."
+
+#: ../../docs/training_manual/online_resources/wms.rst:196
+msgid ""
+"Find a new WMS at `directory.spatineo.com "
+"<https://directory.spatineo.com/>`_ (or elsewhere online). It must not have "
+"associated fees or restrictions, and must have coverage over the "
+"|majorUrbanName| study area."
+msgstr ""
+"Pronađite novi WMS na `directory.spatineo.com "
+"<https://directory.spatineo.com/>`_ ili drugde na internetu. Mora biti bez "
+"naknade i ograničenja i pokrivati istraživano područje |majorUrbanName|."
+
+#: ../../docs/training_manual/online_resources/wms.rst:200
+msgid ""
+"Remember that what you need in order to use a WMS is only its URL (and "
+"preferably some sort of description)."
+msgstr ""
+"Za korišćenje WMS-a potrebna vam je samo njegova URL adresa, a poželjno i "
+"opis."
+
+#: ../../docs/training_manual/online_resources/wms.rst:206
+msgid ""
+"Spatineo is one of many places you can search for a OGC data. Type in the "
+"text area a name, keyword, location of your interest to see if you get some "
+"working results. For this lesson, you might want to filter the results to "
+"include WMS only."
+msgstr ""
+"Spatineo je jedno od mnogih mesta za traženje OGC podataka. U tekstualno "
+"polje unesite naziv, ključnu reč ili lokaciju da biste dobili dostupne "
+"rezultate. Za ovu lekciju možete filtrirati rezultate samo na WMS."
+
+#: ../../docs/training_manual/online_resources/wms.rst:211
+msgid ""
+"You may notice that many WMS servers are not always available. Sometimes "
+"this  is temporary, sometimes it is permanent. An example of a WMS server "
+"that worked at the time of writing is the :guilabel:`MapServer Demonstration"
+" Server` WMS at https://demo.mapserver.org/cgi-"
+"bin/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities. It does not "
+"require fees or have access constraints, and it is global. Therefore, it "
+"does satisfy the requirements. Keep in mind, however, that this is merely an"
+" example. There are many other WMS servers to choose from."
+msgstr ""
+"Možda ćete primetiti da mnogi WMS serveri nisu uvek dostupni. Ponekad je "
+"prekid privremen, a ponekad trajan. Primer koji je radio u vreme pisanja je "
+"WMS :guilabel:`MapServer demonstracioni server` na "
+"https://demo.mapserver.org/cgi-"
+"bin/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities. Besplatan je, bez"
+" ograničenja pristupa i sa globalnim obuhvatom, pa zadovoljava zahteve. "
+"Ipak, ovo je samo primer; možete izabrati mnoge druge WMS servere."
+
+#: ../../docs/training_manual/online_resources/wms.rst:225
+msgid ""
+"Add the ``bluemarble`` layer from the :guilabel:`MapServer Demonstration "
+"Server`. Is that a suitable dataset for our study area?"
+msgstr ""
+"Dodajte sloj ``bluemarble`` sa :guilabel:`MapServer demonstracionog "
+"servera`. Da li je pogodan za naše istraživano područje?"
+
+#: ../../docs/training_manual/online_resources/wms.rst:231
+msgid ""
+"Hide all other WMS layers to prevent them from rendering unnecessarily in "
+"the background."
+msgstr ""
+"Sakrijte sve druge WMS slojeve kako se ne bi nepotrebno iscrtavali u "
+"pozadini."
+
+#: ../../docs/training_manual/online_resources/wms.rst:232
+msgid ""
+"Use the same approach as before to add the new server and the appropriate "
+"layer as hosted on that server:"
+msgstr "Istim postupkom dodajte novi server i odgovarajući sloj sa njega:"
+
+#: ../../docs/training_manual/online_resources/wms.rst:238
+msgid ""
+"If you zoom into the |majorUrbanName| area, you'll notice that this dataset "
+"has a low resolution:"
+msgstr ""
+"Ako uvećate područje |majorUrbanName|, primetićete nisku rezoluciju ovog "
+"skupa:"
+
+#: ../../docs/training_manual/online_resources/wms.rst:243
+msgid ""
+"Therefore, it's better not to use this data for the current map. The Blue "
+"Marble data is more suitable at global or national scales"
+msgstr ""
+"Zato je bolje da ga ne koristite za trenutnu kartu. Podaci Blue Marble "
+"pogodniji su za globalne ili nacionalne razmere"
+
 #: ../../docs/training_manual/online_resources/wms.rst:248
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/online_resources/wms.rst:250
+msgid ""
+"Using a WMS, you can add inactive maps as backdrops for your existing map "
+"data."
+msgstr ""
+"Pomoću WMS-a možete dodati statičke karte kao podlogu postojećim podacima."
+
+#: ../../docs/training_manual/online_resources/wms.rst:253
+msgid "Further Reading"
+msgstr "Dodatna literatura"
+
+#: ../../docs/training_manual/online_resources/wms.rst:255
+msgid "`Spatineo Directory <https://directory.spatineo.com/>`_"
+msgstr "`Spatineo katalog <https://directory.spatineo.com/>`_"
+
+#: ../../docs/training_manual/online_resources/wms.rst:256
+msgid ""
+"`OpenStreetMap.org list of WMS servers "
+"<https://wiki.openstreetmap.org/wiki/WMS>`_"
+msgstr ""
+"`OpenStreetMap.org spisak WMS servera "
+"<https://wiki.openstreetmap.org/wiki/WMS>`_"
+
 #: ../../docs/training_manual/online_resources/wms.rst:260
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/online_resources/wms.rst:262
+msgid ""
+"Now that you've added an inactive map as a backdrop, you'll be glad to know "
+"that it's also possible to add features (such as the other vector layers you"
+" added before). Adding features from remote servers is possible by using a "
+"Web Feature Service (WFS). That's the topic of the next lesson."
+msgstr ""
+"Sada kada ste dodali statičku kartu kao podlogu, korisno je znati da možete "
+"dodati i objekte, poput ranije dodatih vektorskih slojeva. Objekti sa "
+"udaljenih servera dodaju se pomoću veb servisa objekata (WFS). To je tema "
+"sledeće lekcije."
