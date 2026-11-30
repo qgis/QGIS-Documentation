@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,6 +34,163 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/processing/john_snow.rst:2
+msgid "First analysis example"
+msgstr "Prvi primer analize"
+
+#: ../../docs/training_manual/processing/john_snow.rst:5
+msgid ""
+"In this lesson we will perform some real analysis using just the toolbox, so"
+" you can get more familiar with the processing framework elements."
+msgstr ""
+"U ovoj lekciji obavićemo stvarnu analizu samo pomoću alatnice, kako biste "
+"bolje upoznali elemente okvira obrade."
+
+#: ../../docs/training_manual/processing/john_snow.rst:8
+msgid ""
+"Now that everything is configured and we can use external algorithms, we "
+"have a very powerful tool to perform spatial analysis. It is time to work "
+"out a larger exercise with some real world data."
+msgstr ""
+"Sada kada je sve podešeno i možemo koristiti spoljne algoritme, imamo veoma "
+"moćan alat za prostornu analizu. Vreme je za veću vežbu sa stvarnim "
+"podacima."
+
+#: ../../docs/training_manual/processing/john_snow.rst:12
+msgid ""
+"We will be using the well-known dataset that John Snow used in 1854, in his "
+"groundbreaking work "
+"(https://en.wikipedia.org/wiki/John_Snow_%28physician%29), and we will get "
+"some interesting results. The analysis of this dataset is pretty obvious and"
+" there is no need for sophisticated GIS techniques to end up with good "
+"results and conclusions, but it is a good way of showing how these spatial "
+"problems can be analyzed and solved by using different processing tools."
+msgstr ""
+"Koristićemo poznati skup podataka koji je Džon Snou upotrebio 1854. u svom "
+"pionirskom radu (https://en.wikipedia.org/wiki/John_Snow_%28physician%29) i "
+"dobiti zanimljive rezultate. Analiza ovog skupa prilično je očigledna i ne "
+"zahteva složene GIS tehnike za dobre rezultate i zaključke, ali je dobar "
+"primer kako se prostorni problemi analiziraju i rešavaju različitim alatima "
+"obrade."
+
+#: ../../docs/training_manual/processing/john_snow.rst:19
+msgid ""
+"The dataset contains shapefiles with cholera deaths and pump locations, and "
+"an OSM rendered map in TIFF format. Open the corresponding QGIS project for "
+"this lesson."
+msgstr ""
+"Skup sadrži shapefile datoteke sa smrtnim slučajevima kolere i lokacijama "
+"pumpi, kao i iscrtanu OSM kartu u TIFF formatu. Otvorite odgovarajući QGIS "
+"projekat ove lekcije."
+
+#: ../../docs/training_manual/processing/john_snow.rst:24
+msgid ""
+"The first thing to do is to calculate the Voronoi diagram (a.k.a. Thiessen "
+"polygons) of the pumps layer, to get the influence zone of each pump. The "
+":guilabel:`Voronoi polygons` algorithm can be used for that."
+msgstr ""
+"Najpre izračunavamo Voronojev dijagram (odnosno Tisenove poligone) sloja "
+"pumpi da dobijemo područje uticaja svake pumpe. Za to služi algoritam "
+":guilabel:`Voronojevi poligoni`."
+
+#: ../../docs/training_manual/processing/john_snow.rst:31
+msgid "Pretty easy, but it will already give us interesting information."
+msgstr "Prilično jednostavno, ali već pruža zanimljive informacije."
+
+#: ../../docs/training_manual/processing/john_snow.rst:35
+msgid "Clearly, most cases are within one of the polygons"
+msgstr "Očigledno je da se većina slučajeva nalazi unutar jednog poligona"
+
+#: ../../docs/training_manual/processing/john_snow.rst:37
+msgid ""
+"To get a more quantitative result, we can count the number of deaths in each"
+" polygon. Since each point represents a building where deaths occurred, and "
+"the number of deaths is stored in an attribute, we cannot just count the "
+"points. We need a weighted count, so we will use the :guilabel:`Count points"
+" in polygon` tool."
+msgstr ""
+"Za kvantitativniji rezultat možemo prebrojati smrtne slučajeve u svakom "
+"poligonu. Pošto svaka tačka predstavlja zgradu u kojoj je bilo smrti, a broj"
+" smrti je atribut, ne možemo samo prebrojati tačke. Potrebno je ponderisano "
+"brojanje, pa koristimo alat :guilabel:`Prebroj tačke u poligonu`."
+
+#: ../../docs/training_manual/processing/john_snow.rst:44
+msgid ""
+"The new field will be called ``DEATHS``, and we use the ``COUNT`` field as "
+"weighting field. The resulting table clearly reflects that the number of "
+"deaths in the polygon corresponding to the first pump is much larger than "
+"the other ones."
+msgstr ""
+"Novo polje zvaće se ``DEATHS``, a polje ``COUNT`` koristimo za ponderisanje."
+" Dobijena tabela jasno pokazuje da je broj smrti u poligonu prve pumpe "
+"znatno veći nego u ostalima."
+
+#: ../../docs/training_manual/processing/john_snow.rst:50
+msgid ""
+"Another good way of visualizing the dependence of each point in the "
+"``Cholera_deaths`` layer with a point in the ``Pumps`` layer is to draw a "
+"line to the closest one. This can be done with the :guilabel:`Distance to "
+"nearest hub` tool, and using the configuration shown next."
+msgstr ""
+"Drugi dobar način prikaza veze svake tačke sloja ``Cholera_deaths`` sa "
+"tačkom sloja ``Pumps`` jeste povlačenje linije do najbliže. Za to služi alat"
+" :guilabel:`Rastojanje do najbližeg čvorišta`, sa sledećim podešavanjima."
+
 #: ../../docs/training_manual/processing/john_snow.rst:56
 msgid "The result looks like this:"
 msgstr "Rezultat izgleda ovako:"
+
+#: ../../docs/training_manual/processing/john_snow.rst:60
+msgid ""
+"Although the number of lines is larger in the case of the central pump, do "
+"not forget that this does not represent the number of deaths, but the number"
+" of locations where cholera cases were found. It is a representative "
+"parameter, but it is not considering that some locations might have more "
+"cases than other."
+msgstr ""
+"Iako centralna pumpa ima više linija, imajte na umu da to predstavlja broj "
+"lokacija slučajeva kolere, a ne broj smrti. To jeste reprezentativan "
+"parametar, ali zanemaruje da na nekim lokacijama ima više slučajeva nego na "
+"drugim."
+
+#: ../../docs/training_manual/processing/john_snow.rst:65
+msgid ""
+"A density layer will also give us a very clear view of what is happening. We"
+" can create it with the :guilabel:`Heatmap (Kernel density estimation)` "
+"algorithm. Using the ``Cholera_deaths`` layer, its ``COUNT`` field as weight"
+" field, with a radius of 100, the extent and cell size of the streets raster"
+" layer, we get something like this."
+msgstr ""
+"Sloj gustine takođe daje veoma jasan prikaz. Napravićemo ga algoritmom "
+":guilabel:`Toplotna karta (procena gustine jezgra)`. Sa slojem "
+"``Cholera_deaths``, poljem ``COUNT`` za ponderisanje, poluprečnikom 100, "
+"prostornim obuhvatom i veličinom ćelije rasterskog sloja ulica, dobijamo "
+"nešto poput ovoga."
+
+#: ../../docs/training_manual/processing/john_snow.rst:72
+msgid ""
+"Remember that, to get the output extent, you do not have to type it. Click "
+"on the button on the right-hand side and select :guilabel:`Use layer/canvas "
+"extent`."
+msgstr ""
+"Imajte na umu da izlazni prostorni obuhvat ne morate ručno uneti. Kliknite "
+"na dugme desno i izaberite :guilabel:`Koristi prostorni obuhvat "
+"sloja/platna`."
+
+#: ../../docs/training_manual/processing/john_snow.rst:77
+msgid ""
+"Select the streets raster layer and its extent will be automatically added "
+"to the text field. You must do the same with the cellsize, selecting the "
+"cellsize of that layer as well."
+msgstr ""
+"Izaberite rasterski sloj ulica i njegov obuhvat automatski se unosi u "
+"tekstualno polje. Isto uradite za veličinu ćelije, izborom veličine ćelije "
+"tog sloja."
+
+#: ../../docs/training_manual/processing/john_snow.rst:80
+msgid ""
+"Combining with the pumps layer, we see that there is one pump clearly in the"
+" hotspot where the maximum density of death cases is found."
+msgstr ""
+"U kombinaciji sa slojem pumpi vidimo jednu pumpu koja se jasno nalazi u "
+"žarištu sa najvećom gustinom smrtnih slučajeva."
