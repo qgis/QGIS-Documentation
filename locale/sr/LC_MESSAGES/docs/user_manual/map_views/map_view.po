@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-30 15:13+0000\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,9 +35,64 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/map_views/map_view.rst:6
+msgid "2D Map View"
+msgstr "2D prikaz karte"
+
+#: ../../docs/user_manual/map_views/map_view.rst:14
+msgid ""
+"The 2D map view (also called **Map canvas**) is the central place where maps"
+" are displayed. QGIS opens by default with a single map view (called ``main "
+"map``), showing layers in 2D, and tightly bound to the :guilabel:`Layers` "
+"panel. That window reflects the rendering (symbology, labeling, "
+"visibilities...) you applied to the loaded layers."
+msgstr ""
+"2D prikaz karte (naziva se i **platno karte**) centralno je mesto "
+"prikazivanja karata. QGIS se podrazumevano otvara sa jednim prikazom (``main"
+" map``), koji prikazuje slojeve u 2D i čvrsto je povezan sa panelom "
+":guilabel:`Slojevi`. Prozor odražava iscrtavanje (simbologiju, oznake, "
+"vidljivost...) primenjeno na učitane slojeve."
+
 #: ../../docs/user_manual/map_views/map_view.rst:26
 msgid "QGIS GUI"
 msgstr "QGIS GUI"
+
+#: ../../docs/user_manual/map_views/map_view.rst:33
+msgid "Exploring the map view"
+msgstr "Istraživanje prikaza karte"
+
+#: ../../docs/user_manual/map_views/map_view.rst:35
+msgid ""
+"When you add a layer (see e.g. :ref:`opening_data`), QGIS automatically "
+"looks for its CRS. If a different CRS is set by default for the project (see"
+" :ref:`project_crs`) then the layer extent is \"on-the-fly\" translated to "
+"that CRS, and the map view is zoomed to that extent if you start with a "
+"blank QGIS project. If there are already layers in the project, no map "
+"canvas resize is performed, so only features falling within the current map "
+"canvas extent will be visible."
+msgstr ""
+"Kada dodate sloj (pogledajte npr. :ref:`opening_data`), QGIS automatski "
+"traži njegov CRS. Ako je za projekat podrazumevano postavljen drugi CRS "
+"(pogledajte :ref:`project_crs`), obuhvat sloja reprojektuje se „u letu“ u "
+"taj CRS, a u praznom projektu prikaz se prilagođava tom obuhvatu. Ako "
+"projekat već ima slojeve, obuhvat platna se ne menja, pa su vidljivi samo "
+"objekti unutar trenutnog obuhvata."
+
+#: ../../docs/user_manual/map_views/map_view.rst:44
+msgid ""
+"Click on the map view and you should be able to interact with it, panning or"
+" zooming to different areas of the map. Dedicated tools are provided in the "
+":guilabel:`Navigation Toolbar` and in the :menuselection:`View` menu, with "
+"handful shortcuts from the keyboard or the mouse buttons."
+msgstr ""
+"Kliknite na prikaz karte da biste ga pomerali ili zumirali na različita "
+"područja. Namenske alatke dostupne su na :guilabel:`Traci za kretanje` i u "
+"meniju :menuselection:`Prikaz`, uz korisne prečice na tastaturi i dugmadima "
+"miša."
+
+#: ../../docs/user_manual/map_views/map_view.rst:51
+msgid "Map canvas navigation tools"
+msgstr "Alatke za kretanje po platnu karte"
 
 #: ../../docs/user_manual/map_views/map_view.rst:56
 #: ../../docs/user_manual/map_views/map_view.rst:776
@@ -49,101 +104,855 @@ msgstr "Alatka"
 msgid "Usage"
 msgstr "Upotreba"
 
+#: ../../docs/user_manual/map_views/map_view.rst:58
+msgid "|pan| :sup:`Pan Map`"
+msgstr "|pan| :sup:`Pomeri kartu`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1434
 msgid "pan"
 msgstr "pan"
+
+#: ../../docs/user_manual/map_views/map_view.rst:59
+msgid ""
+"Single left click: the map is centered on the clicked point, at the same "
+"scale"
+msgstr "Jedan levi klik: karta se centrira na izabranu tačku, u istoj razmeri"
+
+#: ../../docs/user_manual/map_views/map_view.rst:60
+msgid "Hold down the left mouse button and drag the map canvas."
+msgstr "Držite levi taster miša i prevlačite platno karte."
+
+#: ../../docs/user_manual/map_views/map_view.rst:62
+msgid "|zoomIn| :sup:`Zoom In`"
+msgstr "|zoomIn| :sup:`Uvećaj`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1495
 msgid "zoomIn"
 msgstr "zoomIn"
 
+#: ../../docs/user_manual/map_views/map_view.rst:63
+msgid ""
+"Single left click: the map is centered on the clicked point, while the scale"
+" gets doubled"
+msgstr ""
+"Jedan levi klik: karta se centrira na izabranu tačku, a razmera se "
+"udvostručuje"
+
+#: ../../docs/user_manual/map_views/map_view.rst:65
+msgid ""
+"Drag a rectangle on the map canvas with the left mouse button to zoom in to "
+"an area."
+msgstr ""
+"Prevucite pravougaonik na platnu karte levim tasterom miša da biste uvećali "
+"područje."
+
+#: ../../docs/user_manual/map_views/map_view.rst:67
+msgid ""
+"Hold the :kbd:`Alt` key to switch to the |zoomOut| :sup:`Zoom Out` tool."
+msgstr "Držite :kbd:`Alt` da biste prešli na alatku |zoomOut| :sup:`Umanji`."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1501
 msgid "zoomOut"
 msgstr "zoomOut"
+
+#: ../../docs/user_manual/map_views/map_view.rst:69
+msgid "|zoomOut| :sup:`Zoom Out`"
+msgstr "|zoomOut| :sup:`Umanji`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:70
+msgid ""
+"Single left click: the map is centered on the clicked point, while the scale"
+" gets halved"
+msgstr ""
+"Jedan levi klik: karta se centrira na izabranu tačku, a razmera se "
+"prepolovljava"
+
+#: ../../docs/user_manual/map_views/map_view.rst:72
+msgid ""
+"Drag a rectangle on the map canvas with the left mouse button to zoom out "
+"from an area."
+msgstr ""
+"Prevucite pravougaonik na platnu karte levim tasterom miša da biste umanjili"
+" prikaz područja."
+
+#: ../../docs/user_manual/map_views/map_view.rst:74
+msgid "Hold the :kbd:`Alt` key to switch to the |zoomIn| :sup:`Zoom In` tool."
+msgstr "Držite :kbd:`Alt` da biste prešli na alatku |zoomIn| :sup:`Uvećaj`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:76
+msgid "|panToSelected| :sup:`Pan Map to Selection`"
+msgstr "|panToSelected| :sup:`Pomeri kartu na izbor`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1436
 msgid "panToSelected"
 msgstr "panToSelected"
 
+#: ../../docs/user_manual/map_views/map_view.rst:77
+msgid ""
+"Pan the map to the selected features of all the selected layers in the "
+":guilabel:`Layers` panel."
+msgstr ""
+"Pomera kartu na izabrane objekte svih slojeva izabranih na panelu "
+":guilabel:`Slojevi`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:79
+msgid "|zoomToSelected| :sup:`Zoom To Selection`"
+msgstr "|zoomToSelected| :sup:`Uvećaj na izbor`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1507
 msgid "zoomToSelected"
 msgstr "zoomToSelected"
+
+#: ../../docs/user_manual/map_views/map_view.rst:80
+msgid ""
+"Zoom to the selected features of all the selected layers in the "
+":guilabel:`Layers` panel."
+msgstr ""
+"Uvećava prikaz na izabrane objekte svih slojeva izabranih na panelu "
+":guilabel:`Slojevi`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:83
+#: ../../docs/user_manual/map_views/map_view.rst:88
+#: ../../docs/user_manual/map_views/map_view.rst:100
+msgid "*Also available in the layer contextual menu*"
+msgstr "*Dostupno i u kontekstualnom meniju sloja*"
+
+#: ../../docs/user_manual/map_views/map_view.rst:84
+msgid "|zoomToLayer| :sup:`Zoom To Layer(s)`"
+msgstr "|zoomToLayer| :sup:`Uvećaj na slojeve`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1505
 msgid "zoomToLayer"
 msgstr "zoomToLayer"
 
+#: ../../docs/user_manual/map_views/map_view.rst:85
+msgid ""
+"Zoom to the extent of all the selected layers in the :guilabel:`Layers` "
+"panel."
+msgstr ""
+"Prilagođava prikaz obuhvatu svih slojeva izabranih na panelu "
+":guilabel:`Slojevi`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:89
+msgid "|zoomFullExtent| :sup:`Zoom Full`"
+msgstr "|zoomFullExtent| :sup:`Prikaži ceo obuhvat`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1493
 msgid "zoomFullExtent"
 msgstr "zoomFullExtent"
+
+#: ../../docs/user_manual/map_views/map_view.rst:90
+msgid ""
+"Zoom to the extent of all the layers in the project or to the :ref:`project "
+"full extent <project_full_extent>`."
+msgstr ""
+"Prilagođava prikaz obuhvatu svih slojeva projekta ili :ref:`punom obuhvatu "
+"projekta <project_full_extent>`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:92
+msgid "|zoomLast| :sup:`Zoom Last`"
+msgstr "|zoomLast| :sup:`Prethodni prikaz`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1497
 msgid "zoomLast"
 msgstr "zoomLast"
 
+#: ../../docs/user_manual/map_views/map_view.rst:93
+msgid "Zoom the map to the previous extent in history."
+msgstr "Vraća kartu na prethodni obuhvat u istoriji."
+
+#: ../../docs/user_manual/map_views/map_view.rst:94
+msgid "|zoomNext| :sup:`Zoom Next`"
+msgstr "|zoomNext| :sup:`Sledeći prikaz`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1499
 msgid "zoomNext"
 msgstr "zoomNext"
+
+#: ../../docs/user_manual/map_views/map_view.rst:95
+msgid "Zoom the map to the next extent in history."
+msgstr "Postavlja kartu na sledeći obuhvat u istoriji."
+
+#: ../../docs/user_manual/map_views/map_view.rst:96
+msgid "|zoomActual| :sup:`Zoom to Native Resolution`"
+msgstr "|zoomActual| :sup:`Izvorna rezolucija`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1491
 msgid "zoomActual"
 msgstr "zoomActual"
 
+#: ../../docs/user_manual/map_views/map_view.rst:97
+msgid ""
+"Zoom the map to a level where one pixel of the active raster layer covers "
+"one screen pixel."
+msgstr ""
+"Zumira kartu tako da jedan piksel aktivnog rasterskog sloja zauzima jedan "
+"piksel ekrana."
+
+#: ../../docs/user_manual/map_views/map_view.rst:101
+msgid "Mouse wheel"
+msgstr "Točkić miša"
+
+#: ../../docs/user_manual/map_views/map_view.rst:102
+msgid "Pan map: Hold and drag the mouse wheel."
+msgstr "Pomeranje karte: Pritisnite i držite točkić miša i prevlačite."
+
+#: ../../docs/user_manual/map_views/map_view.rst:103
+msgid ""
+"Zoom: Roll the mouse wheel to zoom in or zoom out. With :kbd:`Ctrl` key "
+"pressed while rolling the mouse wheel results in a finer zoom."
+msgstr ""
+"Zumiranje: Okrećite točkić miša da biste uvećali ili umanjili prikaz. "
+"Držanje tastera :kbd:`Ctrl` tokom okretanja omogućava finije zumiranje."
+
+#: ../../docs/user_manual/map_views/map_view.rst:106
+msgid ""
+"Press the back or forward button to browse the map canvas zoom history."
+msgstr ""
+"Pritisnite dugme za nazad ili napred da biste se kretali kroz istoriju "
+"zumiranja platna karte."
+
+#: ../../docs/user_manual/map_views/map_view.rst:107
+msgid "Keyboard"
+msgstr "Tastatura"
+
+#: ../../docs/user_manual/map_views/map_view.rst:108
+msgid ""
+"Pan map: Hold down the :kbd:`Space` key and move the mouse. Press the arrow "
+"keys to pan up, down, left and right."
+msgstr ""
+"Pomeranje karte: Držite taster :kbd:`Space` i pomerajte miš. Tasterima sa "
+"strelicama pomerajte kartu nagore, nadole, ulevo i udesno."
+
+#: ../../docs/user_manual/map_views/map_view.rst:110
+msgid "Zoom in: Press :kbd:`PgUp` or :kbd:`Ctrl++`"
+msgstr "Uvećavanje: Pritisnite :kbd:`PgUp` ili :kbd:`Ctrl++`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:111
+msgid "Zoom out: Press :kbd:`PgDown` or :kbd:`Ctrl+-`"
+msgstr "Umanjivanje: Pritisnite :kbd:`PgDown` ili :kbd:`Ctrl+-`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:112
+msgid ""
+"Zoom to area: When certain map tools are active (Identify, Measure...), hold"
+" down :kbd:`Shift` and drag a rectangle on the map to zoom to that area. Not"
+" compatible with active selection or edit tools."
+msgstr ""
+"Zumiranje područja: Kada su aktivne određene alatke (identifikacija, "
+"merenje...), držite :kbd:`Shift` i prevucite pravougaonik na karti da biste "
+"uvećali to područje. Nije dostupno dok su aktivne alatke za izbor ili "
+"uređivanje."
+
+#: ../../docs/user_manual/map_views/map_view.rst:116
+msgid ""
+"Right-click over the map and you should be able to |editCopy| "
+":guilabel:`Copy coordinates` of the clicked point in the map CRS, in WGS84 "
+"or in a custom CRS. The copied information can then be pasted in an "
+"expression, a script, text editor or spreadsheet..."
+msgstr ""
+"Desnim klikom na kartu možete |editCopy| :guilabel:`Kopirati koordinate` "
+"izabrane tačke u CRS-u karte, WGS84 ili prilagođenom CRS-u. Kopirane "
+"informacije zatim možete nalepiti u izraz, skriptu, uređivač teksta, "
+"tabelarni dokument..."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1404
 msgid "editCopy"
 msgstr "editCopy"
+
+#: ../../docs/user_manual/map_views/map_view.rst:127
+msgid "Controlling map rendering"
+msgstr "Upravljanje iscrtavanjem karte"
+
+#: ../../docs/user_manual/map_views/map_view.rst:129
+msgid ""
+"By default, QGIS renders all visible layers whenever the map canvas is "
+"refreshed. The events that trigger a refresh of the map canvas include:"
+msgstr ""
+"QGIS podrazumevano iscrtava sve vidljive slojeve pri svakom osvežavanju "
+"platna karte. Osvežavanje pokreću:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:132
+msgid "changing the visibility of a layer"
+msgstr "promena vidljivosti sloja"
+
+#: ../../docs/user_manual/map_views/map_view.rst:133
+msgid "modifying symbology of a visible layer"
+msgstr "izmena simbologije vidljivog sloja"
+
+#: ../../docs/user_manual/map_views/map_view.rst:134
+msgid "adding a layer"
+msgstr "dodavanje sloja"
+
+#: ../../docs/user_manual/map_views/map_view.rst:135
+msgid "panning or zooming"
+msgstr "pomeranje ili zumiranje"
+
+#: ../../docs/user_manual/map_views/map_view.rst:136
+msgid "resizing the QGIS window"
+msgstr "promena veličine QGIS prozora"
+
+#: ../../docs/user_manual/map_views/map_view.rst:138
+msgid "QGIS allows you to control the rendering process in a number of ways."
+msgstr "QGIS omogućava upravljanje iscrtavanjem na više načina."
+
+#: ../../docs/user_manual/map_views/map_view.rst:140
+msgid "at the :ref:`global level <rendering_options>`"
+msgstr "na :ref:`opštem nivou <rendering_options>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:141
+msgid ""
+"per layer, using e.g. the :ref:`scale dependent rendering "
+"<label_scaledepend>`"
+msgstr ""
+"za svaki sloj, npr. pomoću :ref:`iscrtavanja zavisnog od razmere "
+"<label_scaledepend>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:142
+msgid "or with dedicated tools in the GUI."
+msgstr "ili namenskim alatkama u grafičkom interfejsu."
+
+#: ../../docs/user_manual/map_views/map_view.rst:144
+msgid ""
+"To stop the map drawing, press the :kbd:`Esc` key. This will halt the "
+"refresh of the map canvas and leave the map partially drawn. It may however "
+"take a bit of time after pressing :kbd:`Esc` for the map drawing to halt."
+msgstr ""
+"Da biste zaustavili crtanje karte, pritisnite :kbd:`Esc`. Osvežavanje se "
+"prekida i karta ostaje delimično iscrtana. Ipak, nakon pritiska na "
+":kbd:`Esc` može proći malo vremena pre nego što se crtanje zaustavi."
+
+#: ../../docs/user_manual/map_views/map_view.rst:148
+msgid ""
+"To suspend rendering, click the |checkbox| :guilabel:`Render` checkbox in "
+"the bottom-right corner of the status bar. When |checkbox| "
+":guilabel:`Render` is unchecked, QGIS does not redraw the canvas in response"
+" to any of the usual triggers mentioned earlier. Examples of when you might "
+"want to suspend rendering include:"
+msgstr ""
+"Da biste obustavili iscrtavanje, kliknite na polje |checkbox| "
+":guilabel:`Iscrtaj` u donjem desnom uglu statusne trake. Kada je |checkbox| "
+":guilabel:`Iscrtaj` isključeno, QGIS ne iscrtava platno ponovo pri prethodno"
+" navedenim događajima. Iscrtavanje možete obustaviti, na primer, pri:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1396
 msgid "checkbox"
 msgstr "checkbox"
 
+#: ../../docs/user_manual/map_views/map_view.rst:154
+msgid "adding many layers and symbolizing them prior to drawing"
+msgstr "dodavanju mnogo slojeva i podešavanju simbologije pre crtanja"
+
+#: ../../docs/user_manual/map_views/map_view.rst:155
+msgid ""
+"adding one or more large layers and setting scale dependency before drawing"
+msgstr ""
+"dodavanju jednog ili više velikih slojeva i podešavanju zavisnosti od "
+"razmere pre crtanja"
+
+#: ../../docs/user_manual/map_views/map_view.rst:156
+msgid ""
+"adding one or more large layers and zooming to a specific view before "
+"drawing"
+msgstr ""
+"dodavanju jednog ili više velikih slojeva i zumiranju na određeni prikaz pre"
+" crtanja"
+
+#: ../../docs/user_manual/map_views/map_view.rst:157
+msgid "any combination of the above"
+msgstr "bilo kojoj kombinaciji navedenog"
+
+#: ../../docs/user_manual/map_views/map_view.rst:159
+msgid ""
+"Checking the |checkbox| :guilabel:`Render` checkbox enables rendering and "
+"causes an immediate refresh of the map canvas."
+msgstr ""
+"Označavanje polja |checkbox| :guilabel:`Iscrtaj` uključuje iscrtavanje i "
+"odmah osvežava platno karte."
+
+#: ../../docs/user_manual/map_views/map_view.rst:166
+msgid "Time-based control on the map canvas"
+msgstr "Vremensko upravljanje platnom karte"
+
+#: ../../docs/user_manual/map_views/map_view.rst:168
+msgid ""
+"QGIS can handle temporal control on loaded layers, i.e. modify the map "
+"canvas rendering based on a time variation. To achieve this, you need:"
+msgstr ""
+"QGIS podržava vremensko upravljanje učitanim slojevima, odnosno promenu "
+"iscrtavanja platna prema promenama vremena. Za to je potrebno:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:171
+msgid ""
+"Layers that have dynamic temporal properties set. QGIS supports temporal "
+"control for different data providers, with custom settings. It's mainly "
+"about setting the time range in which the layer would display:"
+msgstr ""
+"Slojevi sa podešenim dinamičkim vremenskim svojstvima. QGIS podržava "
+"vremensko upravljanje različitim izvorima podataka uz prilagođena "
+"podešavanja. Uglavnom se postavlja vremenski opseg u kom se sloj prikazuje:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:175
+msgid ""
+":ref:`raster layers <raster_temporal>`: controls whether to display or not "
+"the layer."
+msgstr ""
+":ref:`rasterski slojevi <raster_temporal>`: određuje da li se sloj "
+"prikazuje."
+
+#: ../../docs/user_manual/map_views/map_view.rst:177
+msgid ""
+":ref:`WMTS layers <wmts_temporal>`: controls whether the data should be "
+"rendered based on a static time range or following a dynamic temporal range"
+msgstr ""
+":ref:`WMTS slojevi <wmts_temporal>`: određuje da li se podaci iscrtavaju "
+"prema stalnom vremenskom opsegu ili prate dinamički opseg"
+
+#: ../../docs/user_manual/map_views/map_view.rst:179
+msgid ""
+":ref:`vector layers <vectortemporalmenu>`: features are filtered based on "
+"time values associated to their attributes"
+msgstr ""
+":ref:`vektorski slojevi <vectortemporalmenu>`: objekti se filtriraju prema "
+"vremenskim vrednostima svojih atributa"
+
+#: ../../docs/user_manual/map_views/map_view.rst:181
+msgid ""
+":ref:`mesh layers <meshtemporal>`: displays dynamically the active dataset "
+"groups values"
+msgstr ""
+":ref:`slojevi mreža <meshtemporal>`: dinamički prikazuje vrednosti aktivnih "
+"grupa skupova podataka"
+
+#: ../../docs/user_manual/map_views/map_view.rst:184
+msgid ""
+"When dynamic temporal options are enabled for a layer, an "
+"|indicatorTemporal| icon is displayed next to the layer in the "
+":guilabel:`Layers` panel to remind you that the layer is temporally "
+"controlled. Click the icon to update the temporal settings."
+msgstr ""
+"Kada su za sloj uključene dinamičke vremenske opcije, pored njega na panelu "
+":guilabel:`Slojevi` prikazuje se ikona |indicatorTemporal| kao podsetnik na "
+"vremensko upravljanje. Kliknite na ikonu da biste ažurirali vremenska "
+"podešavanja."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1414
 msgid "indicatorTemporal"
 msgstr "indicatorTemporal"
+
+#: ../../docs/user_manual/map_views/map_view.rst:189
+msgid ""
+"Enable the temporal navigation of the map canvas using the :ref:`Temporal "
+"controller panel <temporal_controller>`. The panel is activated:"
+msgstr ""
+"Uključite kretanje kroz vreme na platnu karte pomoću :ref:`Panela upravljača"
+" vremenom <temporal_controller>`. Panel se aktivira:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:192
+msgid ""
+"using the |temporal| :sup:`Temporal controller panel` icon located in the "
+":guilabel:`Map Navigation` toolbar"
+msgstr ""
+"pomoću ikone |temporal| :sup:`Panel upravljača vremenom` na traci "
+":guilabel:`Kretanje po karti`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1471
 msgid "temporal"
 msgstr "temporal"
 
+#: ../../docs/user_manual/map_views/map_view.rst:194
+msgid ""
+"or from the :menuselection:`View --> Panels --> Temporal controller panel` "
+"menu"
+msgstr ""
+"ili iz menija :menuselection:`Prikaz --> Paneli --> Panel upravljača "
+"vremenom`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:196
+msgid ""
+"or from the :menuselection:`View --> Data Filtering --> Temporal controller "
+"panel` menu"
+msgstr ""
+"ili iz menija :menuselection:`Prikaz --> Filtriranje podataka --> Panel "
+"upravljača vremenom`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:202
+msgid "The temporal controller panel"
+msgstr "Panel upravljača vremenom"
+
+#: ../../docs/user_manual/map_views/map_view.rst:204
+msgid "The :guilabel:`Temporal controller` panel has the following modes:"
+msgstr "Panel :guilabel:`Upravljač vremenom` ima sledeće režime:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:209
+msgid "Temporal Controller Panel in navigation mode"
+msgstr "Panel upravljača vremenom u režimu kretanja"
+
+#: ../../docs/user_manual/map_views/map_view.rst:211
+msgid ""
+"|temporalNavigationOff| :sup:`Turn off temporal navigation`: all the "
+"temporal settings are disabled and visible layers are rendered as usual"
+msgstr ""
+"|temporalNavigationOff| :sup:`Isključi kretanje kroz vreme`: sva vremenska "
+"podešavanja su isključena i vidljivi slojevi se iscrtavaju uobičajeno"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1479
 msgid "temporalNavigationOff"
 msgstr "temporalNavigationOff"
+
+#: ../../docs/user_manual/map_views/map_view.rst:213
+msgid ""
+"|temporalNavigationFixedRange| :sup:`Fixed range temporal navigation`: a "
+"time range is set and only layers (or features) whose temporal range "
+"overlaps with this range are displayed on the map."
+msgstr ""
+"|temporalNavigationFixedRange| :sup:`Kretanje kroz fiksni vremenski opseg`: "
+"postavlja se vremenski opseg i na karti se prikazuju samo slojevi ili "
+"objekti čiji se vremenski opseg preklapa sa njim."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1475
 msgid "temporalNavigationFixedRange"
 msgstr "temporalNavigationFixedRange"
 
+#: ../../docs/user_manual/map_views/map_view.rst:216
+msgid ""
+"|temporalNavigationAnimated| :sup:`Animated temporal navigation`: a time "
+"range is set, split into steps, and only layers (or features) whose temporal"
+" range overlaps with each frame are displayed on the map"
+msgstr ""
+"|temporalNavigationAnimated| :sup:`Animirano kretanje kroz vreme`: vremenski"
+" opseg deli se na korake, a na karti se prikazuju samo slojevi ili objekti "
+"čiji se vremenski opseg preklapa sa pojedinačnim kadrom"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1473
 msgid "temporalNavigationAnimated"
 msgstr "temporalNavigationAnimated"
+
+#: ../../docs/user_manual/map_views/map_view.rst:219
+msgid ""
+"|temporalNavigationMovie| :sup:`Animated movie`: a total number of frames is"
+" set for the animation, with the map settings advancing at each step, "
+"displaying the progression frame by frame without any time-based filtering "
+"of data."
+msgstr ""
+"|temporalNavigationMovie| :sup:`Animirani film`: postavlja se ukupan broj "
+"kadrova animacije, pri čemu podešavanja karte napreduju svakim korakom i "
+"prikazuju promene kadar po kadar, bez vremenskog filtriranja podataka."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1477
 msgid "temporalNavigationMovie"
 msgstr "temporalNavigationMovie"
 
+#: ../../docs/user_manual/map_views/map_view.rst:223
+msgid "|settings| :sup:`Settings` for general control of the animation"
+msgstr "|settings| :sup:`Podešavanja` za opšte upravljanje animacijom"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1459
 msgid "settings"
 msgstr "settings"
+
+#: ../../docs/user_manual/map_views/map_view.rst:225
+msgid ":guilabel:`Frames rate`: number of steps that are shown per second"
+msgstr ""
+":guilabel:`Broj kadrova u sekundi`: broj koraka prikazanih tokom jedne "
+"sekunde"
+
+#: ../../docs/user_manual/map_views/map_view.rst:227
+msgid ""
+"|unchecked| :guilabel:`Cumulative range`: all animation frames will have the"
+" same start date-time but different end dates and times. This is useful if "
+"you wish to accumulate data in your temporal visualization instead of "
+"showing a ‘moving time window’ across your data."
+msgstr ""
+"|unchecked| :guilabel:`Kumulativni opseg`: svi kadrovi imaju isti početni "
+"datum i vreme, ali različite završetke. To je korisno ako želite da gomilate"
+" podatke u vremenskom prikazu umesto da ih prikazujete kroz „pokretni "
+"vremenski prozor“."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1489
 msgid "unchecked"
 msgstr "unchecked"
 
+#: ../../docs/user_manual/map_views/map_view.rst:235
+msgid "Animating a temporal navigation"
+msgstr "Animiranje kretanja kroz vreme"
+
+#: ../../docs/user_manual/map_views/map_view.rst:237
+msgid ""
+"An animation is based on a varying set of visible layers at particular times"
+" within a time range. To create a temporal animation:"
+msgstr ""
+"Animacija se zasniva na promenljivom skupu vidljivih slojeva u određenim "
+"trenucima vremenskog opsega. Da biste napravili vremensku animaciju:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:241
+msgid ""
+"Toggle on the |temporalNavigationAnimated| :sup:`Animated temporal "
+"navigation`, displaying the animation player widget"
+msgstr ""
+"Uključite |temporalNavigationAnimated| :sup:`Animirano kretanje kroz vreme`,"
+" čime se prikazuje vidžet za reprodukciju animacije"
+
+#: ../../docs/user_manual/map_views/map_view.rst:243
+msgid ""
+"Enter the :guilabel:`Time range` to consider. Using the |refresh| button, "
+"this can be defined as:"
+msgstr ""
+"Unesite željeni :guilabel:`Vremenski opseg`. Dugmetom |refresh| možete ga "
+"definisati kao:"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1444
 msgid "refresh"
 msgstr "refresh"
+
+#: ../../docs/user_manual/map_views/map_view.rst:246
+msgid ":guilabel:`Set to full range` of all the time enabled layers"
+msgstr ":guilabel:`Postavi na puni opseg` svih vremenski aktivnih slojeva"
+
+#: ../../docs/user_manual/map_views/map_view.rst:247
+msgid ""
+":guilabel:`Set to preset project range` as defined in the :ref:`project "
+"properties <project_temporal>`"
+msgstr ""
+":guilabel:`Postavi na unapred zadati opseg projekta`, definisan u "
+":ref:`svojstvima projekta <project_temporal>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:249
+msgid ""
+":guilabel:`Set to single layer's range` taken from a time-enabled layer"
+msgstr ""
+":guilabel:`Postavi na opseg jednog sloja`, preuzet iz vremenski aktivnog "
+"sloja"
+
+#: ../../docs/user_manual/map_views/map_view.rst:250
+msgid ""
+"Fill in the time :guilabel:`Step` to split the time range. Different units "
+"are supported, from ``seconds`` to ``centuries``. A ``source timestamps`` "
+"option is also available as step: when selected, this causes the temporal "
+"navigation to step between all available time ranges from layers in the "
+"project. It’s useful when a project contains layers with non-contiguous "
+"available times, such as a WMS-T service which provides images that are "
+"available at irregular dates. This option will allow you to only step "
+"between time ranges where the next available image is shown."
+msgstr ""
+"Unesite vremenski :guilabel:`Korak` za podelu opsega. Podržane su različite "
+"jedinice, od ``seconds`` do ``centuries``. Kao korak je dostupna i opcija "
+"``source timestamps``: kretanje tada prelazi između svih dostupnih "
+"vremenskih opsega slojeva projekta. Korisna je kada slojevi imaju nepovezane"
+" dostupne vremenske trenutke, poput WMS-T servisa sa snimcima iz nepravilnih"
+" datuma. Tako prelazite samo između opsega u kojima se prikazuje sledeći "
+"dostupan snimak."
+
+#: ../../docs/user_manual/map_views/map_view.rst:259
+msgid ""
+"Click the |play| button to preview the animation. QGIS will generate scenes "
+"using the layers rendering at the set times. Layers display depends on "
+"whether they overlap any individual time frame."
+msgstr ""
+"Kliknite na |play| da biste pregledali animaciju. QGIS generiše scene "
+"iscrtavanjem slojeva u zadatim trenucima. Sloj se prikazuje ako se njegov "
+"vremenski opseg preklapa sa pojedinačnim kadrom."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1438
 msgid "play"
 msgstr "play"
 
+#: ../../docs/user_manual/map_views/map_view.rst:268
+msgid "Temporal navigation through a layer"
+msgstr "Kretanje kroz vreme sloja"
+
+#: ../../docs/user_manual/map_views/map_view.rst:270
+msgid ""
+"The animation can also be previewed by moving the time slider. Checking the "
+"|unchecked| :guilabel:`Loop` checkbox will repeatedly run the animation "
+"while clicking |play| stops a running animation. A full set of video player "
+"buttons is available."
+msgstr ""
+"Animaciju možete pregledati i pomeranjem vremenskog klizača. Označavanje "
+"|unchecked| :guilabel:`Ponavljaj` neprekidno ponavlja animaciju, dok klik na"
+" |play| zaustavlja tekuću reprodukciju. Dostupan je potpun skup dugmadi "
+"video-plejera."
+
+#: ../../docs/user_manual/map_views/map_view.rst:275
+msgid ""
+"Horizontal scrolling using the mouse wheel (where supported) with the cursor"
+" on the map canvas will also allow you to navigate, or “scrub”, the temporal"
+" navigation slider backwards and forwards."
+msgstr ""
+"Horizontalno pomeranje točkićem miša, gde je podržano, dok je pokazivač na "
+"platnu karte takođe omogućava pomeranje vremenskog klizača unazad i unapred."
+
+#: ../../docs/user_manual/map_views/map_view.rst:279
+msgid ""
+"Click the |fileSave| :sup:`Export animation` button if you want to generate "
+"a series of images representing the scene. They can be later combined in a "
+"video editor software:"
+msgstr ""
+"Kliknite na dugme |fileSave| :sup:`Izvezi animaciju` da biste napravili niz "
+"slika koje predstavljaju scenu. Kasnije ih možete spojiti u programu za "
+"montažu videa:"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1408
 msgid "fileSave"
 msgstr "fileSave"
 
+#: ../../docs/user_manual/map_views/map_view.rst:286
+msgid "Exporting map canvas animation scenes to images"
+msgstr "Izvoz scena animacije platna karte u slike"
+
+#: ../../docs/user_manual/map_views/map_view.rst:288
+msgid ""
+"The filename :guilabel:`Template`: the ``####`` are replaced with frame "
+"sequence number"
+msgstr ""
+":guilabel:`Šablon` naziva datoteke: ``####`` se zamenjuje rednim brojem "
+"kadra"
+
+#: ../../docs/user_manual/map_views/map_view.rst:290
+msgid "The :guilabel:`Output directory`"
+msgstr ":guilabel:`Izlazni direktorijum`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:291
+msgid "Under :guilabel:`Map settings`, you can:"
+msgstr "U odeljku :guilabel:`Podešavanja karte` možete:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:293
+msgid "redefine the :ref:`spatial extent <extent_selector>` to use"
+msgstr "ponovo odrediti korišćeni :ref:`prostorni obuhvat <extent_selector>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:294
+msgid ""
+"control the :guilabel:`Resolution` of the image (:guilabel:`Output width` "
+"and :guilabel:`Output height`)"
+msgstr ""
+"podesiti :guilabel:`Rezoluciju` slike (:guilabel:`Izlaznu širinu` i "
+":guilabel:`Izlaznu visinu`)"
+
+#: ../../docs/user_manual/map_views/map_view.rst:296
+msgid ""
+":guilabel:`Draw active decorations`: whether active :ref:`decorations "
+"<decorations>` should be kept in the output"
+msgstr ""
+":guilabel:`Crtaj aktivne ukrase`: određuje zadržavanje aktivnih :ref:`ukrasa"
+" <decorations>` u izlazu"
+
+#: ../../docs/user_manual/map_views/map_view.rst:298
+msgid "Under :guilabel:`Temporal settings`, you can redefine:"
+msgstr "U odeljku :guilabel:`Vremenska podešavanja` možete ponovo odrediti:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:300
+msgid "the time :guilabel:`Range` for the animation"
+msgstr "vremenski :guilabel:`Opseg` animacije"
+
+#: ../../docs/user_manual/map_views/map_view.rst:301
+msgid "the :guilabel:`Step (frame length)` in the unit of your choice"
+msgstr ":guilabel:`Korak (trajanje kadra)` u izabranoj jedinici"
+
+#: ../../docs/user_manual/map_views/map_view.rst:306
+msgid "The Elevation Controller panel"
+msgstr "Panel upravljača visinom"
+
+#: ../../docs/user_manual/map_views/map_view.rst:308
+msgid ""
+"|elevation| :guilabel:`Elevation Controller` allows you to handle elevation "
+"z-range data in 2D maps. This option currently supports point cloud layers "
+"and raster DEMs. Use the panel to visualize and interact with elevation data"
+" in the map canvas."
+msgstr ""
+"|elevation| :guilabel:`Upravljač visinom` omogućava rad sa visinskim Z "
+"opsegom podataka u 2D kartama. Trenutno podržava slojeve oblaka tačaka i "
+"rasterske DEM-ove. Panel služi za prikaz i rad sa visinskim podacima na "
+"platnu karte."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1406
 msgid "elevation"
 msgstr "elevation"
+
+#: ../../docs/user_manual/map_views/map_view.rst:312
+msgid ""
+"Activate the |elevation| :guilabel:`Elevation Controller` panel in the map "
+"canvas by clicking on the :guilabel:`Data Filtering` in the :guilabel:`View`"
+" menu. The |elevation| :guilabel:`Elevation Controller` appears as a range "
+"slider on the left side of the map canvas. At the top of the slider, there "
+"is a |settings| :sup:`Settings` menu where you can:"
+msgstr ""
+"Aktivirajte panel |elevation| :guilabel:`Upravljač visinom` na platnu karte "
+"klikom na :guilabel:`Filtriranje podataka` u meniju :guilabel:`Prikaz`. "
+"|elevation| :guilabel:`Upravljač visinom` pojavljuje se kao klizač opsega sa"
+" leve strane platna. Pri vrhu klizača nalazi se meni |settings| "
+":sup:`Podešavanja`, u kom možete:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:318
+msgid ""
+"Set the :guilabel:`Fixed Range Size` value to lock the elevation range to a "
+"specific size. This setting is saved within the project and retained across "
+"sessions, ensuring consistency for your elevation filter. Use the |checkbox|"
+" :guilabel:`Invert Direction` option to reverse the elevation filter slider,"
+" so that it moves from high values at the bottom to low values at the top."
+msgstr ""
+"Postaviti :guilabel:`Fiksnu veličinu opsega` radi zaključavanja visinskog "
+"opsega na određenu veličinu. Podešavanje se čuva u projektu i između sesija,"
+" pa visinski filter ostaje dosledan. Opcijom |checkbox| :guilabel:`Obrni "
+"smer` obrnite klizač tako da visoke vrednosti budu dole, a niske gore."
+
+#: ../../docs/user_manual/map_views/map_view.rst:322
+msgid ""
+":guilabel:`Set Elevation Range` to open the project elevation tab, where you"
+" can set dedicated lower and upper bounds for the elevation range"
+msgstr ""
+":guilabel:`Postaviti visinski opseg` otvaranjem kartice visine projekta, gde"
+" određujete donju i gornju granicu opsega"
+
+#: ../../docs/user_manual/map_views/map_view.rst:323
+msgid ""
+":guilabel:`Disable Elevation Filter` to remove the elevation filter from the"
+" map canvas"
+msgstr ":guilabel:`Isključiti visinski filter` i ukloniti ga sa platna karte"
+
+#: ../../docs/user_manual/map_views/map_view.rst:331
+msgid "Bookmarking extents on the map"
+msgstr "Obeležavanje prostornih obuhvata na karti"
+
+#: ../../docs/user_manual/map_views/map_view.rst:333
+msgid ""
+"Spatial Bookmarks allow you to \"bookmark\" a geographic location and return"
+" to it later. By default, bookmarks are saved in the user's profile (as "
+":guilabel:`User Bookmarks`), meaning that they are available from any "
+"project the user opens. They can also be saved for a single project (named "
+":guilabel:`Project Bookmarks`) and stored within the project file, which can"
+" be helpful if the project is to be shared with other users."
+msgstr ""
+"Prostorni obeleživači omogućavaju čuvanje geografske lokacije i kasniji "
+"povratak na nju. Podrazumevano se čuvaju u korisničkom profilu kao "
+":guilabel:`Korisnički obeleživači`, pa su dostupni u svakom projektu koji "
+"korisnik otvori. Mogu se sačuvati i samo za jedan projekat kao "
+":guilabel:`Obeleživači projekta`, unutar datoteke projekta, što je korisno "
+"pri deljenju sa drugim korisnicima."
+
+#: ../../docs/user_manual/map_views/map_view.rst:341
+msgid "Creating a Bookmark"
+msgstr "Pravljenje obeleživača"
+
+#: ../../docs/user_manual/map_views/map_view.rst:343
+msgid "To create a bookmark:"
+msgstr "Da biste napravili obeleživač:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:345
+msgid "Zoom and pan to the area of interest."
+msgstr "Zumiranjem i pomeranjem prikažite područje interesovanja."
+
+#: ../../docs/user_manual/map_views/map_view.rst:346
+msgid ""
+"Select the menu option :menuselection:`View -->` |newBookmark| "
+":menuselection:`New Spatial Bookmark...`, press :kbd:`Ctrl+B` or right-click"
+" the |showBookmarks| :guilabel:`Spatial Bookmarks` entry in the "
+":guilabel:`Browser` panel and select :guilabel:`New Spatial Bookmark`. The "
+":guilabel:`Bookmark Editor` dialog opens."
+msgstr ""
+"Izaberite meni :menuselection:`Prikaz -->` |newBookmark| "
+":menuselection:`Novi prostorni obeleživač...`, pritisnite :kbd:`Ctrl+B` ili "
+"kliknite desnim tasterom na stavku |showBookmarks| :guilabel:`Prostorni "
+"obeleživači` na panelu :guilabel:`Pregledač` i izaberite :guilabel:`Novi "
+"prostorni obeleživač`. Otvara se dijalog :guilabel:`Uređivač obeleživača`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1426
 msgid "newBookmark"
@@ -153,13 +962,168 @@ msgstr "newBookmark"
 msgid "showBookmarks"
 msgstr "showBookmarks"
 
+#: ../../docs/user_manual/map_views/map_view.rst:358
+msgid "The Bookmark Editor Dialog"
+msgstr "Dijalog uređivača obeleživača"
+
+#: ../../docs/user_manual/map_views/map_view.rst:360
+msgid "Enter a descriptive name for the bookmark"
+msgstr "Unesite opisni naziv obeleživača"
+
+#: ../../docs/user_manual/map_views/map_view.rst:361
+msgid "Enter or select a group name in which to store related bookmarks"
+msgstr ""
+"Unesite ili izaberite naziv grupe u koju ćete smestiti povezane obeleživače"
+
+#: ../../docs/user_manual/map_views/map_view.rst:362
+msgid ""
+"Select the extent of the area you wish to save, using the :ref:`extent "
+"selector <extent_selector>` widget"
+msgstr ""
+"Izaberite prostorni obuhvat područja koje želite da sačuvate pomoću vidžeta "
+":ref:`birača prostornog obuhvata <extent_selector>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:364
+msgid "Change the map :guilabel:`Rotation`"
+msgstr "Promenite :guilabel:`Rotaciju` karte"
+
+#: ../../docs/user_manual/map_views/map_view.rst:365
+msgid "Indicate the :guilabel:`CRS` to use for the extent"
+msgstr "Navedite :guilabel:`CRS` prostornog obuhvata"
+
+#: ../../docs/user_manual/map_views/map_view.rst:366
+msgid ""
+"Select whether the bookmark will be :guilabel:`Saved in` :guilabel:`User "
+"Bookmarks` or :guilabel:`Project Bookmarks` (by default, this drop-down list"
+" is set to :guilabel:`User Bookmarks`)"
+msgstr ""
+"Izaberite da li će obeleživač biti :guilabel:`Sačuvan u` "
+":guilabel:`Korisničkim obeleživačima` ili :guilabel:`Obeleživačima projekta`"
+" (podrazumevano je izabrano :guilabel:`Korisnički obeleživači`)"
+
+#: ../../docs/user_manual/map_views/map_view.rst:369
+msgid "Press :guilabel:`Save` to add the bookmark to the list"
+msgstr "Pritisnite :guilabel:`Sačuvaj` da dodate obeleživač na spisak"
+
+#: ../../docs/user_manual/map_views/map_view.rst:371
+msgid "Note that you can have multiple bookmarks with the same name."
+msgstr "Imajte na umu da više obeleživača može imati isti naziv."
+
+#: ../../docs/user_manual/map_views/map_view.rst:374
+msgid "Working with Bookmarks"
+msgstr "Rad sa obeleživačima"
+
+#: ../../docs/user_manual/map_views/map_view.rst:376
+msgid ""
+"To use and manage bookmarks, you can either use the :guilabel:`Spatial "
+"Bookmarks` panel or :guilabel:`Browser`:"
+msgstr ""
+"Za korišćenje i upravljanje obeleživačima možete koristiti panel "
+":guilabel:`Prostorni obeleživači` ili :guilabel:`Pregledač`:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:379
+msgid ""
+"Select :menuselection:`View -->` |showBookmarks| :menuselection:`Show "
+"Spatial Bookmark Manager` or press :kbd:`Ctrl+7` to open the "
+":guilabel:`Spatial Bookmark Manager` panel."
+msgstr ""
+"Izaberite :menuselection:`Prikaz -->` |showBookmarks| "
+":menuselection:`Prikaži upravljač prostornim obeleživačima` ili pritisnite "
+":kbd:`Ctrl+7` da otvorite panel :guilabel:`Upravljač prostornim "
+"obeleživačima`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:381
+msgid ""
+"Select :menuselection:`View -->` |showBookmarks| :menuselection:`Show "
+"Spatial Bookmarks` or press :kbd:`Ctrl+Shift+B` to show the |showBookmarks| "
+":guilabel:`Spatial Bookmarks` entry in the :guilabel:`Browser` panel."
+msgstr ""
+"Izaberite :menuselection:`Prikaz -->` |showBookmarks| "
+":menuselection:`Prikaži prostorne obeleživače` ili pritisnite "
+":kbd:`Ctrl+Shift+B` da prikažete stavku |showBookmarks| :guilabel:`Prostorni"
+" obeleživači` na panelu :guilabel:`Pregledač`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:385
+msgid "You can perform the following tasks:"
+msgstr "Možete obavljati sledeće zadatke:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:387
+msgid "Managing bookmark actions"
+msgstr "Upravljanje radnjama obeleživača"
+
+#: ../../docs/user_manual/map_views/map_view.rst:392
+msgid "Task"
+msgstr "Zadatak"
+
+#: ../../docs/user_manual/map_views/map_view.rst:393
+msgid "Spatial Bookmark Manager"
+msgstr "Upravljač prostornim obeleživačima"
+
+#: ../../docs/user_manual/map_views/map_view.rst:394
+msgid "Browser"
+msgstr "Pregledač"
+
+#: ../../docs/user_manual/map_views/map_view.rst:395
+msgid "**Zoom to a Bookmark**"
+msgstr "**Uvećavanje na obeleživač**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:396
+msgid ""
+"Double-click on it, or select the bookmark and press the |zoomToBookmark| "
+":guilabel:`Zoom to bookmark` button."
+msgstr ""
+"Dvaput kliknite na njega ili ga izaberite i pritisnite dugme "
+"|zoomToBookmark| :guilabel:`Uvećaj na obeleživač`."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1503
 msgid "zoomToBookmark"
 msgstr "zoomToBookmark"
 
+#: ../../docs/user_manual/map_views/map_view.rst:398
+msgid ""
+"Double-click on it, drag and drop it to the map canvas, or right-click the "
+"bookmark and select :guilabel:`Zoom to Bookmark`."
+msgstr ""
+"Dvaput kliknite na njega, prevucite ga na platno karte ili kliknite desnim "
+"tasterom i izaberite :guilabel:`Uvećaj na obeleživač`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:400
+msgid "**Delete a bookmark**"
+msgstr "**Brisanje obeleživača**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:401
+msgid ""
+"Select the bookmark and click the |deleteSelected| :guilabel:`Delete "
+"bookmark` button. Confirm your choice."
+msgstr ""
+"Izaberite obeleživač i kliknite na dugme |deleteSelected| :guilabel:`Obriši "
+"obeleživač`. Potvrdite izbor."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1402
 msgid "deleteSelected"
 msgstr "deleteSelected"
+
+#: ../../docs/user_manual/map_views/map_view.rst:403
+msgid ""
+"Right-click the bookmark and select :guilabel:`Delete Spatial Bookmark`. "
+"Confirm your choice."
+msgstr ""
+"Kliknite desnim tasterom na obeleživač i izaberite :guilabel:`Obriši "
+"prostorni obeleživač`. Potvrdite izbor."
+
+#: ../../docs/user_manual/map_views/map_view.rst:405
+msgid "**Export bookmarks to XML**"
+msgstr "**Izvoz obeleživača u XML**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:406
+msgid ""
+"Click the |sharing| :guilabel:`Import/Export Bookmarks` button and select "
+"|sharingExport| :guilabel:`Export`. All the bookmarks (user or project) are "
+"saved in an xml file."
+msgstr ""
+"Kliknite na dugme |sharing| :guilabel:`Uvoz/izvoz obeleživača` i izaberite "
+"|sharingExport| :guilabel:`Izvoz`. Svi obeleživači (korisnički ili "
+"projektni) čuvaju se u xml datoteci."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1461
 msgid "sharing"
@@ -169,113 +1133,1836 @@ msgstr "sharing"
 msgid "sharingExport"
 msgstr "sharingExport"
 
+#: ../../docs/user_manual/map_views/map_view.rst:409
+msgid ""
+"Select one or more folders (user or project) or subfolders (groups), then "
+"right-click and select |sharingExport| :guilabel:`Export Spatial "
+"Bookmarks...`. The selected bookmark subset is saved."
+msgstr ""
+"Izaberite jednu ili više fascikli (korisničkih ili projektnih) ili "
+"potfascikli (grupa), pa kliknite desnim tasterom i izaberite |sharingExport|"
+" :guilabel:`Izvezi prostorne obeleživače...`. Čuva se izabrani podskup "
+"obeleživača."
+
+#: ../../docs/user_manual/map_views/map_view.rst:412
+msgid "**Import bookmarks from XML**"
+msgstr "**Uvoz obeleživača iz XML-a**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:413
+msgid ""
+"Click the |sharing| :guilabel:`Import/Export Bookmarks` button and select "
+"|sharingImport| :guilabel:`Import`. All bookmarks in the XML file are "
+"imported as user bookmarks."
+msgstr ""
+"Kliknite na dugme |sharing| :guilabel:`Uvoz/izvoz obeleživača` i izaberite "
+"|sharingImport| :guilabel:`Uvoz`. Svi obeleživači XML datoteke uvoze se kao "
+"korisnički obeleživači."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1465
 msgid "sharingImport"
 msgstr "sharingImport"
+
+#: ../../docs/user_manual/map_views/map_view.rst:416
+msgid ""
+"Right-click the :guilabel:`Spatial Bookmarks` entry or one of its folders "
+"(user or project) or subfolders (groups) to determine where to import the "
+"bookmarks, then select |sharingImport| :guilabel:`Import Spatial Bookmarks`."
+" If performed on the :guilabel:`Spatial Bookmarks` entry, the bookmarks are "
+"added to :guilabel:`User Bookmarks`."
+msgstr ""
+"Kliknite desnim tasterom na stavku :guilabel:`Prostorni obeleživači`, neku "
+"njenu fasciklu (korisničku ili projektnu) ili potfasciklu (grupu) da "
+"odredite mesto uvoza, pa izaberite |sharingImport| :guilabel:`Uvezi "
+"prostorne obeleživače`. Ako se radnja izvrši na stavci :guilabel:`Prostorni "
+"obeleživači`, obeleživači se dodaju u :guilabel:`Korisničke obeleživače`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:421
+msgid "**Edit bookmark**"
+msgstr "**Uređivanje obeleživača**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:422
+msgid ""
+"You can change a bookmark by changing the values in the table. You can edit "
+"the name, the group, the extent and if it is stored in the project or not."
+msgstr ""
+"Obeleživač možete promeniti izmenom vrednosti u tabeli. Možete uređivati "
+"naziv, grupu, prostorni obuhvat i to da li se čuva u projektu."
+
+#: ../../docs/user_manual/map_views/map_view.rst:425
+msgid ""
+"Right-click the desired bookmark and select :guilabel:`Edit Spatial "
+"Bookmark...`. The :guilabel:`Bookmark Editor` will open, allowing you to "
+"redefine every aspect of the bookmark as if you were creating it for the "
+"first time."
+msgstr ""
+"Kliknite desnim tasterom na željeni obeleživač i izaberite :guilabel:`Izmeni"
+" prostorni obeleživač...`. Otvara se :guilabel:`Uređivač obeleživača`, u "
+"kome možete ponovo definisati sve njegove osobine kao da ga prvi put "
+"pravite."
+
+#: ../../docs/user_manual/map_views/map_view.rst:430
+msgid ""
+"You can also drag and drop the bookmark between folders (user and project) "
+"and subfolders (groups)."
+msgstr ""
+"Obeleživač možete i prevlačiti između fascikli (korisničkih i projektnih) i "
+"potfascikli (grupa)."
+
+#: ../../docs/user_manual/map_views/map_view.rst:433
+msgid ""
+"You can manage bookmark actions by right-click on the desired bookmark in "
+"the :guilabel:`Spatial Bookmarks Manager`. You can also zoom to bookmarks by"
+" typing the bookmark name in the :ref:`locator <label_statusbar>`."
+msgstr ""
+"Radnjama obeleživača možete upravljati desnim klikom na željeni obeleživač u"
+" :guilabel:`Upravljaču prostornim obeleživačima`. Na obeleživače možete "
+"uvećati i unosom naziva u :ref:`lokator <label_statusbar>`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:441
+msgid "Decorating the map"
+msgstr "Dekorisanje karte"
+
+#: ../../docs/user_manual/map_views/map_view.rst:443
+msgid ""
+"Decorations include Grid, Title Label, Copyright Label, Image, North Arrow, "
+"Scale Bar and Layout Extents. They are used to 'decorate' the map by adding "
+"cartographic elements."
+msgstr ""
+"Dekoracije obuhvataju mrežu, naslov, oznaku autorskih prava, sliku, strelicu"
+" severa, grafički razmernik i prostorne obuhvate rasporeda. Služe za "
+"'ukrašavanje' karte dodavanjem kartografskih elemenata."
+
+#: ../../docs/user_manual/map_views/map_view.rst:450
+msgid "Grid"
+msgstr "Mreža"
+
+#: ../../docs/user_manual/map_views/map_view.rst:452
+msgid ""
+"|addGrid| :guilabel:`Grid` allows you to add a coordinate grid and "
+"coordinate annotations to the map canvas."
+msgstr ""
+"|addGrid| :guilabel:`Mreža` omogućava dodavanje koordinatne mreže i oznaka "
+"koordinata na platno karte."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1382
 msgid "addGrid"
 msgstr "addGrid"
 
+#: ../../docs/user_manual/map_views/map_view.rst:455
+msgid ""
+"Select menu option :menuselection:`View --> Decorations --> Grid...` to open"
+" the dialog."
+msgstr ""
+"Izaberite meni :menuselection:`Prikaz --> Dekoracije --> Mreža...` da "
+"otvorite dijalog."
+
+#: ../../docs/user_manual/map_views/map_view.rst:462
+msgid "The Grid Dialog"
+msgstr "Dijalog mreže"
+
+#: ../../docs/user_manual/map_views/map_view.rst:464
+msgid ""
+"Tick |checkbox| :guilabel:`Enable grid` and set grid definitions according "
+"to the layers loaded in the map canvas:"
+msgstr ""
+"Označite |checkbox| :guilabel:`Omogući mrežu` i definišite mrežu prema "
+"slojevima učitanim na platno karte:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:467
+msgid ""
+"The :guilabel:`Grid type`: it can be :guilabel:`Line` or :guilabel:`Marker`"
+msgstr ""
+":guilabel:`Tip mreže`: može biti :guilabel:`Linija` ili :guilabel:`Marker`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:468
+msgid ""
+"The associated :ref:`Line symbol <vector_line_symbols>` or :ref:`marker "
+"symbol <vector_marker_symbols>` used to represent the grid marks"
+msgstr ""
+"Odgovarajući :ref:`linijski simbol <vector_line_symbols>` ili :ref:`simbol "
+"markera <vector_marker_symbols>` za prikaz oznaka mreže"
+
+#: ../../docs/user_manual/map_views/map_view.rst:470
+msgid ""
+"The :guilabel:`Interval X` and :guilabel:`Interval Y` between the grid "
+"marks, in map units"
+msgstr ""
+":guilabel:`Interval X` i :guilabel:`Interval Y` između oznaka mreže, u "
+"jedinicama karte"
+
+#: ../../docs/user_manual/map_views/map_view.rst:472
+msgid ""
+"An :guilabel:`Offset X` and :guilabel:`Offset Y` distance of the grid marks "
+"from the bottom left corner of the map canvas, in map units"
+msgstr ""
+"Rastojanja :guilabel:`Pomeraj X` i :guilabel:`Pomeraj Y` oznaka mreže od "
+"donjeg levog ugla platna, u jedinicama karte"
+
+#: ../../docs/user_manual/map_views/map_view.rst:474
+msgid "The interval and offset parameters can be set based on the:"
+msgstr "Parametri intervala i pomeraja mogu se postaviti prema:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:476
+msgid ""
+":guilabel:`Canvas Extents`: generates a grid with an interval that is "
+"approximately 1/5 of the canvas width"
+msgstr ""
+":guilabel:`Prostornom obuhvatu platna`: generiše mrežu sa intervalom od "
+"približno 1/5 širine platna"
+
+#: ../../docs/user_manual/map_views/map_view.rst:478
+msgid ":guilabel:`Active Raster Layer` resolution"
+msgstr "rezoluciji :guilabel:`Aktivnog rasterskog sloja`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:479
+msgid ""
+"Tick |checkbox| :guilabel:`Draw annotations` to display the coordinates of "
+"the grid marks and set:"
+msgstr ""
+"Označite |checkbox| :guilabel:`Iscrtaj oznake` da prikažete koordinate "
+"oznaka mreže i podesite:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:482
+msgid ""
+"The :guilabel:`Annotation direction`, ie how the labels would be placed "
+"relative to their grid line. It can be:"
+msgstr ""
+":guilabel:`Smer oznaka`, odnosno njihov položaj u odnosu na liniju mreže. "
+"Može biti:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:485
+msgid ":guilabel:`Horizontal` or :guilabel:`Vertical` for all the labels"
+msgstr ":guilabel:`Vodoravno` ili :guilabel:`Uspravno` za sve oznake"
+
+#: ../../docs/user_manual/map_views/map_view.rst:486
+msgid ""
+":guilabel:`Horizontal and Vertical`, ie each label is parallel to the grid "
+"mark it refers to"
+msgstr ""
+":guilabel:`Vodoravno i uspravno`, odnosno svaka oznaka paralelna je oznaci "
+"mreže na koju se odnosi"
+
+#: ../../docs/user_manual/map_views/map_view.rst:488
+msgid ""
+":guilabel:`Boundary direction`, ie each label follows the canvas boundary, "
+"and is perpendicular to the grid mark it refers to"
+msgstr ""
+":guilabel:`Smer granice`, odnosno svaka oznaka prati granicu platna i "
+"upravna je na oznaku mreže na koju se odnosi"
+
+#: ../../docs/user_manual/map_views/map_view.rst:490
+msgid ""
+"The :guilabel:`Annotation font` (text formatting, buffer, shadow...) using "
+"the :ref:`font selector widget <font_selector>`"
+msgstr ""
+":guilabel:`Font oznaka` (formatiranje teksta, bafer, senka...) pomoću "
+":ref:`vidžeta birača fonta <font_selector>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:492
+msgid ""
+"The :guilabel:`Distance to map frame`, margin between annotations and map "
+"canvas limits. Convenient when :ref:`exporting the map canvas "
+"<exportingmapcanvas>` eg to an image format or PDF, and avoid annotations to"
+" be on the \"paper\" limits."
+msgstr ""
+":guilabel:`Rastojanje od okvira karte`, marginu između oznaka i granica "
+"platna. Korisno pri :ref:`izvozu platna karte <exportingmapcanvas>`, npr. u "
+"slikovni format ili PDF, kako oznake ne bi bile uz ivice \"papira\"."
+
+#: ../../docs/user_manual/map_views/map_view.rst:495
+msgid "The :guilabel:`Coordinate precision`"
+msgstr ":guilabel:`Preciznost koordinata`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:497
+#: ../../docs/user_manual/map_views/map_view.rst:537
+#: ../../docs/user_manual/map_views/map_view.rst:576
+#: ../../docs/user_manual/map_views/map_view.rst:683
+msgid ""
+"Click :guilabel:`Apply` to verify that it looks as expected or "
+":guilabel:`OK` if you're satisfied."
+msgstr ""
+"Kliknite na :guilabel:`Primeni` da proverite izgled ili :guilabel:`U redu` "
+"ako ste zadovoljni."
+
+#: ../../docs/user_manual/map_views/map_view.rst:504
+msgid "Title Label"
+msgstr "Naslov"
+
+#: ../../docs/user_manual/map_views/map_view.rst:506
+msgid ""
+"|titleLabel| :guilabel:`Title Label` allows you to decorate your map with a "
+"**Title**."
+msgstr ""
+"|titleLabel| :guilabel:`Naslov` omogućava ukrašavanje karte **naslovom**."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1485
 msgid "titleLabel"
 msgstr "titleLabel"
+
+#: ../../docs/user_manual/map_views/map_view.rst:508
+msgid "To add a Title Label decoration:"
+msgstr "Da biste dodali dekoraciju naslova:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:510
+msgid ""
+"Select menu option :menuselection:`View --> Decorations --> Title Label...` "
+"to open the dialog."
+msgstr ""
+"Izaberite meni :menuselection:`Prikaz --> Dekoracije --> Naslov...` da "
+"otvorite dijalog."
+
+#: ../../docs/user_manual/map_views/map_view.rst:518
+msgid "The Title Decoration Dialog"
+msgstr "Dijalog dekoracije naslova"
+
+#: ../../docs/user_manual/map_views/map_view.rst:520
+msgid "Make sure |checkbox| :guilabel:`Enable Title Label` is checked"
+msgstr "Proverite da li je označeno |checkbox| :guilabel:`Omogući naslov`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:521
+msgid ""
+"Enter the title text you want to place on the map. You can make it dynamic "
+"using the :guilabel:`Insert or Edit an Expression...` button."
+msgstr ""
+"Unesite tekst naslova koji želite na karti. Možete ga učiniti dinamičkim "
+"dugmetom :guilabel:`Umetni ili izmeni izraz...`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:524
+#: ../../docs/user_manual/map_views/map_view.rst:565
+msgid ""
+"Choose the :guilabel:`Font` for the label using the :ref:`font selector "
+"widget <font_selector>` with full access to QGIS :ref:`text formatting "
+"<text_format>` options. Quickly set the font color and opacity by clicking "
+"the black arrow to the right of the font combo box."
+msgstr ""
+"Izaberite :guilabel:`Font` oznake pomoću :ref:`vidžeta birača fonta "
+"<font_selector>`, sa punim pristupom QGIS opcijama :ref:`formatiranja teksta"
+" <text_format>`. Boju i neprozirnost fonta brzo podesite klikom na crnu "
+"strelicu desno od kombinovanog polja fonta."
+
+#: ../../docs/user_manual/map_views/map_view.rst:528
+msgid ""
+"Select the :ref:`color <color-selector>` to apply to the title's "
+":guilabel:`Background bar color`."
+msgstr ""
+"Izaberite :ref:`boju <color-selector>` za :guilabel:`Boju pozadinske trake` "
+"naslova."
+
+#: ../../docs/user_manual/map_views/map_view.rst:530
+msgid ""
+"Choose the :guilabel:`Placement` of the label in the canvas: options are "
+":guilabel:`Top left`, :guilabel:`Top Center` (default), :guilabel:`Top "
+"Right`, :guilabel:`Bottom left`, :guilabel:`Bottom Center` and "
+":guilabel:`Bottom Right`."
+msgstr ""
+"Izaberite :guilabel:`Položaj` oznake na platnu: opcije su :guilabel:`Gore "
+"levo`, :guilabel:`Gore po sredini` (podrazumevano), :guilabel:`Gore desno`, "
+":guilabel:`Dole levo`, :guilabel:`Dole po sredini` i :guilabel:`Dole desno`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:534
+#: ../../docs/user_manual/map_views/map_view.rst:573
+msgid ""
+"Refine the placement of the item by setting a horizontal and/or vertical "
+":guilabel:`Margin from Edge`. These values can be in **Millimeters** or "
+"**Pixels** or set as a **Percentage** of the width or height of the map "
+"canvas."
+msgstr ""
+"Preciznije postavite stavku zadavanjem vodoravne i/ili uspravne "
+":guilabel:`Margine od ivice`. Vrednosti mogu biti u **Milimetrima**, "
+"**Pikselima** ili kao **Procenat** širine ili visine platna karte."
+
+#: ../../docs/user_manual/map_views/map_view.rst:544
+msgid "Copyright Label"
+msgstr "Oznaka autorskih prava"
+
+#: ../../docs/user_manual/map_views/map_view.rst:546
+msgid ""
+"|copyrightLabel| :guilabel:`Copyright Label` can be used to decorate your "
+"map with a **Copyright** label."
+msgstr ""
+"|copyrightLabel| :guilabel:`Oznaka autorskih prava` omogućava dodavanje "
+"oznake **autorskih prava** na kartu."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1398
 msgid "copyrightLabel"
 msgstr "copyrightLabel"
 
+#: ../../docs/user_manual/map_views/map_view.rst:549
+msgid "To add this decoration:"
+msgstr "Da biste dodali ovu dekoraciju:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:551
+msgid ""
+"Select menu option :menuselection:`View --> Decorations --> Copyright "
+"Label...` to open the dialog."
+msgstr ""
+"Izaberite meni :menuselection:`Prikaz --> Dekoracije --> Oznaka autorskih "
+"prava...` da otvorite dijalog."
+
+#: ../../docs/user_manual/map_views/map_view.rst:559
+msgid "The Copyright Decoration Dialog"
+msgstr "Dijalog dekoracije autorskih prava"
+
+#: ../../docs/user_manual/map_views/map_view.rst:561
+msgid "Make sure |checkbox| :guilabel:`Enable Copyright Label` is checked"
+msgstr ""
+"Proverite da li je označeno |checkbox| :guilabel:`Omogući oznaku autorskih "
+"prava`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:562
+msgid ""
+"Enter the copyright text you want to place on the map. You can make it "
+"dynamic using the :guilabel:`Insert or Edit an Expression...` button."
+msgstr ""
+"Unesite tekst autorskih prava koji želite na karti. Možete ga učiniti "
+"dinamičkim dugmetom :guilabel:`Umetni ili izmeni izraz...`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:569
+msgid ""
+"Choose the :guilabel:`Placement` of the label in the canvas: options are "
+":guilabel:`Top left`, :guilabel:`Top Center`, :guilabel:`Top Right`, "
+":guilabel:`Bottom left`, :guilabel:`Bottom Center`, and :guilabel:`Bottom "
+"Right` (default for Copyright decoration)"
+msgstr ""
+"Izaberite :guilabel:`Položaj` oznake na platnu: opcije su :guilabel:`Gore "
+"levo`, :guilabel:`Gore po sredini`, :guilabel:`Gore desno`, :guilabel:`Dole "
+"levo`, :guilabel:`Dole po sredini` i :guilabel:`Dole desno` (podrazumevano "
+"za dekoraciju autorskih prava)"
+
+#: ../../docs/user_manual/map_views/map_view.rst:583
+msgid "Image Decoration"
+msgstr "Dekoracija slike"
+
+#: ../../docs/user_manual/map_views/map_view.rst:585
+msgid ""
+"|addImage| :guilabel:`Image` allows you to add an image (logo, legend, ..) "
+"on the map canvas."
+msgstr ""
+"|addImage| :guilabel:`Slika` omogućava dodavanje slike (logotipa, "
+"legende...) na platno karte."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1384
 msgid "addImage"
 msgstr "addImage"
+
+#: ../../docs/user_manual/map_views/map_view.rst:587
+msgid "To add an image:"
+msgstr "Da biste dodali sliku:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:589
+msgid ""
+"Select menu option :menuselection:`View --> Decorations --> Image...` to "
+"open the dialog."
+msgstr ""
+"Izaberite meni :menuselection:`Prikaz --> Dekoracije --> Slika...` da "
+"otvorite dijalog."
+
+#: ../../docs/user_manual/map_views/map_view.rst:597
+msgid "The Image Decoration Dialog"
+msgstr "Dijalog dekoracije slike"
+
+#: ../../docs/user_manual/map_views/map_view.rst:599
+msgid "Make sure |checkbox| :guilabel:`Enable Image` is checked"
+msgstr "Proverite da li je označeno |checkbox| :guilabel:`Omogući sliku`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:600
+msgid ""
+"Select a bitmap (e.g. png or jpg) or SVG image using the :guilabel:`...` "
+":sup:`Browse` button"
+msgstr ""
+"Izaberite bitmap sliku (npr. png ili jpg) ili SVG pomoću dugmeta "
+":guilabel:`...` :sup:`Pregledaj`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:602
+msgid ""
+"If you have chosen a parameter enabled SVG then you can also set a "
+":guilabel:`Fill` or :guilabel:`Stroke` (outline) color. For bitmap images, "
+"the color settings are disabled."
+msgstr ""
+"Ako ste izabrali SVG sa parametrima, možete zadati i boju :guilabel:`Ispune`"
+" ili :guilabel:`Poteza` (konture). Za bitmap slike podešavanja boje su "
+"isključena."
+
+#: ../../docs/user_manual/map_views/map_view.rst:605
+msgid ""
+"Set a :guilabel:`Size` of the image in mm. The width of selected image is "
+"used to resize it to given :guilabel:`Size`."
+msgstr ""
+"Postavite :guilabel:`Veličinu` slike u mm. Širina izabrane slike koristi se "
+"za prilagođavanje zadatoj :guilabel:`Veličini`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:607
+msgid ""
+"Choose where you want to place the image on the map canvas with the "
+":guilabel:`Placement` combo box. The default position is :guilabel:`Top "
+"Left`."
+msgstr ""
+"Izaberite mesto slike na platnu pomoću kombinovanog polja "
+":guilabel:`Položaj`. Podrazumevani položaj je :guilabel:`Gore levo`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:609
+msgid ""
+"Set the :guilabel:`Horizontal` and :guilabel:`Vertical Margin from (Canvas) "
+"Edge`. These values can be set in **Millimeters**, **Pixels** or as a "
+"**Percentage** of the width or height of the map canvas."
+msgstr ""
+"Postavite :guilabel:`Vodoravnu` i :guilabel:`Uspravnu marginu od ivice "
+"(platna)`. Vrednosti mogu biti u **Milimetrima**, **Pikselima** ili kao "
+"**Procenat** širine ili visine platna karte."
+
+#: ../../docs/user_manual/map_views/map_view.rst:612
+#: ../../docs/user_manual/map_views/map_view.rst:643
+#: ../../docs/user_manual/map_views/map_view.rst:721
+msgid ""
+"Click :guilabel:`Apply` to verify that it looks as expected and "
+":guilabel:`OK` if you're satisfied."
+msgstr ""
+"Kliknite na :guilabel:`Primeni` da proverite izgled i na :guilabel:`U redu` "
+"ako ste zadovoljni."
+
+#: ../../docs/user_manual/map_views/map_view.rst:619
+msgid "North Arrow"
+msgstr "Strelica severa"
+
+#: ../../docs/user_manual/map_views/map_view.rst:621
+msgid ""
+"|northArrow| :guilabel:`North Arrow` allows you to add a north arrow on the "
+"map canvas."
+msgstr ""
+"|northArrow| :guilabel:`Strelica severa` omogućava dodavanje strelice severa"
+" na platno karte."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1430
 msgid "northArrow"
 msgstr "northArrow"
 
+#: ../../docs/user_manual/map_views/map_view.rst:623
+msgid "To add a north arrow:"
+msgstr "Da biste dodali strelicu severa:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:625
+msgid ""
+"Select menu option :menuselection:`View --> Decorations --> North Arrow...` "
+"to open the dialog."
+msgstr ""
+"Izaberite meni :menuselection:`Prikaz --> Dekoracije --> Strelica severa...`"
+" da otvorite dijalog."
+
+#: ../../docs/user_manual/map_views/map_view.rst:633
+msgid "The North Arrow Dialog"
+msgstr "Dijalog strelice severa"
+
+#: ../../docs/user_manual/map_views/map_view.rst:635
+msgid "Make sure |checkbox| :guilabel:`Enable north arrow` is checked"
+msgstr ""
+"Proverite da li je označeno |checkbox| :guilabel:`Omogući strelicu severa`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:636
+msgid "Optionally change the color and size, or choose a custom SVG"
+msgstr "Po želji promenite boju i veličinu ili izaberite prilagođeni SVG"
+
+#: ../../docs/user_manual/map_views/map_view.rst:637
+msgid ""
+"Optionally change the angle or choose **Automatic** to let QGIS determine "
+"the direction"
+msgstr ""
+"Po želji promenite ugao ili izaberite **Automatski** da QGIS odredi smer"
+
+#: ../../docs/user_manual/map_views/map_view.rst:639
+msgid "Optionally choose the placement from the Placement combo box"
+msgstr "Po želji izaberite položaj iz kombinovanog polja Položaj"
+
+#: ../../docs/user_manual/map_views/map_view.rst:640
+msgid ""
+"Optionally refine the placement of the arrow by setting a horizontal and/or "
+"vertical `Margin from (Canvas) Edge`. These values can be in **Millimeters**"
+" or **Pixels** or set as a **Percentage** of the width or height of the map "
+"canvas."
+msgstr ""
+"Po želji preciznije postavite strelicu zadavanjem vodoravne i/ili uspravne "
+"`Margine od ivice (platna)`. Vrednosti mogu biti u **Milimetrima**, "
+"**Pikselima** ili kao **Procenat** širine ili visine platna."
+
+#: ../../docs/user_manual/map_views/map_view.rst:650
+msgid "Scale Bar"
+msgstr "Grafički razmernik"
+
+#: ../../docs/user_manual/map_views/map_view.rst:652
+msgid ""
+"|scaleBar| :guilabel:`Scale Bar` adds a simple scale bar to the map canvas. "
+"You can control the style and placement, as well as the labelling of the "
+"bar. The scale bar respects the active :ref:`project's distance unit "
+"<measurements_ellipsoid>` as defined in :menuselection:`Project properties "
+"--> General --> Units for distance measurement`."
+msgstr ""
+"|scaleBar| :guilabel:`Grafički razmernik` dodaje jednostavan razmernik na "
+"platno karte. Možete kontrolisati stil, položaj i oznake. Razmernik poštuje "
+"aktivnu :ref:`jedinicu rastojanja projekta <measurements_ellipsoid>` "
+"definisanu u :menuselection:`Svojstva projekta --> Opšte --> Jedinice za "
+"merenje rastojanja`."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1450
 msgid "scaleBar"
 msgstr "scaleBar"
+
+#: ../../docs/user_manual/map_views/map_view.rst:657
+msgid "To add a scale bar:"
+msgstr "Da biste dodali grafički razmernik:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:659
+msgid ""
+"Select menu option :menuselection:`View --> Decorations --> Scale Bar...` to"
+" open the dialog"
+msgstr ""
+"Izaberite meni :menuselection:`Prikaz --> Dekoracije --> Grafički "
+"razmernik...` da otvorite dijalog"
+
+#: ../../docs/user_manual/map_views/map_view.rst:667
+msgid "The Scale Bar Dialog"
+msgstr "Dijalog grafičkog razmernika"
+
+#: ../../docs/user_manual/map_views/map_view.rst:669
+msgid "Make sure |checkbox| :guilabel:`Enable scale bar` is checked"
+msgstr ""
+"Proverite da li je označeno |checkbox| :guilabel:`Omogući grafički "
+"razmernik`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:670
+msgid ""
+"Choose a style from the :guilabel:`Scale bar style` |selectString| combo box"
+msgstr ""
+"Izaberite stil iz kombinovanog polja :guilabel:`Stil grafičkog razmernika` "
+"|selectString|"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1455
 msgid "selectString"
 msgstr "selectString"
 
+#: ../../docs/user_manual/map_views/map_view.rst:671
+msgid ""
+"Select the :guilabel:`Color of bar` |selectColor| by choosing a fill color "
+"(default: black) and an outline color (default: white). The scale bar fill "
+"and outline can be made opaque by clicking on the down arrow to the right of"
+" the color input."
+msgstr ""
+"Izaberite :guilabel:`Boju razmernika` |selectColor| zadavanjem boje ispune "
+"(podrazumevano crna) i konture (podrazumevano bela). Ispuna i kontura mogu "
+"se učiniti neprozirnim klikom na strelicu nadole desno od polja boje."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1454
 msgid "selectColor"
 msgstr "selectColor"
+
+#: ../../docs/user_manual/map_views/map_view.rst:675
+msgid ""
+"Select the font for the scale bar from the :guilabel:`Font of bar` "
+"|selectString| combo box"
+msgstr ""
+"Izaberite font razmernika iz kombinovanog polja :guilabel:`Font razmernika` "
+"|selectString|"
+
+#: ../../docs/user_manual/map_views/map_view.rst:676
+msgid "Set the :guilabel:`Size of bar` in the active unit"
+msgstr "Postavite :guilabel:`Veličinu razmernika` u aktivnoj jedinici"
+
+#: ../../docs/user_manual/map_views/map_view.rst:677
+msgid ""
+"Optionally check |checkbox| :guilabel:`Automatically snap to round number on"
+" resize` to display easy-to-read values"
+msgstr ""
+"Po želji označite |checkbox| :guilabel:`Automatski prilagodi okruglom broju "
+"pri promeni veličine` radi lako čitljivih vrednosti"
+
+#: ../../docs/user_manual/map_views/map_view.rst:679
+msgid ""
+"Choose the placement from the :guilabel:`Placement` |selectString| combo box"
+msgstr ""
+"Izaberite položaj iz kombinovanog polja :guilabel:`Položaj` |selectString|"
+
+#: ../../docs/user_manual/map_views/map_view.rst:680
+msgid ""
+"You can refine the placement of the item by setting a horizontal and/or "
+"vertical `Margin from (Canvas) Edge`. These values can be in **Millimeters**"
+" or **Pixels** or set as a **Percentage** of the width or height of the map "
+"canvas."
+msgstr ""
+"Preciznije postavite stavku zadavanjem vodoravne i/ili uspravne `Margine od "
+"ivice (platna)`. Vrednosti mogu biti u **Milimetrima**, **Pikselima** ili "
+"kao **Procenat** širine ili visine platna."
+
+#: ../../docs/user_manual/map_views/map_view.rst:689
+msgid "Layout Extents"
+msgstr "Prostorni obuhvati rasporeda"
+
+#: ../../docs/user_manual/map_views/map_view.rst:691
+msgid ""
+"|addMap| :guilabel:`Layout Extents` adds the extents of :ref:`map item(s) "
+"<layout_map_item>` in print layout(s) to the canvas. When enabled, the "
+"extents of all map items within all print layouts are shown using a lightly "
+"dotted border labeled with the name of the print layout and map item. You "
+"can control the style and labeling of the displayed layout extents. This "
+"decoration is useful when you are tweaking the positioning of map elements "
+"such as labels, and need to know the actual visible region of print layouts."
+msgstr ""
+"|addMap| :guilabel:`Prostorni obuhvati rasporeda` dodaje na platno obuhvate "
+":ref:`stavki karte <layout_map_item>` iz rasporeda za štampu. Kada je "
+"uključeno, obuhvati svih stavki karte u svim rasporedima prikazuju se blago "
+"tačkastom ivicom sa nazivom rasporeda i stavke karte. Možete kontrolisati "
+"stil i oznake prikazanih obuhvata. Ova dekoracija korisna je pri preciznom "
+"postavljanju elemenata, poput oznaka, kada treba da znate stvarno vidljivo "
+"područje rasporeda za štampu."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1386
 msgid "addMap"
 msgstr "addMap"
 
+#: ../../docs/user_manual/map_views/map_view.rst:703
+msgid ""
+"Example of layout extents displayed in a QGIS project with two print "
+"layouts. The print layout named 'Sights' contains two map items, while the "
+"other print layout contains one map item."
+msgstr ""
+"Primer obuhvata rasporeda u QGIS projektu sa dva rasporeda za štampu. "
+"Raspored pod nazivom 'Sights' sadrži dve stavke karte, a drugi raspored "
+"jednu."
+
+#: ../../docs/user_manual/map_views/map_view.rst:707
+msgid "To add layout extent(s):"
+msgstr "Da biste dodali obuhvate rasporeda:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:709
+msgid ""
+"Select :menuselection:`View --> Decorations --> Layout Extents` to open the "
+"dialog"
+msgstr ""
+"Izaberite :menuselection:`Prikaz --> Dekoracije --> Prostorni obuhvati "
+"rasporeda` da otvorite dijalog"
+
+#: ../../docs/user_manual/map_views/map_view.rst:717
+msgid "The Layout Extents Dialog"
+msgstr "Dijalog prostornih obuhvata rasporeda"
+
+#: ../../docs/user_manual/map_views/map_view.rst:719
+msgid "Make sure |checkbox| :guilabel:`Show layout extents` is checked."
+msgstr ""
+"Proverite da li je označeno |checkbox| :guilabel:`Prikaži prostorne obuhvate"
+" rasporeda`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:720
+msgid "Optionally change the symbol and labeling of the extents."
+msgstr "Po želji promenite simbol i oznake obuhvata."
+
+#: ../../docs/user_manual/map_views/map_view.rst:727
+msgid "**Decorations Settings**"
+msgstr "**Podešavanja dekoracija**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:729
+msgid ""
+"When you save a QGIS project file, any changes you have made to Grid, North "
+"Arrow, Scale Bar, Copyright and Layout Extents will be saved in the project "
+"and restored the next time you load the project."
+msgstr ""
+"Kada sačuvate QGIS projekat, sve izmene mreže, strelice severa, grafičkog "
+"razmernika, autorskih prava i obuhvata rasporeda čuvaju se u projektu i "
+"vraćaju pri sledećem učitavanju."
+
+#: ../../docs/user_manual/map_views/map_view.rst:740
+msgid "Annotation Tools"
+msgstr "Alati za napomene"
+
+#: ../../docs/user_manual/map_views/map_view.rst:742
+msgid ""
+"Annotations are another type of elements added onto the map canvas to "
+"provide additional information that can not be depicted by the rendered "
+"layers. Unlike :ref:`labels <vector_labels_tab>` that rely on attribute "
+"values stored in vector layers, annotations are independent details, stored "
+"within the project file itself."
+msgstr ""
+"Napomene su još jedna vrsta elemenata na platnu karte koja pruža dodatne "
+"informacije neprikazive slojevima. Za razliku od :ref:`oznaka "
+"<vector_labels_tab>`, zasnovanih na atributima vektorskih slojeva, napomene "
+"su nezavisni detalji sačuvani u samoj datoteci projekta."
+
+#: ../../docs/user_manual/map_views/map_view.rst:748
+msgid "Two families of annotations are available in QGIS:"
+msgstr "U QGIS-u su dostupne dve grupe napomena:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:750
+msgid ""
+"**Feature annotations**: they are actual georeferenced features of text, "
+"marker, line or polygon type stored within a special layer type called "
+"\"annotation layer\". They are tied to a particular geographic location, "
+"meaning that moving your map, changing the scale or changing projection "
+"won’t cause your annotations to jump around the map. Rather, they’ll be "
+"locked in place to the location you’ve drawn them."
+msgstr ""
+"**Objektne napomene**: stvarni georeferencirani objekti tipa tekst, marker, "
+"linija ili poligon, sačuvani u posebnom tipu sloja zvanom \"sloj napomena\"."
+" Vezane su za određeni geografski položaj, pa pomeranje karte, promena "
+"razmere ili projekcije ne izazivaju njihovo pomeranje po karti. Ostaju na "
+"lokaciji na kojoj ste ih nacrtali."
+
+#: ../../docs/user_manual/map_views/map_view.rst:755
+msgid ""
+"**Balloon annotations**: these are individual HTML or form annotations "
+"inside a bubble. They can be associated to any layer for their visibility "
+"and drawn on top of the map canvas. The size is dependent from the map "
+"canvas scale, and its position can be anchored."
+msgstr ""
+"**Napomene u oblačićima**: pojedinačne HTML napomene ili napomene obrasca u "
+"oblačiću. Njihova vidljivost može se povezati sa bilo kojim slojem, a "
+"iscrtavaju se preko platna karte. Veličina zavisi od razmere platna, a "
+"položaj se može usidriti."
+
+#: ../../docs/user_manual/map_views/map_view.rst:759
+msgid "**Layout the map with annotations**"
+msgstr "**Priprema karte sa napomenama**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:761
+msgid ""
+"You can print or export annotations with your map to various formats using:"
+msgstr ""
+"Napomene možete štampati ili izvoziti sa kartom u različite formate pomoću:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:763
+msgid "map canvas export tools available in the :menuselection:`Project` menu"
+msgstr ""
+"alata za izvoz platna karte dostupnih u meniju :menuselection:`Projekat`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:764
+msgid ""
+":ref:`print layout <create-output>`, in which case you need to check "
+":guilabel:`Draw map canvas items` in the corresponding map item properties"
+msgstr ""
+":ref:`rasporeda za štampu <create-output>`, kada treba označiti "
+":guilabel:`Iscrtaj stavke platna karte` u svojstvima odgovarajuće stavke "
+"karte"
+
+#: ../../docs/user_manual/map_views/map_view.rst:768
+msgid ""
+"The :guilabel:`Annotations Toolbar` provides a set of tools to create and "
+"interact with both families of annotations."
+msgstr ""
+":guilabel:`Alatna traka napomena` pruža alate za pravljenje i rad sa obe "
+"grupe napomena."
+
+#: ../../docs/user_manual/map_views/map_view.rst:771
+msgid "The Annotations Toolbar actions"
+msgstr "Radnje alatne trake napomena"
+
+#: ../../docs/user_manual/map_views/map_view.rst:776
+msgid "Scope"
+msgstr "Oblast primene"
+
+#: ../../docs/user_manual/map_views/map_view.rst:778
+msgid "|createAnnotationLayer| :sup:`New Annotation Layer`"
+msgstr "|createAnnotationLayer| :sup:`Novi sloj napomena`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1400
 msgid "createAnnotationLayer"
 msgstr "createAnnotationLayer"
+
+#: ../../docs/user_manual/map_views/map_view.rst:778
+msgid "Create a new layer to store annotations"
+msgstr "Napravi novi sloj za čuvanje napomena"
+
+#: ../../docs/user_manual/map_views/map_view.rst:778
+msgid ":ref:`Feature annotations <annotation_layer>`"
+msgstr ":ref:`Objektne napomene <annotation_layer>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:780
+msgid ":sup:`Main Annotation Layer Properties`"
+msgstr ":sup:`Svojstva glavnog sloja napomena`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:780
+msgid "Control settings of the Main Annotation Layer"
+msgstr "Kontroliši podešavanja glavnog sloja napomena"
+
+#: ../../docs/user_manual/map_views/map_view.rst:782
+msgid "|select| :sup:`Modify Annotations`"
+msgstr "|select| :sup:`Izmeni napomene`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1452
 msgid "select"
 msgstr "select"
 
+#: ../../docs/user_manual/map_views/map_view.rst:782
+msgid "Select, move, resize and modify symbology properties of annotations"
+msgstr "Izaberi, pomeri, promeni veličinu i svojstva simbologije napomena"
+
+#: ../../docs/user_manual/map_views/map_view.rst:784
+#: ../../docs/user_manual/map_views/map_view.rst:896
+msgid "|addPolygon| :sup:`Create Polygon Annotation`"
+msgstr "|addPolygon| :sup:`Napravi poligonsku napomenu`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1390
 msgid "addPolygon"
 msgstr "addPolygon"
+
+#: ../../docs/user_manual/map_views/map_view.rst:784
+msgid "Create an annotation as a polygon feature"
+msgstr "Napravi napomenu kao poligonski objekat"
+
+#: ../../docs/user_manual/map_views/map_view.rst:786
+#: ../../docs/user_manual/map_views/map_view.rst:899
+msgid "|addPolyline| :sup:`Create Line Annotation`"
+msgstr "|addPolyline| :sup:`Napravi linijsku napomenu`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1392
 msgid "addPolyline"
 msgstr "addPolyline"
 
+#: ../../docs/user_manual/map_views/map_view.rst:786
+msgid "Create an annotation as a polyline feature"
+msgstr "Napravi napomenu kao polilinijski objekat"
+
+#: ../../docs/user_manual/map_views/map_view.rst:788
+#: ../../docs/user_manual/map_views/map_view.rst:902
+msgid "|addMarker| :sup:`Create Marker Annotation`"
+msgstr "|addMarker| :sup:`Napravi napomenu markera`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1388
 msgid "addMarker"
 msgstr "addMarker"
+
+#: ../../docs/user_manual/map_views/map_view.rst:788
+msgid "Create an annotation as a point feature"
+msgstr "Napravi napomenu kao tačkasti objekat"
+
+#: ../../docs/user_manual/map_views/map_view.rst:790
+#: ../../docs/user_manual/map_views/map_view.rst:905
+msgid "|actionText| :sup:`Create Text Annotation at Point`"
+msgstr "|actionText| :sup:`Napravi tekstualnu napomenu u tački`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1380
 msgid "actionText"
 msgstr "actionText"
 
+#: ../../docs/user_manual/map_views/map_view.rst:790
+msgid "Create an annotation as a text label anchored at a point"
+msgstr "Napravi napomenu kao tekstualnu oznaku usidrenu u tački"
+
+#: ../../docs/user_manual/map_views/map_view.rst:792
+#: ../../docs/user_manual/map_views/map_view.rst:907
+msgid "|textAlongLine| :sup:`Create Text Annotation along Line`"
+msgstr "|textAlongLine| :sup:`Napravi tekstualnu napomenu duž linije`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1481
 msgid "textAlongLine"
 msgstr "textAlongLine"
+
+#: ../../docs/user_manual/map_views/map_view.rst:792
+msgid "Create an annotation as a curved text along a line feature"
+msgstr "Napravi napomenu kao zakrivljen tekst duž linijskog objekta"
+
+#: ../../docs/user_manual/map_views/map_view.rst:794
+msgid "|textInsideRect| :sup:`Create Text Annotation in Rectangle`"
+msgstr "|textInsideRect| :sup:`Napravi tekstualnu napomenu u pravougaoniku`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1483
 msgid "textInsideRect"
 msgstr "textInsideRect"
 
+#: ../../docs/user_manual/map_views/map_view.rst:794
+msgid "Create an annotation as a text label in a rectangular text box"
+msgstr "Napravi napomenu kao tekstualnu oznaku u pravougaonom polju"
+
+#: ../../docs/user_manual/map_views/map_view.rst:796
+#: ../../docs/user_manual/map_views/map_view.rst:914
+msgid "|addImage| :sup:`Create Picture Annotation`"
+msgstr "|addImage| :sup:`Napravi slikovnu napomenu`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:796
+msgid "Create an annotation representing an :file:`.SVG` or raster image"
+msgstr "Napravi napomenu koja predstavlja :file:`.SVG` ili rastersku sliku"
+
+#: ../../docs/user_manual/map_views/map_view.rst:798
+msgid "|htmlAnnotation| :sup:`HTML Annotation`"
+msgstr "|htmlAnnotation| :sup:`HTML napomena`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1412
 msgid "htmlAnnotation"
 msgstr "htmlAnnotation"
+
+#: ../../docs/user_manual/map_views/map_view.rst:798
+msgid "Select and create annotation with a :file:`HTML` formatted text"
+msgstr "Izaberi i napravi napomenu sa tekstom formatiranim kao :file:`HTML`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:798
+msgid ":ref:`Balloon annotations <balloon_annotations>`"
+msgstr ":ref:`Napomene u oblačićima <balloon_annotations>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:800
+msgid "|formAnnotation| :sup:`Form Annotation`"
+msgstr "|formAnnotation| :sup:`Napomena obrasca`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1410
 msgid "formAnnotation"
 msgstr "formAnnotation"
 
+#: ../../docs/user_manual/map_views/map_view.rst:800
+msgid ""
+"Select and create annotation showing attributes of a vector layer in a "
+"custom form file"
+msgstr ""
+"Izaberi i napravi napomenu koja prikazuje atribute vektorskog sloja u "
+"prilagođenoj datoteci obrasca"
+
+#: ../../docs/user_manual/map_views/map_view.rst:806
+msgid ""
+"Starting with QGIS 3.40, it is no longer possible to create balloon "
+"annotations of SVG or text type. When loading old projects, any of these "
+"annotations will automatically be converted to the newer picture and "
+"rectangular text annotation item types."
+msgstr ""
+"Od QGIS-a 3.40 više nije moguće praviti SVG ili tekstualne napomene u "
+"oblačićima. Pri učitavanju starih projekata ove napomene automatski se "
+"pretvaraju u novije tipove stavki: slikovne i pravougaone tekstualne "
+"napomene."
+
+#: ../../docs/user_manual/map_views/map_view.rst:813
+msgid "Feature Annotations"
+msgstr "Objektne napomene"
+
+#: ../../docs/user_manual/map_views/map_view.rst:815
+msgid ""
+"Feature annotations are stored in **annotation layers**. Unlike conventional"
+" layers, an annotation layer is available only in the current project and "
+"can contain features of different types (text, marker, line, polygon, "
+"picture). The layer has no attributes and no symbology associated, but "
+"instead each feature can be symbolized on an item-by-item basis, through "
+":guilabel:`Layer Styling` panel."
+msgstr ""
+"Objektne napomene čuvaju se u **slojevima napomena**. Za razliku od "
+"uobičajenih slojeva, sloj napomena dostupan je samo u trenutnom projektu i "
+"može sadržati različite tipove objekata (tekst, marker, liniju, poligon, "
+"sliku). Sloj nema atribute ni zajedničku simbologiju, već se svaki objekat "
+"zasebno stilizuje preko panela :guilabel:`Stilizovanje sloja`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:821
+msgid "Two types of annotation layer are available in QGIS:"
+msgstr "U QGIS-u su dostupna dva tipa slojeva napomena:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:823
+msgid ""
+"A common :guilabel:`Annotation Layer`: you can create one using the "
+"|createAnnotationLayer| :sup:`New Annotation Layer` tool. It is listed in "
+"the :guilabel:`Layers` panel, allowing you to control its features' "
+"visibility, move it to show above or below particular layers in your map, "
+"like any common layer. Double-click the layer and you can access its "
+"properties."
+msgstr ""
+"Običan :guilabel:`Sloj napomena`: možete ga napraviti alatom "
+"|createAnnotationLayer| :sup:`Novi sloj napomena`. Naveden je na panelu "
+":guilabel:`Slojevi`, pa možete kontrolisati vidljivost njegovih objekata i "
+"pomerati ga iznad ili ispod određenih slojeva kao svaki drugi sloj. Dvaput "
+"kliknite na njega da pristupite svojstvima."
+
+#: ../../docs/user_manual/map_views/map_view.rst:828
+msgid ""
+"The :guilabel:`Main Annotation Layer`: By default, this is where annotations"
+" are stored when no annotation layer is available in the project or is "
+"selected at creation time. This layer is always drawn on the very top of "
+"your map and you won't see it listed in the :guilabel:`Layers` panel "
+"alongside the other layers in your project, meaning that its features are "
+"always visible. The :guilabel:`Main Annotation Layer Properties` entry on "
+"the :guilabel:`Annotations` toolbar helps you open its properties dialog."
+msgstr ""
+":guilabel:`Glavni sloj napomena`: podrazumevano se ovde čuvaju napomene kada"
+" nijedan sloj napomena nije dostupan u projektu ili kada je ovaj sloj "
+"izabran pri pravljenju. Uvek se iscrtava na samom vrhu karte i nije naveden "
+"na panelu :guilabel:`Slojevi` uz ostale slojeve projekta, što znači da su "
+"njegovi objekti uvek vidljivi. Stavka :guilabel:`Svojstva glavnog sloja "
+"napomena` na alatnoj traci :guilabel:`Napomene` otvara dijalog njegovih "
+"svojstava."
+
 #: ../../docs/user_manual/map_views/map_view.rst:837
 msgid "Layer Properties"
 msgstr "Svojstva sloja"
+
+#: ../../docs/user_manual/map_views/map_view.rst:839
+msgid ""
+"The properties dialog of an annotation layer provides the following tabs:"
+msgstr "Dijalog svojstava sloja napomena pruža sledeće kartice:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:841
+msgid ""
+":guilabel:`Information`: a read-only dialog representing an interesting "
+"place to quickly grab summarized information and metadata on the current "
+"layer. This may include the layer extent, count of items per annotation type"
+" and total count, CRS details, ..."
+msgstr ""
+":guilabel:`Informacije`: dijalog samo za čitanje za brz pregled sažetih "
+"informacija i metapodataka trenutnog sloja. Može uključivati prostorni "
+"obuhvat, broj stavki po tipu napomene i ukupan broj, pojedinosti CRS-a..."
+
+#: ../../docs/user_manual/map_views/map_view.rst:845
+msgid ""
+":guilabel:`Source`: defines general settings for the annotation layer. You "
+"can:"
+msgstr ":guilabel:`Izvor`: definiše opšta podešavanja sloja napomena. Možete:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:847
+msgid ""
+"Set a :guilabel:`Layer name` that will be used to identify the layer in the "
+"project (in the :guilabel:`Layers Panel`, with expressions, ...)"
+msgstr ""
+"Postaviti :guilabel:`Naziv sloja` za prepoznavanje sloja u projektu (na "
+":guilabel:`Panelu Slojevi`, u izrazima...)"
+
+#: ../../docs/user_manual/map_views/map_view.rst:849
+msgid ""
+"Display the layer's :ref:`Assigned Coordinate Reference System (CRS) "
+"<layer_crs>`: you can change the layer's CRS, selecting a recently used one "
+"in the drop-down list or clicking on |setProjection| :sup:`Select CRS` "
+"button (see :ref:`crs_selector`). Use this process only if the CRS applied "
+"to the layer is a wrong one or if none was applied."
+msgstr ""
+"Prikazati :ref:`Dodeljeni koordinatni referentni sistem (CRS) <layer_crs>`: "
+"možete promeniti CRS sloja izborom nedavno korišćenog sistema sa padajućeg "
+"spiska ili klikom na dugme |setProjection| :sup:`Izaberi CRS` (pogledajte "
+":ref:`crs_selector`). Ovaj postupak koristite samo ako je sloju dodeljen "
+"pogrešan CRS ili nijedan nije dodeljen."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1457
 msgid "setProjection"
 msgstr "setProjection"
 
+#: ../../docs/user_manual/map_views/map_view.rst:857
+msgid ":guilabel:`Rendering`:"
+msgstr ":guilabel:`Prikaz`:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:859
+msgid ""
+"You can set the :guilabel:`Maximum (inclusive)` and :guilabel:`Minimum "
+"(exclusive)` scale, defining a range of scale in which features will be "
+"visible. Out of this range, they are hidden. The |mapIdentification| "
+":sup:`Set to current canvas scale` button helps you use the current map "
+"canvas scale as boundary of the range visibility. See "
+":ref:`label_scaledepend` for more information."
+msgstr ""
+"Možete postaviti :guilabel:`Najveću (uključivo)` i :guilabel:`Najmanju "
+"(isključivo)` razmeru, definišući opseg u kome su objekti vidljivi. Izvan "
+"njega su skriveni. Dugme |mapIdentification| :sup:`Postavi na trenutnu "
+"razmeru platna` omogućava korišćenje trenutne razmere platna kao granice "
+"vidljivosti. Više informacija u :ref:`label_scaledepend`."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1416
 msgid "mapIdentification"
 msgstr "mapIdentification"
+
+#: ../../docs/user_manual/map_views/map_view.rst:865
+msgid ""
+":guilabel:`Linked layer`: allows you to optionally set a linked visibility "
+"layer for the annotation layer. If set, then the annotations will only be "
+"drawn when the linked layer is visible in the map."
+msgstr ""
+":guilabel:`Povezani sloj`: po želji možete povezati vidljivost sloja "
+"napomena sa drugim slojem. Ako je zadat, napomene se iscrtavaju samo kada je"
+" povezani sloj vidljiv na karti."
+
+#: ../../docs/user_manual/map_views/map_view.rst:869
+msgid ""
+":guilabel:`Opacity`: You can make the underlying layer in the map canvas "
+"visible with this tool. Use the slider to adapt the visibility of your "
+"vector layer to your needs. You can also make a precise definition of the "
+"percentage of visibility in the menu beside the slider."
+msgstr ""
+":guilabel:`Neprozirnost`: ovom alatkom možete učiniti vidljivim sloj koji se"
+" nalazi ispod trenutnog sloja na prikazu karte. Pomoću klizača prilagodite "
+"vidljivost vektorskog sloja svojim potrebama. Procenat vidljivosti možete "
+"precizno definisati i u meniju pored klizača."
+
+#: ../../docs/user_manual/map_views/map_view.rst:873
+msgid ""
+":guilabel:`Blending mode` at the :guilabel:`Layer` level: You can achieve "
+"special rendering effects with these tools that you may previously only know"
+" from graphics programs. The pixels of your overlaying and underlying layers"
+" are mixed through the settings described in :ref:`blend-modes`."
+msgstr ""
+":guilabel:`Režim mešanja` na nivou :guilabel:`Sloja`: ovim alatima možete "
+"postići posebne efekte prikaza poznate iz grafičkih programa. Pikseli "
+"gornjih i donjih slojeva mešaju se prema podešavanjima opisanim u "
+":ref:`blend-modes`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:877
+msgid ""
+"Apply :ref:`paint effects <draw_effects>` on all the layer features with the"
+" :guilabel:`Draw Effects` button."
+msgstr ""
+"Primenite :ref:`efekte iscrtavanja <draw_effects>` na sve objekte sloja "
+"dugmetom :guilabel:`Efekti iscrtavanja`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:880
+msgid ""
+"Some of these options are accessible from the feature annotation "
+":guilabel:`Symbology` properties."
+msgstr ""
+"Neke od ovih opcija dostupne su u svojstvima :guilabel:`Simbologije` "
+"objektne napomene."
+
+#: ../../docs/user_manual/map_views/map_view.rst:884
+msgid "Interacting with features"
+msgstr "Rad sa objektima"
+
+#: ../../docs/user_manual/map_views/map_view.rst:886
+msgid ""
+"The Feature annotations have dedicated tools for creation depending on their"
+" type."
+msgstr "Objektne napomene imaju posebne alate za pravljenje prema svom tipu."
+
+#: ../../docs/user_manual/map_views/map_view.rst:888
+msgid "Creating feature annotation"
+msgstr "Pravljenje objektne napomene"
+
+#: ../../docs/user_manual/map_views/map_view.rst:893
+msgid "Family / based on"
+msgstr "Grupa / zasnovano na"
+
+#: ../../docs/user_manual/map_views/map_view.rst:893
+msgid "Annotation tool"
+msgstr "Alat za napomene"
+
+#: ../../docs/user_manual/map_views/map_view.rst:893
+msgid "Procedure"
+msgstr "Postupak"
 
 #: ../../docs/user_manual/map_views/map_view.rst:896
 msgid "Geometry"
 msgstr "Geometrija"
 
+#: ../../docs/user_manual/map_views/map_view.rst:896
+msgid "This is like digitizing a point, line or polygon vector feature."
+msgstr ""
+"Ovo je slično digitalizaciji tačkastog, linijskog ili poligonskog vektorskog"
+" objekta."
+
+#: ../../docs/user_manual/map_views/map_view.rst:898
+msgid ""
+"All the usual shortcuts for creating features apply when creating annotation"
+" items. A line or polygon annotation is drawn by left-clicking once for each"
+" vertex, with a final right mouse click to complete the shape. Snapping can "
+"be enabled while you draw, you can use the :guilabel:`Advanced Digitizing "
+"Tools` to precisely place vertices, and even switch the :ref:`drawing tools "
+"<drawing_methods>` to for example the streaming mode for completely free-"
+"form shapes."
+msgstr ""
+"Sve uobičajene prečice za pravljenje objekata važe i za napomene. Linijska "
+"ili poligonska napomena crta se jednim levim klikom za svako teme, a "
+"završnim desnim klikom oblik se dovršava. Pri crtanju možete uključiti "
+"naleganje, koristiti :guilabel:`Napredne alate digitalizacije` za precizno "
+"postavljanje temena, pa čak i prebaciti :ref:`alate za crtanje "
+"<drawing_methods>`, na primer u režim kontinuiranog unosa za potpuno "
+"slobodne oblike."
+
+#: ../../docs/user_manual/map_views/map_view.rst:905
+msgid "Text"
+msgstr "Tekst"
+
+#: ../../docs/user_manual/map_views/map_view.rst:905
+msgid "Left-click on the map canvas."
+msgstr "Kliknite levim tasterom na platno karte."
+
+#: ../../docs/user_manual/map_views/map_view.rst:907
+msgid ""
+"Left-click to add vertices to the text basement line geometry, and right-"
+"click to end. As above, digitizing features capabilities are also available."
+msgstr ""
+"Levim klikom dodajte temena geometriji osnovne linije teksta, a desnim "
+"završite. Kao i prethodno, dostupne su mogućnosti digitalizacije objekata."
+
+#: ../../docs/user_manual/map_views/map_view.rst:911
+msgid "|textInsideRect| :sup:`Create Text Annotation In Rectangle`"
+msgstr "|textInsideRect| :sup:`Napravi tekstualnu napomenu u pravougaoniku`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:911
+msgid ""
+"Draw the rectangle box of the text, by left-clicking to add a first corner "
+"and left-clicking again to add the opposite one."
+msgstr ""
+"Nacrtajte pravougaono polje teksta levim klikom za prvi ugao i ponovnim "
+"levim klikom za suprotni."
+
+#: ../../docs/user_manual/map_views/map_view.rst:914
+msgid "Picture"
+msgstr "Slika"
+
+#: ../../docs/user_manual/map_views/map_view.rst:914
+msgid ""
+"Draw the rectangle box of the picture, by left-clicking to add a first "
+"corner and left-clicking again to add the opposite one. Then pick an image "
+"or SVG file from the file explorer."
+msgstr ""
+"Nacrtajte pravougaono polje slike levim klikom za prvi ugao i ponovnim levim"
+" klikom za suprotni. Zatim iz upravljača datotekama izaberite slikovnu ili "
+"SVG datoteku."
+
+#: ../../docs/user_manual/map_views/map_view.rst:919
+msgid ""
+"Unlike common layers, an annotation layer does not need to be active before "
+"you select its features. Simply grab the |select| :sup:`Modify Annotations` "
+"tool and you will be able to interact with any feature annotation:"
+msgstr ""
+"Za razliku od običnih slojeva, sloj napomena ne mora biti aktivan da biste "
+"izabrali njegove objekte. Izaberite alat |select| :sup:`Izmeni napomene` i "
+"moći ćete da radite sa bilo kojom objektnom napomenom:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:923
+msgid ""
+"**Selection**: left-click on the annotation. By default, annotations are "
+"rendered in the order of creation, meaning that recent annotations will be "
+"placed on top of older. You may need to play with the Z-index property of "
+"features in order to select ones they would sit above."
+msgstr ""
+"**Izbor**: kliknite levim tasterom na napomenu. Podrazumevano se napomene "
+"iscrtavaju redosledom pravljenja, pa novije prekrivaju starije. Možda ćete "
+"morati da prilagodite svojstvo Z-indeksa objekata da izaberete one koje "
+"prekrivaju druge napomene."
+
+#: ../../docs/user_manual/map_views/map_view.rst:928
+msgid ""
+"**Moving**: Left click on a selected annotation item to start moving it. A "
+"right-click or pressing :kbd:`Esc` key cancels the move, while a second left"
+" click will confirm the move. The displacement can also be controlled "
+"pressing the cursor keys:"
+msgstr ""
+"**Pomeranje**: kliknite levim tasterom na izabranu napomenu da započnete "
+"pomeranje. Desni klik ili taster :kbd:`Esc` otkazuje pomeranje, a drugi levi"
+" klik ga potvrđuje. Pomeranjem možete upravljati i tasterima sa strelicama:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:933
+msgid ":kbd:`Shift+key` for big movement"
+msgstr ":kbd:`Shift+key` za veliko pomeranje"
+
+#: ../../docs/user_manual/map_views/map_view.rst:934
+msgid ":kbd:`Alt+key` for ``1 px`` movement"
+msgstr ":kbd:`Alt+key` za pomeranje od ``1 px``"
+
+#: ../../docs/user_manual/map_views/map_view.rst:935
+msgid ""
+"**Geometry modification**: move over an annotation and purple squares are "
+"displayed on nodes of its underlying geometry. Left-click on the square, "
+"move and click again. For linear or polygonal annotations, double-clicking a"
+" segment will add a new vertex."
+msgstr ""
+"**Izmena geometrije**: pređite pokazivačem preko napomene da se na čvorovima"
+" njene geometrije prikažu ljubičasti kvadrati. Kliknite levim tasterom na "
+"kvadrat, pomerite ga i ponovo kliknite. Kod linijskih i poligonskih napomena"
+" dvostruki klik na segment dodaje novo teme."
+
+#: ../../docs/user_manual/map_views/map_view.rst:939
+msgid ""
+"**Delete**: Pressing the :kbd:`Del` or :kbd:`Backspace` key while an "
+"annotation is selected will delete that annotation"
+msgstr ""
+"**Brisanje**: pritisak na :kbd:`Del` ili :kbd:`Backspace` dok je napomena "
+"izabrana briše tu napomenu"
+
+#: ../../docs/user_manual/map_views/map_view.rst:941
+msgid ":ref:`Change feature symbology <annotation_feature_symbology>`"
+msgstr ":ref:`Promena simbologije objekta <annotation_feature_symbology>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:946
+msgid "Feature symbology"
+msgstr "Simbologija objekta"
+
+#: ../../docs/user_manual/map_views/map_view.rst:948
+msgid ""
+"A selected annotation will display its :guilabel:`Symbology` properties in "
+"the :guilabel:`Layer styling` panel."
+msgstr ""
+"Za izabranu napomenu prikazuju se svojstva :guilabel:`Simbologije` u panelu "
+":guilabel:`Stilizovanje sloja`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:951
+msgid ""
+"For polygon, polyline and marker annotations, you can modify the appearance "
+"using full capabilities of the :ref:`symbol properties <symbol-selector>`"
+msgstr ""
+"Za poligonske, polilinijske i simbolske napomene možete menjati izgled svim "
+"mogućnostima :ref:`svojstava simbola <symbol-selector>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:953
+msgid ""
+"For text-based annotations, an area with text editing tools helps you "
+"construct the string to display. It can be multiline, use HTML formatting "
+"and rely on QGIS expression functions. You can moreover modify the "
+"appearance using full capabilities of the :ref:`text format properties "
+"<text_format>`."
+msgstr ""
+"Za tekstualne napomene oblast sa alatkama za uređivanje teksta pomaže pri "
+"sastavljanju niske za prikaz. Tekst može biti višeredni, koristiti HTML "
+"formatiranje i funkcije QGIS izraza. Izgled možete dodatno menjati svim "
+"mogućnostima :ref:`svojstava formata teksta <text_format>`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:958
+msgid "Depending on the type of annotation, additional options are available."
+msgstr "U zavisnosti od tipa napomene dostupne su dodatne opcije."
+
+#: ../../docs/user_manual/map_views/map_view.rst:960
+msgid "For text annotation at point, it is also possible to:"
+msgstr "Za tekstualnu napomenu u tački možete i:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:962
+msgid ""
+"set the text :guilabel:`Alignment` (left, center or right of the anchor "
+"point)"
+msgstr ""
+"postaviti :guilabel:`Poravnanje` teksta (levo, centrirano ili desno od tačke"
+" oslonca)"
+
+#: ../../docs/user_manual/map_views/map_view.rst:963
+msgid ""
+"configure whether the text should :guilabel:`Ignore map rotation` or "
+":guilabel:`Rotate with map`. In both cases, a custom :guilabel:`Angle` can "
+"be set for the feature orientation."
+msgstr ""
+"podesiti da li tekst treba da :guilabel:`Zanemari rotaciju karte` ili da se "
+":guilabel:`Rotira sa kartom`. U oba slučaja možete zadati prilagođeni "
+":guilabel:`Ugao` usmerenja objekta."
+
+#: ../../docs/user_manual/map_views/map_view.rst:965
+msgid ""
+"For text annotation along a line, configure an :guilabel:`Offset from line` "
+"in the unit of your choice"
+msgstr ""
+"Za tekstualnu napomenu duž linije podesite :guilabel:`Odstojanje od linije` "
+"u željenoj jedinici"
+
+#: ../../docs/user_manual/map_views/map_view.rst:967
+msgid "For text annotation in rectangle, it is also possible to:"
+msgstr "Za tekstualnu napomenu u pravougaoniku možete i:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:969
+msgid ""
+"set the text :guilabel:`Horizontal alignment` (left, center, right or "
+"justify) and :guilabel:`Vertical alignment` (top, vertical center or bottom)"
+" in the rectangle box"
+msgstr ""
+"postaviti :guilabel:`Vodoravno poravnanje` (levo, centrirano, desno ili "
+"obostrano) i :guilabel:`Uspravno poravnanje` (gore, uspravno centrirano ili "
+"dole) teksta u pravougaonom okviru"
+
+#: ../../docs/user_manual/map_views/map_view.rst:971
+msgid ""
+"configure for the rectangle, the :guilabel:`Margins` distance in the units "
+"of your choice, the :guilabel:`Frame` and :guilabel:`Background` colors."
+msgstr ""
+"podesiti rastojanje :guilabel:`Margina` pravougaonika u željenim jedinicama,"
+" kao i boje :guilabel:`Okvira` i :guilabel:`Pozadine`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:973
+msgid ""
+"Picture annotations allow you to display a :guilabel:`Raster image` or an "
+":guilabel:`SVG image`, using the :ref:`embedded_file_selector`. The "
+"placement and size of the picture can be set as:"
+msgstr ""
+"Slikovne napomene omogućavaju prikaz :guilabel:`Rasterske slike` ili "
+":guilabel:`SVG slike` pomoću :ref:`embedded_file_selector`. Položaj i "
+"veličina slike mogu se podesiti kao:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:977
+msgid ""
+":guilabel:`Scale dependent size`: the picture scales with the map, appearing"
+" larger when zooming in and smaller when zooming out. The size is defined by"
+" a single reference size in map units (e.g. meters or degrees, depending on "
+"the layer’s CRS). With |checkbox| :guilabel:`Lock aspect ratio`, you can "
+"keep the annotation size proportional to the embedded picture size, or "
+"stretch the picture to fill the annotation extent."
+msgstr ""
+":guilabel:`Veličina zavisna od razmere`: slika se skalira sa kartom, pa "
+"izgleda veće pri približavanju, a manje pri udaljavanju. Veličina je "
+"definisana jednom referentnom veličinom u jedinicama karte (npr. metrima ili"
+" stepenima, zavisno od CRS-a sloja). Opcijom |checkbox| :guilabel:`Zaključaj"
+" odnos širine i visine` možete zadržati veličinu napomene proporcionalnu "
+"ugrađenoj slici ili razvući sliku da popuni obuhvat napomene."
+
+#: ../../docs/user_manual/map_views/map_view.rst:983
+msgid ""
+":guilabel:`Fixed size`: the picture annotation maintains a constant size in "
+"screen or output units (e.g. pixels or millimeters), regardless of the map "
+"scale. The :guilabel:`Width` and :guilabel:`Height` of the annotation can be"
+" filled separatey or adjusted proportionally to the embedded picture size."
+msgstr ""
+":guilabel:`Fiksna veličina`: slikovna napomena zadržava stalnu veličinu u "
+"ekranskim ili izlaznim jedinicama (npr. pikselima ili milimetrima), bez "
+"obzira na razmeru karte. :guilabel:`Širina` i :guilabel:`Visina` napomene "
+"mogu se uneti zasebno ili proporcionalno prilagoditi veličini ugrađene "
+"slike."
+
+#: ../../docs/user_manual/map_views/map_view.rst:987
+msgid ""
+":guilabel:`Relative to map`: the picture annotation will always be rendered "
+"at the same position relative to the map canvas bounds, regardless of the "
+"map scale. The :guilabel:`Width` and :guilabel:`Height` of the annotation "
+"can be filled separatey or adjusted proportionally to the embedded picture "
+"size."
+msgstr ""
+":guilabel:`U odnosu na kartu`: slikovna napomena uvek se iscrtava na istom "
+"mestu u odnosu na granice platna karte, bez obzira na razmeru. "
+":guilabel:`Širina` i :guilabel:`Visina` napomene mogu se uneti zasebno ili "
+"proporcionalno prilagoditi veličini ugrađene slike."
+
+#: ../../docs/user_manual/map_views/map_view.rst:992
+msgid ""
+"Moreover, you can enable display of the :guilabel:`Frame` and "
+":guilabel:`Background` of the rectangle box, and configure them using "
+":ref:`fill symbols <vector_fill_symbols>`."
+msgstr ""
+"Pored toga, možete uključiti prikaz :guilabel:`Okvira` i "
+":guilabel:`Pozadine` pravougaonika i podesiti ih pomoću :ref:`simbola popune"
+" <vector_fill_symbols>`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:995
+msgid ""
+"For text at point, text inside rectangle and picture annotations, you can "
+":guilabel:`Show callout` when the picture or text anchor point is offset "
+"from its default placement. To create a callout for an annotation:"
+msgstr ""
+"Za tekst u tački, tekst u pravougaoniku i slikovne napomene možete "
+":guilabel:`Prikazati izvodnicu` kada je tačka oslonca slike ili teksta "
+"pomerena iz podrazumevanog položaja. Da biste napravili izvodnicu napomene:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:999
+msgid "Select the annotation item"
+msgstr "Izaberite stavku napomene"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1000
+msgid ""
+"Move the anchor point, i.e., click the central and green :kbd:`X` node and "
+"click at the new placement"
+msgstr ""
+"Pomerite tačku oslonca, odnosno kliknite na centralni zeleni čvor :kbd:`X`, "
+"a zatim na novi položaj"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1001
+msgid ""
+"In the annotation properties, press the :guilabel:`...` button to configure "
+"the :ref:`callout properties <labels_callouts>`."
+msgstr ""
+"U svojstvima napomene pritisnite dugme :guilabel:`...` da podesite "
+":ref:`svojstva izvodnice <labels_callouts>`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1004
+msgid ""
+"Applying a balloon callout to a text or picture annotation will make you get"
+" their old-style balloon annotation display."
+msgstr ""
+"Primenom izvodnice u obliku oblačića na tekstualnu ili slikovnu napomenu "
+"dobićete njihov raniji prikaz napomene u oblačiću."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1007
+msgid ""
+"Configure a |unchecked| :guilabel:`Reference scale`: indicates the map scale"
+" at which symbol or text sizes which use paper-based units (such as "
+"millimeters or points) relate to. The sizes will be scaled accordingly "
+"whenever the map is viewed at a different scale. For instance, a line "
+"feature wide of 2mm at 1:2000 :guilabel:`Reference scale` will be rendered "
+"using 4mm when the map is viewed at 1:1000."
+msgstr ""
+"Podesite |unchecked| :guilabel:`Referentnu razmeru`: označava razmeru karte "
+"na koju se odnose veličine simbola ili teksta izražene u papirnim jedinicama"
+" (poput milimetara ili tačaka). Veličine se odgovarajuće skaliraju kada se "
+"karta gleda u drugoj razmeri. Na primer, linijski objekat širine 2 mm pri "
+":guilabel:`Referentnoj razmeri` 1:2000 iscrtava se širinom 4 mm kada se "
+"karta gleda u razmeri 1:1000."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1012
+msgid ""
+"Set a :guilabel:`Z-index`: a feature with a higher index is placed on top of"
+" features with lower index. A convenient setting for both feature display "
+"and selection."
+msgstr ""
+"Postavite :guilabel:`Z-indeks`: objekat sa višim indeksom postavlja se iznad"
+" objekata sa nižim. Ovo je praktično i za prikaz i za izbor objekata."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1015
+msgid ""
+"Modify some of the :ref:`Layer rendering <annotationslayer_rendering>` "
+"settings"
+msgstr ""
+"Izmenite neka podešavanja :ref:`Iscrtavanja sloja "
+"<annotationslayer_rendering>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1020
+msgid "Balloon annotations"
+msgstr "Napomene u oblačićima"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1022
+msgid ""
+"You can add balloon annotations through :menuselection:`Edit --> Add "
+"Annotation -->` menu or from the :guilabel:`Annotations Toolbar`:"
+msgstr ""
+"Napomene u oblačićima možete dodati preko menija :menuselection:`Uređivanje "
+"--> Dodaj napomenu -->` ili sa :guilabel:`Trake sa alatkama za napomene`:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1025
+msgid ""
+"|htmlAnnotation| :sup:`HTML Annotation` to display a HTML-formatted string "
+"or a whole :file:`HTML` file as an annotation."
+msgstr ""
+"|htmlAnnotation| :sup:`HTML napomena` za prikaz HTML formatirane niske ili "
+"cele :file:`HTML` datoteke kao napomene."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1027
+msgid ""
+"|formAnnotation| :sup:`Form Annotation`: useful to display attributes of a "
+"vector layer in a customized :file:`.ui` file. This is similar to the "
+":ref:`custom attribute forms <provide_ui_file>`, but displayed in an "
+"annotation item."
+msgstr ""
+"|formAnnotation| :sup:`Napomena obrasca`: korisna za prikaz atributa "
+"vektorskog sloja u prilagođenoj datoteci :file:`.ui`. Slična je "
+":ref:`prilagođenim obrascima atributa <provide_ui_file>`, ali se prikazuje u"
+" stavci napomene."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1037
+msgid "Example of a HTML balloon annotation"
+msgstr "Primer HTML napomene u oblačiću"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1040
+msgid ""
+"To add a balloon annotation, select the corresponding tool and click on the "
+"map canvas. An empty balloon is added. Double-click on it and a dialog opens"
+" with various options. This dialog is almost the same for all the annotation"
+" types:"
+msgstr ""
+"Da biste dodali napomenu u oblačiću, izaberite odgovarajuću alatku i "
+"kliknite na platno karte. Dodaje se prazan oblačić. Dvaput kliknite na njega"
+" da otvorite dijalog sa različitim opcijama. Ovaj dijalog je gotovo isti za "
+"sve tipove napomena:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1044
+msgid ""
+":guilabel:`File`: Fill it with the path to a :file:`.html` or :file:`.ui` "
+"file, depending on the type of annotation, to serve as contents of the "
+"annotation."
+msgstr ""
+":guilabel:`Datoteka`: unesite putanju do datoteke :file:`.html` ili "
+":file:`.ui`, u zavisnosti od tipa napomene, čiji će sadržaj biti prikazan u "
+"napomeni."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1046
+msgid ""
+":guilabel:`Source`: Only available for HTML annotations, it allows to serve "
+"the annotation with a plain or HTML-formatted text instead of a file."
+msgstr ""
+":guilabel:`Izvor`: dostupno samo za HTML napomene; omogućava da se umesto "
+"datoteke koristi običan tekst ili tekst formatiran HTML-om."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1048
+msgid ""
+"|checkbox| :guilabel:`Fixed map position`: when unchecked, the balloon "
+"placement is based on a screen position (instead of the map), meaning that "
+"it's always shown regardless of the map canvas extent."
+msgstr ""
+"|checkbox| :guilabel:`Fiksni položaj na karti`: kada je isključeno, položaj "
+"oblačića zasniva se na položaju na ekranu umesto na karti, pa se uvek "
+"prikazuje bez obzira na prostorni obuhvat platna karte."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1051
+msgid ""
+":guilabel:`Linked layer`: associates the annotation with a map layer, making"
+" it visible only when that layer is visible."
+msgstr ""
+":guilabel:`Povezani sloj`: povezuje napomenu sa slojem karte, tako da je "
+"vidljiva samo kada je taj sloj vidljiv."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1053
+msgid ""
+":guilabel:`Map marker`: using :ref:`QGIS symbols <symbol-selector>`, sets "
+"the symbol to display at the balloon anchor position (shown only when "
+":guilabel:`Fixed map position` is checked)."
+msgstr ""
+":guilabel:`Oznaka na karti`: pomoću :ref:`QGIS simbola <symbol-selector>` "
+"postavlja simbol na tačku oslonca oblačića (prikazuje se samo kada je "
+"uključeno :guilabel:`Fiksni položaj na karti`)."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1056
+msgid ""
+":guilabel:`Frame style`: sets the frame background color, transparency, "
+"stroke color or width of the balloon using QGIS symbols."
+msgstr ""
+":guilabel:`Stil okvira`: pomoću QGIS simbola podešava boju pozadine okvira, "
+"providnost, boju ili širinu konture oblačića."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1058
+msgid ""
+":guilabel:`Contents margins`: sets interior margins of the annotation frame."
+msgstr ""
+":guilabel:`Margine sadržaja`: postavlja unutrašnje margine okvira napomene."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1059
+msgid ""
+"|checkbox| :guilabel:`Live update` allows you to live preview your changes."
+msgstr ""
+"|checkbox| :guilabel:`Ažuriranje uživo` omogućava neposredan pregled izmena."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1061
+msgid "When a balloon annotation tool is active, you can also:"
+msgstr "Kada je aktivna alatka za napomene u oblačićima, možete i:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1063
+msgid "Select an annotation"
+msgstr "Izabrati napomenu"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1064
+msgid "Resize an annotation"
+msgstr "Promeniti veličinu napomene"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1065
+msgid ""
+"Move an annotation by map position (by dragging the map marker) or by moving"
+" only the balloon."
+msgstr ""
+"Pomeriti napomenu promenom položaja na karti (prevlačenjem oznake na karti) "
+"ili pomeranjem samo oblačića."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1066
+msgid ""
+"Delete an annotation: select it and either press the :kbd:`Del` or "
+":kbd:`Backspace` button, or double-click it and press the :guilabel:`Delete`"
+" button in the properties dialog."
+msgstr ""
+"Obrisati napomenu: izaberite je i pritisnite :kbd:`Del` ili "
+":kbd:`Backspace`, ili dvaput kliknite na nju i pritisnite dugme "
+":guilabel:`Obriši` u dijalogu svojstava."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1068
+msgid "Right-click and in the contextual menu:"
+msgstr "Kliknuti desnim tasterom miša i u kontekstnom meniju:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1070
+msgid ""
+"|editCopy| :guilabel:`Copy coordinate` of the annotation's map marker in "
+"various CRS"
+msgstr ""
+"|editCopy| :guilabel:`Kopirati koordinatu` oznake napomene na karti u "
+"različitim CRS-ovima"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1071
+msgid ""
+"|toggleEditing| :guilabel:`Edit` properties of the annotation. Same as "
+"double-clicking the annotation."
+msgstr ""
+"|toggleEditing| :guilabel:`Urediti` svojstva napomene. Isto se postiže "
+"dvostrukim klikom na napomenu."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1487
 msgid "toggleEditing"
 msgstr "toggleEditing"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1072
+msgid "|deleteSelected| :guilabel:`Delete` the annotation"
+msgstr "|deleteSelected| :guilabel:`Obrisati` napomenu"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1080
+msgid "Measuring"
+msgstr "Merenje"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1083
+msgid "General information"
+msgstr "Opšte informacije"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1085
+msgid "QGIS provides four means of measuring geometries:"
+msgstr "QGIS pruža četiri načina merenja geometrija:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1087
+msgid "interactive measurement tools |measure|"
+msgstr "interaktivne alatke za merenje |measure|"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1418
 msgid "measure"
 msgstr "measure"
 
+#: ../../docs/user_manual/map_views/map_view.rst:1088
+msgid "measuring in the |calculateField| :sup:`Field Calculator`"
+msgstr "merenje u |calculateField| :sup:`Kalkulatoru polja`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1394
 msgid "calculateField"
 msgstr "calculateField"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1089
+msgid "derived measurements in the :ref:`identify` tool"
+msgstr "izvedena merenja u alatki :ref:`identify`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1090
+msgid ""
+"the vector analysis tool: :menuselection:`Vector --> Geometry Tools --> "
+"Export/Add Geometry Columns`"
+msgstr ""
+"alatku za vektorsku analizu: :menuselection:`Vektor --> Alatke za geometriju"
+" --> Izvezi/dodaj kolone geometrije`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1093
+msgid ""
+"Measuring works within projected coordinate systems (e.g., UTM) and "
+"unprojected data. The first three measuring tools behave equally to global "
+"project settings:"
+msgstr ""
+"Merenje radi i u projektovanim koordinatnim sistemima (npr. UTM) i sa "
+"neprojektovanim podacima. Prve tri alatke za merenje prate opšta podešavanja"
+" projekta:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1096
+msgid ""
+"Unlike most other GIS, the default measurement metric is ellipsoidal, using "
+"the ellipsoid defined in :menuselection:`Project --> Properties... --> "
+"General`. This is true both when geographic and projected coordinate systems"
+" are defined for the project."
+msgstr ""
+"Za razliku od većine drugih GIS-ova, podrazumevana merenja su elipsoidna i "
+"koriste elipsoid definisan u :menuselection:`Projekat --> Svojstva... --> "
+"Opšte`. To važi i kada je za projekat definisan geografski i kada je "
+"definisan projektovani koordinatni sistem."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1100
+msgid ""
+"If you want to calculate the projected/planimetric area or distance using "
+"cartesian maths, the measurement ellipsoid has to be set to "
+"\"None/Planimetric\" (:menuselection:`Project --> Properties... --> "
+"General`). However, with a geographic (ie unprojected) CRS defined for the "
+"data and project, area and distance measurement will be ellipsoidal."
+msgstr ""
+"Ako želite da računate projektovanu/planimetrijsku površinu ili rastojanje "
+"pomoću Dekartove matematike, elipsoid za merenje mora biti postavljen na "
+"„Nijedan/Planimetrijski“ (:menuselection:`Projekat --> Svojstva... --> "
+"Opšte`). Međutim, ako je za podatke i projekat definisan geografski "
+"(neprojektovani) CRS, merenja površine i rastojanja biće elipsoidna."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1106
+msgid ""
+"However, neither the identify tool nor the field calculator will transform "
+"your data to the project CRS before measuring. If you want to achieve this, "
+"you have to use the vector analysis tool: :menuselection:`Vector --> "
+"Geometry Tools --> Add Geometry Attributes...`. Here, measurement is "
+"planimetric, unless you choose the ellipsoidal measurement."
+msgstr ""
+"Ipak, ni alatka za identifikaciju ni kalkulator polja neće transformisati "
+"podatke u CRS projekta pre merenja. Ako to želite, morate upotrebiti alatku "
+"za vektorsku analizu: :menuselection:`Vektor --> Alatke za geometriju --> "
+"Dodaj atribute geometrije...`. Ovde je merenje planimetrijsko, osim ako "
+"izaberete elipsoidno merenje."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1113
+msgid "Measure length, areas, bearings and angles interactively"
+msgstr "Interaktivno merenje dužina, površina, azimuta i uglova"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1115
+msgid ""
+"Click the |measure| icon in the Attribute toolbar to begin measurements. The"
+" down arrow near the icon switches between |measure| length, |measureArea| "
+"area, |measureBearing| bearing or |measureAngle| angle. The default unit "
+"used in the dialog is the one set in :menuselection:`Project --> "
+"Properties... --> General` menu."
+msgstr ""
+"Kliknite na ikonu |measure| na traci sa alatkama za atribute da započnete "
+"merenje. Strelica nadole pored ikone omogućava izbor između |measure| "
+"dužine, |measureArea| površine, |measureBearing| azimuta i |measureAngle| "
+"ugla. Podrazumevana jedinica dijaloga zadata je u meniju "
+":menuselection:`Projekat --> Svojstva... --> Opšte`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1422
 msgid "measureArea"
@@ -289,30 +2976,526 @@ msgstr "measureBearing"
 msgid "measureAngle"
 msgstr "measureAngle"
 
+#: ../../docs/user_manual/map_views/map_view.rst:1121
+msgid ""
+"For the :guilabel:`Measure Line` and the :guilabel:`Measure Area` the "
+"measurements can be done in |radioButtonOn| :guilabel:`Cartesian` or "
+"|radioButtonOn| :guilabel:`Ellipsoidal` measure."
+msgstr ""
+"Za :guilabel:`Merenje linije` i :guilabel:`Merenje površine` možete "
+"koristiti |radioButtonOn| :guilabel:`Dekartovo` ili |radioButtonOn| "
+":guilabel:`Elipsoidno` merenje."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1442
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1125
+msgid "**Configuring the measure tool**"
+msgstr "**Podešavanje alatke za merenje**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1127
+msgid ""
+"While measuring length or area, clicking the :guilabel:`Configuration` "
+"button at the bottom of the widget opens the :menuselection:`Settings --> "
+"Options --> Map Tools` menu, where you can select the rubberband color, the "
+"precision of the measurements and the unit behavior. You can also choose "
+"your preferred measurement or angle units, but keep in mind that those "
+"values are overridden in the current project by the selection made in the "
+":menuselection:`Project --> Properties... --> General` menu, and by the "
+"selection made in the measurement widget."
+msgstr ""
+"Pri merenju dužine ili površine, klik na dugme :guilabel:`Podešavanje` pri "
+"dnu kontrole otvara meni :menuselection:`Podešavanja --> Opcije --> Alatke "
+"karte`, gde možete izabrati boju pomoćne linije, preciznost merenja i "
+"ponašanje jedinica. Možete izabrati i željene jedinice merenja ili uglova, "
+"ali imajte u vidu da ih u trenutnom projektu zamenjuju izbori u meniju "
+":menuselection:`Projekat --> Svojstva... --> Opšte` i samoj kontroli za "
+"merenje."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1136
+msgid ""
+"All measuring modules use the snapping settings from the digitizing module "
+"(see section :ref:`snapping_tolerance`). So, if you want to measure exactly "
+"along a line feature, or around a polygon feature, first set its layer "
+"snapping tolerance. Now, when using the measuring tools, each mouse click "
+"(within the tolerance setting) will snap to that layer."
+msgstr ""
+"Svi moduli za merenje koriste podešavanja prijanjanja iz modula za "
+"digitalizaciju (pogledajte odeljak :ref:`snapping_tolerance`). Ako želite da"
+" merite tačno duž linijskog objekta ili oko poligonskog objekta, prvo "
+"postavite toleranciju prijanjanja njegovog sloja. Pri korišćenju alatki za "
+"merenje svaki klik mišem unutar zadate tolerancije prijanjaće uz taj sloj."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1148
+msgid ""
+"The |measure| :sup:`Measure Line` measures distances between given points. "
+"The tool then allows you to click points on the map. Each segment length, as"
+" well as the total, shows up in the measure window. In the measure window, "
+"you will see coordinates for all your points and distances. Keep in mind "
+"that the first row will contain only coordinates, as it represents your "
+"starting point. Now it is possible to copy all your line measurements at "
+"once to the clipboard using the :guilabel:`Copy` button. Clicking the "
+":guilabel:`Configuration` button you will access to :guilabel:`Measure Tool "
+"Copy Settings` where you can set up :ref:`copy options "
+"<measure_copy_settings>`. To stop measuring, click the right mouse button."
+msgstr ""
+"|measure| :sup:`Meri liniju` meri rastojanja između zadatih tačaka. Alatka "
+"omogućava da klikom birate tačke na karti. Dužina svakog segmenta i ukupna "
+"dužina prikazuju se u prozoru za merenje. U njemu ćete videti koordinate "
+"svih tačaka i rastojanja. Prvi red sadrži samo koordinate jer predstavlja "
+"početnu tačku. Sva merenja linije možete odjednom kopirati u ostavu dugmetom"
+" :guilabel:`Kopiraj`. Klikom na dugme :guilabel:`Podešavanje` pristupate "
+"odeljku :guilabel:`Podešavanja kopiranja alatke za merenje`, gde možete "
+"zadati :ref:`opcije kopiranja <measure_copy_settings>`. Za završetak merenja"
+" kliknite desnim tasterom miša."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1159
+msgid ""
+"Note that you can use the drop-down list near the total to change the "
+":ref:`measurement units <measurements_ellipsoid>` interactively while "
+"working with the measure tool. This unit is retained for the widget until a "
+"new project is created or another project is opened."
+msgstr ""
+"Pomoću padajuće liste pored ukupne vrednosti možete interaktivno menjati "
+":ref:`jedinice merenja <measurements_ellipsoid>` tokom rada sa alatkom. Ta "
+"jedinica ostaje podešena za kontrolu dok ne napravite novi projekat ili "
+"otvorite drugi."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1165
+msgid ""
+"The :guilabel:`Info` section in the dialog explains how calculations are "
+"made according to the CRS settings available."
+msgstr ""
+"Odeljak :guilabel:`Informacije` u dijalogu objašnjava način izračunavanja "
+"prema dostupnim CRS podešavanjima."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1174
+msgid "Measure Distance"
+msgstr "Merenje rastojanja"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1176
+msgid ""
+"|measureArea| :sup:`Measure Area`: Areas can also be measured. In the "
+"measure window, the accumulated area size appears. Right-click to stop "
+"drawing. The Info section is also available as well as the ability to switch"
+" between different :ref:`area units <measurements_ellipsoid>`."
+msgstr ""
+"|measureArea| :sup:`Meri površinu`: mogu se meriti i površine. U prozoru za "
+"merenje prikazuje se zbirna površina. Desnim klikom završite crtanje. "
+"Dostupni su i odeljak Informacije i mogućnost prelaska između različitih "
+":ref:`jedinica površine <measurements_ellipsoid>`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1186
+msgid "Measure Area"
+msgstr "Merenje površine"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1188
+msgid ""
+"|measureBearing| :sup:`Measure Bearing`: You can also measure bearings. The "
+"cursor becomes cross-shaped. Click to draw the first point of the bearing, "
+"then move the cursor to draw the second point. The measurement is displayed "
+"in a pop-up dialog."
+msgstr ""
+"|measureBearing| :sup:`Meri azimut`: možete meriti i azimute. Pokazivač "
+"dobija oblik krsta. Kliknite da postavite prvu tačku azimuta, pa pomerite "
+"pokazivač da odredite drugu. Izmerena vrednost prikazuje se u iskačućem "
+"dijalogu."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1199
+msgid "Measure Bearing"
+msgstr "Merenje azimuta"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1201
+msgid ""
+"|measureAngle| :sup:`Measure Angle`: You can also measure angles. The cursor"
+" becomes cross-shaped. Click to draw the first segment of the angle you wish"
+" to measure, then move the cursor to draw the desired angle. The measurement"
+" is displayed in a pop-up dialog."
+msgstr ""
+"|measureAngle| :sup:`Meri ugao`: možete meriti i uglove. Pokazivač dobija "
+"oblik krsta. Kliknite da nacrtate prvi krak ugla koji želite da izmerite, pa"
+" pomerite pokazivač da odredite željeni ugao. Izmerena vrednost prikazuje se"
+" u iskačućem dijalogu."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1212
+msgid "Measure Angle"
+msgstr "Merenje ugla"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1218
+msgid "Setting additional map views"
+msgstr "Podešavanje dodatnih prikaza karte"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1220
+msgid ""
+"It is also possible to open additional map views whose content could diverge"
+" from the :guilabel:`Layers` panel current state. To add a new map view, go "
+"to :menuselection:`View -->` |newMap| :menuselection:`New Map View`. A new "
+"floating widget, mimicking the main map view's rendering, is added to QGIS. "
+"You can add as many map views as you need. They can be kept floating, placed"
+" side by side or stacked on top of each other."
+msgstr ""
+"Možete otvoriti i dodatne prikaze karte čiji se sadržaj razlikuje od "
+"trenutnog stanja panela :guilabel:`Slojevi`. Za dodavanje novog prikaza "
+"otvorite :menuselection:`Prikaz -->` |newMap| :menuselection:`Novi prikaz "
+"karte`. U QGIS se dodaje nova plutajuća kontrola koja oponaša iscrtavanje "
+"glavnog prikaza. Možete dodati koliko god prikaza vam je potrebno. Mogu "
+"ostati plutajući, stajati jedan pored drugog ili biti složeni jedan preko "
+"drugog."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1428
 msgid "newMap"
 msgstr "newMap"
 
+#: ../../docs/user_manual/map_views/map_view.rst:1234
+msgid "Multiple map views with different settings"
+msgstr "Više prikaza karte sa različitim podešavanjima"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1236
+msgid ""
+"At the top of an additional map canvas, there's a toolbar with the following"
+" capabilities:"
+msgstr ""
+"Na vrhu dodatnog platna karte nalazi se traka sa alatkama koja omogućava:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1239
+msgid ""
+"|zoomFullExtent| :sup:`Zoom Full`, |zoomToSelected| :sup:`Zoom to Selection`"
+" and |zoomToLayer| :sup:`Zoom to Layer(s)` to navigate within the view"
+msgstr ""
+"|zoomFullExtent| :sup:`Prikaži ceo obuhvat`, |zoomToSelected| :sup:`Zumiraj "
+"na izbor` i |zoomToLayer| :sup:`Zumiraj na slojeve` za navigaciju unutar "
+"prikaza"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1241
+msgid ""
+"|showPresets| :sup:`Set View Theme` to select the :ref:`map theme "
+"<map_themes>` to display in the map view. If set to ``(none)``, the view "
+"will follow the :guilabel:`Layers` panel changes."
+msgstr ""
+"|showPresets| :sup:`Postavi temu prikaza` za izbor :ref:`teme karte "
+"<map_themes>` koja će se prikazivati. Ako je postavljeno na ``(none)``, "
+"prikaz prati promene panela :guilabel:`Slojevi`."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1469
 msgid "showPresets"
 msgstr "showPresets"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1244
+msgid "|options| :sup:`View settings` to configure the map view:"
+msgstr "|options| :sup:`Podešavanja prikaza` za podešavanje prikaza karte:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1432
 msgid "options"
 msgstr "options"
 
+#: ../../docs/user_manual/map_views/map_view.rst:1246
+msgid ""
+"|radioButtonOn| :guilabel:`Synchronize view center with main map`: syncs the"
+" center of the map views without changing the scale. This allows you to have"
+" an overview style or magnified map which follows the main canvas center."
+msgstr ""
+"|radioButtonOn| :guilabel:`Uskladi centar prikaza sa glavnom kartom`: "
+"usklađuje centre prikaza karte bez promene razmere. To omogućava pregledni "
+"ili uvećani prikaz karte koji prati centar glavnog platna."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1250
+msgid ""
+"|radioButtonOff| :guilabel:`Synchronize view to selection`: same as zoom to "
+"selection"
+msgstr ""
+"|radioButtonOff| :guilabel:`Uskladi prikaz sa izborom`: isto kao zumiranje "
+"na izbor"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1440
 msgid "radioButtonOff"
 msgstr "radioButtonOff"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1252
+msgid ":guilabel:`Scale`"
+msgstr ":guilabel:`Razmera`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1253
+msgid ":guilabel:`Rotation`"
+msgstr ":guilabel:`Rotacija`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1254
+msgid ":guilabel:`Magnification`"
+msgstr ":guilabel:`Uvećanje`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1255
+msgid ""
+"|unchecked| :guilabel:`Synchronize scale` with the main map scale. A "
+":guilabel:`Scale factor` can then be applied, allowing you to have a view "
+"which is e.g. always 2x the scale of the main canvas."
+msgstr ""
+"|unchecked| :guilabel:`Uskladi razmeru` sa razmerom glavne karte. Zatim "
+"možete primeniti :guilabel:`Faktor razmere` da dobijete prikaz čija je "
+"razmera, na primer, uvek dvostruka u odnosu na glavno platno."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1258
+msgid "|checkbox| :guilabel:`Show annotations`"
+msgstr "|checkbox| :guilabel:`Prikaži napomene`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1259
+msgid "|checkbox| :guilabel:`Show cursor position`"
+msgstr "|checkbox| :guilabel:`Prikaži položaj pokazivača`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1260
+msgid "|unchecked| :guilabel:`Show main canvas extent`"
+msgstr "|unchecked| :guilabel:`Prikaži prostorni obuhvat glavnog platna`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1261
+msgid ""
+"|checkbox| :guilabel:`Show labels`: allows to hide labels regardless they "
+"are set in the displayed layers' properties"
+msgstr ""
+"|checkbox| :guilabel:`Prikaži oznake`: omogućava skrivanje oznaka bez obzira"
+" na njihova podešavanja u svojstvima prikazanih slojeva"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1263
+msgid ":guilabel:`Change map CRS...`"
+msgstr ":guilabel:`Promeni CRS karte...`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1264
+msgid ":guilabel:`Rename view...`"
+msgstr ":guilabel:`Preimenuj prikaz...`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1270
+msgid "Exporting the map view"
+msgstr "Izvoz prikaza karte"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1272
+msgid ""
+"Maps you make can be layout and exported to various formats using the "
+"advanced capabilities of the :ref:`print layout or report "
+"<label_printlayout>`. It's also possible to directly export the current "
+"rendering, without a layout. This quick \"screenshot\" of the map view has "
+"some convenient features."
+msgstr ""
+"Napravljene karte možete oblikovati i izvoziti u različite formate pomoću "
+"naprednih mogućnosti :ref:`rasporeda za štampu ili izveštaja "
+"<label_printlayout>`. Moguć je i neposredan izvoz trenutnog prikaza bez "
+"rasporeda. Ovaj brzi „snimak ekrana“ prikaza karte ima nekoliko praktičnih "
+"funkcija."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1279
+msgid "**Exported maps can leak the location of individual points**"
+msgstr "**Izvezene karte mogu otkriti lokacije pojedinačnih tačaka**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1281
+msgid ""
+"Be careful when exporting a map of sensitive point locations: the anti-"
+"aliased edges of the symbols encode the sub-pixel position of each point. "
+"See :ref:`more details here<export_privacy>`."
+msgstr ""
+"Budite pažljivi pri izvozu karte sa osetljivim lokacijama tačaka: zaglađene "
+"ivice simbola kodiraju položaj svake tačke sa preciznošću manjom od piksela."
+" Pogledajte :ref:`više detalja ovde<export_privacy>`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1285
+msgid "To export the map canvas with the current rendering:"
+msgstr "Da biste izvezli platno karte sa trenutnim prikazom:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1287
+msgid "Go to :menuselection:`Project --> Import/Export`"
+msgstr "Otvorite :menuselection:`Projekat --> Uvoz/izvoz`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1288
+msgid "Depending on your output format, select either"
+msgstr "U zavisnosti od izlaznog formata izaberite"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1290
+msgid "|saveMapAsImage| :guilabel:`Export Map to Image...`"
+msgstr "|saveMapAsImage| :guilabel:`Izvezi kartu kao sliku...`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1448
 msgid "saveMapAsImage"
 msgstr "saveMapAsImage"
 
+#: ../../docs/user_manual/map_views/map_view.rst:1291
+msgid "or |saveAsPDF| :guilabel:`Export Map to PDF...`"
+msgstr "ili |saveAsPDF| :guilabel:`Izvezi kartu u PDF...`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1446
 msgid "saveAsPDF"
 msgstr "saveAsPDF"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1293
+msgid ""
+"The two tools provide you with a common set of options. In the dialog that "
+"opens:"
+msgstr "Obe alatke pružaju zajednički skup opcija. U dijalogu koji se otvori:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1301
+msgid "The Save Map as Image dialog"
+msgstr "Dijalog za čuvanje karte kao slike"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1303
+msgid ""
+"Choose the :guilabel:`Extent` to export: it can be the current view extent "
+"(the default), the extent of a layer or a custom extent drawn over the map "
+"canvas. Coordinates of the selected area are displayed and manually "
+"editable."
+msgstr ""
+"Izaberite :guilabel:`Prostorni obuhvat` za izvoz: trenutni obuhvat prikaza "
+"(podrazumevano), obuhvat sloja ili prilagođeni obuhvat nacrtan na platnu "
+"karte. Koordinate izabranog područja prikazuju se i mogu se ručno uređivati."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1307
+msgid ""
+"Enter the :guilabel:`Scale` of the map or select it from the "
+":ref:`predefined scales <predefinedscales>`: changing the scale will resize "
+"the extent to export (from the center)."
+msgstr ""
+"Unesite :guilabel:`Razmeru` karte ili je izaberite iz :ref:`unapred "
+"definisanih razmera <predefinedscales>`: promena razmere menja veličinu "
+"obuhvata za izvoz oko njegovog centra."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1310
+msgid "Set the :guilabel:`Resolution` of the output"
+msgstr "Postavite :guilabel:`Rezoluciju` rezultata"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1311
+msgid ""
+"Control the :guilabel:`Output width` and :guilabel:`Output height` in pixels"
+" of the image: based by default on the current resolution and extent, they "
+"can be customized and will resize the map extent (from the center). The size"
+" ratio can be locked, which may be particularly convenient when drawing the "
+"extent on the canvas."
+msgstr ""
+"Podesite :guilabel:`Izlaznu širinu` i :guilabel:`Izlaznu visinu` slike u "
+"pikselima: podrazumevano se zasnivaju na trenutnoj rezoluciji i obuhvatu, "
+"ali se mogu prilagoditi, čime se menja obuhvat karte oko centra. Odnos "
+"širine i visine može se zaključati, što je posebno praktično pri crtanju "
+"obuhvata na platnu."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1317
+msgid ""
+"|checkbox| :guilabel:`Draw active decorations`: in use :ref:`decorations "
+"<decorations>` (scale bar, title, grid, north arrow...) are exported with "
+"the map"
+msgstr ""
+"|checkbox| :guilabel:`Iscrtaj aktivne dodatke`: aktivni :ref:`dodaci prikazu"
+" <decorations>` (razmernik, naslov, mreža, strelica severa...) izvoze se "
+"zajedno sa kartom"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1320
+msgid ""
+"|checkbox| :guilabel:`Draw annotations` to export any :ref:`annotation "
+"<sec_annotations>`"
+msgstr ""
+"|checkbox| :guilabel:`Iscrtaj napomene` za izvoz svih :ref:`napomena "
+"<sec_annotations>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1322
+msgid ""
+"|checkbox| :guilabel:`Append georeference information (embedded or via world"
+" file)`: depending on the output format, a world file of the same name (with"
+" extension ``PNGW`` for ``PNG`` images, ``JPGW`` for ``JPG``, ...) is saved "
+"in the same folder as your image. The ``PDF`` format embeds the information "
+"in the PDF file."
+msgstr ""
+"|checkbox| :guilabel:`Dodaj informacije o georeferenciranju (ugrađene ili u "
+"world datoteci)`: u zavisnosti od izlaznog formata, u istoj fascikli kao "
+"slika čuva se world datoteka istog naziva (sa ekstenzijom ``PNGW`` za "
+"``PNG`` slike, ``JPGW`` za ``JPG``...). Format ``PDF`` ugrađuje informacije "
+"u samu PDF datoteku."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1327
+msgid ""
+"When exporting to PDF, more options are available in the :guilabel:`Save map"
+" as PDF...` dialog:"
+msgstr ""
+"Pri izvozu u PDF dostupne su dodatne opcije u dijalogu :guilabel:`Sačuvaj "
+"kartu kao PDF...`:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1335
+msgid "The Save Map as PDF dialog"
+msgstr "Dijalog za čuvanje karte kao PDF-a"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1337
+msgid ""
+"|checkbox| :guilabel:`Export RDF metadata` of the document such as the "
+"title, author, date, description..."
+msgstr ""
+"|checkbox| :guilabel:`Izvezi RDF metapodatke` dokumenta, poput naslova, "
+"autora, datuma, opisa..."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1339
+msgid ""
+"|unchecked| :guilabel:`Create Geospatial PDF`: Generate a `georeferenced PDF"
+" file <https://gdal.org/en/latest/drivers/raster/pdf.html>`_. You can:"
+msgstr ""
+"|unchecked| :guilabel:`Napravi geoprostorni PDF`: generiše `georeferenciranu"
+" PDF datoteku <https://gdal.org/en/latest/drivers/raster/pdf.html>`_. "
+"Možete:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1343
+msgid "Choose the Geospatial PDF :guilabel:`Format`"
+msgstr "Izabrati :guilabel:`Format` geoprostornog PDF-a"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1344
+msgid ""
+"|checkbox| :guilabel:`Include vector feature information` in the Geospatial "
+"PDF file: will include all the geometry and attribute information from "
+"features visible within the map in the output Geospatial PDF file."
+msgstr ""
+"|checkbox| :guilabel:`Uključi informacije o vektorskim objektima` u "
+"geoprostornu PDF datoteku: uključuje sve informacije o geometriji i "
+"atributima objekata vidljivih na karti u izlaznu geoprostornu PDF datoteku."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1351
+msgid ""
+"A Geospatial PDF file can also be used as a data source. For more on "
+"Geospatial PDF support in QGIS, see https://north-"
+"road.com/2019/09/03/qgis-3-10-loves-geospatialpdf/."
+msgstr ""
+"Geoprostorna PDF datoteka može se koristiti i kao izvor podataka. Više o "
+"podršci za geoprostorni PDF u QGIS-u potražite na https://north-"
+"road.com/2019/09/03/qgis-3-10-loves-geospatialpdf/."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1355
+msgid ":guilabel:`Rasterize map`"
+msgstr ":guilabel:`Rasterizuj kartu`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1356
+msgid ""
+"|checkbox| :guilabel:`Simplify geometries to reduce output file size`: "
+"Geometries will be simplified while exporting the map by removing vertices "
+"that are not discernibly different at the export resolution (e.g. if the "
+"export resolution is ``300 dpi``, vertices that are less than ``1/600 inch``"
+" apart will be removed). This can reduce the size and complexity of the "
+"export file (very large files can fail to load in other applications)."
+msgstr ""
+"|checkbox| :guilabel:`Pojednostavi geometrije radi smanjenja izlazne "
+"datoteke`: pri izvozu karte geometrije se pojednostavljuju uklanjanjem "
+"temena čija razlika nije uočljiva pri rezoluciji izvoza (npr. ako je "
+"rezolucija ``300 dpi``, uklanjaju se temena udaljena manje od ``1/600 "
+"inch``). To može smanjiti veličinu i složenost izvezene datoteke (veoma "
+"velike datoteke možda neće moći da se učitaju u drugim aplikacijama)."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1363
+msgid ""
+"Set the :guilabel:`Text export`: controls whether text labels are always or "
+"preferably exported as :ref:`text or outline objects <render_labels_text>`."
+msgstr ""
+"Postavite :guilabel:`Izvoz teksta`: određuje da li se tekstualne oznake uvek"
+" ili poželjno izvoze kao :ref:`tekst ili konturni objekti "
+"<render_labels_text>`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1366
+msgid "Click :guilabel:`Save` to select file location, name and format."
+msgstr ""
+"Kliknite na :guilabel:`Sačuvaj` da izaberete lokaciju, naziv i format "
+"datoteke."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1368
+msgid ""
+"When exporting to image, it's also possible to :guilabel:`Copy to clipboard`"
+" the expected result of the above settings and paste the map in another "
+"application such as LibreOffice, GIMP..."
+msgstr ""
+"Pri izvozu u sliku možete i :guilabel:`Kopirati u ostavu` očekivani rezultat"
+" gornjih podešavanja i nalepiti kartu u drugu aplikaciju, kao što su "
+"LibreOffice ili GIMP..."
