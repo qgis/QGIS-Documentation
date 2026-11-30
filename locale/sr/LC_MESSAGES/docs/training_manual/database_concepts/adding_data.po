@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,19 +34,303 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/database_concepts/adding_data.rst:2
+msgid "Lesson: Adding Data to the Model"
+msgstr "Lekcija: Dodavanje podataka u model"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:4
+msgid ""
+"The models we've created will now need to be populated with the data they're"
+" intended to contain."
+msgstr ""
+"Modele koje smo napravili sada treba popuniti podacima kojima su namenjeni."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:7
+msgid ""
+"**The goal for this lesson:** To learn how to insert new data into the "
+"database models."
+msgstr ""
+"**Cilj ove lekcije:** Naučiti kako se novi podaci unose u modele baze "
+"podataka."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:11
+msgid "Insert statement"
+msgstr "Naredba Insert"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:13
+msgid ""
+"How do you add data to a table? The sql ``INSERT`` statement provides the "
+"functionality for this:"
+msgstr "Kako se podaci dodaju u tabelu? To omogućava SQL naredba ``INSERT``:"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:20
+msgid "A couple of things to note:"
+msgstr "Obratite pažnju na nekoliko stvari:"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:22
+msgid ""
+"After the table name (``streets``), you list the column names that you will "
+"be populating (in this case only the ``name`` column)."
+msgstr ""
+"Iza naziva tabele (``streets``) navodite nazive kolona koje ćete popunjavati"
+" (u ovom slučaju samo kolonu ``name``)."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:24
+msgid "After the ``values`` keyword, place the list of field values."
+msgstr "Iza ključne reči ``values`` stavite spisak vrednosti polja."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:25
+msgid "Strings should be quoted using single quotes."
+msgstr "Niske treba navoditi pod jednostrukim navodnicima."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:26
+msgid ""
+"Note that we did not insert a value for the ``id`` column; this is because "
+"it is a sequence and will be auto-generated."
+msgstr ""
+"Primetite da nismo uneli vrednost za kolonu ``id``; razlog je to što je ona "
+"sekvenca i vrednost će biti automatski generisana."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:28
+msgid ""
+"If you do manually set the ``id``, you may cause serious problems with the "
+"integrity of your database."
+msgstr ""
+"Ako ručno zadate ``id``, možete ozbiljno ugroziti integritet baze podataka."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:31
+msgid "You should see ``INSERT 0 1`` if it is successful."
+msgstr "Ako je postupak uspešan, trebalo bi da vidite ``INSERT 0 1``."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:33
+msgid ""
+"You can see the result of your insert action by selecting all the data in "
+"the table:"
+msgstr ""
+"Rezultat umetanja možete videti tako što izaberete sve podatke iz tabele:"
+
 #: ../../docs/training_manual/database_concepts/adding_data.rst:40
 msgid "Result:"
 msgstr "Rezultat:"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:52
+msgid "Try Yourself: :abbr:`★☆☆ (Basic level)`"
+msgstr "Pokušajte sami: :abbr:`★☆☆ (Osnovni nivo)`"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:54
+msgid ""
+"Use the ``INSERT`` command to add a new street to the ``streets`` table."
+msgstr "Pomoću naredbe ``INSERT`` dodajte novu ulicu u tabelu ``streets``."
 
 #: ../../docs/training_manual/database_concepts/adding_data.rst:56
 #: ../../docs/training_manual/database_concepts/adding_data.rst:96
 msgid "Answer"
 msgstr "Odgovor"
 
+#: ../../docs/training_manual/database_concepts/adding_data.rst:59
+msgid ""
+"The SQL command you should use looks like this (you can replace the street "
+"name with a name of your choice)::"
+msgstr ""
+"SQL naredba koju treba da upotrebite izgleda ovako (naziv ulice možete "
+"zameniti nazivom po svom izboru)::"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:66
+msgid "Sequencing Data Addition According to Constraints"
+msgstr "Redosled dodavanja podataka u skladu sa ograničenjima"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:69
+msgid "Try Yourself: :abbr:`★★☆ (Moderate level)`"
+msgstr "Pokušajte sami: :abbr:`★★☆ (Srednji nivo)`"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:71
+msgid ""
+"Try to add a person object to the ``people`` table with the following "
+"details::"
+msgstr ""
+"Pokušajte da dodate objekat osobe u tabelu ``people`` sa sledećim podacima::"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:78
+msgid ""
+"Recall that in this example, we defined phone numbers as strings, not "
+"integers."
+msgstr ""
+"Podsetimo se da smo u ovom primeru telefonske brojeve definisali kao "
+"tekstualne nizove, a ne kao cele brojeve."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:81
+msgid ""
+"At this point, you should have an error report if you try to do this without"
+" first creating a record for Main Street in the ``streets`` table."
+msgstr ""
+"U ovom trenutku trebalo bi da dobijete poruku o grešci ako ovo pokušate pre "
+"nego što u tabeli ``streets`` napravite zapis za Main Street."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:84
+msgid "You should have also noticed that:"
+msgstr "Trebalo je da primetite i sledeće:"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:86
+msgid "You can't add the street using its name"
+msgstr "Ulicu ne možete dodati pomoću njenog naziva"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:87
+msgid ""
+"You can't add a street using a street ``id`` before first creating the "
+"street record on the ``streets`` table"
+msgstr ""
+"Ulicu ne možete dodati pomoću njenog ``id`` pre nego što napravite zapis "
+"ulice u tabeli ``streets``"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:90
+msgid ""
+"Remember that our two tables are linked via a Primary/Foreign Key pair. This"
+" means that no valid person can be created without there also being a valid "
+"corresponding street record."
+msgstr ""
+"Imajte na umu da su naše dve tabele povezane parom primarnog i stranog "
+"ključa. To znači da se ispravan zapis osobe ne može napraviti bez "
+"odgovarajućeg ispravnog zapisa ulice."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:94
+msgid "Using the above knowledge, add the new person to the database."
+msgstr "Na osnovu prethodnog saznanja dodajte novu osobu u bazu podataka."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:99
+msgid "Here is the correct SQL statement::"
+msgstr "Ispravna SQL naredba glasi::"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:105
+msgid ""
+"If you look at the streets table again (using a select statement as before),"
+" you'll see that the :guilabel:`id` for the ``Main Road`` entry is *2*."
+msgstr ""
+"Ako ponovo pogledate tabelu streets (koristeći naredbu select kao ranije), "
+"videćete da je :guilabel:`id` zapisa ``Main Road`` jednak *2*."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:108
+msgid ""
+"That's why we could merely enter the number ``2`` above. Even though we're "
+"not seeing ``Main Road`` written out fully in the entry above, the database "
+"will be able to associate that with the :guilabel:`street_id` value of *2*."
+msgstr ""
+"Zato smo prethodno mogli jednostavno da unesemo broj ``2``. Iako u "
+"prethodnom zapisu ne vidimo ispisan ceo naziv ``Main Road``, baza podataka "
+"može da ga poveže sa vrednošću *2* polja :guilabel:`street_id`."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:112
+msgid ""
+"If you have already added a new street object, you might find that the new "
+"``Main Road`` has an :guilabel:`id` of *3* not *2*."
+msgstr ""
+"Ako ste već dodali objekat nove ulice, možda ćete videti da novi zapis "
+"``Main Road`` ima :guilabel:`id` *3*, a ne *2*."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:117
+msgid "Select data"
+msgstr "Izbor podataka"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:119
+msgid ""
+"We have already shown you the syntax for selecting records. Let's look at a "
+"few more examples:"
+msgstr ""
+"Već smo vam pokazali sintaksu za izbor zapisa. Pogledajmo još nekoliko "
+"primera:"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:135
+msgid ""
+"In later sessions we will go into more detail on how to select and filter "
+"data."
+msgstr ""
+"U kasnijim lekcijama detaljnije ćemo obraditi izbor i filtriranje podataka."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:138
+msgid "Update data"
+msgstr "Ažuriranje podataka"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:140
+msgid ""
+"What if you want to make a change to some existing data? For example, a "
+"street name is changed:"
+msgstr ""
+"Šta ako želite da promenite neke postojeće podatke? Na primer, promenjen je "
+"naziv ulice:"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:147
+msgid ""
+"Be very careful using such update statements - if more than one record "
+"matches your ``WHERE`` clause, they will all be updated!"
+msgstr ""
+"Budite veoma pažljivi sa ovakvim naredbama za ažuriranje — ako više zapisa "
+"odgovara vašoj klauzuli ``WHERE``, svi će biti ažurirani!"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:150
+msgid ""
+"A better solution is to use the primary key of the table to reference the "
+"record to be changed:"
+msgstr ""
+"Bolje rešenje je da koristite primarni ključ tabele za upućivanje na zapis "
+"koji treba promeniti:"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:157
+msgid "It should return ``UPDATE 1``."
+msgstr "Trebalo bi da se vrati ``UPDATE 1``."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:159
+msgid ""
+"The ``WHERE`` statement criteria are case sensitive, ``Main Road`` is not "
+"the same as ``Main road``."
+msgstr ""
+"Kriterijumi naredbe ``WHERE`` razlikuju velika i mala slova: ``Main Road`` "
+"nije isto što i ``Main road``."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:163
+msgid "Delete Data"
+msgstr "Brisanje podataka"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:165
+msgid "In order to delete an object from a table, use the ``DELETE`` command:"
+msgstr "Da biste obrisali objekat iz tabele, koristite naredbu ``DELETE``:"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:171
+msgid "Let's look at our people table now:"
+msgstr "Pogledajmo sada našu tabelu people:"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:182
+msgid "Try Yourself: :abbr:`★★★ (Advanced level)`"
+msgstr "Pokušajte sami: :abbr:`★★★ (Napredni nivo)`"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:184
+msgid ""
+"Use the skills you have learned to add some new friends to your database:"
+msgstr ""
+"Upotrebite stečene veštine da dodate nekoliko novih prijatelja u bazu "
+"podataka:"
+
 #: ../../docs/training_manual/database_concepts/adding_data.rst:197
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/database_concepts/adding_data.rst:199
+msgid ""
+"Now you know how to add new data to the existing models you created "
+"previously. Remember that if you want to add new kinds of data, you may want"
+" to modify and/or create new models to contain that data."
+msgstr ""
+"Sada znate kako da dodate nove podatke u postojeće modele koje ste ranije "
+"napravili. Imajte na umu da ćete za dodavanje novih vrsta podataka možda "
+"morati da izmenite postojeće i/ili napravite nove modele koji će te podatke "
+"sadržati."
+
 #: ../../docs/training_manual/database_concepts/adding_data.rst:204
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:206
+msgid ""
+"Now that you've added some data, you'll learn how to use queries to access "
+"this data in various ways."
+msgstr ""
+"Sada kada ste dodali podatke, naučićete kako da im pristupate na različite "
+"načine pomoću upita."
