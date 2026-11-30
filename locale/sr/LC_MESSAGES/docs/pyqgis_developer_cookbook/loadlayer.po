@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,446 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:25
+msgid "Loading Layers"
+msgstr "Učitavanje slojeva"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:27
+msgid "The code snippets on this page need the following imports:"
+msgstr "Primeri koda na ovoj stranici zahtevaju sledeće uvoze:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:41
+msgid ""
+"Let's open some layers with data. QGIS recognizes vector and raster layers. "
+"Additionally, custom layer types are available, but we are not going to "
+"discuss them here."
+msgstr ""
+"Otvorimo nekoliko slojeva sa podacima. QGIS prepoznaje vektorske i rasterske"
+" slojeve. Dostupni su i prilagođeni tipovi slojeva, ali ih ovde nećemo "
+"razmatrati."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:49
+msgid "Vector Layers"
+msgstr "Vektorski slojevi"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:51
+msgid ""
+"To create and add a vector layer instance to the project, specify the "
+"layer's data source identifier. The data source identifier is a string and "
+"it is specific to each vector data provider. An optional layer name is used "
+"for identifying the layer in the :guilabel:`Layers` panel. It is important "
+"to check whether the layer has been loaded successfully. If it was not, an "
+"invalid layer instance is returned."
+msgstr ""
+"Za pravljenje i dodavanje instance vektorskog sloja u projekat navedite "
+"identifikator njegovog izvora podataka. Identifikator je niska specifična za"
+" svakog dobavljača vektorskih podataka. Opcioni naziv služi za prepoznavanje"
+" sloja u panelu :guilabel:`Slojevi`. Važno je proveriti da li je sloj "
+"uspešno učitan. Ako nije, vraća se neispravna instanca sloja."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:57
+msgid "For a geopackage vector layer:"
+msgstr "Za GeoPackage vektorski sloj:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:71
+msgid ""
+"The quickest way to open and display a vector layer in QGIS is the "
+":meth:`addVectorLayer() <qgis.gui.QgisInterface.addVectorLayer>` method of "
+"the :class:`QgisInterface <qgis.gui.QgisInterface>` class:"
+msgstr ""
+"Najbrži način otvaranja i prikazivanja vektorskog sloja u QGIS-u jeste metod"
+" :meth:`addVectorLayer() <qgis.gui.QgisInterface.addVectorLayer>` klase "
+":class:`QgisInterface <qgis.gui.QgisInterface>`:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:81
+msgid ""
+"This creates a new layer and adds it to the current QGIS project (making it "
+"appear in the layer list) in one step. The function returns the layer "
+"instance or ``None`` if the layer couldn't be loaded."
+msgstr ""
+"Time se u jednom koraku pravi novi sloj i dodaje u trenutni QGIS projekat, "
+"pa se pojavljuje na listi slojeva. Funkcija vraća instancu sloja ili "
+"``None`` ako učitavanje nije uspelo."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:85
+msgid ""
+"The following list shows how to access various data sources using vector "
+"data providers:"
+msgstr ""
+"Sledeća lista prikazuje pristup različitim izvorima pomoću dobavljača "
+"vektorskih podataka:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:91
+msgid ""
+"The ogr provider from the GDAL library supports a `wide variety of formats "
+"<https://gdal.org/en/latest/drivers/vector/index.html>`_, also called "
+"drivers in GDAL speak. Examples are ESRI Shapefile, Geopackage, Flatgeobuf, "
+"Geojson, ... For single-file formats the filepath usually suffices as uri. "
+"For geopackages or dxf, a pipe separated suffix allows to specify the layer "
+"to load."
+msgstr ""
+"Dobavljač ogr iz GDAL biblioteke podržava `veliki broj formata "
+"<https://gdal.org/en/latest/drivers/vector/index.html>`_, koji se u GDAL "
+"terminologiji nazivaju i upravljačkim programima. Primeri su ESRI Shapefile,"
+" GeoPackage, FlatGeobuf, GeoJSON... Za formate sa jednom datotekom obično je"
+" dovoljna putanja kao URI. Za GeoPackage ili DXF, sufiks odvojen uspravnom "
+"crtom omogućava izbor sloja za učitavanje."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:98
+msgid "for ESRI Shapefile:"
+msgstr "za ESRI Shapefile:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:106
+msgid "for Geopackage (note the internal options in data source uri):"
+msgstr ""
+"za GeoPackage (obratite pažnju na unutrašnje opcije URI-ja izvora podataka):"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:114
+msgid ""
+"Note that if your GeoPackage contains relationships between layers. Simply "
+"using :meth:`addMapLayer <qgis.core.QgsProject.addMapLayer>` does not "
+"automatically create these relationships between the layers in your QGIS "
+"project. Add the following code to automatically find the relationships in "
+"the database and add appropriate ones to the project properties."
+msgstr ""
+"Ako GeoPackage sadrži relacije između slojeva, samo korišćenje "
+":meth:`addMapLayer <qgis.core.QgsProject.addMapLayer>` neće ih automatski "
+"napraviti između slojeva QGIS projekta. Dodajte sledeći kod da automatski "
+"pronađete relacije u bazi i dodate odgovarajuće u svojstva projekta."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:136
+msgid "for dxf (note the internal options in data source uri):"
+msgstr "za DXF (obratite pažnju na unutrašnje opcije URI-ja izvora podataka):"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:147
+msgid ""
+"PostGIS database - data source is a string with all information needed to "
+"create a connection to PostgreSQL database."
+msgstr ""
+"PostGIS baza podataka — izvor podataka je niska sa svim informacijama "
+"potrebnim za povezivanje sa PostgreSQL bazom."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:150
+msgid ""
+":class:`QgsDataSourceUri <qgis.core.QgsDataSourceUri>` class can generate "
+"this string for you. Note that QGIS has to be compiled with Postgres "
+"support, otherwise this provider isn't available:"
+msgstr ""
+"Klasa :class:`QgsDataSourceUri <qgis.core.QgsDataSourceUri>` može generisati"
+" tu nisku. QGIS mora biti preveden sa Postgres podrškom, inače dobavljač "
+"nije dostupan:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:165
+msgid ""
+"The ``False`` argument passed to ``uri.uri(False)`` prevents the expansion "
+"of the authentication configuration parameters, if you are not using any "
+"authentication configuration this argument does not make any difference."
+msgstr ""
+"Argument ``False`` prosleđen u ``uri.uri(False)`` sprečava proširivanje "
+"parametara konfiguracije autentifikacije. Ako je ne koristite, ovaj argument"
+" ne menja ponašanje."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:172
+msgid ""
+"CSV or other delimited text files --- to open a file with a semicolon as a "
+"delimiter, with field \"x\" for X coordinate and field \"y\" for Y "
+"coordinate you would use something like this:"
+msgstr ""
+"CSV ili druge tekstualne datoteke sa razdvajačima — za otvaranje datoteke sa"
+" tačkom sa zarezom kao razdvajačem i poljima „x“ za koordinatu X i „y“ za "
+"koordinatu Y, koristili biste nešto poput sledećeg:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:182
+msgid ""
+"The provider string is structured as a URL, so the path must be prefixed "
+"with ``file://``. Also it allows WKT (well known text) formatted geometries "
+"as an alternative to ``x`` and ``y`` fields, and allows the coordinate "
+"reference system to be specified. For example:"
+msgstr ""
+"Niska dobavljača ima strukturu URL-a, pa putanja mora imati prefiks "
+"``file://``. Omogućava i geometrije u WKT formatu umesto polja ``x`` i "
+"``y``, kao i zadavanje koordinatnog referentnog sistema. Na primer:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:194
+msgid ""
+"GPX files --- the \"gpx\" data provider reads tracks, routes and waypoints "
+"from gpx files. To open a file, the type (track/route/waypoint) needs to be "
+"specified as part of the url:"
+msgstr ""
+"GPX datoteke — dobavljač „gpx“ čita tragove, rute i putne tačke iz GPX "
+"datoteka. Za otvaranje datoteke tip (track/route/waypoint) mora biti naveden"
+" u URL-u:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:207
+msgid ""
+"SpatiaLite database --- Similarly to PostGIS databases, "
+":class:`QgsDataSourceUri <qgis.core.QgsDataSourceUri>` can be used for "
+"generation of data source identifier:"
+msgstr ""
+"SpatiaLite baza podataka — kao kod PostGIS baza, :class:`QgsDataSourceUri "
+"<qgis.core.QgsDataSourceUri>` može generisati identifikator izvora podataka:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:227
+msgid ""
+"MySQL WKB-based geometries, through GDAL --- data source is the connection "
+"string to the table:"
+msgstr ""
+"MySQL geometrije u WKB formatu, preko GDAL-a — izvor podataka je niska veze "
+"sa tabelom:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:239
+msgid ""
+"WFS connection: the connection is defined with a URI and using the ``WFS`` "
+"provider:"
+msgstr "WFS veza: definiše se URI-jem i koristi dobavljača ``WFS``:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:246
+msgid "The uri can be created using the standard ``urllib`` library:"
+msgstr "URI se može napraviti standardnom bibliotekom ``urllib``:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:261
+msgid ""
+"You can change the data source of an existing layer by calling "
+":meth:`setDataSource() <qgis.core.QgsMapLayer.setDataSource>` on a "
+":class:`QgsVectorLayer <qgis.core.QgsVectorLayer>` instance, as in the "
+"following example:"
+msgstr ""
+"Izvor podataka postojećeg sloja možete promeniti pozivom "
+":meth:`setDataSource() <qgis.core.QgsMapLayer.setDataSource>` nad instancom "
+":class:`QgsVectorLayer <qgis.core.QgsVectorLayer>`, kao u sledećem primeru:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:282
+msgid "Raster Layers"
+msgstr "Rasterski slojevi"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:284
+msgid ""
+"For accessing raster files, GDAL library is used. It supports a wide range "
+"of file formats. In case you have troubles with opening some files, check "
+"whether your GDAL has support for the particular format (not all formats are"
+" available by default). To load a raster from a file, specify its filename "
+"and display name:"
+msgstr ""
+"Za pristup rasterskim datotekama koristi se GDAL biblioteka, koja podržava "
+"veliki broj formata. Ako imate problem sa otvaranjem datoteka, proverite da "
+"li vaš GDAL podržava određeni format (nisu svi podrazumevano dostupni). Za "
+"učitavanje rastera iz datoteke navedite naziv datoteke i prikazni naziv:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:297
+msgid "To load a raster from a geopackage:"
+msgstr "Za učitavanje rastera iz GeoPackage-a:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:311
+msgid ""
+"Similarly to vector layers, raster layers can be loaded using the "
+"addRasterLayer function of the :class:`QgisInterface "
+"<qgis.gui.QgisInterface>` object:"
+msgstr ""
+"Kao i vektorski, rasterski slojevi mogu se učitati funkcijom addRasterLayer "
+"objekta :class:`QgisInterface <qgis.gui.QgisInterface>`:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:318
+msgid ""
+"This creates a new layer and adds it to the current project (making it "
+"appear in the layer list) in one step."
+msgstr ""
+"Time se u jednom koraku pravi novi sloj i dodaje u trenutni projekat, pa se "
+"pojavljuje na listi slojeva."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:322
+msgid "To load a PostGIS raster:"
+msgstr "Za učitavanje PostGIS rastera:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:324
+msgid ""
+"PostGIS rasters, similar to PostGIS vectors, can be added to a project using"
+" a URI string. It is efficient to keep a reusable dictionary of strings for "
+"the database connection parameters. This makes it easy to edit the "
+"dictionary for the applicable connection. The dictionary is then encoded "
+"into a URI using the 'postgresraster' provider metadata object. After that "
+"the raster can be added to the project."
+msgstr ""
+"PostGIS rasteri, slično vektorskim podacima, mogu se dodati projektu pomoću "
+"URI niske. Praktično je održavati višekratno upotrebljiv rečnik niski za "
+"parametre veze sa bazom. To olakšava prilagođavanje rečnika odgovarajućoj "
+"vezi. Rečnik se zatim kodira u URI pomoću objekta metapodataka dobavljača "
+"'postgresraster', posle čega raster može biti dodat projektu."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:370
+msgid "Raster layers can also be created from a WCS service:"
+msgstr "Rasterski slojevi mogu se napraviti i iz WCS servisa:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:378
+msgid "Here is a description of the parameters that the WCS URI can contain:"
+msgstr "Evo opisa parametara koje WCS URI može sadržati:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:380
+msgid ""
+"WCS URI is composed of **key=value** pairs separated by ``&``. It is the "
+"same format like query string in URL, encoded the same way. "
+":class:`QgsDataSourceUri <qgis.core.QgsDataSourceUri>` should be used to "
+"construct the URI to ensure that special characters are encoded properly."
+msgstr ""
+"WCS URI sastoji se od parova **key=value** odvojenih znakom ``&``. Format i "
+"kodiranje isti su kao kod niske upita u URL-u. Za pravljenje URI-ja treba "
+"koristiti :class:`QgsDataSourceUri <qgis.core.QgsDataSourceUri>` da bi "
+"posebni znakovi bili pravilno kodirani."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:386
+msgid ""
+"**url** (required) : WCS Server URL. Do not use VERSION in URL, because each"
+" version of WCS is using different parameter name for **GetCapabilities** "
+"version, see param version."
+msgstr ""
+"**url** (obavezno): URL WCS servera. Ne koristite VERSION u URL-u jer svaka "
+"WCS verzija koristi drugačiji naziv parametra verzije za "
+"**GetCapabilities**; pogledajte parametar version."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:389
+msgid "**identifier** (required) : Coverage name"
+msgstr "**identifier** (obavezno): naziv pokrivača"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:390
+msgid ""
+"**time** (optional) : time position or time period "
+"(beginPosition/endPosition[/timeResolution])"
+msgstr ""
+"**time** (opciono): vremenski položaj ili period "
+"(beginPosition/endPosition[/timeResolution])"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:392
+msgid ""
+"**format** (optional) : Supported format name. Default is the first "
+"supported format with tif in name or the first supported format."
+msgstr ""
+"**format** (opciono): naziv podržanog formata. Podrazumevano je prvi "
+"podržani format sa tif u nazivu ili prvi podržani format."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:394
+msgid ""
+"**crs** (optional) : CRS in form AUTHORITY:ID, e.g. EPSG:4326. Default is "
+"EPSG:4326 if supported or the first supported CRS."
+msgstr ""
+"**crs** (opciono): CRS oblika AUTHORITY:ID, npr. EPSG:4326. Podrazumevano je"
+" EPSG:4326 ako je podržan, inače prvi podržani CRS."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:396
+msgid "**username** (optional) : Username for basic authentication."
+msgstr "**username** (opciono): korisničko ime za osnovnu autentifikaciju."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:397
+msgid "**password** (optional) : Password for basic authentication."
+msgstr "**password** (opciono): lozinka za osnovnu autentifikaciju."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:398
+msgid ""
+"**IgnoreGetMapUrl** (optional, hack) : If specified (set to 1), ignore "
+"GetCoverage URL advertised by GetCapabilities. May be necessary if a server "
+"is not configured properly."
+msgstr ""
+"**IgnoreGetMapUrl** (opciono, zaobilazno rešenje): ako je naveden "
+"(postavljen na 1), zanemaruje URL za GetCoverage koji navodi "
+"GetCapabilities. Može biti potrebno ako server nije pravilno podešen."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:401
+msgid ""
+"**InvertAxisOrientation** (optional, hack) : If specified (set to 1), switch"
+" axis in GetCoverage request. May be necessary for geographic CRS if a "
+"server is using wrong axis order."
+msgstr ""
+"**InvertAxisOrientation** (opciono, zaobilazno rešenje): ako je naveden "
+"(postavljen na 1), menja redosled osa u GetCoverage zahtevu. Može biti "
+"potrebno za geografski CRS ako server koristi pogrešan redosled."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:404
+msgid ""
+"**IgnoreAxisOrientation** (optional, hack) : If specified (set to 1), do not"
+" invert axis orientation according to WCS standard for geographic CRS."
+msgstr ""
+"**IgnoreAxisOrientation** (opciono, zaobilazno rešenje): ako je naveden "
+"(postavljen na 1), ne obrće usmerenje osa prema WCS standardu za geografski "
+"CRS."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:406
+msgid ""
+"**cache** (optional) : cache load control, as described in "
+"QNetworkRequest::CacheLoadControl, but request is resend as PreferCache if "
+"failed with AlwaysCache. Allowed values: AlwaysCache, PreferCache, "
+"PreferNetwork, AlwaysNetwork. Default is AlwaysCache."
+msgstr ""
+"**cache** (opciono): upravljanje učitavanjem iz keša, opisano u "
+"QNetworkRequest::CacheLoadControl, ali se zahtev ponavlja kao PreferCache "
+"ako ne uspe sa AlwaysCache. Dozvoljene vrednosti: AlwaysCache, PreferCache, "
+"PreferNetwork, AlwaysNetwork. Podrazumevano je AlwaysCache."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:414
+msgid ""
+"Alternatively you can load a raster layer from WMS server. However currently"
+" it's not possible to access GetCapabilities response from API --- you have "
+"to know what layers you want:"
+msgstr ""
+"Rasterski sloj možete učitati i sa WMS servera. Međutim, trenutno nije "
+"moguće pristupiti GetCapabilities odgovoru iz API-ja, pa morate znati koje "
+"slojeve želite:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:428
+msgid "QgsProject instance"
+msgstr "Instanca QgsProject"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:430
+msgid ""
+"If you would like to use the opened layers for rendering, do not forget to "
+"add them to the :class:`QgsProject <qgis.core.QgsProject>` instance. The "
+":class:`QgsProject <qgis.core.QgsProject>` instance takes ownership of "
+"layers and they can be later accessed from any part of the application by "
+"their unique ID. When the layer is removed from the project, it gets "
+"deleted, too. Layers can be removed by the user in the QGIS interface, or "
+"via Python using the :meth:`removeMapLayer() "
+"<qgis.core.QgsProject.removeMapLayer>` method."
+msgstr ""
+"Ako želite da otvorene slojeve koristite za iscrtavanje, dodajte ih u "
+"instancu :class:`QgsProject <qgis.core.QgsProject>`. Instanca "
+":class:`QgsProject <qgis.core.QgsProject>` preuzima vlasništvo nad "
+"slojevima, kojima kasnije možete pristupiti iz bilo kog dela aplikacije "
+"pomoću jedinstvenog ID-a. Kada se sloj ukloni iz projekta, i on se briše. "
+"Korisnik može ukloniti slojeve u QGIS interfejsu ili preko Python-a metodom "
+":meth:`removeMapLayer() <qgis.core.QgsProject.removeMapLayer>`."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:440
+msgid ""
+"Adding a layer to the current project is done using the :meth:`addMapLayer()"
+" <qgis.core.QgsProject.addMapLayer>` method:"
+msgstr ""
+"Sloj se dodaje trenutnom projektu metodom :meth:`addMapLayer() "
+"<qgis.core.QgsProject.addMapLayer>`:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:447
+msgid "To add a layer at an absolute position:"
+msgstr "Za dodavanje sloja na apsolutni položaj:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:458
+msgid ""
+"If you want to delete the layer use the :meth:`removeMapLayer() "
+"<qgis.core.QgsProject.removeMapLayer>` method:"
+msgstr ""
+"Za brisanje sloja koristite metodu :meth:`removeMapLayer() "
+"<qgis.core.QgsProject.removeMapLayer>`:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:465
+msgid ""
+"In the above code, the layer id is passed (you can get it calling the "
+":meth:`id() <qgis.core.QgsMapLayer.id>` method of the layer), but you can "
+"also pass the layer object itself."
+msgstr ""
+"U prethodnom kodu prosleđuje se identifikator sloja, koji dobijate metodom "
+":meth:`id() <qgis.core.QgsMapLayer.id>`, ali možete proslediti i sam objekat"
+" sloja."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:468
+msgid ""
+"For a list of loaded layers and layer ids, use the :meth:`mapLayers() "
+"<qgis.core.QgsProject.mapLayers>` method:"
+msgstr ""
+"Za spisak učitanih slojeva i njihovih identifikatora koristite "
+":meth:`mapLayers() <qgis.core.QgsProject.mapLayers>`:"
