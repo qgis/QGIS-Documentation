@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,139 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/training_manual/processing/hooks.rst:2
+msgid "Pre- and post-execution script hooks"
+msgstr "Skriptni pozivi pre i posle izvršavanja"
+
+#: ../../docs/training_manual/processing/hooks.rst:4
+msgid ""
+"This lesson shows how to use pre- and post-execution hooks, which allow to "
+"perform additional operations before and after actual processing."
+msgstr ""
+"Ova lekcija pokazuje korišćenje skriptnih poziva pre i posle izvršavanja, "
+"koji omogućavaju dodatne operacije pre i posle same obrade."
+
+#: ../../docs/training_manual/processing/hooks.rst:7
+msgid ""
+"Pre- and post-execution hooks are Processing scripts that run before and "
+"after actual data processing is performed. This can be used to automate "
+"tasks that should be performed whenever an algorithm is executed."
+msgstr ""
+"Skripte koje se pozivaju pre i posle izvršavanja jesu skripte Obrade koje "
+"rade pre i posle stvarne obrade podataka. Njima se automatizuju zadaci koje "
+"treba obaviti pri svakom izvršavanju algoritma."
+
+#: ../../docs/training_manual/processing/hooks.rst:11
+msgid ""
+"The syntax of the hooks is identical to the syntax of Processing scripts, "
+"see the corresponding `chapter "
+"<https://docs.qgis.org/testing/en/docs/user_manual/processing/console.html>`_"
+" in the QGIS User Guide for more details."
+msgstr ""
+"Njihova sintaksa ista je kao za skripte Obrade; detaljnije pogledajte "
+"odgovarajuće `poglavlje "
+"<https://docs.qgis.org/testing/en/docs/user_manual/processing/console.html>`_"
+" QGIS Korisničkog priručnika."
+
+#: ../../docs/training_manual/processing/hooks.rst:15
+msgid ""
+"In addition to all scripts features, in hooks you can use a special global "
+"variable named ``alg``, which represents the algorithm that has just been "
+"(or is about to be) executed."
+msgstr ""
+"Pored svih mogućnosti skripti, u ovim pozivima dostupna je posebna opšta "
+"promenljiva ``alg``, koja predstavlja algoritam upravo izvršen ili spreman "
+"za izvršavanje."
+
+#: ../../docs/training_manual/processing/hooks.rst:19
+msgid ""
+"Here is an example post-execution script. By default, Processing stores "
+"analysis results in temporary files. This script will copy outputs to a "
+"specific directory, so they won't be deleted after closing QGIS."
+msgstr ""
+"Evo primera skripte posle izvršavanja. Obrada podrazumevano čuva rezultate "
+"analize u privremenim datotekama. Skripta kopira izlaze u određeni "
+"direktorijum kako se ne bi izbrisali pri zatvaranju QGIS-a."
+
+#: ../../docs/training_manual/processing/hooks.rst:36
+msgid ""
+"In the first two lines we import the required Python packages: ``os`` --- "
+"for path manipulations, e.g. extracting file name, and ``shutil`` --- for "
+"various filesystem operations like copying files. In the third line we "
+"import Processing outputs. This will be explained in more detail later in "
+"this lesson."
+msgstr ""
+"U prva dva reda uvozimo potrebne Python pakete: ``os`` za rad sa putanjama, "
+"npr. izdvajanje naziva datoteke, i ``shutil`` za operacije sistema datoteka "
+"poput kopiranja. Treći red uvozi izlaze Obrade, što će biti detaljnije "
+"objašnjeno kasnije u lekciji."
+
+#: ../../docs/training_manual/processing/hooks.rst:41
+msgid ""
+"Then we define a ``MY_DIRECTORY`` constant, which is the path to the "
+"directory where we want to copy analysis results."
+msgstr ""
+"Zatim definišemo konstantu ``MY_DIRECTORY``, putanju direktorijuma u koji "
+"želimo da kopiramo rezultate analize."
+
+#: ../../docs/training_manual/processing/hooks.rst:44
+msgid ""
+"At the end of the script, we have the main hook code. In the loop we iterate"
+" over all algorithm outputs and check if this output is a file-based output "
+"and can be copied. If so, we determine top-level directory in which output "
+"files are located and then copy all files to our directory."
+msgstr ""
+"Na kraju skripte nalazi se glavni kod poziva. Petlja prolazi kroz sve izlaze"
+" algoritma i proverava da li su zasnovani na datotekama i mogu li se "
+"kopirati. Ako mogu, određujemo njihov direktorijum najvišeg nivoa i kopiramo"
+" sve datoteke u svoj direktorijum."
+
+#: ../../docs/training_manual/processing/hooks.rst:49
+msgid ""
+"To activate this hook we need to open the Processing options, find the entry"
+" named *Post-execution script file* in the *General* group, and specify the "
+"filename of the hook script there. the specified hook will be executed after"
+" each Processing algorithm."
+msgstr ""
+"Da biste aktivirali ovaj poziv, otvorite opcije Obrade, pronađite *Datoteka "
+"skripte posle izvršavanja* u grupi *Opšte* i navedite naziv skripte. Ona će "
+"se izvršavati posle svakog algoritma Obrade."
+
+#: ../../docs/training_manual/processing/hooks.rst:53
+msgid ""
+"In a similar way, we can implement pre-execution hooks. For example, let's "
+"create a hook to check input vectors for geometry errors."
+msgstr ""
+"Slično možemo napraviti skripte pre izvršavanja. Na primer, napravimo poziv "
+"koji proverava geometrijske greške ulaznih vektora."
+
+#: ../../docs/training_manual/processing/hooks.rst:69
+msgid ""
+"As in the previous example, first we import required QGIS and Processing "
+"packages."
+msgstr ""
+"Kao u prethodnom primeru, najpre uvozimo potrebne QGIS i Processing pakete."
+
+#: ../../docs/training_manual/processing/hooks.rst:72
+msgid ""
+"Then we iterate over all the algorithm parameters and if a ParameterVector "
+"parameter is found, we get the corresponding vector layer object from it. We"
+" loop over all the features of the layer and check them for geometry errors."
+" If at least one feature contains an invalid geometry, we print a warning "
+"message."
+msgstr ""
+"Zatim prolazimo kroz sve parametre algoritma i, ako pronađemo "
+"ParameterVector, iz njega preuzimamo odgovarajući objekat vektorskog sloja. "
+"Prolazimo kroz sve objekte sloja i proveravamo geometrijske greške. Ako bar "
+"jedan objekat ima neispravnu geometriju, ispisujemo upozorenje."
+
+#: ../../docs/training_manual/processing/hooks.rst:76
+msgid ""
+"To activate this hook we need enter its filename in the *Pre-execution "
+"script file* option in the Processing configuration dialog. The hook will be"
+" executed before running any Processing algorithm."
+msgstr ""
+"Za aktiviranje ovog poziva unesite naziv skripte u opciju *Datoteka skripte "
+"pre izvršavanja* dijaloga podešavanja Obrade. Skripta će se izvršavati pre "
+"svakog algoritma Obrade."
