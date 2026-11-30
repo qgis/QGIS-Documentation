@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,13 +35,229 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:5
+msgid "The Legend Item"
+msgstr "Element legende"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:13
+msgid ""
+"The :guilabel:`Legend` item is a box or a table that explains the meanings "
+"of the symbols used on the map. A legend is then bound to a map item. You "
+"can add a legend item with the |addLegend| :guilabel:`Add Legend` tool "
+"following :ref:`items creation instructions <create_layout_item>` and "
+"manipulate it the same way as exposed in :ref:`interact_layout_item`."
+msgstr ""
+"Element :guilabel:`Legenda` je okvir ili tabela koja objašnjava značenje "
+"simbola na karti. Legenda je povezana sa elementom karte. Možete je dodati "
+"alatkom |addLegend| :guilabel:`Dodaj legendu`, prema :ref:`uputstvima za "
+"pravljenje elemenata <create_layout_item>`, i njome upravljati kao što je "
+"opisano u :ref:`interact_layout_item`."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:357
 msgid "addLegend"
 msgstr "addLegend"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:19
+msgid ""
+"By default, the legend item displays all available layers and can be refined"
+" using its :guilabel:`Item Properties` panel. Other than the :ref:`items "
+"common properties <item_common_properties>`, this feature has the following "
+"functionalities (see :numref:`figure_layout_legend`):"
+msgstr ""
+"Element legende podrazumevano prikazuje sve dostupne slojeve, a može se "
+"prilagoditi pomoću panela :guilabel:`Svojstva stavke`. Pored "
+":ref:`zajedničkih svojstava elemenata <item_common_properties>`, pruža "
+"sledeće mogućnosti (pogledajte :numref:`figure_layout_legend`):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:32
+msgid "Legend Item Properties Panel"
+msgstr "Panel svojstava elementa legende"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:35
+msgid "Main properties"
+msgstr "Glavna svojstva"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:37
+msgid ""
+"The :guilabel:`Main properties` group of the legend :guilabel:`Item "
+"Properties` panel provides the following functionalities (see "
+":numref:`figure_layout_legend_ppt`):"
+msgstr ""
+"Grupa :guilabel:`Glavna svojstva` na panelu :guilabel:`Svojstva stavke` "
+"legende pruža sledeće mogućnosti (pogledajte "
+":numref:`figure_layout_legend_ppt`):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:45
+msgid "Legend Main properties group"
+msgstr "Grupa glavnih svojstava legende"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:47
+msgid "In Main properties you can:"
+msgstr "U glavnim svojstvima možete:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:49
+msgid ""
+"Change the :guilabel:`Title` of the legend. It can be made dynamic using the"
+" :ref:`data-defined override <data_defined>` setting, useful for example "
+"when generating an atlas;"
+msgstr ""
+"Promeniti :guilabel:`Naslov` legende. Može biti dinamički pomoću "
+":ref:`zamene na osnovu podataka <data_defined>`, što je korisno, na primer, "
+"pri generisanju atlasa;"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:52
+msgid ""
+"Choose which :guilabel:`Map` item the current legend will refer to. By "
+"default, the map over which the legend item is drawn is picked. If none, "
+"then it falls back to the :ref:`reference map <reference_map>`."
+msgstr ""
+"Izabrati element :guilabel:`Karta` na koji se legenda odnosi. Podrazumevano "
+"se bira karta preko koje je legenda nacrtana. Ako takva ne postoji, koristi "
+"se :ref:`referentna karta <reference_map>`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:56
+msgid ""
+":ref:`Variables <expression_variables>` of the linked map item (@map_id, "
+"@map_scale, @map_extent...) are also accessible from data-defined properties"
+" of the legend."
+msgstr ""
+":ref:`Promenljive <expression_variables>` povezanog elementa karte (@map_id,"
+" @map_scale, @map_extent...) dostupne su i u svojstvima legende definisanim "
+"podacima."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:60
+msgid ""
+"Set the symbols and text placement in the legend: the "
+":guilabel:`Arrangement` can be :guilabel:`Symbols on left` or "
+":guilabel:`Symbols on right`. The default value depends on the locale in use"
+" (right-to-left based or not)."
+msgstr ""
+"Postaviti položaj simbola i teksta u legendi: :guilabel:`Raspored` može biti"
+" :guilabel:`Simboli levo` ili :guilabel:`Simboli desno`. Podrazumevana "
+"vrednost zavisi od korišćenog lokaliteta, odnosno smera pisanja."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:63
+msgid ""
+"Use |checkbox| :guilabel:`Resize to fit contents` to control whether or not "
+"a legend should be automatically resized to fit its contents. If unchecked, "
+"then the legend will never resize and instead just stick to whatever size "
+"the user has set. Any content which doesn't fit the size is cropped out."
+msgstr ""
+"Koristiti |checkbox| :guilabel:`Prilagodi veličinu sadržaju` radi "
+"automatskog prilagođavanja veličine legende sadržaju. Ako je isključeno, "
+"legenda zadržava veličinu koju je korisnik postavio. Sadržaj koji ne stane u"
+" tu veličinu odseca se."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:363
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:70
+msgid "Word wrapping"
+msgstr "Prelom teksta"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:72
+msgid ""
+"The :guilabel:`Word wrapping` group of the legend :guilabel:`Item "
+"Properties` panel provides the following functionalities:"
+msgstr ""
+"Grupa :guilabel:`Prelom teksta` na panelu :guilabel:`Svojstva stavke` "
+"legende pruža sledeće mogućnosti:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:80
+msgid "Legend's word wrapping group"
+msgstr "Grupa preloma teksta legende"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:82
+msgid ""
+"Wrap the text of the legend on a given character: each time the character "
+"appears, it's replaced with a line break;"
+msgstr ""
+"Prelom teksta legende na zadatom znaku: svako pojavljivanje tog znaka "
+"zamenjuje se prelomom reda;"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:84
+msgid ""
+"Allow legend text to be automatically wrapped after a set line length (in "
+"millimeters), preventing very wide auto-generated legends. The "
+":guilabel:`Maximum length` can be set as a static or data-defined value, "
+"convenient for dynamic layouts which adjust legend size based on for example"
+" page orientation or displayed features, or atlases where you may want to "
+"tweak the legend appearance on different pages."
+msgstr ""
+"Automatski prelom teksta legende nakon zadate dužine reda u milimetrima, "
+"čime se sprečavaju preširoke automatski generisane legende. "
+":guilabel:`Najveća dužina` može biti stalna ili definisana podacima, što je "
+"praktično za dinamičke rasporede koji prilagođavaju veličinu legende, na "
+"primer, orijentaciji stranice ili prikazanim objektima, kao i za atlase u "
+"kojima želite različit izgled legende na pojedinim stranicama."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:91
+msgid "**Examples**:"
+msgstr "**Primeri**:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:93
+msgid "Control legend width based on layout page orientation"
+msgstr "Upravljanje širinom legende prema orijentaciji stranice rasporeda"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:99
+msgid ""
+"Set the legend column width when a specific layer is displayed in the linked"
+" map"
+msgstr ""
+"Postavljanje širine kolone legende kada se određeni sloj prikazuje u "
+"povezanoj karti"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:111
+msgid "Legend items"
+msgstr "Stavke legende"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:113
+msgid ""
+"The :guilabel:`Legend items` group of the legend :guilabel:`Item Properties`"
+" panel provides the following functionalities (see "
+":numref:`figure_layout_legend_items`):"
+msgstr ""
+"Grupa :guilabel:`Stavke legende` na panelu :guilabel:`Svojstva stavke` "
+"legende pruža sledeće mogućnosti (pogledajte "
+":numref:`figure_layout_legend_items`):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:121
+msgid "Legend Items group"
+msgstr "Grupa Stavke legende"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:123
+msgid ""
+"The legend will be updated automatically if |checkbox| :guilabel:`Auto "
+"update` is checked. When :guilabel:`Auto update` is unchecked this will give"
+" you more control over the legend items. All the icons below the legend "
+"items list will be activated."
+msgstr ""
+"Legenda se automatski ažurira ako je označeno |checkbox| "
+":guilabel:`Automatsko ažuriranje`. Kada je :guilabel:`Automatsko ažuriranje`"
+" isključeno, imate veću kontrolu nad stavkama legende. Aktiviraju se sve "
+"ikone ispod spiska stavki."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:127
+msgid ""
+"The legend items window lists all legend items and allows you to change item"
+" order, group layers, remove and restore items in the list, edit layer names"
+" and symbology and add a filter."
+msgstr ""
+"Prozor stavki legende navodi sve stavke i omogućava promenu redosleda, "
+"grupisanje slojeva, uklanjanje i vraćanje stavki na spisak, uređivanje "
+"naziva i simbologije slojeva i dodavanje filtera."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:131
+msgid ""
+"Use the |expandTree| :sup:`Expand all` and |collapseTree| :sup:`Collapse "
+"all` buttons to respectively expand or collapse all the groups and subgroups"
+" in the legend tree. Ensure that the :guilabel:`Auto update` is unchecked to"
+" use these buttons."
+msgstr ""
+"Dugmad |expandTree| :sup:`Proširi sve` i |collapseTree| :sup:`Skupi sve` "
+"proširuju, odnosno skupljaju sve grupe i podgrupe u stablu legende. Da biste"
+" ih koristili, isključite :guilabel:`Automatsko ažuriranje`."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:367
 msgid "expandTree"
@@ -51,6 +267,15 @@ msgstr "expandTree"
 msgid "collapseTree"
 msgstr "collapseTree"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:134
+msgid ""
+"The item order can be changed using the |arrowUp| and |arrowDown| buttons or"
+" with 'drag-and-drop' functionality. The order can not be changed for WMS "
+"legend graphics."
+msgstr ""
+"Redosled stavki menja se dugmadima |arrowUp| i |arrowDown| ili prevlačenjem."
+" Redosled se ne može menjati za WMS grafike legende."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:361
 msgid "arrowUp"
 msgstr "arrowUp"
@@ -59,9 +284,21 @@ msgstr "arrowUp"
 msgid "arrowDown"
 msgstr "arrowDown"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:137
+msgid "Use the |addGroup| button to add a legend group."
+msgstr "Pomoću dugmeta |addGroup| dodajte grupu legende."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:355
 msgid "addGroup"
 msgstr "addGroup"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:138
+msgid ""
+"Use the |symbologyAdd| button to add layers and |symbologyRemove| button to "
+"remove groups, layers or symbol classes."
+msgstr ""
+"Dugmetom |symbologyAdd| dodajte slojeve, a dugmetom |symbologyRemove| "
+"uklonite grupe, slojeve ili klase simbola."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:377
 msgid "symbologyAdd"
@@ -71,30 +308,434 @@ msgstr "symbologyAdd"
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:140
+msgid ""
+"The |symbologyEdit| button is used to edit the layer, group name or title. "
+"First you need to select the legend item. Double-clicking the item also "
+"opens the text box to rename it."
+msgstr ""
+"Dugme |symbologyEdit| koristi se za uređivanje naziva sloja, grupe ili "
+"naslova. Najpre izaberite stavku legende. Dvostrukim klikom na stavku takođe"
+" se otvara tekstualno polje za preimenovanje."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:379
 msgid "symbologyEdit"
 msgstr "symbologyEdit"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:143
+msgid ""
+"The |expression| button uses expressions to customize each symbol label of "
+"the selected layer (see :ref:`legend_items_data_defined`)"
+msgstr ""
+"Dugme |expression| koristi izraze za prilagođavanje svake oznake simbola "
+"izabranog sloja (pogledajte :ref:`legend_items_data_defined`)"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:369
 msgid "expression"
 msgstr "expression"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:145
+msgid "The |sum| button adds a feature count for each class of vector layer."
+msgstr "Dugme |sum| dodaje broj objekata za svaku klasu vektorskog sloja."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:375
 msgid "sum"
 msgstr "sum"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:146
+msgid ""
+"The |expressionFilter| :sup:`Filter legend by expression` helps you filter "
+"which of the legend items of a layer will be displayed, i.e. using a layer "
+"that has different legend items (e.g., from a rule-based or categorized "
+"symbology), you can specify a boolean expression to remove from the legend "
+"tree, styles that have no feature satisfying a condition. Note that the "
+"features are nevertheless kept and shown in the layout map item."
+msgstr ""
+"Alatka |expressionFilter| :sup:`Filtriraj legendu izrazom` određuje koje se "
+"stavke legende sloja prikazuju. Ako sloj ima različite stavke (npr. iz "
+"simbologije zasnovane na pravilima ili kategorijama), možete zadati logički "
+"izraz koji iz stabla legende uklanja stilove bez ijednog objekta koji "
+"zadovoljava uslov. Objekti se ipak zadržavaju i prikazuju u elementu karte "
+"rasporeda."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:371
 msgid "expressionFilter"
 msgstr "expressionFilter"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:153
+msgid ""
+"While the default behavior of the legend item is to mimic the "
+":guilabel:`Layers` panel tree, displaying the same groups, layers and "
+"classes of symbology, right-click any item offers you options to hide "
+"layer's name or raise it as a group or subgroup. In case you have made some "
+"changes to a layer, you can revert them by choosing :guilabel:`Reset to "
+"defaults` from the contextual menu of the legend entry."
+msgstr ""
+"Iako element legende podrazumevano prati stablo panela :guilabel:`Slojevi`, "
+"sa istim grupama, slojevima i klasama simbologije, desni klik na stavku nudi"
+" skrivanje naziva sloja ili njegovo pretvaranje u grupu ili podgrupu. Ako "
+"ste menjali sloj, izmene možete poništiti izborom :guilabel:`Vrati "
+"podrazumevano` u kontekstualnom meniju stavke legende."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:160
+msgid ""
+"After changing the symbology in the QGIS main window, you can click on "
+":guilabel:`Update All` to adapt the changes in the legend element of the "
+"print layout."
+msgstr ""
+"Nakon promene simbologije u glavnom QGIS prozoru kliknite na "
+":guilabel:`Ažuriraj sve` da biste preneli izmene na element legende "
+"rasporeda za štampu."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:164
+msgid ""
+"With the |checkbox| :guilabel:`Only show items inside linked maps`, only the"
+" legend items visible in the linked map will be listed in the legend. If you"
+" have more than one map you can click on :guilabel:`...` and select other "
+"maps from your layout. This tool remains available when |checkbox| "
+":guilabel:`Auto-update` is active."
+msgstr ""
+"Uz |checkbox| :guilabel:`Prikaži samo stavke unutar povezanih karata`, "
+"legenda navodi samo stavke vidljive u povezanoj karti. Ako imate više "
+"karata, kliknite na :guilabel:`...` i izaberite druge karte rasporeda. "
+"Alatka ostaje dostupna kada je uključeno |checkbox| :guilabel:`Automatsko "
+"ažuriranje`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:169
+msgid ""
+"While generating an atlas with polygon features, you can filter out legend "
+"items that lie outside the current atlas feature. To do that, check the "
+"|checkbox| :guilabel:`Only show items inside current atlas feature` option."
+msgstr ""
+"Pri generisanju atlasa sa poligonskim objektima možete izostaviti stavke "
+"legende izvan trenutnog objekta atlasa. Označite opciju |checkbox| "
+":guilabel:`Prikaži samo stavke unutar trenutnog objekta atlasa`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:176
+msgid "Data-define the legend labels"
+msgstr "Definisanje oznaka legende na osnovu podataka"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:178
+msgid ""
+"|expression| allows you to add :ref:`expressions <vector_expressions>` to "
+"each symbol label of a given layer. New variables (``@symbol_label``, "
+"``@symbol_id`` and ``@symbol_count``) help you interact with the legend "
+"entry."
+msgstr ""
+"Dugme |expression| omogućava dodavanje :ref:`izraza <vector_expressions>` "
+"svakoj oznaci simbola datog sloja. Nove promenljive (``@symbol_label``, "
+"``@symbol_id`` i ``@symbol_count``) pomažu pri radu sa stavkom legende."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:182
+msgid ""
+"For example, given a ``regions`` layer categorized by its ``type`` field, "
+"you can append to each class in the legend their number of features and "
+"total area, e.g. ``Borough (3) - 850ha``:"
+msgstr ""
+"Na primer, ako imate sloj ``regions`` kategorisan prema polju ``type``, "
+"svakoj klasi legende možete dodati broj objekata i ukupnu površinu, npr. "
+"``Borough (3) - 850ha``:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:186
+msgid "Select the layer entry in the legend tree"
+msgstr "Izaberite stavku sloja u stablu legende"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:187
+msgid ""
+"Press the |expression| button, opening the :guilabel:`Expression String "
+"Builder` dialog"
+msgstr ""
+"Pritisnite dugme |expression| da biste otvorili dijalog :guilabel:`Graditelj"
+" niske izraza`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:189
+msgid ""
+"Enter the following expression (*assuming symbol labels have not been "
+"edited*)::"
+msgstr ""
+"Unesite sledeći izraz (*pod pretpostavkom da oznake simbola nisu "
+"uređivane*)::"
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:197
 msgid "Press :guilabel:`OK`"
 msgstr "Pritisnite :guilabel:`OK`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:202
+msgid "Customizing legend items"
+msgstr "Prilagođavanje stavki legende"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:209
+msgid ""
+"Legend items can also be customized individually in the :guilabel:`Legend "
+"Items Properties`. But these customization can only be done with |checkbox| "
+":guilabel:`Auto update` disabled."
+msgstr ""
+"Stavke legende mogu se pojedinačno prilagoditi i u :guilabel:`Svojstvima "
+"stavki legende`, ali samo kada je isključeno |checkbox| "
+":guilabel:`Automatsko ažuriranje`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:212
+msgid ""
+"Double-clicking on an item or pressing |symbologyEdit| :sup:`Edit selected "
+"item properties` allows for further customization."
+msgstr ""
+"Dvostruki klik na stavku ili pritisak na |symbologyEdit| :sup:`Uredi "
+"svojstva izabrane stavke` omogućava dodatno prilagođavanje."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:215
 msgid ":guilabel:`Label`"
 msgstr ":guilabel:`Natpis`"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:217
+#, python-format
+msgid ""
+"For all item types it allows to modify the label text by typing in or by "
+"inserting expressions using the |expression| :guilabel:`Insert or Edit an "
+"Expression`. Expressions can also be added directly anywhere in the item's "
+"label by using the [% expression %] notation."
+msgstr ""
+"Za sve tipove stavki možete izmeniti tekst oznake unosom ili umetanjem "
+"izraza pomoću |expression| :guilabel:`Umetni ili uredi izraz`. Izrazi se "
+"mogu dodati i direktno bilo gde u oznaci pomoću zapisa [% expression %]."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:222
+msgid ":guilabel:`Columns`"
+msgstr ":guilabel:`Kolone`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:224
+msgid ""
+"The Legend Item Property also allows you to control the column splitting "
+"behaviour by forcing the column split to occur after a specific item or all "
+"symbols of a layer. Automatic splitting of a layer and its child can also be"
+" allowed or blocked on a layer-basis in this widget."
+msgstr ""
+"Svojstva stavke legende omogućavaju i upravljanje podelom na kolone, "
+"nametanjem preloma posle određene stavke ili svih simbola sloja. U ovom "
+"vidžetu može se dozvoliti ili sprečiti i automatska podela pojedinačnog "
+"sloja i njegovih podređenih stavki."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:228
+msgid ":guilabel:`Patch`"
+msgstr ":guilabel:`Uzorak`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:230
+msgid ""
+"For items with a symbol, the Legend Item Property allows you to specify the "
+"maximum height and width that a symbol can occupy."
+msgstr ""
+"Za stavke sa simbolom, svojstva stavke legende omogućavaju navođenje najveće"
+" visine i širine koju simbol može zauzimati."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:233
+msgid ""
+"For vector symbols, you can specify a custom shape for the symbol. The "
+"shapes are usually defined by an expression to represent the geometry in a "
+"simple plane, but those symbols can also be saved in the style manager and "
+"imported later. The default symbol for each geometry type can also be "
+"controlled via the style manager."
+msgstr ""
+"Za vektorske simbole možete zadati prilagođeni oblik. Oblici se obično "
+"definišu izrazom koji predstavlja geometriju u jednostavnoj ravni, a mogu se"
+" sačuvati u upravljaču stilovima i kasnije uvesti. Upravljač stilovima "
+"određuje i podrazumevani simbol za svaki tip geometrije."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:238
+msgid ":guilabel:`Custom Symbol`"
+msgstr ":guilabel:`Prilagođeni simbol`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:240
+msgid ""
+"A custom symbol can also be specified for vector symbols. This can be useful"
+" to tweak the render of a specific symbol, to enhance it in the legend or "
+"have a symbol independent from its true symbol preview. This custom symbol "
+"will override the legend symbol, but will take into account the symbol "
+":guilabel:`Patch` specified."
+msgstr ""
+"Za vektorske simbole možete navesti i prilagođeni simbol. To je korisno za "
+"prilagođavanje iscrtavanja pojedinačnog simbola, njegovo isticanje u legendi"
+" ili korišćenje simbola nezavisnog od stvarnog prikaza. Prilagođeni simbol "
+"zamenjuje simbol legende, ali uzima u obzir zadati :guilabel:`Uzorak` "
+"simbola."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:246
+msgid "Fonts and text formatting"
+msgstr "Fontovi i oblikovanje teksta"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:248
+msgid ""
+"The :guilabel:`Fonts and text formatting` group of the legend "
+":guilabel:`Item Properties` panel provides the following functionalities:"
+msgstr ""
+"Grupa :guilabel:`Fontovi i oblikovanje teksta` na panelu :guilabel:`Svojstva"
+" stavke` legende pruža sledeće mogućnosti:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:256
+msgid "Legend Fonts properties"
+msgstr "Svojstva fontova legende"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:258
+msgid ""
+"You can change the font of the legend title, group, subgroup and item "
+"(feature) in the legend item using the :ref:`font selector <font_selector>` "
+"widget, providing all the capabilities of :ref:`text formatting "
+"<text_format>` (font spacing control, mixed HTML formatting, coloring, "
+"blending, background, text buffer, shadow, ...)"
+msgstr ""
+"Font naslova, grupe, podgrupe i stavke (objekta) legende možete menjati "
+"pomoću vidžeta :ref:`birača fonta <font_selector>`, sa svim mogućnostima "
+":ref:`oblikovanja teksta <text_format>` (razmak fonta, kombinovano HTML "
+"oblikovanje, bojenje, stapanje, pozadina, okvir teksta, senka...)"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:262
+msgid ""
+"For each of these levels you can set the text :guilabel:`Alignment`: it can "
+"be :guilabel:`Left` (default for left-to-right based locales), "
+":guilabel:`Center` or :guilabel:`Right` (default for right-to-left based "
+"locales)."
+msgstr ""
+"Za svaki od ovih nivoa možete postaviti :guilabel:`Poravnanje` teksta: "
+":guilabel:`Levo` (podrazumevano za pisanje sleva nadesno), "
+":guilabel:`Sredina` ili :guilabel:`Desno` (podrazumevano za pisanje zdesna "
+"nalevo)."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:268
+msgid "Columns"
+msgstr "Kolone"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:270
+msgid ""
+"Under the :guilabel:`Columns` group of the legend :guilabel:`Item "
+"Properties` panel, legend items can be arranged over several columns:"
+msgstr ""
+"U grupi :guilabel:`Kolone` na panelu :guilabel:`Svojstva stavke` legende "
+"stavke se mogu rasporediti u više kolona:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:273
+msgid ""
+"Set the number of columns in the :guilabel:`Count` |selectNumber| field. "
+"This value can be made dynamic e.g., following atlas features, legend "
+"contents, the frame size..."
+msgstr ""
+"Postavite broj kolona u polju :guilabel:`Broj` |selectNumber|. Vrednost može"
+" biti dinamička, npr. prema objektima atlasa, sadržaju legende, veličini "
+"okvira..."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:373
 msgid "selectNumber"
 msgstr "selectNumber"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:276
+msgid ""
+"|checkbox| :guilabel:`Equal column widths` sets how legend columns should be"
+" adjusted."
+msgstr ""
+"Opcija |checkbox| :guilabel:`Jednake širine kolona` određuje prilagođavanje "
+"kolona legende."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:278
+msgid ""
+"The |checkbox| :guilabel:`Split layers` option allows a categorized or a "
+"graduated layer legend to be divided between columns."
+msgstr ""
+"Opcija |checkbox| :guilabel:`Podeli slojeve` omogućava podelu legende "
+"kategorisanog ili stepenovanog sloja između kolona."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:286
+msgid "Legend Columns settings"
+msgstr "Podešavanja kolona legende"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:290
+msgid "Symbol"
+msgstr "Simbol"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:292
+msgid ""
+"The :guilabel:`Symbol` group of the legend :guilabel:`Item Properties` panel"
+" configures the size of symbols displayed next to the legend labels. You "
+"can:"
+msgstr ""
+"Grupa :guilabel:`Simbol` na panelu :guilabel:`Svojstva stavke` legende "
+"podešava veličinu simbola pored oznaka legende. Možete:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:296
+msgid "Set the :guilabel:`Symbol width` and :guilabel:`Symbol height`"
+msgstr "Postaviti :guilabel:`Širinu simbola` i :guilabel:`Visinu simbola`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:297
+msgid ""
+"Set the markers' :guilabel:`Min symbol size` and :guilabel:`Max symbol "
+"size`: ``0.00mm`` means there is no value set."
+msgstr ""
+"Postaviti :guilabel:`Najmanju veličinu simbola` i :guilabel:`Najveću "
+"veličinu simbola` za markere: ``0.00mm`` znači da vrednost nije postavljena."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:299
+msgid ""
+"|checkbox| :guilabel:`Draw stroke for raster symbols`: this adds an outline "
+"to the symbol representing the band color of the raster layer; you can set "
+"both the :guilabel:`Stroke color` and :guilabel:`Thickness`."
+msgstr ""
+"|checkbox| :guilabel:`Crtaj konturu rasterskih simbola`: dodaje konturu "
+"simbolu koji predstavlja boju kanala rasterskog sloja; možete postaviti "
+":guilabel:`Boju poteza` i :guilabel:`Debljinu`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:308
+msgid "Legend Symbol configuration"
+msgstr "Podešavanje simbola legende"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:312
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:323
+msgid "WMS LegendGraphic"
+msgstr "WMS LegendGraphic"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:314
+msgid ""
+"The :guilabel:`WMS LegendGraphic` section of the legend :guilabel:`Item "
+"Properties` panel provide the following functionalities (see "
+":numref:`figure_layout_legend_wms`):"
+msgstr ""
+"Odeljak :guilabel:`WMS LegendGraphic` na panelu :guilabel:`Svojstva stavke` "
+"legende pruža sledeće mogućnosti (pogledajte "
+":numref:`figure_layout_legend_wms`):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:325
+msgid ""
+"When you have added a WMS layer and you insert a legend item, a request will"
+" be sent to the WMS server to provide a WMS legend. This Legend will only be"
+" shown if the WMS server provides the GetLegendGraphic capability. The WMS "
+"legend content will be provided as a raster image."
+msgstr ""
+"Kada dodate WMS sloj i umetnete element legende, WMS serveru šalje se zahtev"
+" za WMS legendu. Ona se prikazuje samo ako server pruža mogućnost "
+"GetLegendGraphic. Sadržaj WMS legende dostavlja se kao rasterska slika."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:330
+msgid ""
+":guilabel:`WMS LegendGraphic` is used to be able to adjust the "
+":guilabel:`Legend width` and the :guilabel:`Legend height` of the WMS legend"
+" raster image."
+msgstr ""
+"Odeljak :guilabel:`WMS LegendGraphic` omogućava prilagođavanje "
+":guilabel:`Širine legende` i :guilabel:`Visine legende` rasterske slike WMS "
+"legende."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:334
+msgid "Spacing"
+msgstr "Razmaci"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:342
+msgid ""
+"The :guilabel:`Spacing` section allows you to customize the spacing within "
+"the legend. Spacing can greatly help denote the groupement of items in the "
+"legend and their relation."
+msgstr ""
+"Odeljak :guilabel:`Razmaci` omogućava prilagođavanje razmaka unutar legende."
+" Razmaci mnogo pomažu u prikazivanju grupisanja stavki i njihovih odnosa."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:345
+msgid ""
+":guilabel:`Spacing` around and before title, groups, subgroups, symbols, "
+"labels, boxes, columns and lines can be customized through this dialog."
+msgstr ""
+":guilabel:`Razmaci` oko naslova, grupa, podgrupa, simbola, oznaka, okvira, "
+"kolona i redova i ispred njih mogu se prilagoditi u ovom dijalogu."
