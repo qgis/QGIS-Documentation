@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,14 +35,280 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:5
+msgid "The HTML Frame Item"
+msgstr "Stavka HTML okvir"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:12
+msgid ""
+"It is possible to add a frame that displays the contents of a website or "
+"even create and style your own HTML page and display it! You can add a "
+"picture with the |addHtml| :guilabel:`Add HTML` following :ref:`items "
+"creation instructions <create_layout_item>` and manipulate it the same way "
+"as exposed in :ref:`interact_layout_item`. Note that the HTML scale is "
+"controlled by the layout export resolution at the time the HTML frame is "
+"created."
+msgstr ""
+"Možete dodati okvir koji prikazuje sadržaj veb sajta ili čak napraviti i "
+"stilizovati sopstvenu HTML stranicu i prikazati je! Sliku možete dodati "
+"pomoću |addHtml| :guilabel:`Dodaj HTML`, prateći :ref:`uputstva za "
+"pravljenje stavki <create_layout_item>`, a zatim njome upravljati kao što je"
+" opisano u :ref:`interact_layout_item`. Imajte u vidu da razmeru HTML-a "
+"određuje rezolucija izvoza rasporeda u trenutku pravljenja HTML okvira."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:147
 msgid "addHtml"
 msgstr "addHtml"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:19
+msgid ""
+"The HTML item can be customized using its :guilabel:`Item Properties` panel."
+" Other than the :ref:`items common properties <item_common_properties>`, "
+"this feature has the following functionalities (see "
+":numref:`figure_layout_html`):"
+msgstr ""
+"HTML stavku možete prilagoditi pomoću panela :guilabel:`Svojstva stavke`. "
+"Pored :ref:`zajedničkih svojstava stavki <item_common_properties>`, ova "
+"stavka ima sledeće funkcije (pogledajte :numref:`figure_layout_html`):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:29
+msgid "HTML Frame, the Item Properties Panel"
+msgstr "HTML okvir, panel Svojstva stavke"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:33
+msgid "HTML Source"
+msgstr "HTML izvor"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:35
+msgid ""
+"The :guilabel:`HTML Source` group of the HTML frame :guilabel:`Item "
+"Properties` panel provides the following functionalities (see "
+":numref:`figure_layout_html_ppt`):"
+msgstr ""
+"Grupa :guilabel:`HTML izvor` u panelu :guilabel:`Svojstva stavke` HTML "
+"okvira pruža sledeće funkcije (pogledajte :numref:`figure_layout_html_ppt`):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:43
+msgid "HTML frame, the HTML Source properties"
+msgstr "HTML okvir, svojstva HTML izvora"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:45
+msgid ""
+"In :guilabel:`URL` you can enter the URL of a webpage you copied from your "
+"Internet browser or select an HTML file using the :guilabel:`...` "
+":sup:`Browse` button. There is also the option to use the |dataDefine| "
+":sup:`Data-defined override` button, to provide a URL from the contents of "
+"an attribute field of a table or using a regular expression."
+msgstr ""
+"U :guilabel:`URL` možete uneti URL veb stranice kopiran iz internet "
+"pregledača ili izabrati HTML datoteku pomoću dugmeta :guilabel:`...` "
+":sup:`Pregledaj`. Možete koristiti i dugme |dataDefine| :sup:`Zamena "
+"definisana podacima` da zadate URL iz sadržaja polja atributa tabele ili "
+"pomoću regularnog izraza."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:151
 msgid "dataDefine"
 msgstr "dataDefine"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:50
+msgid ""
+"In :guilabel:`Source` you can enter text in the textbox with some HTML tags "
+"or provide a full HTML page."
+msgstr ""
+"U :guilabel:`Izvor` možete uneti tekst sa HTML oznakama ili celu HTML "
+"stranicu."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:52
+msgid ""
+"The :guilabel:`Insert or Edit an Expression...` button can be used to add an"
+" expression like ``[%Year($now)%]`` in the Source textbox to display the "
+"current year. This button is only activated when radiobutton "
+":guilabel:`Source` is selected. After inserting the expression click "
+"somewhere in the textbox before refreshing the HTML frame, otherwise you "
+"will lose the expression."
+msgstr ""
+"Dugme :guilabel:`Umetni ili uredi izraz...` omogućava dodavanje izraza poput"
+" ``[%Year($now)%]`` u polje izvora radi prikaza tekuće godine. Ovo dugme "
+"aktivno je samo kada je izabrano radio-dugme :guilabel:`Izvor`. Posle "
+"umetanja izraza kliknite negde u tekstualnom polju pre osvežavanja HTML "
+"okvira, inače će izraz biti izgubljen."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:57
+msgid ""
+"Activate |checkbox| :guilabel:`Evaluate QGIS expressions in HTML code` to "
+"see the result of the expression you have included, otherwise you will see "
+"the expression instead."
+msgstr ""
+"Uključite |checkbox| :guilabel:`Izračunaj QGIS izraze u HTML kodu` da vidite"
+" rezultat unetog izraza; u suprotnom će se prikazati sam izraz."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:149
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:60
+msgid ""
+"Use the :guilabel:`Refresh HTML` button to refresh the HTML frame(s) and see"
+" the result of changes."
+msgstr ""
+"Pomoću dugmeta :guilabel:`Osveži HTML` osvežite HTML okvire i pogledajte "
+"rezultat izmena."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:65
+msgid "Frames"
+msgstr "Okviri"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:67
+msgid ""
+"The :guilabel:`Frames` group of the HTML frame :guilabel:`Item Properties` "
+"panel provides the following functionalities (see "
+":numref:`figure_layout_html_frames`):"
+msgstr ""
+"Grupa :guilabel:`Okviri` u panelu :guilabel:`Svojstva stavke` HTML okvira "
+"pruža sledeće funkcije (pogledajte :numref:`figure_layout_html_frames`):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:75
+msgid "HTML frame, the Frames properties"
+msgstr "HTML okvir, svojstva okvira"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:77
+msgid ""
+"With :guilabel:`Resize mode` you can select how to render the HTML contents:"
+msgstr ""
+"Pomoću :guilabel:`Režima promene veličine` birate kako se HTML sadržaj "
+"prikazuje:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:79
+msgid ""
+"``Use existing frames`` displays the result in the first frame and added "
+"frames only."
+msgstr ""
+"``Use existing frames`` prikazuje rezultat samo u prvom okviru i dodatim "
+"okvirima."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:81
+msgid ""
+"``Extend to next page`` will create as many frames (and corresponding pages)"
+" as necessary to render the height of the web page. Each frame can be moved "
+"around on the layout. If you resize a frame, the webpage will be divided up "
+"between the other frames. The last frame will be trimmed to fit the web "
+"page."
+msgstr ""
+"``Extend to next page`` pravi onoliko okvira i odgovarajućih stranica koliko"
+" je potrebno da se prikaže puna visina veb stranice. Svaki okvir možete "
+"pomerati po rasporedu. Ako promenite veličinu jednog okvira, veb stranica će"
+" se raspodeliti između ostalih. Poslednji okvir skraćuje se prema sadržaju "
+"veb stranice."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:85
+msgid ""
+"``Repeat on every page`` will repeat the upper left of the web page on every"
+" page in frames of the same size."
+msgstr ""
+"``Repeat on every page`` ponavlja gornji levi deo veb stranice na svakoj "
+"stranici u okvirima iste veličine."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:87
+msgid ""
+"``Repeat until finished`` will also create as many frames as the ``Extend to"
+" next page`` option, except all frames will have the same size."
+msgstr ""
+"``Repeat until finished`` takođe pravi onoliko okvira koliko i opcija "
+"``Extend to next page``, ali svi okviri imaju istu veličinu."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:90
+msgid ""
+"Use the :guilabel:`Add Frame` button to add another frame with the same size"
+" as selected frame. If the HTML page does not fit in the first frame it will"
+" continue in the next frame when you use :guilabel:`Resize mode` or "
+":guilabel:`Use existing frames`."
+msgstr ""
+"Pomoću dugmeta :guilabel:`Dodaj okvir` dodajte još jedan okvir iste veličine"
+" kao izabrani. Ako HTML stranica ne staje u prvi okvir, nastaviće se u "
+"sledećem kada koristite :guilabel:`Režim promene veličine` ili "
+":guilabel:`Koristi postojeće okvire`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:94
+msgid ""
+"Activate |checkbox| :guilabel:`Don't export page if frame is empty` prevents"
+" the page from being exported when the frame has no HTML contents. This "
+"means all other layout items, maps, scale bars, legends etc. will not be "
+"visible in the result."
+msgstr ""
+"Uključivanje |checkbox| :guilabel:`Ne izvozi stranicu ako je okvir prazan` "
+"sprečava izvoz stranice kada okvir nema HTML sadržaj. To znači da ni druge "
+"stavke rasporeda, karte, razmernici, legende itd. neće biti vidljivi u "
+"rezultatu."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:98
+msgid ""
+"Activate |checkbox| :guilabel:`Don't draw background if frame is empty` "
+"prevents the HTML frame being drawn if the frame is empty."
+msgstr ""
+"Uključivanje |checkbox| :guilabel:`Ne crtaj pozadinu ako je okvir prazan` "
+"sprečava iscrtavanje HTML okvira kada je prazan."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:103
+msgid "Use smart page breaks and User style sheet"
+msgstr "Pametni prelomi stranica i korisnička lista stilova"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:105
+msgid ""
+"The :guilabel:`Use smart page breaks` dialog and :guilabel:`User style "
+"sheet` dialog of the HTML frame :guilabel:`Item Properties` panel provides "
+"the following functionalities (see :numref:`figure_layout_html_breaks`):"
+msgstr ""
+"Odeljci :guilabel:`Koristi pametne prelome stranica` i :guilabel:`Korisnička"
+" lista stilova` u panelu :guilabel:`Svojstva stavke` HTML okvira pružaju "
+"sledeće funkcije (pogledajte :numref:`figure_layout_html_breaks`):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:114
+msgid "HTML frame, Use smart page breaks and User style sheet properties"
+msgstr ""
+"HTML okvir, svojstva pametnih preloma stranica i korisničke liste stilova"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:116
+msgid ""
+"Activate |checkbox| :guilabel:`Use smart page breaks` to prevent the html "
+"frame contents from breaking mid-way a line of text so it continues nice and"
+" smooth in the next frame."
+msgstr ""
+"Uključite |checkbox| :guilabel:`Koristi pametne prelome stranica` da se "
+"sadržaj HTML okvira ne bi prelamao usred reda teksta, već uredno nastavljao "
+"u sledećem okviru."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:119
+msgid ""
+"Set the :guilabel:`Maximum distance` allowed when calculating where to place"
+" page breaks in the html. This distance is the maximum amount of empty space"
+" allowed at the bottom of a frame after calculating the optimum break "
+"location. Setting a larger value will result in better choice of page break "
+"location, but more wasted space at the bottom of frames. This is only used "
+"when :guilabel:`Use smart page breaks` is activated."
+msgstr ""
+"Podesite :guilabel:`Maksimalno rastojanje` dozvoljeno pri određivanju mesta "
+"preloma stranica u HTML-u. To je najveća dozvoljena količina praznog "
+"prostora pri dnu okvira nakon izračunavanja optimalnog mesta preloma. Veća "
+"vrednost omogućava bolji izbor preloma, ali ostavlja više neiskorišćenog "
+"prostora pri dnu okvira. Koristi se samo kada je uključeno "
+":guilabel:`Koristi pametne prelome stranica`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:125
+msgid ""
+"Activate |checkbox| :guilabel:`User style sheet` to apply HTML styles that "
+"often is provided in cascading style sheets. An example of style code is "
+"provided below to set the color of ``<h1>`` header tag to green and set the "
+"font and font size of text included in paragraph tags ``<p>``."
+msgstr ""
+"Uključite |checkbox| :guilabel:`Korisnička lista stilova` da primenite HTML "
+"stilove koji se često zadaju kaskadnim listama stilova. Primer koda ispod "
+"postavlja boju oznake naslova ``<h1>`` na zelenu i zadaje font i veličinu "
+"teksta u oznakama pasusa ``<p>``."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_html_frame.rst:138
+msgid ""
+"Use the :guilabel:`Update HTML` button to see the result of the style sheet "
+"settings."
+msgstr ""
+"Pomoću dugmeta :guilabel:`Ažuriraj HTML` pogledajte rezultat podešavanja "
+"liste stilova."
