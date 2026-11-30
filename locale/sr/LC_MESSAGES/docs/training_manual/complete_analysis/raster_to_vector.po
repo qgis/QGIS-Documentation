@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,18 +34,268 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:2
+msgid "Lesson: Raster to Vector Conversion"
+msgstr "Lekcija: Pretvaranje rastera u vektor"
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:4
+msgid ""
+"Converting between raster and vector formats allows you to make use of both "
+"raster and vector data when solving a GIS problem, as well as using the "
+"various analysis methods unique to these two forms of geographic data. This "
+"increases the flexibility you have when considering data sources and "
+"processing methods for solving a GIS problem."
+msgstr ""
+"Pretvaranje između rasterskih i vektorskih formata omogućava da pri "
+"rešavanju GIS problema koristite obe vrste podataka, kao i različite metode "
+"analize svojstvene svakom od ova dva oblika geografskih podataka. Time "
+"dobijate veću slobodu pri izboru izvora podataka i metoda obrade za "
+"rešavanje GIS problema."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:10
+msgid ""
+"To combine a raster and vector analysis, you need to convert the one type of"
+" data to the other. Let's convert the raster result of the previous lesson "
+"to a vector."
+msgstr ""
+"Da biste kombinovali rastersku i vektorsku analizu, morate pretvoriti jedan "
+"tip podataka u drugi. Pretvorimo rasterski rezultat prethodne lekcije u "
+"vektor."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:14
+msgid ""
+"**The goal for this lesson:** To get the raster result into a vector that "
+"can be used to complete the analysis."
+msgstr ""
+"**Cilj ove lekcije:** Pretvoriti rasterski rezultat u vektor koji se može "
+"koristiti za završetak analize."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:18
+msgid ""
+":abbr:`★★☆ (Moderate level)` Follow Along: The :guilabel:`Raster to Vector` "
+"Tool"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pratite korake: Alatka :guilabel:`Raster u "
+"vektor`"
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:20
+msgid ""
+"Start with the map from the last module, :file:`raster_analysis.qgs`. There "
+"you should have the ``all_conditions_simple.tif`` calculated during the "
+"previous exercises."
+msgstr ""
+"Počnite od karte iz prethodnog modula, :file:`raster_analysis.qgs`. U njoj "
+"bi trebalo da imate ``all_conditions_simple.tif``, izračunat tokom "
+"prethodnih vežbi."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:24
+msgid ""
+"Click on :menuselection:`Raster --> Conversion --> Polygonize (Raster to "
+"Vector)`. The tool dialog will appear."
+msgstr ""
+"Kliknite na :menuselection:`Raster --> Konverzija --> Poligonizuj (raster u "
+"vektor)`. Pojaviće se dijalog alatke."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:26
+msgid "Set it up like this:"
+msgstr "Podesite ga ovako:"
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:31
+msgid ""
+"Change the field name (describing the values of the raster) to ``suitable``."
+msgstr ""
+"Promenite naziv polja (koje opisuje vrednosti rastera) u ``suitable``."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:33
+msgid ""
+"Save the layer under :file:`exercise_data/residential_development` as "
+":file:`all_terrain.shp`."
+msgstr ""
+"Sačuvajte sloj u :file:`exercise_data/residential_development` kao "
+":file:`all_terrain.shp`."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:36
+msgid ""
+"Now you have a vector file which contains all the values of the raster, but "
+"the only areas you're interested in are those that are suitable; i.e., those"
+" polygons where the value of :guilabel:`suitable` is ``1``. You can change "
+"the style of this layer if you want to have a clearer visualization of it."
+msgstr ""
+"Sada imate vektorsku datoteku koja sadrži sve vrednosti rastera, ali vas "
+"zanimaju samo pogodna područja, odnosno poligoni u kojima je vrednost polja "
+":guilabel:`suitable` jednaka ``1``. Ako želite jasniji prikaz, možete "
+"promeniti stil ovog sloja."
+
 #: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:43
 msgid ":abbr:`★★☆ (Moderate level)` Try Yourself:"
 msgstr ":abbr:`★★☆ (Srednji nivo)` Probajte sami:"
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:45
+msgid "Refer back to the module on vector analysis."
+msgstr "Vratite se na modul o vektorskoj analizi."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:47
+msgid ""
+"Create a new vector file that contains only the polygons where "
+":guilabel:`suitable` has the value of ``1``."
+msgstr ""
+"Napravite novu vektorsku datoteku koja sadrži samo poligone u kojima polje "
+":guilabel:`suitable` ima vrednost ``1``."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:49
+msgid ""
+"Save the new file under :file:`exercise_data/residential_development/` as "
+":file:`suitable_terrain.shp`."
+msgstr ""
+"Sačuvajte novu datoteku u :file:`exercise_data/residential_development/` kao"
+" :file:`suitable_terrain.shp`."
 
 #: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:52
 msgid "Answer"
 msgstr "Odgovor"
 
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:56
+msgid ""
+"Open the :guilabel:`Query Builder` by right-clicking on the ``all_terrain`` "
+"layer in the :guilabel:`Layers` panel, and selecting the "
+":menuselection:`Properties --> Source` tab."
+msgstr ""
+"Otvorite :guilabel:`Graditelj upita` desnim klikom na sloj ``all_terrain`` "
+"na panelu :guilabel:`Slojevi` i izborom kartice :menuselection:`Svojstva -->"
+" Izvor`."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:59
+msgid "Then build the query ``\"suitable\" = 1``."
+msgstr "Zatim sastavite upit ``\"suitable\" = 1``."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:60
+msgid ""
+"Click :guilabel:`OK` to filter out all the polygons where this condition "
+"isn't met. When viewed over the original raster, the areas should overlap "
+"perfectly:"
+msgstr ""
+"Kliknite na :guilabel:`U redu` da biste isključili sve poligone koji ne "
+"zadovoljavaju ovaj uslov. Kada ih prikažete preko izvornog rastera, područja"
+" bi trebalo da se potpuno poklapaju:"
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:67
+msgid ""
+"You can save this layer by right-clicking on the ``all_terrain`` layer in "
+"the :guilabel:`Layers` panel and choosing :guilabel:`Save As...`, then "
+"continue as per the instructions."
+msgstr ""
+"Ovaj sloj možete sačuvati desnim klikom na sloj ``all_terrain`` na panelu "
+":guilabel:`Slojevi` i izborom opcije :guilabel:`Sačuvaj kao...`, a zatim "
+"nastaviti prema uputstvima."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:72
+msgid ""
+":abbr:`★★☆ (Moderate level)` Follow Along: The :guilabel:`Vector to Raster` "
+"Tool"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pratite korake: Alatka :guilabel:`Vektor u "
+"raster`"
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:74
+msgid ""
+"Although unnecessary for our current problem, it's useful to know about the "
+"opposite conversion from the one performed above. Convert to raster the "
+":file:`suitable_terrain.shp` vector file you just created in previous step."
+msgstr ""
+"Iako nam za trenutni problem nije potrebna, korisno je poznavati i "
+"konverziju suprotnu prethodno izvršenoj. Pretvorite u raster vektorsku "
+"datoteku :file:`suitable_terrain.shp` koju ste upravo napravili u prethodnom"
+" koraku."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:78
+msgid ""
+"Click on :menuselection:`Raster --> Conversion --> Rasterize (Vector to "
+"Raster)` to start this tool, then set it up as in the screenshot below:"
+msgstr ""
+"Kliknite na :menuselection:`Raster --> Konverzija --> Rasterizuj (vektor u "
+"raster)` da biste pokrenuli alatku, a zatim je podesite kao na snimku ekrana"
+" u nastavku:"
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:84
+msgid ":guilabel:`Input layer` is ``all_terrain``."
+msgstr ":guilabel:`Ulazni sloj` je ``all_terrain``."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:85
+msgid "Field name is :guilabel:`suitable`."
+msgstr "Naziv polja je :guilabel:`suitable`."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:86
+msgid ":guilabel:`Output raster size units` is :guilabel:`Pixels`."
+msgstr ""
+":guilabel:`Jedinice veličine izlaznog rastera` postavite na "
+":guilabel:`Pikseli`."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:87
+msgid ""
+":guilabel:`Width` and :guilabel:`Height` are ``837`` and ``661``, "
+"respectively."
+msgstr ":guilabel:`Širina` i :guilabel:`Visina` su redom ``837`` i ``661``."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:89
+msgid "Get the :guilabel:`Output extent` from the ``all_terrain`` layer."
+msgstr ""
+"Preuzmite :guilabel:`Izlazni prostorni obuhvat` iz sloja ``all_terrain``."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:90
+msgid ""
+"Set output file :guilabel:`Rasterized` to "
+":file:`exercise_data/residential_development/raster_conversion.tif`."
+msgstr ""
+"Postavite izlaznu datoteku :guilabel:`Rasterizovano` na "
+":file:`exercise_data/residential_development/raster_conversion.tif`."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:93
+msgid ""
+"The size of the output image is specified here to be the same as the "
+"original raster which was vectorized. To view the dimensions of an image, "
+"open its metadata (:guilabel:`Metadata` tab in the :guilabel:`Layer "
+"Properties`)."
+msgstr ""
+"Veličina izlazne slike ovde je postavljena tako da bude ista kao veličina "
+"izvornog rastera koji je vektorizovan. Da biste videli dimenzije slike, "
+"otvorite njene metapodatke (kartica :guilabel:`Metapodaci` u "
+":guilabel:`Svojstvima sloja`)."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:98
+msgid "Click :guilabel:`OK` on the dialog to begin the conversion process."
+msgstr ""
+"Kliknite na :guilabel:`U redu` u dijalogu da biste započeli konverziju."
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:99
+msgid ""
+"When it is complete, gauge its success by comparing the new raster with the "
+"original one.  They should match up exactly, pixel for pixel."
+msgstr ""
+"Kada se završi, procenite uspešnost poređenjem novog i izvornog rastera. "
+"Trebalo bi da se potpuno poklapaju, piksel po piksel."
+
 #: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:103
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:105
+msgid ""
+"Converting between raster and vector formats allows you to widen the "
+"applicability of data, and need not lead to data degradation."
+msgstr ""
+"Pretvaranje između rasterskih i vektorskih formata proširuje mogućnosti "
+"upotrebe podataka i ne mora dovesti do gubitka njihovog kvaliteta."
+
 #: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:109
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/complete_analysis/raster_to_vector.rst:111
+msgid ""
+"Now that we have the results of the terrain analysis available in vector "
+"format, they can be used to solve the problem of which buildings we should "
+"consider for the residential development."
+msgstr ""
+"Sada kada imamo rezultate analize terena u vektorskom formatu, možemo ih "
+"upotrebiti za rešavanje problema izbora zgrada koje treba razmotriti za "
+"stambenu izgradnju."
