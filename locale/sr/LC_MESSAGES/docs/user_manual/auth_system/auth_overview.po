@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,13 +35,361 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/auth_system/auth_overview.rst:4
+msgid "Authentication System Overview"
+msgstr "Pregled sistema za autentifikaciju"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:16
+msgid "Anatomy of authentication system"
+msgstr "Struktura sistema za autentifikaciju"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:20
+msgid "Authentication database"
+msgstr "Baza podataka za autentifikaciju"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:22
+msgid ""
+"The authentication system stores authentication configurations in an SQLite "
+"database file located, by default, at :file:`<profile directory>/qgis-"
+"auth.db`."
+msgstr ""
+"Sistem za autentifikaciju čuva konfiguracije autentifikacije u SQLite "
+"datoteci baze podataka koja se podrazumevano nalazi na putanji "
+":file:`<profile directory>/qgis-auth.db`."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:25
+msgid ""
+"This authentication database can be moved between QGIS installations without"
+" affecting other current QGIS user preferences, as it is completely separate"
+" from normal QGIS settings. A configuration ID (a random 7-character "
+"alphanumeric string) is generated when initially storing a configuration to "
+"the database. This represents the configuration, thereby allowing the ID to "
+"be stored in plain text application components, (such as project, plugin, or"
+" settings files) without disclosure of its associated credentials."
+msgstr ""
+"Ova baza podataka za autentifikaciju može se premeštati između instalacija "
+"QGIS-a bez uticaja na ostala postojeća korisnička podešavanja QGIS-a, jer je"
+" potpuno odvojena od uobičajenih podešavanja QGIS-a. ID konfiguracije "
+"(nasumični alfanumerički niz od 7 znakova) generiše se prilikom prvog "
+"čuvanja konfiguracije u bazi podataka. On predstavlja konfiguraciju i "
+"omogućava čuvanje ID-ja u komponentama aplikacije u obliku običnog teksta "
+"(poput datoteka projekta, dodataka ili podešavanja), bez otkrivanja "
+"povezanih akreditiva."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:35
+msgid ""
+"The parent directory of the `qgis-auth.db` can be set using the following "
+"environment variable, ``QGIS_AUTH_DB_DIR_PATH``, or set on the command line "
+"during launch with the ``--authdbdirectory`` option."
+msgstr ""
+"Nadređeni direktorijum datoteke `qgis-auth.db` može se zadati promenljivom "
+"okruženja ``QGIS_AUTH_DB_DIR_PATH`` ili iz komandne linije, pri pokretanju, "
+"opcijom ``--authdbdirectory``."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:41
+msgid "Custom authentication databases"
+msgstr "Prilagođene baze podataka za autentifikaciju"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:43
+msgid ""
+"QGIS can be configured to use a custom authentication database instead of "
+"the above mentioned default SQLite one: any database supported by the Qt SQL"
+" module can be used (e.g. PostgreSQL, MySQL, etc), provided that the "
+"corresponding Qt SQL driver is available in the system."
+msgstr ""
+"QGIS se može podesiti da koristi prilagođenu bazu podataka za "
+"autentifikaciju umesto prethodno pomenute podrazumevane SQLite baze: može se"
+" koristiti svaka baza podataka koju podržava modul Qt SQL (npr. PostgreSQL, "
+"MySQL itd.), pod uslovom da je odgovarajući Qt SQL drajver dostupan u "
+"sistemu."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:48
+msgid ""
+"This can be useful in scenarios where a user wants to share the same "
+"authentication database between multiple QGIS installations, or when a user "
+"wants to use a different authentication database than the default SQLite one"
+" or when a centralized authentication database is used by QGIS server."
+msgstr ""
+"Ovo može biti korisno kada korisnik želi da deli istu bazu podataka za "
+"autentifikaciju između više instalacija QGIS-a, kada želi da koristi neku "
+"drugu bazu podataka za autentifikaciju umesto podrazumevane SQLite baze ili "
+"kada QGIS server koristi centralizovanu bazu podataka za autentifikaciju."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:53
+msgid ""
+"The only way to configure a custom authentication database is by setting the"
+" ``QGIS_AUTH_DB_URI`` environment variable to the URI of the connection, the"
+" URI is in the form of "
+"``driver://username:password@hostname:port/database?options``."
+msgstr ""
+"Jedini način da podesite prilagođenu bazu podataka za autentifikaciju jeste "
+"da promenljivu okruženja ``QGIS_AUTH_DB_URI`` postavite na URI veze, koji "
+"ima oblik ``driver://username:password@hostname:port/database?options``."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:64
+msgid "Where:"
+msgstr "Pri čemu:"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:58
+msgid ""
+"``driver`` is the name of the Qt SQL driver to use, e.g. ``QPSQL`` for "
+"PostgreSQL, ``QMYSQL`` for MySQL, etc."
+msgstr ""
+"``driver`` je naziv Qt SQL drajvera koji će se koristiti, npr. ``QPSQL`` za "
+"PostgreSQL, ``QMYSQL`` za MySQL itd."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:59
+msgid "``username`` is the username to use to connect to the database"
+msgstr "``username`` je korisničko ime za povezivanje sa bazom podataka"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:60
+msgid "``password`` is the password to use to connect to the database"
+msgstr "``password`` je lozinka za povezivanje sa bazom podataka"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:61
+msgid "``hostname`` is the hostname of the database server"
+msgstr "``hostname`` je naziv računara na kom je server baze podataka"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:62
+msgid "``port`` is the port of the database server"
+msgstr "``port`` je port servera baze podataka"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:63
+msgid "``database`` is the name of the database to use"
+msgstr "``database`` je naziv baze podataka koja će se koristiti"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:64
+msgid ""
+"``options`` are the options to pass to the driver, e.g. ``sslmode=require`` "
+"for PostgreSQL"
+msgstr ""
+"``options`` su opcije koje se prosleđuju drajveru, npr. ``sslmode=require`` "
+"za PostgreSQL"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:68
+msgid ""
+"The ``schema`` can be specified in the URI options, e.g. "
+"``QPSQL://username:password@hostname:port/database?schema=schema_name``"
+msgstr ""
+"Šema ``schema`` može se navesti u opcijama URI-ja, npr. "
+"``QPSQL://username:password@hostname:port/database?schema=schema_name``"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:70
+msgid ""
+"The database must exist before starting QGIS, and the user must have the "
+"necessary permissions to connect to the database and to create the required "
+"tables if they do not exist."
+msgstr ""
+"Baza podataka mora postojati pre pokretanja QGIS-a, a korisnik mora imati "
+"potrebne dozvole za povezivanje sa bazom podataka i za pravljenje potrebnih "
+"tabela ako ne postoje."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:76
+msgid ""
+"The password in the URI is stored in plain text in the environment variable,"
+" so it is recommended to use a passwordless user or a user with limited "
+"permissions to connect to the database."
+msgstr ""
+"Lozinka u URI-ju čuva se kao običan tekst u promenljivoj okruženja, pa se za"
+" povezivanje sa bazom podataka preporučuje korisnik bez lozinke ili korisnik"
+" sa ograničenim dozvolama."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:82
+msgid ""
+"Any database not based on SQLite is considered to be read-only (this can be "
+"changed by Python plugins if necessary)."
+msgstr ""
+"Svaka baza podataka koja nije zasnovana na SQLite-u smatra se dostupnom samo"
+" za čitanje (po potrebi, Python dodaci to mogu promeniti)."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:85
+msgid ""
+"This is an advanced feature, designed to allow one or more custom "
+"authentication databases or even custom Python implementations of "
+"credentials storages to be used by QGIS."
+msgstr ""
+"Ovo je napredna funkcija namenjena tome da omogući QGIS-u korišćenje jedne "
+"ili više prilagođenih baza podataka za autentifikaciju, pa čak i "
+"prilagođenih Python implementacija skladišta akreditiva."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:88
+msgid ""
+"The system is also designed to allow for multiple authentication databases "
+"to be used but there is currently no user facing interface to manage "
+"multiple credential storages so its usage requires manual configuration and "
+"management, typically from a Python plugin."
+msgstr ""
+"Sistem je takođe osmišljen tako da omogućava korišćenje više baza podataka "
+"za autentifikaciju, ali trenutno ne postoji korisnički interfejs za "
+"upravljanje većim brojem skladišta akreditiva, pa je za takvu upotrebu "
+"potrebno ručno podešavanje i upravljanje, obično putem Python dodatka."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:94
+msgid "Master password"
+msgstr "Glavna lozinka"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:96
+msgid ""
+"To store or access sensitive information within the database, a user must "
+"define a `master password`. A new master password is requested and verified "
+"when initially storing any encrypted data to the database. When sensitive "
+"information is accessed, the user is prompted for the master password. The "
+"password is then cached for the remainder of the session (until application "
+"is quit), unless the user manually chooses an action to clear its cached "
+"value. Some instances of using the authentication system do not require "
+"input of the master password, such as when selecting an existing "
+"authentication configuration, or applying a configuration to a server "
+"configuration (such as when adding a WMS layer)."
+msgstr ""
+"Da bi sačuvao osetljive informacije u bazi podataka ili im pristupio, "
+"korisnik mora da odredi `glavnu lozinku`. Nova glavna lozinka traži se i "
+"proverava pri prvom čuvanju šifrovanih podataka u bazi. Pri pristupanju "
+"osetljivim informacijama od korisnika se traži glavna lozinka. Lozinka se "
+"zatim čuva u kešu do kraja sesije (do zatvaranja aplikacije), osim ako "
+"korisnik ručno ne izabere radnju za njeno brisanje iz keša. U nekim "
+"slučajevima korišćenja sistema za autentifikaciju nije potrebno uneti glavnu"
+" lozinku, na primer pri izboru postojeće konfiguracije autentifikacije ili "
+"primeni konfiguracije na podešavanja servera (recimo prilikom dodavanja WMS "
+"sloja)."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:106
+msgid ""
+"You can choose to save the password in the ``Wallet/Keyring`` of your "
+"computer."
+msgstr ""
+"Možete izabrati da sačuvate lozinku u skladištu ``Wallet/Keyring`` na svom "
+"računaru."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:114
+msgid "Input new master password"
+msgstr "Unos nove glavne lozinke"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:118
+msgid ""
+"A path to a file containing the master password can be set using the "
+"following environment variable, ``QGIS_AUTH_PASSWORD_FILE``."
+msgstr ""
+"Putanja do datoteke koja sadrži glavnu lozinku može se zadati pomoću sledeće"
+" promenljive okruženja: ``QGIS_AUTH_PASSWORD_FILE``."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:122
+msgid "Managing the master password"
+msgstr "Upravljanje glavnom lozinkom"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:124
+msgid ""
+"Once set, the master password can be reset; the current master password will"
+" be needed prior to resetting. During this process, there is an option to "
+"generate a complete backup of the current database."
+msgstr ""
+"Kada se postavi, glavna lozinka može da se promeni; pre promene biće "
+"potrebna trenutna glavna lozinka. Tokom ovog postupka postoji mogućnost "
+"pravljenja potpune rezervne kopije trenutne baze podataka."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:133
+msgid "Resetting master password"
+msgstr "Promena glavne lozinke"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:135
+msgid ""
+"If the user forgets the master password, there is no way to retrieve or "
+"override it. There is also no means of retrieving encrypted information "
+"without knowing the master password."
+msgstr ""
+"Ako korisnik zaboravi glavnu lozinku, nije je moguće povratiti niti zaobići."
+" Takođe nije moguće povratiti šifrovane informacije bez poznavanja glavne "
+"lozinke."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:139
+msgid ""
+"If a user inputs their existing password incorrectly three times, the dialog"
+" will offer to erase the database."
+msgstr ""
+"Ako korisnik tri puta pogrešno unese postojeću lozinku, dijalog će ponuditi "
+"brisanje baze podataka."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:147
+msgid "Password prompt after three invalid attempts"
+msgstr "Zahtev za unos lozinke posle tri neuspešna pokušaja"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:152
+msgid "Authentication Configurations"
+msgstr "Konfiguracije autentifikacije"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:154
+msgid ""
+"You can manage authentication configurations from :guilabel:`Configurations`"
+" in the :guilabel:`Authentication` tab of the QGIS Options dialog "
+"(:menuselection:`Settings --> Options`)."
+msgstr ""
+"Konfiguracijama autentifikacije možete upravljati u odeljku "
+":guilabel:`Konfiguracije` na kartici :guilabel:`Autentifikacija` dijaloga "
+"opcija QGIS-a (:menuselection:`Podešavanja --> Opcije`)."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:163
+msgid "Configurations editor"
+msgstr "Uređivač konfiguracija"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:165
+msgid "To create a new authentication configuration:"
+msgstr "Da biste napravili novu konfiguraciju autentifikacije:"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:167
+msgid "Press the |symbologyAdd| :sup:`Add a new authentication configuration`"
+msgstr ""
+"Pritisnite |symbologyAdd| :sup:`Dodaj novu konfiguraciju autentifikacije`"
+
 #: ../../docs/user_manual/auth_system/auth_overview.rst:460
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
 
+#: ../../docs/user_manual/auth_system/auth_overview.rst:168
+msgid "Provide a :guilabel:`Name` and optional :guilabel:`Resource` URL"
+msgstr "Unesite :guilabel:`Naziv` i, po želji, URL :guilabel:`Resursa`"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:169
+msgid ""
+"A seven-characters :guilabel:`ID` will be assigned to the configuration for "
+"identification purpose. It can be customized after you pressed the |locked| "
+":sup:`Unlock to edit ID` button. Be aware that updating that ID may break "
+"things."
+msgstr ""
+"Konfiguraciji će biti dodeljen :guilabel:`ID` od sedam znakova radi "
+"identifikacije. Možete ga prilagoditi kada pritisnete dugme |locked| "
+":sup:`Otključaj za uređivanje ID-a`. Imajte u vidu da promena tog ID-a može "
+"da prouzrokuje probleme."
+
 #: ../../docs/user_manual/auth_system/auth_overview.rst:456
 msgid "locked"
 msgstr "locked"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:172
+msgid ""
+"Select the :ref:`target method <authentication_methods>` and fill the "
+"corresponding connection details"
+msgstr ""
+"Izaberite :ref:`željeni metod <authentication_methods>` i unesite "
+"odgovarajuće podatke za povezivanje"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:173
+msgid ""
+"Once done, click :guilabel:`Save` to save the configuration. The saved "
+"configuration appears in the list of authentication configurations and can "
+"be used with supported connections."
+msgstr ""
+"Kada završite, kliknite na :guilabel:`Sačuvaj` da biste sačuvali "
+"konfiguraciju. Sačuvana konfiguracija se pojavljuje na listi konfiguracija "
+"autentifikacije i može se koristiti za podržane veze."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:177
+msgid ""
+"The saved configuration can later be edited using |symbologyEdit| :sup:`Edit"
+" selected configuration` or removed using |symbologyRemove| :sup:`Delete "
+"selected configuration`."
+msgstr ""
+"Sačuvanu konfiguraciju kasnije možete izmeniti pomoću |symbologyEdit| "
+":sup:`Uredi izabranu konfiguraciju` ili ukloniti pomoću |symbologyRemove| "
+":sup:`Obriši izabranu konfiguraciju`."
 
 #: ../../docs/user_manual/auth_system/auth_overview.rst:462
 msgid "symbologyEdit"
@@ -50,6 +399,501 @@ msgstr "symbologyEdit"
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
 
+#: ../../docs/user_manual/auth_system/auth_overview.rst:185
+msgid "Adding config from within Configuration editor"
+msgstr "Dodavanje konfiguracije iz uređivača konfiguracija"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:187
+msgid ""
+"The same type of operations for authentication configuration management "
+"(Add, Edit and Remove) can be done when configuring a given service "
+"connection, such as configuring an OWS service connection. For that, there "
+"are action buttons within the :ref:`configuration selector <authentication>`"
+" for fully managing configurations found within the authentication database."
+" In this case, there is no need to go to the :guilabel:`configurations` in "
+":guilabel:`Authentication` tab of QGIS options unless you need to do more "
+"comprehensive configuration management."
+msgstr ""
+"Iste vrste radnji za upravljanje konfiguracijama autentifikacije (dodavanje,"
+" uređivanje i uklanjanje) dostupne su pri podešavanju određene veze sa "
+"servisom, kao što je veza sa OWS servisom. U tu svrhu, u okviru "
+":ref:`izbornika konfiguracije <authentication>` postoje dugmad za potpuno "
+"upravljanje konfiguracijama koje se nalaze u bazi podataka za "
+"autentifikaciju. U ovom slučaju nije potrebno otvarati "
+":guilabel:`konfiguracije` na kartici :guilabel:`Autentifikacija` u opcijama "
+"QGIS-a, osim ako vam je potrebno opsežnije upravljanje konfiguracijama."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:200
+msgid "WMS connection dialog showing authentication configuration widget"
+msgstr "Dijalog WMS veze sa kontrolom za konfiguraciju autentifikacije"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:202
+msgid ""
+"When creating or editing an authentication configuration, the info required "
+"is a name, an authentication method and any other info that the "
+"authentication method requires (see more about the available authentication "
+"types in :ref:`authentication_methods`)."
+msgstr ""
+"Prilikom pravljenja ili uređivanja konfiguracije autentifikacije potrebno je"
+" uneti naziv, metod autentifikacije i sve druge informacije koje taj metod "
+"zahteva (više o dostupnim tipovima autentifikacije pogledajte u "
+":ref:`authentication_methods`)."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:210
+msgid "Authentication Methods"
+msgstr "Metodi autentifikacije"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:212
+msgid ""
+"Available authentications are provided by C++ plugins much in the same way "
+"data provider plugins are supported by QGIS. The method of authentication "
+"that can be selected is relative to the access needed for the "
+"resource/provider, e.g. HTTP(S) or database, and whether there is support in"
+" both QGIS code and a plugin. As such, some authentication method plugins "
+"may not be applicable everywhere an authentication configuration selector is"
+" shown. A list of available authentication method plugins and their "
+"compatible resource/providers can be accessed going to "
+":menuselection:`Settings --> Options` and, in the :guilabel:`Authentication`"
+" tab, click the |options| :guilabel:`Installed Plugins` button."
+msgstr ""
+"Dostupne metode autentifikacije obezbeđuju C++ dodaci na sličan način kao "
+"što QGIS podržava dodatke dobavljača podataka. Metod autentifikacije koji se"
+" može izabrati zavisi od pristupa potrebnog za resurs/dobavljača, npr. "
+"HTTP(S) ili bazu podataka, kao i od toga da li postoji podrška i u QGIS kodu"
+" i u dodatku. Zbog toga neki dodaci za metode autentifikacije možda nisu "
+"primenljivi svuda gde se prikazuje izbornik konfiguracije autentifikacije. "
+"Listi dostupnih dodataka za metode autentifikacije i kompatibilnih "
+"resursa/dobavljača možete pristupiti tako što otvorite "
+":menuselection:`Podešavanja --> Opcije` i na kartici "
+":guilabel:`Autentifikacija` kliknete na dugme |options| "
+":guilabel:`Instalirani dodaci`."
+
 #: ../../docs/user_manual/auth_system/auth_overview.rst:458
 msgid "options"
 msgstr "options"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:228
+msgid "Available method plugins list"
+msgstr "Lista dostupnih dodataka za metode autentifikacije"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:230
+msgid ""
+"Plugins can be created for new authentication methods that do not require "
+"QGIS to be recompiled. Since the support for plugins is currently C++-only, "
+"QGIS will need to be restarted for the new dropped-in plugin to become "
+"available to the user. Ensure your plugin is compiled against the same "
+"target version of QGIS if you intend to add it to an existing target "
+"install."
+msgstr ""
+"Mogu se praviti dodaci za nove metode autentifikacije koji ne zahtevaju "
+"ponovno prevođenje QGIS-a. Pošto je podrška za dodatke trenutno dostupna "
+"samo u C++-u, QGIS mora ponovo da se pokrene da bi novododati dodatak postao"
+" dostupan korisniku. Ako nameravate da dodate svoj dodatak u postojeću "
+"instalaciju, proverite da li je preveden za istu ciljnu verziju QGIS-a."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:237
+msgid "API Header Authentication"
+msgstr "Autentifikacija pomoću API zaglavlja"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:238
+msgid ""
+"The API Header authentication method allows you to connect to services that "
+"require custom HTTP headers, such as API keys. For example, if a WMS service"
+" requires an API key sent as a header (e.g. ``X-API-KEY``), you can use this"
+" method to provide it."
+msgstr ""
+"Metod autentifikacije pomoću API zaglavlja omogućava povezivanje sa "
+"servisima koji zahtevaju prilagođena HTTP zaglavlja, kao što su API "
+"ključevi. Na primer, ako WMS servis zahteva da se API ključ pošalje u "
+"zaglavlju (npr. ``X-API-KEY``), možete ga proslediti pomoću ovog metoda."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:243
+msgid ""
+"You can add one or more headers with the |symbologyAdd| button; provide a "
+":guilabel:`Header Name` and :guilabel:`Header Value` for each entry. Use "
+"|symbologyRemove| to delete the selected header or the :guilabel:`Clear` "
+"button to remove all entries."
+msgstr ""
+"Možete dodati jedno ili više zaglavlja pomoću dugmeta |symbologyAdd|; za "
+"svaku stavku unesite :guilabel:`Naziv zaglavlja` i :guilabel:`Vrednost "
+"zaglavlja`. Pomoću |symbologyRemove| obrišite izabrano zaglavlje ili pomoću "
+"dugmeta :guilabel:`Očisti` uklonite sve stavke."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:253
+msgid "API Header authentication configs"
+msgstr "Konfiguracije autentifikacije pomoću API zaglavlja"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:256
+msgid "AWS S3 Authentication"
+msgstr "AWS S3 autentifikacija"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:258
+msgid ""
+"The AWS S3 authentication method allows you to connect to Amazon S3 "
+"resources by providing a :guilabel:`Name`, :guilabel:`Resource`, "
+":guilabel:`Username`, :guilabel:`Password`, and :guilabel:`Region`."
+msgstr ""
+"Metod AWS S3 autentifikacije omogućava povezivanje sa Amazon S3 resursima "
+"unošenjem sledećih podataka: :guilabel:`Naziv`, :guilabel:`Resurs`, "
+":guilabel:`Korisničko ime`, :guilabel:`Lozinka` i :guilabel:`Region`."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:266
+msgid "AWS S3 authentication configs"
+msgstr "Konfiguracije AWS S3 autentifikacije"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:269
+msgid "Basic Authentication"
+msgstr "Osnovna autentifikacija"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:271
+msgid ""
+"The Basic authentication method is used for services that require standard "
+"HTTP authentication with a :guilabel:`Username`, :guilabel:`Password` and "
+":guilabel:`Realm`."
+msgstr ""
+"Osnovni metod autentifikacije koristi se za servise koji zahtevaju "
+"standardnu HTTP autentifikaciju sa podacima :guilabel:`Korisničko ime`, "
+":guilabel:`Lozinka` i :guilabel:`Domen autentifikacije`."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:279
+msgid "Basic HTTP authentication configs"
+msgstr "Konfiguracije osnovne HTTP autentifikacije"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:282
+msgid "ESRI Token Authentication"
+msgstr "Autentifikacija pomoću ESRI tokena"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:284
+msgid ""
+"The ESRI token authentication method is used for :ref:`ArcGIS REST Servers "
+"<arcgis_rest>` that require token-based authentication."
+msgstr ""
+"Metod autentifikacije pomoću ESRI tokena koristi se za :ref:`ArcGIS REST "
+"servere <arcgis_rest>` koji zahtevaju autentifikaciju zasnovanu na tokenima."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:291
+msgid "ESRI Token authentication configs"
+msgstr "Konfiguracije autentifikacije pomoću ESRI tokena"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:294
+msgid "Identity certificate authentication"
+msgstr "Autentifikacija pomoću sertifikata identiteta"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:296
+msgid ""
+"The Identity certificate authentication method allows you to connect using a"
+" client :ref:`identity certificate <authentication_identities>`."
+msgstr ""
+"Metod autentifikacije pomoću sertifikata identiteta omogućava povezivanje "
+"korišćenjem klijentskog :ref:`sertifikata identiteta "
+"<authentication_identities>`."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:303
+msgid "Identity-cert authentication configs"
+msgstr "Konfiguracije autentifikacije pomoću sertifikata identiteta"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:306
+msgid "MapTiler HMAC-SHA256 Authentication"
+msgstr "MapTiler HMAC-SHA256 autentifikacija"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:308
+msgid ""
+"The MapTiler HMAC-SHA256 authentication method is used to connect to "
+"MapTiler services that require HMAC-SHA256 authorization."
+msgstr ""
+"Metod MapTiler HMAC-SHA256 autentifikacije koristi se za povezivanje sa "
+"MapTiler servisima koji zahtevaju HMAC-SHA256 autorizaciju."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:315
+msgid "MapTiler HmacSha256 authentication configs"
+msgstr "Konfiguracije MapTiler HmacSha256 autentifikacije"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:318
+msgid "OAuth2 Authentication"
+msgstr "OAuth2 autentifikacija"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:320
+msgid ""
+"The OAuth2 authentication method is used to connect to services that require"
+" OAuth2 2.0 authorization, allowing secure access using client credential "
+"and token-based authentication."
+msgstr ""
+"Metod OAuth2 autentifikacije koristi se za povezivanje sa servisima koji "
+"zahtevaju OAuth2 2.0 autorizaciju i omogućava bezbedan pristup korišćenjem "
+"klijentskih akreditiva i autentifikacije zasnovane na tokenima."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:323
+msgid ""
+"It supports using ``localhost`` as the redirect host, providing "
+"compatibility with services that do not accept ``http://127.0.0.1`` "
+"redirects (for example, Microsoft SharePoint)."
+msgstr ""
+"Podržava korišćenje ``localhost`` kao odredišnog računara za preusmeravanje,"
+" čime omogućava kompatibilnost sa servisima koji ne prihvataju "
+"preusmeravanja na ``http://127.0.0.1`` (na primer, Microsoft SharePoint)."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:326
+msgid ""
+"An advanced OAuth2 configuration option, :guilabel:`Extra token header(s)`, "
+"allows attaching additional tokens returned by the OAuth2 token endpoint as "
+"HTTP(S) request headers."
+msgstr ""
+"Napredna opcija konfiguracije OAuth2, :guilabel:`Dodatna zaglavlja tokena`, "
+"omogućava da se dodatni tokeni koje vraća krajnja tačka za OAuth2 tokene "
+"prilože kao zaglavlja HTTP(S) zahteva."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:334
+msgid "OAuth2 authentication configs"
+msgstr "Konfiguracije OAuth2 autentifikacije"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:337
+msgid "PKI-Paths Authentication"
+msgstr "Autentifikacija pomoću PKI putanja"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:339
+msgid ""
+"The PKI-Paths authentication method allows you to connect using separate "
+"certificate and key files stored on your system."
+msgstr ""
+"Metod autentifikacije pomoću PKI putanja omogućava povezivanje korišćenjem "
+"zasebnih datoteka sertifikata i ključa koje se čuvaju na vašem sistemu."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:346
+msgid "PKI paths authentication configs"
+msgstr "Konfiguracije autentifikacije pomoću PKI putanja"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:349
+msgid "PKI-PKCS#12 Authentication"
+msgstr "PKI-PKCS#12 autentifikacija"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:351
+msgid ""
+"The PKI-PKCS#12 authentication method allows you to connect using a single "
+"bundle file containing both the certificate and private key, with an "
+"optional passphrase for the key."
+msgstr ""
+"Metod PKI-PKCS#12 autentifikacije omogućava povezivanje korišćenjem jedne "
+"datoteke paketa koja sadrži i sertifikat i privatni ključ, uz opcionu "
+"pristupnu frazu za ključ."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:359
+msgid "PKI PKCS#12 file paths authentication configs"
+msgstr "Konfiguracije autentifikacije pomoću putanja do PKI PKCS#12 datoteka"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:363
+msgid "Master Password and Auth Config Utilities"
+msgstr "Alatke za glavnu lozinku i konfiguracije autentifikacije"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:365
+msgid ""
+"Under the Options menu (:menuselection:`Settings --> Options`) in the "
+":guilabel:`Authentication` tab, there are several utility actions to manage "
+"the authentication database and configurations:"
+msgstr ""
+"U meniju opcija (:menuselection:`Podešavanja --> Opcije`), na kartici "
+":guilabel:`Autentifikacija`, postoji nekoliko pomoćnih radnji za upravljanje"
+" bazom podataka i konfiguracijama autentifikacije:"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:374
+msgid "Utilities menu"
+msgstr "Meni pomoćnih alatki"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:376
+msgid ""
+":guilabel:`Input master password…`: opens the master password input dialog, "
+"independent of performing any authentication database command"
+msgstr ""
+":guilabel:`Unesi glavnu lozinku…`: otvara dijalog za unos glavne lozinke, "
+"nezavisno od izvršavanja bilo koje naredbe nad bazom podataka za "
+"autentifikaciju"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:378
+msgid ""
+":guilabel:`Clear cached master password`: unsets the master password if it "
+"has been set"
+msgstr ""
+":guilabel:`Obriši glavnu lozinku iz keša`: uklanja glavnu lozinku ako je "
+"bila postavljena"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:380
+msgid ""
+":guilabel:`Reset master password…`: opens a dialog to change the master "
+"password (the current password must be known) and optionally back up the "
+"current database"
+msgstr ""
+":guilabel:`Promeni glavnu lozinku…`: otvara dijalog za promenu glavne "
+"lozinke (potrebno je znati trenutnu lozinku) i opciono pravljenje rezervne "
+"kopije trenutne baze podataka"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:382
+msgid ""
+":guilabel:`Clear network authentication access cache`: clears the "
+"authentication cache of all connections"
+msgstr ""
+":guilabel:`Očisti keš pristupa za mrežnu autentifikaciju`: briše keš "
+"autentifikacije za sve veze"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:384
+msgid ""
+":guilabel:`Automatically clear network authentication access cache on SSL "
+"errors`: the connection cache stores all authentication data for "
+"connections, also when the connection fails. If you change authentication "
+"configurations or certification authorities, you should clear the "
+"authentication cache or restart QGIS. When this option is checked, the "
+"authentication cache will be automatically cleared every time an SSL error "
+"occurs and you choose to abort the connection"
+msgstr ""
+":guilabel:`Automatski očisti keš pristupa za mrežnu autentifikaciju pri SSL "
+"greškama`: keš veza čuva sve podatke za autentifikaciju veza, čak i kada "
+"povezivanje ne uspe. Ako promenite konfiguracije autentifikacije ili "
+"sertifikaciona tela, treba da očistite keš autentifikacije ili ponovo "
+"pokrenete QGIS. Kada je ova opcija uključena, keš autentifikacije automatski"
+" će se obrisati svaki put kada dođe do SSL greške i izaberete da prekinete "
+"povezivanje"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:391
+msgid ""
+":guilabel:`Integrate master password with the Wallet`: adds the master "
+"password to your personal Wallet/Keyring"
+msgstr ""
+":guilabel:`Integriši glavnu lozinku sa novčanikom`: dodaje glavnu lozinku u "
+"vaš lični novčanik/skladište ključeva (Wallet/Keyring)"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:393
+msgid ""
+":guilabel:`Clear the master password from the Wallet…`: deletes the master "
+"password from your Wallet/Keyring"
+msgstr ""
+":guilabel:`Ukloni glavnu lozinku iz novčanika…`: briše glavnu lozinku iz "
+"vašeg novčanika/skladišta ključeva (Wallet/Keyring)"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:395
+msgid ""
+":guilabel:`Enable password helper debug log`: enables a debug tool that will"
+" contain all the log information of the authentication methods"
+msgstr ""
+":guilabel:`Omogući dnevnik za otklanjanje grešaka pomoćnika za lozinke`: "
+"omogućava alatku za otklanjanje grešaka koja će sadržati sve informacije iz "
+"dnevnika metoda autentifikacije"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:397
+msgid ""
+":guilabel:`Clear cached authentication configurations`: clears the internal "
+"lookup cache for configurations, used to speed up network connections. This "
+"does not clear QGIS’s core network access manager’s cache, which requires a "
+"relaunch of QGIS."
+msgstr ""
+":guilabel:`Obriši konfiguracije autentifikacije iz keša`: briše interni keš "
+"za pronalaženje konfiguracija, koji služi za ubrzavanje mrežnih veza. Time "
+"se ne briše keš osnovnog QGIS upravljača pristupom mreži; za to je potrebno "
+"ponovo pokrenuti QGIS."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:400
+msgid ""
+":guilabel:`Remove all authentication configurations…`: clears the database "
+"of all configuration records, without removing other stored records."
+msgstr ""
+":guilabel:`Ukloni sve konfiguracije autentifikacije…`: briše sve zapise o "
+"konfiguracijama iz baze podataka, bez uklanjanja drugih sačuvanih zapisa."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:402
+msgid ""
+":guilabel:`Import authentication configurations from file…`: imports from an"
+" :file:`.XML` file details for creating custom authentication "
+"configurations."
+msgstr ""
+":guilabel:`Uvezi konfiguracije autentifikacije iz datoteke…`: iz datoteke "
+":file:`.XML` uvozi podatke za pravljenje prilagođenih konfiguracija "
+"autentifikacije."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:404
+msgid ""
+":guilabel:`Export selected authentication configurations to file…`: exports "
+"the selected items to a possibly encrypted :file:`.XML` file."
+msgstr ""
+":guilabel:`Izvezi izabrane konfiguracije autentifikacije u datoteku…`: "
+"izvozi izabrane stavke u datoteku :file:`.XML`, koja može biti šifrovana."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:406
+msgid ""
+":guilabel:`Erase authentication database…`: schedules a backup of the "
+"current database and complete rebuild of the database table structure. The "
+"actions are scheduled for a later time, to ensure that other operations, "
+"like project loading, do not interrupt the operation or cause errors due to "
+"a temporarily missing database."
+msgstr ""
+":guilabel:`Obriši bazu podataka za autentifikaciju…`: zakazuje pravljenje "
+"rezervne kopije trenutne baze podataka i potpunu ponovnu izgradnju strukture"
+" njenih tabela. Ove radnje se zakazuju za kasnije kako bi se obezbedilo da "
+"ih druge operacije, kao što je učitavanje projekta, ne prekinu niti izazovu "
+"greške zbog privremeno nedostupne baze podataka."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:414
+msgid "Using authentication configurations"
+msgstr "Korišćenje konfiguracija autentifikacije"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:416
+msgid ""
+"Typically, an authentication configuration is selected in a configuration "
+"dialog for a network services (such as WMS). However, the selector widget "
+"can be embedded anywhere authentication is needed or in non-core "
+"functionality, like in third-party PyQGIS or C++ plugins."
+msgstr ""
+"Konfiguracija autentifikacije obično se bira u dijalogu za podešavanje "
+"mrežnog servisa (kao što je WMS). Međutim, kontrola za izbor može se "
+"ugraditi svuda gde je autentifikacija potrebna ili u funkcionalnosti van "
+"jezgra, kao što su PyQGIS ili C++ dodaci drugih autora."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:421
+msgid ""
+"When using the selector, :guilabel:`No authentication` is displayed in the "
+"pop-up menu control when nothing is selected, when there are no "
+"configurations to choose from, or when a previously assigned configuration "
+"can no longer be found in the database. Use the drop-down menu to select an "
+"existing authentication configuration or press |symbologyAdd| :sup:`Create a"
+" new authentication configuration` to create a configuration you could use. "
+"More details at :ref:`authentication`."
+msgstr ""
+"Pri korišćenju izbornika, :guilabel:`Bez autentifikacije` prikazuje se u "
+"kontroli iskačućeg menija kada ništa nije izabrano, kada nema konfiguracija "
+"koje se mogu izabrati ili kada prethodno dodeljena konfiguracija više ne "
+"može da se pronađe u bazi podataka. Pomoću padajućeg menija izaberite "
+"postojeću konfiguraciju autentifikacije ili pritisnite |symbologyAdd| "
+":sup:`Napravi novu konfiguraciju autentifikacije` da biste napravili "
+"konfiguraciju koju možete koristiti. Više detalja potražite u "
+":ref:`authentication`."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:434
+msgid "Authentication configuration selector with selected config"
+msgstr "Izbornik konfiguracije autentifikacije sa izabranom konfiguracijom"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:437
+msgid "Python bindings"
+msgstr "Python veze"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:439
+msgid ""
+"All classes and public functions have sip bindings, except "
+":api:`QgsAuthCrypto <classQgsAuthCrypto.html>`, since management of the "
+"master password hashing and auth database encryption should be handled by "
+"the main app, and not via Python."
+msgstr ""
+"Sve klase i javne funkcije imaju sip veze, osim :api:`QgsAuthCrypto "
+"<classQgsAuthCrypto.html>`, jer heširanjem glavne lozinke i šifrovanjem baze"
+" podataka za autentifikaciju treba da upravlja glavna aplikacija, a ne "
+"Python."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:443
+msgid ""
+"Once the master password is entered, the API is open to access "
+"authentication configs in the authentication database, similar to how "
+"Firefox works. However, no wall against PyQGIS access has been defined. This"
+" may lead to issues where a user downloads/installs a malicious PyQGIS "
+"plugin or standalone app that gains access to authentication credentials."
+msgstr ""
+"Kada se unese glavna lozinka, API omogućava pristup konfiguracijama "
+"autentifikacije u bazi podataka za autentifikaciju, slično načinu na koji "
+"funkcioniše Firefox. Međutim, nije definisana prepreka za pristup iz "
+"PyQGIS-a. To može dovesti do problema ako korisnik preuzme/instalira "
+"zlonameran PyQGIS dodatak ili samostalnu aplikaciju koja dobija pristup "
+"akreditivima za autentifikaciju."
