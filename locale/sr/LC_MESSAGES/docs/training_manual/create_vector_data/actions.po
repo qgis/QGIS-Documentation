@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,31 +35,682 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/create_vector_data/actions.rst:2
+msgid "Lesson: Actions"
+msgstr "Lekcija: Radnje"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:4
+msgid ""
+"Now that you have seen a default action in the previous lesson, it is time "
+"to define your own actions."
+msgstr ""
+"Sada kada ste u prethodnoj lekciji videli podrazumevanu radnju, vreme je da "
+"definišete sopstvene radnje."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:7
+msgid ""
+"An action is something that happens when you click on a feature. It can add "
+"a lot of extra functionality to your map, allowing you to retrieve "
+"additional information about an object, for example. Assigning actions can "
+"add a whole new dimension to your map!"
+msgstr ""
+"Radnja je nešto što se dešava kada kliknete na objekat. Ona može znatno "
+"proširiti funkcionalnost karte, na primer omogućavajući preuzimanje dodatnih"
+" informacija o objektu. Dodeljivanje radnji može dodati sasvim novu "
+"dimenziju vašoj karti!"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:12
+msgid "**The goal for this lesson:** To learn how to add custom actions."
+msgstr "**Cilj ove lekcije:** Naučiti kako se dodaju prilagođene radnje."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:14
+msgid ""
+"In this lesson you will use the ``school_property`` layer you created "
+"previously. The sample data include photos of each of the three properties "
+"you digitized. What we are going to do is to associate each property with "
+"its image. Then we will create an action that will open the image for a "
+"property when clicking on the property."
+msgstr ""
+"U ovoj lekciji koristićete sloj ``school_property`` koji ste ranije "
+"napravili. Primer podataka uključuje fotografije svake od tri parcele koje "
+"ste digitalizovali. Svaku parcelu povezaćemo sa njenom slikom. Zatim ćemo "
+"napraviti radnju koja će otvoriti sliku parcele kada se klikne na parcelu."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:23
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Add a Field for Images"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Dodavanje polja za slike"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:25
+msgid ""
+"The ``school_property`` layer has no way to associate an image with a "
+"property yet. First we will create a field for this purpose."
+msgstr ""
+"Sloj ``school_property`` još nema način da poveže sliku sa parcelom. Najpre "
+"ćemo napraviti polje za tu namenu."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:28
+msgid "Open the :guilabel:`Layer Properties` dialog."
+msgstr "Otvorite dijalog :guilabel:`Svojstva sloja`."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:29
+msgid "Click on the :guilabel:`Fields` tab."
+msgstr "Kliknite na karticu :guilabel:`Polja`."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:30
+msgid "Toggle editing mode:"
+msgstr "Uključite režim uređivanja:"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:35
+msgid "Add a new column:"
+msgstr "Dodajte novu kolonu:"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:40
+msgid "Enter the values below:"
+msgstr "Unesite sledeće vrednosti:"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:45
+msgid ""
+"After the field has been created, move to the :guilabel:`Attributes Form` "
+"tab and select the ``image`` field."
+msgstr ""
+"Kada napravite polje, pređite na karticu :guilabel:`Obrazac atributa` i "
+"izaberite polje ``image``."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:47
+msgid "Set :guilabel:`Widget Type` to :guilabel:`Attachment`:"
+msgstr "Postavite :guilabel:`Tip vidžeta` na :guilabel:`Prilog`:"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:52
+msgid "Click :guilabel:`OK` in the :guilabel:`Layer Properties` dialog."
+msgstr "Kliknite na :guilabel:`U redu` u dijalogu :guilabel:`Svojstva sloja`."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:53
+msgid ""
+"Use the |identify| :sup:`Identify Features` tool to click on one of the "
+"three features in the ``school_property`` layer."
+msgstr ""
+"Pomoću alata |identify| :sup:`Identifikuj objekte` kliknite na jedan od tri "
+"objekta sloja ``school_property``."
+
 #: ../../docs/training_manual/create_vector_data/actions.rst:346
 msgid "identify"
 msgstr "identify"
 
+#: ../../docs/training_manual/create_vector_data/actions.rst:56
+msgid ""
+"Since you are still in edit mode, the dialog should be active and look like "
+"this:"
+msgstr ""
+"Pošto ste još u režimu uređivanja, dijalog bi trebalo da bude aktivan i "
+"izgleda ovako:"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:62
+msgid ""
+"Click on the browse button (the :guilabel:`...` next to the "
+":guilabel:`image` field)."
+msgstr ""
+"Kliknite na dugme za pregledanje (:guilabel:`...` pored polja "
+":guilabel:`image`)."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:64
+msgid ""
+"Select the path for your image. The images are in "
+":file:`exercise_data/school_property_photos/` and are named the same as the "
+"features they should be associated with."
+msgstr ""
+"Izaberite putanju do svoje slike. Slike se nalaze u "
+":file:`exercise_data/school_property_photos/` i imaju iste nazive kao "
+"objekti sa kojima ih treba povezati."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:67
+msgid "Click :guilabel:`OK`."
+msgstr "Kliknite na :guilabel:`U redu`."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:68
+msgid ""
+"Associate all of the images with the correct features using this method."
+msgstr "Na ovaj način povežite sve slike sa odgovarajućim objektima."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:70
+msgid "Save your edits and exit edit mode."
+msgstr "Sačuvajte izmene i izađite iz režima uređivanja."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:74
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Creating an Action"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Pravljenje radnje"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:76
+msgid ""
+"Open the :guilabel:`Actions` tab for the ``school_property`` layer, and "
+"click on the |symbologyAdd| :sup:`Add a new action` button."
+msgstr ""
+"Otvorite karticu :guilabel:`Radnje` za sloj ``school_property`` i kliknite "
+"na dugme |symbologyAdd| :sup:`Dodaj novu radnju`."
+
 #: ../../docs/training_manual/create_vector_data/actions.rst:348
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:82
+msgid ""
+"In the :guilabel:`Add New Action` dialog, enter the words ``Show Image`` "
+"into the :guilabel:`Description` field:"
+msgstr ""
+"U dijalogu :guilabel:`Dodaj novu radnju` unesite reči ``Show Image`` u polje"
+" :guilabel:`Opis`:"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:88
+#: ../../docs/training_manual/create_vector_data/actions.rst:174
+msgid ""
+"What to do next varies according to your operating system, so choose the "
+"appropriate course to follow:"
+msgstr ""
+"Sledeći korak zavisi od vašeg operativnog sistema, pa izaberite odgovarajući"
+" postupak:"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:91
+#: ../../docs/training_manual/create_vector_data/actions.rst:177
+msgid "Windows"
+msgstr "Windows"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:93
+msgid "Click on the :guilabel:`Type` dropdown and choose :guilabel:`Open`."
+msgstr ""
+"Kliknite na padajući meni :guilabel:`Tip` i izaberite :guilabel:`Otvori`."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:96
 #: ../../docs/training_manual/create_vector_data/actions.rst:183
 msgid "Ubuntu Linux"
 msgstr "Ubuntu Linux"
 
+#: ../../docs/training_manual/create_vector_data/actions.rst:98
+msgid ""
+"Under :guilabel:`Action`, write ``eog`` for the *Gnome Image Viewer*, or "
+"write ``display`` to use *ImageMagick*. Remember to put a space after the "
+"command!"
+msgstr ""
+"U polje :guilabel:`Radnja` upišite ``eog`` za *Gnome Image Viewer* ili "
+"``display`` za *ImageMagick*. Ne zaboravite da dodate razmak posle naredbe!"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:103
+#: ../../docs/training_manual/create_vector_data/actions.rst:189
+msgid "macOS"
+msgstr "macOS"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:105
+msgid "Click on the :guilabel:`Type` dropdown and choose :guilabel:`Mac`."
+msgstr ""
+"Kliknite na padajući meni :guilabel:`Tip` i izaberite :guilabel:`Mac`."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:107
+msgid ""
+"Under :guilabel:`Action`, write ``open``. Remember to put a space after the "
+"command!"
+msgstr ""
+"U polje :guilabel:`Radnja` upišite ``open``. Ne zaboravite da dodate razmak "
+"posle naredbe!"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:111
+msgid "Now you can continue writing the command."
+msgstr "Sada možete da nastavite pisanje naredbe."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:113
+msgid ""
+"You want to open the image, and QGIS knows where the image is. All it needs "
+"to do is to tell the :guilabel:`Action` where the image is."
+msgstr ""
+"Želite da otvorite sliku, a QGIS zna gde se ona nalazi. Potrebno je samo da "
+"prosledi lokaciju slike u :guilabel:`Radnju`."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:117
+msgid "Select :guilabel:`image` from the list:"
+msgstr "Izaberite :guilabel:`image` sa liste:"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:122
+msgid ""
+"Click the :guilabel:`Insert field` button. QGIS will add the phrase ``[% "
+"\"image\" %]`` in the :guilabel:`Action Text` field."
+msgstr ""
+"Kliknite na dugme :guilabel:`Umetni polje`. QGIS će dodati izraz ``[% "
+"\"image\" %]`` u polje :guilabel:`Tekst radnje`."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:125
+#: ../../docs/training_manual/create_vector_data/actions.rst:241
+msgid ""
+"Click the :guilabel:`OK` button to close the :guilabel:`Add New Action` "
+"dialog"
+msgstr ""
+"Kliknite na dugme :guilabel:`U redu` da biste zatvorili dijalog "
+":guilabel:`Dodaj novu radnju`"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:127
+#: ../../docs/training_manual/create_vector_data/actions.rst:243
+msgid "Click :guilabel:`OK` to close the :guilabel:`Layer Properties` dialog"
+msgstr ""
+"Kliknite na :guilabel:`U redu` da biste zatvorili dijalog "
+":guilabel:`Svojstva sloja`"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:130
+msgid "Now it is time to test the new action:"
+msgstr "Sada je vreme da isprobate novu radnju:"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:132
+msgid ""
+"Click on the ``school_property`` layer in the :guilabel:`Layers` panel so "
+"that it is highlighted."
+msgstr ""
+"Kliknite na sloj ``school_property`` u panelu :guilabel:`Slojevi` tako da "
+"bude istaknut."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:134
+msgid ""
+"Find the |actionRun| :sup:`Run feature action` button (in the "
+":guilabel:`Attributes Toolbar`)."
+msgstr ""
+"Pronađite dugme |actionRun| :sup:`Pokreni radnju objekta` (na "
+":guilabel:`traci sa alatkama za atribute`)."
+
 #: ../../docs/training_manual/create_vector_data/actions.rst:344
 msgid "actionRun"
 msgstr "actionRun"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:136
+msgid ""
+"Click on the down arrow to the right of this button. There is only one "
+"action defined for this layer so far, which is the one you just created."
+msgstr ""
+"Kliknite na strelicu nadole desno od ovog dugmeta. Za sada je za ovaj sloj "
+"definisana samo jedna radnja, ona koju ste upravo napravili."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:143
+msgid "Click the button itself to activate the tool."
+msgstr "Kliknite na samo dugme da biste aktivirali alatku."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:144
+msgid "Using this tool, click on any of the three school properties."
+msgstr "Ovom alatkom kliknite na bilo koji od tri školska poseda."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:146
+msgid "The image for that property should open."
+msgstr "Trebalo bi da se otvori slika tog poseda."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:149
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Searching the Internet"
+msgstr ":abbr:`★★☆ (Srednji nivo)` Pratite korake: Pretraživanje interneta"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:151
+msgid ""
+"Let's say we are looking at the map and want to know more about the area "
+"that a farm is in. Suppose you know nothing of the area in question and want"
+" to find general information about it. Your first impulse, considering that "
+"you're using a computer right now, would probably be to Google the name of "
+"the area. So let's tell QGIS to do that automatically for us!"
+msgstr ""
+"Recimo da posmatramo kartu i želimo da saznamo više o području u kom se "
+"nalazi farma. Pretpostavimo da ne znate ništa o tom području i želite da "
+"pronađete opšte informacije o njemu. Prva pomisao, pošto upravo koristite "
+"računar, verovatno bi bila da potražite naziv područja na Google-u. Zato "
+"ćemo podesiti QGIS da to radi automatski za nas!"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:157
+msgid "Open the attribute table for the ``landuse`` layer."
+msgstr "Otvorite tabelu atributa sloja ``landuse``."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:159
+msgid ""
+"We will be using the ``name`` field for each of our landuse areas to search "
+"Google."
+msgstr ""
+"Za Google pretragu koristićemo polje ``name`` svakog područja namene "
+"zemljišta."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:161
+msgid "Close the attribute table."
+msgstr "Zatvorite tabelu atributa."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:162
+msgid "Go back to :guilabel:`Actions` in :guilabel:`Layer Properties`."
+msgstr ""
+"Vratite se na :guilabel:`Radnje` u dijalogu :guilabel:`Svojstva sloja`."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:163
+msgid ""
+"Click on the :guilabel:`Create Default Actions` button to add a number of "
+"pre-defined actions."
+msgstr ""
+"Kliknite na dugme :guilabel:`Napravi podrazumevane radnje` da biste dodali "
+"više unapred definisanih radnji."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:165
+msgid ""
+"Remove all the actions but the :guilabel:`Open URL` action with the short "
+"name :guilabel:`Search Web` using the |symbologyRemove| :sup:`Remove the "
+"selected action` button below."
+msgstr ""
+"Pomoću dugmeta |symbologyRemove| :sup:`Ukloni izabranu radnju` ispod liste "
+"uklonite sve radnje osim radnje :guilabel:`Otvori URL` sa kratkim nazivom "
+":guilabel:`Pretraži veb`."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:350
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
 
+#: ../../docs/training_manual/create_vector_data/actions.rst:168
+msgid "Double-click on the remaining action to edit it"
+msgstr "Dvaput kliknite na preostalu radnju da biste je uredili"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:169
+msgid ""
+"Change the :guilabel:`Description` to ``Google Search``, and remove the "
+"content of the :guilabel:`Short Name` field."
+msgstr ""
+"Promenite :guilabel:`Opis` u ``Google Search`` i uklonite sadržaj polja "
+":guilabel:`Kratki naziv`."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:171
+msgid ""
+"Make sure that :guilabel:`Canvas` is among the checked :guilabel:`Action "
+"scopes`."
+msgstr ""
+"Proverite da li je :guilabel:`Platno` među uključenim :guilabel:`Opsezima "
+"primene radnje`."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:179
+msgid ""
+"Under :guilabel:`Type`, choose :guilabel:`Open`. This will tell Windows to "
+"open an Internet address in your default browser, such as Internet Explorer."
+msgstr ""
+"Za :guilabel:`Tip` izaberite :guilabel:`Otvori`. Time Windows dobija nalog "
+"da otvori internet adresu u podrazumevanom pregledaču, kao što je Internet "
+"Explorer."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:185
+msgid ""
+"Under :guilabel:`Action`, write ``xdg-open``. This will tell Ubuntu to open "
+"an Internet address in your default browser, such as Chrome or Firefox."
+msgstr ""
+"U polje :guilabel:`Radnja` upišite ``xdg-open``. Time Ubuntu dobija nalog da"
+" otvori internet adresu u podrazumevanom pregledaču, kao što su Chrome ili "
+"Firefox."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:191
+msgid ""
+"Under :guilabel:`Action`, write ``open``. This will tell macOS to open an "
+"Internet address in your default browser, such as Safari."
+msgstr ""
+"U polje :guilabel:`Radnja` upišite ``open``. Time macOS dobija nalog da "
+"otvori internet adresu u podrazumevanom pregledaču, kao što je Safari."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:195
+msgid "Now you can continue writing the command"
+msgstr "Sada možete da nastavite pisanje naredbe"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:197
+msgid ""
+"Whichever command you used above, you need to tell it which Internet address"
+" to open next. You want it to visit Google, and to search for a phrase "
+"automatically."
+msgstr ""
+"Koju god naredbu da ste upotrebili iznad, sledeće treba da joj navedete koju"
+" internet adresu da otvori. Želite da poseti Google i automatski potraži "
+"određeni izraz."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:202
+msgid ""
+"Usually when you use Google, you enter your search phrase into the Google "
+"Search bar. But in this case, you want your computer to do this for you. The"
+" way you tell Google to search for something (if you don't want to use its "
+"search bar directly) is by giving your Internet browser the address "
+"``https://www.google.com/search?q=SEARCH_PHRASE``, where ``SEARCH_PHRASE``` "
+"is what you want to search for. Since we don't know what phrase to search "
+"for yet, we will just enter the first part (without the search phrase)."
+msgstr ""
+"Kada koristite Google, izraz za pretragu obično unosite u traku Google "
+"pretrage. Međutim, u ovom slučaju želite da računar to uradi umesto vas. "
+"Google-u zadajete da nešto potraži (ako ne želite neposredno da koristite "
+"njegovu traku za pretragu) tako što internet pregledaču prosledite adresu "
+"``https://www.google.com/search?q=SEARCH_PHRASE``, gde je ``SEARCH_PHRASE```"
+" ono što želite da potražite. Pošto još ne znamo koji izraz treba tražiti, "
+"unećemo samo prvi deo (bez izraza za pretragu)."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:213
+msgid ""
+"In the :guilabel:`Action` field, write ``https://www.google.com/search?q=``."
+" Remember to add a space after your initial command before writing this in!"
+msgstr ""
+"U polje :guilabel:`Radnja` upišite ``https://www.google.com/search?q=``. Ne "
+"zaboravite da pre toga dodate razmak posle početne naredbe!"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:218
+msgid ""
+"Now you want QGIS to tell the browser to tell Google to search for the value"
+" of ``name`` for any feature that you could click on."
+msgstr ""
+"Sada želite da QGIS zada pregledaču da od Google-a zatraži pretragu "
+"vrednosti polja ``name`` za bilo koji objekat na koji kliknete."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:221
+msgid "Select the :guilabel:`name` field."
+msgstr "Izaberite polje :guilabel:`name`."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:222
+msgid "Click :guilabel:`Insert` button:"
+msgstr "Kliknite na dugme :guilabel:`Umetni`:"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:227
+msgid ""
+"What this means is that QGIS is going to open the browser and send it to the"
+" address ``https://www.google.com/search?q=[% \"name\" %]``. ``[% \"name\" "
+"%]`` tells QGIS to use the contents of the ``name`` field as the phrase to "
+"search for."
+msgstr ""
+"To znači da će QGIS otvoriti pregledač i uputiti ga na adresu "
+"``https://www.google.com/search?q=[% \"name\" %]``. Izraz ``[% \"name\" %]``"
+" zadaje QGIS-u da koristi sadržaj polja ``name`` kao izraz za pretragu."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:233
+msgid ""
+"So if, for example, the landuse area you click on is named ``Marloth Nature "
+"Reserve``, QGIS is going to send the browser to "
+"``https://www.google.com/search?q=Marloth%20Nature%20Reserve``, which will "
+"cause your browser to visit Google, which will in turn search for \"Marloth "
+"Nature Reserve\"."
+msgstr ""
+"Dakle, ako se, na primer, područje namene zemljišta na koje kliknete zove "
+"``Marloth Nature Reserve``, QGIS će uputiti pregledač na "
+"``https://www.google.com/search?q=Marloth%20Nature%20Reserve``. Pregledač će"
+" zato posetiti Google, koji će zatim potražiti „Marloth Nature Reserve“."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:239
+msgid "If you have not done so already, set everything up as explained above."
+msgstr "Ako to već niste uradili, podesite sve prema gornjem objašnjenju."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:246
+msgid "Now to test the new action."
+msgstr "Sada isprobajte novu radnju."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:248
+msgid ""
+"With the ``landuse`` layer active in the :guilabel:`Layers` panel, click on "
+"the down arrow to the right of the |actionRun| :sup:`Run feature action` "
+"button, and select the only action (``Google Search``) defined for this "
+"layer."
+msgstr ""
+"Dok je sloj ``landuse`` aktivan u panelu :guilabel:`Slojevi`, kliknite na "
+"strelicu nadole desno od dugmeta |actionRun| :sup:`Pokreni radnju objekta` i"
+" izaberite jedinu radnju (``Google Search``) definisanu za ovaj sloj."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:252
+msgid ""
+"Click on any landuse area you can see on the map. Your browser will now "
+"open, and will start a Google search for the place that is recorded as that "
+"area's ``name`` value."
+msgstr ""
+"Kliknite na bilo koje područje namene zemljišta koje vidite na karti. "
+"Otvoriće se pregledač i pokrenuti Google pretragu za mesto upisano kao "
+"vrednost polja ``name`` tog područja."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:256
+msgid ""
+"If your action doesn't work, check that everything was entered correctly; "
+"typos are common with this kind of work!"
+msgstr ""
+"Ako radnja ne radi, proverite da li je sve pravilno uneto; slovne greške su "
+"česte u ovakvom poslu!"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:260
+msgid ""
+":abbr:`★★★ (Advanced level)` Follow Along: Open a Webpage Directly in QGIS"
+msgstr ""
+":abbr:`★★★ (Napredni nivo)` Pratite korake: Otvaranje veb stranice "
+"neposredno u QGIS-u"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:262
+msgid ""
+"Above, you've seen how to open a webpage in an external browser. There are "
+"some shortcomings with this approach in that it adds an unknowable "
+"dependency – will the end-user have the software required to execute the "
+"action on their system? As you've seen, they don't necessarily even have the"
+" same kind of base command for the same kind of action, if you don't know "
+"which OS they will be using. With some OS versions, the above commands to "
+"open the browser might not work at all. This could be an insurmountable "
+"problem."
+msgstr ""
+"Iznad ste videli kako se veb stranica otvara u spoljašnjem pregledaču. Ovaj "
+"pristup ima određene nedostatke jer uvodi zavisnost koju ne možemo unapred "
+"znati: da li krajnji korisnik na svom sistemu ima softver potreban za "
+"izvršavanje radnje? Kao što ste videli, korisnici ne moraju imati ni istu "
+"osnovnu naredbu za istu vrstu radnje, ako ne znate koji OS koriste. Na nekim"
+" verzijama OS-a gornje naredbe za otvaranje pregledača možda uopšte neće "
+"raditi. To može biti nepremostiv problem."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:270
+msgid ""
+"However, QGIS sits on top of the incredibly powerful and versatile Qt "
+"library. Also, QGIS actions can be arbitrary, tokenized (i.e. using variable"
+" information based on the contents of a field attribute) Python commands!"
+msgstr ""
+"Međutim, QGIS se zasniva na izuzetno moćnoj i svestranoj biblioteci Qt. Uz "
+"to, QGIS radnje mogu biti proizvoljne Python naredbe sa tokenima (odnosno sa"
+" promenljivim informacijama zasnovanim na sadržaju polja atributa)!"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:274
+msgid ""
+"Now you will see how to use a python action to show a web page. It is the "
+"same general idea as opening a site in an external browser, but it requires "
+"no browser on the user’s system since it uses the Qt QWebView class (which "
+"is a webkit based html widget) to display the content in a pop-up window."
+msgstr ""
+"Sada ćete videti kako se Python radnja koristi za prikazivanje veb stranice."
+" Opšta ideja je ista kao kod otvaranja sajta u spoljašnjem pregledaču, ali "
+"pregledač nije potreban na korisnikovom sistemu jer se za prikaz sadržaja u "
+"iskačućem prozoru koristi Qt klasa QWebView (HTML kontrola zasnovana na "
+"WebKit-u)."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:280
+msgid ""
+"Let us use Wikipedia this time. So the URL you request will look like this:"
+msgstr ""
+"Ovog puta upotrebićemo Vikipediju. Zato će URL koji tražite izgledati ovako:"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:283
+msgid "``https://wikipedia.org/wiki/SEARCH_PHRASE``"
+msgstr "``https://wikipedia.org/wiki/SEARCH_PHRASE``"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:285
+msgid "To create the layer action:"
+msgstr "Da biste napravili radnju sloja:"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:287
+msgid ""
+"Open the :guilabel:`Layer Properties` dialog and head over to the "
+":guilabel:`Actions` tab."
+msgstr ""
+"Otvorite dijalog :guilabel:`Svojstva sloja` i pređite na karticu "
+":guilabel:`Radnje`."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:289
+msgid "Set up a new action using the following properties for the action:"
+msgstr "Podesite novu radnju sa sledećim svojstvima:"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:291
+msgid ":guilabel:`Type`: ``Python``"
+msgstr ":guilabel:`Tip`: ``Python``"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:292
+msgid ":guilabel:`Description`: ``Wikipedia``"
+msgstr ":guilabel:`Opis`: ``Wikipedia``"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:293
+msgid ":guilabel:`Scope`: ``Feature``, ``Canvas``"
+msgstr ":guilabel:`Opseg primene`: ``Feature``, ``Canvas``"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:294
+msgid ":guilabel:`Action Text`::"
+msgstr ":guilabel:`Tekst radnje`::"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:306
+msgid "There are a couple of things going on here:"
+msgstr "Ovde se dešava nekoliko stvari:"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:308
+msgid ""
+"``[%name%]`` will be replaced by the actual attribute value when the action "
+"is invoked (as before)."
+msgstr ""
+"Pri pozivanju radnje, ``[%name%]`` biće zamenjeno stvarnom vrednošću "
+"atributa (kao ranije)."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:310
+msgid ""
+"The code simply creates a new ``QWebView`` instance, sets its URL, and then "
+"calls ``show()`` on it to make it visible as a window on the user’s desktop."
+msgstr ""
+"Kod jednostavno pravi novu instancu klase ``QWebView``, postavlja njen URL i"
+" poziva ``show()`` da bi je prikazao kao prozor na korisnikovoj radnoj "
+"površini."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:314
+msgid ""
+"You could also use this approach to display an image without requiring that "
+"the users have a particular image viewer on their system."
+msgstr ""
+"Ovaj pristup možete koristiti i za prikazivanje slike bez zahteva da "
+"korisnici imaju određeni pregledač slika na svom sistemu."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:318
+msgid ""
+"Try to use the methods described above to load a Wikipedia page using the "
+"Wikipedia action you just created."
+msgstr ""
+"Pokušajte da pomoću gore opisanih metoda učitate stranicu Vikipedije "
+"koristeći radnju Wikipedia koju ste upravo napravili."
+
 #: ../../docs/training_manual/create_vector_data/actions.rst:322
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/create_vector_data/actions.rst:324
+msgid ""
+"Actions allow you to give your map extra functionality, useful to the end-"
+"user who views the same map in QGIS. Due to the fact that processes called "
+"can be shell commands for any operating system, as well as Python, the sky "
+"is the limit in terms of the functions you could incorporate!"
+msgstr ""
+"Radnje omogućavaju da karti dodate funkcionalnosti korisne krajnjem "
+"korisniku koji tu kartu pregleda u QGIS-u. Pošto pozvani procesi mogu biti "
+"naredbe ljuske za bilo koji operativni sistem, kao i Python naredbe, "
+"mogućnosti za funkcije koje možete uključiti su neograničene!"
+
 #: ../../docs/training_manual/create_vector_data/actions.rst:331
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:333
+msgid ""
+"Now that you've done all kinds of vector data creation, you will learn how "
+"to analyze the data to solve problems. That is the topic of the next module."
+msgstr ""
+"Sada kada ste isprobali različite načine pravljenja vektorskih podataka, "
+"naučićete kako da ih analizirate radi rešavanja problema. To je tema "
+"sledećeg modula."
