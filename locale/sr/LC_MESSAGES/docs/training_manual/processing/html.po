@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,102 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/training_manual/processing/html.rst:2
+msgid "HTML outputs"
+msgstr "HTML izlazi"
+
+#: ../../docs/training_manual/processing/html.rst:5
+msgid ""
+"In this lesson we learn how QGIS handles outputs in HTML format, which are "
+"used to produce text outputs and graphs."
+msgstr ""
+"U ovoj lekciji saznaćemo kako QGIS obrađuje izlaze u HTML formatu, koji se "
+"koriste za tekstualne rezultate i grafikone."
+
+#: ../../docs/training_manual/processing/html.rst:8
+msgid ""
+"All the outputs we have produced so far were layers (whether raster or "
+"vector). However, some algorithms generate outputs in the form of text and "
+"graphics. All this outputs are wrapped in HTML files and displayed in the so"
+"--called :guilabel:`Results viewer`, which is another element of the "
+"processing framework."
+msgstr ""
+"Svi dosadašnji izlazi bili su rasterski ili vektorski slojevi. Međutim, neki"
+" algoritmi generišu tekst i grafiku. Ti izlazi smeštaju se u HTML datoteke i"
+" prikazuju u :guilabel:`Pregledaču rezultata`, još jednom elementu okruženja"
+" Obrada."
+
+#: ../../docs/training_manual/processing/html.rst:13
+msgid "Let's see one of those algorithms to understand how they work."
+msgstr "Pogledajmo jedan od tih algoritama da bismo razumeli njegov rad."
+
+#: ../../docs/training_manual/processing/html.rst:15
+msgid ""
+"Open the project with the data to be used in this lesson and then open the "
+":guilabel:`Basic statistics for fields` algorithm."
+msgstr ""
+"Otvorite projekat sa podacima ove lekcije, pa algoritam :guilabel:`Osnovna "
+"statistika polja`."
+
+#: ../../docs/training_manual/processing/html.rst:20
+msgid ""
+"The algorithm is rather simple, and you just have to select the layer to use"
+" and one of its field (a numeric one). The output is of type HTML, but the "
+"corresponding box works exactly like the one that you can find in the case "
+"of a raster or vector output. You can enter a filepath or leave it blank to "
+"save to a temporary file. In this case, however, only the ``html`` and "
+"``htm`` extensions are allowed, so there is no way of altering the output "
+"format by using a different one."
+msgstr ""
+"Algoritam je jednostavan: izaberite sloj i jedno njegovo brojčano polje. "
+"Izlaz je HTML, ali odgovarajuće polje radi kao za rasterske ili vektorske "
+"izlaze. Možete uneti putanju ili ostaviti prazno za privremenu datoteku. "
+"Dozvoljeni su samo nastavci ``html`` i ``htm``, pa se format ne može "
+"promeniti drugim nastavkom."
+
+#: ../../docs/training_manual/processing/html.rst:28
+msgid ""
+"Run the algorithm selecting the only layer in the project as input, and the "
+"``POP2000`` field, and a new dialog like the one shown next will appear once"
+" the algorithm is executed and the parameters dialog is closed."
+msgstr ""
+"Pokrenite algoritam sa jedinim slojem projekta kao ulazom i poljem "
+"``POP2000``. Po završetku algoritma i zatvaranju dijaloga parametara "
+"pojavljuje se sledeći novi dijalog."
+
+#: ../../docs/training_manual/processing/html.rst:34
+msgid ""
+"This is the :guilabel:`Results viewer`. It keeps all the HTML result "
+"generated during the current session, easily accessible, so you can check "
+"them quickly whenever you need it. As it happens with layers, if you have "
+"saved the output to a temporary file, it will be deleted once you close "
+"QGIS. If you have saved to a non-temporary path, the file will remain, but "
+"it will not appear in the :guilabel:`Results viewer` the next time you open "
+"QGIS."
+msgstr ""
+"To je :guilabel:`Pregledač rezultata`. Čuva lako dostupne HTML rezultate "
+"trenutne sesije za brz pregled po potrebi. Kao i kod slojeva, izlaz sačuvan "
+"u privremenoj datoteci briše se pri zatvaranju QGIS-a. Ako ste ga sačuvali "
+"trajno, datoteka ostaje, ali se pri sledećem pokretanju neće pojaviti u "
+":guilabel:`Pregledaču rezultata`."
+
+#: ../../docs/training_manual/processing/html.rst:41
+msgid ""
+"Some algorithms generate text that cannot be divided into other more "
+"detailed outputs. That is the case if, for instance, the algorithm captures "
+"the text output from an external process. In other cases, the output is "
+"presented as text, but internally is divided into several smaller outputs, "
+"usually in the form of numeric values. The algorithm that we have just "
+"executed is one of them. Each one of those values is handled as a single "
+"output, and stored in a variable. This has no importance at all now, but "
+"once we move to the model designer, you will see that it will allow us to "
+"use those values as numeric inputs for other algorithms."
+msgstr ""
+"Neki algoritmi generišu tekst koji se ne može podeliti na detaljnije izlaze,"
+" na primer kada preuzimaju tekstualni izlaz spoljnog procesa. U drugim "
+"slučajevima izlaz se prikazuje kao tekst, ali je interno podeljen na manje "
+"izlaze, obično brojčane vrednosti. Upravo izvršeni algoritam je takav. Svaka"
+" vrednost obrađuje se kao poseban izlaz i čuva u promenljivoj. To sada nije "
+"važno, ali u modelaru ćemo te vrednosti moći da koristimo kao brojčane ulaze"
+" drugih algoritama."
