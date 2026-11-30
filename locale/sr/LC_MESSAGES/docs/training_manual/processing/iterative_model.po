@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,102 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/training_manual/processing/iterative_model.rst:2
+msgid "More iterative execution of algorithms"
+msgstr "Još o iterativnom izvršavanju algoritama"
+
+#: ../../docs/training_manual/processing/iterative_model.rst:4
+msgid ""
+"This lesson shows how to combine the iterative execution of algorithms with "
+"the modeler to get more automation."
+msgstr ""
+"Ova lekcija pokazuje kombinovanje iterativnog izvršavanja i modelara za "
+"dodatnu automatizaciju."
+
+#: ../../docs/training_manual/processing/iterative_model.rst:7
+msgid ""
+"The iterative execution of algorithms is available not just for built-in "
+"algorithms, but also for the algorithms that you can create yourself, such "
+"as models. We are going to see how to combine a model and the iterative "
+"execution of algorithms, so we can obtain more complex results with ease."
+msgstr ""
+"Iterativno izvršavanje dostupno je i za ugrađene algoritme i za one koje "
+"sami napravite, poput modela. Videćemo kako da kombinujemo model i "
+"iterativno izvršavanje radi lakog dobijanja složenijih rezultata."
+
+#: ../../docs/training_manual/processing/iterative_model.rst:10
+msgid ""
+"The data the we are going to use for this lesson is the same one that we "
+"already used for the last one. In this case, instead of just clipping the "
+"DEM with each watershed polygon, we will add some extra steps and calculate "
+"a hypsometric curve for each of them, to study how elevation is distributed "
+"within the watershed."
+msgstr ""
+"Koristimo iste podatke kao u prethodnoj lekciji. Ovoga puta, umesto samo "
+"odsecanja DEM-a svakim poligonom sliva, dodajemo korake za izračunavanje "
+"hipsometrijske krive svakog sliva, da proučimo raspodelu nadmorske visine."
+
+#: ../../docs/training_manual/processing/iterative_model.rst:12
+msgid ""
+"Since we have a workflow that involves several steps (clipping + computing "
+"the hypsometric curve), we should go to the modeler and create the "
+"corresponding model for that workflow."
+msgstr ""
+"Pošto radni tok ima više koraka (odsecanje i izračunavanje hipsometrijske "
+"krive), treba u modelaru napraviti odgovarajući model."
+
+#: ../../docs/training_manual/processing/iterative_model.rst:14
+msgid ""
+"You can find the model already created in the data folder for this lesson, "
+"but it would be good if you first try to create it yourself. The clipped "
+"layer is not a final result in this case, since we are just interested in "
+"the curves, so this model will not generated any layers, but just a table "
+"with the curve data."
+msgstr ""
+"Gotov model nalazi se u fascikli podataka lekcije, ali bilo bi dobro da "
+"najpre pokušate sami da ga napravite. Odsečeni sloj ovde nije konačni "
+"rezultat jer nas zanimaju samo krive, pa model neće generisati slojeve, već "
+"tabelu podataka krive."
+
+#: ../../docs/training_manual/processing/iterative_model.rst:16
+msgid "The model should look like this:"
+msgstr "Model treba da izgleda ovako:"
+
+#: ../../docs/training_manual/processing/iterative_model.rst:20
+msgid ""
+"Add the model to you models folder, so it is available in the toolbox, and "
+"execute it."
+msgstr ""
+"Dodajte model u svoju fasciklu modela da bude dostupan u alatnici i izvršite"
+" ga."
+
+#: ../../docs/training_manual/processing/iterative_model.rst:22
+msgid "Select the DEM and watersheds basins."
+msgstr "Izaberite DEM i slivove."
+
+#: ../../docs/training_manual/processing/iterative_model.rst:24
+msgid ""
+"The algorithm will generate tables for all the basins and place them in the "
+"output directory."
+msgstr ""
+"Algoritam generiše tabele za sve slivove i smešta ih u izlazni direktorijum."
+
+#: ../../docs/training_manual/processing/iterative_model.rst:27
+msgid ""
+"We can make this example more complex by extending the model and computing "
+"some slope statistics. Add the :guilabel:`Slope` algorithm to the model, and"
+" then the :guilabel:`Raster statistics` algorithm, which should use the "
+"slope output as its only input."
+msgstr ""
+"Primer možemo proširiti izračunavanjem statistike nagiba. Dodajte algoritam "
+":guilabel:`Nagib` u model, zatim :guilabel:`Statistika rastera`, čiji jedini"
+" ulaz treba da bude izlaz nagiba."
+
+#: ../../docs/training_manual/processing/iterative_model.rst:34
+msgid ""
+"If you now run the model, apart from the tables you will get a set of pages "
+"with statistics. These pages will be available in the results dialog."
+msgstr ""
+"Ako sada pokrenete model, pored tabela dobićete stranice sa statistikama. "
+"Biće dostupne u dijalogu rezultata."
