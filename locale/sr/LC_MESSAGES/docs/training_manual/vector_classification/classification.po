@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,6 +35,71 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/vector_classification/classification.rst:2
+msgid "Lesson: Classification"
+msgstr "Lekcija: Klasifikacija"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:4
+msgid ""
+"Labels are a good way to communicate information such as the names of "
+"individual places, but they can't be used for everything. For example, let "
+"us say that someone wants to know what each ``landuse`` area is used for. "
+"Using labels, you would get this:"
+msgstr ""
+"Oznake dobro prenose informacije poput naziva mesta, ali nisu za sve. Na "
+"primer, neko želi da zna namenu svakog područja ``landuse``. Sa oznakama "
+"biste dobili sledeće:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:13
+msgid ""
+"This makes the map's labeling difficult to read and even overwhelming if "
+"there are numerous different landuse areas on the map."
+msgstr ""
+"Oznake tako postaju teško čitljive i prenatrpane ako na karti postoji mnogo "
+"različitih područja namene zemljišta."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:16
+msgid ""
+"**The goal for this lesson:** To learn how to classify vector data "
+"effectively."
+msgstr ""
+"**Cilj ove lekcije:** Naučiti delotvornu klasifikaciju vektorskih podataka."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:20
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Classifying Nominal Data"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Klasifikovanje nominalnih "
+"podataka"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:22
+#: ../../docs/training_manual/vector_classification/classification.rst:297
+msgid "Open the :guilabel:`Layer Properties` dialog for the ``landuse`` layer"
+msgstr "Otvorite dijalog :guilabel:`Svojstva sloja` za ``landuse``"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:24
+msgid "Go to the :guilabel:`Symbology` tab"
+msgstr "Pređite na karticu :guilabel:`Simbologija`"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:25
+msgid ""
+"Click on the dropdown that says :guilabel:`Single Symbol` and change it to "
+":guilabel:`Categorized`:"
+msgstr ""
+"Kliknite na padajući meni :guilabel:`Jedan simbol` i promenite ga u "
+":guilabel:`Kategorisano`:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:31
+msgid ""
+"In the new panel, change the :guilabel:`Value` to ``landuse`` and the "
+":guilabel:`Color ramp` to :guilabel:`Random colors`"
+msgstr ""
+"U novom panelu postavite :guilabel:`Vrednost` na ``landuse``, a "
+":guilabel:`Rampu boja` na :guilabel:`Slučajne boje`"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:33
+msgid "Click the button labeled :guilabel:`Classify`"
+msgstr "Kliknite na dugme :guilabel:`Klasifikuj`"
+
 #: ../../docs/training_manual/vector_classification/classification.rst:38
 #: ../../docs/training_manual/vector_classification/classification.rst:172
 #: ../../docs/training_manual/vector_classification/classification.rst:202
@@ -42,58 +107,689 @@ msgstr ""
 msgid "Click :guilabel:`OK`"
 msgstr "Kliknite na :guilabel:`OK`"
 
+#: ../../docs/training_manual/vector_classification/classification.rst:40
+msgid "You'll see something like this:"
+msgstr "Videćete nešto poput sledećeg:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:45
+msgid ""
+"Click the arrow (or plus sign) next to ``landuse`` in the :guilabel:`Layers`"
+" panel, you'll see the categories explained:"
+msgstr ""
+"Kliknite na strelicu ili znak plus pored ``landuse`` u panelu "
+":guilabel:`Slojevi` da vidite objašnjenje kategorija:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:51
+msgid ""
+"Now our landuse polygons are colored and are classified so that areas with "
+"the same land use are the same color."
+msgstr ""
+"Poligoni namene zemljišta sada su obojeni i klasifikovani tako da područja "
+"iste namene imaju istu boju."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:54
+msgid ""
+"If you wish to, you can change the symbol of each landuse area by double-"
+"clicking the relevant color block in the :guilabel:`Layers` panel or in the "
+":guilabel:`Layer Properties` dialog:"
+msgstr ""
+"Po želji promenite simbol svake namene dvostrukim klikom na odgovarajuće "
+"polje boje u panelu :guilabel:`Slojevi` ili dijalogu :guilabel:`Svojstva "
+"sloja`:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:62
+msgid "Notice that there is one category that's empty:"
+msgstr "Primetićete jednu praznu kategoriju:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:67
+msgid ""
+"This empty category is used to color any objects which do not have a landuse"
+" value defined or which have a *NULL* value. It can be useful to keep this "
+"empty category so that areas with a *NULL* value are still represented on "
+"the map. You may like to change the color to more obviously represent a "
+"blank or *NULL* value."
+msgstr ""
+"Prazna kategorija boji objekte bez definisane namene zemljišta ili sa "
+"vrednošću *NULL*. Korisno ju je zadržati da bi i ta područja bila prikazana "
+"na karti. Možete promeniti boju tako da jasnije predstavlja praznu ili "
+"*NULL* vrednost."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:74
+msgid ""
+"Remember to save your map now so that you don't lose all your hard-earned "
+"changes!"
+msgstr "Sačuvajte kartu sada da ne izgubite sve pažljivo unete izmene!"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:78
+msgid ":abbr:`★☆☆ (Basic level)` Try Yourself: More Classification"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pokušajte sami: Još klasifikacije"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:80
+msgid ""
+"Use the knowledge you gained above to classify the ``buildings`` layer. Set "
+"the categorisation against the ``building`` field and use the "
+":guilabel:`Spectral` color ramp."
+msgstr ""
+"Stečenim znanjem klasifikujte sloj ``buildings``. Kategorije zasnujte na "
+"polju ``building`` i koristite rampu boja :guilabel:`Spectral`."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:84
+msgid "Remember to zoom into an urban area to see the results."
+msgstr "Približite urbano područje da vidite rezultate."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:87
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Ratio Classification"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pratite korake: Klasifikacija razmernih podataka"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:89
+msgid ""
+"There are four types of classification: *nominal*, *ordinal*, *interval* and"
+" *ratio*."
+msgstr ""
+"Postoje četiri tipa klasifikacije: *nominalna*, *ordinalna*, *intervalna* i "
+"*razmerna*."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:92
+msgid ""
+"In **nominal** classification, the categories that objects are classified "
+"into are name-based; they have no order. For example: town names, district "
+"codes, etc. Symbols that are used for nominal data should not imply any "
+"order or magnitude."
+msgstr ""
+"U **nominalnoj** klasifikaciji kategorije se zasnivaju na nazivima i nemaju "
+"redosled. Primeri su nazivi gradova, šifre okruga itd. Simboli nominalnih "
+"podataka ne treba da ukazuju na redosled ili veličinu."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:98
+msgid "For points, we can use symbols of different shape."
+msgstr "Za tačke možemo koristiti simbole različitih oblika."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:99
+msgid ""
+"For polygons, we can use different types of hatching or different colours "
+"(avoid mixing light and dark colours)."
+msgstr ""
+"Za poligone možemo koristiti različite šrafure ili boje (izbegavajte mešanje"
+" svetlih i tamnih boja)."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:101
+msgid ""
+"For lines, we can use different dash patterns, different colours (avoid "
+"mixing light and dark colours) and different symbols along the lines."
+msgstr ""
+"Za linije možemo koristiti različite obrasce crtica, boje (bez mešanja "
+"svetlih i tamnih) i simbole duž linija."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:105
+msgid ""
+"In **ordinal** classification, the categories are arranged in a certain "
+"order. For example, world cities are given a rank depending on their "
+"importance for world trade, travel, culture, etc. Symbols that are used for "
+"ordinal data should imply order, but not magnitude."
+msgstr ""
+"U **ordinalnoj** klasifikaciji kategorije imaju određeni redosled. Na "
+"primer, svetski gradovi rangiraju se prema značaju za trgovinu, putovanja, "
+"kulturu itd. Simboli ordinalnih podataka treba da ukazuju na redosled, ali "
+"ne na veličinu."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:112
+msgid "For points, we can use symbols with light to dark colours."
+msgstr "Za tačke možemo koristiti simbole u bojama od svetle do tamne."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:113
+msgid "For polygons, we can use graduated colours (light to dark)."
+msgstr "Za poligone možemo koristiti stepenovane boje (od svetle do tamne)."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:114
+msgid "For lines, we can use graduated colours (light to dark)."
+msgstr "Za linije možemo koristiti stepenovane boje (od svetle do tamne)."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:116
+msgid ""
+"In **interval** classification, the numbers are on a scale with positive, "
+"negative and zero values. For example: height above/below sea level, "
+"temperature in degrees Celsius. Symbols that are used for interval data "
+"should imply order and magnitude."
+msgstr ""
+"U **intervalnoj** klasifikaciji brojevi pripadaju skali sa pozitivnim, "
+"negativnim i nultim vrednostima. Primeri su visina iznad/ispod nivoa mora i "
+"temperatura u stepenima Celzijusa. Simboli intervalnih podataka treba da "
+"ukazuju na redosled i veličinu."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:123
+#: ../../docs/training_manual/vector_classification/classification.rst:136
+msgid "For points, we can use symbols with varying size (small to big)."
+msgstr ""
+"Za tačke možemo koristiti simbole promenljive veličine (od malih do "
+"velikih)."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:124
+#: ../../docs/training_manual/vector_classification/classification.rst:137
+msgid ""
+"For polygons, we can use graduated colours (light to dark) or add diagrams "
+"of varying size."
+msgstr ""
+"Za poligone možemo koristiti stepenovane boje (od svetle do tamne) ili "
+"dodati dijagrame promenljive veličine."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:126
+#: ../../docs/training_manual/vector_classification/classification.rst:139
+msgid "For lines, we can use thickness (thin to thick)."
+msgstr "Za linije možemo koristiti debljinu (od tankih do debelih)."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:128
+msgid ""
+"In **ratio** classification, the numbers are on a scale with only positive "
+"and zero values. For example: temperature above absolute zero (0 degrees "
+"Kelvin), distance from a point, the average amount of traffic on a given "
+"street per month, etc. Symbols that are used for ratio data should imply "
+"order and magnitude."
+msgstr ""
+"U **razmernoj** klasifikaciji brojevi pripadaju skali sa samo pozitivnim i "
+"nultim vrednostima. Primeri su temperatura iznad apsolutne nule (0 kelvina),"
+" rastojanje od tačke, prosečan mesečni obim saobraćaja u ulici itd. Simboli "
+"razmernih podataka treba da ukazuju na redosled i veličinu."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:141
+msgid ""
+"In the example above, we used nominal classification to color each record in"
+" the ``landuse`` layer based on its ``landuse`` attribute. Now we will use "
+"ratio classification to classify the records by area."
+msgstr ""
+"U gornjem primeru koristili smo nominalnu klasifikaciju da obojimo svaki "
+"zapis sloja ``landuse`` prema atributu ``landuse``. Sada ćemo razmernom "
+"klasifikacijom podeliti zapise prema površini."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:145
+msgid ""
+"We are going to reclassify the layer, so existing classes will be lost if "
+"not saved. To store the current classification:"
+msgstr ""
+"Ponovo ćemo klasifikovati sloj, pa će postojeće klase biti izgubljene ako ih"
+" ne sačuvamo. Za čuvanje trenutne klasifikacije:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:148
+msgid "Open the layer's properties dialog"
+msgstr "Otvorite dijalog svojstava sloja"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:149
+msgid ""
+"Click the :guilabel:`Save Style ...` button in the :guilabel:`Style` drop-"
+"down menu."
+msgstr ""
+"Kliknite na dugme :guilabel:`Sačuvaj stil ...` u padajućem meniju "
+":guilabel:`Stil`."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:151
+msgid ""
+"Select :guilabel:`Rename Current...`, enter ``land usage`` and press "
+":guilabel:`OK`."
+msgstr ""
+"Izaberite :guilabel:`Preimenuj trenutni...`, unesite ``land usage`` i "
+"pritisnite :guilabel:`U redu`."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:154
+msgid ""
+"The categories and their symbols are now saved in the layer's properties."
+msgstr "Kategorije i njihovi simboli sada su sačuvani u svojstvima sloja."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:155
+msgid ""
+"Click now on the :guilabel:`Add...` entry of the :guilabel:`Style` drop-down"
+" menu and create a new style named ``ratio``. This will store the new "
+"classification."
+msgstr ""
+"Kliknite na :guilabel:`Dodaj...` u padajućem meniju :guilabel:`Stil` i "
+"napravite novi stil ``ratio`` za čuvanje nove klasifikacije."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:158
+msgid "Close the :guilabel:`Layer Properties` dialog"
+msgstr "Zatvorite dijalog :guilabel:`Svojstva sloja`"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:160
+msgid ""
+"We want to classify the landuse areas by size, but there is a problem: they "
+"don't have a size field, so we'll have to make one."
+msgstr ""
+"Želimo da klasifikujemo područja namene zemljišta po veličini, ali nedostaje"
+" polje veličine, pa ćemo ga napraviti."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:163
+msgid "Open the Attributes Table for the ``landuse`` layer."
+msgstr "Otvorite tabelu atributa sloja ``landuse``."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:164
+msgid ""
+"Enter edit mode by clicking the |toggleEditing|  :sup:`Toggle editing` "
+"button"
+msgstr ""
+"Uključite režim uređivanja dugmetom |toggleEditing| :sup:`Uključi/isključi "
+"uređivanje`"
+
 #: ../../docs/training_manual/vector_classification/classification.rst:416
 msgid "toggleEditing"
 msgstr "toggleEditing"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:166
+msgid ""
+"Add a new column of decimal type, called ``AREA``, using the |newAttribute| "
+":sup:`New field` button:"
+msgstr ""
+"Dodajte novu decimalnu kolonu ``AREA`` dugmetom |newAttribute| :sup:`Novo "
+"polje`:"
 
 #: ../../docs/training_manual/vector_classification/classification.rst:406
 msgid "newAttribute"
 msgstr "newAttribute"
 
+#: ../../docs/training_manual/vector_classification/classification.rst:174
+msgid ""
+"The new field will be added (at the far right of the table; you may need to "
+"scroll horizontally to see it). However, at the moment it is not populated, "
+"it just has a lot of *NULL* values."
+msgstr ""
+"Novo polje dodaje se sasvim desno u tabeli, pa ćete možda morati vodoravno "
+"da pomerite prikaz. Trenutno nije popunjeno i sadrži samo *NULL* vrednosti."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:179
+msgid "To solve this problem, we will need to calculate the areas."
+msgstr "Da to rešimo, izračunaćemo površine."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:181
+msgid "Open the field calculator with the |calculateField| button."
+msgstr "Otvorite kalkulator polja dugmetom |calculateField|."
+
 #: ../../docs/training_manual/vector_classification/classification.rst:397
 msgid "calculateField"
 msgstr "calculateField"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:183
+msgid "You will get this dialog:"
+msgstr "Dobićete sledeći dijalog:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:188
+msgid "Check the |checkbox| :guilabel:`Update existing fields`"
+msgstr "Uključite |checkbox| :guilabel:`Ažuriraj postojeća polja`"
 
 #: ../../docs/training_manual/vector_classification/classification.rst:399
 msgid "checkbox"
 msgstr "checkbox"
 
+#: ../../docs/training_manual/vector_classification/classification.rst:189
+msgid "Select :guilabel:`AREA` in the fields drop-down menu"
+msgstr "Izaberite :guilabel:`AREA` iz padajućeg menija polja"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:194
+msgid ""
+"Under the :guilabel:`Expression` tab, expand the :guilabel:`Geometry` "
+"functions group in the list and find :menuselection:`$area`"
+msgstr ""
+"Na kartici :guilabel:`Izraz` proširite grupu funkcija :guilabel:`Geometrija`"
+" i pronađite :menuselection:`$area`"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:196
+msgid ""
+"Double-click on it so that it appears in the :guilabel:`Expression` field"
+msgstr "Dvaput kliknite da se pojavi u polju :guilabel:`Izraz`"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:203
+msgid ""
+"Scroll to the ``AREA`` field in the attribute table and you will notice that"
+" it is populated with values (you may need to click the column header to "
+"refresh the data)."
+msgstr ""
+"Pređite na polje ``AREA`` u tabeli atributa i primetićete da je popunjeno "
+"vrednostima (možda treba kliknuti na zaglavlje kolone da osvežite podatke)."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:207
+msgid ""
+"These areas respect the project's area unit settings, so they may be in "
+"square meters or square degrees."
+msgstr ""
+"Površine prate podešavanja jedinica površine projekta, pa mogu biti u "
+"kvadratnim metrima ili kvadratnim stepenima."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:210
+msgid ""
+"Press |saveEdits| to save the edits and exit the edit mode with "
+"|toggleEditing| :sup:`Toggle editing`"
+msgstr ""
+"Pritisnite |saveEdits| da sačuvate izmene i izađite iz režima uređivanja "
+"pomoću |toggleEditing| :sup:`Uključi/isključi uređivanje`"
+
 #: ../../docs/training_manual/vector_classification/classification.rst:410
 msgid "saveEdits"
 msgstr "saveEdits"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:212
+msgid "Close the attribute table"
+msgstr "Zatvorite tabelu atributa"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:214
+msgid ""
+"Now that we have the data, let's use them to render the ``landuse`` layer."
+msgstr ""
+"Sada kada imamo podatke, upotrebimo ih za iscrtavanje sloja ``landuse``."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:216
+msgid ""
+"Open the :guilabel:`Layer properties` dialog's :guilabel:`Symbology` tab for"
+" the ``landuse`` layer"
+msgstr ""
+"Otvorite karticu :guilabel:`Simbologija` dijaloga :guilabel:`Svojstva sloja`"
+" za ``landuse``"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:218
+msgid ""
+"Change the classification style from :guilabel:`Categorized` to "
+":guilabel:`Graduated`"
+msgstr ""
+"Promenite stil klasifikacije iz :guilabel:`Kategorisano` u "
+":guilabel:`Stepenovano`"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:221
+msgid "Change the :guilabel:`Value` to ``AREA``"
+msgstr "Promenite :guilabel:`Vrednost` u ``AREA``"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:223
+msgid ""
+"Under :guilabel:`Color ramp`, choose the option :guilabel:`Create New Color "
+"Ramp...`:"
+msgstr ""
+"Pod :guilabel:`Gradijent boja` izaberite :guilabel:`Napravi novi gradijent "
+"boja...`:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:229
+msgid ""
+"Choose :guilabel:`Gradient` (if it's not selected already) and click "
+":guilabel:`OK`. You will see this:"
+msgstr ""
+"Izaberite :guilabel:`Gradijent`, ako već nije izabran, i kliknite na "
+":guilabel:`U redu`. Videćete sledeće:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:235
+msgid ""
+"You'll be using this to denote area, with small areas as :guilabel:`Color 1`"
+" and large areas as :guilabel:`Color 2`."
+msgstr ""
+"Ovime prikazujete površinu, gde su mala područja :guilabel:`Boja 1`, a "
+"velika :guilabel:`Boja 2`."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:238
+msgid "Choose appropriate colors"
+msgstr "Izaberite odgovarajuće boje"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:240
+msgid "In the example, the result looks like this:"
+msgstr "U primeru rezultat izgleda ovako:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:246
+msgid ""
+"You can save the colour ramp by selecting :guilabel:`Save Color Ramp...` "
+"under the :guilabel:`Color ramp` tab. Choose an appropriate name for the "
+"colour ramp and click :guilabel:`Save`. You will now be able to select the "
+"same colour ramp easily under :guilabel:`All Color Ramps`."
+msgstr ""
+"Gradijent možete sačuvati opcijom :guilabel:`Sačuvaj gradijent boja...` na "
+"kartici :guilabel:`Gradijent boja`. Izaberite naziv i kliknite na "
+":guilabel:`Sačuvaj`. Isti gradijent zatim lako birate u :guilabel:`Svi "
+"gradijenti boja`."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:253
+msgid ""
+"Under :guilabel:`Mode` choose |equalCount| :sup:`Equal Count (Quantile)` ."
+msgstr ""
+"U polju :guilabel:`Režim` izaberite |equalCount| :sup:`Jednak broj "
+"(kvantil)`."
 
 #: ../../docs/training_manual/vector_classification/classification.rst:401
 msgid "equalCount"
 msgstr "equalCount"
 
+#: ../../docs/training_manual/vector_classification/classification.rst:254
+msgid "Click :guilabel:`Classify`"
+msgstr "Kliknite na :guilabel:`Klasifikuj`"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:256
+msgid "Now you will have something like this:"
+msgstr "Sada dobijate nešto poput ovoga:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:261
+msgid "Leave everything else as-is."
+msgstr "Ostalo ostavite nepromenjeno."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:263
+msgid "Click :guilabel:`OK`:"
+msgstr "Kliknite na :guilabel:`U redu`:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:270
+msgid ":abbr:`★★☆ (Moderate level)` Try Yourself: Refine the Classification"
+msgstr ":abbr:`★★☆ (Srednji nivo)` Pokušajte sami: Dorada klasifikacije"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:272
+msgid ""
+"Change the values of :guilabel:`Mode` and :guilabel:`Classes` until you get "
+"a classification that makes sense."
+msgstr ""
+"Menjajte :guilabel:`Režim` i :guilabel:`Klase` dok ne dobijete smislenu "
+"klasifikaciju."
+
 #: ../../docs/training_manual/vector_classification/classification.rst:275
 msgid "Answer"
 msgstr "Odgovor"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:278
+msgid ""
+"The settings you used might not be the same, but with the values "
+":guilabel:`Classes` = ``6`` and :guilabel:`Mode` = :guilabel:`Natural Breaks"
+" (Jenks)` (and using the same colors, of course), the map will look like "
+"this:"
+msgstr ""
+"Vaša podešavanja mogu se razlikovati, ali uz :guilabel:`Klase` = ``6`` i "
+":guilabel:`Režim` = :guilabel:`Prirodni prekidi (Jenks)`, sa istim bojama, "
+"karta izgleda ovako:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:287
+msgid ":abbr:`★★★ (Advanced level)` Follow Along: Rule-based Classification"
+msgstr ""
+":abbr:`★★★ (Napredni nivo)` Pratite korake: Klasifikacija prema pravilima"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:289
+msgid ""
+"It's often useful to combine multiple criteria for a classification, but "
+"unfortunately normal classification only takes one attribute into account. "
+"That's where rule-based classification comes in handy."
+msgstr ""
+"Često je korisno kombinovati više kriterijuma, ali obična klasifikacija "
+"koristi samo jedan atribut. Tada pomaže klasifikacija prema pravilima."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:293
+msgid ""
+"In this lesson, we will represent the ``landuse`` layer in a way to easily "
+"identify |majorUrbanName| city from the other residential area, and from the"
+" other types of landuse (based on their area)."
+msgstr ""
+"U ovoj lekciji prikazaćemo ``landuse`` tako da se grad |majorUrbanName| lako"
+" razlikuje od ostalih stambenih područja i drugih namena zemljišta, na "
+"osnovu površine."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:299
+msgid "Switch to the :guilabel:`Symbology` tab"
+msgstr "Otvorite karticu :guilabel:`Simbologija`"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:300
+msgid "Switch the classification style to :guilabel:`Rule-based`"
+msgstr "Promenite stil klasifikacije u :guilabel:`Prema pravilima`"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:302
+msgid ""
+"QGIS will automatically show the rules that represent the current "
+"classification implemented for this layer. For example, after completing the"
+" exercise above, you may see something like this:"
+msgstr ""
+"QGIS automatski prikazuje pravila trenutne klasifikacije sloja. Na primer, "
+"posle prethodne vežbe možete videti:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:310
+msgid "Click and drag to select all the rules"
+msgstr "Klikom i prevlačenjem izaberite sva pravila"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:311
+msgid ""
+"Use the |symbologyRemove| :sup:`Remove selected rules` button to remove all "
+"of the existing rules"
+msgstr ""
+"Dugmetom |symbologyRemove| :sup:`Ukloni izabrana pravila` uklonite sva "
+"postojeća pravila"
 
 #: ../../docs/training_manual/vector_classification/classification.rst:414
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
 
+#: ../../docs/training_manual/vector_classification/classification.rst:314
+msgid "Let's now add our custom rules."
+msgstr "Sada dodajmo svoja pravila."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:316
+msgid "Click the |symbologyAdd| :sup:`Add rule` button"
+msgstr "Kliknite na |symbologyAdd| :sup:`Dodaj pravilo`"
+
 #: ../../docs/training_manual/vector_classification/classification.rst:412
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:317
+msgid "The :guilabel:`Edit rule` dialog then appears"
+msgstr "Otvara se dijalog :guilabel:`Uredi pravilo`"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:318
+msgid "Enter ``Swellendam city`` as :guilabel:`Label`"
+msgstr "Unesite ``Swellendam city`` kao :guilabel:`Oznaku`"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:319
+msgid ""
+"Click the |expression| button next to the :guilabel:`Filter` text area to "
+"open the :guilabel:`Expression String Builder`"
+msgstr ""
+"Kliknite na |expression| pored polja :guilabel:`Filter` da biste otvorili "
+":guilabel:`Graditelj niske izraza`"
 
 #: ../../docs/training_manual/vector_classification/classification.rst:403
 msgid "expression"
 msgstr "expression"
 
+#: ../../docs/training_manual/vector_classification/classification.rst:321
+msgid "Enter the criterion ``\"name\" = 'Swellendam'`` and validate"
+msgstr "Unesite uslov ``\"name\" = 'Swellendam'`` i potvrdite"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:326
+msgid ""
+"Back to the :guilabel:`Edit rule` dialog, assign it a darker grey-blue color"
+" in order to indicate the town's importance in the region and remove the "
+"border"
+msgstr ""
+"U dijalogu :guilabel:`Uredi pravilo` dodelite tamniju sivoplavu boju radi "
+"isticanja značaja grada u području i uklonite granicu"
+
 #: ../../docs/training_manual/vector_classification/classification.rst:333
 msgid "Press :guilabel:`OK`"
 msgstr "Pritisnite :guilabel:`OK`"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:334
+msgid "Repeat the steps above to add the following rules:"
+msgstr "Ponovite korake za sledeća pravila:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:336
+msgid ""
+"**Other residential** label with the criterion ``\"landuse\" = 'residential'"
+" AND \"name\" <> 'Swellendam'``. Choose a pale blue-grey :guilabel:`Fill "
+"color`"
+msgstr ""
+"Oznaka **Ostala stambena područja** sa uslovom ``\"landuse\" = 'residential'"
+" AND \"name\" <> 'Swellendam'``. Izaberite bledoplavosivu :guilabel:`Boju "
+"ispune`"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:339
+msgid ""
+"**Big non residential areas** label with the criterion ``\"landuse\" <> "
+"'residential' AND \"AREA\" >= 605000``. Choose a mid-green color."
+msgstr ""
+"Oznaka **Velika nestambena područja** sa kriterijumom ``\"landuse\" <> "
+"'residential' AND \"AREA\" >= 605000``. Izaberite srednjezelenu boju."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:346
+msgid ""
+"These filters are exclusive, in that they exclude areas on the map (non-"
+"residential areas which are smaller than 605000 (square meters) are not "
+"included in any of the rules)."
+msgstr ""
+"Ovi filteri su isključivi, jer izostavljaju određena područja na karti "
+"(nestambena područja manja od 605000 kvadratnih metara nisu obuhvaćena "
+"nijednim pravilom)."
+
+#: ../../docs/training_manual/vector_classification/classification.rst:350
+msgid ""
+"We will catch the remaining features using a new rule labeled **Small non "
+"residential areas**. Instead of a filter expression, Check the "
+"|radioButtonOn| :guilabel:`Else`. Give this category a suitable pale green "
+"color."
+msgstr ""
+"Preostale objekte obuhvatićemo novim pravilom sa oznakom **Mala nestambena "
+"područja**. Umesto izraza filtera, označite |radioButtonOn| "
+":guilabel:`Inače`. Ovoj kategoriji dodelite odgovarajuću svetlozelenu boju."
 
 #: ../../docs/training_manual/vector_classification/classification.rst:408
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
 
+#: ../../docs/training_manual/vector_classification/classification.rst:358
+msgid "Your rules should now look like this:"
+msgstr "Vaša pravila sada treba da izgledaju ovako:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:363
+msgid "Apply this symbology"
+msgstr "Primenite ovu simbologiju"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:365
+msgid "Your map will look something like this:"
+msgstr "Vaša karta izgledaće otprilike ovako:"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:370
+msgid ""
+"Now you have a map with |majorUrbanName| the most prominent residential area"
+" and other non-residential areas colored according to their size."
+msgstr ""
+"Sada imate kartu na kojoj je |majorUrbanName| najistaknutije stambeno "
+"područje, a ostala, nestambena područja obojena su prema veličini."
+
 #: ../../docs/training_manual/vector_classification/classification.rst:375
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/vector_classification/classification.rst:377
+msgid ""
+"Symbology allows us to represent the attributes of a layer in an easy-to-"
+"read way. It allows us as well as the map reader to understand the "
+"significance of features, using any relevant attributes that we choose. "
+"Depending on the problems you face, you'll apply different classification "
+"techniques to solve them."
+msgstr ""
+"Simbologija nam omogućava da atribute sloja prikažemo pregledno. Nama i "
+"čitaocu karte omogućava da razumemo značaj objekata pomoću relevantnih "
+"atributa koje izaberemo. U zavisnosti od problema sa kojima se suočavate, "
+"primenjivaćete različite tehnike klasifikacije da biste ih rešili."
+
 #: ../../docs/training_manual/vector_classification/classification.rst:385
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/vector_classification/classification.rst:387
+msgid ""
+"Now we have a nice-looking map, but how are we going to get it out of QGIS "
+"and into a format we can print out, or make into an image or PDF? That's the"
+" topic of the next lesson!"
+msgstr ""
+"Sada imamo lepu kartu, ali kako ćemo je izvesti iz QGIS-a u format koji "
+"možemo da odštampamo ili pretvorimo u sliku ili PDF? To je tema sledeće "
+"lekcije!"
