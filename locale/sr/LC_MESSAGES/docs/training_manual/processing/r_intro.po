@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,418 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/training_manual/processing/r_intro.rst:5
+msgid "Use R scripts in Processing"
+msgstr "Korišćenje R skripti u Obradi"
+
+#: ../../docs/training_manual/processing/r_intro.rst:7
+msgid ""
+"Module contributed by Matteo Ghetta - funded by `Scuola Superiore Sant'Anna "
+"<https://www.santannapisa.it/it>`_"
+msgstr ""
+"Modul autora Mattea Ghette – finansirala `Scuola Superiore Sant'Anna "
+"<https://www.santannapisa.it/it>`_"
+
+#: ../../docs/training_manual/processing/r_intro.rst:10
+msgid ""
+"Processing (with the :guilabel:`Processing R Provider` plugin) makes it "
+"possible to write and run R scripts inside QGIS."
+msgstr ""
+"Obrada sa dodatkom :guilabel:`Processing R Provider` omogućava pisanje i "
+"izvršavanje R skripti u QGIS-u."
+
+#: ../../docs/training_manual/processing/r_intro.rst:14
+msgid ""
+"R has to be installed on your computer and the PATH has to be correctly set "
+"up. Moreover Processing just calls the external R packages, it is not able "
+"to install them. So be sure to install external packages directly in R. See "
+"the related :ref:`chapter <creating_r_scripts>` in the user manual."
+msgstr ""
+"R mora biti instaliran na računaru i PATH pravilno podešen. Obrada samo "
+"poziva spoljne R pakete i ne može ih instalirati, pa ih instalirajte "
+"direktno u R-u. Pogledajte odgovarajuće :ref:`poglavlje "
+"<creating_r_scripts>` korisničkog priručnika."
+
+#: ../../docs/training_manual/processing/r_intro.rst:20
+msgid ""
+"If you have *package* problems, it may be related to missing *mandatory* "
+"packages required by Processing, like ``sp``, ``rgdal`` and ``raster``."
+msgstr ""
+"Ako imate problema sa *paketima*, možda nedostaju *obavezni* paketi potrebni"
+" Obradi, poput ``sp``, ``rgdal`` i ``raster``."
+
+#: ../../docs/training_manual/processing/r_intro.rst:24
+msgid "Adding scripts"
+msgstr "Dodavanje skripti"
+
+#: ../../docs/training_manual/processing/r_intro.rst:26
+msgid ""
+"Adding a script is simple. The easiest way is to open the Processing toolbox"
+" and choose :guilabel:`Create new R script...` from the R menu (labelled "
+"with an R icon) at the top of the Processing Toolbox. You can also create "
+"the script in for instance a text editor and save it in your R scripts "
+"folder (:file:`processing/rscripts`). When it has been saved there, it will "
+"be available for editing by right-clicking on the script name in the "
+"processing toolbox and then choose :guilabel:`Edit Script...`)."
+msgstr ""
+"Dodavanje skripte je jednostavno. Najlakše je otvoriti kutiju alatki Obrade "
+"i izabrati :guilabel:`Napravi novu R skriptu...` iz R menija sa R ikonom pri"
+" vrhu. Skriptu možete napraviti i u uređivaču teksta i sačuvati u fascikli R"
+" skripti (:file:`processing/rscripts`). Zatim je možete uređivati desnim "
+"klikom na naziv u kutiji alatki i izborom :guilabel:`Uredi skriptu...`."
+
+#: ../../docs/training_manual/processing/r_intro.rst:39
+msgid ""
+"If you cannot see R in Processing, you have to activate it in "
+":menuselection:`Processing --> Options --> Providers`"
+msgstr ""
+"Ako R nije vidljiv u Obradi, aktivirajte ga u :menuselection:`Obrada --> "
+"Opcije --> Izvori algoritama`"
+
+#: ../../docs/training_manual/processing/r_intro.rst:42
+msgid ""
+"It opens a :guilabel:`R Script Editor` in which you have to specify some "
+"parameters before you can add the script body."
+msgstr ""
+"Otvara se :guilabel:`Uređivač R skripti`, u kom morate navesti određene "
+"parametre pre dodavanja tela skripte."
+
+#: ../../docs/training_manual/processing/r_intro.rst:50
+msgid "Creating plots"
+msgstr "Pravljenje grafikona"
+
+#: ../../docs/training_manual/processing/r_intro.rst:52
+msgid ""
+"In this tutorial we are going to create a **boxplot** of a vector layer "
+"field."
+msgstr ""
+"U ovom uputstvu napravićemo **boxplot** dijagram polja vektorskog sloja."
+
+#: ../../docs/training_manual/processing/r_intro.rst:54
+msgid ""
+"Open the :file:`r_intro.qgs` QGIS project under the "
+":file:`exercise_data/processing/r_intro/` folder."
+msgstr ""
+"Otvorite QGIS projekat :file:`r_intro.qgs` u fascikli "
+":file:`exercise_data/processing/r_intro/`."
+
+#: ../../docs/training_manual/processing/r_intro.rst:59
+#: ../../docs/training_manual/processing/r_intro.rst:180
+msgid "Script parameters"
+msgstr "Parametri skripte"
+
+#: ../../docs/training_manual/processing/r_intro.rst:61
+msgid "Open the editor and start writing at the beginning of it."
+msgstr "Otvorite uređivač i počnite da pišete na njegovom početku."
+
+#: ../../docs/training_manual/processing/r_intro.rst:63
+msgid "You **must** specify some parameters **before** the script body:"
+msgstr "**Morate** navesti određene parametre **pre** tela skripte:"
+
+#: ../../docs/training_manual/processing/r_intro.rst:65
+msgid ""
+"The name of the group (`plots` in this case) in which you want to put your "
+"script (if the group does not exist, it will be created)::"
+msgstr ""
+"Naziv grupe (`plots` u ovom slučaju) u koju želite da stavite skriptu; ako "
+"ne postoji, biće napravljena::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:70
+msgid ""
+"You will find your script in the **plots** R group in the Processing "
+"toolbox."
+msgstr "Skriptu ćete pronaći u R grupi **plots** u kutiji alatki Obrade."
+
+#: ../../docs/training_manual/processing/r_intro.rst:72
+msgid ""
+"You have to tell Processing that you want to display a plot (in this "
+"example)::"
+msgstr ""
+"Morate navesti Obradi da želite prikaz grafikona, kao u ovom primeru::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:76
+msgid ""
+"You will then find a link to the plot in the **Result Viewer** panel (can be"
+" turned on / off in :menuselection:`View --> Panels` and with "
+":menuselection:`Processing --> Results Viewer`)."
+msgstr ""
+"Link ka grafikonu zatim je dostupan na panelu **Pregledač rezultata**, koji "
+"se uključuje i isključuje kroz :menuselection:`Prikaz --> Paneli` i "
+":menuselection:`Obrada --> Pregledač rezultata`."
+
+#: ../../docs/training_manual/processing/r_intro.rst:80
+msgid ""
+"You also need to tell Processing about your input data. In this example we "
+"want to create a plot from a field of a vector layer::"
+msgstr ""
+"Obradi morate opisati i ulazne podatke. U ovom primeru pravimo grafikon iz "
+"polja vektorskog sloja::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:85
+msgid ""
+"Processing now knows that the input is a vector. The name *Layer* is not "
+"important, what matters is the **vector** parameter."
+msgstr ""
+"Obrada sada zna da je ulaz vektor. Naziv *Layer* nije važan, već parametar "
+"**vector**."
+
+#: ../../docs/training_manual/processing/r_intro.rst:88
+msgid ""
+"Finally, you have to specify the input field of the vector layer (using the "
+"name you have provided above - *Layer*)::"
+msgstr ""
+"Na kraju navedite ulazno polje vektorskog sloja koristeći prethodno zadati "
+"naziv *Layer*::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:93
+msgid ""
+"Processing now knows that you need a field of *Layer*, and that you will "
+"call it **X**."
+msgstr ""
+"Obrada sada zna da vam treba polje sloja *Layer*, koje nazivate **X**."
+
+#: ../../docs/training_manual/processing/r_intro.rst:96
+msgid "It is also possible to define the name of your script using ``name``::"
+msgstr "Naziv skripte može se definisati i pomoću ``name``::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:100
+msgid "If not defined, the file name will be used as the name of the script."
+msgstr "Ako nije definisan, koristi se naziv datoteke."
+
+#: ../../docs/training_manual/processing/r_intro.rst:103
+#: ../../docs/training_manual/processing/r_intro.rst:206
+msgid "Script body"
+msgstr "Telo skripte"
+
+#: ../../docs/training_manual/processing/r_intro.rst:105
+msgid ""
+"Now that you have set up the *heading* of the script you can add the "
+"function::"
+msgstr "Pošto ste postavili *zaglavlje* skripte, možete dodati funkciju::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:109
+msgid ""
+"**boxplot** is the name of the R function, the parameter **Layer** is the "
+"name that you have defined for the input dataset and **X** is the name you "
+"have defined for the field of that dataset."
+msgstr ""
+"**boxplot** je naziv R funkcije, parametar **Layer** naziv koji ste zadali "
+"ulaznom skupu podataka, a **X** naziv njegovog polja."
+
+#: ../../docs/training_manual/processing/r_intro.rst:114
+msgid ""
+"The parameter **X** has to be within double square brackets (``[[]]``)."
+msgstr ""
+"Parametar **X** mora biti unutar dvostrukih uglastih zagrada (``[[]]``)."
+
+#: ../../docs/training_manual/processing/r_intro.rst:116
+#: ../../docs/training_manual/processing/r_intro.rst:225
+msgid "The final script looks like this::"
+msgstr "Konačna skripta izgleda ovako::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:126
+msgid ""
+"Save the script in the default path suggested by Processing "
+"(processing/rscripts). If you have not defined a ``name`` in the script "
+"heading, the file name you choose will become the name of the script in the "
+"Processing toolbox."
+msgstr ""
+"Sačuvajte je na podrazumevanoj putanji koju Obrada predlaže "
+"(processing/rscripts). Ako u zaglavlju niste definisali ``name``, izabrani "
+"naziv datoteke postaće naziv skripte u kutiji alatki."
+
+#: ../../docs/training_manual/processing/r_intro.rst:131
+msgid ""
+"You can save the script wherever you like, but Processing will then not be "
+"able to include it in the processing toolbox automatically, so you have to "
+"upload it manually."
+msgstr ""
+"Skriptu možete sačuvati bilo gde, ali je Obrada tada neće automatski "
+"uključiti u kutiju alatki, pa je morate ručno učitati."
+
+#: ../../docs/training_manual/processing/r_intro.rst:135
+msgid "Now just run it using the button on the top of the editor window:"
+msgstr "Sada je pokrenite dugmetom pri vrhu prozora uređivača:"
+
+#: ../../docs/training_manual/processing/r_intro.rst:139
+msgid ""
+"Once the editor window has been closed, use the text box of Processing to "
+"find your script:"
+msgstr ""
+"Posle zatvaranja uređivača pronađite skriptu tekstualnim poljem Obrade:"
+
+#: ../../docs/training_manual/processing/r_intro.rst:144
+msgid ""
+"You can now fill the parameters required in the Processing algorithm window:"
+msgstr "Sada popunite potrebne parametre u prozoru algoritma Obrade:"
+
+#: ../../docs/training_manual/processing/r_intro.rst:146
+msgid "for **Layer** choose ``sample_points``"
+msgstr "za **Layer** izaberite ``sample_points``"
+
+#: ../../docs/training_manual/processing/r_intro.rst:147
+msgid "for the **X** field choose ``value``"
+msgstr "za polje **X** izaberite ``value``"
+
+#: ../../docs/training_manual/processing/r_intro.rst:149
+msgid "Click on :guilabel:`Run`."
+msgstr "Kliknite na :guilabel:`Pokreni`."
+
+#: ../../docs/training_manual/processing/r_intro.rst:153
+msgid ""
+"The **Result window** should be automatically opened, if not, just click on "
+":menuselection:`Processing --> Result Viewer...`."
+msgstr ""
+"**Prozor rezultata** trebalo bi da se otvori automatski; ako ne, kliknite na"
+" :menuselection:`Obrada --> Pregledač rezultata...`."
+
+#: ../../docs/training_manual/processing/r_intro.rst:156
+msgid "Click on the link in the viewer and you will see:"
+msgstr "Kliknite na link u pregledaču da biste videli:"
+
+#: ../../docs/training_manual/processing/r_intro.rst:161
+msgid "You can open, copy and save the image by right clicking on the plot."
+msgstr "Sliku možete otvoriti, kopirati i sačuvati desnim klikom na grafikon."
+
+#: ../../docs/training_manual/processing/r_intro.rst:164
+msgid "Create a vector"
+msgstr "Pravljenje vektora"
+
+#: ../../docs/training_manual/processing/r_intro.rst:166
+msgid ""
+"You can also create a vector layer and have it automatically loaded into "
+"QGIS."
+msgstr "Možete napraviti i vektorski sloj koji se automatski učitava u QGIS."
+
+#: ../../docs/training_manual/processing/r_intro.rst:169
+msgid ""
+"The following example has been taken from the ``Random sampling grid`` "
+"script that can be found in the online collection of R scripts (the scripts "
+"in this online collection can be found in https://github.com/qgis/QGIS-"
+"Processing/tree/master/rscripts)."
+msgstr ""
+"Sledeći primer preuzet je iz skripte ``Random sampling grid`` dostupne u "
+"zbirci R skripti na internetu, na https://github.com/qgis/QGIS-"
+"Processing/tree/master/rscripts."
+
+#: ../../docs/training_manual/processing/r_intro.rst:174
+msgid ""
+"The aim of this exercise is to create a random point vector layer using an "
+"input vector layer to restrict the extent using the ``spsample`` function of"
+" the ``sp`` package."
+msgstr ""
+"Cilj vežbe je vektorski sloj nasumičnih tačaka čiji se prostorni obuhvat "
+"ograničava ulaznim vektorskim slojem, pomoću funkcije ``spsample`` iz paketa"
+" ``sp``."
+
+#: ../../docs/training_manual/processing/r_intro.rst:182
+msgid "As before we have to set some parameters before the script body:"
+msgstr "Kao i ranije, pre tela skripte postavite parametre:"
+
+#: ../../docs/training_manual/processing/r_intro.rst:184
+msgid ""
+"Specify the name of the group in which you want to put your script, in this "
+"case *Point pattern analysis*::"
+msgstr ""
+"Navedite naziv grupe za skriptu, u ovom slučaju *Point pattern analysis*::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:188
+msgid ""
+"Define an input parameter (a vector layer) that will constrain the placement"
+" of the random points::"
+msgstr ""
+"Definišite ulazni parametar, vektorski sloj koji ograničava položaje "
+"nasumičnih tačaka::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:193
+msgid ""
+"Set an input parameter for the number of points that are going to be created"
+" (``Size``, with a default value of ``10``)::"
+msgstr ""
+"Postavite ulazni parametar za broj novih tačaka (``Size``, podrazumevano "
+"``10``)::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:198
+msgid ""
+"Since a default value (``10``) is defined, the user can change this number "
+"or can leave the parameter without a number."
+msgstr ""
+"Pošto je definisana podrazumevana vrednost ``10``, korisnik može promeniti "
+"broj ili ostaviti parametar bez broja."
+
+#: ../../docs/training_manual/processing/r_intro.rst:201
+msgid "Specify that there is an output vector layer (called ``Output``)::"
+msgstr "Navedite izlazni vektorski sloj pod nazivom ``Output``::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:208
+msgid "Now you can add the body of the function:"
+msgstr "Sada dodajte telo funkcije:"
+
+#: ../../docs/training_manual/processing/r_intro.rst:210
+msgid "Use the ``spsample`` function::"
+msgstr "Upotrebite funkciju ``spsample``::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:214
+msgid ""
+"The function uses the *Layer* to constrain the placement of the points (if "
+"it is a line layer, a points will have to be on one of the lines in the "
+"layer, if it is a polygon layer, a point will have to be within a polygon). "
+"The number of points is taken from the *Size* parameter. The sampling method"
+" is *random*."
+msgstr ""
+"Funkcija koristi *Layer* za ograničavanje položaja tačaka: kod linijskog "
+"sloja tačke moraju biti na linijama, a kod poligonskog unutar poligona. Broj"
+" tačaka preuzima se iz parametra *Size*. Metoda uzorkovanja je *random*."
+
+#: ../../docs/training_manual/processing/r_intro.rst:221
+msgid "Generate the output (the ``Output`` parameter)::"
+msgstr "Generišite izlaz, parametar ``Output``::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:236
+msgid "Save it and run it, clicking on the run button."
+msgstr "Sačuvajte i izvršite skriptu dugmetom za pokretanje."
+
+#: ../../docs/training_manual/processing/r_intro.rst:238
+msgid "In the new window type in the right parameters:"
+msgstr "U novom prozoru unesite odgovarajuće parametre:"
+
+#: ../../docs/training_manual/processing/r_intro.rst:242
+msgid "and click on run."
+msgstr "i kliknite na Pokreni."
+
+#: ../../docs/training_manual/processing/r_intro.rst:244
+msgid ""
+"The result layer will be added to the table of contents and its points will "
+"be displayed on the map canvas:"
+msgstr ""
+"Izlazni sloj dodaje se na spisak slojeva, a tačke se prikazuju na platnu "
+"karte:"
+
+#: ../../docs/training_manual/processing/r_intro.rst:251
+msgid "Text and graph output from R - syntax"
+msgstr "Tekstualni i grafički izlaz iz R-a – sintaksa"
+
+#: ../../docs/training_manual/processing/r_intro.rst:253
+msgid ""
+"Processing (with the ``Processing R Provider plugin``) uses special syntax "
+"to get the results out of R:"
+msgstr ""
+"Obrada sa dodatkom ``Processing R Provider plugin`` koristi posebnu sintaksu"
+" za preuzimanje R rezultata:"
+
+#: ../../docs/training_manual/processing/r_intro.rst:256
+msgid ""
+"``>`` before your command, as in ``>lillie.test(Layer[[Field]])`` means the "
+"result should be sent to R output (Result viewer)"
+msgstr ""
+"``>`` ispred komande, kao u ``>lillie.test(Layer[[Field]])``, znači da "
+"rezultat treba poslati u R izlaz (Pregledač rezultata)"
+
+#: ../../docs/training_manual/processing/r_intro.rst:258
+msgid ""
+"``+`` after a plot enables overlay plots. For example ``plot(Layer[[X]], "
+"Layer[[Y]]) + abline(h=mean(Layer[[X]]))``"
+msgstr ""
+"``+`` posle grafikona omogućava preklapanje grafikona. Na primer "
+"``plot(Layer[[X]], Layer[[Y]]) + abline(h=mean(Layer[[X]]))``"
