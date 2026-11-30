@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,27 +35,634 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:7
+msgid "Appendix D: QGIS R script syntax"
+msgstr "Dodatak D: Sintaksa R skripti u QGIS-u"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:9
+msgid ""
+"Contributed by Matteo Ghetta - funded by `Scuola Superiore Sant'Anna "
+"<https://www.santannapisa.it/en/node/70078>`_"
+msgstr ""
+"Prilog autora Mattea Ghette – finansirala `Scuola Superiore Sant'Anna "
+"<https://www.santannapisa.it/en/node/70078>`_"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:12
+msgid ""
+"Writing R scripts in Processing is a bit tricky because of the special "
+"syntax."
+msgstr ""
+"Pisanje R skripti u okruženju Obrada donekle je složeno zbog posebne "
+"sintakse."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:14
+msgid ""
+"A Processing R script starts with defining its **Inputs** and **Outputs**, "
+"each preceded with double hash characters (``##``)."
+msgstr ""
+"R skripta za Obradu počinje definisanjem svojih **ulaza** i **izlaza**, pri "
+"čemu svakom prethode dva znaka tarabe (``##``)."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:17
+msgid ""
+"Before the inputs, the group to place the algorithm in can be specified. If "
+"the group already exists, the algorithm will be added to it, if not, the "
+"group will be created. In the example below, the name of the group is *My "
+"group*:"
+msgstr ""
+"Pre ulaza može se navesti grupa u koju treba smestiti algoritam. Ako grupa "
+"već postoji, algoritam će biti dodat u nju; u suprotnom će grupa biti "
+"napravljena. U primeru u nastavku naziv grupe je *My group*:"
+
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:22
 msgid "``##My Group=group``"
 msgstr "``##My Group=group``"
 
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:26
+msgid "Inputs"
+msgstr "Ulazi"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:28
+msgid ""
+"All input data and parameters have to be specified. There are several types "
+"of inputs:"
+msgstr ""
+"Svi ulazni podaci i parametri moraju biti navedeni. Postoji više tipova "
+"ulaza:"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:31
+msgid "vector: ``##Layer = vector``"
+msgstr "vektor: ``##Layer = vector``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:32
+msgid ""
+"vector field: ``##F = Field Layer`` (where `Layer` is the name of an input "
+"vector layer the field belongs to)"
+msgstr ""
+"vektorsko polje: ``##F = Field Layer`` (gde je `Layer` naziv ulaznog "
+"vektorskog sloja kojem polje pripada)"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:34
+msgid "raster: ``##r = raster``"
+msgstr "raster: ``##r = raster``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:35
+msgid "table: ``##t = table``"
+msgstr "tabela: ``##t = table``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:36
+msgid "number: ``##Num = number``"
+msgstr "broj: ``##Num = number``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:37
+msgid "string: ``##Str = string``"
+msgstr "niska: ``##Str = string``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:38
+msgid "boolean: ``##Bol = boolean``"
+msgstr "logička vrednost: ``##Bol = boolean``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:40
+msgid ""
+"elements in a dropdown menu. The items must be separated with semicolons "
+"``;``: ``##type=selection point;lines;point+lines``"
+msgstr ""
+"stavke u padajućem meniju. Stavke moraju biti razdvojene tačkom i zarezom "
+"``;``: ``##type=selection point;lines;point+lines``"
+
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:45
 msgid "Outputs"
 msgstr "Izlazi"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:47
+msgid ""
+"As for the inputs, each output has to be defined at the beginning of the "
+"script:"
+msgstr "Kao i ulazi, svaki izlaz mora biti definisan na početku skripte:"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:49
+msgid "vector: ``##output= output vector``"
+msgstr "vektor: ``##output= output vector``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:50
+msgid "raster: ``##output= output raster``"
+msgstr "raster: ``##output= output raster``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:51
+msgid "table: ``##output= output table``"
+msgstr "tabela: ``##output= output table``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:52
+msgid "plots: ``##output_plots_to_html`` (##showplots in earlier versions)"
+msgstr ""
+"grafikoni: ``##output_plots_to_html`` (##showplots u ranijim verzijama)"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:53
+msgid ""
+"To show R output in the *Result Viewer*, put ``>`` in front of the command "
+"whose output you would like to show."
+msgstr ""
+"Da biste prikazali izlaz iz R-a u *Pregledaču rezultata*, stavite ``>`` "
+"ispred komande čiji izlaz želite da prikažete."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:62
+msgid "Syntax Summary for QGIS R scripts"
+msgstr "Pregled sintakse R skripti u QGIS-u"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:67
+msgid "A number of input and output parameter types are offered."
+msgstr "Dostupno je više tipova ulaznih i izlaznih parametara."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:70
+msgid "Input parameter types"
+msgstr "Tipovi ulaznih parametara"
 
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:73
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:126
 msgid "Parameter"
 msgstr "Parametar"
 
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:73
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:126
+msgid "Syntax example"
+msgstr "Primer sintakse"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:73
+msgid "Returning objects"
+msgstr "Vraćeni objekti"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:75
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:128
+msgid "vector"
+msgstr "vektor"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:75
+msgid "Layer = vector"
+msgstr "Layer = vector"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:75
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:77
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:79
+msgid ""
+"sf object (or SpatialDataFrame object, if ##load_vector_using_rgdal is "
+"specified)"
+msgstr ""
+"objekat sf (ili objekat SpatialDataFrame, ako je navedeno "
+"##load_vector_using_rgdal)"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:77
+msgid "vector point"
+msgstr "vektorski tačkasti sloj"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:77
+msgid "Layer = vector point"
+msgstr "Layer = vector point"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:79
+msgid "vector line"
+msgstr "vektorski linijski sloj"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:79
+msgid "Layer = vector line"
+msgstr "Layer = vector line"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:81
+msgid "vector polygon"
+msgstr "vektorski poligonski sloj"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:81
+msgid "Layer = vector polygon"
+msgstr "Layer = vector polygon"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:81
+msgid ""
+"sf object (or SpatialPolygonsDataFrame object, if ##load_vector_using_rgdal "
+"is used)"
+msgstr ""
+"objekat sf (ili objekat SpatialPolygonsDataFrame, ako se koristi "
+"##load_vector_using_rgdal)"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:83
+msgid "multiple vector"
+msgstr "više vektorskih slojeva"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:83
+msgid "Layer = multiple vector"
+msgstr "Layer = multiple vector"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:83
+msgid ""
+"sf object (or SpatialDataFrame objects if ##load_vector_using_rgdal is "
+"specified)"
+msgstr ""
+"objekat sf (ili objekti SpatialDataFrame ako je navedeno "
+"##load_vector_using_rgdal)"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:85
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:132
+msgid "table"
+msgstr "tabela"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:85
+msgid "Layer = table"
+msgstr "Layer = table"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:85
+msgid "dataframe conversion from csv, default object of ``read.csv`` function"
+msgstr ""
+"pretvaranje iz csv u dataframe, podrazumevani objekat funkcije ``read.csv``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:87
+msgid "field"
+msgstr "polje"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:87
+msgid "Field = Field Layer"
+msgstr "Field = Field Layer"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:87
+msgid "name of the Field selected, e.g. ``\"Area\"``"
+msgstr "naziv izabranog polja, npr. ``\"Area\"``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:89
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:130
+msgid "raster"
+msgstr "raster"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:89
+msgid "Layer = raster"
+msgstr "Layer = raster"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:89
+msgid "RasterBrick object, default object of ``raster`` package"
+msgstr "objekat RasterBrick, podrazumevani objekat paketa ``raster``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:91
+msgid "multiple raster"
+msgstr "više rastera"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:91
+msgid "Layer = multiple raster"
+msgstr "Layer = multiple raster"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:91
+msgid "RasterBrick objects, default object of ``raster`` package"
+msgstr "objekti RasterBrick, podrazumevani objekat paketa ``raster``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:93
+msgid "number"
+msgstr "broj"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:93
+msgid "N = number"
+msgstr "N = number"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:93
+msgid "integer or floating number chosen"
+msgstr "izabrani ceo broj ili broj sa pokretnim zarezom"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:95
+msgid "string"
+msgstr "niska"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:95
+msgid "S = string"
+msgstr "S = string"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:95
+msgid "string added in the box"
+msgstr "niska uneta u polje"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:97
+msgid "longstring"
+msgstr "longstring"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:97
+msgid "LS = longstring"
+msgstr "LS = longstring"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:97
+msgid "string added in the box, could be longer then the normal string"
+msgstr "niska uneta u polje, koja može biti duža od obične niske"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:99
+msgid "selection"
+msgstr "izbor"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:99
+msgid "S = selection first;second;third"
+msgstr "S = selection first;second;third"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:99
+msgid "string of the selected item chosen in the dropdown menu"
+msgstr "niska izabrane stavke u padajućem meniju"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:101
+msgid "crs"
+msgstr "crs"
+
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:101
 msgid "C = crs"
 msgstr "C = crs"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:101
+msgid "string of the resulting CRS chosen, in the format: ``\"EPSG:4326\"``"
+msgstr "niska izabranog izlaznog CRS-a, u formatu: ``\"EPSG:4326\"``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:103
+msgid "extent"
+msgstr "prostorni obuhvat"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:103
+msgid "E = extent"
+msgstr "E = extent"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:103
+msgid ""
+"Extent object of the ``raster`` package, you can extract values as "
+"``E@xmin``"
+msgstr ""
+"objekat Extent paketa ``raster``; vrednosti možete izdvojiti kao ``E@xmin``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:105
+msgid "point"
+msgstr "tačka"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:105
+msgid "P = point"
+msgstr "P = point"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:105
+msgid "when clicked on the map, you have the coordinates of the point"
+msgstr "kada kliknete na kartu, dobijate koordinate tačke"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:107
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:134
+msgid "file"
+msgstr "datoteka"
 
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:107
 msgid "F = file"
 msgstr "F = file"
 
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:107
+msgid "path of the file chosen, e.g. \"/home/matteo/file.txt\""
+msgstr "putanja izabrane datoteke, npr. \"/home/matteo/file.txt\""
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:109
+msgid "folder"
+msgstr "folder"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:109
+msgid "F = folder"
+msgstr "F = folder"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:109
+msgid "path of the folder chosen, e.g. \"/home/matteo/Downloads\""
+msgstr "putanja izabrane fascikle, npr. \"/home/matteo/Downloads\""
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:112
+msgid "A parameter can be **OPTIONAL**, meaning that it can be ignored."
+msgstr "Parametar može biti **OPCIONI**, što znači da se može izostaviti."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:114
+msgid ""
+"In order to set an input as optional, you add the string ``optional`` "
+"**before** the input, e.g::"
+msgstr ""
+"Da biste ulaz označili kao opcioni, dodajte nisku ``optional`` **ispred** "
+"ulaza, npr.::"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:123
+msgid "Output parameter types"
+msgstr "Tipovi izlaznih parametara"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:128
+msgid "Output = output vector"
+msgstr "Output = output vector"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:130
+msgid "Output = output raster"
+msgstr "Output = output raster"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:132
+msgid "Output = output table"
+msgstr "Output = output table"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:134
+msgid "Output = output file"
+msgstr "Output = output file"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:137
+msgid ""
+"You can save plots as ``png`` from the *Processing Result Viewer*, or you "
+"can choose to save the plot directly from the algorithm interface."
+msgstr ""
+"Grafikone možete sačuvati u formatu ``png`` iz *Pregledača rezultata "
+"obrade*, a možete i da ih sačuvate direktno iz interfejsa algoritma."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:144
+msgid "Script body"
+msgstr "Telo skripte"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:146
+msgid ""
+"The script body follows R syntax and the **Log** panel can help you if there"
+" is something wrong with your script."
+msgstr ""
+"Telo skripte prati sintaksu jezika R, a panel **Dnevnik** može vam pomoći "
+"ako nešto u skripti nije ispravno."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:149
+msgid ""
+"**Remember** that you have to load all additional libraries in the script::"
+msgstr ""
+"**Imajte na umu** da u skripti morate učitati sve dodatne biblioteke::"
+
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:158
 msgid "Examples"
 msgstr "Primeri"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:161
+msgid "Example with vector output"
+msgstr "Primer sa vektorskim izlazom"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:163
+msgid ""
+"Let's take an algorithm from the online collection that creates random "
+"points from the extent of an input layer::"
+msgstr ""
+"Uzmimo algoritam iz onlajn zbirke koji stvara nasumične tačke unutar "
+"prostornog obuhvata ulaznog sloja::"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:176
+msgid "Explanation (per line in the script):"
+msgstr "Objašnjenje (po redovima skripte):"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:178
+msgid "``Point pattern analysis`` is the group of the algorithm"
+msgstr "``Point pattern analysis`` je grupa kojoj algoritam pripada"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:179
+msgid "``Layer`` is the input **vector** layer"
+msgstr "``Layer`` je ulazni **vektorski** sloj"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:180
+msgid "``Size`` is a **numerical** parameter with a default value of 10"
+msgstr "``Size`` je **numerički** parametar sa podrazumevanom vrednošću 10"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:181
+msgid ""
+"``Output`` is the **vector** layer that will be created by the algorithm"
+msgstr "``Output`` je **vektorski** sloj koji će algoritam napraviti"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:183
+msgid "``library(sp)`` loads the **sp** library"
+msgstr "``library(sp)`` učitava biblioteku **sp**"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:184
+msgid "``spatpoly = as(Layer, \"Spatial\")`` translate to an sp object"
+msgstr ""
+"``spatpoly = as(Layer, \"Spatial\")`` pretvara podatke u objekat biblioteke "
+"sp"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:185
+msgid ""
+"Call the ``spsample`` function of the ``sp`` library and run it using the "
+"input defined above (``Layer`` and ``Size``)"
+msgstr ""
+"Pozovite funkciju ``spsample`` biblioteke ``sp`` i izvršite je sa prethodno "
+"definisanim ulazima (``Layer`` i ``Size``)"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:187
+msgid ""
+"Create a *SpatialPointsDataFrame* object using the "
+"``SpatialPointsDataFrame`` function"
+msgstr ""
+"Napravite objekat *SpatialPointsDataFrame* pomoću funkcije "
+"``SpatialPointsDataFrame``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:189
+msgid "Create the output vector layer using the ``st_as_sf`` function"
+msgstr "Napravite izlazni vektorski sloj pomoću funkcije ``st_as_sf``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:192
+msgid ""
+"That's it! Just run the algorithm with a vector layer you have in the QGIS "
+"Legend, choose the number of random point. The resulting layer will be added"
+" to your map."
+msgstr ""
+"To je sve! Samo pokrenite algoritam sa vektorskim slojem iz legende QGIS-a i"
+" izaberite broj nasumičnih tačaka. Dobijeni sloj biće dodat na vašu kartu."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:198
+msgid "Example with raster output"
+msgstr "Primer sa rasterskim izlazom"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:200
+msgid ""
+"The following script will perform basic ordinary kriging to create a raster "
+"map of interpolated values from a specified field of the input point vector "
+"layer by using the ``autoKrige`` function of the ``automap`` R package. It "
+"will first calculate the kriging model and then create a raster. The raster "
+"is created with the ``raster`` function of the raster R package::"
+msgstr ""
+"Sledeća skripta obavlja osnovni obični kriging kako bi napravila rastersku "
+"kartu interpoliranih vrednosti iz zadatog polja ulaznog tačkastog vektorskog"
+" sloja, koristeći funkciju ``autoKrige`` paketa ``automap`` za R. Najpre "
+"izračunava model kriginga, a zatim pravi raster. Raster se pravi pomoću "
+"funkcije ``raster`` paketa raster za R::"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:224
+msgid ""
+"By using ``##load_vector_using_rgdal``, the input vector layer will be made "
+"available as a ``SpatialDataFrame`` objects, so we avoid having to translate"
+" it from an ``sf`` object."
+msgstr ""
+"Upotrebom ``##load_vector_using_rgdal`` ulazni vektorski sloj postaje "
+"dostupan kao objekat ``SpatialDataFrame``, čime izbegavamo njegovo "
+"pretvaranje iz objekta ``sf``."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:229
+msgid "Example with table output"
+msgstr "Primer sa tabelarnim izlazom"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:231
+msgid ""
+"Let's edit the ``Summary Statistics`` algorithm so that the output is a "
+"table file (csv)."
+msgstr ""
+"Izmenimo algoritam ``Summary Statistics`` tako da izlaz bude tabelarna "
+"datoteka (csv)."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:234
+msgid "The script body is the following::"
+msgstr "Telo skripte glasi::"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:255
+msgid ""
+"The third line specifies the **Vector Field** in input and the fourth line "
+"tells the algorithm that the output should be a table."
+msgstr ""
+"Treći red navodi ulazno **polje vektorskog sloja**, a četvrti red govori "
+"algoritmu da izlaz treba da bude tabela."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:258
+msgid ""
+"The last line will take the ``Stat`` object created in the script and "
+"convert it into a ``csv`` table."
+msgstr ""
+"Poslednji red uzima objekat ``Stat`` napravljen u skripti i pretvara ga u "
+"tabelu ``csv``."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:262
+msgid "Example with console output"
+msgstr "Primer sa izlazom na konzoli"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:264
+msgid ""
+"We can use the previous example and instead of creating a table, print the "
+"result in the **Result Viewer**::"
+msgstr ""
+"Možemo upotrebiti prethodni primer i, umesto da napravimo tabelu, ispisati "
+"rezultat u **Pregledaču rezultata**::"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:284
+msgid "The script is exactly the same as the one above except for two edits:"
+msgstr "Skripta je potpuno ista kao prethodna, osim dve izmene:"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:286
+msgid "no output specified (the fourth line has been removed)"
+msgstr "izlaz nije naveden (četvrti red je uklonjen)"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:287
+msgid ""
+"the last line begins with ``>``, telling Processing to make the object "
+"available through the result viewer"
+msgstr ""
+"poslednji red počinje znakom ``>``, čime se obradi nalaže da objekat učini "
+"dostupnim preko pregledača rezultata"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:292
+msgid "Example with plot"
+msgstr "Primer sa grafikonom"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:293
+msgid ""
+"To create plots, you have to use the ``##output_plots_to_html`` parameter as"
+" in the following script::"
+msgstr ""
+"Da biste napravili grafikone, morate koristiti parametar "
+"``##output_plots_to_html``, kao u sledećoj skripti::"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:304
+msgid ""
+"The script uses a field (``Field``) of a vector layer (``Layer``) as input, "
+"and creates a *QQ Plot* (to test the normality of the distribution)."
+msgstr ""
+"Skripta kao ulaz koristi polje (``Field``) vektorskog sloja (``Layer``) i "
+"pravi *QQ grafikon* (za proveru normalnosti raspodele)."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:308
+msgid "The plot is automatically added to the Processing *Result Viewer*."
+msgstr "Grafikon se automatski dodaje u *Pregledač rezultata* obrade."
