@@ -8,6 +8,7 @@
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
 # Vladimir Vukovic, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -34,9 +35,148 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti `. Ova stranica je "
 "trenutno prevedena na |napredak prevođenja|."
 
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:5
+msgid "Working with Projections"
+msgstr "Rad sa projekcijama"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:14
+msgid ""
+"A Coordinate Reference System, or CRS, is a method of associating numerical "
+"coordinates with a position on the surface of the Earth. QGIS has support "
+"for approximately 7,000 standard CRSs, each with different use cases, pros "
+"and cons! Choosing an appropriate reference system for your QGIS projects "
+"and data can be a complex task, but fortunately QGIS helps guide you through"
+" this choice, and makes working with different CRSs as transparent and "
+"accurate as possible."
+msgstr ""
+"Koordinatni referentni sistem, ili CRS, jeste način povezivanja brojčanih "
+"koordinata sa položajem na Zemljinoj površini. QGIS podržava približno 7.000"
+" standardnih CRS-ova, svaki sa različitim namenama, prednostima i "
+"nedostacima! Izbor odgovarajućeg referentnog sistema za QGIS projekte i "
+"podatke može biti složen zadatak, ali QGIS vam pomaže pri izboru i čini rad "
+"sa različitim CRS-ovima što jednostavnijim i tačnijim."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:25
+msgid "Overview of Projection Support"
+msgstr "Pregled podrške za projekcije"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:27
+msgid ""
+"QGIS has support for approximately 7,000 known CRSs. These standard CRSs are"
+" based on those defined by the European Petroleum Search Group (EPSG) and "
+"the Institut Geographique National de France (IGNF), and are made available "
+"in QGIS through the underlying \"Proj\" projection library. Commonly, these "
+"standard projections are identified through use of an authority:code "
+"combination, where the authority is an organisation name such as \"EPSG\" or"
+" \"IGNF\", and the code is a unique number associated with a specific CRS. "
+"For instance, the common WGS 84 latitude/longitude CRS is known by the "
+"identifier ``EPSG:4326``, and the web mapping standard CRS is ``EPSG:3857``."
+msgstr ""
+"QGIS podržava približno 7.000 poznatih CRS-ova. Ovi standardni CRS-ovi "
+"zasnivaju se na definicijama organizacija European Petroleum Search Group "
+"(EPSG) i Institut Geographique National de France (IGNF), a u QGIS-u su "
+"dostupni preko biblioteke za projekcije „Proj”. Ove standardne projekcije "
+"obično se identifikuju kombinacijom autoritet:kôd, gde je autoritet ime "
+"organizacije poput „EPSG” ili „IGNF”, a kôd jedinstven broj povezan sa "
+"određenim CRS-om. Na primer, čest CRS WGS 84 sa geografskom širinom/dužinom "
+"poznat je po identifikatoru ``EPSG:4326``, a standardni CRS za veb-"
+"kartiranje je ``EPSG:3857``."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:37
+msgid ""
+"Custom, user-created CRSs are stored in a user CRS database. See section "
+":ref:`sec_custom_projections` for information on managing your custom "
+"coordinate reference systems."
+msgstr ""
+"Prilagođeni CRS-ovi koje korisnik napravi čuvaju se u korisničkoj bazi CRS-"
+"ova. Informacije o upravljanju prilagođenim koordinatnim referentnim "
+"sistemima potražite u odeljku :ref:`sec_custom_projections`."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:45
+msgid "Layer Coordinate Reference Systems"
+msgstr "Koordinatni referentni sistemi slojeva"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:47
+msgid ""
+"In order to correctly project data into a specific target CRS, either your "
+"data must contain information about its coordinate reference system or you "
+"will need to manually assign the correct CRS to the layer. For PostgreSQL "
+"layers, QGIS uses the spatial reference identifier that was specified when "
+"that PostgreSQL layer was created. For data supported by GDAL, QGIS relies "
+"on the presence of a recognized means of specifying the CRS. For instance, "
+"for the Shapefile format this is a file containing an ESRI Well-Known Text "
+"(WKT) representation of the layer's CRS. This projection file has the same "
+"base name as the :file:`.shp` file and a :file:`.prj` extension. For "
+"example, :file:`alaska.shp` would have a corresponding projection file named"
+" :file:`alaska.prj`."
+msgstr ""
+"Za pravilno projektovanje podataka u određeni ciljni CRS, podaci moraju "
+"sadržati informacije o svom koordinatnom referentnom sistemu ili morate "
+"ručno dodeliti odgovarajući CRS sloju. Za PostgreSQL slojeve QGIS koristi "
+"identifikator prostornog referentnog sistema naveden pri pravljenju sloja. "
+"Za podatke koje GDAL podržava, QGIS se oslanja na prepoznat način navođenja "
+"CRS-a. Na primer, za Shapefile format to je datoteka koja sadrži ESRI Well-"
+"Known Text (WKT) prikaz CRS-a sloja. Ova datoteka projekcije ima isto "
+"osnovno ime kao datoteka :file:`.shp` i ekstenziju :file:`.prj`. Na primer, "
+":file:`alaska.shp` ima odgovarajuću datoteku projekcije pod nazivom "
+":file:`alaska.prj`."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:59
+msgid ""
+"Whenever a layer is loaded into QGIS, QGIS attempts to automatically "
+"determine the correct CRS for that layer. In some cases this is not "
+"possible, e.g. when a layer has been provided without retaining this "
+"information. You can configure QGIS behavior whenever it cannot "
+"automatically determine the correct CRS for a layer:"
+msgstr ""
+"Pri svakom učitavanju sloja QGIS pokušava da automatski odredi njegov "
+"odgovarajući CRS. Ponekad to nije moguće, npr. kada je sloj dostavljen bez "
+"ovih informacija. Možete podesiti ponašanje QGIS-a kada ne može automatski "
+"da odredi odgovarajući CRS sloja:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:65
+msgid ""
+"Open :menuselection:`Settings -->` |options| :menuselection:`Options... --> "
+"CRS`"
+msgstr ""
+"Otvorite :menuselection:`Podešavanja -->` |options| "
+":menuselection:`Opcije... --> CRS`"
+
 #: ../../docs/user_manual/working_with_projections/working_with_projections.rst:438
 msgid "options"
 msgstr "options"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:72
+msgid "The CRS tab in the QGIS Options Dialog"
+msgstr "Kartica CRS u dijalogu QGIS opcija"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:74
+msgid ""
+"Under the :guilabel:`CRS for layers` group, set the action to do "
+":guilabel:`when a new layer is created, or when a layer is loaded that has "
+"no CRS`. One of:"
+msgstr ""
+"U grupi :guilabel:`CRS za slojeve` podesite radnju :guilabel:`pri pravljenju"
+" novog sloja ili učitavanju sloja bez CRS-a`. Izaberite jednu od opcija:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:78
+msgid ""
+"|radioButtonOn| :guilabel:`Leave as unknown CRS (take no action)`: there "
+"will be no prompt to select a CRS when a layer without CRS is loaded, "
+"deferring CRS choice to a later time. Convenient when loading a lot of "
+"layers at once. Such layers will be identifiable in the :guilabel:`Layers` "
+"panel by the |indicatorNoCRS| icon next to them. They'll also be un-"
+"referenced, with coordinates from the layer treated as purely numerical, "
+"non-earth values, i.e. the same behavior as all layers get when :ref:`a "
+"project is set to have no CRS <project_crs>`."
+msgstr ""
+"|radioButtonOn| :guilabel:`Ostavi nepoznat CRS (bez radnje)`: pri učitavanju"
+" sloja bez CRS-a neće se tražiti izbor CRS-a, već se taj izbor odlaže za "
+"kasnije. Pogodno je pri učitavanju mnogo slojeva odjednom. Takvi slojevi "
+"prepoznaju se na panelu :guilabel:`Slojevi` po ikoni |indicatorNoCRS| pored "
+"njih. Oni su i nereferencirani, pa se njihove koordinate tretiraju kao čisto"
+" brojčane vrednosti, nepovezane sa Zemljom, tj. ponašaju se kao svi slojevi "
+"kada je :ref:`projekat podešen bez CRS-a <project_crs>`."
 
 #: ../../docs/user_manual/working_with_projections/working_with_projections.rst:442
 msgid "radioButtonOn"
@@ -46,37 +186,738 @@ msgstr "radioButtonOn"
 msgid "indicatorNoCRS"
 msgstr "indicatorNoCRS"
 
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:86
+msgid ""
+"|radioButtonOff| :guilabel:`Prompt for CRS`: it will prompt you to manually "
+"select the CRS. Selecting the correct choice is crucial, as a wrong choice "
+"will place your layer in the wrong position on the Earth's surface! "
+"Sometimes, accompanying metadata will describe the correct CRS for a layer, "
+"in other cases you will need to contact the original author of the data to "
+"determine the correct CRS to use."
+msgstr ""
+"|radioButtonOff| :guilabel:`Traži CRS`: tražiće se da ručno izaberete CRS. "
+"Pravilan izbor je presudan, jer će pogrešan izbor postaviti sloj na pogrešan"
+" položaj na Zemljinoj površini! Ponekad prateći metapodaci opisuju "
+"odgovarajući CRS sloja, a ponekad morate kontaktirati autora podataka da "
+"biste ga utvrdili."
+
 #: ../../docs/user_manual/working_with_projections/working_with_projections.rst:440
 msgid "radioButtonOff"
 msgstr "radioButtonOff"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:92
+msgid "|radioButtonOff| :guilabel:`Use project CRS`"
+msgstr "|radioButtonOff| :guilabel:`Koristi CRS projekta`"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:93
+msgid ""
+"|radioButtonOff| :guilabel:`Use default layer CRS`, as set in the "
+":guilabel:`Default CRS for layers` combobox above."
+msgstr ""
+"|radioButtonOff| :guilabel:`Koristi podrazumevani CRS sloja`, zadat u "
+"gornjem kombinovanom polju :guilabel:`Podrazumevani CRS za slojeve`."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:98
+msgid ""
+"To assign the same CRS to multiple layers that have no crs or have a wrong "
+"one in one operation:"
+msgstr ""
+"Da biste u jednoj radnji dodelili isti CRS većem broju slojeva bez CRS-a ili"
+" sa pogrešnim CRS-om:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:101
+msgid "Select the layers in the :guilabel:`Layers` panel"
+msgstr "Izaberite slojeve na panelu :guilabel:`Slojevi`"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:102
+msgid ""
+"Press :kbd:`Ctrl+Shift+C`. You could also right-click over one of the "
+"selected layers or go to :menuselection:`Layer --> Set CRS of layer(s)`"
+msgstr ""
+"Pritisnite :kbd:`Ctrl+Shift+C`. Možete i desnim tasterom kliknuti na jedan "
+"od izabranih slojeva ili otvoriti :menuselection:`Sloj --> Postavi CRS "
+"slojeva`"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:104
+msgid "Find and select the right CRS to use"
+msgstr "Pronađite i izaberite odgovarajući CRS"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:105
+msgid ""
+"And press :guilabel:`OK`. You can confirm that it has been set correctly in "
+"the :guilabel:`Source` tab of the layers' properties dialog."
+msgstr ""
+"Zatim pritisnite :guilabel:`U redu`. Da je pravilno postavljen možete "
+"proveriti na kartici :guilabel:`Izvor` dijaloga svojstava slojeva."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:108
+msgid ""
+"Note that changing the CRS in this setting does not alter the underlying "
+"data source in any way, rather it just changes how QGIS interprets the raw "
+"coordinates from the layer in the current QGIS project."
+msgstr ""
+"Promena CRS-a ovim podešavanjem ni na koji način ne menja osnovni izvor "
+"podataka, već samo način na koji QGIS tumači izvorne koordinate sloja u "
+"trenutnom QGIS projektu."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:118
+msgid "Project Coordinate Reference Systems"
+msgstr "Koordinatni referentni sistemi projekata"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:120
+msgid ""
+"Every project in QGIS also has an associated Coordinate Reference System. "
+"The project CRS determines how data is projected from its underlying raw "
+"coordinates to the flat map rendered within your QGIS map canvas."
+msgstr ""
+"Svaki QGIS projekat ima i pridruženi koordinatni referentni sistem. CRS "
+"projekta određuje način projektovanja podataka iz izvornih koordinata u "
+"ravnu kartu iscrtanu na QGIS platnu karte."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:124
+msgid ""
+"QGIS supports \"on the fly\" CRS transformation for both raster and vector "
+"data. This means that regardless of the underlying CRS of particular map "
+"layers in your project, they will always be automatically transformed into "
+"the common CRS defined for your project. Behind the scenes, QGIS "
+"transparently reprojects all layers contained within your project into the "
+"project's CRS, so that they will all be rendered in the correct position "
+"with respect to each other!"
+msgstr ""
+"QGIS podržava transformaciju CRS-a „u hodu” i za rasterske i za vektorske "
+"podatke. To znači da će, bez obzira na izvorni CRS pojedinačnih slojeva "
+"karte u projektu, oni uvek biti automatski transformisani u zajednički CRS "
+"definisan za projekat. QGIS u pozadini neprimetno reprojektuje sve slojeve "
+"sadržane u projektu u CRS projekta, tako da se svi iscrtavaju u pravilnom "
+"međusobnom položaju!"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:132
+msgid ""
+"It is important to make an appropriate choice of CRS for your QGIS projects."
+" Choosing an inappropriate CRS can cause your maps to look distorted, and "
+"poorly reflect the real-world relative sizes and positions of features. "
+"Usually, while working in smaller geographic areas, there will be a number "
+"of standard CRSs used within a particular country or administrative area. "
+"It's important to research which CRSs are appropriate or standard choices "
+"for the area you are mapping, and ensure that your QGIS project follows "
+"these standards."
+msgstr ""
+"Važno je izabrati odgovarajući CRS za QGIS projekte. Izbor neodgovarajućeg "
+"CRS-a može dovesti do izobličenog izgleda karata i netačnog predstavljanja "
+"relativnih veličina i položaja objekata u stvarnom svetu. Pri radu na manjim"
+" geografskim područjima obično postoji više standardnih CRS-ova koji se "
+"koriste u određenoj državi ili administrativnoj oblasti. Važno je istražiti "
+"koji su CRS-ovi prikladni ili standardni za područje koje kartirate i "
+"obezbediti da vaš QGIS projekat prati te standarde."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:141
+msgid ""
+"By default, QGIS starts each new project using a global default projection. "
+"This default CRS is ``EPSG:4326`` (also known as \"WGS 84\"), and it is a "
+"global latitude/longitude based reference system. This default CRS can be "
+"changed via the :guilabel:`CRS for New Projects` setting in the "
+":guilabel:`CRS` tab under :menuselection:`Settings -->` |options| "
+":menuselection:`Options...` (see :numref:`figure_projection_options`). There"
+" is an option to automatically set the project's CRS to match the CRS of the"
+" first layer loaded into a new project, or alternatively you can select a "
+"different default CRS to use for all newly created projects. This choice "
+"will be saved for use in subsequent QGIS sessions."
+msgstr ""
+"QGIS podrazumevano započinje svaki novi projekat koristeći globalnu "
+"podrazumevanu projekciju. Ovaj podrazumevani CRS je ``EPSG:4326`` (poznat i "
+"kao „WGS 84”), globalni referentni sistem zasnovan na geografskoj širini i "
+"dužini. Ovaj podrazumevani CRS može se promeniti pomoću podešavanja "
+":guilabel:`CRS za nove projekte` na kartici :guilabel:`CRS` u "
+":menuselection:`Podešavanja -->` |options| :menuselection:`Opcije...` "
+"(pogledajte :numref:`figure_projection_options`). Postoji opcija da se CRS "
+"projekta automatski postavi tako da odgovara CRS-u prvog sloja učitanog u "
+"novi projekat, ili možete izabrati drugi podrazumevani CRS za sve nove "
+"projekte. Ovaj izbor se čuva za naredne QGIS sesije."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:152
+msgid ""
+"The project CRS can also be set through the :guilabel:`CRS` tab of the "
+":menuselection:`Project --> Properties...` dialog. It will also be shown in "
+"the lower-right of the QGIS status bar."
+msgstr ""
+"CRS projekta može se podesiti i na kartici :guilabel:`CRS` u dijalogu "
+":menuselection:`Projekat --> Svojstva...`. Prikazuje se i u donjem desnom "
+"delu statusne trake QGIS-a."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:161
+msgid "Project Properties Dialog"
+msgstr "Dijalog svojstava projekta"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:163
+msgid "Available options are:"
+msgstr "Dostupne opcije su:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:165
+msgid ""
+"|unchecked| :guilabel:`No CRS (or unknown/non-Earth projection)`: Checking "
+"this setting will disable ALL projection handling within the QGIS project, "
+"causing all layers and map coordinates to be treated as simple 2D Cartesian "
+"coordinates, with no relation to positions on the Earth's surface. It can be"
+" used to guess a layer CRS (based on its raw coordinates or when using QGIS "
+"for non earth uses like role-playing game maps, building mapping or "
+"microscopic stuff. In this case:"
+msgstr ""
+"|unchecked| :guilabel:`Bez CRS-a (ili nepoznata/nezemaljska projekcija)`: "
+"označavanje ovog podešavanja isključuje SVU obradu projekcija u QGIS "
+"projektu, pa se sve koordinate slojeva i karte tretiraju kao jednostavne 2D "
+"Dekartove koordinate, bez veze sa položajima na Zemljinoj površini. Može se "
+"koristiti za utvrđivanje CRS-a sloja (na osnovu njegovih sirovih koordinata)"
+" ili pri korišćenju QGIS-a za namene koje nisu vezane za Zemlju, poput "
+"karata za igre uloga, kartiranja zgrada ili mikroskopskih struktura. U tom "
+"slučaju:"
 
 #: ../../docs/user_manual/working_with_projections/working_with_projections.rst:452
 msgid "unchecked"
 msgstr "unchecked"
 
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:173
+msgid ""
+"No reprojection is done while rendering the layers: features are just drawn "
+"using their raw coordinates."
+msgstr ""
+"Pri iscrtavanju slojeva ne obavlja se reprojekcija: objekti se jednostavno "
+"iscrtavaju pomoću sirovih koordinata."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:175
+msgid "The ellipsoid is locked out and forced to ``None/Planimetric``."
+msgstr "Izbor elipsoida je onemogućen i postavljen na ``None/Planimetric``."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:176
+msgid ""
+"The distance and area units, and the coordinate display are locked out and "
+"forced to \"unknown units\"; all measurements are done in unknown map units,"
+" and no conversion is possible."
+msgstr ""
+"Jedinice rastojanja i površine, kao i prikaz koordinata, zaključani su i "
+"postavljeni na „nepoznate jedinice”; sva merenja obavljaju se u nepoznatim "
+"jedinicama karte i konverzija nije moguća."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:180
+msgid ""
+"or an existing coordinate reference system that can be *geographic*, "
+"*projected* or *user-defined*. A preview of the CRS extent on earth is "
+"displayed to help you select the appropriate one. Layers added to the "
+"project are translated on-the-fly to this CRS in order to overlay them "
+"regardless of their original CRS. Use of units and ellipsoid setting are "
+"available and make sense and you can perform calculations accordingly."
+msgstr ""
+"ili postojeći koordinatni referentni sistem koji može biti *geografski*, "
+"*projektovani* ili *korisnički definisan*. Prikaz obuhvata CRS-a na Zemlji "
+"pomaže pri izboru odgovarajućeg sistema. Slojevi dodati u projekat "
+"transformišu se u hodu u ovaj CRS kako bi se preklapali bez obzira na svoj "
+"izvorni CRS. Upotreba jedinica i podešavanje elipsoida su dostupni i imaju "
+"smisla, pa u skladu s njima možete obavljati proračune."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:187
+msgid ""
+"If you change your project's CRS and want the units (for distance and area) "
+"to match the units defined by the CRS, make sure you have selected "
+":guilabel:`Map units` in the relevant settings, in the :guilabel:`General` "
+"tab of the :menuselection:`Project --> Properties…` dialog."
+msgstr ""
+"Ako promenite CRS projekta i želite da jedinice (za rastojanje i površinu) "
+"odgovaraju jedinicama definisanim CRS-om, proverite da li ste u "
+"odgovarajućim podešavanjima izabrali :guilabel:`Jedinice karte`, na kartici "
+":guilabel:`Opšte` u dijalogu :menuselection:`Projekat --> Svojstva…`."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:192
+msgid "**Setting the project CRS from a layer**"
+msgstr "**Postavljanje CRS-a projekta na osnovu sloja**"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:194
+msgid "You can assign a CRS to the project using a layer CRS:"
+msgstr "Projektu možete dodeliti CRS koristeći CRS sloja:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:196
+msgid ""
+"In the :guilabel:`Layers` panel, right-click on the layer you want to pick "
+"the CRS"
+msgstr ""
+"U panelu :guilabel:`Slojevi` kliknite desnim tasterom miša na sloj čiji CRS "
+"želite da preuzmete"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:198
+msgid "Select :guilabel:`Set project CRS from Layer`."
+msgstr "Izaberite :guilabel:`Postavi CRS projekta na osnovu sloja`."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:200
+msgid ""
+"The project's CRS is redefined using the layer's CRS. Map canvas extent, "
+"coordinates display are updated accordingly and all the layers in the "
+"project are on-the-fly translated to the new project CRS."
+msgstr ""
+"CRS projekta se redefiniše pomoću CRS-a sloja. Obuhvat platna karte i prikaz"
+" koordinata ažuriraju se u skladu s tim, a svi slojevi u projektu "
+"transformišu se u hodu u novi CRS projekta."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:209
+msgid "Coordinate Reference System Selector"
+msgstr "Izbor koordinatnog referentnog sistema"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:216
+msgid "CRS Selector"
+msgstr "Izbor CRS-a"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:218
+msgid ""
+"This dialog helps you assign a Coordinate Reference System to a project or a"
+" layer, provided a set of projection databases. Items in the dialog are:"
+msgstr ""
+"Ovaj dijalog pomaže da projektu ili sloju dodelite koordinatni referentni "
+"sistem na osnovu skupa baza podataka projekcija. Stavke u dijalogu su:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:221
+msgid ""
+"**Filter**: If you know the EPSG code, the identifier, or the name for a "
+"Coordinate Reference System, you can use the search feature to find it. "
+"Enter the EPSG code, the identifier or the name."
+msgstr ""
+"**Filter**: ako znate EPSG kod, identifikator ili naziv koordinatnog "
+"referentnog sistema, možete ga pronaći pomoću pretrage. Unesite EPSG kod, "
+"identifikator ili naziv."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:224
+msgid ""
+"**Recently used coordinate reference systems**: If you have certain CRSs "
+"that you frequently use in your everyday GIS work, these will be displayed "
+"in this list. Click on one of these items to select the associated CRS."
+msgstr ""
+"**Nedavno korišćeni koordinatni referentni sistemi**: ako određene CRS-ove "
+"često koristite u svakodnevnom GIS radu, oni se prikazuju na ovoj listi. "
+"Kliknite na neku od ovih stavki da biste izabrali odgovarajući CRS."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:227
+msgid ""
+"**Coordinate reference systems of the world**: This is a list of all CRSs "
+"supported by QGIS, including Geographic, Projected and Custom coordinate "
+"reference systems. To define a CRS, select it from the list by expanding the"
+" appropriate node and selecting the CRS. The active CRS is preselected."
+msgstr ""
+"**Koordinatni referentni sistemi sveta**: ovo je lista svih CRS-ova koje "
+"QGIS podržava, uključujući geografske, projektovane i prilagođene "
+"koordinatne referentne sisteme. Da biste definisali CRS, izaberite ga sa "
+"liste tako što proširite odgovarajući čvor i izaberete CRS. Aktivni CRS je "
+"unapred izabran."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:231
+msgid ""
+"**PROJ text**: This is the CRS string used by the PROJ projection engine. "
+"This text is read-only and provided for informational purposes."
+msgstr ""
+"**PROJ tekst**: ovo je CRS niska koju koristi mehanizam za projekcije PROJ. "
+"Ovaj tekst je samo za čitanje i pruža se u informativne svrhe."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:235
+msgid ""
+"If you want to remove a recently used CRS from the list that can be done in "
+"several ways:"
+msgstr ""
+"Ako želite da uklonite nedavno korišćeni CRS sa liste, to možete učiniti na "
+"više načina:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:238
+msgid ""
+"Press |clearItem| :sup:`Remove from recently used CRS` button on the right "
+"side."
+msgstr ""
+"Pritisnite dugme |clearItem| :sup:`Ukloni iz nedavno korišćenih CRS-ova` na "
+"desnoj strani."
+
 #: ../../docs/user_manual/working_with_projections/working_with_projections.rst:432
 msgid "clearItem"
 msgstr "clearItem"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:240
+msgid "Press :kbd:`Del` after selecting CRS that you want to remove."
+msgstr ""
+"Pritisnite :kbd:`Del` nakon što izaberete CRS koji želite da uklonite."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:241
+msgid ""
+"Right-click on used CRS and choose |clearItem| :guilabel:`Remove selected "
+"CRS from recently used CRS` to remove selected CRS or |clearConsole| "
+":guilabel:`Clear all recently used CRS` to remove all used CRS."
+msgstr ""
+"Kliknite desnim tasterom miša na korišćeni CRS i izaberite |clearItem| "
+":guilabel:`Ukloni izabrani CRS iz nedavno korišćenih CRS-ova` da uklonite "
+"izabrani CRS ili |clearConsole| :guilabel:`Obriši sve nedavno korišćene CRS-"
+"ove` da uklonite sve korišćene CRS-ove."
 
 #: ../../docs/user_manual/working_with_projections/working_with_projections.rst:430
 msgid "clearConsole"
 msgstr "clearConsole"
 
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:247
+msgid ""
+"The CRS selector also shows a rough preview of the geographic area for which"
+" a selected CRS is valid for use. Many CRSs are designed only for use in "
+"small geographic areas, and you should not use these outside of the area "
+"they were designed for. The preview map shades an approximate area of use "
+"whenever a CRS is selected from the list. In addition, this preview map also"
+" shows an indicator of the current main canvas map extent."
+msgstr ""
+"Birač CRS-a prikazuje i približan prikaz geografskog područja na kojem je "
+"izabrani CRS primenljiv. Mnogi CRS-ovi namenjeni su samo malim geografskim "
+"područjima i ne treba ih koristiti izvan područja za koja su projektovani. "
+"Kada se CRS izabere sa liste, karta za pregled senči približno područje "
+"njegove primene. Pored toga, ova karta prikazuje i pokazatelj trenutnog "
+"obuhvata karte na glavnom platnu."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:260
+msgid "Custom Coordinate Reference System"
+msgstr "Prilagođeni koordinatni referentni sistem"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:262
+msgid ""
+"If QGIS does not provide the coordinate reference system you need, you can "
+"define a custom CRS. To define a CRS, select |customProjection| "
+":guilabel:`Custom CRS...` from the :menuselection:`Settings` menu. Custom "
+"CRSs are stored in your QGIS user database. In addition to your custom CRSs,"
+" this database also contains your spatial bookmarks and other custom data."
+msgstr ""
+"Ako QGIS ne pruža koordinatni referentni sistem koji vam je potreban, možete"
+" definisati prilagođeni CRS. Da biste definisali CRS, izaberite "
+"|customProjection| :guilabel:`Prilagođeni CRS...` iz menija "
+":menuselection:`Podešavanja`. Prilagođeni CRS-ovi čuvaju se u vašoj "
+"korisničkoj bazi podataka QGIS-a. Pored prilagođenih CRS-ova, ova baza "
+"sadrži i vaše prostorne obeleživače i druge prilagođene podatke."
+
 #: ../../docs/user_manual/working_with_projections/working_with_projections.rst:434
 msgid "customProjection"
 msgstr "customProjection"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:268
+msgid ""
+"Defining a custom CRS in QGIS requires a good understanding of the PROJ "
+"projection library. To begin, refer to \"Cartographic Projection Procedures "
+"for the UNIX Environment - A User's Manual\" by Gerald I. Evenden, U.S. "
+"Geological Survey Open-File Report 90-284, 1990 (available at "
+"https://pubs.usgs.gov/of/1990/of90-284/ofr90-284.pdf)."
+msgstr ""
+"Definisanje prilagođenog CRS-a u QGIS-u zahteva dobro poznavanje biblioteke "
+"za projekcije PROJ. Za početak pogledajte „Cartographic Projection "
+"Procedures for the UNIX Environment - A User's Manual” autora Gerald I. "
+"Evenden, U.S. Geological Survey Open-File Report 90-284, 1990 (dostupno na "
+"https://pubs.usgs.gov/of/1990/of90-284/ofr90-284.pdf)."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:274
+msgid ""
+"This manual describes the use of ``proj`` and related command line "
+"utilities. The cartographic parameters used with ``proj`` are described in "
+"the user manual and are the same as those used by QGIS."
+msgstr ""
+"Ovaj priručnik opisuje upotrebu programa ``proj`` i srodnih uslužnih "
+"programa komandne linije. Kartografski parametri koji se koriste sa ``proj``"
+" opisani su u korisničkom priručniku i isti su kao oni koje koristi QGIS."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:278
+msgid ""
+"The :guilabel:`Custom Coordinate Reference System Definition` dialog "
+"requires only two parameters to define a user CRS:"
+msgstr ""
+"Dijalog :guilabel:`Definicija prilagođenog koordinatnog referentnog sistema`"
+" zahteva samo dva parametra za definisanje korisničkog CRS-a:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:281
+msgid "A descriptive name"
+msgstr "Opisni naziv"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:282
+msgid "The cartographic parameters in PROJ or WKT format"
+msgstr "Kartografski parametri u PROJ ili WKT formatu"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:284
+msgid "To create a new CRS:"
+msgstr "Da biste napravili novi CRS:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:286
+msgid "Click the |symbologyAdd| :sup:`Add new CRS` button"
+msgstr "Kliknite na dugme |symbologyAdd| :sup:`Dodaj novi CRS`"
 
 #: ../../docs/user_manual/working_with_projections/working_with_projections.rst:446
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
 
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:287
+msgid "Enter a descriptive name"
+msgstr "Unesite opisni naziv"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:288
+msgid ""
+"Select the format: it can be :guilabel:`Proj String` or :guilabel:`WKT`"
+msgstr ""
+"Izaberite format: može biti :guilabel:`PROJ niska` ili :guilabel:`WKT`"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:289
+msgid "Add the CRS :guilabel:`Parameters`."
+msgstr "Dodajte :guilabel:`Parametre` CRS-a."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:291
+msgid "**Prefer storing the CRS definition in WKT format**"
+msgstr "**Dajte prednost čuvanju definicije CRS-a u WKT formatu**"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:293
+msgid ""
+"Although both ``Proj String`` and ``WKT`` formats are supported, it's highly"
+" recommended to store projection definitions in the WKT format. Therefore, "
+"if the available definition is in the proj format, select that format, enter"
+" the parameters and then switch to WKT format. QGIS will convert the "
+"definition to the WKT format that you can later save."
+msgstr ""
+"Iako su podržani formati ``Proj String`` i ``WKT``, snažno se preporučuje "
+"čuvanje definicija projekcija u WKT formatu. Zato, ako je dostupna "
+"definicija u proj formatu, izaberite taj format, unesite parametre, a zatim "
+"pređite na WKT format. QGIS će pretvoriti definiciju u WKT format koji zatim"
+" možete sačuvati."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:299
+msgid ""
+"Click :guilabel:`Validate` to test whether the CRS definition is an "
+"acceptable projection definition."
+msgstr ""
+"Kliknite na :guilabel:`Proveri` da biste proverili da li je definicija CRS-a"
+" prihvatljiva definicija projekcije."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:307
+msgid "Custom CRS Dialog"
+msgstr "Dijalog prilagođenog CRS-a"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:310
+msgid ""
+"You can test your CRS parameters to see if they give sane results. To do "
+"this, enter known WGS 84 latitude and longitude values in :guilabel:`North` "
+"and :guilabel:`East` fields, respectively. Click on :guilabel:`Calculate`, "
+"and compare the results with the known values in your coordinate reference "
+"system."
+msgstr ""
+"Možete testirati parametre CRS-a da biste proverili da li daju smislene "
+"rezultate. Da biste to uradili, unesite poznate vrednosti geografske širine "
+"i dužine u WGS 84 u polja :guilabel:`Sever` i :guilabel:`Istok`, tim "
+"redosledom. Kliknite na :guilabel:`Izračunaj` i uporedite rezultate sa "
+"poznatim vrednostima u svom koordinatnom referentnom sistemu."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:316
+msgid "Integrate an NTv2-transformation in QGIS"
+msgstr "Uključivanje NTv2 transformacije u QGIS"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:318
+msgid ""
+"To integrate an NTv2 transformation file in QGIS you need one more step:"
+msgstr ""
+"Da biste u QGIS uključili NTv2 datoteku transformacije, potreban je još "
+"jedan korak:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:320
+msgid ""
+"Place the NTv2 file (.gsb) in the CRS/Proj folder that QGIS uses (e.g. "
+":file:`C:\\\\OSGeo4W64\\\\share\\\\proj` for windows users)"
+msgstr ""
+"Postavite NTv2 datoteku (.gsb) u fasciklu CRS/Proj koju QGIS koristi (npr. "
+":file:`C:\\\\OSGeo4W64\\\\share\\\\proj` za korisnike Windows-a)"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:322
+msgid ""
+"Add **nadgrids** (``+nadgrids=nameofthefile.gsb``) to the Proj definition in"
+" the :guilabel:`Parameters` field of the :guilabel:`Custom Coordinate "
+"Reference System Definition` (:menuselection:`Settings --> Custom "
+"Projections...`)."
+msgstr ""
+"Dodajte **nadgrids** (``+nadgrids=nameofthefile.gsb``) u Proj definiciju u "
+"polju :guilabel:`Parametri` u dijalogu :guilabel:`Definicija prilagođenog "
+"koordinatnog referentnog sistema` (:menuselection:`Podešavanja --> "
+"Prilagođene projekcije...`)."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:331
+msgid "Setting an NTv2 transformation"
+msgstr "Podešavanje NTv2 transformacije"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:338
+msgid "Datum Transformations"
+msgstr "Transformacije datuma"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:340
+msgid ""
+"In QGIS, 'on-the-fly' CRS transformation is enabled by default, meaning that"
+" whenever you use layers with different coordinate systems QGIS "
+"transparently reprojects them to the project CRS. For some CRS, there are a "
+"number of possible transforms available to reproject to the project's CRS!"
+msgstr ""
+"U QGIS-u je transformacija CRS-a „u hodu” podrazumevano omogućena, što znači"
+" da kad god koristite slojeve sa različitim koordinatnim sistemima, QGIS ih "
+"neprimetno reprojektuje u CRS projekta. Za neke CRS-ove dostupno je više "
+"mogućih transformacija za reprojekciju u CRS projekta!"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:345
+msgid ""
+"By default, QGIS will attempt to use the most accurate transformation "
+"available. However, in some cases this may not be possible, e.g. whenever "
+"additional support files are required to use a transformation. Whenever a "
+"more accurate transformation is available, but is not currently usable, QGIS"
+" will show an informative warning message advising you of the more accurate "
+"transformation and how to enable it on your system. Usually, this requires "
+"download of an external package of transformation support files, and "
+"extracting these to the :file:`proj` folder under your QGIS :ref:`user "
+"profile <user_profiles>` folder."
+msgstr ""
+"QGIS podrazumevano pokušava da koristi najtačniju dostupnu transformaciju. "
+"Međutim, u nekim slučajevima to nije moguće, npr. kada su za korišćenje "
+"transformacije potrebne dodatne pomoćne datoteke. Kada postoji tačnija "
+"transformacija koja trenutno nije upotrebljiva, QGIS prikazuje informativno "
+"upozorenje o toj transformaciji i načinu njenog omogućavanja na vašem "
+"sistemu. To obično zahteva preuzimanje spoljnog paketa pomoćnih datoteka za "
+"transformaciju i njihovo raspakivanje u fasciklu :file:`proj` unutar "
+"fascikle vašeg QGIS :ref:`korisničkog profila <user_profiles>`."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:355
+msgid ""
+"If desired, QGIS can also prompt you whenever multiple possible "
+"transformations can be made between two CRSs, and allow you to make an "
+"informed selection of which is the most appropriate transformation to use "
+"for your data."
+msgstr ""
+"Po želji, QGIS može i da vas pita kad god postoji više mogućih "
+"transformacija između dva CRS-a i omogući vam da na osnovu dostupnih "
+"informacija izaberete najprikladniju transformaciju za svoje podatke."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:359
+msgid ""
+"This customization is done in the :menuselection:`Settings -->` |options| "
+":menuselection:`Options --> Transformations` tab menu under the "
+":guilabel:`Default datum transformations` group:"
+msgstr ""
+"Ovo prilagođavanje obavlja se na kartici :menuselection:`Podešavanja -->` "
+"|options| :menuselection:`Opcije --> Transformacije`, u grupi "
+":guilabel:`Podrazumevane transformacije datuma`:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:363
+msgid ""
+"using |checkbox| :guilabel:`Ask for datum transformation if several are "
+"available`: when more than one appropriate datum transformation exist for a "
+"source/destination CRS combination, a dialog will automatically be opened "
+"prompting users to choose which of these datum transformations to use for "
+"the project. If the :guilabel:`Make default` checkbox is ticked when "
+"selecting a transformation from this dialog, then the choice is remembered "
+"and automatically applied to any newly created QGIS projects."
+msgstr ""
+"pomoću |checkbox| :guilabel:`Pitaj za transformaciju datuma ako ih je "
+"dostupno više`: kada postoji više odgovarajućih transformacija datuma za "
+"kombinaciju izvornog i odredišnog CRS-a, automatski se otvara dijalog koji "
+"od korisnika traži da izaberu transformaciju datuma za projekat. Ako je pri "
+"izboru transformacije u ovom dijalogu označeno polje :guilabel:`Postavi kao "
+"podrazumevano`, izbor se pamti i automatski primenjuje na sve nove QGIS "
+"projekte."
+
 #: ../../docs/user_manual/working_with_projections/working_with_projections.rst:428
 msgid "checkbox"
 msgstr "checkbox"
 
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:370
+msgid ""
+"or defining a list of appropriate datum transformations to use as defaults "
+"when loading a layer to a project or reprojecting a layer."
+msgstr ""
+"ili definisanjem liste odgovarajućih transformacija datuma koje će se "
+"podrazumevano koristiti pri učitavanju sloja u projekat ili reprojekciji "
+"sloja."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:373
+msgid ""
+"Use the |symbologyAdd| button to open the :guilabel:`Select Datum "
+"Transformations` dialog. Then:"
+msgstr ""
+"Koristite dugme |symbologyAdd| da biste otvorili dijalog :guilabel:`Izaberi "
+"transformacije datuma`. Zatim:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:376
+msgid ""
+"Choose the :guilabel:`Source CRS` of the layer, using the drop-down menu or "
+"the |setProjection| :sup:`Select CRS` widget."
+msgstr ""
+"Izaberite :guilabel:`Izvorni CRS` sloja pomoću padajućeg menija ili kontrole"
+" |setProjection| :sup:`Izaberi CRS`."
+
 #: ../../docs/user_manual/working_with_projections/working_with_projections.rst:444
 msgid "setProjection"
 msgstr "setProjection"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:378
+msgid "Provide the :guilabel:`Destination CRS` in the same way."
+msgstr "Na isti način navedite :guilabel:`Odredišni CRS`."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:379
+msgid ""
+"A list of available transformations from source to destination will be shown"
+" in the table. Clicking a row shows details on the settings applied and the "
+"corresponding accuracy and area of use of the transformation."
+msgstr ""
+"U tabeli se prikazuje lista dostupnih transformacija iz izvornog u odredišni"
+" sistem. Klikom na red prikazuju se detalji primenjenih podešavanja, "
+"odgovarajuća tačnost i područje primene transformacije."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:389
+msgid "Selecting a preferred default datum transformation"
+msgstr "Izbor željene podrazumevane transformacije datuma"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:391
+msgid ""
+"In some cases a transformation may not be available for use on your system. "
+"In this case, the transformation will still be shown (greyed) in this list "
+"but can not be picked until you install the required package of "
+"transformation support. Usually, a button is provided to download and "
+"install the corresponding grid, which is then stored under the :file:`proj` "
+"folder in the active :ref:`user profile <user_profiles>` directory."
+msgstr ""
+"U nekim slučajevima transformacija možda nije dostupna za korišćenje na "
+"vašem sistemu. Tada se i dalje prikazuje na listi (zasivljeno), ali se ne "
+"može izabrati dok ne instalirate potreban paket podrške za transformaciju. "
+"Obično je dostupno dugme za preuzimanje i instaliranje odgovarajuće mreže, "
+"koja se zatim čuva u fascikli :file:`proj` unutar direktorijuma aktivnog "
+":ref:`korisničkog profila <user_profiles>`."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:398
+msgid "Find your preferred transformation and select it"
+msgstr "Pronađite željenu transformaciju i izaberite je"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:399
+msgid ""
+"Set whether you |checkbox| :guilabel:`Allow fallback transforms if preferred"
+" operation fails`"
+msgstr ""
+"Podesite da li |checkbox| :guilabel:`Dozvoljavate rezervne transformacije "
+"ako željena operacija ne uspe`"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:401
+msgid "Click :guilabel:`OK`."
+msgstr "Kliknite na :guilabel:`U redu`."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:403
+msgid ""
+"A row is added to the table under :guilabel:`Default Datum Transformations` "
+"with information about the :guilabel:`Source CRS`, the "
+":guilabel:`Destination CRS`, the :guilabel:`Operation` applied for the "
+"transformation and whether :guilabel:`Allow fallback Transforms` is enabled."
+msgstr ""
+"U tabelu :guilabel:`Podrazumevane transformacije datuma` dodaje se red sa "
+"informacijama o :guilabel:`Izvornom CRS-u`, :guilabel:`Odredišnom CRS-u`, "
+":guilabel:`Operaciji` primenjenoj za transformaciju i tome da li je "
+"omogućeno :guilabel:`Dozvoli rezervne transformacije`."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:408
+msgid ""
+"From now, QGIS automatically uses the selected datum transformations for "
+"further transformation between these two CRSs until you remove it "
+"(|symbologyRemove|) from the list or change the entry (|toggleEditing|) in "
+"the list."
+msgstr ""
+"Od tog trenutka QGIS automatski koristi izabrane transformacije datuma za "
+"naredne transformacije između ova dva CRS-a dok ih ne uklonite "
+"(|symbologyRemove|) sa liste ili ne izmenite stavku (|toggleEditing|) na "
+"listi."
 
 #: ../../docs/user_manual/working_with_projections/working_with_projections.rst:448
 msgid "symbologyRemove"
@@ -85,3 +926,20 @@ msgstr "symbologyRemove"
 #: ../../docs/user_manual/working_with_projections/working_with_projections.rst:450
 msgid "toggleEditing"
 msgstr "toggleEditing"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:413
+msgid ""
+"Datum transformations set in the :menuselection:`Settings -->` |options| "
+":menuselection:`Options --> Transformations` tab will be inherited by all "
+"new QGIS projects created on the system. Additionally, a particular project "
+"may have its own specific set of transformations specified via the "
+":guilabel:`CRS` tab of the :guilabel:`Project properties` dialog "
+"(:menuselection:`Project --> Properties...`). These settings apply to the "
+"current project only."
+msgstr ""
+"Transformacije datuma podešene na kartici :menuselection:`Podešavanja -->` "
+"|options| :menuselection:`Opcije --> Transformacije` nasleđuju svi novi QGIS"
+" projekti napravljeni na sistemu. Pored toga, pojedinačni projekat može "
+"imati sopstveni skup transformacija naveden na kartici :guilabel:`CRS` u "
+"dijalogu :guilabel:`Svojstva projekta` (:menuselection:`Projekat --> "
+"Svojstva...`). Ova podešavanja važe samo za trenutni projekat."
