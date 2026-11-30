@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,50 +35,458 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:6
+msgid "Working with 3D Tiles"
+msgstr "Rad sa 3D pločicama"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:14
+msgid "What are 3D Tiles?"
+msgstr "Šta su 3D pločice?"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:16
+msgid ""
+"3D tiles are specification for streaming and rendering large-scale 3D "
+"geospatial datasets. They use a hierarchical structure to efficiently manage"
+" and display 3D content, optimising performance by dynamically loading "
+"appropriate levels of detail. This technology is widely used in urban "
+"planning, architecture, simulation, gaming, and virtual reality, providing a"
+" standardised and interoperable solution for visualising complex "
+"geographical data."
+msgstr ""
+"3D pločice su specifikacija za striming i iscrtavanje velikih skupova 3D "
+"geoprostornih podataka. Koriste hijerarhijsku strukturu za efikasno "
+"upravljanje 3D sadržajem i njegov prikaz, uz optimizaciju performansi "
+"dinamičkim učitavanjem odgovarajućih nivoa detalja. Ova tehnologija se "
+"široko koristi u urbanističkom planiranju, arhitekturi, simulacijama, igrama"
+" i virtuelnoj stvarnosti, pružajući standardizovano i interoperabilno "
+"rešenje za vizuelizaciju složenih geografskih podataka."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:28
+msgid "Example of 3D tiles"
+msgstr "Primer 3D pločica"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:30
+msgid ""
+"See :ref:`3d_tiles` for instructions on how to add these data sources to "
+"QGIS."
+msgstr ""
+"Uputstva za dodavanje ovih izvora podataka u QGIS potražite u odeljku "
+":ref:`3d_tiles`."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:33
+msgid "State of 3D Tiles Support"
+msgstr "Stanje podrške za 3D pločice"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:35
+msgid "Currently, QGIS supports two formats of 3D tiles:"
+msgstr "QGIS trenutno podržava dva formata 3D pločica:"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:37
+msgid ""
+"`\"Cesium\" 3D Tiles <https://docs.ogc.org/cs/22-025r4/22-025r4.html>`_ are "
+"used primarily for complex 3D models of buildings or whole cities. Such "
+"datasets can be provided by cloud-based platforms such as Cesium Ion or "
+"Google (*Photorealistic 3D Tiles*)."
+msgstr ""
+"`„Cesium” 3D pločice <https://docs.ogc.org/cs/22-025r4/22-025r4.html>`_ "
+"koriste se prvenstveno za složene 3D modele zgrada ili čitavih gradova. "
+"Takve skupove podataka mogu pružati platforme u oblaku, kao što su Cesium "
+"Ion ili Google (*Fotorealistične 3D pločice*)."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:40
+msgid ""
+"`Quantized Mesh <https://github.com/CesiumGS/quantized-mesh>`_  tiles are "
+"used for terrain elevation data."
+msgstr ""
+"Pločice `Quantized Mesh <https://github.com/CesiumGS/quantized-mesh>`_ "
+"koriste se za podatke o visini terena."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:42
+msgid "Supported *3D Tiles* features:"
+msgstr "Podržane mogućnosti formata *3D Tiles*:"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:44
+msgid ""
+"QGIS currently has partial support for 3D Tiles 1.0 and partial support for "
+"3D Tiles 1.1."
+msgstr ""
+"QGIS trenutno delimično podržava 3D Tiles 1.0 i delimično podržava 3D Tiles "
+"1.1."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:46
+msgid ""
+"For 3D Tiles 1.0, the tile format Batched 3D Model (``b3dm``) is supported. "
+"The tile formats Instanced 3D Model (``i3dm``), Point Cloud (``pnts``) and "
+"Composite (``cmpt``) are not supported yet."
+msgstr ""
+"Za 3D Tiles 1.0 podržan je format pločica Batched 3D Model (``b3dm``). "
+"Formati pločica Instanced 3D Model (``i3dm``), Point Cloud (``pnts``) i "
+"Composite (``cmpt``) još nisu podržani."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:49
+msgid ""
+"For 3D Tiles 1.1, the ``3DTILES_content_gltf`` extension is supported, so "
+"tile contents may also be encoded as glTF 2.0 (text or binary). The "
+"``EXT_mesh_gpu_instancing`` extension is not supported yet."
+msgstr ""
+"Za 3D Tiles 1.1 podržano je proširenje ``3DTILES_content_gltf``, pa sadržaj "
+"pločica može biti kodiran i kao glTF 2.0 (tekstualni ili binarni). "
+"Proširenje ``EXT_mesh_gpu_instancing`` još nije podržano."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:52
+msgid ""
+"Currently only explicit tiling is supported. Implicit tiling is not "
+"supported yet."
+msgstr ""
+"Trenutno je podržano samo eksplicitno popločavanje. Implicitno popločavanje "
+"još nije podržano."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:54
+msgid "Currently only tilesets using EPSG:4978 are supported."
+msgstr "Trenutno su podržani samo skupovi pločica koji koriste EPSG:4978."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:60
+msgid "3D Tiles Properties"
+msgstr "Svojstva 3D pločica"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:62
+msgid ""
+"The 3D tiles :guilabel:`Layer Properties` dialog provides the following "
+"sections:"
+msgstr ""
+"Dijalog :guilabel:`Svojstva sloja` za 3D pločice sadrži sledeće odeljke:"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:66
+msgid "|metadata| :ref:`Information <3dtilesinformationmenu>`"
+msgstr "|metadata| :ref:`Informacije <3dtilesinformationmenu>`"
+
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:240
 msgid "metadata"
 msgstr "metadata"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:67
+msgid "|system| :ref:`Source <3dtilessourcemenu>`"
+msgstr "|system| :ref:`Izvor <3dtilessourcemenu>`"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:250
 msgid "system"
 msgstr "system"
 
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:68
+msgid "|symbology| :ref:`Symbology <3dtilessymbologymenu>` ([1]_)"
+msgstr "|symbology| :ref:`Simbologija <3dtilessymbologymenu>` ([1]_)"
+
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:248
 msgid "symbology"
 msgstr "symbology"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:69
+msgid "|3d| :ref:`3D View <3dtiles3dviewmenu>` ([1]_)"
+msgstr "|3d| :ref:`3D prikaz <3dtiles3dviewmenu>` ([1]_)"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:230
 msgid "3d"
 msgstr "3d"
 
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:70
+msgid "|rendering| :ref:`Rendering <3dtilesrenderingmenu>`"
+msgstr "|rendering| :ref:`Iscrtavanje <3dtilesrenderingmenu>`"
+
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:244
 msgid "rendering"
 msgstr "rendering"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:71
+msgid "|elevationscale| :ref:`Elevation <3dtileselevationmenu>` ([1]_)"
+msgstr "|elevationscale| :ref:`Visina <3dtileselevationmenu>` ([1]_)"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:236
 msgid "elevationscale"
 msgstr "elevationscale"
 
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:72
+msgid "|editMetadata| :ref:`Metadata <3dtilesmetadatamenu>`"
+msgstr "|editMetadata| :ref:`Metapodaci <3dtilesmetadatamenu>`"
+
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:234
 msgid "editMetadata"
 msgstr "editMetadata"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:76
+msgid "Also available in the :ref:`Layer styling panel <layer_styling_panel>`"
+msgstr ""
+"Dostupno i u :ref:`panelu za stilizovanje slojeva <layer_styling_panel>`"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:82
+msgid "Information Properties"
+msgstr "Svojstva – Informacije"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:84
+msgid ""
+"The :guilabel:`Information` tab is read-only and represents an interesting "
+"place to quickly grab summarized information and metadata on the current "
+"layer. Provided information are:"
+msgstr ""
+"Kartica :guilabel:`Informacije` namenjena je samo za čitanje i omogućava brz"
+" uvid u sažete informacije i metapodatke o trenutnom sloju. Dostupne su "
+"sledeće informacije:"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:88
+msgid ""
+"based on the provider of the layer: name, URL, source type and path, number "
+"of zoom levels"
+msgstr ""
+"na osnovu izvora podataka sloja: naziv, URL, tip i putanja izvora, broj "
+"nivoa uvećanja"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:90
+msgid ""
+"custom properties, used to store in the active project additional "
+"information about the layer. More properties can be created and managed "
+"using PyQGIS, specifically through the :pyqgis:`setCustomProperty() "
+"<qgis.core.QgsMapLayer.setCustomProperty>` method."
+msgstr ""
+"prilagođena svojstva koja se koriste za čuvanje dodatnih informacija o sloju"
+" u aktivnom projektu. Dodatna svojstva mogu se kreirati i njima se može "
+"upravljati pomoću PyQGIS-a, konkretno metodom :pyqgis:`setCustomProperty() "
+"<qgis.core.QgsMapLayer.setCustomProperty>`."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:93
+msgid ""
+"the Coordinate Reference System: name, units, method, accuracy, reference "
+"(i.e. whether it's static or dynamic)"
+msgstr ""
+"koordinatni referentni sistem: naziv, jedinice, metod, tačnost, referenca "
+"(odnosno da li je statički ili dinamički)"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:95
+msgid ""
+"picked from the :ref:`filled metadata <3dtilesmetadatamenu>`: access, "
+"extents, links, contacts, history..."
+msgstr ""
+"preuzeto iz :ref:`popunjenih metapodataka <3dtilesmetadatamenu>`: pristup, "
+"prostorni obuhvati, veze, kontakti, istorijat..."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:101
+msgid "Source Properties"
+msgstr "Svojstva – Izvor"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:103
+msgid ""
+"The |system| :guilabel:`Source` tab displays basic information about the "
+"selected 3D tile, including:"
+msgstr ""
+"Kartica |system| :guilabel:`Izvor` prikazuje osnovne informacije o izabranoj"
+" 3D pločici, uključujući:"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:106
+msgid "the :guilabel:`Layer name` to display in the :guilabel:`Layers Panel`;"
+msgstr ""
+":guilabel:`Naziv sloja` koji će biti prikazan u :guilabel:`Panelu slojeva`;"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:107
+msgid ""
+"the :guilabel:`Coordinate Reference System`: Displays the layer's "
+":ref:`Coordinate Reference System (CRS) <layer_crs>`. You can change the "
+"layer's CRS, by selecting a recently used one in the drop-down list or "
+"clicking on the |setProjection| :sup:`Select CRS` button (see "
+":ref:`crs_selector`). Use this process only if the layer CRS is wrong or not"
+" specified."
+msgstr ""
+":guilabel:`Koordinatni referentni sistem`: prikazuje :ref:`koordinatni "
+"referentni sistem (CRS) <layer_crs>` sloja. CRS sloja možete promeniti "
+"izborom nedavno korišćenog sistema iz padajuće liste ili klikom na dugme "
+"|setProjection| :sup:`Izaberi CRS` (pogledajte :ref:`crs_selector`). Ovaj "
+"postupak koristite samo ako je CRS sloja pogrešan ili nije definisan."
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:246
 msgid "setProjection"
 msgstr "setProjection"
 
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:118
+msgid "Symbology Properties"
+msgstr "Svojstva simbologije"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:125
+msgid "3D Tile Layer Symbology"
+msgstr "Simbologija sloja 3D pločica"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:127
+msgid ""
+"By default, the layer is styled using texture, but you can change it to see "
+"the wireframe mesh behind the scene by choosing :guilabel:`Wireframe` in the"
+" drop-down menu. You can also, change the mesh fill and line symbols similar"
+" to the vector polygons. Checking |checkbox| :guilabel:`Use texture colors` "
+"will render each mesh element with the average value of the full texture. "
+"This is a good option to try when dealing with a large dataset and want to "
+"get a quick overview of the data."
+msgstr ""
+"Podrazumevano se sloj stilizuje pomoću teksture, ali to možete promeniti da "
+"biste videli žičanu mrežu u pozadini scene izborom stavke :guilabel:`Žičani "
+"prikaz` u padajućem meniju. Takođe možete promeniti simbole ispune i linija "
+"mreže slično kao kod vektorskih poligona. Označavanjem |checkbox| "
+":guilabel:`Koristi boje teksture` svaki element mreže iscrtavaće se "
+"prosečnom vrednošću cele teksture. Ovu opciju je korisno isprobati kada "
+"radite sa velikim skupom podataka i želite da brzo steknete pregled "
+"podataka."
+
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:232
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:141
+msgid "3D Tiles - textured and wireframe"
+msgstr "3D pločice — sa teksturom i žičanim prikazom"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:143
+msgid ""
+"From the :guilabel:`Symbology` tab, you can also set some options that "
+"invariably act on all features of the layer:"
+msgstr ""
+"Na kartici :guilabel:`Simbologija` možete podesiti i određene opcije koje se"
+" primenjuju na sve objekte sloja:"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:146
+msgid ""
+":guilabel:`Maximum error`: This parameter determines the level of detail "
+"displayed in the 3D model. Similar to point clouds, 3D tiles often contain "
+"more information than necessary for visual representation. By adjusting this"
+" setting, you control the balance between display density and rendering "
+"speed. A larger value (e.g., 5 mm) may introduce noticeable gaps between "
+"elements, while a smaller value (e.g., 0.1 mm) could lead to the rendering "
+"of an excessive number of details, potentially slowing down the rendering "
+"process. Different units can be selected to tailor the setting to your "
+"specific needs."
+msgstr ""
+":guilabel:`Najveća greška`: određuje nivo detalja 3D modela. Kao i oblaci "
+"tačaka, 3D pločice često sadrže više informacija nego što je potrebno za "
+"prikaz. Ovim podešavanjem birate ravnotežu gustine prikaza i brzine "
+"iscrtavanja. Veća vrednost (npr. 5 mm) može napraviti vidljive praznine "
+"između elemenata, a manja (npr. 0.1 mm) prikazati previše detalja i usporiti"
+" obradu. Mogu se izabrati različite jedinice prema potrebama."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:155
+msgid ""
+":guilabel:`Opacity`: Adjusts the visibility of the underlying layer on the "
+"map canvas using this tool. Use slider to tailor the visibility of your "
+"scene layer according to your preferences. Alternatively, specify the exact "
+"percentage of visibility through the menu next to the slider."
+msgstr ""
+":guilabel:`Neprozirnost`: podešava vidljivost sloja ispod na platnu karte. "
+"Klizačem prilagodite vidljivost sloja scene ili zadajte tačan procenat u "
+"meniju pored njega."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:159
+msgid ""
+":guilabel:`Blending mode`: You can achieve special rendering effects with "
+"these tools that you may previously only know from graphics programs. The "
+"pixels of your overlaying and underlying layers are mixed through the "
+"settings described in :ref:`blend-modes`."
+msgstr ""
+":guilabel:`Režim mešanja`: pomoću ovih alatki možete postići posebne efekte "
+"iscrtavanja koje možda poznajete iz programa za obradu grafike. Pikseli "
+"gornjih i donjih slojeva mešaju se prema podešavanjima opisanim u "
+":ref:`blend-modes`."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:167
+msgid "3D View Properties"
+msgstr "Svojstva 3D prikaza"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:169
+msgid ""
+":guilabel:`Maximum screen space error`: Determines the threshold for "
+"swapping terrain tiles with more detailed ones (and vice versa) - i.e. how "
+"soon the 3D view will use higher quality tiles. Lower numbers mean more "
+"details in the scene at the expenses of increased rendering complexity."
+msgstr ""
+":guilabel:`Najveća greška u prostoru ekrana`: određuje prag zamene pločica "
+"terena detaljnijim (i obrnuto), odnosno koliko brzo 3D prikaz koristi "
+"kvalitetnije pločice. Manje vrednosti daju više detalja uz složenije "
+"iscrtavanje."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:174
+msgid ""
+"|unchecked| :guilabel:`Show bounding boxes`: Shows 3D bounding boxes of the "
+"terrain tiles (useful for troubleshooting terrain issues)."
+msgstr ""
+"|unchecked| :guilabel:`Prikaži granične kvadre`: prikazuje 3D granične "
+"kvadre pločica terena (korisno za rešavanje problema terena)."
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:252
 msgid "unchecked"
 msgstr "unchecked"
 
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:177
+msgid "To view the data you can open |new3DMap| :guilabel:`New 3D map view`."
+msgstr ""
+"Za prikaz podataka otvorite |new3DMap| :guilabel:`Novi 3D prikaz karte`."
+
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:242
 msgid "new3DMap"
 msgstr "new3DMap"
 
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:184
+msgid "3D Map View"
+msgstr "3D prikaz karte"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:189
+msgid "Rendering Properties"
+msgstr "Svojstva iscrtavanja"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:191
+msgid ""
+"Under |unchecked| :guilabel:`Scale dependent visibility`, you can set the "
+":guilabel:`Maximum (inclusive)` and :guilabel:`Minimum (exclusive)` scales, "
+"defining a range of scales in which features will be visible. Out of this "
+"range, they are hidden. The |mapIdentification| :sup:`Set to current canvas "
+"scale` button helps you use the current map canvas scale as boundary of the "
+"range visibility. See :ref:`label_scaledepend` for more information."
+msgstr ""
+"U okviru opcije |unchecked| :guilabel:`Vidljivost zavisna od razmere` možete"
+" podesiti razmere :guilabel:`Maksimalna (uključivo)` i :guilabel:`Minimalna "
+"(isključivo)`, čime se definiše opseg razmera u kojem će objekti biti "
+"vidljivi. Izvan ovog opsega objekti su skriveni. Dugme |mapIdentification| "
+":sup:`Postavi na trenutnu razmeru prikaza` omogućava korišćenje trenutne "
+"razmere prikaza karte kao granice opsega vidljivosti. Za više informacija "
+"pogledajte :ref:`label_scaledepend`."
+
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:238
 msgid "mapIdentification"
 msgstr "mapIdentification"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:203
+msgid "Elevation Properties"
+msgstr "Svojstva nadmorske visine"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:205
+msgid ""
+"The |elevationscale| :guilabel:`Elevation` tab provides options to control "
+"the layer elevation properties within a :ref:`3D map view "
+"<label_3dmapview>`. Specifically, you can set:"
+msgstr ""
+"Kartica |elevationscale| :guilabel:`Nadmorska visina` kontroliše svojstva "
+"visine sloja u :ref:`3D prikazu karte <label_3dmapview>`. Možete zadati:"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:209
+msgid ""
+":guilabel:`Elevation Surface`: how the 3D layer vertices Z values should be "
+"interpreted as terrain elevation. You can apply a :guilabel:`Scale` factor "
+"and an :guilabel:`Offset`."
+msgstr ""
+":guilabel:`Visinska površina`: način tumačenja Z vrednosti temena 3D sloja "
+"kao visine terena. Možete primeniti faktor :guilabel:`Razmere` i "
+":guilabel:`Pomeraj`."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:217
+msgid "Metadata Properties"
+msgstr "Svojstva metapodataka"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:219
+msgid ""
+"The |editMetadata| :guilabel:`Metadata` tab provides you with options to "
+"create and edit a metadata report on your layer. See :ref:`metadatamenu` for"
+" more information."
+msgstr ""
+"Kartica |editMetadata| :guilabel:`Metapodaci` pruža opcije za kreiranje i "
+"uređivanje izveštaja o metapodacima sloja. Za više informacija pogledajte "
+":ref:`metadatamenu`."
