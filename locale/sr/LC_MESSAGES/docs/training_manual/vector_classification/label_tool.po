@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,9 +34,91 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/vector_classification/label_tool.rst:2
+msgid "Lesson: Labels"
+msgstr "Lekcija: Oznake"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:4
+msgid ""
+"Labels can be added to a map to show any information about an object. Any "
+"vector layer can have labels associated with it. These labels rely on the "
+"attribute data of a layer for their content."
+msgstr ""
+"Oznake se mogu dodati karti da bi prikazale bilo koju informaciju o objektu."
+" Svaki vektorski sloj može imati pridružene oznake. Sadržaj ovih oznaka "
+"zasniva se na atributskim podacima sloja."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:8
+msgid ""
+"**The goal for this lesson:** To apply useful and good-looking labels to a "
+"layer."
+msgstr ""
+"**Cilj ove lekcije:** Primena korisnih i lepo oblikovanih oznaka na sloj."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:13
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Using Labels"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Korišćenje oznaka"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:15
+msgid "First, ensure that the |labelingSingle| button is visible in the GUI:"
+msgstr ""
+"Najpre proverite da li je dugme |labelingSingle| vidljivo u grafičkom "
+"korisničkom interfejsu:"
+
 #: ../../docs/training_manual/vector_classification/label_tool.rst:397
 msgid "labelingSingle"
 msgstr "labelingSingle"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:17
+msgid "Go to the menu item :menuselection:`View --> Toolbars`"
+msgstr "Idite na stavku menija :menuselection:`Prikaz --> Trake sa alatkama`"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:18
+msgid ""
+"Ensure that the :guilabel:`Label Toolbar` item has a check mark next to it. "
+"If it doesn't, click on the :guilabel:`Label Toolbar` item to activate it."
+msgstr ""
+"Proverite da li je stavka :guilabel:`Traka sa alatkama za oznake` označena. "
+"Ako nije, kliknite na stavku :guilabel:`Traka sa alatkama za oznake` da "
+"biste je aktivirali."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:20
+msgid ""
+"Click on the ``places`` layer in the :guilabel:`Layers` panel so that it is "
+"highlighted"
+msgstr ""
+"Kliknite na sloj ``places`` na panelu :guilabel:`Slojevi` da biste ga "
+"istakli"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:22
+msgid ""
+"Click on the |labelingSingle| toolbar button to open the :guilabel:`Labels` "
+"tab of the :guilabel:`Layer Styling` panel"
+msgstr ""
+"Kliknite na dugme |labelingSingle| na traci sa alatkama da biste otvorili "
+"karticu :guilabel:`Oznake` na panelu :guilabel:`Stilizovanje sloja`"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:25
+msgid ""
+"Switch from :guilabel:`No Labels` to |labelingSingle| :guilabel:`Single "
+"Labels`"
+msgstr ""
+"Pređite sa :guilabel:`Bez oznaka` na |labelingSingle| :guilabel:`Pojedinačne"
+" oznake`"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:27
+msgid ""
+"You'll need to choose which field in the attributes will be used for the "
+"labels. In the previous lesson, you decided that the ``name`` field was the "
+"most suitable one for this purpose."
+msgstr ""
+"Treba da izaberete koje će se atributsko polje koristiti za oznake. U "
+"prethodnoj lekciji odlučili ste da je polje ``name`` najpogodnije za ovu "
+"namenu."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:31
+msgid "Select ``name`` from the Value list:"
+msgstr "Izaberite ``name`` iz liste Vrednost:"
 
 #: ../../docs/training_manual/vector_classification/label_tool.rst:36
 #: ../../docs/training_manual/vector_classification/label_tool.rst:66
@@ -45,9 +127,235 @@ msgstr "labelingSingle"
 msgid "Click :guilabel:`Apply`"
 msgstr "Kliknite na :guilabel:`Primeni`"
 
+#: ../../docs/training_manual/vector_classification/label_tool.rst:38
+msgid "The map should now have labels like this:"
+msgstr "Karta sada treba da ima oznake poput ovih:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:45
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Changing Label Options"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Promena opcija oznaka"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:47
+msgid ""
+"Depending on the styles you chose for your map in earlier lessons, you might"
+" find that the labels are not appropriately formatted and either overlap or "
+"are too far away from their point markers."
+msgstr ""
+"U zavisnosti od stilova koje ste izabrali za kartu u prethodnim lekcijama, "
+"može se desiti da oznake nisu odgovarajuće oblikovane i da se preklapaju ili"
+" da su previše udaljene od svojih tačkastih markera."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:51
+msgid ""
+"Above, you used the |labelingSingle| button in the :guilabel:`Label Toolbar`"
+" to open the :guilabel:`Layer Styling` panel. As with :guilabel:`Symbology`,"
+" the same label options are available via both the :guilabel:`Layer Styling`"
+" panel and the :guilabel:`Layer Properties` dialog. Here, you'll use the "
+":guilabel:`Layer Properties` dialog."
+msgstr ""
+"Gore ste koristili dugme |labelingSingle| na :guilabel:`Traci sa alatkama za"
+" oznake` da biste otvorili panel :guilabel:`Stilizovanje sloja`. Kao i za "
+":guilabel:`Simbologiju`, iste opcije oznaka dostupne su i na panelu "
+":guilabel:`Stilizovanje sloja` i u dijalogu :guilabel:`Svojstva sloja`. Ovde"
+" ćete koristiti dijalog :guilabel:`Svojstva sloja`."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:57
+msgid ""
+"Open the :guilabel:`Layer Properties` dialog by double-clicking on the "
+"``places`` layer"
+msgstr ""
+"Otvorite dijalog :guilabel:`Svojstva sloja` dvostrukim klikom na sloj "
+"``places``"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:59
+msgid "Select the |labelingSingle| :guilabel:`Labels` tab"
+msgstr "Izaberite karticu |labelingSingle| :guilabel:`Oznake`"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:60
+msgid ""
+"Make sure :guilabel:`Text` is selected in the left-hand options list, then "
+"update the text formatting options to match those shown here:"
+msgstr ""
+"Proverite da li je na levoj listi opcija izabran :guilabel:`Tekst`, a zatim "
+"podesite opcije oblikovanja teksta tako da odgovaraju ovde prikazanim:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:68
+msgid ""
+"That font may be larger and more familiar to users, but its readability is "
+"still dependent on what layers are rendered beneath it. To solve this, let's"
+" take a look at the :guilabel:`Buffer` option."
+msgstr ""
+"Taj font može biti veći i poznatiji korisnicima, ali njegova čitljivost i "
+"dalje zavisi od slojeva koji se iscrtavaju ispod njega. Da bismo to rešili, "
+"pogledajmo opciju :guilabel:`Bafer`."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:72
+msgid "Select :guilabel:`Buffer` from the left-hand options list"
+msgstr "Izaberite :guilabel:`Bafer` sa leve liste opcija"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:73
+msgid ""
+"Select the checkbox next to :guilabel:`Draw text buffer`, then choose "
+"options to match those shown here:"
+msgstr ""
+"Označite polje pored :guilabel:`Iscrtaj bafer teksta`, a zatim izaberite "
+"opcije koje odgovaraju ovde prikazanim:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:81
+msgid ""
+"You'll see that this adds a colored buffer or border to the place labels, "
+"making them easier to pick out on the map:"
+msgstr ""
+"Videćete da se time oznakama mesta dodaje obojeni bafer ili okvir, što "
+"olakšava njihovo uočavanje na karti:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:87
+msgid ""
+"Now we can address the positioning of the labels in relation to their point "
+"markers."
+msgstr ""
+"Sada možemo da podesimo položaj oznaka u odnosu na njihove tačkaste markere."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:90
+msgid "Select :guilabel:`Placement` from the left-hand options list"
+msgstr "Izaberite :guilabel:`Položaj` sa leve liste opcija"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:91
+msgid ""
+"Select :guilabel:`Around point` and change the value of :guilabel:`Distance`"
+" to ``2.0`` Millimeters:"
+msgstr ""
+"Izaberite :guilabel:`Oko tačke` i promenite vrednost :guilabel:`Rastojanje` "
+"na ``2.0`` milimetra:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:99
+msgid ""
+"You'll see that the labels are no longer overlapping their point markers."
+msgstr ""
+"Videćete da se oznake više ne preklapaju sa svojim tačkastim markerima."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:103
+msgid ""
+":abbr:`★★☆ (Moderate level)` Follow Along: Using Labels Instead of Layer "
+"Symbology"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pratite korake: Korišćenje oznaka umesto "
+"simbologije sloja"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:105
+msgid ""
+"In many cases, the location of a point doesn't need to be very specific. For"
+" example, most of the points in the ``places`` layer refer to entire towns "
+"or suburbs, and the specific point associated with such features is not that"
+" specific on a large scale. In fact, giving a point that is too specific is "
+"often confusing for someone reading a map."
+msgstr ""
+"U mnogim slučajevima položaj tačke ne mora da bude naročito precizan. Na "
+"primer, većina tačaka u sloju ``places`` predstavlja cele gradove ili "
+"predgrađa, pa tačka pridružena takvim objektima nije naročito određena u "
+"krupnoj razmeri. Zapravo, previše precizno postavljena tačka često zbunjuje "
+"čitaoca karte."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:111
+msgid ""
+"To name an example: on a map of the world, the point given for the European "
+"Union may be somewhere in Poland, for instance. To someone reading the map, "
+"seeing a point labeled *European Union* in Poland, it may seem that the "
+"capital of the European Union is therefore in Poland."
+msgstr ""
+"Na primer, na karti sveta tačka koja predstavlja Evropsku uniju može se "
+"nalaziti negde u Poljskoj. Čitaocu karte koji vidi tačku sa oznakom "
+"*Evropska unija* u Poljskoj može se učiniti da je i glavni grad Evropske "
+"unije u Poljskoj."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:116
+msgid ""
+"So, to prevent this kind of misunderstanding, it's often useful to "
+"deactivate the point symbols and replace them completely with labels."
+msgstr ""
+"Zato je, da bi se sprečili ovakvi nesporazumi, često korisno isključiti "
+"simbole tačaka i potpuno ih zameniti oznakama."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:119
+msgid ""
+"In QGIS, you can do this by changing the position of the labels to be "
+"rendered directly over the points they refer to."
+msgstr ""
+"U QGIS-u to možete uraditi promenom položaja oznaka tako da se iscrtavaju "
+"neposredno preko tačaka na koje se odnose."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:122
+msgid ""
+"Open the |labelingSingle| :guilabel:`Labels` tab of the :guilabel:`Layer "
+"Properties` dialog for the ``places`` layer"
+msgstr ""
+"Otvorite karticu |labelingSingle| :guilabel:`Oznake` u dijalogu "
+":guilabel:`Svojstva sloja` za sloj ``places``"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:124
+msgid "Select the :guilabel:`Placement` option from the options list"
+msgstr "Izaberite opciju :guilabel:`Položaj` sa liste opcija"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:125
+msgid "Click on the :guilabel:`Offset from point` button"
+msgstr "Kliknite na dugme :guilabel:`Pomak od tačke`"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:127
+msgid ""
+"This will reveal the :guilabel:`Quadrant` options which you can use to set "
+"the position of the label in relation to the point marker. In this case, we "
+"want the label to be centered on the point, so choose the center quadrant:"
+msgstr ""
+"Time će se prikazati opcije :guilabel:`Kvadrant`, pomoću kojih možete "
+"podesiti položaj oznake u odnosu na tačkasti marker. U ovom slučaju želimo "
+"da oznaka bude centrirana na tački, pa izaberite središnji kvadrant:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:134
+msgid ""
+"Hide the point symbols by editing the layer :guilabel:`Symbology` as usual, "
+"and setting the size of the :guilabel:`Marker` size to ``0.0``:"
+msgstr ""
+"Sakrijte simbole tačaka tako što ćete na uobičajen način urediti "
+":guilabel:`Simbologiju` sloja i podesiti veličinu :guilabel:`Markera` na "
+"``0.0``:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:140
+msgid "Click :guilabel:`Apply` and you'll see this result:"
+msgstr "Kliknite na :guilabel:`Primeni` i videćete ovaj rezultat:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:145
+msgid ""
+"If you were to zoom out on the map, you would see that some of the labels "
+"disappear at larger scales to avoid overlapping. Sometimes this is what you "
+"want when dealing with datasets that have many points, but at other times "
+"you will lose useful information this way. There is another possibility for "
+"handling cases like this, which we'll cover in a later exercise in this "
+"lesson. For now, zoom out and click on the |showUnplacedLabel| button in the"
+" toolbar and see what happens."
+msgstr ""
+"Ako biste smanjili prikaz karte, videli biste da neke oznake nestaju pri "
+"krupnijim razmerama kako bi se izbeglo preklapanje. Ponekad je to poželjno "
+"kada radite sa skupovima podataka koji imaju mnogo tačaka, ali u drugim "
+"slučajevima tako ćete izgubiti korisne informacije. Postoji još jedna "
+"mogućnost za rešavanje ovakvih slučajeva, koju ćemo obraditi u kasnijoj "
+"vežbi ove lekcije. Za sada smanjite prikaz i kliknite na dugme "
+"|showUnplacedLabel| na traci sa alatkama da biste videli šta se dešava."
+
 #: ../../docs/training_manual/vector_classification/label_tool.rst:414
 msgid "showUnplacedLabel"
 msgstr "showUnplacedLabel"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:155
+msgid ":abbr:`★★☆ (Moderate level)` Try Yourself: Customize the Labels"
+msgstr ":abbr:`★★☆ (Srednji nivo)` Pokušajte sami: Prilagodite oznake"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:157
+msgid ""
+"Reset the label and symbol settings to have a point marker and a label "
+"offset of ``2.0`` Millimeters."
+msgstr ""
+"Vratite podešavanja oznaka i simbola tako da imate tačkasti marker i pomak "
+"oznake od ``2.0`` milimetra."
 
 #: ../../docs/training_manual/vector_classification/label_tool.rst:160
 #: ../../docs/training_manual/vector_classification/label_tool.rst:174
@@ -55,25 +363,392 @@ msgstr "showUnplacedLabel"
 msgid "Answer"
 msgstr "Odgovor"
 
+#: ../../docs/training_manual/vector_classification/label_tool.rst:163
+msgid ""
+"Your map should now show the marker points and the labels should be offset "
+"by 2mm. The style of the markers and labels should allow both to be clearly "
+"visible on the map:"
+msgstr ""
+"Vaša karta sada treba da prikazuje tačkaste markere, a oznake treba da budu "
+"pomerene za 2 mm. Stil markera i oznaka treba da omogući da i jedni i drugi "
+"budu jasno vidljivi na karti:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:170
+msgid ""
+"Set the map to the scale ``1:100000``. You can do this by typing it into the"
+" :guilabel:`Scale` box in the :guilabel:`Status Bar`. Modify your labels to "
+"be suitable for viewing at this scale."
+msgstr ""
+"Podesite razmeru karte na ``1:100000``. To možete uraditi unosom u polje "
+":guilabel:`Razmera` na :guilabel:`Statusnoj traci`. Prilagodite oznake tako "
+"da budu pogodne za pregled pri ovoj razmeri."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:177
+msgid "One possible solution has this final product:"
+msgstr "Jedno moguće rešenje daje sledeći konačni rezultat:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:182
+msgid "To arrive at this result:"
+msgstr "Da biste dobili ovaj rezultat:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:184
+msgid "Use a font size of ``10``"
+msgstr "Koristite veličinu fonta ``10``"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:185
+msgid "Use an around point placement distance of ``1.5 mm``"
+msgstr "Koristite rastojanje za postavljanje oko tačke od ``1.5 mm``"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:186
+msgid "Use a marker size of ``3.0 mm``"
+msgstr "Koristite veličinu markera ``3.0 mm``"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:187
+msgid ""
+"In addition, this example uses the :guilabel:`Wrap on character` option:"
+msgstr ""
+"Pored toga, u ovom primeru koristi se opcija :guilabel:`Prelomi na znaku`:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:192
+msgid ""
+"Enter a ``space`` in this field and click :guilabel:`Apply` to achieve the "
+"same effect. In our case, some of the place names are very long, resulting "
+"in names with multiple lines which is not very user friendly. You might find"
+" this setting to be more appropriate for your map."
+msgstr ""
+"Unesite razmak (``space``) u ovo polje i kliknite na :guilabel:`Primeni` da "
+"biste postigli isti efekat. U našem slučaju neki nazivi mesta su veoma dugi,"
+" pa se prikazuju u više redova, što nije naročito pregledno. Možda će ovo "
+"podešavanje bolje odgovarati vašoj karti."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:200
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Labeling Lines"
+msgstr ":abbr:`★★☆ (Srednji nivo)` Pratite korake: Označavanje linija"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:202
+msgid ""
+"Now that you know how labeling works, there's an additional problem. Points "
+"and polygons are easy to label, but what about lines? If you label them the "
+"same way as the points, your results would look like this:"
+msgstr ""
+"Sada kada znate kako označavanje funkcioniše, postoji još jedan problem. "
+"Tačke i poligone je lako označiti, ali šta je sa linijama? Ako ih označite "
+"na isti način kao tačke, rezultat bi izgledao ovako:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:209
+msgid ""
+"We will now reformat the ``roads`` layer labels so that they are easy to "
+"understand."
+msgstr ""
+"Sada ćemo preoblikovati oznake sloja ``roads`` tako da budu lako razumljive."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:212
+msgid "Hide the ``places`` layer so that it doesn't distract you"
+msgstr "Sakrijte sloj ``places`` da vam ne bi odvlačio pažnju"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:213
+msgid ""
+"Activate |labelingSingle| :guilabel:`Single Labels` for the ``roads`` layer "
+"as you did above for ``places``"
+msgstr ""
+"Aktivirajte |labelingSingle| :guilabel:`Pojedinačne oznake` za sloj "
+"``roads`` kao što ste prethodno uradili za ``places``"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:215
+msgid ""
+"Set the font :guilabel:`Size` to ``10`` so that you can see more labels"
+msgstr ""
+"Podesite :guilabel:`Veličinu` fonta na ``10`` da biste videli više oznaka"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:216
+msgid "Zoom in on the |majorUrbanName| town area"
+msgstr "Uvećajte prikaz područja grada |majorUrbanName|"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:217
+msgid ""
+"In the :guilabel:`Labels` tab's :guilabel:`Placement` tab, choose the "
+"following settings:"
+msgstr ""
+"Na kartici :guilabel:`Položaj` kartice :guilabel:`Oznake` izaberite sledeća "
+"podešavanja:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:223
+msgid ""
+"You'll probably find that the text styling has used default values and the "
+"labels are consequently very hard to read. Update the :guilabel:`Text` to "
+"use a dark-grey or black :guilabel:`Color` and the :guilabel:`Buffer` to use"
+" a light-yellow :guilabel:`Color`."
+msgstr ""
+"Verovatno ćete primetiti da oblikovanje teksta koristi podrazumevane "
+"vrednosti, zbog čega se oznake veoma teško čitaju. Podesite "
+":guilabel:`Tekst` tako da koristi tamnosivu ili crnu :guilabel:`Boju`, a "
+":guilabel:`Bafer` tako da koristi svetložutu :guilabel:`Boju`."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:228
+msgid "The map will look somewhat like this, depending on scale:"
+msgstr "U zavisnosti od razmere, karta će izgledati otprilike ovako:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:233
+msgid ""
+"You'll see that some of the road names appear more than once and that's not "
+"always necessary. To prevent this from happening:"
+msgstr ""
+"Videćete da se neki nazivi puteva pojavljuju više puta, što nije uvek "
+"neophodno. Da biste to sprečili:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:236
+msgid ""
+"In the :guilabel:`Labels` tab of the :guilabel:`Layer Properties` dialog, "
+"choose the :guilabel:`Rendering` option and select :guilabel:`Merge "
+"connected lines to avoid duplicate labels` as shown:"
+msgstr ""
+"Na kartici :guilabel:`Oznake` dijaloga :guilabel:`Svojstva sloja` izaberite "
+"opciju :guilabel:`Iscrtavanje` i označite :guilabel:`Spoji povezane linije "
+"da bi se izbegle duplirane oznake`, kao što je prikazano:"
+
 #: ../../docs/training_manual/vector_classification/label_tool.rst:243
 msgid "Click :guilabel:`OK`"
 msgstr "Kliknite na :guilabel:`OK`"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:245
+msgid ""
+"Another useful function is to prevent labels being drawn for features too "
+"short to be of notice."
+msgstr ""
+"Još jedna korisna funkcija sprečava iscrtavanje oznaka za objekte koji su "
+"prekratki da bi bili uočljivi."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:248
+msgid ""
+"In the same :guilabel:`Rendering` panel, set the value of "
+":guilabel:`Suppress labeling of features smaller than ...` to ``5.00 mm`` "
+"and note the results when you click :guilabel:`Apply`"
+msgstr ""
+"Na istom panelu :guilabel:`Iscrtavanje` podesite vrednost :guilabel:`Potisni"
+" označavanje objekata manjih od ...` na ``5.00 mm`` i pogledajte rezultat "
+"kada kliknete na :guilabel:`Primeni`"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:252
+msgid ""
+"Try out different :guilabel:`Placement` settings as well. As we've seen "
+"before, the :guilabel:`Horizontal` option is not a good idea in this case, "
+"so let's try the :guilabel:`Curved` option instead."
+msgstr ""
+"Isprobajte i različita podešavanja :guilabel:`Položaja`. Kao što smo već "
+"videli, opcija :guilabel:`Vodoravno` nije dobro rešenje u ovom slučaju, pa "
+"isprobajmo opciju :guilabel:`Zakrivljeno`."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:256
+msgid ""
+"Select the :guilabel:`Curved` option in the :guilabel:`Placement` panel of "
+"the :guilabel:`Labels` tab"
+msgstr ""
+"Izaberite opciju :guilabel:`Zakrivljeno` na panelu :guilabel:`Položaj` "
+"kartice :guilabel:`Oznake`"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:259
+msgid "Here's the result:"
+msgstr "Evo rezultata:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:264
+msgid ""
+"As you can see, this hides some labels that were previously visible, because"
+" of the difficulty of making some of them follow twisting street lines while"
+" still being legible. It makes other labels much more useful since they "
+"track the roads rather than float in space between them. You can decide "
+"which of these options to use, depending on what you think seems more useful"
+" or what looks better."
+msgstr ""
+"Kao što vidite, ovo skriva neke oznake koje su ranije bile vidljive, jer ih "
+"je teško prilagoditi krivudavim linijama ulica i istovremeno zadržati "
+"čitljivost. Druge oznake postaju mnogo korisnije jer prate puteve umesto da "
+"lebde u prostoru između njih. Možete odlučiti koju od ovih opcija da "
+"koristite u zavisnosti od toga šta vam deluje korisnije ili izgleda bolje."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:273
+msgid ":abbr:`★★★ (Advanced level)` Follow Along: Data Defined Settings"
+msgstr ""
+":abbr:`★★★ (Napredni nivo)` Pratite korake: Podešavanja na osnovu podataka"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:275
+msgid "Deactivate labeling for the ``roads`` layer"
+msgstr "Isključite označavanje za sloj ``roads``"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:276
+msgid "Reactivate labeling for the ``places`` layer"
+msgstr "Ponovo uključite označavanje za sloj ``places``"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:277
+msgid "Open the attribute table for ``places`` via the |openTable| button"
+msgstr "Otvorite atributsku tabelu za ``places`` pomoću dugmeta |openTable|"
 
 #: ../../docs/training_manual/vector_classification/label_tool.rst:404
 msgid "openTable"
 msgstr "openTable"
 
+#: ../../docs/training_manual/vector_classification/label_tool.rst:279
+msgid ""
+"It has one *field* which is of interest to us now: ``place`` which defines "
+"the type of urban area for each *record*. We can use this data to influence "
+"the label styles."
+msgstr ""
+"Ona ima jedno *polje* koje nas sada zanima: ``place``, koje određuje tip "
+"urbanog područja za svaki *zapis*. Ove podatke možemo koristiti da utičemo "
+"na stilove oznaka."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:283
+msgid ""
+"Navigate to the :guilabel:`Text` panel in the ``places`` :guilabel:`Labels` "
+"panel"
+msgstr ""
+"Pređite na panel :guilabel:`Tekst` na panelu :guilabel:`Oznake` sloja "
+"``places``"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:285
+msgid ""
+"Click the |dataDefine| button next to the Italic text button beneath "
+":guilabel:`Style` and select :menuselection:`Edit...` to open the "
+":guilabel:`Expression String Builder`:"
+msgstr ""
+"Kliknite na dugme |dataDefine| pored dugmeta za kurziv ispod stavke "
+":guilabel:`Stil` i izaberite :menuselection:`Uredi...` da biste otvorili "
+":guilabel:`Graditelj izraza`:"
+
 #: ../../docs/training_manual/vector_classification/label_tool.rst:395
 msgid "dataDefine"
 msgstr "dataDefine"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:292
+msgid ""
+"Under :menuselection:`Fields and Values`, double click on ``place`` and then"
+" click :guilabel:`All Unique`. This will list all unique values of the "
+"``place`` field of this layer. Add a ``=`` in the text editor and then "
+"double click on ``town``."
+msgstr ""
+"U okviru :menuselection:`Polja i vrednosti` dvaput kliknite na ``place``, a "
+"zatim kliknite na :guilabel:`Sve jedinstvene vrednosti`. Time će se "
+"izlistati sve jedinstvene vrednosti polja ``place`` ovog sloja. Dodajte "
+"``=`` u uređivač teksta, a zatim dvaput kliknite na ``town``."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:297
+msgid ""
+"Alternatively, you can type: ``\"place\" = 'town'`` directly in the text "
+"editor."
+msgstr ""
+"Druga mogućnost je da direktno u uređivač teksta unesete: ``\"place\" = "
+"'town'``."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:300
+msgid "Click :guilabel:`OK` twice:"
+msgstr "Kliknite na :guilabel:`U redu` dva puta:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:305
+msgid ""
+"Notice that the labels for all places whose ``place`` field matches ``town``"
+" are displayed in italics."
+msgstr ""
+"Primetite da se oznake svih mesta čije se polje ``place`` podudara sa "
+"``town`` prikazuju kurzivom."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:313
+msgid ":abbr:`★★★ (Advanced level)` Try Yourself: Using Data Defined Settings"
+msgstr ""
+":abbr:`★★★ (Napredni nivo)` Pokušajte sami: Korišćenje podešavanja na osnovu"
+" podataka"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:315
+msgid ""
+"We're jumping ahead a bit here to demonstrate some advanced labeling "
+"settings. At the advanced level, it's assumed that you'll know what the "
+"following means. If you don't, feel free to leave out this section and come "
+"back later when you've covered the requisite materials."
+msgstr ""
+"Ovde malo idemo unapred da bismo prikazali neka napredna podešavanja "
+"označavanja. Na naprednom nivou pretpostavlja se da ćete znati šta sledeće "
+"znači. Ako ne znate, slobodno preskočite ovaj odeljak i vratite se kasnije "
+"kada obradite potrebne materijale."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:320
+msgid "Open the Attribute Table for ``places``"
+msgstr "Otvorite Atributsku tabelu za ``places``"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:321
+msgid "Enter edit mode by clicking the |toggleEditing| button"
+msgstr "Uključite režim uređivanja klikom na dugme |toggleEditing|"
 
 #: ../../docs/training_manual/vector_classification/label_tool.rst:416
 msgid "toggleEditing"
 msgstr "toggleEditing"
 
+#: ../../docs/training_manual/vector_classification/label_tool.rst:322
+msgid "Add a new column with the |newAttribute| button"
+msgstr "Dodajte novu kolonu pomoću dugmeta |newAttribute|"
+
 #: ../../docs/training_manual/vector_classification/label_tool.rst:402
 msgid "newAttribute"
 msgstr "newAttribute"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:323
+msgid "Configure it like this:"
+msgstr "Podesite je ovako:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:328
+msgid ""
+"Use this to set custom font sizes for each different type of place (each key"
+" in the ``place`` field)"
+msgstr ""
+"Koristite je da biste podesili prilagođene veličine fonta za svaki tip mesta"
+" (svaku vrednost u polju ``place``)"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:334
+msgid ""
+"Still in edit mode, set the ``FONT_SIZE`` values to whatever you prefer. The"
+" example uses ``16`` for towns, ``14`` for suburbs, ``12`` for localities, "
+"and ``10`` for hamlets."
+msgstr ""
+"Dok ste još u režimu uređivanja, podesite vrednosti ``FONT_SIZE`` prema "
+"svojim željama. U primeru se koristi ``16`` za gradove, ``14`` za predgrađa,"
+" ``12`` za lokalitete i ``10`` za zaseoke."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:337
+msgid "Remember to save changes and exit edit mode"
+msgstr "Ne zaboravite da sačuvate izmene i izađete iz režima uređivanja"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:338
+msgid ""
+"Return to the :guilabel:`Text` formatting options for the ``places`` layer "
+"and select ``FONT_SIZE`` in the :guilabel:`Attribute field` of the font size"
+" |dataDefine| data defined override dropdown:"
+msgstr ""
+"Vratite se na opcije oblikovanja :guilabel:`Teksta` za sloj ``places`` i "
+"izaberite ``FONT_SIZE`` u stavci :guilabel:`Atributsko polje` padajućeg "
+"menija |dataDefine| za zamenu veličine fonta na osnovu podataka:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:345
+msgid "Your results, if using the above values, should be this:"
+msgstr "Ako koristite navedene vrednosti, rezultat treba da bude ovakav:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:352
+msgid ":abbr:`★★★ (Advanced level)` Further Possibilities With Labeling"
+msgstr ":abbr:`★★★ (Napredni nivo)` Dodatne mogućnosti označavanja"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:354
+msgid ""
+"We can't cover every option in this course, but be aware that the "
+":guilabel:`Label` tab has many other useful functions. You can set scale-"
+"based rendering, alter the rendering priority for labels in a layer, and set"
+" every label option using layer attributes. You can even set the rotation, "
+"XY position, and other properties of a label (if you have attribute fields "
+"allocated for the purpose), then edit these properties using the tools "
+"adjacent to the main :guilabel:`Layer Labeling Options` button:"
+msgstr ""
+"U ovom kursu ne možemo obraditi svaku opciju, ali imajte u vidu da kartica "
+":guilabel:`Oznaka` ima mnogo drugih korisnih funkcija. Možete podesiti "
+"iscrtavanje u zavisnosti od razmere, promeniti prioritet iscrtavanja oznaka "
+"u sloju i podesiti svaku opciju oznake pomoću atributa sloja. Možete čak "
+"podesiti rotaciju, XY položaj i druga svojstva oznake (ako ste za tu namenu "
+"predvideli atributska polja), a zatim uređivati ta svojstva pomoću alatki "
+"pored glavnog dugmeta :guilabel:`Opcije označavanja sloja`:"
 
 #: ../../docs/training_manual/vector_classification/label_tool.rst:362
 msgid ""
@@ -107,10 +782,40 @@ msgstr "rotateLabel"
 msgid "changeLabelProperties"
 msgstr "changeLabelProperties"
 
+#: ../../docs/training_manual/vector_classification/label_tool.rst:366
+msgid ""
+"(These tools will be active if the required attribute fields exist and you "
+"are in edit mode.)"
+msgstr ""
+"(Ove alatke će biti aktivne ako postoje potrebna atributska polja i nalazite"
+" se u režimu uređivanja.)"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:369
+msgid "Feel free to explore more possibilities of the labeling system."
+msgstr "Slobodno istražite dodatne mogućnosti sistema označavanja."
+
 #: ../../docs/training_manual/vector_classification/label_tool.rst:373
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/vector_classification/label_tool.rst:375
+msgid ""
+"You've learned how to use layer attributes to create dynamic labels. This "
+"can make your map a lot more informative and stylish!"
+msgstr ""
+"Naučili ste kako da koristite atribute sloja za pravljenje dinamičkih "
+"oznaka. To može učiniti vašu kartu mnogo informativnijom i lepšom!"
+
 #: ../../docs/training_manual/vector_classification/label_tool.rst:380
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:382
+msgid ""
+"Now that you know how attributes can make a visual difference for your map, "
+"how about using them to change the symbology of objects themselves? That's "
+"the topic for the next lesson!"
+msgstr ""
+"Sada kada znate kako atributi mogu da promene izgled karte, kako bi bilo da "
+"ih upotrebite za promenu simbologije samih objekata? To je tema sledeće "
+"lekcije!"
