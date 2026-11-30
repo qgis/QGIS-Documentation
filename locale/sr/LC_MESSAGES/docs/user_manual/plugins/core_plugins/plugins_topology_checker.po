@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,6 +35,66 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:6
+msgid "Topology Checker Plugin"
+msgstr "Dodatak za proveru topologije"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:13
+msgid "The Topology Checker Plugin"
+msgstr "Dodatak za proveru topologije"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:15
+msgid ""
+"Topology describes the relationships between points, lines and polygons that"
+" represent the features of a geographic region. With the Topology Checker "
+"plugin, you can look over your vector files and check the topology with "
+"several topology rules. These rules check with spatial relations whether "
+"your features 'Equal', 'Contain', 'Cover', are 'CoveredBy', 'Cross', are "
+"'Disjoint', 'Intersect', 'Overlap', 'Touch' or are 'Within' each other. It "
+"depends on your individual questions which topology rules you apply to your "
+"vector data (e.g., normally you won't accept overshoots in line layers, but "
+"if they depict dead-end streets you won't remove them from your vector "
+"layer)."
+msgstr ""
+"Topologija opisuje odnose između tačaka, linija i poligona koji "
+"predstavljaju objekte nekog geografskog područja. Pomoću dodatka za proveru "
+"topologije možete pregledati vektorske datoteke i proveriti topologiju "
+"pomoću više topoloških pravila. Ta pravila pomoću prostornih odnosa "
+"proveravaju da li se objekti podudaraju, sadrže jedni druge, pokrivaju, "
+"bivaju pokriveni, ukrštaju se, razdvojeni su, seku se, preklapaju, dodiruju "
+"ili nalaze jedni unutar drugih. Koja ćete topološka pravila primeniti na "
+"vektorske podatke zavisi od vaših konkretnih pitanja (na primer, obično "
+"nećete prihvatiti previse u linijskim slojevima, ali ako predstavljaju slepe"
+" ulice, nećete ih uklanjati iz vektorskog sloja)."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:25
+msgid ""
+"QGIS has a built-in topological editing feature, which is great for creating"
+" new features without errors. But existing data errors and user-induced "
+"errors are hard to find. This plugin helps you find such errors through a "
+"list of rules."
+msgstr ""
+"QGIS ima ugrađenu funkciju topološkog uređivanja koja je odlična za "
+"pravljenje novih objekata bez grešaka. Međutim, postojeće greške u podacima "
+"i one nastale radom korisnika teško se pronalaze. Ovaj dodatak pomaže da ih "
+"pronađete pomoću spiska pravila."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:29
+msgid "To enable the :guilabel:`Topology checker` plugin:"
+msgstr "Da biste omogućili dodatak :guilabel:`Provera topologije`:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:31
+msgid "Go to :guilabel:`Plugins` menu"
+msgstr "Otvorite meni :guilabel:`Dodaci`"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:32
+msgid ""
+"Open |showPluginManager| :guilabel:`Manage and Install plugins` and choose "
+"|pluginInstalled| :guilabel:`Installed`"
+msgstr ""
+"Otvorite |showPluginManager| :guilabel:`Upravljanje i instaliranje dodataka`"
+" i izaberite |pluginInstalled| :guilabel:`Instalirani`"
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:137
 msgid "showPluginManager"
 msgstr "showPluginManager"
@@ -41,6 +102,10 @@ msgstr "showPluginManager"
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:135
 msgid "pluginInstalled"
 msgstr "pluginInstalled"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:34
+msgid "Enable |checkbox| |topologyChecker| :guilabel:`Topology checker`"
+msgstr "Omogućite |checkbox| |topologyChecker| :guilabel:`Provera topologije`"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:131
 msgid "checkbox"
@@ -50,14 +115,323 @@ msgstr "checkbox"
 msgid "topologyChecker"
 msgstr "topologyChecker"
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:35
+msgid ""
+"Close the :guilabel:`Plugin manager` dialog. A |topologyChecker| "
+":guilabel:`Topology checker` entry is added to the :guilabel:`Vector` menu."
+msgstr ""
+"Zatvorite dijalog :guilabel:`Upravljač dodacima`. Stavka |topologyChecker| "
+":guilabel:`Provera topologije` dodaje se u meni :guilabel:`Vektor`."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:39
+msgid ""
+"After you enabled |topologyChecker| :guilabel:`Topology checker` open it and"
+" choose |options| :guilabel:`Configure` to create your topology rules."
+msgstr ""
+"Kada omogućite |topologyChecker| :guilabel:`Provera topologije`, otvorite je"
+" i izaberite |options| :guilabel:`Podesi` da biste napravili topološka "
+"pravila."
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:133
 msgid "options"
 msgstr "options"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:42
+msgid "On **point layers** the following rules are available:"
+msgstr "Za **tačkaste slojeve** dostupna su sledeća pravila:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:44
+msgid ""
+":guilabel:`Must be covered by`: Here you can choose a vector layer from your"
+" project. Points that aren't covered by the given vector layer occur in the "
+"'Error' field."
+msgstr ""
+":guilabel:`Moraju biti pokrivene slojem`: Ovde možete izabrati vektorski "
+"sloj iz projekta. Tačke koje nisu pokrivene zadatim vektorskim slojem "
+"pojavljuju se u polju 'Greška'."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:46
+msgid ""
+":guilabel:`Must be covered by endpoints of`: Here you can choose a line "
+"layer from your project."
+msgstr ""
+":guilabel:`Moraju biti pokrivene krajnjim tačkama sloja`: Ovde možete "
+"izabrati linijski sloj iz projekta."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:47
+msgid ""
+":guilabel:`Must be inside`: Here you can choose a polygon layer from your "
+"project. The points must be inside a polygon. Otherwise, QGIS writes an "
+"'Error' for the point."
+msgstr ""
+":guilabel:`Moraju biti unutar`: Ovde možete izabrati poligonski sloj iz "
+"projekta. Tačke moraju biti unutar poligona. U suprotnom, QGIS beleži "
+"'Grešku' za tačku."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:49
+msgid ""
+":guilabel:`Must not have duplicates`: Whenever a point is represented twice "
+"or more, it will occur in the 'Error' field."
+msgstr ""
+":guilabel:`Bez duplikata`: Kad god je tačka predstavljena dva ili više puta,"
+" pojaviće se u polju 'Greška'."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:51
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:61
+msgid ""
+":guilabel:`Must not have invalid geometries`: Checks whether the geometries "
+"are valid."
+msgstr ""
+":guilabel:`Bez neispravnih geometrija`: Proverava da li su geometrije "
+"ispravne."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:52
+msgid ""
+":guilabel:`Must not have multi-part-geometries`: All multi-part points are "
+"written into the 'Error' field."
+msgstr ""
+":guilabel:`Bez višedelnih geometrija`: Sve višedelne tačke upisuju se u "
+"polje 'Greška'."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:55
+msgid "On **line layers**, the following rules are available:"
+msgstr "Za **linijske slojeve** dostupna su sledeća pravila:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:57
+msgid ""
+":guilabel:`End points must be covered by`: Here you can select a point layer"
+" from your project."
+msgstr ""
+":guilabel:`Krajnje tačke moraju biti pokrivene slojem`: Ovde možete izabrati"
+" tačkasti sloj iz projekta."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:58
+msgid ""
+":guilabel:`Must not have dangles`: This will show the overshoots in the line"
+" layer."
+msgstr ":guilabel:`Bez visećih krajeva`: Prikazuje previse u linijskom sloju."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:59
+msgid ""
+":guilabel:`Must not have duplicates`: Whenever a line feature is represented"
+" twice or more, it will occur in the 'Error' field."
+msgstr ""
+":guilabel:`Bez duplikata`: Kad god je linijski objekat predstavljen dva ili "
+"više puta, pojaviće se u polju 'Greška'."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:62
+msgid ""
+":guilabel:`Must not have multi-part geometries`: Sometimes, a geometry is "
+"actually a collection of simple (single-part) geometries. Such a geometry is"
+" called multi-part geometry. If it contains just one type of simple "
+"geometry, we call it multi-point, multi-linestring or multi-polygon. All "
+"multi-part lines are written into the 'Error' field."
+msgstr ""
+":guilabel:`Bez višedelnih geometrija`: Ponekad je geometrija zapravo skup "
+"jednostavnih (jednodelnih) geometrija. Takva geometrija naziva se višedelnom"
+" geometrijom. Ako sadrži samo jedan tip jednostavne geometrije, nazivamo je "
+"multitačkom, multilinijom ili multipoligonom. Sve višedelne linije upisuju "
+"se u polje 'Greška'."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:67
+msgid ""
+":guilabel:`Must not have pseudos`: A line geometry's endpoint should be "
+"connected to the endpoints of two other geometries. If the endpoint is "
+"connected to only one other geometry's endpoint, the endpoint is called a "
+"pseudo node."
+msgstr ""
+":guilabel:`Bez pseudočvorova`: Krajnja tačka linijske geometrije treba da "
+"bude povezana sa krajnjim tačkama još dve geometrije. Ako je povezana sa "
+"krajnjom tačkom samo jedne druge geometrije, naziva se pseudočvorom."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:71
+msgid "On **polygon layers**, the following rules are available:"
+msgstr "Za **poligonske slojeve** dostupna su sledeća pravila:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:73
+msgid ""
+":guilabel:`Must contain`: Polygon layer must contain at least one point "
+"geometry from the second layer."
+msgstr ""
+":guilabel:`Moraju sadržati`: Poligonski sloj mora sadržati bar jednu "
+"tačkastu geometriju iz drugog sloja."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:75
+msgid ""
+":guilabel:`Must not have duplicates`: Polygons from the same layer must not "
+"have identical geometries. Whenever a polygon feature is represented twice "
+"or more it will occur in the 'Error' field."
+msgstr ""
+":guilabel:`Bez duplikata`: Poligoni iz istog sloja ne smeju imati istovetne "
+"geometrije. Kad god je poligonski objekat predstavljen dva ili više puta, "
+"pojaviće se u polju 'Greška'."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:78
+msgid ""
+":guilabel:`Must not have gaps`: Adjacent polygons should not form gaps "
+"between them. Administrative boundaries could be mentioned as an example (US"
+" state polygons do not have any gaps between them...)."
+msgstr ""
+":guilabel:`Bez praznina`: Između susednih poligona ne treba da postoje "
+"praznine. Primer su administrativne granice (između poligona saveznih država"
+" SAD-a nema praznina...)."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:81
+msgid ""
+":guilabel:`Must not have invalid geometries`: Checks whether the geometries "
+"are valid. Some of the rules that define a valid geometry are:"
+msgstr ""
+":guilabel:`Bez neispravnih geometrija`: Proverava da li su geometrije "
+"ispravne. Neka od pravila koja definišu ispravnu geometriju su:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:84
+msgid "Polygon rings must close."
+msgstr "Prstenovi poligona moraju biti zatvoreni."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:85
+msgid ""
+"Rings that define holes should be inside rings that define exterior "
+"boundaries."
+msgstr ""
+"Prstenovi koji definišu rupe treba da budu unutar prstenova koji definišu "
+"spoljne granice."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:86
+msgid ""
+"Rings may not self-intersect (they may neither touch nor cross one another)."
+msgstr ""
+"Prstenovi ne smeju sami sebe presecati (ne smeju sami sebe ni dodirivati ni "
+"ukrštati)."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:87
+msgid "Rings may not touch other rings, except at a point."
+msgstr "Prstenovi ne smeju dodirivati druge prstenove, osim u jednoj tački."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:89
+msgid ""
+":guilabel:`Must not have multi-part geometries`: Sometimes, a geometry is "
+"actually a collection of simple (single-part) geometries. Such a geometry is"
+" called multi-part geometry. If it contains just one type of simple "
+"geometry, we call it multi-point, multi-linestring or multi-polygon. For "
+"example, a country consisting of multiple islands can be represented as a "
+"multi-polygon."
+msgstr ""
+":guilabel:`Bez višedelnih geometrija`: Ponekad je geometrija zapravo skup "
+"jednostavnih (jednodelnih) geometrija. Takva geometrija naziva se višedelnom"
+" geometrijom. Ako sadrži samo jedan tip jednostavne geometrije, nazivamo je "
+"multitačkom, multilinijom ili multipoligonom. Na primer, država koju čini "
+"više ostrva može se predstaviti multipoligonom."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:94
+msgid ""
+":guilabel:`Must not overlap`: Adjacent polygons should not share common "
+"area."
+msgstr ""
+":guilabel:`Bez preklapanja`: Susedni poligoni ne treba da imaju zajedničku "
+"površinu."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:95
+msgid ""
+":guilabel:`Must not overlap with`: Adjacent polygons from one layer should "
+"not share common area with polygons from another layer."
+msgstr ""
+":guilabel:`Bez preklapanja sa`: Susedni poligoni iz jednog sloja ne treba da"
+" imaju zajedničku površinu sa poligonima iz drugog sloja."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:98
+msgid ""
+"When you create a :guilabel:`New rule` click on the |symbologyAdd| :sup:`Add"
+" rule` to include it to the :guilabel:`Current rules`. You can enable or "
+"disable individual rules by clicking on the checkbox. Right-clicking over a "
+"rule provides the following options:"
+msgstr ""
+"Kada napravite :guilabel:`Novo pravilo`, kliknite na |symbologyAdd| "
+":sup:`Dodaj pravilo` da biste ga dodali u :guilabel:`Trenutna pravila`. "
+"Pojedinačna pravila možete uključiti ili isključiti klikom na polje za "
+"potvrdu. Desni klik na pravilo nudi sledeće opcije:"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:139
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:103
+msgid ":guilabel:`Select All` the rules"
+msgstr ":guilabel:`Izaberi sve` za izbor svih pravila"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:104
+msgid ":guilabel:`Activate` or :guilabel:`Deactivate` the selected rules"
+msgstr ":guilabel:`Aktiviraj` ili :guilabel:`Deaktiviraj` izabrana pravila"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:105
+msgid ":guilabel:`Toggle activation` of selected rules"
+msgstr ":guilabel:`Promeni aktivnost` izabranih pravila"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:106
+msgid ""
+":guilabel:`Delete` selected rules. This can also be achieved with the "
+"|symbologyRemove| :sup:`Delete selected rules` button."
+msgstr ""
+":guilabel:`Obriši` izabrana pravila. To se može uraditi i dugmetom "
+"|symbologyRemove| :sup:`Obriši izabrana pravila`."
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:141
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:109
+msgid ""
+"Press :guilabel:`OK` and then choose from the :guilabel:`Topology checker` "
+"panel:"
+msgstr ""
+"Pritisnite :guilabel:`U redu`, a zatim na panelu :guilabel:`Provera "
+"topologije` izaberite:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:111
+msgid ""
+"|validateAll| :sup:`Validate All`: applies the active rules to all the "
+"features of the involved layer(s)"
+msgstr ""
+"|validateAll| :sup:`Proveri sve`: primenjuje aktivna pravila na sve objekte "
+"uključenih slojeva"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:145
+msgid "validateAll"
+msgstr "validateAll"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:113
+msgid ""
+"or |validateExtent| :sup:`Validate Extent`: applies the active rules to the "
+"features of the involved layer(s), within the current map canvas. The button"
+" is kept pushed and the results will update as the map canvas extent "
+"changes."
+msgstr ""
+"ili |validateExtent| :sup:`Proveri prostorni obuhvat`: primenjuje aktivna "
+"pravila na objekte uključenih slojeva unutar trenutnog platna karte. Dugme "
+"ostaje pritisnuto, a rezultati se ažuriraju pri promeni prostornog obuhvata "
+"platna karte."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:147
+msgid "validateExtent"
+msgstr "validateExtent"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:117
+msgid ""
+"Errors will show up in the table of results containing type of error, layer "
+"and feature ID. Use :guilabel:`Filter errors by rule` menu to filter the "
+"errors to a specific error type."
+msgstr ""
+"Greške se pojavljuju u tabeli rezultata koja sadrži tip greške, sloj i ID "
+"objekta. Pomoću menija :guilabel:`Filtriraj greške prema pravilu` izdvojite "
+"određeni tip greške."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:120
+msgid ""
+"Check |checkbox|:guilabel:`Show errors on the canvas` to show error location"
+" on the canvas. Clicking a row in the table will zoom the map canvas to the "
+"concerned feature, where you can use :ref:`QGIS digitizing tools "
+"<editingvector>` to fix the error."
+msgstr ""
+"Označite |checkbox|:guilabel:`Prikaži greške na platnu` da biste prikazali "
+"lokacije grešaka na platnu. Klikom na red tabele platno karte uvećava se na "
+"odgovarajući objekat, gde možete koristiti :ref:`QGIS alate za "
+"digitalizaciju <editingvector>` da ispravite grešku."
