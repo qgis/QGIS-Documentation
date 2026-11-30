@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,6 +35,351 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:18
+msgid "Network analysis library"
+msgstr "Biblioteka za analizu mreža"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:20
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Za primere koda na ovoj stranici potrebni su sledeći uvozi modula ako radite"
+" izvan PyQGIS konzole:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:34
+msgid "The network analysis library can be used to:"
+msgstr "Biblioteka za analizu mreža može se koristiti za:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:36
+msgid ""
+"create mathematical graph from geographical data (polyline vector layers)"
+msgstr ""
+"pravljenje matematičkog grafa iz geografskih podataka, odnosno polilinijskih"
+" vektorskih slojeva"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:37
+msgid ""
+"implement basic methods from graph theory (currently only Dijkstra's "
+"algorithm)"
+msgstr ""
+"primenu osnovnih metoda teorije grafova, trenutno samo Dajkstrinog algoritma"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:39
+msgid "Briefly, a typical use case can be described as:"
+msgstr "Tipična upotreba ukratko izgleda ovako:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:41
+msgid "create graph from geodata (usually polyline vector layer)"
+msgstr "napravite graf iz geopodataka, obično polilinijskog vektorskog sloja"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:42
+msgid "run graph analysis"
+msgstr "pokrenite analizu grafa"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:43
+msgid "use analysis results (for example, visualize them)"
+msgstr "upotrebite rezultate analize, na primer prikažite ih"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:46
+msgid "Building a graph"
+msgstr "Izgradnja grafa"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:48
+msgid ""
+"The first thing you need to do --- is to prepare input data, that is to "
+"convert a vector layer into a graph. All further actions will use this "
+"graph, not the layer."
+msgstr ""
+"Najpre pripremite ulazne podatke pretvaranjem vektorskog sloja u graf. Sve "
+"dalje radnje koristiće taj graf, a ne sloj."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:52
+msgid ""
+"As a source we can use any polyline vector layer. Nodes of the polylines "
+"become graph vertices, and segments of the polylines are graph edges. If "
+"several nodes have the same coordinates then they are the same graph vertex."
+" So two lines that have a common node become connected to each other."
+msgstr ""
+"Izvor može biti bilo koji polilinijski vektorski sloj. Čvorovi polilinija "
+"postaju temena grafa, a segmenti njegove grane. Čvorovi sa istim "
+"koordinatama predstavljaju isto teme grafa, pa su dve linije sa zajedničkim "
+"čvorom povezane."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:57
+msgid ""
+"Additionally, during graph creation it is possible to \"fix\" (\"tie\") to "
+"the input vector layer any number of additional points. For each additional "
+"point a match will be found --- the closest graph vertex or closest graph "
+"edge. In the latter case the edge will be split and a new vertex added."
+msgstr ""
+"Pri pravljenju grafa možete „vezati“ proizvoljan broj dodatnih tačaka za "
+"ulazni sloj. Za svaku se pronalazi najbliže teme ili najbliža grana grafa. U"
+" drugom slučaju grana se deli i dodaje se novo teme."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:62
+msgid ""
+"Vector layer attributes and length of an edge can be used as the properties "
+"of an edge."
+msgstr ""
+"Atributi vektorskog sloja i dužina grane mogu se koristiti kao svojstva "
+"grane."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:65
+msgid ""
+"Converting from a vector layer to the graph is done using the `Builder "
+"<https://en.wikipedia.org/wiki/Builder_pattern>`_ programming pattern. A "
+"graph is constructed using a so-called Director. There is only one Director "
+"for now: :class:`QgsVectorLayerDirector "
+"<qgis.analysis.QgsVectorLayerDirector>`. The director sets the basic "
+"settings that will be used to construct a graph from a line vector layer, "
+"used by the builder to create the graph. Currently, as in the case with the "
+"director, only one builder exists: :class:`QgsGraphBuilder "
+"<qgis.analysis.QgsGraphBuilder>`, that creates :class:`QgsGraph "
+"<qgis.analysis.QgsGraph>` objects. You may want to implement your own "
+"builders that will build a graph compatible with such libraries as `BGL "
+"<https://www.boost.org/doc/libs/1_48_0/libs/graph/doc/index.html>`_ or "
+"`NetworkX <https://networkx.org/>`_."
+msgstr ""
+"Pretvaranje vektorskog sloja u graf koristi obrazac programiranja `Graditelj"
+" <https://en.wikipedia.org/wiki/Builder_pattern>`_. Graf se gradi pomoću "
+"direktora; trenutno postoji samo :class:`QgsVectorLayerDirector "
+"<qgis.analysis.QgsVectorLayerDirector>`. On postavlja osnovna podešavanja za"
+" izgradnju iz linijskog sloja, koja graditelj zatim koristi. Trenutno "
+"postoji i samo jedan graditelj: :class:`QgsGraphBuilder "
+"<qgis.analysis.QgsGraphBuilder>`, koji pravi objekte :class:`QgsGraph "
+"<qgis.analysis.QgsGraph>`. Možete implementirati sopstvene graditelje za "
+"grafove kompatibilne sa bibliotekama poput `BGL "
+"<https://www.boost.org/doc/libs/1_48_0/libs/graph/doc/index.html>`_ ili "
+"`NetworkX <https://networkx.org/>`_."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:79
+msgid ""
+"To calculate edge properties the programming pattern `strategy "
+"<https://en.wikipedia.org/wiki/Strategy_pattern>`_ is used. For now only "
+":class:`QgsNetworkDistanceStrategy "
+"<qgis.analysis.QgsNetworkDistanceStrategy>` strategy (that takes into "
+"account the length of the route) and :class:`QgsNetworkSpeedStrategy "
+"<qgis.analysis.QgsNetworkSpeedStrategy>` (that also considers the speed) are"
+" available. You can implement your own strategy that will use all necessary "
+"parameters."
+msgstr ""
+"Za računanje svojstava grana koristi se obrazac `Strategija "
+"<https://en.wikipedia.org/wiki/Strategy_pattern>`_. Dostupne su "
+":class:`QgsNetworkDistanceStrategy "
+"<qgis.analysis.QgsNetworkDistanceStrategy>`, koja uzima dužinu putanje, i "
+":class:`QgsNetworkSpeedStrategy <qgis.analysis.QgsNetworkSpeedStrategy>`, "
+"koja uzima i brzinu. Možete implementirati svoju strategiju sa svim "
+"potrebnim parametrima."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:87
+msgid "It's time to dive into the process."
+msgstr "Pređimo na postupak."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:89
+msgid ""
+"First of all, to use this library we should import the analysis module:"
+msgstr "Najpre uvezite modul za analizu da biste koristili biblioteku:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:95
+msgid "Then some examples for creating a director:"
+msgstr "Zatim nekoliko primera pravljenja direktora:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:116
+msgid ""
+"To construct a director, we should pass a vector layer that will be used as "
+"the source for the graph structure and information about allowed movement on"
+" each road segment (one-way or bidirectional movement, direct or reverse "
+"direction). The call looks like this (find more details on the parameters at"
+" :class:`qgis.analysis.QgsVectorLayerDirector`):"
+msgstr ""
+"Direktoru prosledite vektorski sloj kao izvor strukture grafa i informacije "
+"o dozvoljenom kretanju na svakoj deonici puta: jednosmernom ili dvosmernom, "
+"u direktnom ili obrnutom smeru. Poziv izgleda ovako, a detalje parametara "
+"pogledajte u :class:`qgis.analysis.QgsVectorLayerDirector`:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:133
+msgid ""
+"It is necessary then to create a strategy for calculating edge properties"
+msgstr "Zatim napravite strategiju za računanje svojstava grana"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:145
+msgid "And tell the director about this strategy"
+msgstr "i dodelite je direktoru"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:152
+msgid ""
+"Now we can use the builder, which will create the graph, using the "
+":class:`QgsGraphBuilder <qgis.analysis.QgsGraphBuilder>` class constructor."
+msgstr ""
+"Sada možemo koristiti graditelj koji pravi graf konstruktorom klase "
+":class:`QgsGraphBuilder <qgis.analysis.QgsGraphBuilder>`."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:160
+msgid ""
+"Also we can define several points, which will be used in the analysis. For "
+"example:"
+msgstr "Možemo definisati i tačke za analizu. Na primer:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:168
+msgid ""
+"Now all is in place so we can build the graph and \"tie\" these points to "
+"it:"
+msgstr "Sada možemo napraviti graf i „vezati“ te tačke za njega:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:174
+msgid ""
+"Building the graph can take some time (which depends on the number of "
+"features in a layer and layer size). ``tiedPoints`` is a list with "
+"coordinates of \"tied\" points."
+msgstr ""
+"Izgradnja može potrajati, zavisno od broja objekata i veličine sloja. "
+"``tiedPoints`` je spisak koordinata „vezanih“ tačaka."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:177
+msgid ""
+"When the build operation is finished we can get the graph and use it for the"
+" analysis:"
+msgstr ""
+"Kada se izgradnja završi, možemo preuzeti graf i koristiti ga za analizu:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:183
+msgid "With the next code we can get the vertex indexes of our points:"
+msgstr "Sledećim kodom dobijamo indekse temena svojih tačaka:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:192
+msgid "Graph analysis"
+msgstr "Analiza grafa"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:194
+msgid ""
+"Networks analysis is used to find answers to two questions: which vertices "
+"are connected and how to find a shortest path. To solve these problems the "
+"network analysis library provides Dijkstra's algorithm."
+msgstr ""
+"Analiza mreža odgovara na dva pitanja: koja su temena povezana i kako "
+"pronaći najkraći put. Za to biblioteka pruža Dajkstrin algoritam."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:198
+msgid ""
+"Dijkstra's algorithm finds the shortest route from one of the vertices of "
+"the graph to all the others and the values of the optimization parameters. "
+"The results can be represented as a shortest path tree."
+msgstr ""
+"Dajkstrin algoritam pronalazi najkraće putanje od jednog temena do svih "
+"drugih i vrednosti parametara optimizacije. Rezultati se mogu prikazati kao "
+"stablo najkraćih puteva."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:202
+msgid ""
+"The shortest path tree is a directed weighted graph (or more precisely a "
+"tree) with the following properties:"
+msgstr ""
+"Stablo najkraćih puteva je orijentisan težinski graf, tačnije stablo, sa "
+"sledećim svojstvima:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:205
+msgid "only one vertex has no incoming edges — the root of the tree"
+msgstr "samo jedno teme nema ulazne grane – koren stabla"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:206
+msgid "all other vertices have only one incoming edge"
+msgstr "sva ostala temena imaju samo jednu ulaznu granu"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:207
+msgid ""
+"if vertex B is reachable from vertex A, then the path from A to B is the "
+"single available path and it is optimal (shortest) on this graph"
+msgstr ""
+"ako je teme B dostupno iz temena A, put od A do B jedini je raspoloživ i "
+"optimalan, odnosno najkraći, u ovom grafu"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:210
+msgid ""
+"To get the shortest path tree use the methods :meth:`shortestTree() "
+"<qgis.analysis.QgsGraphAnalyzer.shortestTree>` and :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>` of the :class:`QgsGraphAnalyzer "
+"<qgis.analysis.QgsGraphAnalyzer>` class. It is recommended to use the "
+":meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>` method because "
+"it works faster and uses memory more efficiently."
+msgstr ""
+"Za stablo najkraćih puteva koristite :meth:`shortestTree() "
+"<qgis.analysis.QgsGraphAnalyzer.shortestTree>` i :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>` klase :class:`QgsGraphAnalyzer "
+"<qgis.analysis.QgsGraphAnalyzer>`. Preporučuje se :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>` jer je brža i efikasnije koristi "
+"memoriju."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:217
+msgid ""
+"The :meth:`shortestTree() <qgis.analysis.QgsGraphAnalyzer.shortestTree>` "
+"method is useful when you want to walk around the shortest path tree. It "
+"always creates a new graph object (:class:`QgsGraph "
+"<qgis.analysis.QgsGraph>`) and accepts three variables:"
+msgstr ""
+"Metoda :meth:`shortestTree() <qgis.analysis.QgsGraphAnalyzer.shortestTree>` "
+"korisna je za obilazak stabla najkraćih puteva. Uvek pravi novi objekat "
+"grafa (:class:`QgsGraph <qgis.analysis.QgsGraph>`) i prihvata tri "
+"promenljive:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:222
+msgid "``source`` --- input graph"
+msgstr "``source`` – ulazni graf"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:223
+msgid ""
+"``startVertexIdx`` --- index of the point on the tree (the root of the tree)"
+msgstr "``startVertexIdx`` – indeks tačke korena stabla"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:224
+msgid "``criterionNum`` --- number of edge property to use (started from 0)."
+msgstr "``criterionNum`` – broj svojstva grane koje se koristi, počevši od 0."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:230
+msgid ""
+"The :meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>` method has "
+"the same arguments, but returns a tuple of arrays:"
+msgstr ""
+"Metoda :meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>` ima iste"
+" argumente, ali vraća torku nizova:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:233
+msgid ""
+"In the first array, element `n` contains index of the incoming edge or -1 if"
+" there are no incoming edges."
+msgstr ""
+"U prvom nizu element `n` sadrži indeks ulazne grane ili -1 ako nema ulaznih "
+"grana."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:235
+msgid ""
+"In the second array, element `n` contains the distance from the root of the "
+"tree to vertex `n` or DOUBLE_MAX if vertex `n` is unreachable from the root."
+msgstr ""
+"U drugom nizu element `n` sadrži rastojanje od korena do temena `n` ili "
+"DOUBLE_MAX ako teme `n` nije dostupno iz korena."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:242
+msgid ""
+"Here is some very simple code to display the shortest path tree using the "
+"graph created with the :meth:`shortestTree() "
+"<qgis.analysis.QgsGraphAnalyzer.shortestTree>` or the :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>` method (select linestring layer "
+"in :guilabel:`Layers` panel and replace coordinates with your own)."
+msgstr ""
+"Sledi jednostavan kod za prikaz stabla najkraćih puteva iz grafa dobijenog "
+"metodom :meth:`shortestTree() <qgis.analysis.QgsGraphAnalyzer.shortestTree>`"
+" ili :meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>`. Izaberite"
+" linijski sloj na panelu :guilabel:`Slojevi` i zamenite koordinate svojim."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:247
+msgid ""
+"Use this code only as an example, it creates a lot of :class:`QgsRubberBand "
+"<qgis.gui.QgsRubberBand>` objects and may be slow on large datasets."
+msgstr ""
+"Koristite kod samo kao primer: pravi mnogo objekata :class:`QgsRubberBand "
+"<qgis.gui.QgsRubberBand>` i može biti spor za velike skupove podataka."
+
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:252
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:371
 msgid "shortestTree()"
@@ -43,3 +389,103 @@ msgstr "shortestTree()"
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:432
 msgid "dijkstra()"
 msgstr "dijkstra()"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:339
+msgid "Finding shortest paths"
+msgstr "Pronalaženje najkraćih puteva"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:341
+msgid ""
+"To find the optimal path between two points the following approach is used. "
+"Both points (start A and end B) are \"tied\" to the graph when it is built. "
+"Then using the :meth:`shortestTree() "
+"<qgis.analysis.QgsGraphAnalyzer.shortestTree>` or :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>` method we build the shortest path"
+" tree with root in the start point A. In the same tree we also find the end "
+"point B and start to walk through the tree from point B to point A. The "
+"whole algorithm can be written as:"
+msgstr ""
+"Za optimalan put između dve tačke koristi se sledeći pristup. Početna A i "
+"krajnja B „vezuju“ se za graf pri izgradnji. Metodom :meth:`shortestTree() "
+"<qgis.analysis.QgsGraphAnalyzer.shortestTree>` ili :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>` pravimo stablo najkraćih puteva "
+"sa korenom u A. U istom stablu pronalazimo B i prolazimo od B do A. Ceo "
+"algoritam može se zapisati ovako:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:360
+msgid ""
+"At this point we have the path, in the form of the inverted list of vertices"
+" (vertices are listed in reversed order from end point to start point) that "
+"will be visited during traveling by this path."
+msgstr ""
+"Sada imamo putanju kao obrnuti spisak temena koja se obilaze: od krajnje ka "
+"početnoj tački."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:364
+msgid ""
+"Here is the sample code for QGIS Python Console (you may need to load and "
+"select a linestring layer in TOC and replace coordinates in the code with "
+"yours) that uses the :meth:`shortestTree() "
+"<qgis.analysis.QgsGraphAnalyzer.shortestTree>` or :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>` method:"
+msgstr ""
+"Sledi primer za QGIS Python konzolu koji koristi :meth:`shortestTree() "
+"<qgis.analysis.QgsGraphAnalyzer.shortestTree>` ili :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>`. Po potrebi učitajte i izaberite "
+"linijski sloj na spisku slojeva i zamenite koordinate svojim:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:490
+msgid "Areas of availability"
+msgstr "Područja dostupnosti"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:492
+msgid ""
+"The area of availability for vertex A is the subset of graph vertices that "
+"are accessible from vertex A and the cost of the paths from A to these "
+"vertices are not greater that some value."
+msgstr ""
+"Područje dostupnosti temena A je podskup temena grafa dostupnih iz A uz "
+"trošak putanje koji ne prelazi zadatu vrednost."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:496
+msgid ""
+"More clearly this can be shown with the following example: \"There is a fire"
+" station. Which parts of city can a fire truck reach in 5 minutes? 10 "
+"minutes? 15 minutes?\". Answers to these questions are fire station's areas "
+"of availability."
+msgstr ""
+"Jasniji je primer: „Postoji vatrogasna stanica. Do kojih delova grada vozilo"
+" može stići za 5 minuta? Za 10? Za 15?“. Odgovori predstavljaju područja "
+"dostupnosti vatrogasne stanice."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:500
+msgid ""
+"To find the areas of availability we can use the :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>` method of the "
+":class:`QgsGraphAnalyzer <qgis.analysis.QgsGraphAnalyzer>` class. It is "
+"enough to compare the elements of the cost array with a predefined value. If"
+" cost[i] is less than or equal to a predefined value, then vertex i is "
+"inside the area of availability, otherwise it is outside."
+msgstr ""
+"Za pronalaženje područja dostupnosti koristimo :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>` klase :class:`QgsGraphAnalyzer "
+"<qgis.analysis.QgsGraphAnalyzer>`. Dovoljno je porediti elemente niza "
+"troškova sa zadatom vrednošću. Ako je cost[i] manje ili jednako pragu, teme "
+"i je unutar područja dostupnosti, a inače je izvan njega."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:507
+msgid ""
+"A more difficult problem is to get the borders of the area of availability. "
+"The bottom border is the set of vertices that are still accessible, and the "
+"top border is the set of vertices that are not accessible. In fact this is "
+"simple: it is the availability border based on the edges of the shortest "
+"path tree for which the source vertex of the edge is accessible and the "
+"target vertex of the edge is not."
+msgstr ""
+"Teže je dobiti granice područja dostupnosti. Donju granicu čine još dostupna"
+" temena, a gornju nedostupna. Zapravo se granica određuje iz grana stabla "
+"najkraćih puteva čije je polazno teme dostupno, a ciljno nije."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:515
+msgid "Here is an example:"
+msgstr "Evo primera:"
