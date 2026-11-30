@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,10 +35,296 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:5
+msgid "The Label Item"
+msgstr "Stavka tekstualne oznake"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:12
+msgid ""
+"The :guilabel:`Label` item is a tool that helps decorate your map with texts"
+" that would help to understand it; it can be the title, author, data sources"
+" or any other information... You can add a label with the |label| "
+":guilabel:`Add Label` tool following :ref:`items creation instructions "
+"<create_layout_item>` and manipulate it the same way as exposed in "
+":ref:`interact_layout_item`."
+msgstr ""
+"Stavka :guilabel:`Tekstualna oznaka` omogućava dopunjavanje karte tekstovima"
+" koji pomažu u razumevanju; to mogu biti naslov, autor, izvori podataka ili "
+"bilo koje druge informacije... Oznaku možete dodati alatkom |label| "
+":guilabel:`Dodaj tekstualnu oznaku`, prateći :ref:`uputstva za pravljenje "
+"stavki <create_layout_item>`, a zatim njome upravljati kao što je opisano u "
+":ref:`interact_layout_item`."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:246
 msgid "label"
 msgstr "label"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:19
+msgid ""
+"By default, the label item provides a default text that you can customize "
+"using its :guilabel:`Item Properties` panel. Other than the :ref:`items "
+"common properties <item_common_properties>`, this feature has the following "
+"functionalities (see :numref:`figure_layout_label`):"
+msgstr ""
+"Stavka tekstualne oznake podrazumevano sadrži tekst koji možete prilagoditi "
+"pomoću panela :guilabel:`Svojstva stavke`. Pored :ref:`zajedničkih svojstava"
+" stavki <item_common_properties>`, ima sledeće funkcije (pogledajte "
+":numref:`figure_layout_label`):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:29
+msgid "Label Item Properties Panel"
+msgstr "Panel svojstava stavke tekstualne oznake"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:34
+msgid "Main properties"
+msgstr "Glavna svojstva"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:36
+msgid ""
+"The :guilabel:`Main properties` group is the place to provide the text of "
+"the label. The text can be static, dynamic with :ref:`expression "
+"<expression_builder>` functions and variables, and/or formatted with HTML. "
+"Dynamic parts of a label need to be surrounded by ``[%`` and ``%]`` in order"
+" to be interpreted and evaluated as such."
+msgstr ""
+"U grupi :guilabel:`Glavna svojstva` unosi se tekst oznake. Tekst može biti "
+"statičan, dinamičan pomoću funkcija :ref:`izraza <expression_builder>` i "
+"promenljivih i/ili formatiran HTML-om. Dinamični delovi oznake moraju biti "
+"okruženi sa ``[%`` i ``%]`` da bi se kao takvi protumačili i izračunali."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:42
+msgid ""
+"To use expressions in labels, you can click on :guilabel:`Insert/Edit "
+"Expression...` button, write your formula as usual and when the dialog is "
+"applied, QGIS automatically adds the surrounding characters."
+msgstr ""
+"Da biste koristili izraze u oznakama, kliknite na dugme "
+":guilabel:`Umetni/uredi izraz...`, napišite formulu kao i obično i, kada "
+"primenite dijalog, QGIS automatski dodaje okolne znakove."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:46
+msgid ""
+"When you click the :guilabel:`Insert/Edit Expression...` button with no "
+"selection made in the textbox, the new expression will be appended to the "
+"existing text. However, if you want to modify an existing expression, the "
+"behavior changes based on your selection: If some text is selected and the "
+"selection is within an expression (between '[%' and '%]'), or if no text is "
+"selected but the cursor is inside an expression, the whole expression will "
+"be selected. In all other cases, the selection will remain as is."
+msgstr ""
+"Kada kliknete na dugme :guilabel:`Umetni/uredi izraz...` bez izabranog "
+"teksta u polju, novi izraz se dodaje na kraj postojećeg teksta. Međutim, pri"
+" menjanju postojećeg izraza ponašanje zavisi od izbora: ako je izabran tekst"
+" unutar izraza (između '[%' i '%]') ili ništa nije izabrano, ali je kursor "
+"unutar izraza, biće izabran ceo izraz. U svim drugim slučajevima izbor "
+"ostaje nepromenjen."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:53
+msgid ""
+"Because maps are usually filled with some common textual information (date, "
+"author, title, page number, ...), QGIS provides a direct access to the "
+"corresponding expressions or variables: press the :guilabel:`Dynamic text` "
+"button to select and insert them into your label."
+msgstr ""
+"Pošto karte obično sadrže neke uobičajene tekstualne informacije (datum, "
+"autora, naslov, broj stranice...), QGIS pruža neposredan pristup "
+"odgovarajućim izrazima ili promenljivama: pritisnite dugme "
+":guilabel:`Dinamični tekst` da ih izaberete i umetnete u oznaku."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:58
+msgid ""
+"The top menu :menuselection:`Add Item --> Add Dynamic Text -->` can be used "
+"to create a new label item filled with the selected predefined expression."
+msgstr ""
+"Gornji meni :menuselection:`Dodaj stavku --> Dodaj dinamični tekst -->` "
+"omogućava pravljenje nove tekstualne oznake sa izabranim unapred definisanim"
+" izrazom."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:61
+msgid ""
+"It's possible to turn a dynamic label into static: press the drop-down arrow"
+" next to the :guilabel:`Insert/Edit Expression...` button and select "
+":guilabel:`Convert to Static`. Any dynamic parts of the label's contents "
+"will be evaluated and replaced with their current values. You can then "
+"manually tweak the resulting text when needed."
+msgstr ""
+"Dinamičnu oznaku možete pretvoriti u statičnu: pritisnite padajuću strelicu "
+"pored dugmeta :guilabel:`Umetni/uredi izraz...` i izaberite "
+":guilabel:`Pretvori u statičnu`. Svi dinamični delovi sadržaja biće "
+"izračunati i zamenjeni trenutnim vrednostima. Dobijeni tekst zatim možete "
+"ručno prilagoditi po potrebi."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:67
+msgid ""
+"Labels can be interpreted as HTML code: check |checkbox| :guilabel:`Render "
+"as HTML`. You can now insert HTML tags or styles, URL, a clickable image "
+"that links to a web page, or something more complex..."
+msgstr ""
+"Oznake se mogu tumačiti kao HTML kod: uključite |checkbox| "
+":guilabel:`Prikaži kao HTML`. Sada možete umetati HTML oznake ili stilove, "
+"URL, sliku koja vodi na veb stranicu kada se klikne ili nešto složenije..."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:244
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:71
+msgid ""
+"The following code combines HTML rendering with expressions, for an advanced"
+" labeling and will output :numref:`figure_layout_label_html`:"
+msgstr ""
+"Sledeći kod kombinuje HTML prikaz sa izrazima za napredno označavanje i daje"
+" rezultat :numref:`figure_layout_label_html`:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:105
+msgid "Leveraging a label with HTML styling"
+msgstr "Tekstualna oznaka sa HTML stilizovanjem"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:109
+msgid "Appearance"
+msgstr "Izgled"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:111
+msgid ""
+"Define font and style of the text by clicking on the :guilabel:`Font` "
+"button. In the :guilabel:`Label Font` menu you can use some of the options "
+"for :ref:`Formatting the label text <text_format>`."
+msgstr ""
+"Definišite font i stil teksta klikom na dugme :guilabel:`Font`. U meniju "
+":guilabel:`Font oznake` možete koristiti neke opcije za :ref:`Formatiranje "
+"teksta oznake <text_format>`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:114
+msgid ""
+"You can specify different horizontal and vertical margins in ``mm``. This is"
+" the margin from the edge of the layout item. The label can be positioned "
+"outside the bounds of the label e.g. to align label items with other items. "
+"In this case you have to use negative values for the margin."
+msgstr ""
+"Možete zadati različite vodoravne i uspravne margine u ``mm``. To je "
+"odstojanje od ivice stavke rasporeda. Tekst oznake može se postaviti izvan "
+"njenih granica, na primer radi poravnanja sa drugim stavkama. Tada treba "
+"koristiti negativne vrednosti margine."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:118
+msgid ""
+"Using the text alignment is another way to position your label. It can be:"
+msgstr "Poravnanje teksta je još jedan način postavljanja oznake. Može biti:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:120
+msgid ""
+":guilabel:`Left`, :guilabel:`Center`, :guilabel:`Right` or "
+":guilabel:`Justify` for :guilabel:`Horizontal alignment`"
+msgstr ""
+":guilabel:`Levo`, :guilabel:`Centrirano`, :guilabel:`Desno` ili "
+":guilabel:`Obostrano` za :guilabel:`Vodoravno poravnanje`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:122
+msgid ""
+"and :guilabel:`Top`, :guilabel:`Vertical Center`, :guilabel:`Bottom` for "
+":guilabel:`Vertical alignment`."
+msgstr ""
+"i :guilabel:`Gore`, :guilabel:`Uspravno centrirano`, :guilabel:`Dole` za "
+":guilabel:`Uspravno poravnanje`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:125
+msgid "**Resize the layout label item to fit its contents**"
+msgstr "**Prilagodite veličinu stavke tekstualne oznake njenom sadržaju**"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:127
+msgid ""
+"By default, the size of a layout label item does not depend on the contained"
+" text. It may be too large with useless blank space or too small, hiding "
+"part of the text. To automatically resize a label so it fits the text inside"
+" it perfectly, double-click one of the square handles on the label. The "
+"label will adjust its size to match the text, either expanding or shrinking "
+"as needed, while the opposite handle of the label remains fixed in place. "
+"This allows you to quickly ensure the label fits the text without manually "
+"resizing it. So e.g., double-clicking the left-middle handle causes the left"
+" side of the label to move."
+msgstr ""
+"Veličina tekstualne oznake u rasporedu podrazumevano ne zavisi od sadržanog "
+"teksta. Može biti prevelika, sa nepotrebnim praznim prostorom, ili premala, "
+"tako da skriva deo teksta. Da se veličina automatski prilagodi tekstu, "
+"dvaput kliknite na jednu od kvadratnih ručica oznake. Oznaka će se proširiti"
+" ili smanjiti prema tekstu, dok suprotna ručica ostaje na mestu. Tako brzo "
+"možete prilagoditi oznaku tekstu bez ručne promene veličine. Na primer, "
+"dvostruki klik na srednju levu ručicu pomera levu ivicu oznake."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:141
+msgid "Label Item Appearance Properties"
+msgstr "Svojstva izgleda stavke tekstualne oznake"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:146
+msgid "Exploring expressions in a label item"
+msgstr "Istraživanje izraza u stavci tekstualne oznake"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:148
+msgid ""
+"Below some examples of expressions you can use to populate the label item "
+"with interesting information - remember that the code, or at least the "
+"calculated part, should be surrounded by ``[%`` and ``%]`` in the "
+":guilabel:`Main properties` frame:"
+msgstr ""
+"Ispod su primeri izraza kojima možete popuniti tekstualnu oznaku zanimljivim"
+" informacijama — ne zaboravite da kod, ili bar izračunati deo, treba da bude"
+" okružen sa ``[%`` i ``%]`` u odeljku :guilabel:`Glavna svojstva`:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:152
+msgid "Display a title with the current atlas feature value in \"field1\":"
+msgstr "Prikažite naslov sa vrednošću „field1“ trenutnog objekta atlasa:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:158
+msgid "or, written in the :guilabel:`Main properties` section:"
+msgstr "ili, zapisano u odeljku :guilabel:`Glavna svojstva`:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:164
+msgid "Add a pagination for processed atlas features (eg, ``Page 1/10``):"
+msgstr ""
+"Dodajte numeraciju stranica za obrađene objekte atlasa (npr. ``Page 1/10``):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:170
+msgid ""
+"Return the name of the airports of the current atlas region feature, based "
+"on their common attributes:"
+msgstr ""
+"Vratite nazive aerodroma trenutnog objekta regiona atlasa na osnovu "
+"zajedničkih atributa:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:182
+msgid "Or, if an :ref:`attributes relation <vector_relations>` is set:"
+msgstr "Ili, ako je postavljena :ref:`relacija atributa <vector_relations>`:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:192
+msgid ""
+"Return the name of the airports contained in the current atlas region "
+"feature, based on their spatial relationship:"
+msgstr ""
+"Vratite nazive aerodroma koji se nalaze u trenutnom objektu regiona atlasa "
+"na osnovu prostornog odnosa:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:204
+msgid "OR::"
+msgstr "ILI::"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:211
+msgid "Return the lower X coordinate of the ``Map 1`` item's extent:"
+msgstr "Vratite manju X koordinatu prostornog obuhvata stavke ``Map 1``:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:217
+msgid ""
+"Retrieve the name of the layers in the current layout ``Map 1`` item, and "
+"formats in one name by line:"
+msgstr ""
+"Zatražite nazive slojeva u elementu ``Map 1`` trenutnog rasporeda i "
+"oblikujte ih tako da svaki naziv bude u posebnom redu:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:230
+msgid ""
+"Display the list of layers with their license strings (usage rights) in a "
+"layout ``Map 1`` item. You need to fill the layers' :ref:`Access metadata "
+"<metadatamenu>` properties first."
+msgstr ""
+"Prikažite spisak slojeva sa tekstovima njihovih licenci (pravima korišćenja)"
+" u elementu ``Map 1`` rasporeda. Najpre morate popuniti svojstva slojeva "
+":ref:`Metapodaci o pristupu <metadatamenu>`."
