@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,6 +34,10 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:5
+msgid "Vector Attribute Data"
+msgstr "Atributni podaci vektorskih objekata"
+
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:8
 msgid "|gentleLogo|"
 msgstr "|gentleLogo|"
@@ -42,9 +46,267 @@ msgstr "|gentleLogo|"
 msgid "gentleLogo"
 msgstr "gentleLogo"
 
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:8
+msgid "Objectives:"
+msgstr "Ciljevi:"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:8
+msgid ""
+"In this topic we describe how attribute data are associated with vector "
+"features and can be used to symbolise data."
+msgstr ""
+"U ovoj temi opisujemo kako se atributni podaci povezuju sa vektorskim "
+"objektima i kako se mogu koristiti za njihov simbolički prikaz."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:10
+msgid "Keywords:"
+msgstr "Ključne reči:"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:10
+msgid "Attribute, database, fields, data, vector, symbology"
+msgstr "Atribut, baza podataka, polja, podaci, vektor, simbologija"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:14
+msgid "Overview"
+msgstr "Pregled"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:16
+msgid ""
+"If every line on a map was the same colour, width, thickness, and had the "
+"same label, it would be very hard to make out what was going on. The map "
+"would also give us very little information. Take a look at "
+":numref:`figure_map_attributes` for example."
+msgstr ""
+"Kada bi svaka linija na karti bila iste boje, širine, debljine i sa istom "
+"oznakom, bilo bi veoma teško razumeti prikaz. Karta bi takođe davala vrlo "
+"malo informacija. Pogledajte, na primer, :numref:`figure_map_attributes`."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:26
+msgid ""
+"Maps come to life when colour and different symbols are used to help you to "
+"tell one type of feature from the next. Can you tell the difference between "
+"rivers, roads and contours using the map on the left? Using the map on the "
+"right it is much easier to see the different features."
+msgstr ""
+"Karte oživljavaju kada se bojama i različitim simbolima olakša razlikovanje "
+"tipova objekata. Možete li razlikovati reke, puteve i izohipse na karti "
+"levo? Na karti desno mnogo je lakše uočiti različite objekte."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:31
+msgid ""
+"In this topic we will look at how attribute data can help us to make "
+"interesting and informative maps. In the previous topic on vector data, we "
+"briefly explained that **attribute data** are used to **describe vector "
+"features**. Take a look at the house pictures in :numref:`figure_house`."
+msgstr ""
+"U ovoj temi pogledaćemo kako atributni podaci mogu pomoći da napravimo "
+"zanimljive i informativne karte. U prethodnoj temi o vektorskim podacima "
+"ukratko smo objasnili da se **atributni podaci** koriste za **opis "
+"vektorskih objekata**. Pogledajte slike kuća na :numref:`figure_house`."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:42
+msgid ""
+"Every feature has characteristics that we can describe. These can be visible"
+" things, or things we know about the feature (e.g. year built)."
+msgstr ""
+"Svaki objekat ima osobine koje možemo opisati. One mogu biti vidljive ili "
+"predstavljati ono što znamo o objektu (npr. godinu izgradnje)."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:45
+msgid ""
+"The geometry of these house features is a polygon (based on the floor plan "
+"of the house), the attributes we have recorded are roof colour, whether "
+"there is a balcony, and the year the house was built. Note that attributes "
+"don't have to be visible things --- they can describe things we know about "
+"the feature such as the year it was built. In a GIS Application, we can "
+"represent this feature type in a houses polygon layer, and the attributes in"
+" an attribute table (see :numref:`figure_house_gis`)."
+msgstr ""
+"Geometrija ovih objekata kuća je poligon (zasnovan na tlocrtu kuće), a "
+"zabeleženi atributi su boja krova, prisustvo balkona i godina izgradnje. "
+"Imajte na umu da atributi ne moraju biti vidljive osobine — mogu opisivati "
+"ono što znamo o objektu, poput godine izgradnje. U GIS aplikaciji ovaj tip "
+"objekta možemo predstaviti poligonskim slojem kuća, a atribute atributnom "
+"tabelom (pogledajte :numref:`figure_house_gis`)."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:58
+msgid ""
+"A houses layer. House features have attributes that describe the houses’ "
+"roof colour and other properties. The attribute table (lower image) lists "
+"the attributes for the house areas shown on the map. When a feature is "
+"highlighted in the table, it will appear as a yellow polygon on the map."
+msgstr ""
+"Sloj kuća. Objekti kuća imaju atribute koji opisuju boju krova i druga "
+"svojstva. Atributna tabela (donja slika) navodi atribute površina kuća "
+"prikazanih na karti. Kada je objekat istaknut u tabeli, na karti se "
+"prikazuje kao žuti poligon."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:63
+msgid ""
+"The fact that features have attributes as well geometry in a GIS Application"
+" opens up many possibilities. For example we can use the attribute values to"
+" tell the GIS what colours and style to use when drawing features (see "
+":numref:`figure_style_by_attribute`). The process of setting colours and "
+"drawing styles is often referred to as setting feature **symbology**."
+msgstr ""
+"Činjenica da objekti u GIS aplikaciji imaju i atribute i geometriju otvara "
+"mnogo mogućnosti. Na primer, vrednostima atributa možemo zadati GIS-u koje "
+"boje i stil da koristi pri iscrtavanju objekata (pogledajte "
+":numref:`figure_style_by_attribute`). Postupak podešavanja boja i stilova "
+"iscrtavanja često se naziva podešavanje **simbologije** objekata."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:75
+msgid ""
+"In a GIS Application, we can draw features differently depending on their "
+"attributes. On the left we have drawn house polygons with the same colour as"
+" the roof attribute. On the right we colour coded houses according to "
+"whether they have a balcony or not."
+msgstr ""
+"U GIS aplikaciji možemo različito iscrtavati objekte u zavisnosti od "
+"njihovih atributa. Levo smo poligone kuća obojili prema atributu boje krova."
+" Desno smo kuće obojili prema tome da li imaju balkon."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:80
+msgid ""
+"Attribute data can also be useful when creating **map labels**. Most GIS "
+"Applications will have a facility to select an attribute that should be used"
+" to label each feature."
+msgstr ""
+"Atributni podaci mogu biti korisni i pri pravljenju **oznaka na karti**. "
+"Većina GIS aplikacija omogućava izbor atributa koji će se koristiti za "
+"označavanje svakog objekta."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:84
+msgid ""
+"If you have ever **searched a map** for a place name or a specific feature, "
+"you will know how time consuming it can be. Having attribute data can make "
+"searching for a specific feature quick and easy. In "
+":numref:`figure_search_by_attribute` you can see an example of an attribute "
+"search in a GIS."
+msgstr ""
+"Ako ste ikada **pretraživali kartu** tražeći naziv mesta ili određeni "
+"objekat, znate koliko to može trajati. Atributni podaci omogućavaju brzo i "
+"lako pronalaženje određenog objekta. Na :numref:`figure_search_by_attribute`"
+" vidite primer pretrage atributa u GIS-u."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:95
+msgid ""
+"In a GIS Application, we can also search for features based on their "
+"attributes. Here we see a search for houses with black roofs. Results are "
+"shown in yellow in the map, turquoise on the table."
+msgstr ""
+"U GIS aplikaciji objekte možemo tražiti i na osnovu njihovih atributa. Ovde "
+"vidimo pretragu kuća sa crnim krovovima. Rezultati su na karti prikazani "
+"žuto, a u tabeli tirkizno."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:99
+msgid ""
+"Finally, attribute data can be very useful in carrying out **spatial "
+"analysis**. Spatial analysis combines the spatial information stored in the "
+"geometry of features with their attribute information. This allows us to "
+"study features and how they relate to each other. There are many types of "
+"spatial analysis that can be carried out, for example, you could use GIS to "
+"find out how many red roofed houses occur in a particular area. If you have "
+"tree features, you could use GIS to try to find out which species might be "
+"affected if a piece of land is developed. We can use the attributes stored "
+"for water samples along a river course to understand where pollution is "
+"entering into the stream. The possibilities are endless! In a later topic we"
+" will be exploring spatial analysis in more detail."
+msgstr ""
+"Na kraju, atributni podaci mogu biti veoma korisni za **prostornu analizu**."
+" Prostorna analiza kombinuje prostorne informacije sačuvane u geometriji "
+"objekata sa njihovim atributnim informacijama. To nam omogućava da "
+"proučavamo objekte i njihove međusobne odnose. Postoji mnogo vrsta "
+"prostornih analiza; na primer, GIS-om možete utvrditi koliko kuća sa crvenim"
+" krovom postoji u određenom području. Ako imate objekte drveća, možete "
+"pokušati da utvrdite na koje bi vrste uticala izgradnja na određenoj "
+"parceli. Atributi uzoraka vode duž rečnog toka mogu pomoći da razumemo gde "
+"zagađenje dospeva u vodotok. Mogućnosti su neograničene! U kasnijoj temi "
+"detaljnije ćemo istražiti prostornu analizu."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:110
+msgid ""
+"Before we move on to attribute data in more detail, let's take a quick "
+"recap."
+msgstr ""
+"Pre nego što detaljnije pređemo na atributne podatke, ukratko se podsetimo."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:112
+msgid ""
+"Features are real world things such as roads, property boundaries, "
+"electrical substation sites and so on. A **feature** has a **geometry** "
+"(which determines if it is a **point**, **polyline** or **polygon**) and "
+"**attributes** (which describe the feature). This is shown in "
+":numref:`figure_features_at_glance`."
+msgstr ""
+"Objekti predstavljaju stvari iz stvarnog sveta, poput puteva, granica "
+"parcela, lokacija trafostanica itd. **Objekat** ima **geometriju** (koja "
+"određuje da li je **tačka**, **polilinija** ili **poligon**) i **atribute** "
+"(koji ga opisuju). To je prikazano na :numref:`figure_features_at_glance`."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:123
+msgid "Vector features at a glance."
+msgstr "Kratak pregled vektorskih objekata."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:126
+msgid "Attributes in detail"
+msgstr "Detaljnije o atributima"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:128
+msgid ""
+"Attributes for a vector feature are stored in a **table**. A table is like a"
+" spreadsheet. Each column in the table is called a **field**. Each row in "
+"the table is a **record**. :numref:`table_house_attributes` shows a simple "
+"example of how an attribute table looks in a GIS. The records in the "
+"attribute table in a GIS each correspond to one feature. Usually the "
+"information in the attribute table is stored in some kind of database. The "
+"GIS application links the attribute records with the feature geometry so "
+"that you can find records in the table by selecting features on the map, and"
+" find features on the map by selecting features in the table."
+msgstr ""
+"Atributi vektorskog objekta čuvaju se u **tabeli**. Tabela je nalik tabeli "
+"za proračune. Svaka kolona naziva se **polje**. Svaki red u tabeli je "
+"**zapis**. :numref:`table_house_attributes` prikazuje jednostavan primer "
+"atributne tabele u GIS-u. Svaki zapis atributne tabele odgovara jednom "
+"objektu. Informacije iz atributne tabele obično se čuvaju u nekoj bazi "
+"podataka. GIS aplikacija povezuje atributne zapise sa geometrijom objekata, "
+"pa izborom objekata na karti možete pronaći zapise u tabeli, a izborom "
+"objekata u tabeli možete pronaći objekte na karti."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:140
+msgid ""
+"House Attributes: An attribute table has fields (columns) and records (in "
+"rows)."
+msgstr ""
+"Atributi kuća: atributna tabela ima polja (kolone) i zapise (u redovima)."
+
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:143
 msgid "Attribute Table"
 msgstr "Atributska tabela"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:143
+msgid "Field 1 : YearBuilt"
+msgstr "Polje 1 : YearBuilt"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:143
+msgid "Field 2: RoofColour"
+msgstr "Polje 2: RoofColour"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:143
+msgid "Field 3: Balcony"
+msgstr "Polje 3: Balcony"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:145
+msgid "Record 1"
+msgstr "Zapis 1"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:145
+msgid "1998"
+msgstr "1998"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:145
+msgid "Red"
+msgstr "Crvena"
 
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:145
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:149
@@ -52,13 +314,243 @@ msgid "Yes"
 msgstr "Da"
 
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:147
+msgid "Record 2"
+msgstr "Zapis 2"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:147
+msgid "2000"
+msgstr "2000"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:147
+msgid "Black"
+msgstr "Crna"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:147
 msgid "No"
 msgstr "Ne"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:149
+msgid "Record 3"
+msgstr "Zapis 3"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:149
+msgid "2001"
+msgstr "2001"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:149
+msgid "Silver"
+msgstr "Srebrna"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:152
+msgid ""
+"Each field in the attribute table contains a specific type of data --- text,"
+" numeric or date. Deciding what attributes to use for a feature requires "
+"some thought and planning. In our house example earlier on in this topic, we"
+" chose roof colour, presence of a balcony and year of construction as "
+"attributes of interest. We could just as easily have chosen other aspects of"
+" a house such as:"
+msgstr ""
+"Svako polje u tabeli atributa sadrži određeni tip podataka — tekst, broj ili"
+" datum. Izbor atributa za objekat zahteva razmišljanje i planiranje. U "
+"ranijem primeru kuće u ovoj temi izabrali smo boju krova, postojanje balkona"
+" i godinu izgradnje kao zanimljive atribute. Jednako lako mogli smo izabrati"
+" i druge osobine kuće, kao što su:"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:158
+msgid "number of levels"
+msgstr "broj etaža"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:159
+msgid "number of rooms"
+msgstr "broj soba"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:160
+msgid "number of occupants"
+msgstr "broj stanara"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:161
+msgid "type of dwelling (RDP House, block of flats, shack, brick house, etc)"
+msgstr ""
+"tip stambenog objekta (kuća iz programa RDP, stambena zgrada, baraka, zidana"
+" kuća itd.)"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:162
+msgid "month the house was built"
+msgstr "mesec izgradnje kuće"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:163
+msgid "area of floor space in the house"
+msgstr "površina poda u kući"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:164
+msgid "and so on...."
+msgstr "i tako dalje...."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:166
+msgid ""
+"With so many options, how do we make a good choice as to what attributes are"
+" needed for a feature? It usually boils down to what you plan to do with the"
+" data. If you want to produce a colour coded map showing houses by age, it "
+"will make sense to have a 'Year Built' attribute for your feature. If you "
+"know for sure you will never use this type of map, it is better to not store"
+" the information. Collecting and storing unneeded information is a bad idea "
+"because of the cost and time required to research and capture the "
+"information. Very often we obtain vector data from companies, friends or the"
+" government. In these cases it is usually not possible to request specific "
+"attributes and we have to make do with what we get."
+msgstr ""
+"Uz toliko mogućnosti, kako da pravilno izaberemo atribute potrebne za "
+"objekat? To se obično svodi na namenu podataka. Ako želite da napravite "
+"kartu na kojoj su kuće obojene prema starosti, ima smisla da objekat ima "
+"atribut „Godina izgradnje“. Ako sigurno znate da nikada nećete koristiti "
+"takvu kartu, bolje je da tu informaciju ne čuvate. Prikupljanje i čuvanje "
+"nepotrebnih informacija nije dobro zbog troškova i vremena potrebnih za "
+"istraživanje i unos. Vektorske podatke veoma često dobijamo od firmi, "
+"prijatelja ili državnih organa. U tim slučajevima obično nije moguće tražiti"
+" određene atribute i moramo se zadovoljiti onim što dobijemo."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:178
+msgid "Single Symbols"
+msgstr "Pojedinačni simboli"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:180
+msgid ""
+"If a feature is symbolised without using any attribute table data, it can "
+"only be drawn in a simple way. For example with point features you can set "
+"the colour and **marker** (circle, square, star etc.) but that is all. You "
+"cannot tell the GIS to draw the features based on one of its properties in "
+"the attribute table. In order to do that, you need to use either a "
+"**graduated**, **continuous** or **unique value** symbol. These are "
+"described in detail in the sections that follow."
+msgstr ""
+"Ako se objekat prikazuje simbolom bez upotrebe podataka iz tabele atributa, "
+"može se nacrtati samo jednostavno. Na primer, za tačkaste objekte možete "
+"zadati boju i **oznaku** (krug, kvadrat, zvezdu itd.), ali ništa više. Ne "
+"možete zadati GIS-u da crta objekte na osnovu neke njihove osobine iz tabele"
+" atributa. Za to treba da koristite **stepenovane** simbole, **kontinuirani "
+"prelaz boja** ili simbole **jedinstvenih vrednosti**. Oni su detaljno "
+"opisani u sledećim odeljcima."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:188
+msgid ""
+"A GIS application will normally allow you to set the symbology of a layer "
+"using a **dialog box** such as the one shown in in "
+":numref:`figure_single_symbol`. In this dialog box you can choose colours "
+"and symbol styles. Depending on the geometry type of a layer, different "
+"options may be shown. For example with point layers you can choose a "
+"**marker style**. With line and polygon layers there is no marker style "
+"option, but instead you can select a **line style** and **colour** such as "
+"dashed orange for gravel roads, solid orange for minor roads, and so on (as "
+"shown in :numref:`figure_single_symbol_poly`). With polygon layers you also "
+"have the option of setting a **fill style** and color."
+msgstr ""
+"GIS aplikacija obično omogućava podešavanje simbologije sloja pomoću "
+"**dijaloga**, poput onog prikazanog u :numref:`figure_single_symbol`. U tom "
+"dijalogu birate boje i stilove simbola. U zavisnosti od tipa geometrije "
+"sloja mogu se prikazati različite opcije. Na primer, za tačkaste slojeve "
+"možete izabrati **stil oznake**. Za linijske i poligonske slojeve nema te "
+"opcije, već birate **stil linije** i **boju**, na primer isprekidanu "
+"narandžastu za makadamske puteve, punu narandžastu za sporedne puteve i "
+"slično (kao što je prikazano u :numref:`figure_single_symbol_poly`). Kod "
+"poligonskih slojeva možete podesiti i **stil popune** i boju."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:204
+msgid ""
+"When using simple symbols, the feature is drawn without using an attribute "
+"to control how it looks. This is the dialog for point features."
+msgstr ""
+"Pri korišćenju jednostavnih simbola objekat se crta bez upotrebe atributa za"
+" određivanje izgleda. Ovo je dijalog za tačkaste objekte."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:213
+msgid ""
+"There are different options when defining simple symbols for polyline and "
+"polygon features."
+msgstr ""
+"Pri definisanju jednostavnih simbola za polilinijske i poligonske objekte "
+"dostupne su različite opcije."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:217
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:258
+msgid "Graduated Symbols"
+msgstr "Stepenovani simboli"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:219
+msgid ""
+"Sometimes vector features represent things with a changing numerical value. "
+"Contour lines are a good example of this. Each contour usually has an "
+"attribute value called 'height' that contains information about what height "
+"that contour represents. In  earlier in this topic we showed contours all "
+"drawn with the same colour. Adding colour to the contours can help us to "
+"interpret the meanings of contours. For example we can draw low lying areas "
+"with one colour, mid-altitude areas with another and high-altitude areas "
+"with a third."
+msgstr ""
+"Vektorski objekti ponekad predstavljaju pojave sa promenljivom brojčanom "
+"vrednošću. Izohipse su dobar primer. Svaka izohipsa obično ima atribut "
+"„visina“, koji sadrži podatak o visini koju predstavlja. Ranije u ovoj temi "
+"prikazali smo izohipse iscrtane istom bojom. Dodavanje boje može pomoći u "
+"tumačenju njihovog značenja. Na primer, niža područja možemo prikazati "
+"jednom bojom, područja srednje visine drugom, a visoka područja trećom."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:233
+msgid ""
+"The height attribute of contours can be used to separate the contours into 3"
+" classes. Contours between 980 m and 1120 m will be drawn in brown, those "
+"between 1120 m and 1240 m in green and those between 1240 m and 1500 m in "
+"purple."
+msgstr ""
+"Atribut visine može se koristiti za podelu izohipsi u 3 klase. Izohipse "
+"između 980 m i 1120 m biće smeđe, one između 1120 m i 1240 m zelene, a one "
+"između 1240 m i 1500 m ljubičaste."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:244
+msgid "Our map after setting graduated colours for our contours."
+msgstr "Naša karta nakon podešavanja stepenovanih boja za izohipse."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:246
+msgid ""
+"Setting colours based on discrete groups of attribute values is called "
+"Graduated Symbology in QGIS. The process is shown in Illustrations "
+":numref:`figure_graduated_symbol` and :numref:`figure_graduated_symbol_map`."
+" **Graduated symbols** are most useful when you want to show clear "
+"differences between features with attribute values in different value "
+"ranges. The GIS Application will analyse the attribute data (e.g. height) "
+"and, based on the number of classes you request, create groupings for you. "
+"This process is illustrated in :numref:`table_graduated`: graduated colour "
+"breaks up the attribute value ranges into the number of classes you select; "
+"each class is represented by a different colour."
+msgstr ""
+"Podešavanje boja na osnovu odvojenih grupa vrednosti atributa u QGIS-u "
+"naziva se stepenovana simbologija. Postupak je prikazan u "
+":numref:`figure_graduated_symbol` i :numref:`figure_graduated_symbol_map`. "
+"**Stepenovani simboli** najkorisniji su kada želite da pokažete jasne "
+"razlike između objekata čije vrednosti atributa pripadaju različitim "
+"rasponima. GIS aplikacija analizira podatke o atributima (npr. visinu) i "
+"pravi grupe na osnovu zadatog broja klasa. Ovaj postupak prikazan je u "
+":numref:`table_graduated`: stepenovane boje dele raspon vrednosti atributa "
+"na izabrani broj klasa; svaka klasa predstavljena je drugačijom bojom."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:261
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:302
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:374
+msgid "Attribute Value"
+msgstr "Vrednost atributa"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:261
+msgid "Class and Colour"
+msgstr "Klasa i boja"
 
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:263
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:304
 msgid "1"
 msgstr "1"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:263
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:265
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:267
+msgid "Class 1"
+msgstr "Klasa 1"
 
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:265
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:306
@@ -75,15 +567,399 @@ msgstr "3"
 msgid "4"
 msgstr "4"
 
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:269
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:271
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:273
+msgid "Class 2"
+msgstr "Klasa 2"
+
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:271
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:312
 msgid "5"
 msgstr "5"
 
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:273
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:314
+msgid "6"
+msgstr "6"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:275
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:316
+msgid "7"
+msgstr "7"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:275
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:277
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:279
+msgid "Class 3"
+msgstr "Klasa 3"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:277
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:318
+msgid "8"
+msgstr "8"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:279
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:320
+msgid "9"
+msgstr "9"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:284
+msgid "Continuous Colour Symbols"
+msgstr "Simboli sa kontinuiranim prelazom boja"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:286
+msgid ""
+"In the previous section on Graduated Colour symbols we saw that we can draw "
+"features in discrete groups or classes. Sometimes it is useful to draw "
+"features in a **colour range** from one colour to another. The GIS "
+"Application will use a numerical attribute value from a feature (e.g. "
+"contour heights or pollution levels in a stream) to decide which colour to "
+"use. :numref:`table_continuous` shows how the attribute value is used to "
+"define a continuous range of colours. Continuous colour symbology uses a "
+"start colour (e.g. light orange shown here) and an end colour (e.g. dark "
+"brown shown here) and creates a series of shades between those colours."
+msgstr ""
+"U prethodnom odeljku o simbolima sa stepenovanim bojama videli smo da "
+"objekte možemo crtati u odvojenim grupama ili klasama. Ponekad je korisno "
+"crtati ih pomoću **raspona boja** od jedne do druge boje. GIS aplikacija "
+"koristi brojčanu vrednost atributa objekta (npr. visinu izohipse ili nivo "
+"zagađenja potoka) da odredi koju boju da primeni. U "
+":numref:`table_continuous` prikazano je kako vrednost atributa određuje "
+"kontinuirani raspon boja. Simbologija sa kontinuiranim prelazom boja koristi"
+" početnu boju (npr. ovde prikazanu svetlonarandžastu) i krajnju boju (npr. "
+"tamnosmeđu) i pravi niz nijansi između njih."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:299
+msgid "Continuous colour symbology"
+msgstr "Simbologija sa kontinuiranim prelazom boja"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:302
+msgid "Colour (no classes or grouping)"
+msgstr "Boja (bez klasa ili grupisanja)"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:323
+msgid ""
+"Using the same contours example we used in the previous section, let's see "
+"how a map with continuous colour symbology is defined and looks. The process"
+" starts by setting the layers properties to continuous colour using a dialog"
+" like the one shown in :numref:`figure_continuous_symbol`."
+msgstr ""
+"Na istom primeru izohipsi iz prethodnog odeljka pogledajmo kako se definiše "
+"i izgleda karta sa kontinuiranim prelazom boja. Postupak počinje "
+"podešavanjem svojstava sloja na kontinuirani prelaz boja u dijalogu poput "
+"onog prikazanog u :numref:`figure_continuous_symbol`."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:334
+msgid ""
+"Setting up continuous colour symbology. The contour height attribute is used"
+" to determine colour values. Colours are defined for the minimum and maximum"
+" values. The GIS Application will then create a gradient of colours for "
+"drawing the features based on their heights."
+msgstr ""
+"Podešavanje simbologije sa kontinuiranim prelazom boja. Atribut visine "
+"izohipse određuje vrednosti boja. Boje se definišu za minimalnu i maksimalnu"
+" vrednost. GIS aplikacija zatim pravi gradijent boja za crtanje objekata na "
+"osnovu njihove visine."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:339
+msgid ""
+"After defining the minimum and maximum colours in the colour range, the "
+"colour features are drawn in will depend on where the attribute lies in the "
+"range between minimum and maximum. For example if you have contour features "
+"with values starting at 1000 m and ending at 1400 m, the value range is 1000"
+" to 1400. If the colour set for the minimum value is set to orange and the "
+"colour for the maximum value is black, contours with a value of close to "
+"1400 m will be drawn close to black. On the other hand contours with a value"
+" near to 1000 m will be drawn close to orange (see "
+":numref:`figure_continuous_symbol_map`)."
+msgstr ""
+"Nakon definisanja minimalne i maksimalne boje u rasponu, boja objekta zavisi"
+" od položaja njegovog atributa između minimalne i maksimalne vrednosti. Na "
+"primer, ako izohipse imaju vrednosti od 1000 m do 1400 m, raspon vrednosti "
+"je od 1000 do 1400. Ako je za minimalnu vrednost postavljena narandžasta, a "
+"za maksimalnu crna, izohipse blizu 1400 m biće gotovo crne. S druge strane, "
+"izohipse blizu 1000 m biće gotovo narandžaste (pogledajte "
+":numref:`figure_continuous_symbol_map`)."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:354
+msgid "A contour map drawn using continuous colour symbology"
+msgstr "Karta izohipsi prikazana simbologijom sa kontinuiranim prelazom boja"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:357
+msgid "Unique Value Symbols"
+msgstr "Simboli jedinstvenih vrednosti"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:359
+msgid ""
+"Sometimes the attributes of features are not numeric, but instead "
+"**strings** are used. 'String' is a computer term meaning a group of "
+"letters, numbers and other writing symbols. Strings attributes are often "
+"used to classify things by name. We can tell the GIS Application to give "
+"each unique string or number its own colour and symbol. Road features may "
+"have different classes (e.g. 'street', 'secondary road', 'main road' etc.), "
+"each drawn in the map view of the GIS with different colours or symbols. "
+"This is illustrated in :numref:`table_unique`: unique attribute values for a"
+" feature type (e.g. roads) can each have their own symbol."
+msgstr ""
+"Atributi objekata ponekad nisu brojčani, već se koriste **niske**. „Niska“ "
+"je računarski pojam za grupu slova, brojeva i drugih znakova. Tekstualni "
+"atributi često se koriste za klasifikovanje prema nazivu. GIS aplikaciji "
+"možemo zadati da svakoj jedinstvenoj niski ili broju dodeli sopstvenu boju i"
+" simbol. Putni objekti mogu pripadati različitim klasama (npr. „ulica“, "
+"„sporedni put“, „glavni put“ itd.), od kojih se svaka prikazuje drugom bojom"
+" ili simbolom. To je prikazano u :numref:`table_unique`: svaka jedinstvena "
+"vrednost atributa nekog tipa objekta (npr. puteva) može imati sopstveni "
+"simbol."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:371
+msgid "Unique values and symbols"
+msgstr "Jedinstvene vrednosti i simboli"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:374
+msgid "Colour class and symbol"
+msgstr "Klasa boje i simbol"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:376
+msgid "Arterial route"
+msgstr "Magistralni pravac"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:378
+msgid "Main road"
+msgstr "Glavni put"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:380
+msgid "Secondary road"
+msgstr "Sporedni put"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:382
+msgid "Street"
+msgstr "Ulica"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:385
+msgid ""
+"Within the GIS Application we can open/choose to use Unique Value symbology "
+"for a layer. The GIS will scan through all the different string values in "
+"the attribute field and build a list of unique strings or numbers. Each "
+"unique value can then be assigned a colour and style. This is shown in "
+":numref:`figure_unique_symbol`."
+msgstr ""
+"U GIS aplikaciji možemo izabrati simbologiju jedinstvenih vrednosti za sloj."
+" GIS pregleda sve različite vrednosti u polju atributa i pravi listu "
+"jedinstvenih niski ili brojeva. Svakoj jedinstvenoj vrednosti zatim se mogu "
+"dodeliti boja i stil. To je prikazano u :numref:`figure_unique_symbol`."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:396
+msgid "Defining unique value symbology for roads based on the road type."
+msgstr ""
+"Definisanje simbologije jedinstvenih vrednosti za puteve na osnovu tipa "
+"puta."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:398
+msgid ""
+"When the GIS draws the layer, it will look at the attributes of each feature"
+" before drawing it to the screen. Based on the value in the chosen field in "
+"the attribute table, the road line will be drawn with suitable colour and "
+"line style (and fill style if its a polygon feature). This is shown in "
+":numref:`figure_unique_symbol_map`."
+msgstr ""
+"Kada GIS iscrtava sloj, pregleda atribute svakog objekta pre nego što ga "
+"prikaže na ekranu. Na osnovu vrednosti izabranog polja u tabeli atributa, "
+"linija puta crta se odgovarajućom bojom i stilom linije (i stilom popune ako"
+" je objekat poligonski). To je prikazano u "
+":numref:`figure_unique_symbol_map`."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:409
+msgid "A roads vector layer symbolised using a unique value per road type."
+msgstr ""
+"Vektorski sloj puteva prikazan pomoću jedinstvene vrednosti za svaki tip "
+"puta."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:412
+msgid "Things to be aware of"
+msgstr "Na šta treba obratiti pažnju"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:414
+msgid ""
+"Deciding which attributes and symbology to use requires some planning. "
+"Before you start collecting any **GeoSpatial** data, you should ensure you "
+"know what attributes are needed and how it will be symbolised. It is very "
+"difficult to go back and re-collect data if you plan poorly the first time "
+"around. Remember also that the goal of collecting attribute data is to allow"
+" you to analyse and interpret spatial information. How you do this depends "
+"on the questions you are trying to answer. Symbology is a visual language "
+"that allows people to see and understand your attribute data based on the "
+"colours and symbols you use. Because of this you should put a lot of thought"
+" into how you symbolise your maps in order to make them easy to understand."
+msgstr ""
+"Izbor atributa i simbologije zahteva planiranje. Pre nego što počnete da "
+"prikupljate **geoprostorne** podatke, treba da znate koji atributi su "
+"potrebni i kako će biti prikazani simbolima. Ako početno planiranje nije "
+"dobro, veoma je teško vratiti se i ponovo prikupljati podatke. Imajte u vidu"
+" i da je cilj prikupljanja podataka o atributima analiza i tumačenje "
+"prostornih informacija. Način zavisi od pitanja na koja pokušavate da "
+"odgovorite. Simbologija je vizuelni jezik koji ljudima omogućava da na "
+"osnovu boja i simbola vide i razumeju vaše podatke o atributima. Zato treba "
+"pažljivo razmisliti o simbolima na kartama kako bi bile razumljive."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:426
+msgid "What have we learned?"
+msgstr "Šta smo naučili?"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:428
+msgid "Let's wrap up what we covered in this worksheet:"
+msgstr "Podsetimo se onoga što smo obradili u ovom radnom listu:"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:430
+msgid "Vector features have **attributes**"
+msgstr "Vektorski objekti imaju **atribute**"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:431
+msgid "Attributes **describe** the **properties** of the feature"
+msgstr "Atributi **opisuju** **osobine** objekta"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:432
+msgid "The attributes are stored in a **table**"
+msgstr "Atributi se čuvaju u **tabeli**"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:433
+msgid "Rows in the table are called **records**"
+msgstr "Redovi u tabeli nazivaju se **zapisi**"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:434
+msgid "There is **one record per feature** in the vector layer"
+msgstr "U vektorskom sloju postoji **jedan zapis za svaki objekat**"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:435
+msgid "Columns in the table are called **fields**"
+msgstr "Kolone u tabeli nazivaju se **polja**"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:436
+msgid ""
+"Fields represent **properties** of the feature e.g. height, roof colour etc."
+msgstr "Polja predstavljaju **osobine** objekta, npr. visinu, boju krova itd."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:437
+msgid ""
+"Fields can contain **numerical**, **string** (any text) and **date** "
+"information"
+msgstr ""
+"Polja mogu sadržati **brojčane**, **tekstualne** (bilo koji tekst) i "
+"**datumske** informacije"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:438
+msgid ""
+"The attribute data for a feature can be used to determine how it is "
+"**symbolised**"
+msgstr ""
+"Podaci o atributima objekta mogu se koristiti da se odredi kako će biti "
+"**prikazan simbolima**"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:439
+msgid "**Graduated colour** symbology groups the data into discrete classes"
+msgstr ""
+"Simbologija sa **stepenovanim bojama** grupiše podatke u odvojene klase"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:440
+msgid ""
+"**Continuous colour** symbology assigns colours from a colour range to the "
+"features based on their attributes"
+msgstr ""
+"Simbologija sa **kontinuiranim prelazom boja** dodeljuje objektima boje iz "
+"raspona na osnovu njihovih atributa"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:442
+msgid ""
+"**Unique value** symbology associates each different value in the chosen "
+"attribute column with a different symbol (colour and style)"
+msgstr ""
+"Simbologija **jedinstvenih vrednosti** povezuje svaku različitu vrednost "
+"izabrane kolone atributa sa drugačijim simbolom (bojom i stilom)"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:444
+msgid ""
+"If the attribute of a vector layer is not used to determine its symbology, "
+"it is drawn using a **single symbol** only"
+msgstr ""
+"Ako se atribut vektorskog sloja ne koristi za određivanje simbologije, sloj "
+"se crta samo **jednim simbolom**"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:448
+msgid "Now you try!"
+msgstr "Sada pokušajte sami!"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:450
+msgid "Here are some ideas for you to try with your learners:"
+msgstr "Evo nekoliko ideja koje možete isprobati sa polaznicima:"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:452
+msgid ""
+"Using the table that you created in the last topic, add a new column for the"
+" symbology type you would use for each feature type and have the learners "
+"identify which symbology type they would use (see "
+":numref:`table_example_symbols` for an example)."
+msgstr ""
+"U tabelu koju ste napravili u prethodnoj temi dodajte kolonu za tip "
+"simbologije svakog tipa objekta i neka učenici odrede koji bi tip koristili "
+"(primer potražite u :numref:`table_example_symbols`)."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:456
+msgid ""
+"Try to identify which symbology types you would use for the following types "
+"of vector features:"
+msgstr ""
+"Pokušajte da odredite koje biste tipove simbologije koristili za sledeće "
+"vektorske objekte:"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:459
+msgid "points showing pH level of soil samples taken around your school"
+msgstr "tačke koje prikazuju pH vrednost uzoraka zemljišta uzetih oko škole"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:460
+msgid "lines showing a road network in a city"
+msgstr "linije koje prikazuju putnu mrežu grada"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:461
+msgid ""
+"polygons for houses with an attribute that shows whether it is made of "
+"brick, wood or 'other' material."
+msgstr ""
+"poligone kuća sa atributom koji pokazuje da li su napravljene od cigle, "
+"drveta ili „drugog“ materijala."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:466
+msgid "Example Feature Types and Symbology"
+msgstr "Primeri tipova objekata i simbologije"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:469
+msgid "Real world feature"
+msgstr "Objekat iz stvarnog sveta"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:469
+msgid "Geometry Type"
+msgstr "Tip geometrije"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:469
+msgid "Symbology Type"
+msgstr "Tip simbologije"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:471
+msgid "The school flagpole"
+msgstr "Školski jarbol za zastavu"
+
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:471
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:477
 msgid "Point"
 msgstr "Tačka"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:471
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:473
+msgid "Single Symbol"
+msgstr "Jedan simbol"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:473
+msgid "The soccer field"
+msgstr "Fudbalski teren"
 
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:473
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:479
@@ -92,6 +968,110 @@ msgid "Polygon"
 msgstr "Poligon"
 
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:475
+msgid "The footpaths in and around the school"
+msgstr "Pešačke staze u školi i njenoj okolini"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:475
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:481
 msgid "Polyline"
 msgstr "Polilinija"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:475
+msgid ""
+"Have your learners count the number of learners using each footpath in the "
+"hour before school and then use **graduated symbols** to show the popularity"
+" of each footpath"
+msgstr ""
+"Neka učenici prebroje koliko učenika koristi svaku pešačku stazu tokom sata "
+"pre početka nastave, a zatim pomoću **stepenovanih simbola** prikažu "
+"popularnost svake staze"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:477
+msgid "Places where taps are located"
+msgstr "Mesta na kojima se nalaze česme"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:477
+msgid "Single symbol"
+msgstr "Jedan simbol"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:479
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:483
+msgid "Classrooms"
+msgstr "Učionice"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:479
+msgid "**Unique value** based on the grade of the learners in the classroom"
+msgstr "**Jedinstvena vrednost** na osnovu razreda učenika u učionici"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:481
+msgid "Fence"
+msgstr "Ograda"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:481
+msgid ""
+"Have your learners rate the condition of the fence around your school by "
+"separating it into sections and grading each section on a scale of 1\\-9 "
+"based on its condition. Use **graduated symbols** to classify the condition "
+"attribute."
+msgstr ""
+"Neka učenici ocene stanje ograde oko škole tako što će je podeliti na delove"
+" i svakom delu dati ocenu od 1\\-9 na osnovu stanja. Pomoću **stepenovanih "
+"simbola** klasifikujte atribut stanja."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:483
+msgid ""
+"Count the number of learners in each classroom and use a **continuous colour"
+" symbol** to define a range of colours from red to blue."
+msgstr ""
+"Prebrojte učenike u svakoj učionici i upotrebite **simbol sa kontinuiranim "
+"prelazom boja** da definišete raspon od crvene do plave."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:487
+msgid "Something to think about"
+msgstr "Za razmišljanje"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:489
+msgid ""
+"If you don't have a computer available, you can use transparency sheets and "
+"a 1:50 000 map sheet to experiment with different symbology types. For "
+"example place a transparency sheet over the map and using different coloured"
+" koki pens, draw in red all contour lines below 900 m (or similar) and in "
+"green all lines above or equal to 900 m. Can you think of how to reproduce "
+"other symbology types using the same technique?"
+msgstr ""
+"Ako nemate računar, možete koristiti providne folije i list karte razmere "
+"1:50 000 za isprobavanje različitih tipova simbologije. Na primer, postavite"
+" foliju preko karte i flomasterima različitih boja nacrtajte crveno sve "
+"izohipse ispod 900 m (ili slično), a zeleno sve izohipse na 900 m i više. "
+"Možete li smisliti kako da istom tehnikom prikažete druge tipove "
+"simbologije?"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:497
+msgid "Further reading"
+msgstr "Dodatna literatura"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:499
+msgid "**Website:** https://en.wikipedia.org/wiki/Cartography"
+msgstr "**Veb sajt:** https://en.wikipedia.org/wiki/Cartography"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:501
+msgid ""
+"The QGIS User Guide also has more detailed information on working with "
+"attribute data and symbology in QGIS."
+msgstr ""
+"Korisnički vodič za QGIS sadrži i detaljnije informacije o radu sa podacima "
+"o atributima i simbologijom u QGIS-u."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:505
+msgid "What's next?"
+msgstr "Šta sledi?"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:507
+msgid ""
+"In the section that follows we will take a closer look at **data capture.** "
+"We will put the things we have learned about vector data and attributes into"
+" practice by creating new data."
+msgstr ""
+"U sledećem odeljku detaljnije ćemo razmotriti **prikupljanje podataka.** "
+"Znanje o vektorskim podacima i atributima primenićemo u praksi pravljenjem "
+"novih podataka."
