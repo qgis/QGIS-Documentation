@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,41 +35,493 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:2
+msgid "Lesson: Creating a Dynamic Print Layout"
+msgstr "Lekcija: Pravljenje dinamičkog rasporeda za štampu"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:4
+msgid ""
+"Now that you have learned to create a basic map layout we go a step further "
+"and create a map layout that adapts dynamically to our map extent and to the"
+" page properties, e.g. when you change the size of the page. Also, the date "
+"of creation will adapt dynamically."
+msgstr ""
+"Sada kada znate kako se pravi osnovni raspored karte, idemo korak dalje i "
+"pravimo raspored koji se dinamički prilagođava prostornom obuhvatu karte i "
+"svojstvima stranice, na primer pri promeni njene veličine. Datum izrade "
+"takođe će se dinamički prilagođavati."
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:11
+msgid ""
+":abbr:`★★☆ (Moderate level)` Follow Along: Creating the dynamic map canvas"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pratite korake: Pravljenje dinamičkog platna "
+"karte"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:13
+msgid ""
+"Load the ESRI Shapefile format datasets :file:`protected_areas.shp`, "
+":file:`places.shp`, :file:`rivers.shp` and :file:`water.shp` into the map "
+"canvas and adapt its properties to suit your own convenience."
+msgstr ""
+"Učitajte ESRI Shapefile skupove :file:`protected_areas.shp`, "
+":file:`places.shp`, :file:`rivers.shp` i :file:`water.shp` na platno karte i"
+" prilagodite njihova svojstva svojim potrebama."
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:17
+msgid ""
+"After everything is rendered and symbolized to your liking, click the "
+"|newLayout| :sup:`New Print Layout` icon in the :guilabel:`Project` toolbar "
+"or choose :menuselection:`Project -->` |newLayout| :menuselection:`New Print"
+" Layout`. You will be prompted to choose a title for the new print layout."
+msgstr ""
+"Kada podesite iscrtavanje i simbologiju po želji, kliknite na ikonu "
+"|newLayout| :sup:`Novi raspored za štampu` na traci :guilabel:`Projekat` ili"
+" izaberite :menuselection:`Projekat -->` |newLayout| :menuselection:`Novi "
+"raspored za štampu`. Biće zatražen naslov novog rasporeda."
+
 #: ../../docs/training_manual/map_composer/dynamic_layout.rst:329
 msgid "newLayout"
 msgstr "newLayout"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:21
+msgid ""
+"We want to create a map layout consisting of a header and a map of the "
+"region near Swellendam, South Africa. The layout should have a margin of 7.5"
+" mm and the header should be 36mm high."
+msgstr ""
+"Želimo raspored sa zaglavljem i kartom područja oko Svelendama u "
+"Južnoafričkoj Republici. Margina treba da bude 7,5 mm, a visina zaglavlja 36"
+" mm."
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:25
+msgid ""
+"Create a map item called ``main map`` on the canvas and go to the "
+":guilabel:`Layout` panel. Scroll down to the :guilabel:`Variables` section "
+"and find the :guilabel:`Layout` part. Here we set some variables you can use"
+" all over the dynamic print layout. Go to the :guilabel:`Layout` panel and "
+"scroll down to the :guilabel:`Variables` section. The first variable will "
+"define the margin. Press the |symbologyAdd| button and type in the name "
+"``sw_layout_margin``. Set the value to ``7.5``. Press the |symbologyAdd| "
+"button again and type in the name ``sw_layout_height_header``. Set the value"
+" to ``36``."
+msgstr ""
+"Napravite element karte ``main map`` na platnu i otvorite panel "
+":guilabel:`Raspored`. Pomerite se do odeljka :guilabel:`Promenljive` i "
+"pronađite deo :guilabel:`Raspored`. Tu postavljamo promenljive dostupne u "
+"celom dinamičkom rasporedu. Otvorite panel :guilabel:`Raspored` i pomerite "
+"se do odeljka :guilabel:`Promenljive`. Prva promenljiva definiše marginu. "
+"Pritisnite |symbologyAdd| i unesite naziv ``sw_layout_margin``. Postavite "
+"vrednost na ``7.5``. Ponovo pritisnite |symbologyAdd| i unesite naziv "
+"``sw_layout_height_header``. Postavite vrednost na ``36``."
 
 #: ../../docs/training_manual/map_composer/dynamic_layout.rst:337
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
 
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:40
+msgid ""
+"Now you are ready to create the position and the size of the map canvas "
+"automatically by means of the variables. Make sure that your map item is "
+"selected, go to the :guilabel:`Item Properties` panel, scroll down to and "
+"open the :guilabel:`Position and Size` section. Click the "
+"|dataDefineExpressionOn| :sup:`Data defined override` for :guilabel:`X` and "
+"from the :guilabel:`Variables` entry, choose ``@sw_layout_margin``."
+msgstr ""
+"Sada možete automatski odrediti položaj i veličinu platna karte pomoću "
+"promenljivih. Proverite da li je element karte izabran, otvorite panel "
+":guilabel:`Svojstva stavke` i odeljak :guilabel:`Položaj i veličina`. "
+"Kliknite na |dataDefineExpressionOn| :sup:`Zamena na osnovu podataka` za "
+":guilabel:`X` i u stavci :guilabel:`Promenljive` izaberite "
+"``@sw_layout_margin``."
+
 #: ../../docs/training_manual/map_composer/dynamic_layout.rst:325
 msgid "dataDefineExpressionOn"
 msgstr "dataDefineExpressionOn"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:48
+msgid ""
+"Click the |dataDefineExpressionOn| :sup:`Data defined override` for "
+":guilabel:`Y`, choose :guilabel:`Edit...` and type in the formula::"
+msgstr ""
+"Kliknite na |dataDefineExpressionOn| :sup:`Zamena na osnovu podataka` za "
+":guilabel:`Y`, izaberite :guilabel:`Uredi...` i unesite formulu::"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:54
+msgid ""
+"You can create the size of the map item by using the variables for "
+":guilabel:`Width` and :guilabel:`Height`. Click the |dataDefineExpressionOn|"
+" :sup:`Data defined override` for :guilabel:`Width` and choose "
+":guilabel:`Edit ...` again. Fill in the formula::"
+msgstr ""
+"Veličinu elementa karte možete odrediti promenljivama za :guilabel:`Širinu` "
+"i :guilabel:`Visinu`. Kliknite na |dataDefineExpressionOn| :sup:`Zamena na "
+"osnovu podataka` za :guilabel:`Širinu`, ponovo izaberite :guilabel:`Uredi "
+"...` i unesite formulu::"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:62
+msgid ""
+"Click the |dataDefineExpressionOn| :sup:`Data defined override` for "
+":guilabel:`Height` and choose :guilabel:`Edit ...`. Here fill in the "
+"formula::"
+msgstr ""
+"Kliknite na |dataDefineExpressionOn| :sup:`Zamena na osnovu podataka` za "
+":guilabel:`Visinu` i izaberite :guilabel:`Uredi ...`. Unesite formulu::"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:68
+msgid ""
+"We will also create a grid containing the coordinates of the main canvas map"
+" extent. Go to :guilabel:`Item Properties` again and choose the "
+":guilabel:`Grids` section. Insert a grid by clicking the |symbologyAdd| "
+"button. Click on :guilabel:`Modify grid ...` and set the "
+":guilabel:`Interval` for :guilabel:`X`, :guilabel:`Y` and :guilabel:`Offset`"
+" according to the map scale you chose in the QGIS main canvas. The "
+":guilabel:`Grid type` :guilabel:`Cross` is very well suited for our "
+"purposes."
+msgstr ""
+"Napravićemo i mrežu sa koordinatama obuhvata karte glavnog platna. Ponovo "
+"otvorite :guilabel:`Svojstva stavke` i odeljak :guilabel:`Mreže`. Umetnite "
+"mrežu dugmetom |symbologyAdd|. Kliknite na :guilabel:`Izmeni mrežu ...` i "
+"postavite :guilabel:`Interval` za :guilabel:`X`, :guilabel:`Y` i "
+":guilabel:`Pomeraj` prema razmeri izabranoj na glavnom QGIS platnu. "
+":guilabel:`Tip mreže` :guilabel:`Krstići` veoma je pogodan za našu namenu."
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:81
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Creating the dynamic header"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pratite korake: Pravljenje dinamičkog zaglavlja"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:83
+msgid ""
+"Insert a rectangle which will contain the header with the |addBasicShape| "
+":sup:`Add Shape` button. In the :guilabel:`Items` panel enter the name "
+"``header``."
+msgstr ""
+"Umetnite pravougaonik za zaglavlje pomoću dugmeta |addBasicShape| "
+":sup:`Dodaj oblik`. Na panelu :guilabel:`Stavke` unesite naziv ``header``."
 
 #: ../../docs/training_manual/map_composer/dynamic_layout.rst:319
 msgid "addBasicShape"
 msgstr "addBasicShape"
 
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:86
+msgid ""
+"Again, go to the :guilabel:`Item Properties` and open the "
+":guilabel:`Position and Size` section. Using |dataDefineExpressionOn| "
+":sup:`Data defined override`, choose the ``sw_layout_margin`` variable for "
+":guilabel:`X` as well as for :guilabel:`Y`. :guilabel:`Width` shall be "
+"defined by the expression::"
+msgstr ""
+"Ponovo otvorite :guilabel:`Svojstva stavke` i odeljak :guilabel:`Položaj i "
+"veličina`. Pomoću |dataDefineExpressionOn| :sup:`Zamena na osnovu podataka` "
+"izaberite promenljivu ``sw_layout_margin`` i za :guilabel:`X` i za "
+":guilabel:`Y`. :guilabel:`Širina` se definiše izrazom::"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:95
+msgid "and :guilabel:`Height` by the ``sw_layout_height_header`` variable."
+msgstr "a :guilabel:`Visina` promenljivom ``sw_layout_height_header``."
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:96
+msgid ""
+"We will insert a horizontal line and two vertical lines to divide the header"
+" into different sections using the |addNodesShape| :sup:`Add Node Item`. "
+"Create a horizontal line and two vertical lines and name them ``Horizontal "
+"line``, ``Vertical line 1`` ``Vertical line 2``."
+msgstr ""
+"Umetnućemo jednu horizontalnu i dve vertikalne linije radi podele zaglavlja "
+"na odeljke, pomoću alatke |addNodesShape| :sup:`Dodaj element sa čvorovima`."
+" Napravite ih i nazovite ``Horizontal line``, ``Vertical line 1`` i "
+"``Vertical line 2``."
+
 #: ../../docs/training_manual/map_composer/dynamic_layout.rst:323
 msgid "addNodesShape"
 msgstr "addNodesShape"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:102
+msgid "For the horizontal line:"
+msgstr "Za horizontalnu liniju:"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:104
+msgid "Set :guilabel:`X` to the variable ``sw_layout_margin``"
+msgstr "Postavite :guilabel:`X` na promenljivu ``sw_layout_margin``"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:105
+msgid "Set the expression for :guilabel:`Y` to::"
+msgstr "Postavite izraz za :guilabel:`Y` na::"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:109
+msgid "Set the expression for :guilabel:`Width` to::"
+msgstr "Postavite izraz za :guilabel:`Širinu` na::"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:113
+msgid "For the first vertical line:"
+msgstr "Za prvu vertikalnu liniju:"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:115
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:127
+msgid "Set the expression for :guilabel:`X` to::"
+msgstr "Postavite izraz za :guilabel:`X` na::"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:119
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:131
+msgid "Set :guilabel:`Y` to the variable ``sw_layout_margin``"
+msgstr "Postavite :guilabel:`Y` na promenljivu ``sw_layout_margin``"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:120
+msgid ""
+"The height must be the same as the header we created, so set "
+":guilabel:`Height` to the variable ``sw_layout_height_header``."
+msgstr ""
+"Visina mora biti ista kao za napravljeno zaglavlje, pa postavite "
+":guilabel:`Visinu` na promenljivu ``sw_layout_height_header``."
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:124
+msgid "The second vertical line is placed to the left of the first one."
+msgstr "Druga vertikalna linija postavlja se levo od prve."
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:132
+msgid ""
+"The height shall be the same as the other vertical line, so set "
+":guilabel:`Height` to the variable ``sw_layout_height_header``."
+msgstr ""
+"Visina treba da bude ista kao za prethodnu vertikalnu liniju, pa postavite "
+":guilabel:`Visinu` na promenljivu ``sw_layout_height_header``."
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:136
+msgid ""
+"The figure below shows the structure of our dynamic layout. We will fill the"
+" areas created by the lines with some elements."
+msgstr ""
+"Slika ispod prikazuje strukturu dinamičkog rasporeda. Područja koja linije "
+"formiraju popunićemo elementima."
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:143
+msgid ""
+":abbr:`★★☆ (Moderate level)` Follow Along: Creating labels for the dynamic "
+"header"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pratite korake: Pravljenje oznaka za dinamičko "
+"zaglavlje"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:145
+msgid ""
+"The title of your QGIS project can be included automatically. The title is "
+"set in the :guilabel:`Project Properties`. Insert a label with the |label| "
+":sup:`Add Label` button and enter the name ``project title (variable)``. In "
+"the :guilabel:`Main Properties` of the :guilabel:`Items Properties` Panel "
+"enter the expression::"
+msgstr ""
+"Naslov QGIS projekta može se uključiti automatski. Postavlja se u "
+":guilabel:`Svojstvima projekta`. Umetnite oznaku dugmetom |label| "
+":sup:`Dodaj oznaku` i unesite naziv ``project title (variable)``. U odeljku "
+":guilabel:`Glavna svojstva` panela :guilabel:`Svojstva stavke` unesite "
+"izraz::"
 
 #: ../../docs/training_manual/map_composer/dynamic_layout.rst:327
 msgid "label"
 msgstr "label"
 
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:154
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:183
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:210
+msgid "Set the position of the label."
+msgstr "Postavite položaj oznake."
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:156
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:185
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:212
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:235
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:255
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:281
+msgid "For :guilabel:`X`, use the expression::"
+msgstr "Za :guilabel:`X` koristite izraz::"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:160
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:189
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:216
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:239
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:259
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:285
+msgid "For :guilabel:`Y`, use the expression::"
+msgstr "Za :guilabel:`Y` koristite izraz::"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:164
+msgid "For :guilabel:`Width`, use the expression::"
+msgstr "Za :guilabel:`Širinu` koristite izraz::"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:168
+msgid "Enter ``11.25`` for :guilabel:`Height`"
+msgstr "Unesite ``11.25`` za :guilabel:`Visinu`"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:170
+msgid "Under :guilabel:`Appearance` set the Font size to 16 pt."
+msgstr "U odeljku :guilabel:`Izgled` postavite veličinu fonta na 16 pt."
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:172
+msgid ""
+"The second label will include a description of the map you created. Again, "
+"insert a label and name it ``map description``. In the :guilabel:`Main "
+"Properties` enter the text ``map description``. In the :guilabel:`Main "
+"Properties` we will also include::"
+msgstr ""
+"Druga oznaka sadržaće opis napravljene karte. Ponovo umetnite oznaku i "
+"nazovite je ``map description``. U :guilabel:`Glavna svojstva` unesite tekst"
+" ``map description``. U :guilabel:`Glavna svojstva` uključićemo i::"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:180
+msgid ""
+"Here we used two ``Date and Time`` functions (``now`` and ``format_date``)."
+msgstr ""
+"Ovde smo koristili dve funkcije ``Date and Time`` (``now`` i "
+"``format_date``)."
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:193
+msgid ""
+"The third label will include information about your organisation. First we "
+"will create some variables in the :guilabel:`Variables` menu of the "
+":guilabel:`Item Properties`. Go to the :guilabel:`Layout` menu, click the "
+"|symbologyAdd| button each time and enter the names ``o_department``, "
+"``o_name`` , ``o_adress`` and ``o_postcode``. In the second row enter the "
+"information about your organisation. We will use these variables in the "
+":guilabel:`Main Properties` section."
+msgstr ""
+"Treća oznaka sadržaće informacije o vašoj organizaciji. Najpre napravite "
+"promenljive u meniju :guilabel:`Promenljive` u :guilabel:`Svojstvima "
+"stavke`. Otvorite meni :guilabel:`Raspored`, svaki put kliknite na "
+"|symbologyAdd| i unesite nazive ``o_department``, ``o_name``, ``o_adress`` i"
+" ``o_postcode``. U drugi red unesite podatke o organizaciji. Ove promenljive"
+" koristićemo u odeljku :guilabel:`Glavna svojstva`."
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:203
+msgid "In :guilabel:`Main Properties` enter::"
+msgstr "U :guilabel:`Glavna svojstva` unesite::"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:220
+msgid "For :guilabel:`Width`, use ``49.00``"
+msgstr "Za :guilabel:`Širinu` koristite ``49.00``"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:221
+msgid "For :guilabel:`Height`, use the expression::"
+msgstr "Za :guilabel:`Visinu` koristite izraz::"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:228
+msgid ""
+":abbr:`★★☆ (Moderate level)` Follow Along: Adding pictures to the dynamic "
+"header"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pratite primer: Dodavanje slika dinamičkom "
+"zaglavlju"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:230
+msgid ""
+"Use the |addImage| :sup:`Add Picture` button to place a picture above your "
+"label ``organisation information``. After entering the name ``organisation "
+"logo`` define the position and size of the logo:"
+msgstr ""
+"Pomoću dugmeta |addImage| :sup:`Dodaj sliku` postavite sliku iznad oznake "
+"``organisation information``. Nakon unosa naziva ``organisation logo`` "
+"definišite položaj i veličinu logotipa:"
+
 #: ../../docs/training_manual/map_composer/dynamic_layout.rst:321
 msgid "addImage"
 msgstr "addImage"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:243
+msgid "For :guilabel:`Width`, use ``39.292``"
+msgstr "Za :guilabel:`Širinu` koristite ``39.292``"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:244
+msgid "For :guilabel:`Height`, use ``9.583``"
+msgstr "Za :guilabel:`Visinu` koristite ``9.583``"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:246
+msgid ""
+"To include a logo of your organisation you have to save your logo under your"
+" home directory and enter the path under :menuselection:`Main Properties -->"
+" Image Source`."
+msgstr ""
+"Da biste uključili logotip organizacije, sačuvajte ga u matičnom "
+"direktorijumu i unesite putanju u :menuselection:`Glavna svojstva --> Izvor "
+"slike`."
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:249
+msgid ""
+"Our layout still needs a north arrow. This will also be inserted by using "
+"|northArrow| :sup:`Add North Arrow`. We will use the default north arrow. "
+"Define the position:"
+msgstr ""
+"Rasporedu je još potrebna strelica severa. Dodaćemo je pomoću |northArrow| "
+":sup:`Dodaj strelicu severa`. Koristićemo podrazumevanu strelicu. Definišite"
+" položaj:"
 
 #: ../../docs/training_manual/map_composer/dynamic_layout.rst:331
 msgid "northArrow"
 msgstr "northArrow"
 
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:263
+msgid "For :guilabel:`Width`, use ``21.027``"
+msgstr "Za :guilabel:`Širinu` koristite ``21.027``"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:264
+msgid "For :guilabel:`Height`, use ``21.157``"
+msgstr "Za :guilabel:`Visinu` koristite ``21.157``"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:267
+msgid ""
+":abbr:`★★☆ (Moderate level)` Follow Along: Creating the scalebar of the "
+"dynamic header"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pratite primer: Pravljenje razmernika dinamičkog "
+"zaglavlja"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:269
+msgid ""
+"To insert a scalebar in the header click on |scaleBar| :sup:`Add Scale Bar` "
+"and place it in the rectangle above the north arrow. In :guilabel:`Map` "
+"under the :guilabel:`Main Properties` choose your ``main map(Map 1)``. This "
+"means that the scale changes automatically according to the extent you "
+"choose in the QGIS main canvas. Choose the :guilabel:`Style` "
+":guilabel:`Numeric`. This means that we insert a simple scale without a "
+"scalebar. The scale still needs a position and size."
+msgstr ""
+"Da biste umetnuli razmernik u zaglavlje, kliknite na |scaleBar| :sup:`Dodaj "
+"grafički razmernik` i postavite ga u pravougaonik iznad strelice severa. U "
+":guilabel:`Karta`, u okviru :guilabel:`Glavnih svojstava`, izaberite ``main "
+"map(Map 1)``. Tako se razmera automatski menja prema prostornom obuhvatu "
+"izabranom na glavnom QGIS platnu. Izaberite :guilabel:`Stil` "
+":guilabel:`Numerički`. To znači da umećemo samo numeričku razmeru, bez "
+"grafičkog razmernika. Razmeri još treba zadati položaj i veličinu."
+
 #: ../../docs/training_manual/map_composer/dynamic_layout.rst:335
 msgid "scaleBar"
 msgstr "scaleBar"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:289
+msgid "For :guilabel:`Width`, use ``25``"
+msgstr "Za :guilabel:`Širinu` koristite ``25``"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:290
+msgid "For :guilabel:`Height`, use ``8``"
+msgstr "Za :guilabel:`Visinu` koristite ``8``"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:291
+msgid "Place the ``Reference point`` in the center."
+msgstr "Postavite ``Reference point`` u sredinu."
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:293
+msgid ""
+"Congratulations! You have created your first dynamic map layout. Take a look"
+" at the layout and check if everything looks the way you want it! The "
+"dynamic map layout reacts automatically when you change the :guilabel:`Page "
+"Properties`. For example, if you change the page size from DIN A4 to DIN A3,"
+" click the |refresh| :sup:`Refresh view` button and the page design is "
+"adapted."
+msgstr ""
+"Čestitamo! Napravili ste prvi dinamički raspored karte. Pogledajte raspored "
+"i proverite da li sve izgleda kako želite! Dinamički raspored automatski "
+"reaguje kada promenite :guilabel:`Svojstva stranice`. Na primer, ako "
+"veličinu stranice promenite iz DIN A4 u DIN A3, kliknite na dugme |refresh| "
+":sup:`Osveži prikaz` i dizajn stranice će se prilagoditi."
 
 #: ../../docs/training_manual/map_composer/dynamic_layout.rst:333
 msgid "refresh"
@@ -78,3 +530,11 @@ msgstr "refresh"
 #: ../../docs/training_manual/map_composer/dynamic_layout.rst:306
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/map_composer/dynamic_layout.rst:308
+msgid ""
+"On the next page, you will be given an assignment to complete. This will "
+"allow you to practice the techniques you have learned so far."
+msgstr ""
+"Na sledećoj stranici dobićete zadatak. Tako ćete moći da uvežbate dosad "
+"naučene tehnike."
