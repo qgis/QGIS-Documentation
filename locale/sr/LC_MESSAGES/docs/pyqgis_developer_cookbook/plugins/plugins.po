@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,93 +35,561 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:7
+msgid "Structuring Python Plugins"
+msgstr "Struktura Python dodataka"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:15
+msgid "The main steps for creating a plugin are:"
+msgstr "Glavni koraci pravljenja dodatka su:"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:17
+msgid ""
+"*Idea*: Have an idea about what you want to do with your new QGIS plugin."
+msgstr "*Ideja*: osmislite šta želite da uradite novim QGIS dodatkom."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:18
+msgid ""
+"*Setup*: :ref:`Create the files for your plugin <plugin_setup>`. Depending "
+"on the plugin type, some are mandatory while others are optional"
+msgstr ""
+"*Priprema*: :ref:`napravite datoteke dodatka <plugin_setup>`. U zavisnosti "
+"od tipa dodatka, neke su obavezne, a druge opcione"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:20
+msgid ""
+"*Develop*: :ref:`Write the code <plugin_development>` in appropriate files"
+msgstr ""
+"*Razvoj*: :ref:`napišite kod <plugin_development>` u odgovarajuće datoteke"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:21
+msgid "*Document*: :ref:`Write the plugin documentation <plugin_docs>`"
+msgstr "*Dokumentovanje*: :ref:`napišite dokumentaciju dodatka <plugin_docs>`"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:22
+msgid ""
+"Optionally: *Translate*: :ref:`Translate your plugin <plugin_translation>` "
+"into different languages"
+msgstr ""
+"Po želji: *Prevođenje*: :ref:`prevedite dodatak <plugin_translation>` na "
+"različite jezike"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:23
+msgid ""
+"*Test*: :ref:`Reload your plugin <plugin_reloader_trick>` to check if "
+"everything is OK"
+msgstr ""
+"*Testiranje*: :ref:`ponovo učitajte dodatak <plugin_reloader_trick>` da "
+"proverite da li je sve u redu"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:25
+msgid ""
+"*Publish*: Publish your plugin in QGIS repository or make your own "
+"repository as an \"arsenal\" of personal \"GIS weapons\"."
+msgstr ""
+"*Objavljivanje*: objavite dodatak u QGIS repozitorijumu ili napravite "
+"sopstveni kao \"arsenal\" ličnog \"GIS oružja\"."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:33
+msgid "Getting started"
+msgstr "Prvi koraci"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:35
+msgid ""
+"Before starting to write a new plugin, have a look at the "
+":ref:`official_pyqgis_repository`. The source code of existing plugins can "
+"help you to learn more about programming. You may also find that a similar "
+"plugin already exists and you may be able to extend it or at least build on "
+"it to develop your own."
+msgstr ""
+"Pre pisanja novog dodatka pogledajte :ref:`official_pyqgis_repository`. "
+"Izvorni kod postojećih dodataka može pomoći da naučite više o programiranju."
+" Možda ćete pronaći sličan dodatak koji možete proširiti ili bar iskoristiti"
+" kao osnovu za svoj."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:44
+msgid "Set up plugin file structure"
+msgstr "Priprema strukture datoteka dodatka"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:46
+msgid ""
+"To get started with a new plugin, we need to set up the necessary plugin "
+"files."
+msgstr "Za početak novog dodatka moramo pripremiti potrebne datoteke."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:48
+msgid "There are two plugin template resources that can help get you started:"
+msgstr "Postoje dva izvora šablona dodataka koji mogu pomoći na početku:"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:50
+msgid ""
+"For educational purposes or whenever a minimalist approach is desired, the "
+"`minimal plugin template <https://github.com/wonder-sk/qgis-minimal-"
+"plugin>`_ provides the basic files (skeleton) necessary to create a valid "
+"QGIS Python plugin."
+msgstr ""
+"Za obrazovne potrebe ili kada želite minimalistički pristup, `minimalni "
+"šablon dodatka <https://github.com/wonder-sk/qgis-minimal-plugin>`_ pruža "
+"osnovne datoteke (kostur) potrebne za ispravan QGIS Python dodatak."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:53
+msgid ""
+"For a more fully feature plugin template, the `Plugin Builder "
+"<https://plugins.qgis.org/plugins/pluginbuilder3/>`_ can create templates "
+"for multiple different plugin types, including features such as localization"
+" (translation) and testing."
+msgstr ""
+"Za potpuniji šablon, `Plugin Builder "
+"<https://plugins.qgis.org/plugins/pluginbuilder3/>`_ može napraviti šablone "
+"za više različitih tipova dodataka, sa mogućnostima poput lokalizacije "
+"(prevođenja) i testiranja."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:58
+msgid "A typical plugin directory includes the following files:"
+msgstr "Tipičan direktorijum dodatka sadrži sledeće datoteke:"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:60
+msgid ""
+":file:`metadata.txt` - *required* - Contains general info, version, name and"
+" some other metadata used by plugins website and plugin infrastructure."
+msgstr ""
+":file:`metadata.txt` — *obavezna* — sadrži opšte informacije, verziju, naziv"
+" i druge metapodatke koje koriste veb sajt dodataka i infrastruktura "
+"dodataka."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:62
+msgid ""
+":file:`__init__.py` - *required* - The starting point of the plugin. It has "
+"to have the :func:`classFactory` method and may have any other "
+"initialisation code."
+msgstr ""
+":file:`__init__.py` — *obavezna* — početna tačka dodatka. Mora imati metodu "
+":func:`classFactory`, a može sadržati i drugi inicijalizacioni kod."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:64
+msgid ""
+":file:`mainPlugin.py` - *core code* - The main working code of the plugin. "
+"Contains all the information about the actions of the plugin and the main "
+"code."
+msgstr ""
+":file:`mainPlugin.py` — *osnovni kod* — glavni izvršni kod dodatka. Sadrži "
+"sve informacije o radnjama dodatka i glavni kod."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:66
+msgid ""
+":file:`form.ui` - *for plugins with custom GUI* -  The GUI created by Qt "
+"Designer."
+msgstr ""
+":file:`form.ui` — *za dodatke sa prilagođenim grafičkim interfejsom* — "
+"interfejs napravljen u Qt Designer-u."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:67
+msgid ""
+":file:`form.py` - *compiled GUI* - The translation of the form.ui described "
+"above to Python."
+msgstr ""
+":file:`form.py` — *prevedeni grafički interfejs* — pretvaranje prethodno "
+"opisane form.ui datoteke u Python."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:68
+msgid ""
+":file:`resources.qrc` - *optional* - An .xml document created by Qt "
+"Designer. Contains relative paths to resources used in the GUI forms."
+msgstr ""
+":file:`resources.qrc` — *opciona* — .xml dokument napravljen u Qt "
+"Designer-u. Sadrži relativne putanje resursa korišćenih u obrascima "
+"interfejsa."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:70
+msgid ""
+":file:`resources.py` - *compiled resources, optional* - The translation of "
+"the .qrc file described above to Python."
+msgstr ""
+":file:`resources.py` — *prevedeni resursi, opciona* — pretvaranje prethodno "
+"opisane .qrc datoteke u Python."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:72
+msgid ""
+":file:`LICENSE` - *required* if plugin is to be published or updated in the "
+"QGIS Plugins Directory, otherwise *optional*. File should be a plain text "
+"file with no file extension in the filename."
+msgstr ""
+":file:`LICENSE` — *obavezna* ako se dodatak objavljuje ili ažurira u QGIS "
+"katalogu dodataka, inače *opciona*. Treba da bude obična tekstualna datoteka"
+" bez ekstenzije u nazivu."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:77
+msgid ""
+"If you plan to upload the plugin to the :ref:`official_pyqgis_repository` "
+"you must check that your plugin follows some additional rules, required for "
+"plugin :ref:`official_pyqgis_repository_validation`."
+msgstr ""
+"Ako planirate da otpremite dodatak u :ref:`official_pyqgis_repository`, "
+"morate proveriti da li poštuje dodatna pravila potrebna za "
+":ref:`official_pyqgis_repository_validation` dodatka."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:86
+msgid "Writing plugin code"
+msgstr "Pisanje koda dodatka"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:88
+msgid ""
+"The following section shows what content should be added in each of the "
+"files introduced above."
+msgstr ""
+"Sledeći odeljak pokazuje koji sadržaj treba dodati u svaku prethodno "
+"predstavljenu datoteku."
+
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:95
 msgid "metadata.txt"
 msgstr "metadata.txt"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:97
+msgid ""
+"First, the Plugin Manager needs to retrieve some basic information about the"
+" plugin such as its name, description etc. This information is stored in "
+":file:`metadata.txt`."
+msgstr ""
+"Najpre Upravljač dodacima mora preuzeti osnovne informacije o dodatku, poput"
+" naziva, opisa itd. One se čuvaju u :file:`metadata.txt`."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:100
+msgid "All metadata must be in UTF-8 encoding."
+msgstr "Svi metapodaci moraju biti u UTF-8 kodiranju."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:105
+msgid "Metadata name"
+msgstr "Naziv metapodatka"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:105
 msgid "Required"
 msgstr "Obavezno"
 
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:105
+msgid "Notes"
+msgstr "Napomene"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:107
+msgid "name"
+msgstr "name"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:107
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:108
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:110
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:111
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:112
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:113
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:114
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:123
+msgid "True"
+msgstr "True"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:107
+msgid "a short string  containing the name of the plugin"
+msgstr "kratak tekstualni niz sa nazivom dodatka"
+
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:108
 msgid "qgisMinimumVersion"
 msgstr "qgisMinimumVersion"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:108
+msgid "dotted notation of minimum QGIS version"
+msgstr "zapis najmanje QGIS verzije sa tačkama"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:109
 msgid "qgisMaximumVersion"
 msgstr "qgisMaximumVersion"
 
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:109
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:116
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:117
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:119
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:121
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:122
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:124
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:125
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:128
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:129
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:131
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:133
+msgid "False"
+msgstr "False"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:109
+msgid "dotted notation of maximum QGIS version"
+msgstr "zapis najveće QGIS verzije sa tačkama"
+
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:110
 msgid "description"
 msgstr "description"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:110
+msgid "short text which describes the plugin, no HTML allowed"
+msgstr "kratak opis dodatka, HTML nije dozvoljen"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:111
 msgid "about"
 msgstr "about"
 
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:111
+msgid "longer text which describes the plugin in details, no HTML allowed"
+msgstr "duži tekst koji detaljno opisuje dodatak, HTML nije dozvoljen"
+
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:112
 msgid "version"
 msgstr "version"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:112
+msgid "short string with the version dotted notation"
+msgstr "kratak tekstualni niz sa zapisom verzije sa tačkama"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:113
 msgid "author"
 msgstr "author"
 
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:113
+msgid "author name"
+msgstr "ime autora"
+
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:114
 msgid "email"
 msgstr "email"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:114
+msgid ""
+"email of the author, only shown on the website to logged in users, but "
+"visible in the Plugin Manager after the plugin is installed"
+msgstr ""
+"e-adresa autora, na veb sajtu vidljiva samo prijavljenim korisnicima, ali "
+"vidljiva u Upravljaču dodacima nakon instalacije dodatka"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:116
 msgid "changelog"
 msgstr "changelog"
 
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:116
+msgid "string, can be multiline, no HTML allowed"
+msgstr "tekstualni niz, može biti višeredni, HTML nije dozvoljen"
+
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:117
 msgid "experimental"
 msgstr "experimental"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:117
+msgid ""
+"boolean flag, :const:`True` or :const:`False` - :const:`True` if this "
+"version is experimental"
+msgstr ""
+"logička oznaka, :const:`True` ili :const:`False` — :const:`True` ako je ova "
+"verzija eksperimentalna"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:119
 msgid "deprecated"
 msgstr "deprecated"
 
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:119
+msgid ""
+"boolean flag, :const:`True` or :const:`False`, applies to the whole plugin "
+"and not just to the uploaded version"
+msgstr ""
+"logička oznaka, :const:`True` ili :const:`False`, odnosi se na ceo dodatak, "
+"a ne samo na otpremljenu verziju"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:121
+msgid "tags"
+msgstr "oznake"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:121
+msgid "comma separated list, spaces are allowed inside individual tags"
+msgstr ""
+"spisak razdvojen zarezima, razmaci su dozvoljeni unutar pojedinačnih oznaka"
+
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:122
 msgid "homepage"
 msgstr "homepage"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:122
+msgid "a valid URL pointing to the homepage of your plugin"
+msgstr "ispravan URL početne stranice dodatka"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:123
 msgid "repository"
 msgstr "repository"
 
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:123
+msgid "a valid URL for the source code repository"
+msgstr "ispravan URL repozitorijuma izvornog koda"
+
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:124
 msgid "tracker"
 msgstr "tracker"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:124
+msgid "a valid URL for tickets and bug reports"
+msgstr "ispravan URL prijava problema i grešaka"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:125
 msgid "icon"
 msgstr "icon"
 
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:125
+msgid ""
+"a file name or a relative path (relative to the base folder of the plugin's "
+"compressed package) of a web friendly image (PNG, JPEG)"
+msgstr ""
+"naziv datoteke ili relativna putanja (u odnosu na osnovnu fasciklu "
+"komprimovanog paketa dodatka) slike pogodne za veb (PNG, JPEG)"
+
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:128
 msgid "category"
 msgstr "category"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:128
+msgid "one of ``Raster``, ``Vector``, ``Database``, ``Mesh`` and ``Web``"
+msgstr "jedno od ``Raster``, ``Vector``, ``Database``, ``Mesh`` i ``Web``"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:129
 msgid "plugin_dependencies"
 msgstr "plugin_dependencies"
 
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:129
+msgid ""
+"PIP-like comma separated list of other plugins to install, use plugin names "
+"coming from their metadata's name field"
+msgstr ""
+"spisak drugih dodataka za instalaciju razdvojen zarezima, nalik PIP-u; "
+"koristite nazive dodataka iz polja name njihovih metapodataka"
+
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:131
 msgid "server"
 msgstr "server"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:131
+msgid ""
+"boolean flag, :const:`True` or :const:`False`, determines if the plugin has "
+"a server interface"
+msgstr ""
+"logička oznaka, :const:`True` ili :const:`False`, određuje da li dodatak ima"
+" serverski interfejs"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:133
 msgid "hasProcessingProvider"
 msgstr "hasProcessingProvider"
 
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:133
+msgid ""
+"boolean flag, :const:`True` or :const:`False`, determines if the plugin "
+"provides processing algorithms"
+msgstr ""
+"logička oznaka, :const:`True` ili :const:`False`, određuje da li dodatak "
+"pruža algoritme obrade"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:137
+msgid ""
+"By default, plugins are placed in the :menuselection:`Plugins` menu (we will"
+" see in the next section how to add a menu entry for your plugin) but they "
+"can also be placed into :menuselection:`Raster`, :menuselection:`Vector`, "
+":menuselection:`Database`, :menuselection:`Mesh` and :menuselection:`Web` "
+"menus."
+msgstr ""
+"Dodaci se podrazumevano smeštaju u meni :menuselection:`Dodaci` (u sledećem "
+"odeljku videćemo kako se dodaje stavka menija dodatka), ali mogu biti i u "
+"menijima :menuselection:`Raster`, :menuselection:`Vektor`, "
+":menuselection:`Baza podataka`, :menuselection:`Mreža` i "
+":menuselection:`Veb`."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:142
+msgid ""
+"A corresponding \"category\" metadata entry exists to specify that, so the "
+"plugin can be classified accordingly. This metadata entry is used as tip for"
+" users and tells them where (in which menu) the plugin can be found. Allowed"
+" values for \"category\" are: Vector, Raster, Database or Web. For example, "
+"if your plugin will be available from `Raster` menu, add this to "
+":file:`metadata.txt`"
+msgstr ""
+"Odgovarajuća stavka metapodataka \"category\" određuje tu kategoriju "
+"dodatka. Ona korisnicima daje smernicu u kom meniju mogu pronaći dodatak. "
+"Dozvoljene vrednosti za \"category\" su: Vector, Raster, Database ili Web. "
+"Na primer, ako će dodatak biti dostupan iz menija `Raster`, dodajte ovo u "
+":file:`metadata.txt`"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:153
+msgid ""
+"If `qgisMaximumVersion` is empty, it will be automatically set to the major "
+"version plus `.99` when uploaded to the :ref:`official_pyqgis_repository`."
+msgstr ""
+"Ako je `qgisMaximumVersion` prazno, pri otpremanju u "
+":ref:`official_pyqgis_repository` automatski se postavlja na glavnu verziju "
+"uz dodatak `.99`."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:157
+msgid "An example for this metadata.txt"
+msgstr "Primer datoteke metadata.txt"
+
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:219
 msgid "__init__.py"
 msgstr "__init__.py"
 
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:221
+msgid ""
+"This file is required by Python's import system. Also, QGIS requires that "
+"this file contains a :func:`classFactory()` function, which is called when "
+"the plugin gets loaded into QGIS. It receives a reference to the instance of"
+" :class:`QgisInterface <qgis.gui.QgisInterface>` and must return an object "
+"of your plugin's class from the :file:`mainplugin.py` --- in our case it's "
+"called ``TestPlugin`` (see below). This is how :file:`__init__.py` should "
+"look like"
+msgstr ""
+"Ovu datoteku zahteva Python sistem uvoza. QGIS dodatno zahteva da sadrži "
+"funkciju :func:`classFactory()`, koja se poziva pri učitavanju dodatka u "
+"QGIS. Prima referencu na instancu :class:`QgisInterface "
+"<qgis.gui.QgisInterface>` i mora vratiti objekat klase dodatka iz datoteke "
+":file:`mainplugin.py` — u našem slučaju naziva se ``TestPlugin`` (pogledajte"
+" ispod). Datoteka :file:`__init__.py` treba da izgleda ovako"
+
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:238
 msgid "mainPlugin.py"
 msgstr "mainPlugin.py"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:240
+msgid ""
+"This is where the magic happens and this is how magic looks like: (e.g. "
+":file:`mainPlugin.py`)"
+msgstr ""
+"Ovde se odvija glavni posao, a izgleda ovako: (npr. :file:`mainPlugin.py`)"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:292
+msgid ""
+"The only plugin functions that must exist in the main plugin source file "
+"(e.g. :file:`mainPlugin.py`) are:"
+msgstr ""
+"Jedine funkcije dodatka koje moraju postojati u glavnoj izvornoj datoteci "
+"(npr. :file:`mainPlugin.py`) su:"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:295
+msgid "``__init__`` which gives access to QGIS interface"
+msgstr "``__init__``, koja omogućava pristup QGIS interfejsu"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:296
+msgid "``initGui()`` called when the plugin is loaded"
+msgstr "``initGui()``, koja se poziva pri učitavanju dodatka"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:297
+msgid "``unload()`` called when the plugin is unloaded"
+msgstr "``unload()``, koja se poziva pri uklanjanju dodatka iz memorije"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:299
+msgid ""
+"In the above example, :meth:`addPluginToMenu() "
+"<qgis.gui.QgisInterface.addPluginToMenu>` is used. This will add the "
+"corresponding menu action to the :menuselection:`Plugins` menu. Alternative "
+"methods exist to add the action to a different menu. Here is a list of those"
+" methods:"
+msgstr ""
+"U prethodnom primeru koristi se :meth:`addPluginToMenu() "
+"<qgis.gui.QgisInterface.addPluginToMenu>`. Time se odgovarajuća radnja "
+"dodaje u meni :menuselection:`Dodaci`. Postoje alternativne metode za "
+"dodavanje radnje u druge menije. Ovo je njihov spisak:"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:304
 msgid ""
@@ -152,3 +620,454 @@ msgid ""
 ":meth:`addPluginToWebMenu() <qgis.gui.QgisInterface.addPluginToWebMenu>`"
 msgstr ""
 ":meth:`addPluginToWebMenu() <qgis.gui.QgisInterface.addPluginToWebMenu>`"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:309
+msgid ""
+"All of them have the same syntax as the :meth:`addPluginToMenu() "
+"<qgis.gui.QgisInterface.addPluginToMenu>` method."
+msgstr ""
+"Sve imaju istu sintaksu kao metoda :meth:`addPluginToMenu() "
+"<qgis.gui.QgisInterface.addPluginToMenu>`."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:312
+msgid ""
+"Adding your plugin menu to one of those predefined method is recommended to "
+"keep consistency in how plugin entries are organized. However, you can add "
+"your custom menu group directly to the menu bar, as the next example "
+"demonstrates:"
+msgstr ""
+"Preporučuje se dodavanje menija dodatka jednom od tih unapred definisanih "
+"metoda radi dosledne organizacije stavki dodataka. Ipak, sopstvenu grupu "
+"menija možete dodati neposredno na traku menija, kao u sledećem primeru:"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:339
+msgid ""
+"Don't forget to set :class:`QAction` and :class:`QMenu` ``objectName`` to a "
+"name specific to your plugin so that it can be customized."
+msgstr ""
+"Ne zaboravite da ``objectName`` za :class:`QAction` i :class:`QMenu` "
+"postavite na naziv specifičan za dodatak kako bi se mogao prilagođavati."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:342
+msgid ""
+"While help and about actions can also be added to your custom menu, a "
+"convenient place to make them available is in the QGIS main "
+":menuselection:`Help --> Plugins` menu. This is done using the "
+":meth:`pluginHelpMenu() <qgis.gui.QgisInterface.pluginHelpMenu>` method."
+msgstr ""
+"Iako se radnje pomoći i informacija o dodatku mogu dodati u prilagođeni "
+"meni, praktično mesto za njih je glavni QGIS meni :menuselection:`Pomoć --> "
+"Dodaci`. To se radi metodom :meth:`pluginHelpMenu() "
+"<qgis.gui.QgisInterface.pluginHelpMenu>`."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:372
+msgid ""
+"When working on a real plugin it's wise to write the plugin in another "
+"(working) directory and create a makefile which will generate UI + resource "
+"files and install the plugin into your QGIS installation."
+msgstr ""
+"Pri radu na stvarnom dodatku korisno je pisati ga u drugom (radnom) "
+"direktorijumu i napraviti makefile koji generiše datoteke interfejsa i "
+"resursa i instalira dodatak u QGIS instalaciju."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:381
+msgid "Documenting plugins"
+msgstr "Dokumentovanje dodataka"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:383
+msgid ""
+"The documentation for the plugin can be written as HTML help files. The "
+":mod:`qgis.utils` module provides a function, :func:`showPluginHelp` which "
+"will open the help file browser, in the same way as other QGIS help."
+msgstr ""
+"Dokumentacija dodatka može se pisati kao HTML datoteke pomoći. Modul "
+":mod:`qgis.utils` pruža funkciju :func:`showPluginHelp` koja otvara "
+"pregledač datoteke pomoći, kao i ostalu QGIS pomoć."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:387
+msgid ""
+"The :func:`showPluginHelp` function looks for help files in the same "
+"directory as the calling module. It will look for, in turn, :file:`index-"
+"ll_cc.html`, :file:`index-ll.html`, :file:`index-en.html`, :file:`index-"
+"en_us.html` and :file:`index.html`, displaying whichever it finds first. "
+"Here ``ll_cc`` is the QGIS locale. This allows multiple translations of the "
+"documentation to be included with the plugin."
+msgstr ""
+"Funkcija :func:`showPluginHelp` traži datoteke pomoći u direktorijumu modula"
+" koji je poziva. Redom traži :file:`index-ll_cc.html`, :file:`index-"
+"ll.html`, :file:`index-en.html`, :file:`index-en_us.html` i "
+":file:`index.html` i prikazuje prvu pronađenu. Ovde je ``ll_cc`` oznaka "
+"lokalizacije QGIS-a. Tako dodatak može sadržati više prevoda dokumentacije."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:394
+msgid ""
+"The :func:`showPluginHelp` function can also take parameters packageName, "
+"which identifies a specific plugin for which the help will be displayed, "
+"filename, which can replace \"index\" in the names of files being searched, "
+"and section, which is the name of an html anchor tag in the document on "
+"which the browser will be positioned."
+msgstr ""
+"Funkcija :func:`showPluginHelp` može primiti i parametre packageName, koji "
+"određuje dodatak čija se pomoć prikazuje, filename, koji može zameniti "
+"\"index\" u nazivima traženih datoteka, i section, koji je naziv HTML sidra "
+"dokumenta na kome se pregledač pozicionira."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:405
+msgid "Translating plugins"
+msgstr "Prevođenje dodataka"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:407
+msgid ""
+"With a few steps you can set up the environment for the plugin localization "
+"so that depending on the locale settings of your computer the plugin will be"
+" loaded in different languages."
+msgstr ""
+"U nekoliko koraka možete pripremiti okruženje za lokalizaciju dodatka, tako "
+"da se učitava na različitim jezicima prema lokalnim podešavanjima računara."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:412
+msgid "Software requirements"
+msgstr "Softverski zahtevi"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:414
+msgid ""
+"The easiest way to create and manage all the translation files is to install"
+" `Qt Linguist`_. In a Debian-based GNU/Linux environment you can install it "
+"typing::"
+msgstr ""
+"Najlakši način za pravljenje i upravljanje svim datotekama prevoda jeste "
+"instaliranje `Qt Linguist`_. U GNU/Linux okruženju zasnovanom na Debian-u "
+"možete ga instalirati unosom::"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:421
+msgid "Files and directory"
+msgstr "Datoteke i direktorijum"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:423
+msgid ""
+"When you create the plugin you will find the ``i18n`` folder within the main"
+" plugin directory."
+msgstr ""
+"Kada napravite dodatak, u njegovom glavnom direktorijumu pronaći ćete "
+"fasciklu ``i18n``."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:426
+msgid "**All the translation files have to be within this directory.**"
+msgstr "**Sve datoteke prevoda moraju biti u ovom direktorijumu.**"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:429
+msgid ".pro file"
+msgstr ".pro datoteka"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:431
+msgid ""
+"First you should create a ``.pro`` file, that is a *project* file that can "
+"be managed by **Qt Linguist**."
+msgstr ""
+"Najpre napravite datoteku ``.pro``, odnosno datoteku *projekta* kojom može "
+"upravljati **Qt Linguist**."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:434
+msgid ""
+"In this ``.pro`` file you have to specify all the files and forms you want "
+"to translate. This file is used to set up the localization files and "
+"variables. A possible project file, matching the structure of our "
+":ref:`example plugin <plugin_files_architecture>`:"
+msgstr ""
+"U ovoj datoteci ``.pro`` morate navesti sve datoteke i obrasce koje želite "
+"da prevedete. Ona služi za podešavanje datoteka lokalizacije i promenljivih."
+" Primer datoteke projekta koja odgovara strukturi našeg :ref:`oglednog "
+"dodatka <plugin_files_architecture>`:"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:445
+msgid ""
+"Your plugin might follow a more complex structure, and it might be "
+"distributed across several files. If this is the case, keep in mind that "
+"``pylupdate5``, the program we use to read the ``.pro`` file and update the "
+"translatable string, does not expand wild card characters, so you need to "
+"place every file explicitly in the ``.pro`` file. Your project file might "
+"then look like something like this:"
+msgstr ""
+"Dodatak može imati složeniju strukturu i biti raspoređen u više datoteka. U "
+"tom slučaju imajte u vidu da ``pylupdate5``, program kojim čitamo datoteku "
+"``.pro`` i ažuriramo tekstove za prevođenje, ne proširuje džoker znakove, pa"
+" svaku datoteku morate izričito navesti u datoteci ``.pro``. Datoteka "
+"projekta tada može izgledati ovako:"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:459
+msgid ""
+"Furthermore, the ``your_plugin.py`` file is the file that *calls* all the "
+"menu and sub-menus of your plugin in the QGIS toolbar and you want to "
+"translate them all."
+msgstr ""
+"Pored toga, ``your_plugin.py`` je datoteka koja *poziva* sve menije i "
+"podmenije dodatka na QGIS traci sa alatkama, a sve njih želite da prevedete."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:463
+msgid ""
+"Finally with the *TRANSLATIONS* variable you can specify the translation "
+"languages you want."
+msgstr ""
+"Na kraju, promenljivom *TRANSLATIONS* možete navesti željene jezike prevoda."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:468
+msgid ""
+"Be sure to name the ``ts`` file like ``your_plugin_`` + ``language`` + "
+"``.ts`` otherwise the language loading will fail! Use the 2 letter shortcut "
+"for the language (**it** for Italian, **de** for German, etc...)"
+msgstr ""
+"Obavezno nazovite ``ts`` datoteku kao ``your_plugin_`` + ``language`` + "
+"``.ts``, inače učitavanje jezika neće uspeti! Koristite dvoslovni kod jezika"
+" (**it** za italijanski, **de** za nemački itd.)"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:473
+msgid ".ts file"
+msgstr ".ts datoteka"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:475
+msgid ""
+"Once you have created the ``.pro`` you are ready to generate the ``.ts`` "
+"file(s) for the language(s) of your plugin."
+msgstr ""
+"Kada napravite ``.pro``, spremni ste da generišete datoteke ``.ts`` za "
+"jezike svog dodatka."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:478
+msgid "Open a terminal, go to ``your_plugin/i18n`` directory and type::"
+msgstr ""
+"Otvorite terminal, pređite u direktorijum ``your_plugin/i18n`` i unesite::"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:482
+msgid "you should see the ``your_plugin_language.ts`` file(s)."
+msgstr "trebalo bi da vidite datoteke ``your_plugin_language.ts``."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:484
+msgid "Open the ``.ts`` file with **Qt Linguist** and start to translate."
+msgstr ""
+"Otvorite datoteku ``.ts`` pomoću **Qt Linguist-a** i počnite da prevodite."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:487
+msgid ".qm file"
+msgstr ".qm datoteka"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:489
+msgid ""
+"When you finish to translate your plugin (if some strings are not completed "
+"the source language for those strings will be used) you have to create the "
+"``.qm`` file (the compiled ``.ts`` file that will be used by QGIS)."
+msgstr ""
+"Kada završite prevođenje dodatka (za nedovršene tekstove koristiće se "
+"izvorni jezik), morate napraviti datoteku ``.qm`` (prevedenu datoteku "
+"``.ts`` koju će QGIS koristiti)."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:493
+msgid "Just open a terminal cd in ``your_plugin/i18n`` directory and type::"
+msgstr ""
+"Otvorite terminal, pređite naredbom cd u direktorijum ``your_plugin/i18n`` i"
+" unesite::"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:497
+msgid ""
+"now, in the ``i18n`` directory you will see the ``your_plugin.qm`` file(s)."
+msgstr ""
+"sada ćete u direktorijumu ``i18n`` videti datoteke ``your_plugin.qm``."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:500
+msgid "Translate using Makefile"
+msgstr "Prevođenje pomoću Makefile-a"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:502
+msgid ""
+"Alternatively you can use the makefile to extract messages from python code "
+"and Qt dialogs, if you created your plugin with Plugin Builder. At the "
+"beginning of the Makefile there is a LOCALES variable::"
+msgstr ""
+"Ako ste dodatak napravili pomoću Plugin Builder-a, možete koristiti i "
+"makefile za izdvajanje poruka iz Python koda i Qt dijaloga. Na početku "
+"Makefile-a nalazi se promenljiva LOCALES::"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:508
+msgid ""
+"Add the abbreviation of the language to this variable, for example for "
+"Hungarian language::"
+msgstr "Dodajte skraćenicu jezika ovoj promenljivoj, na primer za mađarski::"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:513
+msgid ""
+"Now you can generate or update the :file:`hu.ts` file (and the :file:`en.ts`"
+" too) from the sources by::"
+msgstr ""
+"Sada iz izvora možete generisati ili ažurirati datoteku :file:`hu.ts` (kao i"
+" :file:`en.ts`) pomoću::"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:518
+msgid ""
+"After this, you have updated ``.ts`` file for all languages set in the "
+"LOCALES variable. Use **Qt Linguist** to translate the program messages. "
+"Finishing the translation the ``.qm`` files can be created by the "
+"transcompile::"
+msgstr ""
+"Posle ovoga imate ažuriranu datoteku ``.ts`` za sve jezike navedene u "
+"promenljivoj LOCALES. Pomoću **Qt Linguist-a** prevedite poruke programa. Po"
+" završetku prevoda datoteke ``.qm`` mogu se napraviti ciljem transcompile::"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:525
+msgid "You have to distribute ``.ts`` files with your plugin."
+msgstr "Datoteke ``.ts`` morate distribuirati uz dodatak."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:528
+msgid "Load the plugin"
+msgstr "Učitavanje dodatka"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:530
+msgid ""
+"In order to see the translation of your plugin, open QGIS, change the "
+"language (:menuselection:`Settings --> Options --> General`) and restart "
+"QGIS."
+msgstr ""
+"Da biste videli prevod dodatka, otvorite QGIS, promenite jezik "
+"(:menuselection:`Podešavanja --> Opcije --> Opšte`) i ponovo pokrenite QGIS."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:533
+msgid "You should see your plugin in the correct language."
+msgstr "Trebalo bi da vidite dodatak na odgovarajućem jeziku."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:537
+msgid ""
+"If you change something in your plugin (new UIs, new menu, etc..) you have "
+"to **generate again** the update version of both ``.ts`` and ``.qm`` file, "
+"so run again the command of above."
+msgstr ""
+"Ako nešto promenite u dodatku (novi interfejsi, novi meni itd.), morate "
+"**ponovo generisati** ažurirane verzije datoteka ``.ts`` i ``.qm``, pa "
+"ponovo izvršite gornju naredbu."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:542
+msgid "Sharing your plugin"
+msgstr "Deljenje dodatka"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:544
+msgid ""
+"QGIS is hosting hundreds of plugins in the plugin repository. Consider "
+"sharing yours! It will extend the possibilities of QGIS and people will be "
+"able to learn from your code. All hosted plugins can be found and installed "
+"from within QGIS with the Plugin Manager."
+msgstr ""
+"QGIS u svom repozitorijumu čuva stotine dodataka. Razmislite o deljenju svog"
+" dodatka! Time ćete proširiti mogućnosti QGIS-a i omogućiti drugima da uče "
+"iz vašeg koda. Svi dodaci iz repozitorijuma mogu se pronaći i instalirati "
+"unutar QGIS-a pomoću upravljača dodacima."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:549
+msgid ""
+"Information and requirements are here: `plugins.qgis.org "
+"<https://plugins.qgis.org/>`_."
+msgstr ""
+"Informacije i zahtevi nalaze se ovde: `plugins.qgis.org "
+"<https://plugins.qgis.org/>`_."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:553
+msgid "Tips and Tricks"
+msgstr "Saveti i trikovi"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:558
+msgid "Plugin Reloader"
+msgstr "Plugin Reloader"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:560
+msgid ""
+"During development of your plugin you will frequently need to reload it in "
+"QGIS for testing. This is very easy using the **Plugin Reloader** plugin. "
+"You can find it with the :ref:`Plugin Manager <plugins>`."
+msgstr ""
+"Tokom razvoja dodatka često ćete morati ponovo da ga učitate u QGIS radi "
+"testiranja. To je veoma lako pomoću dodatka **Plugin Reloader**. Možete ga "
+"pronaći u :ref:`Upravljaču dodacima <plugins>`."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:565
+msgid "Automate packaging, release and translation with qgis-plugin-ci"
+msgstr ""
+"Automatizovanje pakovanja, izdavanja i prevođenja pomoću qgis-plugin-ci"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:567
+msgid ""
+"`qgis-plugin-ci`_ provides a command line interface to perform automated "
+"packaging and deployment for QGIS plugins on your computer, or using "
+"continuous integration like `GitHub workflows`_ or `Gitlab-CI`_ as well as "
+"`Transifex`_ for translation."
+msgstr ""
+"`qgis-plugin-ci`_ pruža interfejs komandne linije za automatizovano "
+"pakovanje i objavljivanje QGIS dodataka na računaru ili pomoću neprekidne "
+"integracije kao što su `GitHub workflows`_ ili `Gitlab-CI`_, kao i "
+"`Transifex`_ za prevođenje."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:573
+msgid ""
+"It allows releasing, translating, publishing or generating an XML plugin "
+"repository file via CLI or in CI actions."
+msgstr ""
+"Omogućava izdavanje, prevođenje, objavljivanje ili generisanje XML datoteke "
+"repozitorijuma dodataka iz komandne linije ili radnji neprekidne "
+"integracije."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:576
+msgid "Accessing Plugins"
+msgstr "Pristupanje dodacima"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:578
+msgid ""
+"You can access all the classes of installed plugins from within QGIS using "
+"python, which can be handy for debugging purposes."
+msgstr ""
+"Svim klasama instaliranih dodataka možete pristupiti iz QGIS-a pomoću "
+"Python-a, što može biti korisno za otklanjanje grešaka."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:586
+msgid "Log Messages"
+msgstr "Poruke dnevnika"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:588
+msgid "Plugins have their own tab within the :ref:`log_message_panel`."
+msgstr "Dodaci imaju sopstvenu karticu u okviru :ref:`log_message_panel`."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:594
+msgid "Resource File"
+msgstr "Datoteka resursa"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:596
+msgid ""
+"Some plugins use resource files, for example :file:`resources.qrc` which "
+"define resources for the GUI, such as icons:"
+msgstr ""
+"Neki dodaci koriste datoteke resursa, na primer :file:`resources.qrc`, koje "
+"definišu resurse grafičkog interfejsa, poput ikona:"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:607
+msgid ""
+"It is good to use a prefix that will not collide with other plugins or any "
+"parts of QGIS, otherwise you might get resources you did not want. Now you "
+"just need to generate a Python file that will contain the resources. It's "
+"done with :command:`pyrcc5` command:"
+msgstr ""
+"Dobro je koristiti prefiks koji se neće sukobiti sa drugim dodacima ili "
+"delovima QGIS-a, inače biste mogli dobiti neželjene resurse. Sada samo treba"
+" generisati Python datoteku koja će sadržati resurse. To se radi naredbom "
+":command:`pyrcc5`:"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:618
+msgid ""
+"In Windows environments, attempting to run the :command:`pyrcc5` from "
+"Command Prompt or Powershell will probably result in the error \"Windows "
+"cannot access the specified device, path, or file [...]\".  The easiest "
+"solution is probably to use the OSGeo4W Shell but if you are comfortable "
+"modifying the PATH environment variable or specifying the path to the "
+"executable explicitly you should be able to find it at :file:`<Your QGIS "
+"Install Directory>\\\\bin\\\\pyrcc5.exe`."
+msgstr ""
+"U Windows okruženju pokušaj pokretanja :command:`pyrcc5` iz komandnog "
+"odzivnika ili PowerShell-a verovatno će dati grešku „Windows ne može da "
+"pristupi navedenom uređaju, putanji ili datoteci [...]“. Najjednostavnije "
+"rešenje verovatno je OSGeo4W Shell, ali ako umete da promenite promenljivu "
+"okruženja PATH ili izričito navedete putanju do izvršne datoteke, trebalo bi"
+" da je pronađete u :file:`<Your QGIS Install "
+"Directory>\\\\bin\\\\pyrcc5.exe`."
