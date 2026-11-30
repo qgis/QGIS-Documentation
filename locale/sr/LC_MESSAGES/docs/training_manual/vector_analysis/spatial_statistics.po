@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,30 +35,791 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:2
+msgid "Lesson: Spatial Statistics"
+msgstr "Lekcija: Prostorna statistika"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:4
+msgid ""
+"Lesson developed by Linfiniti and S Motala (Cape Peninsula University of "
+"Technology)"
+msgstr ""
+"Lekciju pripremili Linfiniti i S Motala (Cape Peninsula University of "
+"Technology)"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:7
+msgid ""
+"Spatial statistics allows you to analyze and understand what is going on in "
+"a given vector dataset. QGIS includes many useful tools for statistical "
+"analysis."
+msgstr ""
+"Prostorna statistika omogućava analizu i razumevanje vektorskog skupa "
+"podataka. QGIS pruža mnogo korisnih alata za statističku analizu."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:11
+msgid ""
+"**The goal for this lesson:** To know how to use QGIS' spatial statistics "
+"tools within the :guilabel:`Processing Toolbox`."
+msgstr ""
+"**Cilj ove lekcije:** Naučiti korišćenje QGIS alata prostorne statistike u "
+":guilabel:`Alatnici obrade`."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:15
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Create a Test Dataset"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Pravljenje testnog skupa podataka"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:17
+msgid "We will create a random set of points, to get a dataset to work with."
+msgstr "Napravićemo nasumični skup tačaka kao podatke za rad."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:19
+msgid ""
+"To do so, you will need a polygon dataset to define the area you want to "
+"create the points in."
+msgstr "Potreban je poligonski skup podataka koji definiše područje za tačke."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:22
+msgid "We will use the area covered by streets."
+msgstr "Koristićemo područje pokriveno ulicama."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:24
+msgid "Start a new project"
+msgstr "Započnite novi projekat"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:25
+msgid ""
+"Add your ``roads`` dataset, as well as ``srtm_41_19`` (elevation data) found"
+" in :file:`exercise_data/raster/SRTM/`."
+msgstr ""
+"Dodajte skup ``roads`` i ``srtm_41_19`` (visinske podatke) iz "
+":file:`exercise_data/raster/SRTM/`."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:28
+msgid ""
+"You might find that the SRTM DEM layer has a different CRS to that of the "
+"roads layer. QGIS is reprojecting both layers in a single CRS. For the "
+"following exercises this difference does not matter, but feel free to "
+"reproject (as shown earlier in this module)."
+msgstr ""
+"SRTM DEM možda ima drugačiji CRS od puteva. QGIS oba sloja reprojektuje u "
+"jedan CRS. Za naredne vežbe razlika nije važna, ali po želji ih "
+"reprojektujte kao ranije."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:34
+msgid "Open :guilabel:`Processing` toolbox"
+msgstr "Otvorite alatnicu :guilabel:`Obrada`"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:35
+msgid ""
+"Use the :menuselection:`Vector Geometry --> Minimum bounding geometry` tool "
+"to generate an area enclosing all the roads by selecting ``Convex Hull`` as "
+"the :guilabel:`Geometry Type`:"
+msgstr ""
+"Alatom :menuselection:`Vektorska geometrija --> Najmanja obuhvatna "
+"geometrija` napravite područje koje obuhvata sve puteve izborom ``Convex "
+"Hull`` kao :guilabel:`Tipa geometrije`:"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:43
+msgid ""
+"As you know, if you don't specify the output, *Processing* creates temporary"
+" layers. It is up to you to save the layers immediately or at a later stage."
+msgstr ""
+"Ako ne zadate izlaz, *Obrada* pravi privremene slojeve. Sami odlučujete da "
+"li ćete ih sačuvati odmah ili kasnije."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:48
+msgid "Creating random points"
+msgstr "Pravljenje nasumičnih tačaka"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:50
+msgid ""
+"Create 100 random points in this area using the tool at "
+":menuselection:`Vector Creation --> Random points in layer bounds`, with a "
+"minimum distance of ``0.0``:"
+msgstr ""
+"Napravite 100 nasumičnih tačaka u području alatom :menuselection:`Pravljenje"
+" vektora --> Nasumične tačke unutar obuhvata sloja`, sa najmanjim "
+"rastojanjem ``0.0``:"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:57
+msgid ""
+"The yellow warning sign tells you that that parameter concerns distances. "
+"The :guilabel:`Bounding geometry` layer is in a Geographical Coordinate "
+"System and the algorithm is just reminding you this. For this example we "
+"won't use this parameter so you can ignore it."
+msgstr ""
+"Žuti znak upozorenja označava parametar rastojanja. Sloj "
+":guilabel:`Obuhvatna geometrija` je u geografskom koordinatnom sistemu i "
+"algoritam vas na to podseća. Ovde parametar ne koristimo, pa upozorenje "
+"možete zanemariti."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:64
+msgid ""
+"If needed, move the generated random point to the top of the legend to see "
+"them better:"
+msgstr ""
+"Po potrebi pomerite generisane tačke na vrh legende da ih bolje vidite:"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:71
+msgid "Sampling the data"
+msgstr "Uzorkovanje podataka"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:73
+msgid ""
+"To create a sample dataset from the raster, you'll need to use the "
+":menuselection:`Raster Analysis --> Sample raster values` algorithm. This "
+"tool samples the raster at the locations of the points and adds the raster "
+"values in new field(s) depending on the number of bands in the raster."
+msgstr ""
+"Za uzorkovanje rastera koristite algoritam :menuselection:`Rasterska analiza"
+" --> Uzorkuj vrednosti rastera`. On uzima rasterske vrednosti na lokacijama "
+"tačaka i dodaje ih u nova polja, prema broju kanala rastera."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:77
+msgid "Open the :guilabel:`Sample raster values` algorithm dialog"
+msgstr "Otvorite dijalog algoritma :guilabel:`Uzorkuj vrednosti rastera`"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:78
+msgid ""
+"Select ``Random_points`` as the layer containing sampling points, and the "
+"SRTM raster as the band to get values from. The default name of the new "
+"field is ``rvalue_N``, where ``N`` is the number of the raster band. You can"
+" change the name of the prefix if you want."
+msgstr ""
+"Izaberite ``Random_points`` kao sloj tačaka uzorkovanja, a SRTM raster kao "
+"izvor vrednosti kanala. Podrazumevani naziv novog polja je ``rvalue_N``, gde"
+" je ``N`` broj kanala. Prefiks možete promeniti."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:87
+msgid "Press :guilabel:`Run`"
+msgstr "Pritisnite :guilabel:`Pokreni`"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:89
+msgid ""
+"Now you can check the sampled data from the raster file in the attribute "
+"table of the ``Sampled Points`` layer. They will be in a new field with the "
+"name you have chosen."
+msgstr ""
+"Uzorkovane vrednosti rastera proverite u atributnoj tabeli sloja ``Sampled "
+"Points``. Nalaze se u novom polju izabranog naziva."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:93
+msgid "A possible sample layer is shown here:"
+msgstr "Ovde je prikazan mogući sloj uzorka:"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:98
+msgid ""
+"The sample points are classified using the ``rvalue_1`` field such that red "
+"points are at a higher altitude."
+msgstr ""
+"Tačke su klasifikovane poljem ``rvalue_1`` tako da crvene imaju veću "
+"nadmorsku visinu."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:101
+msgid ""
+"You will be using this sample layer for the rest of the statistical "
+"exercises."
+msgstr "Ovaj sloj uzorka koristićete u ostalim statističkim vežbama."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:105
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Basic Statistics"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Osnovna statistika"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:107
+msgid "Now get the basic statistics for this layer."
+msgstr "Sada izračunajte osnovnu statistiku sloja."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:109
+msgid ""
+"Click on the |sum| :sup:`Show statistical summary` icon in the "
+":guilabel:`Attributes Toolbar`. A new panel will pop up."
+msgstr ""
+"Kliknite na ikonu |sum| :sup:`Prikaži statistički sažetak` na "
+":guilabel:`Alatnoj traci atributa`. Otvoriće se novi panel."
+
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:395
 msgid "sum"
 msgstr "sum"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:112
+msgid ""
+"In the dialog that appears, specify the ``Sampled Points`` layer as the "
+"source."
+msgstr "U otvorenom dijalogu zadajte ``Sampled Points`` kao izvorni sloj."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:114
+msgid ""
+"Select the *rvalue_1* field in the field combo box. This is the field you "
+"will calculate statistics for."
+msgstr ""
+"Izaberite polje *rvalue_1* iz kombinovanog polja. Za njega ćete računati "
+"statistiku."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:116
+msgid ""
+"The :guilabel:`Statistics` Panel will be automatically updated with the "
+"calculated statistics:"
+msgstr ""
+"Panel :guilabel:`Statistika` automatski se ažurira izračunatim vrednostima:"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:122
+msgid ""
+"You can copy the values by clicking on the |editCopy| :sup:`Copy Statistics "
+"To Clipboard` button and paste the results into a spreadsheet."
+msgstr ""
+"Vrednosti kopirajte dugmetom |editCopy| :sup:`Kopiraj statistiku u ostavu` i"
+" nalepite ih u tabelu za proračune."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:389
 msgid "editCopy"
 msgstr "editCopy"
 
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:126
+msgid "Close the :guilabel:`Statistics` Panel when done"
+msgstr "Zatvorite panel :guilabel:`Statistika` kada završite"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:128
+msgid "Many different statistics are available:"
+msgstr "Dostupne su različite statistike:"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:130
+msgid "Count"
+msgstr "Broj"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:131
+msgid "The number of samples/values."
+msgstr "Broj uzoraka/vrednosti."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:133
+msgid "Sum"
+msgstr "Sum"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:134
+msgid "The values added together."
+msgstr "Zbir svih vrednosti."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:136
+msgid "Mean"
+msgstr "Srednja vrednost"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:137
+msgid ""
+"The mean (average) value is simply the sum of the values divided by the "
+"number of values."
+msgstr "Srednja (prosečna) vrednost je zbir podeljen brojem vrednosti."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:140
+msgid "Median"
+msgstr "Medijana"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:141
+msgid ""
+"If you arrange all the values from smallest to greatest, the middle value "
+"(or the average of the two middle values, if N is an even number) is the "
+"median of the values."
+msgstr ""
+"Ako poređate vrednosti od najmanje do najveće, srednja vrednost (ili prosek "
+"dve srednje kada je N paran) predstavlja medijanu."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:145
+msgid "St Dev (pop)"
+msgstr "Standardna devijacija (populacija)"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:146
+msgid ""
+"The standard deviation. Gives an indication of how closely the values are "
+"clustered around the mean. The smaller the standard deviation, the closer "
+"values tend to be to the mean."
+msgstr ""
+"Standardna devijacija pokazuje koliko su vrednosti grupisane oko proseka. "
+"Što je manja, vrednosti su obično bliže srednjoj vrednosti."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:152
+msgid "Minimum"
+msgstr "Minimum"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:153
+msgid "The minimum value."
+msgstr "Najmanja vrednost."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:155
+msgid "Maximum"
+msgstr "Maksimum"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:156
+msgid "The maximum value."
+msgstr "Najveća vrednost."
+
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:158
 msgid "Range"
 msgstr "Opseg"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:159
+msgid "The difference between the minimum and maximum values."
+msgstr "Razlika između najmanje i najveće vrednosti."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:161
+msgid "Q1"
+msgstr "Q1"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:162
+msgid "First quartile of the data."
+msgstr "Prvi kvartil podataka."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:164
+msgid "Q3"
+msgstr "Q3"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:165
+msgid "Third quartile of the data."
+msgstr "Treći kvartil podataka."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:167
+msgid "Missing (null) values"
+msgstr "Nedostajuće (null) vrednosti"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:168
+msgid "The number of missing values."
+msgstr "Broj nedostajućih vrednosti."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:172
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Compute statistics on distances "
+"between points"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Statistika rastojanja između "
+"tačaka"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:174
+msgid "Create a new temporary point layer."
+msgstr "Napravite novi privremeni tačkasti sloj."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:175
+msgid ""
+"Enter edit mode, and digitize three points somewhere among the other points."
+msgstr "Uključite uređivanje i digitalizujte tri tačke među ostalim tačkama."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:178
+msgid ""
+"Alternatively, use the same random point generation method as before, but "
+"specify only **three** points."
+msgstr ""
+"Ili koristite prethodni metod nasumičnih tačaka, ali zadajte samo **tri** "
+"tačke."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:180
+msgid "Save your new layer as ``distance_points`` in the format you prefer."
+msgstr "Sačuvajte novi sloj kao ``distance_points`` u željenom formatu."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:183
+msgid ""
+"To generate statistics on the distances between points in the two layers:"
+msgstr "Za statistiku rastojanja između tačaka dva sloja:"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:186
+msgid "Open the :menuselection:`Vector Analysis --> Distance matrix` tool."
+msgstr ""
+"Otvorite alat :menuselection:`Vektorska analiza --> Matrica rastojanja`."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:187
+msgid ""
+"Select the ``distance_points`` layer as the input layer, and the ``Sampled "
+"Points`` layer as the target layer."
+msgstr ""
+"Izaberite ``distance_points`` kao ulazni i ``Sampled Points`` kao ciljni "
+"sloj."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:189
+msgid "Set their ``id`` field as unique field references"
+msgstr "Postavite njihovo polje ``id`` kao referencu jedinstvenog polja"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:190
+msgid ""
+"Change the :guilabel:`Output matrix type` option into :guilabel:`Summary "
+"distance matrix`."
+msgstr ""
+"Promenite :guilabel:`Tip izlazne matrice` u :guilabel:`Zbirna matrica "
+"rastojanja`."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:191
+msgid ""
+"set value of :guilabel:`Use only the nearest (k) target points` to ``2``."
+msgstr ""
+"postavite :guilabel:`Koristi samo najbližih (k) ciljnih tačaka` na ``2``."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:192
+msgid ""
+"If you want you can save the output layer as a file or just run the "
+"algorithm and save the temporary output layer later."
+msgstr ""
+"Ako želite, izlazni sloj možete sačuvati u datoteku ili samo pokrenuti "
+"algoritam, pa kasnije sačuvati privremeni sloj."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:198
+msgid "Click :guilabel:`Run` to generate the distance matrix layer."
+msgstr ""
+"Kliknite na :guilabel:`Pokreni` da generišete sloj matrice rastojanja."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:199
+msgid ""
+"Open the attribute table of the generated layer: values refer to the "
+"distances between the ``distance_points`` features and their two nearest "
+"points in the ``Sampled Points`` layer:"
+msgstr ""
+"Otvorite tabelu atributa generisanog sloja: vrednosti predstavljaju "
+"rastojanja između objekata ``distance_points`` i njihove dve najbliže tačke "
+"u sloju ``Sampled Points``:"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:206
+msgid ""
+"With these parameters, the *Distance Matrix* tool calculates distance "
+"statistics for each point of the input layer with respect to their two "
+"nearest points in the target layer. The fields of the output layer contain "
+"the mean, standard deviation, minimum and maximum for the calculated "
+"distances."
+msgstr ""
+"Sa ovim parametrima alatka *Matrica rastojanja* računa statistiku rastojanja"
+" za svaku tačku ulaznog sloja u odnosu na dve najbliže tačke ciljnog sloja. "
+"Polja izlaznog sloja sadrže srednju vrednost, standardnu devijaciju, minimum"
+" i maksimum izračunatih rastojanja."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:212
+msgid ""
+"For further testing, you may want to modify the :guilabel:`Output matrix "
+"type` option or the number of target points."
+msgstr ""
+"Za dodatno isprobavanje promenite :guilabel:`Tip izlazne matrice` ili broj "
+"ciljnih tačaka."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:216
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Nearest Neighbor Analysis (within "
+"layer)"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Analiza najbližeg suseda (unutar "
+"sloja)"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:218
+msgid "To do a nearest neighbor analysis of a point layer:"
+msgstr "Za analizu najbližeg suseda tačkastog sloja:"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:220
+msgid "Choose :menuselection:`Vector analysis --> Nearest neighbor analysis`."
+msgstr ""
+"Izaberite :menuselection:`Vektorska analiza --> Analiza najbližeg suseda`."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:222
+msgid ""
+"In the dialog that appears, select the ``Random points`` layer and click "
+":guilabel:`Run`."
+msgstr ""
+"U otvorenom dijalogu izaberite sloj ``Random points`` i kliknite na "
+":guilabel:`Pokreni`."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:224
+msgid ""
+"The results will appear in the Processing :guilabel:`Result Viewer` Panel."
+msgstr ""
+"Rezultati će se pojaviti u panelu :guilabel:`Pregledač rezultata` Obrade."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:230
+msgid "Click on the blue link to open the ``html`` page with the results:"
+msgstr "Kliknite na plavu vezu da otvorite ``html`` stranicu rezultata:"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:236
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Mean Coordinates"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Srednje koordinate"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:238
+msgid "To get the mean coordinates of a dataset:"
+msgstr "Za dobijanje srednjih koordinata skupa podataka:"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:240
+msgid "Start :menuselection:`Vector analysis --> Mean coordinate(s)`"
+msgstr "Pokrenite :menuselection:`Vektorska analiza --> Srednje koordinate`"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:241
+msgid ""
+"In the dialog that appears, specify ``Random points`` as :guilabel:`Input "
+"layer`, and leave the optional choices unchanged."
+msgstr ""
+"U otvorenom dijalogu navedite ``Random points`` kao :guilabel:`Ulazni sloj`,"
+" a opcione izbore ostavite nepromenjene."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:243
+msgid "Click :guilabel:`Run`."
+msgstr "Kliknite na :guilabel:`Pokreni`."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:245
+msgid ""
+"Let us compare this to the central coordinate of the polygon that was used "
+"to create the random sample."
+msgstr ""
+"Uporedimo rezultat sa centralnom koordinatom poligona korišćenog za "
+"pravljenje slučajnog uzorka."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:248
+msgid "Start :menuselection:`Vector geometry --> Centroids`"
+msgstr "Pokrenite :menuselection:`Vektorska geometrija --> Centroidi`"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:249
+msgid ""
+"In the dialog that appears, select ``Bounding geometry`` as the input layer."
+msgstr "U otvorenom dijalogu izaberite ``Bounding geometry`` kao ulazni sloj."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:252
+msgid ""
+"As you can see, the mean coordinates (pink point) and the center of the "
+"study area (in green) don't necessarily coincide."
+msgstr ""
+"Kao što vidite, srednje koordinate (ružičasta tačka) i centar područja "
+"istraživanja (zeleno) ne moraju se poklapati."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:255
+msgid ""
+"The centroid is the barycenter of the layer (the barycenter of a square is "
+"the center of the square) while the mean coordinates represent the average "
+"of all node coordinates."
+msgstr ""
+"Centroid je težište sloja (težište kvadrata je njegov centar), dok srednje "
+"koordinate predstavljaju prosek koordinata svih čvorova."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:263
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Image Histograms"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Histogrami slika"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:265
+msgid ""
+"The histogram of a dataset shows the distribution of its values. The "
+"simplest way to demonstrate this in QGIS is via the image histogram, "
+"available in the :guilabel:`Layer Properties` dialog of any image layer "
+"(raster dataset)."
+msgstr ""
+"Histogram skupa podataka pokazuje raspodelu njegovih vrednosti. Najlakše je "
+"to prikazati histogramom slike, dostupnim u dijalogu :guilabel:`Svojstva "
+"sloja` bilo kog sloja slike (rasterskog skupa)."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:270
+msgid ""
+"In your :guilabel:`Layers` panel, right-click on the ``srtm_41_19`` layer"
+msgstr ""
+"U panelu :guilabel:`Slojevi` kliknite desnim tasterom miša na sloj "
+"``srtm_41_19``"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:272
+msgid "Select :menuselection:`Properties`"
+msgstr "Izaberite :menuselection:`Svojstva`"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:273
+msgid ""
+"Choose the :guilabel:`Histogram` tab. You may need to click on the "
+":guilabel:`Compute Histogram` button to generate the graphic. You will see a"
+" graph that shows the frequency distribution for the raster values."
+msgstr ""
+"Izaberite karticu :guilabel:`Histogram`. Možda ćete morati da kliknete na "
+":guilabel:`Izračunaj histogram` da generišete grafikon. Videćete grafikon "
+"raspodele učestalosti rasterskih vrednosti."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:282
+msgid ""
+"The graph can be exported as an image with the |fileSave| :sup:`Save plot` "
+"button"
+msgstr ""
+"Grafikon se može izvesti kao slika dugmetom |fileSave| :sup:`Sačuvaj "
+"grafikon`"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:391
 msgid "fileSave"
 msgstr "fileSave"
 
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:285
+msgid ""
+"You can see more detailed information about the layer in the "
+":guilabel:`Information` tab (the mean and max values are estimated, and may "
+"not be exact)."
+msgstr ""
+"Detaljnije informacije o sloju nalaze se na kartici :guilabel:`Informacije` "
+"(srednja i maksimalna vrednost su procenjene i možda nisu tačne)."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:289
+msgid ""
+"The mean value is ``332.8`` (estimated to 324.3), and the maximum value is "
+"``1699`` (estimated to 1548)! You can zoom in the histogram. Since there are"
+" a lot of pixels with value ``0``, the histogram looks compressed "
+"vertically. By zooming in to cover everything but the peak at ``0``, you "
+"will see more details:"
+msgstr ""
+"Srednja vrednost je ``332.8`` (procenjena na 324.3), a maksimalna ``1699`` "
+"(procenjena na 1548)! Histogram možete približiti. Pošto mnogo piksela ima "
+"vrednost ``0``, grafikon deluje uspravno sabijeno. Ako približite sve osim "
+"vrha na ``0``, videćete više detalja:"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:300
+msgid ""
+"If the mean and maximum values are not the same as above, it can be due to "
+"the min/max value calculation. Open the :guilabel:`Symbology` tab and expand"
+" the :guilabel:`Min / Max Value Settings` menu. Choose "
+"|radioButtonOn|:guilabel:`Min / max` and click on :guilabel:`Apply`."
+msgstr ""
+"Ako srednja i maksimalna vrednost nisu iste kao iznad, razlog može biti "
+"način računanja minimuma/maksimuma. Otvorite karticu :guilabel:`Simbologija`"
+" i proširite :guilabel:`Podešavanja minimalne/maksimalne vrednosti`. "
+"Izaberite |radioButtonOn|:guilabel:`Min / max` i kliknite na "
+":guilabel:`Primeni`."
+
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:393
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:307
+msgid ""
+"Keep in mind that a histogram shows you the distribution of values, and not "
+"all values are necessarily visible on the graph."
+msgstr ""
+"Imajte u vidu da histogram prikazuje raspodelu vrednosti, a ne moraju sve "
+"vrednosti biti vidljive na grafikonu."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:312
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Spatial Interpolation"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Prostorna interpolacija"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:314
+msgid ""
+"Let's say you have a collection of sample points from which you would like "
+"to extrapolate data. For example, you might have access to the ``Sampled "
+"points`` dataset we created earlier, and would like to have some idea of "
+"what the terrain looks like."
+msgstr ""
+"Recimo da imate skup oglednih tačaka iz kojih želite da ekstrapolirate "
+"podatke. Na primer, možda imate ranije napravljeni skup ``Sampled points`` i"
+" želite da steknete predstavu o izgledu terena."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:320
+msgid ""
+"To start, launch the :menuselection:`GDAL --> Raster analysis --> Grid (IDW "
+"with nearest neighbor searching)` tool in the :guilabel:`Processing "
+"Toolbox`."
+msgstr ""
+"Za početak pokrenite alatku :menuselection:`GDAL --> Rasterska analiza --> "
+"Mreža (IDW sa pretragom najbližih suseda)` iz :guilabel:`Panela sa alatkama "
+"za obradu`."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:323
+msgid "For :guilabel:`Point layer` select ``Sampled points``"
+msgstr "Za :guilabel:`Tačkasti sloj` izaberite ``Sampled points``"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:324
+msgid "Set :guilabel:`Weighting power` to ``5.0``"
+msgstr "Postavite :guilabel:`Stepen ponderisanja` na ``5.0``"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:325
+msgid ""
+"In :guilabel:`Advanced parameters`, set :guilabel:`Z value from field` to "
+"``rvalue_1``"
+msgstr ""
+"U :guilabel:`Naprednim parametrima` postavite :guilabel:`Z vrednost iz "
+"polja` na ``rvalue_1``"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:327
+msgid "Finally click on :guilabel:`Run` and wait until the processing ends"
+msgstr "Na kraju kliknite na :guilabel:`Pokreni` i sačekajte završetak obrade"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:328
+msgid "Close the dialog"
+msgstr "Zatvorite dijalog"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:330
+msgid ""
+"Here is a comparison of the original dataset (left) to the one constructed "
+"from our sample points (right). Yours may look different due to the random "
+"nature of the location of the sample points."
+msgstr ""
+"Evo poređenja izvornog skupa (levo) i skupa napravljenog iz oglednih tačaka "
+"(desno). Vaš rezultat može izgledati drugačije zbog slučajnih položaja "
+"tačaka."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:338
+msgid ""
+"As you can see, 100 sample points aren't really enough to get a detailed "
+"impression of the terrain. It gives a very general idea, but it can be "
+"misleading as well."
+msgstr ""
+"Kao što vidite, 100 oglednih tačaka nije dovoljno za detaljnu predstavu "
+"terena. Daje veoma opštu sliku koja može i da zavara."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:343
+msgid ""
+":abbr:`★★☆ (Moderate level)` Try Yourself: Different interpolation methods"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pokušajte sami: Različiti metodi interpolacije"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:345
+msgid "Use the processes shown above to create a set of 10 000 random points"
+msgstr "Prikazanim postupcima napravite skup od 10 000 slučajnih tačaka"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:348
+msgid ""
+"If the number of points is really big, the processing time can take a long "
+"time."
+msgstr "Ako je broj tačaka veoma veliki, obrada može dugo trajati."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:351
+msgid "Use these points to sample the original DEM"
+msgstr "Pomoću tih tačaka uzorkujte izvorni DEM"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:352
+msgid ""
+"Use the :guilabel:`Grid (IDW with nearest neighbor searching)` tool on this "
+"dataset."
+msgstr ""
+"Nad tim skupom upotrebite alatku :guilabel:`Mreža (IDW sa pretragom "
+"najbližih suseda)`."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:354
+msgid ""
+"Set :guilabel:`Power` and :guilabel:`Smoothing` to ``5.0`` and ``2.0``, "
+"respectively."
+msgstr ""
+"Postavite :guilabel:`Stepen` na ``5.0``, a :guilabel:`Zaglađivanje` na "
+"``2.0``."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:357
+msgid ""
+"The results (depending on the positioning of your random points) will look "
+"more or less like this:"
+msgstr ""
+"Rezultati će, u zavisnosti od položaja slučajnih tačaka, izgledati otprilike"
+" ovako:"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:363
+msgid ""
+"This is a better representation of the terrain, due to the greater density "
+"of sample points. Remember, larger samples give better results."
+msgstr ""
+"Ovo bolje predstavlja teren zbog veće gustine oglednih tačaka. Zapamtite, "
+"veći uzorci daju bolje rezultate."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:369
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:371
+msgid ""
+"QGIS has a number of tools for analyzing the spatial statistical properties "
+"of datasets."
+msgstr ""
+"QGIS ima više alatki za analizu prostornih statističkih osobina skupova "
+"podataka."
+
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:376
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:378
+msgid ""
+"Now that we have covered vector analysis, why not see what can be done with "
+"rasters? That is what we will do in the next module!"
+msgstr ""
+"Sada kada smo obradili vektorsku analizu, pogledajmo šta se može uraditi sa "
+"rasterima! To ćemo raditi u sledećem modulu."
