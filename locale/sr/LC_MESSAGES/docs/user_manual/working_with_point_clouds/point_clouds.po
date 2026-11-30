@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,65 +35,784 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:6
+msgid "Working with Point Clouds"
+msgstr "Rad sa oblacima tačaka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:16
+msgid "Introduction to Point Clouds"
+msgstr "Uvod u oblake tačaka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:18
+msgid "**What is A Point Cloud?**"
+msgstr "**Šta je oblak tačaka?**"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:20
+msgid ""
+"A point cloud is a three-dimensional image of a space made up of many "
+"individual of data points (up to billions, even trillions). Each of the "
+"points has an x, y and z coordinate. Depending on the capture method, point "
+"clouds usually also have additional attributes that came from the capture, "
+"such as color values or intensity. These attributes can be used, for "
+"instance, to display point clouds in different colors. In QGIS, a point "
+"cloud can be used to generate a three-dimensional image of the landscape (or"
+" of another space)."
+msgstr ""
+"Oblak tačaka je trodimenzionalni prikaz prostora sastavljen od mnoštva "
+"pojedinačnih tačaka podataka (do milijardi, pa čak i biliona). Svaka tačka "
+"ima x, y i z koordinatu. U zavisnosti od načina prikupljanja, oblaci tačaka "
+"obično imaju i dodatne atribute dobijene prikupljanjem, kao što su vrednosti"
+" boje ili intenzitet. Ovi atributi mogu se koristiti, na primer, za prikaz "
+"oblaka tačaka različitim bojama. U QGIS-u oblak tačaka može se koristiti za "
+"generisanje trodimenzionalnog prikaza predela (ili nekog drugog prostora)."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:29
+msgid "**Supported Formats**"
+msgstr "**Podržani formati**"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:31
+msgid ""
+"QGIS supports the data formats Entwine Point Tile (EPT) and LAS/LAZ. To work"
+" with point clouds, QGIS always saves the data in EPT. EPT is a storage "
+"format that consists of several files stored in a common folder. To allow "
+"quick access to the data, EPT uses indexing. For more information on the EPT"
+" format, see `entwine homepage <https://entwine.io/en/latest/entwine-point-"
+"tile.html>`_"
+msgstr ""
+"QGIS podržava formate podataka Entwine Point Tile (EPT) i LAS/LAZ. Za rad sa"
+" oblacima tačaka QGIS uvek čuva podatke u EPT formatu. EPT je format za "
+"čuvanje koji se sastoji od više datoteka sačuvanih u zajedničkoj fascikli. "
+"Da bi omogućio brz pristup podacima, EPT koristi indeksiranje. Više "
+"informacija o EPT formatu potražite na `matičnoj stranici entwine "
+"<https://entwine.io/en/latest/entwine-point-tile.html>`_"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:37
+msgid ""
+"If the data is in LAS or LAZ format, QGIS will convert it to EPT when it is "
+"loaded for the first time. Depending on the size of the file, this may take "
+"some time. In this process, a subfolder is created in the folder in which "
+"the LAS/LAZ file is located according to the scheme :file:`ept_` + "
+":file:`name_LAS/LAZ_file`. If such a subfolder already exists, QGIS loads "
+"the EPT immediately (which leads to a reduced loading time)."
+msgstr ""
+"Ako su podaci u LAS ili LAZ formatu, QGIS će ih pri prvom učitavanju "
+"pretvoriti u EPT. U zavisnosti od veličine datoteke, to može potrajati. "
+"Tokom ovog postupka u fascikli u kojoj se nalazi LAS/LAZ datoteka pravi se "
+"potfascikla prema obrascu :file:`ept_` + :file:`name_LAS/LAZ_file`. Ako "
+"takva potfascikla već postoji, QGIS odmah učitava EPT (što skraćuje vreme "
+"učitavanja)."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:44
+msgid "**Worth Knowing**"
+msgstr "**Korisno je znati**"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:46
+msgid ""
+"In QGIS it is not (yet) possible to edit point clouds. If you want to "
+"manipulate your point cloud, you can use `CloudCompare "
+"<https://www.cloudcompare.org/>`_, an open source point cloud processing "
+"tool. Also the `Point Data Abstraction Library "
+"<https://pdal.io/en/stable/>`_ (PDAL - similar to GDAL) offers you options "
+"to edit point clouds (PDAL is command line only)."
+msgstr ""
+"U QGIS-u (još) nije moguće uređivati oblake tačaka. Ako želite da menjate "
+"svoj oblak tačaka, možete koristiti `CloudCompare "
+"<https://www.cloudcompare.org/>`_, alatku otvorenog koda za obradu oblaka "
+"tačaka. Takođe, `Point Data Abstraction Library "
+"<https://pdal.io/en/stable/>`_ (PDAL — slično GDAL-u) pruža mogućnosti "
+"uređivanja oblaka tačaka (PDAL radi samo iz komandne linije)."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:52
+msgid ""
+"Due to the large number of data points, it is not possible to display an "
+"attribute table of point clouds in QGIS. However, the |identify| "
+":ref:`Identify tool <identify>` supports point clouds, so you can display "
+"all attributes, even of a single data point."
+msgstr ""
+"Zbog velikog broja tačaka podataka, u QGIS-u nije moguće prikazati "
+"atributsku tabelu oblaka tačaka. Međutim, alatka |identify| "
+":ref:`Identifikuj <identify>` podržava oblake tačaka, tako da možete "
+"prikazati sve atribute, čak i za pojedinačnu tačku podataka."
+
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:812
 msgid "identify"
 msgstr "identify"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:57
+msgid ""
+"If you want to create a new layer, in the same or another supported format, "
+"from an existing point cloud layer, see :ref:`Creating new layers from an "
+"existing layer <general_saveas>`."
+msgstr ""
+"Ako želite da napravite novi sloj, u istom ili drugom podržanom formatu, na "
+"osnovu postojećeg sloja oblaka tačaka, pogledajte :ref:`Pravljenje novih "
+"slojeva na osnovu postojećeg sloja <general_saveas>`."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:64
+msgid "Point Clouds Properties"
+msgstr "Svojstva oblaka tačaka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:65
+msgid ""
+"The :guilabel:`Layer Properties` dialog for a point cloud layer offers "
+"general settings for the layer and its rendering. It also provides "
+"information about the layer."
+msgstr ""
+"Dijalog :guilabel:`Svojstva sloja` za sloj oblaka tačaka nudi opšta "
+"podešavanja sloja i njegovog iscrtavanja. Takođe pruža informacije o sloju."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:69
+msgid "To access the :guilabel:`Layer Properties` dialog:"
+msgstr "Da biste pristupili dijalogu :guilabel:`Svojstva sloja`:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:71
+msgid ""
+"In the :guilabel:`Layers` panel, double-click the layer or right-click and "
+"select :guilabel:`Properties...` from the context menu;"
+msgstr ""
+"Na panelu :guilabel:`Slojevi` dvaput kliknite na sloj ili kliknite desnim "
+"tasterom i izaberite :guilabel:`Svojstva...` iz kontekstnog menija;"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:73
+msgid ""
+"Go to :menuselection:`Layer --> Layer Properties...` menu when the layer is "
+"selected."
+msgstr ""
+"Otvorite meni :menuselection:`Sloj --> Svojstva sloja...` dok je sloj "
+"izabran."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:76
+msgid ""
+"The point cloud :guilabel:`Layer Properties` dialog provides the following "
+"sections:"
+msgstr ""
+"Dijalog :guilabel:`Svojstva sloja` za oblak tačaka sadrži sledeće odeljke:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:81
+msgid "|metadata| :ref:`Information <point_clouds_information>`"
+msgstr "|metadata| :ref:`Informacije <point_clouds_information>`"
 
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:818
 msgid "metadata"
 msgstr "metadata"
 
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:82
+msgid "|system| :ref:`Source <point_clouds_source>`"
+msgstr "|system| :ref:`Izvor <point_clouds_source>`"
+
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:842
 msgid "system"
 msgstr "system"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:83
+msgid "|symbology| :ref:`Symbology <point_clouds_symbology>` ([1]_)"
+msgstr "|symbology| :ref:`Simbologija <point_clouds_symbology>` ([1]_)"
 
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:836
 msgid "symbology"
 msgstr "symbology"
 
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:84
+msgid "|3d| :ref:`3D View <point_clouds_3d>` ([1]_)"
+msgstr "|3d| :ref:`3D prikaz <point_clouds_3d>` ([1]_)"
+
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:798
 msgid "3d"
 msgstr "3d"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:85
+msgid "|rendering| :ref:`Rendering <point_clouds_rendering>`"
+msgstr "|rendering| :ref:`Iscrtavanje <point_clouds_rendering>`"
 
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:828
 msgid "rendering"
 msgstr "rendering"
 
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:86
+msgid "|elevationscale| :ref:`Elevation <point_clouds_elevation>` ([1]_)"
+msgstr "|elevationscale| :ref:`Visina <point_clouds_elevation>` ([1]_)"
+
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:806
 msgid "elevationscale"
 msgstr "elevationscale"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:87
+msgid "|editMetadata| :ref:`Metadata <point_clouds_metadata>`"
+msgstr "|editMetadata| :ref:`Metapodaci <point_clouds_metadata>`"
 
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:804
 msgid "editMetadata"
 msgstr "editMetadata"
 
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:88
+msgid "|basicStatistics| :ref:`Statistics <point_clouds_statistics>`"
+msgstr "|basicStatistics| :ref:`Statistika <point_clouds_statistics>`"
+
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:800
 msgid "basicStatistics"
 msgstr "basicStatistics"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:91
+msgid "Also available in the :ref:`Layer styling panel <layer_styling_panel>`"
+msgstr ""
+"Dostupno i u :ref:`panelu za stilizovanje slojeva <layer_styling_panel>`"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:93
+msgid ""
+"Most of the properties of a point cloud layer can be saved to or loaded from"
+" a :file:`.qml` file using the :guilabel:`Style` menu at the bottom of the "
+"properties dialog. More details at :ref:`save_layer_property`"
+msgstr ""
+"Većina svojstava sloja oblaka tačaka može se sačuvati u datoteci "
+":file:`.qml` ili učitati iz nje pomoću menija :guilabel:`Stil` na dnu "
+"dijaloga svojstava. Više detalja u odeljku :ref:`save_layer_property`"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:102
+msgid "Information Properties"
+msgstr "Svojstva – Informacije"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:104
+msgid ""
+"The |metadata| :guilabel:`Information` tab is read-only and represents an "
+"interesting place to quickly grab summarized information and metadata on the"
+" current layer. Provided information are:"
+msgstr ""
+"Kartica |metadata| :guilabel:`Informacije` je samo za čitanje i omogućava "
+"brz pregled sažetih informacija i metapodataka trenutnog sloja. Obuhvata:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:108
+msgid ""
+"General such as name in the project, source path, last save time and size, "
+"the used provider"
+msgstr ""
+"Opšte informacije, kao što su naziv u projektu, putanja izvora, vreme "
+"poslednjeg čuvanja i veličina, korišćeni izvor podataka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:110
+msgid ""
+"custom properties, used to store in the active project additional "
+"information about the layer. Default custom properties may include "
+":ref:`layer notes <layer_notes>`. More properties can be created and managed"
+" using PyQGIS, specifically through the :pyqgis:`setCustomProperty() "
+"<qgis.core.QgsMapLayer.setCustomProperty>` method."
+msgstr ""
+"prilagođena svojstva za čuvanje dodatnih informacija o sloju u aktivnom "
+"projektu. Podrazumevana mogu obuhvatiti :ref:`beleške sloja <layer_notes>`. "
+"Dodatna svojstva prave se i uređuju pomoću PyQGIS-a, posebno metodom "
+":pyqgis:`setCustomProperty() <qgis.core.QgsMapLayer.setCustomProperty>`."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:114
+msgid "Based on the provider of the layer: extent and number of points"
+msgstr "Na osnovu izvora podataka sloja: prostorni obuhvat i broj tačaka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:115
+msgid ""
+"The Coordinate Reference System: name, units, method, accuracy, reference "
+"(i.e. whether it's static or dynamic)"
+msgstr ""
+"Koordinatni referentni sistem: naziv, jedinice, metod, tačnost, referenca "
+"(odnosno da li je statički ili dinamički)"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:117
+msgid ""
+"Metadata delivered by the provider: creation date, version, data format, "
+"scale X/Y/Z, ..."
+msgstr ""
+"Metapodaci koje pruža izvor podataka: datum pravljenja, verzija, format "
+"podataka, razmera X/Y/Z..."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:119
+msgid ""
+"Picked from the |editMetadata| :ref:`Metadata <point_clouds_metadata>` tab "
+"(where they can be edited): access, extents, links, contacts, history..."
+msgstr ""
+"Preuzeto sa kartice |editMetadata| :ref:`Metapodaci <point_clouds_metadata>`"
+" (na kojoj se mogu uređivati): pristup, prostorni obuhvati, veze, kontakti, "
+"istorijat..."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:127
+msgid "Point cloud information tab"
+msgstr "Kartica sa informacijama o oblaku tačaka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:134
+msgid "Source Properties"
+msgstr "Svojstva – Izvor"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:136
+msgid ""
+"In the |system| :guilabel:`Source` tab you can see and edit basic "
+"information about the point cloud layer:"
+msgstr ""
+"Na kartici |system| :guilabel:`Izvor` možete pregledati i urediti osnovne "
+"informacije o sloju oblaka tačaka:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:144
+msgid "Point cloud source tab"
+msgstr "Kartica izvora oblaka tačaka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:146
+msgid ""
+":guilabel:`Settings`: Set a Layer name different from the layer filename "
+"that will be used to identify the layer in the project (in the Layers Panel,"
+" with expressions, in print layout legend,...)"
+msgstr ""
+":guilabel:`Podešavanja`: podesite naziv sloja koji se razlikuje od naziva "
+"datoteke sloja i koristiće se za prepoznavanje sloja u projektu (na panelu "
+"Slojevi, u izrazima, u legendi rasporeda za štampu...)"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:149
+msgid ""
+":guilabel:`Assigned Coordinate Reference System (CRS)`: Here you can change "
+"the layer's assigned :ref:`Coordinate Reference System <layer_crs>`, "
+"selecting a recently used one in the drop-down list or clicking on "
+"|setProjection| set Projection Select CRS button (see :ref:`crs_selector`). "
+"Use this process only if the CRS applied to the layer is a wrong one or if "
+"none was applied."
+msgstr ""
+":guilabel:`Dodeljeni koordinatni referentni sistem (CRS)`: ovde možete "
+"promeniti :ref:`koordinatni referentni sistem <layer_crs>` dodeljen sloju, "
+"izborom nedavno korišćenog sistema iz padajuće liste ili klikom na dugme "
+"|setProjection| za izbor CRS-a (pogledajte :ref:`crs_selector`). Koristite "
+"ovaj postupak samo ako je sloju dodeljen pogrešan CRS ili ako nijedan nije "
+"dodeljen."
 
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:830
 msgid "setProjection"
 msgstr "setProjection"
 
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:159
+msgid ""
+":guilabel:`Provider Feature Filter`: allows to restrict data to use in the "
+"current project to a subset, using functions and expression at the PDAL data"
+" provider level. Press the :guilabel:`Query Builder` button at the bottom to"
+" start setting the filter."
+msgstr ""
+":guilabel:`Filter objekata izvora podataka`: omogućava da podatke koji se "
+"koriste u tekućem projektu ograničite na podskup, pomoću funkcija i izraza "
+"na nivou PDAL izvora podataka. Pritisnite dugme :guilabel:`Graditelj upita` "
+"na dnu da biste započeli podešavanje filtera."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:168
+msgid "Filtering point cloud layer to buildings at specific altitude"
+msgstr ""
+"Filtriranje sloja oblaka tačaka na zgrade na određenoj nadmorskoj visini"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:172
+msgid ""
+"In the bottom part of the dialog, you can type a :guilabel:`Provider "
+"specific filter expression`. Such an expression can be built thanks to:"
+msgstr ""
+"U donjem delu dijaloga možete uneti :guilabel:`Izraz filtera specifičan za "
+"izvor podataka`. Takav izraz možete sastaviti pomoću:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:175
+msgid ""
+":guilabel:`Fields`: the list contains all the attributes of the point cloud "
+"layer. To add an attribute to the expression, double-click its name or just "
+"type it into the text box."
+msgstr ""
+":guilabel:`Polja`: lista sadrži sve atribute sloja oblaka tačaka. Da biste "
+"dodali atribut izrazu, dvaput kliknite na njegov naziv ili ga jednostavno "
+"unesite u tekstualno polje."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:177
+msgid ""
+":guilabel:`Values`: frame lists values or statistics of the currently "
+"selected attribute, as a ``key:value`` pair. To add a value to the "
+"expression field, double click its name in the list: depending on the type "
+"of attribute, either the key or the value will be added to the expression. "
+"Or type the value in the expression text box."
+msgstr ""
+":guilabel:`Vrednosti`: okvir navodi vrednosti ili statistiku trenutno "
+"izabranog atributa kao par ``key:value``. Da biste dodali vrednost u polje "
+"izraza, dvaput kliknite na njen naziv u listi: u zavisnosti od tipa "
+"atributa, izrazu će biti dodat ključ ili vrednost. Vrednost možete i uneti u"
+" tekstualno polje izraza."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:181
+msgid ""
+":guilabel:`Operators`: this toolbar contains all usable operators. To add an"
+" operator to the expression field, click the appropriate button. Relational "
+"operators ( ``=`` , ``>`` , ...) and logical operators (``AND``, ``OR``, "
+"...) are available."
+msgstr ""
+":guilabel:`Operatori`: ova traka sa alatkama sadrži sve raspoložive "
+"operatore. Da biste dodali operator u polje izraza, kliknite na odgovarajuće"
+" dugme. Dostupni su relacioni operatori (``=``, ``>``...) i logički "
+"operatori (``AND``, ``OR``...)."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:185
+msgid ""
+"The :guilabel:`Test` button helps you check the syntax of your query. Use "
+"the :guilabel:`Clear` button to wipe the query and revert the layer to its "
+"original state (i.e., fully load all the points in the layer). It is "
+"possible to :guilabel:`Save...` the query as a :file:`.QQF` file, or "
+":guilabel:`Load...` the query from a file into the dialog."
+msgstr ""
+"Dugme :guilabel:`Proveri` omogućava proveru sintakse upita. Koristite dugme "
+":guilabel:`Očisti` da biste obrisali upit i vratili sloj u prvobitno stanje "
+"(odnosno učitali sve tačke sloja). Moguće je :guilabel:`Sačuvati...` upit "
+"kao datoteku :file:`.QQF` ili :guilabel:`Učitati...` upit iz datoteke u "
+"dijalog."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:191
+msgid ""
+"When a filter is applied, QGIS treats the resulting subset as if it were the"
+" entire layer. For example if you applied the :ref:`filter above "
+"<figure_point_cloud_querybuilder>` for filtering buildings, you can not e.g."
+" display, query, save or edit points that are of vegetation classification "
+"because they are not part of the subset."
+msgstr ""
+"Kada se primeni filter, QGIS tretira dobijeni podskup kao da je ceo sloj. Na"
+" primer, ako ste primenili :ref:`prethodni filter "
+"<figure_point_cloud_querybuilder>` za filtriranje zgrada, ne možete, na "
+"primer, prikazivati, pretraživati, čuvati ili uređivati tačke klasifikovane "
+"kao vegetacija, jer one ne pripadaju podskupu."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:196
+msgid "**Filtered layers are indicated in the Layers Panel**"
+msgstr "**Filtrirani slojevi su označeni na panelu Slojevi**"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:198
+msgid ""
+"In the :guilabel:`Layers` panel, a filtered layer is listed with a "
+"|indicatorFilter| :sup:`Filter` icon next to it indicating the query used "
+"when the mouse hovers over the icon. Double-click the icon to open the "
+":guilabel:`Query Builder` dialog for edit. This can also be achieved through"
+" the :menuselection:`Layer --> Filter...` menu."
+msgstr ""
+"Na panelu :guilabel:`Slojevi`, filtrirani sloj prikazuje se sa ikonom "
+"|indicatorFilter| :sup:`Filter` pored sebe, koja pokazuje korišćeni upit "
+"kada postavite miš preko nje. Dvaput kliknite na ikonu da biste otvorili "
+"dijalog :guilabel:`Graditelj upita` za uređivanje. To možete uraditi i preko"
+" menija :menuselection:`Sloj --> Filter...`."
+
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:814
 msgid "indicatorFilter"
 msgstr "indicatorFilter"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:208
+msgid "Symbology Properties"
+msgstr "Svojstva simbologije"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:210
+msgid ""
+"In the |symbology| :guilabel:`Symbology` tab the settings for the rendering "
+"of the point cloud are made. In the upper part, the settings of the "
+"different feature renderers can be found. In the lower part, there are "
+"sections with which general settings for the entire layer can be made and "
+"which apply over feature renderers."
+msgstr ""
+"Na kartici |symbology| :guilabel:`Simbologija` podešava se iscrtavanje "
+"oblaka tačaka. U gornjem delu nalaze se podešavanja različitih načina "
+"iscrtavanja objekata. U donjem delu nalaze se odeljci u kojima se podešavaju"
+" opšte postavke celog sloja, koje se primenjuju preko načina iscrtavanja "
+"objekata."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:219
+msgid "Feature Rendering types"
+msgstr "Tipovi iscrtavanja objekata"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:221
+msgid ""
+"There are different options for rendering point clouds that can be selected "
+"using the drop-down menu at the top of the :guilabel:`Symbology` tab (see "
+":numref:`figure_point_cloud_symbology_overview`):"
+msgstr ""
+"Postoje različite opcije za iscrtavanje oblaka tačaka koje se mogu izabrati "
+"pomoću padajućeg menija na vrhu kartice :guilabel:`Simbologija` (pogledajte "
+":numref:`figure_point_cloud_symbology_overview`):"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:225
+msgid ""
+"|pointCloudExtent| :guilabel:`Extent Only`: Only a bounding box of the "
+"extent of the data is displayed; convenient for overviewing the data extent."
+" As usual, the :guilabel:`Symbol` :ref:`widget <symbol_widget_selector>` "
+"helps you configure any properties (color, stroke, opacity, sub-layers, ...)"
+" you'd like for the box."
+msgstr ""
+"|pointCloudExtent| :guilabel:`Samo prostorni obuhvat`: prikazuje se samo "
+"granični okvir obuhvata podataka; pogodno za pregled obuhvata podataka. Kao "
+"i obično, :ref:`kontrola <symbol_widget_selector>` :guilabel:`Simbol` pomaže"
+" vam da podesite željena svojstva okvira (boju, potez, neprozirnost, "
+"podslojeve...)."
 
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:824
 msgid "pointCloudExtent"
 msgstr "pointCloudExtent"
 
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:229
+msgid ""
+"|singlebandPseudocolor| :guilabel:`Attribute by Ramp`: The data is drawn "
+"over a color gradient. See :ref:`point_cloud_ramp`"
+msgstr ""
+"|singlebandPseudocolor| :guilabel:`Atribut prema gradijentu`: podaci se "
+"iscrtavaju pomoću gradijenta boja. Pogledajte :ref:`point_cloud_ramp`"
+
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:834
 msgid "singlebandPseudocolor"
 msgstr "singlebandPseudocolor"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:231
+msgid ""
+"|multibandColor| :guilabel:`RGB`: Draw the data using red, green and blue "
+"color values. See :ref:`point_cloud_rgb`"
+msgstr ""
+"|multibandColor| :guilabel:`RGB`: iscrtava podatke pomoću vrednosti crvene, "
+"zelene i plave boje. Pogledajte :ref:`point_cloud_rgb`"
 
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:820
 msgid "multibandColor"
 msgstr "multibandColor"
 
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:233
+msgid ""
+"|paletted| :guilabel:`Classification`: The data is drawn using different "
+"colors for different classes. See :ref:`point_cloud_classification`"
+msgstr ""
+"|paletted| :guilabel:`Klasifikacija`: podaci se iscrtavaju različitim bojama"
+" za različite klase. Pogledajte :ref:`point_cloud_classification`"
+
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:822
 msgid "paletted"
 msgstr "paletted"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:236
+msgid ""
+"When a point cloud is loaded, QGIS follows a logic to select the best "
+"renderer:"
+msgstr ""
+"Kada se učita oblak tačaka, QGIS prati sledeću logiku za izbor najboljeg "
+"načina iscrtavanja:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:239
+msgid ""
+"if the dataset contains color information (red, green, blue attributes), the"
+" RGB renderer will be used"
+msgstr ""
+"ako skup podataka sadrži informacije o boji (atribute crvene, zelene i "
+"plave), koristiće se RGB iscrtavanje"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:241
+msgid ""
+"else if the dataset contains a ``Classification`` attribute, the classified "
+"renderer will be used"
+msgstr ""
+"u suprotnom, ako skup podataka sadrži atribut ``Classification``, koristiće "
+"se klasifikovano iscrtavanje"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:243
+msgid "else it will fall back to rendering based on Z attribute"
+msgstr "u suprotnom će se koristiti iscrtavanje na osnovu Z atributa"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:245
+msgid ""
+"If you do not know the attributes of the point cloud, the |basicStatistics| "
+":guilabel:`Statistics` :ref:`tab <point_clouds_statistics>` provides a good "
+"overview of which attributes are contained in the point cloud and in which "
+"ranges the values are located."
+msgstr ""
+"Ako ne poznajete atribute oblaka tačaka, :ref:`kartica "
+"<point_clouds_statistics>` |basicStatistics| :guilabel:`Statistika` pruža "
+"dobar pregled atributa koje oblak tačaka sadrži i opsega u kojima se njihove"
+" vrednosti nalaze."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:250
+msgid ""
+"For each renderer, you can improve the data display adjusting the "
+":ref:`point symbol size <pointsymbol_size>` or enabling :ref:`surface "
+"triangulation <pointcloud_rendersurface>`."
+msgstr ""
+"Za svaki način iscrtavanja možete poboljšati prikaz podataka podešavanjem "
+":ref:`veličine simbola tačke <pointsymbol_size>` ili omogućavanjem "
+":ref:`triangulacije površine <pointcloud_rendersurface>`."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:259
+msgid "Point cloud symbology tab"
+msgstr "Kartica simbologije oblaka tačaka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:265
+msgid "Attribute by Ramp Renderer"
+msgstr "Iscrtavanje atributa prema gradijentu"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:267
+msgid ""
+"With |singlebandPseudocolor| :guilabel:`Attribute by Ramp`, the data can be "
+"displayed by numerical values over a color gradient. Such numerical values "
+"can be, for example, an existing intensity attribute or the Z-value. "
+"Depending on a minimum and a maximum value, the other values are spread to "
+"the color gradient via interpolation. The distinct values and their "
+"assignment to a certain color are called \"color map\" and are shown in the "
+"table. There are various setting options, which are described below the "
+"figure."
+msgstr ""
+"Pomoću |singlebandPseudocolor| :guilabel:`Atribut prema gradijentu`, podaci "
+"se mogu prikazati prema brojčanim vrednostima pomoću gradijenta boja. Takve "
+"brojčane vrednosti mogu biti, na primer, postojeći atribut intenziteta ili Z"
+" vrednost. Na osnovu minimalne i maksimalne vrednosti, ostale vrednosti se "
+"interpolacijom raspoređuju po gradijentu boja. Pojedinačne vrednosti i boje "
+"koje su im dodeljene nazivaju se „mapa boja” i prikazuju se u tabeli. "
+"Postoje različite opcije podešavanja, opisane ispod slike."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:280
+msgid "Point cloud symbology tab: Attribute by Ramp"
+msgstr "Kartica simbologije oblaka tačaka: atribut prema gradijentu"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:282
+msgid ""
+":guilabel:`Min` and :guilabel:`Max` define the range that is applied to the "
+"color ramp: the :guilabel:`Min` value represents the left, the "
+":guilabel:`Max` value the right end of the color ramp, the values in between"
+" are interpolated. By default QGIS detects the minimum and the maximum from "
+"the selected attribute but they can be modified. Once you have changed the "
+"values, you can restore the defaults by clicking on the :guilabel:`Load` "
+"button."
+msgstr ""
+":guilabel:`Min` i :guilabel:`Maks` definišu opseg koji se primenjuje na "
+"gradijent boja: vrednost :guilabel:`Min` predstavlja levi, a vrednost "
+":guilabel:`Maks` desni kraj gradijenta boja; vrednosti između njih se "
+"interpoliraju. QGIS podrazumevano određuje minimum i maksimum iz izabranog "
+"atributa, ali oni se mogu izmeniti. Kada promenite vrednosti, možete vratiti"
+" podrazumevane klikom na dugme :guilabel:`Učitaj`."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:289
+msgid ""
+"The :guilabel:`Interpolation` entry defines how values are assigned their "
+"color:"
+msgstr ""
+"Stavka :guilabel:`Interpolacija` definiše kako se vrednostima dodeljuju "
+"boje:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:292
+msgid ""
+":guilabel:`Discrete` (a ``<=`` symbol appears in the header of the "
+":guilabel:`Value` column): The color is taken from the closest color map "
+"entry with equal or higher value"
+msgstr ""
+":guilabel:`Diskretno` (simbol ``<=`` pojavljuje se u zaglavlju kolone "
+":guilabel:`Vrednost`): boja se preuzima iz najbliže stavke mape boja sa "
+"jednakom ili većom vrednošću"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:295
+msgid ""
+":guilabel:`Linear` The color is linearly interpolated from the color map "
+"entries above and below the pixel value, meaning that to each dataset value "
+"corresponds a unique color"
+msgstr ""
+":guilabel:`Linearno` Boja se linearno interpolira iz stavki mape boja iznad "
+"i ispod vrednosti piksela, što znači da svakoj vrednosti skupa podataka "
+"odgovara jedinstvena boja"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:298
+msgid ""
+":guilabel:`Exact` (a ``=`` symbol appears in the header of the "
+":guilabel:`Value` column): Only pixels with value equal to a color map entry"
+" are applied a color; others are not rendered."
+msgstr ""
+":guilabel:`Tačno` (simbol ``=`` pojavljuje se u zaglavlju kolone "
+":guilabel:`Vrednost`): boja se dodeljuje samo pikselima čija je vrednost "
+"jednaka stavci mape boja; ostali se ne iscrtavaju."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:301
+msgid ""
+"The :guilabel:`Color ramp` widget helps you select the color ramp to assign "
+"to the dataset. As usual with :ref:`this widget <color_ramp_widget>`, you "
+"can create a new one and edit or save the currently selected one."
+msgstr ""
+"Kontrola :guilabel:`Gradijent boja` pomaže da izaberete gradijent boja koji "
+"ćete dodeliti skupu podataka. Kao i obično sa :ref:`ovom kontrolom "
+"<color_ramp_widget>`, možete napraviti novi gradijent i uređivati ili "
+"sačuvati trenutno izabrani."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:304
+msgid ""
+"The :guilabel:`Label unit suffix` adds a label after the value in the "
+"legend, and the :guilabel:`Label precision` controls the number of decimals "
+"to display."
+msgstr ""
+":guilabel:`Sufiks jedinice oznake` dodaje oznaku posle vrednosti u legendi, "
+"a :guilabel:`Preciznost oznake` određuje broj prikazanih decimala."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:308
+msgid ""
+"The classification :guilabel:`Mode` helps you define how values are "
+"distributed across the classes:"
+msgstr ""
+":guilabel:`Režim` klasifikacije pomaže vam da definišete kako se vrednosti "
+"raspoređuju po klasama:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:311
+msgid ""
+":guilabel:`Continuous`: Classes number and color are fetched from the color "
+"ramp stops; limits values are set following stops distribution in the color "
+"ramp (you can find more information on stops in :ref:`color-ramp`)."
+msgstr ""
+":guilabel:`Kontinuirano`: broj i boja klasa preuzimaju se iz kontrolnih "
+"tačaka gradijenta boja; granične vrednosti podešavaju se prema rasporedu "
+"kontrolnih tačaka u gradijentu boja (više informacija o kontrolnim tačkama "
+"možete pronaći u odeljku :ref:`color-ramp`)."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:314
+msgid ""
+":guilabel:`Equal interval`: The number of classes is set by the "
+":guilabel:`Classes` field at the end of the line; limits values are defined "
+"so that the classes all have the same magnitude."
+msgstr ""
+":guilabel:`Jednaki intervali`: broj klasa podešava se poljem "
+":guilabel:`Klase` na kraju reda; granične vrednosti definišu se tako da sve "
+"klase imaju jednak raspon."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:318
+msgid ""
+"The classes are determined automatically and shown in the color map table. "
+"But you can also edit these classes manually:"
+msgstr ""
+"Klase se određuju automatski i prikazuju u tabeli mape boja. Međutim, ove "
+"klase možete uređivati i ručno:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:321
+msgid ""
+"Double clicking in a :guilabel:`Value` in the table lets you modify the "
+"class value"
+msgstr ""
+"Dvostruki klik na :guilabel:`Vrednost` u tabeli omogućava menjanje vrednosti"
+" klase"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:322
+msgid ""
+"Double clicking in the :guilabel:`Color` column opens the :ref:`color-"
+"selector` widget, where you can select a color to apply for that value"
+msgstr ""
+"Dvostruki klik na kolonu :guilabel:`Boja` otvara kontrolu :ref:`color-"
+"selector`, u kojoj možete izabrati boju koja će se primeniti na tu vrednost"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:324
+msgid ""
+"Double clicking in the :guilabel:`Label` column to modify the label of the "
+"class"
+msgstr ""
+"Dvostruki klik na kolonu :guilabel:`Oznaka` omogućava menjanje oznake klase"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:325
+msgid ""
+"Right-clicking over selected rows in the color table shows a contextual menu"
+" to :guilabel:`Change Color...` and :guilabel:`Change Opacity...` for the "
+"selection"
+msgstr ""
+"Desni klik na izabrane redove u tabeli boja prikazuje kontekstni meni sa "
+"opcijama :guilabel:`Promeni boju...` i :guilabel:`Promeni neprozirnost...` "
+"za izabrane stavke"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:328
+msgid ""
+"Below the table there are the options to restore the default classes with "
+":guilabel:`Classify` or to manually |symbologyAdd| :sup:`Add` values or "
+"|symbologyRemove| :sup:`Delete` selected values from the table."
+msgstr ""
+"Ispod tabele nalaze se opcije za vraćanje podrazumevanih klasa pomoću "
+":guilabel:`Klasifikuj` ili za ručno |symbologyAdd| :sup:`Dodavanje` "
+"vrednosti ili |symbologyRemove| :sup:`Brisanje` izabranih vrednosti iz "
+"tabele."
 
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:838
 msgid "symbologyAdd"
@@ -102,6 +822,16 @@ msgstr "symbologyAdd"
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
 
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:332
+msgid ""
+"Since a customized color map can be very complex, there is also the option "
+"to |fileOpen| :sup:`Load` an existing color map or to |fileSaveAs| "
+":sup:`Save` it for use in other layers (as a :file:`txt` file)."
+msgstr ""
+"Pošto prilagođena mapa boja može biti veoma složena, postoji i mogućnost da "
+"|fileOpen| :sup:`Učitate` postojeću mapu boja ili da je |fileSaveAs| "
+":sup:`Sačuvate` za upotrebu u drugim slojevima (kao datoteku :file:`txt`)."
+
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:808
 msgid "fileOpen"
 msgstr "fileOpen"
@@ -110,22 +840,967 @@ msgstr "fileOpen"
 msgid "fileSaveAs"
 msgstr "fileSaveAs"
 
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:336
+msgid ""
+"If you have selected :guilabel:`Linear` for :guilabel:`Interpolation`, you "
+"can also configure:"
+msgstr ""
+"Ako ste za :guilabel:`Interpolaciju` izabrali :guilabel:`Linearno`, možete "
+"podesiti i:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:339
+msgid ""
+"|checkbox| :guilabel:`Clip out of range values` By default, the linear "
+"method assigns the first class (respectively the last class) color to values"
+" in the dataset that are lower than the set :guilabel:`Min` (respectively "
+"greater than the set :guilabel:`Max`) value. Check this setting if you do "
+"not want to render those values."
+msgstr ""
+"|checkbox| :guilabel:`Izostavi vrednosti van opsega` Linearni metod "
+"podrazumevano dodeljuje boju prve klase (odnosno poslednje klase) "
+"vrednostima u skupu podataka koje su manje od podešene vrednosti "
+":guilabel:`Min` (odnosno veće od podešene vrednosti :guilabel:`Maks`). "
+"Označite ovu opciju ako ne želite da iscrtavate te vrednosti."
+
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:802
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:344
+msgid ""
+":guilabel:`Legend settings`, for display in the :guilabel:`Layers` panel and"
+" in the :ref:`layout legend <layout_legend_item>`. Customization works the "
+"same way as with a raster layer (find more details at "
+":ref:`raster_legend_settings`)."
+msgstr ""
+":guilabel:`Podešavanja legende`, za prikaz na panelu :guilabel:`Slojevi` i u"
+" :ref:`legendi rasporeda <layout_legend_item>`. Prilagođavanje funkcioniše "
+"isto kao kod rasterskog sloja (više detalja u odeljku "
+":ref:`raster_legend_settings`)."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:353
+msgid "RGB Renderer"
+msgstr "RGB iscrtavanje"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:360
+msgid "The point cloud RGB renderer"
+msgstr "RGB iscrtavanje oblaka tačaka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:362
+msgid ""
+"With the |multibandColor| :guilabel:`RGB` renderer, three selected "
+"attributes from the point cloud will be used as the red, green and blue "
+"component. If the attributes are named accordingly, QGIS selects them "
+"automatically and fetches :guilabel:`Min` and :guilabel:`Max` values for "
+"each band and scales the coloring accordingly. However, it is also possible "
+"to modify the values manually."
+msgstr ""
+"Kod načina iscrtavanja |multibandColor| :guilabel:`RGB`, tri izabrana "
+"atributa oblaka tačaka koristiće se kao crvena, zelena i plava komponenta. "
+"Ako su atributi odgovarajuće imenovani, QGIS ih automatski bira, preuzima "
+"vrednosti :guilabel:`Min` i :guilabel:`Maks` za svaki kanal i prema tome "
+"skalira boje. Međutim, vrednosti je moguće menjati i ručno."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:368
+msgid ""
+"A :guilabel:`Contrast enhancement` method can be applied to the values: "
+":guilabel:`No Enhancement`, :guilabel:`Stretch to MinMax`, "
+":guilabel:`Stretch and Clip to MinMax` and :guilabel:`Clip to MinMax`"
+msgstr ""
+"Na vrednosti se može primeniti metod :guilabel:`Poboljšanje kontrasta`: "
+":guilabel:`Bez poboljšanja`, :guilabel:`Rastegni na MinMax`, "
+":guilabel:`Rastegni i odseci na MinMax` i :guilabel:`Odseci na MinMax`"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:372
+msgid ""
+"The :guilabel:`Contrast enhancement` tool is still under development. If you"
+" have problems with it, you should use the default setting "
+":guilabel:`Stretch to MinMax`."
+msgstr ""
+"Alatka :guilabel:`Poboljšanje kontrasta` je još u razvoju. Ako imate "
+"problema sa njom, koristite podrazumevano podešavanje :guilabel:`Rastegni na"
+" MinMax`."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:382
+msgid ""
+"Example of RGB renderer (left) combined with surface triangulation option "
+"(right)"
+msgstr ""
+"Primer RGB iscrtavanja (levo) u kombinaciji sa opcijom triangulacije "
+"površine (desno)"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:388
+msgid "Classification Renderer"
+msgstr "Klasifikacioni iscrtavač"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:390
+msgid ""
+"In the |paletted| :guilabel:`Classification` rendering, the point cloud is "
+"shown differentiated by color on the basis of an attribute. Any type of "
+"attribute can be used (numeric, string, ...). Point cloud data often "
+"includes a field called ``Classification``. This usually contains data "
+"determined automatically by post-processing, e.g. about vegetation. With "
+":guilabel:`Attribute` you can select the field from the attribute table that"
+" will be used for the classification. By default, QGIS uses the definitions "
+"of the LAS specification (see table 'ASPRS Standard Point Classes' in the "
+"PDF on `ASPRS home page <https://www.asprs.org/divisions-committees/lidar-"
+"division/laser-las-file-format-exchange-activities>`_). However, the data "
+"may deviate from this schema; in case of doubt, you have to ask the person "
+"or institution from which you received the data for the definitions."
+msgstr ""
+"Pri iscrtavanju |paletted| :guilabel:`Klasifikacija`, oblak tačaka prikazuje"
+" se različitim bojama na osnovu atributa. Može se koristiti bilo koji tip "
+"atributa (brojčani, tekstualni, ...). Podaci oblaka tačaka često sadrže "
+"polje ``Classification``. Ono obično sadrži podatke automatski određene "
+"naknadnom obradom, npr. o vegetaciji. Opcijom :guilabel:`Atribut` birate "
+"polje iz atributske tabele koje će se koristiti za klasifikaciju. QGIS "
+"podrazumevano koristi definicije LAS specifikacije (pogledajte tabelu „ASPRS"
+" Standard Point Classes” u PDF-u na `ASPRS početnoj stranici "
+"<https://www.asprs.org/divisions-committees/lidar-division/laser-las-file-"
+"format-exchange-activities>`_). Ipak, podaci mogu odstupati od ove šeme; u "
+"slučaju nedoumice zatražite definicije od osobe ili ustanove od koje ste "
+"dobili podatke."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:408
+msgid "The point cloud classification renderer"
+msgstr "Klasifikacioni iscrtavač oblaka tačaka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:410
+msgid ""
+"In the table all used values are displayed with the corresponding color and "
+"legend. At the beginning of each row there is a |checkbox| check box; if it "
+"is unchecked, this value is no longer shown on the map. With double click in"
+" the table, you can modify:"
+msgstr ""
+"U tabeli se prikazuju sve korišćene vrednosti sa odgovarajućom bojom i "
+"legendom. Na početku svakog reda nalazi se polje za potvrdu |checkbox|; ako "
+"nije označeno, ta vrednost više se ne prikazuje na karti. Dvostrukim klikom "
+"u tabeli možete promeniti:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:415
+msgid "the :guilabel:`Color`: the :ref:`color-selector` widget opens"
+msgstr ":guilabel:`Boju`: otvara se kontrola :ref:`color-selector`"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:416
+msgid ""
+"the :guilabel:`Size`: assigning a size of ``0`` to a category will revert it"
+" to use the default :ref:`point size <pointsymbol_size>` set for the layer"
+msgstr ""
+":guilabel:`Veličinu`: dodeljivanjem veličine ``0`` kategorija se vraća na "
+"podrazumevanu :ref:`veličinu tačke <pointsymbol_size>` zadatu za sloj"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:418
+msgid "the :guilabel:`Value`"
+msgstr ":guilabel:`Vrednost`"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:419
+msgid "the :guilabel:`Legend`"
+msgstr ":guilabel:`Legendu`"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:420
+msgid ""
+"the :guilabel:`Percentage` column will show you the representation of the "
+"category within the layer."
+msgstr ""
+"kolona :guilabel:`Procenat` prikazuje zastupljenost kategorije u sloju."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:423
+msgid ""
+"You can also right-click one or more rows to open a context menu with the "
+"options to change the color, opacity or point size."
+msgstr ""
+"Možete i desnim tasterom kliknuti na jedan ili više redova da otvorite "
+"kontekstualni meni sa opcijama za promenu boje, neprozirnosti ili veličine "
+"tačke."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:426
+msgid ""
+"Below the table there are buttons with which you can change the default "
+"classes generated by QGIS:"
+msgstr ""
+"Ispod tabele nalaze se dugmad za promenu podrazumevanih klasa koje QGIS "
+"generiše:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:429
+msgid ""
+"With the :guilabel:`Classify` button the data can be classified "
+"automatically: all values that occur in the attributes and are not yet "
+"present in the table are added"
+msgstr ""
+"Dugmetom :guilabel:`Klasifikuj` podaci se mogu automatski klasifikovati: "
+"dodaju se sve vrednosti koje se javljaju u atributima, a još nisu u tabeli"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:432
+msgid ""
+"With |symbologyAdd| :sup:`Add` and |symbologyRemove| :sup:`Delete`, values "
+"can be added or removed manually"
+msgstr ""
+"Pomoću |symbologyAdd| :sup:`Dodaj` i |symbologyRemove| :sup:`Obriši` "
+"vrednosti se mogu ručno dodavati ili uklanjati"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:434
+msgid ":guilabel:`Delete All` removes all values from the table"
+msgstr ":guilabel:`Obriši sve` uklanja sve vrednosti iz tabele"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:438
+msgid ""
+"In the :guilabel:`Layers` panel, you can right-click over a class leaf entry"
+" of a layer to quickly configure visibility of the corresponding features."
+msgstr ""
+"Na panelu :guilabel:`Slojevi` možete desnim tasterom kliknuti na krajnju "
+"stavku klase sloja da biste brzo podesili vidljivost odgovarajućih objekata."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:446
+msgid ""
+"Example of classification renderer (left) combined with surface "
+"triangulation option (right)"
+msgstr ""
+"Primer klasifikacionog iscrtavača (levo) u kombinaciji sa opcijom "
+"triangulacije površine (desno)"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:451
+msgid "Point Symbol"
+msgstr "Simbol tačke"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:453
+msgid ""
+"Under :guilabel:`Point Symbol`, the size and the unit (e.g. millimeters, "
+"pixels, inches) with which each data point is displayed can be set. Either "
+":guilabel:`Circle` or :guilabel:`Square` can be selected as the style for "
+"the points."
+msgstr ""
+"U odeljku :guilabel:`Simbol tačke` možete podesiti veličinu i jedinicu (npr."
+" milimetre, piksele, inče) za prikaz svake tačke podataka. Kao stil tačaka "
+"možete izabrati :guilabel:`Krug` ili :guilabel:`Kvadrat`."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:460
+msgid "Render as a surface (Triangulate)"
+msgstr "Iscrtaj kao površinu (triangulacija)"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:462
+msgid ""
+"Check |checkbox| :guilabel:`Render as surface (Triangulate)` to enable the "
+"triangulation of the point cloud layer in the 2D view. This option allows "
+"rendering triangles instead of points. Each point keeps its color for "
+"interpolation in the triangle. You can control the horizontal length of "
+"computed triangles:"
+msgstr ""
+"Označite |checkbox| :guilabel:`Iscrtaj kao površinu (triangulacija)` da "
+"uključite triangulaciju sloja oblaka tačaka u 2D prikazu. Ova opcija "
+"omogućava iscrtavanje trouglova umesto tačaka. Svaka tačka zadržava svoju "
+"boju za interpolaciju u trouglu. Možete kontrolisati horizontalnu dužinu "
+"izračunatih trouglova:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:467
+msgid ""
+"By checking the |checkbox| :guilabel:`Skip triangles longer than` option and"
+" setting up the threshold value, you can control the maximum length of a "
+"side of the triangles to consider in the horizontal plan. This can be "
+"particularly useful if you want to identify actual holes in the data."
+msgstr ""
+"Označavanjem opcije |checkbox| :guilabel:`Preskoči trouglove duže od` i "
+"zadavanjem praga možete kontrolisati najveću dužinu stranice trouglova koji "
+"se uzimaju u obzir u horizontalnoj ravni. To je naročito korisno za "
+"prepoznavanje stvarnih praznina u podacima."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:477
+msgid ""
+"Rendering data as a surface with map shading (left) and with map shading, "
+"filtering large triangles (right)"
+msgstr ""
+"Iscrtavanje podataka kao površine sa senčenjem karte (levo) i sa senčenjem "
+"karte uz filtriranje velikih trouglova (desno)"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:482
+msgid "Virtual Point Cloud Options"
+msgstr "Opcije virtuelnog oblaka tačaka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:484
+msgid ""
+"The :guilabel:`Virtual Point Cloud Options` are available only when the "
+"layer is a :ref:`virtual point cloud (VPC) <virtual_point_cloud>`. QGIS "
+"renders the overview of the VPC when zoomed out, if an overview is present. "
+"This provides a seamless transition from the overview to the detailed "
+"display of individual point clouds as you zoom in."
+msgstr ""
+":guilabel:`Opcije virtuelnog oblaka tačaka` dostupne su samo kada je sloj "
+":ref:`virtuelni oblak tačaka (VPC) <virtual_point_cloud>`. Pri udaljavanju "
+"prikaza QGIS iscrtava pregled VPC-a, ako postoji. Time se pri približavanju "
+"omogućava neprimetan prelaz sa pregleda na detaljan prikaz pojedinačnih "
+"oblaka tačaka."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:488
+msgid ""
+"You can control how the VPC is displayed when zoomed out using the available"
+" options:"
+msgstr "Dostupnim opcijama možete kontrolisati prikaz VPC-a pri udaljavanju:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:490
+msgid ""
+":guilabel:`Show Extents Only`: Only the extents of the underlying point "
+"clouds are displayed."
+msgstr ""
+":guilabel:`Prikaži samo obuhvate`: prikazuju se samo prostorni obuhvati "
+"osnovnih oblaka tačaka."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:491
+msgid ""
+":guilabel:`Show Overview Only`: Only the overview is displayed (if "
+"available)."
+msgstr ""
+":guilabel:`Prikaži samo pregled`: prikazuje se samo pregled (ako je "
+"dostupan)."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:492
+msgid ""
+":guilabel:`Show Extents Over Overview`: The extents are displayed on top of "
+"the overview."
+msgstr ""
+":guilabel:`Prikaži obuhvate preko pregleda`: obuhvati se prikazuju preko "
+"pregleda."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:494
+msgid ""
+"You can also choose to |checkbox| :guilabel:`Show tile labels` to display "
+"the tile names and set the label format."
+msgstr ""
+"Možete označiti i |checkbox| :guilabel:`Prikaži oznake pločica` radi prikaza"
+" imena pločica i podešavanja formata oznaka."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:497
+msgid "Layer Rendering"
+msgstr "Iscrtavanje sloja"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:499
+msgid ""
+"In the :guilabel:`Layer Rendering` section you have the following options to"
+" modify the rendering of the layer:"
+msgstr ""
+"Odeljak :guilabel:`Iscrtavanje sloja` sadrži sledeće opcije za promenu "
+"iscrtavanja sloja:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:504
+msgid ""
+":guilabel:`Draw order`: allows to control whether point clouds rendering "
+"order on 2d map canvas should rely on their Z value. It is possible to "
+"render :"
+msgstr ""
+":guilabel:`Redosled crtanja`: omogućava kontrolu da li redosled iscrtavanja "
+"oblaka tačaka na 2D platnu karte zavisi od njihovih Z vrednosti. Moguće je "
+"iscrtavanje:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:508
+msgid ""
+"with the :guilabel:`Default` order in which the points are stored in the "
+"layer,"
+msgstr "prema :guilabel:`Podrazumevanom` redosledu čuvanja tačaka u sloju,"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:509
+msgid ""
+"from :guilabel:`Bottom to top` (points with larger Z values cover lower "
+"points giving the looks of a true ortho photo),"
+msgstr ""
+":guilabel:`Odozdo nagore` (tačke sa većim Z vrednostima prekrivaju niže "
+"tačke, što daje izgled pravog ortofoto-snimka),"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:511
+msgid ""
+"or from :guilabel:`Top to bottom` where the scene appears as viewed from "
+"below."
+msgstr ""
+"ili :guilabel:`Odozgo nadole`, kada scena izgleda kao da se posmatra odozdo."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:515
+msgid ""
+":guilabel:`Maximum error`: Point clouds usually contains more points than "
+"are needed for the display. By this option you set how dense or sparse the "
+"display of the point cloud will be (this can also be understood as 'maximum "
+"allowed gap between points'). If you set a large number (e.g. 5 mm), there "
+"will be visible gaps between points. Low value (e.g. 0.1 mm) could force "
+"rendering of unnecessary amount of points, making rendering slower "
+"(different units can be selected)."
+msgstr ""
+":guilabel:`Najveća greška`: oblaci tačaka obično sadrže više tačaka nego što"
+" je potrebno za prikaz. Ovom opcijom određujete gustinu prikaza oblaka "
+"tačaka (može se shvatiti i kao „najveći dozvoljeni razmak između tačaka”). "
+"Ako zadate veliku vrednost (npr. 5 mm), između tačaka biće vidljive "
+"praznine. Mala vrednost (npr. 0.1 mm) može nametnuti iscrtavanje nepotrebno "
+"velikog broja tačaka i usporiti prikaz (mogu se izabrati različite "
+"jedinice)."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:522
+msgid ""
+":guilabel:`Opacity`: You can make the underlying layer in the map canvas "
+"visible with this tool. Use the slider to adapt the visibility of your layer"
+" to your needs. You can also make a precise definition of the percentage of "
+"visibility in the menu beside the slider."
+msgstr ""
+":guilabel:`Neprozirnost`: ovim alatom možete učiniti vidljivim sloj ispod na"
+" platnu karte. Klizačem prilagodite vidljivost sloja svojim potrebama. U "
+"meniju pored klizača možete i precizno zadati procenat vidljivosti."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:527
+msgid ""
+":guilabel:`Blending mode`: You can achieve special rendering effects with "
+"this tool. The pixels of your overlaying and underlying layers are mixed "
+"through the settings described in :ref:`blend-modes`."
+msgstr ""
+":guilabel:`Režim mešanja`: ovim alatom možete postići posebne efekte "
+"iscrtavanja. Pikseli gornjih i donjih slojeva mešaju se prema podešavanjima "
+"opisanim u :ref:`blend-modes`."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:531
+msgid ""
+":guilabel:`Eye dome lighting`: this applies shading effects to the map "
+"canvas for a better depth rendering. Rendering quality depends on the "
+":ref:`draw order <point_cloud_draw_order>` property; the :guilabel:`Default`"
+" draw order may give sub-optimal results. Following parameters can be "
+"controlled:"
+msgstr ""
+":guilabel:`Osvetljenje očne kupole`: primenjuje efekte senčenja na platno "
+"karte radi boljeg prikaza dubine. Kvalitet iscrtavanja zavisi od svojstva "
+":ref:`redosleda crtanja <point_cloud_draw_order>`; :guilabel:`Podrazumevani`"
+" redosled može dati slabije rezultate. Mogu se kontrolisati sledeći "
+"parametri:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:536
+msgid ""
+":guilabel:`Strength`: increases the contrast, allowing for better depth "
+"perception"
+msgstr ":guilabel:`Jačina`: povećava kontrast i poboljšava opažanje dubine"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:537
+msgid ""
+":guilabel:`Distance`: represents the distance of the used pixels off the "
+"center pixel and has the effect of making edges thicker."
+msgstr ""
+":guilabel:`Rastojanje`: predstavlja udaljenost korišćenih piksela od "
+"centralnog piksela i čini ivice debljim."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:544
+msgid "3D View Properties"
+msgstr "Svojstva 3D prikaza"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:546
+msgid ""
+"In the |3d| :guilabel:`3D View` tab you can make the settings for the "
+"rendering of the point cloud in 3D maps."
+msgstr ""
+"Na kartici |3d| :guilabel:`3D prikaz` možete podesiti iscrtavanje oblaka "
+"tačaka na 3D kartama."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:550
+msgid "3D Rendering modes"
+msgstr "Režimi 3D iscrtavanja"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:552
+msgid ""
+"Following options can be selected from the drop down menu at the top of the "
+"tab:"
+msgstr "U padajućem meniju na vrhu kartice možete izabrati sledeće opcije:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:554
+msgid ":guilabel:`No Rendering`: Data are not displayed"
+msgstr ":guilabel:`Bez iscrtavanja`: podaci se ne prikazuju"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:555
+msgid ""
+":guilabel:`Follow 2D Symbology`: Syncs features rendering in 3D with "
+":ref:`symbology assigned in 2D <point_clouds_rendering_types>`"
+msgstr ""
+":guilabel:`Prati 2D simbologiju`: usklađuje iscrtavanje objekata u 3D sa "
+":ref:`simbologijom dodeljenom u 2D <point_clouds_rendering_types>`"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:557
+msgid ""
+"|singleColor| :guilabel:`Single Color`: All points are displayed in the same"
+" :ref:`color <color-selector>` regardless of attributes"
+msgstr ""
+"|singleColor| :guilabel:`Jedna boja`: sve tačke prikazuju se istom "
+":ref:`bojom <color-selector>` bez obzira na atribute"
 
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:832
 msgid "singleColor"
 msgstr "singleColor"
 
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:559
+msgid ""
+"|singlebandPseudocolor| :guilabel:`Attribute by Ramp`: Interpolates a given "
+"attribute over a color ramp and assigns to features their matching color. "
+"See :ref:`point_cloud_ramp`."
+msgstr ""
+"|singlebandPseudocolor| :guilabel:`Atribut prema skali boja`: interpolira "
+"dati atribut preko skale boja i dodeljuje objektima odgovarajuću boju. "
+"Pogledajte :ref:`point_cloud_ramp`."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:562
+msgid ""
+"|multibandColor| :guilabel:`RGB`: Use different attributes of the features "
+"to set the Red, Green and Blue color components to assign to them. See "
+":ref:`point_cloud_rgb`."
+msgstr ""
+"|multibandColor| :guilabel:`RGB`: koristi različite atribute objekata za "
+"zadavanje crvene, zelene i plave komponente boje koja im se dodeljuje. "
+"Pogledajte :ref:`point_cloud_rgb`."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:565
+msgid ""
+"|paletted| :guilabel:`Classification`: differentiates points by color on the"
+" basis of an attribute. See :ref:`point_cloud_classification`."
+msgstr ""
+"|paletted| :guilabel:`Klasifikacija`: razlikuje tačke po boji na osnovu "
+"atributa. Pogledajte :ref:`point_cloud_classification`."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:573
+msgid "The point cloud 3D view tab with the classification renderer"
+msgstr "Kartica 3D prikaza oblaka tačaka sa klasifikacionim iscrtavačem"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:576
+msgid "3D Point Symbol"
+msgstr "3D simbol tačke"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:578
+msgid ""
+"In the lower part of the |3d| :guilabel:`3D View` tab you can find the "
+":guilabel:`Point Symbol` section. Here you can make general settings for the"
+" entire layer which are the same for all renderers. There are the following "
+"options:"
+msgstr ""
+"U donjem delu kartice |3d| :guilabel:`3D prikaz` nalazi se odeljak "
+":guilabel:`Simbol tačke`. Ovde možete podesiti opšte postavke celog sloja "
+"koje su iste za sve iscrtavače. Dostupne su sledeće opcije:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:583
+msgid ""
+":guilabel:`Point size`: The size (in pixels) with which each data point is "
+"displayed can be set"
+msgstr ""
+":guilabel:`Veličina tačke`: možete podesiti veličinu (u pikselima) za prikaz"
+" svake tačke podataka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:585
+msgid ""
+":guilabel:`Maximum screen space error`: By this option you set how dense or "
+"sparse the display of the point cloud will be (in pixels). If you set a "
+"large number (e.g. 10), there will be visible gaps between points; low value"
+" (e.g. 0) could force rendering of unnecessary amount of points, making "
+"rendering slower (you can find more details at :guilabel:`Symbology` "
+":ref:`Maximum error <point_clouds_symbology_maxerror>`)."
+msgstr ""
+":guilabel:`Najveća greška u prostoru ekrana`: ovom opcijom određujete "
+"gustinu prikaza oblaka tačaka (u pikselima). Ako zadate veliku vrednost "
+"(npr. 10), između tačaka biće vidljive praznine; mala vrednost (npr. 0) može"
+" nametnuti iscrtavanje nepotrebno velikog broja tačaka i usporiti prikaz "
+"(više detalja potražite u odeljku :guilabel:`Simbologija`, :ref:`Najveća "
+"greška <point_clouds_symbology_maxerror>`)."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:591
+msgid ""
+":guilabel:`Point budget`: To avoid long rendering, you can set the maximum "
+"number of points that will be rendered"
+msgstr ""
+":guilabel:`Budžet tačaka`: da biste izbegli dugo iscrtavanje, možete zadati "
+"najveći broj tačaka koje će se iscrtati"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:593
+msgid ""
+"Check |checkbox| :guilabel:`Render as surface (Triangulate)` to render the "
+"point cloud layer in the 3D view with a solid surface obtained by "
+"triangulation. You can control dimensions of the computed triangles:"
+msgstr ""
+"Označite |checkbox| :guilabel:`Iscrtaj kao površinu (triangulacija)` da u 3D"
+" prikazu iscrtate sloj oblaka tačaka kao neprekidnu površinu dobijenu "
+"triangulacijom. Možete kontrolisati dimenzije izračunatih trouglova:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:597
+msgid ""
+"|checkbox| :guilabel:`Skip triangles longer than` a threshold value: sets in"
+" the horizontal plan, the maximum length of a side of the triangles to "
+"consider"
+msgstr ""
+"|checkbox| :guilabel:`Preskoči trouglove duže od` zadatog praga: određuje "
+"najveću dužinu stranice trouglova koji se uzimaju u obzir u horizontalnoj "
+"ravni"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:599
+msgid ""
+"|checkbox| :guilabel:`Skip triangles taller than` a threshold value: sets in"
+" the vertical plan, the maximum height of a side of the triangles to "
+"consider"
+msgstr ""
+"|checkbox| :guilabel:`Preskoči trouglove više od` zadatog praga: određuje "
+"najveću visinu stranice trouglova koji se uzimaju u obzir u vertikalnoj "
+"ravni"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:601
+msgid ""
+"|checkbox| :guilabel:`Show bounding boxes`: Especially useful for debugging,"
+" shows bounding boxes of nodes in hierarchy"
+msgstr ""
+"|checkbox| :guilabel:`Prikaži granične kvadre`: prikazuje granične kvadre "
+"čvorova u hijerarhiji, što je naročito korisno za otklanjanje grešaka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:608
+msgid "Rendering Properties"
+msgstr "Svojstva iscrtavanja"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:610
+msgid ""
+"Under the :guilabel:`Scale dependent visibility` group box, you can set the "
+":guilabel:`Maximum (inclusive)` and :guilabel:`Minimum (exclusive)` scale, "
+"defining a range of scale in which features will be visible. Out of this "
+"range, they are hidden. The |mapIdentification| :sup:`Set to current canvas "
+"scale` button helps you use the current map canvas scale as boundary of the "
+"range visibility. See :ref:`label_scaledepend` for more information."
+msgstr ""
+"U grupi :guilabel:`Vidljivost zavisna od razmere` možete zadati "
+":guilabel:`Najveću (uključivo)` i :guilabel:`Najmanju (isključivo)` razmeru,"
+" koje određuju raspon razmere u kom su objekti vidljivi. Van tog raspona su "
+"skriveni. Dugme |mapIdentification| :sup:`Postavi na trenutnu razmeru "
+"platna` omogućava korišćenje trenutne razmere platna karte kao granice "
+"raspona vidljivosti. Više informacija potražite u :ref:`label_scaledepend`."
+
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:816
 msgid "mapIdentification"
 msgstr "mapIdentification"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:620
+msgid ""
+"You can also activate scale dependent visibility on a layer from within the "
+":guilabel:`Layers` panel: right-click on the layer and in the contextual "
+"menu, select :guilabel:`Set Layer Scale Visibility`."
+msgstr ""
+"Vidljivost zavisnu od razmere možete aktivirati za sloj i u panelu "
+":guilabel:`Slojevi`: kliknite desnim tasterom miša na sloj i u kontekstnom "
+"meniju izaberite :guilabel:`Podesi vidljivost sloja prema razmeri`."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:629
+msgid "The point cloud rendering tab"
+msgstr "Kartica iscrtavanja oblaka tačaka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:635
+msgid "Elevation Properties"
+msgstr "Svojstva nadmorske visine"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:637
+msgid ""
+"In the |elevationscale| :guilabel:`Elevation` tab, you can set corrections "
+"for the Z-values of the data. This may be necessary to adjust the elevation "
+"of the data in 3D maps and its appearance in the :ref:`profile tool charts "
+"<label_elevation_profile_view>`. There are following options:"
+msgstr ""
+"Na kartici |elevationscale| :guilabel:`Nadmorska visina` možete podesiti "
+"ispravke Z vrednosti podataka. To može biti potrebno za podešavanje visine "
+"podataka na 3D kartama i njihovog izgleda na :ref:`grafikonima alata za "
+"profile <label_elevation_profile_view>`. Dostupne su sledeće opcije:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:642
+msgid ""
+":guilabel:`Vertical Reference System`: If the CRS of your point cloud layer "
+"is a compound one (including a Z dimension), then the vertical CRS used for "
+"the layer will be automatically derived from the vertical component of the "
+"layer's CRS. In this case, you cannot manually set a different vertical CRS,"
+" and the option to change it will be disabled. If your point cloud layer "
+"uses a horizontal (2D) CRS (though uncommon), you can manually select a "
+"specific vertical CRS by clicking on the |setProjection|:sup:`Select CRS`. "
+"Vertical reference systems are supported for point cloud layers in:"
+msgstr ""
+":guilabel:`Vertikalni referentni sistem`: ako je CRS sloja oblaka tačaka "
+"složen (uključuje Z dimenziju), vertikalni CRS sloja automatski se izvodi iz"
+" vertikalne komponente njegovog CRS-a. Tada ne možete ručno zadati drugi "
+"vertikalni CRS i opcija za njegovu promenu biće onemogućena. Ako sloj oblaka"
+" tačaka koristi horizontalni (2D) CRS (što je neuobičajeno), određeni "
+"vertikalni CRS možete ručno izabrati klikom na |setProjection|:sup:`Izaberi "
+"CRS`. Vertikalni referentni sistemi podržani su za slojeve oblaka tačaka u:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:650
+msgid ":ref:`Elevation profiles <label_elevation_profile_view>`"
+msgstr ":ref:`Visinskim profilima <label_elevation_profile_view>`"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:651
+msgid ":ref:`Identify Tool Results <identify_results_dialog>`"
+msgstr ":ref:`Rezultatima alata za identifikaciju <identify_results_dialog>`"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:652
+msgid ":ref:`3D map views <label_3dmapview>`"
+msgstr ":ref:`3D prikazima karte <label_3dmapview>`"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:653
+msgid "Under :guilabel:`Elevation` group:"
+msgstr "U grupi :guilabel:`Nadmorska visina`:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:655
+msgid ""
+"You can set a :guilabel:`Scale`: If ``10`` is entered here, a point that has"
+" a value Z = ``5`` is displayed at a height of ``50``."
+msgstr ""
+"Možete zadati :guilabel:`Razmeru`: ako ovde unesete ``10``, tačka sa "
+"vrednošću Z = ``5`` prikazuje se na visini ``50``."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:657
+msgid ""
+"An :guilabel:`offset` to the z-level can be entered. This is useful to match"
+" different data sources in its height to each other. By default, the lowest "
+"z-value contained in the data is used as this value. This value can also be "
+"restored with the |refresh| :sup:`Refresh` button at the end of the line."
+msgstr ""
+"Možete uneti :guilabel:`pomeraj` Z nivoa. To je korisno za međusobno "
+"visinsko usklađivanje različitih izvora podataka. Podrazumevano se koristi "
+"najmanja Z vrednost u podacima. Ova vrednost može se vratiti i dugmetom "
+"|refresh| :sup:`Osveži` na kraju reda."
 
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:826
 msgid "refresh"
 msgstr "refresh"
 
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:662
+msgid ""
+"Under :guilabel:`Profile Chart Accuracy`, the :guilabel:`Maximum error` "
+"helps you control how dense or sparse the points will be rendered in the "
+"elevation profile. Larger values result in a faster generation with less "
+"points included."
+msgstr ""
+"U odeljku :guilabel:`Tačnost grafikona profila`, :guilabel:`Najveća greška` "
+"omogućava kontrolu gustine iscrtavanja tačaka u visinskom profilu. Veće "
+"vrednosti ubrzavaju generisanje uz manji broj uključenih tačaka."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:665
+msgid ""
+"Under :guilabel:`Profile Chart Appearance`, you can control the point "
+"display:"
+msgstr ""
+"U odeljku :guilabel:`Izgled grafikona profila` možete kontrolisati prikaz "
+"tačaka:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:667
+msgid ""
+":guilabel:`Point size`: the size to render the points with, in supported "
+"units (millimeters, map units, pixels, ...)"
+msgstr ""
+":guilabel:`Veličina tačke`: veličina za iscrtavanje tačaka u podržanim "
+"jedinicama (milimetri, jedinice karte, pikseli, ...)"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:669
+msgid ""
+":guilabel:`Style`: whether to render the points as :guilabel:`Circle` or "
+":guilabel:`Square`"
+msgstr ""
+":guilabel:`Stil`: da li se tačke iscrtavaju kao :guilabel:`Krug` ili "
+":guilabel:`Kvadrat`"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:670
+msgid ""
+"Apply a single :guilabel:`Color` to all the points visible in the profile "
+"view"
+msgstr ""
+"Primenite jednu :guilabel:`Boju` na sve tačke vidljive u prikazu profila"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:671
+msgid ""
+"Check |checkbox| :guilabel:`Respect layer's coloring` to instead show the "
+"points with the color assigned via their :ref:`2D symbology "
+"<point_clouds_symbology>`"
+msgstr ""
+"Označite |checkbox| :guilabel:`Poštuj bojenje sloja` da biste umesto toga "
+"prikazali tačke bojom dodeljenom njihovom :ref:`2D simbologijom "
+"<point_clouds_symbology>`"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:673
+msgid ""
+"|unchecked| :guilabel:`Apply opacity by distance from curve effect`, "
+"reducing the opacity of points which are further from the profile curve"
+msgstr ""
+"|unchecked| :guilabel:`Primeni efekat neprozirnosti prema rastojanju od "
+"krive`, koji smanjuje neprozirnost tačaka udaljenijih od krive profila"
+
 #: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:844
 msgid "unchecked"
 msgstr "unchecked"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:681
+msgid "The point cloud elevation tab"
+msgstr "Kartica nadmorske visine oblaka tačaka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:687
+msgid "Metadata Properties"
+msgstr "Svojstva metapodataka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:689
+msgid ""
+"The |editMetadata| :guilabel:`Metadata` tab provides you with options to "
+"create and edit a metadata report on your layer. See :ref:`metadatamenu` for"
+" more information."
+msgstr ""
+"Kartica |editMetadata| :guilabel:`Metapodaci` pruža opcije za kreiranje i "
+"uređivanje izveštaja o metapodacima sloja. Za više informacija pogledajte "
+":ref:`metadatamenu`."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:697
+msgid "Statistics Properties"
+msgstr "Svojstva statistike"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:699
+msgid ""
+"In the |basicStatistics| :guilabel:`Statistics` tab you can get an overview "
+"of the attributes of your point cloud and their distribution."
+msgstr ""
+"Na kartici |basicStatistics| :guilabel:`Statistika` možete dobiti pregled "
+"atributa oblaka tačaka i njihove raspodele."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:702
+msgid ""
+"At the top you will find the section :guilabel:`Attribute Statistics`. Here "
+"all attributes contained in the point cloud are listed, as well as some of "
+"their statistical values: :guilabel:`Minimum`, :guilabel:`Maximum`, "
+":guilabel:`Mean`, :guilabel:`Standard Deviation`"
+msgstr ""
+"Na vrhu se nalazi odeljak :guilabel:`Statistika atributa`. U njemu su "
+"navedeni svi atributi oblaka tačaka i neke njihove statističke vrednosti: "
+":guilabel:`Minimum`, :guilabel:`Maksimum`, :guilabel:`Srednja vrednost`, "
+":guilabel:`Standardna devijacija`"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:707
+msgid ""
+"If there is an attribute :guilabel:`Classification`, then there is another "
+"table in the lower section. Here all values contained in the attribute are "
+"listed, as well as their absolute :guilabel:`Count` and relative "
+":guilabel:`%` abundance."
+msgstr ""
+"Ako postoji atribut :guilabel:`Classification`, u donjem odeljku nalazi se "
+"još jedna tabela. U njoj su navedene sve vrednosti tog atributa, njihov "
+"apsolutni :guilabel:`Broj` i relativna zastupljenost :guilabel:`%`."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:717
+msgid "The point cloud statistics tab"
+msgstr "Kartica statistike oblaka tačaka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:723
+msgid "Virtual point cloud"
+msgstr "Virtuelni oblak tačaka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:725
+msgid ""
+"Lidar surveys of larger areas are often multi-terabyte datasets with many "
+"billions of points. Having such large datasets represented as a single point"
+" cloud file is not practical due to the difficulties of storage, transfer, "
+"display and analysis. Point cloud data are therefore typically stored and "
+"distributed split into square tiles (e.g. ``1km x 1km``), each tile having a"
+" more manageable file size (e.g. ~200 MB when compressed)."
+msgstr ""
+"Lidarska snimanja većih oblasti često daju skupove podataka od više "
+"terabajta sa mnogo milijardi tačaka. Čuvanje tako velikih skupova u jednoj "
+"datoteci oblaka tačaka nije praktično zbog otežanog skladištenja, prenosa, "
+"prikaza i analize. Zato se podaci oblaka tačaka obično čuvaju i "
+"distribuiraju podeljeni na kvadratne pločice (npr. ``1km x 1km``), pri čemu "
+"je veličina svake datoteke pogodnija za rad (npr. oko 200 MB nakon "
+"kompresije)."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:731
+msgid ""
+"Tiling of data solves the problems with size of data, but it introduces "
+"issues when processing or viewing an area of interest that does not fit "
+"entirely into a single tile. Users need to develop workflows that take into "
+"account multiple tiles and special care needs to be taken to deal with data "
+"near edges of tiles to avoid unwanted artefacts in outputs. Similarly, when "
+"viewing point cloud data, it becomes cumbersome to load many individual "
+"files and apply the same symbology."
+msgstr ""
+"Podela na pločice rešava problem veličine podataka, ali donosi poteškoće pri"
+" obradi ili pregledu oblasti od interesa koja ne staje u celosti u jednu "
+"pločicu. Korisnici moraju razviti postupke rada koji uzimaju u obzir više "
+"pločica i pažljivo obrađivati podatke blizu njihovih ivica kako bi izbegli "
+"neželjene artefakte u rezultatima. Slično tome, pri pregledu podataka oblaka"
+" tačaka učitavanje velikog broja pojedinačnih datoteka i primena iste "
+"simbologije postaju nepraktični."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:740
+msgid ""
+"Here is an example of several point cloud tiles loaded in QGIS. Each tile is"
+" styled based on min/max Z values of the tile, creating visible artefacts on"
+" tile edges. The styling has to be adjusted for each layer separately:"
+msgstr ""
+"Sledi primer nekoliko pločica oblaka tačaka učitanih u QGIS. Svaka pločica "
+"stilizovana je prema svojim najmanjim i najvećim Z vrednostima, što stvara "
+"vidljive artefakte na ivicama. Stil se mora podesiti za svaki sloj zasebno:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:749
+msgid "Individual point cloud tiles loaded, with artefacts on edges"
+msgstr "Učitane pojedinačne pločice oblaka tačaka sa artefaktima na ivicama"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:751
+msgid ""
+"In the GIS world, many users are familiar with the concept of virtual "
+"rasters. A virtual raster is a file that simply references other raster "
+"files with actual data. In this way, GIS software then treats the whole "
+"dataset comprising many files as a single raster layer, making the display "
+"and analysis of all the rasters listed in the virtual file much easier."
+msgstr ""
+"U GIS svetu mnogim korisnicima poznat je koncept virtuelnih rastera. "
+"Virtuelni raster je datoteka koja samo upućuje na druge rasterske datoteke "
+"sa stvarnim podacima. Tako GIS softver ceo skup podataka koji čini više "
+"datoteka tretira kao jedan rasterski sloj, što znatno olakšava prikaz i "
+"analizu svih rastera navedenih u virtuelnoj datoteci."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:756
+msgid ""
+"Borrowing the concept of virtual rasters from GDAL, **virtual point cloud "
+"(VPC)** is a file format that references other point cloud files. Software "
+"supporting virtual point clouds handles the whole tiled dataset as a single "
+"data source."
+msgstr ""
+"Preuzimajući koncept virtuelnih rastera iz GDAL-a, **virtuelni oblak tačaka "
+"(VPC)** jeste format datoteke koji upućuje na druge datoteke oblaka tačaka. "
+"Softver koji podržava virtuelne oblake tačaka tretira ceo skup podataka "
+"podeljen na pločice kao jedan izvor podataka."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:765
+msgid "The virtual point cloud"
+msgstr "Virtuelni oblak tačaka"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:767
+msgid ""
+"Displaying and manipulating virtual point cloud is much more fluent and "
+"easy."
+msgstr ""
+"Prikaz i obrada virtuelnog oblaka tačaka znatno su jednostavniji i tečniji."
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:776
+msgid ""
+"The virtual point cloud output on 2D: displaying details when zooming in"
+msgstr "Izlaz virtuelnog oblaka tačaka u 2D: prikaz detalja pri približavanju"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:779
+msgid ""
+"At the core, a virtual point cloud file is a simple JSON file with "
+":file:`.vpc` extension, containing references to actual data files (e.g. "
+":file:`.LAS`, :file:`.LAZ` or :file:`.COPC` files) and additional metadata "
+"extracted from the files. Even though it is possible to write VPC files by "
+"hand, it is strongly recommended to create them using an automated tool, "
+"such as:"
+msgstr ""
+"U osnovi, datoteka virtuelnog oblaka tačaka je jednostavna JSON datoteka sa "
+"ekstenzijom :file:`.vpc`, koja sadrži reference na datoteke sa stvarnim "
+"podacima (npr. :file:`.LAS`, :file:`.LAZ` ili :file:`.COPC`) i dodatne "
+"metapodatke izdvojene iz njih. Iako se VPC datoteke mogu ručno pisati, "
+"preporučuje se njihovo pravljenje automatskim alatom, poput:"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:785
+msgid "The Processing :ref:`pdalvirtualpointcloud` algorithm"
+msgstr "Algoritma Obrade :ref:`pdalvirtualpointcloud`"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:786
+msgid ""
+"The ``build_vpc`` command of `PDAL wrench <https://github.com/PDAL/wrench>`_"
+" tool"
+msgstr ""
+"Komande ``build_vpc`` alata `PDAL wrench <https://github.com/PDAL/wrench>`_"
+
+#: ../../docs/user_manual/working_with_point_clouds/point_clouds.rst:788
+msgid ""
+"For more details, please refer to the `VPC specification "
+"<https://github.com/PDAL/wrench/blob/main/vpc-spec.md>`_ that also contains "
+"best practices and optional extensions (such as overviews)."
+msgstr ""
+"Više detalja potražite u `VPC specifikaciji "
+"<https://github.com/PDAL/wrench/blob/main/vpc-spec.md>`_, koja sadrži i "
+"primere dobre prakse i opciona proširenja (poput pregleda)."
