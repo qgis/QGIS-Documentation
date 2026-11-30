@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,6 +35,26 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/style_library/3d_symbols.rst:5
+msgid "Creating 3D Symbols"
+msgstr "Pravljenje 3D simbola"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:12
+msgid ""
+"The :guilabel:`Style Manager` helps you create and store 3D symbols for "
+"every geometry type to render in the :ref:`3D map view <label_3dmapview>`."
+msgstr ""
+":guilabel:`Upravljač stilovima` pomaže pri pravljenju i čuvanju 3D simbola "
+"svih tipova geometrije za :ref:`3D prikaz karte <label_3dmapview>`."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:15
+msgid ""
+"As of the other items, enable the |3d| :guilabel:`3D Symbols` tab and expand"
+" the |symbologyAdd| button menu to create:"
+msgstr ""
+"Kao i za druge stavke, otvorite karticu |3d| :guilabel:`3D simboli` i "
+"proširite meni dugmeta |symbologyAdd| da napravite:"
+
 #: ../../docs/user_manual/style_library/3d_symbols.rst:204
 msgid "3d"
 msgstr "3d"
@@ -42,10 +63,409 @@ msgstr "3d"
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
 
+#: ../../docs/user_manual/style_library/3d_symbols.rst:18
+msgid ":ref:`3D point symbols <3d_pointlayers>`"
+msgstr ":ref:`3D tačkaste simbole <3d_pointlayers>`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:19
+msgid ":ref:`3D line symbols <3d_linelayers>`"
+msgstr ":ref:`3D linijske simbole <3d_linelayers>`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:20
+msgid ":ref:`3D polygon symbols <3d_polygonlayers>`"
+msgstr ":ref:`3D poligonske simbole <3d_polygonlayers>`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:26
+msgid "Point Layers"
+msgstr "Tačkasti slojevi"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:33
+msgid "Properties of a 3D point symbol"
+msgstr "Svojstva 3D tačkastog simbola"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:35
+msgid ""
+"You can define different types of 3D :guilabel:`Shape` to use for point "
+"symbols. They are mainly defined by their dimensions whose unit refers to "
+"the CRS of the project. Available types are:"
+msgstr ""
+"Možete definisati različite tipove 3D :guilabel:`Oblika` za tačkaste "
+"simbole. Uglavnom ih određuju dimenzije u jedinicama CRS-a projekta. "
+"Dostupni tipovi su:"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:39
+msgid ":guilabel:`Sphere` defined by a :guilabel:`Radius`"
+msgstr ":guilabel:`Sfera`, definisana :guilabel:`Poluprečnikom`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:40
+msgid ""
+":guilabel:`Cylinder` defined by a :guilabel:`Radius` and :guilabel:`Length`"
+msgstr ""
+":guilabel:`Cilindar`, definisan :guilabel:`Poluprečnikom` i "
+":guilabel:`Dužinom`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:41
+msgid ":guilabel:`Cube` defined by a :guilabel:`Size`"
+msgstr ":guilabel:`Kocka`, definisana :guilabel:`Veličinom`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:42
+msgid ""
+":guilabel:`Cone` defined by a :guilabel:`Top radius`, a :guilabel:`Bottom "
+"radius` and a :guilabel:`Length`"
+msgstr ""
+":guilabel:`Konus`, definisan :guilabel:`Gornjim poluprečnikom`, "
+":guilabel:`Donjim poluprečnikom` i :guilabel:`Dužinom`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:44
+msgid ":guilabel:`Plane` defined by a :guilabel:`Size`"
+msgstr ":guilabel:`Ravan`, definisana :guilabel:`Veličinom`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:45
+msgid ""
+":guilabel:`Torus` defined by a :guilabel:`Radius` and a :guilabel:`Minor "
+"radius`"
+msgstr ""
+":guilabel:`Torus`, definisan :guilabel:`Poluprečnikom` i :guilabel:`Manjim "
+"poluprečnikom`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:46
+msgid ""
+":guilabel:`3D Model`, using a 3D model file: supported formats include "
+"wavefront :file:`.obj`, :file:`.glTF` and :file:`.fbx`. Models can be a file"
+" on disk, a remote URL or :ref:`embedded in the project "
+"<embedded_file_selector>`. Community-created models are shared on the `QGIS "
+"Hub <https://hub.qgis.org/wavefronts>`_."
+msgstr ""
+":guilabel:`3D model`, iz datoteke 3D modela: podržani formati su wavefront "
+":file:`.obj`, :file:`.glTF` i :file:`.fbx`. Model može biti datoteka na "
+"disku, udaljeni URL ili :ref:`ugrađen u projekat <embedded_file_selector>`. "
+"Modeli zajednice dele se na `QGIS Hub-u <https://hub.qgis.org/wavefronts>`_."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:51
+msgid ""
+":guilabel:`Billboard`, defined by the :guilabel:`Billboard height` and the "
+":guilabel:`Billboard symbol` (usually based on a :ref:`marker symbol "
+"<vector_marker_symbols>`). The symbol will have a stable size. Convenient "
+"for visualizing 3D point clouds Shapes."
+msgstr ""
+":guilabel:`Bilbord`, definisan :guilabel:`Visinom bilborda` i "
+":guilabel:`Simbolom bilborda` (obično zasnovanim na :ref:`simbolu markera "
+"<vector_marker_symbols>`). Simbol ima stalnu veličinu. Korisno za prikaz "
+"oblika 3D oblaka tačaka."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:55
+msgid ""
+"The :guilabel:`Altitude clamping` can be set to :guilabel:`Absolute`, "
+":guilabel:`Relative` or :guilabel:`Terrain`. The :guilabel:`Absolute` "
+"setting can be used when height values of the 3d vectors are provided as "
+"absolute measures from 0. :guilabel:`Relative` and :guilabel:`Terrain` add "
+"given elevation values to the underlying terrain elevation."
+msgstr ""
+":guilabel:`Prilagođavanje nadmorske visine` može biti :guilabel:`Apsolutno`,"
+" :guilabel:`Relativno` ili :guilabel:`Teren`. Podešavanje "
+":guilabel:`Apsolutno` koristi se kada su visine 3D vektora apsolutne mere od"
+" 0. :guilabel:`Relativno` i :guilabel:`Teren` dodaju zadate visine visini "
+"osnovnog terena."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:60
+#: ../../docs/user_manual/style_library/3d_symbols.rst:91
+#: ../../docs/user_manual/style_library/3d_symbols.rst:136
+msgid "The :ref:`shading <shading_texture>` properties can be defined."
+msgstr "Mogu se definisati svojstva :ref:`senčenja <shading_texture>`."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:61
+msgid ""
+"Under the :guilabel:`Transformations` frame, you can apply affine "
+"transformation to the symbol:"
+msgstr ""
+"U okviru :guilabel:`Transformacije` možete primeniti afinu transformaciju "
+"simbola:"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:64
+msgid ":guilabel:`Translation` to move objects in x, y and z axis."
+msgstr ":guilabel:`Translaciju` za pomeranje duž osa x, y i z."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:65
+msgid ":guilabel:`Scale` to resize the 3D shapes"
+msgstr ":guilabel:`Razmeru` za promenu veličine 3D oblika"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:66
+msgid ":guilabel:`Rotation` around the x-, y- and z-axis."
+msgstr ":guilabel:`Rotaciju` oko osa x, y i z."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:72
+msgid "Line layers"
+msgstr "Linijski slojevi"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:79
+msgid "Properties of a 3D line symbol"
+msgstr "Svojstva 3D linijskog simbola"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:81
+msgid ""
+"Beneath the :guilabel:`Width` and :guilabel:`Height` settings you can define"
+" the :guilabel:`Extrusion` of the vector lines. If the lines do not have "
+"z-values, you can define the 3d volumes with this setting."
+msgstr ""
+"Ispod podešavanja :guilabel:`Širine` i :guilabel:`Visine` možete zadati "
+":guilabel:`Izvlačenje` vektorskih linija. Ako linije nemaju Z vrednosti, "
+"ovim podešavanjem definišete 3D zapremine."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:84
+msgid ""
+"With the :guilabel:`Altitude clamping` you define the position of the 3D "
+"lines relative to the underlying terrain surface, if you have included "
+"raster elevation data or other 3D vectors."
+msgstr ""
+":guilabel:`Prilagođavanjem nadmorske visine` određujete položaj 3D linija "
+"prema osnovnom terenu ako su uključeni rasterski visinski podaci ili drugi "
+"3D vektori."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:87
+msgid ""
+"The :guilabel:`Altitude binding` defines how the feature is clamped to the "
+"terrain. Either every :guilabel:`Vertex` of the feature will be clamped to "
+"the terrain or this will be done by the :guilabel:`Centroid`."
+msgstr ""
+":guilabel:`Vezivanje nadmorske visine` određuje način prilagođavanja objekta"
+" terenu. Može se primeniti na svako :guilabel:`Teme` ili preko "
+":guilabel:`Centroida`."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:90
+msgid "It is possible to |checkbox|:guilabel:`Render as simple 3D lines`."
+msgstr ""
+"Možete uključiti |checkbox|:guilabel:`Prikaži kao jednostavne 3D linije`."
+
 #: ../../docs/user_manual/style_library/3d_symbols.rst:206
 msgid "checkbox"
 msgstr "checkbox"
 
+#: ../../docs/user_manual/style_library/3d_symbols.rst:96
+msgid "Polygon Layers"
+msgstr "Poligonski slojevi"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:103
+msgid "Properties of a 3D polygon symbol"
+msgstr "Svojstva 3D poligonskog simbola"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:105
+msgid ""
+"As for the other ones, :guilabel:`Height` can be defined in CRS units. You "
+"can also use the |dataDefine| button to overwrite the value with a custom "
+"expression, a variable or an entry of the attribute table"
+msgstr ""
+"Kao i za ostale, :guilabel:`Visina` se definiše u jedinicama CRS-a. Dugmetom"
+" |dataDefine| možete zameniti vrednost izrazom, promenljivom ili zapisom "
+"atributne tabele"
+
 #: ../../docs/user_manual/style_library/3d_symbols.rst:208
 msgid "dataDefine"
 msgstr "dataDefine"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:109
+msgid ""
+"Again, :guilabel:`Extrusion` is possible for missing z-values. Also for the "
+"extrusion you can use the |dataDefine| button in order to use the values of "
+"the vector layer and have different results for each polygon:"
+msgstr ""
+"Ponovo je moguće :guilabel:`Izvlačenje` za nedostajuće Z vrednosti. I ovde "
+"dugmetom |dataDefine| možete koristiti vrednosti vektorskog sloja i dobiti "
+"različit rezultat za svaki poligon:"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:116
+msgid "Data Defined Extrusion"
+msgstr "Izvlačenje definisano podacima"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:118
+msgid ""
+"The :guilabel:`Altitude clamping`, :guilabel:`Altitude binding` can be "
+"defined as explained above."
+msgstr ""
+":guilabel:`Prilagođavanje nadmorske visine` i :guilabel:`Vezivanje nadmorske"
+" visine` podešavaju se kao prethodno."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:120
+msgid "The :guilabel:`Culling mode` to apply to the symbol; it can be:"
+msgstr ":guilabel:`Režim izostavljanja strana` simbola može biti:"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:122
+msgid ""
+":guilabel:`No Culling`: this can help to avoid seemingly missing surfaces "
+"when polygonZ/multipatch data do not have consistent ordering of vertices "
+"(e.g. all clock-wise or counter clock-wise)"
+msgstr ""
+":guilabel:`Bez izostavljanja`: pomaže da površine ne izgledaju kao da "
+"nedostaju kada polygonZ/multipatch podaci nemaju dosledan redosled temena "
+"(npr. sva u smeru kazaljke na satu ili suprotno)"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:125
+msgid ":guilabel:`Front`"
+msgstr ":guilabel:`Prednje`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:126
+msgid "or :guilabel:`Back`"
+msgstr "ili :guilabel:`Zadnje`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:127
+msgid ""
+"The :guilabel:`Rendered facade` determines the faces to display. Possible "
+"values are :guilabel:`No facades`, :guilabel:`Walls`, :guilabel:`Roofs`, or "
+":guilabel:`Walls and roofs`"
+msgstr ""
+":guilabel:`Prikazana fasada` određuje vidljive strane. Vrednosti su "
+":guilabel:`Bez fasada`, :guilabel:`Zidovi`, :guilabel:`Krovovi` ili "
+":guilabel:`Zidovi i krovovi`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:130
+msgid ""
+"|checkbox| :guilabel:`Add back faces`: for each triangle, creates both front"
+" and back face with correct normals - at the expense of increased number of "
+"vertex data. This option can be used to fix shading issues (e.g., due to "
+"data with inconsistent order of vertices)."
+msgstr ""
+"|checkbox| :guilabel:`Dodaj zadnje strane`: za svaki trougao pravi prednju i"
+" zadnju stranu sa ispravnim normalama, uz više podataka o temenima. Može "
+"ispraviti senčenje, npr. zbog nedoslednog redosleda temena."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:134
+msgid ""
+"|checkbox| :guilabel:`Invert normals (experimental)`: can be useful for "
+"fixing clockwise/counter-clockwise face vertex orders"
+msgstr ""
+"|checkbox| :guilabel:`Obrni normale (eksperimentalno)`: može pomoći pri "
+"ispravljanju redosleda temena strana u smeru kazaljke na satu ili suprotno"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:137
+msgid ""
+"Display of the |checkbox| :guilabel:`Edges` of the symbols can be enabled "
+"and assigned a :guilabel:`Width` and :guilabel:`Color`."
+msgstr ""
+"Možete uključiti prikaz |checkbox| :guilabel:`Ivica` simbola i zadati "
+":guilabel:`Debljinu` i :guilabel:`Boju`."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:140
+msgid "**Combination for best rendering of 3D data**"
+msgstr "**Kombinacija za najbolji prikaz 3D podataka**"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:142
+msgid ""
+":guilabel:`Culling mode`, :guilabel:`Add back faces` and :guilabel:`Invert "
+"normals` are all meant to fix the look of 3D data if it does not look right."
+" Typically when loading some data, it is best to first try ``culling "
+"mode=back`` and ``add back faces=disabled`` - it is the most efficient. If "
+"the rendering does not look correct, try ``add back faces=enabled`` and keep"
+" ``culling mode=no culling``. Other combinations are more advanced and "
+"useful only in some scenarios based on how mixed up is the input dataset."
+msgstr ""
+":guilabel:`Režim izostavljanja strana`, :guilabel:`Dodaj zadnje strane` i "
+":guilabel:`Obrni normale` popravljaju izgled 3D podataka. Pri učitavanju "
+"najpre pokušajte ``culling mode=back`` i ``add back faces=disabled`` — to je"
+" najefikasnije. Ako prikaz nije ispravan, pokušajte ``add back "
+"faces=enabled`` uz ``culling mode=no culling``. Druge kombinacije su "
+"naprednije i korisne samo u određenim slučajevima, prema neusaglašenosti "
+"ulaznih podataka."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:153
+msgid "Shading the texture"
+msgstr "Senčenje teksture"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:155
+msgid ""
+"Shading helps you reveal 3d details of objects which may otherwise be hidden"
+" due to the scene's lighting. Ultimately, it's an easier material to work "
+"with as you don't need to worry about setting up appropriate scene lighting "
+"in order to visualise features."
+msgstr ""
+"Senčenje otkriva 3D detalje objekata koji bi inače mogli biti skriveni "
+"osvetljenjem scene. Takvim materijalom lakše je raditi jer ne morate "
+"podešavati odgovarajuće osvetljenje da biste prikazali objekte."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:160
+msgid ""
+"Various techniques of shading are used in QGIS and their availability "
+"depends on the geometry type of the symbol:"
+msgstr ""
+"QGIS koristi različite tehnike senčenja, dostupne prema tipu geometrije "
+"simbola:"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:163
+msgid ""
+":guilabel:`Realistic (Phong)`: describes the way a surface reflects light as"
+" a combination of the :guilabel:`Diffuse` reflection of rough surfaces with "
+"the :guilabel:`Specular` reflection of shiny surfaces "
+"(:guilabel:`Shininess`). It also includes an :guilabel:`Ambient` option to "
+"account for the small amount of light that is scattered about the entire "
+"scene. Use the :guilabel:`Opacity` slider to render semi-transparent objects"
+" in 3D. Read more at `Phong reflection description "
+"<https://en.wikipedia.org/wiki/Phong_reflection_model>`_."
+msgstr ""
+":guilabel:`Realistično (Phong)`: opisuje odbijanje svetlosti od površine "
+"kombinacijom :guilabel:`Difuznog` odraza grubih površina i "
+":guilabel:`Ogledalskog` odraza sjajnih površina (:guilabel:`Sjaj`). "
+"Uključuje i :guilabel:`Ambijentalnu` opciju za malu količinu svetlosti "
+"rasute po celoj sceni. Klizačem :guilabel:`Neprozirnost` prikazujete "
+"poluprovidne 3D objekte. Više u `opisu Phong modela odraza "
+"<https://en.wikipedia.org/wiki/Phong_reflection_model>`_."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:170
+msgid ""
+":guilabel:`Realistic Textured (Phong)`: same as the :guilabel:`Realistic "
+"(Phong)` except that an image is used as :guilabel:`Diffuse Texture`. The "
+"image can be a file on disk, a remote URL or :ref:`embedded in the project "
+"<embedded_file_selector>`. The :guilabel:`Texture scale` and "
+":guilabel:`Texture rotation` are required. Use the :guilabel:`Opacity` "
+"slider to render semi-transparent objects in 3D."
+msgstr ""
+":guilabel:`Realistično sa teksturom (Phong)`: kao :guilabel:`Realistično "
+"(Phong)`, ali se slika koristi kao :guilabel:`Difuzna tekstura`. Može biti "
+"datoteka na disku, udaljeni URL ili :ref:`ugrađena u projekat "
+"<embedded_file_selector>`. Potrebne su :guilabel:`Razmera teksture` i "
+":guilabel:`Rotacija teksture`. Klizačem :guilabel:`Neprozirnost` prikazujete"
+" poluprovidne 3D objekte."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:176
+msgid ""
+":guilabel:`CAD (Gooch)`: this technique allows shading to occur only in mid-"
+"tones so that edge lines and highlights remain visually prominent. Along "
+"with the :guilabel:`Diffuse`, :guilabel:`Specular`, :guilabel:`Shininess` "
+"options, you need to provide a :guilabel:`Warm` color (for surface facing "
+"toward the light) and a :guilabel:`Cool` color (for the ones facing away). "
+"Also, the relative contributions to the cool and warm colors by the diffuse "
+"color are controlled by :guilabel:`Alpha` and :guilabel:`Beta` properties "
+"respectively. See also `Gooch shading "
+"<https://en.wikipedia.org/wiki/Gooch_shading>`_."
+msgstr ""
+":guilabel:`CAD (Gooch)`: senčenje se primenjuje samo u srednjim tonovima, "
+"tako da ivice i odsjaji ostanu istaknuti. Uz opcije :guilabel:`Difuzno`, "
+":guilabel:`Ogledalsko` i :guilabel:`Sjaj`, zadajte :guilabel:`Toplu` boju "
+"(za površine okrenute svetlosti) i :guilabel:`Hladnu` (za suprotne). "
+"Relativni doprinos difuzne boje hladnoj i toploj kontrolišu svojstva "
+":guilabel:`Alfa` i :guilabel:`Beta`. Pogledajte i `Gooch senčenje "
+"<https://en.wikipedia.org/wiki/Gooch_shading>`_."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:184
+msgid ""
+":guilabel:`Metal Roughness`: a physically based rendering material that "
+"provides an accurate representation of how light interacts with surfaces. "
+"Options are available for setting the material :guilabel:`Base color`, "
+":guilabel:`Metalness` and :guilabel:`Roughness`."
+msgstr ""
+":guilabel:`Metalnost i hrapavost`: fizički zasnovan materijal za tačan "
+"prikaz interakcije svetlosti i površina. Dostupne su opcije "
+":guilabel:`Osnovna boja`, :guilabel:`Metalnost` i :guilabel:`Hrapavost`."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:188
+msgid ":guilabel:`Embedded Textures` with 3D models shape"
+msgstr ":guilabel:`Ugrađene teksture` sa oblikom 3D modela"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:192
+msgid "Application example"
+msgstr "Primer primene"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:194
+msgid ""
+"To go through the settings explained above you can have a look at "
+"https://app.merginmaps.com/projects/saber/luxembourg/tree."
+msgstr ""
+"Za pregled prethodnih podešavanja pogledajte "
+"https://app.merginmaps.com/projects/saber/luxembourg/tree."
