@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,139 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/user_manual/processing/standalone.rst:4
+msgid "Using processing from the command line"
+msgstr "Korišćenje obrade iz komandne linije"
+
+#: ../../docs/user_manual/processing/standalone.rst:11
+msgid ""
+"QGIS comes with a tool called ``QGIS Processing Executor`` which allows you "
+"to run Processing algorithms and models (built-in or provided by plugins) "
+"directly from the command line without starting QGIS Desktop itself."
+msgstr ""
+"QGIS sadrži alat ``QGIS Processing Executor`` za neposredno pokretanje "
+"algoritama i modela obrade (ugrađenih ili iz dodataka) iz komandne linije "
+"bez pokretanja QGIS Desktop-a."
+
+#: ../../docs/user_manual/processing/standalone.rst:15
+msgid "From a command line tool, run ``qgis_process`` and you should get:"
+msgstr ""
+"Iz komandne linije pokrenite ``qgis_process`` i trebalo bi da dobijete:"
+
+#: ../../docs/user_manual/processing/standalone.rst:51
+msgid ""
+"Only installed plugins that advertise ``hasProcessingProvider=yes`` in their"
+" :file:`metadata.txt` file are recognized and can be activated or loaded by "
+"qgis_process tool."
+msgstr ""
+"Alat qgis_process prepoznaje i može uključiti ili učitati samo instalirane "
+"dodatke koji u datoteci :file:`metadata.txt` navode "
+"``hasProcessingProvider=yes``."
+
+#: ../../docs/user_manual/processing/standalone.rst:55
+msgid ""
+"Before calling qgis_process on a system without window manager (e.g. a "
+"headless server), you should set::"
+msgstr ""
+"Pre pozivanja qgis_process na sistemu bez upravljača prozorima (npr. serveru"
+" bez grafičkog okruženja), postavite::"
+
+#: ../../docs/user_manual/processing/standalone.rst:61
+msgid ""
+"The command ``list`` can be used to get a list of all available providers "
+"and algorithms."
+msgstr "Naredba ``list`` daje spisak svih dostupnih provajdera i algoritama."
+
+#: ../../docs/user_manual/processing/standalone.rst:68
+msgid ""
+"The command ``help`` can be used to get further information about commands "
+"or algorithms."
+msgstr ""
+"Naredba ``help`` daje dodatne informacije o naredbama ili algoritmima."
+
+#: ../../docs/user_manual/processing/standalone.rst:74
+msgid ""
+"The command ``run`` can be used to run an algorithm or model. Specify the "
+"name of the algorithm or a path to a model as first parameter."
+msgstr ""
+"Naredba ``run`` pokreće algoritam ili model. Kao prvi parametar navedite "
+"naziv algoritma ili putanju modela."
+
+#: ../../docs/user_manual/processing/standalone.rst:81
+msgid ""
+"Where a parameter accepts a list of values, set the same variable multiple "
+"times."
+msgstr ""
+"Kada parametar prima spisak vrednosti, istu promenljivu zadajte više puta."
+
+#: ../../docs/user_manual/processing/standalone.rst:87
+msgid ""
+"While running an algorithm a text-based feedback bar is shown, and the "
+"operation can be cancelled via :kbd:`CTRL+C`."
+msgstr ""
+"Tokom izvršavanja prikazuje se tekstualna traka napretka, a postupak možete "
+"otkazati pomoću :kbd:`CTRL+C`."
+
+#: ../../docs/user_manual/processing/standalone.rst:90
+msgid "The ``run`` command also supports further parameters."
+msgstr "Naredba ``run`` podržava i dodatne parametre."
+
+#: ../../docs/user_manual/processing/standalone.rst:92
+msgid "``--json`` will format stdout output in a JSON structured way."
+msgstr "``--json`` formatira stdout izlaz kao strukturirani JSON."
+
+#: ../../docs/user_manual/processing/standalone.rst:93
+msgid "``--ellipsoid`` will set the ellipsoid to the specified one."
+msgstr "``--ellipsoid`` postavlja zadati elipsoid."
+
+#: ../../docs/user_manual/processing/standalone.rst:94
+msgid "``--distance_units`` will use the specified distance units."
+msgstr "``--distance_units`` koristi zadate jedinice rastojanja."
+
+#: ../../docs/user_manual/processing/standalone.rst:95
+msgid "``--area_units`` will use the specified area units."
+msgstr "``--area_units`` koristi zadate jedinice površine."
+
+#: ../../docs/user_manual/processing/standalone.rst:96
+msgid ""
+"``--project_path`` will load the specified project for running the "
+"algorithm."
+msgstr "``--project_path`` učitava zadati projekat za izvršavanje algoritma."
+
+#: ../../docs/user_manual/processing/standalone.rst:98
+msgid ""
+"Complex input parameters, i.e. parameter types which are themselves "
+"specified as a dictionary type object for algorithms, are supported by "
+"qgis_process. To indicate that parameters will be specified via stdin, the "
+"qgis_process command must follow the format (with a trailing ``-`` in place "
+"of the usual arguments list)."
+msgstr ""
+"qgis_process podržava složene ulazne parametre, odnosno tipove zadate "
+"objektom rečnika. Da označite unos parametara preko stdin-a, naredba mora "
+"pratiti sledeći format (sa završnim ``-`` umesto uobičajenog spiska "
+"argumenata)."
+
+#: ../../docs/user_manual/processing/standalone.rst:109
+msgid ""
+"The JSON object must contain an \"inputs\" key, which is a map of the input "
+"parameter values. E.g."
+msgstr ""
+"JSON objekat mora sadržati ključ \"inputs\", koji predstavlja mapu vrednosti"
+" ulaznih parametara. Na primer"
+
+#: ../../docs/user_manual/processing/standalone.rst:116
+msgid ""
+"Additionally, extra settings like the distance units, area units, ellipsoid "
+"and project path can be included in this JSON object:"
+msgstr ""
+"Dodatna podešavanja, poput jedinica rastojanja i površine, elipsoida i "
+"putanje projekta, mogu se uključiti u ovaj JSON objekat:"
+
+#: ../../docs/user_manual/processing/standalone.rst:129
+msgid ""
+"Specifying input parameters via stdin implies automatically the :file:`JSON`"
+" output format for results."
+msgstr ""
+"Zadavanje ulaznih parametara preko stdin-a automatski podrazumeva "
+":file:`JSON` format izlaznih rezultata."
