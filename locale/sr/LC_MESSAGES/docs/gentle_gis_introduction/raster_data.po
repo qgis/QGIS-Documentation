@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,6 +34,10 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/gentle_gis_introduction/raster_data.rst:4
+msgid "Raster Data"
+msgstr "Rasterski podaci"
+
 #: ../../docs/gentle_gis_introduction/raster_data.rst:7
 msgid "|gentleLogo|"
 msgstr "|gentleLogo|"
@@ -42,9 +46,692 @@ msgstr "|gentleLogo|"
 msgid "gentleLogo"
 msgstr "gentleLogo"
 
+#: ../../docs/gentle_gis_introduction/raster_data.rst:7
+msgid "Objectives:"
+msgstr "Ciljevi:"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:7
+msgid "Understand what raster data is and how it can be used in a GIS."
+msgstr "Razumite šta su rasterski podaci i kako se mogu koristiti u GIS-u."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:9
+msgid "Keywords:"
+msgstr "Ključne reči:"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:9
+msgid "Raster, Pixel, Remote Sensing, Satellite, Image, Georeference"
+msgstr ""
+"Raster, piksel, daljinska detekcija, satelit, snimak, georeferenciranje"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:13
+msgid "Overview"
+msgstr "Pregled"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:15
+msgid ""
+"In the previous topics we have taken a closer look at vector data. While "
+"vector features use geometry (points, polylines and polygons) to represent "
+"the real world, raster data takes a different approach. Rasters are made up "
+"of a matrix of pixels (also called cells), each containing a value that "
+"represents the conditions for the area covered by that cell (see "
+":numref:`figure_raster`). In this topic we are going to take a closer look "
+"at raster data, when it is useful and when it makes more sense to use vector"
+" data."
+msgstr ""
+"U prethodnim temama detaljnije smo razmotrili vektorske podatke. Dok "
+"vektorski objekti koriste geometriju (tačke, polilinije i poligone) za "
+"predstavljanje stvarnog sveta, rasterski podaci koriste drugačiji pristup. "
+"Rasteri se sastoje od matrice piksela (koji se nazivaju i ćelijama), od "
+"kojih svaki sadrži vrednost koja predstavlja uslove na području koje ta "
+"ćelija pokriva (pogledajte :numref:`figure_raster`). U ovoj temi detaljnije "
+"ćemo razmotriti rasterske podatke, kada su korisni i kada je smislenije "
+"koristiti vektorske podatke."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:29
+msgid ""
+"A raster dataset is composed of rows (running across) and columns (running "
+"down) of pixels (also know as cells). Each pixel represents a geographical "
+"region, and the value in that pixel represents some characteristic of that "
+"region."
+msgstr ""
+"Rasterski skup podataka sastoji se od redova (vodoravno) i kolona (uspravno)"
+" piksela, koji se nazivaju i ćelijama. Svaki piksel predstavlja geografsko "
+"područje, a njegova vrednost neku osobinu tog područja."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:35
+msgid "Raster data in detail"
+msgstr "Detaljnije o rasterskim podacima"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:37
+msgid ""
+"Raster data is used in a GIS application when we want to display information"
+" that is continuous across an area and cannot easily be divided into vector "
+"features. When we introduced you to vector data we showed you the image in "
+":numref:`figure_landscape`. Point, polyline and polygon features work well "
+"for representing some features on this landscape, such as trees, roads and "
+"building footprints. Other features on a landscape can be more difficult to "
+"represent using vector features. For example the grasslands shown have many "
+"variations in colour and density of cover. It would be easy enough to make a"
+" single polygon around each grassland area, but a lot of the information "
+"about the grassland would be lost in the process of simplifying the features"
+" to a single polygon. This is because when you give a vector feature "
+"attribute values, they apply to the whole feature, so vectors aren't very "
+"good at representing features that are not homogeneous (entirely the same) "
+"all over. Another approach you could take is to digitise every small "
+"variation of grass colour and cover as a separate polygon. The problem with "
+"that approach is that it will take a huge amount of work in order to create "
+"a good vector dataset."
+msgstr ""
+"Rasterski podaci koriste se u GIS aplikaciji kada želimo da prikažemo "
+"informacije koje se neprekidno menjaju na nekom području i ne mogu se lako "
+"podeliti na vektorske objekte. Kada smo predstavljali vektorske podatke, "
+"pokazali smo vam snimak u :numref:`figure_landscape`. Tačkasti, polilinijski"
+" i poligonski objekti dobro predstavljaju neke delove ovog predela, kao što "
+"su drveće, putevi i osnove zgrada. Druge delove predela teže je predstaviti "
+"vektorskim objektima. Na primer, prikazane travnate površine imaju mnogo "
+"varijacija u boji i gustini pokrivača. Bilo bi lako nacrtati jedan poligon "
+"oko svake travnate površine, ali bi se pojednostavljivanjem na jedan poligon"
+" izgubilo mnogo informacija o travnjaku. To je zato što se dodeljene "
+"vrednosti atributa vektorskog objekta odnose na ceo objekat, pa vektori nisu"
+" naročito pogodni za predstavljanje pojava koje nisu svuda homogene (potpuno"
+" iste). Drugi pristup bio bi digitalizovanje svake male razlike u boji i "
+"pokrivenosti trave kao zasebnog poligona. Problem tog pristupa je što bi "
+"izrada dobrog vektorskog skupa podataka zahtevala ogroman trud."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:60
+msgid ""
+"Some features on a landscape are easy to represent as points, polylines and "
+"polygons (e.g. trees, roads, houses). In other cases it can be difficult. "
+"For example how would you represent the grasslands? As polygons? What about "
+"the variations in colour you can see in the grass? When you are trying to "
+"represent large areas with continuously changing values, raster data can be "
+"a better choice."
+msgstr ""
+"Neke objekte u predelu lako je predstaviti tačkama, polilinijama i "
+"poligonima (npr. drveće, puteve, kuće). U drugim slučajevima to može biti "
+"teško. Na primer, kako biste predstavili travnjake? Poligonima? A šta je sa "
+"razlikama u boji trave koje vidite? Kada prikazujete velika područja sa "
+"vrednostima koje se neprekidno menjaju, rasterski podaci mogu biti bolji "
+"izbor."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:67
+msgid ""
+"Using raster data is a solution to these problems. Many people use raster "
+"data as a **backdrop** to be used behind vector layers in order to provide "
+"more meaning to the vector information. The human eye is very good at "
+"interpreting images and so using an image behind vector layers, results in "
+"maps with a lot more meaning. Raster data is not only good for images that "
+"depict the real world surface (e.g. satellite images and aerial "
+"photographs), they are also good for representing more abstract ideas. For "
+"example, rasters can be used to show rainfall trends over an area, or to "
+"depict the fire risk on a landscape. In these kinds of applications, each "
+"cell in the raster represents a different value e.g. risk of fire on a scale"
+" of one to ten."
+msgstr ""
+"Rasterski podaci predstavljaju rešenje za ove probleme. Mnogi ih koriste kao"
+" **podlogu** iza vektorskih slojeva da bi vektorskim informacijama dali više"
+" smisla. Ljudsko oko veoma dobro tumači slike, pa slika iza vektorskih "
+"slojeva čini kartu znatno razumljivijom. Rasterski podaci nisu pogodni samo "
+"za slike stvarne površine sveta (npr. satelitske snimke i aerofotografije), "
+"već i za prikaz apstraktnijih pojava. Na primer, rasteri mogu prikazivati "
+"raspored padavina na nekom području ili opasnost od požara u predelu. U tim "
+"primenama svaka ćelija rastera predstavlja drugu vrednost, na primer rizik "
+"od požara na skali od jedan do deset."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:78
+msgid ""
+"An example that shows the difference between an image obtained from a "
+"satellite and one that shows calculated values can be seen in "
+":numref:`figure_raster_types`."
+msgstr ""
+"Primer razlike između satelitskog snimka i slike koja prikazuje izračunate "
+"vrednosti može se videti na slici :numref:`figure_raster_types`."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:87
+msgid ""
+"True colour raster images (left) are useful as they provide a lot of detail "
+"that is hard to capture as vector features but easy to see when looking at "
+"the raster image. Raster data can also be non-photographic data such as the "
+"raster layer shown on the right which shows the calculated average minimum "
+"temperature in the Western Cape for the month of March."
+msgstr ""
+"Rasterski snimci u prirodnim bojama (levo) korisni su jer pružaju mnogo "
+"detalja koje je teško obuhvatiti vektorskim objektima, ali ih je lako videti"
+" na rasterskoj slici. Rasterski podaci mogu biti i nefotografski, kao "
+"rasterski sloj desno koji prikazuje izračunatu prosečnu minimalnu "
+"temperaturu u Zapadnom Kejpu za mart."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:94
+msgid "Georeferencing"
+msgstr "Georeferenciranje"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:96
+msgid ""
+"Georeferencing is the process of defining exactly where on the earth's "
+"surface an image or raster dataset was created. This positional information "
+"is stored with the digital version of the aerial photo. When the GIS "
+"application opens the photo, it uses the positional information to ensure "
+"that the photo appears in the correct place on the map. Normally this "
+"positional information consists of a coordinate for the top left pixel in "
+"the image, the size of each pixel in the X direction, the size of each pixel"
+" in the Y direction, and the amount (if any) by which the image is rotated. "
+"With these few pieces of information, the GIS application can ensure that "
+"raster data are displayed in the correct place. The georeferencing "
+"information for a raster is often provided in a small text file accompanying"
+" the raster."
+msgstr ""
+"Georeferenciranje je postupak preciznog određivanja mesta na Zemljinoj "
+"površini na koje se odnosi slika ili rasterski skup podataka. Ove "
+"informacije o položaju čuvaju se uz digitalnu verziju aerofotografije. Kada "
+"GIS aplikacija otvori fotografiju, pomoću njih je postavlja na odgovarajuće "
+"mesto na karti. Informacije o položaju obično obuhvataju koordinatu gornjeg "
+"levog piksela slike, veličinu svakog piksela u pravcu X, veličinu u pravcu Y"
+" i ugao eventualne rotacije slike. Na osnovu ovih nekoliko podataka GIS "
+"aplikacija može pravilno smestiti rasterske podatke. Informacije o "
+"georeferenciranju rastera često se dostavljaju u maloj tekstualnoj datoteci "
+"koja prati raster."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:109
+msgid "Sources of raster data"
+msgstr "Izvori rasterskih podataka"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:111
+msgid ""
+"Raster data can be obtained in a number of ways. Two of the most common ways"
+" are aerial photography and satellite imagery. In aerial photography, an "
+"aeroplane flies over an area with a camera mounted underneath it. The "
+"photographs are then imported into a computer and georeferenced. Satellite "
+"imagery is created when satellites orbiting the earth point special digital "
+"cameras towards the earth and then take an image of the area on earth they "
+"are passing over. Once the image has been taken it is sent back to earth "
+"using radio signals to special receiving stations such as the one shown in "
+":numref:`figure_csir_station`. The process of capturing raster data from an "
+"aeroplane or satellite is called **remote sensing**."
+msgstr ""
+"Rasterski podaci mogu se dobiti na više načina. Dva najčešća su "
+"aerofotografisanje i satelitsko snimanje. Pri aerofotografisanju avion "
+"nadleće područje sa kamerom postavljenom ispod njega. Fotografije se zatim "
+"unose u računar i georeferenciraju. Satelitski snimci nastaju kada sateliti "
+"koji kruže oko Zemlje usmere posebne digitalne kamere ka Zemlji i snime "
+"područje iznad kog prolaze. Snimak se zatim šalje radio-signalima na Zemlju "
+"u posebne prijemne stanice, poput one prikazane na slici "
+":numref:`figure_csir_station`. Postupak prikupljanja rasterskih podataka iz "
+"aviona ili satelita naziva se **daljinska detekcija**."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:127
+msgid ""
+"The CSIR Satellite Applications Center at Hartebeeshoek near Johannesburg. "
+"Special antennae track satellites as they pass overhead and download images "
+"using radio waves."
+msgstr ""
+"CSIR centar za primenu satelitskih podataka u Hartebishuku kod Johanesburga."
+" Posebne antene prate satelite dok prolaze iznad njih i preuzimaju snimke "
+"putem radio-talasa."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:131
+msgid ""
+"In other cases, raster data can be computed. For example an insurance "
+"company may take police crime incident reports and create a country wide "
+"raster map showing how high the incidence of crime is likely to be in each "
+"area. Meteorologists (people who study weather patterns) might generate a "
+"province level raster showing average temperature, rainfall and wind "
+"direction using data collected from weather stations (see "
+":numref:`figure_csir_station`). In these cases, they will often use raster "
+"analysis techniques such as interpolation (which we describe in Topic "
+":ref:`spatial_analysys`)."
+msgstr ""
+"U drugim slučajevima rasterski podaci mogu se izračunati. Na primer, "
+"osiguravajuće društvo može iz policijskih prijava krivičnih dela napraviti "
+"rastersku kartu cele zemlje koja prikazuje verovatnu učestalost kriminala u "
+"svakom području. Meteorolozi (stručnjaci koji proučavaju vremenske obrasce) "
+"mogu napraviti raster pokrajine sa prosečnom temperaturom, padavinama i "
+"smerom vetra na osnovu podataka prikupljenih na meteorološkim stanicama "
+"(pogledajte :numref:`figure_csir_station`). U tim slučajevima često se "
+"koriste postupci rasterske analize, poput interpolacije (koju opisujemo u "
+"temi :ref:`spatial_analysys`)."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:140
+msgid ""
+"Sometimes raster data are created from vector data because the data owners "
+"want to share the data in an easy to use format. For example, a company with"
+" road, rail, cadastral and other vector datasets may choose to generate a "
+"raster version of these datasets so that employees can view these datasets "
+"in a web browser. This is normally only useful if the attributes, that users"
+" need to be aware of, can be represented on the map with labels or "
+"symbology. If the user needs to look at the attribute table for the data, "
+"providing it in raster format could be a bad choice because raster layers do"
+" not usually have any attribute data associated with them."
+msgstr ""
+"Rasterski podaci ponekad nastaju iz vektorskih zato što vlasnici žele da ih "
+"dele u formatu jednostavnom za upotrebu. Na primer, preduzeće sa vektorskim "
+"skupovima podataka o putevima, železnici, katastru i drugim sadržajima može "
+"napraviti njihove rasterske verzije kako bi ih zaposleni pregledali u veb "
+"pregledaču. To je obično korisno samo ako se atributi koje korisnik treba da"
+" zna mogu prikazati oznakama ili simbologijom na karti. Ako korisnik mora da"
+" pregleda atributsku tabelu, rasterski format može biti loš izbor, jer "
+"rasterski slojevi obično nemaju pridružene atributske podatke."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:151
+msgid "Spatial Resolution"
+msgstr "Prostorna rezolucija"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:153
+msgid ""
+"Every raster layer in a GIS has pixels (cells) of a fixed size that "
+"determine its spatial resolution. This becomes apparent when you look at an "
+"image at a small scale (see :numref:`figure_raster_small_scale`) and then "
+"zoom in to a large scale (see :numref:`figure_raster_large_scale`)."
+msgstr ""
+"Svaki rasterski sloj u GIS-u ima piksele (ćelije) stalne veličine koji "
+"određuju njegovu prostornu rezoluciju. To postaje očigledno kada sliku "
+"gledate u sitnoj razmeri (pogledajte :numref:`figure_raster_small_scale`), a"
+" zatim uvećate prikaz na krupnu razmeru (pogledajte "
+":numref:`figure_raster_large_scale`)."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:164
+msgid "This satellite image looks good when using a small scale..."
+msgstr "Ovaj satelitski snimak izgleda dobro u sitnoj razmeri..."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:172
+msgid ""
+"...but when viewed at a large scale you can see the individual pixels that "
+"the image is composed of."
+msgstr ""
+"...ali u krupnoj razmeri možete videti pojedinačne piksele od kojih se "
+"sastoji."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:175
+msgid ""
+"Several factors determine the spatial resolution of an image. For remote "
+"sensing data, spatial resolution is usually determined by the capabilities "
+"of the sensor used to take an image. For example SPOT5 satellites can take "
+"images where each pixel is 10 m x 10 m. Other satellites, for example MODIS "
+"take images only at 500 m x 500 m per pixel. In aerial photography, pixel "
+"sizes of 50 cm x 50 cm are not uncommon. Images with a pixel size covering a"
+" small area are called '**high resolution**' images because it is possible "
+"to make out a high degree of detail in the image. Images with a pixel size "
+"covering a large area are called '**low resolution**' images because the "
+"amount of detail the images show is low."
+msgstr ""
+"Prostornu rezoluciju slike određuje više činilaca. Za podatke daljinske "
+"detekcije ona obično zavisi od mogućnosti senzora kojim je snimak "
+"napravljen. Na primer, sateliti SPOT5 mogu snimati sa pikselima veličine 10 "
+"m x 10 m. Drugi sateliti, na primer MODIS, daju snimke sa samo 500 m x 500 m"
+" po pikselu. U aerofotografiji nisu neuobičajeni pikseli veličine 50 cm x 50"
+" cm. Slike čiji pikseli pokrivaju malu površinu nazivaju se slikama "
+"„**visoke rezolucije**“, jer se na njima može razaznati mnogo detalja. Slike"
+" čiji pikseli pokrivaju veliku površinu nazivaju se slikama „**niske "
+"rezolucije**“, jer prikazuju malo detalja."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:185
+msgid ""
+"In raster data that is computed by spatial analysis (such as the rainfall "
+"map we mentioned earlier), the spatial density of information used to create"
+" the raster will usually determine the spatial resolution. For example if "
+"you want to create a high resolution average rainfall map, you would ideally"
+" need many weather stations in close proximity to each other."
+msgstr ""
+"Kod rasterskih podataka izračunatih prostornom analizom (poput ranije "
+"pomenute karte padavina), prostorna gustina informacija korišćenih za izradu"
+" rastera obično određuje prostornu rezoluciju. Na primer, za kartu prosečnih"
+" padavina visoke rezolucije idealno bi bilo imati mnogo meteoroloških "
+"stanica blizu jedne drugima."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:191
+msgid ""
+"One of the main things to be aware of with rasters captured at a high "
+"spatial resolution is storage requirements. Think of a raster that is 3 x 3 "
+"pixels, each of which contains a number representing average rainfall. To "
+"store all the information contained in the raster, you will need to store 9 "
+"numbers in the computer's memory. Now imagine you want to have a raster "
+"layer for the whole of South Africa with pixels of 1 km x 1 km. South Africa"
+" is around 1,219,090 km :sup:`2`. Which means your computer would need to "
+"store over a million numbers on its hard disk in order to hold all of the "
+"information. Making the pixel size smaller would greatly increase the amount"
+" of storage needed."
+msgstr ""
+"Jedna od glavnih stvari na koje treba paziti kod rastera visoke prostorne "
+"rezolucije jesu zahtevi za prostorom za čuvanje. Zamislite raster od 3 x 3 "
+"piksela, od kojih svaki sadrži broj koji predstavlja prosečne padavine. Da "
+"biste sačuvali sve informacije tog rastera, treba da sačuvate 9 brojeva u "
+"memoriji računara. Sada zamislite rasterski sloj cele Južnoafričke Republike"
+" sa pikselima od 1 km x 1 km. Njena površina je približno 1.219.090 km "
+":sup:`2`. To znači da bi računar morao da sačuva više od milion brojeva na "
+"disku da bi obuhvatio sve informacije. Smanjivanje piksela znatno bi "
+"povećalo potreban prostor za čuvanje."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:201
+msgid ""
+"Sometimes using a low spatial resolution is useful when you want to work "
+"with a large area and are not interested in looking at any one area in a lot"
+" of detail. The cloud maps you see on the weather report, are an example of "
+"this --- it's useful to see the clouds across the whole country. Zooming in "
+"to one particular cloud in high resolution will not tell you very much about"
+" the upcoming weather!"
+msgstr ""
+"Niska prostorna rezolucija ponekad je korisna kada radite sa velikim "
+"područjem, a ne zanima vas detaljan pregled pojedinačnih delova. Karte "
+"oblačnosti u vremenskoj prognozi su takav primer: korisno je videti oblake "
+"nad celom zemljom. Uvećavanje pojedinačnog oblaka u visokoj rezoluciji neće "
+"vam mnogo reći o predstojećem vremenu!"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:207
+msgid ""
+"On the other hand, using low resolution raster data can be problematic if "
+"you are interested in a small region because you probably won't be able to "
+"make out any individual features from the image."
+msgstr ""
+"S druge strane, rasterski podaci niske rezolucije mogu biti problematični "
+"ako vas zanima malo područje, jer verovatno nećete moći da razaznate "
+"pojedinačne objekte na slici."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:212
+msgid "Spectral resolution"
+msgstr "Spektralna rezolucija"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:214
+msgid ""
+"If you take a colour photograph with a digital camera or camera on a "
+"cellphone, the camera uses electronic sensors to detect red, green and blue "
+"light. When the picture is displayed on a screen or printed out, the red, "
+"green and blue (RGB) information is combined to show you an image that your "
+"eyes can interpret. While the information is still in digital format though,"
+" this RGB information is stored in separate colour **bands**."
+msgstr ""
+"Kada digitalnim fotoaparatom ili kamerom mobilnog telefona napravite "
+"fotografiju u boji, kamera pomoću elektronskih senzora registruje crvenu, "
+"zelenu i plavu svetlost. Kada se slika prikaže na ekranu ili odštampa, "
+"informacije o crvenoj, zelenoj i plavoj boji (RGB) kombinuju se u sliku koju"
+" oko može da protumači. Dok su informacije u digitalnom obliku, RGB podaci "
+"čuvaju se u odvojenim **kanalima** boja."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:221
+msgid ""
+"Whilst our eyes can only see RGB wavelengths, the electronic sensors in "
+"cameras are able to detect wavelengths that our eyes cannot. Of course in a "
+"hand held camera it probably doesn't make sense to record information from "
+"the **non-visible** parts of the spectrum since most people just want to "
+"look at pictures of their dog or what have you. Raster images that include "
+"data for non-visible parts of the light spectrum are often referred to as "
+"multi-spectral images. In GIS recording the non-visible parts of the "
+"spectrum can be very useful. For example, measuring infra-red light can be "
+"useful in identifying water bodies."
+msgstr ""
+"Dok naše oči vide samo RGB talasne dužine, elektronski senzori u kamerama "
+"mogu registrovati i talasne dužine koje ne vidimo. Naravno, kod priručne "
+"kamere verovatno nema smisla beležiti informacije iz **nevidljivih** delova "
+"spektra, jer većina ljudi samo želi da gleda slike svog psa ili nečeg "
+"sličnog. Rasterske slike koje obuhvataju podatke o nevidljivim delovima "
+"svetlosnog spektra često se nazivaju multispektralnim snimcima. U GIS-u "
+"beleženje nevidljivih delova spektra može biti veoma korisno. Na primer, "
+"merenje infracrvene svetlosti može pomoći pri prepoznavanju vodenih "
+"površina."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:230
+msgid ""
+"Because having images containing multiple bands of light is so useful in "
+"GIS, raster data are often provided as multi-band images. Each band in the "
+"image is like a separate layer. The GIS will combine three of the bands and "
+"show them as red, green and blue so that the human eye can see them. The "
+"number of bands in a raster image is referred to as its **spectral "
+"resolution**."
+msgstr ""
+"Pošto su slike sa više spektralnih kanala veoma korisne u GIS-u, rasterski "
+"podaci često se dostavljaju kao višekanalne slike. Svaki kanal slike je "
+"poput zasebnog sloja. GIS kombinuje tri kanala i prikazuje ih kao crvenu, "
+"zelenu i plavu boju kako bi ih ljudsko oko videlo. Broj kanala rasterske "
+"slike naziva se njenom **spektralnom rezolucijom**."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:236
+msgid ""
+"If an image consists of only one band, it is often called a **grayscale** "
+"image. With grayscale images, you can apply false colouring to make the "
+"differences in values in the pixels more obvious. Images with false "
+"colouring applied are often referred to as **pseudocolour images**."
+msgstr ""
+"Ako slika ima samo jedan kanal, često se naziva **slikom u sivim tonovima**."
+" Na takve slike možete primeniti lažne boje da bi razlike u vrednostima "
+"piksela bile uočljivije. Slike na koje su primenjene lažne boje često se "
+"nazivaju **slikama u pseudobojama**."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:242
+msgid "Raster to vector conversion"
+msgstr "Pretvaranje rastera u vektor"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:244
+msgid ""
+"In our discussion of vector data, we explained that often raster data are "
+"used as a backdrop layer, which is then used as a base from which vector "
+"features can be digitised."
+msgstr ""
+"U razmatranju vektorskih podataka objasnili smo da se rasterski podaci često"
+" koriste kao pozadinski sloj, odnosno podloga sa koje se digitalizuju "
+"vektorski objekti."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:248
+msgid ""
+"Another approach is to use advanced computer programs to automatically "
+"extract vector features from images. Some features such as roads show in an "
+"image as a sudden change of colour from neighbouring pixels. The computer "
+"program looks for such colour changes and creates vector features as a "
+"result. This kind of functionality is normally only available in very "
+"specialised (and often expensive) GIS software."
+msgstr ""
+"Drugi pristup je upotreba naprednih računarskih programa za automatsko "
+"izdvajanje vektorskih objekata iz slika. Neki objekti, poput puteva, "
+"pojavljuju se na slici kao nagla promena boje u odnosu na susedne piksele. "
+"Program traži takve promene boje i na osnovu njih pravi vektorske objekte. "
+"Ova funkcionalnost obično je dostupna samo u veoma specijalizovanom (i često"
+" skupom) GIS softveru."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:256
+msgid "Vector to raster conversion"
+msgstr "Pretvaranje vektora u raster"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:258
+msgid ""
+"Sometimes it is useful to convert vector data into raster data. One side "
+"effect of this is that attribute data (that is attributes associated with "
+"the original vector data) will be lost when the conversion takes place. "
+"Having vectors converted to raster format can be useful though when you want"
+" to give GIS data to non GIS users. With the simpler raster formats, the "
+"person you give the raster image to can simply view it as an image on their "
+"computer without needing any special GIS software."
+msgstr ""
+"Ponekad je korisno pretvoriti vektorske podatke u rasterske. Jedna posledica"
+" je gubitak atributskih podataka (atributa pridruženih izvornim vektorskim "
+"podacima) tokom konverzije. Ipak, pretvaranje vektora u rasterski format "
+"može biti korisno kada GIS podatke dajete osobama koje ne koriste GIS. Kod "
+"jednostavnijih rasterskih formata primalac može pregledati sliku na računaru"
+" bez posebnog GIS softvera."
+
 #: ../../docs/gentle_gis_introduction/raster_data.rst:267
 msgid "Raster analysis"
 msgstr "Analiza rastera"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:269
+msgid ""
+"There are a great many analytical tools that can be run on raster data which"
+" cannot be used with vector data. For example, rasters can be used to model "
+"water flow over the land surface. This information can be used to calculate "
+"where watersheds and stream networks exist, based on the terrain."
+msgstr ""
+"Postoje brojne analitičke alatke za rasterske podatke koje se ne mogu "
+"koristiti sa vektorskim podacima. Na primer, rasteri se mogu koristiti za "
+"modelovanje toka vode po površini zemljišta. Na osnovu terena, te "
+"informacije mogu poslužiti za određivanje slivova i mreža vodotokova."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:274
+msgid ""
+"Raster data are also often used in agriculture and forestry to manage crop "
+"production. For example with a satellite image of a farmer's lands, you can "
+"identify areas where the plants are growing poorly and then use that "
+"information to apply more fertilizer on the affected areas only. Foresters "
+"use raster data to estimate how much timber can be harvested from an area."
+msgstr ""
+"Rasterski podaci često se koriste i u poljoprivredi i šumarstvu za "
+"upravljanje proizvodnjom. Na primer, pomoću satelitskog snimka "
+"poljoprivrednog zemljišta možete prepoznati područja na kojima biljke slabo "
+"rastu, pa te informacije upotrebiti za dodatno đubrenje samo pogođenih "
+"delova. Šumari pomoću rasterskih podataka procenjuju koliko se drveta može "
+"poseći u nekom području."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:280
+msgid ""
+"Raster data is also very important for disaster management. Analysis of "
+"Digital Elevation Models (a kind of raster where each pixel contains the "
+"height above sea level) can then be used to identify areas that are likely "
+"to be flooded. This can then be used to target rescue and relief efforts to "
+"areas where it is needed the most."
+msgstr ""
+"Rasterski podaci veoma su važni i za upravljanje vanrednim situacijama. "
+"Analizom digitalnih modela visina (vrste rastera u kojoj svaki piksel sadrži"
+" nadmorsku visinu) mogu se izdvojiti područja kojima preti plavljenje. To "
+"omogućava usmeravanje spasilačkih aktivnosti i pomoći tamo gde su "
+"najpotrebnije."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:287
+msgid "Common problems / things to be aware of"
+msgstr "Uobičajeni problemi / na šta treba obratiti pažnju"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:289
+msgid ""
+"As we have already mentioned, high resolution raster data can require large "
+"amounts of computer storage."
+msgstr ""
+"Kao što smo već pomenuli, rasterski podaci visoke rezolucije mogu zahtevati "
+"mnogo prostora za čuvanje na računaru."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:293
+msgid "What have we learned?"
+msgstr "Šta smo naučili?"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:295
+msgid "Let's wrap up what we covered in this worksheet:"
+msgstr "Podsetimo se onoga što smo obradili u ovom radnom listu:"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:297
+msgid "Raster data are a grid of regularly sized **pixels.**"
+msgstr "Rasterski podaci su mreža **piksela jednake veličine.**"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:298
+msgid "Raster data are good for showing **continually varying information.**"
+msgstr ""
+"Rasterski podaci pogodni su za prikaz **informacija koje se neprekidno "
+"menjaju.**"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:299
+msgid "The size of pixels in a raster determines its **spatial resolution.**"
+msgstr "Veličina piksela u rasteru određuje njegovu **prostornu rezoluciju.**"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:300
+msgid ""
+"Raster images can contain one or more **bands**, each covering the same "
+"spatial area, but containing different information."
+msgstr ""
+"Rasterske slike mogu sadržati jedan ili više **kanala**, od kojih svaki "
+"pokriva isto prostorno područje, ali sadrži različite informacije."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:302
+msgid ""
+"When raster data contains bands from different parts of the electromagnetic "
+"spectrum, they are called **multi-spectral images**."
+msgstr ""
+"Kada rasterski podaci sadrže kanale iz različitih delova elektromagnetnog "
+"spektra, nazivaju se **multispektralnim snimcima**."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:304
+msgid ""
+"Three of the bands of a multi-spectral image can be shown in the colours "
+"Red, Green and Blue so that we can see them."
+msgstr ""
+"Tri kanala multispektralnog snimka mogu se prikazati crvenom, zelenom i "
+"plavom bojom kako bismo ih videli."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:306
+msgid "Images with a single band are called grayscale images."
+msgstr "Slike sa jednim kanalom nazivaju se slikama u sivim tonovima."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:307
+msgid "Single band, grayscale images can be shown in pseudocolour by the GIS."
+msgstr ""
+"GIS može prikazivati jednokanalne slike u sivim tonovima pomoću pseudoboja."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:308
+msgid "Raster images can consume a large amount of storage space."
+msgstr "Rasterske slike mogu zauzimati mnogo prostora za čuvanje."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:311
+msgid "Now you try!"
+msgstr "Sada pokušajte sami!"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:313
+msgid "Here are some ideas for you to try with your learners:"
+msgstr "Evo nekoliko ideja koje možete isprobati sa polaznicima:"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:315
+msgid ""
+"Discuss with your learners in which situations you would use raster data and"
+" in which you would use vector data."
+msgstr ""
+"Razgovarajte sa polaznicima o situacijama u kojima biste koristili rasterske"
+" podatke i onima u kojima biste koristili vektorske."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:317
+msgid ""
+"Get your learners to create a raster map of your school by using A4 "
+"transparency sheets with grid lines drawn on them. Overlay the "
+"transparencies onto a toposheet or aerial photograph of your school. Now let"
+" each learner or group of learners colour in cells that represent a certain "
+"type of feature e.g. building, playground, sports field, trees, footpaths "
+"etc. When they are all finished, overlay all the sheets together and see if "
+"it makes a good raster map representation of your school. Which types of "
+"features worked well when represented as rasters? How did your choice in "
+"cell size affect your ability to represent different feature types?"
+msgstr ""
+"Neka polaznici naprave rastersku kartu škole pomoću providnih folija A4 "
+"formata sa nacrtanom mrežom. Postavite folije preko topografske karte ili "
+"aerofotografije škole. Neka svaki polaznik ili grupa oboji ćelije koje "
+"predstavljaju određeni tip objekta, na primer zgradu, igralište, sportski "
+"teren, drveće, pešačke staze i slično. Kada svi završe, preklopite sve "
+"folije i pogledajte da li dobro predstavljaju školu kao rastersku kartu. "
+"Koji tipovi objekata su dobro prikazani rasterom? Kako je izbor veličine "
+"ćelije uticao na mogućnost prikazivanja različitih tipova objekata?"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:328
+msgid "Something to think about"
+msgstr "Za razmišljanje"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:330
+msgid ""
+"If you don't have a computer available, you can understand raster data using"
+" pen and paper. Draw a grid of squares onto a sheet of paper to represent "
+"your soccer field. Fill the grid in with numbers representing values for "
+"grass cover on your soccer field. If a patch is bare give the cell a value "
+"of 0. If the patch is mixed bare and covered, give it a value of 1. If an "
+"area is completely covered with grass, give it a value of 2. Now use pencil "
+"crayons to colour the cells based on their values. Colour cells with value 2"
+" dark green. Value 1 should get coloured light green, and value 0 coloured "
+"in brown. When you finish, you should have a raster map of your soccer "
+"field!"
+msgstr ""
+"Ako nemate računar, rasterske podatke možete razumeti pomoću olovke i "
+"papira. Nacrtajte mrežu kvadrata na listu papira koja predstavlja fudbalski "
+"teren. Popunite mrežu brojevima koji predstavljaju pokrivenost terena "
+"travom. Ako je deo ogoljen, dodelite ćeliji vrednost 0. Ako je delimično "
+"pokriven travom, dodelite vrednost 1. Ako je potpuno pokriven travom, "
+"dodelite vrednost 2. Zatim drvenim bojicama obojite ćelije prema "
+"vrednostima. Ćelije sa vrednošću 2 obojite tamnozeleno, sa vrednošću 1 "
+"svetlozeleno, a sa vrednošću 0 smeđe. Kada završite, imaćete rastersku kartu"
+" fudbalskog terena!"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:341
+msgid "Further reading"
+msgstr "Dodatna literatura"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:343
+msgid "**Book**:"
+msgstr "**Knjiga**:"
 
 #: ../../docs/gentle_gis_introduction/raster_data.rst:345
 msgid ""
@@ -67,3 +754,25 @@ msgid ""
 "**Website:** https://en.wikipedia.org/wiki/GIS_file_formats#Raster_formats"
 msgstr ""
 "**Website:** https://en.wikipedia.org/wiki/GIS_file_formats#Raster_formats"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:352
+msgid ""
+"The QGIS User Guide also has more detailed information on working with "
+"raster data in QGIS."
+msgstr ""
+"QGIS Korisnički priručnik takođe sadrži detaljnije informacije o radu sa "
+"rasterskim podacima u QGIS-u."
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:356
+msgid "What's next?"
+msgstr "Šta sledi?"
+
+#: ../../docs/gentle_gis_introduction/raster_data.rst:358
+msgid ""
+"In the section that follows we will take a closer look at **topology** to "
+"see how the relationship between vector features can be used to ensure the "
+"best data quality."
+msgstr ""
+"U sledećem odeljku detaljnije ćemo razmotriti **topologiju** da bismo videli"
+" kako se odnosi između vektorskih objekata mogu koristiti za obezbeđivanje "
+"najboljeg kvaliteta podataka."
