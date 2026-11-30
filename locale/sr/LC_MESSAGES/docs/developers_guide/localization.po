@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,178 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/developers_guide/localization.rst:3
+msgid "Localization"
+msgstr "Lokalizacija"
+
+#: ../../docs/developers_guide/localization.rst:5
+msgid "QGIS user interface is available in multiple languages."
+msgstr "Korisnički interfejs QGIS-a dostupan je na više jezika."
+
+#: ../../docs/developers_guide/localization.rst:7
+msgid ""
+"A global option in the settings allows to override the user interface "
+"language which was automatically detected from the operating system."
+msgstr ""
+"Opšta opcija u podešavanjima omogućava promenu jezika korisničkog interfejsa"
+" koji je automatski prepoznat iz operativnog sistema."
+
+#: ../../docs/developers_guide/localization.rst:11
+msgid ""
+"The representation of numbers, currency and dates varies according to the "
+"country and it is also overridable in the settings."
+msgstr ""
+"Prikaz brojeva, valuta i datuma razlikuje se po zemljama i takođe se može "
+"promeniti u podešavanjima."
+
+#: ../../docs/developers_guide/localization.rst:15
+msgid ""
+"Another option in the settings allows to define if the numeric thousands "
+"separator has to be used."
+msgstr ""
+"Druga opcija u podešavanjima omogućava da se odredi da li se koristi "
+"separator hiljada."
+
+#: ../../docs/developers_guide/localization.rst:18
+msgid ""
+"All these features are implemented through the `QLocale "
+"<https://doc.qt.io/archives/qt-5.15/qlocale.html>`_ QT class which provides "
+"a very complete support for numeric and date types representation."
+msgstr ""
+"Sve ove mogućnosti ostvarene su pomoću Qt klase `QLocale "
+"<https://doc.qt.io/archives/qt-5.15/qlocale.html>`_, koja pruža veoma "
+"potpunu podršku za prikaz numeričkih tipova i datuma."
+
+#: ../../docs/developers_guide/localization.rst:23
+msgid ""
+"In order to make this system work a few rules need to be carefully followed "
+"when displaying numeric values in the QGIS user interface and when "
+"converting user input to integral or floating point variables."
+msgstr ""
+"Da bi ovaj sistem radio, potrebno je pažljivo poštovati nekoliko pravila pri"
+" prikazivanju brojčanih vrednosti u korisničkom interfejsu QGIS-a i pri "
+"pretvaranju korisničkog unosa u celobrojne promenljive ili promenljive sa "
+"pokretnim zarezom."
+
+#: ../../docs/developers_guide/localization.rst:29
+msgid "Converting numbers to strings"
+msgstr "Pretvaranje brojeva u niske"
+
+#: ../../docs/developers_guide/localization.rst:31
+msgid ""
+"For strings that are printed on the screen and visible to the users do not "
+"use ``QString::number()`` because it does not take locale options into "
+"consideration and it always uses ``C`` locale."
+msgstr ""
+"Za niske koje se ispisuju na ekranu i koje korisnici vide nemojte koristiti "
+"``QString::number()``, jer ne uzima u obzir lokalna podešavanja i uvek "
+"koristi lokalitet ``C``."
+
+#: ../../docs/developers_guide/localization.rst:35
+msgid ""
+"Also do not use string interpolation unless you use the ``L`` suffix as "
+"explained in `QString documentation "
+"<https://doc.qt.io/archives/qt-5.15/qstring.html#arg-5>`_."
+msgstr ""
+"Takođe nemojte koristiti interpolaciju niski osim ako koristite sufiks "
+"``L``, kao što je objašnjeno u `dokumentaciji za QString "
+"<https://doc.qt.io/archives/qt-5.15/qstring.html#arg-5>`_."
+
+#: ../../docs/developers_guide/localization.rst:38
+msgid "Use ``QLocale().toString()`` instead."
+msgstr "Umesto toga koristite ``QLocale().toString()``."
+
+#: ../../docs/developers_guide/localization.rst:40
+msgid "Example:"
+msgstr "Primer:"
+
+#: ../../docs/developers_guide/localization.rst:53
+msgid ""
+"A notable exception to this rule is the generation of strings that will be "
+"passed to external applications or scripts that expect ``C`` number "
+"representation (dot as decimal separator and no thousands separator). "
+"``QString::number()`` must be used in this situation."
+msgstr ""
+"Značajan izuzetak od ovog pravila jeste generisanje niski koje će biti "
+"prosleđene spoljnim aplikacijama ili skriptama koje očekuju prikaz brojeva "
+"prema lokalitetu ``C`` (tačka kao decimalni separator i bez separatora "
+"hiljada). U tom slučaju mora se koristiti ``QString::number()``."
+
+#: ../../docs/developers_guide/localization.rst:60
+msgid "Converting user input strings to numbers"
+msgstr "Pretvaranje niski korisničkog unosa u brojeve"
+
+#: ../../docs/developers_guide/localization.rst:62
+msgid ""
+"When converting strings from user input to numbers do not use "
+"``QVariant::toDouble()``, ``QString::toDouble()`` or other ``::toDouble()`` "
+"methods available in QT classes because these methods ignore locale "
+"settings. The same consideration applies to integral types and ``::toInt()``"
+" or ``::toLongLong()`` methods."
+msgstr ""
+"Pri pretvaranju niski korisničkog unosa u brojeve nemojte koristiti "
+"``QVariant::toDouble()``, ``QString::toDouble()`` ili druge metode "
+"``::toDouble()`` dostupne u Qt klasama, jer one zanemaruju lokalna "
+"podešavanja. Isto važi za celobrojne tipove i metode ``::toInt()`` ili "
+"``::toLongLong()``."
+
+#: ../../docs/developers_guide/localization.rst:68
+msgid ""
+"``QLocale().toDouble()`` or ``QLocale().toInt()`` and the other "
+"``QLocale()`` conversion methods can be used in this situation."
+msgstr ""
+"U ovom slučaju mogu se koristiti ``QLocale().toDouble()`` ili "
+"``QLocale().toInt()`` i druge metode konverzije klase ``QLocale()``."
+
+#: ../../docs/developers_guide/localization.rst:71
+msgid ""
+"As a better alternative, QGIS API provides a few classes that should be used"
+" for floating point numeric user input:"
+msgstr ""
+"Kao bolju alternativu, QGIS API pruža nekoliko klasa koje treba koristiti za"
+" korisnički unos brojeva sa pokretnim zarezom:"
+
+#: ../../docs/developers_guide/localization.rst:74
+msgid ":class:`QgsDoubleSpinBox <qgis.gui.QgsDoubleSpinBox>`"
+msgstr ":class:`QgsDoubleSpinBox <qgis.gui.QgsDoubleSpinBox>`"
+
+#: ../../docs/developers_guide/localization.rst:75
+msgid ":class:`QgsDoubleValidator <qgis.gui.QgsDoubleValidator>`"
+msgstr ":class:`QgsDoubleValidator <qgis.gui.QgsDoubleValidator>`"
+
+#: ../../docs/developers_guide/localization.rst:78
+msgid ""
+":class:`QgsDoubleSpinBox <qgis.gui.QgsDoubleSpinBox>` displays the number "
+"according to user locale and settings and it validates the user input using "
+":class:`QgsDoubleValidator <qgis.gui.QgsDoubleValidator>`."
+msgstr ""
+":class:`QgsDoubleSpinBox <qgis.gui.QgsDoubleSpinBox>` prikazuje broj prema "
+"korisnikovim lokalnim i drugim podešavanjima i proverava unos pomoću klase "
+":class:`QgsDoubleValidator <qgis.gui.QgsDoubleValidator>`."
+
+#: ../../docs/developers_guide/localization.rst:82
+msgid ""
+"The validator class is tolerant and it will try to interpret the input "
+"checking first for the user locale and falling back to ``C`` locale if there"
+" is no match."
+msgstr ""
+"Klasa za proveru je tolerantna i pokušaće da protumači unos najpre prema "
+"korisnikovom lokalitetu, a ako nema podudaranja, prema lokalitetu ``C``."
+
+#: ../../docs/developers_guide/localization.rst:86
+msgid ""
+"The general recommendation is to use :class:`QgsDoubleSpinBox "
+"<qgis.gui.QgsDoubleSpinBox>` for all floating point types I/O whenever it is"
+" possible because it is very well tested and it validates the input "
+"correctly. As an alternative it is possible to use the "
+":class:`QgsDoubleValidator <qgis.gui.QgsDoubleValidator>` class "
+"independently on a string obtained from another widget (e.g., a simple "
+"``QLineEdit`` widget)."
+msgstr ""
+"Opšta preporuka je da se :class:`QgsDoubleSpinBox "
+"<qgis.gui.QgsDoubleSpinBox>` koristi za sav unos i izlaz tipova sa pokretnim"
+" zarezom kad god je moguće, jer je temeljno testiran i ispravno proverava "
+"unos. Alternativno se klasa :class:`QgsDoubleValidator "
+"<qgis.gui.QgsDoubleValidator>` može samostalno koristiti nad niskom "
+"dobijenom iz drugog vidžeta (npr. jednostavnog vidžeta ``QLineEdit``)."
