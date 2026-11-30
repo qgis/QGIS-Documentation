@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,206 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/training_manual/processing/hydro.rst:4
+msgid "Hydrological analysis"
+msgstr "Hidrološka analiza"
+
+#: ../../docs/training_manual/processing/hydro.rst:7
+msgid ""
+"In this lesson we will perform some hydrological analysis. This analysis "
+"will be used in some of the following lessons, as it constitutes a very good"
+" example of an analysis workflow, and we will use it to demonstrate some "
+"advanced features."
+msgstr ""
+"U ovoj lekciji obavićemo hidrološku analizu. Koristićemo je i u narednim "
+"lekcijama kao dobar primer toka analize i za prikaz naprednih mogućnosti."
+
+#: ../../docs/training_manual/processing/hydro.rst:12
+msgid ""
+"Objectives: Starting with a DEM, we are going to extract a channel network, "
+"delineate watersheds and calculate some statistics."
+msgstr ""
+"Ciljevi: Na osnovu DEM-a izdvojićemo mrežu vodotokova, odrediti granice "
+"slivova i izračunati statistiku."
+
+#: ../../docs/training_manual/processing/hydro.rst:15
+msgid ""
+"The first thing is to load the project with the lesson data, which just "
+"contains a DEM."
+msgstr "Najpre učitajte projekat sa podacima lekcije, koji sadrži samo DEM."
+
+#: ../../docs/training_manual/processing/hydro.rst:19
+msgid ""
+"The first module to execute is :guilabel:`Catchment area` (in some SAGA "
+"versions it is called :guilabel:`Flow accumulation (Top Down)`). You can use"
+" any of the others named :guilabel:`Catchment area`. They have different "
+"algorithms underneath, but the results are basically the same."
+msgstr ""
+"Prvi modul je :guilabel:`Slivna površina` (u nekim SAGA verzijama zove se "
+":guilabel:`Akumulacija toka (odozgo nadole)`). Možete koristiti i druge "
+"module nazvane :guilabel:`Slivna površina`. Zasnovani su na različitim "
+"algoritmima, ali rezultati su uglavnom isti."
+
+#: ../../docs/training_manual/processing/hydro.rst:23
+msgid ""
+"Select the DEM in the :guilabel:`Elevation` field, and leave the default "
+"values for the rest of the parameters."
+msgstr ""
+"Izaberite DEM u polju :guilabel:`Visina` i ostavite podrazumevane vrednosti "
+"ostalih parametara."
+
+#: ../../docs/training_manual/processing/hydro.rst:28
+msgid ""
+"Some algorithms calculate many layers, but the :guilabel:`Catchment Area` "
+"layer is the only one we will be using. You can get rid of the other ones if"
+" you want."
+msgstr ""
+"Neki algoritmi računaju mnogo slojeva, ali koristićemo samo "
+":guilabel:`Slivnu površinu`. Ostale možete ukloniti."
+
+#: ../../docs/training_manual/processing/hydro.rst:31
+msgid "The rendering of the layer is not very informative."
+msgstr "Prikaz sloja nije naročito informativan."
+
+#: ../../docs/training_manual/processing/hydro.rst:35
+msgid ""
+"To know why, you can have a look at the histogram and you will see that "
+"values are not evenly distributed (there are a few cells with very high "
+"value, those corresponding to the channel network). Use the "
+":guilabel:`Raster calculator` algorithm to calculate the logarithm of the "
+"catchment value area and you will get a layer with much more information"
+msgstr ""
+"Histogram pokazuje zašto: vrednosti nisu ravnomerno raspoređene, a nekoliko "
+"ćelija ima veoma velike vrednosti koje odgovaraju mreži vodotokova. Pomoću "
+"algoritma :guilabel:`Rasterski kalkulator` izračunajte logaritam slivne "
+"površine da biste dobili znatno informativniji sloj"
+
+#: ../../docs/training_manual/processing/hydro.rst:43
+msgid ""
+"The catchment area (also known as flow accumulation) can be used to set a "
+"threshold for channel initiation. This can be done using the "
+":guilabel:`Channel network` algorithm."
+msgstr ""
+"Slivna površina, poznata i kao akumulacija toka, može se koristiti za "
+"postavljanje praga nastanka vodotokova. To se radi algoritmom "
+":guilabel:`Mreža vodotokova`."
+
+#: ../../docs/training_manual/processing/hydro.rst:47
+msgid ""
+":guilabel:`Initiation grid`: use the catchment area layer and not the "
+"logarithm one."
+msgstr ""
+":guilabel:`Raster inicijacije`: koristite sloj slivne površine, a ne "
+"njegovog logaritma."
+
+#: ../../docs/training_manual/processing/hydro.rst:48
+msgid ":guilabel:`Initiation threshold`: ``10.000.000``"
+msgstr ":guilabel:`Prag inicijacije`: ``10.000.000``"
+
+#: ../../docs/training_manual/processing/hydro.rst:49
+msgid ":guilabel:`Initiation type`: *Greater than*"
+msgstr ":guilabel:`Tip inicijacije`: *Veće od*"
+
+#: ../../docs/training_manual/processing/hydro.rst:53
+msgid ""
+"If you increase the :guilabel:`Initiation threshold` value, you will get a "
+"more sparse channel network. If you decrease it, you will get a denser one. "
+"With the proposed value, this is what you get."
+msgstr ""
+"Ako povećate :guilabel:`Prag inicijacije`, dobićete ređu mrežu vodotokova, a"
+" smanjivanjem gušću. Predložena vrednost daje sledeći rezultat."
+
+#: ../../docs/training_manual/processing/hydro.rst:59
+msgid ""
+"The image above shows just the resulting vector layer and the DEM, but there"
+" should be also a raster layer with the same channel network. That raster "
+"will be, in fact, the layer we will be using."
+msgstr ""
+"Slika iznad prikazuje samo dobijeni vektorski sloj i DEM, ali treba da "
+"postoji i raster sa istom mrežom vodotokova. Upravo njega ćemo koristiti."
+
+#: ../../docs/training_manual/processing/hydro.rst:63
+msgid ""
+"Now, we will use the :guilabel:`Watersheds basins` algorithm to delineate "
+"the subbasins corresponding to that channel network, using as outlet points "
+"all the junctions in it. Here is how you have to set the corresponding "
+"parameters dialog."
+msgstr ""
+"Sada algoritmom :guilabel:`Slivovi` određujemo granice podslivova te mreže, "
+"koristeći sve njene sastave kao izlazne tačke. Odgovarajući dijalog "
+"parametara podesite ovako."
+
+#: ../../docs/training_manual/processing/hydro.rst:70
+msgid "And this is what you will get."
+msgstr "Dobićete sledeći rezultat."
+
+#: ../../docs/training_manual/processing/hydro.rst:74
+msgid ""
+"This is a raster result. You can vectorise it using the "
+":guilabel:`Vectorising grid classes` algorithm."
+msgstr ""
+"Rezultat je raster. Možete ga vektorizovati algoritmom "
+":guilabel:`Vektorizacija klasa rastera`."
+
+#: ../../docs/training_manual/processing/hydro.rst:82
+msgid ""
+"Now, let's try to compute statistics about the elevation values in one of "
+"the subbasins. The idea is to have a layer that just represents the "
+"elevation within that subbasin and then pass it to the module that "
+"calculates those statistics."
+msgstr ""
+"Pokušajmo da izračunamo statistiku visina jednog podsliva. Potreban nam je "
+"sloj koji prikazuje samo visine unutar tog podsliva, koji zatim prosleđujemo"
+" modulu za statistiku."
+
+#: ../../docs/training_manual/processing/hydro.rst:86
+msgid ""
+"First, let's clip the original DEM with the polygon representing a subbasin."
+" We will use the :guilabel:`Clip raster with polygon` algorithm. If we "
+"select a single subbasin polygon and then call the clipping algorithm, we "
+"can clip the DEM to the area covered by that polygon, since the algorithm is"
+" aware of the selection."
+msgstr ""
+"Najpre opsecimo izvorni DEM poligonom podsliva pomoću algoritma "
+":guilabel:`Opseci raster poligonom`. Ako izaberemo jedan poligon pre "
+"pokretanja, DEM se opseca na njegovo područje jer algoritam uzima izbor u "
+"obzir."
+
+#: ../../docs/training_manual/processing/hydro.rst:91
+msgid "Select a polygon"
+msgstr "Izaberite poligon"
+
+#: ../../docs/training_manual/processing/hydro.rst:95
+msgid "Call the clipping algorithm with the following parameters:"
+msgstr "Pokrenite algoritam opsecanja sa sledećim parametrima:"
+
+#: ../../docs/training_manual/processing/hydro.rst:99
+msgid ""
+"The element selected in the input field is, of course, the DEM we want to "
+"clip."
+msgstr "U ulaznom polju izabran je DEM koji želimo da opsečemo."
+
+#: ../../docs/training_manual/processing/hydro.rst:101
+msgid "You will get something like this."
+msgstr "Dobićete nešto slično ovome."
+
+#: ../../docs/training_manual/processing/hydro.rst:105
+msgid ""
+"This layer is ready to be used in the :guilabel:`Raster layer statistics` "
+"algorithm."
+msgstr "Sloj je spreman za algoritam :guilabel:`Statistika rasterskog sloja`."
+
+#: ../../docs/training_manual/processing/hydro.rst:109
+msgid "The resulting statistics are the following ones."
+msgstr "Dobijena statistika je sledeća."
+
+#: ../../docs/training_manual/processing/hydro.rst:113
+msgid ""
+"We will use both the basin calculations procedure and the statistics "
+"calculation in other lessons, to find out how other elements can help us "
+"automate both of them and work more effectively."
+msgstr ""
+"Postupak određivanja slivova i računanje statistike koristićemo u drugim "
+"lekcijama da pokažemo kako ih drugim elementima možemo automatizovati i "
+"raditi efikasnije."
