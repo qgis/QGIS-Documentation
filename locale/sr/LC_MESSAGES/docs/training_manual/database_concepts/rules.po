@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,10 +34,90 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/database_concepts/rules.rst:2
+msgid "Lesson: Rules"
+msgstr "Lekcija: Pravila"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:4
+msgid ""
+"Rules allow the \"query tree\" of an incoming query to be rewritten. One "
+"common usage is to implement views, including updatable view. *- Wikipedia*"
+msgstr ""
+"Pravila omogućavaju prepisivanje „stabla upita” dolaznog upita. Često se "
+"koriste za implementaciju pogleda, uključujući poglede koji se mogu "
+"ažurirati. *– Vikipedija*"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:7
+msgid ""
+"**The goal for this lesson:** To learn how to create new rules for the "
+"database."
+msgstr ""
+"**Cilj ove lekcije:** Naučiti kako se kreiraju nova pravila za bazu "
+"podataka."
+
+#: ../../docs/training_manual/database_concepts/rules.rst:11
+msgid "Creating a logging rule"
+msgstr "Kreiranje pravila za evidentiranje promena"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:13
+msgid ""
+"Say you want to log every change of ``phone_no`` in your ``people`` table in"
+" to a ``people_log`` table. So you set up a new table:"
+msgstr ""
+"Pretpostavimo da želite da svaku promenu vrednosti ``phone_no`` u tabeli "
+"``people`` evidentirate u tabeli ``people_log``. Zato kreirajte novu tabelu:"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:20
+msgid ""
+"In the next step, create a rule that logs every change of a ``phone_no`` in "
+"the ``people`` table into the ``people_log`` table:"
+msgstr ""
+"U sledećem koraku kreirajte pravilo koje svaku promenu vrednosti "
+"``phone_no`` u tabeli ``people`` evidentira u tabeli ``people_log``:"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:29
+msgid "To test that the rule works, let's modify a phone number:"
+msgstr "Da biste proverili da li pravilo radi, izmenite broj telefona:"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:35
+msgid "Check that the ``people`` table was updated correctly:"
+msgstr "Proverite da li je tabela ``people`` pravilno ažurirana:"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:46
+msgid ""
+"Now, thanks to the rule we created, the ``people_log`` table will look like "
+"this:"
+msgstr ""
+"Sada će, zahvaljujući kreiranom pravilu, tabela ``people_log`` izgledati "
+"ovako:"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:58
+msgid ""
+"The value of the ``time`` field will depend on the current date and time."
+msgstr "Vrednost polja ``time`` zavisiće od trenutnog datuma i vremena."
+
 #: ../../docs/training_manual/database_concepts/rules.rst:62
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/database_concepts/rules.rst:64
+msgid ""
+"Rules allow you to automatically add or change data in your database to "
+"reflect changes in other parts of the database."
+msgstr ""
+"Pravila omogućavaju automatsko dodavanje ili menjanje podataka u bazi kako "
+"bi se odrazile promene u drugim delovima baze."
+
 #: ../../docs/training_manual/database_concepts/rules.rst:68
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:70
+msgid ""
+"The next module will introduce you to Spatial Database using PostgreSQL with"
+" PostGIS extension, which takes these database concepts and applies them to "
+"GIS data."
+msgstr ""
+"U sledećem modulu upoznaćete prostorne baze podataka zasnovane na "
+"PostgreSQL-u sa proširenjem PostGIS, koje ove koncepte baza podataka "
+"primenjuju na GIS podatke."
