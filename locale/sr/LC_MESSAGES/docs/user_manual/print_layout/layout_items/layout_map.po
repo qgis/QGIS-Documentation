@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,53 +35,265 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:5
+msgid "The Map Item"
+msgstr "Element karte"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:13
+msgid ""
+"The map item is the main frame that displays the map you've designed in the "
+"map canvas. Use the |addMap| :guilabel:`Add Map` tool following :ref:`items "
+"creation instructions <create_layout_item>` to add a new map item that you "
+"can later manipulate the same way as exposed in :ref:`interact_layout_item`."
+msgstr ""
+"Element karte je glavni okvir koji prikazuje kartu pripremljenu na platnu "
+"karte. Pomoću alatke |addMap| :guilabel:`Dodaj kartu`, prema "
+":ref:`uputstvima za pravljenje elemenata <create_layout_item>`, dodajte novi"
+" element karte kojim zatim upravljate kao u :ref:`interact_layout_item`."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:515
 msgid "addMap"
 msgstr "addMap"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:19
+msgid ""
+"By default, a new map item shows the current status of the :ref:`map canvas "
+"<label_mapview>` with its extent and visible layers. You can customize it "
+"thanks to the :guilabel:`Item Properties` panel. Other than the :ref:`items "
+"common properties <item_common_properties>`, this feature has the following "
+"functionalities:"
+msgstr ""
+"Novi element karte podrazumevano prikazuje trenutno stanje :ref:`platna "
+"karte <label_mapview>`, sa njegovim obuhvatom i vidljivim slojevima. Možete "
+"ga prilagoditi na panelu :guilabel:`Svojstva stavke`. Pored "
+":ref:`zajedničkih svojstava elemenata <item_common_properties>`, pruža "
+"sledeće mogućnosti:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:30
+msgid "Map Item Properties Panel"
+msgstr "Panel svojstava elementa karte"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:34
+msgid "The Toolbar"
+msgstr "Traka sa alatkama"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:36
+msgid ""
+"The Map :guilabel:`Item Properties` panel embeds a toolbar with the "
+"following functionalities:"
+msgstr ""
+"Panel :guilabel:`Svojstva stavke` karte sadrži traku sa sledećim alatkama:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:39
+msgid "|refresh| :sup:`Update map preview`"
+msgstr "|refresh| :sup:`Ažuriraj pregled karte`"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:535
 msgid "refresh"
 msgstr "refresh"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:40
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:209
+msgid "|setToCanvasExtent| :sup:`Set map canvas to match main canvas extent`"
+msgstr "|setToCanvasExtent| :sup:`Uskladi obuhvat karte sa glavnim platnom`"
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:539
 msgid "setToCanvasExtent"
 msgstr "setToCanvasExtent"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:41
+msgid "|viewExtentInCanvas| :sup:`View current map extent in main canvas`"
+msgstr ""
+"|viewExtentInCanvas| :sup:`Prikaži trenutni obuhvat karte na glavnom platnu`"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:553
 msgid "viewExtentInCanvas"
 msgstr "viewExtentInCanvas"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:42
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:210
+msgid "|setToCanvasScale| :sup:`Set map scale to match main canvas scale`"
+msgstr "|setToCanvasScale| :sup:`Uskladi razmeru karte sa glavnim platnom`"
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:541
 msgid "setToCanvasScale"
 msgstr "setToCanvasScale"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:43
+msgid "|viewScaleInCanvas| :sup:`Set main canvas to match current map scale`"
+msgstr ""
+"|viewScaleInCanvas| :sup:`Uskladi glavno platno sa trenutnom razmerom karte`"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:555
 msgid "viewScaleInCanvas"
 msgstr "viewScaleInCanvas"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:44
+msgid ""
+"|showBookmarks| :sup:`Bookmarks`: set the map item extent to match an "
+"existing spatial bookmark"
+msgstr ""
+"|showBookmarks| :sup:`Obeleživači`: postavlja obuhvat elementa karte prema "
+"postojećem prostornom obeleživaču"
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:543
 msgid "showBookmarks"
 msgstr "showBookmarks"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:46
+msgid ""
+"|moveItemContent| :sup:`Interactively edit map extent`: pan and zoom "
+"interactively within the map item"
+msgstr ""
+"|moveItemContent| :sup:`Interaktivno uredi obuhvat karte`: interaktivno "
+"pomeranje i zumiranje unutar elementa karte"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:529
 msgid "moveItemContent"
 msgstr "moveItemContent"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:49
+msgid ""
+"|labelingSingle| :sup:`Labeling settings`: control feature label behaviour "
+"(placement, visibility...) in the layout map item extent:"
+msgstr ""
+"|labelingSingle| :sup:`Podešavanja oznaka`: upravlja ponašanjem oznaka "
+"objekata (položajem, vidljivošću...) u obuhvatu elementa karte rasporeda:"
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:527
 msgid "labelingSingle"
 msgstr "labelingSingle"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:52
+msgid ""
+"set a :guilabel:`Margin from map edges`, a data definable distance from the "
+"map item's limits inside which no label should be displayed"
+msgstr ""
+"postavite :guilabel:`Marginu od ivica karte`, rastojanje od granica elementa"
+" unutar kog se oznake ne prikazuju i koje se može definisati podacima"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:54
+msgid ""
+"|unchecked| :guilabel:`Allow truncated labels on edges of map`: controls "
+"whether labels which fall partially outside of the map item allowed extent "
+"should be rendered. If checked, these labels will be shown (when there’s no "
+"way to place them fully within the visible area). If unchecked then "
+"partially visible labels will be skipped."
+msgstr ""
+"|unchecked| :guilabel:`Dozvoli odsečene oznake na ivicama karte`: određuje "
+"iscrtavanje oznaka koje delimično izlaze iz dozvoljenog obuhvata elementa. "
+"Ako je uključeno, prikazuju se kada ih nije moguće potpuno smestiti u "
+"vidljivo područje. Ako je isključeno, delimično vidljive oznake se "
+"izostavljaju."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:551
 msgid "unchecked"
 msgstr "unchecked"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:59
+msgid ""
+":guilabel:`Label blocking items`: allows other layout items (such as "
+"scalebars, north arrows, inset maps, etc) to be marked as a blockers for the"
+" map labels in the **active** map item. This prevents any map labels from "
+"being placed under those items - causing the labeling engine to either try "
+"alternative placement for these labels or discard them altogether."
+msgstr ""
+":guilabel:`Stavke koje blokiraju oznake`: omogućava označavanje drugih "
+"elemenata rasporeda (razmernika, strelica severa, umetnutih karata itd.) kao"
+" prepreka za oznake u **aktivnom** elementu karte. Oznake se ne postavljaju "
+"ispod tih elemenata, pa sistem označavanja pokušava da ih postavi drugde ili"
+" ih potpuno izostavlja."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:65
+msgid ""
+"If a :guilabel:`Margin from map edges` is set, the map labels are not placed"
+" closer than the specified distance from the checked layout items."
+msgstr ""
+"Ako je postavljena :guilabel:`Margina od ivica karte`, oznake se ne smeštaju"
+" bliže označenim elementima rasporeda od zadatog rastojanja."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:67
+msgid ""
+":guilabel:`Show unplaced labels`: can be used to determine whether labels "
+"are missing from the layout map (e.g. due to conflicts with other map labels"
+" or due to insufficient space to place the label) by highlighting them in a "
+":ref:`predefined color <automated_placement>`."
+msgstr ""
+":guilabel:`Prikaži nepostavljene oznake`: omogućava utvrđivanje da li neke "
+"oznake nedostaju na karti rasporeda (npr. zbog sukoba sa drugim oznakama ili"
+" manjka prostora) tako što ih ističe :ref:`unapred definisanom bojom "
+"<automated_placement>`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:71
+msgid ""
+"|clip| :sup:`Clipping settings`: allows to clip the map item to the atlas "
+"feature and to shape and polygon items:"
+msgstr ""
+"|clip| :sup:`Podešavanja odsecanja`: omogućava odsecanje elementa karte "
+"prema objektu atlasa i elementima oblika i poligona:"
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:523
 msgid "clip"
 msgstr "clip"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:74
+msgid ""
+"|checkbox| :guilabel:`Clip to atlas feature`: you can determine that the "
+"layout map item will be clipped automatically to the current :ref:`atlas "
+"feature <atlas_generation>`."
+msgstr ""
+"|checkbox| :guilabel:`Odseci prema objektu atlasa`: element karte rasporeda "
+"automatski se odseca prema trenutnom :ref:`objektu atlasa "
+"<atlas_generation>`."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:521
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:78
+msgid "There are different clipping modes available:"
+msgstr "Dostupni su različiti režimi odsecanja:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:80
+msgid ""
+":guilabel:`Clip During Render Only`: applies a painter based clip, so that "
+"portions of vector features which sit outside the atlas feature become "
+"invisible"
+msgstr ""
+":guilabel:`Odseci samo tokom iscrtavanja`: primenjuje odsecanje pri crtanju,"
+" tako da delovi vektorskih objekata izvan objekta atlasa postaju nevidljivi"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:83
+msgid ""
+":guilabel:`Clip Feature Before Render`: applies the clip before rendering "
+"features, so borders of features which fall partially outside the atlas "
+"feature will still be visible on the boundary of the atlas feature"
+msgstr ""
+":guilabel:`Odseci objekat pre iscrtavanja`: primenjuje odsecanje pre "
+"iscrtavanja objekata, pa će granice objekata koji delimično izlaze iz "
+"objekta atlasa ostati vidljive na njegovoj granici"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:86
+msgid ""
+":guilabel:`Render Intersecting Features Unchanged`: renders all features "
+"which intersect the current atlas feature, but without clipping their their "
+"geometry."
+msgstr ""
+":guilabel:`Iscrtaj objekte koji se presecaju bez izmena`: iscrtava sve "
+"objekte koji presecaju trenutni objekat atlasa, bez odsecanja njihove "
+"geometrije."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:90
+msgid ""
+"You can |checkbox| :guilabel:`Force labels inside atlas feature`. If you "
+"don't want to |radioButtonOff| :guilabel:`Clip all layers` to the atlas "
+"feature you can use the |radioButtonOn| :guilabel:`Clip selected layers` "
+"option."
+msgstr ""
+"Možete |checkbox| :guilabel:`Prinudno postaviti oznake unutar objekta "
+"atlasa`. Ako ne želite da |radioButtonOff| :guilabel:`Odsečete sve slojeve` "
+"prema objektu atlasa, koristite opciju |radioButtonOn| :guilabel:`Odseci "
+"izabrane slojeve`."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:531
 msgid "radioButtonOff"
@@ -90,13 +303,375 @@ msgstr "radioButtonOff"
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:94
+msgid ""
+"|checkbox| :guilabel:`Clip to item`: it is possible to change the shape of "
+"the map item by using a :ref:`shape <layout_basic_shape_item>` or "
+":ref:`polygon <layout_node_based_shape_item>` item from the print layout. "
+"When you enable this option the map will be automatically clipped to the "
+"selected shape in the combobox. Again, the above mentioned clipping modes "
+"are available and labels can be forced to display only inside the clipping "
+"shape."
+msgstr ""
+"|checkbox| :guilabel:`Odseci prema elementu`: oblik elementa karte može se "
+"promeniti pomoću elementa :ref:`oblika <layout_basic_shape_item>` ili "
+":ref:`poligona <layout_node_based_shape_item>` iz rasporeda za štampu. Kada "
+"uključite opciju, karta se automatski odseca prema obliku izabranom u "
+"padajućem meniju. Dostupni su prethodno opisani režimi odsecanja, a oznake "
+"se mogu prinudno prikazivati samo unutar oblika odsecanja."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:106
+msgid "Clipping a layout map item to shapes"
+msgstr "Odsecanje elementa karte rasporeda prema oblicima"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:111
+msgid "Main properties"
+msgstr "Glavna svojstva"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:113
+msgid ""
+"In the :guilabel:`Main properties` group (see :numref:`figure_layout_map`) "
+"of the map :guilabel:`Item Properties` panel, available options are:"
+msgstr ""
+"U grupi :guilabel:`Glavna svojstva` (pogledajte :numref:`figure_layout_map`)"
+" panela :guilabel:`Svojstva stavke` karte dostupne su opcije:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:116
+msgid ""
+"The :guilabel:`Update Preview` button to refresh the map item rendering if "
+"the view in map canvas has been modified. Note that most of the time, the "
+"map item refresh is automatically triggered by the changes;"
+msgstr ""
+"Dugme :guilabel:`Ažuriraj pregled` za osvežavanje iscrtavanja elementa karte"
+" ako se prikaz na platnu promenio. Ažuriranje se uglavnom pokreće automatski"
+" nakon izmena;"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:119
+msgid "The :guilabel:`Scale` to manually set the map item scale;"
+msgstr ":guilabel:`Razmera` za ručno postavljanje razmere elementa karte;"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:120
+msgid ""
+"The :guilabel:`Map rotation` allows you to rotate the map item content "
+"clockwise in degrees. The rotation of the map canvas can be imitated here;"
+msgstr ""
+":guilabel:`Rotacija karte` za rotiranje sadržaja elementa u smeru kazaljke "
+"na satu, u stepenima. Ovde se može ponoviti rotacija platna karte;"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:122
+msgid ""
+"The :guilabel:`CRS` allows you to display the map item content in any "
+":ref:`CRS <crs_selector>`. It defaults to ``Use project CRS``;"
+msgstr ""
+":guilabel:`CRS` za prikaz sadržaja elementa karte u bilo kom :ref:`CRS-u "
+"<crs_selector>`. Podrazumevano je ``Use project CRS``;"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:124
+msgid ""
+"|checkbox| :guilabel:`Draw map canvas items` lets you show in the print "
+"layout :ref:`annotations <sec_annotations>` that are placed on the main map "
+"canvas."
+msgstr ""
+"|checkbox| :guilabel:`Crtaj stavke platna karte` za prikaz :ref:`napomena "
+"<sec_annotations>` sa glavnog platna karte u rasporedu za štampu."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:131
+msgid "Layers"
+msgstr "Slojevi"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:133
+msgid ""
+"By default, map item appearance is synced with the map canvas rendering "
+"meaning that toggling visibility of the layers or modifying their style in "
+"the :guilabel:`Layers Panel` is automatically applied to the map item. "
+"Because, like any other item, you may want to add multiple map items to a "
+"print layout, there's a need to break this synchronization in order to allow"
+" showing different areas, layer combinations, at different scales... The "
+":guilabel:`Layers` properties group (see :numref:`figure_layout_map_layers`)"
+" helps you do that."
+msgstr ""
+"Izgled elementa karte podrazumevano je usklađen sa iscrtavanjem platna: "
+"promene vidljivosti ili stila slojeva na :guilabel:`Panelu Slojevi` "
+"automatski se primenjuju na element. Pošto u raspored za štampu možete "
+"dodati više elemenata karte, tu sinhronizaciju treba prekinuti radi prikaza "
+"različitih područja i kombinacija slojeva u različitim razmerama. To "
+"omogućava grupa svojstava :guilabel:`Slojevi` (pogledajte "
+":numref:`figure_layout_map_layers`)."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:147
+msgid "Map Layers group"
+msgstr "Grupa Slojevi karte"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:150
+msgid ""
+"If you want to keep the map item consistent with an existing :ref:`map theme"
+" <map_themes>`, check |checkbox| :guilabel:`Follow map theme` and select the"
+" desired theme in the drop-down list. Any changes applied to the theme in "
+"QGIS' main window (using the replace theme function) will automatically "
+"affect the map item. If a map theme is selected, the :guilabel:`Lock styles "
+"for layers` option is disabled because :guilabel:`Follow map theme` also "
+"updates the style (symbology, labels, diagrams) of the layers."
+msgstr ""
+"Da bi element karte pratio postojeću :ref:`temu karte <map_themes>`, "
+"označite |checkbox| :guilabel:`Prati temu karte` i izaberite temu sa "
+"padajućeg spiska. Sve izmene teme u glavnom QGIS prozoru (putem zamene teme)"
+" automatski utiču na element karte. Ako je tema izabrana, opcija "
+":guilabel:`Zaključaj stilove slojeva` je isključena jer :guilabel:`Prati "
+"temu karte` ažurira i stilove slojeva (simbologiju, oznake, dijagrame)."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:159
+msgid ""
+"To lock the layers shown in a map item to the current map canvas visibility,"
+" check |checkbox| :guilabel:`Lock layers`. When this option is enabled, any "
+"changes on the layers' visibility in QGIS' main window will not affect the "
+"layout's map item. Nevertheless, style and labels of locked layers are still"
+" refreshed according to QGIS' main window. You can prevent this by using "
+":guilabel:`Lock styles for layers`."
+msgstr ""
+"Da biste zaključali skup slojeva elementa karte prema trenutnoj vidljivosti "
+"na platnu, označite |checkbox| :guilabel:`Zaključaj slojeve`. Promene "
+"vidljivosti slojeva u glavnom QGIS prozoru tada ne utiču na element karte "
+"rasporeda. Ipak, stilovi i oznake zaključanih slojeva i dalje se osvežavaju "
+"prema glavnom prozoru. To možete sprečiti pomoću :guilabel:`Zaključaj "
+"stilove slojeva`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:166
+msgid ""
+"Instead of using the current map canvas, you can also lock the layers of the"
+" map item to those of an existing map theme: select a map theme from the "
+"|showPresets| :sup:`Set layer list from a map theme` drop-down button, and "
+"the |checkbox| :guilabel:`Lock layers` is activated. The set of visible "
+"layers in the map theme is from now on used for the map item until you "
+"select another map theme or uncheck the |checkbox| :guilabel:`Lock layers` "
+"option. You then may need to refresh the view using the |refresh| "
+":sup:`Refresh view` button of the :guilabel:`Navigation` toolbar or the "
+":guilabel:`Update Preview` button seen above."
+msgstr ""
+"Umesto prema trenutnom platnu, slojeve elementa karte možete zaključati i "
+"prema postojećoj temi: izaberite temu iz padajućeg dugmeta |showPresets| "
+":sup:`Postavi spisak slojeva iz teme karte`, čime se uključuje |checkbox| "
+":guilabel:`Zaključaj slojeve`. Skup vidljivih slojeva teme od tada se "
+"koristi za element karte dok ne izaberete drugu temu ili isključite "
+"|checkbox| :guilabel:`Zaključaj slojeve`. Zatim ćete možda morati da "
+"osvežite prikaz pomoću dugmeta |refresh| :sup:`Osveži prikaz` na traci "
+":guilabel:`Kretanje` ili prethodno opisanog dugmeta :guilabel:`Ažuriraj "
+"pregled`."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:545
 msgid "showPresets"
 msgstr "showPresets"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:175
+msgid ""
+"Note that, unlike the :guilabel:`Follow map theme` option, if the "
+":guilabel:`Lock layers` option is enabled and set to a map theme, the layers"
+" in the map item will not be refreshed even if the map theme is updated "
+"(using the replace theme function) in QGIS' main window."
+msgstr ""
+"Za razliku od opcije :guilabel:`Prati temu karte`, ako je uključeno "
+":guilabel:`Zaključaj slojeve` i postavljeno na temu karte, slojevi elementa "
+"neće se osvežavati ni kada se tema ažurira zamenom u glavnom QGIS prozoru."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:180
+msgid ""
+"Locked layers in the map item can also be :ref:`data-defined "
+"<data_defined>`, using the |dataDefine| icon beside the option. When used, "
+"this overrides the selection set in the drop-down list. You need to pass a "
+"list of layers separated by ``|`` character. The following example locks the"
+" map item to use only layers ``layer 1`` and ``layer 2``::"
+msgstr ""
+"Zaključani slojevi elementa karte mogu biti i :ref:`definisani podacima "
+"<data_defined>`, pomoću ikone |dataDefine| pored opcije. Time se zamenjuje "
+"izbor iz padajućeg spiska. Potrebno je proslediti spisak slojeva razdvojenih"
+" znakom ``|``. Sledeći primer zaključava element karte tako da koristi samo "
+"slojeve ``layer 1`` i ``layer 2``::"
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:525
 msgid "dataDefine"
 msgstr "dataDefine"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:191
+msgid "Extents"
+msgstr "Prostorni obuhvati"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:193
+msgid ""
+"The :guilabel:`Extents` group of the map item properties panel provides the "
+"following functionalities (see :numref:`figure_layout_map_extents`):"
+msgstr ""
+"Grupa :guilabel:`Prostorni obuhvati` na panelu svojstava elementa karte "
+"pruža sledeće mogućnosti (pogledajte :numref:`figure_layout_map_extents`):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:201
+msgid "Map Extents group"
+msgstr "Grupa Prostorni obuhvati karte"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:203
+msgid ""
+"The **Extents** area displays ``X`` and ``Y`` coordinates of the area shown "
+"in the map item. Each of these values can be manually replaced, modifying "
+"the map canvas area displayed and/or map item size. The extent can also be "
+"modified using tools at the top of the map item panel such as:"
+msgstr ""
+"Područje **Prostorni obuhvati** prikazuje koordinate ``X`` i ``Y`` područja "
+"u elementu karte. Svaka vrednost može se ručno zameniti, čime se menja "
+"prikazano područje platna i/ili veličina elementa karte. Obuhvat se može "
+"menjati i alatkama pri vrhu panela elementa karte, kao što su:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:212
+msgid ""
+"You can also alter a map item extent using the |moveItemContent| :sup:`Move "
+"item content` tool: click-and-drag within the map item to modify its current"
+" view, keeping the same scale. With the |moveItemContent| tool enabled, use "
+"the mouse wheel to zoom in or out, modifying the scale of the shown map. "
+"Combine the movement with :kbd:`Ctrl` key pressed to have a smaller zoom."
+msgstr ""
+"Prostorni obuhvat stavke karte možete menjati i alatom |moveItemContent| "
+":sup:`Pomeri sadržaj stavke`: kliknite i prevucite unutar stavke da "
+"promenite trenutni prikaz uz istu razmeru. Dok je alat |moveItemContent| "
+"uključen, točkićem miša uvećavajte ili umanjujte prikaz i menjajte razmeru "
+"karte. Za manji korak uvećavanja držite pritisnut taster :kbd:`Ctrl`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:222
+msgid "Elevation range"
+msgstr "Visinski opseg"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:223
+msgid ""
+"The :guilabel:`Elevation range` setting in the map item properties allows "
+"you to filter the content of certain layers based on a specific elevation "
+"range. While all layers remain visible, those that support elevation "
+"filtering (currently point clouds and raster DEMs) will have their data "
+"filtered. Only the parts of these layers that fall within the elevation "
+"range set by the :guilabel:`Lower` and :guilabel:`Upper` values will be "
+"displayed."
+msgstr ""
+"Podešavanje :guilabel:`Visinski opseg` u svojstvima stavke karte omogućava "
+"filtriranje sadržaja određenih slojeva prema zadatom opsegu nadmorske "
+"visine. Svi slojevi ostaju vidljivi, ali podaci onih koji podržavaju "
+"visinsko filtriranje (trenutno oblaci tačaka i rasterski DEM-ovi) biće "
+"filtrirani. Prikazuju se samo delovi tih slojeva koji pripadaju visinskom "
+"opsegu određenom vrednostima :guilabel:`Donja` i :guilabel:`Gornja`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:230
+msgid ""
+"The :guilabel:`Elevation range` can be data-defined. This means you can set "
+"different elevation ranges for different features in the :ref:`atlas "
+"<atlas_generation>` or :ref:`report <create-reports>`."
+msgstr ""
+":guilabel:`Visinski opseg` može biti definisan podacima. To znači da "
+"različitim objektima :ref:`atlasa <atlas_generation>` ili :ref:`izveštaja "
+"<create-reports>` možete zadati različite visinske opsege."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:237
+msgid "Temporal range"
+msgstr "Vremenski opseg"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:239
+msgid ""
+"The :guilabel:`Temporal range` group of the map item properties panel "
+"provides the options to control layers rendering in the map item based on a "
+"temporal range. Only layers whose temporal properties overlap with the time "
+"range set by the :guilabel:`Start` and :guilabel:`End` dates are displayed "
+"in the map item."
+msgstr ""
+"Grupa :guilabel:`Vremenski opseg` na panelu svojstava stavke karte pruža "
+"opcije za prikaz slojeva prema vremenskom opsegu. U stavci karte prikazuju "
+"se samo slojevi čija se vremenska svojstva preklapaju sa opsegom zadatim "
+"datumima :guilabel:`Početak` i :guilabel:`Kraj`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:244
+msgid ""
+"The associated data-defined widgets help make the time range dynamic, and "
+"allow outputting temporal :ref:`atlases <atlas_generation>`, i.e. automated "
+"maps with fixed spatial extent and whose contents vary based on time. For "
+"example, using as coverage layer a csv file with a start and end pair of "
+"fields and a number of rows representing date ranges, enable both the "
+"temporal range and control by atlas in the map item properties and hit atlas"
+" export."
+msgstr ""
+"Povezani vidžeti definisani podacima omogućavaju dinamičan vremenski opseg i"
+" izradu vremenskih :ref:`atlasa <atlas_generation>`, odnosno automatizovanih"
+" karata sa stalnim prostornim obuhvatom čiji se sadržaj menja kroz vreme. Na"
+" primer, koristite csv datoteku kao sloj pokrivenosti, sa parom polja za "
+"početak i kraj i redovima koji predstavljaju opsege datuma, uključite "
+"vremenski opseg i kontrolu atlasom u svojstvima stavke karte i pokrenite "
+"izvoz atlasa."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:255
+msgid "Controlled by atlas"
+msgstr "Kontroliše atlas"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:257
+msgid ""
+"The |checkbox| :guilabel:`Controlled by atlas` group properties is available"
+" only if an :ref:`atlas <atlas_generation>` is active in the print layout. "
+"Check this option if you want the map item being ruled by the atlas; when "
+"iterating over the coverage layer, the map item extent is panned/zoomed to "
+"the atlas feature following:"
+msgstr ""
+"Grupa svojstava |checkbox| :guilabel:`Kontroliše atlas` dostupna je samo ako"
+" je :ref:`atlas <atlas_generation>` aktivan u rasporedu za štampu. Označite "
+"opciju ako želite da atlas upravlja stavkom karte; pri prolasku kroz sloj "
+"pokrivenosti, prostorni obuhvat stavke pomera se/uvećava na objekat atlasa "
+"prema sledećem:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:263
+msgid ""
+"|radioButtonOn| :guilabel:`Margin around features`: zooms to the feature at "
+"the best scale, keeping around each a margin representing a percentage of "
+"the map item width or height. The margin can be the same for all features or"
+" :ref:`set variable <data_defined>`, e.g., depending on map scale;"
+msgstr ""
+"|radioButtonOn| :guilabel:`Margina oko objekata`: uvećava na objekat u "
+"najpogodnijoj razmeri, uz marginu oko svakog objekta koja predstavlja "
+"procenat širine ili visine stavke karte. Margina može biti ista za sve "
+"objekte ili :ref:`promenljiva <data_defined>`, na primer u zavisnosti od "
+"razmere;"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:267
+msgid ""
+"|radioButtonOff| :guilabel:`Predefined scale (best fit)`: zooms to the "
+"feature at the project :ref:`predefined scale <predefinedscales>` where the "
+"atlas feature best fits;"
+msgstr ""
+"|radioButtonOff| :guilabel:`Unapred definisana razmera (najbolje "
+"uklapanje)`: uvećava na objekat u :ref:`unapred definisanoj razmeri "
+"<predefinedscales>` projekta u kojoj se objekat atlasa najbolje uklapa;"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:270
+msgid ""
+"|radioButtonOff| :guilabel:`Fixed scale`: atlas features are panned from one"
+" to another, keeping the same scale of the map item. Ideal when working with"
+" features of same size (e.g., a grid) or willing to highlight size "
+"differences among atlas features."
+msgstr ""
+"|radioButtonOff| :guilabel:`Fiksna razmera`: prikaz se pomera od jednog "
+"objekta atlasa do drugog uz istu razmeru stavke karte. Idealno za objekte "
+"iste veličine (npr. mrežu) ili za isticanje razlika u njihovim veličinama."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:278
+msgid "Grids"
+msgstr "Mreže"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:280
+msgid ""
+"With grids, you can add, over your map, information relative to its extent "
+"or coordinates, either in the map item projection or a different one. The "
+":guilabel:`Grids` group provides the possibility to add several grids to a "
+"map item."
+msgstr ""
+"Mrežama preko karte možete dodati informacije o njenom prostornom obuhvatu "
+"ili koordinatama, u projekciji stavke karte ili nekoj drugoj. Grupa "
+":guilabel:`Mreže` omogućava dodavanje više mreža u stavku karte."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:284
+msgid ""
+"With the |symbologyAdd| and |symbologyRemove| buttons you can add or remove "
+"a selected grid;"
+msgstr ""
+"Dugmadima |symbologyAdd| i |symbologyRemove| možete dodati mrežu ili "
+"ukloniti izabranu;"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:547
 msgid "symbologyAdd"
@@ -106,6 +681,15 @@ msgstr "symbologyAdd"
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:285
+msgid ""
+"With the |arrowUp| and |arrowDown| buttons you can move up and down a grid "
+"in the list, hence move it on top or bottom of another one, over the map "
+"item."
+msgstr ""
+"Dugmadima |arrowUp| i |arrowDown| možete pomerati mrežu nagore i nadole na "
+"spisku, odnosno postaviti je iznad ili ispod druge mreže preko stavke karte."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:519
 msgid "arrowUp"
 msgstr "arrowUp"
@@ -114,6 +698,531 @@ msgstr "arrowUp"
 msgid "arrowDown"
 msgstr "arrowDown"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:288
+msgid "Double-click the added grid to rename it."
+msgstr "Dvaput kliknite na dodatu mrežu da je preimenujete."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:295
+msgid "Map Grids Dialog"
+msgstr "Dijalog mreža karte"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:297
+msgid ""
+"To modify a grid, select it and press the :guilabel:`Modify Grid...` button "
+"to open the :guilabel:`Map Grid Properties` panel and access its "
+"configuration options."
+msgstr ""
+"Da biste izmenili mrežu, izaberite je i pritisnite dugme :guilabel:`Izmeni "
+"mrežu...` da otvorite panel :guilabel:`Svojstva mreže karte` i pristupite "
+"opcijama podešavanja."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:303
+msgid "Grid Appearance"
+msgstr "Izgled mreže"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:305
+msgid ""
+"In the :guilabel:`Map Grid Properties` panel, check |checkbox| "
+":guilabel:`Grid enabled` to show the grid on the map item."
+msgstr ""
+"Na panelu :guilabel:`Svojstva mreže karte` označite |checkbox| "
+":guilabel:`Mreža uključena` da prikažete mrežu na stavci karte."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:308
+msgid "As grid type, you can specify to use a:"
+msgstr "Kao tip mreže možete izabrati:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:310
+msgid ""
+"**Solid**: shows a line across the grid frame. The :guilabel:`Line style` "
+"can be customized using :ref:`color <color-selector>` and :ref:`symbol "
+"<symbol-selector>` selector widget;"
+msgstr ""
+"**Puna**: prikazuje linije preko okvira mreže. :guilabel:`Stil linije` može "
+"se prilagoditi pomoću vidžeta birača :ref:`boje <color-selector>` i "
+":ref:`simbola <symbol-selector>`;"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:313
+msgid ""
+"**Cross**: displays segment at the grid lines intersection for which you can"
+" set the :guilabel:`Line style` and the :guilabel:`Cross width`;"
+msgstr ""
+"**Krstići**: prikazuje segmente na presecima linija mreže za koje možete "
+"zadati :guilabel:`Stil linije` i :guilabel:`Širinu krstića`;"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:315
+msgid ""
+"**Markers**: only displays customizable markers symbol at grid lines "
+"intersection;"
+msgstr ""
+"**Markeri**: prikazuje samo prilagodljive simbole markera na presecima "
+"linija mreže;"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:316
+msgid "or **Frame and annotations only**."
+msgstr "ili **Samo okvir i oznake**."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:318
+msgid "Other than the grid type, you can define:"
+msgstr "Pored tipa mreže, možete definisati:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:320
+msgid ""
+"the :guilabel:`CRS` of the grid: by default, it will follow the map item "
+"CRS. Press |setProjection| :sup:`Select CRS` button to set it to a different"
+" CRS."
+msgstr ""
+":guilabel:`CRS` mreže: podrazumevano prati CRS stavke karte. Pritisnite "
+"dugme |setProjection| :sup:`Izaberi CRS` da postavite drugi CRS."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:537
 msgid "setProjection"
 msgstr "setProjection"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:322
+msgid "the :guilabel:`Interval` type to use for the grid references:"
+msgstr "tip :guilabel:`Intervala` za koordinate mreže:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:324
+msgid ""
+"**Map Units**: you set a distance within the map (in the unit of the grid "
+"CRS) between consecutive grid references in the :guilabel:`X` and "
+":guilabel:`Y` directions. The number of grid ticks will vary depending on "
+"the map scale."
+msgstr ""
+"**Jedinice karte**: zadajete rastojanje na karti (u jedinici CRS-a mreže) "
+"između uzastopnih koordinata mreže u pravcima :guilabel:`X` i :guilabel:`Y`."
+" Broj podeoka mreže menjaće se u zavisnosti od razmere karte."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:327
+msgid ""
+"choosing **Fit Segment Width** will dynamically select the grid interval "
+"based on the map extent to a \"pretty\" interval. That optimal interval is "
+"calculated within a range of distances whose :guilabel:`Minimum` and "
+":guilabel:`Maximum` values can be customized."
+msgstr ""
+"izbor **Prilagodi širinu segmenta** dinamički određuje interval mreže prema "
+"prostornom obuhvatu karte, birajući \"pogodnu\" vrednost. Optimalni interval"
+" izračunava se unutar opsega rastojanja čije se vrednosti "
+":guilabel:`Minimum` i :guilabel:`Maksimum` mogu prilagoditi."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:331
+msgid ""
+"With **Millimeters** or **Centimeters**, you set a distance on the paper "
+"between consecutive grid references in the :guilabel:`X` and :guilabel:`Y` "
+"directions. The number of grid ticks will be the same whatever the map "
+"scale."
+msgstr ""
+"Pomoću **Milimetara** ili **Centimetara** zadajete rastojanje na papiru "
+"između uzastopnih koordinata mreže u pravcima :guilabel:`X` i :guilabel:`Y`."
+" Broj podeoka mreže ostaje isti bez obzira na razmeru karte."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:335
+msgid ""
+"the :guilabel:`Offset` from the map item edges, in the :guilabel:`X` and/or "
+"the :guilabel:`Y` direction"
+msgstr ""
+":guilabel:`Pomeraj` od ivica stavke karte u pravcu :guilabel:`X` i/ili "
+":guilabel:`Y`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:337
+msgid ""
+"and the :guilabel:`Blend mode` of the grid (see :ref:`blend-modes`) when "
+"compatible."
+msgstr ""
+"i :guilabel:`Režim mešanja` mreže (pogledajte :ref:`blend-modes`) kada je "
+"podržan."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:344
+msgid "Grid Appearance Dialog"
+msgstr "Dijalog izgleda mreže"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:347
+msgid "Grid Frame"
+msgstr "Okvir mreže"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:349
+msgid ""
+"There are different options to style the frame that holds the map. The "
+"following options are available: ``No Frame``, ``Zebra``, ``Zebra "
+"(nautical)``, ``Interior ticks``, ``Exterior ticks``, ``Interior and "
+"Exterior ticks``, ``Line border`` and ``Line border (nautical)``."
+msgstr ""
+"Postoje različite opcije stilizovanja okvira karte. Dostupne su: ``No "
+"Frame``, ``Zebra``, ``Zebra (nautical)``, ``Interior ticks``, ``Exterior "
+"ticks``, ``Interior and Exterior ticks``, ``Line border`` i ``Line border "
+"(nautical)``."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:354
+msgid ""
+"When compatible, it's possible to set the :guilabel:`Frame size`, a "
+":guilabel:`Frame margin`, the :guilabel:`Frame line thickness` with "
+"associated color and the :guilabel:`Frame fill colors`."
+msgstr ""
+"Kada je podržano, mogu se zadati :guilabel:`Veličina okvira`, "
+":guilabel:`Margina okvira`, :guilabel:`Debljina linije okvira` sa bojom i "
+":guilabel:`Boje ispune okvira`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:358
+msgid ""
+"Using ``Latitude/Y only`` and ``Longitude/X only`` values in the divisions "
+"section you can prevent a mix of latitude/Y and longitude/X coordinates "
+"showing on each side when working with rotated maps or reprojected grids. "
+"Also you can choose to set visible or not each side of the grid frame."
+msgstr ""
+"Vrednostima ``Latitude/Y only`` i ``Longitude/X only`` u odeljku podeoka "
+"možete sprečiti mešanje koordinata geografske širine/Y i dužine/X na svakoj "
+"strani pri radu sa rotiranim kartama ili reprojektovanim mrežama. Možete i "
+"pojedinačno uključiti ili isključiti svaku stranu okvira mreže."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:363
+msgid ""
+"When the map item extent is rotated (from the :guilabel:`Main properties` "
+"group) or the grid has a different CRS applied, grid lines may not be "
+"orthogonal to the map item sides. This can result in bad looking of the grid"
+" when styled with interior and/or exterior ticks. Checking |checkbox| "
+":guilabel:`Follow grid rotation` will align the ticks with grid lines. "
+"Moreover, you can adjust some more properties:"
+msgstr ""
+"Kada je prostorni obuhvat stavke karte rotiran (u grupi :guilabel:`Glavna "
+"svojstva`) ili mreža ima drugačiji CRS, linije mreže možda nisu upravne na "
+"strane stavke karte. To može dati neuglednu mrežu sa unutrašnjim i/ili "
+"spoljašnjim podeocima. Označavanje |checkbox| :guilabel:`Prati rotaciju "
+"mreže` poravnava podeoke sa linijama mreže. Možete prilagoditi i dodatna "
+"svojstva:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:369
+msgid ""
+":guilabel:`Ticks alignment`: The interior and/or exterior ticks will be "
+"parallel to their corresponding grid line. Their alignment can be:"
+msgstr ""
+":guilabel:`Poravnanje podeoka`: unutrašnji i/ili spoljašnji podeoci biće "
+"paralelni odgovarajućim linijama mreže. Poravnanje može biti:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:373
+msgid ""
+"**Orthogonal**: ticks on the same side end at one line, parallel to the "
+"side. This can result e.g. in some ticks getting longer when with a low "
+"angle to the frame."
+msgstr ""
+"**Ortogonalno**: podeoci na istoj strani završavaju na jednoj liniji "
+"paralelnoj toj strani. To može dovesti, na primer, do produžavanja podeoka "
+"koji zaklapaju mali ugao sa okvirom."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:375
+msgid ""
+"**Fixed length**: all ticks have the same length, so they may not align"
+msgstr ""
+"**Fiksna dužina**: svi podeoci iste su dužine, pa možda neće biti poravnati"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:376
+msgid ""
+":guilabel:`Skip below angle`: prevents displaying ticks for grid lines "
+"intersecting the frame border below a specified threshold"
+msgstr ""
+":guilabel:`Preskoči ispod ugla`: sprečava prikaz podeoka linija mreže koje "
+"presecaju ivicu okvira pod uglom manjim od zadatog praga"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:378
+msgid ""
+":guilabel:`Margin from map corner`: prevents displaying ticks too close to "
+"the map corners, because they could overlap and/or be out of bounds."
+msgstr ""
+":guilabel:`Margina od ugla karte`: sprečava prikaz podeoka preblizu uglovima"
+" karte, jer se mogu preklapati i/ili izaći izvan granica."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:387
+msgid "Grid Frame Dialog"
+msgstr "Dijalog okvira mreže"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:390
+msgid "Coordinates"
+msgstr "Koordinate"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:392
+msgid ""
+"The |checkbox| :guilabel:`Draw coordinates` checkbox allows you to add "
+"coordinates to the map frame. Displayed values relate to the chosen "
+":ref:`grid interval <grid_appearance>` unit. You can choose the annotation "
+"numeric format, the options range from decimal to degrees, minute and "
+"seconds, with or without suffix, aligned or not and a custom format using "
+"the expression dialog."
+msgstr ""
+"Polje |checkbox| :guilabel:`Iscrtaj koordinate` omogućava dodavanje "
+"koordinata u okvir karte. Prikazane vrednosti odnose se na izabranu jedinicu"
+" :ref:`intervala mreže <grid_appearance>`. Možete izabrati numerički format "
+"oznaka: od decimalnog do stepeni, minuta i sekundi, sa sufiksom ili bez "
+"njega, poravnat ili ne, kao i prilagođeni format pomoću dijaloga izraza."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:399
+msgid ""
+"For each of the :guilabel:`Left`, :guilabel:`Right`, :guilabel:`Top` and "
+":guilabel:`Bottom` sides of the grid frame, you can indicate:"
+msgstr ""
+"Za svaku stranu okvira mreže — :guilabel:`Levo`, :guilabel:`Desno`, "
+":guilabel:`Gore` i :guilabel:`Dole` — možete odrediti:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:402
+msgid ""
+"whether to render the coordinates: **Show all**, **Show latitude/Y only**, "
+"**Show longitude/X only**, **Disabled**. Showing only Latitude/Y or "
+"Longitude/X values in the divisions helps prevent a mix of latitude/Y and "
+"longitude/X coordinates showing on each side when working with rotated maps "
+"or reprojected grids."
+msgstr ""
+"da li se prikazuju koordinate: **Prikaži sve**, **Prikaži samo geografsku "
+"širinu/Y**, **Prikaži samo geografsku dužinu/X**, **Isključeno**. Prikaz "
+"samo širine/Y ili dužine/X u podeocima sprečava mešanje obe vrste koordinata"
+" na svakoj strani pri radu sa rotiranim kartama ili reprojektovanim mrežama."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:407
+msgid ""
+"the relative position of the text to the grid frame: **Outside frame** or "
+"**Inside frame**"
+msgstr ""
+"položaj teksta u odnosu na okvir mreže: **Izvan okvira** ili **Unutar "
+"okvira**"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:409
+msgid "the placement and orientation of the annotation:"
+msgstr "položaj i orijentaciju oznake:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:411
+msgid "**Horizontal**"
+msgstr "**Vodoravno**"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:412
+msgid "**Vertical ascending**, **Vertical descending**"
+msgstr "**Uspravno nagore**, **Uspravno nadole**"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:413
+msgid "**Boundary direction**"
+msgstr "**U smeru granice**"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:414
+msgid ""
+"**Above tick**, **On tick**, **Under tick** when a tick-based frame is used"
+msgstr ""
+"**Iznad podeoka**, **Na podeoku**, **Ispod podeoka** kada se koristi okvir "
+"sa podeocima"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:416
+msgid ""
+"You can also define the :guilabel:`Font` :ref:`properties <text_format>` "
+"(font, size, color, buffer,...) the :guilabel:`Distance to the map frame` "
+"and the :guilabel:`Coordinate precision` (number of decimals) for the drawn "
+"annotations."
+msgstr ""
+"Možete definisati i :ref:`svojstva <text_format>` :guilabel:`Fonta` (font, "
+"veličinu, boju, bafer...), :guilabel:`Rastojanje od okvira karte` i "
+":guilabel:`Preciznost koordinata` (broj decimala) iscrtanih oznaka."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:420
+msgid ""
+"|unchecked| :guilabel:`Follow grid rotation`: available when the map extent "
+"is rotated or the grid is reprojected, it helps you adjust the annotations "
+"placement. Depending on the selected placement mode, the annotations are "
+"also rotated:"
+msgstr ""
+"|unchecked| :guilabel:`Prati rotaciju mreže`: dostupno kada je obuhvat karte"
+" rotiran ili mreža reprojektovana, pomaže pri podešavanju položaja oznaka. U"
+" zavisnosti od izabranog režima postavljanja, rotiraju se i oznake:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:424
+msgid ""
+":guilabel:`Annotations alignment`: it can be **Orthogonal** or of **Fixed "
+"length**"
+msgstr ""
+":guilabel:`Poravnanje oznaka`: može biti **Ortogonalno** ili **Fiksna "
+"dužina**"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:425
+msgid ""
+":guilabel:`Skip below angle`: prevents displaying annotations for grid lines"
+" intersecting the frame border below a specified threshold"
+msgstr ""
+":guilabel:`Preskoči ispod ugla`: sprečava prikaz oznaka linija mreže koje "
+"presecaju ivicu okvira pod uglom manjim od zadatog praga"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:427
+msgid ""
+":guilabel:`Margin from map corner`: prevents displaying annotations too "
+"close to the map corners, because they could overlap and/or be out of "
+"bounds."
+msgstr ""
+":guilabel:`Margina od ugla karte`: sprečava prikaz oznaka preblizu uglovima "
+"karte, jer se mogu preklapati i/ili izaći izvan granica."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:436
+msgid "Grid Draw Coordinates dialog"
+msgstr "Dijalog za iscrtavanje koordinata mreže"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:442
+msgid "Overviews"
+msgstr "Pregledi"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:444
+msgid ""
+"Sometimes you may have more than one map in the print layout and would like "
+"to locate the study area of one map item on another one. This could be for "
+"example to help map readers identify the area in relation with its larger "
+"geographic context shown in the second map."
+msgstr ""
+"Ponekad u rasporedu za štampu imate više karata i želite da na jednoj "
+"prikažete položaj područja istraživanja druge stavke karte. To, na primer, "
+"pomaže čitaocima da područje smeste u širi geografski kontekst prikazan na "
+"drugoj karti."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:449
+msgid ""
+"The :guilabel:`Overviews` group of the map panel helps you create the link "
+"between two different maps extent and provides the following "
+"functionalities:"
+msgstr ""
+"Grupa :guilabel:`Pregledi` na panelu karte pomaže da povežete prostorne "
+"obuhvate dve karte i pruža sledeće funkcije:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:457
+msgid "Map Overviews group"
+msgstr "Grupa pregleda karte"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:459
+msgid ""
+"To create an overview, select the map item on which you want to show the "
+"other map item's extent and expand the :guilabel:`Overviews` option in the "
+":guilabel:`Item Properties` panel. Then press the |symbologyAdd| button to "
+"add an overview."
+msgstr ""
+"Da biste napravili pregled, izaberite stavku karte na kojoj želite da "
+"prikažete obuhvat druge stavke i proširite opciju :guilabel:`Pregledi` na "
+"panelu :guilabel:`Svojstva stavke`. Zatim pritisnite dugme |symbologyAdd| da"
+" dodate pregled."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:464
+msgid ""
+"Initially this overview is named 'Overview 1' (see "
+":numref:`Figure_layout_map_overview`). You can:"
+msgstr ""
+"U početku se ovaj pregled zove 'Pregled 1' (pogledajte "
+":numref:`Figure_layout_map_overview`). Možete:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:467
+msgid "Rename it with a double-click"
+msgstr "Preimenovati ga dvostrukim klikom"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:468
+msgid ""
+"With the |symbologyAdd| and |symbologyRemove| buttons, add or remove "
+"overviews"
+msgstr ""
+"Dugmadima |symbologyAdd| i |symbologyRemove| dodavati ili uklanjati preglede"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:469
+msgid ""
+"With the |arrowUp| and |arrowDown| buttons, move an overview up and down in "
+"the list, placing it above or below other overviews in the map item (when "
+"they are at the same :ref:`stack position <overview_stack_position>`)."
+msgstr ""
+"Dugmadima |arrowUp| i |arrowDown| pomerati pregled nagore i nadole na "
+"spisku, smeštajući ga iznad ili ispod drugih pregleda u stavci karte (kada "
+"su na istom :ref:`položaju u redosledu iscrtavanja "
+"<overview_stack_position>`)."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:473
+msgid ""
+"Then select the overview item in the list and check the |checkbox| "
+":guilabel:`Draw \"<name_overview>\" overview` to enable the drawing of the "
+"overview on the selected map frame. You can customize it with:"
+msgstr ""
+"Zatim izaberite pregled na spisku i označite |checkbox| :guilabel:`Iscrtaj "
+"pregled \"<name_overview>\"` da omogućite iscrtavanje pregleda na izabranom "
+"okviru karte. Možete ga prilagoditi pomoću:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:477
+msgid ""
+"The :guilabel:`Map frame` selects the map item whose extents will be shown "
+"on the present map item."
+msgstr ""
+":guilabel:`Okvir karte` bira stavku karte čiji se prostorni obuhvat "
+"prikazuje na trenutnoj stavci."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:479
+msgid ""
+"The :guilabel:`Frame Style` uses the :ref:`symbol properties <symbol-"
+"selector>` to render the overview frame."
+msgstr ""
+":guilabel:`Stil okvira` koristi :ref:`svojstva simbola <symbol-selector>` za"
+" prikaz okvira pregleda."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:481
+msgid ""
+"The :guilabel:`Blending mode` allows you to set different transparency blend"
+" modes."
+msgstr ""
+":guilabel:`Režim mešanja` omogućava izbor različitih režima mešanja "
+"providnosti."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:483
+msgid ""
+"The |checkbox| :guilabel:`Invert overview` creates a mask around the extents"
+" when activated: the referenced map extents are shown clearly, whereas the "
+"rest of the map item is blended with the frame fill color (if a fill color "
+"is used)."
+msgstr ""
+"|checkbox| :guilabel:`Obrni pregled` pravi masku oko prostornog obuhvata "
+"kada je uključeno: obuhvat referentne karte prikazuje se jasno, dok se "
+"ostatak stavke meša sa bojom ispune okvira (ako se koristi boja ispune)."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:487
+msgid ""
+"The |checkbox| :guilabel:`Center on overview` pans the map item content so "
+"that the overview frame is displayed at the center of the map. You can only "
+"use one overview item to center, when you have several overviews."
+msgstr ""
+"|checkbox| :guilabel:`Centriraj na pregled` pomera sadržaj stavke karte tako"
+" da okvir pregleda bude u centru karte. Ako imate više pregleda, za "
+"centriranje možete koristiti samo jedan."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:493
+msgid ""
+"The :guilabel:`Position` controls exactly where in the map item's layer "
+"stack the overview will be placed, e.g. allowing an overview extent to be "
+"drawn below some feature layers such as roads whilst drawing it above other "
+"background layers. Available options are:"
+msgstr ""
+":guilabel:`Položaj` precizno određuje mesto pregleda u redosledu slojeva "
+"stavke karte, npr. omogućava iscrtavanje obuhvata pregleda ispod pojedinih "
+"slojeva objekata, poput puteva, a iznad drugih pozadinskih slojeva. Dostupne"
+" opcije su:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:498
+msgid ":guilabel:`Below map`"
+msgstr ":guilabel:`Ispod karte`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:499
+msgid ""
+":guilabel:`Below map layer` and :guilabel:`Above map layer`: place the "
+"overview frame below and above the geometries of a layer, respectively. The "
+"layer is selected in the :guilabel:`Stacking layer` option."
+msgstr ""
+":guilabel:`Ispod sloja karte` i :guilabel:`Iznad sloja karte`: postavljaju "
+"okvir pregleda ispod, odnosno iznad geometrija sloja. Sloj se bira opcijom "
+":guilabel:`Referentni sloj redosleda`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:502
+msgid ""
+":guilabel:`Below map labels`: given that labels are always rendered above "
+"all the feature geometries in a map item, places the overview frame above "
+"all the geometries and below any label."
+msgstr ""
+":guilabel:`Ispod oznaka karte`: pošto se oznake uvek iscrtavaju iznad svih "
+"geometrija objekata u stavci karte, postavlja okvir pregleda iznad svih "
+"geometrija i ispod svih oznaka."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_map.rst:505
+msgid ""
+":guilabel:`Above map labels`: places the overview frame above all the "
+"geometries and labels in the map item."
+msgstr ""
+":guilabel:`Iznad oznaka karte`: postavlja okvir pregleda iznad svih "
+"geometrija i oznaka stavke karte."
