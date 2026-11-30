@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,10 +34,513 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:2
+msgid "Lesson: Calculating the Forest Parameters"
+msgstr "Lekcija: Računanje parametara šume"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:4
+msgid ""
+"Estimating the parameters of the forest is the goal of the forest inventory."
+" Continuing the example from previous lesson, you will use the inventory "
+"information gathered in the field to calculate the forest parameters, for "
+"the whole forest first, and then for the stands you digitized before."
+msgstr ""
+"Procena parametara šume cilj je inventure šuma. Nastavljajući primer iz "
+"prethodne lekcije, koristićete informacije inventure prikupljene na terenu "
+"za računanje parametara, najpre za celu šumu, a zatim za ranije "
+"digitalizovane sastojine."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:9
+msgid ""
+"**The goal for this lesson:** Calculate forest parameters at general and "
+"stand level."
+msgstr ""
+"**Cilj ove lekcije:** Izračunati parametre šume na opštem nivou i na nivou "
+"sastojina."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:12
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Adding the Inventory Results"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Dodavanje rezultata inventure"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:14
+msgid ""
+"The field teams visited the forest and with the help of the information you "
+"provided, gathered information about the forest at every sample plot."
+msgstr ""
+"Terenske ekipe obišle su šumu i pomoću informacija koje ste im dostavili "
+"prikupile podatke o šumi na svakoj oglednoj površini."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:17
+msgid ""
+"Most often the information will be collected into paper forms in the field, "
+"then typed to a spreadsheet. The sample plots information has been condensed"
+" into a :file:`.csv` file that can be easily open in QGIS."
+msgstr ""
+"Informacije se najčešće prikupljaju u papirne obrasce na terenu, a zatim se "
+"unose u tabelarni dokument. Podaci oglednih površina objedinjeni su u "
+"datoteku :file:`.csv` koja se lako otvara u QGIS-u."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:21
+msgid ""
+"Continue with the QGIS project from the lesson about designing the "
+"inventory, you probably named it :file:`forest_inventory.qgs`."
+msgstr ""
+"Nastavite sa QGIS projektom iz lekcije o planiranju inventure, koji ste "
+"verovatno nazvali :file:`forest_inventory.qgs`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:24
+msgid "First, add the sample plots measurements to your QGIS project:"
+msgstr "Najpre dodajte merenja oglednih površina u QGIS projekat:"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:26
+msgid ""
+"Go to :menuselection:`Layer --> Add Layer --> Add Delimited Text Layer...`."
+msgstr ""
+"Otvorite :menuselection:`Sloj --> Dodaj sloj --> Dodaj sloj razgraničenog "
+"teksta...`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:27
+msgid ""
+"Browse to the file :file:`systematic_inventory_results.csv` located in "
+":file:`exercise_data/forestry/results/`."
+msgstr ""
+"Pronađite datoteku :file:`systematic_inventory_results.csv` u fascikli "
+":file:`exercise_data/forestry/results/`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:29
+msgid "Make sure that the :guilabel:`Point coordinates` option is checked."
+msgstr "Proverite da li je označena opcija :guilabel:`Koordinate tačke`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:30
+msgid ""
+"Set the fields for the coordinates to the :guilabel:`X` and :guilabel:`Y` "
+"fields."
+msgstr "Postavite polja koordinata na polja :guilabel:`X` i :guilabel:`Y`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:31
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:64
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:101
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:132
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:154
+msgid "Click :guilabel:`OK`."
+msgstr "Kliknite na :guilabel:`U redu`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:32
+msgid "When prompted, select :guilabel:`ETRS89 / ETRS-TM35FIN` as the CRS."
+msgstr "Kada se zatraži, izaberite :guilabel:`ETRS89 / ETRS-TM35FIN` kao CRS."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:33
+msgid ""
+"Open the new layer's :guilabel:`Attribute table` and have a look at the "
+"data."
+msgstr ""
+"Otvorite :guilabel:`Atributsku tabelu` novog sloja i pogledajte podatke."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:35
+msgid ""
+"You can read the type of data that is contained in the sample plots "
+"measurements in the text file :file:`legend_2012_inventorydata.txt` located "
+"in the :file:`exercise_data/forestry/results/` folder."
+msgstr ""
+"Opis tipova podataka sadržanih u merenjima oglednih površina možete "
+"pročitati u tekstualnoj datoteci :file:`legend_2012_inventorydata.txt` u "
+"fascikli :file:`exercise_data/forestry/results/`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:39
+msgid ""
+"The :file:`systematic_inventory_results` layer you just added is actually "
+"just a virtual representation of the text information in the :file:`.csv` "
+"file. Before you continue, convert the inventory results to a real spatial "
+"dataset:"
+msgstr ""
+"Upravo dodati sloj :file:`systematic_inventory_results` zapravo je samo "
+"virtuelni prikaz tekstualnih informacija iz datoteke :file:`.csv`. Pre nego "
+"što nastavite, pretvorite rezultate inventure u stvarni skup prostornih "
+"podataka:"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:43
+msgid "Right click on the :file:`systematic_inventory_results` layer."
+msgstr ""
+"Desnim tasterom miša kliknite na sloj :file:`systematic_inventory_results`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:44
+msgid "Browse to :file:`exercise_data/forestry/results/` folder."
+msgstr "Otvorite fasciklu :file:`exercise_data/forestry/results/`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:45
+msgid "Name the file :file:`sample_plots_results.shp`."
+msgstr "Nazovite datoteku :file:`sample_plots_results.shp`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:46
+msgid "Check :guilabel:`Add saved file to map`."
+msgstr "Označite :guilabel:`Dodaj sačuvanu datoteku na kartu`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:47
+msgid ""
+"Remove the :file:`systematic_inventory_results` layer from your project."
+msgstr "Uklonite sloj :file:`systematic_inventory_results` iz projekta."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:50
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Whole Forest Parameters Estimation"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Procena parametara cele šume"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:52
+msgid ""
+"You can calculate the averages for this whole forest area from the inventory"
+" results for the some interesting parameters, like the volume and the number"
+" of stems per hectare. Since the systematic sample plots represent equal "
+"areas, you can directly calculate the averages of the volumes and number of "
+"stems per hectare from the :file:`sample_plots_results` layer."
+msgstr ""
+"Na osnovu rezultata inventure možete izračunati prosečne vrednosti nekih "
+"zanimljivih parametara za celo šumsko područje, kao što su zapremina i broj "
+"stabala po hektaru. Pošto sistematski raspoređene ogledne površine "
+"predstavljaju jednake površine, prosečne zapremine i broj stabala po hektaru"
+" možete direktno izračunati iz sloja :file:`sample_plots_results`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:58
+msgid ""
+"You can calculate the average of a field in a vector layer using the "
+":guilabel:`Basic statistics` tool:"
+msgstr ""
+"Prosečnu vrednost polja u vektorskom sloju možete izračunati pomoću alatke "
+":guilabel:`Osnovna statistika`:"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:61
+msgid ""
+"Open :menuselection:`Vector --> Analysis Tools --> Basic statistics for "
+"Fields`."
+msgstr ""
+"Otvorite :menuselection:`Vektor --> Alatke za analizu --> Osnovna statistika"
+" polja`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:62
+msgid "Select ``sample_plots_results`` as the :guilabel:`Input Vector Layer`."
+msgstr ""
+"Izaberite ``sample_plots_results`` kao :guilabel:`Ulazni vektorski sloj`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:63
+msgid "Select ``Vol`` as :guilabel:`Target field`."
+msgstr "Izaberite ``Vol`` kao :guilabel:`Ciljno polje`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:66
+msgid "The average volume in the forest is ``135.2 m3/ha``."
+msgstr "Prosečna zapremina u šumi je ``135.2 m3/ha``."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:68
+msgid ""
+"You can calculate the average for the number of stems in the same way, "
+"``2745 stems/ha``."
+msgstr ""
+"Na isti način možete izračunati prosečan broj stabala, ``2745 stems/ha``."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:74
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Estimating Stand Parameters"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Procena parametara sastojina"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:76
+msgid ""
+"You can make use of those same systematic sample plots to calculate "
+"estimates for the different forest stands you digitized previously. Some of "
+"the forest stands did not get any sample plot and for those you will not get"
+" information. You could have planned some extra sample plots when you "
+"planned the systematic inventory, so that the field teams would have "
+"measured a few extra sample plots for this purpose. Or you could send a "
+"field team later to get estimates of the missing forest stands to complete "
+"the stand inventory. Nevertheless, you will get information for a good "
+"number of stands just using the planned plots."
+msgstr ""
+"Iste sistematski raspoređene ogledne površine možete koristiti za procenu "
+"parametara različitih šumskih sastojina koje ste prethodno digitalizovali. "
+"Neke sastojine ne sadrže ogledne površine i za njih nećete dobiti "
+"informacije. Pri planiranju sistematske inventure mogli ste predvideti "
+"dodatne ogledne površine kako bi terenske ekipe obavile još nekoliko merenja"
+" za ovu namenu. Možete i kasnije poslati terensku ekipu da prikupi procene "
+"za sastojine koje nedostaju i dopuni inventuru sastojina. Ipak, već "
+"korišćenjem planiranih površina dobićete informacije za dobar deo sastojina."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:85
+msgid ""
+"What you need is to get the averages of the sample plots that are falling "
+"within each of the forest stands. When you want to combine information based"
+" on their relative locations, you perform a spatial join:"
+msgstr ""
+"Potrebne su vam prosečne vrednosti oglednih površina koje se nalaze unutar "
+"svake sastojine. Kada kombinujete informacije na osnovu njihovih međusobnih "
+"položaja, obavljate prostorno spajanje:"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:89
+msgid ""
+"Open the  :menuselection:`Vector --> Data Management --> Join attributes by "
+"location` tool."
+msgstr ""
+"Otvorite alatku :menuselection:`Vektor --> Upravljanje podacima --> Spoji "
+"atribute prema lokaciji`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:91
+msgid ""
+"Set ``forest_stands_2012`` as the :guilabel:`Target vector layer`. The layer"
+" you want the results for."
+msgstr ""
+"Postavite ``forest_stands_2012`` kao :guilabel:`Ciljni vektorski sloj`. To "
+"je sloj za koji želite rezultate."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:93
+msgid ""
+"Set ``sample_plots_results`` as the :guilabel:`Join vector layer`. The layer"
+" you want to calculate estimates from."
+msgstr ""
+"Postavite ``sample_plots_results`` kao :guilabel:`Vektorski sloj za "
+"spajanje`. To je sloj na osnovu kojeg želite da izračunate procene."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:95
+msgid "Check :guilabel:`Take summary of intersecting features`."
+msgstr ""
+"Označite :guilabel:`Preuzmi zbirne podatke objekata koji se presecaju`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:96
+msgid "Check to calculate only the :guilabel:`Mean`."
+msgstr "Izaberite računanje samo :guilabel:`Srednje vrednosti`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:97
+msgid ""
+"Name the result as :file:`forest_stands_2012_results.shp` and save it in the"
+" :file:`exercise_data/forestry/results/` folder."
+msgstr ""
+"Nazovite rezultat :file:`forest_stands_2012_results.shp` i sačuvajte ga u "
+"fascikli :file:`exercise_data/forestry/results/`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:99
+msgid ""
+"Finally select :guilabel:`Keep all records...`, so you can check later what "
+"stands did not get information."
+msgstr ""
+"Na kraju izaberite :guilabel:`Zadrži sve zapise...` da biste kasnije mogli "
+"da proverite koje sastojine nisu dobile informacije."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:102
+msgid "Accept adding the new layer to your project when prompted."
+msgstr "Prihvatite dodavanje novog sloja u projekat kada se to zatraži."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:103
+msgid "Close the :guilabel:`Join attributes by location` tool."
+msgstr "Zatvorite alatku :guilabel:`Spoji atribute prema lokaciji`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:105
+msgid ""
+"Open the :guilabel:`Attribute table` for ``forest_stands_2012_results`` and "
+"review the results you got. Note that a number of forest stands have "
+"``NULL`` as the value for the calculations, those are the ones having no "
+"sample plots. Select them all and view them in the map, they are some of the"
+" smaller stands:"
+msgstr ""
+"Otvorite :guilabel:`Atributsku tabelu` sloja ``forest_stands_2012_results`` "
+"i pregledajte dobijene rezultate. Primetite da više sastojina ima vrednost "
+"``NULL`` u izračunatim poljima; to su sastojine bez oglednih površina. "
+"Izaberite ih sve i pogledajte ih na karti; reč je o nekim manjim "
+"sastojinama:"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:114
+msgid ""
+"Let's calculate now the same averages for the whole forest as you did "
+"before, only this time you will use the averages you got for the stands as "
+"the bases for the calculation. Remember that in the previous situation, each"
+" sample plot represented a theoretical stand of ``80x80 m``. Now you have to"
+" consider the area of each of the stands individually instead. That way, "
+"again, the average values of the parameters that are in, for example, m3/ha "
+"for the volumes are converted to total volumes for the stands."
+msgstr ""
+"Izračunajmo sada iste prosečne vrednosti za celu šumu kao ranije, ali ovog "
+"puta koristeći proseke dobijene za sastojine kao osnovu računanja. Setite se"
+" da je u prethodnom slučaju svaka ogledna površina predstavljala teorijsku "
+"sastojinu veličine ``80x80 m``. Sada umesto toga morate posebno uzeti u "
+"obzir površinu svake sastojine. Tako se prosečne vrednosti parametara "
+"izraženih, na primer, u m3/ha za zapreminu ponovo pretvaraju u ukupne "
+"zapremine sastojina."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:122
+msgid ""
+"You need to first calculate the areas for the stands and then calculate "
+"total volumes and stem numbers for each of them:"
+msgstr ""
+"Najpre morate izračunati površine sastojina, a zatim ukupnu zapreminu i broj"
+" stabala za svaku od njih:"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:125
+msgid "In the :guilabel:`Attribute table` enable editing."
+msgstr "U :guilabel:`Atributskoj tabeli` uključite uređivanje."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:126
+msgid "Open the :guilabel:`Field calculator`."
+msgstr "Otvorite :guilabel:`Kalkulator polja`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:127
+msgid "Create a new field called ``area``."
+msgstr "Napravite novo polje pod nazivom ``area``."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:128
+msgid "Set the :guilabel:`Output field type` to ``Decimal number (real)``."
+msgstr ""
+"Postavite :guilabel:`Tip izlaznog polja` na ``Decimal number (real)``."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:129
+msgid "Set the :guilabel:`Precision` to ``2``."
+msgstr "Postavite :guilabel:`Preciznost` na ``2``."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:130
+msgid ""
+"In the :guilabel:`Expression` box, write ``$area / 10000``. This will "
+"calculate the area of the forest stands in ha."
+msgstr ""
+"U polje :guilabel:`Izraz` upišite ``$area / 10000``. Time će se izračunati "
+"površina šumskih sastojina u ha."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:134
+msgid ""
+"Now calculate a field with the total volumes and number of stems estimated "
+"for every stand:"
+msgstr ""
+"Sada izračunajte polja sa procenjenom ukupnom zapreminom i brojem stabala za"
+" svaku sastojinu:"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:136
+msgid "Name the fields ``s_vol`` and ``s_stem``."
+msgstr "Nazovite polja ``s_vol`` i ``s_stem``."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:137
+msgid "The fields can be integer numbers or you can use real numbers also."
+msgstr "Polja mogu biti celobrojna, a možete koristiti i realne brojeve."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:138
+msgid ""
+"Use the expressions ``\"area\"  *  \"MEANVol\"`` and ``\"area\"  *  "
+"\"MEANStems\"`` for total volumes and total stems respectively."
+msgstr ""
+"Koristite izraze ``\"area\"  *  \"MEANVol\"`` i ``\"area\"  *  "
+"\"MEANStems\"`` za ukupnu zapreminu i ukupan broj stabala, redom."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:140
+msgid "Save the edits when you are finished."
+msgstr "Sačuvajte izmene kada završite."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:141
+msgid "Disable editing."
+msgstr "Isključite uređivanje."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:143
+msgid ""
+"In the previous situation, the areas represented by every sample plot were "
+"the same, so it was enough to calculate the average of the sample plots. Now"
+" to calculate the estimates, you need to divide the sum of the stands "
+"volumes or number of stems by the sum of the areas of the stands containing "
+"information."
+msgstr ""
+"U prethodnom slučaju površine koje predstavlja svaka ogledna površina bile "
+"su jednake, pa je bilo dovoljno izračunati prosek oglednih površina. Sada, "
+"za izračunavanje procena, morate podeliti zbir zapremina ili broja stabala "
+"sastojina zbirom površina sastojina za koje postoje podaci."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:148
+msgid ""
+"In the :guilabel:`Attribute table` for the "
+":file:`forest_stands_2012_results` layer, select all the stands containing "
+"information."
+msgstr ""
+"U :guilabel:`Atributnoj tabeli` sloja :file:`forest_stands_2012_results` "
+"izaberite sve sastojine za koje postoje podaci."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:150
+msgid ""
+"Open :menuselection:`Vector --> Analysis Tools --> Basic statistics for "
+"fields`."
+msgstr ""
+"Otvorite :menuselection:`Vektor --> Alati za analizu --> Osnovna statistika "
+"polja`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:151
+msgid ""
+"Select the :file:`forest_stands_2012_results` as the :guilabel:`Input "
+"layer`."
+msgstr ""
+"Izaberite :file:`forest_stands_2012_results` kao :guilabel:`Ulazni sloj`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:152
+msgid "Select ``area`` as :guilabel:`Field to calculate statistics on`."
+msgstr "Izaberite ``area`` kao :guilabel:`Polje za izračunavanje statistike`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:153
+msgid "Check the :guilabel:`Selected features only`"
+msgstr "Označite :guilabel:`Samo izabrani objekti`"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:159
+msgid ""
+"As you can see, the total sum of the stands' areas is ``66.04 ha``. Note "
+"that the area of the missing forest stands is only about ``7 ha``."
+msgstr ""
+"Kao što vidite, zbir površina sastojina je ``66.04 ha``. Imajte na umu da je"
+" površina nedostajućih šumskih sastojina svega oko ``7 ha``."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:162
+msgid ""
+"In the same way, you can calculate that the total volume for these stands is"
+" ``8908 m3/ha`` and the total number of stems is ``179594 stems``."
+msgstr ""
+"Na isti način možete izračunati da ukupna zapremina ovih sastojina iznosi "
+"``8908 m3/ha``, a ukupan broj stabala ``179594 stems``."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:165
+msgid ""
+"Using the information from the forest stands, instead of directly using that"
+" from the sample plots, gives the following average estimates:"
+msgstr ""
+"Korišćenjem podataka o šumskim sastojinama, umesto neposredno podataka sa "
+"oglednih površina, dobijaju se sledeće prosečne procene:"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:168
+msgid "``184.9 m3/ha`` and"
+msgstr "``184.9 m3/ha`` i"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:169
+msgid "``2719 stems/ha``."
+msgstr "``2719 stems/ha``."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:171
+msgid "Save your QGIS project, :file:`forest_inventory.qgs`."
+msgstr "Sačuvajte QGIS projekat, :file:`forest_inventory.qgs`."
+
 #: ../../docs/training_manual/forestry/parameters_calculation.rst:174
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:176
+msgid ""
+"You managed to calculate forest estimates for the whole forest using the "
+"information from your systematic sample plots, first without considering the"
+" forest characteristics and also using the interpretation of the aerial "
+"image into forest stands. And you also got some valuable information about "
+"the particular stands, which could be used to plan the management of the "
+"forest in the coming years."
+msgstr ""
+"Uspeli ste da izračunate procene za celu šumu pomoću podataka sa sistematski"
+" raspoređenih oglednih površina, najpre bez razmatranja osobina šume, a "
+"zatim i korišćenjem podele šume na sastojine prema tumačenju avionskog "
+"snimka. Dobili ste i dragocene podatke o pojedinačnim sastojinama, koji se "
+"mogu koristiti za planiranje gazdovanja šumom u narednim godinama."
+
 #: ../../docs/training_manual/forestry/parameters_calculation.rst:183
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:185
+msgid ""
+"In the following lesson, you will first create a hillshade background from a"
+" LiDAR dataset which you will use to prepare a map presentation with the "
+"forest results you just calculated."
+msgstr ""
+"U sledećoj lekciji najpre ćete napraviti podlogu osenčenog reljefa od LiDAR "
+"skupa podataka, koju ćete koristiti za pripremu kartografskog prikaza upravo"
+" izračunatih rezultata za šumu."
