@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-23 13:04+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,13 +35,180 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:6
+msgid "GRASS GIS Integration"
+msgstr "Integracija GRASS GIS-a"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:13
+msgid ""
+"GRASS integration provides access to GRASS GIS databases and functionalities"
+" (see GRASS-PROJECT in :ref:`literature_and_web`). The integration consists "
+"of two parts: provider and plugin. The provider allows to browse, manage and"
+" visualize GRASS raster and vector layers. The plugin can be used to create "
+"new GRASS locations and mapsets, change GRASS region, create and edit vector"
+" layers and analyze GRASS 2-D and 3-D data with more than 400 GRASS modules."
+" In this section, we'll introduce the provider and plugin functionalities "
+"and give some examples of managing and working with GRASS data."
+msgstr ""
+"Integracija sa GRASS-om omogućava pristup GRASS GIS bazama podataka i "
+"funkcijama (pogledajte GRASS-PROJECT u :ref:`literature_and_web`). Sastoji "
+"se od dva dela: provajdera i dodatka. Provajder omogućava pregledanje, "
+"upravljanje i prikaz GRASS rasterskih i vektorskih slojeva. Dodatak se može "
+"koristiti za pravljenje novih GRASS lokacija i skupova karata, promenu GRASS"
+" regiona, pravljenje i uređivanje vektorskih slojeva i analizu 2D i 3D "
+"podataka pomoću više od 400 GRASS modula. U ovom odeljku predstavićemo "
+"funkcije provajdera i dodatka i dati primere upravljanja i rada sa GRASS "
+"podacima."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:21
+msgid ""
+"The provider supports GRASS version 6 and 7, the plugin supports GRASS 6 and"
+" 7 (starting from QGIS 2.12). QGIS distribution may contain provider/plugin "
+"for either GRASS 6 or GRASS 7 or for both versions at the same time "
+"(binaries have different file names). Only one version of the "
+"provider/plugin may be loaded on runtime however."
+msgstr ""
+"Provajder podržava GRASS verzije 6 i 7, a dodatak podržava GRASS 6 i 7 (od "
+"QGIS-a 2.12). QGIS distribucija može sadržati provajder/dodatak za GRASS 6 "
+"ili GRASS 7 ili za obe verzije istovremeno (izvršne datoteke imaju različite"
+" nazive). Međutim, pri izvršavanju može biti učitana samo jedna verzija "
+"provajdera/dodatka."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:28
+msgid "Demo dataset"
+msgstr "Demonstracioni skup podataka"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:30
+msgid ""
+"As an example, we will use the QGIS Alaska dataset (see section "
+":ref:`label_sampledata`). It includes a small sample GRASS :file:`LOCATION` "
+"with three vector layers and one raster elevation map. Create a new folder "
+"called :file:`grassdata`, download the QGIS 'Alaska' dataset "
+":file:`qgis\\_sample\\_data.zip` from https://qgis.org/downloads-list/#data "
+"and unzip the file into :file:`grassdata`."
+msgstr ""
+"Kao primer koristićemo skup podataka QGIS Alaska (pogledajte odeljak "
+":ref:`label_sampledata`). Sadrži mali primer GRASS :file:`LOCATION` sa tri "
+"vektorska sloja i jednom rasterskom kartom nadmorske visine. Napravite novu "
+"fasciklu pod nazivom :file:`grassdata`, preuzmite QGIS skup podataka "
+"'Alaska' :file:`qgis\\_sample\\_data.zip` sa https://qgis.org/downloads-"
+"list/#data i raspakujte datoteku u :file:`grassdata`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:36
+msgid ""
+"More sample GRASS :file:`LOCATIONs` are available at the GRASS_ website."
+msgstr "Još primera GRASS :file:`LOCATIONs` dostupno je na veb sajtu GRASS_."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:43
+msgid "Loading GRASS raster and vector layers"
+msgstr "Učitavanje GRASS rasterskih i vektorskih slojeva"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:45
+msgid ""
+"If the provider is loaded in QGIS, the location item with GRASS |grassLogo| "
+"icon is added in the browser tree under each folder item which contains "
+"GRASS location. Go to the folder :file:`grassdata` and expand location "
+":file:`alaska` and mapset :file:`demo`."
+msgstr ""
+"Ako je provajder učitan u QGIS, stavka lokacije sa GRASS ikonom |grassLogo| "
+"dodaje se u stablo pregledača ispod svake fascikle koja sadrži GRASS "
+"lokaciju. Idite u fasciklu :file:`grassdata` i proširite lokaciju "
+":file:`alaska` i skup karata :file:`demo`."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:863
 msgid "grassLogo"
 msgstr "grassLogo"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:50
+msgid ""
+"You can load GRASS raster and vector layers like any other layer from the "
+"browser either by double click on layer item or by dragging and dropping to "
+"map canvas or legend."
+msgstr ""
+"GRASS rasterske i vektorske slojeve možete učitati iz pregledača kao bilo "
+"koji drugi sloj, dvostrukim klikom na stavku sloja ili prevlačenjem na "
+"platno karte ili legendu."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:53
+msgid "**GRASS Data Loading**"
+msgstr "**Učitavanje GRASS podataka**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:55
+msgid ""
+"If you don't see GRASS location item, verify in :menuselection:`Help --> "
+"About --> Providers` if GRASS vector provider is loaded."
+msgstr ""
+"Ako ne vidite stavku GRASS lokacije, proverite u :menuselection:`Pomoć --> O"
+" programu --> Dobavljači` da li je učitan GRASS dobavljač vektorskih "
+"podataka."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:62
+msgid "Importing data into a GRASS LOCATION via drag and drop"
+msgstr "Uvoz podataka u GRASS LOCATION prevlačenjem"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:64
+msgid ""
+"This section gives an example of how to import raster and vector data into a"
+" GRASS mapset."
+msgstr ""
+"Ovaj odeljak daje primer uvoza rasterskih i vektorskih podataka u GRASS skup"
+" karata."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:66
+msgid "In QGIS browser navigate to the mapset you want to import data into."
+msgstr ""
+"U QGIS pregledaču pronađite skup karata u koji želite da uvezete podatke."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:67
+msgid ""
+"In QGIS browser find a layer you want to import to GRASS, note that you can "
+"open another instance of the browser (:guilabel:`Browser Panel (2)`) if "
+"source data are too far from the mapset in the tree."
+msgstr ""
+"U QGIS pregledaču pronađite sloj koji želite da uvezete u GRASS. Imajte u "
+"vidu da možete otvoriti drugu instancu pregledača (:guilabel:`Panel "
+"Pregledač (2)`) ako su izvorni podaci u stablu previše udaljeni od skupa "
+"karata."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:70
+msgid ""
+"Drag a layer and drop it on the target mapset. The import may take some time"
+" for larger layers, you will see animated icon |import| in front of new "
+"layer item until the import finishes."
+msgstr ""
+"Prevucite sloj na ciljni skup karata. Uvoz većih slojeva može potrajati; "
+"ispred stavke novog sloja prikazuje se animirana ikona |import| sve dok se "
+"uvoz ne završi."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:873
 msgid "import"
 msgstr "import"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:74
+msgid ""
+"When raster data are in different CRS, they can be reprojected using an "
+":guilabel:`Approximate` (fast) or :guilabel:`Exact` (precise) "
+"transformation. If a link to the source raster is created (using "
+"``r.external``), the source data are in the same CRS and the format is known"
+" to GDAL, the source data CRS will be used. You can set these options in the"
+" :guilabel:`Browser` tab in :ref:`grass_options`."
+msgstr ""
+"Ako su rasterski podaci u drugom CRS-u, mogu se reprojektovati pomoću "
+":guilabel:`Približne` (brze) ili :guilabel:`Tačne` (precizne) "
+"transformacije. Ako se napravi veza sa izvornim rasterom (pomoću "
+"``r.external``), izvorni podaci su u istom CRS-u, a GDAL prepoznaje njihov "
+"format, koristiće se CRS izvornih podataka. Ove opcije možete podesiti na "
+"kartici :guilabel:`Pregledač` u :ref:`grass_options`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:80
+msgid ""
+"If a source raster has more bands, a new GRASS map is created for each layer"
+" with **.<band number>** suffix and group of all maps with |rasterGroup| "
+"icon is created. External rasters have a different icon |rasterLink|."
+msgstr ""
+"Ako izvorni raster ima više kanala, za svaki se pravi nova GRASS karta sa "
+"sufiksom **.<band number>**, kao i grupa svih karata sa ikonom "
+"|rasterGroup|. Spoljašnji rasteri imaju drugačiju ikonu |rasterLink|."
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:883
 msgid "rasterGroup"
@@ -51,6 +218,66 @@ msgstr "rasterGroup"
 msgid "rasterLink"
 msgstr "rasterLink"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:87
+msgid "Managing GRASS data in QGIS Browser"
+msgstr "Upravljanje GRASS podacima u QGIS pregledaču"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:89
+msgid ""
+"Copying maps: GRASS maps may be copied between mapsets within the same "
+"location using drag and drop."
+msgstr ""
+"Kopiranje karata: GRASS karte mogu se prevlačenjem kopirati između skupova "
+"karata u istoj lokaciji."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:90
+msgid ""
+"Deleting maps: Right click on a GRASS map and select :guilabel:`Delete` from"
+" context menu."
+msgstr ""
+"Brisanje karata: Kliknite desnim tasterom miša na GRASS kartu i iz "
+"kontekstnog menija izaberite :guilabel:`Obriši`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:91
+msgid ""
+"Renaming maps: Right click on a GRASS map and select :guilabel:`Rename` from"
+" context menu."
+msgstr ""
+"Preimenovanje karata: Kliknite desnim tasterom miša na GRASS kartu i iz "
+"kontekstnog menija izaberite :guilabel:`Preimenuj`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:96
+msgid "GRASS Options"
+msgstr "GRASS opcije"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:98
+msgid ""
+"GRASS options may be set in :guilabel:`GRASS Options` dialog, which can be "
+"opened by right clicking on the location or mapset item in the browser and "
+"then choosing :guilabel:`GRASS Options`."
+msgstr ""
+"GRASS opcije podešavaju se u dijalogu :guilabel:`GRASS opcije`, koji možete "
+"otvoriti desnim klikom na lokaciju ili skup karata u pregledaču i izborom "
+":guilabel:`GRASS opcije`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:104
+msgid "Starting the GRASS plugin"
+msgstr "Pokretanje GRASS dodatka"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:106
+msgid ""
+"To use GRASS functionalities in QGIS, you must select and load the GRASS "
+"plugin using the Plugin Manager. To do this, go to the menu "
+":menuselection:`Plugins -->` |showPluginManager| :menuselection:`Manage and "
+"Install Plugins...`, select |checkbox| :guilabel:`GRASS` and click "
+":guilabel:`OK`."
+msgstr ""
+"Da biste koristili GRASS funkcije u QGIS-u, morate izabrati i učitati GRASS "
+"dodatak pomoću upravljača dodacima. Otvorite meni :menuselection:`Dodaci "
+"-->` |showPluginManager| :menuselection:`Upravljaj dodacima i instaliraj "
+"ih...`, izaberite |checkbox| :guilabel:`GRASS` i kliknite na :guilabel:`U "
+"redu`."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:891
 msgid "showPluginManager"
 msgstr "showPluginManager"
@@ -59,37 +286,795 @@ msgstr "showPluginManager"
 msgid "checkbox"
 msgstr "checkbox"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:111
+msgid ""
+"The following main features are provided with the GRASS menu "
+"(:menuselection:`Plugins --> GRASS`) when you start the GRASS plugin:"
+msgstr ""
+"Kada pokrenete GRASS dodatak, u GRASS meniju (:menuselection:`Dodaci --> "
+"GRASS`) dostupne su sledeće glavne funkcije:"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:114
+msgid "|grassOpenMapset| :sup:`Open Mapset`"
+msgstr "|grassOpenMapset| :sup:`Otvori skup karata`"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:867
 msgid "grassOpenMapset"
 msgstr "grassOpenMapset"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:115
+msgid "|grassNewMapset| :sup:`New Mapset`"
+msgstr "|grassNewMapset| :sup:`Novi skup karata`"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:865
 msgid "grassNewMapset"
 msgstr "grassNewMapset"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:116
+msgid "|grassCloseMapset| :sup:`Close Mapset`"
+msgstr "|grassCloseMapset| :sup:`Zatvori skup karata`"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:861
 msgid "grassCloseMapset"
 msgstr "grassCloseMapset"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:117
+msgid "|grassTools| :sup:`Open GRASS Tools`"
+msgstr "|grassTools| :sup:`Otvori GRASS alatke`"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:871
 msgid "grassTools"
 msgstr "grassTools"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:118
+msgid "|grassRegion| :sup:`Display Current GRASS Region`"
+msgstr "|grassRegion| :sup:`Prikaži trenutni GRASS region`"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:869
 msgid "grassRegion"
 msgstr "grassRegion"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:119
+msgid "|general| :sup:`GRASS Options`"
+msgstr "|general| :sup:`GRASS opcije`"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:859
 msgid "general"
 msgstr "general"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:122
+msgid "Opening GRASS mapset"
+msgstr "Otvaranje GRASS skupa karata"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:124
+msgid ""
+"A GRASS mapset must be opened to get access to GRASS Tools in the plugin "
+"(the tools are disabled if no mapset is open). You can open a mapset from "
+"the browser: right click on mapset item and then choose :guilabel:`Open "
+"mapset` from context menu."
+msgstr ""
+"GRASS skup karata mora biti otvoren da biste pristupili GRASS alatkama "
+"dodatka (alatke su onemogućene ako nijedan skup karata nije otvoren). Skup "
+"karata možete otvoriti iz pregledača: kliknite desnim tasterom miša na "
+"njegovu stavku i iz kontekstnog menija izaberite :guilabel:`Otvori skup "
+"karata`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:131
+msgid "GRASS LOCATION and MAPSET"
+msgstr "GRASS LOCATION i MAPSET"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:133
+msgid ""
+"GRASS data are stored in a directory referred to as GISDBASE. This "
+"directory, often called :file:`grassdata`, must be created before you start "
+"working with the GRASS plugin in QGIS. Within this directory, the GRASS GIS "
+"data are organized by projects stored in subdirectories called "
+":file:`LOCATIONs`. Each :file:`LOCATION` is defined by its coordinate "
+"system, map projection and geographical boundaries. Each :file:`LOCATION` "
+"can have several :file:`MAPSETs` (subdirectories of the :file:`LOCATION`) "
+"that are used to subdivide the project into different topics or sub-regions,"
+" or as workspaces for individual team members (see Neteler & Mitasova 2008 "
+"in :ref:`literature_and_web`). In order to analyze vector and raster layers "
+"with GRASS modules, you generally have to import them into a GRASS "
+":file:`LOCATION`. (This is not strictly true -- with the GRASS modules "
+":file:`r.external` and :file:`v.external` you can create read-only links to "
+"external GDAL-supported datasets without importing them. This is not the "
+"usual way for beginners to work with GRASS, therefore this functionality "
+"will not be described here.)"
+msgstr ""
+"GRASS podaci čuvaju se u direktorijumu GISDBASE. Taj direktorijum, često "
+"nazvan :file:`grassdata`, mora biti napravljen pre početka rada sa GRASS "
+"dodatkom u QGIS-u. Unutar njega podaci GRASS GIS-a organizovani su po "
+"projektima u poddirektorijumima :file:`LOCATIONs`. Svaka lokacija "
+":file:`LOCATION` definisana je koordinatnim sistemom, kartografskom "
+"projekcijom i geografskim granicama. Svaka :file:`LOCATION` može imati više "
+"skupova karata :file:`MAPSETs` (poddirektorijuma lokacije :file:`LOCATION`),"
+" koji služe za podelu projekta na različite teme ili podregione ili kao "
+"radni prostori pojedinačnih članova tima (pogledajte Neteler & Mitasova 2008"
+" u :ref:`literature_and_web`). Za analizu vektorskih i rasterskih slojeva "
+"GRASS modulima obično je potrebno uvesti ih u GRASS :file:`LOCATION`. (To "
+"nije strogo neophodno: GRASS modulima :file:`r.external` i "
+":file:`v.external` možete napraviti veze samo za čitanje sa spoljašnjim "
+"skupovima podataka koje podržava GDAL, bez uvoza. Pošto to nije uobičajen "
+"način rada za početnike u GRASS-u, ta funkcionalnost ovde neće biti "
+"opisana.)"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:153
+msgid "GRASS data in the alaska LOCATION"
+msgstr "GRASS podaci u lokaciji alaska"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:158
+msgid "Importing data into a GRASS LOCATION"
+msgstr "Uvoz podataka u GRASS LOCATION"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:160
+msgid ""
+"See section :ref:`import_data_dnd` to find how data can be easily imported "
+"by dragging and dropping in the browser."
+msgstr ""
+"Pogledajte odeljak :ref:`import_data_dnd` da saznate kako se podaci "
+"jednostavno uvoze prevlačenjem u pregledaču."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:163
+msgid ""
+"This section gives an example of how to import raster and vector data into "
+"the 'alaska' GRASS :file:`LOCATION` provided by the QGIS 'Alaska' dataset in"
+" traditional way, using standard GRASS modules. Therefore, we use the "
+"landcover raster map :file:`landcover.img` and the vector GML file "
+":file:`lakes.gml` from the QGIS 'Alaska' dataset (see "
+":ref:`label_sampledata`)."
+msgstr ""
+"Ovaj odeljak daje primer uvoza rasterskih i vektorskih podataka u GRASS "
+":file:`LOCATION` „alaska“ iz QGIS skupa podataka „Alaska“, na tradicionalni "
+"način, pomoću standardnih GRASS modula. Za to koristimo rastersku kartu "
+"pokrivača zemljišta :file:`landcover.img` i vektorsku GML datoteku "
+":file:`lakes.gml` iz QGIS skupa podataka „Alaska“ (pogledajte "
+":ref:`label_sampledata`)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:169
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:215
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:284
+msgid "Start QGIS and make sure the GRASS plugin is loaded."
+msgstr "Pokrenite QGIS i proverite da li je GRASS dodatak učitan."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:170
+msgid ""
+"In the GRASS toolbar, click the |grassOpenMapset| :sup:`Open MAPSET` icon to"
+" bring up the :guilabel:`MAPSET` wizard."
+msgstr ""
+"Na GRASS traci sa alatkama kliknite na ikonu |grassOpenMapset| :sup:`Otvori "
+"MAPSET` da biste pokrenuli čarobnjak :guilabel:`MAPSET`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:172
+msgid ""
+"Select as GRASS database the folder :file:`grassdata` in the QGIS Alaska "
+"dataset, as :file:`LOCATION` 'alaska', as :file:`MAPSET` 'demo' and click "
+":guilabel:`OK`."
+msgstr ""
+"Izaberite fasciklu :file:`grassdata` u QGIS skupu podataka Alaska kao GRASS "
+"bazu podataka, „alaska“ kao :file:`LOCATION`, „demo“ kao :file:`MAPSET` i "
+"kliknite na :guilabel:`U redu`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:175
+msgid ""
+"Now click the |grassTools| :sup:`Open GRASS tools` icon. The GRASS Toolbox "
+"(see section :ref:`subsec_grass_toolbox`) dialog appears."
+msgstr ""
+"Sada kliknite na ikonu |grassTools| :sup:`Otvori GRASS alatke`. Pojavljuje "
+"se dijalog GRASS panela sa alatkama (pogledajte odeljak "
+":ref:`subsec_grass_toolbox`)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:177
+msgid ""
+"To import the raster map :file:`landcover.img`, click the module "
+":file:`r.in.gdal` in the :guilabel:`Modules Tree` tab. This GRASS module "
+"allows you to import GDAL-supported raster files into a GRASS "
+":file:`LOCATION`. The module dialog for :file:`r.in.gdal` appears."
+msgstr ""
+"Da biste uvezli rastersku kartu :file:`landcover.img`, kliknite na modul "
+":file:`r.in.gdal` na kartici :guilabel:`Stablo modula`. Ovaj GRASS modul "
+"omogućava uvoz rasterskih datoteka koje podržava GDAL u GRASS "
+":file:`LOCATION`. Pojavljuje se dijalog modula :file:`r.in.gdal`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:181
+msgid ""
+"Browse to the folder :file:`raster` in the QGIS 'Alaska' dataset and select "
+"the file :file:`landcover.img`."
+msgstr ""
+"Otvorite fasciklu :file:`raster` u QGIS skupu podataka „Alaska“ i izaberite "
+"datoteku :file:`landcover.img`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:183
+msgid ""
+"As raster output name, define :file:`landcover_grass` and click "
+":guilabel:`Run`. In the :guilabel:`Output` tab, you see the currently "
+"running GRASS command ``r.in.gdal -o input=/path/to/landcover.img "
+"output=landcover_grass``."
+msgstr ""
+"Kao naziv izlaznog rastera navedite :file:`landcover_grass` i kliknite na "
+":guilabel:`Pokreni`. Na kartici :guilabel:`Izlaz` videćete GRASS naredbu "
+"koja se trenutno izvršava: ``r.in.gdal -o input=/path/to/landcover.img "
+"output=landcover_grass``."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:187
+msgid ""
+"When it says **Successfully finished**, click :guilabel:`View Output`. The "
+":file:`landcover_grass` raster layer is now imported into GRASS and will be "
+"visualized in the QGIS canvas."
+msgstr ""
+"Kada se prikaže **Uspešno završeno**, kliknite na :guilabel:`Prikaži "
+"rezultat`. Rasterski sloj :file:`landcover_grass` sada je uvezen u GRASS i "
+"biće prikazan na QGIS platnu."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:190
+msgid ""
+"To import the vector GML file :file:`lakes.gml`, click the module "
+":file:`v.in.ogr` in the :guilabel:`Modules Tree` tab. This GRASS module "
+"allows you to import OGR-supported vector files into a GRASS "
+":file:`LOCATION`. The module dialog for :file:`v.in.ogr` appears."
+msgstr ""
+"Da biste uvezli vektorsku GML datoteku :file:`lakes.gml`, kliknite na modul "
+":file:`v.in.ogr` na kartici :guilabel:`Stablo modula`. Ovaj GRASS modul "
+"omogućava uvoz vektorskih datoteka koje podržava OGR u GRASS "
+":file:`LOCATION`. Pojavljuje se dijalog modula :file:`v.in.ogr`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:194
+msgid ""
+"Browse to the folder :file:`gml` in the QGIS 'Alaska' dataset and select the"
+" file :file:`lakes.gml` as OGR file."
+msgstr ""
+"Otvorite fasciklu :file:`gml` u QGIS skupu podataka „Alaska“ i izaberite "
+":file:`lakes.gml` kao OGR datoteku."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:196
+msgid ""
+"As vector output name, define :file:`lakes_grass` and click :guilabel:`Run`."
+" You don't have to care about the other options in this example. In the "
+":guilabel:`Output` tab you see the currently running GRASS command "
+"``v.in.ogr -o dsn=/path/to/lakes.gml output=lakes\\_grass``."
+msgstr ""
+"Kao naziv izlaznog vektora navedite :file:`lakes_grass` i kliknite na "
+":guilabel:`Pokreni`. U ovom primeru ne morate brinuti o ostalim opcijama. Na"
+" kartici :guilabel:`Izlaz` videćete GRASS naredbu koja se trenutno izvršava:"
+" ``v.in.ogr -o dsn=/path/to/lakes.gml output=lakes\\_grass``."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:200
+msgid ""
+"When it says **Successfully finished**, click :guilabel:`View Output`. The "
+":file:`lakes_grass` vector layer is now imported into GRASS and will be "
+"visualized in the QGIS canvas."
+msgstr ""
+"Kada se prikaže **Uspešno završeno**, kliknite na :guilabel:`Prikaži "
+"rezultat`. Vektorski sloj :file:`lakes_grass` sada je uvezen u GRASS i biće "
+"prikazan na QGIS platnu."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:207
+msgid "Creating a new GRASS LOCATION"
+msgstr "Pravljenje nove GRASS LOCATION"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:209
+msgid ""
+"As an example, here is the sample GRASS :file:`LOCATION alaska`, which is "
+"projected in the Albers Equal Area projection using feet as units. This "
+"sample GRASS :file:`LOCATION alaska` will be used for all examples and "
+"exercises in the following GRASS-related sections. It is useful to download "
+"and install the dataset on your computer (see :ref:`label_sampledata`)."
+msgstr ""
+"Kao primer navodimo GRASS :file:`LOCATION alaska`, koji koristi Albersovu "
+"ekvivalentnu projekciju sa stopama kao jedinicama. Ova GRASS :file:`LOCATION"
+" alaska` koristiće se za sve primere i vežbe u narednim odeljcima o GRASS-u."
+" Korisno je da preuzmete i instalirate skup podataka na računar (pogledajte "
+":ref:`label_sampledata`)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:216
+msgid ""
+"Visualize the :file:`alaska.shp` shapefile (see section :ref:`loading_file`)"
+" from the QGIS Alaska dataset (see :ref:`label_sampledata`)."
+msgstr ""
+"Prikažite shapefile datoteku :file:`alaska.shp` (pogledajte odeljak "
+":ref:`loading_file`) iz QGIS skupa podataka Alaska (pogledajte "
+":ref:`label_sampledata`)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:218
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:285
+msgid ""
+"In the GRASS toolbar, click on the |grassNewMapset| :sup:`New mapset` icon "
+"to bring up the :guilabel:`MAPSET` wizard."
+msgstr ""
+"Na GRASS traci sa alatkama kliknite na ikonu |grassNewMapset| :sup:`Novi "
+"skup karata` da biste pokrenuli čarobnjak :guilabel:`MAPSET`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:220
+msgid ""
+"Select an existing GRASS database (GISDBASE) folder :file:`grassdata`, or "
+"create one for the new :file:`LOCATION` using a file manager on your "
+"computer. Then click :guilabel:`Next`."
+msgstr ""
+"Izaberite postojeću fasciklu GRASS baze podataka (GISDBASE), "
+":file:`grassdata`, ili napravite novu za novu :file:`LOCATION` pomoću "
+"upravljača datotekama. Zatim kliknite na :guilabel:`Dalje`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:223
+msgid ""
+"We can use this wizard to create a new :file:`MAPSET` within an existing "
+":file:`LOCATION` (see section :ref:`sec_add_mapset`) or to create a new "
+":file:`LOCATION` altogether. Select |radioButtonOn| :guilabel:`Create new "
+"location` (see :numref:`figure_grass_new_location`)."
+msgstr ""
+"Ovim čarobnjakom možemo napraviti novi :file:`MAPSET` unutar postojeće "
+"lokacije :file:`LOCATION` (pogledajte odeljak :ref:`sec_add_mapset`) ili "
+"potpuno novu :file:`LOCATION`. Izaberite |radioButtonOn| :guilabel:`Napravi "
+"novu lokaciju` (pogledajte :numref:`figure_grass_new_location`)."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:881
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:227
+msgid ""
+"Enter a name for the :file:`LOCATION` -- we used 'alaska' -- and click "
+":guilabel:`Next`."
+msgstr ""
+"Unesite naziv za :file:`LOCATION` — mi smo upotrebili „alaska“ — i kliknite "
+"na :guilabel:`Dalje`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:228
+msgid ""
+"Define the projection by clicking on the radio button |radioButtonOn| "
+":guilabel:`Projection` to enable the projection list."
+msgstr ""
+"Definišite projekciju klikom na radio-dugme |radioButtonOn| "
+":guilabel:`Projekcija` da biste aktivirali listu projekcija."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:230
+msgid ""
+"We are using Albers Equal Area Alaska (feet) projection. Since we happen to "
+"know that it is represented by the EPSG ID 2964, we enter it in the search "
+"box. (Note: If you want to repeat this process for another :file:`LOCATION` "
+"and projection and haven't memorized the EPSG ID, click on the "
+"|projectionEnabled| :sup:`CRS Status` icon in the lower right-hand corner of"
+" the status bar (see section :ref:`label_projections`))."
+msgstr ""
+"Koristimo projekciju Albers Equal Area Alaska (feet). Pošto znamo da je njen"
+" EPSG ID 2964, unosimo ga u polje za pretragu. (Napomena: Ako želite da "
+"ponovite ovaj postupak za drugu :file:`LOCATION` i projekciju, a ne znate "
+"EPSG ID napamet, kliknite na ikonu |projectionEnabled| :sup:`Status CRS-a` u"
+" donjem desnom uglu statusne trake (pogledajte odeljak "
+":ref:`label_projections`))."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:879
 msgid "projectionEnabled"
 msgstr "projectionEnabled"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:236
+msgid "In :guilabel:`Filter`, insert 2964 to select the projection."
+msgstr "U :guilabel:`Filter` unesite 2964 da biste izabrali projekciju."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:237
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:242
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:290
+msgid "Click :guilabel:`Next`."
+msgstr "Kliknite na :guilabel:`Dalje`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:238
+msgid ""
+"To define the default region, we have to enter the :file:`LOCATION` bounds "
+"in the north, south, east, and west directions. Here, we simply click on the"
+" button :guilabel:`Set Current QGIS Extent`, to apply the extent of the "
+"loaded layer :file:`alaska.shp` as the GRASS default region extent."
+msgstr ""
+"Da bismo definisali podrazumevani region, treba da unesemo granice lokacije "
+":file:`LOCATION` na severu, jugu, istoku i zapadu. Ovde jednostavno kliknemo"
+" na dugme :guilabel:`Postavi trenutni prostorni obuhvat QGIS-a` da bismo "
+"prostorni obuhvat učitanog sloja :file:`alaska.shp` primenili kao obuhvat "
+"podrazumevanog GRASS regiona."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:243
+msgid ""
+"We also need to define a :file:`MAPSET` within our new :file:`LOCATION` "
+"(this is necessary when creating a new :file:`LOCATION`). You can name it "
+"whatever you like - we used 'demo'. GRASS automatically creates a special "
+":file:`MAPSET` called :file:`PERMANENT`, designed to store the core data for"
+" the project, its default spatial extent and coordinate system definitions "
+"(see Neteler & Mitasova 2008 in :ref:`literature_and_web`)."
+msgstr ""
+"Treba da definišemo i :file:`MAPSET` unutar nove lokacije :file:`LOCATION` "
+"(to je neophodno pri pravljenju nove lokacije :file:`LOCATION`). Možete ga "
+"nazvati kako želite — mi smo upotrebili „demo“. GRASS automatski pravi "
+"poseban :file:`MAPSET` pod nazivom :file:`PERMANENT`, namenjen čuvanju "
+"osnovnih podataka projekta, podrazumevanog prostornog obuhvata i definicija "
+"koordinatnog sistema (pogledajte Neteler & Mitasova 2008 u "
+":ref:`literature_and_web`)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:249
+msgid ""
+"Check out the summary to make sure it's correct and click "
+":guilabel:`Finish`."
+msgstr ""
+"Pregledajte sažetak da proverite da li je sve ispravno i kliknite na "
+":guilabel:`Završi`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:250
+msgid ""
+"The new :file:`LOCATION`, 'alaska', and two :file:`MAPSETs`, 'demo' and "
+"'PERMANENT', are created. The currently opened working set is 'demo', as you"
+" defined."
+msgstr ""
+"Napravljena je nova :file:`LOCATION`, „alaska“, i dva skupa :file:`MAPSETs`,"
+" „demo“ i „PERMANENT“. Trenutno otvoreni radni skup je „demo“, kao što ste "
+"odredili."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:252
+msgid ""
+"Notice that some of the tools in the GRASS toolbar that were disabled are "
+"now enabled."
+msgstr ""
+"Primetićete da su neke ranije onemogućene alatke na GRASS traci sada "
+"omogućene."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:261
+msgid "Creating a new GRASS LOCATION or a new MAPSET in QGIS"
+msgstr "Pravljenje nove GRASS LOCATION ili novog MAPSET-a u QGIS-u"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:263
+msgid ""
+"If that seemed like a lot of steps, it's really not all that bad and a very "
+"quick way to create a :file:`LOCATION`. The :file:`LOCATION` 'alaska' is now"
+" ready for data import (see section :ref:`sec_import_loc_data`). You can "
+"also use the already-existing vector and raster data in the sample GRASS "
+":file:`LOCATION` 'alaska', included in the QGIS 'Alaska' dataset "
+":ref:`label_sampledata`, and move on to section :ref:`label_vectmodel`."
+msgstr ""
+"Ako je delovalo kao mnogo koraka, postupak zapravo nije težak i predstavlja "
+"veoma brz način pravljenja lokacije :file:`LOCATION`. :file:`LOCATION` "
+"„alaska“ sada je spremna za uvoz podataka (pogledajte odeljak "
+":ref:`sec_import_loc_data`). Možete koristiti i postojeće vektorske i "
+"rasterske podatke u primeru GRASS lokacije :file:`LOCATION` „alaska“, "
+"uključenom u QGIS skup podataka „Alaska“ :ref:`label_sampledata`, pa preći "
+"na odeljak :ref:`label_vectmodel`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:273
+msgid "Adding a new MAPSET"
+msgstr "Dodavanje novog MAPSET-a"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:275
+msgid ""
+"A user has write access only to a GRASS :file:`MAPSET` which he or she "
+"created. This means that besides access to your own :file:`MAPSET`, you can "
+"read maps in other users' :file:`MAPSETs` (and they can read yours), but you"
+" can modify or remove only the maps in your own :file:`MAPSET`."
+msgstr ""
+"Korisnik ima pravo upisa samo u GRASS :file:`MAPSET` koji je sam napravio. "
+"To znači da, pored pristupa sopstvenom skupu :file:`MAPSET`, možete čitati "
+"karte iz skupova :file:`MAPSETs` drugih korisnika (i oni vaše), ali možete "
+"menjati ili uklanjati samo karte iz sopstvenog skupa :file:`MAPSET`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:280
+msgid ""
+"All :file:`MAPSETs` include a :file:`WIND` file that stores the current "
+"boundary coordinate values and the currently selected raster resolution (see"
+" Neteler & Mitasova 2008 in :ref:`literature_and_web`, and section "
+":ref:`sec_grass_region`)."
+msgstr ""
+"Svi skupovi :file:`MAPSETs` sadrže datoteku :file:`WIND`, koja čuva trenutne"
+" vrednosti koordinata granica i trenutno izabranu rezoluciju rastera "
+"(pogledajte Neteler & Mitasova 2008 u :ref:`literature_and_web` i odeljak "
+":ref:`sec_grass_region`)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:287
+msgid ""
+"Select the GRASS database (GISDBASE) folder :file:`grassdata` with the "
+":file:`LOCATION` 'alaska', where we want to add a further :file:`MAPSET` "
+"called 'test'."
+msgstr ""
+"Izaberite fasciklu GRASS baze podataka (GISDBASE), :file:`grassdata`, sa "
+"lokacijom :file:`LOCATION` „alaska“, u koju želimo da dodamo još jedan "
+":file:`MAPSET` pod nazivom „test“."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:291
+msgid ""
+"We can use this wizard to create a new :file:`MAPSET` within an existing "
+":file:`LOCATION` or to create a new :file:`LOCATION` altogether. Click on "
+"the radio button |radioButtonOn| :guilabel:`Select location` (see "
+":numref:`figure_grass_new_location`) and click :guilabel:`Next`."
+msgstr ""
+"Ovim čarobnjakom možemo napraviti novi :file:`MAPSET` unutar postojeće "
+"lokacije :file:`LOCATION` ili potpuno novu :file:`LOCATION`. Kliknite na "
+"radio-dugme |radioButtonOn| :guilabel:`Izaberi lokaciju` (pogledajte "
+":numref:`figure_grass_new_location`), pa na :guilabel:`Dalje`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:295
+msgid ""
+"Enter the name :file:`test` for the new :file:`MAPSET`. Below in the wizard,"
+" you see a list of existing :file:`MAPSETs` and corresponding owners."
+msgstr ""
+"Unesite naziv :file:`test` za novi :file:`MAPSET`. Ispod u čarobnjaku "
+"videćete listu postojećih skupova :file:`MAPSETs` i njihovih vlasnika."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:297
+msgid ""
+"Click :guilabel:`Next`, check out the summary to make sure it's all correct "
+"and click :guilabel:`Finish`."
+msgstr ""
+"Kliknite na :guilabel:`Dalje`, proverite sažetak i kliknite na "
+":guilabel:`Završi`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:304
+msgid "The GRASS vector data model"
+msgstr "GRASS model vektorskih podataka"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:306
+msgid ""
+"It is important to understand the GRASS vector data model prior to "
+"digitizing. In general, GRASS uses a topological vector model. This means "
+"that areas are not represented as closed polygons, but by one or more "
+"boundaries. A boundary between two adjacent areas is digitized only once, "
+"and it is shared by both areas. Boundaries must be connected and closed "
+"without gaps. An area is identified (and labelled) by the **centroid** of "
+"the area."
+msgstr ""
+"Važno je razumeti GRASS model vektorskih podataka pre digitalizacije. GRASS "
+"uglavnom koristi topološki vektorski model. To znači da površine nisu "
+"predstavljene zatvorenim poligonima, već jednom ili više granica. Granica "
+"između dve susedne površine digitalizuje se samo jednom i zajednička je za "
+"obe površine. Granice moraju biti povezane i zatvorene, bez praznina. "
+"Površina se identifikuje (i označava) svojim **centroidom**."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:313
+msgid ""
+"Besides boundaries and centroids, a vector map can also contain points and "
+"lines. All these geometry elements can be mixed in one vector and will be "
+"represented in different so-called 'layers' inside one GRASS vector map. So "
+"in GRASS, a layer is not a vector or raster map but a level inside a vector "
+"layer. This is important to distinguish carefully. (Although it is possible "
+"to mix geometry elements, it is unusual and, even in GRASS, only used in "
+"special cases such as vector network analysis. Normally, you should prefer "
+"to store different geometry elements in different layers.)"
+msgstr ""
+"Pored granica i centroida, vektorska karta može sadržati i tačke i linije. "
+"Svi ovi geometrijski elementi mogu se kombinovati u jednoj vektorskoj karti "
+"i predstavljaju se u različitim takozvanim „slojevima“ unutar nje. Dakle, u "
+"GRASS-u sloj nije vektorska ili rasterska karta, već nivo unutar vektorskog "
+"sloja. Tu razliku treba pažljivo praviti. (Iako se geometrijski elementi "
+"mogu kombinovati, to nije uobičajeno i čak se i u GRASS-u koristi samo u "
+"posebnim slučajevima, poput analize vektorskih mreža. Obično je bolje čuvati"
+" različite geometrijske elemente u različitim slojevima.)"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:322
+msgid ""
+"It is possible to store several 'layers' in one vector dataset. For example,"
+" fields, forests and lakes can be stored in one vector. An adjacent forest "
+"and lake can share the same boundary, but they have separate attribute "
+"tables. It is also possible to attach attributes to boundaries. An example "
+"might be the case where the boundary between a lake and a forest is a road, "
+"so it can have a different attribute table."
+msgstr ""
+"U jednom vektorskom skupu podataka može se čuvati više „slojeva“. Na primer,"
+" njive, šume i jezera mogu se čuvati u jednoj vektorskoj karti. Susedna šuma"
+" i jezero mogu deliti istu granicu, ali imati zasebne tabele atributa. "
+"Atribute je moguće pridružiti i granicama. Na primer, granica između jezera "
+"i šume može biti put, pa može imati drugačiju tabelu atributa."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:328
+msgid ""
+"The 'layer' of the feature is defined by the 'layer' inside GRASS. 'Layer' "
+"is the number which defines if there is more than one layer inside the "
+"dataset (e.g., if the geometry is forest or lake). For now, it can be only a"
+" number. In the future, GRASS will also support names as fields in the user "
+"interface."
+msgstr ""
+"„Sloj“ objekta definiše se „slojem“ unutar GRASS-a. „Sloj“ je broj koji "
+"označava da li u skupu podataka postoji više slojeva (npr. da li geometrija "
+"predstavlja šumu ili jezero). Za sada to može biti samo broj. U budućnosti "
+"će GRASS u korisničkom interfejsu podržavati i nazive kao polja."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:333
+msgid ""
+"Attributes can be stored inside the GRASS :file:`LOCATION` as dBase,  "
+"SQLite3 or in external database tables, for example, PostgreSQL, MySQL, "
+"Oracle, etc."
+msgstr ""
+"Atributi se mogu čuvati unutar GRASS lokacije :file:`LOCATION` kao dBase ili"
+" SQLite3, ili u tabelama spoljašnjih baza podataka, na primer PostgreSQL, "
+"MySQL, Oracle itd."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:339
+msgid ""
+"Attributes in database tables are linked to geometry elements using a "
+"'category' value."
+msgstr ""
+"Atributi u tabelama baze podataka povezuju se sa geometrijskim elementima "
+"pomoću vrednosti „kategorije“."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:345
+msgid ""
+"'Category' (key, ID) is an integer attached to geometry primitives, and it "
+"is used as the link to one key column in the database table."
+msgstr ""
+"„Kategorija“ (ključ, ID) je ceo broj pridružen geometrijskim primitivima i "
+"služi kao veza sa jednom ključnom kolonom u tabeli baze podataka."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:348
+msgid "**Learning the GRASS Vector Model**"
+msgstr "**Učenje GRASS vektorskog modela**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:350
+msgid ""
+"The best way to learn the GRASS vector model and its capabilities is to "
+"download one of the many GRASS tutorials where the vector model is described"
+" more deeply. See https://grass.osgeo.org/learn/manuals/ for more "
+"information, books and tutorials in several languages."
+msgstr ""
+"Najbolji način da naučite GRASS vektorski model i njegove mogućnosti jeste "
+"da preuzmete neki od brojnih GRASS vodiča koji ga detaljnije opisuju. Više "
+"informacija, knjige i vodiče na nekoliko jezika potražite na "
+"https://grass.osgeo.org/learn/manuals/."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:361
+msgid "Creating a new GRASS vector layer"
+msgstr "Pravljenje novog GRASS vektorskog sloja"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:363
+msgid ""
+"To create a new GRASS vector layer, select one of following items from "
+"mapset context menu in the browser:"
+msgstr ""
+"Da biste napravili novi GRASS vektorski sloj, u kontekstnom meniju skupa "
+"karata u pregledaču izaberite neku od sledećih stavki:"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:366
+msgid "New Point Layer"
+msgstr "Novi tačkasti sloj"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:367
+msgid "New Line Layer"
+msgstr "Novi linijski sloj"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:368
+msgid "New Polygon Layer"
+msgstr "Novi poligonski sloj"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:370
+msgid ""
+"and enter a name in the dialog. A new vector map will be created and layer "
+"will be added to canvas and editing started. Selecting type of the layer "
+"does not restrict geometry types which can be digitized in the vector map. "
+"In GRASS, it is possible to organize all sorts of geometry types (point, "
+"line and polygon) in one vector map. The type is only used to add the layer "
+"to the canvas, because QGIS requires a layer to have a specific type."
+msgstr ""
+"i unesite naziv u dijalogu. Biće napravljena nova vektorska karta, sloj će "
+"biti dodat na platno i započeće uređivanje. Izbor tipa sloja ne ograničava "
+"tipove geometrije koje možete digitalizovati u vektorskoj karti. U GRASS-u "
+"možete organizovati sve vrste geometrije (tačke, linije i poligone) u jednoj"
+" vektorskoj karti. Tip služi samo za dodavanje sloja na platno, jer QGIS "
+"zahteva da sloj ima određen tip."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:376
+msgid ""
+"It is also possible to add layers to existing vector maps selecting one of "
+"the items described above from context menu of existing vector map."
+msgstr ""
+"Slojeve je moguće dodati i u postojeće vektorske karte izborom neke od gore "
+"opisanih stavki iz kontekstnog menija postojeće vektorske karte."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:379
+msgid ""
+"In GRASS, it is possible to organize all sorts of geometry types (point, "
+"line and area) in one layer, because GRASS uses a topological vector model, "
+"so you don't need to select the geometry type when creating a new GRASS "
+"vector. This is different from shapefile creation with QGIS, because "
+"shapefiles use the Simple Feature vector model (see section "
+":ref:`sec_create_vector`)."
+msgstr ""
+"U GRASS-u je moguće organizovati sve vrste geometrije (tačke, linije i "
+"površine) u jednom sloju jer GRASS koristi topološki vektorski model, pa pri"
+" pravljenju nove GRASS vektorske karte ne morate birati tip geometrije. To "
+"se razlikuje od pravljenja shapefile datoteke u QGIS-u, jer shapefile "
+"koristi vektorski model jednostavnih objekata (pogledajte odeljak "
+":ref:`sec_create_vector`)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:390
+msgid "Digitizing and editing a GRASS vector layer"
+msgstr "Digitalizacija i uređivanje GRASS vektorskog sloja"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:392
+msgid ""
+"GRASS vector layers can be digitized using the standard QGIS digitizing "
+"tools. There are however some particularities, which you should know about, "
+"due to"
+msgstr ""
+"GRASS vektorski slojevi mogu se digitalizovati standardnim QGIS alatkama za "
+"digitalizaciju. Ipak, postoje posebnosti koje treba da poznajete zbog"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:395
+msgid "GRASS topological model versus QGIS simple feature"
+msgstr ""
+"razlike između GRASS topološkog modela i QGIS modela jednostavnih objekata"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:396
+msgid "complexity of GRASS model"
+msgstr "složenosti GRASS modela"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:398
+msgid "multiple layers in single maps"
+msgstr "više slojeva u jednoj karti"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:399
+msgid "multiple geometry types in single map"
+msgstr "više tipova geometrije u jednoj karti"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:400
+msgid "geometry sharing by multiple features from multiple layers"
+msgstr "geometrije koju deli više objekata iz različitih slojeva"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:402
+msgid "The particularities are discussed in the following sections."
+msgstr "Ove posebnosti razmatraju se u narednim odeljcima."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:404
+msgid "**Save, discard changes, undo, redo**"
+msgstr "**Čuvanje, odbacivanje izmena, opozivanje, ponavljanje**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:406
+msgid ""
+"All the changes done during editing are immediately written to vector map "
+"and related attribute tables."
+msgstr ""
+"Sve izmene tokom uređivanja odmah se upisuju u vektorsku kartu i povezane "
+"tabele atributa."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:408
+msgid ""
+"Changes are written after each operation, it is however, possible to do "
+"undo/redo or discard all changes when closing editing. If undo or discard "
+"changes is used, original state is rewritten in vector map and attribute "
+"tables."
+msgstr ""
+"Izmene se upisuju posle svake operacije, ali ih je moguće opozvati/ponoviti "
+"ili sve odbaciti pri završetku uređivanja. Ako se upotrebi opozivanje ili "
+"odbacivanje izmena, prvobitno stanje ponovo se upisuje u vektorsku kartu i "
+"tabele atributa."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:412
+msgid "There are two main reasons for this behaviour:"
+msgstr "Postoje dva glavna razloga za ovo ponašanje:"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:414
+msgid ""
+"It is the nature of GRASS vectors coming from conviction that user wants to "
+"do what he is doing and it is better to have data saved when the work is "
+"suddenly interrupted (for example, blackout)"
+msgstr ""
+"To je priroda GRASS vektorskih podataka, zasnovana na uverenju da korisnik "
+"želi da uradi ono što radi i da je bolje da podaci budu sačuvani ako se rad "
+"iznenada prekine (na primer, zbog nestanka struje)"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:417
+msgid ""
+"Necessity for effective editing of topological data is visualized "
+"information about topological correctness, such information can only be "
+"acquired from GRASS vector map if changes are written to the map."
+msgstr ""
+"Za efikasno uređivanje topoloških podataka potreban je vizuelni prikaz "
+"njihove topološke ispravnosti, a te informacije iz GRASS vektorske karte "
+"mogu se dobiti samo ako su izmene upisane u kartu."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:421
+msgid "**Toolbar**"
+msgstr "**Traka sa alatkama**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:423
+msgid ""
+"The 'Digitizing Toolbar' has some specific tools when a GRASS layer is "
+"edited:"
+msgstr ""
+"„Traka sa alatkama za digitalizaciju“ ima neke posebne alatke kada se "
+"uređuje GRASS sloj:"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:427
+msgid "GRASS Digitizing Tools"
+msgstr "GRASS alatke za digitalizaciju"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:430
 msgid "Icon"
@@ -111,6 +1096,14 @@ msgstr "|capturePoint|"
 msgid "capturePoint"
 msgstr "capturePoint"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:432
+msgid "New Point"
+msgstr "Nova tačka"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:432
+msgid "Digitize new point"
+msgstr "Digitalizuj novu tačku"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:434
 msgid "|captureLine|"
 msgstr "|captureLine|"
@@ -118,6 +1111,14 @@ msgstr "|captureLine|"
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:851
 msgid "captureLine"
 msgstr "captureLine"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:434
+msgid "New Line"
+msgstr "Nova linija"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:434
+msgid "Digitize new line"
+msgstr "Digitalizuj novu liniju"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:436
 msgid "|captureBoundary|"
@@ -127,6 +1128,14 @@ msgstr "|captureBoundary|"
 msgid "captureBoundary"
 msgstr "captureBoundary"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:436
+msgid "New Boundary"
+msgstr "Nova granica"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:436
+msgid "Digitize new boundary"
+msgstr "Digitalizuj novu granicu"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:438
 msgid "|captureCentroid|"
 msgstr "|captureCentroid|"
@@ -134,6 +1143,14 @@ msgstr "|captureCentroid|"
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:849
 msgid "captureCentroid"
 msgstr "captureCentroid"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:438
+msgid "New Centroid"
+msgstr "Novi centroid"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:438
+msgid "Digitize new centroid (label existing area)"
+msgstr "Digitalizuj novi centroid (označi postojeću površinu)"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:440
 msgid "|capturePolygon|"
@@ -143,6 +1160,209 @@ msgstr "|capturePolygon|"
 msgid "capturePolygon"
 msgstr "capturePolygon"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:440
+msgid "New Closed Boundary"
+msgstr "Nova zatvorena granica"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:440
+msgid "Digitize new closed boundary"
+msgstr "Digitalizuj novu zatvorenu granicu"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:443
+msgid "**Digitizing polygons in GRASS**"
+msgstr "**Digitalizacija poligona u GRASS-u**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:445
+msgid ""
+"If you want to create a polygon in GRASS, you first digitize the boundary of"
+" the polygon. Then you add a centroid (label point) into the closed "
+"boundary. The reason for this is that a topological vector model links the "
+"attribute information of a polygon always to the centroid and not to the "
+"boundary."
+msgstr ""
+"Ako želite da napravite poligon u GRASS-u, prvo digitalizujte njegovu "
+"granicu. Zatim unutar zatvorene granice dodajte centroid (tačku oznake). "
+"Razlog je to što topološki vektorski model informacije o atributima poligona"
+" uvek povezuje sa centroidom, a ne sa granicom."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:451
+msgid "**Category**"
+msgstr "**Kategorija**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:453
+msgid ""
+"Category, often called cat, is sort of ID. The name comes from times when "
+"GRASS vectors had only singly attribute \"category\". Category is used as a "
+"link between geometry and attributes. A single geometry may have multiple "
+"categories and thus represent multiple features in different layers. "
+"Currently it is possible to assign only one category per layer using QGIS "
+"editing tools. New features have automatically assigned new unique category,"
+" except boundaries. Boundaries usually only form areas and do not represent "
+"linear features, it is however possible to define attributes for a boundary "
+"later, for example in different layer."
+msgstr ""
+"Kategorija, često nazvana cat, predstavlja svojevrstan ID. Naziv potiče iz "
+"vremena kada su GRASS vektorski podaci imali samo jedan atribut, "
+"„kategoriju“. Kategorija služi kao veza između geometrije i atributa. Jedna "
+"geometrija može imati više kategorija i tako predstavljati više objekata u "
+"različitim slojevima. Trenutno se QGIS alatkama za uređivanje može dodeliti "
+"samo jedna kategorija po sloju. Novim objektima automatski se dodeljuje nova"
+" jedinstvena kategorija, osim granicama. Granice obično samo obrazuju "
+"površine i ne predstavljaju linijske objekte, ali im je kasnije moguće "
+"dodeliti atribute, na primer u drugom sloju."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:461
+msgid ""
+"New categories are always created only in currently being edited layer."
+msgstr "Nove kategorije uvek se prave samo u sloju koji se trenutno uređuje."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:463
+msgid ""
+"It is not possible to assign more categories to geometry using QGIS editing,"
+" such data are properly represented as multiple features, and individual "
+"features, even from different layers, may be deleted."
+msgstr ""
+"Pomoću QGIS uređivanja nije moguće dodeliti više kategorija geometriji. "
+"Takvi podaci pravilno se prikazuju kao više objekata, a pojedinačni objekti,"
+" čak i iz različitih slojeva, mogu se obrisati."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:467
+msgid "**Attributes**"
+msgstr "**Atributi**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:469
+msgid ""
+"Attributes of currently edited layer can only be modified. If the vector map"
+" contains more layers, features of other layers will have all attributes set"
+" to '<not editable (layer #)>' to warn you that such attribute is not "
+"editable. The reason is, that other layers may have and usually have "
+"different set of fields while QGIS only supports one fixed set of fields per"
+" layer."
+msgstr ""
+"Mogu se menjati samo atributi sloja koji se trenutno uređuje. Ako vektorska "
+"karta sadrži više slojeva, svi atributi objekata drugih slojeva biće "
+"postavljeni na „<nije moguće uređivati (sloj #)>“ kako bi vas upozorili da "
+"se ne mogu menjati. Razlog je to što drugi slojevi mogu imati, a obično i "
+"imaju, drugačiji skup polja, dok QGIS podržava samo jedan stalan skup polja "
+"po sloju."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:474
+msgid ""
+"If a geometry primitive does not have a category assigned, a new unique "
+"category is automatically assigned and new record in attribute table is "
+"created when an attribute of that geometry is changed."
+msgstr ""
+"Ako geometrijskom primitivu nije dodeljena kategorija, pri promeni njegovog "
+"atributa automatski mu se dodeljuje nova jedinstvena kategorija i pravi se "
+"novi zapis u tabeli atributa."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:479
+msgid ""
+"If you want to do bulk update of attributes in table, for example using "
+"'Field Calculator' (:ref:`vector_field_calculator`), and there are features "
+"without category which you don't want to update (typically boundaries), you "
+"can filter them out by setting 'Advanced Filter' to ``cat is not null``."
+msgstr ""
+"Ako želite masovno da ažurirate atribute u tabeli, na primer pomoću "
+"„Kalkulatora polja“ (:ref:`vector_field_calculator`), a postoje objekti bez "
+"kategorije koje ne želite da ažurirate (obično granice), možete ih "
+"izostaviti postavljanjem „Naprednog filtera“ na ``cat is not null``."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:484
+msgid "**Editing style**"
+msgstr "**Stil uređivanja**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:489
+msgid ""
+"The topological symbology is essential for effective editing of topological "
+"data. When editing starts, a specialized 'GRASS Edit' renderer is set on the"
+" layer automatically and original renderer is restored when editing is "
+"closed. The style may be customized in layer properties 'Style' tab. The "
+"style can also be stored in project file or in separate file as any other "
+"style. If you customize the style, do not change its name, because it is "
+"used to reset the style when editing is started again."
+msgstr ""
+"Topološka simbologija neophodna je za efikasno uređivanje topoloških "
+"podataka. Kada uređivanje počne, na sloj se automatski primenjuje poseban "
+"prikaz „GRASS uređivanje“, a prvobitni prikaz vraća se po završetku "
+"uređivanja. Stil možete prilagoditi na kartici „Stil“ svojstava sloja. Kao i"
+" svaki drugi stil, može se sačuvati u datoteci projekta ili zasebnoj "
+"datoteci. Ako prilagođavate stil, ne menjajte mu naziv jer se on koristi za "
+"ponovno postavljanje stila kada uređivanje ponovo počne."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:496
+msgid ""
+"Do not save project file when the layer is edited, the layer would be stored"
+" with 'Edit Style' which has no meaning if layer is not edited."
+msgstr ""
+"Ne čuvajte datoteku projekta dok se sloj uređuje jer bi sloj bio sačuvan sa "
+"„Stilom uređivanja“, koji nema smisla kada sloj nije u režimu uređivanja."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:499
+msgid ""
+"The style is based on topological information which is temporarily added to "
+"attribute table as field 'topo_symbol'. The field is automatically removed "
+"when editing is closed."
+msgstr ""
+"Stil se zasniva na topološkim informacijama koje se privremeno dodaju "
+"atributskoj tabeli kao polje 'topo_symbol'. Polje se automatski uklanja po "
+"završetku uređivanja."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:502
+msgid ""
+"Do not remove 'topo_symbol' field from attribute table, that would make "
+"features invisible because the renderer is based on that column."
+msgstr ""
+"Nemojte uklanjati polje 'topo_symbol' iz atributske tabele, jer bi objekti "
+"postali nevidljivi pošto se iscrtavanje zasniva na toj koloni."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:506
+msgid "**Snapping**"
+msgstr "**Prianjanje**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:508
+msgid ""
+"To form an area, vertices of connected boundaries must have **exactly** the "
+"same coordinates. This can be achieved using snapping tool only if canvas "
+"and vector map have the same CRS. Otherwise, due conversion from map "
+"coordinates to canvas and back, the coordinate may become slightly different"
+" due to representation error and CRS transformations."
+msgstr ""
+"Da bi se formiralo područje, temena povezanih granica moraju imati **potpuno"
+" iste** koordinate. Alatka za prianjanje to može obezbediti samo ako platno "
+"i vektorska karta imaju isti CRS. U suprotnom, pri pretvaranju koordinata "
+"karte u koordinate platna i nazad, koordinate se mogu neznatno promeniti "
+"zbog grešaka predstavljanja brojeva i CRS transformacija."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:513
+msgid "Use layer's CRS also for canvas when editing."
+msgstr "Tokom uređivanja koristite CRS sloja i za platno karte."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:516
+msgid "**Limitations**"
+msgstr "**Ograničenja**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:518
+msgid ""
+"Simultaneous editing of multiple layers within the same vector at the same "
+"time is not supported. This is mainly due to the impossibility of handling "
+"multiple undo stacks for a single data source."
+msgstr ""
+"Istovremeno uređivanje više slojeva u okviru istog vektorskog skupa nije "
+"podržano. Glavni razlog je nemogućnost upravljanja sa više stekova za "
+"poništavanje za jedan izvor podataka."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:522
+msgid ""
+"|nix| |osx| On Linux and macOS only one GRASS layer can be edited at time. "
+"This is due to a bug in GRASS which does not allow to close database drivers"
+" in random order. This is being solved with GRASS developers."
+msgstr ""
+"|nix| |osx| Na Linuxu i macOS-u može se uređivati samo jedan GRASS sloj u "
+"datom trenutku. Razlog je greška u GRASS-u koja ne dozvoljava zatvaranje "
+"upravljačkih programa baze podataka proizvoljnim redosledom. Problem se "
+"rešava sa GRASS programerima."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:875
 msgid "nix"
 msgstr "nix"
@@ -151,14 +1371,685 @@ msgstr "nix"
 msgid "osx"
 msgstr "osx"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:527
+msgid "**GRASS Edit Permissions**"
+msgstr "**Dozvole za uređivanje GRASS podataka**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:529
+msgid ""
+"You must be the owner of the GRASS :file:`MAPSET` you want to edit. It is "
+"impossible to edit data layers in a :file:`MAPSET` that is not yours, even "
+"if you have write permission."
+msgstr ""
+"Morate biti vlasnik GRASS skupa :file:`MAPSET` koji želite da uređujete. "
+"Nije moguće uređivati slojeve podataka u skupu :file:`MAPSET` koji nije vaš,"
+" čak i ako imate dozvolu za pisanje."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:539
+msgid "The GRASS region tool"
+msgstr "Alatka za GRASS region"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:542
+msgid ""
+"The region definition (setting a spatial working window) in GRASS is "
+"important for working with raster layers. Vector analysis is by default not "
+"limited to any defined region definitions. But all newly created rasters "
+"will have the spatial extension and resolution of the currently defined "
+"GRASS region, regardless of their original extension and resolution. The "
+"current GRASS region is stored in the :file:`$LOCATION/$MAPSET/WIND` file, "
+"and it defines north, south, east and west bounds, number of columns and "
+"rows, horizontal and vertical spatial resolution."
+msgstr ""
+"Definisanje regiona (postavljanje prostornog radnog prozora) u GRASS-u važno"
+" je za rad sa rasterskim slojevima. Vektorska analiza podrazumevano nije "
+"ograničena definisanim regionom. Međutim, svi novonapravljeni rasteri imaće "
+"prostorni obuhvat i rezoluciju trenutno definisanog GRASS regiona, bez "
+"obzira na izvorni obuhvat i rezoluciju. Trenutni GRASS region čuva se u "
+"datoteci :file:`$LOCATION/$MAPSET/WIND` i definiše severnu, južnu, istočnu i"
+" zapadnu granicu, broj kolona i redova i horizontalnu i vertikalnu prostornu"
+" rezoluciju."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:550
+msgid ""
+"It is possible to switch on and off the visualization of the GRASS region in"
+" the QGIS canvas using the |grassRegion| :sup:`Display current GRASS region`"
+" button."
+msgstr ""
+"Prikaz GRASS regiona na QGIS platnu može se uključiti i isključiti pomoću "
+"dugmeta |grassRegion| :sup:`Prikaži trenutni GRASS region`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:556
+msgid ""
+"The region can be modified in 'Region' tab in 'GRASS Tolls' dock widget. "
+"Type in the new region bounds and resolution, and click :guilabel:`Apply`. "
+"If you click on :guilabel:`Select the extent by dragging on canvas` you can "
+"select a new region interactively with your mouse on the QGIS canvas "
+"dragging a rectangle."
+msgstr ""
+"Region se može promeniti na kartici 'Region' usidrenog panela 'GRASS "
+"alatke'. Unesite nove granice i rezoluciju regiona i kliknite na "
+":guilabel:`Primeni`. Ako kliknete na :guilabel:`Izaberi prostorni obuhvat "
+"prevlačenjem po platnu`, možete interaktivno izabrati novi region tako što "
+"ćete mišem prevući pravougaonik na QGIS platnu."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:562
+msgid ""
+"The GRASS module :file:`g.region` provides a lot more parameters to define "
+"an appropriate region extent and resolution for your raster analysis. You "
+"can use these parameters with the GRASS Toolbox, described in section "
+":ref:`subsec_grass_toolbox`."
+msgstr ""
+"GRASS modul :file:`g.region` pruža mnogo više parametara za definisanje "
+"odgovarajućeg obuhvata i rezolucije regiona za rastersku analizu. Te "
+"parametre možete koristiti kroz GRASS kutiju alatki, opisanu u odeljku "
+":ref:`subsec_grass_toolbox`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:571
+msgid "The GRASS Toolbox"
+msgstr "GRASS kutija alatki"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:573
+msgid ""
+"The |grassTools| :sup:`Open GRASS Tools` box provides GRASS module "
+"functionalities to work with data inside a selected GRASS :file:`LOCATION` "
+"and :file:`MAPSET`. To use the GRASS Toolbox you need to open a "
+":file:`LOCATION` and :file:`MAPSET` that you have write permission for "
+"(usually granted, if you created the :file:`MAPSET`). This is necessary, "
+"because new raster or vector layers created during analysis need to be "
+"written to the currently selected :file:`LOCATION` and :file:`MAPSET`."
+msgstr ""
+"Prozor |grassTools| :sup:`Otvori GRASS alatke` pruža funkcije GRASS modula "
+"za rad sa podacima unutar izabranih GRASS elemenata :file:`LOCATION` i "
+":file:`MAPSET`. Da biste koristili GRASS kutiju alatki, morate otvoriti "
+":file:`LOCATION` i :file:`MAPSET` za koje imate dozvolu za pisanje (obično "
+"je imate ako ste sami napravili :file:`MAPSET`). To je neophodno jer novi "
+"rasterski ili vektorski slojevi nastali analizom moraju biti upisani u "
+"trenutno izabrane :file:`LOCATION` i :file:`MAPSET`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:585
+msgid "GRASS Toolbox and Module Tree"
+msgstr "GRASS kutija alatki i stablo modula"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:590
+msgid "Working with GRASS modules"
+msgstr "Rad sa GRASS modulima"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:592
+msgid ""
+"The GRASS plugin provides a user-friendly toolbox with about 200 of the "
+"available GRASS modules and functionalities."
+msgstr ""
+"GRASS dodatak pruža jednostavnu kutiju alatki sa približno 200 dostupnih "
+"GRASS modula i funkcija."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:595
+msgid ""
+"A complete list of GRASS modules available in the graphical Toolbox in QGIS "
+"is available in the GRASS wiki at https://grasswiki.osgeo.org/wiki/GRASS-"
+"QGIS_relevant_module_list."
+msgstr ""
+"Potpun spisak GRASS modula dostupnih u grafičkoj kutiji alatki u QGIS-u "
+"nalazi se na GRASS vikiju, na https://grasswiki.osgeo.org/wiki/GRASS-"
+"QGIS_relevant_module_list."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:599
+msgid ""
+"It is also possible to customize the GRASS Toolbox content. This procedure "
+"is described in section :ref:`sec_toolbox-customizing`."
+msgstr ""
+"Moguće je i prilagođavanje sadržaja GRASS kutije alatki. Postupak je opisan "
+"u odeljku :ref:`sec_toolbox-customizing`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:602
+msgid ""
+"As shown in :numref:`figure_grass_toolbox`, you can look for the appropriate"
+" GRASS module using the thematically grouped :guilabel:`Modules Tree` or the"
+" searchable :guilabel:`Modules List` tab."
+msgstr ""
+"Kao što prikazuje :numref:`figure_grass_toolbox`, odgovarajući GRASS modul "
+"možete potražiti na tematski organizovanoj kartici :guilabel:`Stablo modula`"
+" ili na pretraživoj kartici :guilabel:`Spisak modula`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:606
+msgid ""
+"By clicking on a graphical module icon, a new tab will be added to the "
+"Toolbox dialog, providing three new sub-tabs: :guilabel:`Options`, "
+":guilabel:`Output` and :guilabel:`Manual`."
+msgstr ""
+"Klikom na grafičku ikonu modula dodaje se nova kartica u dijalog kutije "
+"alatki, sa tri nove potkartice: :guilabel:`Opcije`, :guilabel:`Izlaz` i "
+":guilabel:`Priručnik`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:610
+msgid "**Options**"
+msgstr "**Opcije**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:612
+msgid ""
+"The :guilabel:`Options` tab provides a simplified module dialog where you "
+"can usually select a raster or vector layer visualized in the QGIS canvas "
+"and enter further module-specific parameters to run the module."
+msgstr ""
+"Kartica :guilabel:`Opcije` pruža pojednostavljen dijalog modula u kom obično"
+" možete izabrati rasterski ili vektorski sloj prikazan na QGIS platnu i "
+"uneti dodatne parametre specifične za modul radi njegovog izvršavanja."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:621
+msgid "GRASS Toolbox Module Options"
+msgstr "Opcije modula u GRASS kutiji alatki"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:623
+msgid ""
+"The provided module parameters are often not complete to keep the dialog "
+"simple. If you want to use further module parameters and flags, you need to "
+"start the GRASS shell and run the module in the command line."
+msgstr ""
+"Radi jednostavnosti dijaloga često nisu prikazani svi parametri modula. Ako "
+"želite dodatne parametre i zastavice, morate pokrenuti GRASS komandnu ljusku"
+" i izvršiti modul iz komandne linije."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:627
+msgid ""
+"A new feature since QGIS 1.8 is the support for a :guilabel:`Show Advanced "
+"Options` button below the simplified module dialog in the "
+":guilabel:`Options` tab. At the moment, it is only added to the module "
+":file:`v.in.ascii` as an example of use, but it will probably be part of "
+"more or all modules in the GRASS Toolbox in future versions of QGIS. This "
+"allows you to use the complete GRASS module options without the need to "
+"switch to the GRASS shell."
+msgstr ""
+"Nova mogućnost od QGIS-a 1.8 jeste dugme :guilabel:`Prikaži napredne opcije`"
+" ispod pojednostavljenog dijaloga modula na kartici :guilabel:`Opcije`. "
+"Trenutno je dodato samo modulu :file:`v.in.ascii` kao primer upotrebe, ali "
+"će verovatno postati deo više ili svih modula GRASS kutije alatki u budućim "
+"verzijama QGIS-a. Ono omogućava korišćenje svih opcija GRASS modula bez "
+"prelaska u GRASS komandnu ljusku."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:634
 msgid "**Output**"
 msgstr "**Izlaz**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:641
+msgid "GRASS Toolbox Module Output"
+msgstr "Izlaz modula u GRASS kutiji alatki"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:643
+msgid ""
+"The :guilabel:`Output` tab provides information about the output status of "
+"the module. When you click the :guilabel:`Run` button, the module switches "
+"to the :guilabel:`Output` tab and you see information about the analysis "
+"process. If all works well, you will finally see a ``Successfully finished``"
+" message."
+msgstr ""
+"Kartica :guilabel:`Izlaz` pruža informacije o izlaznom statusu modula. Kada "
+"kliknete na dugme :guilabel:`Pokreni`, modul prelazi na karticu "
+":guilabel:`Izlaz`, gde vidite informacije o analizi. Ako sve prođe kako "
+"treba, na kraju se pojavljuje poruka ``Successfully finished``."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:648
+msgid "**Manual**"
+msgstr "**Priručnik**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:655
+msgid "GRASS Toolbox Module Manual"
+msgstr "Priručnik modula u GRASS kutiji alatki"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:657
+msgid ""
+"The :guilabel:`Manual` tab shows the HTML help page of the GRASS module. You"
+" can use it to check further module parameters and flags or to get a deeper "
+"knowledge about the purpose of the module. At the end of each module manual "
+"page, you see further links to the :file:`Main Help index`, the "
+":file:`Thematic index` and the :file:`Full index`. These links provide the "
+"same information as the module :file:`g.manual`."
+msgstr ""
+"Kartica :guilabel:`Priručnik` prikazuje HTML stranicu pomoći za GRASS modul."
+" Možete je koristiti za proveru dodatnih parametara i zastavica ili za bolje"
+" razumevanje namene modula. Na kraju stranice priručnika svakog modula "
+"nalaze se dodatni linkovi ka :file:`Main Help index`, :file:`Thematic index`"
+" i :file:`Full index`. Oni pružaju iste informacije kao modul "
+":file:`g.manual`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:667
+msgid "**Display results immediately**"
+msgstr "**Odmah prikaži rezultate**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:669
+msgid ""
+"If you want to display your calculation results immediately in your map "
+"canvas, you can use the 'View Output' button at the bottom of the module "
+"tab."
+msgstr ""
+"Ako želite da odmah prikažete rezultate računanja na platnu karte, možete "
+"koristiti dugme 'Prikaži izlaz' na dnu kartice modula."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:673
+msgid "GRASS module examples"
+msgstr "Primeri GRASS modula"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:675
+msgid ""
+"The following examples will demonstrate the power of some of the GRASS "
+"modules."
+msgstr "Sledeći primeri pokazuju mogućnosti nekih GRASS modula."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:678
+msgid "Creating contour lines"
+msgstr "Pravljenje izohipsi"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:680
+msgid ""
+"The first example creates a vector contour map from an elevation raster "
+"(DEM). Here, it is assumed that you have the Alaska :file:`LOCATION` set up "
+"as explained in section :ref:`sec_import_loc_data`."
+msgstr ""
+"Prvi primer pravi vektorsku kartu izohipsi iz rastera visina (DEM). "
+"Pretpostavlja se da ste podesili Aljasku kao :file:`LOCATION`, kao što je "
+"objašnjeno u odeljku :ref:`sec_import_loc_data`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:684
+msgid ""
+"First, open the location by clicking the |grassOpenMapset| :sup:`Open "
+"mapset` button and choosing the Alaska location."
+msgstr ""
+"Najpre otvorite lokaciju klikom na dugme |grassOpenMapset| :sup:`Otvori skup"
+" karata` i izborom lokacije Aljaske."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:686
+msgid ""
+"Now open the Toolbox with the |grassTools| :sup:`Open GRASS tools` button."
+msgstr ""
+"Sada otvorite kutiju alatki pomoću dugmeta |grassTools| :sup:`Otvori GRASS "
+"alatke`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:687
+msgid ""
+"In the list of tool categories, double-click :menuselection:`Raster --> "
+"Surface Management --> Generate vector contour lines`."
+msgstr ""
+"Na spisku kategorija alatki dvaput kliknite na :menuselection:`Raster --> "
+"Upravljanje površima --> Generiši vektorske izohipse`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:689
+msgid ""
+"Now a single click on the tool **r.contour** will open the tool dialog as "
+"explained above (see :ref:`grass_modules`)."
+msgstr ""
+"Jednim klikom na alatku **r.contour** otvoriće se njen dijalog, kao što je "
+"ranije objašnjeno (pogledajte :ref:`grass_modules`)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:691
+msgid "In the :guilabel:`Name of input raster map` enter ``gtopo30``."
+msgstr "U polje :guilabel:`Naziv ulazne rasterske karte` unesite ``gtopo30``."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:692
+msgid ""
+"Type into the :guilabel:`Increment between Contour levels` |selectNumber| "
+"the value 100. (This will create contour lines at intervals of 100 meters.)"
+msgstr ""
+"U polje :guilabel:`Visinski interval izohipsi` |selectNumber| unesite "
+"vrednost 100. (Time se prave izohipse sa intervalom od 100 metara.)"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:887
 msgid "selectNumber"
 msgstr "selectNumber"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:694
+msgid ""
+"Type into the :guilabel:`Name for output vector map` the name ``ctour_100``."
+msgstr ""
+"U polje :guilabel:`Naziv izlazne vektorske karte` unesite ``ctour_100``."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:695
+msgid ""
+"Click :guilabel:`Run` to start the process. Wait for several moments until "
+"the message ``Successfully finished`` appears in the output window. Then "
+"click :guilabel:`View Output` and :guilabel:`Close`."
+msgstr ""
+"Kliknite na :guilabel:`Pokreni` da biste započeli postupak. Sačekajte "
+"nekoliko trenutaka dok se u izlaznom prozoru ne pojavi poruka ``Successfully"
+" finished``. Zatim kliknite na :guilabel:`Prikaži izlaz` i "
+":guilabel:`Zatvori`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:699
+msgid ""
+"Since this is a large region, it will take a while to display. After it "
+"finishes rendering, you can open the layer properties window to change the "
+"line color so that the contours appear clearly over the elevation raster, as"
+" in :ref:`vector_properties_dialog`."
+msgstr ""
+"Pošto je region veliki, prikazivanje će potrajati. Kada se iscrtavanje "
+"završi, možete otvoriti svojstva sloja i promeniti boju linija da bi se "
+"izohipse jasno videle preko rastera visina, kao u "
+":ref:`vector_properties_dialog`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:703
+msgid ""
+"Next, zoom in to a small, mountainous area in the center of Alaska. Zooming "
+"in close, you will notice that the contours have sharp corners. GRASS offers"
+" the **v.generalize** tool to slightly alter vector maps while keeping their"
+" overall shape. The tool uses several different algorithms with different "
+"purposes. Some of the algorithms (i.e., Douglas Peuker and Vertex Reduction)"
+" simplify the line by removing some of the vertices. The resulting vector "
+"will load faster. This process is useful when you have a highly detailed "
+"vector, but you are creating a very small-scale map, so the detail is "
+"unnecessary."
+msgstr ""
+"Zatim uvećajte malo planinsko područje u središtu Aljaske. Pri većem "
+"uvećanju primetićete da izohipse imaju oštre uglove. GRASS nudi alatku "
+"**v.generalize** za blagu izmenu vektorskih karata uz očuvanje opšteg "
+"oblika. Alatka koristi više algoritama različite namene. Neki algoritmi "
+"(npr. Douglas Peuker i Vertex Reduction) pojednostavljuju liniju uklanjanjem"
+" dela temena. Dobijeni vektor učitava se brže. To je korisno kada imate "
+"veoma detaljan vektor, a pravite kartu veoma sitne razmere, pa detalji nisu "
+"potrebni."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:712
+msgid "**The simplify tool**"
+msgstr "**Alatka za pojednostavljivanje**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:714
+msgid ""
+"Note that QGIS has a :menuselection:`Vector --> Geometry Tools --> Simplify "
+"geometries` tool that works just like the GRASS **v.generalize** Douglas-"
+"Peuker algorithm."
+msgstr ""
+"Primetite da QGIS ima alatku :menuselection:`Vektor --> Alatke za geometriju"
+" --> Pojednostavi geometrije`, koja radi kao algoritam Douglas-Peuker u "
+"GRASS modulu **v.generalize**."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:718
+msgid ""
+"However, the purpose of this example is different. The contour lines created"
+" by ``r.contour`` have sharp angles that should be smoothed. Among the "
+"**v.generalize** algorithms, there is Chaiken's, which does just that (also "
+"Hermite splines). Be aware that these algorithms can **add** additional "
+"vertices to the vector, causing it to load even more slowly."
+msgstr ""
+"Međutim, ovaj primer ima drugačiji cilj. Izohipse napravljene pomoću "
+"``r.contour`` imaju oštre uglove koje treba izgladiti. Među algoritmima "
+"modula **v.generalize** postoji Chaiken, koji radi upravo to (kao i "
+"Hermitovi splajnovi). Imajte na umu da ovi algoritmi mogu **dodati** nova "
+"temena vektoru, pa se on učitava još sporije."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:724
+msgid ""
+"Open the GRASS Toolbox and double-click the categories "
+":menuselection:`Vector --> Develop map --> Generalization`, then click on "
+"the **v.generalize** module to open its options window."
+msgstr ""
+"Otvorite GRASS kutiju alatki i dvaput kliknite na kategorije "
+":menuselection:`Vektor --> Izrada karte --> Generalizacija`, a zatim "
+"kliknite na modul **v.generalize** da biste otvorili njegov prozor opcija."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:727
+msgid ""
+"Check that the 'ctour_100' vector appears as the :guilabel:`Name of input "
+"vector`."
+msgstr ""
+"Proverite da li se vektor 'ctour_100' pojavljuje kao :guilabel:`Naziv "
+"ulaznog vektora`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:728
+msgid ""
+"From the list of algorithms, choose Chaiken's. Leave all other options at "
+"their default, and scroll down to the last row to enter in the field "
+":guilabel:`Name for output vector map` 'ctour_100_smooth', and click "
+":guilabel:`Run`."
+msgstr ""
+"Sa spiska algoritama izaberite Chaiken. Ostavite podrazumevane vrednosti "
+"ostalih opcija i pomerite se do poslednjeg reda, gde u polje "
+":guilabel:`Naziv izlazne vektorske karte` unesite 'ctour_100_smooth', a "
+"zatim kliknite na :guilabel:`Pokreni`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:731
+msgid ""
+"The process takes several moments. Once ``Successfully finished`` appears in"
+" the output windows, click :guilabel:`View Output` and then "
+":guilabel:`Close`."
+msgstr ""
+"Postupak traje nekoliko trenutaka. Kada se u izlaznim prozorima pojavi "
+"``Successfully finished``, kliknite na :guilabel:`Prikaži izlaz`, a zatim na"
+" :guilabel:`Zatvori`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:733
+msgid ""
+"You may change the color of the vector to display it clearly on the raster "
+"background and to contrast with the original contour lines. You will notice "
+"that the new contour lines have smoother corners than the original while "
+"staying faithful to the original overall shape."
+msgstr ""
+"Možete promeniti boju vektora kako bi se jasno video na rasterskoj podlozi i"
+" razlikovao od izvornih izohipsi. Primetićete da nove izohipse imaju glađe "
+"uglove, a ipak verno zadržavaju prvobitni opšti oblik."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:744
+msgid "GRASS module v.generalize to smooth a vector map"
+msgstr "GRASS modul v.generalize za izglađivanje vektorske karte"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:746
+msgid "**Other uses for r.contour**"
+msgstr "**Druge primene modula r.contour**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:748
+msgid ""
+"The procedure described above can be used in other equivalent situations. If"
+" you have a raster map of precipitation data, for example, then the same "
+"method will be used to create a vector map of isohyetal (constant rainfall) "
+"lines."
+msgstr ""
+"Opisani postupak može se koristiti i u drugim sličnim situacijama. Na "
+"primer, ako imate rastersku kartu padavina, istim metodom možete napraviti "
+"vektorsku kartu izohijeta (linija jednakih padavina)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:753
+msgid "Creating a Hillshade 3-D effect"
+msgstr "Pravljenje 3D efekta senčenog reljefa"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:755
+msgid ""
+"Several methods are used to display elevation layers and give a 3-D effect "
+"to maps. The use of contour lines, as shown above, is one popular method "
+"often chosen to produce topographic maps. Another way to display a 3-D "
+"effect is by hillshading. The hillshade effect is created from a DEM "
+"(elevation) raster by first calculating the slope and aspect of each cell, "
+"then simulating the sun's position in the sky and giving a reflectance value"
+" to each cell. Thus, you get sun-facing slopes lighted; the slopes facing "
+"away from the sun (in shadow) are darkened."
+msgstr ""
+"Više metoda koristi se za prikaz slojeva visina i davanje 3D efekta kartama."
+" Upotreba izohipsi, kao iznad, popularna je metoda za izradu topografskih "
+"karata. Drugi način je senčenje reljefa. Efekat nastaje iz DEM rastera "
+"visina tako što se prvo računaju nagib i ekspozicija svake ćelije, zatim "
+"simulira položaj Sunca na nebu i svakoj ćeliji dodeljuje vrednost "
+"refleksije. Padine okrenute Suncu tako su osvetljene, dok su one okrenute od"
+" Sunca (u senci) zatamnjene."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:763
+msgid ""
+"Begin this example by loading the ``gtopo30`` elevation raster. Start the "
+"GRASS Toolbox, and under the Raster category, double-click to open "
+":menuselection:`Spatial analysis --> Terrain analysis`."
+msgstr ""
+"Počnite primer učitavanjem rastera visina ``gtopo30``. Pokrenite GRASS "
+"kutiju alatki i u kategoriji Raster dvostrukim klikom otvorite "
+":menuselection:`Prostorna analiza --> Analiza terena`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:766
+msgid "Then click **r.shaded.relief** to open the module."
+msgstr "Zatim kliknite na **r.shaded.relief** da biste otvorili modul."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:767
+msgid "Change the :guilabel:`azimuth angle` |selectNumber| 270 to 315."
+msgstr "Promenite :guilabel:`azimutni ugao` |selectNumber| sa 270 na 315."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:768
+msgid ""
+"Enter ``gtopo30_shade`` for the new hillshade raster, and click "
+":guilabel:`Run`."
+msgstr ""
+"Unesite ``gtopo30_shade`` za novi raster senčenog reljefa i kliknite na "
+":guilabel:`Pokreni`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:769
+msgid ""
+"When the process completes, add the hillshade raster to the map. You should "
+"see it displayed in grayscale."
+msgstr ""
+"Po završetku dodajte raster senčenog reljefa na kartu. Trebalo bi da bude "
+"prikazan u sivim tonovima."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:771
+msgid ""
+"To view both the hillshading and the colors of the ``gtopo30`` together, "
+"move the hillshade map below the ``gtopo30`` map in the table of contents, "
+"then open the :menuselection:`Properties` window of ``gtopo30``, switch to "
+"the :guilabel:`Transparency` tab and set its transparency level to about "
+"25%."
+msgstr ""
+"Da biste zajedno videli senčeni reljef i boje sloja ``gtopo30``, pomerite "
+"kartu senčenog reljefa ispod karte ``gtopo30`` na spisku slojeva, a zatim "
+"otvorite prozor :menuselection:`Svojstva` sloja ``gtopo30``, pređite na "
+"karticu :guilabel:`Providnost` i postavite providnost na približno 25%."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:776
+msgid ""
+"You should now have the ``gtopo30`` elevation with its colormap and "
+"transparency setting displayed **above** the grayscale hillshade map. In "
+"order to see the visual effects of the hillshading, turn off the "
+"``gtopo30_shade`` map, then turn it back on."
+msgstr ""
+"Sada bi raster visina ``gtopo30``, sa svojom paletom boja i podešenom "
+"providnošću, trebalo da bude prikazan **iznad** karte senčenog reljefa u "
+"sivim tonovima. Da biste videli vizuelni efekat senčenja, isključite kartu "
+"``gtopo30_shade``, a zatim je ponovo uključite."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:782
+msgid "Raster statistics in a vector map"
+msgstr "Rasterska statistika u vektorskoj karti"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:784
+msgid ""
+"The next example shows how a GRASS module can aggregate raster data and add "
+"columns of statistics for each polygon in a vector map."
+msgstr ""
+"Sledeći primer pokazuje kako GRASS modul može objediniti rasterske podatke i"
+" dodati kolone statistike za svaki poligon vektorske karte."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:787
+msgid ""
+"Again using the Alaska data, refer to :ref:`sec_import_loc_data` to import "
+"the :file:`shapefiles/trees.shp` file into GRASS."
+msgstr ""
+"Ponovo koristite podatke Aljaske i pratite :ref:`sec_import_loc_data` da "
+"biste uvezli datoteku :file:`shapefiles/trees.shp` u GRASS."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:789
+msgid ""
+"Now an intermediate step is required: centroids must be added to the "
+"imported trees map to make it a complete GRASS area vector (including both "
+"boundaries and centroids)."
+msgstr ""
+"Sada je potreban međukorak: uvezena karta drveća mora dobiti centroide da bi"
+" postala potpun GRASS vektorski skup područja (sa granicama i centroidima)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:792
+msgid ""
+"From the Toolbox, choose :menuselection:`Vector --> Manage features`, and "
+"open the module **v.centroids**."
+msgstr ""
+"U kutiji alatki izaberite :menuselection:`Vektor --> Upravljanje objektima` "
+"i otvorite modul **v.centroids**."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:794
+msgid ""
+"Enter as the :guilabel:`output vector map` 'forest_areas' and run the "
+"module."
+msgstr ""
+"Kao :guilabel:`izlaznu vektorsku kartu` unesite 'forest_areas' i pokrenite "
+"modul."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:795
+msgid ""
+"Now load the ``forest_areas`` vector and display the types of forests - "
+"deciduous, evergreen, mixed - in different colors: In the layer "
+":guilabel:`Properties` window, :guilabel:`Symbology` tab, choose from "
+":guilabel:`Legend type` |selectString| 'Unique value' and set the "
+":guilabel:`Classification field` to 'VEGDESC'. (Refer to the explanation of "
+"the symbology tab in :ref:`vector_style_menu` of the vector section.)"
+msgstr ""
+"Sada učitajte vektor ``forest_areas`` i prikažite tipove šuma – listopadne, "
+"zimzelene i mešovite – različitim bojama: u prozoru :guilabel:`Svojstva` "
+"sloja, na kartici :guilabel:`Simbologija`, izaberite 'Jedinstvena vrednost' "
+"u polju :guilabel:`Tip legende` |selectString| i postavite :guilabel:`Polje "
+"klasifikacije` na 'VEGDESC'. (Pogledajte objašnjenje kartice simbologije u "
+":ref:`vector_style_menu` u odeljku o vektorskim podacima.)"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:889
 msgid "selectString"
 msgstr "selectString"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:801
+msgid ""
+"Next, reopen the GRASS Toolbox and open :menuselection:`Vector --> Vector "
+"update` by other maps."
+msgstr ""
+"Zatim ponovo otvorite GRASS kutiju alatki i otvorite :menuselection:`Vektor "
+"--> Ažuriranje vektora` drugim kartama."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:803
+msgid ""
+"Click on the **v.rast.stats** module. Enter ``gtopo30`` and "
+"``forest_areas``."
+msgstr ""
+"Kliknite na modul **v.rast.stats**. Unesite ``gtopo30`` i ``forest_areas``."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:804
+msgid ""
+"Only one additional parameter is needed: Enter :guilabel:`column prefix` "
+"``elev``, and click :guilabel:`Run`. This is a computationally heavy "
+"operation, which will run for a long time (probably up to two hours)."
+msgstr ""
+"Potreban je samo još jedan parametar: unesite ``elev`` kao "
+":guilabel:`prefiks kolona` i kliknite na :guilabel:`Pokreni`. Ovo je "
+"računarski zahtevna operacija koja će dugo trajati (verovatno do dva sata)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:807
+msgid ""
+"Finally, open the ``forest_areas`` attribute table, and verify that several "
+"new columns have been added, including ``elev_min``, ``elev_max``, "
+"``elev_mean``, etc., for each forest polygon."
+msgstr ""
+"Na kraju otvorite atributsku tabelu sloja ``forest_areas`` i proverite da li"
+" je za svaki šumski poligon dodato više novih kolona, uključujući "
+"``elev_min``, ``elev_max``, ``elev_mean`` itd."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:816
+msgid "Customizing the GRASS Toolbox"
+msgstr "Prilagođavanje GRASS kutije alatki"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:818
+msgid ""
+"Nearly all GRASS modules can be added to the GRASS Toolbox. An XML interface"
+" is provided to parse the pretty simple XML files that configure the "
+"modules' appearance and parameters inside the Toolbox."
+msgstr ""
+"Gotovo svi GRASS moduli mogu se dodati u GRASS kutiju alatki. Obezbeđen je "
+"XML interfejs za tumačenje prilično jednostavnih XML datoteka koje "
+"podešavaju izgled i parametre modula u kutiji alatki."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:822
+msgid ""
+"A sample XML file for generating the module ``v.buffer`` (v.buffer.qgm) "
+"looks like this:"
+msgstr ""
+"Primer XML datoteke za generisanje modula ``v.buffer`` (v.buffer.qgm) "
+"izgleda ovako:"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:837
+msgid ""
+"The parser reads this definition and creates a new tab inside the Toolbox "
+"when you select the module."
+msgstr ""
+"Parser čita ovu definiciju i pravi novu karticu u kutiji alatki kada "
+"izaberete modul."
