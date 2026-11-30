@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-13 19:45+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,6 +35,57 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:13
+msgid "Authentication infrastructure"
+msgstr "Infrastruktura za autentifikaciju"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:14
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Za primere koda na ovoj stranici potrebni su sledeći uvozi modula ako radite"
+" izvan PyQGIS konzole:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:50
+msgid "Introduction"
+msgstr "Uvod"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:52
+msgid ""
+"User reference of the Authentication infrastructure can be read in the  User"
+" Manual in the :ref:`authentication_overview` paragraph."
+msgstr ""
+"Korisnička dokumentacija infrastrukture za autentifikaciju nalazi se u "
+"Korisničkom priručniku, u odeljku :ref:`authentication_overview`."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:55
+msgid ""
+"This chapter describes the best practices to use the Authentication system "
+"from a developer perspective."
+msgstr ""
+"Ovo poglavlje opisuje dobre prakse korišćenja sistema autentifikacije iz "
+"ugla programera."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:58
+msgid ""
+"The authentication system is widely used in QGIS Desktop by data providers "
+"whenever credentials are required to access a particular resource, for "
+"example when a layer establishes a connection to a Postgres database."
+msgstr ""
+"Izvori podataka u QGIS Desktopu široko koriste sistem autentifikacije kada "
+"su potrebni pristupni podaci za resurs, na primer pri povezivanju sloja sa "
+"Postgres bazom."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:62
+msgid ""
+"There are also a few widgets in the QGIS gui library that plugin developers "
+"can use to easily integrate the authentication infrastructure into their "
+"code:"
+msgstr ""
+"U QGIS gui biblioteci postoje i vidžeti koji programerima dodataka "
+"olakšavaju integraciju autentifikacije u kod:"
+
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:65
 msgid ":class:`QgsAuthConfigEditor <qgis.gui.QgsAuthConfigEditor>`"
 msgstr ":class:`QgsAuthConfigEditor <qgis.gui.QgsAuthConfigEditor>`"
@@ -47,10 +98,550 @@ msgstr ":class:`QgsAuthConfigSelect <qgis.gui.QgsAuthConfigSelect>`"
 msgid ":class:`QgsAuthSettingsWidget <qgis.gui.QgsAuthSettingsWidget>`"
 msgstr ":class:`QgsAuthSettingsWidget <qgis.gui.QgsAuthSettingsWidget>`"
 
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:69
+msgid ""
+"A good code reference can be read from the authentication infrastructure "
+":source:`tests code <tests/src/python/test_qgsauthsystem.py>`."
+msgstr ""
+"Dobar primer koda nalazi se u :source:`testovima "
+"<tests/src/python/test_qgsauthsystem.py>` infrastrukture za autentifikaciju."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:74
+msgid ""
+"Due to the security constraints that were taken into account during the "
+"authentication infrastructure design, only a selected subset of the internal"
+" methods are exposed to Python."
+msgstr ""
+"Zbog bezbednosnih ograničenja uzetih u obzir pri projektovanju "
+"infrastrukture, Python-u je izložen samo odabrani podskup internih metoda."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:81
+msgid "Glossary"
+msgstr "Rečnik pojmova"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:83
+msgid ""
+"Here are some definition of the most common objects treated in this chapter."
+msgstr "Slede definicije najčešćih objekata obrađenih u ovom poglavlju."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:86
+msgid "Master Password"
+msgstr "Glavna lozinka"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:88
+msgid ""
+"Password to allow access and decrypt credential stored in the QGIS "
+"Authentication DB"
+msgstr ""
+"Lozinka koja omogućava pristup i dešifrovanje pristupnih podataka sačuvanih "
+"u QGIS bazi autentifikacije"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:90
+msgid "Authentication Database"
+msgstr "Baza podataka autentifikacije"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:92
+msgid ""
+"A :term:`Master Password` encrypted SQLite db :file:`qgis-auth.db` where "
+":term:`Authentication Configuration` are stored. e.g user/password, personal"
+" certificates and keys, Certificate Authorities"
+msgstr ""
+"SQLite baza :file:`qgis-auth.db` šifrovana lozinkom :term:`Master Password`,"
+" u kojoj se čuvaju :term:`Authentication Configuration`, npr. "
+"korisnik/lozinka, lični sertifikati i ključevi, sertifikaciona tela"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:95
+msgid "Authentication DB"
+msgstr "Baza autentifikacije"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:97
+msgid ":term:`Authentication Database`"
+msgstr ":term:`Authentication Database`"
+
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:98
 msgid "Authentication Configuration"
 msgstr "Konfiguracija autentifikacije"
 
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:100
+msgid ""
+"A set of authentication data depending on :term:`Authentication Method`. e.g"
+" Basic authentication method stores the couple of user/password."
+msgstr ""
+"Skup podataka za autentifikaciju koji zavisi od :term:`Authentication "
+"Method`. Na primer, osnovni metod čuva par korisnik/lozinka."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:102
+msgid "Authentication Config"
+msgstr "Konfiguracija autentifikacije"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:104
+msgid ":term:`Authentication Configuration`"
+msgstr ":term:`Authentication Configuration`"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:105
+msgid "Authentication Method"
+msgstr "Metod autentifikacije"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:107
+msgid ""
+"A specific method used to get authenticated. Each method has its own "
+"protocol used to gain the authenticated level. Each method is implemented as"
+" shared library loaded dynamically during QGIS authentication infrastructure"
+" init."
+msgstr ""
+"Određeni način autentifikacije. Svaki metod ima sopstveni protokol za "
+"potvrdu identiteta i implementiran je kao deljena biblioteka koja se "
+"dinamički učitava pri inicijalizaciji QGIS infrastrukture autentifikacije."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:116
+msgid "QgsAuthManager the entry point"
+msgstr "QgsAuthManager kao ulazna tačka"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:118
+msgid ""
+"The :class:`QgsAuthManager <qgis.core.QgsAuthManager>` singleton is the "
+"entry point to use the credentials stored in the QGIS encrypted "
+":term:`Authentication DB`, i.e. the :file:`qgis-auth.db` file under the "
+"active :ref:`user profile <user_profiles>` folder."
+msgstr ""
+"Jedinstvena instanca :class:`QgsAuthManager <qgis.core.QgsAuthManager>` "
+"ulazna je tačka za pristup podacima u šifrovanoj QGIS bazi "
+":term:`Authentication DB`, odnosno datoteci :file:`qgis-auth.db` u fascikli "
+"aktivnog :ref:`korisničkog profila <user_profiles>`."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:123
+msgid ""
+"This class takes care of the user interaction: by asking to set a master "
+"password or by transparently using it to access encrypted stored "
+"information."
+msgstr ""
+"Klasa upravlja interakcijom sa korisnikom: traži postavljanje glavne lozinke"
+" ili je neprimetno koristi za pristup sačuvanim šifrovanim informacijama."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:129
+msgid "Init the manager and set the master password"
+msgstr "Inicijalizacija upravljača i postavljanje glavne lozinke"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:131
+msgid ""
+"The following snippet gives an example to set master password to open the "
+"access to the authentication settings. Code comments are important to "
+"understand the snippet."
+msgstr ""
+"Sledeći isečak pokazuje postavljanje glavne lozinke za pristup podešavanjima"
+" autentifikacije. Komentari koda važni su za razumevanje primera."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:166
+msgid "Populate authdb with a new Authentication Configuration entry"
+msgstr "Dodavanje nove konfiguracije autentifikacije u authdb"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:168
+msgid ""
+"Any stored credential is a :term:`Authentication Configuration` instance of "
+"the :class:`QgsAuthMethodConfig <qgis.core.QgsAuthMethodConfig>` class "
+"accessed using a unique string like the following one::"
+msgstr ""
+"Svaki sačuvani skup pristupnih podataka je :term:`Authentication "
+"Configuration`, instanca klase :class:`QgsAuthMethodConfig "
+"<qgis.core.QgsAuthMethodConfig>`, kojoj se pristupa jedinstvenom niskom "
+"poput::"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:174
+msgid ""
+"that string is generated automatically when creating an entry using the QGIS"
+" API or GUI, but it might be useful to manually set it to a known value in "
+"case the configuration must be shared (with different credentials) between "
+"multiple users within an organization."
+msgstr ""
+"Ta niska generiše se automatski pri pravljenju stavke kroz QGIS API ili "
+"grafički interfejs. Ipak, korisno je ručno postaviti poznatu vrednost kada "
+"konfiguraciju, sa različitim pristupnim podacima, deli više korisnika "
+"organizacije."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:179
+msgid ""
+":class:`QgsAuthMethodConfig <qgis.core.QgsAuthMethodConfig>` is the base "
+"class for any :term:`Authentication Method`. Any Authentication Method sets "
+"a configuration hash map where authentication information will be stored. "
+"Hereafter a useful snippet to store PKI-path credentials for a hypothetical "
+"alice user:"
+msgstr ""
+":class:`QgsAuthMethodConfig <qgis.core.QgsAuthMethodConfig>` osnovna je "
+"klasa za svaki :term:`Authentication Method`. Svaki metod postavlja heš mapu"
+" konfiguracije za čuvanje podataka autentifikacije. Sledeći primer čuva PKI "
+"putanje pristupnih podataka zamišljenog korisnika alice:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:207
+msgid "Available Authentication methods"
+msgstr "Dostupni metodi autentifikacije"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:209
+msgid ""
+":term:`Authentication Method` libraries are loaded dynamically during "
+"authentication manager init. Available authentication methods are:"
+msgstr ""
+"Biblioteke :term:`Authentication Method` dinamički se učitavaju pri "
+"inicijalizaciji upravljača autentifikacijom. Dostupni metodi su:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:217
+msgid "Method"
+msgstr "Metod"
+
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:218
 msgid "Description"
 msgstr "Opis"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:219
+msgid "Target providers"
+msgstr "Ciljni izvori podataka"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:220
+msgid "``Basic``"
+msgstr "``Basic``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:221
+msgid "User and password authentication"
+msgstr "Autentifikacija korisničkim imenom i lozinkom"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:222
+msgid "postgres, oracle, ows, wfs, wcs, wms, ogr, gdal, proxy"
+msgstr "postgres, oracle, ows, wfs, wcs, wms, ogr, gdal, proxy"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:223
+msgid "``APIHeader``"
+msgstr "``APIHeader``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:224
+msgid "HTTP headers"
+msgstr "HTTP zaglavlja"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:225
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:240
+msgid "ows, wfs, wcs, wms"
+msgstr "ows, wfs, wcs, wms"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:226
+msgid "``AWSS3``"
+msgstr "``AWSS3``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:227
+msgid "AWS Simple Storage Service"
+msgstr "AWS Simple Storage Service"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:228
+msgid "awss3"
+msgstr "awss3"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:229
+msgid "``EsriToken``"
+msgstr "``EsriToken``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:230
+msgid "ESRI token based authentication for ArcGIS REST servers"
+msgstr "Autentifikacija ESRI tokenom za ArcGIS REST servere"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:231
+msgid "arcgismapserver, arcgisfeatureserver"
+msgstr "arcgismapserver, arcgisfeatureserver"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:232
+msgid "``Identity-Cert``"
+msgstr "``Identity-Cert``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:233
+msgid "Identity certificate authentication"
+msgstr "Autentifikacija pomoću sertifikata identiteta"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:234
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:243
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:246
+msgid "ows, wfs, wcs, wms, postgres"
+msgstr "ows, wfs, wcs, wms, postgres"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:235
+msgid "``MapTilerHmacSha256``"
+msgstr "``MapTilerHmacSha256``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:236
+msgid "MapTiler HMAC-SHA256"
+msgstr "MapTiler HMAC-SHA256"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:237
+msgid "wms, vectortile, xyzvectortiles"
+msgstr "wms, vectortile, xyzvectortiles"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:238
+msgid "``OAuth2``"
+msgstr "``OAuth2``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:239
+msgid "OAuth2 authentication"
+msgstr "OAuth2 autentifikacija"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:241
+msgid "``PKI-Paths``"
+msgstr "``PKI-Paths``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:242
+msgid "PKI paths authentication"
+msgstr "Autentifikacija PKI putanjama"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:244
+msgid "``PKI-PKCS#12``"
+msgstr "``PKI-PKCS#12``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:245
+msgid "PKI PKCS#12 authentication"
+msgstr "Autentifikacija PKI PKCS#12"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:252
+msgid "Populate Authorities"
+msgstr "Dodavanje sertifikacionih tela"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:270
+msgid "Manage PKI bundles with QgsPkiBundle"
+msgstr "Upravljanje PKI paketima pomoću QgsPkiBundle"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:272
+msgid ""
+"A convenience class to pack PKI bundles composed on SslCert, SslKey and CA "
+"chain is the :class:`QgsPkiBundle <qgis.core.QgsPkiBundle>` class. Hereafter"
+" a snippet to get password protected:"
+msgstr ""
+"Klasa :class:`QgsPkiBundle <qgis.core.QgsPkiBundle>` olakšava pakovanje PKI "
+"skupova sastavljenih od SslCert, SslKey i CA lanca. Sledi primer za paket "
+"zaštićen lozinkom:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:288
+msgid ""
+"Refer to :class:`QgsPkiBundle <qgis.core.QgsPkiBundle>` class documentation "
+"to extract cert/key/CAs from the bundle."
+msgstr ""
+"Za izdvajanje sertifikata, ključa i CA sertifikata iz paketa pogledajte "
+"dokumentaciju klase :class:`QgsPkiBundle <qgis.core.QgsPkiBundle>`."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:294
+msgid "Remove an entry from authdb"
+msgstr "Uklanjanje stavke iz authdb"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:295
+msgid ""
+"We can remove an entry from :term:`Authentication Database` using it's "
+"``authcfg`` identifier with the following snippet:"
+msgstr ""
+"Stavku iz :term:`Authentication Database` možemo ukloniti pomoću "
+"identifikatora ``authcfg``, kao u sledećem primeru:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:306
+msgid "Leave authcfg expansion to QgsAuthManager"
+msgstr "Prepustite proširivanje authcfg klasi QgsAuthManager"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:308
+msgid ""
+"The best way to use an :term:`Authentication Config` stored in the "
+":term:`Authentication DB` is referring it with the unique identifier "
+"``authcfg``. Expanding, means convert it from an identifier to a complete "
+"set of credentials. The best practice to use stored :term:`Authentication "
+"Config`\\s, is to leave it managed automatically by the Authentication "
+"manager. The common use of a stored configuration is to connect to an "
+"authentication enabled service like a WMS or WFS or to a DB connection."
+msgstr ""
+"Najbolje je da se na :term:`Authentication Config` sačuvanu u "
+":term:`Authentication DB` pozivate jedinstvenim identifikatorom ``authcfg``."
+" Proširivanje znači pretvaranje identifikatora u potpun skup pristupnih "
+"podataka. Pri korišćenju sačuvane :term:`Authentication Config` najbolje je "
+"prepustiti automatsko upravljanje upravljaču autentifikacijom. Konfiguracija"
+" se obično koristi za vezu sa servisom koji zahteva autentifikaciju, poput "
+"WMS-a ili WFS-a, ili sa bazom podataka."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:319
+msgid ""
+"Take into account that not all QGIS data providers are integrated with the "
+"Authentication infrastructure. Each authentication method, derived from the "
+"base class :class:`QgsAuthMethod <qgis.core.QgsAuthMethod>` and support a "
+"different set of Providers. For example the :meth:`certIdentity() "
+"<qgis.core.QgsAuthManager.certIdentity>` method supports the following list "
+"of providers:"
+msgstr ""
+"Nisu svi QGIS izvori podataka integrisani sa infrastrukturom "
+"autentifikacije. Svaki metod izveden iz osnovne klase :class:`QgsAuthMethod "
+"<qgis.core.QgsAuthMethod>` podržava drugačiji skup izvora. Na primer, metoda"
+" :meth:`certIdentity() <qgis.core.QgsAuthManager.certIdentity>` podržava "
+"sledeće izvore:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:331
+msgid "Sample output:"
+msgstr "Primer izlaza:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:337
+msgid ""
+"For example, to access a WMS service using stored credentials identified "
+"with ``authcfg = 'fm1s770'``, we just have to use the ``authcfg`` in the "
+"data source URL like in the following snippet:"
+msgstr ""
+"Za pristup WMS servisu pomoću sačuvanih podataka identifikovanih sa "
+"``authcfg = 'fm1s770'``, dovoljno je koristiti ``authcfg`` u URL adresi "
+"izvora, kao u sledećem primeru:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:362
+msgid ""
+"In the upper case, the ``wms`` provider will take care to expand ``authcfg``"
+" URI parameter with credential just before setting the HTTP connection."
+msgstr ""
+"U prethodnom primeru izvor ``wms`` proširuje URI parametar ``authcfg`` "
+"pristupnim podacima neposredno pre uspostavljanja HTTP veze."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:367
+msgid ""
+"The developer would have to leave ``authcfg`` expansion to the "
+":class:`QgsAuthManager <qgis.core.QgsAuthManager>`, in this way he will be "
+"sure that expansion is not done too early."
+msgstr ""
+"Programer treba da prepusti proširivanje ``authcfg`` klasi "
+":class:`QgsAuthManager <qgis.core.QgsAuthManager>` kako se ono ne bi obavilo"
+" prerano."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:370
+msgid ""
+"Usually an URI string, built using the :class:`QgsDataSourceURI "
+"<qgis.core.QgsDataSourceUri>` class, is used to set a data source in the "
+"following way:"
+msgstr ""
+"Obično se za postavljanje izvora podataka koristi URI niska napravljena "
+"klasom :class:`QgsDataSourceURI <qgis.core.QgsDataSourceUri>`, na sledeći "
+"način:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:388
+msgid ""
+"The ``False`` parameter is important to avoid URI complete expansion of the "
+"``authcfg`` id present in the URI."
+msgstr ""
+"Parametar ``False`` važan je za sprečavanje potpunog proširivanja URI "
+"identifikatora ``authcfg``."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:394
+msgid "PKI examples with other data providers"
+msgstr "PKI primeri sa drugim izvorima podataka"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:396
+msgid ""
+"Other example can be read directly in the QGIS tests upstream as in "
+":source:`test_authmanager_pki_ows "
+"<tests/src/python/test_authmanager_pki_ows.py>` or "
+":source:`test_authmanager_pki_postgres "
+"<tests/src/python/test_authmanager_pki_postgres.py>`."
+msgstr ""
+"Druge primere pogledajte direktno u QGIS testovima, poput "
+":source:`test_authmanager_pki_ows "
+"<tests/src/python/test_authmanager_pki_ows.py>` ili "
+":source:`test_authmanager_pki_postgres "
+"<tests/src/python/test_authmanager_pki_postgres.py>`."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:404
+msgid "Adapt plugins to use Authentication infrastructure"
+msgstr "Prilagođavanje dodataka infrastrukturi autentifikacije"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:406
+msgid ""
+"Many third party plugins are using httplib2 or other Python networking "
+"libraries to manage HTTP connections instead of integrating with "
+":class:`QgsNetworkAccessManager <qgis.core.QgsNetworkAccessManager>` and its"
+" related Authentication Infrastructure integration."
+msgstr ""
+"Mnogi dodaci drugih proizvođača za HTTP veze koriste httplib2 ili druge "
+"Python mrežne biblioteke, umesto integracije sa klasom "
+":class:`QgsNetworkAccessManager <qgis.core.QgsNetworkAccessManager>` i "
+"njenom podrškom za autentifikaciju."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:410
+msgid ""
+"To facilitate this integration a helper Python function has been created "
+"called ``NetworkAccessManager``. Its code can be found `here "
+"<https://github.com/rduivenvoorde/pdokservicesplugin/blob/master/networkaccessmanager.py>`_."
+msgstr ""
+"Radi lakše integracije napravljena je pomoćna Python funkcija "
+"``NetworkAccessManager``. Kod je dostupan `ovde "
+"<https://github.com/rduivenvoorde/pdokservicesplugin/blob/master/networkaccessmanager.py>`_."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:414
+msgid "This helper class can be used as in the following snippet:"
+msgstr "Pomoćna klasa koristi se kao u sledećem primeru:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:428
+msgid "Authentication GUIs"
+msgstr "Grafički interfejsi autentifikacije"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:430
+msgid ""
+"In this paragraph are listed the available GUIs useful to integrate "
+"authentication infrastructure in custom interfaces."
+msgstr ""
+"U ovom odeljku navedeni su dostupni grafički interfejsi za integraciju "
+"infrastrukture autentifikacije u prilagođene interfejse."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:436
+msgid "GUI to select credentials"
+msgstr "Interfejs za izbor pristupnih podataka"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:438
+msgid ""
+"If it's necessary to select a :term:`Authentication Configuration` from the "
+"set stored in the :term:`Authentication DB` it is available in the GUI class"
+" :class:`QgsAuthConfigSelect <qgis.gui.QgsAuthConfigSelect>`."
+msgstr ""
+"Za izbor :term:`Authentication Configuration` iz skupa sačuvanog u "
+":term:`Authentication DB` dostupna je grafička klasa "
+":class:`QgsAuthConfigSelect <qgis.gui.QgsAuthConfigSelect>`."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:445
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:476
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:500
+msgid "and can be used as in the following snippet:"
+msgstr "Može se koristiti kao u sledećem primeru:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:458
+msgid ""
+"The above example is taken from the QGIS source :source:`code "
+"<src/providers/postgres/qgspgnewconnection.cpp#L42>`. The second parameter "
+"of the GUI constructor refers to data provider type. The parameter is used "
+"to restrict the compatible :term:`Authentication Method`\\s with the "
+"specified provider."
+msgstr ""
+"Prethodni primer preuzet je iz QGIS izvornog :source:`koda "
+"<src/providers/postgres/qgspgnewconnection.cpp#L42>`. Drugi parametar "
+"konstruktora interfejsa označava tip izvora podataka. Koristi se za "
+"ograničavanje kompatibilnih :term:`Authentication Method` za navedeni izvor."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:467
+msgid "Authentication Editor GUI"
+msgstr "Grafički uređivač autentifikacije"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:469
+msgid ""
+"The complete GUI used to manage credentials, authorities and to access to "
+"Authentication utilities is managed by the :class:`QgsAuthEditorWidgets "
+"<qgis.gui.QgsAuthEditorWidgets>` class."
+msgstr ""
+"Potpunim interfejsom za upravljanje pristupnim podacima, sertifikacionim "
+"telima i pristup alatkama autentifikacije upravlja klasa "
+":class:`QgsAuthEditorWidgets <qgis.gui.QgsAuthEditorWidgets>`."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:486
+msgid ""
+"An integrated example can be found in the related :source:`test "
+"<tests/src/python/test_qgsauthsystem.py#L80>`."
+msgstr ""
+"Integrisani primer nalazi se u povezanom :source:`testu "
+"<tests/src/python/test_qgsauthsystem.py#L80>`."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:492
+msgid "Authorities Editor GUI"
+msgstr "Grafički uređivač sertifikacionih tela"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:494
+msgid ""
+"A GUI used to manage only authorities is managed by the "
+":class:`QgsAuthAuthoritiesEditor <qgis.gui.QgsAuthAuthoritiesEditor>` class."
+msgstr ""
+"Interfejsom za upravljanje samo sertifikacionim telima upravlja klasa "
+":class:`QgsAuthAuthoritiesEditor <qgis.gui.QgsAuthAuthoritiesEditor>`."
