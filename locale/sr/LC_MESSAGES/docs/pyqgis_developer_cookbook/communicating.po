@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,13 +35,250 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:13
+msgid "Communicating with the user"
+msgstr "Komunikacija sa korisnikom"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:15
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Za primere koda na ovoj stranici potrebni su sledeći uvozi modula ako radite"
+" izvan PyQGIS konzole:"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:41
+msgid ""
+"This section shows some methods and elements that should be used to "
+"communicate with the user, in order to keep consistency in the User "
+"Interface."
+msgstr ""
+"Ovaj odeljak prikazuje metode i elemente za komunikaciju sa korisnikom radi "
+"doslednosti korisničkog interfejsa."
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:45
+msgid "Showing messages. The QgsMessageBar class"
+msgstr "Prikaz poruka. Klasa QgsMessageBar"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:47
+msgid ""
+"Using message boxes can be a bad idea from a user experience point of view. "
+"For showing a small info line or a warning/error messages, the QGIS message "
+"bar is usually a better option."
+msgstr ""
+"Okviri poruka mogu biti nepogodni za korisničko iskustvo. Za kratku "
+"informaciju, upozorenje ili grešku, QGIS traka poruka obično je bolji izbor."
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:51
+msgid ""
+"Using the reference to the QGIS interface object, you can show a message in "
+"the message bar with the following code"
+msgstr ""
+"Pomoću reference na objekat QGIS interfejsa možete prikazati poruku na traci"
+" sledećim kodom"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:68
+msgid "QGIS Message bar"
+msgstr "QGIS traka poruka"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:70
+msgid "You can set a duration to show it for a limited time"
+msgstr "Možete zadati trajanje da se poruka prikazuje ograničeno vreme"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:84
+msgid "QGIS Message bar with timer"
+msgstr "QGIS traka poruka sa vremenskim ograničenjem"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:86
+msgid ""
+"The examples above show an error bar, but the ``level`` parameter can be "
+"used to creating warning messages or info messages, using the "
+":class:`Qgis.MessageLevel <qgis.core.Qgis.MessageLevel>` enumeration. You "
+"can use up to 4 different levels:"
+msgstr ""
+"Prethodni primeri prikazuju traku greške, ali parametrom ``level`` možete "
+"praviti upozorenja ili informacije koristeći nabrajanje "
+":class:`Qgis.MessageLevel <qgis.core.Qgis.MessageLevel>`. Dostupna su 4 "
+"nivoa:"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:90
+msgid "Info"
+msgstr "Informacije"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:91
+msgid "Warning"
+msgstr "Upozorenje"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:92
+msgid "Critical"
+msgstr "Kritično"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:93
+msgid "Success"
+msgstr "Uspeh"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:99
+msgid "QGIS Message bar (info)"
+msgstr "QGIS traka poruka (informacije)"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:101
+msgid ""
+"Widgets can be added to the message bar, like for instance a button to show "
+"more info"
+msgstr ""
+"Na traku poruka mogu se dodavati vidžeti, na primer dugme za dodatne "
+"informacije"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:124
+msgid "QGIS Message bar with a button"
+msgstr "QGIS traka poruka sa dugmetom"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:126
+msgid ""
+"You can even use a message bar in your own dialog so you don't have to show "
+"a message box, or if it doesn't make sense to show it in the main QGIS "
+"window"
+msgstr ""
+"Traku poruka možete koristiti i u svom dijalogu da izbegnete okvir poruke "
+"ili kada prikaz u glavnom QGIS prozoru nema smisla"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:152
+msgid "QGIS Message bar in custom dialog"
+msgstr "QGIS traka poruka u prilagođenom dijalogu"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:156
+msgid "Showing progress"
+msgstr "Prikaz napretka"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:158
+msgid ""
+"Progress bars can also be put in the QGIS message bar, since, as we have "
+"seen, it accepts widgets. Here is an example that you can try in the "
+"console."
+msgstr ""
+"Trake napretka mogu se postaviti i na QGIS traku poruka, jer ona, kao što "
+"smo videli, prima vidžete. Evo primera koji možete isprobati u konzoli."
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:184
+msgid ""
+"Also, you can use the built-in status bar to report progress, as in the next"
+" example:"
+msgstr ""
+"Za prikaz napretka možete koristiti i ugrađenu statusnu traku, kao u "
+"sledećem primeru:"
+
 #: ../../docs/pyqgis_developer_cookbook/communicating.rst:212
 msgid "Logging"
 msgstr "Beleženje u dnevnik"
 
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:214
+msgid ""
+"There are three different types of logging available in QGIS to log and save"
+" all the information about the execution of your code. Each has its specific"
+" output location. Please consider to use the correct way of logging for your"
+" purpose:"
+msgstr ""
+"U QGIS-u su dostupna tri tipa beleženja i čuvanja informacija o izvršavanju "
+"koda. Svaki ima svoju izlaznu lokaciju. Izaberite odgovarajući način prema "
+"nameni:"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:218
+msgid ""
+":class:`QgsMessageLog <qgis.core.QgsMessageLog>` is for messages to "
+"communicate issues to the user. The output of the QgsMessageLog is shown in "
+"the Log Messages Panel."
+msgstr ""
+":class:`QgsMessageLog <qgis.core.QgsMessageLog>` služi porukama koje "
+"korisnika obaveštavaju o problemima. Njegov izlaz prikazuje se na panelu "
+"dnevnika poruka."
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:221
+msgid ""
+"The python built in **logging** module is for debugging on the level of the "
+"QGIS Python API (PyQGIS). It is recommended for Python script developers "
+"that need to debug their python code, e.g. feature ids or geometries"
+msgstr ""
+"Ugrađeni Python modul **logging** služi otklanjanju grešaka na nivou QGIS "
+"Python API-ja (PyQGIS). Preporučuje se programerima Python skripti za "
+"proveru koda, npr. ID-jeva ili geometrija objekata"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:224
+msgid ""
+":class:`QgsLogger <qgis.core.QgsLogger>` is for messages for *QGIS internal*"
+" debugging / developers (i.e. you suspect something is triggered by some "
+"broken code). Messages are only visible with developer versions of QGIS."
+msgstr ""
+":class:`QgsLogger <qgis.core.QgsLogger>` služi porukama za *unutrašnje "
+"otklanjanje grešaka QGIS-a* i programere (kada sumnjate na neispravan kod). "
+"Poruke su vidljive samo u razvojnim verzijama QGIS-a."
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:228
+msgid ""
+"Examples for the different logging types are shown in the following sections"
+" below."
+msgstr ""
+"Primeri različitih tipova beleženja prikazani su u narednim odeljcima."
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:232
+msgid ""
+"Use of the Python ``print`` statement is unsafe to do in any code which may "
+"be multithreaded and **extremely slows down the algorithm**. This includes "
+"**expression functions**, **renderers**, **symbol layers** and **Processing "
+"algorithms** (amongst others). In these cases you should always use the "
+"python **logging** module or thread safe classes (:class:`QgsLogger "
+"<qgis.core.QgsLogger>` or :class:`QgsMessageLog <qgis.core.QgsMessageLog>`) "
+"instead."
+msgstr ""
+"Upotreba Python naredbe ``print`` nije bezbedna u kodu koji može raditi u "
+"više niti i **izuzetno usporava algoritam**. To uključuje **funkcije "
+"izraza**, **prikazivače**, **slojeve simbola** i **algoritme obrade**, "
+"između ostalog. U tim slučajevima uvek koristite Python modul **logging** "
+"ili klase bezbedne za rad sa nitima (:class:`QgsLogger "
+"<qgis.core.QgsLogger>` ili :class:`QgsMessageLog "
+"<qgis.core.QgsMessageLog>`)."
+
 #: ../../docs/pyqgis_developer_cookbook/communicating.rst:241
 msgid "QgsMessageLog"
 msgstr "QgsMessageLog"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:258
+msgid ""
+"You can see the output of the :class:`QgsMessageLog "
+"<qgis.core.QgsMessageLog>` in the :ref:`log_message_panel`"
+msgstr ""
+"Izlaz klase :class:`QgsMessageLog <qgis.core.QgsMessageLog>` možete videti "
+"na :ref:`log_message_panel`"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:262
+msgid "The python built in logging module"
+msgstr "Ugrađeni Python modul logging"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:273
+msgid ""
+"The basicConfig method configures the basic setup of the logging. In the "
+"above code the filename, logging level and the format are defined. The "
+"filename refers to where to write the logfile to, the logging level defines "
+"what levels to output and the format defines the format in which each "
+"message is output."
+msgstr ""
+"Metoda basicConfig postavlja osnovna podešavanja beleženja. Prethodni kod "
+"definiše naziv datoteke, nivo beleženja i format. Naziv određuje gde se "
+"upisuje dnevnik, nivo određuje koje se poruke prikazuju, a format način "
+"prikaza svake poruke."
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:283
+msgid ""
+"If you want to erase the log file every time you execute your script you can"
+" do something like:"
+msgstr ""
+"Ako želite da obrišete dnevnik pri svakom izvršavanju skripte, možete "
+"uraditi sledeće:"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:291
+msgid ""
+"Further resources on how to use the python logging facility are available "
+"at:"
+msgstr "Dodatni izvori za korišćenje Python sistema beleženja dostupni su na:"
 
 #: ../../docs/pyqgis_developer_cookbook/communicating.rst:293
 msgid "https://docs.python.org/3/library/logging.html"
@@ -54,3 +291,11 @@ msgstr "https://docs.python.org/3/howto/logging.html"
 #: ../../docs/pyqgis_developer_cookbook/communicating.rst:295
 msgid "https://docs.python.org/3/howto/logging-cookbook.html"
 msgstr "https://docs.python.org/3/howto/logging-cookbook.html"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:299
+msgid ""
+"Please note that without logging to a file by setting a filename the logging"
+" may be multithreaded which heavily slows down the output."
+msgstr ""
+"Imajte na umu da bez beleženja u datoteku zadavanjem naziva datoteke "
+"beleženje može biti višenitno, što veoma usporava izlaz."
