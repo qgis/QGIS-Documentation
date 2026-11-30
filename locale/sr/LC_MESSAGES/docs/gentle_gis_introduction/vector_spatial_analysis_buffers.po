@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,6 +35,10 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:4
+msgid "Vector Spatial Analysis (Buffers)"
+msgstr "Vektorska prostorna analiza (bafer zone)"
+
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:7
 msgid "|gentleLogo|"
 msgstr "|gentleLogo|"
@@ -42,6 +46,178 @@ msgstr "|gentleLogo|"
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:288
 msgid "gentleLogo"
 msgstr "gentleLogo"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:7
+msgid "Objectives:"
+msgstr "Ciljevi:"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:7
+msgid "Understanding the use of buffering in vector spatial analysis."
+msgstr "Razumevanje upotrebe bafer zona u vektorskoj prostornoj analizi."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:9
+msgid "Keywords:"
+msgstr "Ključne reči:"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:9
+msgid ""
+"Vector, buffer zone, spatial analysis, buffer distance, dissolve boundary, "
+"outward and inward buffer, multiple buffer"
+msgstr ""
+"Vektor, bafer zona, prostorna analiza, širina bafer zone, uklanjanje "
+"granica, spoljašnja i unutrašnja bafer zona, višestruke bafer zone"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:13
+msgid "Overview"
+msgstr "Pregled"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:15
+msgid ""
+"**Spatial analysis** uses spatial information to extract new and additional "
+"meaning from GIS data. Usually spatial analysis is carried out using a GIS "
+"Application. GIS Applications normally have spatial analysis tools for "
+"feature statistics (e.g. how many vertices make up this polyline?) or "
+"geoprocessing such as feature buffering. The types of spatial analysis that "
+"are used vary according to subject areas. People working in water management"
+" and research (hydrology) will most likely be interested in analysing "
+"terrain and modelling water as it moves across it. In wildlife management "
+"users are interested in analytical functions that deal with wildlife point "
+"locations and their relationship to the environment. In this topic we will "
+"discuss buffering as an example of a useful spatial analysis that can be "
+"carried out with vector data."
+msgstr ""
+"**Prostorna analiza** koristi prostorne informacije za dobijanje novog i "
+"dodatnog značenja iz GIS podataka. Obično se sprovodi u GIS aplikaciji. GIS "
+"aplikacije uglavnom imaju alatke za statistiku objekata (npr. koliko temena "
+"čini ovu poliliniju?) ili geoobradu, poput pravljenja bafer zona oko "
+"objekata. Vrste prostorne analize razlikuju se prema oblastima rada. "
+"Stručnjake za upravljanje vodama i hidrološka istraživanja najverovatnije "
+"zanimaju analiza terena i modelovanje kretanja vode po njemu. Pri "
+"upravljanju divljim životinjama koriste se analitičke funkcije koje se bave "
+"tačkastim lokacijama životinja i njihovim odnosom prema okruženju. U ovoj "
+"temi razmotrićemo pravljenje bafer zona kao primer korisne prostorne analize"
+" vektorskih podataka."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:28
+msgid "Buffering in detail"
+msgstr "Detaljnije o bafer zonama"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:30
+msgid ""
+"**Buffering** usually creates two areas: one area that is **within** a "
+"specified distance to selected real world features and the other area that "
+"is **beyond**. The area that is within the specified distance is called the "
+"**buffer zone**."
+msgstr ""
+"**Pravljenje bafer zona** obično daje dva područja: jedno koje je **unutar**"
+" zadatog rastojanja od izabranih stvarnih objekata i drugo koje je **izvan**"
+" njega. Područje unutar zadatog rastojanja naziva se **bafer zona**."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:34
+msgid ""
+"A **buffer zone** is any area that serves the purpose of keeping real world "
+"features distant from one another. Buffer zones are often set up to protect "
+"the environment, protect residential and commercial zones from industrial "
+"accidents or natural disasters, or to prevent violence. Common types of "
+"buffer zones may be greenbelts between residential and commercial areas, "
+"border zones between countries (see :numref:`figure_buffer_zone`), noise "
+"protection zones around airports, or pollution protection zones along "
+"rivers."
+msgstr ""
+"**Bafer zona** je svako područje koje služi razdvajanju stvarnih objekata. "
+"Bafer zone često se uspostavljaju radi zaštite životne sredine, zaštite "
+"stambenih i poslovnih zona od industrijskih nesreća ili prirodnih nepogoda, "
+"ili sprečavanja nasilja. Uobičajeni primeri su zeleni pojasevi između "
+"stambenih i poslovnih područja, pogranične zone između država (pogledajte "
+":numref:`figure_buffer_zone`), zone zaštite od buke oko aerodroma ili zone "
+"zaštite od zagađenja uz reke."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:48
+msgid ""
+"The border between the United States of America and Mexico is separated by a"
+" buffer zone. (Photo taken by SGT Jim Greenhill 2006)."
+msgstr ""
+"Granica između Sjedinjenih Američkih Država i Meksika razdvojena je bafer "
+"zonom. (Fotografiju snimio narednik Jim Greenhill, 2006)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:51
+msgid ""
+"In a GIS Application, **buffer zones are** always represented as **vector "
+"polygons** enclosing other polygon, line or point features (see "
+":numref:`figure_point_buffer`, :numref:`figure_line_buffer`, "
+":numref:`figure_polygon_buffer`)."
+msgstr ""
+"U GIS aplikaciji **bafer zone se** uvek prikazuju kao **vektorski poligoni**"
+" koji obuhvataju druge poligonske, linijske ili tačkaste objekte (pogledajte"
+" :numref:`figure_point_buffer`, :numref:`figure_line_buffer`, "
+":numref:`figure_polygon_buffer`)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:61
+msgid "A buffer zone around vector points."
+msgstr "Bafer zona oko vektorskih tačaka."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:69
+msgid "A buffer zone around vector polylines."
+msgstr "Bafer zona oko vektorskih polilinija."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:77
+msgid "A buffer zone around vector polygons."
+msgstr "Bafer zona oko vektorskih poligona."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:80
+msgid "Variations in buffering"
+msgstr "Varijante bafer zona"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:82
+msgid ""
+"There are several variations in buffering. The **buffer distance** or buffer"
+" size **can vary** according to numerical values provided in the vector "
+"layer attribute table for each feature. The numerical values have to be "
+"defined in map units according to the Coordinate Reference System (CRS) used"
+" with the data. For example, the width of a buffer zone along the banks of a"
+" river can vary depending on the intensity of the adjacent land use. For "
+"intensive cultivation the buffer distance may be bigger than for organic "
+"farming (see Figure :numref:`figure_variable_buffer` and "
+":numref:`table_buffer_attributes`)."
+msgstr ""
+"Postoji više varijanti pravljenja bafer zona. **Širina bafer zone**, odnosno"
+" njena veličina, **može se razlikovati** prema brojčanim vrednostima "
+"navedenim za svaki objekat u atributskoj tabeli vektorskog sloja. Vrednosti "
+"moraju biti definisane u jedinicama karte prema koordinatnom referentnom "
+"sistemu (CRS) podataka. Na primer, širina bafer zone duž rečnih obala može "
+"zavisiti od intenziteta korišćenja susednog zemljišta. Za intenzivnu "
+"poljoprivredu zona može biti šira nego za organsku (pogledajte "
+":numref:`figure_variable_buffer` i :numref:`table_buffer_attributes`)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:97
+msgid "Buffering rivers with different buffer distances."
+msgstr "Pravljenje bafer zona različitih širina oko reka."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:101
+msgid "Different buffer distances to rivers based on adjacent land use."
+msgstr ""
+"Različite širine bafer zona uz reke prema načinu korišćenja susednog "
+"zemljišta."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:104
+msgid "River"
+msgstr "Reka"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:104
+msgid "Adjacent land use"
+msgstr "Namena susednog zemljišta"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:104
+msgid "Buffer distance (meters)"
+msgstr "Širina bafer zone (metri)"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:106
+msgid "Breede River"
+msgstr "Reka Breede"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:106
+msgid "Intensive vegetable cultivation"
+msgstr "Intenzivno povrtarstvo"
 
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:106
 msgid "100"
@@ -51,9 +227,353 @@ msgstr "100"
 msgid "Komati"
 msgstr "Komati"
 
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:108
+msgid "Intensive cotton cultivation"
+msgstr "Intenzivno gajenje pamuka"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:108
+msgid "150"
+msgstr "150"
+
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:110
 msgid "Oranje"
 msgstr "Oranje"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:110
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:112
+msgid "Organic farming"
+msgstr "Organska poljoprivreda"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:110
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:112
+msgid "50"
+msgstr "50"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:112
+msgid "Telle river"
+msgstr "Reka Telle"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:115
+msgid ""
+"Buffers around polyline features, such as rivers or roads, do not have to be"
+" on both sides of the lines. They can be on either the left side or the "
+"right side of the line feature. In these cases the left or right side is "
+"determined by the direction from the starting point to the end point of the "
+"line during digitising."
+msgstr ""
+"Bafer zone oko polilinijskih objekata, poput reka ili puteva, ne moraju biti"
+" sa obe strane linije. Mogu biti samo sa leve ili desne strane linijskog "
+"objekta. U tim slučajevima leva ili desna strana određuje se prema smeru od "
+"početne ka krajnjoj tački linije tokom digitalizacije."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:121
+msgid "Multiple buffer zones"
+msgstr "Višestruke bafer zone"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:123
+msgid ""
+"A feature can also have more than one buffer zone. A nuclear power plant may"
+" be buffered with distances of 10, 15, 25 and 30 km, thus forming multiple "
+"rings around the plant as part of an evacuation plan (see "
+":numref:`figure_multiple_buffers`)."
+msgstr ""
+"Objekat može imati i više bafer zona. Oko nuklearne elektrane mogu se "
+"napraviti zone na rastojanjima od 10, 15, 25 i 30 km, koje čine više "
+"prstenova oko elektrane kao deo plana evakuacije (pogledajte "
+":numref:`figure_multiple_buffers`)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:133
+msgid "Buffering a point feature with distances of 10, 15, 25 and 30 km."
+msgstr ""
+"Pravljenje bafer zona oko tačkastog objekta na rastojanjima od 10, 15, 25 i "
+"30 km."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:136
+msgid "Buffering with intact or dissolved boundaries"
+msgstr "Bafer zone sa očuvanim ili uklonjenim unutrašnjim granicama"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:138
+msgid ""
+"Buffer zones often have dissolved boundaries so that there are no "
+"overlapping areas between the buffer zones. In some cases though, it may "
+"also be useful for boundaries of buffer zones to remain intact, so that each"
+" buffer zone is a separate polygon and you can identify the overlapping "
+"areas (see Figure :numref:`figure_buffer_dissolve`)."
+msgstr ""
+"Bafer zone često imaju uklonjene unutrašnje granice, tako da među njima nema"
+" područja preklapanja. U nekim slučajevima ipak je korisno sačuvati granice,"
+" tako da je svaka bafer zona zaseban poligon i da možete prepoznati područja"
+" preklapanja (pogledajte :numref:`figure_buffer_dissolve`)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:150
+msgid ""
+"Buffer zones with dissolved (left) and with intact boundaries (right) "
+"showing overlapping areas."
+msgstr ""
+"Bafer zone sa uklonjenim unutrašnjim granicama (levo) i sa očuvanim "
+"granicama (desno), koje pokazuju područja preklapanja."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:154
+msgid "Buffering outward and inward"
+msgstr "Spoljašnje i unutrašnje bafer zone"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:156
+msgid ""
+"Buffer zones around polygon features are usually extended outward from a "
+"polygon boundary but it is also possible to create a buffer zone inward from"
+" a polygon boundary. Say, for example, the Department of Tourism wants to "
+"plan a new road around Robben Island and environmental laws require that the"
+" road is at least 200 meters inward from the coastline. They could use an "
+"inward buffer to find the 200 m line inland and then plan their road not to "
+"go beyond that line."
+msgstr ""
+"Bafer zone oko poligonskih objekata obično se šire spolja od granice "
+"poligona, ali mogu se napraviti i ka unutrašnjosti. Na primer, ministarstvo "
+"turizma želi da isplanira novi put oko ostrva Roben, a ekološki propisi "
+"zahtevaju da put bude najmanje 200 metara udaljen od obale ka unutrašnjosti."
+" Pomoću unutrašnje bafer zone mogu pronaći liniju 200 m od obale i zatim "
+"planirati put tako da je ne pređe."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:164
+msgid "Common problems / things to be aware of"
+msgstr "Uobičajeni problemi / na šta treba obratiti pažnju"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:166
+msgid ""
+"Most GIS Applications offer buffer creation as an analysis tool, but the "
+"options for creating buffers can vary. For example, not all GIS Applications"
+" allow you to buffer on either the left side or the right side of a line "
+"feature, to dissolve the boundaries of buffer zones or to buffer inward from"
+" a polygon boundary."
+msgstr ""
+"Većina GIS aplikacija nudi pravljenje bafer zona kao alatku za analizu, ali "
+"raspoložive opcije mogu se razlikovati. Na primer, ne omogućavaju sve "
+"aplikacije pravljenje zone samo sa leve ili desne strane linijskog objekta, "
+"uklanjanje unutrašnjih granica zona ili pravljenje zone ka unutrašnjosti "
+"poligona."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:171
+msgid ""
+"A buffer distance always has to be defined as a whole number (integer) or a "
+"decimal number (floating point value). This value is defined in map units "
+"(meters, feet, decimal degrees) according to the Coordinate Reference System"
+" (CRS) of the vector layer."
+msgstr ""
+"Širina bafer zone uvek mora biti definisana celim brojem (integer) ili "
+"decimalnim brojem (vrednost sa pokretnim zarezom). Vrednost je izražena u "
+"jedinicama karte (metrima, stopama, decimalnim stepenima) prema koordinatnom"
+" referentnom sistemu (CRS) vektorskog sloja."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:177
+msgid "More spatial analysis tools"
+msgstr "Druge alatke za prostornu analizu"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:179
+msgid ""
+"Buffering is an important and often used spatial analysis tool but there are"
+" many others that can be used in a GIS and explored by the user."
+msgstr ""
+"Pravljenje bafer zona važna je i često korišćena alatka za prostornu "
+"analizu, ali GIS nudi mnoge druge koje korisnik može istražiti."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:182
+msgid ""
+"**Spatial overlay** is a process that allows you to identify the "
+"relationships between two polygon features that share all or part of the "
+"same area. The output vector layer is a combination of the input features "
+"information (see :numref:`figure_overlay_operations`)."
+msgstr ""
+"**Prostorno preklapanje** je postupak kojim se utvrđuju odnosi dva "
+"poligonska objekta koja dele celo područje ili njegov deo. Izlazni vektorski"
+" sloj kombinuje informacije ulaznih objekata (pogledajte "
+":numref:`figure_overlay_operations`)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:193
+msgid ""
+"Spatial overlay with two input vector layers (a_input = rectangle, b_input ="
+" circle). The resulting vector layer is displayed in green."
+msgstr ""
+"Prostorno preklapanje dva ulazna vektorska sloja (a_input = pravougaonik, "
+"b_input = krug). Dobijeni vektorski sloj prikazan je zelenom bojom."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:196
+msgid "Typical spatial overlay examples are:"
+msgstr "Tipični primeri prostornog preklapanja su:"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:198
+msgid ""
+"**Intersection**: The output layer contains all areas where both layers "
+"overlap (intersect)."
+msgstr ""
+"**Presek**: Izlazni sloj sadrži sva područja u kojima se oba sloja "
+"preklapaju (presecaju)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:200
+msgid ""
+"**Union**: the output layer contains all areas of the two input layers "
+"combined."
+msgstr "**Unija**: Izlazni sloj sadrži sva područja oba ulazna sloja zajedno."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:201
+msgid ""
+"**Symmetrical difference**: The output layer contains all areas of the input"
+" layers except those areas where the two layers overlap (intersect)."
+msgstr ""
+"**Simetrična razlika**: Izlazni sloj sadrži sva područja ulaznih slojeva "
+"osim onih u kojima se dva sloja preklapaju (presecaju)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:203
+msgid ""
+"**Difference**: The output layer contains all areas of the first input layer"
+" that do not overlap (intersect) with the second input layer."
+msgstr ""
+"**Razlika**: Izlazni sloj sadrži sva područja prvog ulaznog sloja koja se ne"
+" preklapaju (presecaju) sa drugim ulaznim slojem."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:207
+msgid "What have we learned?"
+msgstr "Šta smo naučili?"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:209
+msgid "Let's wrap up what we covered in this worksheet:"
+msgstr "Podsetimo se onoga što smo obradili u ovom radnom listu:"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:211
+msgid "**Buffer zones** describe areas around real world features."
+msgstr "**Bafer zone** opisuju područja oko stvarnih objekata."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:212
+msgid "Buffer zones are always **vector polygons**."
+msgstr "Bafer zone su uvek **vektorski poligoni**."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:213
+msgid "A feature can have **multiple** buffer zones."
+msgstr "Objekat može imati **više** bafer zona."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:214
+msgid "The size of a buffer zone is defined by a **buffer distance**."
+msgstr "Veličina bafer zone određuje se njenom **širinom**."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:215
+msgid ""
+"A buffer distance has to be an **integer** or **floating point** value."
+msgstr ""
+"Širina bafer zone mora biti **celobrojna** vrednost ili vrednost **sa "
+"pokretnim zarezom**."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:216
+msgid ""
+"A buffer distance can be different for each feature within a vector layer."
+msgstr ""
+"Širina bafer zone može se razlikovati za svaki objekat vektorskog sloja."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:217
+msgid ""
+"Polygons can be buffered **inward** or **outward** from the polygon "
+"boundary."
+msgstr ""
+"Bafer zone poligona mogu se praviti **ka unutra** ili **ka spolja** od "
+"granice poligona."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:218
+msgid ""
+"Buffer zones can be created with **intact** or **dissolved** boundaries."
+msgstr ""
+"Bafer zone mogu se praviti sa **očuvanim** ili **uklonjenim unutrašnjim** "
+"granicama."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:219
+msgid ""
+"Besides buffering, a GIS usually provides a variety of vector analysis tools"
+" to solve spatial tasks."
+msgstr ""
+"Pored bafer zona, GIS obično pruža razne alatke za vektorsku analizu radi "
+"rešavanja prostornih zadataka."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:223
+msgid "Now you try!"
+msgstr "Sada pokušajte sami!"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:225
+msgid "Here are some ideas for you to try with your learners:"
+msgstr "Evo nekoliko ideja koje možete isprobati sa polaznicima:"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:227
+msgid ""
+"Because of dramatic traffic increase, the town planners want to widen the "
+"main road and add a second lane. Create a buffer around the road to find "
+"properties that fall within the buffer zone (see "
+":numref:`figure_buffer_road`)."
+msgstr ""
+"Zbog naglog rasta saobraćaja urbanisti žele da prošire glavni put i dodaju "
+"drugu traku. Napravite bafer zonu oko puta da biste pronašli posede koji "
+"ulaze u nju (pogledajte :numref:`figure_buffer_road`)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:230
+msgid ""
+"For controlling protesting groups, the police want to establish a neutral "
+"zone to keep protesters at least 100 meters from a building. Create a buffer"
+" around a building and colour it so that event planners can see where the "
+"buffer area is."
+msgstr ""
+"Radi kontrole demonstracija, policija želi da uspostavi neutralnu zonu kako "
+"bi demonstranti ostali najmanje 100 metara od zgrade. Napravite bafer zonu "
+"oko zgrade i obojite je da bi organizatori događaja videli njen obuhvat."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:234
+msgid ""
+"A truck factory plans to expand. The siting criteria stipulate that a "
+"potential site must be within 1 km of a heavy-duty road. Create a buffer "
+"along a main road so that you can see where potential sites are."
+msgstr ""
+"Fabrika kamiona planira proširenje. Kriterijumi za lokaciju zahtevaju da "
+"potencijalno mesto bude najviše 1 km od puta pogodnog za teški saobraćaj. "
+"Napravite bafer zonu duž glavnog puta da biste videli gde su moguće "
+"lokacije."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:237
+msgid ""
+"Imagine that the city wants to introduce a law stipulating that no bottle "
+"stores may be within a 1000 meter buffer zone of a school or a church. "
+"Create a 1 km buffer around your school and then go and see if there would "
+"be any bottle stores too close to your school."
+msgstr ""
+"Zamislite da grad želi da uvede propis po kome prodavnice alkoholnih pića ne"
+" smeju da budu u zoni od 1000 metara oko škole ili crkve. Napravite bafer od"
+" 1 km oko svoje škole, a zatim proverite ima li prodavnica alkoholnih pića "
+"preblizu školi."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:248
+msgid ""
+"Buffer zone (green) around a roads map (brown). You can see which houses "
+"fall within the buffer zone, so now you could contact the owner and talk to "
+"him about the situation."
+msgstr ""
+"Bafer zona (zelena) oko puteva na karti (smeđih). Vidite koje kuće pripadaju"
+" bafer zoni, pa sada možete kontaktirati vlasnika i razgovarati o situaciji."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:253
+msgid "Something to think about"
+msgstr "Za razmišljanje"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:255
+msgid ""
+"If you don't have a computer available, you can use a toposheet and a "
+"compass to create buffer zones around buildings. Make small pencil marks at "
+"an equal distance all along your feature using the compass, then connect the"
+" marks using a ruler!"
+msgstr ""
+"Ako nemate računar, možete koristiti list topografske karte i šestar da "
+"napravite bafer zone oko zgrada. Šestarom označite male tačke olovkom na "
+"jednakom rastojanju duž celog objekta, a zatim ih spojite lenjirom!"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:260
+msgid "Further reading"
+msgstr "Dodatna literatura"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:262
+msgid "**Books**:"
+msgstr "**Knjige**:"
 
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:264
 msgid ""
@@ -78,3 +598,23 @@ msgid ""
 msgstr ""
 "DeMers, Michael N. (2005). Fundamentals of Geographic Information Systems. "
 "3rd Edition. Wiley. ISBN: 9814126195"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:272
+msgid ""
+"The QGIS User Guide also has more detailed information on analysing vector "
+"data in QGIS."
+msgstr ""
+"Korisnički priručnik za QGIS sadrži i detaljnije informacije o analizi "
+"vektorskih podataka u QGIS-u."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:276
+msgid "What's next?"
+msgstr "Šta sledi?"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:278
+msgid ""
+"In the section that follows we will take a closer look at **interpolation** "
+"as an example of spatial analysis you can do with raster data."
+msgstr ""
+"U sledećem odeljku detaljnije ćemo pogledati **interpolaciju** kao primer "
+"prostorne analize rasterskih podataka."
