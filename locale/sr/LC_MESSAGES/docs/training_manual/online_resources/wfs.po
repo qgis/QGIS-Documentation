@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,22 +35,347 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/online_resources/wfs.rst:2
+msgid "Lesson: Web Feature Services"
+msgstr "Lekcija: Veb servisi objekata"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:4
+msgid ""
+"A Web Feature Service (WFS) provides its users with GIS data in formats that"
+" can be loaded directly in QGIS. Unlike a WMS, which provides you only with "
+"a map which you can't edit, a WFS gives you access to the features "
+"themselves."
+msgstr ""
+"Veb servis objekata (WFS) pruža korisnicima GIS podatke u formatima koji se "
+"mogu neposredno učitati u QGIS. Za razliku od WMS-a, koji pruža samo kartu "
+"koju ne možete uređivati, WFS omogućava pristup samim objektima."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:8
+msgid ""
+"**The goal for this lesson:** To use a WFS and understand how it differs "
+"from a WMS."
+msgstr ""
+"**Cilj ove lekcije:** Koristiti WFS i razumeti njegovu razliku u odnosu na "
+"WMS."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:12
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Loading a WFS Layer"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Učitavanje WFS sloja"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:14
+msgid "Start a new map. This is for demo purposes and won't be saved."
+msgstr ""
+"Započnite novu kartu. Ona služi za demonstraciju i neće biti sačuvana."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:15
+msgid "Click the |dataSourceManager| :sup:`Open Data Source Manager` button."
+msgstr ""
+"Kliknite na dugme |dataSourceManager| :sup:`Otvori upravljač izvorima "
+"podataka`."
+
 #: ../../docs/training_manual/online_resources/wfs.rst:172
 msgid "dataSourceManager"
 msgstr "dataSourceManager"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:16
+msgid "Enable the |wfs| :guilabel:`WFS / OGC API - Features` tab."
+msgstr "Aktivirajte karticu |wfs| :guilabel:`WFS / OGC API - Features`."
 
 #: ../../docs/training_manual/online_resources/wfs.rst:176
 msgid "wfs"
 msgstr "wfs"
 
+#: ../../docs/training_manual/online_resources/wfs.rst:17
+msgid "Click the :guilabel:`New` button."
+msgstr "Kliknite na dugme :guilabel:`Novo`."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:18
+msgid ""
+"In the dialog that appears, enter the :guilabel:`Name` as ``nsidc.org`` and "
+"the :guilabel:`URL` as ``https://nsidc.org/cgi-"
+"bin/atlas_south?version=1.1.0``."
+msgstr ""
+"U dijalogu koji se pojavi unesite ``nsidc.org`` kao :guilabel:`Naziv`, a "
+"``https://nsidc.org/cgi-bin/atlas_south?version=1.1.0`` kao :guilabel:`URL`."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:25
+msgid ""
+"Click :guilabel:`OK`, and the new connection will appear in your "
+":guilabel:`Server connections`."
+msgstr ""
+"Kliknite na :guilabel:`U redu` i nova veza pojaviće se među "
+":guilabel:`Vezama sa serverima`."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:27
+msgid ""
+"Click the :guilabel:`Connect`. A list of the available layers will appear:"
+msgstr ""
+"Kliknite na :guilabel:`Poveži se`. Pojaviće se lista dostupnih slojeva:"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:32
+msgid ""
+"Uncheck the :guilabel:`Only request features overlapping the view extent` "
+"option below the layers list, since your current map canvas may not cover "
+"our area of interest: Antarctica."
+msgstr ""
+"Isključite opciju :guilabel:`Traži samo objekte koji se preklapaju sa "
+"obuhvatom prikaza` ispod liste slojeva, jer trenutno platno karte možda ne "
+"pokriva naše područje interesovanja: Antarktik."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:35
+msgid ""
+"Find the layer ``antarctica_country_border``. You can use the "
+":guilabel:`Filter` box at the top."
+msgstr ""
+"Pronađite sloj ``antarctica_country_border``. Možete koristiti polje "
+":guilabel:`Filter` na vrhu."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:37
+msgid "Click on the layer to select it:"
+msgstr "Kliknite na sloj da ga izaberete:"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:38
+msgid ""
+"Find and select also the layer ``south_poles_wfs``. You might need to hold "
+":kbd:`Ctrl`."
+msgstr ""
+"Pronađite i izaberite i sloj ``south_poles_wfs``. Možda ćete morati da "
+"držite :kbd:`Ctrl`."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:44
+msgid "Click :guilabel:`Add`."
+msgstr "Kliknite na :guilabel:`Dodaj`."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:46
+msgid ""
+"It may take a while to load the layers. When they are loaded, they will "
+"appear in the map, showing the outlines of Antarctica and a few points over."
+msgstr ""
+"Učitavanje slojeva može potrajati. Kada se učitaju, pojaviće se na karti sa "
+"konturama Antarktika i nekoliko tačaka preko njih."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:52
+msgid "How is this different from having a WMS layer?"
+msgstr "Po čemu se ovo razlikuje od WMS sloja?"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:54
+msgid ""
+"Select any of the layers and you'll notice that feature selection and "
+"attribute table tools are enabled. These are vector layers."
+msgstr ""
+"Izaberite bilo koji sloj i primetićete da su alatke za izbor objekata i "
+"tabelu atributa omogućene. To su vektorski slojevi."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:56
+msgid ""
+"Select the ``south_poles_wfs`` layer and open its attribute table. You "
+"should see this:"
+msgstr ""
+"Izaberite sloj ``south_poles_wfs`` i otvorite njegovu tabelu atributa. "
+"Trebalo bi da vidite sledeće:"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:62
+msgid ""
+"Since the points have attributes, we are able to label them, as well as "
+"change their symbology. Here's an example:"
+msgstr ""
+"Pošto tačke imaju atribute, možemo ih označavati i menjati im simbologiju. "
+"Evo primera:"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:70
+msgid "Differences from WMS layers"
+msgstr "Razlike u odnosu na WMS slojeve"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:72
+msgid ""
+"A Web Feature Service returns the layer itself, not just a map rendered from"
+" it. This gives you direct access to the data, meaning that you can change "
+"its symbology and run analysis functions on it. However, this is at the cost"
+" of much more data being transmitted. This will be especially obvious if the"
+" layers you're loading have complicated shapes, a lot of attributes, or many"
+" features; or even if you're just loading a lot of layers. WFS layers "
+"typically take a very long time to load because of this."
+msgstr ""
+"Veb servis objekata vraća sam sloj, a ne samo kartu iscrtanu na osnovu "
+"njega. To omogućava neposredan pristup podacima, pa možete menjati "
+"simbologiju i pokretati analitičke funkcije nad njima. Međutim, to zahteva "
+"prenos mnogo više podataka. Posebno je uočljivo ako učitavate slojeve sa "
+"složenim oblicima, mnogo atributa ili objekata, ili jednostavno veliki broj "
+"slojeva. Zbog toga učitavanje WFS slojeva obično traje veoma dugo."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:81
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Querying a WFS Layer"
+msgstr ":abbr:`★★☆ (Srednji nivo)` Pratite korake: Upiti nad WFS slojem"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:83
+msgid ""
+"Although it is of possible to query a WFS layer after having loaded it, it's"
+" often more efficient to query it before you load it. That way, you're only "
+"requesting the features you want, meaning that you use far less bandwidth."
+msgstr ""
+"Iako WFS sloj možete pretraživati nakon učitavanja, često je efikasnije da "
+"upit postavite pre toga. Tako tražite samo željene objekte i trošite znatno "
+"manje propusnog opsega."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:87
+msgid ""
+"For example, on the WFS server we're currently using, there is a layer "
+"called ``countries (excluding Antarctica)``. Let's say that we want to know "
+"where South Africa is relative to the ``south_poles_wfs`` layer (and perhaps"
+" also the ``antarctica_country_border`` layer) that's already been loaded."
+msgstr ""
+"Na primer, na WFS serveru koji koristimo postoji sloj ``countries (excluding"
+" Antarctica)``. Pretpostavimo da želimo da znamo gde se Južnoafrička "
+"Republika nalazi u odnosu na već učitani sloj ``south_poles_wfs`` i možda "
+"``antarctica_country_border``."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:93
+msgid ""
+"There are two ways to do this. You can load the whole ``countries ...`` "
+"layer, and then build a query as usual once it's loaded. However, "
+"transmitting the data for all the countries in the world and then only using"
+" the data for South Africa seems a bit wasteful of bandwidth. Depending on "
+"your connection, this dataset can take several minutes to load."
+msgstr ""
+"Postoje dva načina. Možete učitati ceo sloj ``countries ...`` i zatim "
+"sastaviti upit kao obično. Međutim, prenos podataka o svim zemljama radi "
+"korišćenja samo Južnoafričke Republike nepotrebno troši propusni opseg. U "
+"zavisnosti od veze, učitavanje može trajati nekoliko minuta."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:99
+msgid ""
+"The alternative is to build the query as a filter before even loading the "
+"layer from the server."
+msgstr ""
+"Druga mogućnost je da upit sastavite kao filter pre učitavanja sloja sa "
+"servera."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:102
+msgid ""
+"Enable the :guilabel:`WFS / OGC API Features` tab in the :guilabel:`Data "
+"Source Manager` dialog"
+msgstr ""
+"Aktivirajte karticu :guilabel:`WFS / OGC API Features` u dijalogu "
+":guilabel:`Upravljač izvorima podataka`"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:104
+msgid ""
+"Connect to the server we used before and you should see the list of "
+"available layers."
+msgstr ""
+"Povežite se sa ranije korišćenim serverom da biste videli spisak dostupnih "
+"slojeva."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:105
+msgid ""
+"Find and double-click the ``countries (excluding Antarctica)`` layer. The "
+"layer name is ``country_borders_excluding_antarctica``. You can also select "
+"the layer and press :guilabel:`Build query` button at the bottom of the "
+"dialog:"
+msgstr ""
+"Pronađite i dvaput kliknite na sloj ``countries (excluding Antarctica)``. "
+"Naziv sloja je ``country_borders_excluding_antarctica``. Možete ga i "
+"izabrati i pritisnuti dugme :guilabel:`Sastavi upit` na dnu dijaloga:"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:113
+msgid ""
+"In the dialog that appears, type the following ``SELECT * FROM "
+"country_borders_excluding_antarctica WHERE \"Countryeng\" = 'South Africa'``"
+" query in the :guilabel:`SQL Statement` box."
+msgstr ""
+"U dijalogu koji se otvori unesite upit ``SELECT * FROM "
+"country_borders_excluding_antarctica WHERE \"Countryeng\" = 'South Africa'``"
+" u polje :guilabel:`SQL naredba`."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:120
+msgid "Press :guilabel:`OK`."
+msgstr "Pritisnite :guilabel:`U redu`."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:121
+msgid ""
+"The expression used will appear as the :guilabel:`Sql` value of the target "
+"layer:"
+msgstr ""
+"Upotrebljeni izraz prikazuje se kao vrednost :guilabel:`SQL` ciljnog sloja:"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:126
+msgid ""
+"Click :guilabel:`Add` with the layer selected as above. Only the country "
+"with the ``Countryeng`` value of ``South Africa`` will load from that layer:"
+msgstr ""
+"Dok je sloj izabran kao iznad, kliknite na :guilabel:`Dodaj`. Iz njega se "
+"učitava samo zemlja čija je vrednost ``Countryeng`` jednaka ``South "
+"Africa``:"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:133
+msgid ""
+"Did you notice the |indicatorFilter| icon next to the "
+"``country_borders_excluding_antarctica`` layer? It indicates that the loaded"
+" layer is filtered and does not display in the project all of its features."
+msgstr ""
+"Da li ste primetili ikonu |indicatorFilter| pored sloja "
+"``country_borders_excluding_antarctica``? Ona označava da je učitani sloj "
+"filtriran i da u projektu ne prikazuje sve svoje objekte."
+
 #: ../../docs/training_manual/online_resources/wfs.rst:174
 msgid "indicatorFilter"
 msgstr "indicatorFilter"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:136
+msgid ""
+"You don't have to, but if you tried both methods, you'll notice that this is"
+" a lot faster than loading all the countries before filtering them!"
+msgstr ""
+"Nije obavezno, ali ako ste isprobali oba načina, primetićete da je ovaj "
+"mnogo brži od učitavanja svih zemalja pre filtriranja!"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:140
+msgid "Notes on WFS availability"
+msgstr "Napomene o dostupnosti WFS-a"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:142
+msgid ""
+"It is rare to find a WFS hosting features you need, if your needs are very "
+"specific. The reason why Web Feature Services are relatively rare is because"
+" of the large amounts of data that must be transmitted to describe a whole "
+"feature. It is therefore not very cost-effective to host a WFS rather than a"
+" WMS, which sends only images."
+msgstr ""
+"Ako su vam potrebe veoma specifične, retko ćete pronaći WFS sa potrebnim "
+"objektima. Veb servisi objekata relativno su retki jer je za opis celog "
+"objekta potrebno preneti mnogo podataka. Zato je održavanje WFS-a manje "
+"isplativo od WMS-a, koji šalje samo slike."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:148
+msgid ""
+"The most common type of WFS you'll encounter will therefore probably be on a"
+" local network or even on your own computer, rather than on the Internet."
+msgstr ""
+"Najčešći WFS sa kojim ćete se susresti zato će verovatno biti na lokalnoj "
+"mreži ili čak na vašem računaru, umesto na internetu."
 
 #: ../../docs/training_manual/online_resources/wfs.rst:152
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/online_resources/wfs.rst:154
+msgid ""
+"WFS layers are preferable over WMS layers if you need direct access to the "
+"attributes and geometries of the layers. However, considering the amount of "
+"data that needs to be downloaded (which leads to speed problems and also a "
+"lack of easily available public WFS servers) it's not always possible to use"
+" a WFS instead of a WMS."
+msgstr ""
+"WFS slojevi pogodniji su od WMS slojeva ako vam treba direktan pristup "
+"atributima i geometrijama. Ipak, zbog količine podataka za preuzimanje, "
+"problema sa brzinom i nedostatka lako dostupnih javnih WFS servera, nije "
+"uvek moguće koristiti WFS umesto WMS-a."
+
 #: ../../docs/training_manual/online_resources/wfs.rst:161
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:163
+msgid "Next, you'll see how to use QGIS Server to provide OGC services."
+msgstr ""
+"Zatim ćete videti kako se QGIS Server koristi za pružanje OGC servisa."
