@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,9 +35,211 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:4
+msgid "User Authentication Workflows"
+msgstr "Tokovi rada za autentifikaciju korisnika"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:16
+msgid "Generic user workflow"
+msgstr "Opšti tok rada korisnika"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:19
+msgid "HTTP(S) authentication"
+msgstr "HTTP(S) autentifikacija"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:21
+msgid ""
+"One of the most common resource connections is via HTTP(S), e.g. web mapping"
+" servers, and authentication method plugins often work for these types of "
+"connections. Method plugins have access to the HTTP request object and can "
+"manipulate both the request as well as its headers. This allows for many "
+"forms of internet-based authentication. When connecting via HTTP(S) using "
+"the standard username/password authentication method will attempt HTTP BASIC"
+" authentication upon connection."
+msgstr ""
+"Jedan od najčešćih načina povezivanja sa resursima je putem HTTP(S)-a, npr. "
+"sa serverima veb karata, a dodaci za metode autentifikacije često rade sa "
+"ovim tipovima veza. Dodaci za metode imaju pristup objektu HTTP zahteva i "
+"mogu da menjaju i zahtev i njegova zaglavlja. To omogućava mnoge oblike "
+"autentifikacije putem interneta. Pri povezivanju putem HTTP(S)-a uz "
+"standardni metod autentifikacije korisničkim imenom i lozinkom, biće "
+"pokušana HTTP BASIC autentifikacija."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:34
+msgid "Configuring a WMS connection for HTTP BASIC"
+msgstr "Podešavanje WMS veze za HTTP BASIC"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:37
+msgid "Database authentication"
+msgstr "Autentifikacija baze podataka"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:39
+msgid ""
+"Connections to database resources are generally stored as ``key=value`` "
+"pairs, which will expose usernames and (optionally) passwords, if *not* "
+"using an authentication configuration. When configuring with the auth "
+"system, the ``key=value`` will be an abstracted representation of the "
+"credentials, e.g. ``authfg=81t21b9``."
+msgstr ""
+"Veze sa resursima baze podataka uglavnom se čuvaju kao parovi ``key=value``,"
+" što otkriva korisnička imena i (opciono) lozinke ako se *ne* koristi "
+"konfiguracija autentifikacije. Kada se podešavaju pomoću sistema za "
+"autentifikaciju, ``key=value`` predstavljaće apstraktan prikaz akreditiva, "
+"npr. ``authfg=81t21b9``."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:50
+msgid "Configuring a Postgres SSL-with-PKI connection"
+msgstr "Podešavanje Postgres SSL veze sa PKI-jem"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:53
+msgid "PKI authentication"
+msgstr "PKI autentifikacija"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:55
+msgid ""
+"When configuring PKI components within the authentication system, you have "
+"the option of importing components into the database or referencing "
+"component files stored on your filesystem. The latter may be useful if such "
+"components change frequently, or where the components will be replaced by a "
+"system administrator. In either instance you will need to store any "
+"passphrase needed to access private keys within the database."
+msgstr ""
+"Prilikom podešavanja PKI komponenti u sistemu za autentifikaciju možete "
+"izabrati da uvezete komponente u bazu podataka ili da navedete datoteke "
+"komponenti sačuvane u sistemu datoteka. Druga mogućnost može biti korisna "
+"ako se te komponente često menjaju ili ako će ih menjati administrator "
+"sistema. U oba slučaja, u bazi podataka morate sačuvati svaku pristupnu "
+"frazu potrebnu za pristup privatnim ključevima."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:67
+msgid "PKI configuration workflow"
+msgstr "Tok rada za podešavanje PKI-ja"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:69
+msgid ""
+"All PKI components can be managed in separate editors within the "
+"**Certificate Manager**, which can be accessed in the "
+":guilabel:`Authentication` tab in QGIS `Options` dialog "
+"(:menuselection:`Settings --> Options`) by clicking the :guilabel:`Manage "
+"Certificates` button."
+msgstr ""
+"Svim PKI komponentama može se upravljati u zasebnim uređivačima u okviru "
+"**Upravljača sertifikatima**, kome možete pristupiti sa kartice "
+":guilabel:`Autentifikacija` u QGIS dijalogu `Opcije` "
+"(:menuselection:`Podešavanja --> Opcije`) klikom na dugme "
+":guilabel:`Upravljaj sertifikatima`."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:79
+msgid "Opening the Certificate Manager"
+msgstr "Otvaranje upravljača sertifikatima"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:81
+msgid ""
+"In the :guilabel:`Certificate Manager`, there are editors for "
+"**Identities**, **Servers** and **Authorities**. Each of these are contained"
+" in their own tabs, and are described below in the order they are "
+"encountered in the workflow chart above. The tab order is relative to "
+"frequently accessed editors once you are accustomed to the workflow."
+msgstr ""
+"U okviru :guilabel:`Upravljača sertifikatima` postoje uređivači za "
+"**Identitete**, **Servere** i **Sertifikaciona tela**. Svaki se nalazi na "
+"zasebnoj kartici, a u nastavku su opisani redosledom kojim se pojavljuju u "
+"gornjem dijagramu toka rada. Redosled kartica zasniva se na učestalosti "
+"pristupanja uređivačima kada se naviknete na tok rada."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:89
+msgid ""
+"Because all authentication system edits write immediately to the "
+"authentication database, there is no need to click the :guilabel:`Options` "
+"dialog :guilabel:`OK` button for any changes to be saved. This is unlike "
+"other settings in the Options dialog."
+msgstr ""
+"Pošto se sve izmene u sistemu za autentifikaciju odmah upisuju u bazu "
+"podataka za autentifikaciju, nije potrebno kliknuti na dugme :guilabel:`U "
+"redu` u dijalogu :guilabel:`Opcije` da biste sačuvali promene. To se "
+"razlikuje od drugih podešavanja u dijalogu opcija."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:97
+msgid "Authorities"
+msgstr "Sertifikaciona tela"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:99
+msgid ""
+"You can manage available Certificate Authorities (CAs) from the "
+"**Authorities** tab in the **Certificate manager** from the "
+"**Authentication** tab of the QGIS **Options** dialog."
+msgstr ""
+"Dostupnim sertifikacionim telima (CA) možete upravljati na kartici "
+"**Sertifikaciona tela** u **Upravljaču sertifikatima**, koji se otvara sa "
+"kartice **Autentifikacija** u QGIS dijalogu **Opcije**."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:103
+msgid ""
+"As referenced in the workflow chart above, the first step is to import or "
+"reference a file of CAs. This step is optional, and may be unnecessary if "
+"your PKI trust chain originates from root CAs already installed in your "
+"operating system (OS), such as a certificate from a commercial certificate "
+"vendor. If your authenticating root CA is not in the OS's trusted root CAs, "
+"it will need to be imported or have its file system path referenced. "
+"(Contact your system administrator if unsure.)"
+msgstr ""
+"Kao što je naznačeno u gornjem dijagramu toka rada, prvi korak je uvoz ili "
+"navođenje datoteke sertifikacionih tela. Ovaj korak je opcioni i može biti "
+"nepotreban ako vaš PKI lanac poverenja potiče od korenskih sertifikacionih "
+"tela koja su već instalirana u operativnom sistemu (OS), kao što je "
+"sertifikat komercijalnog dobavljača sertifikata. Ako korensko sertifikaciono"
+" telo koje potvrđuje vaš identitet nije među pouzdanim korenskim "
+"sertifikacionim telima OS-a, moraćete da ga uvezete ili da navedete putanju "
+"do njegove datoteke u sistemu datoteka. (Ako niste sigurni, obratite se "
+"administratoru sistema.)"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:116
+msgid "Authorities editor"
+msgstr "Uređivač sertifikacionih tela"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:118
+msgid ""
+"By default, the root CAs from your OS are available; however, their trust "
+"settings are not inherited. You should review the certificate trust policy "
+"settings, especially if your OS root CAs have had their policies adjusted. "
+"Any certificate that is expired will be set to untrusted and will not be "
+"used in secure server connections, unless you specifically override its "
+"trust policy. To see the QGIS-discoverable trust chain for any certificate, "
+"select it and click the |metadata| :sup:`Show information for certificate`."
+msgstr ""
+"Podrazumevano su dostupna korenska sertifikaciona tela iz vašeg OS-a; "
+"međutim, njihova podešavanja poverenja se ne nasleđuju. Trebalo bi da "
+"pregledate podešavanja politike poverenja u sertifikate, posebno ako su "
+"politike korenskih sertifikacionih tela OS-a bile menjane. Svaki sertifikat "
+"kome je istekao rok važenja biće označen kao nepouzdan i neće se koristiti u"
+" bezbednim vezama sa serverima, osim ako izričito ne izmenite njegovu "
+"politiku poverenja. Da biste videli lanac poverenja koji QGIS može da "
+"pronađe za neki sertifikat, izaberite ga i kliknite na |metadata| "
+":sup:`Prikaži informacije o sertifikatu`."
+
 #: ../../docs/user_manual/auth_system/auth_workflows.rst:398
 msgid "metadata"
 msgstr "metadata"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:131
+msgid "Certificate info dialog"
+msgstr "Dijalog sa informacijama o sertifikatu"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:133
+msgid ""
+"You can edit the :guilabel:`Trust policy` |selectString| for any selected "
+"certificate within the chain. Any change in trust policy to a selected "
+"certificate will not be saved to the database unless the |fileSave| "
+":sup:`Save certificate trust policy change to database` button is clicked "
+"*per* selected certification. Closing the dialog will **not** apply the "
+"policy changes."
+msgstr ""
+"Možete izmeniti :guilabel:`Politiku poverenja` |selectString| za bilo koji "
+"izabrani sertifikat u lancu. Promena politike poverenja za izabrani "
+"sertifikat neće biti sačuvana u bazi podataka dok se ne klikne na dugme "
+"|fileSave| :sup:`Sačuvaj izmenu politike poverenja za sertifikat u bazi "
+"podataka` *za svaki* izabrani sertifikat. Zatvaranjem dijaloga promene "
+"politike **neće** biti primenjene."
 
 #: ../../docs/user_manual/auth_system/auth_workflows.rst:400
 msgid "selectString"
@@ -46,10 +249,425 @@ msgstr "selectString"
 msgid "fileSave"
 msgstr "fileSave"
 
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:140
+msgid ""
+"You can review the filtered CAs, both intermediate and root certificates, "
+"that will be trusted for secure connections or change the default trust "
+"policy by clicking the |transformSettings| **Options** button."
+msgstr ""
+"Možete pregledati filtrirana sertifikaciona tela, i posredne i korenske "
+"sertifikate, kojima će se verovati pri uspostavljanju bezbednih veza ili "
+"promeniti podrazumevanu politiku poverenja klikom na dugme "
+"|transformSettings| **Opcije**."
+
 #: ../../docs/user_manual/auth_system/auth_workflows.rst:404
 msgid "transformSettings"
 msgstr "transformSettings"
 
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:145
+msgid ""
+"Changing the default trust policy may result in problems with secure "
+"connections."
+msgstr ""
+"Promena podrazumevane politike poverenja može izazvati probleme sa bezbednim"
+" vezama."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:147
+msgid ""
+"You can import CAs or save a file system path from a file that contains "
+"multiple CAs, or import individual CAs. The standard PEM format for files "
+"that contain multiple CA chain certifications has the root cert at the "
+"bottom of the file and all subsequently signed child certificates above, "
+"towards the beginning of the file."
+msgstr ""
+"Možete uvesti sertifikaciona tela ili sačuvati putanju u sistemu datoteka do"
+" datoteke koja sadrži više sertifikacionih tela, a možete i uvoziti "
+"pojedinačna sertifikaciona tela. U standardnom PEM formatu za datoteke koje "
+"sadrže više sertifikata u lancu sertifikacionih tela korenski sertifikat "
+"nalazi se na dnu datoteke, dok se svi naknadno potpisani podređeni "
+"sertifikati nalaze iznad njega, ka početku datoteke."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:153
+msgid ""
+"The CA certificate import dialog will find all CA certificates within the "
+"file, regardless of order, and also offers the option to import certificates"
+" that are considered invalid (in case you want to override their trust "
+"policy). You can override the trust policy upon import, or do so later "
+"within the **Authorities** editor."
+msgstr ""
+"Dijalog za uvoz CA sertifikata pronaći će sve CA sertifikate u datoteci, bez"
+" obzira na redosled, a nudi i mogućnost uvoza sertifikata koji se smatraju "
+"nevažećim (ako želite da promenite njihovu politiku poverenja). Politiku "
+"poverenja možete promeniti pri uvozu ili kasnije u uređivaču "
+"**Sertifikaciona tela**."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:164
+msgid "Import certificates dialog"
+msgstr "Dijalog za uvoz sertifikata"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:167
+msgid ""
+"If you are pasting certificate information into the :guilabel:`PEM text` "
+"field, note that encrypted certificates are not supported."
+msgstr ""
+"Ako lepite informacije o sertifikatu u polje :guilabel:`PEM tekst`, imajte u"
+" vidu da šifrovani sertifikati nisu podržani."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:173
+msgid "Identities"
+msgstr "Identiteti"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:175
+msgid ""
+"You can manage available client identity bundles from the "
+":guilabel:`Identities` tab in the :guilabel:`Certificate manager` from the "
+"**Authentication** tab of the QGIS **Options** dialog. An identity is what "
+"authenticates you against a PKI-enabled service and usually consists of a "
+"client certificate and private key, either as separate files or combined "
+"into a single \"bundled\" file. The bundle or private key is often "
+"passphrase-protected."
+msgstr ""
+"Dostupnim paketima klijentskog identiteta možete upravljati na kartici "
+":guilabel:`Identiteti` u :guilabel:`Upravljaču sertifikatima`, koji se "
+"otvara sa kartice **Autentifikacija** u QGIS dijalogu **Opcije**. Identitet "
+"služi za potvrdu vašeg identiteta pri pristupu servisu koji podržava PKI i "
+"obično se sastoji od klijentskog sertifikata i privatnog ključa, u zasebnim "
+"datotekama ili objedinjenih u jednu datoteku „paketa“. Paket ili privatni "
+"ključ često su zaštićeni pristupnom frazom."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:182
+msgid ""
+"Once you have any Certificate Authorities (CAs) imported you can optionally "
+"import any identity bundles into the authentication database. If you do not "
+"wish to store the identities, you can reference their component file system "
+"paths within an individual authentication configuration."
+msgstr ""
+"Kada uvezete sertifikaciona tela (CA), po želji možete uvesti i pakete "
+"identiteta u bazu podataka za autentifikaciju. Ako ne želite da čuvate "
+"identitete, u pojedinačnoj konfiguraciji autentifikacije možete navesti "
+"putanje do datoteka njihovih komponenti u sistemu datoteka."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:192
+msgid "Identities editor"
+msgstr "Uređivač identiteta"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:194
+msgid ""
+"When importing an identity bundle, it can be passphrase-protected or "
+"unprotected, and can contain CA certificates forming a trust chain. Trust "
+"chain certifications will not be imported here; they can be added separately"
+" under the :guilabel:`Authorities` tab."
+msgstr ""
+"Paket identiteta koji uvozite može biti zaštićen pristupnom frazom ili "
+"nezaštićen i može sadržati CA sertifikate koji obrazuju lanac poverenja. "
+"Sertifikati lanca poverenja ovde neće biti uvezeni; možete ih dodati zasebno"
+" na kartici :guilabel:`Sertifikaciona tela`."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:199
+msgid ""
+"Upon import the bundle's certificate and private key will be stored in the "
+"database, with the key's storage encrypted using the QGIS master password. "
+"Subsequent usage of the stored bundle from the database will only require "
+"input of the master password."
+msgstr ""
+"Pri uvozu, sertifikat i privatni ključ iz paketa biće sačuvani u bazi "
+"podataka, pri čemu će sačuvani ključ biti šifrovan glavnom lozinkom QGIS-a. "
+"Za naknadno korišćenje sačuvanog paketa iz baze podataka biće potreban samo "
+"unos glavne lozinke."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:204
+msgid ""
+"Personal identity bundles consisting of PEM/DER (.pem/.der) and PKCS#12 "
+"(.p12/.pfx) components are supported. If a key or bundle is passphrase-"
+"protected, the password will be required to validate the component prior to "
+"import. Likewise, if the client certificate in the bundle is invalid (for "
+"example, its effective date has not yet started or has elapsed) the bundle "
+"can not be imported."
+msgstr ""
+"Podržani su paketi ličnog identiteta koji se sastoje od PEM/DER (.pem/.der) "
+"i PKCS#12 (.p12/.pfx) komponenti. Ako je ključ ili paket zaštićen pristupnom"
+" frazom, ta lozinka će biti potrebna za proveru komponente pre uvoza. Isto "
+"tako, ako klijentski sertifikat u paketu nije važeći (na primer, njegov "
+"period važenja još nije počeo ili je istekao), paket se ne može uvesti."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:216
+msgid "PEM/DER and PKCS#12 identities import"
+msgstr "Uvoz PEM/DER i PKCS#12 identiteta"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:220
+msgid "Handling bad layers"
+msgstr "Rešavanje problema sa neispravnim slojevima"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:222
+msgid ""
+"Occasionally, the authentication configuration ID that is saved with a "
+"project file is no longer valid, possibly because the current authentication"
+" database is different than when the project was last saved, or due to a "
+"credentials mismatch. In such cases the :guilabel:`Handle bad layers` dialog"
+" will be presented upon QGIS launch."
+msgstr ""
+"Ponekad ID konfiguracije autentifikacije sačuvan u datoteci projekta više "
+"nije važeći, možda zato što se trenutna baza podataka za autentifikaciju "
+"razlikuje od one korišćene pri poslednjem čuvanju projekta ili zbog "
+"nepodudaranja akreditiva. U takvim slučajevima pri pokretanju QGIS-a "
+"prikazuje se dijalog :guilabel:`Rešavanje problema sa neispravnim "
+"slojevima`."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:233
+msgid "Handle bad layers with authentication"
+msgstr "Rešavanje problema sa neispravnim slojevima pomoću autentifikacije"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:235
+msgid ""
+"If a data source is found to have an authentication configuration ID "
+"associated with it, you will be able to edit it. Doing so will automatically"
+" edit the data source string, much in the same way as opening the project "
+"file in a text editor and editing the string."
+msgstr ""
+"Ako se utvrdi da je izvor podataka povezan sa ID-em konfiguracije "
+"autentifikacije, moći ćete da ga izmenite. Time se automatski menja tekst "
+"izvora podataka, slično kao kada otvorite datoteku projekta u uređivaču "
+"teksta i izmenite taj tekst."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:245
+msgid "Edit bad layer's authentication config ID"
+msgstr "Izmena ID-a konfiguracije autentifikacije neispravnog sloja"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:248
+msgid "Changing authentication config ID"
+msgstr "Promena ID-a konfiguracije autentifikacije"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:250
+msgid ""
+"Occasionally, you will need to change the authentication configuration ID "
+"that is associated with accessing a resource. There are instances where this"
+" is useful:"
+msgstr ""
+"Ponekad ćete morati da promenite ID konfiguracije autentifikacije povezan sa"
+" pristupanjem resursu. To je korisno u sledećim slučajevima:"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:254
+msgid ""
+"**Resource auth config ID is no longer valid**: This can occur when you have"
+" switched auth databases add need to *align* a new configuration to the ID "
+"already associated with a resource."
+msgstr ""
+"**ID konfiguracije autentifikacije resursa više nije važeći**: Ovo se može "
+"dogoditi kada promenite bazu podataka za autentifikaciju i treba da "
+"*uskladite* novu konfiguraciju sa ID-em koji je već povezan sa resursom."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:257
+msgid ""
+"**Shared project files**: If you intended to share projects between users, "
+"e.g. via a shared file server, you can *predefine* a 7-character (containing"
+" **a-z** and/or **0-9**) that is associated with the resource. Then, "
+"individual users change the ID of an authentication configuration that is "
+"specific to their credentials of the resource. When the project is opened, "
+"the ID is found in the authentication database, but the credentials are "
+"different per user."
+msgstr ""
+"**Deljene datoteke projekata**: Ako nameravate da delite projekte među "
+"korisnicima, npr. putem zajedničkog servera datoteka, možete *unapred "
+"odrediti* ID od 7 znakova (koji sadrži **a-z** i/ili **0-9**) povezan sa "
+"resursom. Zatim pojedinačni korisnici menjaju ID konfiguracije "
+"autentifikacije koja odgovara njihovim akreditivima za taj resurs. Kada se "
+"projekat otvori, ID se pronalazi u bazi podataka za autentifikaciju, ali se "
+"akreditivi razlikuju za svakog korisnika."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:269
+msgid ""
+"Changing a layer's authentication config ID (unlocked yellow text field)"
+msgstr ""
+"Promena ID-a konfiguracije autentifikacije sloja (otključano žuto tekstualno"
+" polje)"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:273
+msgid ""
+"Changing the auth config ID is considered an advanced operation and should "
+"only be done with full knowledge as to why it is necessary. This is why "
+"there is a lock button that needs clicked, to unlock the ID's text field "
+"prior to editing the ID."
+msgstr ""
+"Promena ID-a konfiguracije autentifikacije smatra se naprednom operacijom i "
+"treba je obavljati samo uz potpuno razumevanje razloga zbog kojih je "
+"neophodna. Zato postoji dugme sa katancem na koje se mora kliknuti kako bi "
+"se otključalo tekstualno polje ID-a pre njegovog uređivanja."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:279
+msgid "QGIS Server support"
+msgstr "Podrška za QGIS Server"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:281
+msgid ""
+"When using a project file, with layers that have authentication "
+"configurations, as a basis for a map in QGIS Server, there are a couple of "
+"additional setup steps necessary for QGIS to load the resources:"
+msgstr ""
+"Kada se datoteka projekta sa slojevima koji imaju konfiguracije "
+"autentifikacije koristi kao osnova za kartu u QGIS Serveru, potrebno je "
+"nekoliko dodatnih koraka podešavanja kako bi QGIS učitao resurse:"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:285
+msgid "Authentication database needs to be available"
+msgstr "Baza podataka za autentifikaciju mora biti dostupna"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:286
+msgid "Authentication database's master password needs to be available"
+msgstr "Glavna lozinka baze podataka za autentifikaciju mora biti dostupna"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:288
+msgid ""
+"When instantiating the authentication system, Server will create or use "
+":file:`qgis-auth.db` file in the active :ref:`user profile <user_profiles>`,"
+" or the  directory defined by the ``QGIS_AUTH_DB_DIR_PATH`` environment "
+"variable. It may be that the Server's user has no HOME directory, in which "
+"case, use the environment variable to define a directory that the Server's "
+"user has read/write permissions and is not located within the web-accessible"
+" directories."
+msgstr ""
+"Pri inicijalizaciji sistema autentifikacije, Server će napraviti ili "
+"koristiti datoteku :file:`qgis-auth.db` u aktivnom :ref:`korisničkom profilu"
+" <user_profiles>` ili u direktorijumu definisanom promenljivom okruženja "
+"``QGIS_AUTH_DB_DIR_PATH``. Korisnik pod kojim se Server izvršava možda nema "
+"HOME direktorijum; u tom slučaju pomoću promenljive okruženja navedite "
+"direktorijum za koji taj korisnik ima dozvole za čitanje i pisanje, a koji "
+"se ne nalazi unutar direktorijuma dostupnih putem veba."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:296
+msgid ""
+"To pass the master password to Server, write it to the first line of file at"
+" a path on the file system readable by the Server processes user and defined"
+" using the ``QGIS_AUTH_PASSWORD_FILE`` environment variable. Ensure to limit"
+" the file as only readable by the Server's process user and to not store the"
+" file within web-accessible directories."
+msgstr ""
+"Da biste prosledili glavnu lozinku Serveru, upišite je u prvi red datoteke "
+"na putanji koju korisnik procesa Servera može da čita i navedite tu putanju "
+"pomoću promenljive okruženja ``QGIS_AUTH_PASSWORD_FILE``. Ograničite pristup"
+" datoteci tako da je može čitati samo korisnik procesa Servera i nemojte je "
+"čuvati unutar direktorijuma dostupnih putem veba."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:304
+msgid ""
+"``QGIS_AUTH_PASSWORD_FILE`` variable will be removed from the Server "
+"environment immediately after accessing."
+msgstr ""
+"Promenljiva ``QGIS_AUTH_PASSWORD_FILE`` biće uklonjena iz okruženja Servera "
+"odmah nakon pristupa."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:308
+msgid "SSL server exceptions"
+msgstr "Izuzeci za SSL servere"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:315
+msgid "SSL server exception"
+msgstr "Izuzetak za SSL server"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:317
+msgid ""
+"You can manage SSL server configurations and exceptions from the **Servers**"
+" tab in the **Authentication** section of the QGIS **Options** dialog."
+msgstr ""
+"Konfiguracijama i izuzecima za SSL servere možete upravljati na kartici "
+"**Serveri** u odeljku **Autentifikacija** dijaloga **Opcije** u QGIS-u."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:320
+msgid ""
+"Sometimes, when connecting to an SSL server, there are errors with the SSL "
+"\"handshake\" or the server's certificate. You can ignore those errors or "
+"create an SSL server configuration as an exception. This is similar to how "
+"web browsers allow you to override SSL errors, but with more granular "
+"control."
+msgstr ""
+"Pri povezivanju sa SSL serverom ponekad dolazi do grešaka tokom SSL "
+"„rukovanja“ ili problema sa sertifikatom servera. Te greške možete "
+"zanemariti ili napraviti konfiguraciju SSL servera kao izuzetak. To je "
+"slično načinu na koji veb pregledači omogućavaju zaobilaženje SSL grešaka, "
+"ali uz precizniju kontrolu."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:326
+msgid ""
+"You should not create an SSL server configuration unless you have complete "
+"knowledge of the entire SSL setup between the server and client. Instead, "
+"report the issue to the server administrator."
+msgstr ""
+"Nemojte praviti konfiguraciju SSL servera ako nemate potpun uvid u celokupno"
+" SSL podešavanje između servera i klijenta. Umesto toga prijavite problem "
+"administratoru servera."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:331
+msgid ""
+"Some PKI setups use a completely different CA trust chain to validate client"
+" identities than the chain used to validate the SSL server certificate. In "
+"such circumstances, any configuration created for the connecting server will"
+" not necessarily fix an issue with the validation of your client identity, "
+"and only your client identity's issuer or server administrator can fix the "
+"issue."
+msgstr ""
+"Neka PKI okruženja za proveru identiteta klijenata koriste potpuno drugačiji"
+" lanac poverenja sertifikacionih tela od lanca kojim se proverava SSL "
+"sertifikat servera. U takvim okolnostima konfiguracija napravljena za server"
+" sa kojim se povezujete neće nužno rešiti problem provere vašeg klijentskog "
+"identiteta; taj problem može rešiti samo izdavalac vašeg klijentskog "
+"identiteta ili administrator servera."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:337
+msgid ""
+"You can pre-configure an SSL server configuration by clicking the "
+"|symbologyAdd| button. Alternatively, you can add a configuration when an "
+"SSL error occurs during a connection and you are presented with an **SSL "
+"Error** dialog (where the error can be ignored temporarily or saved to the "
+"database and ignored):"
+msgstr ""
+"Konfiguraciju SSL servera možete unapred podesiti klikom na dugme "
+"|symbologyAdd|. Takođe možete dodati konfiguraciju kada tokom povezivanja "
+"dođe do SSL greške i prikaže se dijalog **SSL greška** (u kom grešku možete "
+"privremeno zanemariti ili je sačuvati u bazi podataka i zanemariti):"
+
 #: ../../docs/user_manual/auth_system/auth_workflows.rst:402
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:347
+msgid "Manually adding configuration"
+msgstr "Ručno dodavanje konfiguracije"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:354
+msgid "Adding configuration during SSL error"
+msgstr "Dodavanje konfiguracije pri SSL grešci"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:356
+msgid ""
+"Once an SSL configuration is saved to the database, it can be edited or "
+"deleted."
+msgstr ""
+"Kada se SSL konfiguracija sačuva u bazi podataka, može se uređivati ili "
+"izbrisati."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:363
+msgid "Existing SSL configuration"
+msgstr "Postojeća SSL konfiguracija"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:370
+msgid "Editing an existing SSL configuration"
+msgstr "Uređivanje postojeće SSL konfiguracije"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:372
+msgid ""
+"If you want to pre-configure an SSL configuration and the import dialog is "
+"not working for your server's connection, you can manually trigger a "
+"connection via the **Python Console** by running the following code (replace"
+" ``https://bugreports.qt-project.org`` with the URL of your server):"
+msgstr ""
+"Ako želite da unapred podesite SSL konfiguraciju, a dijalog za uvoz ne radi "
+"za vezu sa vašim serverom, možete ručno pokrenuti povezivanje putem **Python"
+" konzole** izvršavanjem sledećeg koda (zamenite ``https://bugreports.qt-"
+"project.org`` URL adresom svog servera):"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:386
+msgid ""
+"This will open an SSL error dialog if any errors occur, where you can choose"
+" to save the configuration to the database."
+msgstr ""
+"Ako dođe do grešaka, otvoriće se dijalog SSL greške u kom možete izabrati da"
+" sačuvate konfiguraciju u bazi podataka."
