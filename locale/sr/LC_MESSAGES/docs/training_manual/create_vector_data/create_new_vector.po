@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,50 +35,788 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:2
+msgid "Lesson: Creating a New Vector Dataset"
+msgstr "Lekcija: Pravljenje novog vektorskog skupa podataka"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:4
+msgid ""
+"The data that you use has to come from somewhere. For most common "
+"applications, the data exists already; but the more particular and "
+"specialized the project, the less likely it is that the data will already be"
+" available. In such cases, you'll need to create your own new data."
+msgstr ""
+"Podaci koje koristite moraju odnekud da potiču. Za većinu uobičajenih "
+"primena podaci već postoje; ali što je projekat specifičniji i stručniji, "
+"manja je verovatnoća da su podaci već dostupni. U takvim slučajevima "
+"moraćete da napravite sopstvene nove podatke."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:9
+msgid "**The goal for this lesson:** To create a new vector dataset."
+msgstr "**Cilj ove lekcije:** Napraviti novi vektorski skup podataka."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:12
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: The Layer Creation Dialog"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Dijalog za pravljenje sloja"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:14
+msgid ""
+"Before you can add new vector data, you need a vector dataset to add it to. "
+"In our case, you'll begin by creating new data entirely, rather than editing"
+" an existing dataset. Therefore, you'll need to define your own new dataset "
+"first."
+msgstr ""
+"Pre nego što dodate nove vektorske podatke, potreban vam je vektorski skup "
+"podataka u koji ćete ih dodati. U našem slučaju počećete pravljenjem potpuno"
+" novih podataka, umesto uređivanjem postojećeg skupa. Zato prvo morate da "
+"definišete sopstveni novi skup podataka."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:18
+msgid "Open QGIS and create a new blank project."
+msgstr "Otvorite QGIS i napravite novi prazan projekat."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:19
+msgid ""
+"Navigate to and click on the menu entry :menuselection:`Layer --> Create "
+"Layer --> New Shapefile Layer`. You'll be presented with the :guilabel:`New "
+"Shapefile Layer` dialog, which will allow you to define a new layer."
+msgstr ""
+"Pronađite i kliknite na stavku menija :menuselection:`Sloj --> Napravi sloj "
+"--> Novi Shapefile sloj`. Pojaviće se dijalog :guilabel:`Novi Shapefile "
+"sloj`, koji omogućava da definišete novi sloj."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:27
+msgid ""
+"Click :guilabel:`...` for the :guilabel:`File name` field. A save dialog "
+"will appear."
+msgstr ""
+"Kliknite na :guilabel:`...` pored polja :guilabel:`Naziv datoteke`. Pojaviće"
+" se dijalog za čuvanje."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:29
+msgid "Navigate to the :file:`exercise_data` directory."
+msgstr "Otvorite direktorijum :file:`exercise_data`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:30
+msgid "Save your new layer as :file:`school_property.shp`."
+msgstr "Sačuvajte novi sloj kao :file:`school_property.shp`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:32
+msgid ""
+"It's important to decide which kind of dataset you want at this stage. Each "
+"different vector layer type is \"built differently\" in the background, so "
+"once you've created the layer, you can't change its type."
+msgstr ""
+"U ovoj fazi važno je da odlučite kakav skup podataka želite. Svaki tip "
+"vektorskog sloja ima drugačiju unutrašnju strukturu, pa nakon pravljenja "
+"sloja ne možete promeniti njegov tip."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:36
+msgid ""
+"For the next exercise, we're going to create new features which describe "
+"areas. For such features, you'll need to create a polygon dataset."
+msgstr ""
+"U sledećoj vežbi napravićemo nove objekte koji opisuju površine. Za takve "
+"objekte potrebno je napraviti poligonski skup podataka."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:39
+msgid ""
+"For :guilabel:`Geometry Type`, select :guilabel:`Polygon` from the drop down"
+" menu:"
+msgstr ""
+"Za :guilabel:`Tip geometrije` izaberite :guilabel:`Poligon` iz padajućeg "
+"menija:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:44
+msgid ""
+"This has no impact on the rest of the dialog, but it will cause the correct "
+"type of geometry to be used when the vector dataset is created."
+msgstr ""
+"To ne utiče na ostatak dijaloga, ali obezbeđuje da se pri pravljenju "
+"vektorskog skupa podataka koristi odgovarajući tip geometrije."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:47
+msgid ""
+"The next field allows you to specify the Coordinate Reference System, or "
+"CRS. CRS is a method of associating numerical coordinates with a position on"
+" the surface of the Earth. See the User Manual on :ref:`Working with "
+"Projections <label_projections>` to learn more."
+msgstr ""
+"Sledeće polje omogućava da navedete koordinatni referentni sistem, odnosno "
+"CRS. CRS je način povezivanja brojčanih koordinata sa položajem na Zemljinoj"
+" površini. Više o tome pročitajte u korisničkom priručniku, u odeljku "
+":ref:`Rad sa projekcijama <label_projections>`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:53
+msgid ""
+"For this example we will use the default CRS associated with this project, "
+"which is WGS84."
+msgstr ""
+"Za ovaj primer upotrebićemo podrazumevani CRS pridružen ovom projektu, a to "
+"je WGS84."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:59
+msgid ""
+"Next there is a collection of fields grouped under :guilabel:`New Field`. By"
+" default, a new layer has only one attribute, the ``id`` field (which you "
+"should see in the :guilabel:`Fields list`) below. However, in order for the "
+"data you create to be useful, you actually need to say something about the "
+"features you'll be creating in this new layer. For our current purposes, it "
+"will be enough to add one field called ``name`` that will hold ``Text data``"
+" and will be limited to text length of ``80`` characters."
+msgstr ""
+"Zatim sledi grupa polja u odeljku :guilabel:`Novo polje`. Podrazumevano novi"
+" sloj ima samo jedan atribut, polje ``id`` (koje bi trebalo da vidite na "
+":guilabel:`Listi polja` ispod). Međutim, da bi podaci koje pravite bili "
+"korisni, treba da navedete nešto o objektima koje ćete napraviti u novom "
+"sloju. Za sada je dovoljno da dodate jedno polje pod nazivom ``name``, koje "
+"će sadržati ``Text data`` i biti ograničeno na dužinu teksta od ``80`` "
+"znakova."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:67
+msgid ""
+"Replicate the setup below, then click the :guilabel:`Add to Fields List` "
+"button:"
+msgstr ""
+"Ponovite podešavanja prikazana ispod, a zatim kliknite na dugme "
+":guilabel:`Dodaj na listu polja`:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:72
+msgid "Check that your dialog now looks like this:"
+msgstr "Proverite da li vaš dijalog sada izgleda ovako:"
+
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:77
 msgid "Click :guilabel:`OK`"
 msgstr "Kliknite na :guilabel:`OK`"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:79
+msgid "The new layer should appear in your :guilabel:`Layers` panel."
+msgstr "Novi sloj bi trebalo da se pojavi u panelu :guilabel:`Slojevi`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:84
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Data Sources"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Izvori podataka"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:86
+msgid ""
+"When you create new data, it obviously has to be about objects that really "
+"exist on the ground. Therefore, you'll need to get your information from "
+"somewhere."
+msgstr ""
+"Kada pravite nove podatke, oni očigledno treba da se odnose na objekte koji "
+"zaista postoje na terenu. Zato informacije morate da pribavite iz nekog "
+"izvora."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:90
+msgid ""
+"There are many different ways to obtain data about objects. For example, you"
+" could use a GPS to capture points in the real world, then import the data "
+"into QGIS afterwards. Or you could survey points using a theodolite, and "
+"enter the coordinates manually to create new features. Or you could use the "
+"digitizing process to trace objects from remote sensing data, such as "
+"satellite imagery or aerial photography."
+msgstr ""
+"Postoji mnogo načina za dobijanje podataka o objektima. Na primer, možete "
+"pomoću GPS-a snimiti tačke u stvarnom svetu, a zatim uvesti podatke u QGIS. "
+"Ili možete izmeriti tačke teodolitom i ručno uneti koordinate da biste "
+"napravili nove objekte. Možete i digitalizacijom iscrtati objekte na osnovu "
+"podataka daljinske detekcije, kao što su satelitski ili aerofotogrametrijski"
+" snimci."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:97
+msgid ""
+"For our example, you'll be using the digitizing approach. Sample raster "
+"datasets are provided, so you'll need to import them as necessary."
+msgstr ""
+"U našem primeru koristićete digitalizaciju. Obezbeđeni su primeri rasterskih"
+" skupova podataka, pa ćete ih po potrebi uvoziti."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:100
+msgid "Click on |dataSourceManager| :sup:`Data Source Manager` button."
+msgstr ""
+"Kliknite na dugme |dataSourceManager| :sup:`Upravljač izvorima podataka`."
 
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:381
 msgid "dataSourceManager"
 msgstr "dataSourceManager"
 
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:101
+msgid "Select |raster| :guilabel:`Raster` on the left side."
+msgstr "Izaberite |raster| :guilabel:`Raster` sa leve strane."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:383
+msgid "raster"
+msgstr "raster"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:102
+msgid "In the :guilabel:`Source` panel, click on the :guilabel:`...` button:"
+msgstr "U panelu :guilabel:`Izvor` kliknite na dugme :guilabel:`...`:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:103
+msgid "Navigate to :file:`exercise_data/raster/`."
+msgstr "Otvorite :file:`exercise_data/raster/`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:104
+msgid "Select the file :file:`3420C_2010_327_RGB_LATLNG.tif`."
+msgstr "Izaberite datoteku :file:`3420C_2010_327_RGB_LATLNG.tif`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:105
+msgid "Click :guilabel:`Open` to close the dialogue window."
+msgstr "Kliknite na :guilabel:`Otvori` da biste zatvorili prozor dijaloga."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:110
+msgid ""
+"Click :guilabel:`Add` and :guilabel:`Close`. An image will load into your "
+"map."
+msgstr ""
+"Kliknite na :guilabel:`Dodaj` i :guilabel:`Zatvori`. Slika će se učitati na "
+"kartu."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:115
+msgid ""
+"If you don't see an aerial image appear, select the new layer, right click, "
+"and choose :guilabel:`Zoom to Layer` in the context menu."
+msgstr ""
+"Ako se aerosnimak ne pojavi, izaberite novi sloj, kliknite desnim tasterom "
+"miša i iz kontekstnog menija izaberite :guilabel:`Zumiraj na sloj`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:121
+msgid ""
+"Click on the |zoomIn| :sup:`Zoom In` button, and zoom to the area "
+"highlighted in blue below:"
+msgstr ""
+"Kliknite na dugme |zoomIn| :sup:`Uvećaj` i približite područje označeno "
+"plavom bojom ispod:"
+
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:394
 msgid "zoomIn"
 msgstr "zoomIn"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:127
+msgid "Now you are ready to digitize these three fields:"
+msgstr "Sada ste spremni da digitalizujete ove tri površine:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:132
+msgid ""
+"Before starting to digitize, let's move the ``school_property`` layer above "
+"the aerial image."
+msgstr ""
+"Pre početka digitalizacije, premestimo sloj ``school_property`` iznad "
+"aerosnimka."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:134
+msgid ""
+"Select ``school_property`` layer in the :guilabel:`Layers` pane and drag it "
+"to the top."
+msgstr ""
+"Izaberite sloj ``school_property`` u panelu :guilabel:`Slojevi` i prevucite "
+"ga na vrh."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:139
+msgid ""
+"In order to begin digitizing, you'll need to enter **edit mode**. GIS "
+"software commonly requires this to prevent you from accidentally editing or "
+"deleting important data. Edit mode is switched on or off individually for "
+"each layer."
+msgstr ""
+"Da biste započeli digitalizaciju, morate uključiti **režim uređivanja**. GIS"
+" softver to obično zahteva da bi sprečio slučajno menjanje ili brisanje "
+"važnih podataka. Režim uređivanja uključuje se i isključuje zasebno za svaki"
+" sloj."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:143
+msgid "To enter edit mode for the ``school_property`` layer:"
+msgstr "Da biste uključili režim uređivanja za sloj ``school_property``:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:145
+msgid ""
+"Click on the ``school_property`` layer in the :guilabel:`Layers` panel to "
+"select it."
+msgstr ""
+"Kliknite na sloj ``school_property`` u panelu :guilabel:`Slojevi` da biste "
+"ga izabrali."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:146
+msgid "Click on the |toggleEditing| :sup:`Toggle Editing` button."
+msgstr "Kliknite na dugme |toggleEditing| :sup:`Uključi/isključi uređivanje`."
 
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:388
 msgid "toggleEditing"
 msgstr "toggleEditing"
 
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:148
+msgid ""
+"If you can't find this button, check that the :guilabel:`Digitizing` toolbar"
+" is enabled. There should be a check mark next to the :menuselection:`View "
+"--> Toolbars --> Digitizing` menu entry."
+msgstr ""
+"Ako ne možete da pronađete ovo dugme, proverite da li je uključena traka sa "
+"alatkama :guilabel:`Digitalizacija`. Pored stavke menija "
+":menuselection:`Prikaz --> Trake sa alatkama --> Digitalizacija` treba da "
+"stoji oznaka potvrde."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:152
+msgid ""
+"As soon as you are in edit mode, you'll see that some digitizing tools have "
+"become active:"
+msgstr ""
+"Čim uključite režim uređivanja, videćete da su neke alatke za digitalizaciju"
+" postale aktivne:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:155
+msgid "|capturePolygon| :sup:`Capture Polygon`"
+msgstr "|capturePolygon| :sup:`Snimi poligon`"
+
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:379
 msgid "capturePolygon"
 msgstr "capturePolygon"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:156
+msgid "|vertexToolActiveLayer| :sup:`Vertex Tool`"
+msgstr "|vertexToolActiveLayer| :sup:`Alatka za temena`"
 
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:392
 msgid "vertexToolActiveLayer"
 msgstr "vertexToolActiveLayer"
 
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:158
+msgid ""
+"Other relevant buttons are still inactive, but will become active when we "
+"start interacting with our new data."
+msgstr ""
+"Druga odgovarajuća dugmad su i dalje neaktivna, ali će se aktivirati kada "
+"počnemo da radimo sa novim podacima."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:161
+msgid ""
+"Notice that the layer ``school_property`` in the :guilabel:`Layers` panel "
+"now has the pencil icon, indicating that it is in edit mode."
+msgstr ""
+"Primetićete da sloj ``school_property`` u panelu :guilabel:`Slojevi` sada "
+"ima ikonu olovke, što označava da je u režimu uređivanja."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:164
+msgid ""
+"Click on the |capturePolygon| :sup:`Capture Polygon` button to begin "
+"digitizing our school fields."
+msgstr ""
+"Kliknite na dugme |capturePolygon| :sup:`Snimi poligon` da biste započeli "
+"digitalizaciju školskih površina."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:167
+msgid ""
+"You'll notice that your mouse cursor has become a crosshair. This allows you"
+" to more accurately place the points you'll be digitizing. Remember that "
+"even when you're using the digitizing tool, you can zoom in and out on your "
+"map by rolling the mouse wheel, and you can pan around by holding down the "
+"mouse wheel and dragging around in the map."
+msgstr ""
+"Primetićete da je pokazivač miša postao nišan. To omogućava preciznije "
+"postavljanje tačaka koje digitalizujete. Imajte u vidu da i tokom korišćenja"
+" alatke za digitalizaciju možete približavati i udaljavati kartu okretanjem "
+"točkića miša, a pomerati je tako što držite pritisnut točkić i prevlačite "
+"kartu."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:173
+msgid "The first feature you'll be digitizing is the |schoolAreaType1|:"
+msgstr "Prvi objekat koji ćete digitalizovati je |schoolAreaType1|:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:178
+msgid ""
+"Start digitizing by clicking on a point somewhere along the edge of the "
+"field."
+msgstr "Započnite digitalizaciju klikom na neku tačku duž ivice površine."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:179
+msgid ""
+"Place more points by clicking further along the edge, until the shape you're"
+" drawing completely covers the field."
+msgstr ""
+"Dodajte još tačaka klikovima duž ivice sve dok oblik koji crtate u "
+"potpunosti ne prekrije površinu."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:185
+msgid ""
+"After placing your last point, right click to finish drawing the polygon. "
+"This will finalize the feature and show you the :guilabel:`Attributes` "
+"dialog."
+msgstr ""
+"Nakon postavljanja poslednje tačke kliknite desnim tasterom miša da biste "
+"završili crtanje poligona. Time će objekat biti završen i prikazaće se "
+"dijalog :guilabel:`Atributi`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:187
+msgid "Fill in the values as below:"
+msgstr "Unesite vrednosti kao ispod:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:192
+msgid "Click :guilabel:`OK`, and you have created a new feature!"
+msgstr "Kliknite na :guilabel:`U redu` i napravili ste novi objekat!"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:197
+msgid "In the :guilabel:`Layers` panel select the ``school_property`` layer."
+msgstr "U panelu :guilabel:`Slojevi` izaberite sloj ``school_property``."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:198
+msgid ""
+"Right click and choose :guilabel:`Open Attribute Table` in the context menu."
+msgstr ""
+"Kliknite desnim tasterom miša i u kontekstnom meniju izaberite "
+":guilabel:`Otvori tabelu atributa`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:203
+msgid ""
+"In the table you will see the feature you just added. While in edit mode you"
+" can update the attributes data by double click on the cell you want to "
+"update."
+msgstr ""
+"U tabeli ćete videti objekat koji ste upravo dodali. Dok ste u režimu "
+"uređivanja, podatke o atributima možete ažurirati dvostrukim klikom na "
+"ćeliju koju želite da izmenite."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:210
+msgid "Close the attribute table."
+msgstr "Zatvorite tabelu atributa."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:211
+msgid ""
+"To save the new feature we just created, click on |saveEdits| :sup:`Save "
+"Edits` button."
+msgstr ""
+"Da biste sačuvali novi objekat koji ste upravo napravili, kliknite na dugme "
+"|saveEdits| :sup:`Sačuvaj izmene`."
+
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:385
 msgid "saveEdits"
 msgstr "saveEdits"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:213
+msgid ""
+"Remember, if you've made a mistake while digitizing a feature, you can "
+"always edit it after you're done creating it. If you've made a mistake, "
+"continue digitizing until you're done creating the feature as above. Then:"
+msgstr ""
+"Imajte u vidu da, ako pogrešite tokom digitalizacije objekta, uvek možete da"
+" ga uredite kada završite njegovo pravljenje. Ako ste pogrešili, nastavite "
+"digitalizaciju dok ne dovršite objekat kao što je opisano iznad. Zatim:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:217
+msgid "Click on |vertexToolActiveLayer| :sup:`Vertex Tool` button."
+msgstr "Kliknite na dugme |vertexToolActiveLayer| :sup:`Alatka za temena`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:218
+msgid ""
+"Hover the mouse over a vertex you want to move and left click on the vertex."
+msgstr ""
+"Postavite pokazivač miša iznad temena koje želite da pomerite i kliknite "
+"levim tasterom miša na njega."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:219
+msgid ""
+"Move the mouse to the correct location of the vertex, and left click. This "
+"will move the vertex to the new location."
+msgstr ""
+"Pomerite pokazivač miša na odgovarajuću lokaciju temena i kliknite levim "
+"tasterom. Time će se teme pomeriti na novu lokaciju."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:227
+msgid ""
+"The same procedure can be used to move a line segment, but you will need to "
+"hover over the midpoint of the line segment."
+msgstr ""
+"Isti postupak možete koristiti za pomeranje linijskog segmenta, ali je "
+"potrebno da pokazivač postavite iznad sredine segmenta."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:230
+msgid ""
+"If you want to undo a change, you can press the |undo| :sup:`Undo` button or"
+" :kbd:`Ctrl+Z`."
+msgstr ""
+"Ako želite da poništite promenu, pritisnite dugme |undo| :sup:`Opozovi` ili "
+":kbd:`Ctrl+Z`."
 
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:390
 msgid "undo"
 msgstr "undo"
 
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:232
+msgid ""
+"Remember to save your changes by clicking the |saveEdits| :sup:`Save Edits` "
+"button."
+msgstr ""
+"Ne zaboravite da sačuvate promene klikom na dugme |saveEdits| :sup:`Sačuvaj "
+"izmene`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:233
+msgid ""
+"When done editing, click the |toggleEditing| :sup:`Toggle Editing` button to"
+" get out of edit mode."
+msgstr ""
+"Kada završite uređivanje, kliknite na dugme |toggleEditing| "
+":sup:`Uključi/isključi uređivanje` da biste izašli iz režima uređivanja."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:238
+msgid ":abbr:`★☆☆ (Basic level)` Try Yourself: Digitizing Polygons"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pokušajte sami: Digitalizacija poligona"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:240
+msgid ""
+"Digitize the school itself and the upper field. Use this image to assist "
+"you:"
+msgstr "Digitalizujte samu školu i gornju površinu. Poslužite se ovom slikom:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:245
+msgid "Remember that each new feature needs to have a unique ``id`` value!"
+msgstr ""
+"Imajte u vidu da svaki novi objekat mora imati jedinstvenu vrednost polja "
+"``id``!"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:247
+msgid ""
+"When you're done adding features to a layer, remember to save your edits and"
+" then exit edit mode."
+msgstr ""
+"Kada završite dodavanje objekata u sloj, ne zaboravite da sačuvate izmene, a"
+" zatim izađete iz režima uređivanja."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:250
+msgid ""
+"You can style the fill, outline and label placement and formatting of the "
+"``school_property`` using techniques learnt in earlier lessons."
+msgstr ""
+"Možete stilizovati popunu, konturu i položaj i formatiranje oznaka sloja "
+"``school_property`` pomoću tehnika koje ste naučili u prethodnim lekcijama."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:256
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Using Vertex Editor Table"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pratite korake: Korišćenje tabele uređivača "
+"temena"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:258
+msgid ""
+"Another way to edit a feature is to manually enter the actual coordinate "
+"values for each vertex using the :guilabel:`Vertex Editor` table."
+msgstr ""
+"Drugi način uređivanja objekta jeste ručni unos stvarnih koordinatnih "
+"vrednosti svakog temena pomoću tabele :guilabel:`Uređivač temena`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:262
+msgid "Make sure you are in edit mode on layer ``school_property``."
+msgstr ""
+"Proverite da li je uključen režim uređivanja sloja ``school_property``."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:263
+msgid ""
+"If not already activated, click on |vertexToolActiveLayer| :sup:`Vertex "
+"Tool` button."
+msgstr ""
+"Ako već nije aktivirana, kliknite na dugme |vertexToolActiveLayer| "
+":sup:`Alatka za temena`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:265
+msgid ""
+"Move the mouse over one of the polygon features you created in the "
+"``school_property`` layer and right click on it. This will select the "
+"feature and a :guilabel:`Vertex Editor` pane will appear."
+msgstr ""
+"Postavite pokazivač miša iznad jednog poligonskog objekta koji ste napravili"
+" u sloju ``school_property`` i kliknite desnim tasterom miša na njega. Time "
+"ćete izabrati objekat i pojaviće se panel :guilabel:`Uređivač temena`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:272
+msgid ""
+"This table contains the coordinates for the vertices of the feature. Notice "
+"there are seven vertices for this feature, but only six are visually "
+"identified in the map area. Upon closer inspection, one will notice that row"
+" 0 and 6 have identical coordinates. These are the start and end vertices of"
+" the feature geometry, and are required in order to create a closed polygon "
+"feature."
+msgstr ""
+"Ova tabela sadrži koordinate temena objekta. Primetićete da ovaj objekat ima"
+" sedam temena, ali se na karti vidi samo šest. Pažljivijim pregledom "
+"uočićete da redovi 0 i 6 imaju iste koordinate. To su početno i završno teme"
+" geometrije objekta, potrebni za pravljenje zatvorenog poligonskog objekta."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:280
+msgid ""
+"Click and drag a box over a vertex, or multiple vertices, of the selected "
+"feature."
+msgstr ""
+"Kliknite i prevucite pravougaonik preko jednog ili više temena izabranog "
+"objekta."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:285
+msgid ""
+"The selected vertices will change to a color blue and the :guilabel:`Vertex "
+"Editor` table will have the corresponding rows highlighted, which contain "
+"the coordinates of the vertices."
+msgstr ""
+"Izabrana temena postaće plava, a u tabeli :guilabel:`Uređivač temena` biće "
+"istaknuti odgovarajući redovi koji sadrže njihove koordinate."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:292
+msgid ""
+"To update a coordinate, double left click on the cell in the table that you "
+"want to edit and enter the updated value. In this example, the x coordinate "
+"of row ``4`` is updated from ``20.4450`` to ``20.4444``."
+msgstr ""
+"Da biste ažurirali koordinatu, dvaput kliknite levim tasterom miša na ćeliju"
+" tabele koju želite da uredite i unesite novu vrednost. U ovom primeru x "
+"koordinata reda ``4`` menja se sa ``20.4450`` na ``20.4444``."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:300
+msgid ""
+"After entering the updated value, hit the enter key to apply the change. You"
+" will see the vertex move to the new location in the map window."
+msgstr ""
+"Nakon unosa nove vrednosti pritisnite taster Enter da biste primenili "
+"promenu. Videćete kako se teme pomera na novu lokaciju u prozoru karte."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:302
+msgid ""
+"When done editing, click the |toggleEditing| :sup:`Toggle Editing` button to"
+" get out of edit mode, and save your edits."
+msgstr ""
+"Kada završite uređivanje, kliknite na dugme |toggleEditing| "
+":sup:`Uključi/isključi uređivanje` da biste izašli iz režima uređivanja i "
+"sačuvajte izmene."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:306
+msgid ":abbr:`★☆☆ (Basic level)` Try Yourself: Digitizing Lines"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pokušajte sami: Digitalizacija linija"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:307
+msgid ""
+"We are going to digitize two routes which are not already marked on the "
+"roads layer; one is a path, the other is a track. Our path runs along the "
+"southern edge of the suburb of Railton, starting and ending at marked roads:"
+msgstr ""
+"Digitalizovaćemo dve trase koje još nisu označene na sloju puteva; jedna je "
+"staza, a druga kolovozni put. Staza se pruža duž južne ivice predgrađa "
+"Railton, a počinje i završava se na označenim putevima:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:315
+msgid "Our track is a little further to the south:"
+msgstr "Naš kolovozni put nalazi se malo južnije:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:320
+msgid ""
+"If the *roads* layer is not yet in your map, then add the :file:`roads` "
+"layer from the GeoPackage file :file:`training-data.gpkg` included in the "
+":file:`exercise_data` folder of the training data you downloaded. You can "
+"read :ref:`load_geopackage` for a how-to."
+msgstr ""
+"Ako sloj *roads* još nije na karti, dodajte sloj :file:`roads` iz GeoPackage"
+" datoteke :file:`training-data.gpkg`, koja se nalazi u fascikli "
+":file:`exercise_data` preuzetih podataka za obuku. Uputstvo možete pročitati"
+" u :ref:`load_geopackage`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:324
+msgid ""
+"Create a new ESRI Shapefile line dataset called ``routes.shp`` in the "
+":file:`exercise_data` directory, with attributes ``id`` and ``type`` (use "
+"the approach above to guide you.)"
+msgstr ""
+"Napravite novi linijski skup podataka u formatu ESRI Shapefile pod nazivom "
+"``routes.shp`` u direktorijumu :file:`exercise_data`, sa atributima ``id`` i"
+" ``type`` (poslužite se gornjim postupkom)."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:327
+msgid "Activate edit mode on the ``routes`` layer."
+msgstr "Uključite režim uređivanja sloja ``routes``."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:328
+msgid ""
+"Since you are working with a line feature, click on the |captureLine| "
+":sup:`Add Line` button to initiate line digitizing mode."
+msgstr ""
+"Pošto radite sa linijskim objektom, kliknite na dugme |captureLine| "
+":sup:`Dodaj liniju` da biste pokrenuli režim digitalizacije linije."
+
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:377
 msgid "captureLine"
 msgstr "captureLine"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:331
+msgid ""
+"One at a time, digitize the path and the track on the ``routes`` layer. Try "
+"to follow the routes as accurately as possible, adding additional points "
+"along corners or turns."
+msgstr ""
+"Digitalizujte stazu i kolovozni put pojedinačno na sloju ``routes``. "
+"Pokušajte da njihove trase pratite što preciznije, dodajući tačke na "
+"uglovima i krivinama."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:334
+msgid "Set the ``type`` attribute value to ``path`` or ``track``."
+msgstr "Postavite vrednost atributa ``type`` na ``path`` ili ``track``."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:335
+msgid ""
+"Use the :guilabel:`Layer Properties` dialog to add styling to your routes. "
+"Feel free to use different styles for paths and tracks."
+msgstr ""
+"Pomoću dijaloga :guilabel:`Svojstva sloja` podesite stil trasa. Slobodno "
+"koristite različite stilove za staze i kolovozne puteve."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:337
+msgid ""
+"Save your edits and toggle off editing mode by pressing the |toggleEditing| "
+":sup:`Toggle Editing` button."
+msgstr ""
+"Sačuvajte izmene i isključite režim uređivanja pritiskom na dugme "
+"|toggleEditing| :sup:`Uključi/isključi uređivanje`."
 
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:340
 msgid "Answer"
 msgstr "Odgovor"
 
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:343
+msgid ""
+"The symbology doesn't matter, but the results should look more or less like "
+"this:"
+msgstr ""
+"Simbologija nije bitna, ali rezultat bi trebalo da izgleda otprilike ovako:"
+
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:351
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:353
+msgid ""
+"Now you know how to create features! This course doesn't cover adding point "
+"features, because that's not really necessary once you've worked with more "
+"complicated features (lines and polygons). It works exactly the same, except"
+" that you only click once where you want the point to be, give it attributes"
+" as usual, and then the feature is created."
+msgstr ""
+"Sada znate kako se prave objekti! Ovaj kurs ne obrađuje dodavanje tačkastih "
+"objekata jer to nije potrebno nakon rada sa složenijim objektima (linijama i"
+" poligonima). Postupak je potpuno isti, osim što samo jednom kliknete na "
+"mesto na kom želite tačku, dodelite joj atribute kao i obično i objekat je "
+"napravljen."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:359
+msgid ""
+"Knowing how to digitize is important because it's a very common activity in "
+"GIS programs."
+msgstr ""
+"Poznavanje digitalizacije je važno jer je ona veoma česta aktivnost u GIS "
+"programima."
+
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:363
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:365
+msgid ""
+"Features in a GIS layer aren't just pictures, but objects in space. For "
+"example, adjacent polygons know where they are in relation to one another. "
+"This is called **topology**. In the next lesson you'll see an example of why"
+" this can be useful."
+msgstr ""
+"Objekti u GIS sloju nisu samo slike, već objekti u prostoru. Na primer, "
+"susedni poligoni znaju gde se nalaze u odnosu jedan na drugi. To se naziva "
+"**topologija**. U sledećoj lekciji videćete primer njene korisnosti."
