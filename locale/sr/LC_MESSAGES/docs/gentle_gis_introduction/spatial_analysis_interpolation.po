@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,6 +35,10 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:6
+msgid "Spatial Analysis (Interpolation)"
+msgstr "Prostorna analiza (interpolacija)"
+
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:9
 msgid "|gentleLogo|"
 msgstr "|gentleLogo|"
@@ -41,6 +46,438 @@ msgstr "|gentleLogo|"
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:250
 msgid "gentleLogo"
 msgstr "gentleLogo"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:9
+msgid "Objectives:"
+msgstr "Ciljevi:"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:9
+msgid "Understanding of interpolation as part of spatial analysis"
+msgstr "Razumevanje interpolacije kao dela prostorne analize"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:11
+msgid "Keywords:"
+msgstr "Ključne reči:"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:11
+msgid ""
+"Point data, interpolation method, Inverse Distance Weighted, Triangulated "
+"Irregular Network"
+msgstr ""
+"Tačkasti podaci, metod interpolacije, ponderisanje inverznim rastojanjem, "
+"nepravilna triangulisana mreža"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:15
+msgid "Overview"
+msgstr "Pregled"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:17
+msgid ""
+"**Spatial analysis** is the process of manipulating spatial information to "
+"extract new information and meaning from the original data. Usually spatial "
+"analysis is carried out with a Geographic Information System (GIS). A GIS "
+"usually provides spatial analysis tools for calculating feature statistics "
+"and carrying out geoprocessing activities as data interpolation. In "
+"hydrology, users will likely emphasize the importance of terrain analysis "
+"and hydrological modelling (modelling the movement of water over and in the "
+"earth). In wildlife management, users are interested in analytical functions"
+" dealing with wildlife point locations and their relationship to the "
+"environment. Each user will have different things they are interested in "
+"depending on the kind of work they do."
+msgstr ""
+"**Prostorna analiza** je postupak obrade prostornih informacija radi "
+"dobijanja novih informacija i značenja iz izvornih podataka. Obično se "
+"sprovodi pomoću geografskog informacionog sistema (GIS). GIS obično pruža "
+"alatke za prostornu analizu kojima se računaju statistike objekata i "
+"obavljaju aktivnosti geoobrade, poput interpolacije podataka. U hidrologiji "
+"korisnici naglašavaju značaj analize terena i hidrološkog modelovanja "
+"(modelovanja kretanja vode po zemljištu i u njemu). Pri upravljanju divljim "
+"životinjama korisnike zanimaju analitičke funkcije koje se bave tačkastim "
+"lokacijama životinja i njihovim odnosom prema okruženju. Svakog korisnika "
+"zanimaće nešto drugo, u zavisnosti od vrste posla."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:29
+msgid "Spatial interpolation in detail"
+msgstr "Detaljnije o prostornoj interpolaciji"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:31
+msgid ""
+"Spatial interpolation is the process of using points with known values to "
+"estimate values at other unknown points. For example, to make a "
+"precipitation (rainfall) map for your country, you will not find enough "
+"evenly spread weather stations to cover the entire region. Spatial "
+"interpolation can estimate the temperatures at locations without recorded "
+"data by using known temperature readings at nearby weather stations (see "
+":numref:`figure_temperature_map`). This type of interpolated surface is "
+"often called a **statistical surface**. Elevation data, precipitation, snow "
+"accumulation, water table and population density are other types of data "
+"that can be computed using interpolation."
+msgstr ""
+"Prostorna interpolacija je postupak korišćenja tačaka sa poznatim "
+"vrednostima za procenu vrednosti u drugim, nepoznatim tačkama. Na primer, "
+"kada pravite kartu padavina za svoju zemlju, nećete naći dovoljno ravnomerno"
+" raspoređenih meteoroloških stanica da pokriju celo područje. Prostorna "
+"interpolacija može proceniti temperature na lokacijama bez zabeleženih "
+"podataka koristeći poznata očitavanja temperature sa obližnjih meteoroloških"
+" stanica (pogledajte :numref:`figure_temperature_map`). Takva interpolirana "
+"površ često se naziva **statističkom površi**. Nadmorska visina, padavine, "
+"nagomilavanje snega, nivo podzemnih voda i gustina naseljenosti drugi su "
+"tipovi podataka koji se mogu izračunati interpolacijom."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:47
+msgid "Temperature map interpolated from South African Weather Stations."
+msgstr ""
+"Karta temperature interpolirana iz podataka južnoafričkih meteoroloških "
+"stanica."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:49
+msgid ""
+"Because of high cost and limited resources, data collection is usually "
+"conducted only in a limited number of selected point locations. In GIS, "
+"spatial interpolation of these points can be applied to create a raster "
+"surface with estimates made for all raster cells."
+msgstr ""
+"Zbog visokih troškova i ograničenih resursa, podaci se obično prikupljaju "
+"samo na ograničenom broju odabranih tačkastih lokacija. U GIS-u se na te "
+"tačke može primeniti prostorna interpolacija da bi se napravila rasterska "
+"površ sa procenama za sve ćelije rastera."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:54
+msgid ""
+"In order to generate a continuous map, for example, a digital elevation map "
+"from elevation points measured with a GPS device, a suitable interpolation "
+"method has to be used to optimally estimate the values at those locations "
+"where no samples or measurements were taken. The results of the "
+"interpolation analysis can then be used for analyses that cover the whole "
+"area and for modelling."
+msgstr ""
+"Da bi se napravila kontinualna karta, na primer digitalna karta visina iz "
+"visinskih tačaka izmerenih GPS uređajem, treba primeniti odgovarajući metod "
+"interpolacije za optimalnu procenu vrednosti na lokacijama bez uzoraka ili "
+"merenja. Rezultati interpolacione analize zatim se mogu koristiti za analize"
+" celog područja i za modelovanje."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:60
+msgid ""
+"There are many interpolation methods. In this introduction we will present "
+"two widely used interpolation methods called **Inverse Distance Weighting** "
+"(IDW) and **Triangulated Irregular Networks** (TIN). If you are looking for "
+"additional interpolation methods, please refer to the 'Further Reading' "
+"section at the end of this topic."
+msgstr ""
+"Postoji mnogo metoda interpolacije. U ovom uvodu predstavićemo dve široko "
+"korišćene metode: **ponderisanje inverznim rastojanjem** (IDW) i "
+"**nepravilne triangulisane mreže** (TIN). Ako tražite dodatne metode "
+"interpolacije, pogledajte odeljak „Dodatna literatura“ na kraju ove teme."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:67
+msgid "Inverse Distance Weighted (IDW)"
+msgstr "Ponderisanje inverznim rastojanjem (IDW)"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:69
+msgid ""
+"In the IDW interpolation method, the sample points are weighted during "
+"interpolation such that the influence of one point relative to another "
+"declines with distance from the unknown point you want to create (see "
+":numref:`figure_idw_interpolation`)."
+msgstr ""
+"Kod IDW interpolacije uzoračkim tačkama dodeljuju se težine tako da uticaj "
+"jedne tačke u odnosu na drugu opada sa rastojanjem od nepoznate tačke za "
+"koju želite procenu (pogledajte :numref:`figure_idw_interpolation`)."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:80
+msgid ""
+"Inverse Distance Weighted interpolation based on weighted sample point "
+"distance (left). Interpolated IDW surface from elevation vector points "
+"(right). Image Source: Mitas, L., Mitasova, H. (1999)."
+msgstr ""
+"Interpolacija ponderisanjem inverznim rastojanjem, zasnovana na ponderisanom"
+" rastojanju uzoračkih tačaka (levo). IDW interpolirana površ iz vektorskih "
+"visinskih tačaka (desno). Izvor slike: Mitas, L., Mitasova, H. (1999)."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:84
+msgid ""
+"Weighting is assigned to sample points through the use of a weighting "
+"coefficient that controls how the weighting influence will drop off as the "
+"distance from new point increases. The greater the weighting coefficient, "
+"the less the effect points will have if they are far from the unknown point "
+"during the interpolation process. As the coefficient increases, the value of"
+" the unknown point approaches the value of the nearest observational point."
+msgstr ""
+"Težine se dodeljuju uzoračkim tačkama pomoću koeficijenta ponderisanja koji "
+"određuje kako će njihov uticaj opadati sa povećanjem rastojanja od nove "
+"tačke. Što je koeficijent veći, to će udaljene tačke imati manji uticaj na "
+"nepoznatu tačku tokom interpolacije. Kako koeficijent raste, vrednost "
+"nepoznate tačke približava se vrednosti najbliže osmatračke tačke."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:91
+msgid ""
+"It is important to notice that the IDW interpolation method also has some "
+"disadvantages: the quality of the interpolation result can decrease, if the "
+"distribution of sample data points is uneven. Furthermore, maximum and "
+"minimum values in the interpolated surface can only occur at sample data "
+"points. This often results in small peaks and pits around the sample data "
+"points as shown in :numref:`figure_idw_interpolation`."
+msgstr ""
+"Važno je primetiti da IDW interpolacija ima i nedostatke: kvalitet rezultata"
+" može opasti ako je raspored uzoračkih tačaka neujednačen. Pored toga, "
+"najveće i najmanje vrednosti interpolirane površi mogu se pojaviti samo u "
+"uzoračkim tačkama. To često stvara male vrhove i udubljenja oko uzoračkih "
+"tačaka, kao na slici :numref:`figure_idw_interpolation`."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:98
+msgid ""
+"In GIS, interpolation results are usually shown as a 2 dimensional raster "
+"layer. In :numref:`figure_idw_result`, you can see a typical IDW "
+"interpolation result, based on elevation sample points collected in the "
+"field with a GPS device."
+msgstr ""
+"U GIS-u se rezultati interpolacije obično prikazuju kao dvodimenzionalni "
+"rasterski sloj. Na :numref:`figure_idw_result` možete videti tipičan "
+"rezultat IDW interpolacije zasnovan na uzorkovanim tačkama nadmorske visine "
+"prikupljenim na terenu GPS uređajem."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:108
+msgid ""
+"IDW interpolation result from irregularly collected elevation sample points "
+"(shown as black crosses)."
+msgstr ""
+"Rezultat IDW interpolacije iz nepravilno raspoređenih uzorkovanih tačaka "
+"nadmorske visine (prikazanih crnim krstićima)."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:112
+msgid "Triangulated Irregular Network (TIN)"
+msgstr "Triangulisana nepravilna mreža (TIN)"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:114
+msgid ""
+"TIN interpolation is another popular tool in GIS. A common TIN algorithm is "
+"called **Delaunay triangulation**. It tries to create a surface formed by "
+"triangles of nearest neighbour points. To do this, circumcircles around "
+"selected sample points are created and their intersections are connected to "
+"a network of non overlapping and as compact as possible triangles (see "
+":numref:`figure_tin_interpolation`)."
+msgstr ""
+"TIN interpolacija je još jedan često korišćen alat u GIS-u. Uobičajeni TIN "
+"algoritam naziva se **Deloneova triangulacija**. On nastoji da napravi "
+"površinu od trouglova čija su temena najbliže susedne tačke. Za to se oko "
+"izabranih tačaka uzorka konstruišu opisane kružnice, a njihovi preseci "
+"povezuju u mrežu trouglova koji se ne preklapaju i što su kompaktniji "
+"(pogledajte :numref:`figure_tin_interpolation`)."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:126
+msgid ""
+"Delaunay triangulation with circumcircles around the red sample data. The "
+"resulting interpolated TIN surface created from elevation vector points is "
+"shown on the right. Image Source: Mitas, L., Mitasova, H. (1999)."
+msgstr ""
+"Deloneova triangulacija sa opisanim kružnicama oko crvenih tačaka uzorka. "
+"Dobijena interpolirana TIN površina, napravljena od vektorskih tačaka "
+"nadmorske visine, prikazana je desno. Izvor slike: Mitas, L., Mitasova, H. "
+"(1999)."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:130
+msgid ""
+"The main disadvantage of the TIN interpolation is that the surfaces are not "
+"smooth and may give a jagged appearance. This is caused by discontinuous "
+"slopes at the triangle edges and sample data points. In addition, "
+"triangulation is generally not suitable for extrapolation beyond the area "
+"with collected sample data points (see :numref:`figure_tin_result` )."
+msgstr ""
+"Glavni nedostatak TIN interpolacije je što površine nisu glatke i mogu "
+"delovati izlomljeno. Uzrok su diskontinuiteti nagiba na ivicama trouglova i "
+"tačkama uzorka. Pored toga, triangulacija uglavnom nije pogodna za "
+"ekstrapolaciju izvan područja sa prikupljenim tačkama uzorka (pogledajte "
+":numref:`figure_tin_result` )."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:142
+msgid ""
+"Delaunay TIN interpolation result from irregularly collected rainfall sample"
+" points (blue circles)"
+msgstr ""
+"Rezultat Deloneove TIN interpolacije iz nepravilno raspoređenih uzorkovanih "
+"tačaka padavina (plavih kružića)"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:146
+msgid "Common problems / things to be aware of"
+msgstr "Uobičajeni problemi / na šta treba obratiti pažnju"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:148
+msgid ""
+"It is important to remember that there is no single interpolation method "
+"that can be applied to all situations. Some are more exact and useful than "
+"others but take longer to calculate. They all have advantages and "
+"disadvantages. In practice, selection of a particular interpolation method "
+"should depend upon the sample data, the type of surfaces to be generated and"
+" tolerance of estimation errors. Generally, a three step procedure is "
+"recommended:"
+msgstr ""
+"Važno je zapamtiti da ne postoji jedinstvena metoda interpolacije "
+"primenljiva u svim situacijama. Neke su tačnije i korisnije od drugih, ali "
+"zahtevaju više vremena za izračunavanje. Sve imaju prednosti i nedostatke. U"
+" praksi izbor određene metode treba da zavisi od uzorkovanih podataka, tipa "
+"površine koju treba napraviti i prihvatljive greške procene. Uglavnom se "
+"preporučuje postupak u tri koraka:"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:155
+msgid ""
+"Evaluate the sample data. Do this to get an idea on how data are distributed"
+" in the area, as this may provide hints on which interpolation method to "
+"use."
+msgstr ""
+"Procenite uzorkovane podatke. Tako ćete steći predstavu o njihovom rasporedu"
+" na području, što može pomoći pri izboru metode interpolacije."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:157
+msgid ""
+"Apply an interpolation method which is most suitable to both the sample data"
+" and the study objectives. When you are in doubt, try several methods, if "
+"available."
+msgstr ""
+"Primenite metodu interpolacije koja najbolje odgovara i uzorkovanim podacima"
+" i ciljevima istraživanja. Ako niste sigurni, isprobajte nekoliko metoda, "
+"ako su dostupne."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:160
+msgid ""
+"Compare the results and find the best result and the most suitable method. "
+"This may look like a time consuming process at the beginning. However, as "
+"you gain experience and knowledge of different interpolation methods, the "
+"time required for generating the most suitable surface will be greatly "
+"reduced."
+msgstr ""
+"Uporedite rezultate i pronađite najbolji rezultat i najprikladniju metodu. U"
+" početku to može delovati kao dugotrajan postupak. Međutim, kako budete "
+"sticali iskustvo i znanje o različitim metodama interpolacije, vreme "
+"potrebno za izradu najprikladnije površine znatno će se smanjiti."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:166
+msgid "Other interpolation methods"
+msgstr "Druge metode interpolacije"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:168
+msgid ""
+"Although we concentrated on IDW and TIN interpolation methods in this "
+"worksheet, there are more spatial interpolation methods provided in GIS, "
+"such as Regularized Splines with Tension (RST), Kriging or Trend Surface "
+"interpolation. See the additional reading section below for a web link."
+msgstr ""
+"Iako smo se u ovom radnom listu usredsredili na metode IDW i TIN, GIS nudi i"
+" druge metode prostorne interpolacije, poput regularizovanih splajnova sa "
+"zatezanjem (RST), kriginga ili interpolacije površine trenda. Veb vezu "
+"potražite u odeljku sa dodatnom literaturom ispod."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:174
+msgid "What have we learned?"
+msgstr "Šta smo naučili?"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:176
+msgid "Let's wrap up what we covered in this worksheet:"
+msgstr "Podsetimo se onoga što smo obradili u ovom radnom listu:"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:178
+msgid ""
+"**Interpolation** uses vector points with known values to estimate values at"
+" unknown locations to create a raster surface covering an entire area."
+msgstr ""
+"**Interpolacija** koristi vektorske tačke sa poznatim vrednostima da proceni"
+" vrednosti na nepoznatim lokacijama i napravi rastersku površinu koja "
+"pokriva čitavo područje."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:180
+msgid "The interpolation result is typically a **raster** layer."
+msgstr "Rezultat interpolacije obično je **rasterski** sloj."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:181
+msgid ""
+"It is important to **find a suitable interpolation method** to optimally "
+"estimate values for unknown locations."
+msgstr ""
+"Važno je **pronaći prikladnu metodu interpolacije** radi optimalne procene "
+"vrednosti na nepoznatim lokacijama."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:183
+msgid ""
+"**IDW interpolation** gives weights to sample points, such that the "
+"influence of one point on another declines with distance from the new point "
+"being estimated."
+msgstr ""
+"**IDW interpolacija** dodeljuje težine tačkama uzorka tako da uticaj tačke "
+"opada sa rastojanjem od nove tačke čija se vrednost procenjuje."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:186
+msgid ""
+"**TIN interpolation** uses sample points to create a surface formed by "
+"triangles based on nearest neighbour point information."
+msgstr ""
+"**TIN interpolacija** koristi tačke uzorka za izradu površine od trouglova "
+"na osnovu informacija o najbližim susednim tačkama."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:190
+msgid "Now you try!"
+msgstr "Sada pokušajte sami!"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:192
+msgid "Here are some ideas for you to try with your learners:"
+msgstr "Evo nekoliko ideja koje možete isprobati sa polaznicima:"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:194
+msgid ""
+"The Department of Agriculture plans to cultivate new land in your area but "
+"apart from the character of the soils, they want to know if the rainfall is "
+"sufficient for a good harvest. All the information they have available comes"
+" from a few weather stations around the area. Create an interpolated surface"
+" with your learners that shows which areas are likely to receive the highest"
+" rainfall."
+msgstr ""
+"Odeljenje za poljoprivredu planira obradu novog zemljišta u vašem području, "
+"ali pored osobina tla želi da zna da li ima dovoljno padavina za dobru "
+"žetvu. Jedine dostupne informacije potiču iz nekoliko meteoroloških stanica "
+"u okolini. Zajedno sa polaznicima napravite interpoliranu površinu koja "
+"pokazuje područja sa verovatno najvećom količinom padavina."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:199
+msgid ""
+"The tourist office wants to publish information about the weather conditions"
+" in January and February. They have temperature, rainfall and wind strength "
+"data and ask you to interpolate their data to estimate places where tourists"
+" will probably have optimal weather conditions with mild temperatures, no "
+"rainfall and little wind strength. Can you identify the areas in your region"
+" that meet these criteria?"
+msgstr ""
+"Turistička organizacija želi da objavi informacije o vremenskim uslovima u "
+"januaru i februaru. Ima podatke o temperaturi, padavinama i jačini vetra i "
+"traži da ih interpolirate kako biste procenili mesta na kojima turisti "
+"verovatno mogu očekivati najpovoljnije uslove: blage temperature, bez "
+"padavina i slab vetar. Možete li prepoznati područja u svom regionu koja "
+"ispunjavaju ove kriterijume?"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:207
+msgid "Something to think about"
+msgstr "Za razmišljanje"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:209
+msgid ""
+"If you don't have a computer available, you can use a toposheet and a ruler "
+"to estimate elevation values between contour lines or rainfall values "
+"between fictional weather stations. For example, if rainfall at weather "
+"station A is 50 mm per month and at weather station B it is 90 mm, you can "
+"estimate, that the rainfall at half the distance between weather station A "
+"and B is 70 mm."
+msgstr ""
+"Ako nemate računar, možete koristiti list topografske karte i lenjir da "
+"procenite nadmorske visine između izohipsi ili količine padavina između "
+"zamišljenih meteoroloških stanica. Na primer, ako stanica A beleži 50 mm "
+"padavina mesečno, a stanica B 90 mm, možete proceniti da je količina "
+"padavina na polovini rastojanja između njih 70 mm."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:216
+msgid "Further reading"
+msgstr "Dodatna literatura"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:218
+msgid "**Books**:"
+msgstr "**Knjige**:"
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:220
 msgid ""
@@ -67,3 +504,37 @@ msgstr ""
 "Mitas, L., Mitasova, H. (1999). Spatial Interpolation. In: P.Longley, M.F. "
 "Goodchild, D.J. Maguire, D.W.Rhind (Eds.), Geographical Information Systems:"
 " Principles, Techniques, Management and Applications, Wiley."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:228
+msgid "**Websites**:"
+msgstr "**Veb sajtovi**:"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:230
+msgid "https://en.wikipedia.org/wiki/Interpolation"
+msgstr "https://en.wikipedia.org/wiki/Interpolation"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:231
+msgid "https://en.wikipedia.org/wiki/Delaunay_triangulation"
+msgstr "https://en.wikipedia.org/wiki/Delaunay_triangulation"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:233
+msgid ""
+"The QGIS User Guide also has more detailed information on interpolation "
+"tools provided in QGIS."
+msgstr ""
+"Korisnički priručnik za QGIS sadrži i detaljnije informacije o alatima za "
+"interpolaciju dostupnim u QGIS-u."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:237
+msgid "What's next?"
+msgstr "Šta sledi?"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:239
+msgid ""
+"This is the final worksheet in this series. We encourage you to explore QGIS"
+" and use the accompanying QGIS manual to discover all the other things you "
+"can do with GIS software!"
+msgstr ""
+"Ovo je poslednji radni list u ovom nizu. Podstičemo vas da istražujete QGIS "
+"i koristite prateći priručnik da otkrijete šta još možete raditi sa GIS "
+"softverom!"
