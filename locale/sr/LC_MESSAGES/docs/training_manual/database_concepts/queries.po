@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,6 +34,45 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/database_concepts/queries.rst:2
+msgid "Lesson: Queries"
+msgstr "Lekcija: Upiti"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:4
+msgid ""
+"When you write a ``SELECT ...`` command it is commonly known as a query - "
+"you are interrogating the database for information."
+msgstr ""
+"Kada napišete naredbu ``SELECT ...``, ona se obično naziva upitom — od baze "
+"podataka tražite informacije."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:7
+msgid ""
+"**The goal of this lesson:** To learn how to create queries that will return"
+" useful information."
+msgstr ""
+"**Cilj ove lekcije:** Naučiti kako se prave upiti koji vraćaju korisne "
+"informacije."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:10
+msgid ""
+"If you did not do so in the previous lesson, add the following people "
+"objects to your ``people`` table. If you receive any errors related to "
+"foreign key constraints, you will need to add the 'Main Road' object to your"
+" streets table first"
+msgstr ""
+"Ako to niste uradili u prethodnoj lekciji, dodajte sledeće objekte osoba u "
+"tabelu ``people``. Ako dobijete greške u vezi sa ograničenjima stranog "
+"ključa, prvo morate dodati objekat 'Main Road' u tabelu streets"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:28
+msgid "Ordering Results"
+msgstr "Sortiranje rezultata"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:30
+msgid "Let's retrieve a list of people ordered by their house numbers:"
+msgstr "Preuzmimo spisak ljudi sortiran po njihovim kućnim brojevima:"
+
 #: ../../docs/training_manual/database_concepts/queries.rst:36
 #: ../../docs/training_manual/database_concepts/queries.rst:54
 #: ../../docs/training_manual/database_concepts/queries.rst:192
@@ -43,14 +82,232 @@ msgstr ""
 msgid "Result:"
 msgstr "Rezultat:"
 
+#: ../../docs/training_manual/database_concepts/queries.rst:48
+msgid "You can sort the results by the values of more than one column:"
+msgstr "Rezultate možete sortirati po vrednostima više kolona:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:68
+msgid "Filtering"
+msgstr "Filtriranje"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:70
+msgid ""
+"Often you won't want to see every single record in the database - especially"
+" if there are thousands of records and you are only interested in seeing one"
+" or two."
+msgstr ""
+"Često nećete želeti da vidite svaki zapis u bazi podataka — naročito ako ih "
+"ima na hiljade, a vas zanimaju samo jedan ili dva."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:74
+msgid ""
+"Here is an example of a numerical filter which only returns objects whose "
+"``house_no`` is less than 50:"
+msgstr ""
+"Evo primera numeričkog filtera koji vraća samo objekte čija je vrednost "
+"``house_no`` manja od 50:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:87
+msgid ""
+"You can combine filters (defined using the ``WHERE`` clause) with sorting "
+"(defined using the ``ORDER BY`` clause):"
+msgstr ""
+"Filtere (definisane klauzulom ``WHERE``) možete kombinovati sa sortiranjem "
+"(definisanim klauzulom ``ORDER BY``):"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:100
+msgid "You can also filter based on text data:"
+msgstr "Možete filtrirati i na osnovu tekstualnih podataka:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:112
+msgid ""
+"Here we used the ``LIKE`` clause to find all names with an ``s`` in them. "
+"You'll notice that this query is case-sensitive, so the ``Sally Norman`` "
+"entry has not been returned."
+msgstr ""
+"Ovde smo koristili klauzulu ``LIKE`` da pronađemo sva imena koja sadrže "
+"``s``. Primetićete da ovaj upit razlikuje velika i mala slova, pa zapis "
+"``Sally Norman`` nije vraćen."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:116
+msgid ""
+"If you want to search for a string of letters regardless of case, you can do"
+" a case in-sensitive search using the ``ILIKE`` clause:"
+msgstr ""
+"Ako želite da tražite niz slova bez obzira na veličinu slova, možete "
+"koristiti klauzulu ``ILIKE``:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:129
+msgid ""
+"That query returned every **people** object with an ``r`` or ``R`` in their "
+"name."
+msgstr ""
+"Taj upit je vratio svaki objekat iz tabele **people** koji u imenu sadrži "
+"``r`` ili ``R``."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:133
+msgid "Joins"
+msgstr "Spajanja"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:135
+msgid ""
+"What if you want to see the person's details and their street's name instead"
+" of the ID? In order to do that, you need to join the two tables together in"
+" a single query. Lets look at an example:"
+msgstr ""
+"Šta ako želite da vidite podatke o osobi i naziv njene ulice umesto ID-ja? "
+"Za to treba da spojite dve tabele u jednom upitu. Pogledajmo primer:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:145
+msgid ""
+"With joins, you will always state the two tables the information is coming "
+"from, in this case people and streets. You also need to specify which two "
+"keys must match (foreign key & primary key). If you don't specify that, you "
+"will get a list of all possible combinations of people and streets, but no "
+"way to know who actually lives on which street!"
+msgstr ""
+"Pri spajanju uvek navodite dve tabele iz kojih dolaze informacije, u ovom "
+"slučaju people i streets. Takođe morate navesti koja dva ključa moraju da se"
+" poklapaju (strani i primarni ključ). Ako to ne navedete, dobićete spisak "
+"svih mogućih kombinacija ljudi i ulica, ali nećete znati ko zaista živi u "
+"kojoj ulici!"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:151
+msgid "Here is what the correct output will look like:"
+msgstr "Ispravan izlaz izgledaće ovako:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:163
+msgid ""
+"We will revisit joins as we create more complex queries later. Just remember"
+" they provide a simple way to combine the information from two or more "
+"tables."
+msgstr ""
+"Ponovo ćemo se baviti spajanjima kada kasnije budemo pravili složenije "
+"upite. Za sada zapamtite da ona omogućavaju jednostavno kombinovanje "
+"informacija iz dve ili više tabela."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:167
+msgid "Sub-Select"
+msgstr "Podupit"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:169
+msgid ""
+"Sub-selections allow you to select objects from one table based on the data "
+"from another table which is linked via a foreign key relationship. In our "
+"case, we want to find people who live on a specific street."
+msgstr ""
+"Podupiti omogućavaju izbor objekata iz jedne tabele na osnovu podataka iz "
+"druge tabele povezane stranim ključem. U našem slučaju želimo da pronađemo "
+"ljude koji žive u određenoj ulici."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:173
+msgid "First, let's do a little tweaking of our data:"
+msgstr "Najpre malo izmenimo podatke:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:183
+msgid ""
+"Let's take a quick look at our data after those changes: we can reuse our "
+"query from the previous section:"
+msgstr ""
+"Pogledajmo nakratko podatke posle ovih izmena: možemo ponovo koristiti upit "
+"iz prethodnog odeljka:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:204
+msgid ""
+"Now let's show you a sub-selection on this data. We want to show only people"
+" who live in ``street_id`` number ``1``:"
+msgstr ""
+"Sada ćemo prikazati podupit nad ovim podacima. Želimo da prikažemo samo "
+"ljude koji žive u ulici čiji je ``street_id`` broj ``1``:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:227
+msgid ""
+"Although this is a very simple example and unnecessary with our small data-"
+"sets, it illustrates how useful and important sub-selections can be when "
+"querying large and complex data-sets."
+msgstr ""
+"Iako je ovo veoma jednostavan primer i nije neophodan za naše male skupove "
+"podataka, pokazuje koliko podupiti mogu biti korisni i važni pri "
+"pretraživanju velikih i složenih skupova podataka."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:232
+msgid "Aggregate Queries"
+msgstr "Agregatni upiti"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:234
+msgid ""
+"One of the powerful features of a database is its ability to summarise the "
+"data in its tables. These summaries are called aggregate queries. Here is a "
+"typical example which tells us how many people objects are in our people "
+"table:"
+msgstr ""
+"Jedna od moćnih mogućnosti baze podataka je sumiranje podataka iz njenih "
+"tabela. Takva sumiranja nazivaju se agregatnim upitima. Evo tipičnog primera"
+" koji pokazuje koliko objekata osoba postoji u našoj tabeli people:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:251
+msgid "If we want the counts to be summarised by street name we can do this:"
+msgstr "Ako želimo zbirni broj prema nazivu ulice, možemo uraditi sledeće:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:270
+msgid ""
+"Because we have not used an ``ORDER BY`` clause, the order of your results "
+"may not match what is shown here."
+msgstr ""
+"Pošto nismo koristili klauzulu ``ORDER BY``, redosled vaših rezultata može "
+"se razlikovati od prikazanog."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:274
+msgid "Try Yourself: :abbr:`★★☆ (Moderate level)`"
+msgstr "Pokušajte sami: :abbr:`★★☆ (Srednji nivo)`"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:276
+msgid ""
+"Summarise the people by street name and show the actual street names instead"
+" of the street_ids."
+msgstr ""
+"Prebrojte ljude po nazivu ulice i prikažite stvarne nazive ulica umesto "
+"street_ids."
+
 #: ../../docs/training_manual/database_concepts/queries.rst:279
 msgid "Answer"
 msgstr "Odgovor"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:282
+msgid "Here is the correct SQL statement you should use::"
+msgstr "Ispravna SQL naredba koju treba da upotrebite glasi::"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:289
+msgid "Result::"
+msgstr "Rezultat::"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:298
+msgid ""
+"You will notice that we have prefixed field names with table names (e.g. "
+"people.name and streets.name). This needs to be done whenever the field name"
+" is ambiguous (i.e. not unique across all tables in the database)."
+msgstr ""
+"Primetićete da smo nazivima polja dodali nazive tabela kao prefikse (npr. "
+"people.name i streets.name). To treba uraditi kad god je naziv polja "
+"dvosmislen (odnosno nije jedinstven u svim tabelama baze podataka)."
 
 #: ../../docs/training_manual/database_concepts/queries.rst:304
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/database_concepts/queries.rst:306
+msgid ""
+"You've seen how to use queries to return the data in your database in a way "
+"that allows you to extract useful information from it."
+msgstr ""
+"Videli ste kako da pomoću upita vratite podatke iz baze na način koji "
+"omogućava izdvajanje korisnih informacija."
+
 #: ../../docs/training_manual/database_concepts/queries.rst:310
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:312
+msgid ""
+"Next you'll see how to create views from the queries that you've written."
+msgstr "Sledeće ćete videti kako da pravite poglede od napisanih upita."
