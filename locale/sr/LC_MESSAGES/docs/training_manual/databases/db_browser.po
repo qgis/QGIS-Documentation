@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,10 +34,204 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/databases/db_browser.rst:2
+msgid "Lesson: Working with Databases in the QGIS Browser"
+msgstr "Lekcija: Rad sa bazama podataka u QGIS Pregledaču"
+
+#: ../../docs/training_manual/databases/db_browser.rst:4
+msgid ""
+"In the previous 2 modules we looked at the basic concepts, features and "
+"functions of relational databases as well as extensions that let us store, "
+"manage, query and manipulate spatial data in a relational database. This "
+"section will dive deeper into how to effectively use spatial databases in "
+"QGIS."
+msgstr ""
+"U prethodna 2 modula upoznali smo osnovne koncepte, mogućnosti i funkcije "
+"relacionih baza podataka, kao i proširenja koja omogućavaju čuvanje, "
+"upravljanje, pretraživanje i obradu prostornih podataka u relacionoj bazi "
+"podataka. Ovaj odeljak detaljnije objašnjava kako da efikasno koristite "
+"prostorne baze podataka u QGIS-u."
+
+#: ../../docs/training_manual/databases/db_browser.rst:9
+msgid ""
+"**The goal for this lesson:** To learn how to interact with spatial "
+"databases using the QGIS Browser interface."
+msgstr ""
+"**Cilj ove lekcije:** Naučiti rad sa prostornim bazama podataka pomoću "
+"interfejsa QGIS Pregledača."
+
+#: ../../docs/training_manual/databases/db_browser.rst:13
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Adding Database Tables to QGIS using"
+" the Browser"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Dodavanje tabela baze podataka u "
+"QGIS pomoću Pregledača"
+
+#: ../../docs/training_manual/databases/db_browser.rst:15
+msgid ""
+"We have already briefly looked at how to add tables from a database as QGIS "
+"layers, now lets look at this in a bit more detail and look at the different"
+" ways this can be done in QGIS. Lets start by looking at the new Browser "
+"interface."
+msgstr ""
+"Već smo ukratko pogledali kako se tabele iz baze podataka dodaju kao slojevi"
+" u QGIS-u. Sada ćemo to detaljnije razmotriti i videti različite načine da "
+"se to uradi u QGIS-u. Počnimo od novog interfejsa Pregledača."
+
+#: ../../docs/training_manual/databases/db_browser.rst:20
+msgid "Start a new empty map in QGIS."
+msgstr "Otvorite novu praznu kartu u QGIS-u."
+
+#: ../../docs/training_manual/databases/db_browser.rst:21
+msgid ""
+"Open the Browser by clicking the :guilabel:`Browser` tab. If you do not see "
+"this tab, you can enable it by going to :menuselection:`View --> Panels --> "
+"Browser`."
+msgstr ""
+"Otvorite Pregledač klikom na karticu :guilabel:`Pregledač`. Ako ne vidite tu"
+" karticu, možete je uključiti preko :menuselection:`Prikaz --> Paneli --> "
+"Pregledač`."
+
+#: ../../docs/training_manual/databases/db_browser.rst:23
+msgid ""
+"Open the PostgreSQL portion of the tree and you should find your previously "
+"configured connection available (you may need to click the "
+":guilabel:`Refresh` button at the top of the browser window)."
+msgstr ""
+"Proširite deo stabla PostgreSQL i trebalo bi da vidite ranije podešenu vezu "
+"(možda ćete morati da kliknete na dugme :guilabel:`Osveži` pri vrhu prozora "
+"Pregledača)."
+
+#: ../../docs/training_manual/databases/db_browser.rst:30
+msgid ""
+"Double clicking on any of the table/layers listed here will add it to the "
+"Map Canvas."
+msgstr ""
+"Dvostrukim klikom na bilo koju od navedenih tabela/slojeva dodajete je na "
+"platno karte."
+
+#: ../../docs/training_manual/databases/db_browser.rst:33
+msgid ""
+"Right Clicking on a table/layer in this view will give you a few options. "
+"Click on the :guilabel:`Properties` item to look at the properties of the "
+"layer."
+msgstr ""
+"Desni klik na tabelu/sloj u ovom prikazu nudi nekoliko opcija. Kliknite na "
+"stavku :guilabel:`Svojstva` da biste pogledali svojstva sloja."
+
+#: ../../docs/training_manual/databases/db_browser.rst:40
+msgid ""
+"Of course you can also use this interface to connect to PostgreSQL databases"
+" hosted on a server external to your workstation. Right clicking on the "
+"PostgreSQL entry in the tree will allow you to specify connection parameters"
+" for a new connection."
+msgstr ""
+"Naravno, ovaj interfejs možete koristiti i za povezivanje sa PostgreSQL "
+"bazama podataka na serveru van vaše radne stanice. Desni klik na stavku "
+"PostgreSQL u stablu omogućava zadavanje parametara nove veze."
+
+#: ../../docs/training_manual/databases/db_browser.rst:47
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Adding a filtered set of records as "
+"a Layer"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Dodavanje filtriranog skupa "
+"zapisa kao sloja"
+
+#: ../../docs/training_manual/databases/db_browser.rst:49
+msgid ""
+"Now that we have seen how to add an entire table as a QGIS layer it might be"
+" nice to learn how to add a filtered set of records from a table as a layer "
+"by using queries that we learned about in previous sections."
+msgstr ""
+"Sada kada smo videli kako da dodamo celu tabelu kao QGIS sloj, korisno je "
+"naučiti kako se filtrirani skup zapisa iz tabele dodaje kao sloj pomoću "
+"upita koje smo obradili u prethodnim odeljcima."
+
+#: ../../docs/training_manual/databases/db_browser.rst:53
+msgid "Start a new empty map with no layers"
+msgstr "Otvorite novu praznu kartu bez slojeva"
+
+#: ../../docs/training_manual/databases/db_browser.rst:54
+msgid ""
+"Click the :guilabel:`Add PostgreSQL Layers` button or select "
+":menuselection:`Layer --> Add PostgreSQL Layers` from the menu."
+msgstr ""
+"Kliknite na dugme :guilabel:`Dodaj PostgreSQL slojeve` ili izaberite "
+":menuselection:`Sloj --> Dodaj PostgreSQL slojeve` iz menija."
+
+#: ../../docs/training_manual/databases/db_browser.rst:56
+msgid ""
+"In the :guilabel:`Add PostgreSQL Table(s)` dialog that comes up, connect to "
+"the :guilabel:`postgis_demo` connection."
+msgstr ""
+"U dijalogu :guilabel:`Dodaj PostgreSQL tabele` koji se otvori povežite se "
+"preko veze :guilabel:`postgis_demo`."
+
+#: ../../docs/training_manual/databases/db_browser.rst:58
+msgid ""
+"Expand the :guilabel:`public schema` and you should find the three tables we"
+" were working with previously."
+msgstr ""
+"Proširite :guilabel:`šemu public` i trebalo bi da pronađete tri tabele sa "
+"kojima smo prethodno radili."
+
+#: ../../docs/training_manual/databases/db_browser.rst:60
+msgid ""
+"Click the ``lines`` layer to select it, but instead of adding it, click the "
+":guilabel:`Set Filter` button to bring up the :guilabel:`Query Builder` "
+"dialog."
+msgstr ""
+"Kliknite na sloj ``lines`` da biste ga izabrali, ali umesto dodavanja "
+"kliknite na dugme :guilabel:`Postavi filter` da biste otvorili dijalog "
+":guilabel:`Graditelj upita`."
+
+#: ../../docs/training_manual/databases/db_browser.rst:63
+msgid ""
+"Construct the following expression using the buttons or by entering it "
+"directly::"
+msgstr "Sastavite sledeći izraz pomoću dugmadi ili ga unesite direktno::"
+
+#: ../../docs/training_manual/databases/db_browser.rst:71
+msgid ""
+"Click :guilabel:`OK` to complete editing the filter and click "
+":guilabel:`Add` to add the filtered layer to your map."
+msgstr ""
+"Kliknite na :guilabel:`U redu` da biste završili uređivanje filtera, a zatim"
+" na :guilabel:`Dodaj` da biste dodali filtrirani sloj na kartu."
+
+#: ../../docs/training_manual/databases/db_browser.rst:73
+msgid "Rename the ``lines`` layer in the tree to ``roads_primary``."
+msgstr "Promenite naziv sloja ``lines`` u stablu u ``roads_primary``."
+
+#: ../../docs/training_manual/databases/db_browser.rst:75
+msgid ""
+"You will notice that only the Primary Roads have been added to your map "
+"rather than the entire layer."
+msgstr ""
+"Primetićete da su na kartu dodati samo glavni putevi umesto čitavog sloja."
+
 #: ../../docs/training_manual/databases/db_browser.rst:79
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/databases/db_browser.rst:81
+msgid ""
+"You have seen how to interact with spatial databases using the QGIS Browser "
+"and how to add layers to your map based on a query filter."
+msgstr ""
+"Videli ste kako da radite sa prostornim bazama podataka pomoću QGIS "
+"Pregledača i kako da dodajete slojeve na kartu na osnovu filtera upita."
+
 #: ../../docs/training_manual/databases/db_browser.rst:85
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/databases/db_browser.rst:87
+msgid ""
+"Next you'll see how to work with the DB Manager interface in QGIS for a more"
+" complete set of database management tasks."
+msgstr ""
+"Sledeće ćete videti kako da radite sa interfejsom Upravljača bazama podataka"
+" u QGIS-u, koji nudi potpuniji skup zadataka za upravljanje bazama podataka."
