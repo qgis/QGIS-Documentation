@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,17 +35,183 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:5
+msgid "Creating Layers"
+msgstr "Pravljenje slojeva"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:13
+msgid "Layers can be created in many ways, including:"
+msgstr "Slojevi se mogu napraviti na više načina, uključujući:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:15
+msgid "empty layers from scratch"
+msgstr "prazne slojeve od početka"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:16
+msgid "layers from existing layers"
+msgstr "slojeve iz postojećih slojeva"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:17
+msgid "layers from the clipboard"
+msgstr "slojeve iz ostave"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:18
+msgid ""
+"layers as a result of an SQL-like query based on one or many layers "
+"(:ref:`virtual layers <vector_virtual_layers>`)"
+msgstr ""
+"slojeve kao rezultat upita sličnog SQL-u nad jednim ili više slojeva "
+"(:ref:`virtuelni slojevi <vector_virtual_layers>`)"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:21
+msgid "QGIS also provides tools to import/export from/to different formats."
+msgstr "QGIS pruža i alatke za uvoz i izvoz različitih formata."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:29
+msgid "Creating new vector layers"
+msgstr "Pravljenje novih vektorskih slojeva"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:31
+msgid ""
+"QGIS allows you to create new layers in different formats. It provides tools"
+" for creating GeoPackage, Shapefile, SpatiaLite, GPX format and Temporary "
+"Scratch layers (aka memory layers). Creation of a :ref:`new GRASS layer "
+"<creating_new_grass_vectors>` is supported within the GRASS plugin."
+msgstr ""
+"QGIS omogućava pravljenje novih slojeva u različitim formatima. Pruža alatke"
+" za pravljenje slojeva u formatima GeoPackage, Shapefile, SpatiaLite i GPX, "
+"kao i privremenih radnih slojeva (memorijskih slojeva). Pravljenje "
+":ref:`novog GRASS sloja <creating_new_grass_vectors>` podržano je kroz GRASS"
+" dodatak."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:42
+msgid "Creating a new GeoPackage layer"
+msgstr "Pravljenje novog GeoPackage sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:44
+msgid ""
+"To create a new GeoPackage layer, press the |newGeoPackageLayer| "
+":menuselection:`New GeoPackage Layer...` button in the :menuselection:`Layer"
+" --> Create Layer -->` menu or from the :guilabel:`Data Source Manager` "
+"toolbar. You can also create a new GeoPackage layer through the "
+":guilabel:`Browser Panel` by selecting the :guilabel:`Create Database and "
+"Layer...`. The :guilabel:`New GeoPackage Layer` dialog will be displayed as "
+"shown in :numref:`figure_create_geopackage`."
+msgstr ""
+"Da biste napravili novi GeoPackage sloj, pritisnite dugme "
+"|newGeoPackageLayer| :menuselection:`Novi GeoPackage sloj...` u meniju "
+":menuselection:`Sloj --> Napravi sloj -->` ili na traci :guilabel:`Upravljač"
+" izvorima podataka`. Novi GeoPackage sloj možete napraviti i kroz "
+":guilabel:`Panel Pregledač`, izborom :guilabel:`Napravi bazu podataka i "
+"sloj...`. Prikazaće se dijalog :guilabel:`Novi GeoPackage sloj`, kao na "
+"slici :numref:`figure_create_geopackage`."
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1015
 msgid "newGeoPackageLayer"
 msgstr "newGeoPackageLayer"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:58
+msgid "Creating a New GeoPackage layer dialog"
+msgstr "Dijalog za pravljenje novog GeoPackage sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:60
+msgid ""
+"The first step is to indicate the database file location. This can be done "
+"by pressing the :guilabel:`...` button to the right of the "
+":guilabel:`Database` field and select an existing GeoPackage file or create "
+"a new one. QGIS will automatically add the right extension to the name you "
+"provide."
+msgstr ""
+"Prvi korak je navođenje lokacije datoteke baze podataka. Pritisnite dugme "
+":guilabel:`...` desno od polja :guilabel:`Baza podataka` i izaberite "
+"postojeću GeoPackage datoteku ili napravite novu. QGIS automatski dodaje "
+"odgovarajući nastavak unetom nazivu."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:65
+msgid "Give the new layer / table a name (:guilabel:`Table name`)"
+msgstr "Dodelite naziv novom sloju ili tabeli (:guilabel:`Naziv tabele`)"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:66
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:175
+msgid ""
+"Define the :guilabel:`Geometry type`. If not a geometryless layer, you can "
+"specify whether it should :guilabel:`Include Z dimension` and/or "
+":guilabel:`Include M values`."
+msgstr ""
+"Definišite :guilabel:`Tip geometrije`. Ako sloj ima geometriju, možete "
+"odrediti da li treba da :guilabel:`Uključi Z dimenziju` i/ili "
+":guilabel:`Uključi M vrednosti`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:69
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:122
+msgid ""
+"Specify the coordinate reference system using the |setProjection| button"
+msgstr "Navedite koordinatni referentni sistem pomoću dugmeta |setProjection|"
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1031
 msgid "setProjection"
 msgstr "setProjection"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:71
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:131
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:180
+msgid "To add fields to the layer you are creating:"
+msgstr "Da biste dodali polja sloju koji pravite:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:73
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:133
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:182
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:301
+msgid "Enter the :guilabel:`Name` of the field"
+msgstr "Unesite :guilabel:`Naziv` polja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:74
+msgid ""
+"Select the data :guilabel:`Type`. Supported types are :guilabel:`Text data`,"
+" :guilabel:`Whole number` (both integer and integer64), :guilabel:`Decimal "
+"number`, :guilabel:`Date` and :guilabel:`Date and time`, :guilabel:`Binary "
+"(BLOB)` and :guilabel:`Boolean`."
+msgstr ""
+"Izaberite :guilabel:`Tip` podataka. Podržani tipovi su :guilabel:`Tekstualni"
+" podaci`, :guilabel:`Ceo broj` (integer i integer64), :guilabel:`Decimalni "
+"broj`, :guilabel:`Datum`, :guilabel:`Datum i vreme`, :guilabel:`Binarni "
+"podaci (BLOB)` i :guilabel:`Logička vrednost`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:78
+msgid ""
+"Depending on the selected data format, enter the :guilabel:`Maximum length` "
+"of values."
+msgstr ""
+"U zavisnosti od izabranog formata podataka unesite :guilabel:`Najveću "
+"dužinu` vrednosti."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:80
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:139
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:186
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:308
+msgid "Click on the |newAttribute| :guilabel:`Add to Fields List` button"
+msgstr "Kliknite na dugme |newAttribute| :guilabel:`Dodaj na spisak polja`"
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1013
 msgid "newAttribute"
 msgstr "newAttribute"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:81
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:140
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:187
+msgid "Reproduce the steps above for each field you need to add"
+msgstr "Ponovite prethodne korake za svako polje koje treba dodati"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:82
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:141
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:188
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:310
+msgid ""
+"You can later change the fields order using the |arrowUp| :sup:`Move Up` and"
+" |arrowDown| :sup:`Move Down` buttons"
+msgstr ""
+"Redosled polja kasnije možete promeniti dugmadima |arrowUp| :sup:`Pomeri "
+"nagore` i |arrowDown| :sup:`Pomeri nadole`"
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:989
 msgid "arrowUp"
@@ -55,49 +221,1317 @@ msgstr "arrowUp"
 msgid "arrowDown"
 msgstr "arrowDown"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:84
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:143
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:190
+msgid ""
+"Once you are happy with the attributes, click :guilabel:`OK`. QGIS will add "
+"the new layer to the legend, and you can edit it as described in section "
+":ref:`sec_edit_existing_layer`."
+msgstr ""
+"Kada budete zadovoljni atributima, kliknite na :guilabel:`U redu`. QGIS "
+"dodaje novi sloj u legendu i možete ga uređivati kao što je opisano u "
+"odeljku :ref:`sec_edit_existing_layer`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:88
+msgid ""
+"By default, when creating a GeoPackage layer, QGIS generates a "
+":guilabel:`Feature id column` called ``fid`` which acts as the primary key "
+"of the layer. The name can be changed. The geometry field, if available, is "
+"named ``geometry``, and you can choose to :guilabel:`Create a spatial index`"
+" on it. These options can be found under the :guilabel:`Advanced Options` "
+"together with the :guilabel:`Layer identifier` (short human readable name of"
+" the layer) and the :guilabel:`Layer description`."
+msgstr ""
+"Pri pravljenju GeoPackage sloja QGIS podrazumevano generiše "
+":guilabel:`Kolonu identifikatora objekta` pod nazivom ``fid``, koja služi "
+"kao primarni ključ sloja. Naziv se može promeniti. Polje geometrije, ako "
+"postoji, zove se ``geometry``, a možete izabrati da na njemu "
+":guilabel:`Napravite prostorni indeks`. Ove opcije nalaze se u "
+":guilabel:`Naprednim opcijama`, zajedno sa :guilabel:`Identifikatorom sloja`"
+" (kratkim, čitljivim nazivom sloja) i :guilabel:`Opisom sloja`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:97
+msgid ""
+"Further management of GeoPackage layers can be done with the :ref:`DB "
+"Manager <dbmanager>`."
+msgstr ""
+"Dalje upravljanje GeoPackage slojevima moguće je pomoću :ref:`Upravljača "
+"bazama podataka <dbmanager>`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:105
+msgid "Creating a new Shapefile layer"
+msgstr "Pravljenje novog Shapefile sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:107
+msgid ""
+"To create a new ESRI Shapefile format layer, press the |newVectorLayer| "
+":menuselection:`New Shapefile Layer...` button in the :menuselection:`Layer "
+"--> Create Layer -->` menu or from the :guilabel:`Data Source Manager` "
+"toolbar. The :guilabel:`New Shapefile Layer` dialog will be displayed as "
+"shown in :numref:`figure_create_shapefile`."
+msgstr ""
+"Da biste napravili novi sloj u ESRI Shapefile formatu, pritisnite dugme "
+"|newVectorLayer| :menuselection:`Novi Shapefile sloj...` u meniju "
+":menuselection:`Sloj --> Napravi sloj -->` ili na traci :guilabel:`Upravljač"
+" izvorima podataka`. Prikazaće se dijalog :guilabel:`Novi Shapefile sloj`, "
+"kao na slici :numref:`figure_create_shapefile`."
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1023
 msgid "newVectorLayer"
 msgstr "newVectorLayer"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:114
+msgid ""
+"Provide a path and file name using the :guilabel:`...` button next to "
+":guilabel:`File name`. QGIS will automatically add the right extension to "
+"the name you provide."
+msgstr ""
+"Navedite putanju i naziv datoteke pomoću dugmeta :guilabel:`...` pored polja"
+" :guilabel:`Naziv datoteke`. QGIS automatski dodaje odgovarajući nastavak "
+"unetom nazivu."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:117
+msgid "Next, indicate the :guilabel:`File encoding` of the data"
+msgstr "Zatim navedite :guilabel:`Kodiranje datoteke` za podatke"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:118
+msgid ""
+"Choose the :guilabel:`Geometry type` of the layer: No Geometry (resulting in"
+" a :file:`.DBF` format file), point, multipoint, line or polygon"
+msgstr ""
+"Izaberite :guilabel:`Tip geometrije` sloja: Bez geometrije (daje datoteku "
+"formata :file:`.DBF`), tačka, višetačka, linija ili poligon"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:120
+msgid ""
+"Specify whether the geometry should have additional dimensions: "
+":guilabel:`None`, :guilabel:`Z (+ M values)` or :guilabel:`M values`"
+msgstr ""
+"Navedite dodatne dimenzije geometrije: :guilabel:`Bez dodatnih dimenzija`, "
+":guilabel:`Z (+ M vrednosti)` ili :guilabel:`M vrednosti`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:129
+msgid "Creating a new Shapefile layer dialog"
+msgstr "Dijalog za pravljenje novog Shapefile sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:134
+msgid ""
+"Select the data :guilabel:`Type`. Only :guilabel:`Decimal number`, "
+":guilabel:`Whole number`, :guilabel:`Text data`, :guilabel:`Date`, and "
+":guilabel:`Boolean` data types attributes are supported."
+msgstr ""
+"Izaberite :guilabel:`Tip` podataka. Podržani su samo tipovi atributa "
+":guilabel:`Decimalni broj`, :guilabel:`Ceo broj`, :guilabel:`Tekstualni "
+"podaci`, :guilabel:`Datum` i :guilabel:`Logička vrednost`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:137
+msgid ""
+"Depending on the selected data format, enter the :guilabel:`Length` and "
+":guilabel:`Precision`."
+msgstr ""
+"U zavisnosti od izabranog formata podataka unesite :guilabel:`Dužinu` i "
+":guilabel:`Preciznost`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:147
+msgid "By default, a first integer ``id`` column is added but can be removed."
+msgstr ""
+"Podrazumevano se dodaje prva celobrojna kolona ``id``, ali se može ukloniti."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:154
+msgid "Creating a new SpatiaLite layer"
+msgstr "Pravljenje novog SpatiaLite sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:156
+msgid ""
+"To create a new SpatiaLite layer, press the |newSpatiaLiteLayer| "
+":menuselection:`New SpatiaLite Layer...` button in the :menuselection:`Layer"
+" --> Create Layer -->` menu or from the :guilabel:`Data Source Manager` "
+"toolbar. The :guilabel:`New SpatiaLite Layer` dialog will be displayed as "
+"shown in :numref:`Figure_create_spatialite`."
+msgstr ""
+"Da biste napravili novi SpatiaLite sloj, pritisnite dugme "
+"|newSpatiaLiteLayer| :menuselection:`Novi SpatiaLite sloj...` u meniju "
+":menuselection:`Sloj --> Napravi sloj -->` ili na traci :guilabel:`Upravljač"
+" izvorima podataka`. Prikazaće se dijalog :guilabel:`Novi SpatiaLite sloj`, "
+"kao na slici :numref:`Figure_create_spatialite`."
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1021
 msgid "newSpatiaLiteLayer"
 msgstr "newSpatiaLiteLayer"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:167
+msgid "Creating a New SpatiaLite layer dialog"
+msgstr "Dijalog za pravljenje novog SpatiaLite sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:169
+msgid ""
+"The first step is to indicate the database file location. This can be done "
+"by pressing the :guilabel:`...` button to the right of the "
+":guilabel:`Database` field and select an existing SpatiaLite file or create "
+"a new one. QGIS will automatically add the right extension to the name you "
+"provide."
+msgstr ""
+"Prvi korak je navođenje lokacije datoteke baze podataka. Pritisnite dugme "
+":guilabel:`...` desno od polja :guilabel:`Baza podataka` i izaberite "
+"postojeću SpatiaLite datoteku ili napravite novu. QGIS automatski dodaje "
+"odgovarajući nastavak unetom nazivu."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:174
+msgid "Provide a name (:guilabel:`Layer name`) for the new layer"
+msgstr "Dodelite naziv (:guilabel:`Naziv sloja`) novom sloju"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:178
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:297
+msgid ""
+"Specify the coordinate reference system using the |setProjection| button."
+msgstr ""
+"Navedite koordinatni referentni sistem pomoću dugmeta |setProjection|."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:183
+msgid ""
+"Select the data :guilabel:`Type`. Supported types are :guilabel:`Text data`,"
+" :guilabel:`Whole number`, :guilabel:`Decimal number`, :guilabel:`Date` and "
+":guilabel:`Date time`."
+msgstr ""
+"Izaberite :guilabel:`Tip` podataka. Podržani tipovi su :guilabel:`Tekstualni"
+" podaci`, :guilabel:`Ceo broj`, :guilabel:`Decimalni broj`, "
+":guilabel:`Datum` i :guilabel:`Datum i vreme`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:194
+msgid ""
+"If desired, you can select |checkbox| :guilabel:`Create an autoincrementing "
+"primary key` under the :guilabel:`Advanced Options` section. You can also "
+"rename the :guilabel:`Geometry column` (``geometry`` by default)."
+msgstr ""
+"Po želji možete označiti |checkbox| :guilabel:`Napravi automatski rastući "
+"primarni ključ` u odeljku :guilabel:`Napredne opcije`. Možete preimenovati i"
+" :guilabel:`Kolonu geometrije` (podrazumevano ``geometry``)."
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:991
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:198
+msgid ""
+"Further management of SpatiaLite layers can be done with :ref:`DB Manager "
+"<dbmanager>`."
+msgstr ""
+"Dalje upravljanje SpatiaLite slojevima moguće je pomoću :ref:`Upravljača "
+"bazama podataka <dbmanager>`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:206
+msgid "Creating a new Mesh layer"
+msgstr "Pravljenje novog sloja mreže"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:208
+msgid ""
+"To create a new Mesh layer, press the |newMeshLayer| :menuselection:`New "
+"Mesh Layer...` button in the :menuselection:`Layer --> Create Layer -->` "
+"menu or from the :guilabel:`Data Source Manager` toolbar. The :guilabel:`New"
+" Mesh Layer` dialog will be displayed as shown in "
+":numref:`figure_create_mesh`."
+msgstr ""
+"Da biste napravili novi sloj mreže, pritisnite dugme |newMeshLayer| "
+":menuselection:`Novi sloj mreže...` u meniju :menuselection:`Sloj --> "
+"Napravi sloj -->` ili na traci :guilabel:`Upravljač izvorima podataka`. "
+"Prikazaće se dijalog :guilabel:`Novi sloj mreže`, kao na slici "
+":numref:`figure_create_mesh`."
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1019
 msgid "newMeshLayer"
 msgstr "newMeshLayer"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:220
+msgid "Creating a New Mesh layer dialog"
+msgstr "Dijalog za pravljenje novog sloja mreže"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:222
+msgid ""
+"The first step is to indicate the mesh file location. This can be done by "
+"pressing the :guilabel:`...` button to the right of the :guilabel:`File "
+"name` field and select an existing mesh file or create a new one."
+msgstr ""
+"Prvi korak je navođenje lokacije datoteke mreže. Pritisnite dugme "
+":guilabel:`...` desno od polja :guilabel:`Naziv datoteke` i izaberite "
+"postojeću datoteku mreže ili napravite novu."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:226
+msgid ""
+"Provide a name (:guilabel:`Layer name`), i.e. the name the layer is "
+"displayed with in the :guilabel:`Layers` panel"
+msgstr ""
+"Dodelite naziv (:guilabel:`Naziv sloja`), odnosno ime pod kojim se sloj "
+"prikazuje na panelu :guilabel:`Slojevi`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:228
+msgid ""
+"Select the :guilabel:`File format`: currently supported mesh file formats "
+"are ``2DM Mesh File (*.2dm)``, ``Selafin File (*.slf)`` and ``UGRID "
+"(*.nc)``."
+msgstr ""
+"Izaberite :guilabel:`Format datoteke`: trenutno su podržani formati mreža "
+"``2DM Mesh File (*.2dm)``, ``Selafin File (*.slf)`` i ``UGRID (*.nc)``."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:230
+msgid ""
+"Indicate the :ref:`Coordinate Reference System <crs_selector>` to assign to "
+"the dataset"
+msgstr ""
+"Navedite :ref:`Koordinatni referentni sistem <crs_selector>` za skup "
+"podataka"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:232
+msgid ""
+"The above steps will generate an empty layer that you can afterwards "
+"digitize vertices and add dataset groups to. It's however also possible to "
+"initialize the layer with an existing mesh layer, i.e. populate the new "
+"layer with vertices or faces from the other. To do so:"
+msgstr ""
+"Prethodni koraci prave prazan sloj u kom kasnije možete digitalizovati "
+"temena i dodavati grupe skupova podataka. Moguće je i inicijalizovati ga "
+"postojećim slojem mreže, odnosno popuniti novi sloj temenima ili licima "
+"drugog sloja. Da biste to uradili:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:238
+msgid "Check |checkbox| :guilabel:`Initialize Mesh using`"
+msgstr "Označite |checkbox| :guilabel:`Inicijalizuj mrežu pomoću`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:239
+msgid ""
+"and select either a :guilabel:`Mesh from the current project` or "
+":guilabel:`Mesh from a file`. Information on the selected mesh file are "
+"displayed for checkup."
+msgstr ""
+"i izaberite :guilabel:`Mrežu iz trenutnog projekta` ili :guilabel:`Mrežu iz "
+"datoteke`. Informacije o izabranoj datoteci prikazuju se radi provere."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:243
+msgid ""
+"Note that only the frame of the mesh layer is transferred to the new layer; "
+"their datasets are not copied."
+msgstr ""
+"Prenosi se samo geometrijska struktura sloja mreže; njegovi skupovi podataka"
+" se ne kopiraju."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:251
+msgid "Creating a new GPX layer"
+msgstr "Pravljenje novog GPX sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:253
+msgid "To create a new GPX file:"
+msgstr "Da biste napravili novu GPX datoteku:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:255
+msgid ""
+"Select :menuselection:`Create Layer -->` |newGpx| :menuselection:`New GPX "
+"Layer...` from the :menuselection:`Layer` menu."
+msgstr ""
+"Iz menija :menuselection:`Sloj` izaberite :menuselection:`Napravi sloj -->` "
+"|newGpx| :menuselection:`Novi GPX sloj...`."
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1017
 msgid "newGpx"
 msgstr "newGpx"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:257
+msgid ""
+"In the dialog, choose where to save the new file, name it and press "
+":guilabel:`Save`."
+msgstr ""
+"U dijalogu izaberite mesto za čuvanje nove datoteke, dodelite joj naziv i "
+"pritisnite :guilabel:`Sačuvaj`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:258
+msgid "Three new layers are added to the :guilabel:`Layers Panel`:"
+msgstr "Na :guilabel:`Panel Slojevi` dodaju se tri nova sloja:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:260
+msgid ""
+"a point layer to digitize locations (``waypoints``) with fields storing the "
+"name, elevation, comment, description, source, url and url name"
+msgstr ""
+"tačkasti sloj za digitalizaciju lokacija (``waypoints``), sa poljima za "
+"naziv, nadmorsku visinu, komentar, opis, izvor, URL i naziv URL-a"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:262
+msgid ""
+"a line layer to digitize sequences of locations that make up a planned route"
+" (``routes``) with fields storing the name, symbol, number, comment, "
+"description, source, url, url name"
+msgstr ""
+"linijski sloj za digitalizaciju niza lokacija koje čine planiranu rutu "
+"(``routes``), sa poljima za naziv, simbol, broj, komentar, opis, izvor, URL "
+"i naziv URL-a"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:265
+msgid ""
+"and a line layer to track the receiver’s movement over time (``tracks``) "
+"with fields storing the name, symbol, number, comment, description, source, "
+"url, url name."
+msgstr ""
+"i linijski sloj za praćenje kretanja prijemnika tokom vremena (``tracks``), "
+"sa poljima za naziv, simbol, broj, komentar, opis, izvor, URL i naziv URL-a."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:268
+msgid ""
+"You can now edit any of them as described in section "
+":ref:`sec_edit_existing_layer`."
+msgstr ""
+"Sada možete uređivati bilo koji od njih kao što je opisano u odeljku "
+":ref:`sec_edit_existing_layer`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:274
+msgid "Creating a new Temporary Scratch Layer"
+msgstr "Pravljenje novog privremenog radnog sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:276
+msgid ""
+"Temporary Scratch Layers are in-memory layers, meaning that they are not "
+"saved on disk and will be discarded when QGIS is closed. They can be handy "
+"for storing features you temporarily need or as intermediate layers during "
+"geoprocessing operations."
+msgstr ""
+"Privremeni radni slojevi su slojevi u memoriji, što znači da se ne čuvaju na"
+" disku i da će biti odbačeni kada se QGIS zatvori. Korisni su za čuvanje "
+"objekata koji su vam privremeno potrebni ili kao međuslojevi tokom "
+"geoprostorne obrade."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:281
+msgid ""
+"To create a new Temporary Scratch layer, choose the |createMemory| "
+":menuselection:`New Temporary Scratch Layer...` entry in the "
+":menuselection:`Layer --> Create Layer -->` menu or in the :guilabel:`Data "
+"Source Manager` toolbar. The :guilabel:`New Temporary Scratch Layer` dialog "
+"will be displayed as shown in :numref:`figure_create_temporary`. Then:"
+msgstr ""
+"Da biste napravili novi privremeni radni sloj, izaberite stavku "
+"|createMemory| :menuselection:`Novi privremeni radni sloj...` u meniju "
+":menuselection:`Sloj --> Napravi sloj -->` ili na alatnoj traci "
+":guilabel:`Upravljač izvorima podataka`. Pojaviće se dijalog :guilabel:`Novi"
+" privremeni radni sloj`, kao na :numref:`figure_create_temporary`. Zatim:"
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:995
 msgid "createMemory"
 msgstr "createMemory"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:288
+msgid "Provide the :guilabel:`Layer name`"
+msgstr "Unesite :guilabel:`Naziv sloja`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:289
+msgid "Select the :guilabel:`Geometry type`. Here you can create a:"
+msgstr "Izaberite :guilabel:`Tip geometrije`. Ovde možete napraviti:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:291
+msgid "``No geometry`` type layer, served as simple table,"
+msgstr "sloj tipa ``No geometry``, koji služi kao obična tabela,"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:292
+msgid "``Point`` or ``MultiPoint`` layer,"
+msgstr "sloj ``Point`` ili ``MultiPoint``,"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:293
+msgid "``LineString/CompoundCurve`` or ``MultiLineString/MultiCurve`` layer,"
+msgstr "sloj ``LineString/CompoundCurve`` ili ``MultiLineString/MultiCurve``,"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:294
+msgid "``Polygon/CurvePolygon`` or ``MultiPolygon/MultiSurface`` layer."
+msgstr "sloj ``Polygon/CurvePolygon`` ili ``MultiPolygon/MultiSurface``."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:295
+msgid ""
+"For geometric types, specify the dimensions of the dataset: check whether it"
+" should :guilabel:`Include Z dimension` and/or :guilabel:`Include M values`"
+msgstr ""
+"Za geometrijske tipove zadajte dimenzije skupa podataka: označite da li "
+"treba :guilabel:`Uključiti Z dimenziju` i/ili :guilabel:`Uključiti M "
+"vrednosti`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:298
+msgid ""
+"Add fields to the layer. Note that unlike many formats, temporary layers can"
+" be created without any fields. This step is thus optional."
+msgstr ""
+"Dodajte polja sloju. Za razliku od mnogih formata, privremeni slojevi mogu "
+"se napraviti bez ijednog polja, pa ovaj korak nije obavezan."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:302
+msgid ""
+"Select the data :guilabel:`Type`: :guilabel:`Text`, :guilabel:`Whole "
+"number`, :guilabel:`Decimal number`, :guilabel:`Boolean`, :guilabel:`Date`, "
+":guilabel:`Time`, :guilabel:`Date & Time` and :guilabel:`Binary (BLOB)` are "
+"supported."
+msgstr ""
+"Izaberite :guilabel:`Tip` podataka: podržani su :guilabel:`Tekst`, "
+":guilabel:`Ceo broj`, :guilabel:`Decimalni broj`, :guilabel:`Logička "
+"vrednost`, :guilabel:`Datum`, :guilabel:`Vreme`, :guilabel:`Datum i vreme` i"
+" :guilabel:`Binarni podaci (BLOB)`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:306
+msgid ""
+"Depending on the selected data format, enter the :guilabel:`Length` and "
+":guilabel:`Precision`"
+msgstr ""
+"U zavisnosti od izabranog formata podataka, unesite :guilabel:`Dužinu` i "
+":guilabel:`Preciznost`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:309
+msgid "Repeat the steps above for each field you need to add"
+msgstr "Ponovite prethodne korake za svako polje koje treba dodati"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:312
+msgid ""
+"Once you are happy with the settings, click :guilabel:`OK`. QGIS will add "
+"the new layer to the :guilabel:`Layers` panel, and you can edit it as "
+"described in section :ref:`sec_edit_existing_layer`."
+msgstr ""
+"Kada ste zadovoljni podešavanjima, kliknite na :guilabel:`U redu`. QGIS "
+"dodaje novi sloj na panel :guilabel:`Slojevi`, a možete ga uređivati kao što"
+" je opisano u odeljku :ref:`sec_edit_existing_layer`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:322
+msgid "Creating a new Temporary Scratch layer dialog"
+msgstr "Dijalog za pravljenje novog privremenog radnog sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:325
+msgid ""
+"You can also create prepopulated temporary scratch layers using e.g. the "
+"clipboard (see :ref:`paste_into_layer`) or as a result of a :ref:`Processing"
+" algorithm <processing_algs>`."
+msgstr ""
+"Možete praviti i unapred popunjene privremene radne slojeve, na primer "
+"pomoću ostave (pogledajte :ref:`paste_into_layer`) ili kao rezultat "
+":ref:`algoritma obrade <processing_algs>`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:329
+msgid "**Permanently store a memory layer on disk**"
+msgstr "**Trajno čuvanje memorijskog sloja na disku**"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:331
+msgid ""
+"To avoid data loss when closing a project with temporary scratch layers, you"
+" can save these layers to any vector format supported by QGIS:"
+msgstr ""
+"Da biste izbegli gubitak podataka pri zatvaranju projekta sa privremenim "
+"radnim slojevima, možete ih sačuvati u bilo kom vektorskom formatu koji QGIS"
+" podržava:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:334
+msgid "clicking the |indicatorMemory| indicator icon next to the layer;"
+msgstr "klikom na indikatorsku ikonu |indicatorMemory| pored sloja;"
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1011
 msgid "indicatorMemory"
 msgstr "indicatorMemory"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:335
+msgid ""
+"selecting the :guilabel:`Make permanent` entry in the layer contextual menu;"
+msgstr "izborom stavke :guilabel:`Učini trajnim` u kontekstnom meniju sloja;"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:336
+msgid ""
+"using the :menuselection:`Export -->` entry from the contextual menu or the "
+":menuselection:`Layer --> Save As...` menu."
+msgstr ""
+"pomoću stavke :menuselection:`Izvoz -->` kontekstnog menija ili menija "
+":menuselection:`Sloj --> Sačuvaj kao...`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:339
+msgid ""
+"Each of these commands opens the :guilabel:`Save Vector Layer as` dialog "
+"described in the :ref:`general_saveas` section and the saved file replaces "
+"the temporary one in the :guilabel:`Layers` panel."
+msgstr ""
+"Svaka od ovih naredbi otvara dijalog :guilabel:`Sačuvaj vektorski sloj kao`,"
+" opisan u odeljku :ref:`general_saveas`, a sačuvana datoteka zamenjuje "
+"privremenu na panelu :guilabel:`Slojevi`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:347
+msgid "Creating new layers from an existing layer"
+msgstr "Pravljenje novih slojeva iz postojećeg sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:349
+msgid ""
+"Layers (raster, vector and point cloud) can be saved in a different format "
+"and/or reprojected to a different coordinate reference system (CRS) using "
+"the :menuselection:`Layer --> Save As...` menu or right-clicking on the "
+"layer in the :guilabel:`Layers panel` and selecting:"
+msgstr ""
+"Slojevi (rasterski, vektorski i oblaci tačaka) mogu se sačuvati u drugom "
+"formatu i/ili reprojektovati u drugi koordinatni referentni sistem (CRS) "
+"pomoću menija :menuselection:`Sloj --> Sačuvaj kao...` ili desnim klikom na "
+"sloj na :guilabel:`panelu Slojevi` i izborom:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:354
+msgid ""
+":menuselection:`Export --> Save As...` for raster and point cloud layers"
+msgstr ""
+":menuselection:`Izvoz --> Sačuvaj kao...` za rasterske slojeve i oblake "
+"tačaka"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:355
+msgid ""
+":menuselection:`Export --> Save Features As...` or :menuselection:`Export "
+"--> Save Selected Features As...` for vector layers."
+msgstr ""
+":menuselection:`Izvoz --> Sačuvaj objekte kao...` ili :menuselection:`Izvoz "
+"--> Sačuvaj izabrane objekte kao...` za vektorske slojeve."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:358
+msgid ""
+"Drag and drop the layer from the layer tree to the PostgreSQL entry in the "
+":guilabel:`Browser Panel`. Note that you must have a PostgreSQL connection "
+"in the :guilabel:`Browser Panel`."
+msgstr ""
+"Prevucite sloj iz stabla slojeva na stavku PostgreSQL na :guilabel:`Panelu "
+"Pregledač`. Na :guilabel:`Panelu Pregledač` mora postojati PostgreSQL veza."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:363
+msgid "Common parameters"
+msgstr "Zajednički parametri"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:365
+msgid ""
+"The :guilabel:`Save Layer as...` dialog shows several parameters to change "
+"the behavior when saving the layer. Among the common parameters for raster "
+"and vector are:"
+msgstr ""
+"Dijalog :guilabel:`Sačuvaj sloj kao...` prikazuje parametre kojima se menja "
+"ponašanje pri čuvanju sloja. Zajednički parametri rasterskih i vektorskih "
+"slojeva uključuju:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:369
+msgid ""
+":guilabel:`File name`: the location of the file on the disk. It can refer to"
+" the output layer or to a container that stores the layer (for example "
+"database-like formats such as GeoPackage, SpatiaLite or Open Document "
+"Spreadsheets)."
+msgstr ""
+":guilabel:`Naziv datoteke`: lokacija datoteke na disku. Može se odnositi na "
+"izlazni sloj ili kontejner koji ga čuva (na primer formate nalik bazama "
+"podataka, kao što su GeoPackage, SpatiaLite ili Open Document tabele)."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:373
+msgid ":guilabel:`CRS`: can be changed to reproject the data"
+msgstr ":guilabel:`CRS`: može se promeniti radi reprojekcije podataka"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:374
+msgid ""
+":guilabel:`Extent`: restricts the extent of the input that is to be exported"
+" using the :ref:`extent_selector <extent_selector>` widget"
+msgstr ""
+":guilabel:`Prostorni obuhvat`: ograničava obuhvat ulaza za izvoz pomoću "
+"vidžeta :ref:`extent_selector <extent_selector>`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:376
+msgid ":guilabel:`Add saved file to map`: to add the new layer to the canvas"
+msgstr ""
+":guilabel:`Dodaj sačuvanu datoteku na kartu`: dodaje novi sloj na platno"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:378
+msgid "However, some parameters are specific to certain formats:"
+msgstr "Međutim, neki parametri specifični su za određene formate:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:381
+msgid "Raster specific parameters"
+msgstr "Parametri specifični za rastere"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:383
+msgid ""
+"Depending on the format of export, some of these options may not be "
+"available:"
+msgstr ""
+"U zavisnosti od formata izvoza, neke od ovih opcija možda nisu dostupne:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:385
+msgid ":guilabel:`Output mode` (it can be **raw data** or **rendered image**)"
+msgstr ""
+":guilabel:`Režim izlaza` (može biti **sirovi podaci** ili **iscrtana "
+"slika**)"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:386
+msgid ""
+":guilabel:`Format`: exports to any raster format GDAL can write to, such as "
+"GeoTiff, GeoPackage, MBTiles, Geospatial PDF, SAGA GIS Binary Grid, "
+"Intergraph Raster, ESRI .hdr Labelled..."
+msgstr ""
+":guilabel:`Format`: izvozi u bilo koji rasterski format koji GDAL može da "
+"upisuje, poput GeoTiff, GeoPackage, MBTiles, Geospatial PDF, SAGA GIS Binary"
+" Grid, Intergraph Raster, ESRI .hdr Labelled..."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:389
+msgid ":guilabel:`Resolution`"
+msgstr ":guilabel:`Rezolucija`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:390
+msgid ""
+":guilabel:`Create Options`: use advanced options (file compression, block "
+"sizes, colorimetry...) when generating files, either from the "
+":ref:`predefined create profiles <gdal_createoptions>` related to the output"
+" format or by setting each parameter."
+msgstr ""
+":guilabel:`Opcije pravljenja`: koristite napredne opcije (kompresija "
+"datoteke, veličine blokova, kolorimetrija...) pri generisanju datoteka, "
+"preko :ref:`unapred definisanih profila pravljenja <gdal_createoptions>` za "
+"izlazni format ili podešavanjem svakog parametra."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:394
+msgid ":guilabel:`Pyramids` creation"
+msgstr "pravljenje :guilabel:`Piramida`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:395
+msgid ""
+":guilabel:`VRT Tiles` in case you opted to |checkbox| :guilabel:`Create VRT`"
+msgstr ""
+":guilabel:`VRT pločice` ako ste izabrali |checkbox| :guilabel:`Napravi VRT`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:396
+msgid ":guilabel:`No data values`"
+msgstr ":guilabel:`Vrednosti bez podataka`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:403
+msgid "Saving as a new raster layer"
+msgstr "Čuvanje kao novog rasterskog sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:406
+msgid "Vector specific parameters"
+msgstr "Parametri specifični za vektorske slojeve"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:408
+msgid ""
+"Depending on the format of export, some of these options may be available:"
+msgstr ""
+"U zavisnosti od formata izvoza, neke od ovih opcija mogu biti dostupne:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:410
+msgid ""
+":guilabel:`Format`: exports to any vector format GDAL can write to, such as "
+"GeoPackage, GML, ESRI Shapefile, AutoCAD DXF, ESRI FileGDB, Mapinfo TAB or "
+"MIF, SpatiaLite, CSV, KML, ODS, ..."
+msgstr ""
+":guilabel:`Format`: izvozi u bilo koji vektorski format koji GDAL može da "
+"upisuje, poput GeoPackage, GML, ESRI Shapefile, AutoCAD DXF, ESRI FileGDB, "
+"Mapinfo TAB ili MIF, SpatiaLite, CSV, KML, ODS..."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:413
+msgid ""
+":guilabel:`Layer name`: available when the :guilabel:`File name` refers to a"
+" container-like format, this entry represents the output layer."
+msgstr ""
+":guilabel:`Naziv sloja`: dostupno kada se :guilabel:`Naziv datoteke` odnosi "
+"na kontejnerski format; ova stavka predstavlja izlazni sloj."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:415
+msgid ":guilabel:`Encoding`"
+msgstr ":guilabel:`Kodiranje`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:416
+msgid ":guilabel:`Save only selected features`"
+msgstr ":guilabel:`Sačuvaj samo izabrane objekte`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:417
+msgid ""
+":guilabel:`Select fields to export and their export options`: provides means"
+" to export fields with custom names and :ref:`form widget <configure_field>`"
+" settings:"
+msgstr ""
+":guilabel:`Izaberi polja za izvoz i njihove opcije izvoza`: omogućava izvoz "
+"polja sa prilagođenim nazivima i podešavanjima :ref:`vidžeta obrasca "
+"<configure_field>`:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:421
+msgid ""
+"Check rows under the :guilabel:`Name` column to choose fields to keep in the"
+" output layer, or press :guilabel:`Select All` or :guilabel:`Deselect All` "
+"buttons"
+msgstr ""
+"Označite redove u koloni :guilabel:`Naziv` da izaberete polja koja ostaju u "
+"izlaznom sloju ili pritisnite dugmad :guilabel:`Izaberi sve` ili "
+":guilabel:`Poništi izbor svega`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:424
+msgid ""
+"Toggle the :guilabel:`Use aliases for exported name` checkbox to populate "
+"the :guilabel:`Export name` column with corresponding field aliases or reset"
+" to the original field name. Double-clicking a cell will also edit the name."
+msgstr ""
+"Poljem :guilabel:`Koristi alijase za izvezene nazive` popunite kolonu "
+":guilabel:`Naziv za izvoz` odgovarajućim alijasima polja ili vratite izvorne"
+" nazive. Naziv možete izmeniti i dvostrukim klikom na ćeliju."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:428
+msgid ""
+"Depending on whether attribute form custom widgets are in use, you can "
+":guilabel:`Replace all selected raw field values by displayed values`. E.g. "
+"if a ``value map`` widget is applied to a field, the output layer will "
+"contain the description values instead of the original values. The "
+"replacement can also be done on a field by field basis, in the "
+":guilabel:`Replace with displayed values` column."
+msgstr ""
+"U zavisnosti od toga da li se koriste prilagođeni vidžeti atributnog "
+"obrasca, možete izabrati :guilabel:`Zameni sve izabrane sirove vrednosti "
+"polja prikazanim vrednostima`. Na primer, ako je na polje primenjen vidžet "
+"``value map``, izlazni sloj sadržaće opisne umesto izvornih vrednosti. "
+"Zamena se može zadati i za svako polje u koloni :guilabel:`Zameni prikazanim"
+" vrednostima`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:435
+msgid ""
+":guilabel:`Persist layer metadata`: ensures that any layer :ref:`metadata "
+"<vectormetadatamenu>` present in the source layer will be copied and stored:"
+msgstr ""
+":guilabel:`Sačuvaj metapodatke sloja`: obezbeđuje kopiranje i čuvanje svih "
+":ref:`metapodataka <vectormetadatamenu>` izvornog sloja:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:438
+msgid "in the newly created layer, if the output is of GeoPackage format"
+msgstr "u novonapravljenom sloju, ako je izlaz u GeoPackage formatu"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:439
+msgid ""
+"as a :file:`.qmd` file along with the output layer, for other formats. Note "
+"that file-based formats supporting more than one dataset (e.g. SpatiaLite, "
+"DXF,...) may have unintended behavior."
+msgstr ""
+"kao datoteke :file:`.qmd` uz izlazni sloj, za druge formate. Imajte na umu "
+"da formati datoteka koji podržavaju više skupova podataka (npr. SpatiaLite, "
+"DXF...) mogu imati neočekivano ponašanje."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:442
+msgid ""
+":guilabel:`Symbology export`: can be used mainly for DXF export and for all "
+"file formats who manage OGR feature styles (see note below) as DXF, KML, tab"
+" file formats:"
+msgstr ""
+":guilabel:`Izvoz simbologije`: uglavnom se koristi za DXF izvoz i sve "
+"formate koji podržavaju OGR stilove objekata (pogledajte napomenu ispod), "
+"poput DXF, KML i tab formata:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:446
+msgid "**No symbology**: default style of the application that reads the data"
+msgstr "**Bez simbologije**: podrazumevani stil aplikacije koja čita podatke"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:447
+msgid ""
+"**Feature symbology**: save style with OGR Feature Styles (see note below)"
+msgstr ""
+"**Simbologija objekta**: čuva stil pomoću OGR stilova objekata (pogledajte "
+"napomenu ispod)"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:448
+msgid ""
+"**Symbol Layer symbology**: save with OGR Feature Styles (see note below) "
+"but export the same geometry multiple times if there are multiple symbology "
+"symbol layers used"
+msgstr ""
+"**Simbologija sloja simbola**: čuva pomoću OGR stilova objekata (pogledajte "
+"napomenu ispod), ali izvozi istu geometriju više puta ako se koristi više "
+"slojeva simbola"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:451
+msgid "A **Scale** value can be applied to the latest options"
+msgstr "Vrednost **Razmere** može se primeniti na poslednje opcije"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:455
+msgid ""
+"*OGR Feature Styles* are a way to store style directly in the data as a "
+"hidden attribute. Only some formats can handle this kind of information. "
+"KML, DXF and TAB file formats are such formats. For advanced details, you "
+"can read the `OGR Feature Styles specification "
+"<https://gdal.org/en/latest/user/ogr_feature_style.html>`_ document."
+msgstr ""
+"*OGR stilovi objekata* omogućavaju čuvanje stila neposredno u podacima kao "
+"skrivenog atributa. Samo neki formati podržavaju takve informacije, među "
+"njima KML, DXF i TAB. Za napredne pojedinosti pročitajte dokument "
+"`Specifikacija OGR stilova objekata "
+"<https://gdal.org/en/latest/user/ogr_feature_style.html>`_."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:461
+msgid ""
+":guilabel:`Geometry`: you can configure the geometry capabilities of the "
+"output layer"
+msgstr ""
+":guilabel:`Geometrija`: možete podesiti geometrijske mogućnosti izlaznog "
+"sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:464
+msgid ""
+":guilabel:`geometry type`: keeps the original geometry of the features when "
+"set to **Automatic**, otherwise removes or overrides it with any type. You "
+"can add an empty geometry column to an attribute table and remove the "
+"geometry column of a spatial layer."
+msgstr ""
+":guilabel:`tip geometrije`: zadržava izvornu geometriju objekata kada je "
+"podešen na **Automatski**, a inače je uklanja ili zamenjuje drugim tipom. "
+"Možete dodati praznu kolonu geometrije atributnoj tabeli ili ukloniti kolonu"
+" geometrije prostornog sloja."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:468
+msgid ""
+":guilabel:`Force multi-type`: forces creation of multi-geometry features in "
+"the layer."
+msgstr ""
+":guilabel:`Nametni višedelni tip`: nameće pravljenje objekata sa višedelnom "
+"geometrijom u sloju."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:470
+msgid ":guilabel:`Include z-dimension` to geometries."
+msgstr ":guilabel:`Uključi Z dimenziju` u geometrije."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:474
+msgid ""
+"Overriding layer geometry type makes it possible to do things like save a "
+"geometryless table (e.g. :file:`.csv` file) into a shapefile WITH any type "
+"of geometry (point, line, polygon), so that geometries can then be manually "
+"added to rows with the |addPart| :sup:`Add Part` tool."
+msgstr ""
+"Promena tipa geometrije sloja omogućava, na primer, čuvanje tabele bez "
+"geometrije (npr. datoteke :file:`.csv`) u shapefile SA bilo kojim tipom "
+"geometrije (tačka, linija, poligon), kako bi se geometrije zatim ručno "
+"dodavale redovima pomoću alata |addPart| :sup:`Dodaj deo`."
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:983
 msgid "addPart"
 msgstr "addPart"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:479
+msgid ""
+":guilabel:`Datasource Options`, :guilabel:`Layer Options` or "
+":guilabel:`Custom Options` which allow you to configure advanced parameters "
+"depending on the output format. Some are described in "
+":ref:`supported_format` but for full details, see the `GDAL "
+"<https://gdal.org/en/latest>`_ driver documentation. Each file format has "
+"its own custom parameters, e.g. for the ``GeoJSON`` format have a look at "
+"the `GDAL GeoJSON "
+"<https://gdal.org/en/latest/drivers/vector/geojson.html#layer-creation-"
+"options>`_ documentation."
+msgstr ""
+":guilabel:`Opcije izvora podataka`, :guilabel:`Opcije sloja` ili "
+":guilabel:`Prilagođene opcije` omogućavaju podešavanje naprednih parametara "
+"prema izlaznom formatu. Neki su opisani u :ref:`supported_format`, a potpune"
+" detalje potražite u dokumentaciji drajvera `GDAL "
+"<https://gdal.org/en/latest>`_. Svaki format ima sopstvene parametre; na "
+"primer, za format ``GeoJSON`` pogledajte dokumentaciju `GDAL GeoJSON "
+"<https://gdal.org/en/latest/drivers/vector/geojson.html#layer-creation-"
+"options>`_."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:493
+msgid "Saving as a new vector layer"
+msgstr "Čuvanje kao novog vektorskog sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:497
+msgid ""
+"When saving a vector layer into an existing file, depending on the "
+"capabilities of the output format (Geopackage, SpatiaLite, FileGDB...), the "
+"user can decide whether to:"
+msgstr ""
+"Pri čuvanju vektorskog sloja u postojećoj datoteci, u zavisnosti od "
+"mogućnosti izlaznog formata (Geopackage, SpatiaLite, FileGDB...), korisnik "
+"može odlučiti da:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:501
+msgid "overwrite the whole file"
+msgstr "prepiše celu datoteku"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:502
+msgid "overwrite only the target layer (the layer name is configurable)"
+msgstr "prepiše samo ciljni sloj (naziv sloja može se podesiti)"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:503
+msgid "append features to the existing target layer"
+msgstr "doda objekte u postojeći ciljni sloj"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:504
+msgid "append features, add new fields if there are any."
+msgstr "doda objekte i nova polja ako postoje."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:506
+msgid ""
+"For formats like ESRI Shapefile, MapInfo .tab, feature append is also "
+"available."
+msgstr ""
+"Dodavanje objekata dostupno je i za formate poput ESRI Shapefile i MapInfo "
+".tab."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:509
+msgid "Point Cloud specific parameters"
+msgstr "Parametri specifični za oblake tačaka"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:511
+msgid ""
+"Similar to raster and vector layers, point cloud layers can be saved in a "
+"different format and/or reprojected to a different coordinate reference "
+"system (CRS). This allows you to export a point cloud layer to vector or "
+"point cloud formats. Current supported formats are: Temporary scratch "
+"(memory layer), GeoPackage, ESRI Shapefile, DXF and LAS/LAZ point cloud. In "
+"addition to the common parameters listed above, exporting point cloud layers"
+" includes the following options:"
+msgstr ""
+"Slično rasterskim i vektorskim slojevima, oblaci tačaka mogu se sačuvati u "
+"drugom formatu i/ili reprojektovati u drugi koordinatni referentni sistem "
+"(CRS). Tako sloj oblaka tačaka možete izvesti u vektorske formate ili "
+"formate oblaka tačaka. Trenutno su podržani: privremeni radni sloj "
+"(memorijski sloj), GeoPackage, ESRI Shapefile, DXF i LAS/LAZ oblak tačaka. "
+"Pored prethodno navedenih zajedničkih parametara, izvoz oblaka tačaka "
+"uključuje sledeće opcije:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:518
+msgid ""
+":guilabel:`Filter by Polygon Layer`: Allows you to filter the point cloud "
+"data based on a polygon layer."
+msgstr ""
+":guilabel:`Filtriraj poligonskim slojem`: omogućava filtriranje podataka "
+"oblaka tačaka na osnovu poligonskog sloja."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:519
+msgid ""
+":guilabel:`Elevation Range`: Enables filtering of the point cloud data based"
+" on a specified Z range."
+msgstr ""
+":guilabel:`Visinski opseg`: omogućava filtriranje oblaka tačaka prema "
+"zadatom Z opsegu."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:520
+msgid ""
+":guilabel:`Limit number of points`: Provides an option to limit the number "
+"of points exported from the point cloud layer."
+msgstr ""
+":guilabel:`Ograniči broj tačaka`: pruža opciju za ograničavanje broja "
+"izvezenih tačaka oblaka."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:527
+msgid "Saving a point cloud layer as a new layer"
+msgstr "Čuvanje sloja oblaka tačaka kao novog sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:533
+msgid "Creating new DXF files"
+msgstr "Pravljenje novih DXF datoteka"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:535
+msgid ""
+"Besides the :guilabel:`Save As...` dialog which provides options to export a"
+" single layer to another format, including :file:`*.DXF`, QGIS provides "
+"another tool to export multiple layers as a single DXF layer. It's "
+"accessible in the :menuselection:`Project --> Import/Export --> Export "
+"Project to DXF...` menu."
+msgstr ""
+"Pored dijaloga :guilabel:`Sačuvaj kao...`, koji omogućava izvoz jednog sloja"
+" u drugi format, uključujući :file:`*.DXF`, QGIS pruža i alat za izvoz više "
+"slojeva kao jednog DXF sloja. Dostupan je u meniju :menuselection:`Projekat "
+"--> Uvoz/izvoz --> Izvezi projekat u DXF...`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:545
+msgid "Exporting a project to DXF dialog"
+msgstr "Dijalog izvoza projekta u DXF"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:547
+msgid "In the :guilabel:`DXF Export` dialog:"
+msgstr "U dijalogu :guilabel:`DXF izvoz`:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:549
+msgid "Provide the destination file."
+msgstr "Zadajte odredišnu datoteku."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:550
+msgid ""
+"Choose the symbology mode and scale (see the :ref:`OGR Feature Styles "
+"<ogr_features_note>` note), if applicable."
+msgstr ""
+"Izaberite režim i razmeru simbologije (pogledajte napomenu :ref:`OGR stilovi"
+" objekata <ogr_features_note>`), ako je primenljivo."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:552
+msgid "Select the data :guilabel:`Encoding`."
+msgstr "Izaberite :guilabel:`Kodiranje` podataka."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:553
+msgid ""
+"Select the :guilabel:`CRS` to apply: the selected layers will be reprojected"
+" to the given CRS."
+msgstr ""
+"Izaberite :guilabel:`CRS` za primenu: izabrani slojevi biće reprojektovani u"
+" zadati CRS."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:555
+msgid ""
+"Select the layers to include in the DXF files either by checking them in the"
+" table widget or automatically picking them from an existing :ref:`map theme"
+" <map_themes>`. The :guilabel:`Select All` and :guilabel:`Deselect All` "
+"buttons can help to quickly set the data to export."
+msgstr ""
+"Izaberite slojeve za DXF datoteke označavanjem u tabeli ili automatskim "
+"preuzimanjem iz postojeće :ref:`teme karte <map_themes>`. Dugmad "
+":guilabel:`Izaberi sve` i :guilabel:`Poništi izbor svega` olakšavaju brz "
+"izbor podataka za izvoz."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:560
+msgid "For each layer, you can:"
+msgstr "Za svaki sloj možete:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:562
+msgid ""
+"Override the output layer name without altering the original project layer. "
+"For this, click on the :guilabel:`Layer` name in the dialog and write the "
+"output name to use."
+msgstr ""
+"Promeniti naziv izlaznog sloja bez izmene izvornog sloja projekta. Kliknite "
+"na naziv :guilabel:`Sloja` u dijalogu i unesite izlazni naziv."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:566
+msgid ""
+":guilabel:`Output layer attribute`: Choose whether to export all the "
+"features in a single DXF layer or rely on a field whose values are used to "
+"split the features into layers in the DXF output. In the latter case, each "
+"layer will take its name from the corresponding field value."
+msgstr ""
+":guilabel:`Atribut izlaznog sloja`: izaberite da li izvozite sve objekte u "
+"jedan DXF sloj ili koristite polje čije vrednosti razdvajaju objekte na "
+"slojeve u DXF izlazu. U drugom slučaju svaki sloj dobija naziv iz "
+"odgovarajuće vrednosti polja."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:570
+msgid ":guilabel:`Allow data defined symbol blocks`:"
+msgstr ":guilabel:`Dozvoli blokove simbola definisane podacima`:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:571
+msgid ""
+":guilabel:`Maximum number of symbol blocks`: creates symbol blocks up to the"
+" specified limit, starting with the ones containing the highest number of "
+"references. The other symbols are written as they are. ``-1`` means no "
+"limitation."
+msgstr ""
+":guilabel:`Najveći broj blokova simbola`: pravi blokove simbola do zadate "
+"granice, počev od onih sa najvećim brojem referenci. Ostali simboli upisuju "
+"se neizmenjeni. ``-1`` znači bez ograničenja."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:575
+msgid "Optionally, you can also choose to:"
+msgstr "Po želji možete i:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:577
+msgid ""
+"|unchecked| :guilabel:`Use the layer title as name if set` instead of the "
+"layer name itself: the title is taken from the :ref:`metadata "
+"<vectormetadatamenu>` or :ref:`server <vectorservermenu>` properties of the "
+"layer;"
+msgstr ""
+"|unchecked| :guilabel:`Koristiti naslov sloja kao naziv ako je zadat`, "
+"umesto samog naziva: naslov se preuzima iz svojstava :ref:`metapodataka "
+"<vectormetadatamenu>` ili :ref:`servera <vectorservermenu>` sloja;"
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1035
 msgid "unchecked"
 msgstr "unchecked"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:580
+msgid ""
+"|unchecked| :guilabel:`Export features intersecting the current map extent`;"
+msgstr ""
+"|unchecked| :guilabel:`Izvesti objekte koji presecaju trenutni prostorni "
+"obuhvat karte`;"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:581
+msgid ""
+"|unchecked| :guilabel:`Force 2d output (eg. to support polyline width)`;"
+msgstr ""
+"|unchecked| :guilabel:`Nametnuti 2D izlaz (npr. radi podrške za širinu "
+"polilinije)`;"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:582
+msgid ""
+"|checkbox| :guilabel:`Export label as MTEXT elements` or TEXT elements;"
+msgstr ""
+"|checkbox| :guilabel:`Izvesti oznake kao MTEXT elemente` ili TEXT elemente;"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:583
+msgid "|unchecked| :guilabel:`Use only selected features`;"
+msgstr "|unchecked| :guilabel:`Koristiti samo izabrane objekte`;"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:584
+msgid ""
+"|unchecked| :guilabel:`Export lines with zero width`: all the lines are "
+"exported with minimal width ``0`` (hairline) if enabled. This helps keep the"
+" lines minimal in the file regardless of the zoom level, and can be handy "
+"for doing further CAD-editing with the exported dxf, especially if there are"
+" many features next to each other on the map."
+msgstr ""
+"|unchecked| :guilabel:`Izvesti linije nulte debljine`: kada je uključeno, "
+"sve linije izvoze se sa najmanjom debljinom ``0`` (najtanji potez). Tako "
+"linije u datoteci ostaju tanke bez obzira na nivo uvećanja, što je korisno "
+"za dalje CAD uređivanje izvezenog dxf-a, naročito kada je mnogo objekata "
+"blizu na karti."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:592
+msgid "The precedence for defining the output layer name is as follows:"
+msgstr "Prioritet određivanja naziva izlaznog sloja je sledeći:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:594
+msgid "The field value from :guilabel:`Output layer attribute`"
+msgstr "Vrednost polja iz :guilabel:`Atribut izlaznog sloja`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:595
+msgid "The overridden name in :guilabel:`Layer` column"
+msgstr "Promenjeni naziv u koloni :guilabel:`Sloj`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:596
+msgid "The :guilabel:`Use the layer title as name if set` option"
+msgstr "Opcija :guilabel:`Koristi naslov sloja kao naziv ako je zadat`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:597
+msgid "The layer name"
+msgstr "Naziv sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:599
+msgid ""
+"Current settings defined in the :guilabel:`DXF Export` dialog may be stored "
+"in an XML file for reusing them in other sessions. For this, the "
+":guilabel:`Settings` combo box has two options: :guilabel:`Load Settings "
+"from File...` and :guilabel:`Save Settings to File...`."
+msgstr ""
+"Trenutna podešavanja dijaloga :guilabel:`DXF izvoz` mogu se sačuvati u XML "
+"datoteci radi ponovne upotrebe u drugim sesijama. Kombinovano polje "
+":guilabel:`Podešavanja` za to ima dve opcije: :guilabel:`Učitaj podešavanja "
+"iz datoteke...` i :guilabel:`Sačuvaj podešavanja u datoteci...`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:608
+msgid "Creating new layers from the clipboard"
+msgstr "Pravljenje novih slojeva iz ostave"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:610
+msgid ""
+"Features that are on the clipboard can be pasted into a new layer. To do "
+"this, Select some features, copy them to the clipboard, and then paste them "
+"into a new layer using :menuselection:`Edit --> Paste Features as -->` and "
+"choosing:"
+msgstr ""
+"Objekti iz ostave mogu se nalepiti u novi sloj. Izaberite objekte, kopirajte"
+" ih u ostavu, a zatim ih nalepite u novi sloj pomoću "
+":menuselection:`Uređivanje --> Nalepi objekte kao -->` i izaberite:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:614
+msgid ""
+":guilabel:`New Vector Layer...`: the :guilabel:`Save vector layer as...` "
+"dialog appears (see :ref:`general_saveas` for parameters)"
+msgstr ""
+":guilabel:`Novi vektorski sloj...`: pojavljuje se dijalog :guilabel:`Sačuvaj"
+" vektorski sloj kao...` (parametri u :ref:`general_saveas`)"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:616
+msgid ""
+"or :guilabel:`Temporary Scratch Layer...`: you need to provide a name for "
+"the layer"
+msgstr "ili :guilabel:`Privremeni radni sloj...`: morate zadati naziv sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:619
+msgid ""
+"A new layer, filled with selected features and their attributes is created "
+"(and added to map canvas)."
+msgstr ""
+"Pravi se novi sloj sa izabranim objektima i njihovim atributima (i dodaje se"
+" na platno karte)."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:622
+msgid ""
+"Creating layers from the clipboard is possible with features selected and "
+"copied within QGIS as well as features from another application, as long as "
+"their geometries are defined using well-known text (WKT)."
+msgstr ""
+"Pravljenje slojeva iz ostave moguće je sa objektima izabranim i kopiranim u "
+"QGIS-u, kao i iz drugih aplikacija, ako su njihove geometrije definisane "
+"dobro poznatim tekstualnim formatom (WKT)."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:631
+msgid "Creating SQL Query Layers"
+msgstr "Pravljenje slojeva SQL upita"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:633
+msgid ""
+"Beside loading an entire layer in a project or creating new layers from "
+"scratch or pasted features, you can also load layers generated on the fly "
+"from other layer(s). They are the result of a more or less advanced filter "
+"using SQL language, applied to stored layers regardless of their data "
+"provider or their availability in the active project. This means that "
+"temporary layers are not compatible with this feature. Depending on the "
+"provider, one or more layers can be used to write the query. The generated "
+"layer remains dependent on the layer(s) involved in the query and is loaded "
+"with the |indicatorFilter| :sup:`Filter` icon next to it."
+msgstr ""
+"Pored učitavanja celog sloja u projekat ili pravljenja novih slojeva od "
+"početka ili iz nalepljenih objekata, možete učitati i slojeve generisane u "
+"hodu iz drugih slojeva. Oni su rezultat manje ili više naprednog SQL filtera"
+" primenjenog na sačuvane slojeve, bez obzira na provajdera podataka ili "
+"dostupnost u aktivnom projektu. To znači da privremeni slojevi nisu "
+"kompatibilni sa ovom funkcijom. U zavisnosti od provajdera, za pisanje upita"
+" može se koristiti jedan ili više slojeva. Generisani sloj ostaje zavisan od"
+" slojeva uključenih u upit i učitava se sa ikonom |indicatorFilter| "
+":sup:`Filter` pored sebe."
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1009
 msgid "indicatorFilter"
 msgstr "indicatorFilter"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:643
+msgid "This feature is accessible:"
+msgstr "Ova funkcija dostupna je:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:645
+msgid ""
+"From the :guilabel:`Browser` panel, right-click on a supported data (plain "
+"layer, database connection, schema or table) and select `Execute SQL...` "
+"entry in the contextual menu."
+msgstr ""
+"Na panelu :guilabel:`Pregledač` kliknite desnim tasterom na podržane podatke"
+" (običan sloj, vezu sa bazom, šemu ili tabelu) i izaberite stavku `Izvrši "
+"SQL...` u kontekstnom meniju."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:648
+msgid ""
+"From the :guilabel:`Layers` panel, select a loaded layer, right-click and "
+"select `Execute SQL...` entry in the contextual menu."
+msgstr ""
+"Na panelu :guilabel:`Slojevi` izaberite učitani sloj, kliknite desnim "
+"tasterom i izaberite stavku `Izvrši SQL...` u kontekstnom meniju."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:651
+msgid ""
+"This opens a window with a central text box widget where you can write SQL "
+"queries."
+msgstr ""
+"Otvara se prozor sa središnjim tekstualnim poljem za pisanje SQL upita."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:658
+msgid "Executing SQL queries in the Execute SQL window"
+msgstr "Izvršavanje SQL upita u prozoru Izvrši SQL"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:662
+msgid ""
+"At the top of the dialog, a toolbar provides a set of tools to create, store"
+" and manipulate your queries:"
+msgstr ""
+"Pri vrhu dijaloga alatna traka pruža skup alata za pravljenje, čuvanje i "
+"obradu upita:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:665
+msgid ""
+"|fileOpen| :sup:`Open Queries...`: fills the text editor widget with "
+"contents from an existing :file:`.sql` file"
+msgstr ""
+"|fileOpen| :sup:`Otvori upite...`: popunjava uređivač teksta sadržajem "
+"postojeće datoteke :file:`.sql`"
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1003
 msgid "fileOpen"
 msgstr "fileOpen"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:667
+msgid ""
+"|fileSave| :sup:`Save Queries...` and |fileSaveAs| :sup:`Save Queries as...`"
+" help you store the written query to a :file:`.sql` file"
+msgstr ""
+"|fileSave| :sup:`Sačuvaj upite...` i |fileSaveAs| :sup:`Sačuvaj upite "
+"kao...` pomažu da napisani upit sačuvate u datoteci :file:`.sql`"
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1005
 msgid "fileSave"
@@ -106,6 +1540,16 @@ msgstr "fileSave"
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1007
 msgid "fileSaveAs"
 msgstr "fileSaveAs"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:669
+msgid ""
+"Statements of the query can be adjusted using the |editCut| :sup:`Cut`, "
+"|editCopy| :sup:`Copy` and |editPaste| :sup:`Paste` buttons. Likewise, you "
+"can |undo| :sup:`Undo` or |redo| :sup:`Redo` your changes."
+msgstr ""
+"Naredbe upita mogu se prilagoditi dugmadima |editCut| :sup:`Iseci`, "
+"|editCopy| :sup:`Kopiraj` i |editPaste| :sup:`Nalepi`. Isto tako možete "
+"|undo| :sup:`Opozvati` ili |redo| :sup:`Ponoviti` izmene."
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:999
 msgid "editCut"
@@ -127,18 +1571,637 @@ msgstr "undo"
 msgid "redo"
 msgstr "redo"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:672
+msgid ""
+"The |search| :sup:`Find & Replace` enables, at the bottom of the dialog, a "
+"widget allowing to look for a particular string in your SQL code. The search"
+" can be case sensitive, affect partial or whole word, rely on a regular "
+"expression. It is then possible to navigate through the found strings, "
+"replacing them one by one or all in a row."
+msgstr ""
+"|search| :sup:`Pronađi i zameni` pri dnu dijaloga uključuje vidžet za "
+"pretragu određenog niza u SQL kodu. Pretraga može razlikovati velika i mala "
+"slova, obuhvatati delove reči ili cele reči i koristiti regularni izraz. "
+"Zatim možete prolaziti kroz pronađene nizove i zamenjivati ih pojedinačno "
+"ili sve odjednom."
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1029
 msgid "search"
 msgstr "search"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:678
+msgid "Use |clearConsole| :sup:`Clear SQL Editor` to wipe the text editor."
+msgstr ""
+"Koristite |clearConsole| :sup:`Očisti SQL uređivač` da obrišete sadržaj "
+"uređivača teksta."
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:993
 msgid "clearConsole"
 msgstr "clearConsole"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:679
+msgid ""
+"The |queryHistory| :sup:`History` button opens a dialog storing previously "
+"run queries. More at :ref:`sql_history`."
+msgstr ""
+"Dugme |queryHistory| :sup:`Istorija` otvara dijalog sa ranije izvršenim "
+"upitima. Više u :ref:`sql_history`."
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1025
 msgid "queryHistory"
 msgstr "queryHistory"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:681
+msgid ""
+"As previously mentioned, queries can be saved as an :file:`.sql` file stored"
+" on disk. Using the |storedqueries| :sup:`Store Current Query` button, they "
+"can also be stored:"
+msgstr ""
+"Kao što je pomenuto, upiti se mogu sačuvati kao datoteka :file:`.sql` na "
+"disku. Dugmetom |storedqueries| :sup:`Sačuvaj trenutni upit` mogu se "
+"sačuvati i:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:1033
+msgid "storedqueries"
+msgstr "storedqueries"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:684
+msgid ""
+"In the active :guilabel:`User Profile`, in the associated :file:`QGIS3.ini` "
+"file, thus accessible in subsequent projects"
+msgstr ""
+"U aktivnom :guilabel:`Korisničkom profilu`, u povezanoj datoteci "
+":file:`QGIS3.ini`, pa su dostupni u narednim projektima"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:686
+msgid "or as part of the :guilabel:`Current Project`."
+msgstr "ili kao deo :guilabel:`Trenutnog projekta`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:688
+msgid ""
+"Clicking an entry from the stored queries drop-down menu inserts that query "
+"in the expression being written. The stored entry can also be deleted, from "
+"the drop-down menu."
+msgstr ""
+"Klik na stavku padajućeg menija sačuvanih upita umeće taj upit u izraz koji "
+"pišete. Sačuvana stavka može se i obrisati iz padajućeg menija."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:693
+msgid "Running and loading queries as layer"
+msgstr "Izvršavanje i učitavanje upita kao sloja"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:695
+msgid ""
+"In the central part of the :guilabel:`Execute SQL` dialog, you build your "
+"query using the SQL syntax supported by the underlying provider (e.g., OGR_,"
+" GeoPackage_, PostgreSQL_)."
+msgstr ""
+"U središnjem delu dijaloga :guilabel:`Izvrši SQL` sastavljate upit pomoću "
+"SQL sintakse koju podržava osnovni provajder (npr. OGR_, GeoPackage_, "
+"PostgreSQL_)."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:698
+msgid ""
+"By default, if opened from a layer entry, a sample SQL query is provided. "
+"Editing tools to select, cut, copy, paste, undo and redo are available as "
+"well from the contextual menu."
+msgstr ""
+"Ako je dijalog otvoren iz stavke sloja, podrazumevano se nudi primer SQL "
+"upita. Alati za izbor, isecanje, kopiranje, lepljenje, opozivanje i "
+"ponavljanje dostupni su i u kontekstnom meniju."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:705
+msgid "**Finding the right SQL syntax for your dataset**"
+msgstr "**Pronalaženje odgovarajuće SQL sintakse za skup podataka**"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:707
+msgid ""
+"To find the appropriate SQL dialect for your dataset, press the "
+":guilabel:`...` button next to the :guilabel:`Subset filter` option in the "
+"bottom part of the dialog."
+msgstr ""
+"Da biste pronašli odgovarajući SQL dijalekat za skup podataka, pritisnite "
+"dugme :guilabel:`...` pored opcije :guilabel:`Filter podskupa` u donjem delu"
+" dijaloga."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:711
+msgid ""
+"When ready, pressing the :guilabel:`Execute` button below the text area will"
+" run the query. It is possible to highlight a portion of the SQL to only "
+"execute that portion when pressing :kbd:`Ctrl+R` or clicking the "
+":guilabel:`Execute selection` button. Use the :guilabel:`Stop` button to "
+"abort the execution."
+msgstr ""
+"Kada je upit spreman, pritisnite dugme :guilabel:`Izvrši` ispod tekstualnog "
+"polja da ga pokrenete. Možete označiti deo SQL-a i izvršiti samo njega "
+"pritiskom na :kbd:`Ctrl+R` ili dugme :guilabel:`Izvrši izbor`. Dugmetom "
+":guilabel:`Zaustavi` prekidate izvršavanje."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:717
+msgid ""
+"A successful query execution will display a table at the bottom of the "
+"dialog with returned features. You can select specific cells in the result "
+"set. Use the :kbd:`Ctrl+C` shortcut to copy the selected cells to the "
+"clipboard. The copied data is available as a formatted table. This allows "
+"you to paste the data into other applications, such as spreadsheet where it "
+"will show up as a table."
+msgstr ""
+"Uspešno izvršavanje upita prikazuje tabelu vraćenih objekata pri dnu "
+"dijaloga. Možete izabrati pojedinačne ćelije rezultata. Prečicom "
+":kbd:`Ctrl+C` kopirajte izabrane ćelije u ostavu. Kopirani podaci dostupni "
+"su kao formatirana tabela, pa ih možete nalepiti u druge aplikacije, poput "
+"programa za tabelarne proračune, gde će biti prikazani kao tabela."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:725
+msgid ""
+"The returned table can be loaded in QGIS expanding the :guilabel:`Load as "
+"new layer` group and configuring parameters (their availability depends on "
+"the layer provider):"
+msgstr ""
+"Vraćena tabela može se učitati u QGIS proširivanjem grupe :guilabel:`Učitaj "
+"kao novi sloj` i podešavanjem parametara (njihova dostupnost zavisi od "
+"provajdera sloja):"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:728
+msgid ""
+":guilabel:`Column(s) with unique values` to indicate primary key of the "
+"data,"
+msgstr ""
+":guilabel:`Kolone sa jedinstvenim vrednostima` za označavanje primarnog "
+"ključa podataka,"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:729
+msgid ""
+":guilabel:`Geometry column`: check the box to load the layer as a spatial "
+"one, and indicate the geometry field name"
+msgstr ""
+":guilabel:`Kolona geometrije`: označite polje da učitate prostorni sloj i "
+"navedite naziv polja geometrije"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:731
+msgid ""
+":guilabel:`Subset filter`: allows to filter the results using a ``WHERE`` "
+"clause. It can be written in the text box, or built using the :ref:`Query "
+"builder <vector_query_builder>` after you pressed :guilabel:`...`. Make sure"
+" to use fields that are available in the SQL layer."
+msgstr ""
+":guilabel:`Filter podskupa`: omogućava filtriranje rezultata klauzulom "
+"``WHERE``. Možete je uneti u tekstualno polje ili sastaviti pomoću "
+":ref:`Graditelja upita <vector_query_builder>` nakon pritiska na "
+":guilabel:`...`. Obavezno koristite polja dostupna u SQL sloju."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:735
+msgid ":guilabel:`Avoid selecting by feature ID`"
+msgstr ":guilabel:`Izbegni izbor prema ID-ju objekta`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:736
+msgid ":guilabel:`Layer name` in the project"
+msgstr ":guilabel:`Naziv sloja` u projektu"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:738
+msgid ""
+"At any time, in the :guilabel:`Layers panel`, you can adjust the output "
+"layer by right-clicking and selecting :guilabel:`Update SQL expression...`. "
+"The :guilabel:`Update SQL` dialog opens, prefilled with the applied query "
+"that you can edit as you wish. Once ready, press :guilabel:`Update layer` "
+"and the layer will be modified in-place."
+msgstr ""
+"Izlazni sloj možete u svakom trenutku prilagoditi desnim klikom na "
+":guilabel:`panelu Slojevi` i izborom :guilabel:`Ažuriraj SQL izraz...`. "
+"Otvara se dijalog :guilabel:`Ažuriraj SQL`, popunjen primenjenim upitom koji"
+" možete proizvoljno izmeniti. Kada završite, pritisnite :guilabel:`Ažuriraj "
+"sloj` i sloj će biti izmenjen na mestu."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:747
+msgid "Query History"
+msgstr "Istorija upita"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:749
+msgid ""
+"The :guilabel:`Query History` dialog displays all the previously run "
+"queries, sorted by date and data provider type. It is accessible from the "
+":menuselection:`Database -->` |queryHistory| :guilabel:`Query History…` "
+"menu, or pressing the |queryHistory| :sup:`History` button from the "
+":guilabel:`Execute SQL` dialog."
+msgstr ""
+"Dijalog :guilabel:`Istorija upita` prikazuje sve ranije izvršene upite, "
+"sortirane prema datumu i tipu provajdera podataka. Dostupan je iz menija "
+":menuselection:`Baza podataka -->` |queryHistory| :guilabel:`Istorija "
+"upita…` ili pritiskom na dugme |queryHistory| :sup:`Istorija` u dijalogu "
+":guilabel:`Izvrši SQL`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:759
+msgid "History of the executed SQL queries"
+msgstr "Istorija izvršenih SQL upita"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:762
+msgid ""
+"At the top of the dialog, a search box can be used to filter out the "
+"queries. The search is done through every strings displayed in the query "
+"history. If the dialog is opened from within the :guilabel:`Execute SQL` "
+"dialog, the search box is preceded by the :ref:`Execute SQL toolbar "
+"<execute_sql_toolbar>`."
+msgstr ""
+"Pri vrhu dijaloga polje za pretragu služi za filtriranje upita. Pretražuju "
+"se svi nizovi prikazani u istoriji upita. Ako je dijalog otvoren iz dijaloga"
+" :guilabel:`Izvrši SQL`, ispred polja za pretragu nalazi se :ref:`alatna "
+"traka Izvrši SQL <execute_sql_toolbar>`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:767
+msgid ""
+"Below, collapsible and sorted date entries list their related queries. Each "
+"query is identifiable by its SQL command, and when expanded, reveals:"
+msgstr ""
+"Ispod se nalaze sklopive i sortirane datumske stavke sa pripadajućim "
+"upitima. Svaki upit prepoznaje se po SQL naredbi, a kada se proširi, "
+"prikazuje:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:770
+msgid ""
+"The :guilabel:`Connection`: the source of the data the query is based on"
+msgstr ":guilabel:`Vezu`: izvor podataka na kojima je upit zasnovan"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:771
+msgid "The :guilabel:`Row count`: number of returned features"
+msgstr ":guilabel:`Broj redova`: broj vraćenih objekata"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:772
+msgid "The :guilabel:`Execution time`"
+msgstr ":guilabel:`Vreme izvršavanja`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:774
+msgid ""
+"Hover over an entry and a tooltip displays the full query. Likewise, "
+"selecting an entry also displayed it in the bottom part of the dialog. You "
+"can interact with the text, copying all or part of it."
+msgstr ""
+"Postavite pokazivač iznad stavke da se u oblačiću prikaže ceo upit. Izbor "
+"stavke takođe je prikazuje u donjem delu dijaloga. Možete raditi sa tekstom "
+"i kopirati ga u celini ili delimično."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:778
+msgid ""
+"Double-click the SQL command entry and the :guilabel:`Execute SQL` dialog "
+"opens, filled with the clicked query. Any query being written is "
+"overwritten. Right-click the SQL command entry and you can either:"
+msgstr ""
+"Dvaput kliknite na stavku SQL naredbe da otvorite dijalog :guilabel:`Izvrši "
+"SQL`, popunjen izabranim upitom. Upit koji se trenutno piše biće zamenjen. "
+"Desnim klikom na stavku SQL naredbe možete:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:782
+msgid ""
+":guilabel:`Load SQL Command…`, loads the target command into the "
+":guilabel:`Execute SQL` dialog, replacing any existing query. It is the same"
+" as double clicking the entry."
+msgstr ""
+":guilabel:`Učitaj SQL naredbu…` učitava izabranu naredbu u dijalog "
+":guilabel:`Izvrši SQL` i zamenjuje postojeći upit. Isto se postiže "
+"dvostrukim klikom na stavku."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:785
+msgid ":guilabel:`Copy SQL Command` and paste it wherever you want."
+msgstr ":guilabel:`Kopiraj SQL naredbu` i nalepiti je gde želite."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:792
+msgid "Creating virtual layers"
+msgstr "Pravljenje virtuelnih slojeva"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:794
+msgid ""
+"A virtual layer is a special kind of vector layer. It allows you to define a"
+" layer as the result of an SQL query involving any number of other vector "
+"layers that QGIS is able to open. Virtual layers do not carry data by "
+"themselves and can be seen as views."
+msgstr ""
+"Virtuelni sloj je posebna vrsta vektorskog sloja. Omogućava definisanje "
+"sloja kao rezultata SQL upita koji obuhvata proizvoljan broj drugih "
+"vektorskih slojeva koje QGIS može da otvori. Virtuelni slojevi sami ne "
+"sadrže podatke i mogu se posmatrati kao pogledi."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:800
+msgid "To create a virtual layer, open the virtual layer creation dialog by:"
+msgstr ""
+"Da biste napravili virtuelni sloj, otvorite dijalog za njegovo pravljenje:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:802
+msgid ""
+"choosing the |addVirtualLayer| :guilabel:`Add/Edit Virtual Layer` entry in "
+"the :menuselection:`Layer --> Add Layer -->` menu;"
+msgstr ""
+"izborom stavke |addVirtualLayer| :guilabel:`Dodaj/uredi virtuelni sloj` u "
+"meniju :menuselection:`Sloj --> Dodaj sloj -->`;"
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:985
 msgid "addVirtualLayer"
 msgstr "addVirtualLayer"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:804
+msgid ""
+"enabling the |addVirtualLayer| :guilabel:`Add Virtual Layer` tab in the "
+":guilabel:`Data Source Manager` dialog;"
+msgstr ""
+"aktiviranjem kartice |addVirtualLayer| :guilabel:`Dodaj virtuelni sloj` u "
+"dijalogu :guilabel:`Upravljač izvorima podataka`;"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:806
+msgid "or using the :guilabel:`DB Manager` dialog tree."
+msgstr "ili pomoću stabla dijaloga :guilabel:`Upravljač bazama podataka`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:808
+msgid ""
+"The dialog allows you to specify a :guilabel:`Layer name` and an SQL "
+":guilabel:`Query`. The query can use the name (or id) of loaded vector "
+"layers as tables, as well as their field names as columns."
+msgstr ""
+"Dijalog omogućava da navedete :guilabel:`Naziv sloja` i SQL "
+":guilabel:`Upit`. Upit može koristiti nazive (ili ID-eve) učitanih "
+"vektorskih slojeva kao tabele, a nazive njihovih polja kao kolone."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:812
+msgid ""
+"For example, if you have a layer called ``airports``, you can create a new "
+"virtual layer called ``public_airports`` with an SQL query like:"
+msgstr ""
+"Na primer, ako imate sloj pod nazivom ``airports``, možete napraviti novi "
+"virtuelni sloj ``public_airports`` pomoću sledećeg SQL upita:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:821
+msgid ""
+"The SQL query will be executed, regardless of the underlying provider of the"
+" ``airports`` layer, even if this provider does not directly support SQL "
+"queries."
+msgstr ""
+"SQL upit izvršiće se bez obzira na dobavljača podataka sloja ``airports``, "
+"čak i ako taj dobavljač neposredno ne podržava SQL upite."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:828
+msgid "Create virtual layers dialog"
+msgstr "Dijalog za pravljenje virtuelnih slojeva"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:830
+msgid ""
+"Joins and complex queries can also be created, for example, to join airports"
+" and country information:"
+msgstr ""
+"Mogu se praviti i spajanja i složeni upiti, na primer radi spajanja "
+"informacija o aerodromima i državama:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:842
+msgid ""
+"It's also possible to create virtual layers using the SQL window of "
+":ref:`dbmanager`."
+msgstr ""
+"Virtuelne slojeve možete praviti i pomoću SQL prozora u :ref:`dbmanager`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:846
+msgid "Embedding layers for use in queries"
+msgstr "Ugrađivanje slojeva za upotrebu u upitima"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:848
+msgid ""
+"Besides the vector layers available in the map canvas, the user can add "
+"layers to the :guilabel:`Embedded layers` list, which can be used in queries"
+" without the need to have them showing in the map canvas or Layers panel."
+msgstr ""
+"Pored vektorskih slojeva dostupnih na platnu karte, korisnik može dodati "
+"slojeve na listu :guilabel:`Ugrađeni slojevi`, koji se mogu koristiti u "
+"upitima bez prikazivanja na platnu karte ili u panelu Slojevi."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:852
+msgid ""
+"To embed a layer, click :guilabel:`Add` and provide the :guilabel:`Local "
+"name`, :guilabel:`Provider`, :guilabel:`Encoding` and the path to the "
+":guilabel:`Source`."
+msgstr ""
+"Da biste ugradili sloj, kliknite na :guilabel:`Dodaj` i navedite "
+":guilabel:`Lokalni naziv`, :guilabel:`Dobavljača`, :guilabel:`Kodiranje` i "
+"putanju do :guilabel:`Izvora`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:856
+msgid ""
+"The :guilabel:`Import` button allows adding layers in the map canvas into "
+"the Embedded layers list. Those layers can then be removed from the Layers "
+"panel without breaking existent queries."
+msgstr ""
+"Dugme :guilabel:`Uvezi` omogućava dodavanje slojeva sa platna karte na listu"
+" ugrađenih slojeva. Ti slojevi zatim se mogu ukloniti iz panela Slojevi bez "
+"narušavanja postojećih upita."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:861
+msgid "Supported query language"
+msgstr "Podržani jezik upita"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:863
+msgid "The underlying engine uses SQLite and SpatiaLite to operate."
+msgstr "Osnovni mehanizam za rad koristi SQLite i SpatiaLite."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:865
+msgid ""
+"It means you can use all of the SQL your local installation of SQLite "
+"understands."
+msgstr ""
+"To znači da možete koristiti sve SQL naredbe koje razume lokalna instalacija"
+" SQLite-a."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:868
+msgid ""
+"Functions from SQLite and spatial functions from SpatiaLite can also be used"
+" in a virtual layer query. For instance, creating a point layer out of an "
+"attribute-only layer can be done with a query similar to:"
+msgstr ""
+"U upitu virtuelnog sloja mogu se koristiti i SQLite funkcije i prostorne "
+"funkcije SpatiaLite-a. Na primer, od sloja koji sadrži samo atribute možete "
+"napraviti tačkasti sloj upitom sličnim sledećem:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:877
+msgid ""
+":ref:`Functions of QGIS expressions <functions_list>` can also be used in a "
+"virtual layer query."
+msgstr ""
+"U upitu virtuelnog sloja mogu se koristiti i :ref:`funkcije QGIS izraza "
+"<functions_list>`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:880
+msgid "To refer the geometry column of a layer, use the name ``geometry``."
+msgstr ""
+"Za upućivanje na kolonu geometrije sloja koristite naziv ``geometry``."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:882
+msgid ""
+"Contrary to a pure SQL query, all the fields of a virtual layer query must "
+"be named. Don't forget to use the ``as`` keyword to name your columns if "
+"they are the result of a computation or a function call."
+msgstr ""
+"Za razliku od čistog SQL upita, sva polja upita virtuelnog sloja moraju "
+"imati nazive. Ne zaboravite da ključnom reči ``as`` imenujete kolone koje su"
+" rezultat izračunavanja ili poziva funkcije."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:887
+msgid "Performance issues"
+msgstr "Problemi sa performansama"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:889
+msgid ""
+"With default parameters, the virtual layer engine will try its best to "
+"detect the type of the different columns of the query, including the type of"
+" the geometry column if one is present."
+msgstr ""
+"Sa podrazumevanim parametrima mehanizam virtuelnog sloja pokušava da otkrije"
+" tipove različitih kolona upita, uključujući tip kolone geometrije ako "
+"postoji."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:893
+msgid ""
+"This is done by introspecting the query when possible or by fetching the "
+"first row of the query (LIMIT 1) as a last resort. Fetching the first row of"
+" the result just to create the layer may be undesirable for performance "
+"reasons."
+msgstr ""
+"To se radi analizom samog upita kada je moguće ili, kao poslednja mogućnost,"
+" preuzimanjem njegovog prvog reda (LIMIT 1). Preuzimanje prvog reda "
+"rezultata samo radi pravljenja sloja može biti nepoželjno zbog performansi."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:898
+msgid "The creation dialog parameters:"
+msgstr "Parametri dijaloga za pravljenje:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:900
+msgid ""
+":guilabel:`Unique identifier column`: specifies a field of the query that "
+"represents unique integer values that QGIS can use as row identifiers. By "
+"default, an autoincrementing integer value is used. Defining a unique "
+"identifier column speeds up the selection of rows by id."
+msgstr ""
+":guilabel:`Kolona jedinstvenog identifikatora`: određuje polje upita koje "
+"sadrži jedinstvene celobrojne vrednosti koje QGIS može koristiti kao "
+"identifikatore redova. Podrazumevano se koristi automatski rastuća "
+"celobrojna vrednost. Definisanje kolone jedinstvenog identifikatora ubrzava "
+"izbor redova po ID-u."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:907
+msgid ""
+":guilabel:`No geometry`: forces the virtual layer to ignore any geometry "
+"field. The resulting layer is an attribute-only layer."
+msgstr ""
+":guilabel:`Bez geometrije`: nalaže virtuelnom sloju da zanemari sva "
+"geometrijska polja. Dobijeni sloj sadrži samo atribute."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:910
+msgid ""
+"Geometry :guilabel:`Column`: specifies the name of the geometry column."
+msgstr ":guilabel:`Kolona` geometrije: određuje naziv kolone geometrije."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:912
+msgid "Geometry :guilabel:`Type`: specifies the type of the geometry."
+msgstr ":guilabel:`Tip` geometrije: određuje tip geometrije."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:914
+msgid ""
+"Geometry :guilabel:`CRS`: specifies the coordinate reference system of the "
+"virtual layer."
+msgstr ""
+":guilabel:`CRS` geometrije: određuje koordinatni referentni sistem "
+"virtuelnog sloja."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:918
+msgid "Special comments"
+msgstr "Posebni komentari"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:920
+msgid ""
+"The virtual layer engine tries to determine the type of each column of the "
+"query. If it fails, the first row of the query is fetched to determine "
+"column types."
+msgstr ""
+"Mehanizam virtuelnog sloja pokušava da odredi tip svake kolone upita. Ako ne"
+" uspe, preuzima prvi red upita da bi odredio tipove kolona."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:924
+msgid ""
+"The type of a particular column can be specified directly in the query by "
+"using some special comments."
+msgstr ""
+"Tip određene kolone može se zadati neposredno u upitu pomoću posebnih "
+"komentara."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:927
+msgid ""
+"The syntax is the following: ``/*:type*/``. It has to be placed just after "
+"the name of a column. ``type`` can be either ``int`` for integers, ``real`` "
+"for floating point numbers or ``text``."
+msgstr ""
+"Sintaksa je sledeća: ``/*:type*/``. Mora se navesti odmah posle naziva "
+"kolone. ``type`` može biti ``int`` za cele brojeve, ``real`` za brojeve sa "
+"pokretnim zarezom ili ``text``."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:931
+msgid "For instance:"
+msgstr "Na primer:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:938
+msgid ""
+"The type and coordinate reference system of the geometry column can also be "
+"set thanks to special comments with the following syntax ``/*:gtype:srid*/``"
+" where ``gtype`` is the geometry type (``point``, ``linestring``, "
+"``polygon``, ``multipoint``, ``multilinestring`` or ``multipolygon``) and "
+"``srid`` an integer representing the EPSG code of a coordinate reference "
+"system."
+msgstr ""
+"Tip i koordinatni referentni sistem kolone geometrije mogu se takođe zadati "
+"posebnim komentarima sledeće sintakse: ``/*:gtype:srid*/``, gde je ``gtype``"
+" tip geometrije (``point``, ``linestring``, ``polygon``, ``multipoint``, "
+"``multilinestring`` ili ``multipolygon``), a ``srid`` ceo broj koji "
+"predstavlja EPSG kod koordinatnog referentnog sistema."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:945
+msgid "Use of indexes"
+msgstr "Korišćenje indeksa"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:947
+msgid ""
+"When requesting a layer through a virtual layer, the source layer indices "
+"will be used in the following ways:"
+msgstr ""
+"Pri upitu nad slojem putem virtuelnog sloja, indeksi izvornog sloja koriste "
+"se na sledeće načine:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:950
+msgid ""
+"if an ``=`` predicate is used on the primary key column of the layer, the "
+"underlying data provider will be asked for a particular id (FilterFid)"
+msgstr ""
+"ako se uslov ``=`` koristi na koloni primarnog ključa sloja, od osnovnog "
+"dobavljača podataka zatražiće se određeni ID (FilterFid)"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:953
+msgid ""
+"for any other predicates (``>``, ``<=``, ``!=``, etc.) or on a column "
+"without a primary key, a request built from an expression will be used to "
+"request the underlying vector data provider. It means indexes may be used on"
+" database providers if they exist."
+msgstr ""
+"za sve druge uslove (``>``, ``<=``, ``!=`` itd.) ili za kolonu bez primarnog"
+" ključa, osnovnom dobavljaču vektorskih podataka šalje se zahtev sastavljen "
+"od izraza. To znači da dobavljači baza podataka mogu koristiti indekse ako "
+"postoje."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:958
+msgid ""
+"A specific syntax exists to handle spatial predicates in requests and "
+"triggers the use of a spatial index: a hidden column named "
+"``_search_frame_`` exists for each virtual layer. This column can be "
+"compared for equality to a bounding box. Example:"
+msgstr ""
+"Postoji posebna sintaksa za prostorne uslove u zahtevima koja pokreće "
+"korišćenje prostornog indeksa: za svaki virtuelni sloj postoji skrivena "
+"kolona ``_search_frame_``. Ova kolona može se porediti sa graničnim "
+"pravougaonikom operatorom jednakosti. Primer:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:969
+msgid ""
+"Spatial binary predicates like ``ST_Intersects`` are sped up significantly "
+"when used in conjunction with this spatial index syntax."
+msgstr ""
+"Prostorni binarni uslovi, kao što je ``ST_Intersects``, znatno se ubrzavaju "
+"kada se koriste zajedno sa ovom sintaksom prostornog indeksa."
