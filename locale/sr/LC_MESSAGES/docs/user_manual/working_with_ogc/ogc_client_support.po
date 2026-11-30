@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,25 +35,552 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:5
+msgid "Working with OGC / ISO protocols"
+msgstr "Rad sa OGC / ISO protokolima"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:14
+msgid ""
+"The Open Geospatial Consortium (OGC) is an international organization with "
+"membership of more than 300 commercial, governmental, nonprofit and research"
+" organizations worldwide. Its members develop and implement standards for "
+"geospatial content and services, GIS data processing and exchange."
+msgstr ""
+"Open Geospatial Consortium (OGC) je međunarodna organizacija sa više od 300 "
+"komercijalnih, državnih, neprofitnih i istraživačkih organizacija članica "
+"širom sveta. Njene članice razvijaju i primenjuju standarde za geoprostorne "
+"sadržaje i servise, obradu i razmenu GIS podataka."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:19
+msgid ""
+"Describing a basic data model for geographic features, an increasing number "
+"of specifications are developed by OGC to serve specific needs for "
+"interoperable location and geospatial technology, including GIS. Further "
+"information can be found at https://www.ogc.org/."
+msgstr ""
+"Polazeći od osnovnog modela podataka za geografske objekte, OGC razvija sve "
+"veći broj specifikacija za posebne potrebe interoperabilnih lokacijskih i "
+"geoprostornih tehnologija, uključujući GIS. Više informacija dostupno je na "
+"https://www.ogc.org/."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:26
+msgid "Important OGC specifications supported by QGIS are:"
+msgstr "Važne OGC specifikacije koje QGIS podržava su:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:28
+msgid "**WMS** --- Web Map Service (:ref:`ogc-wms`)"
+msgstr "**WMS** --- veb servis karata (:ref:`ogc-wms`)"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:29
+msgid "**WMTS** --- Web Map Tile Service (:ref:`ogc-wms`)"
+msgstr "**WMTS** --- veb servis pločica karata (:ref:`ogc-wms`)"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:30
+msgid "**WFS** --- Web Feature Service (:ref:`ogc-wfs`)"
+msgstr "**WFS** --- veb servis objekata (:ref:`ogc-wfs`)"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:31
+msgid "**WFS-T** --- Web Feature Service - Transactional (:ref:`ogc-wfs`)"
+msgstr "**WFS-T** --- transakcioni veb servis objekata (:ref:`ogc-wfs`)"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:32
+msgid "**WCS** --- Web Coverage Service (:ref:`ogc-wcs`)"
+msgstr "**WCS** --- veb servis pokrivača (:ref:`ogc-wcs`)"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:33
+msgid "**WPS** --- Web Processing Service"
+msgstr "**WPS** --- veb servis obrade"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:34
+msgid "**CSW** --- Catalog Service for the Web"
+msgstr "**CSW** --- kataloški servis za veb"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:35
+msgid "**SFS** --- Simple Features for SQL (:ref:`label_postgis`)"
+msgstr "**SFS** --- jednostavni objekti za SQL (:ref:`label_postgis`)"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:36
+msgid "**GML** --- Geography Markup Language"
+msgstr "**GML** --- jezik za označavanje geografskih podataka"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:37
+msgid "**SensorThings API** --- SensorThings API (:ref:`sensor_things`)"
+msgstr "**SensorThings API** --- SensorThings API (:ref:`sensor_things`)"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:39
+msgid ""
+"OGC services are increasingly being used to exchange geospatial data between"
+" different GIS implementations and data stores. QGIS can deal with the above"
+" specifications as a client, being **SFS** (through support of the "
+"PostgreSQL data provider, see section :ref:`label_postgis`)."
+msgstr ""
+"OGC servisi sve se više koriste za razmenu geoprostornih podataka između "
+"različitih GIS implementacija i skladišta podataka. QGIS podržava navedene "
+"specifikacije kao klijent, pri čemu **SFS** podržava preko dobavljača "
+"PostgreSQL podataka (pogledajte odeljak :ref:`label_postgis`)."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:44
+msgid ""
+"You can also share your maps and data through the WMS, WMTS, WFS, WFS-T and "
+"WCS protocols using a webserver with :ref:`QGIS Server <QGIS-Server-"
+"manual>`, UMN MapServer or GeoServer installed."
+msgstr ""
+"Karte i podatke možete deliti i putem protokola WMS, WMTS, WFS, WFS-T i WCS "
+"koristeći veb-server sa instaliranim :ref:`QGIS Server-om <QGIS-Server-"
+"manual>`, UMN MapServer-om ili GeoServer-om."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:51
+msgid "WMS/WMTS Client"
+msgstr "WMS/WMTS klijent"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:59
+msgid "Overview of WMS Support"
+msgstr "Pregled WMS podrške"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:61
+msgid ""
+"QGIS currently can act as a WMS client that understands WMS 1.1, 1.1.1 and "
+"1.3 servers. In particular, it has been tested against publicly accessible "
+"servers such as DEMIS."
+msgstr ""
+"QGIS trenutno može da radi kao WMS klijent koji podržava WMS servere verzija"
+" 1.1, 1.1.1 i 1.3. Testiran je, između ostalog, sa javno dostupnim serverima"
+" poput DEMIS-a."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:65
+msgid ""
+"A WMS server acts upon requests by the client (e.g., QGIS) for a raster map "
+"with a given extent, set of layers, symbolization style, and transparency. "
+"The WMS server then consults its local data sources, rasterizes the map, and"
+" sends it back to the client in a raster format. For QGIS, this format would"
+" typically be JPEG or PNG."
+msgstr ""
+"WMS server obrađuje zahteve klijenta (npr. QGIS-a) za rasterskom kartom sa "
+"zadatim prostornim obuhvatom, skupom slojeva, stilom simbolizacije i "
+"prozirnošću. Zatim pristupa svojim lokalnim izvorima podataka, rasterizuje "
+"kartu i vraća je klijentu u rasterskom formatu. Za QGIS to je obično JPEG "
+"ili PNG."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:71
+msgid ""
+"WMS is generically a REST (Representational State Transfer) service rather "
+"than a full-blown Web service. As such, you can actually take the URLs "
+"generated by QGIS and use them in a web browser to retrieve the same images "
+"that QGIS uses internally. This can be useful for troubleshooting, as there "
+"are several brands of WMS server on the market and they all have their own "
+"interpretation of the WMS standard."
+msgstr ""
+"WMS je u opštem smislu REST (Representational State Transfer) servis, a ne "
+"potpun veb-servis. Zato URL adrese koje QGIS generiše možete koristiti u "
+"veb-pregledaču da biste preuzeli iste slike koje QGIS interno koristi. To "
+"može biti korisno za rešavanje problema, jer postoji više vrsta WMS servera "
+"i svaki na svoj način tumači WMS standard."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:78
+msgid ""
+"WMS layers can be added quite simply, as long as you know the URL to access "
+"the WMS server, you have a serviceable connection to that server, and the "
+"server understands HTTP as the data transport mechanism."
+msgstr ""
+"WMS slojevi lako se dodaju ako znate URL za pristup WMS serveru, imate "
+"funkcionalnu vezu sa njim i server podržava HTTP kao mehanizam prenosa "
+"podataka."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:82
+msgid ""
+"Additionally, QGIS will cache your WMS responses (i.e. images) for 24h as "
+"long as the GetCapabilities request is not triggered. The GetCapabilities "
+"request is triggered every time the :guilabel:`Connect` button in the "
+":guilabel:`WMS/WMTS` dialog is used to retrieve the WMS server capabilities."
+" This is an automatic feature meant to optimize project loading time. If a "
+"project is saved with a WMS layer, the corresponding WMS tiles will be "
+"loaded from the cache the next time the project is opened as long as they "
+"are not older than 24h."
+msgstr ""
+"Pored toga, QGIS čuva WMS odgovore (tj. slike) u kešu 24 časa, sve dok se ne"
+" pokrene zahtev GetCapabilities. Zahtev GetCapabilities pokreće se pri "
+"svakom korišćenju dugmeta :guilabel:`Poveži se` u dijalogu "
+":guilabel:`WMS/WMTS` radi preuzimanja podataka o mogućnostima WMS servera. "
+"Ova automatska funkcija optimizuje vreme učitavanja projekta. Ako je "
+"projekat sačuvan sa WMS slojem, odgovarajuće WMS pločice pri sledećem "
+"otvaranju projekta učitavaju se iz keša ako nisu starije od 24 časa."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:91
+msgid "Overview of WMTS Support"
+msgstr "Pregled WMTS podrške"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:93
+msgid ""
+"QGIS can also act as a WMTS client. WMTS is an OGC standard for distributing"
+" tile sets of geospatial data. This is a faster and more efficient way of "
+"distributing data than WMS because with WMTS, the tile sets are pre-"
+"generated, and the client only requests the transmission of the tiles, not "
+"their production. A WMS request typically involves both the generation and "
+"transmission of the data. A well-known example of a non-OGC standard for "
+"viewing tiled geospatial data is Google Maps."
+msgstr ""
+"QGIS može da radi i kao WMTS klijent. WMTS je OGC standard za distribuciju "
+"skupova pločica geoprostornih podataka. To je brži i efikasniji način "
+"distribucije od WMS-a, jer su u WMTS-u skupovi pločica unapred generisani, a"
+" klijent traži samo njihov prenos, bez generisanja. WMS zahtev obično "
+"obuhvata i generisanje i prenos podataka. Poznat primer prikaza "
+"geoprostornih podataka u pločicama koji ne koristi OGC standard jeste Google"
+" Maps."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:101
+msgid ""
+"In order to display the data at a variety of scales close to what the user "
+"might want, the WMTS tile sets are produced at several different scale "
+"levels and are made available for the GIS client to request them."
+msgstr ""
+"Da bi podaci bili prikazani u različitim razmerama približnim potrebama "
+"korisnika, WMTS skupovi pločica izrađuju se na više nivoa razmere i "
+"stavljaju na raspolaganje GIS klijentu koji ih zahteva."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:105
+msgid "This diagram illustrates the concept of tile sets:"
+msgstr "Ovaj dijagram prikazuje koncept skupova pločica:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:112
+msgid "Concept of WMTS tile sets"
+msgstr "Koncept WMTS skupova pločica"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:114
+msgid ""
+"The two types of WMTS interfaces that QGIS supports are via Key-Value-Pairs "
+"(KVP) and RESTful. These two interfaces are different, and you need to "
+"specify them to QGIS differently."
+msgstr ""
+"QGIS podržava dva tipa WMTS interfejsa: parove ključ–vrednost (KVP) i "
+"RESTful. Ovi interfejsi se razlikuju i moraju se različito navesti u QGIS-u."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:118
+msgid ""
+"In order to access a **WMTS KVP** service, a QGIS user must open the "
+"WMS/WMTS interface and add the following string to the URL of the WMTS tile "
+"service:"
+msgstr ""
+"Za pristup **WMTS KVP** servisu, korisnik QGIS-a mora otvoriti WMS/WMTS "
+"interfejs i dodati sledeći string URL-u WMTS servisa pločica:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:125
+msgid "An example of this type of address is:"
+msgstr "Primer takve adrese je:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:131
+msgid ""
+"For testing the topo2 layer in this WMTS works nicely. Adding this string "
+"indicates that a WMTS web service is to be used instead of a WMS service."
+msgstr ""
+"Za isprobavanje dobro radi sloj topo2 u ovom WMTS-u. Dodavanjem ovog stringa"
+" određuje se korišćenje WMTS veb-servisa umesto WMS servisa."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:134
+msgid ""
+"The **RESTful WMTS** service takes a different form, a straightforward URL. "
+"The format recommended by the OGC is:"
+msgstr ""
+"**RESTful WMTS** servis ima drugačiji oblik, jednostavan URL. OGC "
+"preporučuje sledeći format:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:141
+msgid ""
+"This format helps you to recognize that it is a RESTful address. A RESTful "
+"WMTS is accessed in QGIS by simply adding its address in the WMS setup in "
+"the URL field of the form. An example of this type of address for the case "
+"of an Austrian basemap is:"
+msgstr ""
+"Ovaj format olakšava prepoznavanje RESTful adrese. RESTful WMTS-u u QGIS-u "
+"pristupate jednostavnim unosom njegove adrese u polje URL u obrascu za WMS "
+"podešavanja. Primer takve adrese za austrijsku osnovnu kartu je:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:149
+msgid ""
+"You can still find some old services called WMS-C. These services are quite "
+"similar to WMTS (i.e., same purpose but working a little bit differently). "
+"You can manage them the same as you do WMTS services. Just add "
+"``?tiled=true`` at the end of the url. See "
+"https://wiki.osgeo.org/wiki/Tile_Map_Service_Specification for more "
+"information about this specification."
+msgstr ""
+"Još se mogu naći stari servisi pod nazivom WMS-C. Oni su veoma slični WMTS-u"
+" (imaju istu namenu, ali rade nešto drugačije). Njima možete upravljati kao "
+"i WMTS servisima. Samo dodajte ``?tiled=true`` na kraj URL-a. Više "
+"informacija o ovoj specifikaciji potražite na "
+"https://wiki.osgeo.org/wiki/Tile_Map_Service_Specification."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:155
+msgid "When you read WMTS, you can often think WMS-C also."
+msgstr "Kada čitate WMTS, često možete podrazumevati i WMS-C."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:160
+msgid "Selecting WMS/WMTS Servers"
+msgstr "Izbor WMS/WMTS servera"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:162
+msgid ""
+"The first time you use the WMS/WMTS feature in QGIS, there are no servers "
+"defined."
+msgstr ""
+"Pri prvom korišćenju WMS/WMTS funkcije u QGIS-u nema definisanih servera."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:164
+msgid "You then need to create connections to the server you are targeting:"
+msgstr "Zato morate napraviti veze sa željenim serverom:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:166
+msgid ""
+"Go to the |wms| :guilabel:`WMS/WMTS` tab of the :guilabel:`Data Source "
+"Manager` dialog, either by:"
+msgstr ""
+"Otvorite karticu |wms| :guilabel:`WMS/WMTS` u dijalogu :guilabel:`Upravljač "
+"izvorima podataka`, na jedan od sledećih načina:"
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1167
 msgid "wms"
 msgstr "wms"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:169
+msgid ""
+"clicking the |dataSourceManager| :sup:`Open Data Source Manager` button (or "
+"pressing :kbd:`Ctrl+L`) and enabling the tab"
+msgstr ""
+"klikom na dugme |dataSourceManager| :sup:`Otvori Upravljač izvorima "
+"podataka` (ili pritiskom na :kbd:`Ctrl+L`) i otvaranjem kartice"
 
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1141
 msgid "dataSourceManager"
 msgstr "dataSourceManager"
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:171
+msgid ""
+"clicking the |addWmsLayer| :sup:`Add WMS layer` button on the *Manage "
+"Layers* toolbar"
+msgstr ""
+"klikom na dugme |addWmsLayer| :sup:`Dodaj WMS sloj` na alatnoj traci "
+"*Upravljanje slojevima*"
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1137
 msgid "addWmsLayer"
 msgstr "addWmsLayer"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:173
+msgid ""
+"or selecting :menuselection:`Layer --> Add Layer -->` |addWmsLayer| "
+":menuselection:`Add WMS/WMTS Layer...` menu"
+msgstr ""
+"ili izborom menija :menuselection:`Sloj --> Dodaj sloj -->` |addWmsLayer| "
+":menuselection:`Dodaj WMS/WMTS sloj...`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:175
+msgid ""
+"Press :guilabel:`New` from the :guilabel:`Layers` tab. The :guilabel:`Create"
+" a New WMS/WMTS Connection...` dialog appears."
+msgstr ""
+"Pritisnite :guilabel:`Novo` na kartici :guilabel:`Slojevi`. Otvara se "
+"dijalog :guilabel:`Napravi novu WMS/WMTS vezu...`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:178
+msgid ""
+"Right-click the |wms| :guilabel:`WMS/WMTS` entry from within the "
+":ref:`Browser panel <label_browserpanel>` and select :guilabel:`New "
+"Connection...` also opens the :guilabel:`Create a New WMS/WMTS "
+"Connection...` dialog."
+msgstr ""
+"Desni klik na stavku |wms| :guilabel:`WMS/WMTS` na :ref:`panelu Pregledač "
+"<label_browserpanel>` i izbor :guilabel:`Nova veza...` takođe otvaraju "
+"dijalog :guilabel:`Napravi novu WMS/WMTS vezu...`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:182
+msgid ""
+"Then enter the parameters to connect to your desired WMS server, as listed "
+"below:"
+msgstr ""
+"Zatim unesite parametre za povezivanje sa željenim WMS serverom, navedene "
+"ispod:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:190
+msgid "Creating a connection to a WMS server"
+msgstr "Pravljenje veze sa WMS serverom"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:193
+msgid ""
+":guilabel:`Name`: A name for the connection. This name will be used in the "
+"Server Connections drop-down box so that you can distinguish it from other "
+"WMS servers."
+msgstr ""
+":guilabel:`Ime`: ime veze. Ovo ime koristiće se u padajućem spisku veza sa "
+"serverima kako biste je razlikovali od drugih WMS servera."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:196
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:673
+msgid ""
+":guilabel:`URL`: URL of the server providing the data. This must be a "
+"resolvable host name -- the same format as you would use to open a telnet "
+"connection or ping a host, i.e. the base URL only. For example, you "
+"shouldn't have fragments such as ``request=GetCapabilities`` or "
+"``version=1.0.0`` in your URL."
+msgstr ""
+":guilabel:`URL`: URL servera koji pruža podatke. Mora sadržati ime domaćina "
+"koje se može razrešiti, u istom formatu koji biste koristili za otvaranje "
+"telnet veze ili pingovanje domaćina, tj. samo osnovni URL. Na primer, URL ne"
+" treba da sadrži delove poput ``request=GetCapabilities`` ili "
+"``version=1.0.0``."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:201
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:678
+msgid ""
+":guilabel:`Authentication` (optional): using a :ref:`stored configuration "
+"<authentication_workflow>` or a basic authentication with "
+":guilabel:`Username` and :guilabel:`Password`."
+msgstr ""
+":guilabel:`Autentifikacija` (opciono): pomoću :ref:`sačuvane konfiguracije "
+"<authentication_workflow>` ili osnovne autentifikacije uz "
+":guilabel:`Korisničko ime` i :guilabel:`Lozinku`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:207
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:684
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:801
+msgid ""
+"Entering **username** and **password** in the :guilabel:`Authentication` tab"
+" will keep unprotected credentials in the connection configuration. Those "
+"**credentials will be visible** if, for instance, you shared the project "
+"file with someone. Therefore, it's advisable to save your credentials in an "
+"*Authentication configuration* instead (:guilabel:`Configurations` tab). See"
+" :ref:`authentication_index` for more details."
+msgstr ""
+"Unosom **korisničkog imena** i **lozinke** na kartici "
+":guilabel:`Autentifikacija`, akreditivi se čuvaju nezaštićeni u "
+"konfiguraciji veze. Ti **akreditivi biće vidljivi** ako, na primer, podelite"
+" datoteku projekta sa nekim. Zato je preporučljivo da ih sačuvate u "
+"*konfiguraciji autentifikacije* (kartica :guilabel:`Konfiguracije`). Više "
+"detalja potražite u :ref:`authentication_index`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:215
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:692
+msgid "HTTP :guilabel:`Referer`"
+msgstr "HTTP :guilabel:`Referer`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:216
+msgid ""
+":guilabel:`WMS DPI-Mode`: Available options are **all**, **off**, **QGIS**, "
+"**UMN** and **GeoServer**"
+msgstr ""
+":guilabel:`WMS DPI režim`: dostupne opcije su **sve**, **isključeno**, "
+"**QGIS**, **UMN** i **GeoServer**"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:218
+msgid ""
+":guilabel:`WMTS server-side tile pixel ratio`:  When rendering WMTS layers, "
+"allows to scale up or down the tiles based on the device screen DPI. "
+"Available options are :guilabel:`Undefined (not scaled)`, "
+":guilabel:`Standard (96 DPI)` and :guilabel:`High (192 DPI)`."
+msgstr ""
+":guilabel:`Odnos piksela pločica na WMTS serveru`: pri iscrtavanju WMTS "
+"slojeva omogućava povećavanje ili smanjivanje pločica prema DPI vrednosti "
+"ekrana uređaja. Dostupne opcije su :guilabel:`Nedefinisano (bez promene "
+"veličine)`, :guilabel:`Standardno (96 DPI)` i :guilabel:`Visoko (192 DPI)`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:225
+msgid ""
+":guilabel:`Maximum number of GetFeatureInfo results`: specifies a default "
+"value for the maximum number of results returned per layer by a "
+"GetFeatureInfo request using this connection (see :ref:`FEATURE_COUNT "
+"<wms_featurecount>` parameter). Default value is ``10``. Set to ``0`` to use"
+" server default value (usually ``1``): no FEATURE_COUNT parameter will be "
+"added to the request."
+msgstr ""
+":guilabel:`Najveći broj GetFeatureInfo rezultata`: određuje podrazumevanu "
+"vrednost najvećeg broja rezultata po sloju koje GetFeatureInfo zahtev vraća "
+"preko ove veze (pogledajte parametar :ref:`FEATURE_COUNT "
+"<wms_featurecount>`). Podrazumevana vrednost je ``10``. Zadajte ``0`` da "
+"biste koristili podrazumevanu vrednost servera (obično ``1``): parametar "
+"FEATURE_COUNT neće biti dodat zahtevu."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:231
+msgid ""
+"|unchecked| :guilabel:`Ignore GetMap/GetTile/GetLegendGraphic URI reported "
+"in capabilities`: if checked, use given URI from the :guilabel:`URL` field "
+"above."
+msgstr ""
+"|unchecked| :guilabel:`Zanemari GetMap/GetTile/GetLegendGraphic URI naveden "
+"u podacima o mogućnostima`: ako je označeno, koristi se URI iz gornjeg polja"
+" :guilabel:`URL`."
 
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1163
 msgid "unchecked"
 msgstr "unchecked"
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:233
+msgid ""
+"|unchecked| :guilabel:`Ignore GetFeatureInfo URI reported in capabilities`: "
+"if checked, use given URI from the :guilabel:`URL` field above."
+msgstr ""
+"|unchecked| :guilabel:`Zanemari GetFeatureInfo URI naveden u podacima o "
+"mogućnostima`: ako je označeno, koristi se URI iz gornjeg polja "
+":guilabel:`URL`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:235
+msgid ""
+"|unchecked| :guilabel:`Ignore reported layer extents`: because the extent "
+"reported by raster layers may be smaller than the actual area which can be "
+"rendered (notably for WMS servers with symbology which takes more space than"
+" the data extent), check this option to avoid cropping raster layers to "
+"their reported extents, resulting in truncated symbols on the borders of "
+"these layers."
+msgstr ""
+"|unchecked| :guilabel:`Zanemari prijavljene obuhvate slojeva`: pošto "
+"prijavljeni obuhvat rasterskih slojeva može biti manji od stvarne oblasti "
+"koja se može iscrtati (naročito za WMS servere sa simbologijom koja zauzima "
+"više prostora od obuhvata podataka), označite ovu opciju da biste izbegli "
+"odsecanje rasterskih slojeva prema prijavljenom obuhvatu, koje dovodi do "
+"odsecanja simbola na ivicama tih slojeva."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:241
+msgid "|unchecked| :guilabel:`Ignore axis orientation (WMS 1.3/WMTS)`"
+msgstr "|unchecked| :guilabel:`Zanemari orijentaciju osa (WMS 1.3/WMTS)`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:242
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:702
+msgid "|unchecked| :guilabel:`Invert axis orientation`"
+msgstr "|unchecked| :guilabel:`Obrni orijentaciju osa`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:243
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:703
+msgid "|unchecked| :guilabel:`Smooth pixmap transformation`"
+msgstr "|unchecked| :guilabel:`Glatka transformacija rasterske slike`"
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:244
 msgid "Press :guilabel:`OK`"
 msgstr "Pritisnite :guilabel:`OK`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:246
+msgid ""
+"Once the new WMS/WMTS server connection has been created, it will be "
+"preserved for future QGIS sessions. Note that it is also possible to "
+":guilabel:`Load` the connection parameters from a :file:`.XML` file or "
+":guilabel:`Save` them to a :file:`.XML` file."
+msgstr ""
+"Nova veza sa WMS/WMTS serverom čuva se za buduće QGIS sesije. Parametre veze"
+" možete i :guilabel:`Učitati` iz :file:`.XML` datoteke ili "
+":guilabel:`Sačuvati` u :file:`.XML` datoteku."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:253
+msgid ""
+"If you need to set up a proxy server to be able to receive WMS services from"
+" the internet, you can add your proxy server in the options. Choose "
+":menuselection:`Settings --> Options` and click on the :guilabel:`Network` "
+"tab. There, you can add your proxy settings and enable them by setting "
+"|checkbox| :guilabel:`Use proxy for web access`. Make sure that you select "
+"the correct proxy type from the :guilabel:`Proxy type` |selectString| drop-"
+"down menu."
+msgstr ""
+"Ako morate podesiti proksi server za pristup WMS servisima sa interneta, "
+"možete ga dodati u opcijama. Izaberite :menuselection:`Podešavanja --> "
+"Opcije` i kliknite na karticu :guilabel:`Mreža`. Tu možete dodati proksi "
+"podešavanja i uključiti ih označavanjem |checkbox| :guilabel:`Koristi proksi"
+" za veb pristup`. Obavezno izaberite odgovarajući tip proksija iz padajućeg "
+"menija :guilabel:`Tip proksija` |selectString|."
 
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1139
 msgid "checkbox"
@@ -63,50 +590,1871 @@ msgstr "checkbox"
 msgid "selectString"
 msgstr "selectString"
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:263
+msgid "Loading WMS/WMTS Layers"
+msgstr "Učitavanje WMS/WMTS slojeva"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:265
+msgid ""
+"Once you have successfully filled in your parameters, you can use the "
+":guilabel:`Connect` button to retrieve the capabilities of the selected "
+"server. This includes the image encoding, layers, layer styles and "
+"projections. Since this is a network operation, the speed of the response "
+"depends on the quality of your network connection to the WMS server. While "
+"downloading data from the WMS server, the download progress is visualized in"
+" the lower left corner of the main QGIS dialog."
+msgstr ""
+"Pošto uspešno unesete parametre, dugmetom :guilabel:`Poveži se` možete "
+"preuzeti podatke o mogućnostima izabranog servera. Oni uključuju kodiranje "
+"slike, slojeve, stilove slojeva i projekcije. Pošto je ovo mrežna operacija,"
+" brzina odziva zavisi od kvaliteta mrežne veze sa WMS serverom. Tokom "
+"preuzimanja podataka sa WMS servera napredak se prikazuje u donjem levom "
+"uglu glavnog QGIS prozora."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:273
+msgid ""
+"Your screen should now look a bit like :numref:`figure_OGC_add_wms`, which "
+"shows the response provided by a WMS server."
+msgstr ""
+"Ekran bi sada trebalo da liči na :numref:`figure_OGC_add_wms`, gde je "
+"prikazan odgovor WMS servera."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:281
+msgid "Dialog for adding a WMS server, with filter on available layers"
+msgstr "Dijalog za dodavanje WMS servera sa filterom dostupnih slojeva"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:283
+msgid ""
+"The upper part of the :guilabel:`Layers` tab of the dialog shows a tree "
+"structure that can include layer groups embedding layers with their "
+"associated image style(s) served by the server. Each item can be identified "
+"by:"
+msgstr ""
+"Gornji deo kartice :guilabel:`Slojevi` u dijalogu prikazuje strukturu stabla"
+" koja može sadržati grupe slojeva sa slojevima i pripadajućim stilovima "
+"slike koje server pruža. Svaka stavka može se identifikovati po:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:288
+msgid "an :guilabel:`ID`"
+msgstr ":guilabel:`ID-u`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:289
+msgid "a :guilabel:`Name`"
+msgstr ":guilabel:`Naziva`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:290
+msgid "a :guilabel:`Title`"
+msgstr ":guilabel:`Naslovu`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:291
+msgid "and an :guilabel:`Abstract`."
+msgstr "i :guilabel:`Sažetku`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:293
+msgid ""
+"The list can be filtered using the |search| widget in the top right corner."
+msgstr ""
+"Spisak se može filtrirati pomoću kontrole |search| u gornjem desnom uglu."
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1155
 msgid "search"
 msgstr "search"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:295
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:301
+msgid "**Image Encoding**"
+msgstr "**Kodiranje slike**"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:297
+msgid ""
+"The :guilabel:`Image encoding` section lists the formats that are supported "
+"by both the client and server. Choose one depending on your image accuracy "
+"requirements."
+msgstr ""
+"Odeljak :guilabel:`Kodiranje slike` navodi formate koje podržavaju i klijent"
+" i server. Izaberite format prema zahtevima za tačnost slike."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:303
+msgid ""
+"You will typically find that a WMS server offers you the choice of JPEG or "
+"PNG image encoding. JPEG is a lossy compression format, whereas PNG "
+"faithfully reproduces the raw raster data."
+msgstr ""
+"WMS server obično nudi izbor JPEG ili PNG kodiranja slike. JPEG je format "
+"kompresije sa gubicima, dok PNG verno reprodukuje izvorne rasterske podatke."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:307
+msgid ""
+"Use JPEG if you expect the WMS data to be photographic in nature and/or you "
+"don't mind some loss in picture quality. This trade-off typically reduces by"
+" five times the data transfer requirement compared with PNG."
+msgstr ""
+"Koristite JPEG ako očekujete da WMS podaci budu fotografske prirode i/ili "
+"vam manji gubitak kvaliteta slike ne smeta. Ovaj kompromis obično petostruko"
+" smanjuje količinu prenetih podataka u odnosu na PNG."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:311
+msgid ""
+"Use PNG if you want precise representations of the original data and you "
+"don't mind the increased data transfer requirements."
+msgstr ""
+"Koristite PNG ako želite precizan prikaz izvornih podataka i ne smeta vam "
+"povećana količina prenetih podataka."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:314
+msgid "**Options**"
+msgstr "**Opcije**"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:316
+msgid ""
+"The Options area of the dialog provides means to configure the WMS requests."
+" You can define:"
+msgstr ""
+"Oblast Opcije u dijalogu omogućava podešavanje WMS zahteva. Možete zadati:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:319
+msgid ""
+":guilabel:`Tile size` if you want to set tile sizes (e.g., 256x256) to split"
+" up the WMS request into multiple requests."
+msgstr ""
+":guilabel:`Veličinu pločice` ako želite da zadate dimenzije pločica (npr. "
+"256x256) radi podele WMS zahteva na više zahteva."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:321
+msgid ""
+":guilabel:`Request step size`: if you want to reduce the effect of cut "
+"labels at tile borders, increasing the step size creates larger requests, "
+"fewer tiles and fewer borders. The default value is 2000."
+msgstr ""
+":guilabel:`Veličinu koraka zahteva`: ako želite da smanjite pojavu odsečenih"
+" oznaka na ivicama pločica, veća veličina koraka pravi veće zahteve, manje "
+"pločica i manje ivica. Podrazumevana vrednost je 2000."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:324
+msgid ""
+"The :guilabel:`Maximum number of GetFeatureInfo results`: specifies the "
+"maximum number of results returned by a GetFeatureInfo request, for the "
+"layer(s) being loaded. Allows to override the :ref:`connection's default "
+"value <max_feature_count>` for specific layers."
+msgstr ""
+":guilabel:`Najveći broj GetFeatureInfo rezultata`: određuje najveći broj "
+"rezultata koje GetFeatureInfo zahtev vraća za slojeve koji se učitavaju. "
+"Omogućava promenu :ref:`podrazumevane vrednosti veze <max_feature_count>` za"
+" određene slojeve."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:328
+msgid ""
+"Each WMS layer can be presented in multiple CRSs, depending on the "
+"capability of the WMS server. If you select a WMS from the list, a field "
+"with the default projection provided by the web server appears. Press the "
+"|setProjection| :sup:`Select CRS` widget to replace the default projection "
+"of the WMS with another CRS supported by the WMS server."
+msgstr ""
+"Svaki WMS sloj može se prikazati u više CRS-ova, u zavisnosti od mogućnosti "
+"WMS servera. Ako izaberete WMS sa spiska, pojavljuje se polje sa "
+"podrazumevanom projekcijom koju veb-server pruža. Pritisnite kontrolu "
+"|setProjection| :sup:`Izaberi CRS` da biste zamenili podrazumevanu WMS "
+"projekciju drugim CRS-om koji WMS server podržava."
 
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1159
 msgid "setProjection"
 msgstr "setProjection"
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:333
+msgid ""
+"A dialog similar to the one shown in :numref:`figure_projection_custom` will"
+" appear. The main difference with the WMS version of the dialog is that only"
+" those CRSs supported by the WMS server will be shown."
+msgstr ""
+"Pojaviće se dijalog sličan prikazanom na :numref:`figure_projection_custom`."
+" Glavna razlika u WMS verziji dijaloga jeste to što se prikazuju samo CRS-"
+"ovi koje WMS server podržava."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:337
+msgid ""
+"Finally you can activate |checkbox| :guilabel:`Use contextual WMS Legend` if"
+" the WMS Server supports this feature. Then only the relevant legend for "
+"your current map view extent will be shown and thus will not include legend "
+"items for items you can't see in the current map."
+msgstr ""
+"Na kraju možete uključiti |checkbox| :guilabel:`Koristi kontekstualnu WMS "
+"legendu` ako WMS server podržava ovu funkciju. Tada se prikazuje samo "
+"legenda relevantna za trenutni prostorni obuhvat prikaza karte, bez stavki "
+"za elemente koji nisu vidljivi na trenutnoj karti."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:342
+msgid ""
+"You can select several layers at once, but only one image style per layer. "
+"When several layers are selected, they will be combined at the WMS server "
+"and transmitted to QGIS in one go, as a single layer. The default name is a "
+"slash (``/``) separated list of their original title. You can however opt to"
+" |checkbox| :guilabel:`Load as separate layers`, in which case each layer is"
+" added to the map canvas using its default name from the queried service."
+msgstr ""
+"Možete izabrati više slojeva odjednom, ali samo jedan stil slike po sloju. "
+"Kada je izabrano više slojeva, oni se kombinuju na WMS serveru i prenose u "
+"QGIS odjednom, kao jedan sloj. Podrazumevano ime je spisak njihovih izvornih"
+" naslova razdvojenih kosom crtom (``/``). Možete, međutim, označiti "
+"|checkbox| :guilabel:`Učitaj kao zasebne slojeve`, pa se svaki sloj dodaje "
+"na platno karte pod svojim podrazumevanim imenom iz upitanog servisa."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:351
+msgid "**Layer Order**"
+msgstr "**Redosled slojeva**"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:353
+msgid ""
+"The :guilabel:`Layer Order` tab lists the selected layers available from the"
+" current connected WMS server."
+msgstr ""
+"Kartica :guilabel:`Redosled slojeva` navodi izabrane slojeve dostupne sa "
+"trenutno povezanog WMS servera."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:356
+msgid ""
+"WMS layers rendered by a server are overlaid in the order listed in the "
+":guilabel:`Layers` tab, from top to bottom of the list. If you want to "
+"change the overlay order, you can use the :guilabel:`Up` and "
+":guilabel:`Down` buttons of the :guilabel:`Layer Order` tab."
+msgstr ""
+"WMS slojevi koje server iscrtava preklapaju se redom navedenim na kartici "
+":guilabel:`Slojevi`, od vrha ka dnu spiska. Redosled preklapanja možete "
+"promeniti dugmadima :guilabel:`Gore` i :guilabel:`Dole` na kartici "
+":guilabel:`Redosled slojeva`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:363
+msgid "**Transparency**"
+msgstr "**Prozirnost**"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:365
+msgid ""
+"The :guilabel:`Global transparency` setting from the :guilabel:`Layer "
+"Properties` is hard coded to be always on, where available."
+msgstr ""
+"Podešavanje :guilabel:`Opšta prozirnost` u :guilabel:`Svojstvima sloja` "
+"programski je postavljeno tako da je uvek uključeno kada je dostupno."
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:372
 msgid "Tilesets"
 msgstr "Tilesets"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:376
+msgid ""
+"When using WMTS (Cached WMS) services you are able to browse through the "
+":guilabel:`Tilesets` tab given by the server. Additional information like "
+"tile size, formats and supported CRS are listed in this table."
+msgstr ""
+"Kada koristite WMTS (keširani WMS) servise, možete pregledati karticu "
+":guilabel:`Skupovi pločica` koju server pruža. U ovoj tabeli navedene su "
+"dodatne informacije, poput veličine pločice, formata i podržanih CRS-ova."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:387
+msgid ""
+"Selecting a layer to load, it is also possible to apply an "
+":ref:`Interpretation method <interpretation>`, converting it into a raster "
+"layer of single band float type, ready for styling using QGIS usual "
+":ref:`raster renderers <raster_rendering>`."
+msgstr ""
+"Pri izboru sloja za učitavanje možete primeniti i :ref:`Metod tumačenja "
+"<interpretation>`, kojim ga pretvarate u jednokanalni rasterski sloj tipa "
+"pokretnog zareza, spreman za stilizovanje uobičajenim QGIS :ref:`rasterskim "
+"iscrtavačima <raster_rendering>`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:392
+msgid ""
+"In combination with this feature, you can use the tile scale slider by "
+"selecting :menuselection:`View --> Panels` ( or |kde| "
+":menuselection:`Settings --> Panels`), then choosing :guilabel:`Tile Scale "
+"Panel`. This gives you the available scales from the tile server with a nice"
+" slider docked in."
+msgstr ""
+"U kombinaciji sa ovom mogućnošću možete koristiti klizač razmere pločica "
+"tako što izaberete :menuselection:`Prikaz --> Paneli` (ili |kde| "
+":menuselection:`Podešavanja --> Paneli`), a zatim :guilabel:`Panel razmere "
+"pločica`. Time dobijate dostupne razmere sa servera pločica, prikazane na "
+"praktičnom klizaču u usidrenom panelu."
 
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1149
 msgid "kde"
 msgstr "kde"
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:400
+msgid "Using the Identify Tool"
+msgstr "Korišćenje alatke za identifikaciju"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:404
+msgid ""
+"Once you have added a WMS server, and if any layer from a WMS server is "
+"queryable, you can then use the |identify| :sup:`Identify` tool to select a "
+"pixel on the map canvas. A query is made to the WMS server for each "
+"selection made. The results of the query are returned in plain text. The "
+"formatting of this text is dependent on the particular WMS server used."
+msgstr ""
+"Kada dodate WMS server, ako bilo koji njegov sloj podržava upite, možete "
+"koristiti alatku |identify| :sup:`Identifikuj` da izaberete piksel na platnu"
+" karte. Za svaki izbor šalje se upit WMS serveru. Rezultati upita vraćaju se"
+" kao običan tekst. Formatiranje tog teksta zavisi od konkretnog WMS servera "
+"koji se koristi."
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1143
 msgid "identify"
 msgstr "identify"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:412
+msgid "**Format selection**"
+msgstr "**Izbor formata**"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:414
+msgid ""
+"If multiple output formats are supported by the server, a combo box with "
+"supported formats is automatically added to the identify results dialog and "
+"the selected format may be stored in the project for the layer."
+msgstr ""
+"Ako server podržava više izlaznih formata, u dijalog sa rezultatima "
+"identifikacije automatski se dodaje padajuća lista podržanih formata, a "
+"izabrani format za sloj može se sačuvati u projektu."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:420
+msgid "**GML format support**"
+msgstr "**Podrška za GML format**"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:422
+msgid ""
+"The |identify| :sup:`Identify` tool supports WMS server response "
+"(GetFeatureInfo) in GML format (it is called Feature in the QGIS GUI in this"
+" context). If \"Feature\" format is supported by the server and selected, "
+"results of the Identify tool are vector features, as from a regular vector "
+"layer. When a single feature is selected in the tree, it is highlighted in "
+"the map and it can be copied to the clipboard and pasted to another vector "
+"layer. See the example setup of the UMN Mapserver below to support "
+"GetFeatureInfo in GML format."
+msgstr ""
+"Alatka |identify| :sup:`Identifikuj` podržava odgovor WMS servera "
+"(GetFeatureInfo) u GML formatu (u ovom kontekstu se u grafičkom interfejsu "
+"QGIS-a naziva Objekat). Ako server podržava format „Objekat” i on je "
+"izabran, rezultati alatke za identifikaciju su vektorski objekti, kao kod "
+"običnog vektorskog sloja. Kada se u stablu izabere jedan objekat, on se "
+"ističe na karti i može se kopirati u klipbord i nalepiti u drugi vektorski "
+"sloj. U nastavku pogledajte primer podešavanja UMN Mapserver-a za podršku za"
+" GetFeatureInfo u GML formatu."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:462
+msgid "Viewing Properties"
+msgstr "Pregled svojstava"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:464
+msgid ""
+"Once you have added a WMS server, you can view its properties by right-"
+"clicking on it in the legend and selecting :menuselection:`Properties`. The "
+"WMS/WMTS layer properties is much like the raster layer properties so you "
+"will find detailed description at :ref:`raster_properties_dialog`. However, "
+"there are some differences, which will be explained below."
+msgstr ""
+"Kada dodate WMS server, njegova svojstva možete pregledati tako što kliknete"
+" desnim tasterom miša na njega u legendi i izaberete "
+":menuselection:`Svojstva`. Svojstva WMS/WMTS sloja veoma su slična "
+"svojstvima rasterskog sloja, pa detaljan opis možete pronaći u "
+":ref:`raster_properties_dialog`. Ipak, postoje neke razlike koje su "
+"objašnjene u nastavku."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:473
+msgid "Information properties"
+msgstr "Informativna svojstva"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:477
+msgid "**Metadata Tab**"
+msgstr "**Kartica Metapodaci**"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:482
+msgid ""
+"The tab :guilabel:`Metadata` displays a wealth of information about the WMS "
+"server, generally collected from the capabilities statement returned from "
+"that server. Many definitions can be gleaned by reading the WMS standards "
+"(see OPEN-GEOSPATIAL-CONSORTIUM in :ref:`literature_and_web`), but here are "
+"a few handy definitions:"
+msgstr ""
+"Kartica :guilabel:`Metapodaci` prikazuje mnoštvo informacija o WMS serveru, "
+"uglavnom prikupljenih iz opisa mogućnosti koji taj server vraća. Mnoge "
+"definicije možete pronaći u WMS standardima (pogledajte OPEN-GEOSPATIAL-"
+"CONSORTIUM u :ref:`literature_and_web`), a evo nekoliko korisnih definicija:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:488
+msgid "**Server Properties**"
+msgstr "**Svojstva servera**"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:490
+msgid "**WMS Version** --- The WMS version supported by the server."
+msgstr "**Verzija WMS-a** --- Verzija WMS-a koju server podržava."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:491
+msgid ""
+"**Image Formats** --- The list of MIME-types the server can respond with "
+"when drawing the map. QGIS supports whatever formats the underlying Qt "
+"libraries were built with, which is typically at least ``image/png`` and "
+"``image/jpeg``."
+msgstr ""
+"**Formati slike** --- Lista MIME tipova koje server može vratiti pri "
+"iscrtavanju karte. QGIS podržava sve formate za koje su osnovne Qt "
+"biblioteke izgrađene sa podrškom, što obično uključuje bar ``image/png`` i "
+"``image/jpeg``."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:495
+msgid ""
+"**Identity Formats** --- The list of MIME-types the server can respond with "
+"when you use the Identify tool. Currently, QGIS supports the ``text-plain`` "
+"type."
+msgstr ""
+"**Formati identifikacije** --- Lista MIME tipova koje server može vratiti "
+"kada koristite alatku za identifikaciju. QGIS trenutno podržava tip ``text-"
+"plain``."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:499
+msgid "**Layer Properties**"
+msgstr "**Svojstva sloja**"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:501
+msgid ""
+"**Selected** --- Whether or not this layer was selected when its server was "
+"added to this project."
+msgstr ""
+"**Izabran** --- Da li je ovaj sloj izabran kada je njegov server dodat u "
+"ovaj projekat."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:503
+msgid ""
+"**Visible** --- Whether or not this layer is selected as visible in the "
+"legend (not yet used in this version of QGIS)."
+msgstr ""
+"**Vidljiv** --- Da li je ovaj sloj označen kao vidljiv u legendi (još se ne "
+"koristi u ovoj verziji QGIS-a)."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:505
+msgid ""
+"**Can Identify** --- Whether or not this layer will return any results when "
+"the Identify tool is used on it."
+msgstr ""
+"**Podržava identifikaciju** --- Da li ovaj sloj vraća rezultate kada se na "
+"njemu koristi alatka za identifikaciju."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:507
+msgid ""
+"**Can be Transparent** --- Whether or not this layer can be rendered with "
+"transparency. This version of QGIS will always use transparency if this is "
+"``Yes`` and the image encoding supports transparency."
+msgstr ""
+"**Podržava providnost** --- Da li se ovaj sloj može iscrtati sa providnošću."
+" Ova verzija QGIS-a uvek koristi providnost ako je ovde navedeno ``Yes`` i "
+"ako kodiranje slike podržava providnost."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:510
+msgid ""
+"**Can Zoom In** --- Whether or not this layer can be zoomed in by the "
+"server. This version of QGIS assumes all WMS layers have this set to "
+"``Yes``. Deficient layers may be rendered strangely."
+msgstr ""
+"**Podržava uvećavanje** --- Da li server može uvećati prikaz ovog sloja. Ova"
+" verzija QGIS-a pretpostavlja da je za sve WMS slojeve ovo podešeno na "
+"``Yes``. Slojevi koji ne ispunjavaju taj uslov mogu se neobično iscrtavati."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:513
+msgid ""
+"**Cascade Count** --- WMS servers can act as a proxy to other WMS servers to"
+" get the raster data for a layer. This entry shows how many times the "
+"request for this layer is forwarded to peer WMS servers for a result."
+msgstr ""
+"**Broj kaskadnih prosleđivanja** --- WMS serveri mogu posredovati pri "
+"pristupu drugim WMS serverima radi pribavljanja rasterskih podataka za sloj."
+" Ova stavka prikazuje koliko se puta zahtev za ovaj sloj prosleđuje drugim "
+"WMS serverima radi dobijanja rezultata."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:516
+msgid ""
+"**Fixed Width, Fixed Height** --- Whether or not this layer has fixed source"
+" pixel dimensions. This version of QGIS assumes all WMS layers have this set"
+" to nothing. Deficient layers may be rendered strangely."
+msgstr ""
+"**Fiksna širina, fiksna visina** --- Da li ovaj sloj ima fiksne izvorne "
+"dimenzije u pikselima. Ova verzija QGIS-a pretpostavlja da ovo nije podešeno"
+" ni za jedan WMS sloj. Slojevi koji ne ispunjavaju taj uslov mogu se "
+"neobično iscrtavati."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:519
+msgid ""
+"**WGS 84 Bounding Box** --- The bounding box of the layer, in WGS 84 "
+"coordinates. Some WMS servers do not set this correctly (e.g., UTM "
+"coordinates are used instead). If this is the case, then the initial view of"
+" this layer may be rendered with a very 'zoomed-out' appearance by QGIS. The"
+" WMS webmaster should be informed of this error, which they may know as the "
+"WMS XML elements ``LatLonBoundingBox``, ``EX_GeographicBoundingBox`` or the "
+"CRS:84 ``BoundingBox``."
+msgstr ""
+"**Granični pravougaonik u WGS 84** --- Granični pravougaonik sloja, u "
+"koordinatama WGS 84. Neki WMS serveri ovo ne podešavaju ispravno (npr. "
+"koriste UTM koordinate). U tom slučaju QGIS može početni prikaz sloja "
+"iscrtati sa veoma velikim odaljavanjem. O ovoj grešci treba obavestiti "
+"administratora WMS servera, koji je može prepoznati po WMS XML elementima "
+"``LatLonBoundingBox``, ``EX_GeographicBoundingBox`` ili CRS:84 elementu "
+"``BoundingBox``."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:525
+msgid ""
+"**Available in CRS** --- The projections that this layer can be rendered in "
+"by the WMS server. These are listed in the WMS-native format."
+msgstr ""
+"**Dostupni CRS-ovi** --- Projekcije u kojima WMS server može iscrtati ovaj "
+"sloj. Navedene su u izvornom WMS formatu."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:527
+msgid ""
+"**Available in style** --- The image styles that this layer can be rendered "
+"in by the WMS server."
+msgstr ""
+"**Dostupni stilovi** --- Stilovi slika u kojima WMS server može iscrtati "
+"ovaj sloj."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:533
+msgid "Temporal properties"
+msgstr "Vremenska svojstva"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:535
+msgid ""
+"Raster :ref:`temporal properties <raster_temporal>` (namely "
+":guilabel:`Dynamic Temporal Control`) can be set for WMS and WMTS layers. By"
+" default, when a time-dimension enabled WMS or WMTS layer is added to the "
+"project, it is indicated in the :guilabel:`Layers` panel with the "
+"|indicatorTemporal| :sup:`Temporal Layer` icon next to it. Its "
+":guilabel:`Temporal` properties default to the :guilabel:`Automatic` "
+"temporal mode, meaning that the layer will follow the temporal controller's "
+"current time range by default."
+msgstr ""
+"Rasterska :ref:`vremenska svojstva <raster_temporal>` (konkretno "
+":guilabel:`Dinamičko upravljanje vremenom`) mogu se podesiti za WMS i WMTS "
+"slojeve. Kada se u projekat doda WMS ili WMTS sloj sa omogućenom vremenskom "
+"dimenzijom, podrazumevano se u panelu :guilabel:`Slojevi` pored njega "
+"prikazuje ikonica |indicatorTemporal| :sup:`Vremenski sloj`. Njegova "
+"svojstva na kartici :guilabel:`Vreme` podrazumevano koriste vremenski režim "
+":guilabel:`Automatski`, što znači da sloj podrazumevano prati trenutni "
+"vremenski opseg kontrolera vremena."
 
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1147
 msgid "indicatorTemporal"
 msgstr "indicatorTemporal"
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:543
+msgid ""
+"You can then opt to show a specific static time value for the layer by "
+"unchecking :guilabel:`Dynamic Temporal Control` and picking an option under "
+":guilabel:`Static WMS-T Temporal Range`:"
+msgstr ""
+"Zatim možete izabrati prikaz određene statične vremenske vrednosti za sloj "
+"tako što isključite :guilabel:`Dinamičko upravljanje vremenom` i izaberete "
+"opciju u odeljku :guilabel:`Statični vremenski opseg WMS-T-a`:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:547
+msgid ":guilabel:`Server default`"
+msgstr ":guilabel:`Podrazumevano na serveru`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:548
+msgid ""
+":guilabel:`Predefined date` with a server exposing data for non-contiguous "
+"temporal ranges or :guilabel:`Predefined range` with a server exposing a "
+"range of available dates. A :guilabel:`Start date` and :guilabel:`End date` "
+"are necessary in the latter case. Their expected formatting can be deduced "
+"from the reference time option (see below). depending on whether the "
+"provider has data for contiguous period or not"
+msgstr ""
+":guilabel:`Unapred definisan datum` za server koji pruža podatke za "
+"nepovezane vremenske opsege ili :guilabel:`Unapred definisan opseg` za "
+"server koji pruža opseg dostupnih datuma. U drugom slučaju neophodni su "
+":guilabel:`Datum početka` i :guilabel:`Datum završetka`. Njihov očekivani "
+"format može se utvrditi na osnovu opcije referentnog vremena (pogledajte "
+"ispod), u zavisnosti od toga da li dobavljač ima podatke za neprekidan "
+"period ili ne."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:553
+msgid ""
+":guilabel:`Follow project's temporal range` as defined in the project's "
+"properties dialog"
+msgstr ""
+":guilabel:`Prati vremenski opseg projekta`, kako je definisan u dijalogu "
+"svojstava projekta"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:560
+msgid "Temporal properties of a WMTS layer"
+msgstr "Vremenska svojstva WMTS sloja"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:563
+msgid ""
+"Whatever temporal data control is in use, there are some :guilabel:`WMS-T "
+"Settings` to help display the correct temporal data:"
+msgstr ""
+"Bez obzira na način upravljanja vremenskim podacima, postoje "
+":guilabel:`Podešavanja WMS-T-a` koja pomažu da se prikažu ispravni vremenski"
+" podaci:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:566
+msgid ":guilabel:`Time slice mode` which can be:"
+msgstr ":guilabel:`Režim vremenskog preseka`, koji može biti:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:568
+msgid ":guilabel:`Use whole temporal range`"
+msgstr ":guilabel:`Koristi ceo vremenski opseg`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:569
+msgid ":guilabel:`Match to start of range`"
+msgstr ":guilabel:`Uskladi sa početkom opsega`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:570
+msgid ":guilabel:`Match to end of range`"
+msgstr ":guilabel:`Uskladi sa krajem opsega`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:571
+msgid ":guilabel:`Closest match to start of range`"
+msgstr ":guilabel:`Najbliže podudaranje sa početkom opsega`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:572
+msgid ":guilabel:`Closest match to end of range`"
+msgstr ":guilabel:`Najbliže podudaranje sa krajem opsega`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:574
+msgid ""
+":guilabel:`Ignore time components (use dates only)`: If checked, the time "
+"component of temporal queries will be discarded and only the date component "
+"will be used in server requests."
+msgstr ""
+":guilabel:`Zanemari vremenske komponente (koristi samo datume)`: ako je "
+"označeno, vremenska komponenta vremenskih upita odbacuje se i u zahtevima "
+"serveru koristi se samo datumska komponenta."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:578
+msgid ""
+"You can also |checkbox| :guilabel:`Use Specific WMS-T Reference Time` picked"
+" from times reported in the layer's capabilities. Convenient for servers "
+"which expose a non-contiguous set of date time instances (instead of a range"
+" of dates)."
+msgstr ""
+"Možete i |checkbox| :guilabel:`Koristiti određeno referentno vreme WMS-T-a`,"
+" izabrano među vremenima navedenim u opisu mogućnosti sloja. Ovo je "
+"praktično za servere koji pružaju nepovezan skup datuma i vremena (umesto "
+"opsega datuma)."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:586
+msgid "QGIS Server properties"
+msgstr "Svojstva QGIS Server-a"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:588
+msgid ""
+"In addition to the raster layer :ref:`properties <raster_server>`, "
+"publishing a WMS/WMTS layer with QGIS Server will display following options:"
+msgstr ""
+"Pored :ref:`svojstava <raster_server>` rasterskog sloja, pri objavljivanju "
+"WMS/WMTS sloja pomoću QGIS Server-a prikazuju se sledeće opcije:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:591
+msgid ""
+":guilabel:`WMS Print layer`: Allows to set alternative WMS layer that should"
+" be used for printing (in the :ref:`GetProjectSettings "
+"<wms_getprojectsettings>` reply). Convenient for WMTS layers that are "
+"generally not suitable for printing."
+msgstr ""
+":guilabel:`WMS sloj za štampu`: omogućava podešavanje alternativnog WMS "
+"sloja koji treba koristiti za štampu (u odgovoru :ref:`GetProjectSettings "
+"<wms_getprojectsettings>`). Praktično za WMTS slojeve koji uglavnom nisu "
+"pogodni za štampu."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:594
+msgid ""
+"|checkbox| :guilabel:`Publish WMS/WMTS data source uri`: Allows a web client"
+" to fetch the WMS/WMTS data directly"
+msgstr ""
+"|checkbox| :guilabel:`Objavi URI izvora WMS/WMTS podataka`: omogućava veb "
+"klijentu da direktno preuzme WMS/WMTS podatke"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:596
+msgid "|checkbox| :guilabel:`Advertise as background layer`"
+msgstr "|checkbox| :guilabel:`Oglasi kao pozadinski sloj`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:603
+msgid "QGIS Server properties of a WMS/WMTS layer"
+msgstr "Svojstva QGIS Server-a za WMS/WMTS sloj"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:608
+msgid "Show WMS legend graphic in table of contents and layout"
+msgstr "Prikaz grafike WMS legende u sadržaju i rasporedu"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:610
+msgid ""
+"The QGIS WMS data provider is able to display a legend graphic in the table "
+"of contents' layer list and in the print layout. The WMS legend will be "
+"shown only if the WMS server has GetLegendGraphic capability and the layer "
+"has getCapability url specified, so you additionally have to select a "
+"styling for the layer."
+msgstr ""
+"QGIS dobavljač WMS podataka može da prikaže grafiku legende u listi slojeva "
+"sadržaja i u rasporedu za štampu. WMS legenda prikazuje se samo ako WMS "
+"server podržava GetLegendGraphic i sloj ima naveden getCapability URL, pa "
+"dodatno morate izabrati stil sloja."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:616
+msgid ""
+"If a legendGraphic is available, it is shown below the layer. It is little "
+"and you have to click on it to open it in real dimension (due to "
+"QgsLegendInterface architectural limitation). Clicking on the layer's legend"
+" will open a frame with the legend at full resolution."
+msgstr ""
+"Ako je legendGraphic dostupan, prikazuje se ispod sloja. Prikaz je mali i "
+"morate kliknuti na njega da biste ga otvorili u stvarnoj veličini (zbog "
+"arhitektonskog ograničenja QgsLegendInterface-a). Klikom na legendu sloja "
+"otvara se okvir sa legendom u punoj rezoluciji."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:621
+msgid ""
+"In the print layout, the legend will be integrated at it's original "
+"(downloaded) dimension. Resolution of the legend graphic can be set in the "
+"item properties under :menuselection:`Legend --> WMS LegendGraphic` to match"
+" your printing requirements."
+msgstr ""
+"U rasporedu za štampu legenda se ugrađuje u izvornoj (preuzetoj) veličini. "
+"Rezolucija grafike legende može se podesiti u svojstvima stavke, u "
+":menuselection:`Legenda --> WMS LegendGraphic`, u skladu sa potrebama "
+"štampe."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:626
+msgid ""
+"The legend will display contextual information based on your current scale. "
+"The WMS legend will be shown only if the WMS server has GetLegendGraphic "
+"capability and the layer has getCapability url specified, so you have to "
+"select a styling."
+msgstr ""
+"Legenda prikazuje kontekstualne informacije na osnovu trenutne razmere. WMS "
+"legenda prikazuje se samo ako WMS server podržava GetLegendGraphic i sloj "
+"ima naveden getCapability URL, pa morate izabrati stil."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:634
+msgid "WCS Client"
+msgstr "WCS klijent"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:638
+msgid ""
+"|wcs| A Web Coverage Service (WCS) provides access to raster data in forms "
+"that are useful for client-side rendering, as input into scientific models, "
+"and for other clients. The WCS may be compared to the WFS and the WMS. As "
+"WMS and WFS service instances, a WCS allows clients to choose portions of a "
+"server's information holdings based on spatial constraints and other query "
+"criteria."
+msgstr ""
+"|wcs| Web Coverage Service (WCS) pruža pristup rasterskim podacima u "
+"oblicima pogodnim za iscrtavanje na strani klijenta, za ulaz u naučne modele"
+" i za druge klijente. WCS se može uporediti sa WFS-om i WMS-om. Kao instance"
+" WMS i WFS servisa, WCS omogućava klijentima da izaberu delove podataka "
+"kojima server raspolaže na osnovu prostornih ograničenja i drugih "
+"kriterijuma upita."
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1165
 msgid "wcs"
 msgstr "wcs"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:644
+msgid ""
+"QGIS has a native WCS provider and supports both version 1.0 and 1.1 (which "
+"are significantly different), but currently it prefers 1.0, because 1.1 has "
+"many issues (i.e., each server implements it in a different way with various"
+" particularities)."
+msgstr ""
+"QGIS ima ugrađenog WCS dobavljača i podržava verzije 1.0 i 1.1 (koje se "
+"znatno razlikuju), ali trenutno daje prednost verziji 1.0 jer verzija 1.1 "
+"ima mnogo problema (tj. svaki server je primenjuje drugačije, sa raznim "
+"posebnostima)."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:648
+msgid ""
+"The native WCS provider handles all network requests and uses all standard "
+"QGIS network settings (especially proxy). It is also possible to select "
+"cache mode ('always cache', 'prefer cache', 'prefer network', 'always "
+"network'), and the provider also supports selection of time position, if "
+"temporal domain is offered by the server."
+msgstr ""
+"Ugrađeni WCS dobavljač obrađuje sve mrežne zahteve i koristi sva standardna "
+"mrežna podešavanja QGIS-a (posebno proksi). Takođe je moguće izabrati režim "
+"keširanja („uvek koristi keš”, „daj prednost kešu”, „daj prednost mreži”, "
+"„uvek koristi mrežu”), a dobavljač podržava i izbor vremenskog položaja ako "
+"server nudi vremenski domen."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:653
+msgid "**Loading a WCS Layer**"
+msgstr "**Učitavanje WCS sloja**"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:655
+msgid ""
+"To be able to load a WCS Layer, first create a connection to the WCS server:"
+msgstr ""
+"Da biste mogli da učitate WCS sloj, prvo napravite vezu sa WCS serverom:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:657
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:752
+msgid ""
+"Open the :guilabel:`Data Source Manager` dialog by pressing the "
+"|dataSourceManager| :sup:`Open Data Source Manager` button"
+msgstr ""
+"Otvorite dijalog :guilabel:`Upravljač izvorima podataka` pritiskom na dugme "
+"|dataSourceManager| :sup:`Otvori upravljač izvorima podataka`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:659
+msgid "Enable the |addWcsLayer| :guilabel:`WCS` tab"
+msgstr "Aktivirajte karticu |addWcsLayer| :guilabel:`WCS`"
 
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1133
 msgid "addWcsLayer"
 msgstr "addWcsLayer"
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:660
+msgid ""
+"Click on :guilabel:`New...` to open the :guilabel:`Create a New WCS "
+"Connection` dialog"
+msgstr ""
+"Kliknite na :guilabel:`Novo...` da biste otvorili dijalog :guilabel:`Napravi"
+" novu WCS vezu`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:668
+msgid "Creating a connection to a WCS server"
+msgstr "Pravljenje veze sa WCS serverom"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:670
+msgid ""
+":guilabel:`Name`: A name for the connection. This name will be used in the "
+"Server Connections drop-down box so that you can distinguish it from other "
+"WCS servers."
+msgstr ""
+":guilabel:`Naziv`: naziv veze. Ovaj naziv se koristi u padajućoj listi veza "
+"sa serverima da biste je razlikovali od drugih WCS servera."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:693
+msgid ""
+"|unchecked| :guilabel:`Ignore GetCoverage URI reported in capabilities`: if "
+"checked, use given URI from the :guilabel:`URL` field above."
+msgstr ""
+"|unchecked| :guilabel:`Zanemari GetCoverage URI naveden u opisu mogućnosti`:"
+" ako je označeno, koristi se URI iz polja :guilabel:`URL` iznad."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:695
+msgid ""
+"|unchecked| :guilabel:`Ignore reported layer extents`: because the extent "
+"reported by raster layers may be smaller than the actual area which can be "
+"rendered (notably for WCS servers with symbology which takes more space than"
+" the data extent), check this option to avoid cropping raster layers to "
+"their reported extents, resulting in truncated symbols on the borders of "
+"these layers."
+msgstr ""
+"|unchecked| :guilabel:`Zanemari prijavljene obuhvate slojeva`: pošto obuhvat"
+" koji prijavljuju rasterski slojevi može biti manji od stvarne oblasti koja "
+"se može iscrtati (naročito kod WCS servera sa simbologijom koja zauzima više"
+" prostora od obuhvata podataka), označite ovu opciju da izbegnete odsecanje "
+"rasterskih slojeva na njihove prijavljene obuhvate, što dovodi do odsečenih "
+"simbola na ivicama tih slojeva."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:701
+msgid "|unchecked| :guilabel:`Ignore axis orientation`"
+msgstr "|unchecked| :guilabel:`Zanemari orijentaciju osa`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:705
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:809
+msgid "Press :guilabel:`OK` to create the connection."
+msgstr "Pritisnite :guilabel:`U redu` da biste napravili vezu."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:707
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:811
+msgid ""
+"Note that any proxy settings you may have set in your preferences are also "
+"recognized. Also note that it is possible to :guilabel:`Load` the connection"
+" parameters from a :file:`.XML` file or :guilabel:`Save` them to a "
+":file:`.XML` file."
+msgstr ""
+"Imajte u vidu da se prepoznaju i sva podešavanja proksija koja ste postavili"
+" u svojim podešavanjima. Takođe je moguće :guilabel:`Učitati` parametre veze"
+" iz :file:`.XML` datoteke ili ih :guilabel:`Sačuvati` u :file:`.XML` "
+"datoteku."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:711
+msgid "Now we are ready to load WCS layers from the above connection."
+msgstr ""
+"Sada smo spremni da učitamo WCS slojeve preko prethodno napravljene veze."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:717
+msgid "WFS and WFS-T Client"
+msgstr "WFS i WFS-T klijent"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:721
+msgid ""
+"In QGIS, a WFS layer behaves pretty much like any other vector layer. You "
+"can identify and select features, and view the attribute table. QGIS "
+"supports WFS 1.0.0, 1.1.0, 2.0 and OGC API - Features (OAPIF), including "
+"editing (through WFS-T). QGIS also supports background download and "
+"progressive rendering, on-disk caching of downloaded features and version "
+"autodetection."
+msgstr ""
+"U QGIS-u se WFS sloj ponaša gotovo kao bilo koji drugi vektorski sloj. "
+"Možete identifikovati i birati objekte i pregledati tabelu atributa. QGIS "
+"podržava WFS 1.0.0, 1.1.0, 2.0 i OGC API - Features (OAPIF), uključujući "
+"uređivanje (putem WFS-T-a). QGIS takođe podržava preuzimanje u pozadini i "
+"postepeno iscrtavanje, keširanje preuzetih objekata na disku i automatsko "
+"prepoznavanje verzije."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:728
+msgid ""
+"Layers of servers implementing `OGC API - Features - Part 4: Create, "
+"Replace, Update and Delete <https://docs.ogc.org/DRAFTS/20-002.html>`_ can "
+"be turned into editing mode to allow creating, modifying and deleting "
+"features. Note that each created/modified/deleted feature requires a "
+"dedicated network request, so performance might suffer in case of "
+"simultaneous modification of hundreds or more features at a time."
+msgstr ""
+"Za slojeve servera koji primenjuju `OGC API - Features - Part 4: Create, "
+"Replace, Update and Delete <https://docs.ogc.org/DRAFTS/20-002.html>`_ može "
+"se uključiti režim uređivanja, koji omogućava pravljenje, menjanje i "
+"brisanje objekata. Imajte u vidu da svaki napravljeni, izmenjeni ili "
+"obrisani objekat zahteva poseban mrežni zahtev, pa performanse mogu opasti "
+"pri istovremenoj izmeni više stotina objekata ili više."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:735
+msgid ""
+"In general, adding a WFS layer is very similar to the procedure used with "
+"WMS. There are no default servers defined, so you have to add your own. You "
+"can find WFS servers by using the :ref:`MetaSearch plugin <metasearch>` or "
+"your favourite web search engine. There are a number of lists with public "
+"URLs, some of them maintained and some not."
+msgstr ""
+"Dodavanje WFS sloja uopšteno je veoma slično postupku koji se koristi za "
+"WMS. Podrazumevani serveri nisu definisani, pa morate dodati svoje. WFS "
+"servere možete pronaći pomoću :ref:`dodatka MetaSearch <metasearch>` ili "
+"omiljenog veb pretraživača. Postoji više lista javnih URL-ova, od kojih se "
+"neke održavaju, a neke ne."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:742
+msgid "**Loading a WFS Layer**"
+msgstr "**Učitavanje WFS sloja**"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:744
+msgid ""
+"As an example, we use the Gateway Geomatics WFS server and display a layer."
+msgstr ""
+"Kao primer koristimo WFS server Gateway Geomatics i prikazujemo jedan sloj."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:750
+msgid ""
+"To be able to load a WFS Layer, first create a connection to the WFS server:"
+msgstr ""
+"Da biste mogli da učitate WFS sloj, prvo napravite vezu sa WFS serverom:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:754
+msgid "Enable the |addWfsLayer| :guilabel:`WFS / OGC API - Features` tab"
+msgstr ""
+"Aktivirajte karticu |addWfsLayer| :guilabel:`WFS / OGC API - Features`"
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1135
 msgid "addWfsLayer"
 msgstr "addWfsLayer"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:755
+msgid ""
+"Click on :guilabel:`New...` to open the :guilabel:`Create a New WFS "
+"Connection` dialog"
+msgstr ""
+"Kliknite na :guilabel:`Novo...` da biste otvorili dijalog :guilabel:`Napravi"
+" novu WFS vezu`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:757
+msgid ""
+"In the :guilabel:`Connection Details` group, enter ``Gateway Geomatics`` as "
+"name"
+msgstr ""
+"U grupi :guilabel:`Detalji veze` unesite ``Gateway Geomatics`` kao naziv"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:758
+msgid "Enter the URL (see above)"
+msgstr "Unesite URL (pogledajte iznad)"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:759
+msgid "Optionally, enter the :guilabel:`Authentication` settings"
+msgstr "Po želji unesite podešavanja za :guilabel:`Autentifikaciju`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:766
+msgid "Creating a connection to a WFS server"
+msgstr "Pravljenje veze sa WFS serverom"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:768
+msgid ""
+"In case of an OGC API - Features (OAPIF), the URL to provide should be the "
+":ref:`landing page <oapif_endpoints>`, i.e., the main page from which it is "
+"possible to navigate to all the available service endpoints."
+msgstr ""
+"U slučaju OGC API - Features (OAPIF) servisa, URL koji treba navesti jeste "
+":ref:`početna stranica <oapif_endpoints>`, tj. glavna stranica sa koje je "
+"moguće pristupiti svim dostupnim krajnjim tačkama servisa."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:772
+msgid "In the :guilabel:`WFS Options` group, you can:"
+msgstr "U grupi :guilabel:`WFS opcije` možete:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:774
+msgid ""
+"Indicate the WFS version of the server. If unknown, press the "
+":guilabel:`Detect` button to automatically retrieve it."
+msgstr ""
+"Navesti verziju WFS-a na serveru. Ako je nepoznata, pritisnite dugme "
+":guilabel:`Otkrij` da biste je automatski preuzeli."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:776
+msgid ""
+"Select the :guilabel:`Preferred HTTP method` to use for requests. The "
+"default is :guilabel:`GET`, but you can also select :guilabel:`POST`."
+msgstr ""
+"Izabrati :guilabel:`Željeni HTTP metod` za zahteve. Podrazumevan je "
+":guilabel:`GET`, ali možete izabrati i :guilabel:`POST`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:778
+msgid ""
+"Define the :guilabel:`Maximum number of features` retrieved in a single "
+"GetFetFeature request. If empty, no limit is set."
+msgstr ""
+"Definisati :guilabel:`Najveći broj objekata` koji se preuzimaju jednim "
+"GetFetFeature zahtevom. Ako je prazno, ograničenje nije postavljeno."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:780
+msgid ""
+":guilabel:`Feature mode (simple vs complex)`: helps determine how to handle "
+"servers serving data with simple or complex GML schemas. Available options "
+"are:"
+msgstr ""
+":guilabel:`Režim objekata (jednostavni ili složeni)`: pomaže da se odredi "
+"način obrade servera koji pružaju podatke sa jednostavnim ili složenim GML "
+"šemama. Dostupne opcije su:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:783
+msgid ""
+":guilabel:`Default`: if the server supports editing capabilities, this is "
+"the same as using :guilabel:`Simple Features`. If not, it fallbacks to using"
+" :guilabel:`Complex Features` mode."
+msgstr ""
+":guilabel:`Podrazumevano`: ako server podržava mogućnosti uređivanja, ovo je"
+" isto kao korišćenje opcije :guilabel:`Jednostavni objekti`. U suprotnom se "
+"koristi režim :guilabel:`Složeni objekti`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:785
+msgid ":guilabel:`Simple Features`: returns data as simple features only"
+msgstr ""
+":guilabel:`Jednostavni objekti`: vraća podatke samo kao jednostavne objekte"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:786
+msgid ""
+":guilabel:`Complex Features`: uses the `OGR GMLAS "
+"<https://gdal.org/en/stable/drivers/vector/gmlas.html>`, potentially "
+"returning complex features, depending on the data schema, where nested data "
+"structures are exposed by QGIS as JSON."
+msgstr ""
+":guilabel:`Složeni objekti`: koristi `OGR GMLAS "
+"<https://gdal.org/en/stable/drivers/vector/gmlas.html>`, što može vratiti "
+"složene objekte u zavisnosti od šeme podataka, pri čemu QGIS izlaže "
+"ugnježdene strukture podataka kao JSON."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:790
+msgid "Depending on the WFS version, indicate whether to:"
+msgstr "U zavisnosti od verzije WFS-a, odrediti da li treba:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:792
+msgid ""
+"Enable :guilabel:`Feature paging` and specify the maximum number of features"
+" to retrieve with :guilabel:`Page size`. If no limit is defined, then the "
+"server default is applied."
+msgstr ""
+"Omogućiti :guilabel:`Preuzimanje objekata po stranicama` i navesti najveći "
+"broj objekata za preuzimanje pomoću :guilabel:`Veličine stranice`. Ako "
+"ograničenje nije definisano, primenjuje se podrazumevana vrednost servera."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:795
+msgid "Force to :guilabel:`Ignore axis orientation (WFS 1.1/WFS 2.0)`"
+msgstr ""
+"Nametnuti opciju :guilabel:`Zanemari orijentaciju osa (WFS 1.1/WFS 2.0)`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:796
+msgid ":guilabel:`Invert axis orientation`."
+msgstr ":guilabel:`Obrni orijentaciju osa`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:797
+msgid ":guilabel:`Use GML2 encoding for transactions`."
+msgstr ":guilabel:`Koristi GML2 kodiranje za transakcije`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:815
+msgid "Now we are ready to load WFS layers from the above connection."
+msgstr ""
+"Sada smo spremni da učitamo WFS slojeve preko prethodno napravljene veze."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:817
+msgid ""
+"Choose 'Gateway Geomatics' from the :guilabel:`Server Connections` drop-down"
+" list."
+msgstr ""
+"Izaberite „Gateway Geomatics” iz padajuće liste :guilabel:`Veze sa "
+"serverima`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:818
+msgid "Click :guilabel:`Connect`"
+msgstr "Kliknite na :guilabel:`Poveži`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:819
+msgid "Select the :guilabel:`Parks` layer in the list"
+msgstr "Izaberite sloj :guilabel:`Parks` na listi"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:820
+msgid "You can also choose whether to:"
+msgstr "Možete izabrati i da:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:822
+msgid ""
+"|checkbox| :guilabel:`Only request features overlapping the view extent`"
+msgstr ""
+"|checkbox| :guilabel:`Zahtevaj samo objekte koji se preklapaju sa obuhvatom "
+"prikaza`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:823
+msgid ""
+":guilabel:`Change...` the layer's CRS to any other supported by the service"
+msgstr ""
+":guilabel:`Promeni...` CRS sloja u bilo koji drugi koji servis podržava"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:824
+msgid ""
+"or build a query to specify particular features to retrieve from the "
+"service: double-click on the row of the layer to open the :guilabel:`SQL "
+"Query Composer` dialog. That dialog provides widgets to write an advanced "
+"SQL query relying on available tables and columns of the service, with "
+"sorting and filtering and a bunch of SQL functions, spatial predicates and "
+"operators."
+msgstr ""
+"ili sastavite upit kojim određujete konkretne objekte za preuzimanje sa "
+"servisa: dvaput kliknite na red sloja da biste otvorili dijalog "
+":guilabel:`Sastavljač SQL upita`. Ovaj dijalog pruža kontrole za pisanje "
+"naprednog SQL upita na osnovu dostupnih tabela i kolona servisa, sa "
+"sortiranjem i filtriranjem i nizom SQL funkcija, prostornih predikata i "
+"operatora."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:830
+msgid ""
+"The query you build will appear after validation in the :guilabel:`SQL` "
+"column within the :guilabel:`WFS / OGC API - Features` table, and the "
+"filtered layer will display the |indicatorFilter| icon next to it in the "
+":guilabel:`Layers` panel. It is thus possible to adjust the query at any "
+"moment."
+msgstr ""
+"Sastavljeni upit se nakon provere pojavljuje u koloni :guilabel:`SQL` u "
+"tabeli :guilabel:`WFS / OGC API - Features`, a pored filtriranog sloja u "
+"panelu :guilabel:`Slojevi` prikazuje se ikonica |indicatorFilter|. Tako je "
+"moguće prilagoditi upit u bilo kom trenutku."
 
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1145
 msgid "indicatorFilter"
 msgstr "indicatorFilter"
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:835
+msgid ""
+"Click :guilabel:`Add` to add the layer to the map, using its default name "
+"from the queried service."
+msgstr ""
+"Kliknite na :guilabel:`Dodaj` da biste dodali sloj na kartu, koristeći "
+"njegov podrazumevani naziv iz servisa kojem je upućen upit."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:843
+msgid "Adding a WFS layer"
+msgstr "Dodavanje WFS sloja"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:845
+msgid ""
+"You'll notice the download progress is visualized in the lower left of the "
+"QGIS main window. Once the layer is loaded, you can identify and select a "
+"couple of features and view the attribute table."
+msgstr ""
+"Primetićete da se napredak preuzimanja prikazuje u donjem levom delu glavnog"
+" prozora QGIS-a. Kada se sloj učita, možete identifikovati i izabrati "
+"nekoliko objekata i pregledati tabelu atributa."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:854
+msgid "SensorThings"
+msgstr "SensorThings"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:856
+msgid ""
+"QGIS supports connections to `OGC SensorThings API "
+"<https://www.ogc.org/standards/sensorthings/>`_, a standard providing an "
+"open and unified framework to interconnect IoT sensing devices, data, and "
+"applications over the Web. It is an open standard addressing the syntactic "
+"and semantic interoperability of the Internet of Things. It is based on the "
+"`Observations and Measurements <https://www.ogc.org/standards/om/>`_ data "
+"model, a standardized model for observations, and for features involved in "
+"sampling when making observations."
+msgstr ""
+"QGIS podržava veze sa `OGC SensorThings API-jem "
+"<https://www.ogc.org/standards/sensorthings/>`_, standardom koji pruža "
+"otvoren i objedinjen okvir za povezivanje IoT senzorskih uređaja, podataka i"
+" aplikacija preko veba. To je otvoreni standard koji se bavi sintaksičkom i "
+"semantičkom interoperabilnošću interneta stvari. Zasnovan je na modelu "
+"podataka `Observations and Measurements "
+"<https://www.ogc.org/standards/om/>`_, standardizovanom modelu za opažanja i"
+" za objekte uključene u uzorkovanje pri opažanju."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:864
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1003
+msgid "Setting connection"
+msgstr "Podešavanje veze"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:866
+msgid ""
+"To add SensorThings data to QGIS use the |addSensorThingsLayer| "
+":guilabel:`SensorThings` tab in the :guilabel:`Data Source Manager` dialog."
+msgstr ""
+"Da biste dodali SensorThings podatke u QGIS, koristite karticu "
+"|addSensorThingsLayer| :guilabel:`SensorThings` u dijalogu "
+":guilabel:`Upravljač izvorima podataka`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1131
+msgid "addSensorThingsLayer"
+msgstr "addSensorThingsLayer"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:869
+msgid ""
+"To establish a new connection, press :guilabel:`New` (or :guilabel:`New "
+"SensorThings Connection` from the Browser panel) and provide "
+":guilabel:`Name` and :guilabel:`URL`. Advanced options, such as "
+":ref:`authentication <authentication_index>` and a :guilabel:`Referer`, can "
+"also be configured."
+msgstr ""
+"Da biste uspostavili novu vezu, pritisnite :guilabel:`Novo` (ili "
+":guilabel:`Nova SensorThings veza` u panelu Pregledač) i navedite "
+":guilabel:`Naziv` i :guilabel:`URL`. Možete podesiti i napredne opcije, kao "
+"što su :ref:`autentifikacija <authentication_index>` i :guilabel:`Referer`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:874
+msgid ""
+"Press :guilabel:`OK` to establish the connection. Then you will be able to:"
+msgstr ""
+"Pritisnite :guilabel:`U redu` da biste uspostavili vezu. Zatim ćete moći da:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:877
+msgid ":guilabel:`Edit` the SensorThings connection settings"
+msgstr ":guilabel:`Uredite` podešavanja SensorThings veze"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:878
+msgid ":guilabel:`Remove` the SensorThings connection"
+msgstr ":guilabel:`Uklonite` SensorThings vezu"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:883
+msgid "SensorThings Connection dialog"
+msgstr "Dijalog SensorThings veze"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:885
+msgid ""
+"Configurations can be saved to an :file:`.XML` file (:guilabel:`Save`) "
+"through the :guilabel:`SensorThings` entry in :guilabel:`Data Source "
+"Manager` dialog or its contextual menu in the :guilabel:`Browser` panel "
+"(:guilabel:`Save Connections`). Likewise, configurations can be added from a"
+" file (:guilabel:`Load`)."
+msgstr ""
+"Konfiguracije se mogu sačuvati u :file:`.XML` datoteku (:guilabel:`Sačuvaj`)"
+" preko stavke :guilabel:`SensorThings` u dijalogu :guilabel:`Upravljač "
+"izvorima podataka` ili njenog kontekstnog menija u panelu "
+":guilabel:`Pregledač` (:guilabel:`Sačuvaj veze`). Isto tako, konfiguracije "
+"se mogu dodati iz datoteke (:guilabel:`Učitaj`)."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:891
+msgid "Loading SensorThings data"
+msgstr "Učitavanje SensorThings podataka"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:893
+msgid ""
+"Relations between layers (so-called entities) stored in a SensorThings "
+"dataset are expressed in the diagram below."
+msgstr ""
+"Relacije između slojeva (takozvanih entiteta) sačuvanih u SensorThings skupu"
+" podataka prikazane su na dijagramu ispod."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:899
+msgid ""
+"Data model Observations and Measurements (Source: `Sensor Web Tutorial by "
+"SIST network <https://sist.pages.in2p3.fr/anf21-sos52north/hands-on/09_sta-"
+"example-request/>`_)"
+msgstr ""
+"Model podataka Observations and Measurements (izvor: `Uputstvo za Sensor Web"
+" mreže SIST <https://sist.pages.in2p3.fr/anf21-sos52north/hands-on/09_sta-"
+"example-request/>`_)"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:902
+msgid ""
+"Any type of entity can be loaded in QGIS, but not all are spatial data. To "
+"load an entity, there are :guilabel:`Layer Settings` that can be configured:"
+msgstr ""
+"U QGIS se može učitati bilo koji tip entiteta, ali nisu svi prostorni "
+"podaci. Za učitavanje entiteta postoje :guilabel:`Podešavanja sloja` koja "
+"možete podesiti:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:905
+msgid ""
+":guilabel:`Entity Type`: the entity to load from the data model as layer in "
+"QGIS"
+msgstr ""
+":guilabel:`Tip entiteta`: entitet iz modela podataka koji se učitava kao "
+"sloj u QGIS"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:906
+msgid ""
+":guilabel:`Geometry Type`: the geometry type of the selected entity to load."
+" Press |refresh| :sup:`Check available types` to limit the list to the "
+"actually supported geometry types."
+msgstr ""
+":guilabel:`Tip geometrije`: tip geometrije izabranog entiteta za učitavanje."
+" Pritisnite |refresh| :sup:`Proveri dostupne tipove` da biste listu "
+"ograničili na stvarno podržane tipove geometrije."
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1153
 msgid "refresh"
 msgstr "refresh"
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:909
+msgid ":guilabel:`Page Size`"
+msgstr ":guilabel:`Veličina stranice`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:910
+msgid ""
+":guilabel:`Feature Limit` sets a maximum number of features to request from "
+"the service"
+msgstr ""
+":guilabel:`Ograničenje broja objekata` postavlja najveći broj objekata koji "
+"se zahtevaju od servisa"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:911
+msgid ""
+":guilabel:`Extent Limit` sets a maximum extent limit for the layer, so that "
+"only features within the extent are requested"
+msgstr ""
+":guilabel:`Ograničenje obuhvata` postavlja najveći dozvoljeni obuhvat sloja,"
+" tako da se zahtevaju samo objekti unutar tog obuhvata"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:913
+msgid ""
+":guilabel:`Expansions`: The data model of SensorThings provides a mechanism "
+"of expansion of the results to related entities, similar to how tables are "
+"joined together in a relational database. Using this approach, you can "
+"expand the selected layer to include data from other items. This will "
+"flatten the relationship, creating as many parent features as children, and "
+"additional properties are added as columns in the attribute table."
+msgstr ""
+":guilabel:`Proširenja`: model podataka SensorThings pruža mehanizam "
+"proširenja rezultata na povezane entitete, slično spajanju tabela u "
+"relacionoj bazi podataka. Ovim pristupom možete proširiti izabrani sloj tako"
+" da obuhvati podatke iz drugih stavki. Time se relacija svodi na ravnu "
+"strukturu, stvara se onoliko roditeljskih objekata koliko ima potomaka, a "
+"dodatna svojstva se dodaju kao kolone u tabeli atributa."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:925
+msgid ""
+"Use :guilabel:`Filter` to build a query to filter the data, using "
+"SensorThings filter syntax."
+msgstr ""
+"Koristite :guilabel:`Filter` da biste sastavili upit za filtriranje podataka"
+" pomoću sintakse filtera SensorThings."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:927
+msgid ""
+"The above settings and filtering options are also available for update in "
+"the layer properties dialog, :guilabel:`Source` tab, once loaded in QGIS."
+msgstr ""
+"Prethodna podešavanja i opcije filtriranja mogu se ažurirati i u dijalogu "
+"svojstava sloja, na kartici :guilabel:`Izvor`, nakon učitavanja u QGIS."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:930
+msgid ""
+"Press :guilabel:`Add` to load the selected entity type as layer in QGIS."
+msgstr ""
+"Pritisnite :guilabel:`Dodaj` da biste izabrani tip entiteta učitali kao sloj"
+" u QGIS."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:937
+msgid "Working with a vector layer from SensorThings"
+msgstr "Rad sa vektorskim slojem iz SensorThings-a"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:939
+msgid ""
+"A SensorThings layer is loaded in QGIS as a vector layer. As such, it "
+"displays the same tabs in the :ref:`layer properties "
+"<vector_properties_dialog>` and allows same feature interactions using the "
+"selection or identify tools. There are however some specificities you should"
+" consider while working with SensorThings data."
+msgstr ""
+"SensorThings sloj učitava se u QGIS kao vektorski sloj. Kao takav prikazuje "
+"iste kartice u :ref:`svojstvima sloja <vector_properties_dialog>` i "
+"omogućava isti rad sa objektima pomoću alatki za izbor ili identifikaciju. "
+"Međutim, postoje neke posebnosti koje treba uzeti u obzir pri radu sa "
+"SensorThings podacima."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:944
+msgid ""
+"Because of the data model, the result property of a SensorThings Observation"
+" is a string field. In case you want to use its numerical representation in "
+"for example a graduated style, use an expression to convert the value to "
+"real and try() in case this fails (e.g., ``try( "
+"to_real(\"Observation_result\"), Null)``)."
+msgstr ""
+"Zbog modela podataka, svojstvo result SensorThings entiteta Observation "
+"jeste tekstualno polje. Ako želite da koristite njegov numerički prikaz, na "
+"primer u stepenovanom stilu, upotrebite izraz za pretvaranje vrednosti u "
+"realan broj i try() za slučaj da to ne uspe (npr. ``try( "
+"to_real(\"Observation_result\"), Null)``)."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:949
+msgid ""
+"In case you want to create a chart of the observations at one or more "
+"locations, you can install the QGIS plugin :guilabel:`Data Plotly`."
+msgstr ""
+"Ako želite da napravite grafikon opažanja na jednoj ili više lokacija, "
+"možete instalirati QGIS dodatak :guilabel:`Data Plotly`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:952
+msgid "Now select the observations at a point location in the map view."
+msgstr "Sada izaberite opažanja na tačkastoj lokaciji u prikazu karte."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:953
+msgid ""
+"Open the plotly panel and activate the :guilabel:`Use only selected "
+"features` checkbox."
+msgstr ""
+"Otvorite panel plotly i označite polje :guilabel:`Koristi samo izabrane "
+"objekte`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:954
+msgid ""
+"Select on the x-column a date-time property and on the y-column the "
+":guilabel:`Observation_result`. This will plot the observations at that "
+"location over time."
+msgstr ""
+"Za kolonu x izaberite svojstvo datuma i vremena, a za kolonu y "
+":guilabel:`Observation_result`. Time se iscrtavaju opažanja na toj lokaciji "
+"tokom vremena."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:956
+msgid "Verify to filter by a single Observed Property."
+msgstr ""
+"Proverite da li filtrirate prema samo jednom posmatranom svojstvu (Observed "
+"Property)."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:957
+msgid ""
+"Notice that the chart changes as soon as you select other locations on the "
+"map."
+msgstr "Primetite da se grafikon menja čim izaberete druge lokacije na karti."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:962
+msgid "Use Data plotly to plot the air quality observations at a location"
+msgstr ""
+"Koristite Data plotly za grafički prikaz merenja kvaliteta vazduha na "
+"određenoj lokaciji"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:969
+msgid "STAC (SpatioTemporal Asset Catalogs)"
+msgstr "STAC (katalozi prostorno-vremenskih resursa)"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:971
+msgid ""
+"STAC (SpatioTemporal Asset Catalog) is a specification for describing "
+"geospatial data in a consistent and accessible way. It defines a standard "
+"structure for organizing and indexing spatial-temporal assets such as "
+"satellite imagery, drone photos, or sensor data so that you can search, "
+"preview, and use these datasets across different platforms and tools."
+msgstr ""
+"STAC (SpatioTemporal Asset Catalog — katalog prostorno-vremenskih resursa) "
+"je specifikacija za opisivanje geoprostornih podataka na dosledan i "
+"pristupačan način. Definiše standardnu strukturu za organizovanje i "
+"indeksiranje prostorno-vremenskih resursa kao što su satelitski snimci, "
+"fotografije dronova ili senzorski podaci, tako da ove skupove podataka "
+"možete pretraživati, pregledati i koristiti na različitim platformama i u "
+"različitim alatkama."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:976
+msgid ""
+"STAC enables QGIS users to connect to and browse geospatial datasets, either"
+" from static catalogs or dynamic APIs, and download or stream assets such as"
+" imagery or other spatial data."
+msgstr ""
+"STAC omogućava korisnicima QGIS-a da se povežu sa skupovima geoprostornih "
+"podataka i pregledaju ih, bilo iz statičkih kataloga ili dinamičkih API-ja, "
+"kao i da preuzimaju ili strimuju resurse poput snimaka ili drugih prostornih"
+" podataka."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:979
+msgid "More information at https://stacspec.org/en."
+msgstr "Više informacija na https://stacspec.org/en."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:981
+msgid "Key components of STAC in QGIS include:"
+msgstr "Ključne komponente STAC-a u QGIS-u obuhvataju:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:983
+msgid ""
+"**STAC Items**: The basic unit of a STAC catalog. Each item represents one "
+"geospatial asset or a group of related assets (e.g. image bands) at a "
+"specific time and location. It includes metadata such as geometry, datetime,"
+" links to assets (e.g., TIFFs, JSON, COG), and properties."
+msgstr ""
+"**STAC stavke**: osnovna jedinica STAC kataloga. Svaka stavka predstavlja "
+"jedan geoprostorni resurs ili grupu povezanih resursa (npr. kanale snimka) u"
+" određenom trenutku i na određenoj lokaciji. Obuhvata metapodatke kao što su"
+" geometrija, datum i vreme, veze ka resursima (npr. TIFF, JSON, COG) i "
+"svojstva."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:986
+msgid ""
+"**STAC Collections**: A grouping of items that share common characteristics "
+"and metadata (e.g. satellite mission). Collections may define spatial and "
+"temporal extents, licensing, and keywords."
+msgstr ""
+"**STAC kolekcije**: grupisanje stavki koje imaju zajedničke karakteristike i"
+" metapodatke (npr. satelitsku misiju). Kolekcije mogu definisati prostorni i"
+" vremenski obuhvat, licenciranje i ključne reči."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:988
+msgid ""
+"**STAC Catalogs**: A hierarchical container that organizes items and/or "
+"collections. Catalogs allow navigation of STAC datasets but do not "
+"necessarily include search capabilities."
+msgstr ""
+"**STAC katalozi**: hijerarhijski kontejner koji organizuje stavke i/ili "
+"kolekcije. Katalozi omogućavaju kretanje kroz STAC skupove podataka, ali ne "
+"moraju da uključuju mogućnosti pretraživanja."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:990
+msgid ""
+"**STAC API**: An implementation of the STAC specification that allows "
+"querying and filtering of STAC items using spatial and temporal based "
+"filters, as well as searching within specific collections. STAC APIs follow "
+"the OGC API - Features pattern and support dynamic access to datasets."
+msgstr ""
+"**STAC API**: implementacija STAC specifikacije koja omogućava upite i "
+"filtriranje STAC stavki pomoću prostornih i vremenskih filtera, kao i "
+"pretraživanje unutar određenih kolekcija. STAC API-ji prate obrazac OGC API "
+"- Features i podržavaju dinamički pristup skupovima podataka."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:994
+msgid ""
+"There is an important distinction between static STAC catalogs and STAC API "
+"endpoints:"
+msgstr ""
+"Postoji značajna razlika između statičkih STAC kataloga i krajnjih tačaka "
+"STAC API-ja:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:996
+msgid ""
+"**Static STAC Catalogs**: are collections of JSON files without search "
+"capabilities. They can be browsed via the Browser panel."
+msgstr ""
+"**Statički STAC katalozi**: kolekcije JSON datoteka bez mogućnosti "
+"pretraživanja. Mogu se pregledati pomoću panela Pregledač."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:998
+msgid ""
+"**STAC API**: provide search capabilities and can be accessed in QGIS "
+"through both the Browser panel and the Data Source Manager."
+msgstr ""
+"**STAC API-ji**: pružaju mogućnosti pretraživanja i u QGIS-u im se može "
+"pristupiti i preko panela Pregledač i preko Upravljača izvorima podataka."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1005
+msgid ""
+"STAC connections can be added in QGIS using either the :guilabel:`Browser "
+"panel` or the :guilabel:`Data Source Manager`:"
+msgstr ""
+"STAC veze mogu se dodavati u QGIS-u pomoću :guilabel:`panela Pregledač` ili "
+":guilabel:`Upravljača izvorima podataka`:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1007
+msgid ""
+"**Browser Panel:** In the :guilabel:`Browser panel`, right-click on the "
+"|stac| :guilabel:`STAC` entry and select :guilabel:`New STAC Connection...`."
+" In the dialog that appears, enter a :guilabel:`Name` for the connection, "
+"the :guilabel:`URL` of the STAC catalog and optionally fill in "
+":guilabel:`Authentication` credentials and a :guilabel:`Referer`. Then click"
+" :guilabel:`OK`."
+msgstr ""
+"**Panel Pregledač:** Na :guilabel:`panelu Pregledač` kliknite desnim "
+"tasterom na stavku |stac| :guilabel:`STAC` i izaberite :guilabel:`Nova STAC "
+"veza...`. U dijalogu koji se pojavi unesite :guilabel:`Naziv` veze, "
+":guilabel:`URL` STAC kataloga i, po želji, popunite podatke za "
+":guilabel:`Autentifikaciju` i :guilabel:`Referer`. Zatim kliknite na "
+":guilabel:`U redu`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1161
+msgid "stac"
+msgstr "stac"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1013
+msgid ""
+"Use this method for browsing static STAC catalogs that do not support search"
+" or filtering."
+msgstr ""
+"Koristite ovaj način za pregledanje statičkih STAC kataloga koji ne "
+"podržavaju pretraživanje ili filtriranje."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1015
+msgid ""
+"**Data Source Manager:** For STAC APIs you can use |dataSourceManager| "
+":guilabel:`Data Source Manager` dialog."
+msgstr ""
+"**Upravljač izvorima podataka:** Za STAC API-je možete koristiti dijalog "
+"|dataSourceManager| :guilabel:`Upravljač izvorima podataka`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1018
+msgid ""
+"Open the |dataSourceManager| :guilabel:`Data Source Manager`, choose the "
+"|stac| :guilabel:`STAC` tab and click the :guilabel:`New` button. Fill in "
+"the :guilabel:`Name` and :guilabel:`URL` fields, and (optional) the "
+":guilabel:`Authentication` credentials and a :guilabel:`Referer`. Press "
+":guilabel:`OK` and then :guilabel:`Connect` to establish the connection, "
+"after that you will be able to:"
+msgstr ""
+"Otvorite |dataSourceManager| :guilabel:`Upravljač izvorima podataka`, "
+"izaberite karticu |stac| :guilabel:`STAC` i kliknite na dugme "
+":guilabel:`Novo`. Popunite polja :guilabel:`Naziv` i :guilabel:`URL` i, po "
+"želji, podatke za :guilabel:`Autentifikaciju` i :guilabel:`Referer`. "
+"Pritisnite :guilabel:`U redu`, a zatim :guilabel:`Poveži` da biste "
+"uspostavili vezu, nakon čega ćete moći da:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1025
+msgid ":guilabel:`Edit` the STAC connection settings"
+msgstr ":guilabel:`Uredite` podešavanja STAC veze"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1026
+msgid ":guilabel:`Remove` the STAC connection"
+msgstr ":guilabel:`Uklonite` STAC vezu"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1031
+msgid "Creating a connection to a STAC server"
+msgstr "Pravljenje veze sa STAC serverom"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1034
+msgid "Browsing STAC Catalogs"
+msgstr "Pregledanje STAC kataloga"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1036
+msgid ""
+"Static STAC catalogs are displayed as hierarchical structures within the "
+":guilabel:`Browser panel`. Once connected, the STAC catalog appears under "
+"|stac|:guilabel:`STAC` in the :guilabel:`Browser` panel. You can expand the "
+"catalog node to see its :guilabel:`Collections`. Expanding a collection "
+"reveals the individual :guilabel:`Items` it contains."
+msgstr ""
+"Statički STAC katalozi prikazuju se kao hijerarhijske strukture na "
+":guilabel:`panelu Pregledač`. Nakon povezivanja, STAC katalog se pojavljuje "
+"ispod |stac|:guilabel:`STAC` na panelu :guilabel:`Pregledač`. Možete "
+"proširiti čvor kataloga da biste videli njegove :guilabel:`Kolekcije`. "
+"Proširivanjem kolekcije prikazuju se pojedinačne :guilabel:`Stavke` koje ona"
+" sadrži."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1044
+msgid "STAC connection expanded in the Browser, showing Collections and Items"
+msgstr ""
+"STAC veza proširena u Pregledaču, sa prikazanim kolekcijama i stavkama"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1046
+msgid ""
+"Right-click any STAC :guilabel:`Item` and choose :guilabel:`Details...` to "
+"view its metadata. The details panel shows the item’s JSON content and a map"
+" of its coverage. If an item’s asset is a cloud-optimized format (e.g. a "
+":file:`.COG`), you can add it directly to the map canvas. Otherwise, "
+":guilabel:`Download Assets...` to save it locally before use."
+msgstr ""
+"Kliknite desnim tasterom na bilo koju STAC :guilabel:`Stavku` i izaberite "
+":guilabel:`Detalji...` da biste videli njene metapodatke. Panel sa detaljima"
+" prikazuje JSON sadržaj stavke i kartu njenog obuhvata. Ako je resurs stavke"
+" u formatu optimizovanom za oblak (npr. :file:`.COG`), možete ga direktno "
+"dodati na platno karte. U suprotnom koristite :guilabel:`Preuzmi resurse...`"
+" da biste ga sačuvali lokalno pre upotrebe."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1053
+msgid "Filtering and Searching STAC Items"
+msgstr "Filtriranje i pretraživanje STAC stavki"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1055
+msgid ""
+"For STAC API endpoints, QGIS supports spatial and temporal filtering, as "
+"well as limiting searches to specific collections."
+msgstr ""
+"Za krajnje tačke STAC API-ja QGIS podržava prostorno i vremensko "
+"filtriranje, kao i ograničavanje pretrage na određene kolekcije."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1057
+msgid "To search for items:"
+msgstr "Da biste pretraživali stavke:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1059
+msgid "Open :guilabel:`Data Source Manager` and go to the :guilabel:`STAC`"
+msgstr ""
+"Otvorite :guilabel:`Upravljač izvorima podataka` i pređite na "
+":guilabel:`STAC`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1060
+msgid ""
+"Select the STAC connection you created earlier and click "
+":guilabel:`Filters…`"
+msgstr ""
+"Izaberite STAC vezu koju ste prethodno napravili i kliknite na "
+":guilabel:`Filteri…`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1065
+msgid "Define spatial and temporal filters for a STAC catalog search"
+msgstr "Definišite prostorne i vremenske filtere za pretragu STAC kataloga"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1067
+msgid "In the filter dialog, you can:"
+msgstr "U dijalogu filtera možete:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1069
+msgid ""
+"Enable |checkbox| :guilabel:`Spatial Extent` to restrict results to a "
+"bounding box or drawn area."
+msgstr ""
+"Omogućiti |checkbox| :guilabel:`Prostorni obuhvat` da biste ograničili "
+"rezultate na granični okvir ili nacrtano područje."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1070
+msgid ""
+"Enable |checkbox| :guilabel:`Temporal Extent` and define a date or range."
+msgstr ""
+"Omogućiti |checkbox| :guilabel:`Vremenski obuhvat` i definisati datum ili "
+"opseg."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1071
+msgid ""
+"Limit to specific collections using |checkbox| :guilabel:`Only search within"
+" specific collections`"
+msgstr ""
+"Ograničiti pretragu na određene kolekcije pomoću |checkbox| "
+":guilabel:`Pretražuj samo određene kolekcije`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1073
+msgid ""
+"After applying filters, results will be listed in the main :guilabel:`Data "
+"Source Manager` panel."
+msgstr ""
+"Nakon primene filtera, rezultati će biti izlistani na glavnom panelu "
+":guilabel:`Upravljač izvorima podataka`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1074
+msgid ""
+"Optionally check |checkbox|:guilabel:`Show Footprints` to display the "
+"footprints of the results on the map."
+msgstr ""
+"Po želji označite |checkbox|:guilabel:`Prikaži obuhvate` da biste prikazali "
+"obuhvate rezultata na karti."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1076
+msgid "Right-click a result item to access actions:"
+msgstr ""
+"Kliknite desnim tasterom na stavku rezultata da biste pristupili radnjama:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1078
+msgid ":guilabel:`Zoom to Item`"
+msgstr ":guilabel:`Uvećaj na stavku`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1079
+msgid ":guilabel:`Pan to Item`"
+msgstr ":guilabel:`Pomeri na stavku`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1080
+msgid ":guilabel:`Download Assets`"
+msgstr ":guilabel:`Preuzmi resurse`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1081
+msgid ":guilabel:`Details...`"
+msgstr ":guilabel:`Detalji...`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1083
+msgid ""
+"If the item’s asset requires download, use the :guilabel:`Download Assets` "
+"option."
+msgstr ""
+"Ako resurs stavke zahteva preuzimanje, koristite opciju :guilabel:`Preuzmi "
+"resurse`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1088
+msgid "Download STAC item assets"
+msgstr "Preuzimanje resursa STAC stavke"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1090
+msgid ""
+"Downloaded assets include the main dataset and any auxiliary files such as "
+"thumbnails or style files. After download, use standard QGIS tools (e.g., "
+"|raster|:guilabel:`Add Raster Layer...`) to load and display the data."
+msgstr ""
+"Preuzeti resursi obuhvataju glavni skup podataka i sve pomoćne datoteke, kao"
+" što su sličice ili datoteke stilova. Nakon preuzimanja koristite standardne"
+" QGIS alatke (npr. |raster|:guilabel:`Dodaj rasterski sloj...`) da biste "
+"učitali i prikazali podatke."
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1151
 msgid "raster"
 msgstr "raster"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1098
+msgid "ArcGIS REST Server"
+msgstr "ArcGIS REST Server"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1100
+msgid ""
+"An `ArcGIS REST Server`_ can host many different types of web services "
+"(feature service, map service, image service, ...). Read :ref:`arcgis_rest` "
+"for instructions to connect to an ArcGIS REST server."
+msgstr ""
+"`ArcGIS REST Server`_ može pružati mnogo različitih tipova veb servisa "
+"(servis objekata, servis karata, servis snimaka...). Pročitajte "
+":ref:`arcgis_rest` za uputstva za povezivanje sa ArcGIS REST serverom."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1104
+msgid ""
+"When loading layers from an ArcGIS Feature Service, symbols are "
+"automatically converted to QGIS-native symbology, allowing QGIS to visually "
+"reproduce the same appearance as ArcGIS web maps."
+msgstr ""
+"Pri učitavanju slojeva iz ArcGIS Feature Service-a, simboli se automatski "
+"pretvaraju u izvornu QGIS simbologiju, što omogućava da QGIS prikaže isti "
+"izgled kao ArcGIS veb karte."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1108
+msgid "Layers from an ArcGIS Feature Service can be editable in QGIS if:"
+msgstr "Slojevi iz ArcGIS Feature Service-a mogu se uređivati u QGIS-u ako:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1110
+msgid "The ArcGIS service has editing enabled"
+msgstr "ArcGIS servis ima omogućeno uređivanje"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1111
+msgid "Your credentials grant write access"
+msgstr "Vaši pristupni podaci omogućavaju pristup za upis"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1112
+msgid ""
+"And the remote layer supports editing operations (Create, Update, or Delete "
+"capabilities). If these options are disabled on the server, the layer will "
+"be read-only in QGIS."
+msgstr ""
+"I udaljeni sloj podržava operacije uređivanja (mogućnosti pravljenja, "
+"ažuriranja ili brisanja). Ako su ove opcije onemogućene na serveru, u QGIS-u"
+" će sloj biti dostupan samo za čitanje."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1115
+msgid ""
+"Editing these layers follow the :ref:`same procedure "
+"<sec_edit_existing_layer>` as for other vector layers. To update your map "
+"with the latest changes, use :menuselection:`View --> Refresh` or press "
+":kbd:`F5`. If multiple users edit the same layer concurrently, it is "
+"recommended to refresh your data before performing edits to avoid conflicts."
+msgstr ""
+"Uređivanje ovih slojeva prati :ref:`isti postupak <sec_edit_existing_layer>`"
+" kao i za druge vektorske slojeve. Da biste ažurirali kartu najnovijim "
+"izmenama, koristite :menuselection:`Prikaz --> Osveži` ili pritisnite "
+":kbd:`F5`. Ako više korisnika istovremeno uređuje isti sloj, preporučuje se "
+"da osvežite podatke pre uređivanja kako biste izbegli sukobe."
