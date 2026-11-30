@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,10 +35,379 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:5
+msgid "The Scale Bar Item"
+msgstr "Stavka grafičkog razmernika"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:12
+msgid ""
+"Scale bars provide a visual indication of the size of features, and distance"
+" between features, on the map item. A scale bar item requires a map item. "
+"Use the |scaleBar| :guilabel:`Add Scale Bar` tool following :ref:`items "
+"creation instructions <create_layout_item>` to add a new scale bar item that"
+" you can later manipulate the same way as exposed in "
+":ref:`interact_layout_item`."
+msgstr ""
+"Grafički razmernici vizuelno pokazuju veličinu objekata i rastojanja između "
+"njih na stavci karte. Stavka grafičkog razmernika zahteva stavku karte. "
+"Koristite alat |scaleBar| :guilabel:`Dodaj grafički razmernik` prema "
+":ref:`uputstvima za pravljenje stavki <create_layout_item>` da dodate novu "
+"stavku razmernika kojom kasnije možete rukovati kao što je opisano u "
+":ref:`interact_layout_item`."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:183
 msgid "scaleBar"
 msgstr "scaleBar"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:18
+msgid ""
+"By default, a new scale bar item shows the scale of the map item over which "
+"it is drawn. If there is no map item below, the :ref:`reference map "
+"<reference_map>` is used. You can customize it in the :guilabel:`Item "
+"Properties` panel. Other than the :ref:`items common properties "
+"<item_common_properties>`, this feature has the following functionalities "
+"(see :numref:`figure_layout_scalebar`):"
+msgstr ""
+"Nova stavka grafičkog razmernika podrazumevano pokazuje razmeru karte preko "
+"koje je nacrtana. Ako ispod nje nema karte, koristi se :ref:`referentna "
+"karta <reference_map>`. Možete je prilagoditi na panelu :guilabel:`Svojstva "
+"stavke`. Pored :ref:`zajedničkih svojstava stavki <item_common_properties>`,"
+" ova stavka pruža sledeće funkcije (pogledajte "
+":numref:`figure_layout_scalebar`):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:29
+msgid "Scale Bar Item Properties Panel"
+msgstr "Panel svojstava stavke grafičkog razmernika"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:32
+msgid "Main properties"
+msgstr "Glavna svojstva"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:34
+msgid ""
+"The :guilabel:`Main properties` group of the scale bar :guilabel:`Item "
+"Properties` panel provides the following functionalities (see "
+":numref:`figure_layout_scalebar_ppt`):"
+msgstr ""
+"Grupa :guilabel:`Glavna svojstva` na panelu :guilabel:`Svojstva stavke` "
+"grafičkog razmernika pruža sledeće funkcije (pogledajte "
+":numref:`figure_layout_scalebar_ppt`):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:43
+msgid "Scale Bar Main properties group"
+msgstr "Grupa glavnih svojstava grafičkog razmernika"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:45
+msgid "First, choose the map the scale bar will be attached to"
+msgstr "Najpre izaberite kartu sa kojom će razmernik biti povezan"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:46
+msgid "Then, choose the style of the scale bar. Available styles are:"
+msgstr "Zatim izaberite stil grafičkog razmernika. Dostupni stilovi su:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:48
+msgid ""
+"**Single box** and **Double box** styles, which contain one or two lines of "
+"boxes alternating colors;"
+msgstr ""
+"stilovi **Jedan red polja** i **Dva reda polja**, koji sadrže jedan ili dva "
+"reda polja naizmeničnih boja;"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:50
+msgid "**Middle**, **Up** or **Down** line ticks;"
+msgstr "podeoci **Po sredini**, **Nagore** ili **Nadole**;"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:51
+msgid ""
+"**Stepped line** style that draws a stepped line representation of a "
+"scalebar"
+msgstr ""
+"stil **Stepenasta linija**, koji iscrtava stepenasti prikaz razmernika"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:52
+msgid ""
+"**Hollow** style that draws a single box with alternating color for the "
+"segments, with horizontal lines through alternating segments"
+msgstr ""
+"stil **Šuplji**, koji iscrtava jedan red polja sa naizmeničnim bojama "
+"segmenata i vodoravnim linijama kroz svaki drugi segment"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:54
+msgid "**Numeric**, where the scale ratio is printed (e.g., ``1:50000``)."
+msgstr "**Numerički**, koji ispisuje odnos razmere (npr. ``1:50000``)."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:55
+msgid "Set properties as appropriate"
+msgstr "Postavite odgovarajuća svojstva"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:58
+msgid "Units"
+msgstr "Jedinice"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:60
+msgid ""
+"The :guilabel:`Units` group of the scale bar :guilabel:`Item Properties` "
+"panel provides the functionalities to set the units of display and some text"
+" formatting (see :numref:`figure_layout_scalebar_units`):"
+msgstr ""
+"Grupa :guilabel:`Jedinice` na panelu :guilabel:`Svojstva stavke` grafičkog "
+"razmernika omogućava podešavanje jedinica prikaza i dela formatiranja teksta"
+" (pogledajte :numref:`figure_layout_scalebar_units`):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:69
+msgid "Scale Bar Units group"
+msgstr "Grupa jedinica grafičkog razmernika"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:71
+msgid ""
+"Select the units you want to use with :guilabel:`Scalebar units`. There are "
+"many possible choices: **Map Units** (the default one), **Meters**, "
+"**Feet**, **Miles** or **Nautical Miles**... and some derivatives. Units "
+"conversion is handled automatically."
+msgstr ""
+"Izaberite željene jedinice pomoću :guilabel:`Jedinice razmernika`. Mogući "
+"izbori su: **Jedinice karte** (podrazumevano), **Metri**, **Stope**, "
+"**Milje** ili **Nautičke milje**... i neke njihove izvedene jedinice. "
+"Pretvaranje jedinica obavlja se automatski."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:75
+msgid ""
+"The :guilabel:`Label unit multiplier` specifies how many scale bar units per"
+" labeled unit. Eg, if your scale bar units are set to \"meters\", a "
+"multiplier of 1000 will result in the scale bar labels in \"kilometers\"."
+msgstr ""
+":guilabel:`Množilac jedinice oznake` određuje koliko jedinica razmernika "
+"odgovara jednoj označenoj jedinici. Na primer, ako su jedinice razmernika "
+"\"metri\", množilac 1000 daje oznake u \"kilometrima\"."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:78
+msgid ""
+"The :guilabel:`Label for units` field defines the text used to describe the "
+"units of the scale bar, eg ``m`` or ``km``. This should be matched to "
+"reflect the multiplier above."
+msgstr ""
+"Polje :guilabel:`Oznaka jedinica` definiše tekst koji opisuje jedinice "
+"razmernika, npr. ``m`` ili ``km``. Treba ga uskladiti sa prethodnim "
+"množiocem."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:81
+msgid ""
+"Press :guilabel:`Customize` next to :guilabel:`Number format` to have "
+"control over all the formatting properties for the numbers in the scale bar,"
+" including thousand separators, decimal places, scientific notation, etc. "
+"(see :ref:`number_formatting` for more details). Very useful in the case of "
+"making maps for audiences outside of the current QGIS locale, or when you "
+"would like to vary the style from the locale defaults (e.g. adding thousands"
+" separators when the locale default is to hide them)."
+msgstr ""
+"Pritisnite :guilabel:`Prilagodi` pored :guilabel:`Format broja` da "
+"kontrolišete sva svojstva formatiranja brojeva razmernika, uključujući "
+"separatore hiljada, decimalna mesta, naučni zapis itd. (više detalja u "
+":ref:`number_formatting`). Veoma je korisno za karte namenjene publici koja "
+"koristi druga lokalna podešavanja ili kada želite stil drugačiji od "
+"podrazumevanog (npr. dodavanje separatora hiljada kada su podrazumevano "
+"skriveni)."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:89
+msgid ""
+"Select the :guilabel:`Method` for scale bar calculation: Depending on the "
+"map CRS and extent, the distance reported in the scale bar may not be the "
+"same measured over the map. This option, which defaults to the "
+":ref:`project's scale calculation method <scale_calculation_method>`, helps "
+"you specify the one you would like to use for this particular scale bar."
+msgstr ""
+"Izaberite :guilabel:`Metodu` izračunavanja razmernika: u zavisnosti od CRS-a"
+" i prostornog obuhvata karte, rastojanje koje razmernik prikazuje može se "
+"razlikovati od merenja na karti. Ova opcija, koja podrazumevano koristi "
+":ref:`metodu izračunavanja razmere projekta <scale_calculation_method>`, "
+"omogućava izbor metode za ovaj određeni razmernik."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:95
 msgid "Segments"
 msgstr "Segments"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:97
+msgid ""
+"The :guilabel:`Segments` group of the scale bar :guilabel:`Item Properties` "
+"panel provides the functionalities to configure the number and size of "
+"segments and subdivisions (see :numref:`figure_layout_scalebar_segments`):"
+msgstr ""
+"Grupa :guilabel:`Segmenti` na panelu :guilabel:`Svojstva stavke` grafičkog "
+"razmernika omogućava podešavanje broja i veličine segmenata i potpodela "
+"(pogledajte :numref:`figure_layout_scalebar_segments`):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:106
+msgid "Scale Bar Segments group"
+msgstr "Grupa segmenata grafičkog razmernika"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:108
+msgid ""
+"You can define the number of :guilabel:`Segments` that will be drawn at the "
+"left and right sides of the ``0`` of the scale bar:"
+msgstr ""
+"Možete definisati broj :guilabel:`Segmenata` koji će se iscrtati sa leve i "
+"desne strane oznake ``0`` razmernika:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:111
+msgid ""
+"number of subdivisions of a unique segment on the :guilabel:`Left` side"
+msgstr "broj potpodela jednog segmenta na :guilabel:`Levoj` strani"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:112
+msgid "number of segments on the :guilabel:`Right` side"
+msgstr "broj segmenata na :guilabel:`Desnoj` strani"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:113
+msgid ""
+"You can set the width of a segment or a range for the total length of the "
+"scale bar:"
+msgstr "Možete zadati širinu segmenta ili opseg ukupne dužine razmernika:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:115
+msgid ""
+"Set how long a segment will be in your scale bar units (:guilabel:`Fixed "
+"width`)"
+msgstr ""
+"Postavite dužinu segmenta u jedinicama razmernika (:guilabel:`Fiksna "
+"širina`)"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:116
+msgid ""
+"Or limit the total scale bar size in ``mm`` with :guilabel:`Fit segment "
+"width` option. In the latter case, each time the map scale changes, the "
+"scale bar is resized (and its label updated) to fit between the upper and "
+"lower range set."
+msgstr ""
+"Ili ograničite ukupnu veličinu razmernika u ``mm`` opcijom "
+":guilabel:`Prilagodi širinu segmenta`. U tom slučaju, pri svakoj promeni "
+"razmere karte, razmernik menja veličinu (i ažurira oznaku) da bi se uklopio "
+"u zadatu donju i gornju granicu."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:119
+msgid ":guilabel:`Height` is used to define the height of the bar."
+msgstr ":guilabel:`Visina` definiše visinu razmernika."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:120
+msgid ""
+":guilabel:`Right segment subdivisions` is used to define the number of "
+"sections the right-side segments of the scale bar can have (for *Line Ticks "
+"Down*, *Line Ticks Middle* and *Line Ticks Up* scale bar styles) ."
+msgstr ""
+":guilabel:`Potpodele desnog segmenta` definiše broj delova na koje se mogu "
+"podeliti desni segmenti razmernika (za stilove *Podeoci nadole*, *Podeoci po"
+" sredini* i *Podeoci nagore*)."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:123
+msgid ""
+":guilabel:`Subdivision height` is used to define the height of the "
+"subdivision segment."
+msgstr ":guilabel:`Visina potpodele` definiše visinu segmenta potpodele."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:127
+msgid "Appearance"
+msgstr "Izgled"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:129
+msgid ""
+"The :guilabel:`Appearance` group of the scale bar :guilabel:`Item "
+"Properties` panel provides the following functionalities:"
+msgstr ""
+"Grupa :guilabel:`Izgled` na panelu :guilabel:`Svojstva stavke` grafičkog "
+"razmernika pruža sledeće funkcije:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:137
+msgid "Scale Bar Appearance group"
+msgstr "Grupa izgleda grafičkog razmernika"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:139
+msgid "You can define how the scale bar will be displayed in its frame."
+msgstr "Možete definisati kako se grafički razmernik prikazuje u svom okviru."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:141
+msgid ":guilabel:`Box margin` : space between text and frame borders"
+msgstr ":guilabel:`Margina okvira`: razmak između teksta i ivica okvira"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:142
+msgid ":guilabel:`Label margin` : space between text and scale bar drawing"
+msgstr ":guilabel:`Margina oznake`: razmak između teksta i crteža razmernika"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:143
+msgid ""
+":guilabel:`Distance label placement` defines the position of the text "
+"relative to the scale bar segments: :guilabel:`Above Segment Edges`, "
+":guilabel:`Above Segment Centers`, :guilabel:`Below Segment Edges` or "
+":guilabel:`Below Segment Centers`"
+msgstr ""
+":guilabel:`Položaj oznake rastojanja` definiše položaj teksta prema "
+"segmentima razmernika: :guilabel:`Iznad ivica segmenata`, :guilabel:`Iznad "
+"centara segmenata`, :guilabel:`Ispod ivica segmenata` ili :guilabel:`Ispod "
+"centara segmenata`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:146
+msgid ""
+":guilabel:`Primary fill` and :guilabel:`Secondary fill` of the scale bar "
+"drawing using :ref:`fill symbols properties <vector_fill_symbols>` (color, "
+"opacity, patterns, effects...) --- for *Single Box*, *Double Box* and "
+"*Hollow* styles"
+msgstr ""
+":guilabel:`Primarna ispuna` i :guilabel:`Sekundarna ispuna` crteža "
+"razmernika, pomoću :ref:`svojstava simbola ispune <vector_fill_symbols>` "
+"(boja, neprozirnost, šare, efekti...) — za stilove *Jedan red polja*, *Dva "
+"reda polja* i *Šuplji*"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:150
+msgid ""
+":guilabel:`Line style` of the scale bar drawing using :ref:`line symbols "
+"properties <vector_line_symbols>` (color, stroke, join, cap style, patterns,"
+" effects...) --- for all but *Numeric* style"
+msgstr ""
+":guilabel:`Stil linije` crteža razmernika, pomoću :ref:`svojstava linijskih "
+"simbola <vector_line_symbols>` (boja, potez, spoj, stil krajeva, šare, "
+"efekti...) — za sve stilove osim *Numeričkog*"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:153
+msgid ""
+":guilabel:`Division style` and :guilabel:`Subdivision style` respectively "
+"for division and subdivision segments in *Line Ticks Up*, *Line Ticks "
+"Middle* and *Line Ticks Down* scale bar styles using :ref:`line symbols "
+"properties <vector_line_symbols>` (color, stroke, join, cap style, patterns,"
+" effects...)"
+msgstr ""
+":guilabel:`Stil podeoka` i :guilabel:`Stil potpodeoka`, za segmente podele i"
+" potpodele u stilovima *Podeoci nagore*, *Podeoci po sredini* i *Podeoci "
+"nadole*, pomoću :ref:`svojstava linijskih simbola <vector_line_symbols>` "
+"(boja, potez, spoj, stil krajeva, šare, efekti...)"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:157
+msgid ""
+":guilabel:`Alignment` puts text on the left, center or right side of the "
+"frame (only for *Numeric* scale bar style)"
+msgstr ""
+":guilabel:`Poravnanje` postavlja tekst uz levu stranu, u sredinu ili uz "
+"desnu stranu okvira (samo za stil *Numerički*)"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:159
+msgid ""
+":guilabel:`Font` to set the :ref:`properties <text_format>` (size, font, "
+"color, letter spacing, shadow, background...) of the scale bar label."
+msgstr ""
+":guilabel:`Font` za podešavanje :ref:`svojstava <text_format>` (veličina, "
+"font, boja, razmak slova, senka, pozadina...) oznake razmernika."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:163
+msgid ""
+"Since most of the display properties of the scale bar rely on symbols whose "
+"properties can be data-defined, it's possible to render data-defined scale "
+"bars."
+msgstr ""
+"Pošto većina svojstava prikaza razmernika zavisi od simbola čija se svojstva"
+" mogu definisati podacima, moguće je prikazivati razmernike definisane "
+"podacima."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_scale_bar.rst:166
+msgid ""
+"**Example**: The following code applied to the bold property of the scale "
+"labels will display numbers in bold when they are a multiple of 500:"
+msgstr ""
+"**Primer**: sledeći kod primenjen na svojstvo podebljanja oznaka razmere "
+"prikazaće brojeve podebljano kada su deljivi sa 500:"
