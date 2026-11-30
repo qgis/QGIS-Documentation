@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,6 +35,448 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/developers_guide/git.rst:5
+msgid "Development Process"
+msgstr "Proces razvoja"
+
+#: ../../docs/developers_guide/git.rst:10
+msgid ""
+"As common in open source projects, contributions of code and documentation "
+"to the project are highly appreciated. The QGIS community is very "
+"supportive. This section describes the procedure for developing and merging "
+"your contributions in the QGIS project."
+msgstr ""
+"Kao što je uobičajeno u projektima otvorenog koda, doprinosi u vidu koda i "
+"dokumentacije veoma su cenjeni. QGIS zajednica pruža veliku podršku. Ovaj "
+"odeljak opisuje postupak razvoja i uključivanja vaših doprinosa u QGIS "
+"projekat."
+
+#: ../../docs/developers_guide/git.rst:16
+msgid "A git based project"
+msgstr "Projekat zasnovan na git-u"
+
+#: ../../docs/developers_guide/git.rst:18
+msgid ""
+"The complexity of the QGIS source code has increased considerably during the"
+" last years. Therefore it is hard to anticipate the side effects that the "
+"addition of a feature will have. In the past, the QGIS project had very long"
+" release cycles because it was a lot of work to reestablish the stability of"
+" the software system after new features were added. To overcome these "
+"problems, QGIS switched to a development model using the `git <https://git-"
+"scm.com>`_ version control system: new features are coded in the contributor"
+" branches first and merged to the QGIS master (the main branch) when they "
+"are finished and stable."
+msgstr ""
+"Složenost izvornog koda QGIS-a znatno je porasla poslednjih godina. Zato je "
+"teško predvideti sporedne efekte dodavanja nove funkcije. Ranije je QGIS "
+"imao veoma duge cikluse izdavanja jer je ponovno uspostavljanje stabilnosti "
+"softvera nakon dodavanja funkcija zahtevalo mnogo rada. Da bi prevazišao ove"
+" probleme, QGIS je prešao na model razvoja koji koristi sistem za kontrolu "
+"verzija `git <https://git-scm.com>`_: nove funkcije se najpre razvijaju u "
+"granama saradnika, a kada su završene i stabilne, spajaju se u QGIS granu "
+"master (glavnu granu)."
+
+#: ../../docs/developers_guide/git.rst:27
+msgid "QGIS source code is hosted at https://github.com/qgis/QGIS."
+msgstr "Izvorni kod QGIS-a nalazi se na https://github.com/qgis/QGIS."
+
+#: ../../docs/developers_guide/git.rst:31
+msgid "Roles"
+msgstr "Uloge"
+
+#: ../../docs/developers_guide/git.rst:33
+msgid ""
+"There exist various roles on GitHub. When having an account on GitHub you "
+"are already allowed to contribute by forking the repository and have the "
+"role 'contributor'. Core developers are 'collaborators' and can merge "
+"branches into the upstream and official repository."
+msgstr ""
+"Na GitHub-u postoje različite uloge. Kada imate GitHub nalog, već možete da "
+"doprinosite tako što ćete napraviti sopstvenu kopiju repozitorijuma (fork), "
+"čime dobijate ulogu „contributor“. Programeri jezgra imaju ulogu "
+"„collaborator“ i mogu da spajaju grane u izvorni zvanični repozitorijum."
+
+#: ../../docs/developers_guide/git.rst:40
+msgid "Environment"
+msgstr "Okruženje"
+
+#: ../../docs/developers_guide/git.rst:42
+msgid ""
+"To get started using and contributing to the QGIS repository, you need to:"
+msgstr ""
+"Da biste počeli da koristite QGIS repozitorijum i doprinosite mu, potrebno "
+"je da:"
+
+#: ../../docs/developers_guide/git.rst:44
+msgid "have a `GitHub account <https://github.com/signup>`_"
+msgstr "imate `GitHub nalog <https://github.com/signup>`_"
+
+#: ../../docs/developers_guide/git.rst:45
+msgid ""
+"make your own copy of the `QGIS repository <https://github.com/qgis/QGIS>`_ "
+"(see `fork <https://docs.github.com/en/pull-requests/collaborating-with-"
+"pull-requests/working-with-forks/fork-a-repo>`_)"
+msgstr ""
+"napravite sopstvenu kopiju `QGIS repozitorijuma "
+"<https://github.com/qgis/QGIS>`_ (pogledajte `fork "
+"<https://docs.github.com/en/pull-requests/collaborating-with-pull-"
+"requests/working-with-forks/fork-a-repo>`_)"
+
+#: ../../docs/developers_guide/git.rst:47
+msgid "have a :ref:`git client installed <installing_git>` on your system"
+msgstr "imate :ref:`instaliran git klijent <installing_git>` na svom sistemu"
+
+#: ../../docs/developers_guide/git.rst:48
+msgid ""
+"set up your `git environment <https://docs.github.com/en/get-started/git-"
+"basics/set-up-git>`_"
+msgstr ""
+"podesite svoje `git okruženje <https://docs.github.com/en/get-started/git-"
+"basics/set-up-git>`_"
+
+#: ../../docs/developers_guide/git.rst:49
+msgid "and have fun!"
+msgstr "i uživate u radu!"
+
+#: ../../docs/developers_guide/git.rst:55
+msgid "Installing git"
+msgstr "Instaliranje git-a"
+
+#: ../../docs/developers_guide/git.rst:57
+msgid ""
+"The git project provides recent versions of the software for most platforms."
+" Follow the instructions at https://git-scm.com/downloads to get and install"
+" the copy corresponding to your OS and architecture. There, it's also "
+"possible to install a git GUI client to browse and manage your repositories "
+"(most of the time, it will install git if not yet available)."
+msgstr ""
+"Projekat git obezbeđuje novije verzije softvera za većinu platformi. Pratite"
+" uputstva na https://git-scm.com/downloads da biste preuzeli i instalirali "
+"verziju koja odgovara vašem OS-u i arhitekturi. Tamo možete instalirati i "
+"git klijent sa grafičkim interfejsom za pregledanje i upravljanje "
+"repozitorijumima (on će najčešće instalirati i git ako već nije dostupan)."
+
+#: ../../docs/developers_guide/git.rst:64
+msgid "Development in branches"
+msgstr "Razvoj u granama"
+
+#: ../../docs/developers_guide/git.rst:67
+msgid "Contributions to development"
+msgstr "Doprinosi razvoju"
+
+#: ../../docs/developers_guide/git.rst:69
+msgid ""
+"Once signed up on GitHub and having forked the repository, you can engage as"
+" a contributor."
+msgstr ""
+"Kada se registrujete na GitHub-u i napravite sopstvenu kopiju "
+"repozitorijuma, možete da počnete da doprinosite."
+
+#: ../../docs/developers_guide/git.rst:72
+msgid ""
+"Contributions to QGIS code can be done from your forked repository on the "
+"GitHub website. The new code will automatically be built by the test "
+"environment. But this workflow can quickly reveal its limits when you want "
+"to provide complex changes. Instructions below will assume a local clone."
+msgstr ""
+"QGIS kodu možete doprinositi iz sopstvene kopije repozitorijuma na veb sajtu"
+" GitHub-a. Novi kod automatski će biti izgrađen u testnom okruženju. "
+"Međutim, ovaj tok rada brzo može pokazati ograničenja kada želite da "
+"napravite složene izmene. Uputstva u nastavku pretpostavljaju da imate "
+"lokalni klon."
+
+#: ../../docs/developers_guide/git.rst:77
+msgid ""
+"You can contribute by initiating a pull request. To do that follow these "
+"generic steps:"
+msgstr ""
+"Možete doprineti pokretanjem zahteva za spajanje. Da biste to uradili, "
+"pratite ove opšte korake:"
+
+#: ../../docs/developers_guide/git.rst:79
+msgid ""
+":ref:`Clone your repository <access_repository>` onto your local computer "
+"and set up the build environment"
+msgstr ""
+":ref:`Klonirajte svoj repozitorijum <access_repository>` na lokalni računar "
+"i podesite okruženje za izgradnju"
+
+#: ../../docs/developers_guide/git.rst:81
+msgid "Create a new branch and do the edits for development"
+msgstr "Napravite novu granu i unesite razvojne izmene"
+
+#: ../../docs/developers_guide/git.rst:82
+msgid ""
+"Commit your changes and push your branch back to the remote fork on GitHub. "
+"A pull request is then offered as web link (URL) right after."
+msgstr ""
+"Sačuvajte izmene u komit i pošaljite granu u svoju udaljenu kopiju na "
+"GitHub-u. Odmah zatim biće vam ponuđena veb veza (URL) za zahtev za "
+"spajanje."
+
+#: ../../docs/developers_guide/git.rst:84
+msgid ""
+"Open a pull request (PR) asking to pull the commit(s) from your branch into "
+"the master branch into the upstream repository."
+msgstr ""
+"Otvorite zahtev za spajanje (PR), kojim tražite da se komiti iz vaše grane "
+"uključe u granu master izvornog repozitorijuma."
+
+#: ../../docs/developers_guide/git.rst:86
+msgid ""
+"A review process is being started informing other contributors and "
+"collaborators about your pull request. You should be reactive to their "
+"comments and suggestions."
+msgstr ""
+"Pokreće se postupak pregleda koji obaveštava druge saradnike i programere o "
+"vašem zahtevu za spajanje. Trebalo bi da pravovremeno odgovarate na njihove "
+"komentare i predloge."
+
+#: ../../docs/developers_guide/git.rst:90
+msgid ""
+"A more detailed Github's Fork & Pull Workflow is available at "
+"https://reflectoring.io/github-fork-and-pull/"
+msgstr ""
+"Detaljniji opis GitHub-ovog toka rada Fork & Pull dostupan je na "
+"https://reflectoring.io/github-fork-and-pull/"
+
+#: ../../docs/developers_guide/git.rst:93
+msgid ""
+"Most of the QGIS projects (website, documentation, pyQGIS API, plugins...) "
+"are available in the `project GitHub page <https://github.com/qgis>`_ and "
+"can get contributions, following the same process."
+msgstr ""
+"Većina QGIS projekata (veb sajt, dokumentacija, pyQGIS API, dodaci...) "
+"dostupna je na `GitHub stranici projekta <https://github.com/qgis>`_ i može "
+"primati doprinose po istom postupku."
+
+#: ../../docs/developers_guide/git.rst:100
+msgid "Accessing the Repository"
+msgstr "Pristupanje repozitorijumu"
+
+#: ../../docs/developers_guide/git.rst:102
+msgid ""
+"To be able to interact from your local disk with both your remote fork and "
+"the QGIS upstream repositories, you need to:"
+msgstr ""
+"Da biste sa lokalnog diska mogli da radite i sa svojom udaljenom kopijom i "
+"sa izvornim QGIS repozitorijumom, potrebno je da:"
+
+#: ../../docs/developers_guide/git.rst:105
+msgid "Make a clone of your copy on your local disk"
+msgstr "Napravite klon svoje kopije na lokalnom disku"
+
+#: ../../docs/developers_guide/git.rst:112
+msgid ""
+"Connect the QGIS main repository (we will name it ``upstream``) to yours"
+msgstr ""
+"Povežete glavni QGIS repozitorijum (nazvaćemo ga ``upstream``) sa svojim"
+
+#: ../../docs/developers_guide/git.rst:118
+msgid "Check connected remote repositories"
+msgstr "Proverite povezane udaljene repozitorijume"
+
+#: ../../docs/developers_guide/git.rst:128
+msgid ""
+"Your online repository is now accessible from your local drive and you can "
+"interact with it using the name ``origin``. Whenever you'd like to fetch "
+"changes from the qgis/QGIS repository, use ``upstream``."
+msgstr ""
+"Vaš mrežni repozitorijum sada je dostupan sa lokalnog diska i možete mu "
+"pristupati pod nazivom ``origin``. Kada želite da preuzmete izmene iz "
+"repozitorijuma qgis/QGIS, upotrebite ``upstream``."
+
+#: ../../docs/developers_guide/git.rst:133
+msgid ""
+"In QGIS we keep our most stable code in the current release branch. "
+"``master`` branch contains code for the so called 'unstable' release series."
+" Periodically we will branch a release off master, and then continue "
+"stabilisation and selective incorporation of new features into master."
+msgstr ""
+"U QGIS-u najstabilniji kod čuvamo u grani trenutnog izdanja. Grana "
+"``master`` sadrži kod takozvane „nestabilne“ serije izdanja. Povremeno iz "
+"grane master izdvajamo granu za izdanje, a zatim nastavljamo stabilizaciju i"
+" selektivno uključivanje novih funkcija u master."
+
+#: ../../docs/developers_guide/git.rst:138
+msgid ""
+"See the :source:`INSTALL <INSTALL.md>` file in the source tree for specific "
+"instructions on building development versions."
+msgstr ""
+"Pogledajte datoteku :source:`INSTALL <INSTALL.md>` u stablu izvornog koda za"
+" posebna uputstva za izgradnju razvojnih verzija."
+
+#: ../../docs/developers_guide/git.rst:142
+msgid "Procedure"
+msgstr "Postupak"
+
+#: ../../docs/developers_guide/git.rst:150
+msgid "Initial announcement on mailing list or issues repo:"
+msgstr ""
+"Početna najava na listi e-pošte ili u repozitorijumu prijavljenih problema:"
+
+#: ../../docs/developers_guide/git.rst:145
+msgid ""
+"Before starting, make an announcement on the developer mailing list to see "
+"if another developer is already working on the same feature. You can also "
+"mention your interest as a comment in the issue report if one exists in the "
+"repo. If the new feature requires any changes to the QGIS architecture, a "
+"`QGIS Enhancement Proposal (QEP) <https://github.com/qgis/QGIS-Enhancement-"
+"Proposals/>`_ is needed."
+msgstr ""
+"Pre početka najavite rad na listi e-pošte za programere da biste proverili "
+"da li neko drugi već radi na istoj funkciji. Ako u repozitorijumu postoji "
+"odgovarajuća prijava problema, možete i tamo u komentaru izraziti svoje "
+"interesovanje. Ako nova funkcija zahteva promene arhitekture QGIS-a, "
+"potreban je `predlog unapređenja QGIS-a (QEP) <https://github.com/qgis/QGIS-"
+"Enhancement-Proposals/>`_."
+
+#: ../../docs/developers_guide/git.rst:159
+msgid "Create a branch in your local repository:"
+msgstr "Napravite granu u lokalnom repozitorijumu:"
+
+#: ../../docs/developers_guide/git.rst:153
+msgid ""
+"Create a new git branch for the development of the new feature, based on "
+"latest state of the master branch."
+msgstr ""
+"Napravite novu git granu za razvoj nove funkcije, zasnovanu na najnovijem "
+"stanju grane master."
+
+#: ../../docs/developers_guide/git.rst:163
+msgid "Now you can start developing:"
+msgstr "Sada možete početi razvoj:"
+
+#: ../../docs/developers_guide/git.rst:162
+msgid ""
+"Code your changes in your local disk with your usual IDE. Remember to write "
+"tests suite for your modifications, when appropriate."
+msgstr ""
+"Pišite izmene koda na lokalnom disku u svom uobičajenom integrisanom "
+"razvojnom okruženju (IDE). Ne zaboravite da, kada je primereno, napišete "
+"skup testova za svoje izmene."
+
+#: ../../docs/developers_guide/git.rst:165
+msgid "Proper formatting, spell check, and code quality control"
+msgstr "Pravilno formatiranje, provera pravopisa i kontrola kvaliteta koda"
+
+#: ../../docs/developers_guide/git.rst:167
+msgid ""
+"Proper formatting, spell check, and code quality control are managed from a "
+"pre-commit git hook."
+msgstr ""
+"Pravilnim formatiranjem, proverom pravopisa i kontrolom kvaliteta koda "
+"upravlja git pre-commit kuka."
+
+#: ../../docs/developers_guide/git.rst:169
+msgid "This can be automated by running:"
+msgstr "Ovo se može automatizovati pokretanjem:"
+
+#: ../../docs/developers_guide/git.rst:175
+msgid "The spell checker script can also be run alone with:"
+msgstr "Skripta za proveru pravopisa može se pokrenuti i samostalno pomoću:"
+
+#: ../../docs/developers_guide/git.rst:194
+msgid "Commit your changes to the git repo:"
+msgstr "Sačuvajte izmene u komit u git repozitorijumu:"
+
+#: ../../docs/developers_guide/git.rst:182
+msgid ""
+"When making a commit, put a descriptive comment and rather do several small "
+"commits if the changes across a number of files are unrelated. Conversely we"
+" prefer you to group related changes into a single commit."
+msgstr ""
+"Prilikom pravljenja komita unesite opisni komentar i radije napravite "
+"nekoliko manjih komita ako izmene u više datoteka nisu međusobno povezane. "
+"Obrnuto, preporučujemo da povezane izmene grupišete u jedan komit."
+
+#: ../../docs/developers_guide/git.rst:191
+msgid ""
+"Without the ``-m`` option, a new editor window will open for you to write "
+"your commit message."
+msgstr ""
+"Bez opcije ``-m`` otvoriće se novi prozor uređivača u kom možete napisati "
+"poruku komita."
+
+#: ../../docs/developers_guide/git.rst:193
+msgid ""
+"`Here are some recommendations "
+"<https://www.conventionalcommits.org/en/v1.0.0/#summary>`_ about commit "
+"description format."
+msgstr ""
+"`Ovde se nalaze preporuke "
+"<https://www.conventionalcommits.org/en/v1.0.0/#summary>`_ o formatu opisa "
+"komita."
+
+#: ../../docs/developers_guide/git.rst:196
+msgid ""
+"Now, you may want to share your work with QGIS community members. Push your "
+"new feature up to your online fork repository by doing:"
+msgstr ""
+"Sada možda želite da podelite svoj rad sa članovima QGIS zajednice. "
+"Pošaljite novu funkciju u svoju mrežnu kopiju repozitorijuma na sledeći "
+"način:"
+
+#: ../../docs/developers_guide/git.rst:203
+msgid ""
+"If the branch already exists, your changes will be pushed into it, "
+"otherwise, it is created."
+msgstr ""
+"Ako grana već postoji, izmene će biti poslate u nju; u suprotnom će biti "
+"napravljena."
+
+#: ../../docs/developers_guide/git.rst:216
+msgid ":ref:`Submit your changes <submit_patch>` with a pull-request"
+msgstr ":ref:`Pošaljite izmene <submit_patch>` zahtevom za spajanje"
+
+#: ../../docs/developers_guide/git.rst:207
+msgid ""
+"With opening the pull-request, the automated test suite is triggered and "
+"checks whether your changes follow the coding guidelines of QGIS and do not "
+"break any existing feature. You'd need to fix any reported issues before "
+"your branch is merged upstream."
+msgstr ""
+"Otvaranjem zahteva za spajanje pokreće se automatizovani skup testova koji "
+"proverava da li izmene prate smernice za pisanje QGIS koda i da li "
+"narušavaju postojeće funkcije. Pre spajanja grane u izvorni repozitorijum "
+"potrebno je da otklonite sve prijavljene probleme."
+
+#: ../../docs/developers_guide/git.rst:212
+msgid ""
+"We use `GitHub actions <https://docs.github.com/en/actions>`_ to manage the "
+"tests to be run on the repository. For convenience, you can enable the "
+"actions on your repository so that the tests are run when you push the "
+"changes. You'd then open the pull request after they all passed, making the "
+"review process more efficient."
+msgstr ""
+"Za upravljanje testovima koji se izvršavaju u repozitorijumu koristimo "
+"`GitHub Actions <https://docs.github.com/en/actions>`_. Radi praktičnosti "
+"možete omogućiti ove radnje u svom repozitorijumu, tako da se testovi "
+"izvršavaju kada pošaljete izmene. Zahtev za spajanje zatim otvorite kada svi"
+" testovi prođu, čime postupak pregleda postaje efikasniji."
+
+#: ../../docs/developers_guide/git.rst:227
+msgid "Rebase to upstream master regularly:"
+msgstr "Redovno prebazirajte na izvornu granu master:"
+
+#: ../../docs/developers_guide/git.rst:219
+msgid ""
+"It is recommended to rebase to incorporate the changes in master to the "
+"branch on a regular basis. This makes it easier to merge the branch back to "
+"master later. After a rebase you need to ``git push -f`` to your forked "
+"repo."
+msgstr ""
+"Preporučuje se redovno prebaziranje kako biste u svoju granu uključivali "
+"izmene iz grane master. To olakšava kasnije spajanje grane u master. Posle "
+"prebaziranja potrebno je da izvršite ``git push -f`` u svoju kopiju "
+"repozitorijuma."
+
+#: ../../docs/developers_guide/git.rst:229
+msgid "See the following sites for information on becoming a GIT master."
+msgstr ""
+"Pogledajte sledeće sajtove za informacije o tome kako postati majstor za "
+"GIT."
+
 #: ../../docs/developers_guide/git.rst:231
 msgid "https://git-scm.com/book/en/v2"
 msgstr "https://git-scm.com/book/en/v2"
@@ -45,3 +488,319 @@ msgstr "https://gitready.com"
 #: ../../docs/developers_guide/git.rst:233
 msgid "https://support.github.com/"
 msgstr "https://support.github.com/"
+
+#: ../../docs/developers_guide/git.rst:236
+msgid "Testing before merging back to master"
+msgstr "Testiranje pre ponovnog spajanja u master"
+
+#: ../../docs/developers_guide/git.rst:238
+msgid ""
+"When you are finished with the new feature and happy with the stability, "
+"make an announcement on the developer list. Before merging back, the changes"
+" will be tested by developers and users."
+msgstr ""
+"Kada završite novu funkciju i budete zadovoljni njenom stabilnošću, najavite"
+" to na listi za programere. Pre spajanja nazad, izmene će testirati "
+"programeri i korisnici."
+
+#: ../../docs/developers_guide/git.rst:245
+msgid "Submitting Pull Requests"
+msgstr "Slanje zahteva za spajanje"
+
+#: ../../docs/developers_guide/git.rst:247
+msgid ""
+"There are a few guidelines that will help you to get your patches and pull "
+"requests into QGIS easily, and help us deal with the patches that are sent "
+"to us easily."
+msgstr ""
+"Postoji nekoliko smernica koje će vam pomoći da lakše uključite svoje zakrpe"
+" i zahteve za spajanje u QGIS, a nama olakšati obradu pristiglih zakrpa."
+
+#: ../../docs/developers_guide/git.rst:251
+msgid ""
+"In general it is easier for developers if you submit GitHub pull requests. "
+"We do not describe Pull Requests here, but rather refer you to the `GitHub "
+"pull request documentation <https://docs.github.com/en/pull-"
+"requests/collaborating-with-pull-requests/proposing-changes-to-your-work-"
+"with-pull-requests/about-pull-requests>`_."
+msgstr ""
+"Programerima je uglavnom lakše ako pošaljete GitHub zahtev za spajanje. Ovde"
+" ne opisujemo zahteve za spajanje, već vas upućujemo na `GitHub "
+"dokumentaciju o zahtevima za spajanje <https://docs.github.com/en/pull-"
+"requests/collaborating-with-pull-requests/proposing-changes-to-your-work-"
+"with-pull-requests/about-pull-requests>`_."
+
+#: ../../docs/developers_guide/git.rst:255
+msgid ""
+"If you make a pull request we ask that you please merge master to your PR "
+"branch regularly so that your PR is always mergeable to the upstream master "
+"branch."
+msgstr ""
+"Ako otvorite zahtev za spajanje, molimo da redovno spajate master u svoju PR"
+" granu kako bi vaš zahtev uvek mogao da se spoji u izvornu granu master."
+
+#: ../../docs/developers_guide/git.rst:259
+msgid ""
+"Pull requests will cause various checks of the Continuous Integration (CI) "
+"system to run: building for different environments and running tests, "
+"running code linters, spell checkers, etc. Make sure to look at the results "
+"of those checks and try to address issues they raise. Of course, you can ask"
+" a question in the pull request if you need help from other developers to "
+"understand and/or resolve an issue."
+msgstr ""
+"Zahtevi za uključivanje izmena pokreću različite provere sistema "
+"kontinuirane integracije (CI): izgradnju za različita okruženja i "
+"izvršavanje testova, statičke provere koda, proveru pravopisa i drugo. "
+"Obavezno pogledajte rezultate tih provera i pokušajte da otklonite "
+"prijavljene probleme. Naravno, ako vam treba pomoć drugih programera da "
+"razumete i/ili rešite problem, možete postaviti pitanje u zahtevu za "
+"uključivanje izmena."
+
+#: ../../docs/developers_guide/git.rst:266
+msgid ""
+"If you are a developer and wish to evaluate the pull request queue, there is"
+" a very nice `tool that lets you do this from the command line "
+"<https://changelog.com/posts/git-pulls-command-line-tool-for-github-pull-"
+"requests>`_"
+msgstr ""
+"Ako ste programer i želite da pregledate red zahteva za uključivanje izmena,"
+" postoji veoma dobra `alatka koja to omogućava iz komandne linije "
+"<https://changelog.com/posts/git-pulls-command-line-tool-for-github-pull-"
+"requests>`_"
+
+#: ../../docs/developers_guide/git.rst:270
+msgid ""
+"In general when you submit a PR you should take the responsibility to follow"
+" it through to completion - respond to queries posted by other developers, "
+"seek out a 'champion' for your feature and give them a gentle reminder "
+"occasionally if you see that your PR is not being acted on. Please bear in "
+"mind that the QGIS project is driven by volunteer effort and people may not "
+"be able to attend to your PR instantaneously. We do scan the incoming pull "
+"requests but sometimes we miss things. Don't be offended or alarmed. Try to "
+"identify a developer to help you and contact them asking them if they can "
+"look at your patch. If you feel the PR is not receiving the attention it "
+"deserves your options to accelerate it should be (in order of priority):"
+msgstr ""
+"Kada podnesete PR, u načelu treba da preuzmete odgovornost da ga pratite do "
+"završetka: odgovarajte na pitanja drugih programera, pronađite „zagovornika“"
+" svoje mogućnosti i povremeno ga ljubazno podsetite ako vidite da se po "
+"vašem PR-u ne postupa. Imajte u vidu da se projekat QGIS zasniva na "
+"dobrovoljnom radu i da ljudi možda neće moći odmah da se posvete vašem PR-u."
+" Pregledamo pristigle zahteve, ali ponekad nešto previdimo. Nemojte se "
+"uvrediti ili zabrinuti. Pokušajte da pronađete programera koji vam može "
+"pomoći i zamolite ga da pogleda vašu zakrpu. Ako smatrate da PR ne dobija "
+"zasluženu pažnju, možete pokušati da ubrzate postupak na sledeće načine "
+"(redosledom prioriteta):"
+
+#: ../../docs/developers_guide/git.rst:281
+msgid ""
+"Help review others' pull requests to free the person assigned to yours."
+msgstr ""
+"Pomozite u pregledu tuđih zahteva za uključivanje izmena da biste oslobodili"
+" vreme osobi zaduženoj za vaš zahtev."
+
+#: ../../docs/developers_guide/git.rst:282
+msgid ""
+"Send a message to the mailing list 'marketing' your PR and how wonderful it "
+"will be to have it included in the code base."
+msgstr ""
+"Pošaljite poruku na listu za dopisivanje u kojoj predstavljate svoj PR i "
+"objašnjavate koliko bi korisno bilo njegovo uključivanje u kod."
+
+#: ../../docs/developers_guide/git.rst:284
+msgid ""
+"Send a message to the person your PR has been assigned to in the PR queue."
+msgstr "Pošaljite poruku osobi kojoj je vaš PR dodeljen u redu zahteva."
+
+#: ../../docs/developers_guide/git.rst:285
+msgid ""
+"Send a message to the project steering committee asking them to help see "
+"your PR incorporated into the code base."
+msgstr ""
+"Pošaljite poruku upravnom odboru projekta i zamolite ga za pomoć pri "
+"uključivanju vašeg PR-a u kod."
+
+#: ../../docs/developers_guide/git.rst:289
+msgid "Best practice for creating a pull request"
+msgstr "Dobre prakse za pravljenje zahteva za uključivanje izmena"
+
+#: ../../docs/developers_guide/git.rst:291
+msgid "Always start a feature branch from current master."
+msgstr "Granu za novu mogućnost uvek započnite od trenutne grane master."
+
+#: ../../docs/developers_guide/git.rst:292
+msgid ""
+"If you are coding a feature branch, don't \"merge\" anything into that "
+"branch, rather rebase as described in the next point to keep your history "
+"clean."
+msgstr ""
+"Ako pišete kod na grani za novu mogućnost, nemojte spajati druge grane u "
+"nju, već promenite osnovu grane kao što je opisano u sledećoj tački, kako "
+"biste sačuvali urednu istoriju."
+
+#: ../../docs/developers_guide/git.rst:294
+msgid ""
+"Before you create a pull request do ``git fetch upstream`` and ``git rebase "
+"upstream/master`` (given upstream is the remote for qgis user and not your "
+"own remote, check your ``.git/config`` or do ``git remote -v | grep "
+"github.com/qgis``)."
+msgstr ""
+"Pre pravljenja zahteva za uključivanje izmena izvršite ``git fetch "
+"upstream`` i ``git rebase upstream/master`` (pod uslovom da je upstream "
+"udaljeni repozitorijum korisnika qgis, a ne vaš; proverite ``.git/config`` "
+"ili izvršite ``git remote -v | grep github.com/qgis``)."
+
+#: ../../docs/developers_guide/git.rst:298
+msgid ""
+"You may do a git rebase like in the last line repeatedly without doing any "
+"damage (as long as the only purpose of your branch is to get merged into "
+"master)."
+msgstr ""
+"Promenu osnove grane pomoću git rebase iz prethodnog reda možete ponavljati "
+"bez štetnih posledica (dokle god je jedina svrha vaše grane da se spoji sa "
+"granom master)."
+
+#: ../../docs/developers_guide/git.rst:301
+msgid ""
+"Attention: After a rebase you need to ``git push -f`` to your forked repo. "
+"**CORE DEVS: DO NOT DO THIS ON THE QGIS PUBLIC REPOSITORY!**"
+msgstr ""
+"Pažnja: Nakon promene osnove grane morate izvršiti ``git push -f`` u svoju "
+"kopiju repozitorijuma. **GLAVNI PROGRAMERI: NEMOJTE TO RADITI U JAVNOM "
+"REPOZITORIJUMU QGIS-a!**"
+
+#: ../../docs/developers_guide/git.rst:306
+msgid "Special labels to notify documentors"
+msgstr "Posebne oznake za obaveštavanje autora dokumentacije"
+
+#: ../../docs/developers_guide/git.rst:308
+msgid ""
+"There is a special label (``Needs Documentation``) that can be assigned by "
+"reviewers to your pull request to automatically generate issue reports in "
+"QGIS-Documentation repository as soon as your pull request is merged. "
+"Remember to mention whether your feature deserves such a label."
+msgstr ""
+"Postoji posebna oznaka (``Needs Documentation``) koju recenzenti mogu "
+"dodeliti vašem zahtevu za uključivanje izmena kako bi se automatski "
+"napravile prijave u repozitorijumu QGIS-Documentation čim zahtev bude "
+"spojen. Ne zaboravite da navedete da li vaša mogućnost zaslužuje tu oznaku."
+
+#: ../../docs/developers_guide/git.rst:313
+msgid ""
+"Moreover, you can add special tags to your commit messages to provide more "
+"information to documenters. The commit message is then added to the "
+"generated issue report:"
+msgstr ""
+"Pored toga, u poruke izmena možete dodati posebne oznake koje pružaju više "
+"informacija autorima dokumentacije. Poruka izmene zatim se dodaje u "
+"generisanu prijavu:"
+
+#: ../../docs/developers_guide/git.rst:316
+msgid ""
+"``[needs-docs]`` to instruct doc writers to please add some extra "
+"documentation after a fix or addition to an already existing functionality."
+msgstr ""
+"``[needs-docs]`` upućuje autore dokumentacije da dodaju dokumentaciju nakon "
+"ispravke ili dopune postojeće funkcionalnosti."
+
+#: ../../docs/developers_guide/git.rst:318
+msgid ""
+"``[feature]`` in case of new functionality. Filling a good description in "
+"your PR will be a good start."
+msgstr ""
+"``[feature]`` koristi se za novu funkcionalnost. Dobar opis u PR-u biće "
+"dobro polazište."
+
+#: ../../docs/developers_guide/git.rst:321
+msgid ""
+"Please devs use these labels (case insensitive) so doc writers have issues "
+"to work on and have an overview of things to do. BUT please also take time "
+"to add some text: either in the commit OR in the docs itself."
+msgstr ""
+"Molimo programere da koriste ove oznake (veličina slova nije bitna) kako bi "
+"autori dokumentacije imali prijave na kojima mogu da rade i pregled "
+"preostalog posla. ALI odvojite vreme i da dodate tekst: bilo u poruci "
+"izmene, bilo u samu dokumentaciju."
+
+#: ../../docs/developers_guide/git.rst:327
+msgid "Due Diligence"
+msgstr "Dužna pažnja"
+
+#: ../../docs/developers_guide/git.rst:329
+msgid ""
+"QGIS is licensed under the GPL. You should make every effort to ensure you "
+"only submit patches which are unencumbered by conflicting intellectual "
+"property rights. Also do not submit code that you are not happy to have made"
+" available under the GPL."
+msgstr ""
+"QGIS je licenciran pod GPL licencom. Uložite svaki napor da šaljete samo "
+"zakrpe koje nisu opterećene nespojivim pravima intelektualne svojine. Takođe"
+" nemojte slati kod za koji ne želite da bude dostupan pod GPL licencom."
+
+#: ../../docs/developers_guide/git.rst:335
+msgid "Pull Requests merge criteria"
+msgstr "Kriterijumi za spajanje zahteva za uključivanje izmena"
+
+#: ../../docs/developers_guide/git.rst:337
+msgid ""
+"Please see `QEP 323 - Change submission and merge policies "
+"<https://github.com/qgis/QGIS-Enhancement-"
+"Proposals/blob/master/qep-323-code-submission-policy.md>`_ for the current "
+"policies regarding acceptable pull request submission."
+msgstr ""
+"Pogledajte `QEP 323 – Pravila za podnošenje i spajanje izmena "
+"<https://github.com/qgis/QGIS-Enhancement-"
+"Proposals/blob/master/qep-323-code-submission-policy.md>`_ za važeća pravila"
+" o prihvatljivom podnošenju zahteva za uključivanje izmena."
+
+#: ../../docs/developers_guide/git.rst:341
+msgid "Obtaining GIT Write Access"
+msgstr "Dobijanje pristupa za pisanje u GIT"
+
+#: ../../docs/developers_guide/git.rst:343
+msgid ""
+"Write access to QGIS source tree is by invitation. Typically when a person "
+"submits several (there is no fixed number here) substantial patches that "
+"demonstrate basic competence and understanding of C++ and QGIS coding "
+"conventions, one of the PSC members or other existing developers can "
+"nominate that person to the PSC for granting of write access. The nominator "
+"should give a basic promotional paragraph of why they think that person "
+"should gain write access. In some cases we will grant write access to non "
+"C++ developers e.g. for translators and documentors. In these cases, the "
+"person should still have demonstrated ability to submit patches and should "
+"ideally have submitted several substantial patches that demonstrate their "
+"understanding of modifying the code base without breaking things, etc."
+msgstr ""
+"Pristup za pisanje u izvorno stablo QGIS-a dobija se po pozivu. Obično, kada"
+" osoba pošalje nekoliko značajnih zakrpa (nema unapred određenog broja) koje"
+" pokazuju osnovnu stručnost i razumevanje C++ jezika i QGIS konvencija "
+"kodiranja, neki član PSC-a ili postojeći programer može predložiti PSC-u da "
+"joj se dodeli pristup za pisanje. Predlagač treba ukratko da obrazloži zašto"
+" smatra da ta osoba treba da dobije pristup. U nekim slučajevima pristup za "
+"pisanje dodeljujemo i osobama koje ne programiraju u C++ jeziku, na primer "
+"prevodiocima i autorima dokumentacije. I u tim slučajevima osoba treba da "
+"pokaže sposobnost slanja zakrpa i po mogućnosti prethodno pošalje nekoliko "
+"značajnih zakrpa koje potvrđuju da ume da menja kod bez narušavanja njegovog"
+" rada i slično."
+
+#: ../../docs/developers_guide/git.rst:355
+msgid ""
+"Since moving to GIT, we are less likely to grant write access to new "
+"developers since it is trivial to share code within github by forking QGIS "
+"and then issuing pull requests."
+msgstr ""
+"Od prelaska na GIT ređe dodeljujemo pristup za pisanje novim programerima, "
+"jer je deljenje koda na GitHubu jednostavno: napravi se kopija QGIS "
+"repozitorijuma, a zatim se pošalju zahtevi za uključivanje izmena."
+
+#: ../../docs/developers_guide/git.rst:359
+msgid ""
+"Always check that everything compiles before making any commits / pull "
+"requests. Try to be aware of possible breakages your commits may cause for "
+"people building on other platforms and with older / newer versions of "
+"libraries."
+msgstr ""
+"Uvek proverite da li se sve kompajlira pre beleženja izmena ili slanja "
+"zahteva za uključivanje izmena. Vodite računa o mogućim problemima koje vaše"
+" izmene mogu izazvati osobama koje grade program na drugim platformama i sa "
+"starijim ili novijim verzijama biblioteka."
