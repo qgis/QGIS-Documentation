@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,128 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:15
+msgid "Reading And Storing Settings"
+msgstr "Čitanje i čuvanje podešavanja"
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:18
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Za primere koda na ovoj stranici potrebni su sledeći uvozi modula ako radite"
+" izvan PyQGIS konzole:"
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:33
+msgid ""
+"Many times it is useful for a plugin to save some variables so that the user"
+" does not have to enter or select them again next time the plugin is run."
+msgstr ""
+"Često je korisno da dodatak sačuva promenljive kako ih korisnik ne bi ponovo"
+" unosio ili birao pri sledećem pokretanju."
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:36
+msgid ""
+"These variables can be saved and retrieved with help of Qt and QGIS API. For"
+" each variable, you should pick a key that will be used to access the "
+"variable --- for user's favourite color you could use key "
+"\"favourite_color\" or any other meaningful string. It is recommended to "
+"give some structure to naming of keys."
+msgstr ""
+"Promenljive se mogu sačuvati i preuzeti pomoću Qt i QGIS API-ja. Za svaku "
+"izaberite ključ za pristup — za omiljenu boju korisnika, na primer, "
+"\"favourite_color\" ili drugi smisleni niz. Preporučuje se strukturirano "
+"imenovanje ključeva."
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:41
+msgid "We can differentiate between several types of settings:"
+msgstr "Razlikujemo nekoliko tipova podešavanja:"
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:45
+msgid ""
+"**global settings** --- they are bound to the user at a particular machine. "
+"QGIS itself stores a lot of global settings, for example, main window size "
+"or default snapping tolerance. Settings are handled using the "
+":class:`QgsSettings <qgis.core.QgsSettings>` class, through for example the "
+":meth:`setValue() <qgis.core.QgsSettings.setValue>` and :meth:`value() "
+"<qgis.core.QgsSettings.value>` methods."
+msgstr ""
+"**opšta podešavanja** — vezana su za korisnika na određenom računaru. QGIS "
+"čuva mnogo takvih podešavanja, npr. veličinu glavnog prozora ili "
+"podrazumevanu toleranciju naleganja. Njima upravlja klasa "
+":class:`QgsSettings <qgis.core.QgsSettings>`, na primer metodama "
+":meth:`setValue() <qgis.core.QgsSettings.setValue>` i :meth:`value() "
+"<qgis.core.QgsSettings.value>`."
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:52
+msgid "Here you can see an example of how these methods are used."
+msgstr "Evo primera upotrebe tih metoda."
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:73
+msgid ""
+"The second parameter of the :meth:`value() <qgis.core.QgsSettings.value>` "
+"method is optional and specifies the default value that is returned if there"
+" is no previous value set for the passed setting name."
+msgstr ""
+"Drugi parametar metode :meth:`value() <qgis.core.QgsSettings.value>` nije "
+"obavezan i određuje podrazumevanu vrednost ako za prosleđeni naziv "
+"podešavanja nije prethodno postavljena vrednost."
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:77
+msgid ""
+"For a method to pre-configure the default values of the global settings "
+"through the  :file:`qgis_global_settings.ini` file, see "
+":ref:`deploying_organization` for further details."
+msgstr ""
+"O pripremi podrazumevanih vrednosti opštih podešavanja kroz datoteku "
+":file:`qgis_global_settings.ini` pročitajte detaljnije u "
+":ref:`deploying_organization`."
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:83
+msgid ""
+"**project settings** --- vary between different projects and therefore they "
+"are connected with a project file. Map canvas background color or "
+"destination coordinate reference system (CRS) are examples --- white "
+"background and WGS84 might be suitable for one project, while yellow "
+"background and UTM projection are better for another one."
+msgstr ""
+"**podešavanja projekta** — razlikuju se po projektima i zato su vezana za "
+"datoteku projekta. Primeri su boja pozadine platna ili ciljni koordinatni "
+"referentni sistem (CRS): bela pozadina i WGS84 mogu odgovarati jednom "
+"projektu, a žuta pozadina i UTM projekcija drugom."
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:89
+msgid "An example of usage follows."
+msgstr "Sledi primer upotrebe."
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:119
+msgid ""
+"As you can see, the :meth:`writeEntry() <qgis.core.QgsProject.writeEntry>` "
+"method is used for many data types (integer, string, list), but several "
+"methods exist for reading the setting value back, and the corresponding one "
+"has to be selected for each data type."
+msgstr ""
+"Metoda :meth:`writeEntry() <qgis.core.QgsProject.writeEntry>` koristi se za "
+"više tipova podataka (ceo broj, tekstualni niz, spisak), ali za čitanje "
+"postoje zasebne metode, pa za svaki tip treba izabrati odgovarajuću."
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:126
+msgid ""
+"**map layer settings** --- these settings are related to a particular "
+"instance of a map layer with a project. They are *not* connected with "
+"underlying data source of a layer, so if you create two map layer instances "
+"of one shapefile, they will not share the settings. The settings are stored "
+"inside the project file, so if the user opens the project again, the layer-"
+"related settings will be there again. The value for a given setting is "
+"retrieved using the :meth:`customProperty() "
+"<qgis.core.QgsMapLayer.customProperty>` method, and can be set using the "
+":meth:`setCustomProperty() <qgis.core.QgsMapLayer.setCustomProperty>` one."
+msgstr ""
+"**podešavanja sloja karte** — odnose se na određenu instancu sloja u "
+"projektu. *Nisu* povezana sa osnovnim izvorom podataka, pa dve instance "
+"jednog shapefile-a neće deliti podešavanja. Čuvaju se u datoteci projekta i "
+"vraćaju pri njegovom ponovnom otvaranju. Vrednost podešavanja dobija se "
+"metodom :meth:`customProperty() <qgis.core.QgsMapLayer.customProperty>`, a "
+"postavlja metodom :meth:`setCustomProperty() "
+"<qgis.core.QgsMapLayer.setCustomProperty>`."
