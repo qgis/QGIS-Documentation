@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,34 +35,538 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:2
+msgid "Lesson: Systematic Sampling Design"
+msgstr "Lekcija: Plan sistematskog uzorkovanja"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:4
+msgid ""
+"You have already digitized a set of polygons that represent the forest "
+"stands, but you don't have information about the forest just yet. For that "
+"purpose you can design a survey to inventory the whole forest area and then "
+"estimate its parameters. In this lesson you will create a systematic set of "
+"sampling plots."
+msgstr ""
+"Već ste digitalizovali skup poligona koji predstavljaju šumske sastojine, "
+"ali još nemate informacije o šumi. U tu svrhu možete isplanirati inventuru "
+"celog šumskog područja i zatim proceniti njegove parametre. U ovoj lekciji "
+"napravićete sistematski raspoređen skup oglednih površina."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:9
+msgid ""
+"When you start planning your forest inventory it is important to clearly "
+"define the objectives, the types of sample plots that will be used, and the "
+"data that will be collected to achieve the objectives. For each individual "
+"case, those will depend on the type of forest and the management purpose; "
+"and should be carefully planned by someone with forestry knowledge. In this "
+"lesson, you will implement a theoretical inventory based on a systematic "
+"sampling plot design."
+msgstr ""
+"Kada počinjete da planirate inventuru šuma, važno je jasno definisati "
+"ciljeve, tipove oglednih površina i podatke koji će se prikupljati radi "
+"ostvarenja ciljeva. U svakom pojedinačnom slučaju to zavisi od tipa šume i "
+"cilja gazdovanja i treba da bude pažljivo isplanirano od strane osobe sa "
+"znanjem iz šumarstva. U ovoj lekciji sprovešćete teorijsku inventuru "
+"zasnovanu na sistematskom rasporedu oglednih površina."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:16
+msgid ""
+"**The goal for this lesson:** To create a systematic sampling plot design to"
+" survey the forest area."
+msgstr ""
+"**Cilj ove lekcije:** Napraviti sistematski raspored oglednih površina za "
+"inventuru šumskog područja."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:20
+msgid "Inventorying the Forest"
+msgstr "Inventura šume"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:22
+msgid ""
+"There are several methods to inventory forests, each of them suiting "
+"different purposes and conditions. For example, one very accurate way to "
+"inventory a forest (if you consider only tree species) would be to visit the"
+" forest and make a list of every tree and their characteristics. As you can "
+"imagine this is not commonly applicable except for some small areas or some "
+"special situations."
+msgstr ""
+"Postoji više metoda za inventuru šuma, a svaka odgovara različitim namenama "
+"i uslovima. Na primer, veoma precizan način inventure šume (ako uzimate u "
+"obzir samo vrste drveća) bio bi da obiđete šumu i popišete svako stablo i "
+"njegove osobine. Kao što možete zamisliti, to obično nije primenljivo osim "
+"na malim područjima ili u posebnim situacijama."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:28
+msgid ""
+"The most common way to find out about a forest is by sampling it, that is, "
+"taking measurements in different locations at the forest and generalizing "
+"that information to the whole forest. These measurements are often made in "
+"*sample plots* that are smaller forest areas that can be easily measured. "
+"The sample plots can be of any size (for ex. 50 m2, 0.5 ha) and form (for "
+"ex. circular, rectangular, variable size), and can be located in the forest "
+"in different ways (for ex. randomly, systematically, along lines). The size,"
+" form and location of the sample plots are usually decided following "
+"statistical, economical and practical considerations. If you have no "
+"forestry knowledge, you might be interested in reading `this Wikipedia "
+"article <https://en.wikipedia.org/wiki/Forest_inventory>`_."
+msgstr ""
+"Najčešći način dobijanja informacija o šumi jeste uzorkovanje, odnosno "
+"merenje na različitim lokacijama u šumi i uopštavanje tih informacija na "
+"celu šumu. Ova merenja često se vrše na *oglednim površinama*, manjim "
+"delovima šume koji se lako mere. Ogledne površine mogu biti različitih "
+"veličina (npr. 50 m2, 0,5 ha) i oblika (npr. kružne, pravougaone, "
+"promenljive veličine), a u šumi mogu biti raspoređene na različite načine "
+"(npr. slučajno, sistematski, duž linija). Veličina, oblik i položaj oglednih"
+" površina obično se određuju na osnovu statističkih, ekonomskih i praktičnih"
+" razmatranja. Ako nemate znanja iz šumarstva, možda će vas zanimati `ovaj "
+"članak na Vikipediji <https://en.wikipedia.org/wiki/Forest_inventory>`_."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:40
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Implementing a Systematic Sampling "
+"Plot Design"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Izrada sistematskog rasporeda "
+"oglednih površina"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:42
+msgid ""
+"For the forest you are working with, the manager has decided that a "
+"systematic sampling design is the most appropriate for this forest and has "
+"decided that a fixed distance of 80 meters between the sample plots and "
+"sampling lines will yield reliable results (for this case, +- 5% average "
+"error at a probability of 68%). Variable size plots has been decided to be "
+"the most effective method for this inventory, for growing and mature stands,"
+" but a 4 meters fixed radius plots will be used for seedling stands."
+msgstr ""
+"Za šumu sa kojom radite, upravnik je odlučio da je sistematsko uzorkovanje "
+"najprikladnije i da će stalno rastojanje od 80 metara između oglednih "
+"površina i linija uzorkovanja dati pouzdane rezultate (u ovom slučaju, "
+"prosečna greška +- 5% uz verovatnoću od 68%). Odlučeno je da su površine "
+"promenljive veličine najefikasniji metod ove inventure za mlade i zrele "
+"sastojine, dok će se za sastojine podmlatka koristiti površine sa stalnim "
+"poluprečnikom od 4 metra."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:50
+msgid ""
+"In practice, you simply need to represented the sample plots as points that "
+"will be used by the field teams later:"
+msgstr ""
+"U praksi je potrebno samo da ogledne površine prikažete kao tačke koje će "
+"terenske ekipe kasnije koristiti:"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:53
+msgid ""
+"Open your :file:`digitizing_2012.qgs` project from the previous lesson."
+msgstr "Otvorite projekat :file:`digitizing_2012.qgs` iz prethodne lekcije."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:54
+msgid "Remove all the layers except ``forest_stands_2012``."
+msgstr "Uklonite sve slojeve osim ``forest_stands_2012``."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:55
+msgid "Save your project now as :file:`forest_inventory.qgs`"
+msgstr "Sada sačuvajte projekat kao :file:`forest_inventory.qgs`"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:57
+msgid ""
+"Now you need to create a rectangular grid of points separated 80 meters from"
+" each other:"
+msgstr ""
+"Sada treba da napravite pravougaonu mrežu tačaka koje su međusobno udaljene "
+"80 metara:"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:59
+msgid ""
+"Open :menuselection:`Vector --> Research Tools` |regularPoints| "
+":guilabel:`Regular points`."
+msgstr ""
+"Otvorite :menuselection:`Vektor --> Alatke za istraživanje` |regularPoints| "
+":guilabel:`Pravilno raspoređene tačke`."
+
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:216
 msgid "regularPoints"
 msgstr "regularPoints"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:60
+msgid ""
+"Press the drop-down button next to the :guilabel:`Input extent` field and "
+"from the :guilabel:`Calculate from Layer` menu, select "
+"``forest_stands_2012``."
+msgstr ""
+"Pritisnite dugme padajućeg menija pored polja :guilabel:`Ulazni prostorni "
+"obuhvat` i iz menija :guilabel:`Izračunaj iz sloja` izaberite "
+"``forest_stands_2012``."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:62
+msgid ""
+"In the :guilabel:`Point spacing/count` settings, enter ``80`` ``meters``."
+msgstr ""
+"U podešavanju :guilabel:`Razmak/broj tačaka` unesite ``80`` ``meters``."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:63
+msgid ""
+"Check the :guilabel:`Use point spacing` box to indicate that the value "
+"represents the distance between the points."
+msgstr ""
+"Uključite polje :guilabel:`Koristi razmak tačaka` da biste naznačili da "
+"vrednost predstavlja rastojanje između tačaka."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:65
+msgid ""
+"Under :guilabel:`Regular points`, save the output as "
+":file:`systematic_plots.shp` in the :file:`forestry\\\\sampling\\\\` folder."
+msgstr ""
+"U odeljku :guilabel:`Pravilno raspoređene tačke` sačuvajte rezultat kao "
+":file:`systematic_plots.shp` u fascikli :file:`forestry\\\\sampling\\\\`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:67
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:90
+msgid "Check :guilabel:`Open output file after running algorithm`."
+msgstr ""
+"Uključite :guilabel:`Otvori izlaznu datoteku nakon izvršavanja algoritma`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:68
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:91
+msgid "Press :guilabel:`Run`."
+msgstr "Pritisnite :guilabel:`Pokreni`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:70
+msgid ""
+"The suggested :guilabel:`Regular points` creates the systematic points "
+"starting in the upper-left corner of the extent of the selected polygon "
+"layer. If you want to add some randomness to this regular points, you could "
+"use a randomly calculated number between 0 and 80 (80 is the distance "
+"between our points), and then write it as the :guilabel:`Initial inset from "
+"corner (LH side)` parameter in the tool's dialog."
+msgstr ""
+"Predložena alatka :guilabel:`Pravilno raspoređene tačke` pravi sistematske "
+"tačke počevši od gornjeg levog ugla prostornog obuhvata izabranog "
+"poligonskog sloja. Ako želite da dodate izvesnu slučajnost ovim pravilno "
+"raspoređenim tačkama, možete upotrebiti slučajno izračunat broj između 0 i "
+"80 (80 je rastojanje između naših tačaka) i uneti ga kao parametar "
+":guilabel:`Početno odstojanje od ugla (leva strana)` u dijalogu alatke."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:77
+msgid ""
+"You notice that the tool has used the whole extent of your stands layer to "
+"generate a rectangular grid of points. But you are only interested on those "
+"points that are actually inside your forest area (see the images below):"
+msgstr ""
+"Primetićete da je alatka upotrebila ceo prostorni obuhvat sloja sastojina da"
+" napravi pravougaonu mrežu tačaka. Međutim, zanimaju vas samo tačke koje se "
+"zaista nalaze unutar šumskog područja (pogledajte slike ispod):"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:84
+msgid ""
+"From the Processing toolbox, open |gdal| :menuselection:`GDAL --> Vector "
+"geoprocessing --> Clip vector by mask layer`."
+msgstr ""
+"Iz panela sa alatkama za obradu otvorite |gdal| :menuselection:`GDAL --> "
+"Vektorsko geoprocesiranje --> Odseci vektor slojem maske`."
 
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:210
 msgid "gdal"
 msgstr "gdal"
 
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:86
+msgid "Select ``systematic_plots`` as the :guilabel:`Input layer`."
+msgstr "Izaberite ``systematic_plots`` kao :guilabel:`Ulazni sloj`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:87
+msgid "Set ``forest_stands_2012`` as the :guilabel:`Mask layer`."
+msgstr "Postavite ``forest_stands_2012`` kao :guilabel:`Sloj maske`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:88
+msgid ""
+"Save the :guilabel:`Clipped (mask)` result as "
+":file:`systematic_plots_clip.shp` in the :file:`forestry\\\\sampling\\\\` "
+"folder."
+msgstr ""
+"Sačuvajte rezultat :guilabel:`Odsečeno (maska)` kao "
+":file:`systematic_plots_clip.shp` u fascikli "
+":file:`forestry\\\\sampling\\\\`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:93
+msgid ""
+"You have now the points that the field teams will use to navigate to the "
+"designed sample plots locations. You can still prepare these points so that "
+"they are more useful for the field work. At the least you will have to add "
+"meaningful names for the points and export them to a format that can be used"
+" in their GPS devices."
+msgstr ""
+"Sada imate tačke koje će terenske ekipe koristiti za navigaciju do "
+"planiranih lokacija oglednih površina. Ove tačke možete dodatno pripremiti "
+"da budu korisnije za terenski rad. U najmanju ruku treba da im dodelite "
+"smislene nazive i izvezete ih u format koji se može koristiti na GPS "
+"uređajima."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:98
+msgid ""
+"Let's start with the naming of the sample plots. If you check the "
+":guilabel:`Attribute table` for the plots inside the forest area, you can "
+"see that you have the default :guilabel:`id` field automatically generated "
+"by the :guilabel:`Regular points` tool. Label the points to see them in the "
+"map and consider if you could use those numbers as part of your sample plot "
+"naming:"
+msgstr ""
+"Počnimo od naziva oglednih površina. Ako otvorite :guilabel:`Tabelu "
+"atributa` površina unutar šumskog područja, videćete podrazumevano polje "
+":guilabel:`id` koje je automatski napravila alatka :guilabel:`Pravilno "
+"raspoređene tačke`. Označite tačke da biste ih videli na karti i razmotrite "
+"možete li te brojeve koristiti kao deo naziva oglednih površina:"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:104
+msgid ""
+"Open the :menuselection:`Layer Properties -->` |labelingSingle| "
+":guilabel:`Labels` for the ``systematic_plots_clip`` layer."
+msgstr ""
+"Za sloj ``systematic_plots_clip`` otvorite :menuselection:`Svojstva sloja "
+"-->` |labelingSingle| :guilabel:`Oznake`."
+
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:214
 msgid "labelingSingle"
 msgstr "labelingSingle"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:106
+msgid "Turn the top menu into |labelingSingle| :guilabel:`Single Labels`."
+msgstr ""
+"U gornjem meniju izaberite |labelingSingle| :guilabel:`Pojedinačne oznake`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:107
+msgid "For the :guilabel:`Value` entry, select the field ``id``."
+msgstr "Za stavku :guilabel:`Vrednost` izaberite polje ``id``."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:108
+msgid ""
+"Go to the |labelbuffer| :guilabel:`Buffer` tab, check the :guilabel:`Draw "
+"text buffer` and set the buffer :guilabel:`Size` to ``1``."
+msgstr ""
+"Otvorite karticu |labelbuffer| :guilabel:`Bafer zona`, uključite "
+":guilabel:`Iscrtaj bafer zonu teksta` i postavite :guilabel:`Veličinu` bafer"
+" zone na ``1``."
 
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:212
 msgid "labelbuffer"
 msgstr "labelbuffer"
 
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:110
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:134
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:171
+msgid "Click :guilabel:`OK`."
+msgstr "Kliknite na :guilabel:`U redu`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:112
+msgid ""
+"Now look at the labels on your map. You can see that the points have been "
+"created and numbered first West to East and then North to South. If you look"
+" at the attribute table again, you will notice that the order in the table "
+"is following also that pattern. Unless you would have a reason to name the "
+"sample plots in a different way, naming them in a West-East/North-South "
+"fashion follows a logical order and is a good option."
+msgstr ""
+"Sada pogledajte oznake na karti. Videćete da su tačke napravljene i "
+"numerisane prvo od zapada ka istoku, a zatim od severa ka jugu. Ako ponovo "
+"pogledate tabelu atributa, primetićete da i redosled u tabeli prati isti "
+"obrazac. Ako nemate razlog da ogledne površine nazovete drugačije, "
+"imenovanje od zapada ka istoku i od severa ka jugu prati logičan redosled i "
+"predstavlja dobar izbor."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:119
+msgid ""
+"Nevertheless, the number values in the ``id`` field are not so good. It "
+"would be better if the naming would be something like ``p_1, p_2...``. You "
+"can create a new column for the ``systematic_plots_clip`` layer:"
+msgstr ""
+"Ipak, brojčane vrednosti u polju ``id`` nisu najpogodnije. Bilo bi bolje da "
+"nazivi izgledaju kao ``p_1, p_2...``. Možete napraviti novu kolonu u sloju "
+"``systematic_plots_clip``:"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:123
+msgid "Go to the :guilabel:`Attribute table` for ``systematic_plots_clip``."
+msgstr "Otvorite :guilabel:`Tabelu atributa` sloja ``systematic_plots_clip``."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:124
+msgid "Enable the |toggleEditing| edit mode."
+msgstr "Uključite režim uređivanja |toggleEditing|."
+
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:218
 msgid "toggleEditing"
 msgstr "toggleEditing"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:125
+msgid "Open the |calculateField| :sup:`Field calculator`:"
+msgstr "Otvorite |calculateField| :sup:`Kalkulator polja`:"
 
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:208
 msgid "calculateField"
 msgstr "calculateField"
 
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:127
+msgid "Check :guilabel:`Create a new field`"
+msgstr "Uključite :guilabel:`Napravi novo polje`"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:128
+msgid "Enter ``Plot_id`` as :guilabel:`Output field name`"
+msgstr "Unesite ``Plot_id`` kao :guilabel:`Naziv izlaznog polja`"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:129
+msgid "Set the :guilabel:`Output field type` to :guilabel:`Text (string)`."
+msgstr ""
+"Postavite :guilabel:`Tip izlaznog polja` na :guilabel:`Tekst (niska)`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:130
+msgid ""
+"In the :guilabel:`Expression` field, write, copy or construct this formula "
+"``concat('P_', @row_number )``. Remember that you can also double click on "
+"the elements inside the :guilabel:`Function list`. The ``concat`` function "
+"can be found under :guilabel:`String` and ``@row_number`` is under the "
+":guilabel:`Variables` group."
+msgstr ""
+"U polju :guilabel:`Izraz` napišite, kopirajte ili sastavite formulu "
+"``concat('P_', @row_number )``. Imajte u vidu da možete dvaput kliknuti i na"
+" elemente u :guilabel:`Listi funkcija`. Funkcija ``concat`` nalazi se u "
+"grupi :guilabel:`Niske`, a ``@row_number`` u grupi :guilabel:`Promenljive`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:135
+msgid "Disable the edit mode and save your changes."
+msgstr "Isključite režim uređivanja i sačuvajte promene."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:137
+msgid ""
+"Now you have a new column with plot names that are meaningful to you. For "
+"the ``systematic_plots_clip`` layer, change the field used for labeling to "
+"your new ``Plot_id`` field."
+msgstr ""
+"Sada imate novu kolonu sa smislenim nazivima oglednih površina. Za sloj "
+"``systematic_plots_clip`` promenite polje za označavanje u novo polje "
+"``Plot_id``."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:145
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Exporting Sample Plots as GPX format"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Izvoz oglednih površina u GPX "
+"format"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:147
+msgid ""
+"The field teams will be probably using a GPS device to locate the sample "
+"plots you planned. The next step is to export the points you created to a "
+"format that your GPS can read. QGIS allows you to save your point and line "
+"vector data in `GPS eXchange Format (GPX) "
+"<https://en.wikipedia.org/wiki/GPS_Exchange_Format>`_, which is an standard "
+"GPS data format that can be read by most of the specialized software. You "
+"need to be careful with selecting the CRS when you save your data:"
+msgstr ""
+"Terenske ekipe će verovatno koristiti GPS uređaj za pronalaženje planiranih "
+"oglednih površina. Sledeći korak je izvoz napravljenih tačaka u format koji "
+"GPS može da čita. QGIS omogućava čuvanje tačkastih i linijskih vektorskih "
+"podataka u formatu `GPS eXchange Format (GPX) "
+"<https://en.wikipedia.org/wiki/GPS_Exchange_Format>`_, standardnom formatu "
+"GPS podataka koji može čitati većina specijalizovanog softvera. Pri čuvanju "
+"podataka treba pažljivo izabrati CRS:"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:155
+msgid ""
+"Right-click ``systematic_plots_clip`` layer and select "
+":menuselection:`Export --> Save features as...`."
+msgstr ""
+"Kliknite desnim tasterom miša na sloj ``systematic_plots_clip`` i izaberite "
+":menuselection:`Izvoz --> Sačuvaj objekte kao...`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:161
+msgid "In :guilabel:`Format` select :guilabel:`GPS eXchange Format [GPX]`."
+msgstr ""
+"U odeljku :guilabel:`Format` izaberite :guilabel:`GPS eXchange Format "
+"[GPX]`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:162
+msgid ""
+"Save the output :guilabel:`File name` as :file:`plots_wgs84.gpx` in the "
+":file:`forestry\\\\sampling\\\\` folder."
+msgstr ""
+"Postavite izlazni :guilabel:`Naziv datoteke` na :file:`plots_wgs84.gpx` u "
+"fascikli :file:`forestry\\\\sampling\\\\`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:164
+msgid "In :guilabel:`CRS` select :guilabel:`Selected CRS`."
+msgstr "U odeljku :guilabel:`CRS` izaberite :guilabel:`Izabrani CRS`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:165
+msgid "Browse for :guilabel:`EPSG:4326 - WGS 84`."
+msgstr "Pronađite :guilabel:`EPSG:4326 - WGS 84`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:167
+msgid ""
+"The `GPX <https://gdal.org/en/latest/drivers/vector/gpx.html>`_ format "
+"accepts only this CRS, if you select a different one, QGIS will give no "
+"error but you will get an empty file."
+msgstr ""
+"Format `GPX <https://gdal.org/en/latest/drivers/vector/gpx.html>`_ prihvata "
+"samo ovaj CRS. Ako izaberete drugi, QGIS neće prijaviti grešku, ali dobićete"
+" praznu datoteku."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:172
+msgid ""
+"In the dialog that opens, select only the ``waypoints`` layer (the rest of "
+"the layers are empty)."
+msgstr ""
+"U dijalogu koji se otvori izaberite samo sloj ``waypoints`` (ostali slojevi "
+"su prazni)."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:175
+msgid ""
+"The inventory sample plots are now in a standard format that can be managed "
+"by most of the GPS software. The field teams can now upload the locations of"
+" the sample plots to their devices. That would be done by using the specific"
+" devices own software and the :file:`plots_wgs84.gpx` file you just saved. "
+"Other option would be to use the :guilabel:`GPS Tools` plugin but it would "
+"most likely involve setting the tool to work with your specific GPS device. "
+"If you are working with your own data and want to see how the tool works you"
+" can find out information about it in the section :ref:`working_gps` in the "
+"**QGIS User Manual**."
+msgstr ""
+"Ogledne površine za inventuru sada su u standardnom formatu koji većina GPS "
+"softvera može da obradi. Terenske ekipe sada mogu preneti lokacije oglednih "
+"površina na uređaje. To se radi pomoću softvera konkretnog uređaja i "
+"datoteke :file:`plots_wgs84.gpx` koju ste upravo sačuvali. Druga mogućnost "
+"je dodatak :guilabel:`GPS alatke`, ali bi najverovatnije bilo potrebno "
+"podesiti alatku za određeni GPS uređaj. Ako radite sa sopstvenim podacima i "
+"želite da vidite kako alatka radi, informacije možete pronaći u odeljku "
+":ref:`working_gps` u **Korisničkom priručniku za QGIS**."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:184
+msgid "Save your QGIS project now."
+msgstr "Sada sačuvajte QGIS projekat."
+
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:187
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:189
+msgid ""
+"You just saw how easily you can create a systematic sampling design to be "
+"used in a forest inventory. Creating other types of sampling designs will "
+"involve the use of different tools within QGIS, spreadsheets or scripting to"
+" calculate the coordinates of the sample plots, but the general idea remains"
+" the same."
+msgstr ""
+"Upravo ste videli kako lako možete napraviti plan sistematskog uzorkovanja "
+"za inventuru šuma. Izrada drugih planova uzorkovanja zahteva korišćenje "
+"drugačijih QGIS alatki, tabelarnih proračuna ili skripti za izračunavanje "
+"koordinata oglednih površina, ali opšta ideja ostaje ista."
+
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:195
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:197
+msgid ""
+"In the next lesson you will see how to use the Atlas capabilities in QGIS to"
+" automatically generate detailed maps that the field teams will be using to "
+"navigate to the sample plots assigned to them."
+msgstr ""
+"U sledećoj lekciji videćete kako se mogućnosti Atlasa u QGIS-u koriste za "
+"automatsku izradu detaljnih karata koje će terenske ekipe koristiti za "
+"navigaciju do dodeljenih oglednih površina."
