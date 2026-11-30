@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,336 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:4
+msgid "Starting with the model designer"
+msgstr "Prvi koraci u projektantu modela"
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:6
+msgid ""
+"In this lesson we will use the model designer, a powerful component that we "
+"can use to define a workflow and run a chain of algorithms."
+msgstr ""
+"U ovoj lekciji koristićemo projektant modela, moćnu komponentu za "
+"definisanje toka rada i pokretanje lanca algoritama."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:9
+msgid ""
+"A normal session with the processing tools includes more than running a "
+"single algorithm. Usually several of them are run to obtain a result, and "
+"the outputs of some of those algorithms are used as input for some of the "
+"other ones."
+msgstr ""
+"Uobičajen rad sa alatkama za obradu obuhvata više od jednog algoritma. Za "
+"dobijanje rezultata obično se pokreće više algoritama, a izlazi nekih "
+"koriste se kao ulazi drugih."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:13
+msgid ""
+"Using the model designer, that workflow can be put into a model, which will "
+"run all the necessary algorithms in a single run, thus simplifying the whole"
+" process and automating it."
+msgstr ""
+"Pomoću projektanta taj tok rada može se objediniti u model koji pokreće sve "
+"potrebne algoritme odjednom, čime se ceo postupak pojednostavljuje i "
+"automatizuje."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:17
+msgid ""
+"To start this lesson, we are going to calculate a parameter named "
+"Topographic Wetness Index. The algorithm that computes it is called "
+":guilabel:`Topographic wetness index (twi)`."
+msgstr ""
+"Za početak lekcije izračunaćemo parametar Topografski indeks vlažnosti. "
+"Algoritam koji ga računa naziva se :guilabel:`Topografski indeks vlažnosti "
+"(twi)`."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:22
+msgid ""
+"As you can see, there are two mandatory inputs: :guilabel:`Slope` and "
+":guilabel:`Catchment Area`. There is also an optional input, but we will not"
+" be using it, so we can ignore it."
+msgstr ""
+"Kao što vidite, dva ulaza su obavezna: :guilabel:`Nagib` i "
+":guilabel:`Površina sliva`. Postoji i opcioni ulaz koji nećemo koristiti, pa"
+" ga možemo zanemariti."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:25
+msgid ""
+"The data for this lesson contains just a DEM, so we do not have any of the "
+"required inputs. However, we know how to calculate both of them from that "
+"DEM, since we have already seen the algorithms to compute slope and "
+"catchment area. So we can first compute those layers and then use them for "
+"the TWI algorithm."
+msgstr ""
+"Podaci ove lekcije sadrže samo DEM, pa nemamo potrebne ulaze. Međutim, znamo"
+" da ih izračunamo iz DEM-a jer smo već videli algoritme za nagib i površinu "
+"sliva. Zato prvo možemo izračunati te slojeve, pa ih koristiti za TWI "
+"algoritam."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:30
+msgid ""
+"Here are the parameter dialogs that you should use to calculate the 2 "
+"intermediate layers."
+msgstr "Evo dijaloga parametara za izračunavanje ta 2 međusloja."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:32
+msgid "Slope must be calculated in radians, not in degrees."
+msgstr "Nagib se mora izračunati u radijanima, a ne u stepenima."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:38
+msgid ""
+"And this is how you have to set the parameters dialog of the TWI algorithm."
+msgstr "Ovako treba podesiti dijalog parametara TWI algoritma."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:42
+msgid ""
+"This is the result that you will obtain (the default singleband pseudocolor "
+"inverted palette has been used for rendering). You can use the "
+":file:`twi.qml` style provided."
+msgstr ""
+"Dobićete sledeći rezultat (za prikaz je korišćena podrazumevana obrnuta "
+"paleta jednokanalnog prikaza pseudobojama). Možete koristiti priloženi stil "
+":file:`twi.qml`."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:47
+msgid ""
+"What we will try to do now is to create an algorithm that calculates the TWI"
+" from a DEM in just one single step. That will save us work in case we later"
+" have to compute a TWI layer from another DEM, since we will need just one "
+"single step to do it instead of the three above. All the processes that we "
+"need are found in the  toolbox, so what we have to do is to define the "
+"workflow to wrap them. This is where the model designer comes in."
+msgstr ""
+"Sada ćemo pokušati da napravimo algoritam koji iz DEM-a računa TWI u jednom "
+"koraku. Time štedimo rad ako kasnije treba izračunati TWI iz drugog DEM-a, "
+"jer je umesto prethodna tri potreban samo jedan korak. Svi potrebni postupci"
+" dostupni su u panelu sa alatkama, pa samo treba definisati tok rada koji ih"
+" objedinjuje. Tu pomaže projektant modela."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:53
+msgid "Open the modeler by selecting its menu entry in the processing menu."
+msgstr "Otvorite modelar izborom njegove stavke u meniju Obrada."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:57
+msgid ""
+"Two things are needed to create a model: setting the inputs that it will "
+"need, and defining the algorithm that it contains. Both of them are done by "
+"adding elements from the two tabs in the left-hand side of the modeler "
+"window: :guilabel:`Inputs` and :guilabel:`Algorithms`."
+msgstr ""
+"Za pravljenje modela potrebne su dve stvari: podešavanje ulaza i definisanje"
+" algoritama koje sadrži. Oboje se radi dodavanjem elemenata sa dve kartice "
+"na levoj strani prozora modelara: :guilabel:`Ulazi` i :guilabel:`Algoritmi`."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:62
+msgid ""
+"Let's start with the inputs. In this case we do not have much to add. We "
+"just need a raster layer with the DEM, and that will be our only input data."
+msgstr ""
+"Počnimo od ulaza. Ovde nema mnogo toga za dodavanje. Potreban nam je samo "
+"rasterski sloj DEM-a, koji će biti jedini ulazni podatak."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:65
+msgid ""
+"Double click on the :guilabel:`Raster layer` input and you will see the "
+"following dialog."
+msgstr ""
+"Dvaput kliknite na ulaz :guilabel:`Rasterski sloj` i videćete sledeći "
+"dijalog."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:69
+msgid "Here we will have to define the input we want:"
+msgstr "Ovde treba definisati željeni ulaz:"
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:71
+msgid ""
+"Since we expect this raster layer to be a DEM, we will call it ``DEM``. "
+"That's the name that the user of the model will see when running it."
+msgstr ""
+"Pošto očekujemo da ovaj rasterski sloj bude DEM, nazvaćemo ga ``DEM``. To je"
+" naziv koji korisnik modela vidi pri pokretanju."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:73
+msgid ""
+"Since we need that layer to work, we will define it as a mandatory layer."
+msgstr "Pošto je sloj neophodan za rad, definisaćemo ga kao obavezan."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:75
+msgid "Here is how the dialog should be configured."
+msgstr "Evo kako treba podesiti dijalog."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:79
+msgid ""
+"Click on :guilabel:`OK` and the input will appear in the modeler canvas."
+msgstr ""
+"Kliknite na :guilabel:`U redu` i ulaz će se pojaviti na platnu modelara."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:83
+msgid "Now let's move to the :guilabel:`Algorithms` tab."
+msgstr "Sada pređimo na karticu :guilabel:`Algoritmi`."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:84
+msgid ""
+"The first algorithm we have to run is the :guilabel:`Slope, aspect, "
+"curvature` algorithm. Locate it in the algorithm list, double-click on it "
+"and you will see the dialog shown below."
+msgstr ""
+"Prvi algoritam koji treba pokrenuti jeste :guilabel:`Nagib, ekspozicija, "
+"zakrivljenost`. Pronađite ga na listi, dvaput kliknite i videćete dijalog "
+"prikazan ispod."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:89
+msgid ""
+"This dialog is very similar to the one that you can find when running the "
+"algorithm from the toolbox, but the element that you can use as parameter "
+"values are not taken from the current QGIS project, but from the model "
+"itself. That means that, in this case, we will not have all the raster "
+"layers of our project available for the :guilabel:`Elevation` field, but "
+"just the ones defined in our model. Since we have added just one single "
+"raster input named ``DEM``, that will be the only raster layer that we will "
+"see in the list corresponding to the :guilabel:`Elevation` parameter."
+msgstr ""
+"Ovaj dijalog veoma je sličan onom za pokretanje algoritma iz panela sa "
+"alatkama, ali elementi za vrednosti parametara ne potiču iz trenutnog QGIS "
+"projekta, već iz samog modela. Ovde, dakle, za polje :guilabel:`Visina` nisu"
+" dostupni svi rasterski slojevi projekta, već samo oni definisani u modelu. "
+"Pošto smo dodali samo jedan rasterski ulaz ``DEM``, to će biti jedini "
+"rasterski sloj na listi parametra :guilabel:`Visina`."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:91
+msgid ""
+"Output generated by an algorithm are handled a bit differently when the "
+"algorithm is used as a part of a model. Instead of selecting the filepath "
+"where you want to save each output, you just have to specify if that output "
+"is an intermediate layer (and you do not want it to be preserved after the "
+"model has been executed), or it is a final one. In this case, all layers "
+"produced by this algorithm are intermediate. We will only use one of them "
+"(the slope layer), but we do not want to keep it, since we just need it to "
+"calculate the TWI layer, which is the final result that we want to obtain."
+msgstr ""
+"Izlazi algoritma obrađuju se nešto drugačije kada je algoritam deo modela. "
+"Umesto putanje za čuvanje svakog izlaza, samo određujete da li je izlaz "
+"međusloj (koji ne treba čuvati posle izvršavanja modela) ili konačan "
+"rezultat. Ovde su svi slojevi ovog algoritma međuslojevi. Koristićemo samo "
+"sloj nagiba, ali ga ne želimo sačuvati jer nam treba samo za računanje TWI "
+"sloja, željenog konačnog rezultata."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:93
+msgid ""
+"When layers are not a final result, you should just leave the corresponding "
+"field. Otherwise, you have to enter a name that will be used to identify the"
+" layer in the parameters dialog that will be shown when you run the model "
+"later."
+msgstr ""
+"Kada slojevi nisu konačan rezultat, odgovarajuće polje ostavite prazno. U "
+"suprotnom unesite naziv kojim će sloj biti označen u dijalogu parametara pri"
+" kasnijem pokretanju modela."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:95
+msgid ""
+"There is not much to select in this first dialog, since we do not have but "
+"just one layer in our model (The DEM input that we created). Actually, the "
+"default configuration of the dialog is the correct one in this case, so you "
+"just have to press :guilabel:`OK`. This is what you will now have in the "
+"modeler canvas."
+msgstr ""
+"U ovom prvom dijalogu nema mnogo izbora jer model sadrži samo jedan sloj, "
+"DEM ulaz koji smo napravili. Podrazumevano podešavanje dijaloga ovde je "
+"ispravno, pa samo pritisnite :guilabel:`U redu`. Na platnu modelara sada "
+"ćete imati sledeće."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:99
+msgid ""
+"The second algorithm we have to add to our model is the catchment area "
+"algorithm. We will use the algorithm named :guilabel:`Catchment area "
+"(Parallel)`. We will use the DEM layer again as input, and none of the "
+"outputs it produces are final, so here is how you have to fill the "
+"corresponding dialog."
+msgstr ""
+"Drugi algoritam koji treba dodati modelu računa površinu sliva. Koristićemo "
+":guilabel:`Površina sliva (paralelno)`. Ponovo koristimo DEM sloj kao ulaz, "
+"a nijedan izlaz nije konačan, pa odgovarajući dijalog treba popuniti ovako."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:103
+msgid "Now your model should look like this."
+msgstr "Model sada treba da izgleda ovako."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:107
+msgid ""
+"The last step is to add the :guilabel:`Topographic wetness index` algorithm,"
+" with the following configuration."
+msgstr ""
+"Poslednji korak je dodavanje algoritma :guilabel:`Topografski indeks "
+"vlažnosti` sa sledećim podešavanjima."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:111
+msgid ""
+"In this case, we will not be using the DEM as input, but instead, we will "
+"use the slope and catchment area layers that are calculated by the "
+"algorithms that we previously added. As you add new algorithms, the outputs "
+"they produce become available for other algorithms, and using them you link "
+"the algorithms, creating the workflow."
+msgstr ""
+"Ovde DEM nije ulaz, već koristimo slojeve nagiba i površine sliva koje "
+"računaju prethodno dodati algoritmi. Dodavanjem novih algoritama njihovi "
+"izlazi postaju dostupni drugima; upotrebom tih izlaza povezujete algoritme i"
+" pravite tok rada."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:113
+msgid ""
+"In this case, the output ``TWI`` layer is a final layer, so we have to "
+"indicate so. In the corresponding textbox, enter the name that you want to "
+"be shown for this output."
+msgstr ""
+"Ovde je izlazni sloj ``TWI`` konačan, pa to moramo naznačiti. U odgovarajuće"
+" tekstualno polje unesite naziv koji želite da se prikaže za ovaj izlaz."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:115
+msgid "Now our model is finished and it should look like this."
+msgstr "Model je sada završen i trebalo bi da izgleda ovako."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:119
+msgid "Enter a name and a group name in the upper part of the model window."
+msgstr "Unesite naziv modela i naziv grupe u gornjem delu prozora modela."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:123
+msgid ""
+"Save it clicking on the :guilabel:`Save` button. You can save it anywhere "
+"you want and open it later, but if you save it in the models folder (which "
+"is the folder that you will see when the save file dialog appears), your "
+"model will also be available in the toolbox as well. So stay on that folder "
+"and save the model with the filename that you prefer."
+msgstr ""
+"Sačuvajte ga klikom na dugme :guilabel:`Sačuvaj`. Možete ga sačuvati bilo "
+"gde i kasnije otvoriti, ali ako ga sačuvate u fascikli modela (koja se "
+"prikazuje u dijalogu za čuvanje), biće dostupan i u panelu sa alatkama. Zato"
+" ostanite u toj fascikli i sačuvajte model pod željenim nazivom datoteke."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:125
+msgid ""
+"Now close the modeler dialog and go to the toolbox. In the "
+":guilabel:`Models` entry you will find your model."
+msgstr ""
+"Zatvorite dijalog modelara i otvorite panel sa alatkama. U stavci "
+":guilabel:`Modeli` pronaći ćete svoj model."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:129
+msgid "You can run it just like any normal algorithm, double-clicking on it."
+msgstr "Možete ga pokrenuti dvostrukim klikom kao bilo koji običan algoritam."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:133
+msgid ""
+"As you can see, the parameters dialog, contain the input that you added to "
+"the model, along with the outputs that you set as final when adding the "
+"corresponding algorithms."
+msgstr ""
+"Kao što vidite, dijalog parametara sadrži ulaz dodat modelu i izlaze koje "
+"ste označili kao konačne pri dodavanju odgovarajućih algoritama."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:135
+msgid ""
+"Run it using the DEM as input and you will get the TWI layer in just one "
+"single step."
+msgstr ""
+"Pokrenite ga sa DEM-om kao ulazom i dobićete TWI sloj u jednom koraku."
