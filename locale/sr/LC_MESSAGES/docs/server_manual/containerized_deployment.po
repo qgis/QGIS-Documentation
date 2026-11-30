@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-04 13:13+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,14 +35,524 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/server_manual/containerized_deployment.rst:3
+msgid "Containerized deployment"
+msgstr "Postavljanje u kontejnerima"
+
+#: ../../docs/server_manual/containerized_deployment.rst:11
+msgid ""
+"There are many ways to use containerized application, from the most simple "
+"(simple Docker images) to sophisticated (Kubernetes and so on)."
+msgstr ""
+"Postoji mnogo načina korišćenja aplikacija u kontejnerima, od "
+"najjednostavnijih Docker slika do složenih rešenja poput Kubernetes-a."
+
+#: ../../docs/server_manual/containerized_deployment.rst:14
+msgid ""
+"This kind of deployment needs the `docker application "
+"<https://www.docker.com>`_ to be installed and running. Check this `tutorial"
+" <https://www.docker.com/101-tutorial>`_."
+msgstr ""
+"Ovakvo postavljanje zahteva instaliranu i pokrenutu `Docker aplikaciju "
+"<https://www.docker.com>`_. Pogledajte ovo `uputstvo "
+"<https://www.docker.com/101-tutorial>`_."
+
+#: ../../docs/server_manual/containerized_deployment.rst:19
+msgid ""
+"Docker run pre packaged application (aka images) which can be retrieved as "
+"sources (Dockerfile and resources) to build or already built from registries"
+" (private or public)."
+msgstr ""
+"Docker pokreće unapred upakovane aplikacije (slike), koje se mogu preuzeti "
+"kao izvorni materijal (Dockerfile i resursi) za izgradnju ili već izgrađene "
+"iz privatnih ili javnih registara."
+
+#: ../../docs/server_manual/containerized_deployment.rst:23
+msgid ""
+"QGIS Debian-Ubuntu package downloads need a valid gpg authentication key. "
+"Please refer to the `installation pages "
+"<https://www.qgis.org/resources/installation-guide/#debian--ubuntu>`_ to "
+"update the following Dockerfile."
+msgstr ""
+"Preuzimanje QGIS Debian-Ubuntu paketa zahteva ispravan GPG ključ za "
+"autentifikaciju. Prema `stranicama instalacije "
+"<https://www.qgis.org/resources/installation-guide/#debian--ubuntu>`_ "
+"ažurirajte sledeći Dockerfile."
+
+#: ../../docs/server_manual/containerized_deployment.rst:30
+msgid "Simple docker images"
+msgstr "Jednostavne Docker slike"
+
+#: ../../docs/server_manual/containerized_deployment.rst:32
+msgid ""
+"As the docker image does not exist in a public registry. you will need to "
+"build it. To do so create a directory :file:`qgis-server` and within its "
+"directory:"
+msgstr ""
+"Pošto Docker slika ne postoji u javnom registru, morate je izgraditi. "
+"Napravite direktorijum :file:`qgis-server` i unutar njega:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:35
+msgid "create a file :file:`Dockerfile` with this content:"
+msgstr "napravite datoteku :file:`Dockerfile` sa sadržajem:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:90
+msgid "create a file :file:`cmd.sh` with this content:"
+msgstr "napravite datoteku :file:`cmd.sh` sa sadržajem:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:101
+msgid "build the image with:"
+msgstr "izgradite sliku naredbom:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:109
+msgid "First run"
+msgstr "Prvo pokretanje"
+
+#: ../../docs/server_manual/containerized_deployment.rst:111
+msgid ""
+"To run the server you will need a QGIS project file. You can use one of "
+"yours or pick `this sample <https://gitlab.com/Oslandia/qgis/docker-"
+"qgis/-/blob/cc1798074d4a66a472721352f3984bb318777a5a/qgis-"
+"exec/data/osm.qgs>`_."
+msgstr ""
+"Za pokretanje servera potrebna je QGIS datoteka projekta. Koristite "
+"sopstvenu ili preuzmite `ovaj primer "
+"<https://gitlab.com/Oslandia/qgis/docker-"
+"qgis/-/blob/cc1798074d4a66a472721352f3984bb318777a5a/qgis-"
+"exec/data/osm.qgs>`_."
+
+#: ../../docs/server_manual/containerized_deployment.rst:114
+msgid ""
+"To do so, create a directory :file:`data` within the directory :file:`qgis-"
+"server` and copy your file in it. To comply with the following explanations,"
+" rename it to :file:`osm.qgs`."
+msgstr ""
+"Napravite direktorijum :file:`data` unutar :file:`qgis-server` i kopirajte "
+"datoteku u njega. Radi praćenja narednih objašnjenja preimenujte je u "
+":file:`osm.qgs`."
+
+#: ../../docs/server_manual/containerized_deployment.rst:120
+msgid ""
+"You may need to add advertised URLs under the :guilabel:`QGIS Server` tab of"
+" the :menuselection:`Project --> Properties` if the GetCapabilites are "
+"broken. For example if your server is exposed on port 8080, you will put "
+"this for advertised URL ``http://localhost:8080/qgis-server/``. More "
+"information available in section :ref:`Creatingwmsfromproject` and "
+"subsequent."
+msgstr ""
+"Ako GetCapabilites ne radi, možda treba dodati oglašene URL-ove na kartici "
+":guilabel:`QGIS Server` u :menuselection:`Projekat --> Svojstva`. Na primer,"
+" ako je server dostupan na portu 8080, oglašeni URL je "
+"``http://localhost:8080/qgis-server/``. Više informacija u odeljku "
+":ref:`Creatingwmsfromproject` i narednim."
+
+#: ../../docs/server_manual/containerized_deployment.rst:127
+msgid "Now, you can run the server with:"
+msgstr "Sada možete pokrenuti server naredbom:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:137
+msgid "Options used:"
+msgstr "Korišćene opcije:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:139
+msgid "**-d**: run in the background"
+msgstr "**-d**: izvršavanje u pozadini"
+
+#: ../../docs/server_manual/containerized_deployment.rst:140
+msgid "**--rm**: remove the container when it is stopped"
+msgstr "**--rm**: uklanjanje kontejnera kada se zaustavi"
+
+#: ../../docs/server_manual/containerized_deployment.rst:141
+msgid "**--name**: name of the container to be created"
+msgstr "**--name**: naziv kontejnera koji se pravi"
+
+#: ../../docs/server_manual/containerized_deployment.rst:142
+msgid "**--net**: (previously created) sub network"
+msgstr "**--net**: prethodno napravljena podmreža"
+
+#: ../../docs/server_manual/containerized_deployment.rst:143
+msgid "**--hostname**: container hostname, for later referencing"
+msgstr "**--hostname**: naziv računara kontejnera za kasnije upućivanje"
+
+#: ../../docs/server_manual/containerized_deployment.rst:144
+msgid "**-v**: local data directory to be mounted in the container"
+msgstr "**-v**: lokalni direktorijum podataka koji se montira u kontejner"
+
+#: ../../docs/server_manual/containerized_deployment.rst:145
+msgid "**-p**: host/container port mapping"
+msgstr "**-p**: mapiranje portova domaćina i kontejnera"
+
+#: ../../docs/server_manual/containerized_deployment.rst:146
+msgid "**-e**: environment variable to be used in the container"
+msgstr "**-e**: promenljiva okruženja u kontejneru"
+
+#: ../../docs/server_manual/containerized_deployment.rst:149
+msgid ""
+"To check, type ``docker ps | grep qgis-server`` and you should see a line "
+"with **qgis-server**::"
+msgstr ""
+"Za proveru unesite ``docker ps | grep qgis-server`` i trebalo bi da vidite "
+"red sa **qgis-server**::"
+
+#: ../../docs/server_manual/containerized_deployment.rst:157
+msgid "Usable sample"
+msgstr "Upotrebljiv primer"
+
+#: ../../docs/server_manual/containerized_deployment.rst:159
+msgid ""
+"As the server is only accepting fastcgi connections, you need an HTTP server"
+" that handles this protocol. To do so we have to create a simple Nginx "
+"configuration file and start a Nginx image."
+msgstr ""
+"Pošto server prihvata samo FastCGI veze, potreban je HTTP server koji "
+"obrađuje taj protokol. Napravićemo jednostavnu Nginx konfiguracionu datoteku"
+" i pokrenuti Nginx sliku."
+
+#: ../../docs/server_manual/containerized_deployment.rst:164
+msgid ""
+"Create a file :file:`nginx.conf` in the current directory with this content:"
+msgstr ""
+"U trenutnom direktorijumu napravite datoteku :file:`nginx.conf` sa "
+"sadržajem:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:185
+msgid "And type this command:"
+msgstr "Zatim unesite naredbu:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:193
+msgid ""
+"To check capabilities availability, type in a browser "
+"http://localhost:8080/qgis-"
+"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+msgstr ""
+"Za proveru dostupnosti mogućnosti unesite u pregledač "
+"http://localhost:8080/qgis-"
+"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+
+#: ../../docs/server_manual/containerized_deployment.rst:197
+#: ../../docs/server_manual/containerized_deployment.rst:293
+#: ../../docs/server_manual/containerized_deployment.rst:540
+msgid "Cleanup"
+msgstr "Čišćenje"
+
+#: ../../docs/server_manual/containerized_deployment.rst:199
+msgid "To cleanup the running images, type:"
+msgstr "Za čišćenje pokrenutih slika unesite:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:208
+msgid "Docker stacks"
+msgstr "Docker stekovi"
+
+#: ../../docs/server_manual/containerized_deployment.rst:210
+msgid ""
+"The previous method is scriptable, but not easily packageable nor "
+"standardized or easily manageable."
+msgstr ""
+"Prethodni postupak može se skriptovati, ali se teško pakuje, standardizuje i"
+" održava."
+
+#: ../../docs/server_manual/containerized_deployment.rst:213
+msgid ""
+"To work with a docker image set you could use a docker stack managed by an "
+"orchestrator. In a stack, the images are working in the same private "
+"network, and you can start / stop the whole stack or deploy the stack to "
+"other workers. There are many orchestrators, for example Swarm, Kubernetes "
+"and Mesos."
+msgstr ""
+"Za rad sa skupom Docker slika možete koristiti stek kojim upravlja "
+"orkestrator. Slike steka rade u istoj privatnoj mreži, a ceo stek možete "
+"pokrenuti, zaustaviti ili postaviti na druge radne čvorove. Postoje mnogi "
+"orkestratori, poput Swarm-a, Kubernetes-a i Mesos-a."
+
+#: ../../docs/server_manual/containerized_deployment.rst:220
+msgid ""
+"In the following, we will present simple configurations for testing "
+"purposes. They are not suitable for production."
+msgstr ""
+"U nastavku predstavljamo jednostavna podešavanja za testiranje. Nisu pogodna"
+" za produkciju."
+
 #: ../../docs/server_manual/containerized_deployment.rst:225
 msgid "Swarm/docker-compose"
 msgstr "Swarm/docker-compose"
+
+#: ../../docs/server_manual/containerized_deployment.rst:227
+msgid ""
+"Docker now has its own orchestrator: Swarm (compatible with docker-compose "
+"files). You have to `enable it <https://docs.docker.com/engine/swarm/swarm-"
+"mode/>`_ (the Mac version will also work with Linux)."
+msgstr ""
+"Docker ima sopstveni orkestrator: Swarm (kompatibilan sa docker-compose "
+"datotekama). Morate ga `uključiti "
+"<https://docs.docker.com/engine/swarm/swarm-mode/>`_ (Mac verzija radiće i "
+"na Linux-u)."
+
+#: ../../docs/server_manual/containerized_deployment.rst:235
+msgid "Stack description"
+msgstr "Opis steka"
+
+#: ../../docs/server_manual/containerized_deployment.rst:237
+msgid ""
+"Now that you have Swarm working, create the service file (see `Deploy to "
+"Swarm <https://docs.docker.com/engine/swarm/stack-deploy/>`_) :file:`qgis-"
+"stack.yaml`:"
+msgstr ""
+"Sada kada Swarm radi, napravite datoteku servisa :file:`qgis-stack.yaml` "
+"(pogledajte `Postavljanje u Swarm "
+"<https://docs.docker.com/engine/swarm/stack-deploy/>`_):"
+
+#: ../../docs/server_manual/containerized_deployment.rst:267
+msgid "To deploy (or update) the stack, type:"
+msgstr "Za postavljanje (ili ažuriranje) steka unesite:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:273
+msgid ""
+"Check the stack deployment status until you obtain **1/1** in the "
+"**replicas** column:"
+msgstr ""
+"Proveravajte stanje postavljanja dok ne dobijete **1/1** u koloni "
+"**replicas**:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:280
+msgid "Something like:"
+msgstr "Nešto poput:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:289
+msgid ""
+"To check WMS capabilities, type in a web browser http://localhost:8080/qgis-"
+"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+msgstr ""
+"Za proveru WMS mogućnosti unesite u veb pregledač "
+"http://localhost:8080/qgis-"
+"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+
+#: ../../docs/server_manual/containerized_deployment.rst:295
+msgid "To cleanup, type:"
+msgstr "Za čišćenje unesite:"
 
 #: ../../docs/server_manual/containerized_deployment.rst:302
 msgid "Kubernetes"
 msgstr "Kubernetes"
 
+#: ../../docs/server_manual/containerized_deployment.rst:305
+msgid "Installation"
+msgstr "Instalacija"
+
+#: ../../docs/server_manual/containerized_deployment.rst:307
+msgid ""
+"If you have a **Docker Desktop** installation, using Kubernetes (aka k8s) is"
+" pretty straight forward: `enable k8s <https://docs.docker.com/desktop/use-"
+"desktop/kubernetes/>`_."
+msgstr ""
+"Ako imate **Docker Desktop**, korišćenje Kubernetes-a (k8s) veoma je "
+"jednostavno: `uključite k8s <https://docs.docker.com/desktop/use-"
+"desktop/kubernetes/>`_."
+
+#: ../../docs/server_manual/containerized_deployment.rst:311
+msgid ""
+"If not, follow the `minikube tutorial "
+"<https://kubernetes.io/docs/tutorials/hello-minikube/>`_ or `microk8s for "
+"Ubuntu <https://canonical.com/microk8s/docs/getting-started>`_."
+msgstr ""
+"U suprotnom pratite `minikube uputstvo "
+"<https://kubernetes.io/docs/tutorials/hello-minikube/>`_ ili `microk8s za "
+"Ubuntu <https://canonical.com/microk8s/docs/getting-started>`_."
+
+#: ../../docs/server_manual/containerized_deployment.rst:316
+msgid ""
+"As Kubernetes installation can be really complex, we will only focus on "
+"aspects used by this demo. For further / deeper information, check the "
+"`official documentation <https://kubernetes.io/docs/home/>`_."
+msgstr ""
+"Pošto instalacija Kubernetes-a može biti veoma složena, obuhvatićemo samo "
+"aspekte ovog primera. Za više i detaljnije informacije pogledajte `zvaničnu "
+"dokumentaciju <https://kubernetes.io/docs/home/>`_."
+
 #: ../../docs/server_manual/containerized_deployment.rst:322
 msgid "microk8s"
 msgstr "microk8s"
+
+#: ../../docs/server_manual/containerized_deployment.rst:324
+msgid ""
+"microk8s needs extra steps: you have to enable the registry and tag the "
+"qgis-server image in order to have Kubernetes to find the created images."
+msgstr ""
+"microk8s zahteva dodatne korake: uključite registar i označite qgis-server "
+"sliku da bi Kubernetes pronašao napravljene slike."
+
+#: ../../docs/server_manual/containerized_deployment.rst:328
+msgid "First, enable the registry:"
+msgstr "Najpre uključite registar:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:334
+msgid "Then, tag and push the image to your newly created registry:"
+msgstr "Zatim označite i pošaljite sliku u novonapravljeni registar:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:340
+msgid ""
+"Finally, add or complete the :file:`/etc/docker/daemon.json` to have your "
+"registry **127.0.0.1:32000** listed in the **insecure-registries** field:"
+msgstr ""
+"Na kraju dodajte ili dopunite :file:`/etc/docker/daemon.json` tako da "
+"registar **127.0.0.1:32000** bude naveden u polju **insecure-registries**:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:353
+msgid "Creating manifests"
+msgstr "Pravljenje manifesta"
+
+#: ../../docs/server_manual/containerized_deployment.rst:355
+msgid ""
+"Kubernetes describes the objects to deploy in yaml manifests. There are many"
+" different kinds, but we will only use deployments (handle pods, i.e. docker"
+" images) and services to expose the deployments to internal or external "
+"purposes."
+msgstr ""
+"Kubernetes opisuje objekte za postavljanje YAML manifestima. Postoji mnogo "
+"tipova, ali koristićemo samo Deployment objekte (upravljaju podovima, "
+"odnosno Docker slikama) i servise koji ih čine dostupnim za unutrašnju ili "
+"spoljnu upotrebu."
+
+#: ../../docs/server_manual/containerized_deployment.rst:361
+msgid "Deployment manifests"
+msgstr "Manifesti postavljanja"
+
+#: ../../docs/server_manual/containerized_deployment.rst:363
+msgid "Create a file :file:`deployments.yaml` with this content:"
+msgstr "Napravite datoteku :file:`deployments.yaml` sa sadržajem:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:459
+msgid "Service manifests"
+msgstr "Manifesti servisa"
+
+#: ../../docs/server_manual/containerized_deployment.rst:461
+msgid "Create a file :file:`services.yaml` with this content:"
+msgstr "Napravite datoteku :file:`services.yaml` sa sadržajem:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:493
+msgid "Deploying manifests"
+msgstr "Postavljanje manifesta"
+
+#: ../../docs/server_manual/containerized_deployment.rst:495
+msgid ""
+"To deploy the images and services in Kubernetes, one can use the dashboard "
+"(click on the **+** on the upper right) or the command line."
+msgstr ""
+"Slike i servise u Kubernetes možete postaviti preko kontrolne table (klikom "
+"na **+** gore desno) ili komandne linije."
+
+#: ../../docs/server_manual/containerized_deployment.rst:499
+msgid ""
+"When using the command line with microk8s you will have to prefix each "
+"command with `microk8s`."
+msgstr ""
+"Pri radu iz komandne linije sa microk8s svakoj naredbi dodajte prefiks "
+"`microk8s`."
+
+#: ../../docs/server_manual/containerized_deployment.rst:502
+msgid "To deploy or update your manifests:"
+msgstr "Za postavljanje ili ažuriranje manifesta:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:508
+msgid "To check what is currently deployed:"
+msgstr "Za proveru trenutno postavljenog sadržaja:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:514
+msgid "You should obtain something like::"
+msgstr "Trebalo bi da dobijete nešto poput ovoga::"
+
+#: ../../docs/server_manual/containerized_deployment.rst:530
+msgid "To read nginx/qgis logs, type:"
+msgstr "Za čitanje nginx/qgis dnevnika unesite:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:536
+msgid ""
+"To check WMS capabilities, type in a web browser "
+"http://localhost:30080/qgis-"
+"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+msgstr ""
+"Za proveru WMS mogućnosti unesite u veb pregledač "
+"http://localhost:30080/qgis-"
+"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+
+#: ../../docs/server_manual/containerized_deployment.rst:542
+msgid "To clean up, type:"
+msgstr "Za čišćenje unesite:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:549
+msgid "Cloud deployment"
+msgstr "Postavljanje u oblaku"
+
+#: ../../docs/server_manual/containerized_deployment.rst:551
+msgid ""
+"Managing your own cluster of servers to handle the deployment of "
+"containerized applications, is a complex job. You have to handle multiple "
+"issues, such as hardware, bandwidth and security at different levels."
+msgstr ""
+"Upravljanje sopstvenim klasterom servera za postavljanje aplikacija u "
+"kontejnerima složen je posao. Morate rešavati pitanja hardvera, propusnog "
+"opsega i bezbednosti na različitim nivoima."
+
+#: ../../docs/server_manual/containerized_deployment.rst:556
+msgid ""
+"Cloud deployment solutions can be a good alternative when you do not want to"
+" focus on infrastructure management."
+msgstr ""
+"Rešenja za postavljanje u oblaku dobra su alternativa kada ne želite da se "
+"bavite upravljanjem infrastrukturom."
+
+#: ../../docs/server_manual/containerized_deployment.rst:559
+msgid ""
+"A cloud deployment may use proprietary mechanisms, but they are also "
+"compatible with the stages explained previously (:ref:`docker images "
+"<simple-docker-images>` and :ref:`stack management <docker-stacks>`)."
+msgstr ""
+"Postavljanje u oblaku može koristiti vlasničke mehanizme, ali je "
+"kompatibilno i sa prethodno objašnjenim koracima (:ref:`Docker slike "
+"<simple-docker-images>` i :ref:`upravljanje stekom <docker-stacks>`)."
+
+#: ../../docs/server_manual/containerized_deployment.rst:565
+msgid "AWS usecase"
+msgstr "Primer upotrebe AWS-a"
+
+#: ../../docs/server_manual/containerized_deployment.rst:567
+msgid ""
+"With Amazon AWS, through `ECS (Elastic Container Service) "
+"<https://console.aws.amazon.com/ecs/home>`_ functionalities, you can use "
+"docker-compose or Kubernetes compatible wrappers to manage your stack. You "
+"will have to create an `image registry "
+"<https://console.aws.amazon.com/ecr/home>`_ for your custom images to be "
+"accessible."
+msgstr ""
+"Na Amazon AWS-u, kroz mogućnosti `ECS-a (Elastic Container Service) "
+"<https://console.aws.amazon.com/ecs/home>`_, možete koristiti omotače "
+"kompatibilne sa docker-compose ili Kubernetes-om za upravljanje stekom. "
+"Morate napraviti `registar slika <https://console.aws.amazon.com/ecr/home>`_"
+" da prilagođene slike budu dostupne."
+
+#: ../../docs/server_manual/containerized_deployment.rst:575
+msgid ""
+"To use docker-compose alike functionalities, you need to install the **ecs-"
+"cli** client and have `proper permissions / roles "
+"<https://docs.aws.amazon.com/AmazonECS/latest/developerguide/task_execution_IAM_role.html>`_."
+" Then, with the help of the `ecs-cli compose <https://github.com/aws/amazon-"
+"ecs-cli>`_ commands, you can reuse the :ref:`stack description <docker-"
+"compose-file>`."
+msgstr ""
+"Za funkcije nalik docker-compose-u instalirajte klijent **ecs-cli** i "
+"obezbedite `odgovarajuće dozvole/uloge "
+"<https://docs.aws.amazon.com/AmazonECS/latest/developerguide/task_execution_IAM_role.html>`_."
+" Zatim naredbama `ecs-cli compose <https://github.com/aws/amazon-ecs-cli>`_ "
+"možete ponovo koristiti :ref:`opis steka <docker-compose-file>`."
+
+#: ../../docs/server_manual/containerized_deployment.rst:581
+msgid ""
+"To use Kubernetes, you can use the AWS web console or the command line tool "
+"`eksctl <https://docs.aws.amazon.com/eks/latest/userguide/getting-"
+"started.html>`_ and have the proper permissions / roles. Then with a well "
+"configured kubectl environment, you can reuse the :ref:`Kubernetes manifests"
+" <k8s-manifests>`."
+msgstr ""
+"Za Kubernetes koristite AWS veb konzolu ili alat komandne linije `eksctl "
+"<https://docs.aws.amazon.com/eks/latest/userguide/getting-started.html>`_ uz"
+" odgovarajuće dozvole/uloge. Sa pravilno podešenim kubectl okruženjem možete"
+" ponovo koristiti :ref:`Kubernetes manifeste <k8s-manifests>`."
