@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,161 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/training_manual/processing/modeler_only.rst:2
+msgid "Using modeler-only tools for creating a model"
+msgstr "Pravljenje modela alatkama dostupnim samo u modelaru"
+
+#: ../../docs/training_manual/processing/modeler_only.rst:4
+msgid ""
+"This lesson shows how to use some algorithms that are only available in the "
+"modeler, to provide additional functionality to models."
+msgstr ""
+"Ova lekcija prikazuje upotrebu algoritama dostupnih samo u modelaru koji "
+"modelima daju dodatne funkcije."
+
+#: ../../docs/training_manual/processing/modeler_only.rst:7
+msgid ""
+"The goal of this lesson is to use the modeler to create an interpolation "
+"algorithm that takes into account the current selection, not just to use "
+"only selected features, but to use the extent of that selection to create "
+"the interpolated raster layer."
+msgstr ""
+"Cilj lekcije je da u modelaru napravimo algoritam interpolacije koji uzima u"
+" obzir trenutni izbor: ne samo da koristi izabrane objekte, već i njihov "
+"prostorni obuhvat za pravljenje interpoliranog rasterskog sloja."
+
+#: ../../docs/training_manual/processing/modeler_only.rst:11
+msgid ""
+"The interpolation process involves two steps, as it has been already "
+"explained in previous lessons: rasterizing the points layer and fill the no-"
+"data values that appear in the rasterized layer. In case the points layer "
+"has a selection, only selected points will be used, but if the output extent"
+" is set to be automatically adjusted, the full extent of the layer will be "
+"used. That is, the extent of the layer is always considered to be the full "
+"extent of all features, not the one computed from just the selected ones. We"
+" will try to fix that by using some additional tools into our model."
+msgstr ""
+"Interpolacija obuhvata dva koraka, kao što je već objašnjeno: rasterizaciju "
+"tačkastog sloja i popunjavanje nedostajućih vrednosti u rasterizovanom "
+"sloju. Ako tačkasti sloj ima izbor, koriste se samo izabrane tačke, ali ako "
+"se izlazni obuhvat automatski prilagođava, koristi se ceo obuhvat sloja. "
+"Dakle, obuhvat sloja uvek se odnosi na sve objekte, a ne samo na izabrane. "
+"Pokušaćemo to da rešimo dodatnim alatkama u modelu."
+
+#: ../../docs/training_manual/processing/modeler_only.rst:19
+msgid ""
+"Open the modeler and start the model by adding the required inputs. In this "
+"case we need a vector layer (restricted to points) and an attribute from it,"
+" with the values that we will use for rasterizing."
+msgstr ""
+"Otvorite modelar i započnite model dodavanjem potrebnih ulaza. Ovde nam "
+"trebaju vektorski sloj (ograničen na tačke) i njegov atribut sa vrednostima "
+"za rasterizaciju."
+
+#: ../../docs/training_manual/processing/modeler_only.rst:25
+msgid ""
+"The next step is to compute the extent of the selected features. That's "
+"where we can use the model-only tool called :guilabel:`Vector layer bounds`."
+" First, we will have to create a layer that has the extent of those selected"
+" features. Then, we can use this tool on that layer."
+msgstr ""
+"Sledeći korak je računanje prostornog obuhvata izabranih objekata. Tu možemo"
+" koristiti alatku dostupnu samo u modelaru :guilabel:`Granice vektorskog "
+"sloja`. Prvo moramo napraviti sloj sa obuhvatom tih objekata, pa nad njim "
+"upotrebiti ovu alatku."
+
+#: ../../docs/training_manual/processing/modeler_only.rst:30
+msgid ""
+"An easy way of creating a layer with the extent of the selected features is "
+"to compute a convex hull of the input points layer. It will use only the "
+"selected point, so the convex hull will have the same bounding box as the "
+"selection. Then we can add the :guilabel:`Vector layer bounds` algorithm, "
+"and use the convex hull layer as input. It should look this in the modeler "
+"canvas:"
+msgstr ""
+"Jednostavan način pravljenja sloja sa obuhvatom izabranih objekata jeste "
+"računanje konveksnog omotača ulaznog tačkastog sloja. Koristiće samo "
+"izabrane tačke, pa će granični pravougaonik omotača biti isti kao za izbor. "
+"Zatim dodajemo algoritam :guilabel:`Granice vektorskog sloja` i koristimo "
+"sloj omotača kao ulaz. Na platnu modelara trebalo bi da izgleda ovako:"
+
+#: ../../docs/training_manual/processing/modeler_only.rst:38
+msgid ""
+"The result from the :guilabel:`Vector layer bounds` is a set of four numeric"
+" values and a extent object. We will use both the numeric outputs and the "
+"extent for this exercise."
+msgstr ""
+"Rezultat algoritma :guilabel:`Granice vektorskog sloja` čine četiri brojčane"
+" vrednosti i objekat prostornog obuhvata. U ovoj vežbi koristićemo i "
+"brojčane izlaze i prostorni obuhvat."
+
+#: ../../docs/training_manual/processing/modeler_only.rst:43
+msgid ""
+"We can now add the algorithm that rasterizes the vector layer, using the "
+"extent from the :guilabel:`Vector layer bounds` algorithm as input."
+msgstr ""
+"Sada možemo dodati algoritam za rasterizaciju vektorskog sloja, koristeći "
+"obuhvat iz algoritma :guilabel:`Granice vektorskog sloja` kao ulaz."
+
+#: ../../docs/training_manual/processing/modeler_only.rst:46
+msgid "Fill the parameters of the algorithm as shown next:"
+msgstr "Popunite parametre algoritma kao što je prikazano ispod:"
+
+#: ../../docs/training_manual/processing/modeler_only.rst:50
+msgid "The canvas should now look like."
+msgstr "Platno bi sada trebalo da izgleda ovako."
+
+#: ../../docs/training_manual/processing/modeler_only.rst:54
+msgid ""
+"Finally, fill the no-data values of the raster layer using the "
+":guilabel:`Close gaps` algorithm."
+msgstr ""
+"Na kraju popunite nedostajuće vrednosti rasterskog sloja algoritmom "
+":guilabel:`Popuni praznine`."
+
+#: ../../docs/training_manual/processing/modeler_only.rst:58
+msgid ""
+"The algorithm is now ready to be saved and added to the toolbox. You can run"
+" it and it will generate a raster layer from interpolating the selected "
+"points in the input layer, and the layer will have the same extent as the "
+"selection."
+msgstr ""
+"Algoritam je sada spreman za čuvanje i dodavanje u panel sa alatkama. Kada "
+"ga pokrenete, interpolacijom izabranih tačaka ulaznog sloja napraviće "
+"rasterski sloj istog prostornog obuhvata kao izbor."
+
+#: ../../docs/training_manual/processing/modeler_only.rst:62
+msgid ""
+"Here's an improvement to the algorithm. We have used a hardcoded value for "
+"the cellsize when rasterizing. This value is fine for our test input layer, "
+"but might not be for other cases. We could add a new parameter, so the user "
+"enters the desired value, but a much better approach would be to have that "
+"value automatically computed."
+msgstr ""
+"Evo poboljšanja algoritma. Pri rasterizaciji smo koristili fiksno zadatu "
+"veličinu ćelije. Ona odgovara našem testnom ulaznom sloju, ali možda ne i "
+"drugim slučajevima. Mogli bismo dodati parametar za unos željene vrednosti, "
+"ali je mnogo bolje da se računa automatski."
+
+#: ../../docs/training_manual/processing/modeler_only.rst:67
+msgid ""
+"We can use the modeler-only calculator, and compute that value from the "
+"extent coordinates. For instance, to create a layer with a fixed width of "
+"100 pixels, we can use the following formula in the calculator."
+msgstr ""
+"Možemo koristiti kalkulator dostupan samo u modelaru i izračunati vrednost "
+"iz koordinata prostornog obuhvata. Na primer, za sloj stalne širine od 100 "
+"piksela u kalkulatoru možemo koristiti sledeću formulu."
+
+#: ../../docs/training_manual/processing/modeler_only.rst:72
+msgid ""
+"Now we have to edit the rasterize algorithm, so it uses the output of the "
+"calculator instead of the hardcoded value."
+msgstr ""
+"Sada treba urediti algoritam rasterizacije tako da koristi izlaz kalkulatora"
+" umesto fiksno zadate vrednosti."
+
+#: ../../docs/training_manual/processing/modeler_only.rst:74
+msgid "The final algorithm should look like this:"
+msgstr "Konačni algoritam trebalo bi da izgleda ovako:"
