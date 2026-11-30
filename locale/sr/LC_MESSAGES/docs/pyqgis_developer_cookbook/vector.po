@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,13 +35,945 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:14
+msgid "Using Vector Layers"
+msgstr "Korišćenje vektorskih slojeva"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:16
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Za primere koda na ovoj stranici potrebni su sledeći uvozi modula ako radite"
+" izvan PyQGIS konzole:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:60
+msgid ""
+"This section summarizes various actions that can be done with vector layers."
+msgstr "Ovaj odeljak sažima različite radnje nad vektorskim slojevima."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:62
+msgid ""
+"Most work here is based on the methods of the :class:`QgsVectorLayer "
+"<qgis.core.QgsVectorLayer>` class."
+msgstr ""
+"Većina rada zasniva se na metodama klase :class:`QgsVectorLayer "
+"<qgis.core.QgsVectorLayer>`."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:68
+msgid "Retrieving information about attributes"
+msgstr "Preuzimanje informacija o atributima"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:70
+msgid ""
+"You can retrieve information about the fields associated with a vector layer"
+" by calling :meth:`fields() <qgis.core.QgsVectorLayer.fields>` on a "
+":class:`QgsVectorLayer <qgis.core.QgsVectorLayer>` object:"
+msgstr ""
+"Informacije o poljima vektorskog sloja dobijate pozivanjem :meth:`fields() "
+"<qgis.core.QgsVectorLayer.fields>` nad objektom :class:`QgsVectorLayer "
+"<qgis.core.QgsVectorLayer>`:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:96
+msgid ""
+"The :meth:`displayField() <qgis.core.QgsVectorLayer.displayField>` and "
+":meth:`mapTipTemplate() <qgis.core.QgsMapLayer.mapTipTemplate>` methods "
+"provide information on the field and template used in the :ref:`maptips` "
+"tab."
+msgstr ""
+"Metode :meth:`displayField() <qgis.core.QgsVectorLayer.displayField>` i "
+":meth:`mapTipTemplate() <qgis.core.QgsMapLayer.mapTipTemplate>` daju "
+"informacije o polju i šablonu korišćenim na kartici :ref:`maptips`."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:100
+msgid ""
+"When you load a vector layer, a field is always chosen by QGIS as the "
+"``Display Name``, while the ``HTML Map Tip`` is empty by default. With these"
+" methods you can easily get both:"
+msgstr ""
+"Pri učitavanju vektorskog sloja QGIS uvek bira polje za ``Display Name``, "
+"dok je ``HTML Map Tip`` podrazumevano prazno. Ovim metodama lako dobijate "
+"oba:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:114
+msgid ""
+"If you change the ``Display Name`` from a field to an expression, you have "
+"to use :meth:`displayExpression() "
+"<qgis.core.QgsVectorLayer.displayExpression>` instead of "
+":meth:`displayField() <qgis.core.QgsVectorLayer.displayField>`."
+msgstr ""
+"Ako ``Display Name`` promenite iz polja u izraz, koristite "
+":meth:`displayExpression() <qgis.core.QgsVectorLayer.displayExpression>` "
+"umesto :meth:`displayField() <qgis.core.QgsVectorLayer.displayField>`."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:121
+msgid "Iterating over Vector Layer"
+msgstr "Prolazak kroz vektorski sloj"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:123
+msgid ""
+"Iterating over the features in a vector layer is one of the most common "
+"tasks. Below is an example of the simple basic code to perform this task and"
+" showing some information about each feature. The ``layer`` variable is "
+"assumed to have a :class:`QgsVectorLayer <qgis.core.QgsVectorLayer>` object."
+msgstr ""
+"Prolazak kroz objekte vektorskog sloja jedan je od najčešćih zadataka. Ispod"
+" je jednostavan osnovni kod koji to obavlja i prikazuje informacije o svakom"
+" objektu. Pretpostavlja se da promenljiva ``layer`` sadrži objekat "
+":class:`QgsVectorLayer <qgis.core.QgsVectorLayer>`."
+
 #: ../../docs/pyqgis_developer_cookbook/vector.rst:182
 msgid "Selecting features"
 msgstr "Izbor objekata"
 
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:184
+msgid ""
+"In QGIS desktop, features can be selected in different ways: the user can "
+"click on a feature, draw a rectangle on the map canvas or use an expression "
+"filter. Selected features are normally highlighted in a different color "
+"(default is yellow) to draw user's attention on the selection."
+msgstr ""
+"U QGIS Desktop-u objekti se biraju na više načina: klikom, crtanjem "
+"pravougaonika na platnu ili filterom izraza. Izabrani objekti obično su "
+"istaknuti drugom bojom (podrazumevano žutom) da skrenu pažnju na izbor."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:189
+msgid ""
+"Sometimes it can be useful to programmatically select features or to change "
+"the default color."
+msgstr ""
+"Ponekad je korisno programski izabrati objekte ili promeniti podrazumevanu "
+"boju."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:192
+msgid ""
+"To select all the features, the :meth:`selectAll() "
+"<qgis.core.QgsVectorLayer.selectAll>` method can be used:"
+msgstr ""
+"Za izbor svih objekata koristite metodu :meth:`selectAll() "
+"<qgis.core.QgsVectorLayer.selectAll>`:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:200
+msgid ""
+"To select using an expression, use the :meth:`selectByExpression() "
+"<qgis.core.QgsVectorLayer.selectByExpression>` method:"
+msgstr ""
+"Za izbor izrazom koristite metodu :meth:`selectByExpression() "
+"<qgis.core.QgsVectorLayer.selectByExpression>`:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:209
+msgid ""
+"To change the selection color you can use :meth:`setSelectionColor() "
+"<qgis.gui.QgsMapCanvas.setSelectionColor>` method of :class:`QgsMapCanvas "
+"<qgis.gui.QgsMapCanvas>` as shown in the following example:"
+msgstr ""
+"Boju izbora menjate metodom :meth:`setSelectionColor() "
+"<qgis.gui.QgsMapCanvas.setSelectionColor>` klase :class:`QgsMapCanvas "
+"<qgis.gui.QgsMapCanvas>`, kao u sledećem primeru:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:217
+msgid ""
+"To add features to the selected features list for a given layer, you can "
+"call :meth:`select() <qgis.core.QgsVectorLayer.select>` passing to it the "
+"list of features IDs:"
+msgstr ""
+"Za dodavanje objekata na spisak izabranih u sloju pozovite :meth:`select() "
+"<qgis.core.QgsVectorLayer.select>` i prosledite spisak ID-jeva objekata:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:232
+msgid "To clear the selection:"
+msgstr "Za poništavanje izbora:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:239
+msgid "Accessing attributes"
+msgstr "Pristup atributima"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:241
+msgid "Attributes can be referred to by their name:"
+msgstr "Atributima se može pristupati preko naziva:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:251
+msgid ""
+"Alternatively, attributes can be referred to by index. This is a bit faster "
+"than using the name. For example, to get the second attribute:"
+msgstr ""
+"Možete im pristupati i indeksom, što je malo brže od naziva. Na primer, za "
+"drugi atribut:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:265
+msgid "Iterating over selected features"
+msgstr "Prolazak kroz izabrane objekte"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:267
+msgid ""
+"If you only need selected features, you can use the "
+":meth:`selectedFeatures() <qgis.core.QgsVectorLayer.selectedFeatures>` "
+"method from the vector layer:"
+msgstr ""
+"Ako su vam potrebni samo izabrani objekti, koristite metodu "
+":meth:`selectedFeatures() <qgis.core.QgsVectorLayer.selectedFeatures>` "
+"vektorskog sloja:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:279
+msgid "Iterating over a subset of features"
+msgstr "Prolazak kroz podskup objekata"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:281
+msgid ""
+"If you want to iterate over a given subset of features in a layer, such as "
+"those within a given area, you have to add a :class:`QgsFeatureRequest "
+"<qgis.core.QgsFeatureRequest>` object to the :meth:`getFeatures() "
+"<qgis.core.QgsVectorLayer.getFeatures>` call. Here's an example:"
+msgstr ""
+"Za prolazak kroz podskup objekata sloja, npr. unutar određenog područja, "
+"dodajte objekat :class:`QgsFeatureRequest <qgis.core.QgsFeatureRequest>` "
+"pozivu :meth:`getFeatures() <qgis.core.QgsVectorLayer.getFeatures>`. Evo "
+"primera:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:295
+msgid ""
+"For the sake of speed, the intersection is often done only using feature’s "
+"bounding box. There is however a flag ``ExactIntersect`` that makes sure "
+"that only intersecting features will be returned:"
+msgstr ""
+"Radi brzine, presek se često proverava samo graničnim pravougaonikom "
+"objekta. Zastavica ``ExactIntersect`` ipak obezbeđuje vraćanje samo objekata"
+" koji se zaista presecaju:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:304
+msgid ""
+"With :meth:`setLimit() <qgis.core.QgsFeatureRequest.setLimit>` you can limit"
+" the number of requested features. Here's an example:"
+msgstr ""
+"Metodom :meth:`setLimit() <qgis.core.QgsFeatureRequest.setLimit>` "
+"ograničavate broj traženih objekata. Evo primera:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:319
+msgid ""
+"If you need an attribute-based filter instead (or in addition) of a spatial "
+"one like shown in the examples above, you can build a :class:`QgsExpression "
+"<qgis.core.QgsExpression>` object and pass it to the "
+":class:`QgsFeatureRequest <qgis.core.QgsFeatureRequest>` constructor. Here's"
+" an example:"
+msgstr ""
+"Ako vam umesto prostornog filtera (ili uz njega) treba atributni, napravite "
+"objekat :class:`QgsExpression <qgis.core.QgsExpression>` i prosledite ga "
+"konstruktoru :class:`QgsFeatureRequest <qgis.core.QgsFeatureRequest>`. Evo "
+"primera:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:332
+msgid ""
+"See :ref:`expressions` for the details about the syntax supported by "
+":class:`QgsExpression <qgis.core.QgsExpression>`."
+msgstr ""
+"Detalje sintakse koju podržava :class:`QgsExpression "
+"<qgis.core.QgsExpression>` pogledajte u :ref:`expressions`."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:334
+msgid ""
+"The request can be used to define the data retrieved for each feature, so "
+"the iterator returns all features, but returns partial data for each of "
+"them."
+msgstr ""
+"Zahtev može definisati podatke za preuzimanje po objektu, pa iterator vraća "
+"sve objekte, ali samo deo njihovih podataka."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:359
+msgid "Modifying Vector Layers"
+msgstr "Izmena vektorskih slojeva"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:361
+msgid ""
+"Most vector data providers support editing of layer data. Sometimes they "
+"support just a subset of possible editing actions. Use the "
+":meth:`capabilities() <qgis.core.QgsVectorDataProvider.capabilities>` "
+"function to find out what set of functionality is supported."
+msgstr ""
+"Većina provajdera vektorskih podataka podržava uređivanje slojeva, ponekad "
+"samo podskup mogućih radnji. Funkcijom :meth:`capabilities() "
+"<qgis.core.QgsVectorDataProvider.capabilities>` proverite podržane "
+"mogućnosti."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:377
+msgid ""
+"For a list of all available capabilities, please refer to the :class:`API "
+"Documentation of QgsVectorDataProvider <qgis.core.QgsVectorDataProvider>`."
+msgstr ""
+"Za sve dostupne mogućnosti pogledajte :class:`API dokumentaciju klase "
+"QgsVectorDataProvider <qgis.core.QgsVectorDataProvider>`."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:381
+msgid ""
+"To print layer's capabilities textual description in a comma separated list "
+"you can use :meth:`capabilitiesString() "
+"<qgis.core.QgsVectorDataProvider.capabilitiesString>` as in the following "
+"example:"
+msgstr ""
+"Za ispis tekstualnog opisa mogućnosti sloja kao spiska razdvojenog zarezima "
+"koristite :meth:`capabilitiesString() "
+"<qgis.core.QgsVectorDataProvider.capabilitiesString>`, kao u sledećem "
+"primeru:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:394
+msgid ""
+"By using any of the following methods for vector layer editing, the changes "
+"are directly committed to the underlying data store (a file, database etc). "
+"In case you would like to do only temporary changes, skip to the next "
+"section that explains how to do :ref:`modifications with editing buffer "
+"<editing-buffer>`."
+msgstr ""
+"Sledeće metode uređivanja neposredno upisuju izmene u osnovno skladište "
+"podataka (datoteku, bazu itd.). Ako želite samo privremene izmene, pređite "
+"na sledeći odeljak o :ref:`izmenama pomoću bafera za uređivanje <editing-"
+"buffer>`."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:402
+msgid ""
+"If you are working inside QGIS (either from the console or from a plugin), "
+"it might be necessary to force a redraw of the map canvas in order to see "
+"the changes you've done to the geometry, to the style or to the attributes:"
+msgstr ""
+"Ako radite unutar QGIS-a, iz konzole ili dodatka, možda ćete morati da "
+"zahtevate ponovno iscrtavanje platna karte da biste videli izmene "
+"geometrije, stila ili atributa:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:417
+msgid "Add Features"
+msgstr "Dodavanje objekata"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:419
+msgid ""
+"Create some :class:`QgsFeature <qgis.core.QgsFeature>` instances and pass a "
+"list of them to the provider :class:`QgsVectorDataProvider "
+"<qgis.core.QgsVectorDataProvider>` ``addFeatures()`` method. It will return "
+"two values: result (:const:`True` or :const:`False`) and list of added "
+"features (their ID is set by the data store)."
+msgstr ""
+"Napravite nekoliko instanci :class:`QgsFeature <qgis.core.QgsFeature>` i "
+"prosledite njihovu listu metodu ``addFeatures()`` dobavljača "
+":class:`QgsVectorDataProvider <qgis.core.QgsVectorDataProvider>`. Vraća dve "
+"vrednosti: rezultat (:const:`True` ili :const:`False`) i listu dodatih "
+"objekata (ID im postavlja skladište podataka)."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:424
+msgid ""
+"To set up the attributes of the feature, you can either initialize the "
+"feature passing a :class:`QgsFields <qgis.core.QgsFields>` object (you can "
+"obtain that from the :meth:`fields() <qgis.core.QgsVectorLayer.fields>` "
+"method of the vector layer) or call :meth:`initAttributes() "
+"<qgis.core.QgsFeature.initAttributes>` passing the number of fields you want"
+" to be added."
+msgstr ""
+"Za podešavanje atributa objekta možete inicijalizovati objekat "
+"prosleđivanjem :class:`QgsFields <qgis.core.QgsFields>` (dobijate ga metodom"
+" :meth:`fields() <qgis.core.QgsVectorLayer.fields>` vektorskog sloja) ili "
+"pozvati :meth:`initAttributes() <qgis.core.QgsFeature.initAttributes>` sa "
+"brojem polja koja treba dodati."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:443
+msgid "Delete Features"
+msgstr "Brisanje objekata"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:445
+msgid "To delete some features, just provide a list of their feature IDs."
+msgstr "Za brisanje objekata samo prosledite listu njihovih ID-eva."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:453
+msgid "Modify Features"
+msgstr "Menjanje objekata"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:455
+msgid ""
+"It is possible to either change feature's geometry or to change some "
+"attributes. The following example first changes values of attributes with "
+"index 0 and 1, then it changes the feature's geometry."
+msgstr ""
+"Možete promeniti geometriju ili atribute objekta. Sledeći primer najpre "
+"menja vrednosti atributa sa indeksima 0 i 1, a zatim geometriju objekta."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:472
+msgid "**Favor QgsVectorLayerEditUtils class for geometry-only edits**"
+msgstr ""
+"**Za izmene samo geometrije dajte prednost klasi QgsVectorLayerEditUtils**"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:474
+msgid ""
+"If you only need to change geometries, you might consider using the "
+":class:`QgsVectorLayerEditUtils <qgis.core.QgsVectorLayerEditUtils>` which "
+"provides some useful methods to edit geometries (translate, insert or move "
+"vertex, etc.)."
+msgstr ""
+"Ako treba da menjate samo geometrije, razmotrite "
+":class:`QgsVectorLayerEditUtils <qgis.core.QgsVectorLayerEditUtils>`, koji "
+"pruža korisne metode za uređivanje geometrije (pomeranje, umetanje ili "
+"pomeranje temena itd.)."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:481
+msgid "Modifying Vector Layers with an Editing Buffer"
+msgstr "Menjanje vektorskih slojeva pomoću bafera izmena"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:483
+msgid ""
+"When editing vectors within QGIS application, you have to first start "
+"editing mode for a particular layer, then do some modifications and finally "
+"commit (or rollback) the changes. All the changes you make are not written "
+"until you commit them --- they stay in layer's in-memory editing buffer. It "
+"is possible to use this functionality also programmatically --- it is just "
+"another method for vector layer editing that complements the direct usage of"
+" data providers. Use this option when providing some GUI tools for vector "
+"layer editing, since this will allow user to decide whether to "
+"commit/rollback and allows the usage of undo/redo. When changes are "
+"committed, all changes from the editing buffer are saved to data provider."
+msgstr ""
+"Pri uređivanju vektora u QGIS-u najpre uključujete režim uređivanja sloja, "
+"zatim unosite izmene i na kraju ih potvrđujete ili odbacujete. Izmene se ne "
+"upisuju dok ih ne potvrdite — ostaju u baferu izmena sloja u memoriji. Ova "
+"funkcija može se koristiti i programski kao dodatni način uređivanja "
+"vektorskih slojeva, uz neposredno korišćenje dobavljača podataka. Koristite "
+"je kada pravite grafičke alatke za uređivanje: korisnik tada odlučuje da li "
+"će potvrditi ili odbaciti izmene i može ih opozivati/ponavljati. Pri "
+"potvrđivanju sve izmene iz bafera čuvaju se kod dobavljača podataka."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:494
+msgid ""
+"The methods are similar to the ones we have seen in the provider, but they "
+"are called on the :class:`QgsVectorLayer <qgis.core.QgsVectorLayer>` object "
+"instead."
+msgstr ""
+"Metodi su slični prethodno viđenim metodima dobavljača, ali se pozivaju nad "
+"objektom :class:`QgsVectorLayer <qgis.core.QgsVectorLayer>`."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:498
+msgid ""
+"For these methods to work, the layer must be in editing mode. To start the "
+"editing mode, use the :meth:`startEditing() "
+"<qgis.core.QgsVectorLayer.startEditing>` method. To stop editing, use the "
+":meth:`commitChanges() <qgis.core.QgsVectorLayer.commitChanges>` or "
+":meth:`rollBack() <qgis.core.QgsVectorLayer.rollBack>` methods. The first "
+"one will commit all your changes to the data source, while the second one "
+"will discard them and will not modify the data source at all."
+msgstr ""
+"Da bi ovi metodi radili, sloj mora biti u režimu uređivanja. Pokrenite ga "
+"metodom :meth:`startEditing() <qgis.core.QgsVectorLayer.startEditing>`. Za "
+"završetak koristite :meth:`commitChanges() "
+"<qgis.core.QgsVectorLayer.commitChanges>` ili :meth:`rollBack() "
+"<qgis.core.QgsVectorLayer.rollBack>`. Prvi potvrđuje sve izmene u izvoru "
+"podataka, a drugi ih odbacuje bez menjanja izvora."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:505
+msgid ""
+"To find out whether a layer is in editing mode, use the :meth:`isEditable() "
+"<qgis.core.QgsVectorLayer.isEditable>` method."
+msgstr ""
+"Da proverite da li je sloj u režimu uređivanja, koristite metod "
+":meth:`isEditable() <qgis.core.QgsVectorLayer.isEditable>`."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:508
+msgid ""
+"Here you have some examples that demonstrate how to use these editing "
+"methods."
+msgstr "Evo primera upotrebe ovih metoda za uređivanje."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:536
+msgid ""
+"In order to make undo/redo work properly, the above mentioned calls have to "
+"be wrapped into undo commands. (If you do not care about undo/redo and want "
+"to have the changes stored immediately, then you will have easier work by "
+":ref:`editing with data provider <editing>`.)"
+msgstr ""
+"Za pravilan rad opozivanja/ponavljanja, navedene pozive morate obuhvatiti "
+"naredbama za opozivanje. (Ako vam to nije važno i želite odmah da čuvate "
+"izmene, lakše je :ref:`uređivanje preko dobavljača podataka <editing>`.)"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:541
+msgid "Here is how you can use the undo functionality:"
+msgstr "Evo kako možete koristiti opozivanje:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:558
+msgid ""
+"The :meth:`beginEditCommand() <qgis.core.QgsVectorLayer.beginEditCommand>` "
+"method will create an internal \"active\" command and will record subsequent"
+" changes in vector layer. With the call to :meth:`endEditCommand() "
+"<qgis.core.QgsVectorLayer.endEditCommand>` the command is pushed onto the "
+"undo stack and the user will be able to undo/redo it from GUI. In case "
+"something went wrong while doing the changes, the "
+":meth:`destroyEditCommand() <qgis.core.QgsVectorLayer.destroyEditCommand>` "
+"method will remove the command and rollback all changes done while this "
+"command was active."
+msgstr ""
+"Metod :meth:`beginEditCommand() <qgis.core.QgsVectorLayer.beginEditCommand>`"
+" pravi internu „aktivnu“ naredbu i beleži naredne izmene vektorskog sloja. "
+"Poziv :meth:`endEditCommand() <qgis.core.QgsVectorLayer.endEditCommand>` "
+"dodaje naredbu na stek opozivanja, pa je korisnik može opozvati/ponoviti iz "
+"grafičkog interfejsa. Ako pri izmenama nešto pođe po zlu, metod "
+":meth:`destroyEditCommand() <qgis.core.QgsVectorLayer.destroyEditCommand>` "
+"uklanja naredbu i vraća sve izmene nastale dok je bila aktivna."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:565
+msgid ""
+"You can also use the :code:`with edit(layer)`-statement to wrap commit and "
+"rollback into a more semantic code block as shown in the example below:"
+msgstr ""
+"Možete koristiti i naredbu :code:`with edit(layer)` da potvrđivanje i "
+"odbacivanje obuhvatite semantički jasnijim blokom koda, kao u sledećem "
+"primeru:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:576
+msgid ""
+"This will automatically call :meth:`commitChanges() "
+"<qgis.core.QgsVectorLayer.commitChanges>` in the end. If any exception "
+"occurs, it will :meth:`rollBack() <qgis.core.QgsVectorLayer.rollBack>` all "
+"the changes. In case a problem is encountered within :meth:`commitChanges() "
+"<qgis.core.QgsVectorLayer.commitChanges>` (when the method returns False) a "
+":class:`QgsEditError <qgis.core.QgsEditError>` exception will be raised."
+msgstr ""
+"Time se na kraju automatski poziva :meth:`commitChanges() "
+"<qgis.core.QgsVectorLayer.commitChanges>`. Ako nastane izuzetak, sve izmene "
+"vraća :meth:`rollBack() <qgis.core.QgsVectorLayer.rollBack>`. Ako se problem"
+" pojavi unutar :meth:`commitChanges() "
+"<qgis.core.QgsVectorLayer.commitChanges>` (kada metod vrati False), podiže "
+"se izuzetak :class:`QgsEditError <qgis.core.QgsEditError>`."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:582
+msgid "Adding and Removing Fields"
+msgstr "Dodavanje i uklanjanje polja"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:584
+msgid ""
+"To add fields (attributes), you need to specify a list of field definitions."
+" For deletion of fields just provide a list of field indexes."
+msgstr ""
+"Za dodavanje polja (atributa) navedite listu definicija polja. Za brisanje "
+"samo prosledite listu indeksa polja."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:617
+msgid ""
+"After adding or removing fields in the data provider the layer's fields need"
+" to be updated because the changes are not automatically propagated."
+msgstr ""
+"Posle dodavanja ili uklanjanja polja kod dobavljača podataka treba ažurirati"
+" polja sloja jer se izmene ne prenose automatski."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:624
+msgid "**Directly save changes using** ``with`` **based command**"
+msgstr "**Neposredno čuvanje izmena naredbom zasnovanom na** ``with``"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:626
+msgid ""
+"Using ``with edit(layer):`` the changes will be committed automatically "
+"calling :meth:`commitChanges() <qgis.core.QgsVectorLayer.commitChanges>` at "
+"the end. If any exception occurs, it will :meth:`rollBack() "
+"<qgis.core.QgsVectorLayer.rollBack>` all the changes. See :ref:`editing-"
+"buffer`."
+msgstr ""
+"Pomoću ``with edit(layer):`` izmene se automatski potvrđuju pozivom "
+":meth:`commitChanges() <qgis.core.QgsVectorLayer.commitChanges>` na kraju. "
+"Ako nastane izuzetak, :meth:`rollBack() <qgis.core.QgsVectorLayer.rollBack>`"
+" vraća sve izmene. Pogledajte :ref:`editing-buffer`."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:634
+msgid "Using Spatial Index"
+msgstr "Korišćenje prostornog indeksa"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:636
+msgid ""
+"Spatial indexes can dramatically improve the performance of your code if you"
+" need to do frequent queries to a vector layer. Imagine, for instance, that "
+"you are writing an interpolation algorithm, and that for a given location "
+"you need to know the 10 closest points from a points layer, in order to use "
+"those point for calculating the interpolated value. Without a spatial index,"
+" the only way for QGIS to find those 10 points is to compute the distance "
+"from each and every point to the specified location and then compare those "
+"distances. This can be a very time consuming task, especially if it needs to"
+" be repeated for several locations. If a spatial index exists for the layer,"
+" the operation is much more effective."
+msgstr ""
+"Prostorni indeksi mogu znatno poboljšati performanse koda kada često "
+"upitujete vektorski sloj. Zamislite da pišete algoritam interpolacije i da "
+"za datu lokaciju morate pronaći 10 najbližih tačaka iz sloja radi računanja "
+"interpolirane vrednosti. Bez prostornog indeksa QGIS mora izračunati "
+"rastojanje od svake tačke do lokacije i uporediti ih. To može veoma dugo "
+"trajati, posebno ako se ponavlja za više lokacija. Ako sloj ima prostorni "
+"indeks, operacija je mnogo efikasnija."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:647
+msgid ""
+"Think of a layer without a spatial index as a telephone book in which "
+"telephone numbers are not ordered or indexed. The only way to find the "
+"telephone number of a given person is to read from the beginning until you "
+"find it."
+msgstr ""
+"Sloj bez prostornog indeksa zamislite kao telefonski imenik bez uređenih ili"
+" indeksiranih brojeva. Jedini način da pronađete broj osobe jeste čitanje od"
+" početka dok ga ne nađete."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:651
+msgid ""
+"Spatial indexes are not created by default for a QGIS vector layer, but you "
+"can create them easily. This is what you have to do:"
+msgstr ""
+"Prostorni indeksi ne prave se podrazumevano za QGIS vektorski sloj, ali ih "
+"lako možete napraviti. Postupak je sledeći:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:654
+msgid ""
+"create spatial index using the :class:`QgsSpatialIndex "
+"<qgis.core.QgsSpatialIndex>` class:"
+msgstr ""
+"napravite prostorni indeks klasom :class:`QgsSpatialIndex "
+"<qgis.core.QgsSpatialIndex>`:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:661
+msgid ""
+"add features to index --- index takes :class:`QgsFeature "
+"<qgis.core.QgsFeature>` object and adds it to the internal data structure. "
+"You can create the object manually or use one from a previous call to the "
+"provider's :meth:`getFeatures() "
+"<qgis.core.QgsVectorDataProvider.getFeatures>` method."
+msgstr ""
+"dodajte objekte u indeks — indeks preuzima :class:`QgsFeature "
+"<qgis.core.QgsFeature>` i dodaje ga u internu strukturu podataka. Objekat "
+"možete napraviti ručno ili koristiti onaj iz prethodnog poziva metoda "
+":meth:`getFeatures() <qgis.core.QgsVectorDataProvider.getFeatures>` "
+"dobavljača."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:670
+msgid ""
+"alternatively, you can load all features of a layer at once using bulk "
+"loading"
+msgstr ""
+"umesto toga, sve objekte sloja možete odjednom učitati grupnim učitavanjem"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:676
+msgid "once spatial index is filled with some values, you can do some queries"
+msgstr "kada indeks sadrži vrednosti, možete izvršavati upite"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:686
+msgid ""
+"You can also use the :class:`QgsSpatialIndexKDBush "
+"<qgis.core.QgsSpatialIndexKDBush>` spatial index. This index is similar to "
+"the *standard* :class:`QgsSpatialIndex <qgis.core.QgsSpatialIndex>` but:"
+msgstr ""
+"Možete koristiti i prostorni indeks :class:`QgsSpatialIndexKDBush "
+"<qgis.core.QgsSpatialIndexKDBush>`. Sličan je *standardnom* indeksu "
+":class:`QgsSpatialIndex <qgis.core.QgsSpatialIndex>`, ali:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:690
+msgid "supports **only** single point features"
+msgstr "podržava **samo** objekte sa jednom tačkom"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:691
+msgid ""
+"is **static** (no additional features can be added to the index after the "
+"construction)"
+msgstr ""
+"je **statičan** (posle pravljenja indeksa ne mogu se dodavati novi objekti)"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:693
+msgid "is **much faster!**"
+msgstr "je **mnogo brži!**"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:694
+msgid ""
+"allows direct retrieval of the original feature’s points, without requiring "
+"additional feature requests"
+msgstr ""
+"omogućava neposredno preuzimanje tačaka izvornog objekta bez dodatnih "
+"zahteva za objekte"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:696
+msgid ""
+"supports true *distance based* searches, i.e. return all points within a "
+"radius from a search point"
+msgstr ""
+"podržava prave pretrage *zasnovane na rastojanju*, odnosno vraća sve tačke "
+"unutar poluprečnika oko tražene tačke"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:702
+msgid "The QgsVectorLayerUtils class"
+msgstr "Klasa QgsVectorLayerUtils"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:703
+msgid ""
+"The :class:`QgsVectorLayerUtils <qgis.core.QgsVectorLayerUtils>` class "
+"contains some very useful methods that you can use with vector layers."
+msgstr ""
+"Klasa :class:`QgsVectorLayerUtils <qgis.core.QgsVectorLayerUtils>` sadrži "
+"veoma korisne metode za rad sa vektorskim slojevima."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:706
+msgid ""
+"For example the :meth:`createFeature() "
+"<qgis.core.QgsVectorLayerUtils.createFeature>` method prepares a "
+":class:`QgsFeature <qgis.core.QgsFeature>` to be added to a vector layer "
+"keeping all the eventual constraints and default values of each field:"
+msgstr ""
+"Na primer, metod :meth:`createFeature() "
+"<qgis.core.QgsVectorLayerUtils.createFeature>` priprema :class:`QgsFeature "
+"<qgis.core.QgsFeature>` za dodavanje u vektorski sloj uz očuvanje svih "
+"postojećih ograničenja i podrazumevanih vrednosti polja:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:717
+msgid ""
+"The :meth:`getValues() <qgis.core.QgsVectorLayerUtils.getValues>` method "
+"allows you to quickly get the values of a field or expression:"
+msgstr ""
+"Metod :meth:`getValues() <qgis.core.QgsVectorLayerUtils.getValues>` "
+"omogućava brzo preuzimanje vrednosti polja ili izraza:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:736
+msgid "Creating Vector Layers"
+msgstr "Pravljenje vektorskih slojeva"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:738
+msgid "There are several ways to generate a vector layer dataset:"
+msgstr "Postoji više načina za generisanje vektorskog skupa podataka:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:740
+msgid ""
+"the :class:`QgsVectorFileWriter <qgis.core.QgsVectorFileWriter>` class: A "
+"convenient class for writing vector files to disk, using either a static "
+"call to :meth:`writeAsVectorFormatV3() "
+"<qgis.core.QgsVectorFileWriter.writeAsVectorFormatV3>` which saves the whole"
+" vector layer or creating an instance of the class and issue calls to "
+"inherited :meth:`addFeature() <qgis.core.QgsFeatureSink.addFeature>`. This "
+"class supports all the vector formats that GDAL supports (GeoPackage, "
+"Shapefile, GeoJSON, KML and others)."
+msgstr ""
+"klasa :class:`QgsVectorFileWriter <qgis.core.QgsVectorFileWriter>`: "
+"praktična klasa za pisanje vektorskih datoteka na disk, bilo statičkim "
+"pozivom :meth:`writeAsVectorFormatV3() "
+"<qgis.core.QgsVectorFileWriter.writeAsVectorFormatV3>`, koji čuva ceo "
+"vektorski sloj, bilo pravljenjem instance klase i pozivanjem nasleđenog "
+"metoda :meth:`addFeature() <qgis.core.QgsFeatureSink.addFeature>`. Podržava "
+"sve vektorske formate koje podržava GDAL (GeoPackage, Shapefile, GeoJSON, "
+"KML i druge)."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:748
+msgid ""
+"the :class:`QgsVectorLayer <qgis.core.QgsVectorLayer>` class: instantiates a"
+" data provider that interprets the supplied path (url) of the data source to"
+" connect to and access the data. It can be used to create temporary, memory-"
+"based layers (``memory``) and connect to GDAL vector datasets (``ogr``), "
+"databases (``postgres``, ``spatialite``, ``mysql``, ``mssql``) and more "
+"(``wfs``, ``gpx``, ``delimitedtext``...)."
+msgstr ""
+"klasa :class:`QgsVectorLayer <qgis.core.QgsVectorLayer>`: pravi instancu "
+"dobavljača podataka koji tumači zadatu putanju (URL) izvora radi povezivanja"
+" i pristupa podacima. Može praviti privremene slojeve u memoriji "
+"(``memory``) i povezivati se sa GDAL vektorskim skupovima (``ogr``), bazama "
+"podataka (``postgres``, ``spatialite``, ``mysql``, ``mssql``) i drugim "
+"izvorima (``wfs``, ``gpx``, ``delimitedtext``...)."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:757
+msgid ""
+"From an instance of :class:`QgsVectorFileWriter "
+"<qgis.core.QgsVectorFileWriter>`"
+msgstr ""
+"Iz instance :class:`QgsVectorFileWriter <qgis.core.QgsVectorFileWriter>`"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:822
+msgid ""
+"You can also convert fields to make them compatible with different formats "
+"by using the  :class:`FieldValueConverter "
+"<qgis.core.QgsVectorFileWriter.FieldValueConverter>`. For example, to "
+"convert array variable types (e.g. in Postgres) to a text type, you can do "
+"the following:"
+msgstr ""
+"Polja možete pretvoriti radi kompatibilnosti sa različitim formatima pomoću "
+":class:`FieldValueConverter "
+"<qgis.core.QgsVectorFileWriter.FieldValueConverter>`. Na primer, za "
+"pretvaranje nizova vrednosti (npr. u Postgres-u) u tekstualni tip možete "
+"uraditi sledeće:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:859
+msgid ""
+"A destination CRS may also be specified --- if a valid instance of "
+":class:`QgsCoordinateReferenceSystem "
+"<qgis.core.QgsCoordinateReferenceSystem>` is passed as the fourth parameter,"
+" the layer is transformed to that CRS."
+msgstr ""
+"Može se zadati i ciljni CRS: ako se kao četvrti parametar prosledi ispravna "
+"instanca :class:`QgsCoordinateReferenceSystem "
+"<qgis.core.QgsCoordinateReferenceSystem>`, sloj se transformiše u taj CRS."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:863
+msgid ""
+"For valid driver names please call the :meth:`supportedFiltersAndFormats() "
+"<qgis.core.QgsVectorFileWriter.supportedFiltersAndFormats>` method or "
+"consult the `supported formats by OGR`_ --- you should pass the value in the"
+" \"Code\" column as the driver name."
+msgstr ""
+"Za ispravne nazive upravljačkih programa pozovite metod "
+":meth:`supportedFiltersAndFormats() "
+"<qgis.core.QgsVectorFileWriter.supportedFiltersAndFormats>` ili pogledajte "
+"`supported formats by OGR`_ — kao naziv programa treba proslediti vrednost "
+"iz kolone „Code“."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:868
+msgid ""
+"Optionally you can set whether to export only selected features, pass "
+"further driver-specific options for creation or tell the writer not to "
+"create attributes... There are a number of other (optional) parameters; see "
+"the :class:`QgsVectorFileWriter <qgis.core.QgsVectorFileWriter>` "
+"documentation for details."
+msgstr ""
+"Opciono možete odrediti da li se izvoze samo izabrani objekti, proslediti "
+"dodatne opcije pravljenja specifične za upravljački program ili naložiti "
+"upisivaču da ne pravi atribute... Postoje i drugi opcioni parametri; detalje"
+" pogledajte u dokumentaciji :class:`QgsVectorFileWriter "
+"<qgis.core.QgsVectorFileWriter>`."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:875
+msgid "Directly from features"
+msgstr "Neposredno iz objekata"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:928
+msgid "From an instance of :class:`QgsVectorLayer <qgis.core.QgsVectorLayer>`"
+msgstr "Iz instance :class:`QgsVectorLayer <qgis.core.QgsVectorLayer>`"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:930
+msgid ""
+"Among all the data providers supported by the :class:`QgsVectorLayer "
+"<qgis.core.QgsVectorLayer>` class, let's focus on the memory-based layers. "
+"Memory provider is intended to be used mainly by plugin or 3rd party app "
+"developers. It does not store data on disk, allowing developers to use it as"
+" a fast backend for some temporary layers."
+msgstr ""
+"Među svim dobavljačima podataka koje klasa :class:`QgsVectorLayer "
+"<qgis.core.QgsVectorLayer>` podržava, usredsredimo se na slojeve u memoriji."
+" Memorijski dobavljač namenjen je prvenstveno autorima dodataka i drugih "
+"aplikacija. Ne čuva podatke na disku, pa služi kao brza osnova za privremene"
+" slojeve."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:936
+msgid "The provider supports string, int and double fields."
+msgstr "Dobavljač podržava polja tipa string, int i double."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:938
+msgid ""
+"The memory provider also supports spatial indexing, which is enabled by "
+"calling the provider's :meth:`createSpatialIndex() "
+"<qgis.core.QgsVectorDataProvider.createSpatialIndex>` function. Once the "
+"spatial index is created you will be able to iterate over features within "
+"smaller regions faster (since it's not necessary to traverse all the "
+"features, only those in specified rectangle)."
+msgstr ""
+"Memorijski dobavljač podržava i prostorno indeksiranje, koje se uključuje "
+"njegovom funkcijom :meth:`createSpatialIndex() "
+"<qgis.core.QgsVectorDataProvider.createSpatialIndex>`. Posle pravljenja "
+"indeksa brže ćete prolaziti kroz objekte u manjim područjima jer nije "
+"potrebno pregledati sve objekte, već samo one u zadatom pravougaoniku."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:945
+msgid ""
+"A memory provider is created by passing ``\"memory\"`` as the provider "
+"string to the :class:`QgsVectorLayer <qgis.core.QgsVectorLayer>` "
+"constructor."
+msgstr ""
+"Memorijski dobavljač pravi se prosleđivanjem ``\"memory\"`` kao niske "
+"dobavljača konstruktoru :class:`QgsVectorLayer <qgis.core.QgsVectorLayer>`."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:948
+msgid ""
+"The constructor also takes a URI defining the geometry type of the layer, "
+"one of: ``\"Point\"``, ``\"LineString\"``, ``\"Polygon\"``, "
+"``\"MultiPoint\"``, ``\"MultiLineString\"``, ``\"MultiPolygon\"`` or "
+"``\"None\"``."
+msgstr ""
+"Konstruktor prima i URI koji definiše tip geometrije sloja, jedan od: "
+"``\"Point\"``, ``\"LineString\"``, ``\"Polygon\"``, ``\"MultiPoint\"``, "
+"``\"MultiLineString\"``, ``\"MultiPolygon\"`` ili ``\"None\"``."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:952
+msgid ""
+"The URI can also specify the coordinate reference system, fields, and "
+"indexing of the memory provider in the URI. The syntax is:"
+msgstr ""
+"URI može navesti i koordinatni referentni sistem, polja i indeksiranje "
+"memorijskog dobavljača. Sintaksa je:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:958
+msgid "crs=definition"
+msgstr "crs=definition"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:956
+msgid ""
+"Specifies the coordinate reference system, where definition may be any of "
+"the forms accepted by :meth:`QgsCoordinateReferenceSystem.createFromString()"
+" <qgis.core.QgsCoordinateReferenceSystem.createFromString>`"
+msgstr ""
+"Određuje koordinatni referentni sistem, pri čemu definition može biti u bilo"
+" kom obliku koji prihvata "
+":meth:`QgsCoordinateReferenceSystem.createFromString() "
+"<qgis.core.QgsCoordinateReferenceSystem.createFromString>`"
+
 #: ../../docs/pyqgis_developer_cookbook/vector.rst:961
 msgid "index=yes"
 msgstr "index=yes"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:961
+msgid "Specifies that the provider will use a spatial index"
+msgstr "Navodi da će dobavljač koristiti prostorni indeks"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:966
+msgid "field=name:type(length,precision)"
+msgstr "field=name:type(length,precision)"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:964
+msgid ""
+"Specifies an attribute of the layer.  The attribute has a name, and "
+"optionally a type (integer, double, or string), length, and precision. There"
+" may be multiple field definitions."
+msgstr ""
+"Određuje atribut sloja. Atribut ima naziv i opciono tip (integer, double ili"
+" string), dužinu i preciznost. Može se navesti više definicija polja."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:968
+msgid "The following example of a URI incorporates all these options"
+msgstr "Sledeći primer URI-ja obuhvata sve te opcije"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:974
+msgid ""
+"The following example code illustrates creating and populating a memory "
+"provider"
+msgstr ""
+"Sledeći primer koda prikazuje pravljenje i popunjavanje memorijskog "
+"dobavljača"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1003
+msgid "Finally, let's check whether everything went well"
+msgstr "Na kraju proverimo da li je sve uspelo"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1028
+msgid "Appearance (Symbology) of Vector Layers"
+msgstr "Izgled (simbologija) vektorskih slojeva"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1030
+msgid ""
+"When a vector layer is being rendered, the appearance of the data is given "
+"by **renderer** and **symbols** associated with the layer.  Symbols are "
+"classes which take care of drawing of visual representation of features, "
+"while renderers determine what symbol will be used for a particular feature."
+msgstr ""
+"Pri iscrtavanju vektorskog sloja izgled podataka određuju njegov "
+"**prikazivač** i **simboli**. Simboli su klase koje crtaju vizuelni prikaz "
+"objekata, dok prikazivači određuju koji će se simbol koristiti za svaki "
+"objekat."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1035
+msgid "The renderer for a given layer can be obtained as shown below:"
+msgstr "Prikazivač datog sloja može se dobiti ovako:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1041
+msgid "And with that reference, let us explore it a bit"
+msgstr "Sa tom referencom istražimo ga malo"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1051
+msgid ""
+"There are several known renderer types available in the QGIS core library:"
+msgstr ""
+"U osnovnoj QGIS biblioteci dostupno je više poznatih tipova prikazivača:"
 
 #: ../../docs/pyqgis_developer_cookbook/vector.rst:1054
 msgid "Type"
@@ -63,6 +995,10 @@ msgstr "singleSymbol"
 msgid ":class:`QgsSingleSymbolRenderer <qgis.core.QgsSingleSymbolRenderer>`"
 msgstr ":class:`QgsSingleSymbolRenderer <qgis.core.QgsSingleSymbolRenderer>`"
 
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1056
+msgid "Renders all features with the same symbol"
+msgstr "Iscrtava sve objekte istim simbolom"
+
 #: ../../docs/pyqgis_developer_cookbook/vector.rst:1057
 msgid "categorizedSymbol"
 msgstr "categorizedSymbol"
@@ -75,6 +1011,10 @@ msgstr ""
 ":class:`QgsCategorizedSymbolRenderer "
 "<qgis.core.QgsCategorizedSymbolRenderer>`"
 
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1057
+msgid "Renders features using a different symbol for each category"
+msgstr "Iscrtava objekte različitim simbolom za svaku kategoriju"
+
 #: ../../docs/pyqgis_developer_cookbook/vector.rst:1058
 msgid "graduatedSymbol"
 msgstr "graduatedSymbol"
@@ -84,6 +1024,93 @@ msgid ""
 ":class:`QgsGraduatedSymbolRenderer  <qgis.core.QgsGraduatedSymbolRenderer>`"
 msgstr ""
 ":class:`QgsGraduatedSymbolRenderer  <qgis.core.QgsGraduatedSymbolRenderer>`"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1058
+msgid "Renders features using a different symbol for each range of values"
+msgstr "Iscrtava objekte različitim simbolom za svaki raspon vrednosti"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1061
+msgid ""
+"There might be also some custom renderer types, so never make an assumption "
+"there are just these types. You can query the application's "
+":class:`QgsRendererRegistry <qgis.core.QgsRendererRegistry>` to find out "
+"currently available renderers:"
+msgstr ""
+"Mogu postojati i prilagođeni tipovi prikazivača, pa nemojte pretpostavljati "
+"da postoje samo navedeni. Upitom nad :class:`QgsRendererRegistry "
+"<qgis.core.QgsRendererRegistry>` aplikacije možete saznati koji su trenutno "
+"dostupni:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1073
+msgid ""
+"It is possible to obtain a dump of a renderer contents in text form --- can "
+"be useful for debugging"
+msgstr ""
+"Sadržaj prikazivača može se izvesti u tekstualnom obliku, što je korisno za "
+"otklanjanje grešaka"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1087
+msgid "Single Symbol Renderer"
+msgstr "Prikazivač sa jednim simbolom"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1089
+msgid ""
+"You can get the symbol used for rendering by calling :meth:`symbol() "
+"<qgis.core.QgsSingleSymbolRenderer.symbol>` method and change it with "
+":meth:`setSymbol() <qgis.core.QgsSingleSymbolRenderer.setSymbol>` method "
+"(note for C++ devs: the renderer takes ownership of the symbol.)"
+msgstr ""
+"Simbol za iscrtavanje dobijate pozivom metoda :meth:`symbol() "
+"<qgis.core.QgsSingleSymbolRenderer.symbol>`, a menjate metodom "
+":meth:`setSymbol() <qgis.core.QgsSingleSymbolRenderer.setSymbol>` (napomena "
+"za C++ programere: prikazivač preuzima vlasništvo nad simbolom)."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1093
+msgid ""
+"You can change the symbol used by a particular vector layer by calling "
+":meth:`setSymbol() <qgis.core.QgsSingleSymbolRenderer.setSymbol>` passing an"
+" instance of the appropriate symbol instance. Symbols for *point*, *line* "
+"and *polygon* layers can be created by calling the :meth:`createSimple() "
+"<qgis.core.QgsMarkerSymbol.createSimple>` function of the corresponding "
+"classes :class:`QgsMarkerSymbol <qgis.core.QgsMarkerSymbol>`, "
+":class:`QgsLineSymbol <qgis.core.QgsLineSymbol>` and :class:`QgsFillSymbol "
+"<qgis.core.QgsFillSymbol>`."
+msgstr ""
+"Simbol određenog vektorskog sloja možete promeniti pozivom "
+":meth:`setSymbol() <qgis.core.QgsSingleSymbolRenderer.setSymbol>` uz "
+"prosleđivanje instance odgovarajućeg simbola. Simboli *tačkastih*, "
+"*linijskih* i *poligonskih* slojeva prave se pozivom funkcije "
+":meth:`createSimple() <qgis.core.QgsMarkerSymbol.createSimple>` "
+"odgovarajućih klasa :class:`QgsMarkerSymbol <qgis.core.QgsMarkerSymbol>`, "
+":class:`QgsLineSymbol <qgis.core.QgsLineSymbol>` i :class:`QgsFillSymbol "
+"<qgis.core.QgsFillSymbol>`."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1100
+msgid ""
+"The dictionary passed to :meth:`createSimple() "
+"<qgis.core.QgsMarkerSymbol.createSimple>` sets the style properties of the "
+"symbol."
+msgstr ""
+"Rečnik prosleđen u :meth:`createSimple() "
+"<qgis.core.QgsMarkerSymbol.createSimple>` postavlja svojstva stila simbola."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1103
+msgid ""
+"For example you can replace the symbol used by a particular **point** layer "
+"by calling :meth:`setSymbol() <qgis.core.QgsSingleSymbolRenderer.setSymbol>`"
+" passing an instance of a :class:`QgsMarkerSymbol "
+"<qgis.core.QgsMarkerSymbol>`, as in the following code example:"
+msgstr ""
+"Na primer, simbol određenog **tačkastog** sloja zamenjujete pozivom "
+":meth:`setSymbol() <qgis.core.QgsSingleSymbolRenderer.setSymbol>` uz "
+"instancu :class:`QgsMarkerSymbol <qgis.core.QgsMarkerSymbol>`, kao u "
+"sledećem primeru:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1114
+msgid ""
+"``name`` indicates the shape of the marker, and can be any of the following:"
+msgstr ""
+"``name`` određuje oblik oznake i može biti bilo koja od sledećih vrednosti:"
 
 #: ../../docs/pyqgis_developer_cookbook/vector.rst:1116
 msgid "``circle``"
@@ -136,3 +1163,565 @@ msgstr "``filled_arrowhead``"
 #: ../../docs/pyqgis_developer_cookbook/vector.rst:1128
 msgid "``x``"
 msgstr "``x``"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1131
+msgid ""
+"To get the full list of properties for the first symbol layer of a symbol "
+"instance you can follow the example code:"
+msgstr ""
+"Da dobijete celu listu svojstava prvog sloja simbola njegove instance, "
+"pratite primer koda:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1142
+msgid "This can be useful if you want to alter some properties:"
+msgstr "To može biti korisno ako želite da promenite neka svojstva:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1161
+msgid "Categorized Symbol Renderer"
+msgstr "Prikazivač kategorisanih simbola"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1163
+msgid ""
+"When using a categorized renderer, you can query and set the attribute that "
+"is used for classification: use the :meth:`classAttribute() "
+"<qgis.core.QgsCategorizedSymbolRenderer.classAttribute>` and "
+":meth:`setClassAttribute() "
+"<qgis.core.QgsCategorizedSymbolRenderer.setClassAttribute>` methods."
+msgstr ""
+"Kod kategorisanog prikazivača možete pročitati i postaviti atribut za "
+"klasifikaciju metodima :meth:`classAttribute() "
+"<qgis.core.QgsCategorizedSymbolRenderer.classAttribute>` i "
+":meth:`setClassAttribute() "
+"<qgis.core.QgsCategorizedSymbolRenderer.setClassAttribute>`."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1166
+msgid "To get a list of categories"
+msgstr "Za preuzimanje liste kategorija"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1187
+msgid ""
+"Where :meth:`value() <qgis.core.QgsRendererCategory.value>` is the value "
+"used for discrimination between categories, :meth:`label() "
+"<qgis.core.QgsRendererCategory.label>` is a text used for category "
+"description and :meth:`symbol() <qgis.core.QgsRendererCategory.symbol>` "
+"method returns the assigned symbol."
+msgstr ""
+"Ovde je :meth:`value() <qgis.core.QgsRendererCategory.value>` vrednost koja "
+"razlikuje kategorije, :meth:`label() <qgis.core.QgsRendererCategory.label>` "
+"tekst opisa kategorije, a metod :meth:`symbol() "
+"<qgis.core.QgsRendererCategory.symbol>` vraća dodeljeni simbol."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1191
+msgid ""
+"The renderer usually stores also original symbol and color ramp which were "
+"used for the classification: :meth:`sourceColorRamp() "
+"<qgis.core.QgsCategorizedSymbolRenderer.sourceColorRamp>` and "
+":meth:`sourceSymbol() <qgis.core.QgsCategorizedSymbolRenderer.sourceSymbol>`"
+" methods."
+msgstr ""
+"Prikazivač obično čuva i izvorni simbol i rampu boja korišćene za "
+"klasifikaciju: metodi :meth:`sourceColorRamp() "
+"<qgis.core.QgsCategorizedSymbolRenderer.sourceColorRamp>` i "
+":meth:`sourceSymbol() "
+"<qgis.core.QgsCategorizedSymbolRenderer.sourceSymbol>`."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1197
+msgid "Graduated Symbol Renderer"
+msgstr "Prikazivač stepenovanih simbola"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1199
+msgid ""
+"This renderer is very similar to the categorized symbol renderer described "
+"above, but instead of one attribute value per class it works with ranges of "
+"values and thus can be used only with numerical attributes."
+msgstr ""
+"Ovaj prikazivač veoma je sličan prethodnom kategorisanom prikazivaču, ali "
+"umesto jedne vrednosti atributa po klasi koristi raspone vrednosti, pa radi "
+"samo sa brojčanim atributima."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1203
+msgid "To find out more about ranges used in the renderer"
+msgstr "Za više informacija o rasponima koje prikazivač koristi"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1226
+msgid ""
+"you can again use the :meth:`classAttribute() "
+"<qgis.core.QgsGraduatedSymbolRenderer.classAttribute>` (to find the "
+"classification attribute name), :meth:`sourceSymbol() "
+"<qgis.core.QgsGraduatedSymbolRenderer.sourceSymbol>` and "
+":meth:`sourceColorRamp() "
+"<qgis.core.QgsGraduatedSymbolRenderer.sourceColorRamp>` methods. "
+"Additionally there is the :meth:`mode() "
+"<qgis.core.QgsGraduatedSymbolRenderer.mode>` method which determines how the"
+" ranges were created: using equal intervals, quantiles or some other method."
+msgstr ""
+"ponovo možete koristiti metode :meth:`classAttribute() "
+"<qgis.core.QgsGraduatedSymbolRenderer.classAttribute>` (za naziv atributa "
+"klasifikacije), :meth:`sourceSymbol() "
+"<qgis.core.QgsGraduatedSymbolRenderer.sourceSymbol>` i "
+":meth:`sourceColorRamp() "
+"<qgis.core.QgsGraduatedSymbolRenderer.sourceColorRamp>`. Dodatno, metod "
+":meth:`mode() <qgis.core.QgsGraduatedSymbolRenderer.mode>` određuje kako su "
+"rasponi napravljeni: jednakim intervalima, kvantilima ili drugim metodom."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1235
+msgid ""
+"If you wish to create your own graduated symbol renderer you can do so as "
+"illustrated in the example snippet below (which creates a simple two class "
+"arrangement)"
+msgstr ""
+"Ako želite sopstveni prikazivač stepenovanih simbola, možete ga napraviti "
+"kao u sledećem primeru koji pravi jednostavnu podelu na dve klase"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1279
+msgid "Working with Symbols"
+msgstr "Rad sa simbolima"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1281
+msgid ""
+"For representation of symbols, there is :class:`QgsSymbol "
+"<qgis.core.QgsSymbol>` base class with three derived classes:"
+msgstr ""
+"Za predstavljanje simbola postoji osnovna klasa :class:`QgsSymbol "
+"<qgis.core.QgsSymbol>` sa tri izvedene klase:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1284
+msgid ""
+":class:`QgsMarkerSymbol <qgis.core.QgsMarkerSymbol>` --- for point features"
+msgstr ""
+":class:`QgsMarkerSymbol <qgis.core.QgsMarkerSymbol>` — za tačkaste objekte"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1285
+msgid ":class:`QgsLineSymbol <qgis.core.QgsLineSymbol>` --- for line features"
+msgstr ""
+":class:`QgsLineSymbol <qgis.core.QgsLineSymbol>` — za linijske objekte"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1286
+msgid ""
+":class:`QgsFillSymbol <qgis.core.QgsFillSymbol>` --- for polygon features"
+msgstr ""
+":class:`QgsFillSymbol <qgis.core.QgsFillSymbol>` — za poligonske objekte"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1288
+msgid ""
+"**Every symbol consists of one or more symbol layers** (classes derived from"
+" :class:`QgsSymbolLayer <qgis.core.QgsSymbolLayer>`). The symbol layers do "
+"the actual rendering, the symbol class itself serves only as a container for"
+" the symbol layers."
+msgstr ""
+"**Svaki simbol sastoji se od jednog ili više slojeva simbola** (klasa "
+"izvedenih iz :class:`QgsSymbolLayer <qgis.core.QgsSymbolLayer>`). Slojevi "
+"simbola obavljaju samo iscrtavanje, dok klasa simbola služi samo kao njihov "
+"kontejner."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1292
+msgid ""
+"Having an instance of a symbol (e.g. from a renderer), it is possible to "
+"explore it: the :meth:`type() <qgis.core.QgsSymbol.type>` method says "
+"whether it is a marker, line or fill symbol. There is a :meth:`dump() "
+"<qgis.core.QgsSymbol.dump>` method which returns a brief description of the "
+"symbol. To get a list of symbol layers:"
+msgstr ""
+"Kada imate instancu simbola (npr. iz prikazivača), možete je istražiti: "
+"metod :meth:`type() <qgis.core.QgsSymbol.type>` govori da li je simbol "
+"oznake, linije ili popune. Metod :meth:`dump() <qgis.core.QgsSymbol.dump>` "
+"vraća kratak opis. Za listu slojeva simbola:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1309
+msgid ""
+"To find out symbol's color use :meth:`color() <qgis.core.QgsSymbol.color>` "
+"method and :meth:`setColor() <qgis.core.QgsSymbol.setColor>` to change its "
+"color. With marker symbols additionally you can query for the symbol size "
+"and rotation with the :meth:`size() <qgis.core.QgsMarkerSymbol.size>` and "
+":meth:`angle() <qgis.core.QgsMarkerSymbol.angle>` methods. For line symbols "
+"the :meth:`width() <qgis.core.QgsLineSymbol.width>` method returns the line "
+"width."
+msgstr ""
+"Boju simbola pročitajte metodom :meth:`color() <qgis.core.QgsSymbol.color>`,"
+" a promenite pomoću :meth:`setColor() <qgis.core.QgsSymbol.setColor>`. Kod "
+"simbola oznake možete dobiti i veličinu i rotaciju metodima :meth:`size() "
+"<qgis.core.QgsMarkerSymbol.size>` i :meth:`angle() "
+"<qgis.core.QgsMarkerSymbol.angle>`. Za linijske simbole metod :meth:`width()"
+" <qgis.core.QgsLineSymbol.width>` vraća širinu linije."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1316
+msgid "Size and width are in millimeters by default, angles are in degrees."
+msgstr ""
+"Veličina i širina podrazumevano su u milimetrima, a uglovi u stepenima."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1321
+msgid "Working with Symbol Layers"
+msgstr "Rad sa slojevima simbola"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1323
+msgid ""
+"As said before, symbol layers (subclasses of :class:`QgsSymbolLayer "
+"<qgis.core.QgsSymbolLayer>`) determine the appearance of the features.  "
+"There are several basic symbol layer classes for general use. It is possible"
+" to implement new symbol layer types and thus arbitrarily customize how "
+"features will be rendered. The :meth:`layerType() "
+"<qgis.core.QgsSymbolLayer.layerType>` method uniquely identifies the symbol "
+"layer class --- the basic and default ones are ``SimpleMarker``, "
+"``SimpleLine`` and ``SimpleFill`` symbol layers types."
+msgstr ""
+"Kao što je navedeno, slojevi simbola (potklase :class:`QgsSymbolLayer "
+"<qgis.core.QgsSymbolLayer>`) određuju izgled objekata. Postoji nekoliko "
+"osnovnih klasa za opštu upotrebu. Moguće je napraviti nove tipove slojeva "
+"simbola i proizvoljno prilagoditi iscrtavanje objekata. Metod "
+":meth:`layerType() <qgis.core.QgsSymbolLayer.layerType>` jedinstveno "
+"prepoznaje klasu sloja simbola — osnovni i podrazumevani tipovi su "
+"``SimpleMarker``, ``SimpleLine`` i ``SimpleFill``."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1330
+msgid ""
+"You can get a complete list of the types of symbol layers you can create for"
+" a given symbol layer class with the following code:"
+msgstr ""
+"Celu listu tipova slojeva simbola koje možete napraviti za određenu klasu "
+"dobijate sledećim kodom:"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1354
+msgid ""
+"The :class:`QgsSymbolLayerRegistry <qgis.core.QgsSymbolLayerRegistry>` class"
+" manages a database of all available symbol layer types."
+msgstr ""
+"Klasa :class:`QgsSymbolLayerRegistry <qgis.core.QgsSymbolLayerRegistry>` "
+"upravlja bazom svih dostupnih tipova slojeva simbola."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1357
+msgid ""
+"To access symbol layer data, use its :meth:`properties() "
+"<qgis.core.QgsSymbolLayer.properties>` method that returns a key-value "
+"dictionary of properties which determine the appearance. Each symbol layer "
+"type has a specific set of properties that it uses. Additionally, there are "
+"the generic methods :meth:`color() <qgis.core.QgsSymbol.color>`, "
+":meth:`size() <qgis.core.QgsMarkerSymbol.size>`, :meth:`angle() "
+"<qgis.core.QgsMarkerSymbol.angle>` and :meth:`width() "
+"<qgis.core.QgsLineSymbol.width>`, with their setter counterparts. Of course "
+"size and angle are available only for marker symbol layers and width for "
+"line symbol layers."
+msgstr ""
+"Za pristup podacima sloja simbola koristite njegov metod :meth:`properties()"
+" <qgis.core.QgsSymbolLayer.properties>`, koji vraća rečnik svojstava "
+"ključ–vrednost koja određuju izgled. Svaki tip sloja simbola koristi "
+"sopstveni skup svojstava. Dostupni su i opšti metodi :meth:`color() "
+"<qgis.core.QgsSymbol.color>`, :meth:`size() "
+"<qgis.core.QgsMarkerSymbol.size>`, :meth:`angle() "
+"<qgis.core.QgsMarkerSymbol.angle>` i :meth:`width() "
+"<qgis.core.QgsLineSymbol.width>`, sa odgovarajućim metodima za postavljanje "
+"vrednosti. Naravno, veličina i ugao dostupni su samo slojevima simbola "
+"oznaka, a širina slojevima linijskih simbola."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1369
+msgid "Creating Custom Symbol Layer Types"
+msgstr "Pravljenje prilagođenih tipova slojeva simbola"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1371
+msgid ""
+"Imagine you would like to customize the way how the data gets rendered. You "
+"can create your own symbol layer class that will draw the features exactly "
+"as you wish. Here is an example of a marker that draws red circles with "
+"specified radius"
+msgstr ""
+"Zamislite da želite prilagoditi način prikaza podataka. Možete napraviti "
+"sopstvenu klasu sloja simbola koja će iscrtavati objekte tačno po želji. Evo"
+" primera oznake koja crta crvene krugove zadatog poluprečnika"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1411
+msgid ""
+"The :meth:`layerType() <qgis.core.QgsSymbolLayer.layerType>` method "
+"determines the name of the symbol layer; it has to be unique among all "
+"symbol layers. The :meth:`properties() "
+"<qgis.core.QgsSymbolLayer.properties>` method is used for persistence of "
+"attributes. The :meth:`clone() <qgis.core.QgsSymbolLayer.clone>` method must"
+" return a copy of the symbol layer with all attributes being exactly the "
+"same. Finally there are rendering methods: :meth:`startRender() "
+"<qgis.core.QgsSymbolLayer.startRender>` is called before rendering the first"
+" feature, :meth:`stopRender() <qgis.core.QgsSymbolLayer.stopRender>` when "
+"the rendering is done, and :meth:`renderPoint() "
+"<qgis.core.QgsMarkerSymbolLayer.renderPoint>` is called to do the rendering."
+" The coordinates of the point(s) are already transformed to the output "
+"coordinates."
+msgstr ""
+"Metod :meth:`layerType() <qgis.core.QgsSymbolLayer.layerType>` određuje "
+"naziv sloja simbola, koji mora biti jedinstven među svim slojevima simbola. "
+"Metod :meth:`properties() <qgis.core.QgsSymbolLayer.properties>` služi za "
+"trajno čuvanje atributa. Metod :meth:`clone() "
+"<qgis.core.QgsSymbolLayer.clone>` mora vratiti kopiju sloja simbola sa "
+"potpuno istim atributima. Na kraju su metodi za iscrtavanje: "
+":meth:`startRender() <qgis.core.QgsSymbolLayer.startRender>` poziva se pre "
+"prvog objekta, :meth:`stopRender() <qgis.core.QgsSymbolLayer.stopRender>` po"
+" završetku, a :meth:`renderPoint() "
+"<qgis.core.QgsMarkerSymbolLayer.renderPoint>` obavlja iscrtavanje. "
+"Koordinate tačaka već su transformisane u izlazne koordinate."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1423
+msgid ""
+"For polylines and polygons the only difference would be in the rendering "
+"method: you would use :meth:`renderPolyline() "
+"<qgis.core.QgsLineSymbolLayer.renderPolyline>` which receives a list of "
+"lines, while :meth:`renderPolygon() "
+"<qgis.core.QgsFillSymbolLayer.renderPolygon>` receives a list of points on "
+"the outer ring as the first parameter and a list of inner rings (or None) as"
+" a second parameter."
+msgstr ""
+"Za polilinije i poligone razlikovao bi se samo metod iscrtavanja: koristili "
+"biste :meth:`renderPolyline() "
+"<qgis.core.QgsLineSymbolLayer.renderPolyline>`, koji prima listu linija, dok"
+" :meth:`renderPolygon() <qgis.core.QgsFillSymbolLayer.renderPolygon>` kao "
+"prvi parametar prima listu tačaka spoljašnjeg prstena, a kao drugi listu "
+"unutrašnjih prstenova (ili None)."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1431
+msgid ""
+"Usually it is convenient to add a GUI for setting attributes of the symbol "
+"layer type to allow users to customize the appearance: in case of our "
+"example above we can let user set circle radius. The following code "
+"implements such widget"
+msgstr ""
+"Obično je praktično dodati grafički interfejs za podešavanje atributa tipa "
+"sloja simbola da korisnici mogu prilagoditi izgled: u gornjem primeru možemo"
+" omogućiti zadavanje poluprečnika kruga. Sledeći kod pravi takvu kontrolu"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1469
+msgid ""
+"This widget can be embedded into the symbol properties dialog. When the "
+"symbol layer type is selected in symbol properties dialog, it creates an "
+"instance of the symbol layer and an instance of the symbol layer widget. "
+"Then it calls the :meth:`setSymbolLayer() "
+"<qgis.gui.QgsSymbolLayerWidget.setSymbolLayer>` method to assign the symbol "
+"layer to the widget. In that method the widget should update the UI to "
+"reflect the attributes of the symbol layer. The :meth:`symbolLayer() "
+"<qgis.gui.QgsSymbolLayerWidget.symbolLayer>` method is used to retrieve the "
+"symbol layer again by the properties dialog to use it for the symbol."
+msgstr ""
+"Ova kontrola može se ugraditi u dijalog svojstava simbola. Kada se u njemu "
+"izabere tip sloja simbola, prave se instanca sloja i instanca njegove "
+"kontrole. Zatim se poziva metod :meth:`setSymbolLayer() "
+"<qgis.gui.QgsSymbolLayerWidget.setSymbolLayer>` da se sloj dodeli kontroli. "
+"U tom metodu kontrola treba da ažurira interfejs prema atributima sloja "
+"simbola. Metod :meth:`symbolLayer() "
+"<qgis.gui.QgsSymbolLayerWidget.symbolLayer>` omogućava dijalogu svojstava da"
+" ponovo preuzme sloj i koristi ga za simbol."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1479
+msgid ""
+"On every change of attributes, the widget should emit the :any:`changed() "
+"<qgis.gui.QgsSymbolLayerWidget.changed>` signal to let the properties dialog"
+" update the symbol preview."
+msgstr ""
+"Pri svakoj promeni atributa kontrola treba da emituje signal :any:`changed()"
+" <qgis.gui.QgsSymbolLayerWidget.changed>` da bi dijalog svojstava ažurirao "
+"pregled simbola."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1483
+msgid ""
+"Now we are missing only the final glue: to make QGIS aware of these new "
+"classes. This is done by adding the symbol layer to registry. It is possible"
+" to use the symbol layer also without adding it to the registry, but some "
+"functionality will not work: e.g. loading of project files with the custom "
+"symbol layers or inability to edit the layer's attributes in GUI."
+msgstr ""
+"Preostaje samo završno povezivanje: obavestiti QGIS o novim klasama "
+"dodavanjem sloja simbola u registar. Sloj se može koristiti i bez "
+"registracije, ali neke funkcije neće raditi, npr. učitavanje projekata sa "
+"prilagođenim slojevima simbola ili uređivanje njihovih atributa u grafičkom "
+"interfejsu."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1489
+msgid "We will have to create metadata for the symbol layer"
+msgstr "Moraćemo da napravimo metapodatke sloja simbola"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1510
+msgid ""
+"You should pass layer type (the same as returned by the layer) and symbol "
+"type (marker/line/fill) to the constructor of the parent class. The "
+":meth:`createSymbolLayer() "
+"<qgis.core.QgsSymbolLayerAbstractMetadata.createSymbolLayer>` method takes "
+"care of creating an instance of symbol layer with attributes specified in "
+"the `props` dictionary. And there is the :meth:`createSymbolLayerWidget() "
+"<qgis.core.QgsSymbolLayerAbstractMetadata.createSymbolLayerWidget>` method "
+"which returns the settings widget for this symbol layer type."
+msgstr ""
+"Konstruktoru nadređene klase prosledite tip sloja, isti koji sloj vraća, i "
+"tip simbola (marker/linija/ispuna). Metoda :meth:`createSymbolLayer() "
+"<qgis.core.QgsSymbolLayerAbstractMetadata.createSymbolLayer>` pravi instancu"
+" sloja simbola sa atributima iz rečnika `props`. Metoda "
+":meth:`createSymbolLayerWidget() "
+"<qgis.core.QgsSymbolLayerAbstractMetadata.createSymbolLayerWidget>` vraća "
+"vidžet podešavanja tog tipa sloja simbola."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1518
+msgid ""
+"The last step is to add this symbol layer to the registry --- and we are "
+"done."
+msgstr "Na kraju dodajte sloj simbola u registar i posao je završen."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1524
+msgid "Creating Custom Renderers"
+msgstr "Pravljenje prilagođenih iscrtavača"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1526
+msgid ""
+"It might be useful to create a new renderer implementation if you would like"
+" to customize the rules how to select symbols for rendering of features. "
+"Some use cases where you would want to do it: symbol is determined from a "
+"combination of fields, size of symbols changes depending on current scale "
+"etc."
+msgstr ""
+"Nova implementacija iscrtavača korisna je za prilagođavanje pravila izbora "
+"simbola objekata. Na primer, simbol može zavisiti od kombinacije polja, a "
+"veličina od trenutne razmere."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1531
+msgid ""
+"The following code shows a simple custom renderer that creates two marker "
+"symbols and chooses randomly one of them for every feature"
+msgstr ""
+"Sledeći kod prikazuje jednostavan prilagođeni iscrtavač koji pravi dva "
+"markerska simbola i za svaki objekat nasumično bira jedan"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1567
+msgid ""
+"The constructor of the parent :class:`QgsFeatureRenderer "
+"<qgis.core.QgsFeatureRenderer>` class needs a renderer name (which has to be"
+" unique among renderers). The :meth:`symbolForFeature() "
+"<qgis.core.QgsFeatureRenderer.symbolForFeature>` method is the one that "
+"decides what symbol will be used for a particular feature. "
+":meth:`startRender() <qgis.core.QgsFeatureRenderer.startRender>` and "
+":meth:`stopRender() <qgis.core.QgsFeatureRenderer.stopRender>` take care of "
+"initialization/finalization of symbol rendering. The :meth:`usedAttributes()"
+" <qgis.core.QgsFeatureRenderer.usedAttributes>` method can return a list of "
+"field names that the renderer expects to be present. Finally, the "
+":meth:`clone() <qgis.core.QgsFeatureRenderer.clone>` method should return a "
+"copy of the renderer."
+msgstr ""
+"Konstruktor nadređene klase :class:`QgsFeatureRenderer "
+"<qgis.core.QgsFeatureRenderer>` zahteva naziv jedinstven među iscrtavačima. "
+"Metoda :meth:`symbolForFeature() "
+"<qgis.core.QgsFeatureRenderer.symbolForFeature>` bira simbol određenog "
+"objekta. Metode :meth:`startRender() "
+"<qgis.core.QgsFeatureRenderer.startRender>` i :meth:`stopRender() "
+"<qgis.core.QgsFeatureRenderer.stopRender>` inicijalizuju i završavaju "
+"iscrtavanje simbola. Metoda :meth:`usedAttributes() "
+"<qgis.core.QgsFeatureRenderer.usedAttributes>` može vratiti spisak "
+"očekivanih polja. Na kraju, :meth:`clone() "
+"<qgis.core.QgsFeatureRenderer.clone>` treba da vrati kopiju iscrtavača."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1578
+msgid ""
+"Like with symbol layers, it is possible to attach a GUI for configuration of"
+" the renderer. It has to be derived from :class:`QgsRendererWidget "
+"<qgis.gui.QgsRendererWidget>`. The following sample code creates a button "
+"that allows the user to set the first symbol"
+msgstr ""
+"Kao za slojeve simbola, možete dodati grafički interfejs za podešavanje "
+"iscrtavača. Mora biti izveden iz :class:`QgsRendererWidget "
+"<qgis.gui.QgsRendererWidget>`. Sledeći primer pravi dugme kojim korisnik "
+"postavlja prvi simbol"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1612
+msgid ""
+"The constructor receives instances of the active layer "
+"(:class:`QgsVectorLayer <qgis.core.QgsVectorLayer>`), the global style "
+"(:class:`QgsStyle <qgis.core.QgsStyle>`) and the current renderer. If there "
+"is no renderer or the renderer has different type, it will be replaced with "
+"our new renderer, otherwise we will use the current renderer (which has "
+"already the type we need). The widget contents should be updated to show "
+"current state of the renderer. When the renderer dialog is accepted, the "
+"widget's :meth:`renderer() <qgis.gui.QgsRendererWidget.renderer>` method is "
+"called to get the current renderer --- it will be assigned to the layer."
+msgstr ""
+"Konstruktor prima instance aktivnog sloja (:class:`QgsVectorLayer "
+"<qgis.core.QgsVectorLayer>`), opšteg stila (:class:`QgsStyle "
+"<qgis.core.QgsStyle>`) i trenutnog iscrtavača. Ako iscrtavač ne postoji ili "
+"je drugog tipa, zamenjuje se novim; inače se koristi postojeći odgovarajućeg"
+" tipa. Sadržaj vidžeta treba ažurirati prema trenutnom stanju. Kada se "
+"dijalog potvrdi, poziva se metoda :meth:`renderer() "
+"<qgis.gui.QgsRendererWidget.renderer>` vidžeta radi preuzimanja trenutnog "
+"iscrtavača i dodele sloju."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1622
+msgid ""
+"The last missing bit is the renderer metadata and registration in registry, "
+"otherwise loading of layers with the renderer will not work and user will "
+"not be able to select it from the list of renderers. Let us finish our "
+"RandomRenderer example"
+msgstr ""
+"Preostaju metapodaci iscrtavača i registracija. Bez njih učitavanje slojeva "
+"sa tim iscrtavačem neće raditi i korisnik ga neće moći izabrati sa spiska. "
+"Završimo primer RandomRenderer"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1652
+msgid ""
+"Similarly as with symbol layers, abstract metadata constructor awaits "
+"renderer name, name visible for users and optionally name of renderer's "
+"icon. The :meth:`createRenderer() "
+"<qgis.core.QgsRendererAbstractMetadata.createRenderer>` method passes a "
+":class:`QDomElement` instance that can be used to restore the renderer's "
+"state from the DOM tree. The :meth:`createRendererWidget() "
+"<qgis.core.QgsRendererAbstractMetadata.createRendererWidget>` method creates"
+" the configuration widget. It does not have to be present or can return "
+"``None`` if the renderer does not come with GUI."
+msgstr ""
+"Kao kod slojeva simbola, konstruktor apstraktnih metapodataka očekuje naziv "
+"iscrtavača, korisniku vidljiv naziv i opciono naziv ikone. Metoda "
+":meth:`createRenderer() "
+"<qgis.core.QgsRendererAbstractMetadata.createRenderer>` prosleđuje instancu "
+":class:`QDomElement` za obnavljanje stanja iz DOM stabla. Metoda "
+":meth:`createRendererWidget() "
+"<qgis.core.QgsRendererAbstractMetadata.createRendererWidget>` pravi vidžet "
+"podešavanja. Ne mora postojati ili može vratiti ``None`` ako nema grafičkog "
+"interfejsa."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1661
+msgid ""
+"To associate an icon with the renderer you can assign it in the "
+":class:`QgsRendererAbstractMetadata <qgis.core.QgsRendererAbstractMetadata>`"
+" constructor as a third (optional) argument --- the base class constructor "
+"in the RandomRendererMetadata :func:`__init__` function becomes"
+msgstr ""
+"Ikonu možete pridružiti iscrtavaču trećim opcionim argumentom konstruktora "
+":class:`QgsRendererAbstractMetadata "
+"<qgis.core.QgsRendererAbstractMetadata>`. Konstruktor osnovne klase u "
+"funkciji :func:`__init__` klase RandomRendererMetadata tada postaje"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1675
+msgid ""
+"The icon can also be associated at any later time using the :meth:`setIcon()"
+" <qgis.core.QgsRendererAbstractMetadata.setIcon>` method of the metadata "
+"class. The icon can be loaded from a file (as shown above) or can be loaded "
+"from a `Qt resource <https://doc.qt.io/archives/qt-5.15/resources.html>`_ "
+"(PyQt5 includes .qrc compiler for Python)."
+msgstr ""
+"Ikona se može pridružiti i kasnije metodom :meth:`setIcon() "
+"<qgis.core.QgsRendererAbstractMetadata.setIcon>` klase metapodataka. Učitava"
+" se iz datoteke, kao iznad, ili iz `Qt resursa "
+"<https://doc.qt.io/archives/qt-5.15/resources.html>`_ (PyQt5 uključuje .qrc "
+"kompajler za Python)."
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1683
+msgid "Further Topics"
+msgstr "Dodatne teme"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1686
+msgid "**TODO:**"
+msgstr "**ZA URADITI:**"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1688
+msgid "creating/modifying symbols"
+msgstr "pravljenje i menjanje simbola"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1689
+msgid "working with style (:class:`QgsStyle <qgis.core.QgsStyle>`)"
+msgstr "rad sa stilovima (:class:`QgsStyle <qgis.core.QgsStyle>`)"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1690
+msgid ""
+"working with color ramps (:class:`QgsColorRamp <qgis.core.QgsColorRamp>`)"
+msgstr ""
+"rad sa gradijentima boja (:class:`QgsColorRamp <qgis.core.QgsColorRamp>`)"
+
+#: ../../docs/pyqgis_developer_cookbook/vector.rst:1691
+msgid "exploring symbol layer and renderer registries"
+msgstr "istraživanje registara slojeva simbola i iscrtavača"
