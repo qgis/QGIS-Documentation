@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-23 13:04+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,6 +35,267 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/pyqgis_developer_cookbook/server.rst:29
+msgid "QGIS Server and Python"
+msgstr "QGIS Server i Python"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:38
+msgid "Introduction"
+msgstr "Uvod"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:40
+msgid "To learn more about QGIS Server, read the :ref:`QGIS-Server-manual`."
+msgstr "Više o QGIS Serveru pročitajte u :ref:`QGIS-Server-manual`."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:42
+msgid "QGIS Server is three different things:"
+msgstr "QGIS Server obuhvata tri različite stvari:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:44
+msgid ""
+"QGIS Server library: a library that provides an API for creating OGC web "
+"services"
+msgstr "QGIS Server biblioteku: pruža API za pravljenje OGC veb servisa"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:45
+msgid ""
+"QGIS Server FCGI: a FCGI binary application :file:`qgis_mapserv.fcgi` that "
+"together with a web server implements a set of OGC services (WMS, WFS, WCS "
+"etc.) and OGC APIs (WFS3/OAPIF)"
+msgstr ""
+"QGIS Server FCGI: FCGI izvršnu aplikaciju :file:`qgis_mapserv.fcgi`, koja "
+"zajedno sa veb serverom implementira OGC servise (WMS, WFS, WCS itd.) i OGC "
+"API-je (WFS3/OAPIF)"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:48
+msgid ""
+"QGIS Development Server: a development server binary application "
+":file:`qgis_mapserver` that implements a set of OGC services (WMS, WFS, WCS "
+"etc.) and OGC APIs (WFS3/OAPIF)"
+msgstr ""
+"QGIS razvojni server: izvršnu aplikaciju :file:`qgis_mapserver`, koja "
+"implementira OGC servise (WMS, WFS, WCS itd.) i OGC API-je (WFS3/OAPIF)"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:51
+msgid ""
+"This chapter of the cookbook focuses on the first topic and by explaining "
+"the usage of QGIS Server API it shows how it is possible to use Python to "
+"extend, enhance or customize the server behavior or how to use the QGIS "
+"Server API to embed QGIS server into another application."
+msgstr ""
+"Ovo poglavlje posvećeno je prvoj temi. Objašnjava QGIS Server API i pokazuje"
+" kako se Python koristi za proširivanje, unapređivanje i prilagođavanje rada"
+" servera ili za njegovo ugrađivanje u drugu aplikaciju."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:55
+msgid ""
+"There are a few different ways you can alter the behavior of QGIS Server or "
+"extend its capabilities to offer new custom services or APIs, these are the "
+"main scenarios you may face:"
+msgstr ""
+"Postoji više načina da promenite rad QGIS Servera ili ga proširite novim "
+"servisima i API-jima. Glavni scenariji su:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:59
+msgid ""
+"``EMBEDDING`` :menuselection:`-->` Use QGIS Server API from another Python "
+"application"
+msgstr ""
+"``EMBEDDING`` :menuselection:`-->` Koristite QGIS Server API iz druge Python"
+" aplikacije"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:60
+msgid ""
+"``STANDALONE`` :menuselection:`-->` Run QGIS Server as a standalone "
+"WSGI/HTTP service"
+msgstr ""
+"``STANDALONE`` :menuselection:`-->` Pokrenite QGIS Server kao samostalan "
+"WSGI/HTTP servis"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:61
+msgid ""
+"``FILTERS`` :menuselection:`-->` Enhance/Customize QGIS Server with filter "
+"plugins"
+msgstr ""
+"``FILTERS`` :menuselection:`-->` Unapredite ili prilagodite QGIS Server "
+"dodacima filtera"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:62
+msgid "``SERVICES`` :menuselection:`-->` Add a new *SERVICE*"
+msgstr "``SERVICES`` :menuselection:`-->` Dodajte novi *SERVICE*"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:63
+msgid "``OGC APIs`` :menuselection:`-->` Add a new *OGC API*"
+msgstr "``OGC APIs`` :menuselection:`-->` Dodajte novi *OGC API*"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:65
+msgid ""
+"Embedding and standalone applications require using the QGIS Server Python "
+"API directly from another Python script or application. The remaining "
+"options are better suited for when you want to add custom features to a "
+"standard QGIS Server binary application (FCGI or development server): in "
+"this case you'll need to write a Python plugin for the server application "
+"and register your custom filters, services or APIs."
+msgstr ""
+"Ugrađivanje i samostalne aplikacije zahtevaju direktno korišćenje QGIS "
+"Server Python API-ja iz druge skripte ili aplikacije. Ostale opcije "
+"pogodnije su za dodavanje mogućnosti standardnoj izvršnoj aplikaciji QGIS "
+"Servera, FCGI ili razvojnom serveru. Tada pišete Python dodatak za server i "
+"registrujete svoje filtere, servise ili API-je."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:72
+msgid "Server API basics"
+msgstr "Osnove serverskog API-ja"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:74
+msgid ""
+"The fundamental classes involved in a typical QGIS Server application are:"
+msgstr "Osnovne klase tipične QGIS Server aplikacije su:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:76
+msgid ""
+":class:`QgsServer <qgis.server.QgsServer>` the server instance (typically a "
+"single instance for the whole application life)"
+msgstr ""
+":class:`QgsServer <qgis.server.QgsServer>` – instanca servera, obično jedna "
+"za ceo životni vek aplikacije"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:78
+msgid ""
+":class:`QgsServerRequest <qgis.server.QgsServerRequest>` the request object "
+"(typically recreated on each request)"
+msgstr ""
+":class:`QgsServerRequest <qgis.server.QgsServerRequest>` – objekat zahteva, "
+"obično nov za svaki zahtev"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:80
+msgid ""
+":meth:`QgsServer.handleRequest(request, response) "
+"<qgis.server.QgsServer.handleRequest>` processes the request and populates "
+"the response"
+msgstr ""
+":meth:`QgsServer.handleRequest(request, response) "
+"<qgis.server.QgsServer.handleRequest>` obrađuje zahtev i popunjava odgovor"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:83
+msgid ""
+"The QGIS Server FCGI or development server workflow can be summarized as "
+"follows:"
+msgstr ""
+"Tok rada QGIS Server FCGI-ja ili razvojnog servera ukratko izgleda ovako:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:97
+msgid ""
+"Inside the :meth:`QgsServer.handleRequest(request, response) "
+"<qgis.server.QgsServer.handleRequest>` method the filter plugins callbacks "
+"are called and :class:`QgsServerRequest <qgis.server.QgsServerRequest>` and "
+":class:`QgsServerResponse <qgis.server.QgsServerResponse>` are made "
+"available to the plugins through the :class:`QgsServerInterface "
+"<qgis.server.QgsServerInterface>` class."
+msgstr ""
+"Unutar :meth:`QgsServer.handleRequest(request, response) "
+"<qgis.server.QgsServer.handleRequest>` pozivaju se povratne funkcije "
+"dodataka filtera, a objekti :class:`QgsServerRequest "
+"<qgis.server.QgsServerRequest>` i :class:`QgsServerResponse "
+"<qgis.server.QgsServerResponse>` dostupni su dodacima kroz klasu "
+":class:`QgsServerInterface <qgis.server.QgsServerInterface>`."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:104
+msgid ""
+"QGIS server classes are not thread safe, you should always use a "
+"multiprocessing model or containers when building scalable applications "
+"based on QGIS Server API."
+msgstr ""
+"QGIS serverske klase nisu bezbedne za rad iz više niti. Pri izgradnji "
+"skalabilnih aplikacija na osnovu QGIS Server API-ja uvek koristite više "
+"procesa ili kontejnere."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:108
+msgid "Standalone or embedding"
+msgstr "Samostalni rad ili ugrađivanje"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:110
+msgid ""
+"For standalone server applications or embedding, you will need to use the "
+"above mentioned server classes directly, wrapping them up into a web server "
+"implementation that manages all the HTTP protocol interactions with the "
+"client."
+msgstr ""
+"Za samostalne serverske aplikacije ili ugrađivanje direktno koristite "
+"prethodne klase, obuhvaćene implementacijom veb servera koja upravlja svim "
+"HTTP interakcijama sa klijentom."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:115
+msgid ""
+"A minimal example of the QGIS Server API usage (without the HTTP part) "
+"follows:"
+msgstr "Sledi minimalan primer QGIS Server API-ja bez HTTP dela:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:147
+msgid ""
+"Here is a complete standalone application example developed for the "
+"continuous integrations testing on QGIS source code repository, it showcases"
+" a wide set of different plugin filters and authentication schemes (not mean"
+" for production because they were developed for testing purposes only but "
+"still interesting for learning): :source:`qgis_wrapped_server.py "
+"<tests/src/python/qgis_wrapped_server.py>`"
+msgstr ""
+"Sledi potpun primer samostalne aplikacije za testiranje kontinuirane "
+"integracije QGIS repozitorijuma. Prikazuje brojne filtere dodataka i šeme "
+"autentifikacije. Namenjen je učenju i testiranju, a ne produkciji: "
+":source:`qgis_wrapped_server.py <tests/src/python/qgis_wrapped_server.py>`"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:154
+msgid "Server plugins"
+msgstr "Serverski dodaci"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:156
+msgid ""
+"Server python plugins are loaded once when the QGIS Server application "
+"starts and can be used to register filters, services or APIs."
+msgstr ""
+"Serverski Python dodaci učitavaju se jednom pri pokretanju QGIS Server "
+"aplikacije i služe za registraciju filtera, servisa ili API-ja."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:159
+msgid ""
+"The structure of a server plugin is very similar to their desktop "
+"counterpart, a :class:`QgsServerInterface <qgis.server.QgsServerInterface>` "
+"object is made available to the plugins and the plugins can register one or "
+"more custom filters, services or APIs to the corresponding registry by using"
+" one of the methods exposed by the server interface."
+msgstr ""
+"Struktura serverskog dodatka veoma je slična desktop dodatku. Dostupan mu je"
+" objekat :class:`QgsServerInterface <qgis.server.QgsServerInterface>`, čijim"
+" metodama može u odgovarajuće registre dodati jedan ili više prilagođenih "
+"filtera, servisa ili API-ja."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:165
+msgid "Server filter plugins"
+msgstr "Dodaci serverskih filtera"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:167
+msgid ""
+"Filters come in three different flavors and they can be instantiated by "
+"subclassing one of the classes below and by calling the corresponding method"
+" of :class:`QgsServerInterface <qgis.server.QgsServerInterface>`:"
+msgstr ""
+"Postoje tri vrste filtera. Prave se nasleđivanjem neke od sledećih klasa i "
+"pozivanjem odgovarajuće metode :class:`QgsServerInterface "
+"<qgis.server.QgsServerInterface>`:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:175
+msgid "Filter Type"
+msgstr "Tip filtera"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:176
+msgid "Base Class"
+msgstr "Osnovna klasa"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:177
+msgid "QgsServerInterface registration"
+msgstr "Registracija u QgsServerInterface"
+
 #: ../../docs/pyqgis_developer_cookbook/server.rst:178
 msgid "I/O"
 msgstr "I/O"
@@ -48,6 +310,10 @@ msgid ""
 msgstr ""
 ":meth:`registerFilter() <qgis.server.QgsServerInterface.registerFilter>`"
 
+#: ../../docs/pyqgis_developer_cookbook/server.rst:181
+msgid "Access Control"
+msgstr "Kontrola pristupa"
+
 #: ../../docs/pyqgis_developer_cookbook/server.rst:182
 msgid ":class:`QgsAccessControlFilter <qgis.server.QgsAccessControlFilter>`"
 msgstr ":class:`QgsAccessControlFilter <qgis.server.QgsAccessControlFilter>`"
@@ -60,6 +326,10 @@ msgstr ""
 ":meth:`registerAccessControl() "
 "<qgis.server.QgsServerInterface.registerAccessControl>`"
 
+#: ../../docs/pyqgis_developer_cookbook/server.rst:184
+msgid "Cache"
+msgstr "Keš"
+
 #: ../../docs/pyqgis_developer_cookbook/server.rst:185
 msgid ":class:`QgsServerCacheFilter <qgis.server.QgsServerCacheFilter>`"
 msgstr ":class:`QgsServerCacheFilter <qgis.server.QgsServerCacheFilter>`"
@@ -71,6 +341,36 @@ msgid ""
 msgstr ""
 ":meth:`registerServerCache() "
 "<qgis.server.QgsServerInterface.registerServerCache>`"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:189
+msgid "I/O filters"
+msgstr "Ulazno-izlazni filteri"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:191
+msgid ""
+"I/O filters can modify the server input and output (the request and the "
+"response) of the core services (WMS, WFS etc.) allowing to do any kind of "
+"manipulation of the services workflow. It is possible for example to "
+"restrict the access to selected layers, to inject an XSL stylesheet to the "
+"XML response, to add a watermark to a generated WMS image and so on."
+msgstr ""
+"Ulazno-izlazni filteri menjaju ulaz i izlaz servera, odnosno zahtev i "
+"odgovor osnovnih servisa (WMS, WFS itd.), i omogućavaju prilagođavanje "
+"njihovog toka rada. Na primer, mogu ograničiti pristup slojevima, ubaciti "
+"XSL stil u XML odgovor ili dodati vodeni žig generisanoj WMS slici."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:197
+msgid ""
+"From this point, you might find useful a quick look to the :pyqgis:`server "
+"plugins API docs <server>`."
+msgstr ""
+"Odavde može biti koristan kratak pregled :pyqgis:`dokumentacije API-ja "
+"serverskih dodataka <server>`."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:200
+msgid "Each filter should implement at least one of three callbacks:"
+msgstr ""
+"Svaki filter treba da implementira najmanje jednu od tri povratne funkcije:"
 
 #: ../../docs/pyqgis_developer_cookbook/server.rst:202
 #: ../../docs/pyqgis_developer_cookbook/server.rst:373
@@ -91,26 +391,458 @@ msgstr ""
 msgid ":meth:`onSendResponse() <qgis.server.QgsServerFilter.onSendResponse>`"
 msgstr ":meth:`onSendResponse() <qgis.server.QgsServerFilter.onSendResponse>`"
 
+#: ../../docs/pyqgis_developer_cookbook/server.rst:206
+msgid ""
+"All filters have access to the request/response object "
+"(:class:`QgsRequestHandler <qgis.server.QgsRequestHandler>`) and can "
+"manipulate all its properties (input/output) and raise exceptions (while in "
+"a quite particular way as we’ll see below)."
+msgstr ""
+"Svi filteri pristupaju objektu zahteva i odgovora (:class:`QgsRequestHandler"
+" <qgis.server.QgsRequestHandler>`), mogu menjati sva njegova ulazna i "
+"izlazna svojstva i izazivati izuzetke, na poseban način opisan ispod."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:211
+msgid ""
+"All these methods return a boolean value indicating if the call should be "
+"propagated to the subsequent filters. If one of these method returns "
+":const:`False` then the chain stop, otherwise the call will propagate to the"
+" next filter."
+msgstr ""
+"Sve metode vraćaju logičku vrednost koja određuje prosleđivanje poziva "
+"narednim filterima. Ako neka vrati :const:`False`, lanac se prekida; inače "
+"se poziv prosleđuje sledećem filteru."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:215
+msgid ""
+"Here is the pseudo code showing how the server handles a typical request and"
+" when the filter’s callbacks are called:"
+msgstr ""
+"Sledi pseudokod koji pokazuje obradu tipičnog zahteva i trenutke pozivanja "
+"povratnih funkcija filtera:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:235
+msgid "The following paragraphs describe the available callbacks in details."
+msgstr "Naredni odeljci detaljno opisuju dostupne povratne funkcije."
+
 #: ../../docs/pyqgis_developer_cookbook/server.rst:238
 msgid "onRequestReady"
 msgstr "onRequestReady"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:240
+msgid ""
+"This is called when the request is ready: incoming URL and data have been "
+"parsed and before entering the core services (WMS, WFS etc.) switch, this is"
+" the point where you can manipulate the input and perform actions like:"
+msgstr ""
+"Poziva se kada je zahtev spreman: dolazni URL i podaci su protumačeni, pre "
+"prelaska u obradu osnovnih servisa (WMS, WFS itd.). Tu možete menjati ulaz i"
+" obavljati radnje kao što su:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:244
+msgid "authentication/authorization"
+msgstr "autentifikacija i autorizacija"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:245
+msgid "redirects"
+msgstr "preusmeravanja"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:246
+msgid "add/remove certain parameters (typenames for example)"
+msgstr "dodavanje ili uklanjanje parametara, na primer typenames"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:247
+msgid "raise exceptions"
+msgstr "izazivanje izuzetaka"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:249
+msgid ""
+"You could even substitute a core service completely by changing **SERVICE** "
+"parameter and hence bypassing the core service completely (not that this "
+"make much sense though)."
+msgstr ""
+"Možete čak potpuno zameniti osnovni servis promenom parametra **SERVICE** i "
+"tako zaobići njegovu obradu, mada to nema mnogo smisla."
 
 #: ../../docs/pyqgis_developer_cookbook/server.rst:254
 msgid "onSendResponse"
 msgstr "onSendResponse"
 
+#: ../../docs/pyqgis_developer_cookbook/server.rst:256
+msgid ""
+"This is called whenever any partial output is flushed from response buffer "
+"(i.e to **FCGI** ``stdout`` if the fcgi server is used) and from there, to "
+"the client. This occurs when huge content is streamed (like WFS GetFeature)."
+" In this case :meth:`onSendResponse() "
+"<qgis.server.QgsServerFilter.onSendResponse>` may be called multiple times."
+msgstr ""
+"Poziva se pri svakom slanju delimičnog izlaza iz bafera odgovora, odnosno u "
+"**FCGI** ``stdout`` pri korišćenju FCGI servera, pa zatim klijentu. To se "
+"dešava pri prenosu velikog sadržaja u delovima, poput WFS GetFeature. Tada "
+"se :meth:`onSendResponse() <qgis.server.QgsServerFilter.onSendResponse>` "
+"može pozvati više puta."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:261
+msgid ""
+"Note that if the response is not streamed, then :meth:`onSendResponse() "
+"<qgis.server.QgsServerFilter.onSendResponse>` will not be called at all."
+msgstr ""
+"Ako se odgovor ne prenosi u delovima, :meth:`onSendResponse() "
+"<qgis.server.QgsServerFilter.onSendResponse>` se uopšte ne poziva."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:263
+msgid ""
+"In all case, the last (or unique) chunk will be sent to client after a call "
+"to :meth:`onResponseComplete() "
+"<qgis.server.QgsServerFilter.onResponseComplete>`."
+msgstr ""
+"U svakom slučaju, poslednji ili jedini deo šalje se klijentu posle poziva "
+":meth:`onResponseComplete() "
+"<qgis.server.QgsServerFilter.onResponseComplete>`."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:266
+msgid ""
+"Returning :const:`False` will prevent flushing of data to the client. This "
+"is desirable when a plugin wants to collect all chunks from a response and "
+"examine or change the response in :meth:`onResponseComplete() "
+"<qgis.server.QgsServerFilter.onResponseComplete>`."
+msgstr ""
+"Vraćanje :const:`False` sprečava slanje podataka klijentu. To je korisno "
+"kada dodatak želi da prikupi sve delove odgovora i pregleda ih ili izmeni u "
+":meth:`onResponseComplete() "
+"<qgis.server.QgsServerFilter.onResponseComplete>`."
+
 #: ../../docs/pyqgis_developer_cookbook/server.rst:272
 msgid "onResponseComplete"
 msgstr "onResponseComplete"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:274
+msgid ""
+"This is called once when core services (if hit) finish their process and the"
+" request is ready to be sent to the client. As discussed above, this method "
+"will be called before the last (or unique) chunk of data is sent to the "
+"client. For streaming services, multiple calls to :meth:`onSendResponse() "
+"<qgis.server.QgsServerFilter.onSendResponse>` might have been called."
+msgstr ""
+"Poziva se jednom kada osnovni servisi, ako su pozvani, završe obradu i "
+"odgovor je spreman za klijenta. Kao što je objašnjeno, poziva se pre slanja "
+"poslednjeg ili jedinog dela podataka. Kod servisa sa prenosom u delovima "
+"prethodno može biti više poziva :meth:`onSendResponse() "
+"<qgis.server.QgsServerFilter.onSendResponse>`."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:280
+msgid ""
+":meth:`onResponseComplete() "
+"<qgis.server.QgsServerFilter.onResponseComplete>` is the ideal place to "
+"provide new services implementation (WPS or custom services) and to perform "
+"direct manipulation of the output coming from core services (for example to "
+"add a watermark upon a WMS image)."
+msgstr ""
+":meth:`onResponseComplete() "
+"<qgis.server.QgsServerFilter.onResponseComplete>` idealno je mesto za "
+"implementaciju novih servisa (WPS ili prilagođenih) i neposrednu izmenu "
+"izlaza osnovnih servisa, na primer dodavanje vodenog žiga WMS slici."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:285
+msgid ""
+"Note that returning :const:`False` will prevent the next plugins to execute "
+":meth:`onResponseComplete() "
+"<qgis.server.QgsServerFilter.onResponseComplete>` but, in any case, prevent "
+"response to be sent to the client."
+msgstr ""
+"Vraćanje :const:`False` sprečava naredne dodatke da izvrše "
+":meth:`onResponseComplete() "
+"<qgis.server.QgsServerFilter.onResponseComplete>`, ali u svakom slučaju "
+"sprečava i slanje odgovora klijentu."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:291
+msgid "Raising exceptions from a plugin"
+msgstr "Izazivanje izuzetaka iz dodatka"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:293
+msgid ""
+"Some work has still to be done on this topic: the current implementation can"
+" distinguish between handled and unhandled exceptions by setting a "
+":class:`QgsRequestHandler <qgis.server.QgsRequestHandler>` property to an "
+"instance of QgsMapServiceException, this way the main C++ code can catch "
+"handled python exceptions and ignore unhandled exceptions (or better: log "
+"them)."
+msgstr ""
+"Na ovoj temi još ima posla: trenutna implementacija razlikuje obrađene i "
+"neobrađene izuzetke postavljanjem svojstva objekta :class:`QgsRequestHandler"
+" <qgis.server.QgsRequestHandler>` na instancu QgsMapServiceException. Tako "
+"glavni C++ kod hvata obrađene Python izuzetke i zanemaruje neobrađene (ili, "
+"bolje, beleži ih)."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:300
+msgid ""
+"This approach basically works but it is not very \"pythonic\": a better "
+"approach would be to raise exceptions from python code and see them bubbling"
+" up into C++ loop for being handled there."
+msgstr ""
+"Ovaj pristup uglavnom radi, ali nije sasvim \"u duhu Python-a\": bolje bi "
+"bilo podizati izuzetke iz Python koda i pustiti ih da stignu do C++ petlje "
+"radi obrade."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:307
+msgid "Writing a server plugin"
+msgstr "Pisanje serverskog dodatka"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:309
+msgid ""
+"A server plugin is a standard QGIS Python plugin as described in "
+":ref:`developing_plugins`, that just provides an additional (or alternative)"
+" interface: a typical QGIS desktop plugin has access to QGIS application "
+"through the :class:`QgisInterface <qgis.gui.QgisInterface>` instance, a "
+"server plugin has only access to a :class:`QgsServerInterface "
+"<qgis.server.QgsServerInterface>` when it is executed within the QGIS Server"
+" application context."
+msgstr ""
+"Serverski dodatak je standardni QGIS Python dodatak opisan u "
+":ref:`developing_plugins`, koji pruža dodatni (ili alternativni) interfejs. "
+"Tipičan desktop dodatak pristupa QGIS aplikaciji preko instance "
+":class:`QgisInterface <qgis.gui.QgisInterface>`, dok serverski dodatak u "
+"kontekstu QGIS Server aplikacije pristupa samo interfejsu "
+":class:`QgsServerInterface <qgis.server.QgsServerInterface>`."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:316
+msgid ""
+"To make QGIS Server aware that a plugin has a server interface, a special "
+"metadata entry is needed (in :file:`metadata.txt`)::"
+msgstr ""
+"Da bi QGIS Server znao da dodatak ima serverski interfejs, potrebna je "
+"posebna stavka metapodataka (u :file:`metadata.txt`)::"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:323
+msgid ""
+"Only plugins that have the ``server=True`` metadata set will be loaded and "
+"executed by QGIS Server."
+msgstr ""
+"QGIS Server učitava i izvršava samo dodatke sa metapodatkom ``server=True``."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:325
+msgid ""
+"The `qgis3-server-vagrant <https://github.com/elpaso/qgis3-server-"
+"vagrant/tree/master/resources/web/plugins>`_ example plugin discussed here "
+"(with many more) is available on github, a few server plugins are also "
+"published in the official `QGIS plugins repository "
+"<https://plugins.qgis.org/plugins/server>`_."
+msgstr ""
+"Ovde razmatrani primer dodatka `qgis3-server-vagrant "
+"<https://github.com/elpaso/qgis3-server-"
+"vagrant/tree/master/resources/web/plugins>`_ (uz mnoge druge) dostupan je na"
+" GitHub-u, a nekoliko serverskih dodataka objavljeno je i u zvaničnom `QGIS "
+"repozitorijumu dodataka <https://plugins.qgis.org/plugins/server>`_."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:330
+#: ../../docs/pyqgis_developer_cookbook/server.rst:555
+msgid "Plugin files"
+msgstr "Datoteke dodatka"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:332
+msgid "Here's the directory structure of our example server plugin."
+msgstr "Evo strukture direktorijuma našeg primera serverskog dodatka."
 
 #: ../../docs/pyqgis_developer_cookbook/server.rst:345
 #: ../../docs/pyqgis_developer_cookbook/server.rst:569
 msgid "__init__.py"
 msgstr "__init__.py"
 
+#: ../../docs/pyqgis_developer_cookbook/server.rst:347
+msgid ""
+"This file is required by Python's import system. Also, QGIS Server requires "
+"that this file contains a :func:`serverClassFactory()` function, which is "
+"called when the plugin gets loaded into QGIS Server when the server starts. "
+"It receives reference to instance of :class:`QgsServerInterface "
+"<qgis.server.QgsServerInterface>` and must return instance of your plugin's "
+"class. This is how the example plugin :file:`__init__.py` looks like:"
+msgstr ""
+"Ovu datoteku zahteva Python sistem uvoza. QGIS Server dodatno zahteva "
+"funkciju :func:`serverClassFactory()`, koja se poziva pri učitavanju dodatka"
+" tokom pokretanja servera. Prima referencu na instancu "
+":class:`QgsServerInterface <qgis.server.QgsServerInterface>` i mora vratiti "
+"instancu klase dodatka. Ovako izgleda datoteka :file:`__init__.py` primera:"
+
 #: ../../docs/pyqgis_developer_cookbook/server.rst:362
 msgid "HelloServer.py"
 msgstr "HelloServer.py"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:364
+msgid ""
+"This is where the magic happens and this is how magic looks like: (e.g. "
+":file:`HelloServer.py`)"
+msgstr ""
+"Ovde se odvija glavni posao, a izgleda ovako: (npr. :file:`HelloServer.py`)"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:367
+msgid ""
+"A server plugin typically consists in one or more callbacks packed into "
+"instances of a :class:`QgsServerFilter <qgis.server.QgsServerFilter>`."
+msgstr ""
+"Serverski dodatak obično čini jedan ili više povratnih poziva upakovanih u "
+"instance klase :class:`QgsServerFilter <qgis.server.QgsServerFilter>`."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:370
+msgid ""
+"Each :class:`QgsServerFilter <qgis.server.QgsServerFilter>` implements one "
+"or more of the following callbacks:"
+msgstr ""
+"Svaki :class:`QgsServerFilter <qgis.server.QgsServerFilter>` implementira "
+"jedan ili više sledećih povratnih poziva:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:377
+msgid ""
+"The following example implements a minimal filter which prints "
+"*HelloServer!* in case the **SERVICE** parameter equals to “HELLO”:"
+msgstr ""
+"Sledeći primer implementira minimalni filter koji ispisuje *HelloServer!* "
+"kada je parametar **SERVICE** jednak “HELLO”:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:406
+msgid ""
+"The filters must be registered into the **serverIface** as in the following "
+"example:"
+msgstr ""
+"Filteri moraju biti registrovani u **serverIface**, kao u sledećem primeru:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:414
+msgid ""
+"The second parameter of :meth:`registerFilter() "
+"<qgis.server.QgsServerInterface.registerFilter>` sets a priority which "
+"defines the order for the callbacks with the same name (the lower priority "
+"is invoked first)."
+msgstr ""
+"Drugi parametar metode :meth:`registerFilter() "
+"<qgis.server.QgsServerInterface.registerFilter>` zadaje prioritet koji "
+"određuje redosled istoimenih povratnih poziva (niži prioritet poziva se "
+"prvi)."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:419
+msgid ""
+"By using the three callbacks, plugins can manipulate the input and/or the "
+"output of the server in many different ways. In every moment, the plugin "
+"instance has access to the :class:`QgsRequestHandler "
+"<qgis.server.QgsRequestHandler>` through the :class:`QgsServerInterface "
+"<qgis.server.QgsServerInterface>`. The :class:`QgsRequestHandler "
+"<qgis.server.QgsRequestHandler>` class has plenty of methods that can be "
+"used to alter the input parameters before entering the core processing of "
+"the server (by using :func:`requestReady`) or after the request has been "
+"processed by the core services (by using :func:`sendResponse`)."
+msgstr ""
+"Kroz tri povratna poziva dodaci mogu na različite načine menjati ulaz i/ili "
+"izlaz servera. Instanca dodatka u svakom trenutku pristupa objektu "
+":class:`QgsRequestHandler <qgis.server.QgsRequestHandler>` preko "
+":class:`QgsServerInterface <qgis.server.QgsServerInterface>`. Klasa "
+":class:`QgsRequestHandler <qgis.server.QgsRequestHandler>` ima mnogo metoda "
+"za izmenu ulaznih parametara pre osnovne obrade servera (pomoću "
+":func:`requestReady`) ili nakon obrade zahteva osnovnim servisima (pomoću "
+":func:`sendResponse`)."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:429
+msgid "The following examples cover some common use cases:"
+msgstr "Sledeći primeri pokrivaju uobičajene primene:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:432
+msgid "Modifying the input"
+msgstr "Izmena ulaza"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:434
+msgid ""
+"The example plugin contains a test example that changes input parameters "
+"coming from the query string, in this example a new parameter is injected "
+"into the (already parsed) ``parameterMap``, this parameter is then visible "
+"by core services (WMS etc.), at the end of core services processing we check"
+" that the parameter is still there:"
+msgstr ""
+"Primer dodatka sadrži test koji menja ulazne parametre iz niza upita. Novi "
+"parametar umeće se u već raščlanjeni ``parameterMap``, pa postaje vidljiv "
+"osnovnim servisima (WMS itd.). Na kraju njihove obrade proveravamo da li je "
+"parametar i dalje prisutan:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:462
+msgid "This is an extract of what you see in the log file:"
+msgstr "Ovo je izvod iz datoteke dnevnika:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:474
+msgid ""
+"On the highlighted line the “SUCCESS” string indicates that the plugin "
+"passed the test."
+msgstr "U istaknutom redu niz “SUCCESS” označava da je dodatak prošao test."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:476
+msgid ""
+"The same technique can be exploited to use a custom service instead of a "
+"core one: you could for example skip a **WFS** **SERVICE** request or any "
+"other core request just by changing the **SERVICE** parameter to something "
+"different and the core service will be skipped. Then you can inject your "
+"custom results into the output and send them to the client (this is "
+"explained below)."
+msgstr ""
+"Istim postupkom možete koristiti prilagođeni servis umesto osnovnog: na "
+"primer, preskočiti **WFS** **SERVICE** ili drugi osnovni zahtev jednostavnom"
+" promenom parametra **SERVICE**. Osnovni servis tada se preskače, a "
+"sopstvene rezultate možete umetnuti u izlaz i poslati klijentu (objašnjeno "
+"ispod)."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:484
+msgid ""
+"If you really want to implement a custom service it is recommended to "
+"subclass :class:`QgsService <qgis.server.QgsService>` and register your "
+"service on :meth:`registerFilter() "
+"<qgis.server.QgsServerInterface.serviceRegistry>` by calling its "
+":meth:`registerService(service) "
+"<qgis.server.QgsServiceRegistry.registerService>`"
+msgstr ""
+"Ako želite da implementirate prilagođeni servis, preporučuje se nasleđivanje"
+" klase :class:`QgsService <qgis.server.QgsService>` i registracija servisa "
+"na :meth:`registerFilter() <qgis.server.QgsServerInterface.serviceRegistry>`"
+" pozivom njegove metode :meth:`registerService(service) "
+"<qgis.server.QgsServiceRegistry.registerService>`"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:490
+msgid "Modifying or replacing the output"
+msgstr "Izmena ili zamena izlaza"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:492
+msgid ""
+"The watermark filter example shows how to replace the WMS output with a new "
+"image obtained by adding a watermark image on the top of the WMS image "
+"generated by the WMS core service:"
+msgstr ""
+"Primer filtera vodenog žiga pokazuje zamenu WMS izlaza novom slikom "
+"dobijenom dodavanjem slike vodenog žiga preko slike osnovnog WMS servisa:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:532
+msgid ""
+"In this example the **SERVICE** parameter value is checked and if the "
+"incoming request is a **WMS** **GETMAP** and no exceptions have been set by "
+"a previously executed plugin or by the core service (WMS in this case), the "
+"WMS generated image is retrieved from the output buffer and the watermark "
+"image is added. The final step is to clear the output buffer and replace it "
+"with the newly generated image. Please note that in a real-world situation "
+"we should also check for the requested image type instead of supporting PNG "
+"or JPG only."
+msgstr ""
+"U ovom primeru proverava se vrednost parametra **SERVICE**. Ako je ulazni "
+"zahtev **WMS** **GETMAP** i prethodni dodatak ili osnovni servis (ovde WMS) "
+"nisu postavili izuzetke, WMS slika preuzima se iz izlaznog bafera i dodaje "
+"joj se vodeni žig. Na kraju se bafer prazni i zamenjuje novom slikom. U "
+"stvarnoj primeni trebalo bi proveriti i traženi tip slike umesto podrške "
+"samo za PNG ili JPG."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:541
+msgid "Access control filters"
+msgstr "Filteri kontrole pristupa"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:543
+msgid ""
+"Access control filters gives the developer a fine-grained control over which"
+" layers, features and attributes can be accessed, the following callbacks "
+"can be implemented in an access control filter:"
+msgstr ""
+"Filteri kontrole pristupa daju programeru preciznu kontrolu dostupnih "
+"slojeva, objekata i atributa. U takvom filteru mogu se implementirati "
+"sledeći povratni pozivi:"
 
 #: ../../docs/pyqgis_developer_cookbook/server.rst:547
 msgid ""
@@ -156,30 +888,256 @@ msgstr ""
 msgid ":meth:`cacheKey() <qgis.server.QgsAccessControlFilter.cacheKey>`"
 msgstr ":meth:`cacheKey() <qgis.server.QgsAccessControlFilter.cacheKey>`"
 
+#: ../../docs/pyqgis_developer_cookbook/server.rst:557
+msgid "Here's the directory structure of our example plugin:"
+msgstr "Evo strukture direktorijuma našeg primera dodatka:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:571
+msgid ""
+"This file is required by Python's import system. As for all QGIS server "
+"plugins, this file contains a :func:`serverClassFactory()` function, which "
+"is called when the plugin gets loaded into QGIS Server at startup. It "
+"receives a reference to an instance of :class:`QgsServerInterface "
+"<qgis.server.QgsServerInterface>` and must return an instance of your "
+"plugin's class. This is how the example plugin :file:`__init__.py` looks "
+"like:"
+msgstr ""
+"Ovu datoteku zahteva Python sistem uvoza. Kao kod svih QGIS serverskih "
+"dodataka, sadrži funkciju :func:`serverClassFactory()`, koja se poziva pri "
+"učitavanju dodatka tokom pokretanja servera. Prima referencu na instancu "
+":class:`QgsServerInterface <qgis.server.QgsServerInterface>` i mora vratiti "
+"instancu klase dodatka. Ovako izgleda datoteka :file:`__init__.py` primera:"
+
 #: ../../docs/pyqgis_developer_cookbook/server.rst:588
 msgid "AccessControl.py"
 msgstr "AccessControl.py"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:627
+msgid "This example gives a full access for everybody."
+msgstr "Ovaj primer svima daje potpun pristup."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:629
+msgid "It's the role of the plugin to know who is logged on."
+msgstr "Dodatak je odgovoran za prepoznavanje prijavljenog korisnika."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:631
+msgid ""
+"On all those methods we have the layer on argument to be able to customise "
+"the restriction per layer."
+msgstr ""
+"U svim tim metodama sloj je argument kako bismo ograničenja prilagodili "
+"svakom sloju."
 
 #: ../../docs/pyqgis_developer_cookbook/server.rst:636
 msgid "layerFilterExpression"
 msgstr "layerFilterExpression"
 
+#: ../../docs/pyqgis_developer_cookbook/server.rst:638
+msgid "Used to add an Expression to limit the results."
+msgstr "Služi dodavanju izraza za ograničavanje rezultata."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:640
+#: ../../docs/pyqgis_developer_cookbook/server.rst:653
+msgid ""
+"For example, to limit to features where the attribute ``role`` is equal to "
+"``user``."
+msgstr ""
+"Na primer, za ograničavanje na objekte čiji atribut ``role`` ima vrednost "
+"``user``."
+
 #: ../../docs/pyqgis_developer_cookbook/server.rst:649
 msgid "layerFilterSubsetString"
 msgstr "layerFilterSubsetString"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:651
+msgid ""
+"Same than the previous but use the ``SubsetString`` (executed in the "
+"database)"
+msgstr ""
+"Kao prethodno, ali koristi ``SubsetString`` (izvršava se u bazi podataka)"
 
 #: ../../docs/pyqgis_developer_cookbook/server.rst:662
 msgid "layerPermissions"
 msgstr "layerPermissions"
 
+#: ../../docs/pyqgis_developer_cookbook/server.rst:664
+msgid "Limit the access to the layer."
+msgstr "Ograničava pristup sloju."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:666
+msgid ""
+"Return an object of type :meth:`LayerPermissions() "
+"<qgis.server.QgsAccessControlFilter.layerPermissions>`, which has the "
+"properties:"
+msgstr ""
+"Vratite objekat tipa :meth:`LayerPermissions() "
+"<qgis.server.QgsAccessControlFilter.layerPermissions>`, sa svojstvima:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:669
+msgid ""
+":attr:`canRead "
+"<qgis.server.QgsAccessControlFilter.LayerPermissions.canRead>` to see it in "
+"the ``GetCapabilities`` and have read access."
+msgstr ""
+":attr:`canRead "
+"<qgis.server.QgsAccessControlFilter.LayerPermissions.canRead>` za prikaz u "
+"``GetCapabilities`` i pristup za čitanje."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:671
+msgid ""
+":attr:`canInsert "
+"<qgis.server.QgsAccessControlFilter.LayerPermissions.canInsert>` to be able "
+"to insert a new feature."
+msgstr ""
+":attr:`canInsert "
+"<qgis.server.QgsAccessControlFilter.LayerPermissions.canInsert>` za umetanje"
+" novog objekta."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:673
+msgid ""
+":attr:`canUpdate "
+"<qgis.server.QgsAccessControlFilter.LayerPermissions.canUpdate>` to be able "
+"to update a feature."
+msgstr ""
+":attr:`canUpdate "
+"<qgis.server.QgsAccessControlFilter.LayerPermissions.canUpdate>` za "
+"ažuriranje objekta."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:675
+msgid ""
+":attr:`canDelete "
+"<qgis.server.QgsAccessControlFilter.LayerPermissions.canDelete>` to be able "
+"to delete a feature."
+msgstr ""
+":attr:`canDelete "
+"<qgis.server.QgsAccessControlFilter.LayerPermissions.canDelete>` za brisanje"
+" objekta."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:678
+msgid "For example, to limit everything on read only access:"
+msgstr "Na primer, za ograničavanje svega na pristup samo za čitanje:"
+
 #: ../../docs/pyqgis_developer_cookbook/server.rst:690
 msgid "authorizedLayerAttributes"
 msgstr "authorizedLayerAttributes"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:692
+msgid "Used to limit the visibility of a specific subset of attribute."
+msgstr "Služi ograničavanju vidljivosti određenog podskupa atributa."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:694
+msgid "The argument attribute return the current set of visible attributes."
+msgstr "Argument attribute vraća trenutni skup vidljivih atributa."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:696
+msgid "For example, to hide the ``role`` attribute:"
+msgstr "Na primer, za skrivanje atributa ``role``:"
 
 #: ../../docs/pyqgis_developer_cookbook/server.rst:705
 msgid "allowToEdit"
 msgstr "allowToEdit"
 
+#: ../../docs/pyqgis_developer_cookbook/server.rst:707
+msgid "This is used to limit the editing on a subset of features."
+msgstr "Ovo ograničava uređivanje na podskup objekata."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:709
+msgid "It is used in the ``WFS-Transaction`` protocol."
+msgstr "Koristi se u protokolu ``WFS-Transaction``."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:711
+msgid ""
+"For example, to be able to edit only feature that has the attribute ``role``"
+" with the value ``user``:"
+msgstr ""
+"Na primer, da se mogu uređivati samo objekti čiji atribut ``role`` ima "
+"vrednost ``user``:"
+
 #: ../../docs/pyqgis_developer_cookbook/server.rst:721
 msgid "cacheKey"
 msgstr "cacheKey"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:723
+msgid ""
+"QGIS Server maintains a cache of the capabilities then to have a cache per "
+"role you can return the role in this method. Or return ``None`` to "
+"completely disable the cache."
+msgstr ""
+"QGIS Server čuva keš mogućnosti; za zaseban keš po ulozi možete vratiti "
+"ulogu ovom metodom. Ili vratite ``None`` da potpuno isključite keš."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:729
+msgid "Custom services"
+msgstr "Prilagođeni servisi"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:731
+msgid ""
+"In QGIS Server, core services such as WMS, WFS and WCS are implemented as "
+"subclasses of :class:`QgsService <qgis.server.QgsService>`."
+msgstr ""
+"U QGIS Serveru osnovni servisi, poput WMS-a, WFS-a i WCS-a, implementirani "
+"su kao potklase :class:`QgsService <qgis.server.QgsService>`."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:734
+msgid ""
+"To implement a new service that will be executed when the query string "
+"parameter ``SERVICE`` matches the service name, you can implement your own "
+":class:`QgsService <qgis.server.QgsService>` and register your service on "
+"the :meth:`serviceRegistry() "
+"<qgis.server.QgsServerInterface.serviceRegistry>` by calling its "
+":meth:`registerService(service) "
+"<qgis.server.QgsServiceRegistry.registerService>`."
+msgstr ""
+"Za novi servis koji se izvršava kada parametar niza upita ``SERVICE`` "
+"odgovara nazivu servisa, implementirajte sopstveni :class:`QgsService "
+"<qgis.server.QgsService>` i registrujte ga u :meth:`serviceRegistry() "
+"<qgis.server.QgsServerInterface.serviceRegistry>` pozivom metode "
+":meth:`registerService(service) "
+"<qgis.server.QgsServiceRegistry.registerService>`."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:739
+msgid "Here is an example of a custom service named ``CUSTOM``:"
+msgstr "Evo primera prilagođenog servisa ``CUSTOM``:"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:770
+msgid "Custom APIs"
+msgstr "Prilagođeni API-ji"
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:772
+msgid ""
+"In QGIS Server, core OGC APIs such OAPIF (aka WFS3) are implemented as "
+"collections of :class:`QgsServerOgcApiHandler "
+"<qgis.server.QgsServerOgcApiHandler>` subclasses that are registered to an "
+"instance of :class:`QgsServerOgcApi <qgis.server.QgsServerOgcApi>` (or it's "
+"parent class :class:`QgsServerApi <qgis.server.QgsServerApi>`)."
+msgstr ""
+"U QGIS Serveru osnovni OGC API-ji, poput OAPIF-a (poznatog i kao WFS3), "
+"implementirani su kao zbirke potklasa :class:`QgsServerOgcApiHandler "
+"<qgis.server.QgsServerOgcApiHandler>` registrovanih u instanci "
+":class:`QgsServerOgcApi <qgis.server.QgsServerOgcApi>` (ili njene nadređene "
+"klase :class:`QgsServerApi <qgis.server.QgsServerApi>`)."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:777
+msgid ""
+"To implement a new API that will be executed when the url path matches a "
+"certain URL, you can implement your own :class:`QgsServerOgcApiHandler "
+"<qgis.server.QgsServerOgcApiHandler>` instances, add them to an "
+":class:`QgsServerOgcApi <qgis.server.QgsServerOgcApi>` and register the API "
+"on the :meth:`serviceRegistry() "
+"<qgis.server.QgsServerInterface.serviceRegistry>` by calling its "
+":meth:`registerApi(api) <qgis.server.QgsServiceRegistry.registerApi>`."
+msgstr ""
+"Za novi API koji se izvršava kada putanja odgovara određenom URL-u, "
+"implementirajte instance :class:`QgsServerOgcApiHandler "
+"<qgis.server.QgsServerOgcApiHandler>`, dodajte ih u :class:`QgsServerOgcApi "
+"<qgis.server.QgsServerOgcApi>` i registrujte API u :meth:`serviceRegistry() "
+"<qgis.server.QgsServerInterface.serviceRegistry>` pozivom metode "
+":meth:`registerApi(api) <qgis.server.QgsServiceRegistry.registerApi>`."
+
+#: ../../docs/pyqgis_developer_cookbook/server.rst:783
+msgid ""
+"Here is an example of a custom API that will be executed when the URL "
+"contains ``/customapi``:"
+msgstr ""
+"Evo primera prilagođenog API-ja koji se izvršava kada URL sadrži "
+"``/customapi``:"
