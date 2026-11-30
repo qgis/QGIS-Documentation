@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,13 +35,175 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:4
+msgid "Introducing GNSS/GPS Data"
+msgstr "Uvod u GNSS/GPS podatke"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:14
+msgid "What is GPS?"
+msgstr "Šta je GPS?"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:16
+msgid ""
+"GPS, the **Global Positioning System**, is a satellite-based system that "
+"allows anyone with a GPS receiver to find their exact position anywhere in "
+"the world. GPS is used as an aid in navigation, for example in airplanes, in"
+" boats and by hikers. The GPS receiver uses the signals from the satellites "
+"to calculate its latitude, longitude and (sometimes) elevation. Most "
+"receivers also have the capability to store:"
+msgstr ""
+"GPS, **Globalni sistem za određivanje položaja**, jeste satelitski sistem "
+"koji svakome sa GPS prijemnikom omogućava da odredi svoj tačan položaj bilo "
+"gde u svetu. GPS se koristi kao pomoć u navigaciji, na primer u avionima, "
+"plovilima i pri planinarenju. GPS prijemnik pomoću satelitskih signala "
+"izračunava geografsku širinu, dužinu i (ponekad) nadmorsku visinu. Većina "
+"prijemnika može i da čuva:"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:23
+msgid "locations (known as **waypoints**)"
+msgstr "lokacije (poznate kao **putne tačke**)"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:24
+msgid "sequences of locations that make up a planned **route**"
+msgstr "nizove lokacija koji čine planiranu **rutu**"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:25
+msgid "and a **track** log of the receiver's movement over time."
+msgstr "i zapis **traga** kretanja prijemnika tokom vremena."
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:27
+msgid ""
+"Waypoints, routes and tracks are the three basic feature types in GPS data. "
+"QGIS displays waypoints in point layers, while routes and tracks are "
+"displayed in linestring layers."
+msgstr ""
+"Putne tačke, rute i tragovi su tri osnovna tipa objekata u GPS podacima. "
+"QGIS prikazuje putne tačke u tačkastim slojevima, a rute i tragove u "
+"linijskim slojevima."
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:30
+msgid ""
+"QGIS supports also GNSS receivers. But we keep using the term GPS in this "
+"documentation."
+msgstr ""
+"QGIS podržava i GNSS prijemnike. Ipak, u ovoj dokumentaciji koristimo termin"
+" GPS."
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:36
+msgid "Transferring or loading GPS data"
+msgstr "Prenos ili učitavanje GPS podataka"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:39
+msgid "Loading a GPX file"
+msgstr "Učitavanje GPX datoteke"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:41
+msgid ""
+"There are dozens of different file formats for storing GPS data. The format "
+"that QGIS uses is called GPX (GPS eXchange format), which is a standard "
+"interchange format that can contain any number of waypoints, routes and "
+"tracks in the same file."
+msgstr ""
+"Postoje desetine formata datoteka za čuvanje GPS podataka. QGIS koristi GPX "
+"(GPS eXchange format), standardni format razmene koji u istoj datoteci može "
+"sadržati proizvoljan broj putnih tačaka, ruta i tragova."
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:46
+msgid "To load a :file:`GPX` file:"
+msgstr "Da biste učitali :file:`GPX` datoteku:"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:48
+msgid ""
+"Open the :guilabel:`GPS` tab in the :guilabel:`Data Source Manager` dialog, "
+"i.e.:"
+msgstr ""
+"Otvorite karticu :guilabel:`GPS` u dijalogu :guilabel:`Upravljač izvorima "
+"podataka`, odnosno:"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:50
+msgid ""
+"Click the |dataSourceManager| :sup:`Open Data Source Manager` button on the "
+"toolbar (or press :kbd:`Ctrl+L`) and enable the target tab"
+msgstr ""
+"Kliknite na dugme |dataSourceManager| :sup:`Otvori Upravljač izvorima "
+"podataka` na alatnoj traci (ili pritisnite :kbd:`Ctrl+L`) i otvorite željenu"
+" karticu"
+
 #: ../../docs/user_manual/working_with_gps/plugins_gps.rst:136
 msgid "dataSourceManager"
 msgstr "dataSourceManager"
 
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:52
+msgid ""
+"Or select :menuselection:`Layer --> Add Layer -->` |addGpsLayer| "
+":menuselection:`Add GPX Layer...`"
+msgstr ""
+"Ili izaberite :menuselection:`Sloj --> Dodaj sloj -->` |addGpsLayer| "
+":menuselection:`Dodaj GPX sloj...`"
+
 #: ../../docs/user_manual/working_with_gps/plugins_gps.rst:134
 msgid "addGpsLayer"
 msgstr "addGpsLayer"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:54
+msgid ""
+"Use the :guilabel:`...` :sup:`Browse` button next to the :guilabel:`GPX "
+"dataset` option to select the GPX file"
+msgstr ""
+"Dugmetom :guilabel:`...` :sup:`Pregledaj` pored opcije :guilabel:`GPX skup "
+"podataka` izaberite GPX datoteku"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:56
+msgid ""
+"Use the check boxes to select the :guilabel:`Feature types` you want to load"
+" from the file. Each feature type (:guilabel:`Waypoints`, :guilabel:`Tracks`"
+" or :guilabel:`Routes`) will be loaded in a separate layer."
+msgstr ""
+"Poljima za potvrdu izaberite :guilabel:`Tipove objekata` koje želite da "
+"učitate iz datoteke. Svaki tip objekta (:guilabel:`Putne tačke`, "
+":guilabel:`Tragovi` ili :guilabel:`Rute`) učitava se u zaseban sloj."
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:63
+msgid "Loading GPS Data dialog"
+msgstr "Dijalog za učitavanje GPS podataka"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:69
+msgid "Loading to or from a device"
+msgstr "Prenos na uređaj ili sa njega"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:71
+msgid ""
+"There are lots of different types of GPS devices and formats. Since QGIS "
+"uses GPX files, you need a way to convert other GPS file formats to GPX. "
+"QGIS can do that using the free program `GPSBabel "
+"<https://www.gpsbabel.org>`_. GPSBabel can help you convert waypoints, "
+"tracks, and routes between popular GPS receivers such as Garmin or Magellan "
+"and mapping programs like Google Earth or Basecamp. Literally hundreds of "
+"GPS receivers and programs are supported. It can also transfer GPS data "
+"between your computer and a GPS device."
+msgstr ""
+"Postoji mnogo različitih tipova GPS uređaja i formata. Pošto QGIS koristi "
+"GPX datoteke, potreban je način za pretvaranje drugih GPS formata u GPX. "
+"QGIS to može da obavi pomoću besplatnog programa `GPSBabel "
+"<https://www.gpsbabel.org>`_. GPSBabel pomaže pri konverziji putnih tačaka, "
+"tragova i ruta između popularnih GPS prijemnika poput uređaja Garmin ili "
+"Magellan i programa za kartiranje poput Google Earth-a ili Basecamp-a. "
+"Podržano je na stotine GPS prijemnika i programa. Može i da prenosi GPS "
+"podatke između računara i GPS uređaja."
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:79
+msgid ""
+"Under :menuselection:`Settings -->` |options| :menuselection:`Options -->` "
+"|gps| :menuselection:`GPS -->` |gps| :menuselection:`GPSBabel`, QGIS allows "
+"you to define your own device type and set parameters of conversion that "
+"could later be used by the :ref:`Processing GPS algorithms "
+"<gps_algorithms>`."
+msgstr ""
+"U :menuselection:`Podešavanja -->` |options| :menuselection:`Opcije -->` "
+"|gps| :menuselection:`GPS -->` |gps| :menuselection:`GPSBabel`, QGIS "
+"omogućava da definišete sopstveni tip uređaja i podesite parametre "
+"konverzije koje kasnije mogu koristiti :ref:`GPS algoritmi Obrade "
+"<gps_algorithms>`."
 
 #: ../../docs/user_manual/working_with_gps/plugins_gps.rst:140
 msgid "options"
@@ -50,6 +213,24 @@ msgstr "options"
 msgid "gps"
 msgstr "gps"
 
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:87
+msgid "GPS Babel settings"
+msgstr "Podešavanja za GPS Babel"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:89
+msgid "First you have to define the :guilabel:`Path to GPSBabel` binaries."
+msgstr "Najpre definišite :guilabel:`Putanju do GPSBabel` izvršnih datoteka."
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:90
+msgid ""
+"Then you may want to add your device. You can update devices list using "
+"|symbologyAdd| :sup:`Add new device` or |symbologyRemove| :sup:`Remove "
+"device` button."
+msgstr ""
+"Zatim po potrebi dodajte svoj uređaj. Spisak uređaja možete ažurirati "
+"dugmadima |symbologyAdd| :sup:`Dodaj novi uređaj` i |symbologyRemove| "
+":sup:`Ukloni uređaj`."
+
 #: ../../docs/user_manual/working_with_gps/plugins_gps.rst:142
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
@@ -57,3 +238,101 @@ msgstr "symbologyAdd"
 #: ../../docs/user_manual/working_with_gps/plugins_gps.rst:144
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:93
+msgid "For each device:"
+msgstr "Za svaki uređaj:"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:95
+msgid "you provide a :guilabel:`Device name`"
+msgstr "navedite :guilabel:`Ime uređaja`"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:96
+msgid ""
+"you configure different :guilabel:`Commands` QGIS will use while interacting"
+" with it, such as:"
+msgstr ""
+"podesite različite :guilabel:`Komande` koje će QGIS koristiti pri "
+"komunikaciji sa njim, poput:"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:99
+msgid ":guilabel:`Waypoint download` from the device"
+msgstr ":guilabel:`Preuzimanje putnih tačaka` sa uređaja"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:100
+msgid ":guilabel:`Waypoint upload` to the device"
+msgstr ":guilabel:`Slanje putnih tačaka` na uređaj"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:101
+msgid ":guilabel:`Route download` from the device"
+msgstr ":guilabel:`Preuzimanje ruta` sa uređaja"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:102
+msgid ":guilabel:`Route upload` to the device"
+msgstr ":guilabel:`Slanje ruta` na uređaj"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:103
+msgid ":guilabel:`Track download` from the device"
+msgstr ":guilabel:`Preuzimanje tragova` sa uređaja"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:104
+msgid ":guilabel:`Track upload` to the device"
+msgstr ":guilabel:`Slanje tragova` na uređaj"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:106
+#, python-format
+msgid ""
+"While the commands are usually GPSBabel commands, you can also use any other"
+" command line program that can create a GPX file. QGIS will replace the "
+"keywords ``%type``, ``%in``, and ``%out`` when it runs the command."
+msgstr ""
+"Iako su to obično GPSBabel komande, možete koristiti i bilo koji drugi "
+"program komandne linije koji može da napravi GPX datoteku. QGIS će zameniti "
+"ključne reči ``%type``, ``%in`` i ``%out`` pri izvršavanju komande."
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:109
+#, python-format
+msgid ""
+"As an example, if you create a device type with the download command "
+"``gpsbabel %type -i garmin -o gpx %in %out`` and then use it to download "
+"waypoints from port ``/dev/ttyS0`` to the file :file:`output.gpx`, QGIS will"
+" replace the keywords and run the command ``gpsbabel -w -i garmin -o gpx "
+"/dev/ttyS0 output.gpx``."
+msgstr ""
+"Na primer, ako napravite tip uređaja sa komandom za preuzimanje ``gpsbabel "
+"%type -i garmin -o gpx %in %out`` i upotrebite je za preuzimanje putnih "
+"tačaka sa porta ``/dev/ttyS0`` u datoteku :file:`output.gpx`, QGIS će "
+"zameniti ključne reči i izvršiti komandu ``gpsbabel -w -i garmin -o gpx "
+"/dev/ttyS0 output.gpx``."
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:115
+msgid ""
+"Read the GPSBabel manual for the command line options that may be specific "
+"to your use case."
+msgstr ""
+"Opcije komandne linije za vaš slučaj upotrebe potražite u priručniku za "
+"GPSBabel."
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:117
+msgid ""
+"Once you have created a new device type, it will appear in the device lists "
+"for the GPS download and upload algorithms."
+msgstr ""
+"Kada napravite novi tip uređaja, pojaviće se na spiskovima uređaja u "
+"algoritmima za preuzimanje i slanje GPS podataka."
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:121
+msgid ""
+"GPS units allow you to store data in different coordinate systems. When "
+"downloading a GPX file (from your GPS unit or a web site) and then loading "
+"it in QGIS, be sure that the data stored in the GPX file uses WGS 84 "
+"(latitude/longitude). QGIS expects this, and it is the official GPX "
+"specification. See `GPX 1.1 Schema Documentation "
+"<https://www.topografix.com/GPX/1/1/>`_."
+msgstr ""
+"GPS uređaji omogućavaju čuvanje podataka u različitim koordinatnim "
+"sistemima. Kada preuzimate GPX datoteku (sa GPS uređaja ili veb-sajta) i "
+"učitavate je u QGIS, proverite da podaci u GPX datoteci koriste WGS 84 "
+"(geografsku širinu/dužinu). QGIS to očekuje, a to je i zvanična GPX "
+"specifikacija. Pogledajte `Dokumentaciju GPX 1.1 šeme "
+"<https://www.topografix.com/GPX/1/1/>`_."
