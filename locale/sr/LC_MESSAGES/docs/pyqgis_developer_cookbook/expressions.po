@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,6 +35,248 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:14
+msgid "Expressions, Filtering and Calculating Values"
+msgstr "Izrazi, filtriranje i izračunavanje vrednosti"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:16
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Za primere koda na ovoj stranici potrebni su sledeći uvozi modula ako radite"
+" izvan PyQGIS konzole:"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:40
+msgid ""
+"QGIS has some support for parsing of SQL-like expressions. Only a small "
+"subset of SQL syntax is supported. The expressions can be evaluated either "
+"as boolean predicates (returning :const:`True` or :const:`False`) or as "
+"functions (returning a scalar value). See :ref:`vector_expressions` in the "
+"User Manual for a complete list of available functions."
+msgstr ""
+"QGIS podržava raščlanjivanje izraza nalik SQL-u. Podržan je samo mali "
+"podskup SQL sintakse. Izrazi se mogu izračunavati kao logički predikati "
+"(vraćaju :const:`True` ili :const:`False`) ili kao funkcije (vraćaju "
+"skalarnu vrednost). Potpun spisak funkcija pogledajte u "
+":ref:`vector_expressions` Korisničkog priručnika."
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:46
+msgid "Three basic types are supported:"
+msgstr "Podržana su tri osnovna tipa:"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:48
+msgid ""
+"number --- both whole numbers and decimal numbers, e.g. ``123``, ``3.14``"
+msgstr "broj — celi i decimalni brojevi, npr. ``123``, ``3.14``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:49
+msgid ""
+"string --- they have to be enclosed in single quotes: ``'hello world'``"
+msgstr ""
+"tekstualni niz — mora biti omeđen jednostrukim navodnicima: ``'hello "
+"world'``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:50
+msgid ""
+"column reference --- when evaluating, the reference is substituted with the "
+"actual value of the field. The names are not escaped."
+msgstr ""
+"referenca na kolonu — pri izračunavanju zamenjuje se stvarnom vrednošću "
+"polja. Nazivi nisu zaštićeni specijalnim znakovima."
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:53
+msgid "The following operations are available:"
+msgstr "Dostupne su sledeće operacije:"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:55
+msgid "arithmetic operators: ``+``, ``-``, ``*``, ``/``, ``^``"
+msgstr "aritmetički operatori: ``+``, ``-``, ``*``, ``/``, ``^``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:56
+msgid "parentheses: for enforcing the operator precedence: ``(1 + 1) * 3``"
+msgstr "zagrade za nametanje redosleda operatora: ``(1 + 1) * 3``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:57
+msgid "unary plus and minus: ``-12``, ``+5``"
+msgstr "unarni plus i minus: ``-12``, ``+5``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:58
+msgid ""
+"mathematical functions: ``sqrt``, ``sin``, ``cos``, ``tan``, ``asin``, "
+"``acos``, ``atan``"
+msgstr ""
+"matematičke funkcije: ``sqrt``, ``sin``, ``cos``, ``tan``, ``asin``, "
+"``acos``, ``atan``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:60
+msgid ""
+"conversion functions: ``to_int``, ``to_real``, ``to_string``, ``to_date``"
+msgstr ""
+"funkcije konverzije: ``to_int``, ``to_real``, ``to_string``, ``to_date``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:61
+msgid "geometry functions: ``$area``, ``$length``"
+msgstr "funkcije geometrije: ``$area``, ``$length``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:62
+msgid ""
+"geometry handling functions: ``$x``, ``$y``, ``$geometry``, "
+"``num_geometries``, ``centroid``"
+msgstr ""
+"funkcije za rad sa geometrijom: ``$x``, ``$y``, ``$geometry``, "
+"``num_geometries``, ``centroid``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:64
+msgid "And the following predicates are supported:"
+msgstr "Podržani su i sledeći predikati:"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:66
+msgid "comparison: ``=``, ``!=``, ``>``, ``>=``, ``<``, ``<=``"
+msgstr "poređenje: ``=``, ``!=``, ``>``, ``>=``, ``<``, ``<=``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:67
+msgid ""
+"pattern matching: ``LIKE`` (using % and _), ``~`` (regular expressions)"
+msgstr ""
+"podudaranje sa šablonom: ``LIKE`` (koristi % i _), ``~`` (regularni izrazi)"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:68
+msgid "logical predicates: ``AND``, ``OR``, ``NOT``"
+msgstr "logički predikati: ``AND``, ``OR``, ``NOT``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:69
+msgid "NULL value checking: ``IS NULL``, ``IS NOT NULL``"
+msgstr "provera NULL vrednosti: ``IS NULL``, ``IS NOT NULL``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:71
+msgid "Examples of predicates:"
+msgstr "Primeri predikata:"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:73
+msgid "``1 + 2 = 3``"
+msgstr "``1 + 2 = 3``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:74
+msgid "``sin(angle) > 0``"
+msgstr "``sin(angle) > 0``"
+
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:75
 msgid "``'Hello' LIKE 'He%'``"
 msgstr "``'Hello' LIKE 'He%'``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:76
+msgid "``(x > 10 AND y > 10) OR z = 0``"
+msgstr "``(x > 10 AND y > 10) OR z = 0``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:78
+msgid "Examples of scalar expressions:"
+msgstr "Primeri skalarnih izraza:"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:80
+msgid "``2 ^ 10``"
+msgstr "``2 ^ 10``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:81
+msgid "``sqrt(val)``"
+msgstr "``sqrt(val)``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:82
+msgid "``$length + 1``"
+msgstr "``$length + 1``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:87
+msgid "Parsing Expressions"
+msgstr "Raščlanjivanje izraza"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:89
+msgid ""
+"The following example shows how to check if a given expression can be parsed"
+" correctly:"
+msgstr ""
+"Sledeći primer pokazuje proveru da li se dati izraz može pravilno "
+"raščlaniti:"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:104
+msgid "Evaluating Expressions"
+msgstr "Izračunavanje izraza"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:106
+msgid ""
+"Expressions can be used in different contexts, for example to filter "
+"features or to compute new field values. In any case, the expression has to "
+"be evaluated. That means that its value is computed by performing the "
+"specified computational steps, which can range from simple arithmetic to "
+"aggregate expressions."
+msgstr ""
+"Izrazi se koriste u različitim kontekstima, npr. za filtriranje objekata ili"
+" izračunavanje novih vrednosti polja. U svakom slučaju izraz treba "
+"izračunati, odnosno obaviti zadate korake, od jednostavne aritmetike do "
+"agregatnih izraza."
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:113
+msgid "Basic Expressions"
+msgstr "Osnovni izrazi"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:115
+msgid "This basic expression evaluates a simple arithmetic operation:"
+msgstr "Ovaj osnovni izraz izračunava jednostavnu aritmetičku operaciju:"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:128
+msgid ""
+"Expression can also be used for comparison, evaluating to 1 (:const:`True`) "
+"or 0 (:const:`False`)"
+msgstr ""
+"Izraz se može koristiti i za poređenje, sa rezultatom 1 (:const:`True`) ili "
+"0 (:const:`False`)"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:139
+msgid "Expressions with features"
+msgstr "Izrazi sa objektima"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:141
+msgid ""
+"To evaluate an expression against a feature, a :class:`QgsExpressionContext "
+"<qgis.core.QgsExpressionContext>` object has to be created and passed to the"
+" evaluate function in order to allow the expression to access the feature's "
+"field values."
+msgstr ""
+"Za izračunavanje izraza nad objektom treba napraviti objekat "
+":class:`QgsExpressionContext <qgis.core.QgsExpressionContext>` i proslediti "
+"ga funkciji evaluate kako bi izraz pristupio vrednostima polja objekta."
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:145
+msgid ""
+"The following example shows how to create a feature with a field called "
+"\"Column\" and how to add this feature to the expression context."
+msgstr ""
+"Sledeći primer pokazuje pravljenje objekta sa poljem \"Column\" i dodavanje "
+"tog objekta u kontekst izraza."
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:164
+msgid ""
+"The following is a more complete example of how to use expressions in the "
+"context of a vector layer, in order to compute new field values:"
+msgstr ""
+"Sledi potpuniji primer upotrebe izraza u kontekstu vektorskog sloja za "
+"izračunavanje novih vrednosti polja:"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:231
+msgid "Filtering a layer with expressions"
+msgstr "Filtriranje sloja izrazima"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:233
+msgid ""
+"The following example can be used to filter a layer and return any feature "
+"that matches a predicate."
+msgstr ""
+"Sledeći primer filtrira sloj i vraća objekte koji odgovaraju predikatu."
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:264
+msgid "Handling expression errors"
+msgstr "Obrada grešaka izraza"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:266
+msgid ""
+"Expression-related errors can occur during expression parsing or evaluation:"
+msgstr "Greške izraza mogu nastati tokom raščlanjivanja ili izračunavanja:"
