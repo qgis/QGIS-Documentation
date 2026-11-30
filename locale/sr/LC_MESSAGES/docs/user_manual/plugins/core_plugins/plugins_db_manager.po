@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,10 +35,378 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:5
+msgid "DB Manager Plugin"
+msgstr "Dodatak Upravljač bazama podataka"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:7
+msgid ""
+"The DB Manager Plugin is intended to be the main tool to integrate and "
+"manage spatial database formats supported by QGIS (PostgreSQL, SpatiaLite, "
+"GeoPackage, Oracle Spatial, Virtual layers) in one user interface. The "
+"|dbManager| :sup:`DB Manager` Plugin provides several features. You can drag"
+" layers from the QGIS Browser into the DB Manager, and it will import your "
+"layer into your spatial database. You can drag and drop tables between "
+"spatial databases and they will get imported."
+msgstr ""
+"Dodatak Upravljač bazama podataka namenjen je da bude glavna alatka za "
+"objedinjavanje i upravljanje formatima prostornih baza podataka koje QGIS "
+"podržava (PostgreSQL, SpatiaLite, GeoPackage, Oracle Spatial, virtuelni "
+"slojevi) u jednom korisničkom interfejsu. Dodatak |dbManager| "
+":sup:`Upravljač bazama podataka` pruža više mogućnosti. Možete prevući "
+"slojeve iz QGIS pregledača u Upravljač bazama podataka i oni će biti uvezeni"
+" u vašu prostornu bazu podataka. Tabele možete prevlačiti između prostornih "
+"baza podataka i one će biti uvezene."
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:189
 msgid "dbManager"
 msgstr "dbManager"
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:22
+msgid "DB Manager dialog"
+msgstr "Dijalog Upravljača bazama podataka"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:25
+msgid ""
+"The :menuselection:`Database` menu allows you to connect to an existing "
+"database, to start the SQL window and to exit the DB Manager Plugin. Once "
+"you are connected to an existing database, the menus :menuselection:`Schema`"
+" (relevant for DBMSs, such as PostgreSQL) and :menuselection:`Table` will "
+"appear."
+msgstr ""
+"Meni :menuselection:`Baza podataka` omogućava povezivanje sa postojećom "
+"bazom podataka, otvaranje SQL prozora i izlazak iz dodatka Upravljač bazama "
+"podataka. Kada se povežete sa postojećom bazom, pojaviće se meniji "
+":menuselection:`Šema` (za sisteme za upravljanje bazama podataka poput "
+"PostgreSQL-a) i :menuselection:`Tabela`."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:32
+msgid ""
+"The :menuselection:`Schema` menu includes tools to create and delete (only "
+"if empty) schemas and, if topology is available (e.g. with PostGIS "
+"topology), to start a :guilabel:`TopoViewer`."
+msgstr ""
+"Meni :menuselection:`Šema` sadrži alatke za pravljenje i brisanje šema (samo"
+" ako su prazne), kao i za pokretanje :guilabel:`Pregledača topologije` ako "
+"je topologija dostupna (npr. uz PostGIS topologiju)."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:36
+msgid ""
+"The :menuselection:`Table` menu allows you to create and edit tables and to "
+"delete tables and views. It is also possible to empty tables and to move "
+"tables between schemas. You can :guilabel:`Run Vacuum Analyze` for the "
+"selected table. *Vacuum* reclaims space and makes it available for reuse, "
+"and *analyze* updates statistics that is used to determine the most "
+"efficient way to execute a query. :guilabel:`Change Logging...` allows you "
+"to add change logging support to a table. Finally, you can :guilabel:`Import"
+" Layer/File...` and :guilabel:`Export to File...`."
+msgstr ""
+"Meni :menuselection:`Tabela` omogućava pravljenje i uređivanje tabela, kao i"
+" brisanje tabela i pogleda. Takođe je moguće isprazniti tabele i premeštati "
+"ih između šema. Za izabranu tabelu možete :guilabel:`Pokrenuti Vacuum "
+"Analyze`. *Vacuum* oslobađa prostor i omogućava njegovo ponovno korišćenje, "
+"a *analyze* ažurira statistiku koja se koristi za određivanje najefikasnijeg"
+" načina izvršavanja upita. Opcija :guilabel:`Evidencija izmena...` omogućava"
+" dodavanje podrške za beleženje izmena u tabeli. Na kraju, možete koristiti "
+":guilabel:`Uvezi sloj/datoteku...` i :guilabel:`Izvezi u datoteku...`."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:50
+msgid ""
+"Using the DB Manager it is possible to add comments for tables and columns "
+"of a PostgreSQL Database."
+msgstr ""
+"Pomoću Upravljača bazama podataka možete dodavati komentare tabelama i "
+"kolonama PostgreSQL baze podataka."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:53
+msgid ""
+"The :guilabel:`Providers` window lists all existing databases supported by "
+"QGIS. With a double-click, you can connect to the database. With the right "
+"mouse button, you can rename and delete existing schemas and tables. Tables "
+"can also be added to the QGIS canvas with the context menu."
+msgstr ""
+"Prozor :guilabel:`Izvori podataka` prikazuje sve postojeće baze podataka "
+"koje QGIS podržava. Dvostrukim klikom možete se povezati sa bazom podataka. "
+"Desnim tasterom miša možete preimenovati i izbrisati postojeće šeme i "
+"tabele. Tabele možete dodati i na QGIS platno putem kontekstualnog menija."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:60
+msgid ""
+"If connected to a database, the **main** window of the DB Manager offers "
+"four tabs. The :guilabel:`Info` tab provides information about the table and"
+" its geometry, as well as about existing fields, constraints and indexes. It"
+" allows you to create a spatial index on a the selected table. The "
+":guilabel:`Table` tab shows the table, and the :guilabel:`Preview` tab "
+"renders the geometries as preview. When you open an :guilabel:`SQL Window`, "
+"it will be placed in a new tab."
+msgstr ""
+"Kada ste povezani sa bazom podataka, **glavni** prozor Upravljača bazama "
+"podataka nudi četiri kartice. Kartica :guilabel:`Informacije` prikazuje "
+"podatke o tabeli i njenoj geometriji, kao i o postojećim poljima, "
+"ograničenjima i indeksima. Omogućava pravljenje prostornog indeksa za "
+"izabranu tabelu. Kartica :guilabel:`Tabela` prikazuje tabelu, a kartica "
+":guilabel:`Pregled` iscrtava geometrije radi pregleda. Kada otvorite "
+":guilabel:`SQL prozor`, biće smešten na novu karticu."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:71
+msgid "Working with the SQL Window"
+msgstr "Rad sa SQL prozorom"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:73
+msgid ""
+"You can use the DB Manager to execute SQL queries against your spatial "
+"database. Queries can be saved and loaded, and there the :guilabel:`SQL "
+"Query Builder` will help you formulate your queries. You can even view "
+"spatial output by checking :guilabel:`Load as new layer` and specifying "
+":guilabel:`Column(s) with unique values` (IDs), :guilabel:`Geometry column` "
+"and :guilabel:`Layer name (prefix)`. It is possible to highlight a portion "
+"of the SQL to only execute that portion when pressing :kbd:`Ctrl+R` or "
+"clicking the :guilabel:`Execute` button."
+msgstr ""
+"Upravljač bazama podataka možete koristiti za izvršavanje SQL upita nad "
+"prostornom bazom podataka. Upiti se mogu čuvati i učitavati, a "
+":guilabel:`Graditelj SQL upita` pomoći će vam da ih sastavite. Možete čak "
+"prikazati prostorne rezultate označavanjem opcije :guilabel:`Učitaj kao novi"
+" sloj` i navođenjem parametara :guilabel:`Kolone sa jedinstvenim "
+"vrednostima` (ID-jevi), :guilabel:`Kolona geometrije` i :guilabel:`Naziv "
+"sloja (prefiks)`. Možete označiti deo SQL koda da biste izvršili samo taj "
+"deo pritiskom na :kbd:`Ctrl+R` ili klikom na dugme :guilabel:`Izvrši`."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:84
+msgid ""
+"QGIS also adds support for the ``REGEXP`` function in some providers. This "
+"allows users to use regular expressions in SQL filters or expressions, for "
+"example:"
+msgstr ""
+"QGIS takođe dodaje podršku za funkciju ``REGEXP`` u nekim izvorima podataka."
+" To korisnicima omogućava upotrebu regularnih izraza u SQL filterima ili "
+"izrazima, na primer:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:91
+msgid ""
+"This returns all features where the ``name`` field starts with the letter A."
+msgstr "Ovo vraća sve objekte u kojima polje ``name`` počinje slovom A."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:93
+msgid ""
+"After executing your query, you can select specific cells in the result set."
+" Use the :kbd:`Ctrl+C` shortcut to copy the selected cells to the clipboard."
+" The copied data is available as a formatted table. This allows you to paste"
+" the data into other applications, such as spreadsheet where it will show up"
+" as a table."
+msgstr ""
+"Nakon izvršavanja upita možete izabrati određene ćelije u skupu rezultata. "
+"Pomoću prečice :kbd:`Ctrl+C` kopirajte izabrane ćelije u ostavu. Kopirani "
+"podaci dostupni su kao formatirana tabela. To omogućava da ih nalepite u "
+"druge aplikacije, na primer u program za tabelarne proračune, gde će se "
+"prikazati kao tabela."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:99
+msgid ""
+"The :guilabel:`Query History` button stores the last 20 queries of each "
+"database and provider."
+msgstr ""
+"Dugme :guilabel:`Istorija upita` čuva poslednjih 20 upita za svaku bazu "
+"podataka i svaki izvor podataka."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:102
+msgid "Double clicking on an entry will add the string to the SQL window."
+msgstr "Dvostrukim klikom na stavku dodajete nisku u SQL prozor."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:109
+msgid "Executing SQL queries in the DB Manager SQL window"
+msgstr "Izvršavanje SQL upita u SQL prozoru Upravljača bazama podataka"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:113
+msgid ""
+"The SQL Window can also be used to create Virtual Layers. In that case, "
+"instead of selecting a database, select **QGIS Layers** under **Virtual "
+"Layers** before opening the SQL Window. See :ref:`vector_virtual_layers` for"
+" instructions on the SQL syntax to use."
+msgstr ""
+"SQL prozor može se koristiti i za pravljenje virtuelnih slojeva. U tom "
+"slučaju, umesto baze podataka izaberite **QGIS slojevi** pod **Virtuelni "
+"slojevi** pre otvaranja SQL prozora. Uputstva o SQL sintaksi koju treba "
+"koristiti potražite u :ref:`vector_virtual_layers`."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:121
+msgid "Import Vector Layer"
+msgstr "Uvoz vektorskog sloja"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:123
+msgid ""
+"You can import layer or file into your database. Here are the parameters you"
+" can set for the import process:"
+msgstr ""
+"Možete uvesti sloj ili datoteku u bazu podataka. Ovo su parametri koje "
+"možete podesiti za uvoz:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:126
+msgid ""
+":guilabel:`Input`: Select the layer or file to import. Using the dropdown "
+"menu, select from the list of loaded layers in QGIS or click on the "
+":guilabel:`...` button to select a file from disk. Check the |checkbox| "
+":guilabel:`Import only selected features` to import only the selected "
+"features of the layer."
+msgstr ""
+":guilabel:`Ulaz`: Izaberite sloj ili datoteku za uvoz. Pomoću padajućeg "
+"menija izaberite sloj sa spiska učitanih slojeva u QGIS-u ili kliknite na "
+"dugme :guilabel:`...` da biste izabrali datoteku sa diska. Označite "
+"|checkbox| :guilabel:`Uvezi samo izabrane objekte` da biste uvezli samo "
+"izabrane objekte sloja."
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:187
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:131
+msgid ""
+":guilabel:`Output table`: Choose the :guilabel:`Schema` and provide a name "
+"for the new table."
+msgstr ""
+":guilabel:`Izlazna tabela`: Izaberite :guilabel:`Šemu` i navedite naziv nove"
+" tabele."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:132
+msgid ":guilabel:`Options`: Here are some options for the import process:"
+msgstr ":guilabel:`Opcije`: Ovde su navedene neke opcije za uvoz:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:134
+msgid ""
+"|checkbox| :guilabel:`Primary key`: Provide naming for the primary key "
+"field. By default, it is named ``id``."
+msgstr ""
+"|checkbox| :guilabel:`Primarni ključ`: Navedite naziv polja primarnog "
+"ključa. Podrazumevani naziv je ``id``."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:136
+msgid ""
+"|checkbox| :guilabel:`Geometry column`: Provide naming for the geometry "
+"column. By default, it is named ``geom``."
+msgstr ""
+"|checkbox| :guilabel:`Kolona geometrije`: Navedite naziv kolone geometrije. "
+"Podrazumevani naziv je ``geom``."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:138
+msgid ""
+"|checkbox| :guilabel:`Source SRID`: Define the SRID for the geometry column."
+" By default, it uses the layer's CRS."
+msgstr ""
+"|checkbox| :guilabel:`Izvorni SRID`: Definišite SRID kolone geometrije. "
+"Podrazumevano se koristi CRS sloja."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:140
+msgid ""
+"|checkbox| :guilabel:`Target SRID`: Define the target SRID to reproject the "
+"geometries during the import process. By default, it uses the layer's CRS."
+msgstr ""
+"|checkbox| :guilabel:`Ciljni SRID`: Definišite ciljni SRID za reprojekciju "
+"geometrija tokom uvoza. Podrazumevano se koristi CRS sloja."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:142
+msgid ""
+"|checkbox| :guilabel:`Encoding`: Define the encoding of the source data. By "
+"default, it uses ``Automatic``. It is QGIS's automatic detection mode that "
+"attempts to guess the file's character encoding based on available metadata "
+"or system locale."
+msgstr ""
+"|checkbox| :guilabel:`Kodiranje`: Definišite kodiranje izvornih podataka. "
+"Podrazumevano se koristi ``Automatic``. To je QGIS režim automatskog "
+"prepoznavanja, koji pokušava da utvrdi kodiranje znakova u datoteci na "
+"osnovu dostupnih metapodataka ili lokalnih podešavanja sistema."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:144
+msgid ""
+"|checkbox| :guilabel:`Replace destination table (if exists)`: If a table "
+"with the same name already exists in the selected schema, it will be "
+"replaced."
+msgstr ""
+"|checkbox| :guilabel:`Zameni odredišnu tabelu (ako postoji)`: Ako u "
+"izabranoj šemi već postoji tabela sa istim nazivom, biće zamenjena."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:146
+msgid ""
+"|checkbox| :guilabel:`Do not promote to multi-part`: Geometries will be "
+"imported as single-part geometries."
+msgstr ""
+"|checkbox| :guilabel:`Ne pretvaraj u višedelne geometrije`: Geometrije će "
+"biti uvezene kao jednodelne."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:147
+msgid ""
+"|checkbox| :guilabel:`Convert field names to lower case`: All field names "
+"will be converted to lower case."
+msgstr ""
+"|checkbox| :guilabel:`Pretvori nazive polja u mala slova`: Svi nazivi polja "
+"biće pretvoreni u mala slova."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:148
+msgid ""
+"|checkbox| :guilabel:`Create spatial index`: A spatial index will be created"
+" on the geometry column after import."
+msgstr ""
+"|checkbox| :guilabel:`Napravi prostorni indeks`: Posle uvoza biće napravljen"
+" prostorni indeks za kolonu geometrije."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:149
+msgid ""
+"|checkbox| :guilabel:`Comment`: Add comments to table. Only available for "
+"PostgreSQL databases."
+msgstr ""
+"|checkbox| :guilabel:`Komentar`: Dodajte komentare tabeli. Dostupno samo za "
+"PostgreSQL baze podataka."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:155
+msgid "Importing a vector layer into a spatial database using DB Manager"
+msgstr ""
+"Uvoz vektorskog sloja u prostornu bazu podataka pomoću Upravljača bazama "
+"podataka"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:159
+msgid "Export to Vector File"
+msgstr "Izvoz u vektorsku datoteku"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:161
+msgid ""
+"To export a table from your database to a vector file, select the desired "
+":guilabel:`Format` and :guilabel:`Save as` location. Under "
+":guilabel:`Options`, you can set the following parameters:"
+msgstr ""
+"Da biste izvezli tabelu iz baze podataka u vektorsku datoteku, izaberite "
+"željeni :guilabel:`Format` i lokaciju :guilabel:`Sačuvaj kao`. U odeljku "
+":guilabel:`Opcije` možete podesiti sledeće parametre:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:165
+msgid ""
+"|checkbox| :guilabel:`Source SRID`: Define the source SRID of the geometry "
+"column. By default, it uses the layer's CRS."
+msgstr ""
+"|checkbox| :guilabel:`Izvorni SRID`: Definišite izvorni SRID kolone "
+"geometrije. Podrazumevano se koristi CRS sloja."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:167
+msgid ""
+"|checkbox| :guilabel:`Target SRID`: Define the target SRID to reproject the "
+"geometries during the export process. By default, it uses the layer's CRS."
+msgstr ""
+"|checkbox| :guilabel:`Ciljni SRID`: Definišite ciljni SRID za reprojekciju "
+"geometrija tokom izvoza. Podrazumevano se koristi CRS sloja."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:169
+msgid ""
+"|checkbox| :guilabel:`Encoding`: Define the encoding of the output data."
+msgstr ""
+"|checkbox| :guilabel:`Kodiranje`: Definišite kodiranje izlaznih podataka."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:170
+msgid ""
+"|checkbox| :guilabel:`Replace destination table (if exists)`: If a table "
+"with the same name already exists at the selected location, it will be "
+"replaced."
+msgstr ""
+"|checkbox| :guilabel:`Zameni odredišnu tabelu (ako postoji)`: Ako tabela sa "
+"istim nazivom već postoji na izabranoj lokaciji, biće zamenjena."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:177
+msgid "Exporting a table to a vector file using DB Manager"
+msgstr "Izvoz tabele u vektorsku datoteku pomoću Upravljača bazama podataka"
