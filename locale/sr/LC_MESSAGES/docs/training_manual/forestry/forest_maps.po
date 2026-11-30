@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,50 +35,1239 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/forestry/forest_maps.rst:2
+msgid "Lesson: Creating Detailed Maps with the Atlas Tool"
+msgstr "Lekcija: Pravljenje detaljnih karata pomoću alatke Atlas"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:4
+msgid ""
+"The systematic sampling design is ready and the field teams have loaded the "
+"GPS coordinates in their navigation devices. They also have a field data "
+"form where they will collect the information measured at every sample plot. "
+"To easier find their way to every sample plot, they have requested a number "
+"of detail maps where some ground information can be clearly seen along with "
+"a smaller subset of sample plots and some information about the map area. "
+"You can use the Atlas tool to automatically generate a number of maps with a"
+" common format."
+msgstr ""
+"Plan sistematskog uzorkovanja je spreman, a terenske ekipe učitale su GPS "
+"koordinate u navigacione uređaje. Imaju i terenski obrazac u koji će unositi"
+" informacije izmerene na svakoj oglednoj površini. Da bi lakše pronašle put "
+"do svake ogledne površine, zatražile su više detaljnih karata na kojima se "
+"jasno vide informacije o terenu, manji podskup oglednih površina i određene "
+"informacije o prikazanom području. Pomoću alatke Atlas možete automatski "
+"napraviti više karata istog formata."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:12
+msgid ""
+"**The goal for this lesson:** Learn to use the Atlas tool in QGIS to "
+"generate detailed printable maps to assist in the field inventory work."
+msgstr ""
+"**Cilj ove lekcije:** Naučiti korišćenje alatke Atlas u QGIS-u za izradu "
+"detaljnih karata za štampu koje pomažu pri terenskoj inventuri."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:16
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Preparing the Print Layout"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Priprema rasporeda za štampu"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:18
+msgid ""
+"Before we can automate the detailed maps of the forest area and our sampling"
+" plots, we need to create a map template with all the elements we consider "
+"useful for the field work. Of course the most important will be a properly "
+"styled but, as you have seen before, you will also need to add lots of other"
+" elements that complete the printed map."
+msgstr ""
+"Pre nego što automatizujemo detaljne karte šumskog područja i oglednih "
+"površina, potrebno je da napravimo šablon karte sa svim elementima korisnim "
+"za terenski rad. Naravno, najvažnija je pravilno stilizovana karta, ali, kao"
+" što ste ranije videli, potrebno je dodati i mnogo drugih elemenata koji "
+"dopunjuju štampanu kartu."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:24
+msgid ""
+"Open the QGIS project from the previous lesson :file:`forest_inventory.qgs`."
+" You should have at least the following layers:"
+msgstr ""
+"Otvorite QGIS projekat iz prethodne lekcije, :file:`forest_inventory.qgs`. "
+"Trebalo bi da imate najmanje sledeće slojeve:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:27
+msgid ""
+"``forest_stands_2012`` (with a 50% transparency, green fill and darker green"
+" border lines)"
+msgstr ""
+"``forest_stands_2012`` (sa providnošću od 50%, zelenom popunom i tamnijim "
+"zelenim graničnim linijama)"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:29
+msgid "``systematic_plots_clip``"
+msgstr "``systematic_plots_clip``"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:30
+msgid "``rautjarvi_aerial``"
+msgstr "``rautjarvi_aerial``"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:32
+msgid "Save the project with a new name, :file:`map_creation.qgs`."
+msgstr "Sačuvajte projekat pod novim nazivom, :file:`map_creation.qgs`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:34
+msgid ""
+"To create a printable map, remember that you use the :guilabel:`Layout "
+"Manager`:"
+msgstr ""
+"Imajte u vidu da se za pravljenje karte za štampu koristi "
+":guilabel:`Upravljač rasporedima`:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:36
+msgid ""
+"Open :menuselection:`Project -->` |layoutManager| :guilabel:`Layout "
+"Manager...`."
+msgstr ""
+"Otvorite :menuselection:`Projekat -->` |layoutManager| :guilabel:`Upravljač "
+"rasporedima...`."
+
 #: ../../docs/training_manual/forestry/forest_maps.rst:488
 msgid "layoutManager"
 msgstr "layoutManager"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:37
+msgid "In the :guilabel:`Layout manager` dialog:"
+msgstr "U dijalogu :guilabel:`Upravljač rasporedima`:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:39
+msgid ""
+"Under :guilabel:`New from template`, press the :guilabel:`Create...` button "
+"next to the :guilabel:`Empty layout` entry"
+msgstr ""
+"U odeljku :guilabel:`Novo iz šablona` pritisnite dugme "
+":guilabel:`Napravi...` pored stavke :guilabel:`Prazan raspored`"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:41
+msgid "Name your print layout ``forest_map``."
+msgstr "Nazovite raspored za štampu ``forest_map``."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:42
+msgid ""
+"Press :guilabel:`OK`. A new print layout is created and opened, showing a "
+"blank paper."
+msgstr ""
+"Pritisnite :guilabel:`U redu`. Pravi se i otvara novi raspored za štampu sa "
+"praznim listom papira."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:44
+msgid "In the print Layout window, ensure properties are set for an A4 paper:"
+msgstr ""
+"U prozoru rasporeda za štampu proverite da li su svojstva podešena za papir "
+"A4:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:46
+msgid ""
+"Right-click over the paper and select :guilabel:`Page properties`. The "
+":guilabel:`Page properties` panel is open on the right side of the layout."
+msgstr ""
+"Kliknite desnim tasterom miša na papir i izaberite :guilabel:`Svojstva "
+"stranice`. Panel :guilabel:`Svojstva stranice` otvara se na desnoj strani "
+"rasporeda."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:48
+msgid "Check :guilabel:`Size` is :guilabel:`A4`."
+msgstr ""
+"Proverite da li je :guilabel:`Veličina` postavljena na :guilabel:`A4`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:49
+msgid "Check :guilabel:`Orientation` is :guilabel:`Landscape`."
+msgstr ""
+"Proverite da li je :guilabel:`Orijentacija` postavljena na "
+":guilabel:`Položeno`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:50
+msgid ""
+"Enable the :guilabel:`Layout` tab next to the :guilabel:`Page properties` "
+"panel and set :guilabel:`Export resolution` to ``300 dpi``."
+msgstr ""
+"Aktivirajte karticu :guilabel:`Raspored` pored panela :guilabel:`Svojstva "
+"stranice` i postavite :guilabel:`Rezoluciju izvoza` na ``300 dpi``."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:53
+msgid ""
+"Composing a map is easier if you make use of the canvas grid to position the"
+" different elements. Review the settings for the layout grid:"
+msgstr ""
+"Sastavljanje karte lakše je ako za postavljanje različitih elemenata "
+"koristite mrežu platna. Pregledajte podešavanja mreže rasporeda:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:56
+msgid ""
+"In the :guilabel:`Layout` tab expand the :guilabel:`Guides and Grid` region."
+msgstr ""
+"Na kartici :guilabel:`Raspored` proširite odeljak :guilabel:`Vođice i "
+"mreža`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:57
+msgid ""
+"Check that :guilabel:`Grid spacing` is set to ``10 mm`` and that "
+":guilabel:`Snap tolerance` is set to ``5 px``."
+msgstr ""
+"Proverite da li je :guilabel:`Razmak mreže` postavljen na ``10 mm``, a "
+":guilabel:`Tolerancija prijanjanja` na ``5 px``."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:60
+msgid "You need to activate the use of the grid:"
+msgstr "Potrebno je da aktivirate korišćenje mreže:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:62
+msgid "Open the :menuselection:`View` menu."
+msgstr "Otvorite meni :menuselection:`Prikaz`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:63
+msgid "Check :guilabel:`Show grid`."
+msgstr "Uključite :guilabel:`Prikaži mrežu`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:64
+msgid "Check :guilabel:`Snap to grid`."
+msgstr "Uključite :guilabel:`Prijanjaj uz mrežu`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:65
+msgid ""
+"Notice that options for using :guilabel:`Guides` are checked by default, "
+"which allows you to see guiding lines when you are moving elements in the "
+"layout."
+msgstr ""
+"Primetićete da su opcije za korišćenje :guilabel:`Vođica` podrazumevano "
+"uključene, što omogućava prikaz pomoćnih linija pri pomeranju elemenata u "
+"rasporedu."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:68
+msgid ""
+"Now you can start to add elements to your layout. Add first a map element so"
+" you can review how the map canvas looks as you will be making changes in "
+"the layers symbology:"
+msgstr ""
+"Sada možete početi da dodajete elemente u raspored. Prvo dodajte element "
+"karte kako biste pratili izgled platna karte dok menjate simbologiju "
+"slojeva:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:72
+msgid "Click on the |addMap| :sup:`Add Map` button."
+msgstr "Kliknite na dugme |addMap| :sup:`Dodaj kartu`."
 
 #: ../../docs/training_manual/forestry/forest_maps.rst:480
 msgid "addMap"
 msgstr "addMap"
 
+#: ../../docs/training_manual/forestry/forest_maps.rst:73
+msgid ""
+"Click and drag a box on the canvas so that the map occupies most of it."
+msgstr ""
+"Kliknite i prevucite pravougaonik na platnu tako da karta zauzme njegov "
+"najveći deo."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:78
+msgid ""
+"Notice how the mouse cursor snaps to the canvas grid. Use this function when"
+" you add other elements. If you want to have more accuracy, change the grid "
+":guilabel:`Spacing` setting. If for some reason you don't want to snap to "
+"the grid at some point, you can always check or uncheck it in the "
+":menuselection:`View` menu."
+msgstr ""
+"Primetićete kako pokazivač miša prijanja uz mrežu platna. Koristite ovu "
+"funkciju kada dodajete druge elemente. Ako želite veću preciznost, promenite"
+" podešavanje :guilabel:`Razmak` mreže. Ako u nekom trenutku ne želite "
+"prijanjanje uz mrežu, uvek ga možete uključiti ili isključiti u meniju "
+":menuselection:`Prikaz`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:86
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Adding Background Map"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Dodavanje pozadinske karte"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:88
+msgid ""
+"Leave the layout open but go back to the map. Let's add some background data"
+" and create some styling so that the map content is as clear as possible."
+msgstr ""
+"Ostavite raspored otvoren, ali se vratite na kartu. Dodaćemo neke pozadinske"
+" podatke i podesiti stilove kako bi sadržaj karte bio što jasniji."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:91
+msgid ""
+"Add the background raster :file:`basic_map.tif` that you can find in the "
+":file:`exercise_data\\\\forestry\\\\` folder."
+msgstr ""
+"Dodajte pozadinski raster :file:`basic_map.tif`, koji možete pronaći u "
+"fascikli :file:`exercise_data\\\\forestry\\\\`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:93
+msgid ""
+"If prompted select the :guilabel:`ETRS89 / ETRS-TM35FIN` CRS for the raster."
+msgstr ""
+"Ako se zatraži, izaberite CRS :guilabel:`ETRS89 / ETRS-TM35FIN` za raster."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:95
+msgid ""
+"As you can see the background map is already styled. This type of ready to "
+"use cartography raster is very common. It is created from vector data, "
+"styled in a standard format and stored as a raster so that you don't have to"
+" bother styling several vector layers and worrying about getting a good "
+"result."
+msgstr ""
+"Kao što vidite, pozadinska karta već je stilizovana. Ova vrsta gotovog "
+"kartografskog rastera veoma je česta. Pravi se od vektorskih podataka, "
+"stilizuje u standardnom formatu i čuva kao raster kako ne biste morali da "
+"stilizujete više vektorskih slojeva i brinete o dobijanju dobrog rezultata."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:100
+msgid ""
+"Now zoom to your sample plots, so that you can see only about four or five "
+"lines of plots."
+msgstr ""
+"Sada približite ogledne površine tako da vidite samo oko četiri ili pet "
+"redova površina."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:103
+msgid "The current styling of the sample plots is not the best:"
+msgstr "Trenutni stil oglednih površina nije najbolji:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:108
+msgid ""
+"While during the last exercises, the white buffer was OK on top of the "
+"aerial image, now that the background image is mostly white you barely can "
+"see the labels. But how does it look in the print layout? Let's check it:"
+msgstr ""
+"Dok je u prethodnim vežbama bela bafer zona bila dobra preko aerosnimka, "
+"sada, kada je pozadinska slika uglavnom bela, oznake se jedva vide. Ali kako"
+" to izgleda u rasporedu za štampu? Proverimo:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:112
+msgid "Go to the print layout window."
+msgstr "Otvorite prozor rasporeda za štampu."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:113
+msgid ""
+"Use the |select| :sup:`Select/Move item` button to select the map element in"
+" the layout."
+msgstr ""
+"Pomoću dugmeta |select| :sup:`Izaberi/pomeri stavku` izaberite element karte"
+" u rasporedu."
+
 #: ../../docs/training_manual/forestry/forest_maps.rst:494
 msgid "select"
 msgstr "select"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:115
+#: ../../docs/training_manual/forestry/forest_maps.rst:324
+msgid "Go to the :guilabel:`Item properties` tab."
+msgstr "Otvorite karticu :guilabel:`Svojstva stavke`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:116
+msgid ""
+"Click on |setToCanvasExtent| :guilabel:`Set map extent to match main canvas "
+"extent`."
+msgstr ""
+"Kliknite na |setToCanvasExtent| :guilabel:`Uskladi prostorni obuhvat karte "
+"sa obuhvatom glavnog platna`."
 
 #: ../../docs/training_manual/forestry/forest_maps.rst:496
 msgid "setToCanvasExtent"
 msgstr "setToCanvasExtent"
 
+#: ../../docs/training_manual/forestry/forest_maps.rst:117
+msgid ""
+"If you need to refresh the element, click on |refresh| :guilabel:`Update map"
+" preview`."
+msgstr ""
+"Ako treba da osvežite element, kliknite na |refresh| :guilabel:`Ažuriraj "
+"pregled karte`."
+
 #: ../../docs/training_manual/forestry/forest_maps.rst:492
 msgid "refresh"
 msgstr "refresh"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:121
+msgid ""
+"Obviously this is not good enough; you want to make the plot numbers as "
+"clearly visible as possible for the field teams."
+msgstr ""
+"Ovo očigledno nije dovoljno dobro; želite da brojevi oglednih površina budu "
+"što jasnije vidljivi terenskim ekipama."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:126
+msgid ""
+":abbr:`★☆☆ (Basic level)` Try Yourself: Changing the Symbology of the Layers"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pokušajte sami: Promena simbologije slojeva"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:128
+msgid ""
+"You have been working in :doc:`../basic_map/index` with symbology and in "
+":doc:`../vector_classification/index` with labeling. Go back to those "
+"modules if you need to refresh about some of the available options and "
+"tools. Your goal is to get the plots locations and their name to be as "
+"clearly visible as possible but always allowing to see the background map "
+"elements. You can take some guidance from this image:"
+msgstr ""
+"Sa simbologijom ste radili u :doc:`../basic_map/index`, a sa označavanjem u "
+":doc:`../vector_classification/index`. Vratite se na te module ako treba da "
+"obnovite znanje o dostupnim opcijama i alatkama. Cilj je da lokacije "
+"oglednih površina i njihovi nazivi budu što jasnije vidljivi, a da se "
+"istovremeno vide elementi pozadinske karte. Ova slika može vam poslužiti kao"
+" smernica:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:138
+msgid ""
+"You will use later the the green styling of the ``forest_stands_2012`` "
+"layer. In order to keep it, and have a visualization of it that shows only "
+"the stand borders:"
+msgstr ""
+"Zeleni stil sloja ``forest_stands_2012`` koristićete kasnije. Da biste ga "
+"sačuvali i imali i prikaz koji pokazuje samo granice sastojina:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:141
+msgid "Right click on ``forest_stands_2012`` and select :guilabel:`Duplicate`"
+msgstr ""
+"Kliknite desnim tasterom miša na ``forest_stands_2012`` i izaberite "
+":guilabel:`Dupliraj`"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:142
+msgid ""
+"You get a new layer named ``forest_stands_2012 copy`` that you can use to "
+"define a different style, for example with no filling and red borders."
+msgstr ""
+"Dobijate novi sloj pod nazivom ``forest_stands_2012 copy``, kome možete "
+"dodeliti drugačiji stil, na primer bez popune i sa crvenim granicama."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:145
+msgid ""
+"Now you have two different visualizations of the forest stands and you can "
+"decide which one to display for your detail map."
+msgstr ""
+"Sada imate dva različita prikaza šumskih sastojina i možete odlučiti koji "
+"ćete prikazati na detaljnoj karti."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:151
+msgid ""
+"Go back to the print layout window often to see what the map would look "
+"like. For the purposes of creating detailed maps, you are looking for a "
+"symbology that looks good not at the scale of the whole forest area (left "
+"image below) but at a closer scale (right image below). Remember to use "
+"|refresh| :sup:`Update map preview` and |setToCanvasExtent| :guilabel:`Set "
+"map extent to match main canvas extent` whenever you change the zoom in your"
+" map or the layout."
+msgstr ""
+"Često se vraćajte u prozor rasporeda za štampu da biste videli kako će karta"
+" izgledati. Za izradu detaljnih karata potrebna vam je simbologija koja "
+"dobro izgleda u krupnijoj razmeri (desna slika ispod), umesto u razmeri "
+"celog šumskog područja (leva slika ispod). Ne zaboravite da koristite "
+"|refresh| :sup:`Ažuriraj pregled karte` i |setToCanvasExtent| "
+":guilabel:`Uskladi prostorni obuhvat karte sa obuhvatom glavnog platna` kad "
+"god promenite uvećanje karte ili rasporeda."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:163
+msgid ":abbr:`★☆☆ (Basic level)` Try Yourself: Create a Basic Map Template"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pokušajte sami: Pravljenje osnovnog šablona karte"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:165
+msgid ""
+"Once you have a symbology you are happy with, you are ready to add some more"
+" information to your printed map. Add at least the following elements:"
+msgstr ""
+"Kada budete zadovoljni simbologijom, spremni ste da dodate još informacija "
+"na kartu za štampu. Dodajte najmanje sledeće elemente:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:168
+msgid "Title."
+msgstr "Naslov."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:169
+msgid "A scale bar."
+msgstr "Grafički razmernik."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:170
+msgid "Grid frame for your map."
+msgstr "Okvir koordinatne mreže karte."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:171
+msgid "Coordinates on the sides of the grid."
+msgstr "Koordinate uz ivice mreže."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:173
+msgid ""
+"You have created a similar layout already in :doc:`../map_composer/index`. "
+"Go back to that module as you need. You can look at this example image for "
+"reference:"
+msgstr ""
+"Sličan raspored već ste napravili u :doc:`../map_composer/index`. Po potrebi"
+" se vratite na taj modul. Ovu sliku primera možete koristiti kao uzor:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:179
+msgid "Export your map as an image and look at it."
+msgstr "Izvezite kartu kao sliku i pogledajte je."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:181
+msgid ":menuselection:`Layout --> Export as Image...`."
+msgstr ":menuselection:`Raspored --> Izvezi kao sliku...`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:182
+msgid "Use for example the :guilabel:`JPG format`."
+msgstr "Upotrebite, na primer, :guilabel:`JPG format`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:184
+msgid "That is what it will look like when printed."
+msgstr "Tako će izgledati kada se odštampa."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:187
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Adding More Elements to the Print "
+"Layout"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Dodavanje novih elemenata u "
+"raspored za štampu"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:189
+msgid ""
+"As you probably noticed in the suggested map template images, there are "
+"plenty of room on the right side of the canvas. Lets see what else could go "
+"in there. For the purposes of our map, a legend is not really necessary, but"
+" an overview map and some text boxes could add value to the map."
+msgstr ""
+"Kao što ste verovatno primetili na predloženim slikama šablona karte, na "
+"desnoj strani platna ima mnogo prostora. Pogledajmo šta još možemo tamo "
+"dodati. Za našu kartu legenda nije neophodna, ali pregledna karta i nekoliko"
+" tekstualnih okvira mogu je učiniti korisnijom."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:194
+msgid ""
+"The overview map will help the field teams place the detail map inside the "
+"general forest area:"
+msgstr ""
+"Pregledna karta pomoći će terenskim ekipama da smeste detaljnu kartu u okvir"
+" celog šumskog područja:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:197
+msgid "Add another map element to the canvas, right under the title text."
+msgstr "Dodajte još jedan element karte na platno, odmah ispod naslova."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:198
+msgid ""
+"In the :guilabel:`Item properties` tab, open the :guilabel:`Overview` "
+"dropdown."
+msgstr ""
+"Na kartici :guilabel:`Svojstva stavke` otvorite padajući odeljak "
+":guilabel:`Pregled`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:199
+msgid ""
+"Set the :guilabel:`Overview frame` to :guilabel:`Map 0`. This creates a "
+"shadowed rectangle over the smaller map representing the extent visible in "
+"the bigger map."
+msgstr ""
+"Postavite :guilabel:`Okvir pregleda` na :guilabel:`Karta 0`. Time se na "
+"manjoj karti pravi osenčeni pravougaonik koji predstavlja prostorni obuhvat "
+"vidljiv na većoj karti."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:202
+msgid ""
+"Check also the :guilabel:`Frame` option with a black color and a "
+":guilabel:`Thickness` of ``0.30``."
+msgstr ""
+"Uključite i opciju :guilabel:`Okvir` sa crnom bojom i :guilabel:`Debljinom` "
+"od ``0.30``."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:208
+msgid ""
+"Notice that your overview map is not really giving an overview of the forest"
+" area which is what you want. You want this map to represent the whole "
+"forest area and you want it to show only the background map and the "
+":file:`forest_stands_2012` layer, and not display the sample plots. And also"
+" you want to lock its view so it does not change anymore whenever you change"
+" the visibility or order of the layers."
+msgstr ""
+"Primetićete da pregledna karta zapravo ne daje pregled šumskog područja "
+"kakav želite. Želite da predstavlja celo šumsko područje i prikazuje samo "
+"pozadinsku kartu i sloj :file:`forest_stands_2012`, bez oglednih površina. "
+"Takođe želite da zaključate njen prikaz kako se više ne bi menjao kada "
+"promenite vidljivost ili redosled slojeva."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:215
+msgid "Go back to the map, but don't close the :guilabel:`Print Layout`."
+msgstr ""
+"Vratite se na kartu, ali ne zatvarajte :guilabel:`Raspored za štampu`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:216
+msgid ""
+"Right click the ``forest_stands_2012`` layer and click on :guilabel:`Zoom to"
+" Layer Extent`."
+msgstr ""
+"Kliknite desnim tasterom miša na sloj ``forest_stands_2012`` i izaberite "
+":guilabel:`Zumiraj na prostorni obuhvat sloja`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:218
+msgid ""
+"Deactivate all layers except for ``basic_map`` and ``forest_stands_2012``."
+msgstr "Isključite sve slojeve osim ``basic_map`` i ``forest_stands_2012``."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:219
+msgid ""
+"Expand the :sup:`Manage map themes` tool on the :guilabel:`Layers` panel and"
+" select :guilabel:`Add theme`."
+msgstr ""
+"Proširite alatku :sup:`Upravljaj temama karte` u panelu :guilabel:`Slojevi` "
+"i izaberite :guilabel:`Dodaj temu`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:221
+msgid "Name it ``basic_overview``."
+msgstr "Nazovite je ``basic_overview``."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:222
+#: ../../docs/training_manual/forestry/forest_maps.rst:303
+msgid "Go back to the print layout."
+msgstr "Vratite se u raspored za štampu."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:223
+msgid ""
+"With the small map selected, click the :guilabel:`Set map extent to match "
+"main canvas extent` to set its extents to what you can see in the map "
+"window."
+msgstr ""
+"Dok je mala karta izabrana, kliknite na :guilabel:`Uskladi prostorni obuhvat"
+" karte sa obuhvatom glavnog platna` da biste njen obuhvat postavili na ono "
+"što vidite u prozoru karte."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:225
+msgid ""
+"Lock the view for the overview map by checking :guilabel:`Follow map theme` "
+"and selecting ``basic_overview`` under :guilabel:`Main properties`."
+msgstr ""
+"Zaključajte prikaz pregledne karte tako što ćete uključiti :guilabel:`Prati "
+"temu karte` i izabrati ``basic_overview`` u odeljku :guilabel:`Glavna "
+"svojstva`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:228
+msgid ""
+"Now your overview map is more what you expected and its view will not change"
+" anymore. But, of course, now your detail map is not showing anymore the "
+"stand borders nor the sample plots. Let's fix that:"
+msgstr ""
+"Pregledna karta sada je bliža očekivanom izgledu i njen prikaz se više neće "
+"menjati. Međutim, detaljna karta sada više ne prikazuje granice sastojina ni"
+" ogledne površine. Ispravimo to:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:232
+msgid ""
+"Go to the map window again and select the layers you want to be visible "
+"(``systematic_plots_clip``, ``forest_stands_2012 copy`` and ``Basic_map``)."
+msgstr ""
+"Ponovo otvorite prozor karte i izaberite slojeve koje želite da prikažete "
+"(``systematic_plots_clip``, ``forest_stands_2012 copy`` i ``Basic_map``)."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:234
+msgid "Zoom again to have only a few lines of sample plots visible."
+msgstr ""
+"Ponovo približite prikaz tako da se vidi samo nekoliko redova oglednih "
+"površina."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:235
+msgid "Go back to the :guilabel:`Print Layout` window."
+msgstr "Vratite se u prozor :guilabel:`Raspored za štampu`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:236
+msgid "Select the bigger map in your layout."
+msgstr "Izaberite veću kartu u rasporedu."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:237
+msgid ""
+"In :guilabel:`Item properties` click on :guilabel:`Update preview` and "
+":guilabel:`Set map extent to match main canvas extent`."
+msgstr ""
+"U odeljku :guilabel:`Svojstva stavke` kliknite na :guilabel:`Ažuriraj "
+"pregled` i :guilabel:`Uskladi prostorni obuhvat karte sa obuhvatom glavnog "
+"platna`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:240
+msgid ""
+"Notice that only the bigger map is displaying the current map view, and the "
+"small overview map is keeping the same view you had when you locked it."
+msgstr ""
+"Primetićete da samo veća karta prikazuje trenutni prikaz karte, dok mala "
+"pregledna karta zadržava isti prikaz koji je imala kada ste je zaključali."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:243
+msgid ""
+"Note also that the overview is showing a shaded frame for the extent shown "
+"in the detail map."
+msgstr ""
+"Uočite i da pregledna karta prikazuje osenčeni okvir prostornog obuhvata "
+"detaljne karte."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:248
+msgid ""
+"Your template map is almost ready. Add now two text boxes below the map, one"
+" containing the text 'Detailed map zone: ' and the other one 'Remarks: '. "
+"Place them as you can see in the image above."
+msgstr ""
+"Šablon karte je gotovo spreman. Sada ispod karte dodajte dva tekstualna "
+"okvira, jedan sa tekstom „Područje detaljne karte: “, a drugi sa tekstom "
+"„Napomene: “. Postavite ih kao što je prikazano na gornjoj slici."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:252
+msgid "You can also add a North arrow to the overview map:"
+msgstr "Na preglednu kartu možete dodati i strelicu severa:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:254
+msgid "Select the |northArrow| :sup:`Add North Arrow` tool."
+msgstr "Izaberite alatku |northArrow| :sup:`Dodaj strelicu severa`."
 
 #: ../../docs/training_manual/forestry/forest_maps.rst:490
 msgid "northArrow"
 msgstr "northArrow"
 
+#: ../../docs/training_manual/forestry/forest_maps.rst:255
+msgid ""
+"Click and drag a rectangle at the upper right corner of the overview map."
+msgstr ""
+"Kliknite i prevucite pravougaonik u gornjem desnom uglu pregledne karte."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:256
+msgid "In :guilabel:`Item properties` Check :guilabel:`SVG image`"
+msgstr "U odeljku :guilabel:`Svojstva stavke` uključite :guilabel:`SVG slika`"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:257
+msgid "Browse :menuselection:`SVG Browser --> SVG Groups` for an arrow image."
+msgstr ""
+"U :menuselection:`SVG pregledač --> SVG grupe` pronađite sliku strelice."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:258
+msgid ""
+"Under :guilabel:`Image rotation`, check the :guilabel:`Sync with map` and "
+"select :guilabel:`Map 1` (the overview map)."
+msgstr ""
+"U odeljku :guilabel:`Rotacija slike` uključite :guilabel:`Sinhronizuj sa "
+"kartom` i izaberite :guilabel:`Karta 1` (pregledna karta)."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:260
+msgid "Resize the arrow image to a size that looks good on the small map."
+msgstr ""
+"Podesite veličinu slike strelice tako da dobro izgleda na maloj karti."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:262
+msgid ""
+"The basic map layout is ready, now you want to make use of the Atlas tool to"
+" generate as many detail maps in this format as you consider necessary."
+msgstr ""
+"Osnovni raspored karte je spreman; sada želite da pomoću alatke Atlas "
+"napravite onoliko detaljnih karata ovog formata koliko smatrate potrebnim."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:267
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Creating an Atlas Coverage"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Pravljenje sloja obuhvata atlasa"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:269
+msgid ""
+"The Atlas coverage is just a vector layer that will be used to generate the "
+"detail maps, one map for every feature in the coverage. To get an idea of "
+"what you will do next, here is a full set of detail maps for the forest "
+"area:"
+msgstr ""
+"Obuhvat atlasa je vektorski sloj koji će se koristiti za izradu detaljnih "
+"karata, po jedne za svaki objekat u sloju obuhvata. Da biste stekli "
+"predstavu o sledećem koraku, ovde je prikazan pun skup detaljnih karata "
+"šumskog područja:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:276
+msgid ""
+"The coverage could be any existing layer, but usually it makes more sense to"
+" create one for the specific purpose. Let's create a grid of polygons "
+"covering the forest area:"
+msgstr ""
+"Kao sloj obuhvata može poslužiti bilo koji postojeći sloj, ali obično je "
+"smislenije napraviti namenski sloj. Napravićemo mrežu poligona koja pokriva "
+"šumsko područje:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:280
+msgid ""
+"In the QGIS map view, open :menuselection:`Vector --> Research Tools -->` "
+"|vectorGrid| :menuselection:`Create grid`."
+msgstr ""
+"U prikazu QGIS karte otvorite :menuselection:`Vektor --> Alatke za "
+"istraživanje -->` |vectorGrid| :menuselection:`Napravi mrežu`."
+
 #: ../../docs/training_manual/forestry/forest_maps.rst:498
 msgid "vectorGrid"
 msgstr "vectorGrid"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:282
+msgid "Set the tool as shown in this image:"
+msgstr "Podesite alatku kao što je prikazano na slici:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:289
+msgid "Save the output as :file:`atlas_coverage.shp`."
+msgstr "Sačuvajte rezultat kao :file:`atlas_coverage.shp`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:290
+msgid ""
+"Style the new ``atlas_coverage`` layer so that the polygons have no filling."
+msgstr ""
+"Stilizujte novi sloj ``atlas_coverage`` tako da poligoni budu bez popune."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:292
+msgid ""
+"The new polygons are covering the whole forest area and they give you an "
+"idea of what each map (created from each polygon) will contain."
+msgstr ""
+"Novi poligoni pokrivaju celo šumsko područje i daju predstavu o tome šta će "
+"svaka karta, napravljena iz pojedinačnog poligona, sadržati."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:299
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Setting Up the Atlas Tool"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Podešavanje alatke Atlas"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:301
+msgid "The last step is to set up the Atlas tool:"
+msgstr "Poslednji korak je podešavanje alatke Atlas:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:304
+msgid "In the panel on the right, go to the :guilabel:`Atlas generation` tab."
+msgstr ""
+"U panelu sa desne strane otvorite karticu :guilabel:`Generisanje atlasa`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:305
+msgid "Set the options as follows:"
+msgstr "Podesite opcije na sledeći način:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:312
+msgid ""
+"That tells the Atlas tool to use the features (polygons) inside "
+":file:`atlas_coverage` as the focus for every detail map. It will output one"
+" map for every feature in the layer. The :guilabel:`Hidden coverage layer` "
+"tells the Atlas to not show the polygons in the output maps."
+msgstr ""
+"Time se alatki Atlas nalaže da objekte (poligone) iz :file:`atlas_coverage` "
+"koristi kao središte svake detaljne karte. Napraviće po jednu kartu za svaki"
+" objekat sloja. Opcija :guilabel:`Skriveni obuhvatni sloj` nalaže Atlasu da "
+"ne prikazuje poligone na izlaznim kartama."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:317
+msgid ""
+"One more thing needs to be done. You need to tell the Atlas tool what map "
+"element is going to be updated for every output map. By now, you probably "
+"can guess that the map to be changed for every feature is the one you have "
+"prepared to contain detail views of the sample plots, that is the bigger map"
+" element in your canvas:"
+msgstr ""
+"Potrebno je uraditi još nešto. Alatki Atlas morate navesti koji element "
+"karte treba ažurirati za svaku izlaznu kartu. Do sada verovatno možete "
+"pretpostaviti da za svaki objekat treba menjati kartu koju ste pripremili za"
+" detaljne prikaze oglednih površina, odnosno veći element karte na platnu:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:323
+msgid "Select the bigger map element (``Map 0``)."
+msgstr "Izaberite veći element karte (``Map 0``)."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:325
+msgid "In the list, check :guilabel:`Controlled by atlas`."
+msgstr "Na spisku označite :guilabel:`Kontroliše atlas`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:326
+#, python-format
+msgid ""
+"And set the :guilabel:`Margin around feature` to ``10%``. The view extent "
+"will be 10% bigger than the polygons, which means that your detail maps will"
+" have a 10% overlap."
+msgstr ""
+"Postavite :guilabel:`Marginu oko objekta` na ``10%``. Prostorni obuhvat "
+"prikaza biće 10% veći od poligona, što znači da će vaše detaljne karte imati"
+" preklapanje od 10%."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:333
+msgid ""
+"Now you can use the preview tool for Atlas maps to review what your maps "
+"will look like:"
+msgstr ""
+"Sada možete koristiti alatku za pregled karata Atlasa da biste videli kako "
+"će karte izgledati:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:335
+msgid ""
+"Activate the Atlas previews using the button |atlas| or if your Atlas "
+"toolbar is not visible, via :menuselection:`Atlas --> Preview Atlas`."
+msgstr ""
+"Aktivirajte pregled Atlasa pomoću dugmeta |atlas| ili, ako traka sa alatkama"
+" Atlasa nije vidljiva, putem :menuselection:`Atlas --> Pregled atlasa`."
 
 #: ../../docs/training_manual/forestry/forest_maps.rst:482
 msgid "atlas"
 msgstr "atlas"
 
+#: ../../docs/training_manual/forestry/forest_maps.rst:337
+msgid ""
+"You can use the arrows in the Atlas tool bar or in the "
+":menuselection:`Atlas` menu to move through maps that will be created."
+msgstr ""
+"Pomoću strelica na traci sa alatkama Atlasa ili u meniju "
+":menuselection:`Atlas` možete prelaziti između karata koje će biti "
+"napravljene."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:340
+msgid ""
+"Note that some of them cover areas that are not interesting. Let's do "
+"something about it and save some trees by not printing those useless maps."
+msgstr ""
+"Primetite da neke od njih obuhvataju područja koja nisu zanimljiva. Učinimo "
+"nešto povodom toga i sačuvajmo nekoliko stabala tako što nećemo štampati te "
+"nepotrebne karte."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:344
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Editing the Coverage Layer"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Uređivanje obuhvatnog sloja"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:346
+msgid ""
+"Besides removing the polygons for those areas that are not interesting, you "
+"can also customize the text labels in your map to be generated with content "
+"from the :guilabel:`Attribute table` of your coverage layer:"
+msgstr ""
+"Pored uklanjanja poligona za nezanimljiva područja, možete prilagoditi i "
+"tekstualne oznake na karti tako da se generišu na osnovu sadržaja "
+":guilabel:`Atributske tabele` obuhvatnog sloja:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:353
+msgid "Go back to the map view."
+msgstr "Vratite se na prikaz karte."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:354
+msgid "Enable editing for the ``atlas_coverage`` layer."
+msgstr "Uključite uređivanje za sloj ``atlas_coverage``."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:355
+msgid "Select the polygons that are selected (in yellow) in the image below."
+msgstr "Izaberite poligone koji su označeni (žutom bojom) na slici ispod."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:356
+msgid "Remove the selected polygons."
+msgstr "Uklonite izabrane poligone."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:357
+msgid "Disable editing and save the edits."
+msgstr "Isključite uređivanje i sačuvajte izmene."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:362
+msgid ""
+"You can go back to the print layout and check that the previews of the Atlas"
+" use only the polygons you left in the layer."
+msgstr ""
+"Možete se vratiti u raspored za štampu i proveriti da li pregledi Atlasa "
+"koriste samo poligone koje ste ostavili u sloju."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:365
+msgid ""
+"The coverage layer you are using does not yet have useful information that "
+"you could use to customize the content of the labels in your map. The first "
+"step is to create them, you can add for example a zone code for the polygon "
+"areas and a field with some remarks for the field teams to have into "
+"account:"
+msgstr ""
+"Obuhvatni sloj koji koristite još nema korisne informacije za prilagođavanje"
+" sadržaja oznaka na karti. Prvi korak je da ih napravite; na primer, možete "
+"dodati šifru zone za područja poligona i polje sa napomenama na koje "
+"terenske ekipe treba da obrate pažnju:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:370
+msgid "Open the :guilabel:`Attribute table` for the ``atlas_coverage`` layer."
+msgstr "Otvorite :guilabel:`Atributsku tabelu` sloja ``atlas_coverage``."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:371
+msgid "Enable editing."
+msgstr "Uključite uređivanje."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:372
+msgid ""
+"Use the |calculateField| calculator to create and populate the following two"
+" fields."
+msgstr ""
+"Pomoću kalkulatora |calculateField| napravite i popunite sledeća dva polja."
+
 #: ../../docs/training_manual/forestry/forest_maps.rst:484
 msgid "calculateField"
 msgstr "calculateField"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:373
+msgid ""
+"Create a field named ``Zone`` of type :guilabel:`Whole number (integer)`."
+msgstr ""
+"Napravite polje pod nazivom ``Zone`` tipa :guilabel:`Ceo broj (integer)`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:374
+msgid ""
+"In the :guilabel:`Expression` box write/copy/construct ``@row_number``."
+msgstr ""
+"U polje :guilabel:`Izraz` upišite, kopirajte ili sastavite ``@row_number``."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:375
+msgid ""
+"Create another field named ``Remarks``, of type :guilabel:`Text (string)` "
+"and a width of ``255``."
+msgstr ""
+"Napravite još jedno polje pod nazivom ``Remarks``, tipa :guilabel:`Tekst "
+"(string)` i širine ``255``."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:377
+msgid ""
+"In the :guilabel:`Expression` box write ``'No remarks.'``. This will set all"
+" the default value for all the polygons."
+msgstr ""
+"U polje :guilabel:`Izraz` upišite ``'No remarks.'``. Time se postavlja "
+"podrazumevana vrednost za sve poligone."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:380
+msgid ""
+"The forest manager will have some information about the area that might be "
+"useful when visiting the area. For example, the existence of a bridge, a "
+"swamp or the location of a protected species. The ``atlas_coverage`` layer "
+"is probably in edit mode still, add the following text in the "
+":guilabel:`Remarks` field to the corresponding polygons (double click the "
+"cell to edit it):"
+msgstr ""
+"Upravnik šume raspolaže informacijama o području koje mogu biti korisne pri "
+"obilasku, na primer o mostu, močvari ili lokaciji zaštićene vrste. Sloj "
+"``atlas_coverage`` verovatno je još u režimu uređivanja; dodajte sledeći "
+"tekst u polje :guilabel:`Remarks` odgovarajućih poligona (dvaput kliknite na"
+" ćeliju da biste je uredili):"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:387
+msgid ""
+"For the :guilabel:`Zone` 2: ``Bridge to the North of plot 19. Siberian "
+"squirrel between p_13 and p_14.``"
+msgstr ""
+"Za :guilabel:`Zone` 2: ``Bridge to the North of plot 19. Siberian squirrel "
+"between p_13 and p_14.``"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:389
+msgid ""
+"For the :guilabel:`Zone` 6: ``Difficult to transit in swamp to the North of "
+"the lake.``"
+msgstr ""
+"Za :guilabel:`Zone` 6: ``Difficult to transit in swamp to the North of the "
+"lake.``"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:390
+msgid ""
+"For the :guilabel:`Zone` 7: ``Siberian squirrel to the South East of p_94.``"
+msgstr ""
+"Za :guilabel:`Zone` 7: ``Siberian squirrel to the South East of p_94.``"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:391
+msgid "Disable editing and save your edits."
+msgstr "Isključite uređivanje i sačuvajte izmene."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:393
+msgid ""
+"Almost ready, now you have to tell the Atlas tool that you want some of the "
+"text labels to use the information from the ``atlas_coverage`` layer's "
+"attribute table."
+msgstr ""
+"Skoro je gotovo; sada alatki Atlas treba da navedete da neke tekstualne "
+"oznake koriste informacije iz atributske tabele sloja ``atlas_coverage``."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:396
+msgid "Go back to the :guilabel:`Print Layout`."
+msgstr "Vratite se u :guilabel:`Raspored za štampu`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:397
+msgid "Select the text label containing ``Detailed map...``."
+msgstr "Izaberite tekstualnu oznaku koja sadrži ``Detailed map...``."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:398
+msgid "Set the :guilabel:`Font` size to ``12``."
+msgstr "Postavite veličinu :guilabel:`Fonta` na ``12``."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:399
+msgid "Set the cursor at the end of the text in the label."
+msgstr "Postavite pokazivač na kraj teksta u oznaci."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:400
+msgid ""
+"In  the :guilabel:`Item properties` tab, inside the :guilabel:`Main "
+"properties` click on :guilabel:`Insert or Edit an Expression...`."
+msgstr ""
+"Na kartici :guilabel:`Svojstva stavke`, u odeljku :guilabel:`Glavna "
+"svojstva`, kliknite na :guilabel:`Umetni ili uredi izraz...`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:402
+msgid ""
+"In the :guilabel:`Function list` double-click on the field :guilabel:`Zone` "
+"under :guilabel:`Field and Values`."
+msgstr ""
+"Na :guilabel:`Spisku funkcija` dvaput kliknite na polje :guilabel:`Zone` u "
+"odeljku :guilabel:`Polja i vrednosti`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:404
+msgid "Click :guilabel:`OK`."
+msgstr "Kliknite na :guilabel:`U redu`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:405
+msgid ""
+"The text inside the box in the :guilabel:`Item properties` should show "
+"``Detail map inventory zone: [% \"Zone\" %]``. Note that the ``[% \"Zone\" "
+"%]`` will be substituted by the value of the field ``Zone`` for the "
+"corresponding feature from the layer ``atlas_coverage``."
+msgstr ""
+"Tekst u polju na kartici :guilabel:`Svojstva stavke` trebalo bi da glasi "
+"``Detail map inventory zone: [% \"Zone\" %]``. Primetite da će ``[% \"Zone\""
+" %]`` biti zamenjeno vrednošću polja ``Zone`` odgovarajućeg objekta iz sloja"
+" ``atlas_coverage``."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:410
+msgid ""
+"Test the contents of the label by looking at the different Atlas preview "
+"maps."
+msgstr "Proverite sadržaj oznake pregledanjem različitih karata Atlasa."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:411
+msgid ""
+"Do the same for the labels with the text ``Remarks:`` using the field with "
+"the zone information. You can leave a break line before you enter the "
+"expression. You can see the result for the preview of zone 2 in the image "
+"below:"
+msgstr ""
+"Uradite isto za oznake sa tekstom ``Remarks:`` koristeći polje sa "
+"informacijama o zoni. Pre unosa izraza možete ostaviti prelom reda. Rezultat"
+" pregleda zone 2 prikazan je na slici ispod:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:418
+msgid ""
+"Use the Atlas preview to browse through all the maps you will be creating "
+"soon and enjoy!"
+msgstr ""
+"Pomoću pregleda Atlasa prelistajte sve karte koje ćete uskoro napraviti i "
+"uživajte!"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:422
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Printing the Maps"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite korake: Štampanje karata"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:424
+msgid ""
+"Last but not least, printing or exporting your maps to image files or PDF "
+"files. You can use the :menuselection:`Atlas --> Export Atlas as Images...` "
+"or :menuselection:`Atlas --> Export Atlas as PDF...`. Currently the SVG "
+"export format is not working properly and will give a poor result."
+msgstr ""
+"Na kraju preostaje štampanje ili izvoz karata u slikovne ili PDF datoteke. "
+"Možete koristiti :menuselection:`Atlas --> Izvezi atlas kao slike...` ili "
+":menuselection:`Atlas --> Izvezi atlas kao PDF...`. Izvoz u format SVG "
+"trenutno ne radi pravilno i daje loš rezultat."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:429
+msgid ""
+"Lets print the maps as a single PDF that you can send to the field office "
+"for printing:"
+msgstr ""
+"Odštampajmo karte u jednu PDF datoteku koju možete poslati terenskoj "
+"kancelariji na štampanje:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:431
+msgid "Go to the :guilabel:`Atlas generation` tab on the right panel."
+msgstr "Otvorite karticu :guilabel:`Generisanje atlasa` na desnom panelu."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:432
+msgid ""
+"Under the :guilabel:`Output` check the :guilabel:`Single file export when "
+"possible`. This will put all the maps together into a PDF file, if this "
+"option is not checked you will get one file for every map."
+msgstr ""
+"U odeljku :guilabel:`Izlaz` označite :guilabel:`Izvoz u jednu datoteku kada "
+"je moguće`. Tako će sve karte biti objedinjene u PDF datoteku; ako ova "
+"opcija nije označena, dobićete zasebnu datoteku za svaku kartu."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:435
+msgid "Open :menuselection:`Layout --> Export as PDF...`."
+msgstr "Otvorite :menuselection:`Raspored --> Izvezi kao PDF...`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:436
+msgid ""
+"Save the PDF file as :file:`inventory_2012_maps.pdf` in your "
+":file:`exercise_data\\\\forestry\\\\samplig\\\\map_creation\\\\` folder."
+msgstr ""
+"Sačuvajte PDF datoteku kao :file:`inventory_2012_maps.pdf` u fascikli "
+":file:`exercise_data\\\\forestry\\\\samplig\\\\map_creation\\\\`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:438
+msgid "Open the PDF file to check that everything went as expected."
+msgstr "Otvorite PDF datoteku i proverite da li je sve kako ste očekivali."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:439
+msgid ""
+"You could just as easily create separate images for every map (remember to "
+"uncheck the single file creation), here you can see the thumbnails of the "
+"images that would be created:"
+msgstr ""
+"Podjednako lako možete napraviti zasebne slike za svaku kartu (ne zaboravite"
+" da isključite pravljenje jedne datoteke); ovde možete videti umanjene "
+"prikaze slika koje bi bile napravljene:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:446
+msgid ""
+"In the :guilabel:`Print Layout`, press |fileSave| :sup:`Save` in order to "
+"save your print layout changes in the project. This also saves the project "
+"file. You can reopen the project at any time and run or edit the atlas."
+msgstr ""
+"U :guilabel:`Rasporedu za štampu` pritisnite |fileSave| :sup:`Sačuvaj` da "
+"biste sačuvali izmene rasporeda u projektu. Time se čuva i datoteka "
+"projekta. Projekat možete ponovo otvoriti u bilo kom trenutku i pokrenuti "
+"ili urediti atlas."
 
 #: ../../docs/training_manual/forestry/forest_maps.rst:486
 msgid "fileSave"
 msgstr "fileSave"
 
+#: ../../docs/training_manual/forestry/forest_maps.rst:450
+msgid ""
+"It is also possible to save your map as a layout template as "
+":file:`forestry_atlas.qpt` in your "
+":file:`exercise_data\\\\forestry\\\\map_creation\\\\` folder. Use "
+":menuselection:`Layout --> Save as Template`. You will be able to use this "
+"template again and again in other projects."
+msgstr ""
+"Kartu možete sačuvati i kao šablon rasporeda :file:`forestry_atlas.qpt` u "
+"fascikli :file:`exercise_data\\\\forestry\\\\map_creation\\\\`. Koristite "
+":menuselection:`Raspored --> Sačuvaj kao šablon`. Ovaj šablon možete iznova "
+"koristiti u drugim projektima."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:455
+msgid "Close the :guilabel:`Print Layout` and the project."
+msgstr "Zatvorite :guilabel:`Raspored za štampu` i projekat."
+
 #: ../../docs/training_manual/forestry/forest_maps.rst:459
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/forestry/forest_maps.rst:461
+msgid ""
+"You have managed to create a template map that can be used to automatically "
+"generate detail maps to be used in the field to help navigate to the "
+"different plots. As you noticed, this was not an easy task but the benefit "
+"will come when you need to create similar maps for other regions and you can"
+" use the template you just saved."
+msgstr ""
+"Uspeli ste da napravite šablon karte za automatsko generisanje detaljnih "
+"karata koje se koriste na terenu radi lakšeg pronalaženja oglednih površina."
+" Kao što ste primetili, to nije bilo lako, ali korist će se pokazati kada "
+"budete pravili slične karte za druga područja i upotrebite upravo sačuvani "
+"šablon."
+
 #: ../../docs/training_manual/forestry/forest_maps.rst:468
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:470
+msgid ""
+"In the next lesson, you will see how you can use LiDAR data to create a DEM "
+"and then use it to enhance your data and maps visibility."
+msgstr ""
+"U sledećoj lekciji videćete kako da pomoću LiDAR podataka napravite DEM, a "
+"zatim ga upotrebite za poboljšanje preglednosti podataka i karata."
