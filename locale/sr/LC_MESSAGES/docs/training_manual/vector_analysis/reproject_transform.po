@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,31 +35,453 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:2
+msgid "Lesson: Reprojecting and Transforming Data"
+msgstr "Lekcija: Reprojekcija i transformacija podataka"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:4
+msgid ""
+"Let us talk about Coordinate Reference Systems (CRSs) again. We have touched"
+" on this briefly before, but haven't discussed what it means practically."
+msgstr ""
+"Vratimo se koordinatnim referentnim sistemima (CRS). Ranije smo ih ukratko "
+"pomenuli, ali nismo razmotrili praktično značenje."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:8
+msgid ""
+"**The goal for this lesson:** To reproject and transform vector datasets."
+msgstr ""
+"**Cilj ove lekcije:** Reprojektovati i transformisati vektorske skupove "
+"podataka."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:11
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Projections"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Projekcije"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:13
+msgid ""
+"The CRS that all the data, as well as the map itself are in right now is "
+"called *WGS84*. This is a very common Geographic Coordinate System (GCS) for"
+" representing data. But there's a problem, as we will see."
+msgstr ""
+"CRS svih podataka i same karte trenutno je *WGS84*. To je čest geografski "
+"koordinatni sistem (GCS). Ipak, postoji problem, kao što ćemo videti."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:19
+msgid "Save your current map"
+msgstr "Sačuvajte trenutnu kartu"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:20
+msgid ""
+"Then open the map of the world which you will find under "
+":file:`exercise_data/world/world.qgs`"
+msgstr "Otvorite kartu sveta iz :file:`exercise_data/world/world.qgs`"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:22
+msgid "Zoom in to South Africa by using the |zoomIn| :sup:`Zoom In` tool"
+msgstr "Uvećajte Južnu Afriku alatom |zoomIn| :sup:`Uvećaj`"
+
 #: ../../docs/training_manual/vector_analysis/reproject_transform.rst:251
 msgid "zoomIn"
 msgstr "zoomIn"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:23
+msgid ""
+"Try setting a scale in the :guilabel:`Scale` field, which is in the "
+"*Statusbar* along the bottom of the screen. While over South Africa, set "
+"this value to ``1:5 000 000`` (one to five million)."
+msgstr ""
+"Zadajte razmeru u polju :guilabel:`Razmera` na *statusnoj traci* pri dnu "
+"ekrana. Dok prikazujete Južnu Afriku, postavite ``1:5 000 000`` (jedan prema"
+" pet miliona)."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:27
+msgid "Pan around the map while keeping an eye on the :guilabel:`Scale` field"
+msgstr "Pomerajte kartu prateći polje :guilabel:`Razmera`"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:30
+msgid ""
+"Notice the scale changing? That's because you are moving away from the one "
+"point that you zoomed into at ``1:5 000 000``, which was at the center of "
+"your screen. All around that point, the scale is different."
+msgstr ""
+"Primećujete promenu razmere? Udaljavate se od tačke koju ste uvećali na "
+"``1:5 000 000``, u centru ekrana. Oko te tačke razmera je drugačija."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:35
+msgid ""
+"To understand why, think about a globe of the Earth. It has lines running "
+"along it from North to South. These longitude lines are far apart at the "
+"equator, but they meet at the poles."
+msgstr ""
+"Da razumete zašto, zamislite globus Zemlje. Meridijani idu od severa ka "
+"jugu. Na ekvatoru su razmaknuti, a na polovima se sastaju."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:40
+msgid ""
+"In a GCS, you are working on this sphere, but your screen is flat. When you "
+"try to represent the sphere on a flat surface, distortion occurs, similar to"
+" what would happen if you cut open a tennis ball and tried to flatten it "
+"out. What this means on a map is that the longitude lines stay equally far "
+"apart from each other, even at the poles (where they are supposed to meet). "
+"This means that, as you travel away from the equator on your map, the scale "
+"of the objects that you see gets larger and larger. What this means for us, "
+"practically, is that there is no constant scale on our map!"
+msgstr ""
+"U GCS-u radite na sferi, ali ekran je ravan. Prikaz sfere na ravnoj površini"
+" izaziva deformacije, kao kada biste rasekli tenisku lopticu i pokušali da "
+"je poravnate. Na karti meridijani ostaju jednako razmaknuti čak i na "
+"polovima, gde treba da se sastanu. Zato se udaljavanjem od ekvatora prividna"
+" razmera objekata povećava. Praktično, naša karta nema stalnu razmeru!"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:52
+msgid ""
+"To solve this, let's use a Projected Coordinate System (PCS) instead. A PCS "
+"\"projects\" or converts the data in a way that makes allowance for the "
+"scale change and corrects it. Therefore, to keep the scale constant, we "
+"should reproject our data to use a PCS."
+msgstr ""
+"Rešimo to projektovanim koordinatnim sistemom (PCS). On \"projektuje\", "
+"odnosno pretvara podatke uzimajući u obzir promenu razmere i ispravljajući "
+"je. Dakle, za stalnu razmeru treba reprojektovati podatke u PCS."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:59
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: \"On the Fly\" Reprojection"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Reprojekcija \"u hodu\""
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:61
+msgid ""
+"By default, QGIS reprojects data \"on the fly\". What this means is that "
+"even if the data itself is in another CRS, QGIS can project it as if it were"
+" in a CRS of your choice."
+msgstr ""
+"QGIS podrazumevano reprojektuje podatke \"u hodu\". Čak i ako su u drugom "
+"CRS-u, QGIS ih prikazuje kao da su u sistemu koji izaberete."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:65
+msgid ""
+"You can change the CRS of the project by clicking on the |projectionEnabled|"
+" :sup:`Current projection` button in the bottom right corner of QGIS."
+msgstr ""
+"CRS projekta menjate dugmetom |projectionEnabled| :sup:`Trenutna projekcija`"
+" u donjem desnom uglu QGIS-a."
 
 #: ../../docs/training_manual/vector_analysis/reproject_transform.rst:245
 msgid "projectionEnabled"
 msgstr "projectionEnabled"
 
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:69
+msgid ""
+"In the dialog that appears, type the word ``global`` into the "
+":guilabel:`Filter` field. A few CRSs should appear in the "
+":guilabel:`Predefined Reference Systems` field below."
+msgstr ""
+"U otvorenom dijalogu unesite ``global`` u polje :guilabel:`Filter`. U polju "
+":guilabel:`Unapred definisani referentni sistemi` ispod pojaviće se nekoliko"
+" CRS-ova."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:73
+msgid ""
+"Select :guilabel:`WGS 84 / NSIDC EASE-Grid 2.0 Global | EPSG:6933` entry by "
+"clicking on it, and then click :guilabel:`OK`."
+msgstr ""
+"Klikom izaberite :guilabel:`WGS 84 / NSIDC EASE-Grid 2.0 Global | "
+"EPSG:6933`, pa kliknite na :guilabel:`U redu`."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:76
+msgid ""
+"Notice how the shape of South Africa changes. All projections work by "
+"changing the apparent shapes of objects on Earth."
+msgstr ""
+"Primetićete promenu oblika Južne Afrike. Sve projekcije menjaju prividan "
+"oblik objekata na Zemlji."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:79
+msgid "Zoom to a scale of ``1:5 000 000`` again, as before."
+msgstr "Ponovo uvećajte na razmeru ``1:5 000 000``."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:80
+msgid "Pan around the map."
+msgstr "Pomerajte kartu."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:82
+msgid "Notice how the scale stays the same!"
+msgstr "Primećujete da razmera ostaje ista!"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:84
+msgid ""
+"\"On the fly\" reprojection is also used for combining datasets that are in "
+"different CRSs."
+msgstr ""
+"Reprojekcija \"u hodu\" koristi se i za kombinovanje skupova različitih CRS-"
+"ova."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:87
+msgid ""
+"Add another vector layer to your map which has the data for South Africa "
+"only. You will find it as :file:`exercise_data/world/RSA.shp`."
+msgstr ""
+"Dodajte drugi vektorski sloj sa podacima samo za Južnu Afriku. Nalazi se u "
+":file:`exercise_data/world/RSA.shp`."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:90
+msgid ""
+"Load it. A quick way to see its CRS is by hovering the mouse over the layer "
+"in the legend. It is ``EPSG:3410``."
+msgstr ""
+"Učitajte ga. CRS brzo proveravate zadržavanjem pokazivača nad slojem u "
+"legendi. To je ``EPSG:3410``."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:94
+msgid "What do you notice?"
+msgstr "Šta primećujete?"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:96
+msgid ""
+"The layer is visible even if it has a different CRS from the ``continents`` "
+"one."
+msgstr "Sloj je vidljiv iako ima drugačiji CRS od sloja ``continents``."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:101
+msgid ""
+":abbr:`★★☆ (Moderate level)` Follow Along: Saving a Dataset to Another CRS"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pratite primer: Čuvanje skupa podataka u drugom "
+"CRS-u"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:103
+msgid ""
+"Sometimes you need to export an existing dataset with another CRS. As we "
+"will see in the next lesson, if you need to make distance calculations on "
+"layer, it is always better to have the layer in a projected coordinate "
+"system."
+msgstr ""
+"Ponekad skup podataka treba izvesti sa drugim CRS-om. Kao što ćemo videti u "
+"narednoj lekciji, za proračune rastojanja bolje je koristiti projektovani "
+"koordinatni sistem."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:108
+msgid ""
+"Be aware that the 'on the fly' reprojection is related to the **project** "
+"and not to single layers. This means that a layer can have a different CRS "
+"from the project even if you see it in the *correct* position."
+msgstr ""
+"Reprojekcija \"u hodu\" odnosi se na **projekat**, a ne pojedinačne slojeve."
+" Dakle, sloj može imati drugačiji CRS od projekta iako ga vidite na "
+"*ispravnom* mestu."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:113
+msgid "You can easily export the layer with another CRS."
+msgstr "Sloj lako možete izvesti u drugi CRS."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:115
+msgid "Add the ``buildings`` dataset from :file:`training_data.gpkg`"
+msgstr "Dodajte skup podataka ``buildings`` iz :file:`training_data.gpkg`"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:116
+msgid "Right-click on the ``buildings`` layer in the :guilabel:`Layers` panel"
+msgstr ""
+"Kliknite desnim tasterom na sloj ``buildings`` na panelu :guilabel:`Slojevi`"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:118
+msgid ""
+"Select :menuselection:`Export --> Save Features As...` in the menu that "
+"appears. You will be shown the :guilabel:`Save Vector Layer as...` dialog."
+msgstr ""
+"Izaberite :menuselection:`Izvoz --> Sačuvaj objekte kao...`. Otvara se "
+"dijalog :guilabel:`Sačuvaj vektorski sloj kao...`."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:121
+msgid ""
+"Click on the :guilabel:`Browse` button next to the :guilabel:`File name` "
+"field"
+msgstr ""
+"Kliknite na dugme :guilabel:`Pregledaj` pored polja :guilabel:`Naziv "
+"datoteke`"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:123
+msgid ""
+"Navigate to :file:`exercise_data/` and specify the name of the new layer as "
+":file:`buildings_reprojected.shp`."
+msgstr ""
+"Otvorite :file:`exercise_data/` i zadajte naziv novog sloja "
+":file:`buildings_reprojected.shp`."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:125
+msgid ""
+"Change the value of the :guilabel:`CRS`. Only the recent CRSs used will be "
+"shown in the drop-down menu. Click on the |setProjection| :sup:`Select "
+"projection` button next to the drop-down menu."
+msgstr ""
+"Promenite :guilabel:`CRS`. Padajući meni prikazuje samo nedavno korišćene "
+"sisteme. Kliknite na dugme |setProjection| :sup:`Izaberi projekciju` pored "
+"menija."
+
 #: ../../docs/training_manual/vector_analysis/reproject_transform.rst:247
 msgid "setProjection"
 msgstr "setProjection"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:129
+msgid ""
+"The :guilabel:`Coordinate Reference System Selector` dialog will appear. In "
+"its :guilabel:`Filter` field, search for ``34S``."
+msgstr ""
+"Pojaviće se dijalog :guilabel:`Birač koordinatnog referentnog sistema`. U "
+"njegovom polju :guilabel:`Filter` potražite ``34S``."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:132
+msgid "Select :guilabel:`WGS 84 / UTM zone 34S | EPSG:32734` from the list"
+msgstr "Izaberite :guilabel:`WGS 84 / UTM zone 34S | EPSG:32734` sa spiska"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:137
+msgid ""
+"Leave the other options unchanged. The :guilabel:`Save Vector Layer as...` "
+"dialog now looks like this:"
+msgstr ""
+"Ostale opcije ne menjajte. Dijalog :guilabel:`Sačuvaj vektorski sloj kao...`"
+" sada izgleda ovako:"
 
 #: ../../docs/training_manual/vector_analysis/reproject_transform.rst:143
 #: ../../docs/training_manual/vector_analysis/reproject_transform.rst:207
 msgid "Click :guilabel:`OK`"
 msgstr "Kliknite na :guilabel:`OK`"
 
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:145
+msgid ""
+"You can now compare the old and new projections of the layer and see that "
+"they are in two different CRS but they are still overlapping."
+msgstr ""
+"Uporedite staru i novu projekciju sloja: imaju različite CRS-ove, ali se i "
+"dalje preklapaju."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:150
+msgid ""
+":abbr:`★★★ (Advanced level)` Follow Along: Creating Your Own Projection"
+msgstr ""
+":abbr:`★★★ (Napredni nivo)` Pratite primer: Pravljenje sopstvene projekcije"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:152
+msgid ""
+"There are many more projections than just those included in QGIS by default."
+" You can also create your own projections."
+msgstr ""
+"Postoji mnogo više projekcija od podrazumevano uključenih u QGIS. Možete "
+"praviti i sopstvene."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:155
+msgid "Start a new map"
+msgstr "Otvorite novu kartu"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:156
+msgid "Load the :file:`world/oceans.shp` dataset"
+msgstr "Učitajte skup podataka :file:`world/oceans.shp`"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:157
+msgid ""
+"Go to :menuselection:`Settings --> Custom Projections...` and you will see "
+"this dialog."
+msgstr ""
+"Idite na :menuselection:`Podešavanja --> Prilagođene projekcije...` i "
+"videćete ovaj dijalog."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:163
+msgid ""
+"Click on the |symbologyAdd| :sup:`Add new CRS` button to create a new "
+"projection"
+msgstr ""
+"Kliknite na dugme |symbologyAdd| :sup:`Dodaj novi CRS` da napravite "
+"projekciju"
+
 #: ../../docs/training_manual/vector_analysis/reproject_transform.rst:249
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:165
+msgid ""
+"An interesting projection to use is called ``Van der Grinten I``. Enter its "
+"name in the :guilabel:`Name` field."
+msgstr ""
+"Zanimljiva projekcija je ``Van der Grinten I``. Unesite taj naziv u polje "
+":guilabel:`Naziv`."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:168
+msgid ""
+"This projection represents the Earth on a circular field instead of a "
+"rectangular one, as most other projections do."
+msgstr ""
+"Ova projekcija predstavlja Zemlju u kružnom polju umesto pravougaonog koje "
+"koristi većina drugih projekcija."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:171
+msgid "In :guilabel:`Format`, select :guilabel:`WKT (Recommended)`"
+msgstr "Za :guilabel:`Format` izaberite :guilabel:`WKT (preporučeno)`"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:172
+msgid "Add the following string in the :guilabel:`Parameters` field::"
+msgstr "Dodajte sledeći niz u polje :guilabel:`Parametri`::"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:208
+msgid ""
+"Click on the |projectionEnabled| :sup:`Current CRS` button at the right of "
+"the status bar to change the project CRS"
+msgstr ""
+"Kliknite na dugme |projectionEnabled| :sup:`Trenutni CRS` desno na statusnoj"
+" traci da promenite CRS projekta"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:210
+msgid ""
+"Choose your newly defined projection (search for its name in the "
+":guilabel:`Filter` field)"
+msgstr ""
+"Izaberite novu projekciju (potražite naziv u polju :guilabel:`Filter`)"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:212
+msgid "On applying this projection, the map will be reprojected thus:"
+msgstr "Kada je primenite, karta će biti reprojektovana ovako:"
 
 #: ../../docs/training_manual/vector_analysis/reproject_transform.rst:218
 msgid "In Conclusion"
 msgstr "Zaključak"
 
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:220
+msgid ""
+"Different projections are useful for different purposes. By choosing the "
+"correct projection, you can ensure that the features on your map are being "
+"represented accurately."
+msgstr ""
+"Različite projekcije služe različitim namenama. Pravilnim izborom "
+"obezbeđujete tačan prikaz objekata karte."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:225
+msgid "Further Reading"
+msgstr "Dodatna literatura"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:227
+msgid ""
+"Materials for the *Advanced* section of this lesson were taken from `this "
+"article <https://anitagraser.com/2012/03/18/beautiful-global-projections-"
+"adding-custom-projections-to-qgis/>`_."
+msgstr ""
+"Materijal za *napredni* odeljak lekcije preuzet je iz `ovog članka "
+"<https://anitagraser.com/2012/03/18/beautiful-global-projections-adding-"
+"custom-projections-to-qgis/>`_."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:230
+msgid ""
+"Read further information on :ref:`Coordinate Reference Systems "
+"<gis_coord_ref_system>`."
+msgstr ""
+"Više pročitajte o :ref:`koordinatnim referentnim sistemima "
+"<gis_coord_ref_system>`."
+
 #: ../../docs/training_manual/vector_analysis/reproject_transform.rst:233
 msgid "What's Next?"
 msgstr "Šta je sledeće?"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:235
+msgid ""
+"In the next lesson you will learn how to analyze vector data using QGIS' "
+"various vector analysis tools."
+msgstr ""
+"U sledećoj lekciji naučićete analizu vektorskih podataka različitim QGIS "
+"alatima."
