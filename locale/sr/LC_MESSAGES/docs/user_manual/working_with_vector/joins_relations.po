@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,73 +35,716 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:6
+msgid "Connecting and Editing Data Across Layers"
+msgstr "Povezivanje i uređivanje podataka iz više slojeva"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:13
+msgid ""
+"Ability to connect data from different layers is one of the duties of a GIS "
+"software. Such a connection can be based on the spatial relationship between"
+" the features, or on their shared attributes. QGIS provides tools to handle "
+"any of these associations, such as:"
+msgstr ""
+"Mogućnost povezivanja podataka iz različitih slojeva jedan je od zadataka "
+"GIS softvera. Takva veza može se zasnivati na prostornom odnosu objekata ili"
+" na njihovim zajedničkim atributima. QGIS nudi alatke za rad sa svim tim "
+"vezama, kao što su:"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:18
+msgid ""
+"Processing algorithms that can create a new layer as a result of the "
+"connection, namely :ref:`qgisjoinattributesbylocation`, "
+":ref:`qgisjoinbynearest`, :ref:`qgisjoinattributestable`, ..."
+msgstr ""
+"Algoritmi obrade koji mogu napraviti novi sloj kao rezultat povezivanja, kao"
+" što su :ref:`qgisjoinattributesbylocation`, :ref:`qgisjoinbynearest`, "
+":ref:`qgisjoinattributestable`, ..."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:21
+msgid ""
+"SQL queries to create a new layer from the :ref:`DB Manager <dbmanager>` or "
+"as a :ref:`virtual layer <vector_virtual_layers>`"
+msgstr ""
+"SQL upiti za pravljenje novog sloja iz :ref:`Upravljača bazama podataka "
+"<dbmanager>` ili kao :ref:`virtuelnog sloja <vector_virtual_layers>`"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:23
+msgid ""
+":ref:`Joins properties <sec_joins>` or :ref:`relations settings "
+"<vector_relations>` that temporarily extend attributes of features in a "
+"given layer, with those of features in another layer based on some matching "
+"attribute(s)."
+msgstr ""
+":ref:`Svojstva spajanja <sec_joins>` ili :ref:`podešavanja relacija "
+"<vector_relations>` koja privremeno proširuju atribute objekata datog sloja "
+"atributima objekata drugog sloja na osnovu jednog ili više podudarnih "
+"atributa."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:27
+msgid ""
+"Joins and relations are technical concepts borrowed from databases to get "
+"the most out of data stored in tables by combining their contents. The idea "
+"is that features (rows) of different layers (tables) can be associated to "
+"each other. The number of rows which are matching each other can be of any "
+"value (zero, one, many)."
+msgstr ""
+"Spajanja i relacije su tehnički pojmovi preuzeti iz baza podataka kojima se "
+"podaci sačuvani u tabelama bolje iskorišćavaju kombinovanjem njihovog "
+"sadržaja. Ideja je da se objekti (redovi) različitih slojeva (tabela) mogu "
+"međusobno povezivati. Broj podudarnih redova može biti bilo koji (nula, "
+"jedan, više)."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:37
+msgid "Joining features between two layers"
+msgstr "Spajanje objekata između dva sloja"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:39
+msgid ""
+"**Joins** in QGIS allow you to associate features of the current layer to "
+"features from another loaded vector layer. Whether they are spatially "
+"enabled and the type of geometry do not matter. The join is based on an "
+"attribute that is shared by the layers, in a one-to-one relationship."
+msgstr ""
+"**Spajanja** u QGIS-u omogućavaju povezivanje objekata trenutnog sloja sa "
+"objektima drugog učitanog vektorskog sloja. Nije bitno da li podržavaju "
+"prostorne podatke niti kog su tipa geometrije. Spajanje se zasniva na "
+"atributu koji slojevi imaju zajednički, u odnosu jedan-prema-jedan."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:44
+msgid "To create a join on a layer (identified below as ``target layer``):"
+msgstr ""
+"Da biste napravili spajanje na sloju (u nastavku označenom kao ``target "
+"layer``):"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:46
+msgid ""
+"Go to the layer :menuselection:`Properties -->` |join| :guilabel:`Joins` tab"
+msgstr ""
+"Otvorite karticu sloja :menuselection:`Svojstva -->` |join| "
+":guilabel:`Spajanja`"
+
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:828
 msgid "join"
 msgstr "join"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:47
+msgid ""
+"Click the |symbologyAdd| :sup:`Add new join` button. The :guilabel:`Add "
+"vector join` dialog appears."
+msgstr ""
+"Kliknite na dugme |symbologyAdd| :sup:`Dodaj novo spajanje`. Pojavljuje se "
+"dijalog :guilabel:`Dodaj vektorsko spajanje`."
 
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:846
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
 
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:49
+msgid ""
+"Select the :guilabel:`Join layer` you want to connect with the target vector"
+" layer"
+msgstr ""
+"Izaberite :guilabel:`Sloj za spajanje` koji želite da povežete sa ciljnim "
+"vektorskim slojem"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:50
+msgid ""
+"Specify the :guilabel:`Join field` (from the ``join layer``) and the "
+":guilabel:`Target field` (from the ``target layer``). These are the fields "
+"that are used to find matching feature in both layers hence they should have"
+" values in common."
+msgstr ""
+"Zadajte :guilabel:`Polje za spajanje` (iz sloja ``join layer``) i "
+":guilabel:`Ciljno polje` (iz sloja ``target layer``). Ova polja služe za "
+"pronalaženje podudarnih objekata u oba sloja, pa treba da sadrže zajedničke "
+"vrednosti."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:54
+msgid ""
+"Press :guilabel:`OK` and a summary of selected parameters is added to the "
+":guilabel:`Join` panel."
+msgstr ""
+"Pritisnite :guilabel:`U redu` i sažetak izabranih parametara biće dodat na "
+"panel :guilabel:`Spajanje`."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:61
+msgid "Join an attribute table to an existing vector layer"
+msgstr "Spajanje tabele atributa sa postojećim vektorskim slojem"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:63
+msgid ""
+"The steps above will create a join, where **ALL** the attributes of the "
+"**first matching feature** in the join layer is added to the target layer's "
+"feature. The following logic is used to pair features during a join process:"
+msgstr ""
+"Prethodni koraci prave spajanje u kome se **SVI** atributi **prvog "
+"podudarnog objekta** iz sloja za spajanje dodaju objektu ciljnog sloja. Za "
+"uparivanje objekata tokom spajanja koristi se sledeća logika:"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:68
+msgid ""
+"All the features in the target layer are returned, regardless they have a "
+"match"
+msgstr ""
+"Vraćaju se svi objekti ciljnog sloja, bez obzira na to da li imaju podudaran"
+" objekat"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:69
+msgid ""
+"If the target field contains duplicate values, these features are assigned "
+"the same feature from the join layer."
+msgstr ""
+"Ako ciljno polje sadrži ponovljene vrednosti, tim objektima se dodeljuje "
+"isti objekat iz sloja za spajanje."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:71
+msgid ""
+"If the join field contains duplicate matching values, only the first fetched"
+" feature is picked."
+msgstr ""
+"Ako polje za spajanje sadrži ponovljene podudarne vrednosti, bira se samo "
+"prvi preuzeti objekat."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:73
+msgid ""
+"Joins in QGIS are based on a single field matching so most of the times, you"
+" would want to make sure that values in the matchable fields are unique."
+msgstr ""
+"Spajanja u QGIS-u zasnivaju se na podudaranju jednog polja, pa je najčešće "
+"poželjno proveriti da li su vrednosti u poljima za podudaranje jedinstvene."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:76
+msgid "QGIS provides some more options to tweak the join:"
+msgstr "QGIS nudi i dodatne opcije za prilagođavanje spajanja:"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:78
+msgid ""
+"|checkbox| :guilabel:`Cache join layer in virtual memory`: allows you to "
+"cache values in memory (without geometries) from the joined layer in order "
+"to speed up lookups."
+msgstr ""
+"|checkbox| :guilabel:`Keširaj sloj za spajanje u virtuelnoj memoriji`: "
+"omogućava keširanje vrednosti spojenog sloja u memoriji (bez geometrija) "
+"radi ubrzavanja pretrage."
+
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:820
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:80
+msgid ""
+"|unchecked| :guilabel:`Create attribute index on the join field` to speed up"
+" lookups"
+msgstr ""
+"|unchecked| :guilabel:`Napravi atributni indeks na polju za spajanje` radi "
+"ubrzavanja pretrage"
 
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:854
 msgid "unchecked"
 msgstr "unchecked"
 
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:81
+msgid ""
+"|unchecked| :guilabel:`Dynamic form`: helps to synchronize join fields on "
+"the fly, according to the :guilabel:`Target field`. This way, constraints "
+"for join fields are also correctly updated. Note that it's deactivated by "
+"default because it may be very time consuming if you have a lot of features "
+"or a myriad of joins."
+msgstr ""
+"|unchecked| :guilabel:`Dinamički obrazac`: omogućava sinhronizaciju spojenih"
+" polja u hodu, prema :guilabel:`Ciljnom polju`. Tako se ispravno ažuriraju i"
+" ograničenja spojenih polja. Podrazumevano je isključeno jer može zahtevati "
+"mnogo vremena ako imate veliki broj objekata ili mnogo spajanja."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:86
+msgid ""
+"If the target layer is editable, then some icons will be displayed in the "
+"attribute table next to fields, in order to inform about their status:"
+msgstr ""
+"Ako se ciljni sloj može uređivati, u tabeli atributa pored polja prikazuju "
+"se određene ikone koje označavaju njihov status:"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:89
+msgid ""
+"|joinNotEditable|: the join layer is not configured to be editable. If you "
+"want to be able to edit join features from the target attribute table, then "
+"you have to check the option |checkbox| :guilabel:`Editable join layer`."
+msgstr ""
+"|joinNotEditable|: sloj za spajanje nije podešen za uređivanje. Ako želite "
+"da uređujete objekte sloja za spajanje iz ciljne tabele atributa, morate "
+"označiti opciju |checkbox| :guilabel:`Sloj za spajanje može da se uređuje`."
+
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:832
 msgid "joinNotEditable"
 msgstr "joinNotEditable"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:92
+msgid ""
+"|joinedLayerNotEditable|: the join layer is well configured to be editable, "
+"but its current status is read only."
+msgstr ""
+"|joinedLayerNotEditable|: sloj za spajanje je pravilno podešen za "
+"uređivanje, ali je trenutno u režimu samo za čitanje."
 
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:834
 msgid "joinedLayerNotEditable"
 msgstr "joinedLayerNotEditable"
 
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:94
+msgid ""
+"|joinHasNotUpsertOnEdit|: the join layer is editable, but synchronization "
+"mechanisms are not activated. If you want to automatically add a feature in "
+"the join layer when a feature is created in the target layer, then you have "
+"to check the option |checkbox| :guilabel:`Upsert on edit`. Symmetrically, "
+"the option |checkbox| :guilabel:`Delete cascade` may be activated if you  "
+"want to automatically delete join features."
+msgstr ""
+"|joinHasNotUpsertOnEdit|: sloj za spajanje može da se uređuje, ali mehanizmi"
+" sinhronizacije nisu aktivirani. Ako želite automatsko dodavanje objekta u "
+"sloj za spajanje pri pravljenju objekta u ciljnom sloju, morate označiti "
+"opciju |checkbox| :guilabel:`Dodaj ili ažuriraj pri uređivanju`. Slično "
+"tome, možete aktivirati opciju |checkbox| :guilabel:`Kaskadno brisanje` ako "
+"želite automatsko brisanje objekata sloja za spajanje."
+
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:830
 msgid "joinHasNotUpsertOnEdit"
 msgstr "joinHasNotUpsertOnEdit"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:101
+msgid ""
+"|unchecked| :guilabel:`Joined fields`: instead of adding all the fields from"
+" the joined layer, you can specify a subset."
+msgstr ""
+"|unchecked| :guilabel:`Spojena polja`: umesto dodavanja svih polja iz "
+"spojenog sloja, možete zadati njihov podskup."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:103
+msgid ""
+"|unchecked| :guilabel:`Custom field name prefix` for joined fields, in order"
+" to avoid name collision"
+msgstr ""
+"|unchecked| :guilabel:`Prilagođeni prefiks naziva polja` za spojena polja "
+"radi izbegavanja sukoba naziva"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:111
+msgid "Setting relations between multiple layers"
+msgstr "Podešavanje relacija između više slojeva"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:113
+msgid ""
+"Unlike joins that define a one-to-one link between features across two "
+"layers, relations help you build interconnections between multiple features "
+"across two or more layers. As such, relations are project level settings and"
+" are set in :menuselection:`Project --> Properties -->` |relations| "
+":guilabel:`Relations` tab. From there, you can:"
+msgstr ""
+"Za razliku od spajanja, koja definišu vezu jedan-prema-jedan između objekata"
+" dva sloja, relacije omogućavaju povezivanje više objekata iz dva ili više "
+"slojeva. Zato se relacije podešavaju na nivou projekta, na kartici "
+":menuselection:`Projekat --> Svojstva -->` |relations| :guilabel:`Relacije`."
+" Tu možete:"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:842
+msgid "relations"
+msgstr "relations"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:119
+msgid "|symbologyAdd| :guilabel:`Add relation` whose type can be:"
+msgstr "|symbologyAdd| :guilabel:`Dodati relaciju`, čiji tip može biti:"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:121
+msgid ":ref:`one to many relation <one_to_many_relation>`"
+msgstr ":ref:`relacija jedan-prema-više <one_to_many_relation>`"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:122
+msgid ":ref:`many to many relation <many_to_many_relation>`"
+msgstr ":ref:`relacija više-prema-više <many_to_many_relation>`"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:123
+msgid ""
+":ref:`polymorphic relation <polymorphic_relation>` that you can add or edit "
+"with the dedicated tools in the action drop-down menu."
+msgstr ""
+":ref:`polimorfna relacija <polymorphic_relation>`, koju možete dodati ili "
+"urediti odgovarajućim alatkama u padajućem meniju radnji."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:126
+msgid ""
+"There is no simple way yet to edit a non-polymorphic relation once it has "
+"been created. Only the name can be edited with a double-click. For any other"
+" parameters of such a relation you will have to remove and recreate it."
+msgstr ""
+"Još ne postoji jednostavan način da izmenite nepolimorfnu relaciju nakon "
+"pravljenja. Samo naziv možete izmeniti dvostrukim klikom. Za promenu bilo "
+"kog drugog parametra takve relacije morate je ukloniti i ponovo napraviti."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:130
+msgid ""
+"|symbologyAdd| :guilabel:`Discover relations`: QGIS is able to discover "
+"existing relations from supported database formats (PostgreSQL, GeoPackage, "
+"ESRI File Geodatabase, ...). This can be a good way to ease the relations "
+"definition."
+msgstr ""
+"|symbologyAdd| :guilabel:`Otkriti relacije`: QGIS može otkriti postojeće "
+"relacije iz podržanih formata baza podataka (PostgreSQL, GeoPackage, ESRI "
+"File Geodatabase, ...). To može olakšati definisanje relacija."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:133
+msgid "|symbologyRemove| :guilabel:`Remove relation`"
+msgstr "|symbologyRemove| :guilabel:`Ukloniti relaciju`"
 
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:848
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
 
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:140
+msgid "Relations tab"
+msgstr "Kartica Relacije"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:148
+msgid "One to many (1-N) relations"
+msgstr "Relacije jedan-prema-više (1-N)"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:150
+msgid ""
+"As an example you have a layer with all regions of Alaska (polygon) which "
+"provides some attributes about its name and region type and a unique id "
+"(which acts as primary key)."
+msgstr ""
+"Na primer, imate sloj svih regiona Aljaske (poligoni) koji sadrži atribute "
+"naziva i tipa regiona, kao i jedinstveni identifikator (koji ima ulogu "
+"primarnog ključa)."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:154
+msgid ""
+"Then you get another point layer or table with information about airports "
+"that are located in the regions and you also want to keep track of these. If"
+" you want to add them to the regions layer, you need to create a one to many"
+" relation using foreign keys, because there are several airports in most "
+"regions."
+msgstr ""
+"Zatim dobijate još jedan tačkasti sloj ili tabelu sa informacijama o "
+"aerodromima u tim regionima, koje takođe želite da pratite. Ako želite da ih"
+" dodate sloju regiona, treba da napravite relaciju jedan-prema-više pomoću "
+"stranih ključeva, jer u većini regiona postoji više aerodroma."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:165
+msgid "Alaska region with airports"
+msgstr "Region Aljaske sa aerodromima"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:168
+msgid "Layers and keys"
+msgstr "Slojevi i ključevi"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:170
+msgid ""
+"QGIS makes no difference between a table and a vector layer. Basically, a "
+"vector layer is a table with a geometry. So you can add your table as a "
+"vector layer. To demonstrate the 1-n relation, you can load the "
+":file:`regions` and :file:`airports` layers in the sample dataset. In "
+"practice, each airport belongs to exactly one region while each region can "
+"have any number of airports (a typical one to many relation)."
+msgstr ""
+"QGIS ne pravi razliku između tabele i vektorskog sloja. U osnovi, vektorski "
+"sloj je tabela sa geometrijom. Zato svoju tabelu možete dodati kao vektorski"
+" sloj. Za prikaz relacije 1-n možete učitati slojeve :file:`regions` i "
+":file:`airports` iz oglednog skupa podataka. U praksi svaki aerodrom pripada"
+" tačno jednom regionu, dok svaki region može imati proizvoljan broj "
+"aerodroma (tipična relacija jedan-prema-više)."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:178
+msgid ""
+"In addition to the attributes describing the airports, the aiports layer has"
+" another field ``fk_region`` which acts as a foreign key (if you have a "
+"database, you will probably want to define a constraint on it). This "
+"``fk_region`` field will always contain an id of a region. It can be seen "
+"like a pointer to the region it belongs to."
+msgstr ""
+"Pored atributa koji opisuju aerodrome, sloj aerodroma ima i polje "
+"``fk_region`` koje ima ulogu stranog ključa (ako koristite bazu podataka, "
+"verovatno ćete želeti da definišete ograničenje za njega). Polje "
+"``fk_region`` uvek sadrži identifikator regiona. Može se posmatrati kao "
+"pokazivač na region kome aerodrom pripada."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:184
+msgid ""
+"All you have to do is to tell QGIS the relation between the layers so that "
+"you can design a custom edit form for editing and QGIS takes care of the "
+"setup. It works with different providers (so you can also use it with shape "
+"and csv files)."
+msgstr ""
+"Potrebno je samo da QGIS-u zadate relaciju između slojeva kako biste mogli "
+"da osmislite prilagođeni obrazac za uređivanje, a QGIS će se pobrinuti za "
+"podešavanje. Ovo radi sa različitim dobavljačima podataka (pa se može "
+"koristiti i sa shape i csv datotekama)."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:189
+msgid "Defining 1-N relations"
+msgstr "Definisanje relacija 1-N"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:191
+msgid ""
+"The first thing we are going to do is to let QGIS know about the relations "
+"between the layers. This is done in :menuselection:`Project --> "
+"Properties...`. Open the :guilabel:`Relations` tab and click on "
+"|symbologyAdd| :guilabel:`Add Relation`."
+msgstr ""
+"Najpre ćemo QGIS-u zadati relacije između slojeva. To se radi u "
+":menuselection:`Projekat --> Svojstva...`. Otvorite karticu "
+":guilabel:`Relacije` i kliknite na |symbologyAdd| :guilabel:`Dodaj "
+"relaciju`."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:195
+msgid ""
+"**Name** is going to be used as a title. It should be a human readable "
+"string describing what the relation is used for. We will just call say "
+"**airport_relation** in this case."
+msgstr ""
+"**Naziv** se koristi kao naslov. Treba da bude razumljiv tekst koji opisuje "
+"namenu relacije. U ovom primeru nazvaćemo je **airport_relation**."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:198
+msgid ""
+"**Referenced Layer (Parent)** also considered as parent layer, is the one "
+"with the primary key, pointed to, so here it is the ``regions`` layer. You "
+"need to define the primary key of the referenced layer, so it is ``ID``."
+msgstr ""
+"**Referencirani sloj (roditelj)**, odnosno roditeljski sloj, jeste sloj sa "
+"primarnim ključem na koji se upućuje; ovde je to sloj ``regions``. Treba "
+"definisati primarni ključ referenciranog sloja, a to je ``ID``."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:201
+msgid ""
+"**Referencing Layer (Child)** also considered as child layer, is the one "
+"with the foreign key field on it. In our case, this is the ``airports`` "
+"layer. For this layer you need to add a referencing field which points to "
+"the other layer, so this is ``fk_region``."
+msgstr ""
+"**Referencirajući sloj (dete)**, odnosno podređeni sloj, jeste sloj koji "
+"sadrži polje stranog ključa. U našem slučaju to je sloj ``airports``. Za "
+"ovaj sloj treba dodati referencirajuće polje koje upućuje na drugi sloj, a "
+"to je ``fk_region``."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:207
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:585
+msgid ""
+"Sometimes, you need more than a single field to uniquely identify features "
+"in a layer. Creating a relation with such a layer requires a **composite "
+"key**, i.e. more than a single pair of matching fields. Use the "
+"|symbologyAdd| :sup:`Add new field pair as part of a composite foreign key` "
+"button to add as many pairs as necessary."
+msgstr ""
+"Ponekad je potrebno više od jednog polja za jedinstvenu identifikaciju "
+"objekata u sloju. Pravljenje relacije sa takvim slojem zahteva **složeni "
+"ključ**, odnosno više od jednog para podudarnih polja. Koristite dugme "
+"|symbologyAdd| :sup:`Dodaj novi par polja kao deo složenog stranog ključa` "
+"da dodate onoliko parova koliko je potrebno."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:213
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:574
+msgid ""
+"**Id** will be used for internal purposes and has to be unique. You may need"
+" it to build :ref:`custom forms <customize_form>`. If you leave it empty, "
+"one will be generated for you but you can assign one yourself to get one "
+"that is easier to handle"
+msgstr ""
+"**Id** se koristi za interne potrebe i mora biti jedinstven. Može vam "
+"zatrebati za pravljenje :ref:`prilagođenih obrazaca <customize_form>`. Ako "
+"ga ostavite praznim, biće automatski napravljen, ali ga možete i sami zadati"
+" kako biste dobili identifikator pogodniji za rad"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:217
+msgid ""
+"**Relationship strength** sets the strength of the relation between the "
+"parent and the child layer. The default :guilabel:`Association` type means "
+"that the parent layer is *simply* linked to the child one while the "
+":guilabel:`Composition` type allows you to duplicate also the child features"
+" when duplicating the parent ones and on deleting a feature the children are"
+" deleted as well, resulting in cascade over all levels (means children of "
+"children of... are deleted as well)."
+msgstr ""
+"**Jačina veze** određuje jačinu relacije između roditeljskog i podređenog "
+"sloja. Podrazumevani tip :guilabel:`Asocijacija` znači da je roditeljski "
+"sloj *jednostavno* povezan sa podređenim, dok tip :guilabel:`Kompozicija` "
+"omogućava da se pri dupliranju roditeljskih objekata dupliraju i njihovi "
+"podređeni objekti, a pri brisanju objekta brišu se i njegovi podređeni "
+"objekti, kaskadno na svim nivoima (odnosno brišu se i podređeni objekti "
+"podređenih objekata itd.)."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:228
+msgid "Adding a relation between regions and airports layers"
+msgstr "Dodavanje relacije između slojeva regiona i aerodroma"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:230
+msgid ""
+"From the :guilabel:`Relations` tab, you can also press the |symbologyAdd| "
+":guilabel:`Discover Relation` button to fetch the relations available from "
+"the providers of the loaded layers. This is possible for layers stored in "
+"data providers like PostgreSQL or SpatiaLite."
+msgstr ""
+"Na kartici :guilabel:`Relacije` možete pritisnuti i dugme |symbologyAdd| "
+":guilabel:`Otkrij relaciju` da preuzmete relacije dostupne kod dobavljača "
+"podataka učitanih slojeva. To je moguće za slojeve sačuvane kod dobavljača "
+"podataka kao što su PostgreSQL ili SpatiaLite."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:238
+msgid "Forms for 1-N relations"
+msgstr "Obrasci za relacije 1-N"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:240
+msgid ""
+"Now that QGIS knows about the relation, it will be used to improve the forms"
+" it generates. As we did not change the default form method (autogenerated),"
+" it will just add a new widget in our form. So let's select the layer region"
+" in the legend and use the identify tool. Depending on your settings, the "
+"form might open directly or you will have to choose to open it in the "
+"identification dialog under actions."
+msgstr ""
+"Sada kada QGIS zna za relaciju, koristiće je da unapredi obrasce koje pravi."
+" Pošto nismo promenili podrazumevani način pravljenja obrasca (automatsko "
+"generisanje), samo će dodati novu kontrolu u obrazac. Zato izaberimo sloj "
+"regiona u legendi i upotrebimo alatku za identifikaciju. U zavisnosti od "
+"podešavanja, obrazac se može otvoriti direktno ili ćete morati da izaberete "
+"njegovo otvaranje među radnjama u dijalogu identifikacije."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:251
+msgid "Identification dialog regions with relation to airports"
+msgstr "Dijalog identifikacije regiona sa relacijom prema aerodromima"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:253
+msgid ""
+"As you can see, the airports assigned to this particular region are all "
+"shown in a table. And there are also some buttons available. Let's review "
+"them shortly:"
+msgstr ""
+"Kao što vidite, svi aerodromi dodeljeni ovom regionu prikazani su u tabeli. "
+"Dostupno je i nekoliko dugmadi. Ukratko ćemo ih opisati:"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:256
+msgid ""
+"The |toggleEditing| button is for toggling the edit mode. Be aware that it "
+"toggles the edit mode of the airport layer, although we are in the feature "
+"form of a feature from the region layer. But the table is representing "
+"features of the airport layer."
+msgstr ""
+"Dugme |toggleEditing| uključuje i isključuje režim uređivanja. Imajte u vidu"
+" da menja režim uređivanja sloja aerodroma, iako smo u obrascu objekta iz "
+"sloja regiona. Razlog je to što tabela prikazuje objekte sloja aerodroma."
+
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:852
 msgid "toggleEditing"
 msgstr "toggleEditing"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:260
+msgid ""
+"The |saveEdits| button is for saving all the edits in the child layer "
+"(airport)."
+msgstr "Dugme |saveEdits| čuva sve izmene u podređenom sloju (aerodromi)."
 
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:844
 msgid "saveEdits"
 msgstr "saveEdits"
 
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:261
+msgid ""
+"The |capturePoint| button lets you digitize the airport geometry in the map "
+"canvas and assigns the new feature to the current region by default. Note "
+"that the icon will change according to the geometry type."
+msgstr ""
+"Dugme |capturePoint| omogućava digitalizaciju geometrije aerodroma u prikazu"
+" karte i podrazumevano dodeljuje novi objekat trenutnom regionu. Ikona se "
+"menja u skladu sa tipom geometrije."
+
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:818
 msgid "capturePoint"
 msgstr "capturePoint"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:264
+msgid ""
+"The |newTableRow| button adds a new record to the airport layer attribute "
+"table and assigns the new feature to the current region by default. The "
+"geometry can be drawn later with the :guilabel:`Add part` digitizing tool."
+msgstr ""
+"Dugme |newTableRow| dodaje novi zapis u tabelu atributa sloja aerodroma i "
+"podrazumevano dodeljuje novi objekat trenutnom regionu. Geometrija se može "
+"nacrtati kasnije alatkom za digitalizaciju :guilabel:`Dodaj deo`."
 
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:838
 msgid "newTableRow"
 msgstr "newTableRow"
 
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:267
+msgid ""
+"The |duplicateFeature| button allows you to copy and paste one or more child"
+" features within the child layer. They can later be assigned to a different "
+"parent feature or have their attributes modified."
+msgstr ""
+"Dugme |duplicateFeature| omogućava kopiranje i nalepljivanje jednog ili više"
+" podređenih objekata unutar podređenog sloja. Kasnije im možete dodeliti "
+"drugi roditeljski objekat ili izmeniti atribute."
+
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:824
 msgid "duplicateFeature"
 msgstr "duplicateFeature"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:270
+msgid ""
+"The |deleteSelectedFeatures| button deletes the selected airport(s) "
+"permanently."
+msgstr "Dugme |deleteSelectedFeatures| trajno briše izabrane aerodrome."
 
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:822
 msgid "deleteSelectedFeatures"
 msgstr "deleteSelectedFeatures"
 
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:271
+msgid ""
+"The |link| symbol opens a new dialog where you can select any existing "
+"airport which will then be assigned to the current region. This may be handy"
+" if you created the airport on the wrong region by accident."
+msgstr ""
+"Simbol |link| otvara novi dijalog u kome možete izabrati bilo koji postojeći"
+" aerodrom, koji će zatim biti dodeljen trenutnom regionu. Ovo može biti "
+"korisno ako ste aerodrom greškom napravili u pogrešnom regionu."
+
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:836
 msgid "link"
 msgstr "link"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:274
+msgid ""
+"The |unlink| symbol unlinks the selected airport(s) from the current region,"
+" leaving them unassigned (the foreign key is set to NULL) effectively."
+msgstr ""
+"Simbol |unlink| raskida vezu izabranih aerodroma sa trenutnim regionom, čime"
+" oni ostaju nedodeljeni (strani ključ se postavlja na NULL)."
 
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:856
 msgid "unlink"
 msgstr "unlink"
 
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:276
+msgid ""
+"With the |zoomToSelected| button you can zoom the map to the selected child "
+"features."
+msgstr ""
+"Dugmetom |zoomToSelected| možete uvećati kartu na izabrane podređene "
+"objekte."
+
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:860
 msgid "zoomToSelected"
 msgstr "zoomToSelected"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:277
+msgid ""
+"The two buttons |formView| and |openTable| to the right switch between the "
+":ref:`table view and form view <attribute_table_view>` of the related child "
+"features."
+msgstr ""
+"Dva dugmeta desno, |formView| i |openTable|, prebacuju između "
+":ref:`tabelarnog prikaza i prikaza obrasca <attribute_table_view>` povezanih"
+" podređenih objekata."
 
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:826
 msgid "formView"
@@ -110,9 +754,882 @@ msgstr "formView"
 msgid "openTable"
 msgstr "openTable"
 
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:280
+msgid ""
+"If you use the :ref:`Drag and Drop Designer <customize_form>` for the "
+"regions feature, you can select which tools are available. You can even "
+"decide whether to open a new form when a new feature is added using "
+":guilabel:`Force hide form on add feature` option. Be aware that this option"
+" implies that not null attributes must take a valid default value to work "
+"correctly."
+msgstr ""
+"Ako koristite :ref:`Dizajner prevuci i pusti <customize_form>` za objekat "
+"regiona, možete izabrati koje su alatke dostupne. Možete čak odrediti da li "
+"će se pri dodavanju novog objekta otvoriti novi obrazac, pomoću opcije "
+":guilabel:`Obavezno sakrij obrazac pri dodavanju objekta`. Imajte u vidu da,"
+" kako bi ova opcija pravilno radila, atributi koji ne dozvoljavaju NULL "
+"moraju dobiti ispravnu podrazumevanu vrednost."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:292
+msgid "Drag and Drop Designer for configure regions-airports relation tools"
+msgstr ""
+"Dizajner prevuci i pusti za podešavanje alatki relacije regioni–aerodromi"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:294
+msgid ""
+"In the above example the referencing layer has geometries (so it isn't just "
+"an alphanumeric table) so the above steps will create an entry in the layer "
+"attribute table that has no corresponding geometric feature. To add the "
+"geometry:"
+msgstr ""
+"U prethodnom primeru referencirajući sloj ima geometrije, odnosno nije samo "
+"alfanumerička tabela, pa prethodni koraci kreiraju zapis u atributskoj "
+"tabeli sloja bez odgovarajuće geometrije objekta. Da biste dodali "
+"geometriju:"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:299
+msgid ""
+"Choose |openTable| :menuselection:`Open Attribute Table` for the referencing"
+" layer."
+msgstr ""
+"Za referencirajući sloj izaberite |openTable| :menuselection:`Otvori "
+"atributsku tabelu`."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:300
+msgid ""
+"Select the record that has been added previously within the feature form of "
+"the referenced layer."
+msgstr ""
+"Izaberite zapis prethodno dodat kroz formular objekta referenciranog sloja."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:301
+msgid ""
+"Use the |addPart| :sup:`Add Part` digitizing tool to attach a geometry to "
+"the selected attributes table record."
+msgstr ""
+"Pomoću alatke za digitalizaciju |addPart| :sup:`Dodaj deo` pridružite "
+"geometriju izabranom zapisu atributske tabele."
+
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:816
 msgid "addPart"
 msgstr "addPart"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:304
+msgid ""
+"If you work on the airport table, the widget Relation Reference is "
+"automatically set up for the ``fk_region`` field (the one used to create the"
+" relation), see :ref:`Relation Reference widget <configure_field>`."
+msgstr ""
+"Ako radite sa tabelom aerodroma, kontrola Referenca relacije automatski se "
+"podešava za polje ``fk_region``, koje se koristi za kreiranje relacije. "
+"Pogledajte :ref:`kontrolu Referenca relacije <configure_field>`."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:310
+msgid ""
+"In the airport form you will see the |formView| button at the right side of "
+"the ``fk_region`` field: if you click on the button the form of the region "
+"layer will be opened. This widget allows you to easily and quickly open the "
+"forms of the linked parent features."
+msgstr ""
+"U formularu aerodroma, desno od polja ``fk_region``, videćete dugme "
+"|formView|. Klikom na njega otvara se formular sloja regiona. Ova kontrola "
+"omogućava lako i brzo otvaranje formulara povezanih nadređenih objekata."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:319
+msgid "Identification dialog airport with relation to regions"
+msgstr "Dijalog za identifikaciju aerodroma sa relacijom ka regionima"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:321
+msgid ""
+"The Relation Reference widget has also an option to embed the form of the "
+"parent layer within the child one. It is available in  the "
+":menuselection:`Properties --> Attributes Form` menu of the airport layer: "
+"select the ``fk_region`` field and check the ``Show embedded form`` option."
+msgstr ""
+"Kontrola Referenca relacije omogućava i ugrađivanje formulara nadređenog "
+"sloja u formular podređenog. Opcija je dostupna u meniju "
+":menuselection:`Svojstva --> Formular atributa` sloja aerodroma: izaberite "
+"polje ``fk_region`` i uključite ``Show embedded form``."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:325
+msgid ""
+"If you look at the feature dialog now, you will see that the form of the "
+"region is embedded inside the airports form and will even have a combobox, "
+"which allows you to assign the current airport to another region."
+msgstr ""
+"Ako sada pogledate dijalog objekta, videćete da je formular regiona ugrađen "
+"u formular aerodroma. Ima i kombinovanu listu pomoću koje trenutni aerodrom "
+"možete dodeliti drugom regionu."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:334
+msgid ""
+"Moreover if you toggle the editing mode of the airport layer, the "
+"``fk_region`` field has also an autocompleter function: while typing you "
+"will see all the values of the ``id`` field of the region layer. Here it is "
+"possible to digitize a polygon for the region layer using the |symbologyAdd|"
+" button if you chose the option ``Allow adding new features`` in the "
+":menuselection:`Properties --> Attributes Form` menu of the airport layer."
+msgstr ""
+"Ako uključite režim uređivanja sloja aerodroma, polje ``fk_region`` pruža i "
+"automatsko dopunjavanje: tokom unosa prikazuju se sve vrednosti polja ``id``"
+" sloja regiona. Ovde možete digitalizovati poligon u sloju regiona pomoću "
+"dugmeta |symbologyAdd| ako ste izabrali opciju ``Allow adding new features``"
+" u meniju :menuselection:`Svojstva --> Formular atributa` sloja aerodroma."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:341
+msgid ""
+"The child layer can also be used in the :ref:`select_by_value` tool in order"
+" to select features of the parent layer based on attributes of their "
+"children."
+msgstr ""
+"Podređeni sloj možete koristiti i u alatki :ref:`select_by_value` da biste "
+"izabrali objekte nadređenog sloja na osnovu atributa njihovih podređenih "
+"objekata."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:344
+msgid ""
+"In :numref:`figure_select_by_value`, all the regions where the mean altitude"
+" of the airports is greater than 500 meters above sea level are selected."
+msgstr ""
+"Na slici :numref:`figure_select_by_value` izabrani su svi regioni u kojima "
+"je srednja nadmorska visina aerodroma veća od 500 metara."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:347
+msgid ""
+"You will find that many different aggregation functions are available in the"
+" form."
+msgstr "U formularu je dostupno više različitih funkcija agregiranja."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:354
+msgid "Select parent features with child values"
+msgstr "Izbor nadređenih objekata na osnovu vrednosti podređenih"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:361
+msgid "Many-to-many (N-M) relations"
+msgstr "Relacije više prema više (N–M)"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:363
+msgid ""
+"N-M relations are many-to-many relations between two tables. For instance, "
+"the ``airports`` and ``airlines`` layers: an airport receives several "
+"airline companies and an airline company flies to several airports."
+msgstr ""
+"N–M relacije povezuju dve tabele po principu više prema više. Na primer, u "
+"slojevima ``airports`` i ``airlines`` jedan aerodrom prima više avio-"
+"kompanija, a jedna avio-kompanija leti na više aerodroma."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:368
+msgid ""
+"This SQL code creates the three tables we need for an N-M relationship in a "
+"PostgreSQL schema named *locations*. You can run the code using the "
+":menuselection:`Database --> DB Manager…` for PostgreSQL or external tools "
+"such as `pgAdmin <https://www.pgadmin.org>`_. The airports table stores the "
+"``airports`` layer and the airline table stores the ``airlines`` layer. In "
+"both tables few fields are used for clarity. The *tricky* part is the "
+"``airports_airlines`` table. We need it to list all airlines for all "
+"airports (or vice versa). This kind of table is known as a *pivot table*. "
+"The *constraints* in this table force that an airport can be associated with"
+" an airline only if both already exist in their layers."
+msgstr ""
+"Ovaj SQL kod kreira tri tabele potrebne za N–M relaciju u PostgreSQL šemi "
+"*locations*. Kod možete pokrenuti pomoću :menuselection:`Baza podataka --> "
+"DB Manager…` za PostgreSQL ili spoljne alatke kao što je `pgAdmin "
+"<https://www.pgadmin.org>`_. Tabela aerodroma čuva sloj ``airports``, a "
+"tabela avio-kompanija sloj ``airlines``. Radi preglednosti obe tabele "
+"koriste mali broj polja. *Složeniji* deo je tabela ``airports_airlines``. "
+"Ona omogućava da se za sve aerodrome navedu sve avio-kompanije i obrnuto. "
+"Ovakva tabela naziva se *spojna tabela* (engl. pivot table). Njena "
+"*ograničenja* obezbeđuju da se aerodrom može povezati sa avio-kompanijom "
+"samo ako oba zapisa već postoje u svojim slojevima."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:422
+msgid ""
+"Instead of PostgreSQL you can also use GeoPackage. In this case, the three "
+"tables can be created manually using the :menuselection:`Database --> DB "
+"Manager…`. In GeoPackage there are no schemas so the *locations* prefix is "
+"not needed."
+msgstr ""
+"Umesto PostgreSQL-a možete koristiti i GeoPackage. U tom slučaju tri tabele "
+"možete ručno kreirati pomoću :menuselection:`Baza podataka --> DB Manager…`."
+" GeoPackage nema šeme, pa prefiks *locations* nije potreban."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:427
+msgid ""
+"Foreign key constraints in ``airports_airlines`` table can´t be created "
+"using :menuselection:`Table --> Create Table…` or :menuselection:`Table --> "
+"Edit Table…` so they should be created using :menuselection:`Database --> "
+"SQL Window…`. GeoPackage doesn't support *ADD CONSTRAINT* statements so the "
+"``airports_airlines`` table should be created in two steps:"
+msgstr ""
+"Ograničenja stranog ključa u tabeli ``airports_airlines`` ne mogu se "
+"kreirati pomoću :menuselection:`Tabela --> Kreiraj tabelu…` ili "
+":menuselection:`Tabela --> Uredi tabelu…`, pa treba koristiti "
+":menuselection:`Baza podataka --> SQL prozor…`. GeoPackage ne podržava "
+"naredbe *ADD CONSTRAINT*, pa tabelu ``airports_airlines`` treba kreirati u "
+"dva koraka:"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:433
+msgid ""
+"Set up the table only with the ``id`` field using :menuselection:`Table --> "
+"Create Table…`"
+msgstr ""
+"Kreirajte tabelu samo sa poljem ``id`` pomoću :menuselection:`Tabela --> "
+"Kreiraj tabelu…`"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:434
+msgid ""
+"Using :menuselection:`Database --> SQL Window…`, type and execute this SQL "
+"code:"
+msgstr ""
+"U :menuselection:`Baza podataka --> SQL prozor…` unesite i izvršite sledeći "
+"SQL kod:"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:452
+msgid ""
+"Then in QGIS, you should set up two :ref:`one-to-many relations "
+"<one_to_many_relation>` as explained above:"
+msgstr ""
+"Zatim u QGIS-u podesite dve :ref:`relacije jedan prema više "
+"<one_to_many_relation>`, kao što je prethodno objašnjeno:"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:455
+msgid "a relation between ``airlines`` table and the pivot table;"
+msgstr "relaciju između tabele ``airlines`` i spojne tabele;"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:456
+msgid "and a second one between ``airports`` table and the pivot table."
+msgstr "i drugu relaciju između tabele ``airports`` i spojne tabele."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:458
+msgid ""
+"An easier way to do it (only for PostgreSQL) is using the "
+":guilabel:`Discover Relations` in :menuselection:`Project --> Properties -->"
+" Relations`. QGIS will automatically read all relations in your database and"
+" you only have to select the two you need. Remember to load the three tables"
+" in the QGIS project first."
+msgstr ""
+"Jednostavniji postupak, dostupan samo za PostgreSQL, jeste korišćenje opcije"
+" :guilabel:`Otkrij relacije` u :menuselection:`Projekat --> Svojstva --> "
+"Relacije`. QGIS automatski čita sve relacije iz baze podataka, a vi birate "
+"dve koje su potrebne. Najpre učitajte sve tri tabele u QGIS projekat."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:469
+msgid "Relations and autodiscover"
+msgstr "Relacije i automatsko otkrivanje"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:471
+msgid ""
+"In case you want to remove an ``airport`` or an ``airline``, QGIS won't "
+"remove the associated record(s) in ``airports_airlines`` table. This task "
+"will be made by the database if we specify the right *constraints* in the "
+"pivot table creation as in the current example."
+msgstr ""
+"Ako želite da uklonite ``airport`` ili ``airline``, QGIS neće ukloniti "
+"pripadajuće zapise iz tabele ``airports_airlines``. To će uraditi baza "
+"podataka ako pri kreiranju spojne tabele zadamo odgovarajuća *ograničenja*, "
+"kao u ovom primeru."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:476
+msgid "**Combining N-M relation with automatic transaction group**"
+msgstr "**Kombinovanje N–M relacije sa automatskom grupom transakcija**"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:478
+msgid ""
+"You should enable the transaction mode in :menuselection:`Project Properties"
+" --> Data Sources -->` when working on such context. QGIS should be able to "
+"add or update row(s) in all tables (airlines, airports and the pivot "
+"tables)."
+msgstr ""
+"Pri ovakvom radu uključite režim transakcija u :menuselection:`Svojstva "
+"projekta --> Izvori podataka -->`. QGIS treba da može da dodaje ili ažurira "
+"redove u svim tabelama, odnosno tabelama avio-kompanija, aerodroma i spojnim"
+" tabelama."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:482
+msgid ""
+"Finally we have to select the right cardinality in the :menuselection:`Layer"
+" Properties --> Attributes Form` for the ``airports`` and ``airlines`` "
+"layers. For the first one we should choose the **airlines (id)** option and "
+"for the second one the **airports (id)** option."
+msgstr ""
+"Na kraju treba izabrati odgovarajuću kardinalnost u :menuselection:`Svojstva"
+" sloja --> Formular atributa` za slojeve ``airports`` i ``airlines``. Za "
+"prvi izaberite **airlines (id)**, a za drugi **airports (id)**."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:493
+msgid "Set relationship cardinality"
+msgstr "Podešavanje kardinalnosti relacije"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:495
+msgid ""
+"Now you can associate an airport with an airline (or an airline with an "
+"airport) using :guilabel:`Add child feature` or :guilabel:`Link existing "
+"child feature` in the subforms. A record will automatically be inserted in "
+"the ``airports_airlines`` table."
+msgstr ""
+"Sada možete povezati aerodrom sa avio-kompanijom ili obrnuto pomoću opcija "
+":guilabel:`Dodaj podređeni objekat` ili :guilabel:`Poveži postojeći "
+"podređeni objekat` u podformularima. Zapis se automatski umeće u tabelu "
+"``airports_airlines``."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:504
+msgid "N-M relationship between airports and airlines"
+msgstr "N–M relacija između aerodroma i avio-kompanija"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:506
+msgid "Using **Many to one relation** cardinality"
+msgstr "Korišćenje kardinalnosti **Relacija više prema jedan**"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:508
+msgid ""
+"Sometimes hiding the pivot table in an N-M relationship is not desirable. "
+"Mainly because there are attributes in the relationship that can only have "
+"values when a relationship is established. If your tables have a geometry "
+"field, it could be interesting to activate the :guilabel:`On map "
+"identification` option (:menuselection:`Layer Properties --> Attributes Form"
+" --> Available widgets --> Fields`) for the foreign key fields in the pivot "
+"table."
+msgstr ""
+"Ponekad nije poželjno sakriti spojnu tabelu u N–M relaciji, prvenstveno zato"
+" što sama relacija ima atribute kojima se vrednosti mogu dodeliti tek nakon "
+"uspostavljanja veze. Ako tabele imaju geometrijsko polje, može biti korisno "
+"da za polja stranog ključa u spojnoj tabeli uključite opciju "
+":guilabel:`Identifikacija na karti` (:menuselection:`Svojstva sloja --> "
+"Formular atributa --> Dostupne kontrole --> Polja`)."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:515
+msgid "**Pivot table primary key**"
+msgstr "**Primarni ključ spojne tabele**"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:517
+msgid ""
+"Avoid using multiple fields in the primary key in a pivot table. QGIS "
+"assumes a single  primary key so a constraint like ``constraint "
+"airports_airlines_pkey primary key (airport_fk, airline_fk)`` will not work."
+msgstr ""
+"Izbegavajte primarni ključ sastavljen od više polja u spojnoj tabeli. QGIS "
+"podrazumeva primarni ključ sa jednim poljem, pa ograničenje poput "
+"``constraint airports_airlines_pkey primary key (airport_fk, airline_fk)`` "
+"neće raditi."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:526
+msgid "Polymorphic relations"
+msgstr "Polimorfne relacije"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:529
+msgid "The purpose"
+msgstr "Namena"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:531
+msgid ""
+"Polymorphic relations are special case of 1-N relations, where a single "
+"referencing (document) layer contains the features for multiple referenced "
+"layers. This differs from normal relations which require different "
+"referencing layer for each referenced layer. A single referencing (document)"
+" layer is achieved by adding an adiditonal ``layer_field`` column in the "
+"referencing (document) layer that stores information to identify the "
+"referenced layer. In its most simple form, the referencing (document) layer "
+"will just insert the layer name of the referenced layer into this field."
+msgstr ""
+"Polimorfne relacije su poseban slučaj relacija 1–N, u kojem jedan "
+"referencirajući sloj, odnosno sloj dokumenata, sadrži objekte za više "
+"referenciranih slojeva. To se razlikuje od uobičajenih relacija koje "
+"zahtevaju zaseban referencirajući sloj za svaki referencirani sloj. "
+"Jedinstveni sloj dokumenata dobija se dodavanjem kolone ``layer_field`` u "
+"referencirajući sloj. Ona čuva podatak za identifikovanje referenciranog "
+"sloja. U najjednostavnijem slučaju, sloj dokumenata u ovo polje samo upisuje"
+" naziv referenciranog sloja."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:539
+msgid ""
+"To be more precise, a polymorphic relation is a set of normal relations "
+"having the same referencing layer but having the referenced layer "
+"dynamically defined. The polymorphic setting of the layer is solved by using"
+" an expression which has to match some properties of the referenced layer "
+"like the table name, layer id, layer name."
+msgstr ""
+"Preciznije, polimorfna relacija je skup običnih relacija koje imaju isti "
+"referencirajući sloj, dok se referencirani sloj određuje dinamički. Sloj se "
+"određuje pomoću izraza čiji rezultat mora odgovarati nekom njegovom "
+"svojstvu, kao što su naziv tabele, identifikator sloja ili naziv sloja."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:544
+msgid ""
+"Imagine we are going to the park and want to take pictures of different "
+"species of ``plants`` and ``animals`` we see there. Each plant or animal has"
+" multiple pictures associated with it, so if we use the normal 1:N relations"
+" to store pictures, we would need two separate tables, ``animal_images`` and"
+" ``plant_images``. This might not be a problem for 2 tables, but imagine if "
+"we want to take separate pictures for mushrooms, birds etc."
+msgstr ""
+"Zamislimo da odlazimo u park i želimo da fotografišemo različite vrste iz "
+"slojeva ``plants`` i ``animals``. Svaka biljka ili životinja ima više "
+"pridruženih fotografija. Ako za čuvanje fotografija koristimo obične "
+"relacije 1:N, potrebne su dve zasebne tabele: ``animal_images`` i "
+"``plant_images``. Za dve tabele to možda nije problem, ali zamislite da "
+"želimo zasebne fotografije i za gljive, ptice i druge grupe."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:552
+msgid ""
+"Polymorphic relations solve this problem as all the referencing features are"
+" stored in the same table ``documents``. For each feature the referenced "
+"layer is stored in the ``referenced_layer`` field and the referenced feature"
+" id in the ``referenced_id`` field."
+msgstr ""
+"Polimorfne relacije rešavaju ovaj problem tako što se svi referencirajući "
+"objekti čuvaju u istoj tabeli ``documents``. Za svaki objekat referencirani "
+"sloj čuva se u polju ``referenced_layer``, a identifikator referenciranog "
+"objekta u polju ``referenced_id``."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:558
+msgid "Defining polymorphic relations"
+msgstr "Definisanje polimorfnih relacija"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:560
+msgid ""
+"First, let QGIS know about the polymorphic relations between the layers. "
+"This is done in :menuselection:`Project --> Properties...`. Open the "
+":guilabel:`Relations` tab and click on the little down arrow next to the "
+"|symbologyAdd| :guilabel:`Add Relation` button, so you can select the "
+":guilabel:`Add Polymorphic Relation` option from the newly appeared "
+"dropdown."
+msgstr ""
+"Najpre obavestite QGIS o polimorfnim relacijama između slojeva preko "
+":menuselection:`Projekat --> Svojstva...`. Otvorite karticu "
+":guilabel:`Relacije` i kliknite na malu strelicu nadole pored dugmeta "
+"|symbologyAdd| :guilabel:`Dodaj relaciju`. U novootvorenom padajućem meniju "
+"izaberite :guilabel:`Dodaj polimorfnu relaciju`."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:571
+msgid ""
+"Adding a polymorphic relation using ``documents`` layer as referencing and "
+"``animals`` and ``plants`` as referenced layers."
+msgstr ""
+"Dodavanje polimorfne relacije sa slojem ``documents`` kao referencirajućim, "
+"a slojevima ``animals`` i ``plants`` kao referenciranim."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:579
+msgid ""
+"**Referencing Layer (Child)** also considered as child layer, is the one "
+"with the foreign key field on it. In our case, this is the ``documents`` "
+"layer. For this layer you need to add a referencing field which points to "
+"the other layer, so this is ``referenced_id``."
+msgstr ""
+"**Referencirajući sloj (podređeni)** jeste sloj koji sadrži polje stranog "
+"ključa. U našem slučaju to je sloj ``documents``. Za njega treba zadati "
+"referencirajuće polje koje upućuje na drugi sloj, odnosno ``referenced_id``."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:591
+msgid ""
+"**Layer Field** is the field in the referencing table that stores the result"
+" of the evaluated layer expression which is the referencing table that this "
+"feature belongs to. In our example, this would be the ``referenced_layer`` "
+"field."
+msgstr ""
+"**Polje sloja** jeste polje u referencirajućoj tabeli koje čuva rezultat "
+"izračunatog izraza za sloj, odnosno podatak o sloju kojem objekat pripada. U"
+" našem primeru to je polje ``referenced_layer``."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:595
+msgid ""
+"**Layer expression** evaluates to a unique identifier of the layer. This can"
+" be the layer name ``@layer_name``, the layer id ``@layer_id``, the layer's "
+"table name ``decode_uri(@layer, 'table')`` or anything that can uniquely "
+"identifies a layer."
+msgstr ""
+"**Izraz za sloj** daje jedinstveni identifikator sloja. To može biti naziv "
+"sloja ``@layer_name``, identifikator sloja ``@layer_id``, naziv njegove "
+"tabele ``decode_uri(@layer, 'table')`` ili bilo šta drugo što jednoznačno "
+"identifikuje sloj."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:600
+msgid ""
+"**Relationship strength** sets the strength of the generated relations "
+"between the parent and the child layer. The default :guilabel:`Association` "
+"type means that the parent layer is *simply* linked to the child one while "
+"the :guilabel:`Composition` type allows you to duplicate also the child "
+"features when duplicating the parent ones and on deleting a feature the "
+"children are deleted as well, resulting in cascade over all levels (means "
+"children of children of... are deleted as well)."
+msgstr ""
+"**Jačina relacije** određuje jačinu generisanih relacija između nadređenog i"
+" podređenog sloja. Podrazumevani tip :guilabel:`Asocijacija` znači da je "
+"nadređeni sloj *jednostavno* povezan sa podređenim. Tip "
+":guilabel:`Kompozicija` omogućava da se pri dupliranju nadređenih objekata "
+"dupliraju i njihovi podređeni objekti, a pri brisanju objekta brišu se i "
+"podređeni. Brisanje se kaskadno prenosi na sve nivoe, uključujući podređene "
+"objekte podređenih objekata."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:606
+msgid ""
+"**Referenced Layers** also considered as parent layers, are those with the "
+"primary key, pointed to, so here they would be ``plants`` and ``animals`` "
+"layers. You need to define the primary key of the referenced layers from the"
+" dropdown, so it is ``fid``. Note that the definition of a valid primary key"
+" requires all the referenced layers to have a field with that name. If there"
+" is no such field you cannot save a polymorphic relation."
+msgstr ""
+"**Referencirani slojevi (nadređeni)** jesu slojevi sa primarnim ključem na "
+"koji se upućuje. Ovde su to slojevi ``plants`` i ``animals``. Iz padajuće "
+"liste treba izabrati primarni ključ referenciranih slojeva, u ovom slučaju "
+"``fid``. Da bi primarni ključ bio ispravan, svi referencirani slojevi moraju"
+" imati polje sa tim nazivom. Ako takvo polje ne postoji, polimorfna relacija"
+" se ne može sačuvati."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:613
+msgid ""
+"Once added, the polymorphic relation can be edited via the :guilabel:`Edit "
+"Polymorphic Relation` menu entry."
+msgstr ""
+"Dodatu polimorfnu relaciju možete izmeniti preko stavke menija "
+":guilabel:`Uredi polimorfnu relaciju`."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:621
+msgid ""
+"Preview of the newly created polymorphic relation and its child relations "
+"for animals and plants."
+msgstr ""
+"Pregled novokreirane polimorfne relacije i njenih podređenih relacija za "
+"životinje i biljke."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:624
+msgid "The example above uses the following database schema:"
+msgstr "Prethodni primer koristi sledeću šemu baze podataka:"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:659
+msgid ""
+"Once relations are established, the :ref:`Identify Features "
+"<identify_features_vector>` result panel will display related features, "
+"allowing you to view associated data directly."
+msgstr ""
+"Kada su relacije uspostavljene, panel rezultata :ref:`Identifikuj objekte "
+"<identify_features_vector>` prikazuje povezane objekte i omogućava "
+"neposredan pregled pridruženih podataka."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:666
+msgid "Dataset-stored Relationships"
+msgstr "Relacije sačuvane u skupu podataka"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:668
+msgid ""
+"Other than the above mentioned relationships that are created in the project"
+" properties and apply only in the active project, QGIS can also read "
+"database-level relations, i.e., connections defined between layers in the "
+"dataset. This is supported for database providers such as PostgreSQL, "
+"SpatiaLite, GeoPackage, ESRI FileGeodatabase. When such parent and child "
+"layers are loaded in a project, QGIS can automatically detect the relation "
+"settings and fill appropriately the :menuselection:`Project --> Project "
+"properties --> Relations` tab. This can also be triggered using the "
+"|symbologyAdd| :guilabel:`Discover relations` button."
+msgstr ""
+"Pored prethodno opisanih relacija, koje se kreiraju u svojstvima projekta i "
+"važe samo u aktivnom projektu, QGIS može čitati i relacije definisane na "
+"nivou baze podataka, odnosno veze između slojeva u skupu podataka. To "
+"podržavaju pružaoci podataka kao što su PostgreSQL, SpatiaLite, GeoPackage i"
+" ESRI FileGeodatabase. Kada se takvi nadređeni i podređeni slojevi učitaju u"
+" projekat, QGIS može automatski prepoznati podešavanja relacije i popuniti "
+"karticu :menuselection:`Projekat --> Svojstva projekta --> Relacije`. "
+"Postupak možete pokrenuti i dugmetom |symbologyAdd| :guilabel:`Otkrij "
+"relacije`."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:677
+msgid ""
+"For some data types (e.g., GeoPackage, SpatiaLite or ESRI FileGeodatabase), "
+"QGIS also allows to create and edit the relations between the tables in the "
+"database. This can be managed through the :guilabel:`Browser Panel`. From "
+"the :guilabel:`Browser panel`, right-click on the database entry, select "
+":guilabel:`New relationship...`, and in the new dialog, fill the following "
+"options:"
+msgstr ""
+"Za neke tipove podataka, na primer GeoPackage, SpatiaLite ili ESRI "
+"FileGeodatabase, QGIS omogućava i kreiranje i uređivanje relacija između "
+"tabela u bazi podataka. Njima se upravlja kroz :guilabel:`Panel pregledača`."
+" U :guilabel:`Panelu pregledača` kliknite desnim tasterom miša na bazu "
+"podataka, izaberite :guilabel:`Nova relacija...` i u novom dijalogu popunite"
+" sledeće opcije:"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:683
+msgid ":guilabel:`Name`: set the name of the new relationship."
+msgstr ":guilabel:`Naziv`: zadajte naziv nove relacije."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:684
+msgid ":guilabel:`Cardinality`: define the cardinality of the relationship."
+msgstr ":guilabel:`Kardinalnost`: odredite kardinalnost relacije."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:685
+msgid ":guilabel:`Strength`: specify the strength of the relationship."
+msgstr ":guilabel:`Jačina`: zadajte jačinu relacije."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:686
+msgid ""
+"Under the :guilabel:`Tables` group, set your :guilabel:`Parent` and "
+":guilabel:`Child` tables."
+msgstr ""
+"U grupi :guilabel:`Tabele` izaberite :guilabel:`Nadređenu` i "
+":guilabel:`Podređenu` tabelu."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:687
+msgid ""
+"Under the :guilabel:`Fields` group, set your :guilabel:`Parent field` and "
+":guilabel:`Child field`."
+msgstr ""
+"U grupi :guilabel:`Polja` izaberite :guilabel:`Nadređeno polje` i "
+":guilabel:`Podređeno polje`."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:688
+msgid ""
+"Under the :guilabel:`Advanced` section, depending on the database type, you "
+"can set:"
+msgstr ""
+"U odeljku :guilabel:`Napredno`, u zavisnosti od tipa baze podataka, možete "
+"podesiti:"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:690
+msgid ":guilabel:`Related table type`:"
+msgstr ":guilabel:`Tip povezane tabele`:"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:692
+msgid ":guilabel:`features`: for standard feature tables."
+msgstr ":guilabel:`features`: za standardne tabele objekata."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:693
+msgid ":guilabel:`media`: for tables storing media files."
+msgstr ":guilabel:`media`: za tabele sa multimedijalnim datotekama."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:694
+msgid ":guilabel:`simple_attributes`: for tables with simple attribute data."
+msgstr ""
+":guilabel:`simple_attributes`: za tabele sa jednostavnim atributskim "
+"podacima."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:695
+msgid ":guilabel:`attributes`: for tables with complex attribute data."
+msgstr ":guilabel:`attributes`: za tabele sa složenim atributskim podacima."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:696
+msgid ":guilabel:`tiles`: for tables storing tile data."
+msgstr ":guilabel:`tiles`: za tabele sa podacima pločica."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:698
+msgid ""
+":guilabel:`Forward label`: a name to uniquely identify the relationship when"
+" navigating from the parent table to the child table."
+msgstr ""
+":guilabel:`Oznaka unapred`: naziv koji jednoznačno identifikuje relaciju pri"
+" prelasku iz nadređene tabele u podređenu."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:699
+msgid ""
+":guilabel:`Reverse label`:  a name to uniquely identify the relationship "
+"when navigating from the child table to the parent table."
+msgstr ""
+":guilabel:`Obrnuta oznaka`: naziv koji jednoznačno identifikuje relaciju pri"
+" prelasku iz podređene tabele u nadređenu."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:701
+msgid ""
+"Applying the dialog will add a :guilabel:`Relationships` node under the "
+"database entry, with the new relationship as child item."
+msgstr ""
+"Primenom podešavanja u dijalogu, ispod baze podataka dodaje se čvor "
+":guilabel:`Relacije`, sa novom relacijom kao podređenom stavkom."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:704
+msgid ""
+"Editing or deleting existing relationships can be done by right-clicking on "
+"the relationship in the Browser Panel."
+msgstr ""
+"Postojeće relacije možete uređivati ili brisati desnim klikom na relaciju u "
+"panelu pregledača."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:711
+msgid "Managing dataset-stored relationships in the Browser Panel"
+msgstr ""
+"Upravljanje relacijama sačuvanim u skupu podataka kroz panel pregledača"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:718
+msgid "Storing and fetching an external resource"
+msgstr "Čuvanje i preuzimanje spoljnog resursa"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:720
+msgid ""
+"A field may target a resource stored on an external storage system. "
+"Attribute forms can be configured so they act as a client to an external "
+"storage system in order to store and fetch those resources, on users demand,"
+" directly from the forms."
+msgstr ""
+"Polje može upućivati na resurs sačuvan u spoljnom sistemu za skladištenje. "
+"Formulari atributa mogu se podesiti da rade kao klijenti tog sistema i na "
+"zahtev korisnika neposredno čuvaju i preuzimaju resurse."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:727
+msgid "Configuring an external storage"
+msgstr "Podešavanje spoljnog skladišta"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:729
+msgid ""
+"In order to setup an external storage, you have to first configure it from "
+"the vector :ref:`attribute form properties <edit_widgets>` and select the "
+":guilabel:`Attachment` widget."
+msgstr ""
+"Da biste podesili spoljno skladište, otvorite :ref:`svojstva formulara "
+"atributa <edit_widgets>` vektorskog sloja i izaberite kontrolu "
+":guilabel:`Prilog`."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:737
+msgid "Editing a WebDAV external storage for a given field"
+msgstr "Podešavanje spoljnog WebDAV skladišta za određeno polje"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:739
+msgid ""
+"From the :guilabel:`Attachment` widget, you have to first select the "
+":guilabel:`Storage type`:"
+msgstr ""
+"U kontroli :guilabel:`Prilog` najpre izaberite :guilabel:`Tip skladišta`:"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:741
+msgid ""
+":guilabel:`Select Existing File`: The target URL already exists. When you "
+"select a resource, no store operation is achieved, the attribute is simply "
+"updated with the URL."
+msgstr ""
+":guilabel:`Izaberi postojeću datoteku`: ciljni URL već postoji. Pri izboru "
+"resursa ništa se ne čuva, već se atribut samo ažurira URL-om."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:744
+msgid ""
+":guilabel:`Simple Copy`: Stores a copy of the resource on a file disk "
+"destination (which could be a local or network shared file system) and the "
+"attribute is updated with the path to the copy."
+msgstr ""
+":guilabel:`Jednostavna kopija`: čuva kopiju resursa na odredištu u sistemu "
+"datoteka, koje može biti lokalno ili deljeno na mreži. Atribut se ažurira "
+"putanjom do kopije."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:748
+msgid ""
+":guilabel:`WebDAV Storage`: The resource is pushed to a HTTP server "
+"supporting the `WebDAV <https://en.wikipedia.org/wiki/WebDAV>`_ protocol and"
+" the attribute is updated with its URL. `Nextcloud "
+"<https://nextcloud.com/>`_, `Pydio <https://pydio.com>`_ or other file "
+"hosting software support this protocol."
+msgstr ""
+":guilabel:`WebDAV skladište`: resurs se šalje na HTTP server koji podržava "
+"protokol `WebDAV <https://en.wikipedia.org/wiki/WebDAV>`_, a atribut se "
+"ažurira njegovim URL-om. Ovaj protokol podržavaju `Nextcloud "
+"<https://nextcloud.com/>`_, `Pydio <https://pydio.com>`_ i drugi programi za"
+" smeštanje datoteka."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:753
+msgid ""
+":guilabel:`AWS S3`: The resource is pushed to a server supporting `AWS "
+"Simple Storage Service <https://en.wikipedia.org/wiki/Amazon_S3>`_ protocol "
+"and the attribute is updated with its URL. Amazon Web Service and `MinIO "
+"<https://en.wikipedia.org/wiki/MinIO>`_ hosting software support this "
+"protocol."
+msgstr ""
+":guilabel:`AWS S3`: resurs se šalje na server koji podržava protokol `AWS "
+"Simple Storage Service <https://en.wikipedia.org/wiki/Amazon_S3>`_, a "
+"atribut se ažurira njegovim URL-om. Ovaj protokol podržavaju Amazon Web "
+"Service i softver za smeštanje datoteka `MinIO "
+"<https://en.wikipedia.org/wiki/MinIO>`_."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:758
+msgid ""
+"Then, you have to set up the :guilabel:`Store URL` parameter, which provides"
+" the URL to be used when a new resource needs to be stored. It's possible to"
+" set up an expression using the :ref:`data defined override widget "
+"<data_defined>` in order to have specific values according to feature "
+"attributes."
+msgstr ""
+"Zatim podesite parametar :guilabel:`URL za čuvanje`, koji zadaje URL za "
+"smeštanje novog resursa. Pomoću :ref:`kontrole za zamenu vrednosti podacima "
+"<data_defined>` možete sastaviti izraz koji daje određene vrednosti u "
+"zavisnosti od atributa objekta."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:763
+msgid ""
+"The variable **@selected_file_path** could be used in that expression and "
+"represent the absolute file path of the user selected file (using the file "
+"selector or drag'n drop)."
+msgstr ""
+"U tom izrazu možete koristiti promenljivu **@selected_file_path**, koja "
+"predstavlja apsolutnu putanju datoteke izabrane biračem datoteka ili "
+"prevlačenjem i otpuštanjem."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:768
+msgid ""
+"Using the **WebDAV** or **AWS S3** external storage, if the URL ends with a "
+"\"/\", it is considered as a folder and the selected file name will be "
+"appended to get the final URL."
+msgstr ""
+"Pri korišćenju spoljnog skladišta **WebDAV** ili **AWS S3**, URL koji se "
+"završava znakom „/” smatra se fasciklom. Za dobijanje konačnog URL-a dodaje "
+"mu se naziv izabrane datoteke."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:772
+msgid ""
+"If the external storage system needs to, it's possible to configure an "
+":ref:`authentication <authentication>`."
+msgstr ""
+"Ako spoljni sistem za skladištenje to zahteva, možete podesiti "
+":ref:`autentifikaciju <authentication>`."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:777
+msgid ""
+"To use the **AWS S3** external storage, you must use an **AWS S3** "
+"authentication type."
+msgstr ""
+"Za korišćenje spoljnog skladišta **AWS S3** morate izabrati tip "
+"autentifikacije **AWS S3**."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:782
+msgid "Using an external storage"
+msgstr "Korišćenje spoljnog skladišta"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:784
+msgid ""
+"Once configured, you can select a local file using the button "
+":guilabel:`...` when editing a feature's attribute. Depending on the "
+"configured :ref:`storage type <external_storage_configuration>`, the file "
+"will be stored on the external storage system (except if :guilabel:`Select "
+"existing file` has been selected) and the field will be updated with the new"
+" resource URL."
+msgstr ""
+"Kada je skladište podešeno, pri uređivanju atributa objekta možete izabrati "
+"lokalnu datoteku dugmetom :guilabel:`...`. U zavisnosti od podešenog "
+":ref:`tipa skladišta <external_storage_configuration>`, datoteka će se "
+"sačuvati u spoljnom sistemu, osim ako je izabrano :guilabel:`Izaberi "
+"postojeću datoteku`, a polje će se ažurirati novim URL-om resursa."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:794
+msgid "Storing a file to a WebDAV external storage"
+msgstr "Čuvanje datoteke u spoljnom WebDAV skladištu"
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:798
+msgid ""
+"User can also achieve the same result if he drags and drops a file on the "
+"whole attachment widget."
+msgstr ""
+"Isti rezultat možete postići prevlačenjem datoteke na celu kontrolu za "
+"prilog."
+
+#: ../../docs/user_manual/working_with_vector/joins_relations.rst:801
+msgid ""
+"Use the |taskCancel| :sup:`Cancel` button to abort the storing process. It's"
+" possible to configure a viewer using the :guilabel:`Integrated document "
+"viewer` so the resource will be automatically fetched from the external "
+"storage system and displayed directly below the URL. The above |warning| "
+"icon indicates that the resource cannot be fetched from the external storage"
+" system. In that case, more details might appear in the "
+":ref:`log_message_panel`."
+msgstr ""
+"Dugmetom |taskCancel| :sup:`Otkaži` prekidate čuvanje. Pomoću opcije "
+":guilabel:`Ugrađeni preglednik dokumenata` možete podesiti preglednik koji "
+"automatski preuzima resurs iz spoljnog skladišta i prikazuje ga neposredno "
+"ispod URL-a. Ikona |warning| iznad označava da resurs nije moguće preuzeti "
+"iz spoljnog sistema. Više detalja tada može biti dostupno u "
+":ref:`log_message_panel`."
 
 #: ../../docs/user_manual/working_with_vector/joins_relations.rst:850
 msgid "taskCancel"
