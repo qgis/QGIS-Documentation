@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,3 +33,297 @@ msgstr ""
 "Prevod je zajednički napor :ref:`možete se pridružiti "
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:25
+msgid "Geometry Handling"
+msgstr "Rad sa geometrijom"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:27
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Za primere koda na ovoj stranici potrebni su sledeći uvozi modula ako radite"
+" izvan PyQGIS konzole:"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:51
+msgid ""
+"Points, linestrings and polygons that represent a spatial feature are "
+"commonly referred to as geometries. In QGIS they are represented with the "
+":class:`QgsGeometry <qgis.core.QgsGeometry>` class."
+msgstr ""
+"Tačke, polilinije i poligoni koji predstavljaju prostorni objekat obično se "
+"nazivaju geometrijama. U QGIS-u ih predstavlja klasa :class:`QgsGeometry "
+"<qgis.core.QgsGeometry>`."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:55
+msgid ""
+"Sometimes one geometry is actually a collection of simple (single-part) "
+"geometries. Such a geometry is called a multi-part geometry. If it contains "
+"just one type of simple geometry, we call it multi-point, multi-linestring "
+"or multi-polygon. For example, a country consisting of multiple islands can "
+"be represented as a multi-polygon."
+msgstr ""
+"Ponekad je geometrija zapravo skup jednostavnih (jednodelnih) geometrija. "
+"Naziva se višedelnom geometrijom. Ako sadrži samo jedan tip jednostavne "
+"geometrije, zovemo je multitačka, multilinija ili multipoligon. Na primer, "
+"država sa više ostrva može se predstaviti multipoligonom."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:61
+msgid ""
+"The coordinates of geometries can be in any coordinate reference system "
+"(CRS). When fetching features from a layer, associated geometries will have "
+"coordinates in CRS of the layer."
+msgstr ""
+"Koordinate geometrija mogu biti u bilo kom koordinatnom referentnom sistemu "
+"(CRS). Pri preuzimanju objekata iz sloja njihove geometrije imaju koordinate"
+" u CRS-u sloja."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:65
+msgid ""
+"Description and specifications of all possible geometries construction and "
+"relationships are available in the `OGC Simple Feature Access Standards "
+"<https://www.ogc.org/standards/sfa/>`_ for advanced details."
+msgstr ""
+"Opis i specifikacije svih mogućih načina pravljenja geometrija i njihovih "
+"odnosa dostupni su u `OGC standardima za pristup jednostavnim objektima "
+"<https://www.ogc.org/standards/sfa/>`_ za napredne pojedinosti."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:72
+msgid "Geometry Construction"
+msgstr "Pravljenje geometrije"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:74
+msgid "PyQGIS provides several options for creating a geometry:"
+msgstr "PyQGIS pruža više načina pravljenja geometrije:"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:76
+msgid "from coordinates"
+msgstr "iz koordinata"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:95
+msgid ""
+"Coordinates are given using :class:`QgsPoint <qgis.core.QgsPoint>` class or "
+":class:`QgsPointXY <qgis.core.QgsPointXY>` class. The difference between "
+"these classes is that :class:`QgsPoint <qgis.core.QgsPoint>` supports M and "
+"Z dimensions."
+msgstr ""
+"Koordinate se zadaju klasom :class:`QgsPoint <qgis.core.QgsPoint>` ili "
+":class:`QgsPointXY <qgis.core.QgsPointXY>`. Razlika je u tome što "
+":class:`QgsPoint <qgis.core.QgsPoint>` podržava M i Z dimenzije."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:99
+msgid "A Polyline (Linestring) is represented by a list of points."
+msgstr "Polilinija (Linestring) predstavlja se spiskom tačaka."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:101
+msgid ""
+"A Polygon is represented by a list of linear rings (i.e. closed "
+"linestrings). The first ring is the outer ring (boundary), optional "
+"subsequent rings are holes in the polygon. Note that unlike some programs, "
+"QGIS will close the ring for you so there is no need to duplicate the first "
+"point as the last."
+msgstr ""
+"Poligon se predstavlja spiskom linearnih prstenova (zatvorenih polilinija). "
+"Prvi je spoljni prsten (granica), a opcioni naredni prstenovi rupe poligona."
+" Za razliku od nekih programa, QGIS sam zatvara prsten, pa ne morate "
+"ponavljati prvu tačku kao poslednju."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:107
+msgid ""
+"Multi-part geometries go one level further: multi-point is a list of points,"
+" multi-linestring is a list of linestrings and multi-polygon is a list of "
+"polygons."
+msgstr ""
+"Višedelne geometrije imaju još jedan nivo: multitačka je spisak tačaka, "
+"multilinija spisak polilinija, a multipoligon spisak poligona."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:111
+msgid "from well-known text (WKT)"
+msgstr "iz dobro poznatog tekstualnog formata (WKT)"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:123
+msgid "from well-known binary (WKB)"
+msgstr "iz dobro poznatog binarnog formata (WKB)"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:142
+msgid "Access to Geometry"
+msgstr "Pristup geometriji"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:144
+msgid ""
+"First, you should find out the geometry type. The :meth:`wkbType() "
+"<qgis.core.QgsGeometry.wkbType>` method is the one to use. It returns a "
+"value from the :class:`QgsWkbTypes.Type <qgis.core.QgsWkbTypes>` "
+"enumeration."
+msgstr ""
+"Najpre utvrdite tip geometrije metodom :meth:`wkbType() "
+"<qgis.core.QgsGeometry.wkbType>`. Ona vraća vrednost iz nabrajanja "
+":class:`QgsWkbTypes.Type <qgis.core.QgsWkbTypes>`."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:164
+msgid ""
+"As an alternative, one can use the :meth:`type() "
+"<qgis.core.QgsGeometry.type>` method which returns a value from the "
+":meth:`QgsWkbTypes.GeometryType <qgis.core.QgsWkbTypes.geometryType>` "
+"enumeration."
+msgstr ""
+"Alternativno, metoda :meth:`type() <qgis.core.QgsGeometry.type>` vraća "
+"vrednost iz nabrajanja :meth:`QgsWkbTypes.GeometryType "
+"<qgis.core.QgsWkbTypes.geometryType>`."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:178
+msgid ""
+"You can use the :meth:`displayString() "
+"<qgis.core.QgsWkbTypes.displayString>` function to get a human readable "
+"geometry type."
+msgstr ""
+"Funkcijom :meth:`displayString() <qgis.core.QgsWkbTypes.displayString>` "
+"dobijate tip geometrije u obliku čitljivom korisniku."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:197
+msgid ""
+"There is also a helper function :meth:`isMultipart() "
+"<qgis.core.QgsGeometry.isMultipart>` to find out whether a geometry is "
+"multipart or not."
+msgstr ""
+"Pomoćna funkcija :meth:`isMultipart() <qgis.core.QgsGeometry.isMultipart>` "
+"proverava da li je geometrija višedelna."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:200
+msgid ""
+"To extract information from a geometry there are accessor functions for "
+"every vector type. Here's an example on how to use these accessors:"
+msgstr ""
+"Za izdvajanje informacija postoje pristupne funkcije za svaki vektorski tip."
+" Evo primera njihove upotrebe:"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:220
+msgid ""
+"The tuples (x,y) are not real tuples, they are :class:`QgsPoint "
+"<qgis.core.QgsPoint>` objects, the values are accessible with :meth:`x() "
+"<qgis.core.QgsPoint.x>` and :meth:`y() <qgis.core.QgsPoint.y>` methods."
+msgstr ""
+"Uređeni parovi (x,y) nisu stvarne n-torke, već objekti :class:`QgsPoint "
+"<qgis.core.QgsPoint>`, čijim vrednostima pristupate metodama :meth:`x() "
+"<qgis.core.QgsPoint.x>` i :meth:`y() <qgis.core.QgsPoint.y>`."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:224
+msgid ""
+"For multipart geometries there are similar accessor functions: "
+":meth:`asMultiPoint() <qgis.core.QgsGeometry.asMultiPoint>`, "
+":meth:`asMultiPolyline() <qgis.core.QgsGeometry.asMultiPolyline>` and "
+":meth:`asMultiPolygon() <qgis.core.QgsGeometry.asMultiPolygon>`."
+msgstr ""
+"Za višedelne geometrije postoje slične pristupne funkcije: "
+":meth:`asMultiPoint() <qgis.core.QgsGeometry.asMultiPoint>`, "
+":meth:`asMultiPolyline() <qgis.core.QgsGeometry.asMultiPolyline>` i "
+":meth:`asMultiPolygon() <qgis.core.QgsGeometry.asMultiPolygon>`."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:230
+msgid ""
+"It is possible to iterate over all the parts of a geometry, regardless of "
+"the geometry's type. E.g."
+msgstr ""
+"Možete prolaziti kroz sve delove geometrije bez obzira na njen tip. Na "
+"primer"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:265
+msgid ""
+"It's also possible to modify each part of the geometry using "
+":meth:`QgsGeometry.parts() <qgis.core.QgsGeometry.parts>` method."
+msgstr ""
+"Svaki deo geometrije možete i menjati metodom :meth:`QgsGeometry.parts() "
+"<qgis.core.QgsGeometry.parts>`."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:287
+msgid "Geometry Predicates and Operations"
+msgstr "Geometrijski predikati i operacije"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:289
+msgid ""
+"QGIS uses GEOS library for advanced geometry operations such as geometry "
+"predicates (:meth:`contains() <qgis.core.QgsGeometry.contains>`, "
+":meth:`intersects() <qgis.core.QgsGeometry.intersects>`, …) and set "
+"operations (:meth:`combine() <qgis.core.QgsGeometry.combine>`, "
+":meth:`difference() <qgis.core.QgsGeometry.difference>`, …). It can also "
+"compute geometric properties of geometries, such as area (in the case of "
+"polygons) or lengths (for polygons and lines)."
+msgstr ""
+"QGIS koristi biblioteku GEOS za napredne geometrijske operacije, poput "
+"predikata (:meth:`contains() <qgis.core.QgsGeometry.contains>`, "
+":meth:`intersects() <qgis.core.QgsGeometry.intersects>`, …) i skupovnih "
+"operacija (:meth:`combine() <qgis.core.QgsGeometry.combine>`, "
+":meth:`difference() <qgis.core.QgsGeometry.difference>`, …). Može izračunati"
+" i svojstva geometrije, poput površine (za poligone) ili dužine (za poligone"
+" i linije)."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:295
+msgid ""
+"Let's see an example that combines iterating over the features in a given "
+"layer and performing some geometric computations based on their geometries. "
+"The below code will compute and print the area and perimeter of each country"
+" in the ``countries`` layer within our tutorial QGIS project."
+msgstr ""
+"Pogledajmo primer koji kombinuje prolazak kroz objekte sloja i geometrijske "
+"proračune. Sledeći kod računa i ispisuje površinu i obim svake države sloja "
+"``countries`` u QGIS projektu našeg uputstva."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:300
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:339
+msgid ""
+"The following code assumes ``layer`` is a :class:`QgsVectorLayer "
+"<qgis.core.QgsVectorLayer>` object that has Polygon feature type."
+msgstr ""
+"Sledeći kod pretpostavlja da je ``layer`` objekat :class:`QgsVectorLayer "
+"<qgis.core.QgsVectorLayer>` sa poligonskim tipom objekata."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:330
+msgid ""
+"Now you have calculated and printed the areas and perimeters of the "
+"geometries. You may however quickly notice that the values are strange. That"
+" is because areas and perimeters don't take CRS into account when computed "
+"using the :meth:`area() <qgis.core.QgsGeometry.area>` and :meth:`length() "
+"<qgis.core.QgsGeometry.length>` methods from the :class:`QgsGeometry "
+"<qgis.core.QgsGeometry>` class. For a more powerful area and distance "
+"calculation, the :class:`QgsDistanceArea <qgis.core.QgsDistanceArea>` class "
+"can be used, which can perform ellipsoid based calculations:"
+msgstr ""
+"Sada ste izračunali i ispisali površine i obime geometrija, ali ćete možda "
+"primetiti neobične vrednosti. To je zato što metode :meth:`area() "
+"<qgis.core.QgsGeometry.area>` i :meth:`length() "
+"<qgis.core.QgsGeometry.length>` klase :class:`QgsGeometry "
+"<qgis.core.QgsGeometry>` pri proračunu ne uzimaju CRS u obzir. Za naprednije"
+" izračunavanje površine i rastojanja koristite klasu :class:`QgsDistanceArea"
+" <qgis.core.QgsDistanceArea>`, koja podržava elipsoidne proračune:"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:375
+msgid "Alternatively, you may want to know the distance between two points."
+msgstr "Možda želite i rastojanje između dve tačke."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:395
+msgid ""
+"You can find many example of algorithms that are included in QGIS and use "
+"these methods to analyze and transform vector data. Here are some links to "
+"the code of a few of them."
+msgstr ""
+"U QGIS-u postoje mnogi algoritmi koji ovim metodama analiziraju i "
+"transformišu vektorske podatke. Evo veza ka kodu nekih od njih."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:399
+msgid ""
+"Distance and area using the :class:`QgsDistanceArea "
+"<qgis.core.QgsDistanceArea>` class: :source:`Distance matrix algorithm "
+"<python/plugins/processing/algs/qgis/PointDistance.py>`"
+msgstr ""
+"Rastojanje i površina pomoću klase :class:`QgsDistanceArea "
+"<qgis.core.QgsDistanceArea>`: :source:`Algoritam matrice rastojanja "
+"<python/plugins/processing/algs/qgis/PointDistance.py>`"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:401
+msgid ""
+":source:`Lines to polygons algorithm "
+"<python/plugins/processing/algs/qgis/LinesToPolygons.py>`"
+msgstr ""
+":source:`Algoritam pretvaranja linija u poligone "
+"<python/plugins/processing/algs/qgis/LinesToPolygons.py>`"
