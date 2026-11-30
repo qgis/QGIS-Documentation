@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,9 +35,184 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/map_composer/map_composer.rst:2
+msgid "Lesson: Using Print Layout"
+msgstr "Lekcija: Korišćenje rasporeda za štampu"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:4
+msgid ""
+"Now that you've got a map, you need to be able to print it or to export it "
+"to a document. The reason is, a GIS map file is not an image. Rather, it "
+"saves the state of the GIS program, with references to all the layers, their"
+" labels,colors, etc. So for someone who doesn't have the data or the same "
+"GIS program (such as QGIS), the map file will be useless. Luckily, QGIS can "
+"export its map file to a format that anyone's computer can read, as well as "
+"printing out the map if you have a printer connected. Both exporting and "
+"printing is handled via the *Print Layout*."
+msgstr ""
+"Sada kada imate kartu, treba da možete da je odštampate ili izvezete u "
+"dokument. Datoteka GIS karte nije slika: ona čuva stanje GIS programa sa "
+"referencama na sve slojeve, njihove oznake, boje itd. Zato je neupotrebljiva"
+" nekome ko nema podatke ili isti GIS program (poput QGIS-a). Srećom, QGIS "
+"može izvesti kartu u format čitljiv na bilo čijem računaru, kao i odštampati"
+" je ako imate povezan štampač. I izvoz i štampanje obavljaju se kroz "
+"*Raspored za štampu*."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:16
+msgid ""
+"**The goal for this lesson:** To use the QGIS *Print Layout* to create a "
+"basic map with all the required settings."
+msgstr ""
+"**Cilj ove lekcije:** Korišćenje QGIS *Rasporeda za štampu* za pravljenje "
+"osnovne karte sa svim potrebnim podešavanjima."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:20
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: The Layout Manager"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Upravljač rasporedima"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:22
+msgid ""
+"QGIS allows you to create multiple maps using the same map file. For this "
+"reason, it has a tool called the *Layout Manager*."
+msgstr ""
+"QGIS omogućava pravljenje više karata iz iste datoteke karte. Zato ima alat "
+"pod nazivom *Upravljač rasporedima*."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:25
+msgid ""
+"Click on the :menuselection:`Project --> Layout Manager...` menu entry to "
+"open this tool. You'll see a blank :guilabel:`Layout manager` dialog appear."
+msgstr ""
+"Kliknite na stavku menija :menuselection:`Projekat --> Upravljač "
+"rasporedima...` da otvorite alat. Pojaviće se prazan dijalog "
+":guilabel:`Upravljač rasporedima`."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:32
+msgid ""
+"Under :guilabel:`New from Template`, select :guilabel:`Empty layout` and "
+"press the :guilabel:`Create...` button."
+msgstr ""
+"U odeljku :guilabel:`Novi iz šablona` izaberite :guilabel:`Prazan raspored` "
+"i pritisnite dugme :guilabel:`Napravi...`."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:34
+msgid ""
+"Give the new layout the name of |majorUrbanName| and click :guilabel:`OK`."
+msgstr ""
+"Dajte novom rasporedu naziv |majorUrbanName| i kliknite na :guilabel:`U "
+"redu`."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:36
+msgid "You will now see the *Print Layout* window:"
+msgstr "Sada ćete videti prozor *Raspored za štampu*:"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:41
+msgid ""
+"You could also create this new layout via the :menuselection:`Project --> "
+"New Print Layout...` menu."
+msgstr ""
+"Novi raspored možete napraviti i preko menija :menuselection:`Projekat --> "
+"Novi raspored za štampu...`."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:44
+msgid ""
+"Whichever route you take, the new print layout is now accessible from the "
+":menuselection:`Project --> Layouts -->` menu, as in the image below."
+msgstr ""
+"Koji god način izaberete, novi raspored sada je dostupan iz menija "
+":menuselection:`Projekat --> Rasporedi -->`, kao na slici ispod."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:52
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Basic Map Composition"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Osnovno sastavljanje karte"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:54
+msgid ""
+"In this example, the composition was already the way we wanted it. Ensure "
+"that yours is as well."
+msgstr ""
+"U ovom primeru kompozicija je već bila onakva kakvu smo želeli. Proverite da"
+" li je i vaša takva."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:57
+msgid ""
+"Right-click on the sheet in the central part of the layout window and choose"
+" :guilabel:`Page properties...` in the context menu."
+msgstr ""
+"Kliknite desnim tasterom na list u sredini prozora rasporeda i izaberite "
+":guilabel:`Svojstva stranice...` u kontekstnom meniju."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:59
+msgid ""
+"Check that the values in the :guilabel:`Item Properties` tab are set to the "
+"following:"
+msgstr ""
+"Proverite da li su vrednosti na kartici :guilabel:`Svojstva stavke` podešene"
+" ovako:"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:62
+msgid ":guilabel:`Size`: ``A4``"
+msgstr ":guilabel:`Veličina`: ``A4``"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:63
+msgid ":guilabel:`Orientation`: ``Landscape``"
+msgstr ":guilabel:`Orijentacija`: ``Landscape``"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:65
+msgid ""
+"Now you've got the page layout the way you wanted it, but this page is still"
+" blank. It clearly lacks a map. Let's fix that!"
+msgstr ""
+"Sada je raspored stranice podešen kako ste želeli, ali stranica je i dalje "
+"prazna. Očigledno nedostaje karta. Ispravimo to!"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:69
+msgid "Click on the |addMap| :sup:`Add Map` button."
+msgstr "Kliknite na dugme |addMap| :sup:`Dodaj kartu`."
+
 #: ../../docs/training_manual/map_composer/map_composer.rst:334
 msgid "addMap"
 msgstr "addMap"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:71
+msgid "With this tool activated, you will be able to place a map on the page."
+msgstr "Dok je ovaj alat aktivan, možete postaviti kartu na stranicu."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:74
+msgid "Click and drag a box on the blank page:"
+msgstr "Kliknite i prevucite da napravite pravougaonik na praznoj stranici:"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:79
+msgid "The map will appear on the page."
+msgstr "Karta će se pojaviti na stranici."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:81
+msgid "Move the map by clicking and dragging it around:"
+msgstr "Pomerite kartu klikom i prevlačenjem:"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:86
+msgid "Resize it by clicking and dragging the boxes on the edges:"
+msgstr "Promenite joj veličinu klikom i prevlačenjem kvadratića na ivicama:"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:91
+msgid ""
+"Your map may look a lot different, of course! This depends on how your own "
+"project is set up. But not to worry! These instructions are general, so they"
+" will work the same regardless of what the map itself looks like."
+msgstr ""
+"Vaša karta, naravno, može izgledati sasvim drugačije! To zavisi od "
+"podešavanja projekta. Ipak, nema razloga za brigu: ova uputstva su opšta i "
+"rade na isti način bez obzira na izgled same karte."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:96
+msgid ""
+"Be sure to leave margins along the edges, and a space along the top for the "
+"title."
+msgstr "Obavezno ostavite margine uz ivice i prostor pri vrhu za naslov."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:99
+msgid "Zoom in and out on the page (but not the map!) by using these buttons:"
+msgstr "Ovom dugmadi uvećavajte i umanjujte stranicu (ali ne i kartu!):"
 
 #: ../../docs/training_manual/map_composer/map_composer.rst:102
 msgid "|zoomFullExtent| |zoomIn| |zoomOut|"
@@ -55,21 +230,113 @@ msgstr "zoomIn"
 msgid "zoomOut"
 msgstr "zoomOut"
 
+#: ../../docs/training_manual/map_composer/map_composer.rst:104
+msgid ""
+"Zoom and pan the map in the main QGIS window. You can also pan the map using"
+" the |moveItemContent| :sup:`Move item content` tool."
+msgstr ""
+"Uvećavajte i pomerajte kartu u glavnom QGIS prozoru. Kartu možete pomerati i"
+" alatom |moveItemContent| :sup:`Pomeri sadržaj stavke`."
+
 #: ../../docs/training_manual/map_composer/map_composer.rst:349
 msgid "moveItemContent"
 msgstr "moveItemContent"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:108
+msgid "The map view updates as you zoom in or zoom out."
+msgstr "Prikaz karte ažurira se dok ga uvećavate ili umanjujete."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:109
+msgid ""
+"If, for any reason, the map view does not refresh correctly, you can force "
+"the map to refresh by clicking the |refresh| :sup:`Refresh view` button."
+msgstr ""
+"Ako se prikaz karte iz bilo kog razloga ne osvežava pravilno, možete "
+"nametnuti osvežavanje klikom na dugme |refresh| :sup:`Osveži prikaz`."
 
 #: ../../docs/training_manual/map_composer/map_composer.rst:351
 msgid "refresh"
 msgstr "refresh"
 
+#: ../../docs/training_manual/map_composer/map_composer.rst:113
+msgid ""
+"Remember that the size and position you've given the map doesn't need to be "
+"final. You can always come back and change it later if you're not satisfied."
+" For now, you need to ensure that you've saved your work on this map. "
+"Because a *Print Layout* in QGIS is part of the main map file, you must save"
+" your project."
+msgstr ""
+"Imajte na umu da zadati položaj i veličina karte ne moraju biti konačni. "
+"Uvek ih kasnije možete promeniti ako niste zadovoljni. Za sada obavezno "
+"sačuvajte rad. Pošto je *Raspored za štampu* u QGIS-u deo glavne datoteke "
+"karte, morate sačuvati projekat."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:122
+msgid ""
+"Go to the :menuselection:`Layout -->` |fileSave| :menuselection:`Save "
+"Project`. This is a convenient shortcut to the one in the main dialog."
+msgstr ""
+"Idite na :menuselection:`Raspored -->` |fileSave| :menuselection:`Sačuvaj "
+"projekat`. To je praktična prečica do iste opcije u glavnom dijalogu."
+
 #: ../../docs/training_manual/map_composer/map_composer.rst:342
 msgid "fileSave"
 msgstr "fileSave"
 
+#: ../../docs/training_manual/map_composer/map_composer.rst:127
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Adding a Title"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Dodavanje naslova"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:129
+msgid ""
+"Now your map is looking good on the page, but your readers/users are not "
+"being told what's going on yet. They need some context, which is what you'll"
+" provide for them by adding map elements. First, let us add a title."
+msgstr ""
+"Karta sada lepo izgleda na stranici, ali čitaoci/korisnici još ne znaju šta "
+"prikazuje. Potreban im je kontekst, koji ćete dati dodavanjem elemenata "
+"karte. Najpre dodajmo naslov."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:135
+msgid "Click on the |label| :sup:`Add Label` button"
+msgstr "Kliknite na dugme |label| :sup:`Dodaj oznaku`"
+
 #: ../../docs/training_manual/map_composer/map_composer.rst:344
 msgid "label"
 msgstr "label"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:136
+msgid ""
+"Click on the page, above the map, accept the suggested values in the "
+":guilabel:`New Item Properties` dialog, and a label will appear at the top "
+"of the map."
+msgstr ""
+"Kliknite na stranicu iznad karte, prihvatite predložene vrednosti u dijalogu"
+" :guilabel:`Svojstva nove stavke` i oznaka će se pojaviti iznad karte."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:139
+msgid ""
+"Resize it and place it in the top center of the page. It can be resized and "
+"moved in the same way that you resized and moved the map."
+msgstr ""
+"Promenite joj veličinu i postavite je na sredinu pri vrhu stranice. Veličinu"
+" i položaj menjate isto kao kod karte."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:143
+msgid ""
+"As you move the title, you'll notice that guidelines appear to help you "
+"position the title in the center of the page."
+msgstr ""
+"Dok pomerate naslov, primetićete vođice koje pomažu da ga postavite u "
+"sredinu stranice."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:146
+msgid ""
+"However, there is also a tool in the Actions Toolbar to help position the "
+"title relative to the map (not the page):"
+msgstr ""
+"Postoji i alat na alatnoj traci Radnje koji pomaže u postavljanju naslova u "
+"odnosu na kartu (a ne na stranicu):"
 
 #: ../../docs/training_manual/map_composer/map_composer.rst:149
 msgid "|alignLeft|"
@@ -79,50 +346,423 @@ msgstr "|alignLeft|"
 msgid "alignLeft"
 msgstr "alignLeft"
 
+#: ../../docs/training_manual/map_composer/map_composer.rst:151
+msgid "Click the map to select it"
+msgstr "Kliknite na kartu da je izaberete"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:152
+msgid ""
+"Hold in :kbd:`Shift` on your keyboard and click on the label so that both "
+"the map and the label are selected."
+msgstr ""
+"Držite :kbd:`Shift` na tastaturi i kliknite na oznaku, tako da i karta i "
+"oznaka budu izabrane."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:154
+msgid ""
+"Look for the |alignLeft| :sup:`Align selected items left` button and click "
+"on the dropdown arrow next to it to reveal the positioning options and click"
+" |alignHCenter| :guilabel:`Align center`:"
+msgstr ""
+"Pronađite dugme |alignLeft| :sup:`Poravnaj izabrane stavke levo`, kliknite "
+"na padajuću strelicu pored njega da prikažete opcije položaja i izaberite "
+"|alignHCenter| :guilabel:`Poravnaj po sredini`:"
+
 #: ../../docs/training_manual/map_composer/map_composer.rst:336
 msgid "alignHCenter"
 msgstr "alignHCenter"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:162
+msgid ""
+"Now the label frame is centered on the map, but not the contents. To center "
+"the contents of the label:"
+msgstr ""
+"Okvir oznake sada je centriran u odnosu na kartu, ali sadržaj nije. Da biste"
+" centrirali sadržaj oznake:"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:165
+msgid "Select the label by clicking on it."
+msgstr "Izaberite oznaku klikom na nju."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:166
+msgid ""
+"Click on the :guilabel:`Item Properties` tab in the side panel of the layout"
+" window."
+msgstr ""
+"Kliknite na karticu :guilabel:`Svojstva stavke` na bočnom panelu prozora "
+"rasporeda."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:168
+msgid "Change the text of the label to \"|majorUrbanName|\":"
+msgstr "Promenite tekst oznake u \"|majorUrbanName|\":"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:173
+msgid ""
+"Use this interface to set the font and alignment options under the "
+":guilabel:`Appearance` section:"
+msgstr ""
+"U ovom interfejsu podesite font i poravnanje u odeljku :guilabel:`Izgled`:"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:176
+msgid ""
+"Choose a large but sensible font (the example will use the default font with"
+" a size of ``36``)"
+msgstr ""
+"Izaberite veliki, ali razuman font (u primeru se koristi podrazumevani font "
+"veličine ``36``)"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:178
+msgid "Set the :guilabel:`Horizontal Alignment` to :guilabel:`Center`."
+msgstr "Postavite :guilabel:`Vodoravno poravnanje` na :guilabel:`Sredina`."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:180
+msgid ""
+"You can also change the font color, but it's probably best to keep it black "
+"as per the default."
+msgstr ""
+"Možete promeniti i boju fonta, ali je verovatno najbolje da ostane "
+"podrazumevana crna."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:183
+msgid ""
+"The default setting is not to add a frame to the title's text box. However, "
+"if you wish to add a frame, you can do so:"
+msgstr ""
+"Podrazumevano se ne dodaje okvir tekstualnom polju naslova. Ako ipak želite "
+"okvir, možete ga dodati:"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:186
+msgid ""
+"In the :guilabel:`Item Properties` tab, scroll down until you see the "
+":guilabel:`Frame` option."
+msgstr ""
+"Na kartici :guilabel:`Svojstva stavke` pomerajte prikaz nadole do opcije "
+":guilabel:`Okvir`."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:188
+msgid ""
+"Click the :guilabel:`Frame` checkbox to enable the frame. You can also "
+"change the frame's color and width."
+msgstr ""
+"Označite polje :guilabel:`Okvir` da uključite okvir. Možete promeniti i "
+"njegovu boju i debljinu."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:191
+msgid ""
+"In this example, we won't enable the frame, so here is our page so far:"
+msgstr ""
+"U ovom primeru nećemo uključiti okvir, pa stranica zasad izgleda ovako:"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:197
+msgid ""
+"To make sure that you don't accidentally move these elements around now that"
+" you've aligned them, you can lock items into place:"
+msgstr ""
+"Da ove elemente ne biste slučajno pomerili nakon poravnanja, možete ih "
+"zaključati na mestu:"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:200
+msgid "Select both the label and the map items"
+msgstr "Izaberite i oznaku i kartu"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:201
+msgid ""
+"Click the |lockItems| :sup:`Lock Selected Items` button in the *Actions* "
+"Toolbar."
+msgstr ""
+"Kliknite na dugme |lockItems| :sup:`Zaključaj izabrane stavke` na alatnoj "
+"traci *Radnje*."
 
 #: ../../docs/training_manual/map_composer/map_composer.rst:346
 msgid "lockItems"
 msgstr "lockItems"
 
+#: ../../docs/training_manual/map_composer/map_composer.rst:204
+msgid ""
+"Click the |unlockAll| :sup:`Unlock All Items` button in the *Actions* "
+"Toolbar to be able to edit the items again."
+msgstr ""
+"Kliknite na dugme |unlockAll| :sup:`Otključaj sve stavke` na alatnoj traci "
+"*Radnje* da biste ponovo mogli da ih uređujete."
+
 #: ../../docs/training_manual/map_composer/map_composer.rst:365
 msgid "unlockAll"
 msgstr "unlockAll"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:209
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Adding a Legend"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Dodavanje legende"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:211
+msgid ""
+"The map reader also needs to be able to see what various things on the map "
+"actually mean. In some cases, like the place names, this is quite obvious. "
+"In other cases, it's more difficult to guess, like the colors of the "
+"forests. Let's add a new legend."
+msgstr ""
+"Čitalac karte mora da zna i šta različiti elementi karte znače. U nekim "
+"slučajevima, poput naziva mesta, to je očigledno. U drugim, poput boja šuma,"
+" teže je pogoditi. Dodajmo novu legendu."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:218
+msgid "Click on the |addLegend| :sup:`Add Legend` button"
+msgstr "Kliknite na dugme |addLegend| :sup:`Dodaj legendu`"
 
 #: ../../docs/training_manual/map_composer/map_composer.rst:332
 msgid "addLegend"
 msgstr "addLegend"
 
+#: ../../docs/training_manual/map_composer/map_composer.rst:219
+msgid ""
+"Click on the page to place the legend, accept the suggested values in the "
+":guilabel:`New Item Properties` dialog,"
+msgstr ""
+"Kliknite na stranicu da postavite legendu i prihvatite predložene vrednosti "
+"u dijalogu :guilabel:`Svojstva nove stavke`,"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:221
+msgid ""
+"A legend is added to the layout page, showing layers symbology as set in the"
+" main dialog."
+msgstr ""
+"Legenda se dodaje na stranicu rasporeda i prikazuje simbologiju slojeva "
+"podešenu u glavnom dijalogu."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:223
+msgid "As usual, you can click and move the item to where you want it:"
+msgstr "Kao i obično, stavku možete klikom pomeriti na željeno mesto:"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:230
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Customizing Legend Items"
+msgstr ""
+":abbr:`★★☆ (Srednji nivo)` Pratite primer: Prilagođavanje stavki legende"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:232
+msgid ""
+"Not everything on the legend is necessary, so let's remove some unwanted "
+"items."
+msgstr "Nije sve u legendi potrebno, pa uklonimo neželjene stavke."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:235
+msgid ""
+"In the :guilabel:`Item Properties` tab, you'll find the :guilabel:`Legend "
+"items` group."
+msgstr ""
+"Na kartici :guilabel:`Svojstva stavke` pronađite grupu :guilabel:`Stavke "
+"legende`."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:237
+msgid ""
+"Uncheck the |unchecked| :guilabel:`Auto update` box, allowing you to "
+"directly modify the legend items"
+msgstr ""
+"Uklonite oznaku iz polja |unchecked| :guilabel:`Automatsko ažuriranje` da "
+"omogućite neposrednu izmenu stavki legende"
+
 #: ../../docs/training_manual/map_composer/map_composer.rst:363
 msgid "unchecked"
 msgstr "unchecked"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:239
+msgid "Select the entry with :guilabel:`buildings`"
+msgstr "Izaberite stavku :guilabel:`buildings`"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:240
+msgid "Delete it from the legend by clicking the |symbologyRemove| button"
+msgstr "Obrišite je iz legende klikom na dugme |symbologyRemove|"
 
 #: ../../docs/training_manual/map_composer/map_composer.rst:361
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
 
+#: ../../docs/training_manual/map_composer/map_composer.rst:242
+msgid "You can also rename items."
+msgstr "Stavke možete i preimenovati."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:244
+msgid "Select a layer from the same list."
+msgstr "Izaberite sloj sa istog spiska."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:245
+msgid "Click the |symbologyEdit| :sup:`Edit selected item properties` button."
+msgstr ""
+"Kliknite na dugme |symbologyEdit| :sup:`Izmeni svojstva izabrane stavke`."
+
 #: ../../docs/training_manual/map_composer/map_composer.rst:359
 msgid "symbologyEdit"
 msgstr "symbologyEdit"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:246
+msgid ""
+"Rename the layers to ``Places``, ``Roads and Streets``, ``Surface Water``, "
+"and ``Rivers``."
+msgstr ""
+"Preimenujte slojeve u ``Places``, ``Roads and Streets``, ``Surface Water`` i"
+" ``Rivers``."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:249
+msgid "You can also reorder the items:"
+msgstr "Možete promeniti i redosled stavki:"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:255
+msgid ""
+"As the legend will likely be widened by the new layer names, you may wish to"
+" move and resize the legend and or map. This is the result:"
+msgstr ""
+"Pošto će novi nazivi slojeva verovatno proširiti legendu, možda ćete želeti "
+"da pomerite i promenite veličinu legende i/ili karte. Rezultat je:"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:264
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Exporting Your Map"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Izvoz karte"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:266
+msgid "Did you remember to save your work often?"
+msgstr "Da li ste se setili da često sačuvate rad?"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:268
+msgid ""
+"Finally the map is ready for export! You'll see the export buttons near the "
+"top left corner of the layout window:"
+msgstr ""
+"Karta je konačno spremna za izvoz! Dugmad za izvoz videćete blizu gornjeg "
+"levog ugla prozora rasporeda:"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:271
+msgid ""
+"|filePrint| :sup:`Print Layout`: interfaces with a printer. Since the "
+"printer options will differ depending on the model of printer that you're "
+"working with, it's probably better to consult the printer manual or a "
+"general guide to printing for more information on this topic."
+msgstr ""
+"|filePrint| :sup:`Štampaj raspored`: uspostavlja vezu sa štampačem. Pošto "
+"opcije štampača zavise od modela koji koristite, više informacija najbolje "
+"je potražiti u priručniku štampača ili opštem vodiču za štampanje."
 
 #: ../../docs/training_manual/map_composer/map_composer.rst:340
 msgid "filePrint"
 msgstr "filePrint"
 
+#: ../../docs/training_manual/map_composer/map_composer.rst:277
+msgid "The other buttons allow you to export the map page to a file."
+msgstr "Ostala dugmad omogućavaju izvoz stranice karte u datoteku."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:278
+msgid ""
+"|saveMapAsImage| :sup:`Export as Image`: gives you a selection of various "
+"common image formats to choose from. This is probably the simplest option, "
+"but the image it creates is \"dead\" and difficult to edit."
+msgstr ""
+"|saveMapAsImage| :sup:`Izvezi kao sliku`: pruža izbor različitih uobičajenih"
+" formata slika. Ovo je verovatno najjednostavnija opcija, ali dobijena slika"
+" je \"statična\" i teško se uređuje."
+
 #: ../../docs/training_manual/map_composer/map_composer.rst:357
 msgid "saveMapAsImage"
 msgstr "saveMapAsImage"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:282
+msgid ""
+"|saveAsSVG| :sup:`Export as SVG`: If you're sending the map to a "
+"cartographer (who may want to edit the map for publication), it's best to "
+"export as an SVG. SVG stands for \"Scalable Vector Graphic\", and can be "
+"imported to programs like `Inkscape <https://inkscape.org/>`_ or other "
+"vector image editing software."
+msgstr ""
+"|saveAsSVG| :sup:`Izvezi kao SVG`: ako kartu šaljete kartografu (koji će je "
+"možda uređivati za objavljivanje), najbolje je izvesti je kao SVG. SVG "
+"označava \"skalabilnu vektorsku grafiku\" i može se uvesti u programe poput "
+"`Inkscape-a <https://inkscape.org/>`_ ili druge programe za uređivanje "
+"vektorskih slika."
 
 #: ../../docs/training_manual/map_composer/map_composer.rst:355
 msgid "saveAsSVG"
 msgstr "saveAsSVG"
 
+#: ../../docs/training_manual/map_composer/map_composer.rst:287
+msgid ""
+"|saveAsPDF| :sup:`Export as PDF`: If you need to send the map to a client, "
+"it's most common to use a PDF, because it's easier to set up printing "
+"options for a PDF. Some cartographers may prefer PDF as well, if they have a"
+" program that allows them to import and edit this format."
+msgstr ""
+"|saveAsPDF| :sup:`Izvezi kao PDF`: ako kartu šaljete klijentu, najčešće se "
+"koristi PDF jer je lakše podesiti štampanje. I neki kartografi više vole PDF"
+" ako imaju program koji omogućava uvoz i uređivanje tog formata."
+
 #: ../../docs/training_manual/map_composer/map_composer.rst:353
 msgid "saveAsPDF"
 msgstr "saveAsPDF"
 
+#: ../../docs/training_manual/map_composer/map_composer.rst:293
+msgid "For our purposes, we're going to use PDF."
+msgstr "Za naše potrebe koristićemo PDF."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:295
+msgid "Click the |saveAsPDF| :sup:`Export as PDF` button"
+msgstr "Kliknite na dugme |saveAsPDF| :sup:`Izvezi kao PDF`"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:296
+msgid ""
+"Choose a save location and a file name as usual. The following dialog will "
+"show up."
+msgstr ""
+"Izaberite lokaciju i naziv datoteke kao i obično. Pojaviće se sledeći "
+"dijalog."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:302
+msgid "You can safely use the default values now and click :guilabel:`Save`."
+msgstr ""
+"Sada možete koristiti podrazumevane vrednosti i kliknuti na "
+":guilabel:`Sačuvaj`."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:305
+msgid ""
+"QGIS will proceed to the map export and push a message on top of the print "
+"layout dialog as soon as it finishes."
+msgstr ""
+"QGIS će izvesti kartu i prikazati poruku pri vrhu dijaloga rasporeda za "
+"štampu čim završi."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:307
+msgid ""
+"Click the hyperlink in the message to open the folder in which the PDF has "
+"been saved in your system's file manager"
+msgstr ""
+"Kliknite na hipervezu u poruci da u sistemskom upravljaču datotekama "
+"otvorite fasciklu u kojoj je PDF sačuvan"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:309
+msgid "Open it and see how your layout looks."
+msgstr "Otvorite ga i pogledajte kako raspored izgleda."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:311
+msgid ""
+"Everything is OK? Congratulations on your first completed QGIS map project!"
+msgstr "Sve je u redu? Čestitamo na prvom završenom projektu karte u QGIS-u!"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:314
+msgid ""
+"Anything unsatisfying? Go back to the QGIS window, do the appropriate "
+"modifications and export again."
+msgstr ""
+"Nečim niste zadovoljni? Vratite se u QGIS prozor, napravite potrebne izmene "
+"i ponovo izvezite kartu."
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:316
+msgid "Remember to save your project file."
+msgstr "Ne zaboravite da sačuvate datoteku projekta."
+
 #: ../../docs/training_manual/map_composer/map_composer.rst:320
 msgid "In Conclusion"
 msgstr "Zaključak"
+
+#: ../../docs/training_manual/map_composer/map_composer.rst:321
+msgid ""
+"Now you know how to create a basic static map layout. We can go a step "
+"further and create a map layout that adapts dynamically, with more layout "
+"items."
+msgstr ""
+"Sada znate kako da napravite osnovni statični raspored karte. Možemo otići "
+"korak dalje i napraviti raspored koji se dinamički prilagođava i sadrži više"
+" stavki."
