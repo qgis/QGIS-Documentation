@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,6 +34,222 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/training_manual/forestry/results_map.rst:2
+msgid "Lesson: Map Presentation"
+msgstr "Lekcija: Kartografski prikaz"
+
+#: ../../docs/training_manual/forestry/results_map.rst:4
+msgid ""
+"In the previous lessons you have imported an old forest inventor as a GIS "
+"project, updated it to the current situation, designed a forest inventory, "
+"created maps for the field work and calculated forest parameters from the "
+"field measurements."
+msgstr ""
+"U prethodnim lekcijama uvezli ste stari inventar šume kao GIS projekat, "
+"ažurirali ga prema trenutnom stanju, osmislili inventuru šume, napravili "
+"karte za terenski rad i izračunali parametre šume iz terenskih merenja."
+
+#: ../../docs/training_manual/forestry/results_map.rst:8
+msgid ""
+"It is often important to create maps with the results of a GIS project. A "
+"map presenting the results of the forest inventory will make it easier for "
+"anyone to have a good idea of what the results are in a quick glance, "
+"without looking at the specific numbers."
+msgstr ""
+"Često je važno napraviti karte sa rezultatima GIS projekta. Karta sa "
+"rezultatima inventure šume olakšava svakome da brzo stekne dobru predstavu o"
+" rezultatima, bez pregledanja pojedinačnih brojeva."
+
+#: ../../docs/training_manual/forestry/results_map.rst:13
+msgid ""
+"**The goal for this lesson:** Create a map to present the inventory results "
+"using a hillshade raster as background."
+msgstr ""
+"**Cilj ove lekcije:** Napraviti kartu za prikaz rezultata inventure sa "
+"rasterom osenčenog reljefa kao podlogom."
+
+#: ../../docs/training_manual/forestry/results_map.rst:17
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Preparing the Map Data"
+msgstr ":abbr:`★☆☆ (Osnovni nivo)` Pratite primer: Priprema podataka za kartu"
+
+#: ../../docs/training_manual/forestry/results_map.rst:19
+msgid ""
+"Open the QGIS project from the parameters calculations lesson, "
+":file:`forest_inventory.qgs`. Keep at least the following layers:"
+msgstr ""
+"Otvorite QGIS projekat iz lekcije o izračunavanju parametara, "
+":file:`forest_inventory.qgs`. Zadržite bar sledeće slojeve:"
+
+#: ../../docs/training_manual/forestry/results_map.rst:22
+msgid "``forest_stands_2012_results``."
+msgstr "``forest_stands_2012_results``."
+
+#: ../../docs/training_manual/forestry/results_map.rst:23
+msgid "``basic_map``."
+msgstr "``basic_map``."
+
+#: ../../docs/training_manual/forestry/results_map.rst:24
+msgid "``rautjarvi_aerial``."
+msgstr "``rautjarvi_aerial``."
+
+#: ../../docs/training_manual/forestry/results_map.rst:25
+msgid ""
+"``lakes`` (if you don't have it, add it from the "
+":file:`exercise_data\\\\forestry\\\\` folder)."
+msgstr ""
+"``lakes`` (ako ga nemate, dodajte ga iz fascikle "
+":file:`exercise_data\\\\forestry\\\\`)."
+
+#: ../../docs/training_manual/forestry/results_map.rst:27
+msgid ""
+"You are going to present the average volumes of your forest stands in a map."
+" If you open the :guilabel:`Attribute table` for the "
+"``forest_stands_2012_results`` layer, you can see the ``NULL`` values for "
+"the stands without information. To be able to get also those stands into "
+"your symbology you should change the ``NULL`` values to, for example, "
+"``-999``, knowing that those negative numbers mean there is no data for "
+"those polygons."
+msgstr ""
+"Na karti ćete prikazati prosečne zapremine šumskih sastojina. Ako otvorite "
+":guilabel:`Atributnu tabelu` sloja ``forest_stands_2012_results``, videćete "
+"vrednosti ``NULL`` za sastojine bez podataka. Da biste i te sastojine "
+"obuhvatili simbologijom, vrednosti ``NULL`` treba da promenite, na primer, u"
+" ``-999``, pri čemu ti negativni brojevi označavaju da podaci za te poligone"
+" ne postoje."
+
+#: ../../docs/training_manual/forestry/results_map.rst:34
+msgid "For the ``forest_stands_2012_results`` layer:"
+msgstr "Za sloj ``forest_stands_2012_results``:"
+
+#: ../../docs/training_manual/forestry/results_map.rst:36
+msgid "Open the :guilabel:`Attribute table` and enable editing."
+msgstr "Otvorite :guilabel:`Atributnu tabelu` i uključite uređivanje."
+
+#: ../../docs/training_manual/forestry/results_map.rst:37
+msgid "Select the polygons with ``NULL`` values."
+msgstr "Izaberite poligone sa vrednostima ``NULL``."
+
+#: ../../docs/training_manual/forestry/results_map.rst:38
+msgid ""
+"Use the calculator to update the values of the ``MEANVol`` field to ``-999``"
+" only for the selected features."
+msgstr ""
+"Pomoću kalkulatora ažurirajte vrednosti polja ``MEANVol`` na ``-999`` samo "
+"za izabrane objekte."
+
+#: ../../docs/training_manual/forestry/results_map.rst:40
+msgid "Disable editing and save the changes."
+msgstr "Isključite uređivanje i sačuvajte izmene."
+
+#: ../../docs/training_manual/forestry/results_map.rst:42
+msgid "Now you can use a saved style for this layer:"
+msgstr "Sada možete koristiti sačuvani stil za ovaj sloj:"
+
+#: ../../docs/training_manual/forestry/results_map.rst:44
+msgid "Go to the :guilabel:`Symbology` tab."
+msgstr "Idite na karticu :guilabel:`Simbologija`."
+
+#: ../../docs/training_manual/forestry/results_map.rst:45
+msgid "Click on :menuselection:`Style --> Load Style...`."
+msgstr "Kliknite na :menuselection:`Stil --> Učitaj stil...`."
+
+#: ../../docs/training_manual/forestry/results_map.rst:46
+msgid ""
+"Select the :file:`forest_stands_2012_results.qml` from the "
+":file:`exercise_data\\\\forestry\\\\results\\\\` folder."
+msgstr ""
+"Izaberite :file:`forest_stands_2012_results.qml` iz fascikle "
+":file:`exercise_data\\\\forestry\\\\results\\\\`."
+
+#: ../../docs/training_manual/forestry/results_map.rst:47
+msgid "Click :guilabel:`OK`."
+msgstr "Kliknite na :guilabel:`U redu`."
+
+#: ../../docs/training_manual/forestry/results_map.rst:52
+msgid "Your map will look something like this:"
+msgstr "Vaša karta izgledaće otprilike ovako:"
+
+#: ../../docs/training_manual/forestry/results_map.rst:59
+msgid ":abbr:`★☆☆ (Basic level)` Try Yourself: Try Different Blending Modes"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pokušajte sami: Isprobavanje različitih režima "
+"mešanja"
+
+#: ../../docs/training_manual/forestry/results_map.rst:61
+msgid "The style you loaded:"
+msgstr "Učitani stil:"
+
+#: ../../docs/training_manual/forestry/results_map.rst:66
+msgid ""
+"is using the :guilabel:`Hard light` mode for the :guilabel:`Layer blending "
+"mode`. Note that the different modes apply different filters combining the "
+"underlying and overlying layers, in this case the hillshade raster and your "
+"forest stands are used. You can read about these modes in the :ref:`User "
+"Guide <blend-modes>`."
+msgstr ""
+"koristi režim :guilabel:`Tvrdo svetlo` kao :guilabel:`Režim mešanja sloja`. "
+"Imajte na umu da različiti režimi primenjuju različite filtere za "
+"kombinovanje donjih i gornjih slojeva; u ovom slučaju koriste se raster "
+"osenčenog reljefa i vaše šumske sastojine. O ovim režimima možete pročitati "
+"u :ref:`Korisničkom priručniku <blend-modes>`."
+
+#: ../../docs/training_manual/forestry/results_map.rst:71
+msgid ""
+"Try with different modes and see the differences in your map. Then choose "
+"the one you like better for your final map."
+msgstr ""
+"Isprobajte različite režime i uočite razlike na karti. Zatim za završnu "
+"kartu izaberite onaj koji vam se najviše dopada."
+
+#: ../../docs/training_manual/forestry/results_map.rst:76
+msgid ""
+":abbr:`★☆☆ (Basic level)` Try Yourself: Using a Layout Template to Create "
+"the Map result"
+msgstr ""
+":abbr:`★☆☆ (Osnovni nivo)` Pokušajte sami: Korišćenje šablona rasporeda za "
+"izradu karte sa rezultatima"
+
+#: ../../docs/training_manual/forestry/results_map.rst:78
+msgid ""
+"Use a template prepared in advanced to present the results. The template "
+":file:`forest_map.qpt` is located in the "
+":file:`exercise_data\\\\forestry\\\\results\\\\` folder. Load it using the "
+":menuselection:`Project --> Layout Manager...` dialog."
+msgstr ""
+"Za prikaz rezultata koristite unapred pripremljen šablon. Šablon "
+":file:`forest_map.qpt` nalazi se u fascikli "
+":file:`exercise_data\\\\forestry\\\\results\\\\`. Učitajte ga pomoću "
+"dijaloga :menuselection:`Projekat --> Upravljač rasporedima...`."
+
+#: ../../docs/training_manual/forestry/results_map.rst:85
+msgid ""
+"Open the print layout and edit the final map to get a result you are happy "
+"with."
+msgstr ""
+"Otvorite raspored za štampu i uredite završnu kartu tako da budete "
+"zadovoljni rezultatom."
+
+#: ../../docs/training_manual/forestry/results_map.rst:87
+msgid "The map template you are using will give a map similar to this one:"
+msgstr "Šablon karte koji koristite daće kartu sličnu ovoj:"
+
+#: ../../docs/training_manual/forestry/results_map.rst:92
+msgid "Save your QGIS project for future references."
+msgstr "Sačuvajte QGIS projekat za buduću upotrebu."
+
 #: ../../docs/training_manual/forestry/results_map.rst:95
 msgid "In Conclusion"
 msgstr "Zaključak"
+
+#: ../../docs/training_manual/forestry/results_map.rst:97
+msgid ""
+"Through this module you have seen how a basic forest inventory can be "
+"planned and presented with QGIS. Many more forest analysis are possible with"
+" the variety of tools that you can access, but hopefully this manual has "
+"given you a good starting point to explore how you could achieve the "
+"specific results you need."
+msgstr ""
+"Kroz ovaj modul videli ste kako se osnovna inventura šume može planirati i "
+"prikazati u QGIS-u. Mnoštvo dostupnih alata omogućava još mnogo analiza "
+"šume, ali se nadamo da vam je ovaj priručnik pružio dobru polaznu osnovu za "
+"istraživanje načina da dobijete konkretne rezultate koji su vam potrebni."
