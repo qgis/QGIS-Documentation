@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,62 +35,757 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:5
+msgid "Live GPS tracking"
+msgstr "GPS praćenje u realnom vremenu"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:12
+msgid ""
+"QGIS can help you do field mapping with a GPS receiver. Such a live tracking"
+" operation is done using the :ref:`GPS Toolbar <gps_toolbar>`. Some "
+":ref:`device configuration <gps_options>` may be needed before connecting "
+"QGIS and the GPS receiver."
+msgstr ""
+"QGIS omogućava terensko kartiranje GPS prijemnikom. Praćenje u realnom "
+"vremenu obavlja se pomoću :ref:`GPS alatne trake <gps_toolbar>`. Pre "
+"povezivanja QGIS-a i prijemnika možda treba :ref:`podesiti uređaj "
+"<gps_options>`."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:21
+msgid "GPS toolbar"
+msgstr "GPS alatna traka"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:23
+msgid ""
+"The :guilabel:`GPS Toolbar` provides the main tools to control a live "
+"tracking session. It can be activated from :menuselection:`View --> Toolbars"
+" --> GPS`. It follows the state of the project, GPS, and current GPS track, "
+"and enables actions only when they make sense. Once a device is detected by "
+"QGIS, you will be able to interact with it:"
+msgstr ""
+":guilabel:`GPS alatna traka` pruža glavne alate za sesiju praćenja. "
+"Uključuje se preko :menuselection:`Prikaz --> Alatne trake --> GPS`. Prati "
+"stanje projekta, GPS-a i trenutnog traga i omogućava radnje samo kada su "
+"primenljive. Kada QGIS prepozna uređaj, možete raditi sa njim:"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:29
+msgid "|gpsConnect| :sup:`Connect to GPS`"
+msgstr "|gpsConnect| :sup:`Poveži se sa GPS-om`"
+
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:335
 msgid "gpsConnect"
 msgstr "gpsConnect"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:30
+msgid "|gpsDisconnect| :sup:`Disconnect from GPS`"
+msgstr "|gpsDisconnect| :sup:`Prekini vezu sa GPS-om`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:339
 msgid "gpsDisconnect"
 msgstr "gpsDisconnect"
 
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:31
+msgid ""
+"|recenter| :sup:`Recenter map on GPS location`: the map will immediately "
+"recenter on the current GPS position regardless of the :ref:`automatic "
+"recentering parameter <gps_recenter>`."
+msgstr ""
+"|recenter| :sup:`Centriraj kartu na GPS lokaciju`: odmah centrira kartu na "
+"trenutni GPS položaj bez obzira na :ref:`parametar automatskog centriranja "
+"<gps_recenter>`."
+
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:351
 msgid "recenter"
 msgstr "recenter"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:34
+msgid ""
+"|gpsDestinationLayer| :sup:`Set destination layer for GPS digitized "
+"features`: By default, QGIS will :guilabel:`Follow active layer` for feature"
+" digitizing, meaning that GPS digitizing tools will adapt to the layer "
+"selected in :guilabel:`Layers` panel and created features will be stored in "
+"it accordingly. While this may be useful in some contexts, it also implies "
+"careful interaction with other layers to avoid storing inadvertently "
+"features in undesired layers. This option allows you to explicitly indicate "
+"a layer for the data storage during the live tracking session, and you could"
+" switch depending on your needs. Exposed tools will adapt as well to the "
+"selected layer type."
+msgstr ""
+"|gpsDestinationLayer| :sup:`Postavi odredišni sloj za GPS digitalizovane "
+"objekte`: QGIS podrazumevano :guilabel:`Prati aktivni sloj`, pa se alati "
+"digitalizacije prilagođavaju sloju izabranom na panelu :guilabel:`Slojevi` i"
+" u njemu čuvaju objekte. To može biti korisno, ali zahteva pažljiv rad sa "
+"drugim slojevima da ne sačuvate objekte u pogrešnom sloju. Ova opcija "
+"izričito zadaje sloj za čuvanje podataka tokom praćenja, koji po potrebi "
+"menjate. Dostupni alati takođe se prilagođavaju izabranom tipu sloja."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:337
 msgid "gpsDestinationLayer"
 msgstr "gpsDestinationLayer"
 
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:44
+msgid ""
+"The GPS destination layer is made automatically editable when a feature is "
+"being created, and the user is notified accordingly."
+msgstr ""
+"Odredišni GPS sloj automatski se prebacuje u režim uređivanja pri pravljenju"
+" objekta, uz obaveštenje korisniku."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:47
+msgid "actions for feature creation:"
+msgstr "radnje za pravljenje objekata:"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:49
+msgid ""
+"|addTrackPoint| :sup:`Add vertex to GPS track using GPS current location`"
+msgstr "|addTrackPoint| :sup:`Dodaj teme GPS tragu na trenutnoj GPS lokaciji`"
+
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:327
 msgid "addTrackPoint"
 msgstr "addTrackPoint"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:50
+msgid ""
+"|capturePoint| :sup:`Create a new point feature at current GPS location`"
+msgstr ""
+"|capturePoint| :sup:`Napravi novi tačkasti objekat na trenutnoj GPS "
+"lokaciji`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:331
 msgid "capturePoint"
 msgstr "capturePoint"
 
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:51
+msgid ""
+"|captureLine| :sup:`Create a new line feature using the current GPS track`"
+msgstr ""
+"|captureLine| :sup:`Napravi novi linijski objekat iz trenutnog GPS traga`"
+
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:329
 msgid "captureLine"
 msgstr "captureLine"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:52
+msgid ""
+"|capturePolygon| :sup:`Create a new polygon feature using the current GPS "
+"track`"
+msgstr ""
+"|capturePolygon| :sup:`Napravi novi poligonski objekat iz trenutnog GPS "
+"traga`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:333
 msgid "capturePolygon"
 msgstr "capturePolygon"
 
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:53
+msgid "|reset| :sup:`Reset track`"
+msgstr "|reset| :sup:`Resetuj trag`"
+
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:353
 msgid "reset"
 msgstr "reset"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:55
+msgid ""
+"|metadata| :sup:`Show GPS information`: opens the :ref:`GPS Information "
+"<gps_information_panel>` panel"
+msgstr ""
+"|metadata| :sup:`Prikaži GPS informacije`: otvara panel :ref:`GPS "
+"informacije <gps_information_panel>`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:343
 msgid "metadata"
 msgstr "metadata"
 
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:58
+msgid ""
+"a display box for quick access to some GPS information components you may "
+"need:"
+msgstr "polje za brz pristup potrebnim GPS informacijama:"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:60
+msgid "|unchecked| :sup:`Show location`"
+msgstr "|unchecked| :sup:`Prikaži lokaciju`"
+
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:355
 msgid "unchecked"
 msgstr "unchecked"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:61
+msgid "|unchecked| :sup:`Show altitude (Geoid)`"
+msgstr "|unchecked| :sup:`Prikaži visinu (geoid)`"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:62
+msgid "|unchecked| :sup:`Show altitude (WGS 84 ellipsoid)`"
+msgstr "|unchecked| :sup:`Prikaži visinu (WGS 84 elipsoid)`"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:63
+msgid "|unchecked| :sup:`Show ground speed`"
+msgstr "|unchecked| :sup:`Prikaži brzinu u odnosu na tlo`"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:64
+msgid "|unchecked| :sup:`Show bearing`"
+msgstr "|unchecked| :sup:`Prikaži azimut`"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:65
+msgid "|unchecked| :sup:`Show total track length`"
+msgstr "|unchecked| :sup:`Prikaži ukupnu dužinu traga`"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:66
+msgid "|unchecked| :sup:`Show distance from start of track`"
+msgstr "|unchecked| :sup:`Prikaži rastojanje od početka traga`"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:70
+msgid ""
+"The |options| :sup:`Settings` button opens a drop-down menu with common "
+"settings which are expected to be modified mid-session:"
+msgstr ""
+"Dugme |options| :sup:`Podešavanja` otvara meni uobičajenih podešavanja koja "
+"se menjaju tokom sesije:"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:345
 msgid "options"
 msgstr "options"
 
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:73
+msgid "|unchecked| :guilabel:`Show location marker`"
+msgstr "|unchecked| :guilabel:`Prikaži marker lokacije`"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:74
+msgid "|unchecked| :guilabel:`Show bearing line`"
+msgstr "|unchecked| :guilabel:`Prikaži liniju azimuta`"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:75
+msgid "|unchecked| :guilabel:`Rotate map to match GPS direction`"
+msgstr "|unchecked| :guilabel:`Rotiraj kartu prema GPS smeru`"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:79
+msgid "Options to control map recentering:"
+msgstr "Opcije za kontrolu centriranja karte:"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:81
+msgid ""
+"|radioButtonOff| :guilabel:`Always recenter map` when the GPS position is "
+"offset from the map canvas center by a certain distance (as a ratio of the "
+"map canvas extent)"
+msgstr ""
+"|radioButtonOff| :guilabel:`Uvek centriraj kartu` kada se GPS položaj udalji"
+" od centra platna karte za određeno rastojanje (kao udeo prostornog obuhvata"
+" platna karte)"
+
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:347
 msgid "radioButtonOff"
 msgstr "radioButtonOff"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:83
+msgid "|radioButtonOn| :guilabel:`Recenter map when leaving extent`"
+msgstr "|radioButtonOn| :guilabel:`Centriraj kartu pri napuštanju obuhvata`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:349
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
 
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:84
+msgid "|radioButtonOff| :guilabel:`Never recenter`"
+msgstr "|radioButtonOff| :guilabel:`Nikada ne centriraj`"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:86
+msgid ""
+"|unchecked| :guilabel:`Automatically add track vertices` whenever new "
+"locations are received from the GPS device."
+msgstr ""
+"|unchecked| :guilabel:`Automatski dodaj temena traga` pri svakom prijemu "
+"nove lokacije sa GPS uređaja."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:88
+msgid ""
+"|unchecked| :guilabel:`Automatically save added features`: features created "
+"from GPS locations are immediately committed to their target layers "
+"(skipping the usual layer edit buffer)"
+msgstr ""
+"|unchecked| :guilabel:`Automatski sačuvaj dodate objekte`: objekti "
+"napravljeni od GPS lokacija odmah se upisuju u odredišne slojeve (preskače "
+"se uobičajena privremena memorija izmena sloja)"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:91
+msgid ""
+":guilabel:`Time stamp destination` to adjust the field for time fix storage"
+msgstr ""
+":guilabel:`Odredište vremenske oznake` za izbor polja za čuvanje vremena "
+"određivanja položaja"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:95
+msgid ""
+"|unchecked| :guilabel:`Log to GeoPackage/SpatiaLite...`: When activated, the"
+" user will be prompted to select an existing GeoPackage/SpatiaLite file or "
+"enter a new file name. A ``gps_points`` and ``gps_tracks`` table will be "
+"created in the file with a predefined structure."
+msgstr ""
+"|unchecked| :guilabel:`Beleži u GeoPackage/SpatiaLite...`: po uključivanju, "
+"korisnik bira postojeću GeoPackage/SpatiaLite datoteku ili unosi novo ime "
+"datoteke. U datoteci se prave tabele ``gps_points`` i ``gps_tracks`` sa "
+"unapred definisanom strukturom."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:101
+msgid ""
+"All incoming GPS messages will be logged to the ``gps_points`` layer, along "
+"with speed, bearing, altitude and accuracy information from the GPS."
+msgstr ""
+"Sve dolazne GPS poruke beleže se u sloju ``gps_points``, zajedno sa podacima"
+" o brzini, azimutu, nadmorskoj visini i tačnosti sa GPS-a."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:104
+msgid ""
+"When the GPS is disconnected (or QGIS closed), the entire recorded GPS track"
+" will be added to the ``gps_tracks`` table (along with some calculated "
+"information like track length, start and end times)."
+msgstr ""
+"Pri prekidu veze sa GPS-om (ili zatvaranju QGIS-a), ceo zabeleženi GPS trag "
+"dodaje se tabeli ``gps_tracks`` (uz izračunate podatke poput dužine traga i "
+"vremena početka i završetka)."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:108
+msgid ""
+"|unchecked| :guilabel:`Log NMEA sentences...`: enables logging all raw NMEA "
+"strings from the device to a text file"
+msgstr ""
+"|unchecked| :guilabel:`Beleži NMEA rečenice...`: uključuje beleženje svih "
+"neobrađenih NMEA stringova sa uređaja u tekstualnu datoteku"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:110
+msgid ""
+"|options| :guilabel:`GPS settings...` to access the GPS :ref:`global options"
+" <gps_options>` dialog"
+msgstr ""
+"|options| :guilabel:`GPS podešavanja...` za pristup dijalogu :ref:`opštih "
+"GPS opcija <gps_options>`"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:114
+msgid "**Live status bar information on position**"
+msgstr "**Informacije o položaju u realnom vremenu na statusnoj traci**"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:116
+msgid ""
+"When a GPS device is connected and the user moves the cursor over the map "
+"canvas, a live status bar message displays the distance and bearing from the"
+" cursor to the GPS position. Project distance and bearing settings are "
+"respected in this display. On a touch screen device, use a tap-and-hold "
+"event to trigger the live status bar message."
+msgstr ""
+"Kada je GPS uređaj povezan i korisnik pomera kursor preko platna karte, "
+"poruka na statusnoj traci u realnom vremenu prikazuje rastojanje i azimut od"
+" kursora do GPS položaja. Ovaj prikaz poštuje podešavanja rastojanja i "
+"azimuta projekta. Na uređaju sa ekranom osetljivim na dodir, dodirnite i "
+"zadržite prst da biste prikazali ovu poruku."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:125
+msgid "GPS Information Panel"
+msgstr "Panel GPS informacije"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:127
+msgid ""
+"For full monitoring of a live GPS tracking in QGIS, you may need to enable "
+"the :guilabel:`GPS Information Panel` (:menuselection:`View --> Panels -->` "
+"or press :kbd:`Ctrl+0`)."
+msgstr ""
+"Za potpuno praćenje GPS-a u realnom vremenu u QGIS-u možda treba uključiti "
+":guilabel:`Panel GPS informacije` (:menuselection:`Prikaz --> Paneli -->` "
+"ili pritisnite :kbd:`Ctrl+0`)."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:131
+msgid ""
+"In the top right corner of the :guilabel:`GPS Information Panel`, you press "
+":guilabel:`Connect` to initiate connection between QGIS and a plugged-in GPS"
+" receiver, or :guilabel:`Disconnect` them."
+msgstr ""
+"U gornjem desnom uglu :guilabel:`panela GPS informacije` pritisnite "
+":guilabel:`Poveži se` da biste povezali QGIS i priključeni GPS prijemnik, "
+"odnosno :guilabel:`Prekini vezu` da ih razdvojite."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:135
+msgid "In the top left of the panel, following buttons are accessible:"
+msgstr "U gornjem levom delu panela dostupna su sledeća dugmad:"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:137
+msgid ""
+"|metadata| :sup:`Position`: live details on the GPS position and sensors"
+msgstr ""
+"|metadata| :sup:`Položaj`: podaci o GPS položaju i senzorima u realnom "
+"vremenu"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:138
+msgid ""
+"|gpsTrackBarChart| :sup:`Signal`: signal strength of satellite connections"
+msgstr "|gpsTrackBarChart| :sup:`Signal`: jačina signala satelitskih veza"
+
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:341
 msgid "gpsTrackBarChart"
 msgstr "gpsTrackBarChart"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:139
+msgid ""
+"|options| :sup:`Settings`: drop-down menu to :ref:`live tracking options "
+"<tracking_settings>` you may need to modify during a session"
+msgstr ""
+"|options| :sup:`Podešavanja`: padajući meni :ref:`opcija praćenja u realnom "
+"vremenu <tracking_settings>` koje može biti potrebno promeniti tokom sesije"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:144
+msgid "Position and additional attributes"
+msgstr "Položaj i dodatni atributi"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:146
+msgid ""
+"In the |metadata| :sup:`Position` tab, if the GPS is receiving signals from "
+"satellites, you will see your position in latitude, longitude and altitude "
+"together with additional attributes."
+msgstr ""
+"Na kartici |metadata| :sup:`Položaj`, ako GPS prima signale sa satelita, "
+"videćete svoj položaj izražen geografskom širinom, dužinom i nadmorskom "
+"visinom, uz dodatne atribute."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:155
+msgid "GPS tracking position and additional attributes"
+msgstr "Položaj i dodatni atributi GPS praćenja"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:158
+msgid ":guilabel:`Latitude`"
+msgstr ":guilabel:`Geografska širina`"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:159
+msgid ":guilabel:`Longitude`"
+msgstr ":guilabel:`Geografska dužina`"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:160
+msgid ""
+":guilabel:`Altitude (Geoid)`: Altitude/elevation above or below the mean sea"
+" level"
+msgstr ""
+":guilabel:`Nadmorska visina (geoid)`: visina iznad ili ispod srednjeg nivoa "
+"mora"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:161
+msgid ""
+":guilabel:`Altitude (WGS 84 ellipsoid)`: Altitude/elevation above or below "
+"the WGS-84 Earth ellipsoid"
+msgstr ""
+":guilabel:`Visina (WGS 84 elipsoid)`: visina iznad ili ispod Zemljinog "
+"elipsoida WGS-84"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:163
+msgid ""
+":guilabel:`Geoidal separation`: Difference between the WGS-84 Earth "
+"ellipsoid and mean sea level (geoid), ``-`` means mean sea level is below "
+"ellipsoid"
+msgstr ""
+":guilabel:`Geoidna undulacija`: razlika između Zemljinog elipsoida WGS-84 i "
+"srednjeg nivoa mora (geoida); ``-`` znači da je srednji nivo mora ispod "
+"elipsoida"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:165
+msgid ":guilabel:`Time of fix`"
+msgstr ":guilabel:`Vreme određivanja položaja`"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:166
+msgid ":guilabel:`Speed`: Ground speed"
+msgstr ":guilabel:`Brzina`: brzina u odnosu na tlo"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:167
+msgid ""
+":guilabel:`Direction`: Bearing measured in degrees clockwise from true north"
+" to the direction of travel"
+msgstr ""
+":guilabel:`Smer`: azimut meren u stepenima, u smeru kazaljke na satu, od "
+"geografskog severa do smera kretanja"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:169
+msgid ":guilabel:`HDOP`: Horizontal dilution of precision"
+msgstr ":guilabel:`HDOP`: horizontalni faktor slabljenja preciznosti"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:170
+msgid ":guilabel:`VDOP`: Vertical dilution of precision"
+msgstr ":guilabel:`VDOP`: vertikalni faktor slabljenja preciznosti"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:171
+msgid ":guilabel:`PDOP`: Dilution of precision"
+msgstr ":guilabel:`PDOP`: faktor slabljenja preciznosti"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:172
+msgid ":guilabel:`H accuracy`: Horizontal accuracy in meters"
+msgstr ":guilabel:`H tačnost`: horizontalna tačnost u metrima"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:173
+msgid ":guilabel:`V accuracy`: Vertical accuracy in meters"
+msgstr ":guilabel:`V tačnost`: vertikalna tačnost u metrima"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:174
+msgid ":guilabel:`3D accuracy`: 3D Root Mean Square (RMS) in meters"
+msgstr ""
+":guilabel:`3D tačnost`: trodimenzionalna srednja kvadratna greška (RMS) u "
+"metrima"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:175
+msgid ""
+":guilabel:`Mode`: GPS receiver configuration 2D/3D mode, can be "
+"``automatic`` or ``manual``"
+msgstr ""
+":guilabel:`Režim`: podešavanje 2D/3D režima GPS prijemnika, može biti "
+"``automatic`` ili ``manual``"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:176
+msgid ""
+":guilabel:`Dimensions`: Position fix dimension, can be ``2D``, ``3D`` or "
+"``No fix``"
+msgstr ""
+":guilabel:`Dimenzije`: broj dimenzija određenog položaja, može biti ``2D``, "
+"``3D`` ili ``No fix``"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:177
+msgid ":guilabel:`Quality`: Positioning quality indicator"
+msgstr ":guilabel:`Kvalitet`: pokazatelj kvaliteta određivanja položaja"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:178
+msgid ""
+":guilabel:`Status`: Position fix status, can be ``Valid`` or ``Invalid``"
+msgstr ""
+":guilabel:`Status`: status određenog položaja, može biti ``Valid`` ili "
+"``Invalid``"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:179
+msgid ":guilabel:`Satellites`: Count of satellites used in obtaining the fix"
+msgstr ""
+":guilabel:`Sateliti`: broj satelita korišćenih za određivanje položaja"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:180
+msgid ":guilabel:`Total track length`: Total distance of current GPS track"
+msgstr ":guilabel:`Ukupna dužina traga`: ukupna dužina trenutnog GPS traga"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:181
+msgid ""
+":guilabel:`Distance from start of track`: Direct distance from first vertex "
+"in current GPS track to latest vertex"
+msgstr ""
+":guilabel:`Rastojanje od početka traga`: direktno rastojanje od prvog do "
+"poslednjeg temena trenutnog GPS traga"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:186
+msgid "Signal"
+msgstr "Signal"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:188
+msgid ""
+"With |gpsTrackBarChart| :sup:`Signal` tab, you can see the signal strength "
+"of the satellites you are receiving signals from."
+msgstr ""
+"Na kartici |gpsTrackBarChart| :sup:`Signal` možete videti jačinu signala "
+"satelita sa kojih primate signale."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:196
+msgid "GPS tracking signal strength"
+msgstr "Jačina signala GPS praćenja"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:200
+msgid "Connect to a Bluetooth GPS for live tracking"
+msgstr "Povezivanje sa Bluetooth GPS-om za praćenje u realnom vremenu"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:202
+msgid ""
+"With QGIS you can connect a Bluetooth GPS for field data collection. To "
+"perform this task you need a GPS Bluetooth device and a Bluetooth receiver "
+"on your computer."
+msgstr ""
+"U QGIS možete povezati Bluetooth GPS za prikupljanje podataka na terenu. Za "
+"to su potrebni GPS Bluetooth uređaj i Bluetooth prijemnik na računaru."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:206
+msgid ""
+"At first you must let your GPS device be recognized and paired to the "
+"computer. Turn on the GPS, go to the Bluetooth icon on your notification "
+"area and search for a New Device."
+msgstr ""
+"Najpre omogućite računaru da prepozna i upari vaš GPS uređaj. Uključite GPS,"
+" otvorite Bluetooth ikonu u oblasti obaveštenja i potražite novi uređaj."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:210
+msgid ""
+"On the right side of the Device selection mask make sure that all devices "
+"are selected so your GPS unit will probably appear among those available. In"
+" the next step a serial connection service should be available, select it "
+"and click on :guilabel:`Configure` button."
+msgstr ""
+"Na desnoj strani prozora za izbor uređaja proverite da li su izabrani svi "
+"uređaji, kako bi se GPS jedinica pojavila među dostupnim uređajima. U "
+"sledećem koraku trebalo bi da bude dostupna usluga serijske veze; izaberite "
+"je i kliknite na dugme :guilabel:`Podesi`."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:215
+msgid ""
+"Remember the number of the COM port assigned to the GPS connection as "
+"resulting by the Bluetooth properties."
+msgstr ""
+"Zapamtite broj COM porta dodeljen GPS vezi, prikazan u Bluetooth svojstvima."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:218
+msgid ""
+"After the GPS has been recognized, make the pairing for the connection. "
+"Usually the authorization code is ``0000``."
+msgstr ""
+"Pošto je GPS prepoznat, uparite uređaje za povezivanje. Kôd za autorizaciju "
+"obično je ``0000``."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:221
+msgid ""
+"Now open :guilabel:`GPS information` panel and switch to |options| GPS "
+"options screen. Select the COM port assigned to the GPS connection and click"
+" the :guilabel:`Connect`. After a while a cursor indicating your position "
+"should appear."
+msgstr ""
+"Sada otvorite panel :guilabel:`GPS informacije` i pređite na ekran |options|"
+" GPS opcija. Izaberite COM port dodeljen GPS vezi i kliknite na "
+":guilabel:`Poveži se`. Posle nekog vremena trebalo bi da se pojavi kursor "
+"koji označava vaš položaj."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:226
+msgid ""
+"If QGIS can't receive GPS data, then you should restart your GPS device, "
+"wait 5-10 seconds then try to connect again. Usually this solution work. If "
+"you receive again a connection error make sure you don't have another "
+"Bluetooth receiver near you, paired with the same GPS unit."
+msgstr ""
+"Ako QGIS ne prima GPS podatke, ponovo pokrenite GPS uređaj, sačekajte 5–10 "
+"sekundi i pokušajte ponovo da se povežete. Ovo rešenje obično pomaže. Ako se"
+" greška povezivanja ponovi, proverite da u blizini nema drugog Bluetooth "
+"prijemnika uparenog sa istim GPS uređajem."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:232
+msgid "Examples of GPS devices connection in QGIS"
+msgstr "Primeri povezivanja GPS uređaja u QGIS-u"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:235
+msgid "Using GPSMAP 60cs"
+msgstr "Korišćenje uređaja GPSMAP 60cs"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:238
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:288
+msgid "MS Windows"
+msgstr "MS Windows"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:240
+msgid ""
+"Easiest way to make it work is to use a middleware (freeware, not open) "
+"called `GPSGate <https://gpsgate.com/gpsgate-splitter>`_."
+msgstr ""
+"Najlakši način je korišćenje posredničkog softvera (besplatnog, ali "
+"zatvorenog koda) pod nazivom `GPSGate <https://gpsgate.com/gpsgate-"
+"splitter>`_."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:243
+msgid ""
+"Launch the program, make it scan for GPS devices (works for both USB and BT "
+"ones) and then in QGIS:"
+msgstr ""
+"Pokrenite program, pokrenite traženje GPS uređaja (podržani su i USB i BT "
+"uređaji), a zatim u QGIS-u:"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:246
+msgid ""
+"In :menuselection:`Settings --> Options --> GPS`, detect the plugged-in "
+"device. You can use the |radioButtonOn| :guilabel:`Autodetect` mode."
+msgstr ""
+"U :menuselection:`Podešavanja --> Opcije --> GPS` otkrijte priključeni "
+"uređaj. Možete koristiti režim |radioButtonOn| :guilabel:`Automatski "
+"otkrij`."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:248
+msgid "Press :guilabel:`Connect` in the :guilabel:`GPS Information` panel"
+msgstr ""
+"Pritisnite :guilabel:`Poveži se` na panelu :guilabel:`GPS informacije`"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:251
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:296
+msgid "Ubuntu/Mint GNU/Linux"
+msgstr "Ubuntu/Mint GNU/Linux"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:253
+msgid ""
+"As for Windows the easiest way is to use a server in the middle, in this "
+"case GPSD, so"
+msgstr ""
+"Kao i na Windows-u, najlakši način je korišćenje posredničkog servera, u "
+"ovom slučaju GPSD-a, pa:"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:256
+msgid "Install the program"
+msgstr "Instalirajte program"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:262
+msgid "Then load the ``garmin_gps`` kernel module"
+msgstr "Zatim učitajte modul jezgra ``garmin_gps``"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:268
+msgid ""
+"And then connect the unit and check with ``dmesg`` the actual device being "
+"used by the unit, for example ``/dev/ttyUSB0``."
+msgstr ""
+"Zatim povežite uređaj i pomoću ``dmesg`` proverite koji uređaj zaista "
+"koristi, na primer ``/dev/ttyUSB0``."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:271
+msgid "Now you can launch gpsd"
+msgstr "Sada možete pokrenuti gpsd"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:277
+msgid "And finally connect with the QGIS live tracking tool."
+msgstr "Na kraju se povežite pomoću QGIS alata za praćenje u realnom vremenu."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:280
+msgid "Using BTGP-38KM datalogger (only Bluetooth)"
+msgstr "Korišćenje zapisivača podataka BTGP-38KM (samo Bluetooth)"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:282
+msgid "Using GPSD (under Linux) or GPSGate (under Windows) is effortless."
+msgstr ""
+"Korišćenje GPSD-a (na Linux-u) ili GPSGate-a (na Windows-u) jednostavno je."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:285
+msgid "Using BlueMax GPS-4044 datalogger (both BT and USB)"
+msgstr "Korišćenje zapisivača podataka BlueMax GPS-4044 (BT i USB)"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:290
+msgid ""
+"The live tracking works for both USB and BT modes, by using GPSGate or even "
+"without it, just use the |radioButtonOn| :guilabel:`Autodetect` mode, or "
+"point the tool to the right port."
+msgstr ""
+"Praćenje u realnom vremenu radi i u USB i u BT režimu, uz GPSGate ili bez "
+"njega; samo koristite režim |radioButtonOn| :guilabel:`Automatski otkrij` "
+"ili usmerite alat na odgovarajući port."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:298
+msgid "**For USB**"
+msgstr "**Za USB**"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:300
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:311
+msgid "The live tracking works both with GPSD"
+msgstr "Praćenje u realnom vremenu radi uz GPSD"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:306
+msgid ""
+"or without it, by connecting the QGIS live tracking tool directly to the "
+"device (for example ``/dev/ttyACM3``)."
+msgstr ""
+"ili bez njega, neposrednim povezivanjem QGIS alata za praćenje u realnom "
+"vremenu sa uređajem (na primer ``/dev/ttyACM3``)."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:309
+msgid "**For Bluetooth**"
+msgstr "**Za Bluetooth**"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:317
+msgid ""
+"or without it, by connecting the QGIS live tracking tool directly to the "
+"device (for example ``/dev/rfcomm0``)."
+msgstr ""
+"ili bez njega, neposrednim povezivanjem QGIS alata za praćenje u realnom "
+"vremenu sa uređajem (na primer ``/dev/rfcomm0``)."
