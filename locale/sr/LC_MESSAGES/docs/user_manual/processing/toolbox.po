@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-22 20:55+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,49 +35,689 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/processing/toolbox.rst:4
+msgid "The Toolbox"
+msgstr "Alatnica"
+
+#: ../../docs/user_manual/processing/toolbox.rst:11
+msgid ""
+"The :guilabel:`Processing Toolbox` is the main element of the processing "
+"GUI, and the one that you are more likely to use in your daily work. It "
+"shows the list of all available **algorithms** grouped in different blocks "
+"called *Providers*, and custom **models** and **scripts** you can add to "
+"extend the set of tools. Hence the toolbox is the access point to run them, "
+"whether as a single process or as a batch process involving several "
+"executions of the same algorithm on different sets of inputs."
+msgstr ""
+":guilabel:`Alatnica obrade` glavni je element interfejsa obrade i verovatno "
+"onaj koji ćete svakodnevno koristiti. Prikazuje sve dostupne **algoritme** "
+"grupisane u blokove zvane *Provajderi*, kao i prilagođene **modele** i "
+"**skripte** kojima proširujete skup alata. Zato je alatnica mesto za njihovo"
+" pokretanje, pojedinačno ili paketno, kroz više izvršavanja istog algoritma "
+"sa različitim ulazima."
+
+#: ../../docs/user_manual/processing/toolbox.rst:24
+msgid "Processing Toolbox"
+msgstr "Alatnica obrade"
+
+#: ../../docs/user_manual/processing/toolbox.rst:27
+msgid ""
+"Providers can be (de)activated in the :ref:`Processing settings dialog "
+"<processing.options>`. By default, only providers that do not rely on third-"
+"party applications (that is, those that only require QGIS elements to be "
+"run) are active. Algorithms requiring external applications might need "
+"additional configuration. Configuring providers is explained in a "
+":ref:`later chapter <processing.results>` in this manual."
+msgstr ""
+"Provajderi se uključuju i isključuju u :ref:`dijalogu podešavanja obrade "
+"<processing.options>`. Podrazumevano su aktivni samo oni koji ne zavise od "
+"spoljnih aplikacija (zahtevaju samo QGIS elemente). Algoritmima koji "
+"zahtevaju spoljne aplikacije možda treba dodatno podešavanje. Podešavanje "
+"provajdera objašnjeno je u :ref:`kasnijem poglavlju <processing.results>` "
+"priručnika."
+
+#: ../../docs/user_manual/processing/toolbox.rst:34
+msgid ""
+"In the upper part of the toolbox dialog, you will find a set of tools to:"
+msgstr "U gornjem delu alatnice nalazi se skup alata za:"
+
+#: ../../docs/user_manual/processing/toolbox.rst:36
+msgid ""
+"work with |processingModel| :sup:`Models`: :guilabel:`Create New Model...`, "
+":guilabel:`Open Existing Model...` and :guilabel:`Add Model to Toolbox...`;"
+msgstr ""
+"rad sa |processingModel| :sup:`Modelima`: :guilabel:`Napravi novi model...`,"
+" :guilabel:`Otvori postojeći model...` i :guilabel:`Dodaj model u "
+"alatnicu...`;"
+
 #: ../../docs/user_manual/processing/toolbox.rst:528
 msgid "processingModel"
 msgstr "processingModel"
+
+#: ../../docs/user_manual/processing/toolbox.rst:38
+msgid ""
+"work with |pythonFile| :sup:`Scripts`: :guilabel:`Create New Script...`, "
+":guilabel:`Create New Script from Template...`, :guilabel:`Open Existing "
+"Script...` and :guilabel:`Add Script to Toolbox...`;"
+msgstr ""
+"rad sa |pythonFile| :sup:`Skriptama`: :guilabel:`Napravi novu skriptu...`, "
+":guilabel:`Napravi novu skriptu iz šablona...`, :guilabel:`Otvori postojeću "
+"skriptu...` i :guilabel:`Dodaj skriptu u alatnicu...`;"
 
 #: ../../docs/user_manual/processing/toolbox.rst:532
 msgid "pythonFile"
 msgstr "pythonFile"
 
+#: ../../docs/user_manual/processing/toolbox.rst:41
+msgid "open the |processingHistory| :sup:`History` panel;"
+msgstr "otvaranje panela |processingHistory| :sup:`Istorija`;"
+
 #: ../../docs/user_manual/processing/toolbox.rst:526
 msgid "processingHistory"
 msgstr "processingHistory"
+
+#: ../../docs/user_manual/processing/toolbox.rst:42
+msgid "open the |processingResult| :sup:`Results Viewer` panel;"
+msgstr "otvaranje panela |processingResult| :sup:`Pregledač rezultata`;"
 
 #: ../../docs/user_manual/processing/toolbox.rst:530
 msgid "processingResult"
 msgstr "processingResult"
 
+#: ../../docs/user_manual/processing/toolbox.rst:43
+msgid ""
+"toggle the toolbox to the :ref:`in-place modification mode "
+"<processing_inplace_edit>` using the |processSelected| :sup:`Edit Features "
+"In-Place` button: only the algorithms that are suitable to be executed on "
+"the active layer without outputting a new layer are displayed;"
+msgstr ""
+"prebacivanje alatnice u :ref:`režim izmene na mestu "
+"<processing_inplace_edit>` dugmetom |processSelected| :sup:`Uredi objekte na"
+" mestu`: prikazuju se samo algoritmi primenljivi na aktivni sloj bez "
+"pravljenja novog izlaznog sloja;"
+
 #: ../../docs/user_manual/processing/toolbox.rst:524
 msgid "processSelected"
 msgstr "processSelected"
+
+#: ../../docs/user_manual/processing/toolbox.rst:47
+msgid "open the |options| :sup:`Options` dialog."
+msgstr "otvaranje dijaloga |options| :sup:`Opcije`."
 
 #: ../../docs/user_manual/processing/toolbox.rst:522
 msgid "options"
 msgstr "options"
 
+#: ../../docs/user_manual/processing/toolbox.rst:49
+msgid ""
+"Below this toolbar is a |search| :guilabel:`Search...` box to help you "
+"easily find the tools you need. You can enter any word or phrase on the text"
+" box. Notice that, as you type, the number of algorithms, models or scripts "
+"in the toolbox is reduced to just those that contain the text you have "
+"entered in their names or keywords."
+msgstr ""
+"Ispod alatne trake nalazi se polje |search| :guilabel:`Pretraži...` za lako "
+"pronalaženje alata. Unesite bilo koju reč ili izraz. Dok unosite tekst, broj"
+" algoritama, modela i skripti smanjuje se na one koji taj tekst sadrže u "
+"nazivu ili ključnim rečima."
+
 #: ../../docs/user_manual/processing/toolbox.rst:534
 msgid "search"
 msgstr "search"
+
+#: ../../docs/user_manual/processing/toolbox.rst:55
+msgid ""
+"The top of the algorithm list shows the most |processingHistory| "
+":sup:`Recently Used` tools and the |favorites| :sup:`Favorites` tools, "
+"making it convenient to reexecute them. The |processingHistory| "
+":sup:`Recently Used` list is there by default, showing the algorithms you "
+"have recently executed. The |favorites| :sup:`Favorites` list is created "
+"when you manually add an algorithm to it."
+msgstr ""
+"Vrh spiska prikazuje |processingHistory| :sup:`Nedavno korišćene` i "
+"|favorites| :sup:`Omiljene` alate radi lakog ponovnog izvršavanja. Spisak "
+"|processingHistory| :sup:`Nedavno korišćeni` postoji podrazumevano i "
+"prikazuje skoro izvršene algoritme. Spisak |favorites| :sup:`Omiljeni` "
+"nastaje kada mu ručno dodate algoritam."
 
 #: ../../docs/user_manual/processing/toolbox.rst:514
 msgid "favorites"
 msgstr "favorites"
 
+#: ../../docs/user_manual/processing/toolbox.rst:59
+msgid ""
+"You can right-click on any algorithm in the toolbox and choose from the "
+"contextual menu to:"
+msgstr ""
+"Desnim klikom na bilo koji algoritam u alatnici otvarate kontekstni meni sa "
+"opcijama:"
+
+#: ../../docs/user_manual/processing/toolbox.rst:61
+msgid ":guilabel:`Execute...` to run the algorithm."
+msgstr ":guilabel:`Izvrši...` za pokretanje algoritma."
+
+#: ../../docs/user_manual/processing/toolbox.rst:62
+msgid ""
+":guilabel:`Execute as Batch Process...` to run the algorithm in batch mode."
+msgstr ""
+":guilabel:`Izvrši kao paketnu obradu...` za pokretanje u paketnom režimu."
+
+#: ../../docs/user_manual/processing/toolbox.rst:63
+msgid ""
+":guilabel:`Edit Rendering Styles for Outputs...` to customize the rendering "
+"styles for the algorithm's outputs."
+msgstr ""
+":guilabel:`Izmeni stilove prikaza izlaza...` za prilagođavanje stilova "
+"izlaza algoritma."
+
+#: ../../docs/user_manual/processing/toolbox.rst:64
+msgid ""
+":guilabel:`Add to Favorites` to add the algorithm to the Favorites list."
+msgstr ""
+":guilabel:`Dodaj u omiljene` za dodavanje algoritma na spisak omiljenih."
+
+#: ../../docs/user_manual/processing/toolbox.rst:65
+msgid ""
+":guilabel:`Remove from Favorites` to remove the algorithm from the Favorites"
+" list."
+msgstr ":guilabel:`Ukloni iz omiljenih` za uklanjanje algoritma sa spiska."
+
+#: ../../docs/user_manual/processing/toolbox.rst:67
+msgid ""
+"Unlike the Recently Used list, the Favorites list remains static and is not "
+"affected by which algorithms were executed."
+msgstr ""
+"Za razliku od nedavno korišćenih alata, spisak omiljenih ostaje stalan i ne "
+"zavisi od izvršenih algoritama."
+
+#: ../../docs/user_manual/processing/toolbox.rst:74
+msgid "Processing Toolbox showing search results"
+msgstr "Alatnica obrade sa rezultatima pretrage"
+
+#: ../../docs/user_manual/processing/toolbox.rst:77
+msgid "To execute a tool, just double-click on its name in the toolbox."
+msgstr "Za pokretanje alata dvaput kliknite na njegov naziv u alatnici."
+
+#: ../../docs/user_manual/processing/toolbox.rst:82
+msgid "The algorithm dialog"
+msgstr "Dijalog algoritma"
+
+#: ../../docs/user_manual/processing/toolbox.rst:84
+msgid ""
+"Once you double-click on the name of the algorithm that you want to execute,"
+" a dialog similar to that in the :numref:`figure_parameters_dialog` below is"
+" shown (in this case, the dialog corresponds to the ``Centroids`` "
+"algorithm). Dialog title will include the group name from which the "
+"algorithm originates."
+msgstr ""
+"Dvostrukim klikom na naziv željenog algoritma prikazuje se dijalog sličan "
+":numref:`figure_parameters_dialog` ispod (ovde je prikazan algoritam "
+"``Centroids``). Naslov uključuje naziv grupe iz koje algoritam potiče."
+
+#: ../../docs/user_manual/processing/toolbox.rst:94
+msgid "Algorithm Dialog - Parameters"
+msgstr "Dijalog algoritma — parametri"
+
+#: ../../docs/user_manual/processing/toolbox.rst:96
+msgid ""
+"The dialog shows two tabs (:guilabel:`Parameters` and :guilabel:`Log`) on "
+"the left part, the algorithm description on the right, and a set of buttons "
+"at the bottom."
+msgstr ""
+"Dijalog levo prikazuje dve kartice (:guilabel:`Parametri` i "
+":guilabel:`Dnevnik`), desno opis algoritma, a pri dnu skup dugmadi."
+
+#: ../../docs/user_manual/processing/toolbox.rst:102
+msgid "Parameter types"
+msgstr "Tipovi parametara"
+
+#: ../../docs/user_manual/processing/toolbox.rst:104
+msgid ""
+"The :guilabel:`Parameters` tab is used to set the input values that the "
+"algorithm needs to be executed. It shows a list of input values and "
+"configuration parameters to be set. It of course has a different content, "
+"depending on the requirements of the algorithm to be executed, and is "
+"created automatically based on those requirements."
+msgstr ""
+"Kartica :guilabel:`Parametri` služi za zadavanje ulaznih vrednosti potrebnih"
+" za izvršavanje algoritma. Prikazuje listu ulaznih vrednosti i parametara za"
+" podešavanje. Sadržaj zavisi od zahteva algoritma koji se izvršava i "
+"automatski se pravi na osnovu tih zahteva."
+
+#: ../../docs/user_manual/processing/toolbox.rst:109
+msgid "**Setting your own default values for algorithm parameters**"
+msgstr ""
+"**Postavljanje sopstvenih podrazumevanih vrednosti parametara algoritma**"
+
+#: ../../docs/user_manual/processing/toolbox.rst:111
+msgid ""
+"Algorithm dialogs open with some parameters prefilled with values from QGIS "
+"installation. It is however possible to set :ref:`your own default values "
+"<deploying_organization>` for specific algorithm parameters so that they are"
+" used at algorithm startup."
+msgstr ""
+"Dijalozi algoritama otvaraju se sa nekim parametrima popunjenim vrednostima "
+"iz QGIS instalacije. Ipak, za određene parametre možete zadati "
+":ref:`sopstvene podrazumevane vrednosti <deploying_organization>` koje će se"
+" koristiti pri pokretanju algoritma."
+
+#: ../../docs/user_manual/processing/toolbox.rst:115
+msgid ""
+"Although the number and type of parameters depend on the characteristics of "
+"the algorithm, the structure is similar for all of them. The parameters "
+"found in the table can be of one of the following types."
+msgstr ""
+"Iako broj i tip parametara zavise od osobina algoritma, struktura je svima "
+"slična. Parametri u tabeli mogu biti nekog od sledećih tipova."
+
+#: ../../docs/user_manual/processing/toolbox.rst:122
+msgid ""
+"A **vector layer**, to select from a list of all vector layers available "
+"(currently opened) in QGIS. You can also use unloaded layers: press the "
+":guilabel:`...` button on the widget right-hand side, and select:"
+msgstr ""
+"**Vektorski sloj**, koji birate sa liste svih vektorskih slojeva dostupnih "
+"(trenutno otvorenih) u QGIS-u. Možete koristiti i neučitane slojeve: "
+"pritisnite dugme :guilabel:`...` desno u kontroli i izaberite:"
+
+#: ../../docs/user_manual/processing/toolbox.rst:126
+msgid ""
+":guilabel:`Select file...`: selects file on disk using the Operating System "
+"file explorer"
+msgstr ""
+":guilabel:`Izaberi datoteku...`: bira datoteku sa diska pomoću sistemskog "
+"pregledača datoteka"
+
+#: ../../docs/user_manual/processing/toolbox.rst:127
+msgid ""
+":guilabel:`Browse for layer...`: opens the :ref:`Browser panel "
+"<label_browserpanel>`, allowing to take the layers directly from database "
+"sources (PostgreSQL, SQL Server, Oracle, ...), web services (WFS, AFS, ...) "
+"or files on disk."
+msgstr ""
+":guilabel:`Potraži sloj...`: otvara :ref:`panel Pregledač "
+"<label_browserpanel>` i omogućava preuzimanje slojeva neposredno iz baza "
+"podataka (PostgreSQL, SQL Server, Oracle...), veb servisa (WFS, AFS...) ili "
+"datoteka na disku."
+
+#: ../../docs/user_manual/processing/toolbox.rst:136
+msgid "Vector input widget"
+msgstr "Kontrola vektorskog ulaza"
+
+#: ../../docs/user_manual/processing/toolbox.rst:138
+msgid "**Drag-and-drop as convenient alternative for layer selection**"
+msgstr "**Prevlačenje kao praktična mogućnost izbora sloja**"
+
+#: ../../docs/user_manual/processing/toolbox.rst:140
+msgid ""
+"Besides selecting from the drop-down menu or browsing sources, you can also "
+"drag and drop a layer from the :guilabel:`Layers` or :guilabel:`Browser` "
+"panel, or from the Operating System file explorer directly into the "
+"combobox."
+msgstr ""
+"Pored izbora iz padajućeg menija ili pregledanja izvora, možete prevući sloj"
+" iz panela :guilabel:`Slojevi` ili :guilabel:`Pregledač`, ili iz sistemskog "
+"pregledača datoteka, neposredno u kombinovano polje."
+
+#: ../../docs/user_manual/processing/toolbox.rst:145
+msgid ""
+"By default, the layer widget shows the CRS of the layer along with its name."
+" If you do not want to see this additional information, you can disable this"
+" functionality in the Processing Settings dialog, unchecking the "
+":menuselection:`General --> Show layer CRS definition in selection boxes` "
+"option."
+msgstr ""
+"Kontrola sloja podrazumevano prikazuje CRS uz naziv sloja. Ako ne želite ovu"
+" dodatnu informaciju, isključite funkciju u dijalogu podešavanja obrade tako"
+" što ćete isključiti :menuselection:`Opšte --> Prikaži definiciju CRS-a "
+"sloja u poljima za izbor`."
+
+#: ../../docs/user_manual/processing/toolbox.rst:150
+msgid "The vector input widget also has following features:"
+msgstr "Kontrola vektorskog ulaza ima i sledeće mogućnosti:"
+
+#: ../../docs/user_manual/processing/toolbox.rst:152
+msgid ""
+"an iterator |iterate| button: If toggled, the algorithm will be executed "
+"iteratively on each one of its features, instead of just once for the whole "
+"layer, producing as many outputs as times the algorithm is executed. This "
+"allows for automating the process when all features in a layer have to be "
+"processed separately. If the algorithm contains several input vectors you "
+"can iterate over, the iteration will be processed only on the first toggled "
+"parameter, in the order parameters are declared in the algorithm."
+msgstr ""
+"dugme za iteraciju |iterate|: ako je uključeno, algoritam se izvršava "
+"zasebno nad svakim objektom, umesto jednom nad celim slojem, i pravi po "
+"jedan izlaz za svako izvršavanje. To automatizuje postupak kada sve objekte "
+"sloja treba obraditi odvojeno. Ako algoritam sadrži više vektorskih ulaza "
+"nad kojima je moguća iteracija, ona se primenjuje samo na prvi uključeni "
+"parametar prema redosledu deklarisanja parametara."
+
 #: ../../docs/user_manual/processing/toolbox.rst:518
 msgid "iterate"
 msgstr "iterate"
+
+#: ../../docs/user_manual/processing/toolbox.rst:160
+msgid ""
+"|options| :sup:`Advanced options` button to adjust settings to use for that "
+"specific parameter. These settings concern:"
+msgstr ""
+"dugme |options| :sup:`Napredne opcije` za prilagođavanje podešavanja "
+"određenog parametra. Ona obuhvataju:"
+
+#: ../../docs/user_manual/processing/toolbox.rst:163
+msgid ""
+":guilabel:`Invalid feature filtering`: allows the :ref:`default method "
+"<processing_general_settings>` for handling features with invalid geometries"
+" to be overridden"
+msgstr ""
+":guilabel:`Filtriranje neispravnih objekata`: omogućava zamenu "
+":ref:`podrazumevanog metoda <processing_general_settings>` postupanja sa "
+"objektima neispravne geometrije"
+
+#: ../../docs/user_manual/processing/toolbox.rst:165
+msgid ""
+":guilabel:`Limit features processed`: optional limit on number of features "
+"processed from the source"
+msgstr ""
+":guilabel:`Ograniči broj obrađenih objekata`: opciono ograničenje broja "
+"objekata koji se obrađuju iz izvora"
+
+#: ../../docs/user_manual/processing/toolbox.rst:166
+msgid ""
+":guilabel:`Feature filter`: allows to enter an expression to subset the "
+"layer dynamically when running the tool, avoiding the need for separate "
+"steps to set layer filters or create layer subsets."
+msgstr ""
+":guilabel:`Filter objekata`: omogućava unos izraza za dinamičko izdvajanje "
+"podskupa sloja pri pokretanju alatke, bez zasebnih koraka za podešavanje "
+"filtera ili pravljenje podskupova."
+
+#: ../../docs/user_manual/processing/toolbox.rst:175
+msgid "Advanced options for vector input widget"
+msgstr "Napredne opcije kontrole vektorskog ulaza"
+
+#: ../../docs/user_manual/processing/toolbox.rst:177
+msgid ""
+"It is also possible to limit the algorithm execution on the vector layer to "
+"its :guilabel:`Selected features only`."
+msgstr ""
+"Izvršavanje algoritma nad vektorskim slojem možete ograničiti i na "
+":guilabel:`Samo izabrane objekte`."
+
+#: ../../docs/user_manual/processing/toolbox.rst:179
+msgid ""
+"A **table**, to select from a list of all available in QGIS. Non-spatial "
+"tables are loaded into QGIS like vector layers, and use the :ref:`same "
+"widget <vector_widget>`."
+msgstr ""
+"**Tabela**, koju birate sa liste svih dostupnih u QGIS-u. Neprostorne tabele"
+" učitavaju se kao vektorski slojevi i koriste :ref:`istu kontrolu "
+"<vector_widget>`."
+
+#: ../../docs/user_manual/processing/toolbox.rst:181
+msgid ""
+"A **raster layer**, to select from a list of all raster layers available in "
+"QGIS. The selector contains as well a :guilabel:`...` button on its right-"
+"hand side, to let you select filenames that represent layers currently not "
+"loaded in QGIS."
+msgstr ""
+"**Rasterski sloj**, koji birate sa liste svih rasterskih slojeva dostupnih u"
+" QGIS-u. Izbornik ima i dugme :guilabel:`...` desno za izbor datoteka "
+"slojeva koji trenutno nisu učitani u QGIS."
+
+#: ../../docs/user_manual/processing/toolbox.rst:190
+msgid "Raster input widget"
+msgstr "Kontrola rasterskog ulaza"
+
+#: ../../docs/user_manual/processing/toolbox.rst:192
+msgid "An **option**, to choose from a selection list of possible options."
+msgstr "**Opcija**, koju birate sa liste mogućih opcija."
+
+#: ../../docs/user_manual/processing/toolbox.rst:193
+msgid ""
+"A **numerical value**, to be introduced in a spin box. In some contexts "
+"(when the parameter applies at the feature level and not at the layer's), "
+"you will find a |dataDefine| :sup:`Data-defined override` button by its "
+"side, allowing you to open the :ref:`expression builder "
+"<vector_expressions>` and enter a mathematical expression to generate "
+"variable values for the parameter. Some useful variables related to data "
+"loaded into QGIS can be added to your expression, so you can select a value "
+"derived from any of these variables, such as the cell size of a layer or the"
+" northernmost coordinate of another one."
+msgstr ""
+"**Brojčana vrednost**, koja se unosi u polje sa strelicama. U nekim "
+"slučajevima (kada se parametar primenjuje na pojedinačne objekte, a ne na "
+"sloj) pored je dugme |dataDefine| :sup:`Zamena definisana podacima`, kojim "
+"otvarate :ref:`graditelj izraza <vector_expressions>` i unosite matematički "
+"izraz za generisanje promenljivih vrednosti parametra. Izrazu možete dodati "
+"korisne promenljive povezane sa učitanim podacima, pa iz njih izvesti "
+"vrednost, poput veličine ćelije sloja ili najsevernije koordinate drugog "
+"sloja."
 
 #: ../../docs/user_manual/processing/toolbox.rst:508
 msgid "dataDefine"
 msgstr "dataDefine"
 
+#: ../../docs/user_manual/processing/toolbox.rst:207
+msgid "Expression based input"
+msgstr "Ulaz zasnovan na izrazu"
+
+#: ../../docs/user_manual/processing/toolbox.rst:209
+msgid ""
+"A **range**, with min and max values to be introduced in two text boxes."
+msgstr ""
+"**Raspon**, sa minimalnom i maksimalnom vrednošću koje se unose u dva "
+"tekstualna polja."
+
+#: ../../docs/user_manual/processing/toolbox.rst:210
+msgid "A **text string**, to be introduced in a text box."
+msgstr "**Tekstualna niska**, koja se unosi u tekstualno polje."
+
+#: ../../docs/user_manual/processing/toolbox.rst:211
+msgid ""
+"A **field**, to choose from the attributes table of a vector layer or a "
+"single table selected in another parameter."
+msgstr ""
+"**Polje**, koje birate iz tabele atributa vektorskog sloja ili zasebne "
+"tabele izabrane drugim parametrom."
+
+#: ../../docs/user_manual/processing/toolbox.rst:213
+msgid ""
+"A **coordinate reference system**. You can select it among the recently used"
+" ones from the drop-down list or from the :ref:`CRS selection "
+"<crs_selector>` dialog that appears when you click on the button on the "
+"right-hand side."
+msgstr ""
+"**Koordinatni referentni sistem**. Možete ga izabrati među nedavno "
+"korišćenim sistemima iz padajuće liste ili u dijalogu :ref:`Izbor CRS-a "
+"<crs_selector>` koji se otvara dugmetom desno."
+
+#: ../../docs/user_manual/processing/toolbox.rst:217
+msgid "**Drag-and-drop as convenient shortcut for CRS selection**"
+msgstr "**Prevlačenje kao praktična prečica za izbor CRS-a**"
+
+#: ../../docs/user_manual/processing/toolbox.rst:219
+msgid ""
+"You can also drag a layer from the Layers panel and drop it onto the CRS "
+"widget. The widget will automatically set its CRS to match the dropped "
+"layer's."
+msgstr ""
+"Možete prevući i sloj iz panela Slojevi na kontrolu CRS-a. Ona će automatski"
+" postaviti CRS koji odgovara prevučenom sloju."
+
+#: ../../docs/user_manual/processing/toolbox.rst:222
+msgid ""
+"An **extent**, a text box defining a rectangle through its corners "
+"coordinate in the format ``xmin, xmax, ymin, ymax``. Press the "
+"|mapIdentification| :sup:`Set to current map canvas extent` button to use "
+"the map canvas extent. Clicking the arrow on the right-hand side of the "
+"value selector, a pop-up menu will appear, giving you options to:"
+msgstr ""
+"**Prostorni obuhvat**, tekstualno polje koje definiše pravougaonik "
+"koordinatama uglova u formatu ``xmin, xmax, ymin, ymax``. Pritisnite dugme "
+"|mapIdentification| :sup:`Postavi na trenutni prostorni obuhvat platna "
+"karte` da koristite obuhvat platna. Klik na strelicu desno od izbornika "
+"vrednosti otvara meni sa opcijama:"
+
 #: ../../docs/user_manual/processing/toolbox.rst:520
 msgid "mapIdentification"
 msgstr "mapIdentification"
+
+#: ../../docs/user_manual/processing/toolbox.rst:228
+msgid ""
+":menuselection:`Calculate from layer -->`: fills the text box with the "
+"coordinates of the bounding box of a layer to select among the loaded ones"
+msgstr ""
+":menuselection:`Izračunaj iz sloja -->`: popunjava tekstualno polje "
+"koordinatama graničnog pravougaonika sloja koji birate među učitanima"
+
+#: ../../docs/user_manual/processing/toolbox.rst:230
+msgid ""
+":menuselection:`Calculate from layout map -->`: fills the text box with the "
+"coordinates of a map item selected from a layout in the current project"
+msgstr ""
+":menuselection:`Izračunaj iz karte rasporeda -->`: popunjava tekstualno "
+"polje koordinatama stavke karte izabrane iz rasporeda trenutnog projekta"
+
+#: ../../docs/user_manual/processing/toolbox.rst:232
+msgid ""
+":menuselection:`Calculate from bookmark -->`: fills the text box with the "
+"coordinates of a saved bookmark"
+msgstr ""
+":menuselection:`Izračunaj iz obeleživača -->`: popunjava tekstualno polje "
+"koordinatama sačuvanog obeleživača"
+
+#: ../../docs/user_manual/processing/toolbox.rst:234
+msgid "|mapIdentification| :guilabel:`Use current map canvas extent`"
+msgstr ""
+"|mapIdentification| :guilabel:`Koristi trenutni prostorni obuhvat platna "
+"karte`"
+
+#: ../../docs/user_manual/processing/toolbox.rst:235
+msgid ""
+":guilabel:`Draw on canvas`: the parameters window will hide itself, so you "
+"can click and drag onto the canvas. Once you have defined the extent "
+"rectangle, the dialog will reappear, containing the values in the extent "
+"text box."
+msgstr ""
+":guilabel:`Nacrtaj na platnu`: prozor parametara se skriva kako biste "
+"prevlačenjem na platnu definisali pravougaonik obuhvata. Zatim se dijalog "
+"ponovo prikazuje sa vrednostima u polju prostornog obuhvata."
+
+#: ../../docs/user_manual/processing/toolbox.rst:245
+msgid "Extent selector"
+msgstr "Izbornik prostornog obuhvata"
+
+#: ../../docs/user_manual/processing/toolbox.rst:247
+msgid ""
+"A **list of elements** (whether raster or vector layers, tables, fields) to "
+"select from. Click on the :guilabel:`...` button at the left of the option "
+"to see a dialog like the following one. Multiple selection is allowed and "
+"when the dialog is closed, number of selected items is displayed in the "
+"parameter text box widget."
+msgstr ""
+"**Lista elemenata** za izbor, bilo rasterskih ili vektorskih slojeva, tabela"
+" ili polja. Kliknite na dugme :guilabel:`...` levo od opcije da otvorite "
+"dijalog poput sledećeg. Dozvoljen je višestruki izbor, a po zatvaranju "
+"dijaloga broj izabranih stavki prikazuje se u tekstualnom polju parametra."
+
+#: ../../docs/user_manual/processing/toolbox.rst:258
+msgid "Multiple Selection"
+msgstr "Višestruki izbor"
+
+#: ../../docs/user_manual/processing/toolbox.rst:260
+msgid ""
+"A **small table** to be edited by the user. These are used to define "
+"parameters like lookup tables or convolution kernels, among others."
+msgstr ""
+"**Mala tabela** koju korisnik uređuje. Koristi se, između ostalog, za "
+"parametre poput tabela preslikavanja ili konvolucionih jezgara."
+
+#: ../../docs/user_manual/processing/toolbox.rst:263
+msgid ""
+"Click on the button on the right side to see the table and edit its values."
+msgstr "Kliknite na dugme desno da pogledate tabelu i uredite vrednosti."
+
+#: ../../docs/user_manual/processing/toolbox.rst:270
+msgid "Fixed Table"
+msgstr "Fiksna tabela"
+
+#: ../../docs/user_manual/processing/toolbox.rst:272
+msgid ""
+"Depending on the algorithm, the number of rows can be modified or not by "
+"using the buttons on the right side of the window."
+msgstr ""
+"U zavisnosti od algoritma, broj redova se može ili ne može menjati dugmadima"
+" desno u prozoru."
+
+#: ../../docs/user_manual/processing/toolbox.rst:277
+msgid ""
+"Some algorithms require many parameters to run, e.g. in the "
+":ref:`qgisrastercalc` you have to specify manually the cell size, the extent"
+" and the CRS. You can avoid to choose all the parameters manually when the "
+"algorithm has the ``Reference layers`` parameter. With this parameter you "
+"can choose the reference layer and all its properties (cell size, extent, "
+"CRS) will be used."
+msgstr ""
+"Neki algoritmi zahtevaju mnogo parametara, npr. u :ref:`qgisrastercalc` "
+"morate ručno zadati veličinu ćelije, prostorni obuhvat i CRS. Ručni izbor "
+"svih parametara možete izbeći ako algoritam ima parametar ``Reference "
+"layers``. Njime birate referentni sloj čija će se svojstva (veličina ćelije,"
+" obuhvat, CRS) koristiti."
+
+#: ../../docs/user_manual/processing/toolbox.rst:285
+msgid "Logging the execution"
+msgstr "Beleženje izvršavanja"
+
+#: ../../docs/user_manual/processing/toolbox.rst:287
+msgid ""
+"Along with the :guilabel:`Parameters` tab, there is another tab named "
+":guilabel:`Log` (see :numref:`figure_alg_dialog_log` below). Information "
+"provided by the algorithm during its execution is written in this tab, "
+"allowing you to track the execution as well as being aware and having more "
+"details about the algorithm as it runs. You can directly click on the names "
+"of output files, folders, or HTML files listed in the log. Doing so will "
+"open the folder containing the generated file and automatically select it. "
+"Information on algorithm execution is also output in the "
+":menuselection:`View --> Panels --> Log Messages Panel`."
+msgstr ""
+"Pored kartice :guilabel:`Parametri` postoji i kartica :guilabel:`Dnevnik` "
+"(pogledajte :numref:`figure_alg_dialog_log` ispod). U nju se upisuju "
+"informacije koje algoritam pruža tokom rada, pa možete pratiti izvršavanje i"
+" dobiti više detalja. Možete neposredno kliknuti na nazive izlaznih "
+"datoteka, fascikli ili HTML datoteka navedenih u dnevniku. Time se otvara "
+"fascikla sa generisanom datotekom i ona se automatski bira. Informacije o "
+"izvršavanju prikazuju se i u :menuselection:`Prikaz --> Paneli --> Panel "
+"poruka dnevnika`."
+
+#: ../../docs/user_manual/processing/toolbox.rst:297
+msgid ""
+"Notice that not all algorithms write information to the :guilabel:`Log` tab,"
+" and many of them might run silently without producing any output other than"
+" the final files. Check the :guilabel:`Log Messages Panel` in that case."
+msgstr ""
+"Ne upisuju svi algoritmi informacije na karticu :guilabel:`Dnevnik`; mnogi "
+"rade bez poruka i proizvode samo konačne datoteke. Tada proverite "
+":guilabel:`Panel poruka dnevnika`."
+
+#: ../../docs/user_manual/processing/toolbox.rst:307
+msgid "Algorithm Dialog - Log"
+msgstr "Dijalog algoritma — Dnevnik"
+
+#: ../../docs/user_manual/processing/toolbox.rst:309
+msgid ""
+"At the bottom of the :guilabel:`Log` tab you will find buttons to |fileSave|"
+" :guilabel:`Save Log to File`, |editCopy| :guilabel:`Copy Log to Clipboard` "
+"and |clearConsole| :guilabel:`Clear Log`. These are particularly handy when "
+"you have checked the :guilabel:`Keep dialog open after running algorithm` in"
+" the :guilabel:`General` part of the Processing options."
+msgstr ""
+"Pri dnu kartice :guilabel:`Dnevnik` nalaze se dugmad |fileSave| "
+":guilabel:`Sačuvaj dnevnik u datoteku`, |editCopy| :guilabel:`Kopiraj "
+"dnevnik u ostavu` i |clearConsole| :guilabel:`Očisti dnevnik`. Posebno su "
+"korisna kada ste uključili :guilabel:`Ostavi dijalog otvoren posle "
+"izvršavanja algoritma` u odeljku :guilabel:`Opšte` opcija obrade."
 
 #: ../../docs/user_manual/processing/toolbox.rst:516
 msgid "fileSave"
@@ -90,17 +731,470 @@ msgstr "editCopy"
 msgid "clearConsole"
 msgstr "clearConsole"
 
+#: ../../docs/user_manual/processing/toolbox.rst:317
+msgid "Other tools"
+msgstr "Druge alatke"
+
+#: ../../docs/user_manual/processing/toolbox.rst:319
+msgid ""
+"On the right hand side of the dialog you will find a short description of "
+"the algorithm, which will help you understand its purpose and its basic "
+"ideas. If such a description is not available, the description panel will "
+"not be shown."
+msgstr ""
+"Desno u dijalogu nalazi se kratak opis algoritma koji pomaže u razumevanju "
+"njegove namene i osnovnih ideja. Ako opis nije dostupan, panel opisa se ne "
+"prikazuje."
+
+#: ../../docs/user_manual/processing/toolbox.rst:323
+msgid ""
+"For a more detailed help file, which might include description of every "
+"parameter it uses, or examples, you will find a :guilabel:`Help` button at "
+"the bottom of the dialog bringing you to the :ref:`Processing algorithms "
+"documentation <processing_algs>` or to the provider documentation (for some "
+"third-party providers)."
+msgstr ""
+"Za detaljniju pomoć, koja može sadržati opis svakog parametra ili primere, "
+"pri dnu dijaloga nalazi se dugme :guilabel:`Pomoć`. Ono vodi u "
+":ref:`dokumentaciju algoritama obrade <processing_algs>` ili dokumentaciju "
+"dobavljača (za neke dobavljače drugih autora)."
+
+#: ../../docs/user_manual/processing/toolbox.rst:329
+msgid ""
+"The :menuselection:`Advanced -->` menu provides functions to reuse the "
+"configuration defined in the dialog without running the algorithm:"
+msgstr ""
+"Meni :menuselection:`Napredno -->` pruža funkcije za ponovnu upotrebu "
+"podešavanja iz dijaloga bez pokretanja algoritma:"
+
+#: ../../docs/user_manual/processing/toolbox.rst:332
+msgid ""
+"|settings| :guilabel:`Algorithm Settings...`: allows to override processing "
+"settings for the current algorithm execution. More details at "
+":ref:`alg_override_setting`."
+msgstr ""
+"|settings| :guilabel:`Podešavanja algoritma...`: omogućava zamenu "
+"podešavanja obrade za trenutno izvršavanje algoritma. Više detalja u "
+":ref:`alg_override_setting`."
+
 #: ../../docs/user_manual/processing/toolbox.rst:536
 msgid "settings"
 msgstr "settings"
+
+#: ../../docs/user_manual/processing/toolbox.rst:334
+msgid ""
+"|pythonFile| :guilabel:`Copy as Python Command`: allows for easy copying of "
+"the equivalent :ref:`PyQGIS command <processing_console>` to run the tool "
+"using the parameters defined in the dialog"
+msgstr ""
+"|pythonFile| :guilabel:`Kopiraj kao Python naredbu`: olakšava kopiranje "
+"odgovarajuće :ref:`PyQGIS naredbe <processing_console>` za pokretanje alatke"
+" sa parametrima zadatim u dijalogu"
+
+#: ../../docs/user_manual/processing/toolbox.rst:336
+msgid ""
+"|terminal| :guilabel:`Copy as qgis_process Command`: allows for easy "
+"generation of :ref:`qgis_process command <processing_standalone>`, including"
+" its environment settings like the distance units, area units, ellipsoid, "
+"and any tricky parameter values like GeoPackage outputs with specific layers"
+msgstr ""
+"|terminal| :guilabel:`Kopiraj kao qgis_process naredbu`: olakšava "
+"generisanje :ref:`qgis_process naredbe <processing_standalone>`, uključujući"
+" podešavanja okruženja poput jedinica rastojanja, jedinica površine, "
+"elipsoida i složenih vrednosti parametara, kao što su GeoPackage izlazi sa "
+"određenim slojevima"
 
 #: ../../docs/user_manual/processing/toolbox.rst:538
 msgid "terminal"
 msgstr "terminal"
 
+#: ../../docs/user_manual/processing/toolbox.rst:340
+msgid ""
+"|editCopy| :guilabel:`Copy as JSON`: all the settings of the command are "
+"copied in a :file:`JSON` format, ready to be consumed by qgis_process. This "
+"is a convenient way to see the expected format of the commands, even for "
+"complex parameters (like TIN interpolation parameters). You can store these "
+"easily and then restore them later by pasting the values."
+msgstr ""
+"|editCopy| :guilabel:`Kopiraj kao JSON`: sva podešavanja naredbe kopiraju se"
+" u formatu :file:`JSON`, spremnom za qgis_process. To je praktičan način "
+"pregleda očekivanog formata naredbi, čak i za složene parametre (poput "
+"parametara TIN interpolacije). Možete ih lako sačuvati i kasnije vratiti "
+"lepljenjem vrednosti."
+
+#: ../../docs/user_manual/processing/toolbox.rst:345
+msgid "|editPaste| :guilabel:`Paste Settings` in a :file:`JSON` format"
+msgstr "|editPaste| :guilabel:`Nalepi podešavanja` u formatu :file:`JSON`"
+
 #: ../../docs/user_manual/processing/toolbox.rst:512
 msgid "editPaste"
 msgstr "editPaste"
+
+#: ../../docs/user_manual/processing/toolbox.rst:348
+msgid ""
+"The :guilabel:`Run as Batch Process...` button triggers the :ref:`batch "
+"processing mode <processing_batch>` allowing to configure and run multiple "
+"instances of the algorithm with a variety of parameters. A :guilabel:`Run as"
+" Single Process...` button helps you switch back from the batch mode."
+msgstr ""
+"Dugme :guilabel:`Pokreni kao grupni proces...` uključuje :ref:`režim grupne "
+"obrade <processing_batch>` za podešavanje i pokretanje više instanci "
+"algoritma sa različitim parametrima. Dugme :guilabel:`Pokreni kao "
+"pojedinačni proces...` vraća vas iz grupnog režima."
+
+#: ../../docs/user_manual/processing/toolbox.rst:353
+msgid ""
+"When an algorithm execution finishes (either successfully or not), a new "
+"button :guilabel:`Change Parameters` is shown as long as the :guilabel:`Log`"
+" tab is active."
+msgstr ""
+"Kada se izvršavanje algoritma završi, uspešno ili ne, prikazuje se novo "
+"dugme :guilabel:`Promeni parametre` dok god je kartica :guilabel:`Dnevnik` "
+"aktivna."
+
+#: ../../docs/user_manual/processing/toolbox.rst:359
+msgid "Override algorithm settings"
+msgstr "Zamena podešavanja algoritma"
+
+#: ../../docs/user_manual/processing/toolbox.rst:361
+msgid ""
+"Triggered from within the :guilabel:`Advanced` drop-down menu at the bottom "
+"of an algorithm dialog, the |settings| :guilabel:`Algorithm Settings...` "
+"shows a panel allowing users to control general processing settings which "
+"apply to that algorithm execution only. It is intended to be a place where a"
+" user can override their :ref:`global processing settings "
+"<processing_general_settings>` on an ad-hoc basis without having to change "
+"their usual default settings."
+msgstr ""
+"Opcija |settings| :guilabel:`Podešavanja algoritma...` iz padajućeg menija "
+":guilabel:`Napredno` pri dnu dijaloga otvara panel za upravljanje opštim "
+"podešavanjima obrade koja važe samo za to izvršavanje algoritma. Namenjen je"
+" povremenoj zameni :ref:`opštih podešavanja obrade "
+"<processing_general_settings>` bez promene uobičajenih podrazumevanih "
+"vrednosti."
+
+#: ../../docs/user_manual/processing/toolbox.rst:367
+msgid "Settings that can be overridden are:"
+msgstr "Mogu se zameniti sledeća podešavanja:"
+
+#: ../../docs/user_manual/processing/toolbox.rst:369
+msgid ""
+":guilabel:`Invalid feature filtering`: unlike the existing per-parameter "
+"setting override for this, setting the handling method here will apply to "
+"**ALL inputs** for the algorithm"
+msgstr ""
+":guilabel:`Filtriranje neispravnih objekata`: za razliku od postojeće zamene"
+" po parametru, ovde zadati metod primenjuje se na **SVE ulaze** algoritma"
+
+#: ../../docs/user_manual/processing/toolbox.rst:371
+msgid ""
+":guilabel:`Calculation settings`, such as :guilabel:`Distance units` and "
+":guilabel:`Area units` to use for distance/area measurements"
+msgstr ""
+":guilabel:`Podešavanja izračunavanja`, poput :guilabel:`Jedinica rastojanja`"
+" i :guilabel:`Jedinica površine` za merenja rastojanja/površine"
+
+#: ../../docs/user_manual/processing/toolbox.rst:373
+msgid ""
+":guilabel:`Environment settings`, such as :guilabel:`Temporary folder` and "
+":guilabel:`Number of threads to use`"
+msgstr ""
+":guilabel:`Podešavanja okruženja`, poput :guilabel:`Privremene fascikle` i "
+":guilabel:`Broja niti za korišćenje`"
+
+#: ../../docs/user_manual/processing/toolbox.rst:377
+msgid "A note on projections"
+msgstr "Napomena o projekcijama"
+
+#: ../../docs/user_manual/processing/toolbox.rst:379
+msgid ""
+"Processing algorithm execution are always performed in the input layer "
+"coordinate reference system (CRS). Due to QGIS's on-the-fly reprojecting "
+"capabilities, although two layers might seem to overlap and match, that "
+"might not be true if their original coordinates are used without "
+"reprojecting them onto a common coordinate system. Whenever you use more "
+"than one layer as input to a :ref:`QGIS native algorithm <qgis_algorithms>`,"
+" whether vector or raster, the layers will all be reprojected to match the "
+"coordinate reference system of the first input layer."
+msgstr ""
+"Algoritmi obrade uvek se izvršavaju u koordinatnom referentnom sistemu (CRS)"
+" ulaznog sloja. Zbog QGIS reprojekcije u hodu, dva sloja mogu izgledati kao "
+"da se preklapaju i poklapaju, iako to ne važi za njihove izvorne koordinate "
+"bez reprojekcije u zajednički sistem. Kada koristite više ulaznih slojeva za"
+" :ref:`izvorni QGIS algoritam <qgis_algorithms>`, bilo vektorski ili "
+"rasterski, svi se reprojektuju u CRS prvog ulaznog sloja."
+
+#: ../../docs/user_manual/processing/toolbox.rst:388
+msgid ""
+"This is however less true for most of the external applications whose "
+"algorithms are exposed through the processing framework as they assume that "
+"all of the layers are already in a common coordinate system and ready to be "
+"analyzed."
+msgstr ""
+"To, međutim, uglavnom ne važi za spoljašnje aplikacije čiji su algoritmi "
+"dostupni kroz radni okvir za obradu: one pretpostavljaju da su svi slojevi "
+"već u zajedničkom koordinatnom sistemu i spremni za analizu."
+
+#: ../../docs/user_manual/processing/toolbox.rst:392
+msgid ""
+"By default, the parameters dialog will show a description of the CRS of each"
+" layer along with its name, making it easy to select layers that share the "
+"same CRS to be used as input layers. If you do not want to see this "
+"additional information, you can disable this functionality in the Processing"
+" settings dialog, unchecking the :guilabel:`Show layer CRS definition in "
+"selection boxes` option."
+msgstr ""
+"Dijalog parametara podrazumevano prikazuje opis CRS-a svakog sloja uz njegov"
+" naziv, što olakšava izbor ulaznih slojeva sa istim CRS-om. Ako ne želite te"
+" dodatne informacije, isključite funkciju u dijalogu podešavanja obrade "
+"opcijom :guilabel:`Prikaži definiciju CRS-a sloja u poljima za izbor`."
+
+#: ../../docs/user_manual/processing/toolbox.rst:398
+msgid ""
+"If you try to execute an algorithm using as input two or more layers with "
+"unmatching CRSs, a warning dialog will be shown. This occurs thanks to the "
+":guilabel:`Warn before executing if layer CRS's do not match` option."
+msgstr ""
+"Ako pokušate da izvršite algoritam sa dva ili više ulaznih slojeva "
+"različitih CRS-ova, prikazaće se upozorenje. To omogućava opcija "
+":guilabel:`Upozori pre izvršavanja ako se CRS-ovi slojeva ne podudaraju`."
+
+#: ../../docs/user_manual/processing/toolbox.rst:402
+msgid ""
+"You still can execute the algorithm, but be aware that in most cases that "
+"will produce wrong results, such as empty layers due to input layers not "
+"overlapping."
+msgstr ""
+"Algoritam ipak možete izvršiti, ali imajte u vidu da će to u većini "
+"slučajeva dati pogrešne rezultate, poput praznih slojeva jer se ulazni "
+"slojevi ne preklapaju."
+
+#: ../../docs/user_manual/processing/toolbox.rst:405
+msgid "**Use Processing algorithms to do intermediate reprojection**"
+msgstr "**Koristite algoritme obrade za međukorak reprojekcije**"
+
+#: ../../docs/user_manual/processing/toolbox.rst:407
+msgid ""
+"When an algorithm can not successfully perform on multiple input layers due "
+"to unmatching CRSs, use QGIS internal algorithm such as "
+":ref:`qgisreprojectlayer` to perform layers' reprojection to the same CRS "
+"before executing the algorithm using these outputs."
+msgstr ""
+"Kada algoritam ne može pravilno da obradi više ulaznih slojeva zbog "
+"različitih CRS-ova, prvo ih reprojektujte u zajednički CRS ugrađenim QGIS "
+"algoritmom poput :ref:`qgisreprojectlayer`, pa koristite te izlaze za "
+"izvršavanje algoritma."
+
+#: ../../docs/user_manual/processing/toolbox.rst:415
+msgid "Data objects generated by algorithms"
+msgstr "Objekti podataka koje generišu algoritmi"
+
+#: ../../docs/user_manual/processing/toolbox.rst:417
+msgid ""
+"Data objects generated by an algorithm can be of different types. They can "
+"be a layer (vector with or without geometry, raster, mesh, point cloud, "
+"...), stored as a plain file on disk or in a database, text-based files such"
+" as :file:`qml` style file or graphics :file:`.html` file, a folder, ..."
+msgstr ""
+"Objekti podataka koje algoritam generiše mogu biti različitih tipova: sloj "
+"(vektorski sa geometrijom ili bez nje, rasterski, mrežni, oblak tačaka...) "
+"sačuvan u datoteci na disku ili bazi podataka, tekstualne datoteke poput "
+"stila :file:`qml` ili grafičke datoteke :file:`.html`, fascikla..."
+
+#: ../../docs/user_manual/processing/toolbox.rst:422
+msgid ""
+"The parameters dialog will contain a widget corresponding to the needed "
+"output, where you can type the output channel to use for saving it. An "
+"output channel contains the information needed to save the resulting object "
+"somewhere. In the most usual case, you will save it to a file, but in the "
+"case of vector layers, and when they are generated by native algorithms "
+"(algorithms not using external applications) you can also save to a "
+"PostgreSQL, GeoPackage or SpatiaLite database, or a memory layer."
+msgstr ""
+"Dijalog parametara sadrži kontrolu za potreban izlaz, gde možete uneti "
+"izlazni kanal za čuvanje. Izlazni kanal sadrži informacije potrebne da se "
+"rezultat negde sačuva. Najčešće se čuva u datoteku, ali vektorske slojeve "
+"koje generišu izvorni algoritmi (bez spoljašnjih aplikacija) možete sačuvati"
+" i u PostgreSQL, GeoPackage ili SpatiaLite bazu ili kao sloj u memoriji."
+
+#: ../../docs/user_manual/processing/toolbox.rst:429
+msgid ""
+"The **output** parameter for setting the result of the algorithm execution "
+"provides a text box for filling the path to the output result, and a drop-"
+"down :menuselection:`...` button for additional options (the availability "
+"depends on the algorithm you run):"
+msgstr ""
+"**Izlazni** parametar za rezultat izvršavanja algoritma sadrži tekstualno "
+"polje za putanju rezultata i padajuće dugme :menuselection:`...` sa dodatnim"
+" opcijama, čija dostupnost zavisi od algoritma:"
+
+#: ../../docs/user_manual/processing/toolbox.rst:434
+msgid ""
+":guilabel:`Skip Output`: if you are not interested in a given output of the "
+"algorithm"
+msgstr ""
+":guilabel:`Preskoči izlaz`: ako vas određeni izlaz algoritma ne zanima"
+
+#: ../../docs/user_manual/processing/toolbox.rst:435
+msgid ""
+":guilabel:`Create Temporary Layer` (``TEMPORARY_OUTPUT``): the output is "
+"stored in a vector :ref:`temporary scratch layer "
+"<vector_new_scratch_layer>`."
+msgstr ""
+":guilabel:`Napravi privremeni sloj` (``TEMPORARY_OUTPUT``): izlaz se čuva u "
+"vektorskom :ref:`privremenom radnom sloju <vector_new_scratch_layer>`."
+
+#: ../../docs/user_manual/processing/toolbox.rst:437
+msgid ""
+":guilabel:`Save to File…`: you will be prompted with a save file dialog, "
+"where you can select the desired file path. Supported file extensions are "
+"shown in the file format selector of the dialog, depending on the kind of "
+"output and the algorithm."
+msgstr ""
+":guilabel:`Sačuvaj u datoteku…`: otvara dijalog za čuvanje u kome birate "
+"željenu putanju. Podržane ekstenzije prikazuju se u izborniku formata, u "
+"zavisnosti od tipa izlaza i algoritma."
+
+#: ../../docs/user_manual/processing/toolbox.rst:442
+msgid ""
+"The format of the output is defined by the filename extension. The supported"
+" formats depend on what is supported by the algorithm itself. To select a "
+"format, just select the corresponding file extension (or add it, if you are "
+"directly typing the file path instead). If the extension of the file path "
+"you entered does not match any of the supported formats, a default extension"
+" will be appended to the file path, and the file format corresponding to "
+"that extension will be used to save the layer or table. Default extensions "
+"are :file:`.dbf` for tables, :file:`.tif` for raster layers and "
+":file:`.gpkg` for vector layers. These can be modified in the setting "
+"dialog, selecting any other of the formats supported by QGIS."
+msgstr ""
+"Izlazni format određuje ekstenzija naziva datoteke. Podržani formati zavise "
+"od samog algoritma. Za izbor formata izaberite odgovarajuću ekstenziju ili "
+"je dodajte ako neposredno unosite putanju. Ako ekstenzija ne odgovara "
+"podržanim formatima, putanji se dodaje podrazumevana i sloj ili tabela "
+"čuvaju se u tom formatu. Podrazumevane ekstenzije su :file:`.dbf` za tabele,"
+" :file:`.tif` za rasterske i :file:`.gpkg` za vektorske slojeve. Možete ih "
+"promeniti u dijalogu podešavanja izborom drugog QGIS podržanog formata."
+
+#: ../../docs/user_manual/processing/toolbox.rst:453
+msgid ""
+"You can set a default folder for output data objects. Go to the settings "
+"dialog (you can open it from the :menuselection:`Settings --> Options --> "
+"Processing` menu), and in the :guilabel:`General` group, you will find a "
+"parameter named :guilabel:`Output folder`. This output folder is used as the"
+" default path in case you type just a filename with no path (i.e., "
+":file:`myfile.shp`) when executing an algorithm."
+msgstr ""
+"Možete postaviti podrazumevanu fasciklu za izlazne podatke. Otvorite dijalog"
+" podešavanja iz menija :menuselection:`Podešavanja --> Opcije --> Obrada` i "
+"u grupi :guilabel:`Opšte` pronađite parametar :guilabel:`Izlazna fascikla`. "
+"Ona se koristi kao podrazumevana putanja kada pri izvršavanju unesete samo "
+"naziv datoteke bez putanje (npr. :file:`myfile.shp`)."
+
+#: ../../docs/user_manual/processing/toolbox.rst:458
+msgid ""
+":guilabel:`Save to a Temporary File`: if you do not enter any filename in "
+"the output text box (or select the corresponding option in the context "
+"menu), the result will be saved as a temporary file in the corresponding "
+"default file format, and it will be deleted once you exit QGIS (take care "
+"with that, in case you save your project and it contains temporary layers). "
+"The file is saved in the default ``TEMP`` folder on the machine, if "
+":ref:`not overridden <overidden_temp_folder>`."
+msgstr ""
+":guilabel:`Sačuvaj u privremenu datoteku`: ako ne unesete naziv u izlazno "
+"polje ili izaberete odgovarajuću opciju kontekstnog menija, rezultat se čuva"
+" kao privremena datoteka u podrazumevanom formatu i briše po izlasku iz "
+"QGIS-a (imajte to u vidu ako čuvate projekat sa privremenim slojevima). "
+"Datoteka se čuva u podrazumevanoj fascikli ``TEMP`` računara, osim ako je "
+":ref:`zamenjena <overidden_temp_folder>`."
+
+#: ../../docs/user_manual/processing/toolbox.rst:465
+msgid ""
+":guilabel:`Save to Geopackage…`: the output layer will be saved as a named "
+"table of a new or existing GeoPackage database"
+msgstr ""
+":guilabel:`Sačuvaj u GeoPackage…`: izlazni sloj čuva se kao imenovana tabela"
+" nove ili postojeće GeoPackage baze"
+
+#: ../../docs/user_manual/processing/toolbox.rst:467
+msgid ""
+":guilabel:`Save to Database Table…`: the output layer will be saved as a new"
+" table in a database such as GeoPackage, SpatiaLite, PostgreSQL or MS SQL "
+"Server. A connection should already exist. You'll need to provide the name "
+"of the new table and depending on the type of target database, select a "
+"schema,"
+msgstr ""
+":guilabel:`Sačuvaj u tabelu baze podataka…`: izlazni sloj čuva se kao nova "
+"tabela u GeoPackage, SpatiaLite, PostgreSQL ili MS SQL Server bazi. Veza već"
+" treba da postoji. Morate navesti naziv nove tabele i, zavisno od ciljne "
+"baze, izabrati šemu,"
+
+#: ../../docs/user_manual/processing/toolbox.rst:471
+msgid ""
+":guilabel:`Append to Layer…`: adds features output by the algorithm to an "
+"existing layer. Upon selecting the target layer, a field mapping panel "
+"opens, allowing to manually set how fields from the output layer are mapped "
+"to the target layer's fields."
+msgstr ""
+":guilabel:`Dodaj u sloj…`: dodaje objekte koje algoritam proizvede u "
+"postojeći sloj. Posle izbora ciljnog sloja otvara se panel preslikavanja "
+"polja, gde ručno određujete kako se polja izlaznog sloja povezuju sa poljima"
+" ciljnog."
+
+#: ../../docs/user_manual/processing/toolbox.rst:477
+msgid ""
+":guilabel:`Save to Directory`: Use a new or existing directory for storing "
+"the algorithm outputs"
+msgstr ""
+":guilabel:`Sačuvaj u direktorijum`: koristi novi ili postojeći direktorijum "
+"za čuvanje izlaza algoritma"
+
+#: ../../docs/user_manual/processing/toolbox.rst:478
+msgid ""
+":guilabel:`Save to a Temporary Directory`: creates a directory within the "
+"set ``TEMP`` folder for storing the algorithm outputs. The files will be "
+"deleted once you exit QGIS."
+msgstr ""
+":guilabel:`Sačuvaj u privremeni direktorijum`: pravi direktorijum u zadatoj "
+"fascikli ``TEMP`` za čuvanje izlaza algoritma. Datoteke se brišu po izlasku "
+"iz QGIS-a."
+
+#: ../../docs/user_manual/processing/toolbox.rst:482
+msgid ""
+"When running an algorithm that uses a vector layer in iterative mode, the "
+"entered file path is used as the base path for all generated files, which "
+"are named using the base name and appending a number representing the index "
+"of the iteration. The file extension (and format) is used for all such "
+"generated files."
+msgstr ""
+"Kada algoritam koristi vektorski sloj u iterativnom režimu, uneta putanja "
+"služi kao osnova svih generisanih datoteka, koje se nazivaju osnovnim "
+"nazivom uz dodat broj indeksa iteracije. Ista ekstenzija i format koriste se"
+" za sve generisane datoteke."
+
+#: ../../docs/user_manual/processing/toolbox.rst:487
+msgid ""
+"Algorithms also generate graphics and text as HTML files. These results are "
+"shown at the end of the algorithm execution in the :guilabel:`Results "
+"Viewer` dialog. This dialog will keep the results produced by any algorithm "
+"during the current session, and can be shown at any time by selecting "
+":menuselection:`Processing --> Results Viewer` from the QGIS main menu."
+msgstr ""
+"Algoritmi generišu i grafikone i tekst u HTML datotekama. Rezultati se "
+"prikazuju po završetku izvršavanja u dijalogu :guilabel:`Pregledač "
+"rezultata`. On čuva rezultate svih algoritama tokom trenutne sesije i može "
+"se otvoriti u svakom trenutku izborom :menuselection:`Obrada --> Pregledač "
+"rezultata` u glavnom QGIS meniju."
+
+#: ../../docs/user_manual/processing/toolbox.rst:493
+msgid ""
+"For layer-based outputs, it is possible to |checkbox| :guilabel:`Open output"
+" file after running algorithm` directly in QGIS, as a new entry in the "
+":guilabel:`Layers` panel. By default, the files are opened."
+msgstr ""
+"Za izlaze u obliku sloja možete |checkbox| :guilabel:`Otvoriti izlaznu "
+"datoteku posle izvršavanja algoritma` neposredno u QGIS-u kao novu stavku "
+"panela :guilabel:`Slojevi`. Datoteke se podrazumevano otvaraju."
 
 #: ../../docs/user_manual/processing/toolbox.rst:504
 msgid "checkbox"
