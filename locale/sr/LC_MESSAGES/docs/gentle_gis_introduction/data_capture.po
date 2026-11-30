@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Vladimir Vukovic, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,6 +35,10 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/gentle_gis_introduction/data_capture.rst:4
+msgid "Data Capture"
+msgstr "Prikupljanje podataka"
+
 #: ../../docs/gentle_gis_introduction/data_capture.rst:7
 msgid "|gentleLogo|"
 msgstr "|gentleLogo|"
@@ -42,6 +46,97 @@ msgstr "|gentleLogo|"
 #: ../../docs/gentle_gis_introduction/data_capture.rst:440
 msgid "gentleLogo"
 msgstr "gentleLogo"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:7
+msgid "Objectives:"
+msgstr "Ciljevi:"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:7
+msgid "Learn how to create and edit vector and attribute data."
+msgstr ""
+"Naučite kako da pravite i uređujete vektorske podatke i podatke o "
+"atributima."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:9
+msgid "Keywords:"
+msgstr "Ključne reči:"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:9
+msgid "Editing, data capture, heads-up, table, database."
+msgstr ""
+"Uređivanje, prikupljanje podataka, digitalizacija na ekranu, tabela, baza "
+"podataka."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:13
+msgid "Overview"
+msgstr "Pregled"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:15
+msgid ""
+"In the previous two topics we looked at vector data. We saw that there are "
+"two key concepts to vector data, namely: **geometry** and **attributes**. "
+"The geometry of a vector feature describes its **shape** and **position**, "
+"while the **attributes** of a vector feature describe its **properties** "
+"(colour, size, age etc.)."
+msgstr ""
+"U prethodne dve teme razmatrali smo vektorske podatke. Videli smo da oni "
+"imaju dva ključna pojma: **geometriju** i **atribute**. Geometrija "
+"vektorskog objekta opisuje njegov **oblik** i **položaj**, dok **atributi** "
+"vektorskog objekta opisuju njegove **osobine** (boju, veličinu, starost "
+"itd.)."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:21
+msgid ""
+"In this section we will look more closely at the process of creating and "
+"editing vector data --- both the geometry and attributes of vector features."
+msgstr ""
+"U ovom odeljku detaljnije ćemo razmotriti postupak pravljenja i uređivanja "
+"vektorskih podataka — i geometrije i atributa vektorskih objekata."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:25
+msgid "How does GIS digital data get stored?"
+msgstr "Kako se čuvaju digitalni GIS podaci?"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:27
+msgid ""
+"Word processors, spreadsheets and graphics packages are all programs that "
+"let you create and edit digital data. Each type of application saves its "
+"data into a particular file format. For example, a graphics program will let"
+" you save your drawing as a :file:`.jpg` JPEG image, word processors let you"
+" save your document as an :file:`.odt` OpenDocument or :file:`.doc` Word "
+"Document, and so on."
+msgstr ""
+"Programi za obradu teksta, tabelarne proračune i grafiku omogućavaju "
+"pravljenje i uređivanje digitalnih podataka. Svaka vrsta aplikacije čuva "
+"podatke u određenom formatu datoteke. Na primer, grafički program omogućava "
+"čuvanje crteža kao JPEG slike :file:`.jpg`, programi za obradu teksta "
+"omogućavaju čuvanje dokumenta kao OpenDocument datoteke :file:`.odt` ili "
+"Word dokumenta :file:`.doc`, i tako dalje."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:33
+msgid ""
+"Just like these other applications, GIS Applications can store their data in"
+" files on the computer hard disk. There are a number of different file "
+"formats for GIS data, but the most common one is probably the 'shape file'. "
+"The name is a little odd in that although we call it a shape file "
+"(singular), it actually consists of at least three different files that work"
+" together to store your digital vector data, as shown in "
+":numref:`table_shapefile`."
+msgstr ""
+"Kao i ove druge aplikacije, GIS aplikacije mogu čuvati podatke u datotekama "
+"na čvrstom disku računara. Postoje različiti formati datoteka za GIS "
+"podatke, ali najčešći je verovatno „shapefile“. Naziv je pomalo neobičan "
+"jer, iako govorimo o jednoj datoteci, ona zapravo obuhvata najmanje tri "
+"različite datoteke koje zajedno čuvaju digitalne vektorske podatke, kao što "
+"je prikazano u :numref:`table_shapefile`."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:42
+msgid "The Basic Files that make up a 'Shapefile'"
+msgstr "Osnovne datoteke koje čine „Shapefile“"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:45
+msgid "Extension"
+msgstr "Ekstenzija"
 
 #: ../../docs/gentle_gis_introduction/data_capture.rst:45
 msgid "Description"
@@ -51,13 +146,220 @@ msgstr "Opis"
 msgid ":file:`.shp`"
 msgstr ":file:`.shp`"
 
+#: ../../docs/gentle_gis_introduction/data_capture.rst:47
+msgid "The geometry of vector features are stored in this file"
+msgstr "U ovoj datoteci čuva se geometrija vektorskih objekata"
+
 #: ../../docs/gentle_gis_introduction/data_capture.rst:49
 msgid ":file:`.dbf`"
 msgstr ":file:`.dbf`"
 
+#: ../../docs/gentle_gis_introduction/data_capture.rst:49
+msgid "The attributes of vector features are stored in this file"
+msgstr "U ovoj datoteci čuvaju se atributi vektorskih objekata"
+
 #: ../../docs/gentle_gis_introduction/data_capture.rst:51
 msgid ":file:`.shx`"
 msgstr ":file:`.shx`"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:51
+msgid ""
+"This file is an index that helps the GIS Application to find features more "
+"quickly."
+msgstr ""
+"Ova datoteka je indeks koji GIS aplikaciji pomaže da brže pronađe objekte."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:54
+msgid ""
+"When you look at the files that make up a shapefile on the computer hard "
+"disk, you will see something like :numref:`figure_shapefile`. If you want to"
+" share vector data stored in shapefiles with another person, it is important"
+" to give them all of the files for that layer. So in the case of the trees "
+"layer shown in :numref:`figure_shapefile`, you would need to give the person"
+" :file:`trees.shp`, :file:`trees.shx`, :file:`trees.dbf`, :file:`trees.prj` "
+"and :file:`trees.qml`."
+msgstr ""
+"Kada pregledate datoteke koje čine shapefile na čvrstom disku računara, "
+"videćete nešto poput prikaza u :numref:`figure_shapefile`. Ako želite da "
+"podelite vektorske podatke sačuvane u shapefile formatu sa drugom osobom, "
+"važno je da joj date sve datoteke tog sloja. Dakle, u slučaju sloja drveća "
+"prikazanog u :numref:`figure_shapefile`, trebalo bi da predate datoteke "
+":file:`trees.shp`, :file:`trees.shx`, :file:`trees.dbf`, :file:`trees.prj` i"
+" :file:`trees.qml`."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:67
+msgid ""
+"The files that make up a ’trees’ shapefile as seen in the computer’s file "
+"manager."
+msgstr ""
+"Datoteke koje čine shapefile „trees“, prikazane u upravljaču datotekama "
+"računara."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:70
+msgid ""
+"Many GIS Applications are also able to store digital data inside a "
+"**database**. In general storing GIS data in a database is a good solution "
+"because the database can store **large amounts** of data **efficiently** and"
+" can provide data to the GIS Application quickly. Using a database also "
+"allows many people to work with the same vector data layers at the same "
+"time. Setting up a database to store GIS data is more complicated than using"
+" shapefiles, so for this topic we will focus on creating and editing "
+"shapefiles."
+msgstr ""
+"Mnoge GIS aplikacije mogu čuvati digitalne podatke i u **bazi podataka**. "
+"Čuvanje GIS podataka u bazi uglavnom je dobro rešenje jer baza može "
+"**efikasno** čuvati **velike količine** podataka i brzo ih pružati GIS "
+"aplikaciji. Upotreba baze podataka takođe omogućava da više ljudi "
+"istovremeno radi sa istim slojevima vektorskih podataka. Podešavanje baze za"
+" čuvanje GIS podataka složenije je od korišćenja shapefile datoteka, pa ćemo"
+" se u ovoj temi usredsrediti na pravljenje i uređivanje shapefile datoteka."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:79
+msgid "Planning before you begin"
+msgstr "Planiranje pre početka"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:81
+msgid ""
+"Before you can create a new vector layer (which will be stored in a "
+"shapefile), you need know what the geometry of that layer will be (point, "
+"polyline or polygon), and you need to know what the attributes of that layer"
+" will be. Let's look at a few examples and it will become clearer how to go "
+"about doing this."
+msgstr ""
+"Pre nego što napravite novi vektorski sloj (koji će se čuvati u shapefile "
+"datoteci), potrebno je da znate kakva će biti geometrija sloja (tačka, "
+"polilinija ili poligon) i koje će atribute sadržati. Pogledajmo nekoliko "
+"primera kako bi bilo jasnije kako tome pristupiti."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:87
+msgid "Example 1: Creating a tourism map"
+msgstr "Primer 1: Pravljenje turističke karte"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:89
+msgid ""
+"Imagine that you want to create a nice tourism map for your local area. Your"
+" vision of the final map is a 1:50 000 toposheet with markers overlaid for "
+"sites of interest to tourists. First, let's think about the geometry. We "
+"know that we can represent a vector layer using point, polyline or polygon "
+"features. Which one makes the most sense for our tourism map? We could use "
+"points if we wanted to mark specific locations such as look out points, "
+"memorials, battle sites and so on. If we wanted to take tourists along a "
+"route, such as a scenic route through a mountain pass, it might make sense "
+"to use polylines. If we have whole areas that are of tourism interest, such "
+"as a nature reserve or a cultural village, polygons might make a good "
+"choice."
+msgstr ""
+"Zamislite da želite da napravite lepu turističku kartu svog kraja. Konačnu "
+"kartu zamišljate kao topografski list razmere 1:50 000 sa oznakama mesta "
+"zanimljivih turistima. Prvo razmislimo o geometriji. Znamo da vektorski sloj"
+" možemo predstaviti tačkastim, polilinijskim ili poligonskim objektima. Šta "
+"ima najviše smisla za našu turističku kartu? Možemo koristiti tačke ako "
+"želimo da označimo određene lokacije, kao što su vidikovci, spomenici, mesta"
+" bitaka i slično. Ako želimo da vodimo turiste određenom trasom, na primer "
+"slikovitim putem kroz planinski prevoj, polilinije mogu biti prikladne. Ako "
+"postoje čitava područja zanimljiva turistima, kao što su rezervat prirode "
+"ili etno-selo, poligoni mogu biti dobar izbor."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:100
+msgid ""
+"As you can see it's often not easy to know what type of geometry you will "
+"need. One common approach to this problem is to make one layer for each "
+"geometry type you need. So, for example, if you look at digital data "
+"provided by the Chief Directorate: Surveys and Mapping, South Africa, they "
+"provide a river areas (polygons) layer and a rivers polyline layer. They use"
+" the river areas (polygons) to represent river stretches that are wide, and "
+"they use river polylines to represent narrow stretches of river. In "
+":numref:`figure_tourism` we can see how our tourism layers might look on a "
+"map if we used all three geometry types."
+msgstr ""
+"Kao što vidite, često nije lako odlučiti koji će vam tip geometrije biti "
+"potreban. Uobičajen pristup je pravljenje zasebnog sloja za svaki potreban "
+"tip geometrije. Na primer, podaci koje pruža južnoafrička Glavna uprava za "
+"premer i kartografiju sadrže sloj rečnih površina (poligona) i sloj rečnih "
+"polilinija. Rečne površine (poligoni) predstavljaju široke delove reka, dok "
+"polilinije predstavljaju uske delove. U :numref:`figure_tourism` vidimo kako"
+" bi naši turistički slojevi mogli izgledati na karti kada bismo koristili "
+"sva tri tipa geometrije."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:115
+msgid ""
+"A map with tourism layers. We have used three different geometry types for "
+"tourism data so that we can properly represent the different kinds of "
+"features needed for our visitors, giving them all the information they need."
+msgstr ""
+"Karta sa turističkim slojevima. Za turističke podatke upotrebili smo tri "
+"različita tipa geometrije kako bismo pravilno predstavili različite vrste "
+"objekata važne posetiocima i pružili im sve potrebne informacije."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:120
+msgid "Example 2: Creating a map of pollution levels along a river"
+msgstr "Primer 2: Pravljenje karte nivoa zagađenja duž reke"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:122
+msgid ""
+"If you wanted to measure pollution levels along the course of a river you "
+"would typically travel along the river in a boat or walk along its banks. At"
+" regular intervals you would stop and take various measurements such as "
+"Dissolved Oxygen (DO) levels, Coliform Bacteria (CB) counts, Turbidity "
+"levels and pH. You would also need to make a map reading of your position or"
+" obtain your position using a GPS receiver."
+msgstr ""
+"Ako želite da merite nivo zagađenja duž rečnog toka, obično biste se kretali"
+" rekom u čamcu ili pešačili njenim obalama. U pravilnim razmacima zastajali "
+"biste i obavljali različita merenja, poput nivoa rastvorenog kiseonika (DO),"
+" broja koliformnih bakterija (CB), zamućenosti i pH vrednosti. Takođe biste "
+"morali da očitate svoj položaj sa karte ili da ga odredite pomoću GPS "
+"prijemnika."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:129
+msgid ""
+"To store the data collected from an exercise like this in a GIS Application,"
+" you would probably create a GIS layer with a point geometry. Using point "
+"geometry makes sense here because each sample taken represents the "
+"conditions at a very specific place."
+msgstr ""
+"Da biste podatke prikupljene na ovaj način sačuvali u GIS aplikaciji, "
+"verovatno biste napravili GIS sloj sa tačkastom geometrijom. Tačkasta "
+"geometrija ovde ima smisla jer svaki uzorak predstavlja uslove na sasvim "
+"određenom mestu."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:134
+msgid ""
+"For the attributes we would want a **field** for each thing that describes "
+"the sample site. So we may end up with an attribute table that looks "
+"something like :numref:`table_river_attributes`."
+msgstr ""
+"Za atribute nam je potrebno po jedno **polje** za svaku osobinu mesta "
+"uzorkovanja. Tako možemo dobiti tabelu atributa nalik onoj u "
+":numref:`table_river_attributes`."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:140
+msgid "River Attributes"
+msgstr "Atributi reke"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:143
+msgid "SampleNo"
+msgstr "BrojUzorka"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:143
+msgid "pH"
+msgstr "pH"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:143
+msgid "DO"
+msgstr "DO"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:143
+msgid "CB"
+msgstr "CB"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:143
+msgid "Turbidity"
+msgstr "Zamućenost"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:143
+msgid "Collector"
+msgstr "Uzorkivač"
 
 #: ../../docs/gentle_gis_introduction/data_capture.rst:143
 msgid "Date"
@@ -67,9 +369,40 @@ msgstr "Datum"
 msgid "1"
 msgstr "1"
 
+#: ../../docs/gentle_gis_introduction/data_capture.rst:145
+msgid "7"
+msgstr "7"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:145
+#: ../../docs/gentle_gis_introduction/data_capture.rst:149
+msgid "6"
+msgstr "6"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:145
+msgid "N"
+msgstr "N"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:145
+msgid "Low"
+msgstr "Niska"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:145
+msgid "Patience"
+msgstr "Patience"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:145
+#: ../../docs/gentle_gis_introduction/data_capture.rst:147
+#: ../../docs/gentle_gis_introduction/data_capture.rst:149
+msgid "12/01/2009"
+msgstr "12/01/2009"
+
 #: ../../docs/gentle_gis_introduction/data_capture.rst:147
 msgid "2"
 msgstr "2"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:147
+msgid "6.8"
+msgstr "6.8"
 
 #: ../../docs/gentle_gis_introduction/data_capture.rst:147
 msgid "5"
@@ -80,6 +413,591 @@ msgstr "5"
 msgid "Y"
 msgstr "Y"
 
+#: ../../docs/gentle_gis_introduction/data_capture.rst:147
+msgid "Medium"
+msgstr "Srednja"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:147
+msgid "Thabo"
+msgstr "Thabo"
+
 #: ../../docs/gentle_gis_introduction/data_capture.rst:149
 msgid "3"
 msgstr "3"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:149
+msgid "6.9"
+msgstr "6.9"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:149
+msgid "High"
+msgstr "Visoka"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:149
+msgid "Victor"
+msgstr "Victor"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:152
+msgid ""
+"Drawing a table like :numref:`table_river_attributes` before you create your"
+" vector layer will let you decide what attribute fields (columns) you will "
+"need. Note that the geometry (positions where samples were taken) is not "
+"shown in the attribute table --- the GIS Application stores it separately!"
+msgstr ""
+"Ako pre pravljenja vektorskog sloja nacrtate tabelu poput "
+":numref:`table_river_attributes`, lakše ćete odlučiti koja su vam polja "
+"atributa (kolone) potrebna. Imajte u vidu da geometrija (položaji mesta "
+"uzorkovanja) nije prikazana u tabeli atributa — GIS aplikacija čuva je "
+"zasebno!"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:158
+msgid "Creating an empty shapefile"
+msgstr "Pravljenje prazne shapefile datoteke"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:160
+msgid ""
+"Once you have planned what features you want to capture into the GIS, and "
+"the geometry type and attributes that each feature should have, you can move"
+" on to the next step of creating an empty shapefile."
+msgstr ""
+"Kada isplanirate koje objekte želite da unesete u GIS, kao i tip geometrije "
+"i atribute svakog objekta, možete preći na sledeći korak: pravljenje prazne "
+"shapefile datoteke."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:164
+msgid ""
+"The process usually starts with choosing the 'new vector layer' option in "
+"your GIS Application and then selecting a geometry type (see "
+":numref:`figure_new_shapefile`). As we covered in an earlier topic, this "
+"means choosing either point, polyline or polygon for the geometry."
+msgstr ""
+"Postupak obično počinje izborom opcije „novi vektorski sloj“ u GIS "
+"aplikaciji, a zatim izborom tipa geometrije (pogledajte "
+":numref:`figure_new_shapefile`). Kao što smo objasnili u ranijoj temi, to "
+"znači izbor tačke, polilinije ili poligona za geometriju."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:175
+msgid ""
+"Creating a new vector layer is as simple as filling in a few details in a "
+"form. First you choose the geometry type, and then you add the attribute "
+"fields."
+msgstr ""
+"Pravljenje novog vektorskog sloja svodi se na popunjavanje nekoliko podataka"
+" u obrascu. Najpre birate tip geometrije, a zatim dodajete polja atributa."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:178
+msgid ""
+"Next you will add fields to the attribute table. Normally we give field "
+"names that are short, have no spaces and indicate what type of information "
+"is being stored in that field. Example field names may be 'pH', "
+"'RoofColour', 'RoadType' and so on. As well as choosing a name for each "
+"field, you need to indicate how the information should be stored in that "
+"field --- i.e. is it a number, a word or a sentence, or a date?"
+msgstr ""
+"Zatim dodajete polja u tabelu atributa. Obično koristimo kratke nazive "
+"polja, bez razmaka, koji ukazuju na vrstu informacije sačuvane u polju. "
+"Primeri naziva polja su „pH“, „BojaKrova“, „TipPuta“ i slično. Pored izbora "
+"naziva svakog polja, potrebno je odrediti i način čuvanja informacije u tom "
+"polju — da li je to broj, reč ili rečenica, ili datum?"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:185
+msgid ""
+"Computer programs usually call information that is made up of words or "
+"sentences '**strings**', so if you need to store something like a street "
+"name or the name of a river, you should use 'String' for the field type."
+msgstr ""
+"Računarski programi informacije sastavljene od reči ili rečenica obično "
+"nazivaju „**niskama**“, pa ako treba da sačuvate nešto poput naziva ulice "
+"ili reke, za tip polja izaberite „Niska“."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:189
+msgid ""
+"The shapefile format allows you to store the numeric field information as "
+"either a whole number (**integer**) or a decimal number (**floating point**)"
+" --- so you need to think before hand whether the numeric data you are going"
+" to capture will have decimal places or not."
+msgstr ""
+"Shapefile format omogućava čuvanje brojčanih informacija kao celog broja "
+"(**integer**) ili decimalnog broja (**floating point**), pa unapred treba "
+"razmisliti da li će brojčani podaci koje prikupljate imati decimalna mesta."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:194
+msgid ""
+"The final step (as shown in :numref:`figure_save_shapefile`) for creating a "
+"shapefile is to give it a name and a place on the computer hard disk where "
+"it should be created. Once again it is a good idea to give the shapefile a "
+"short and meaningful name. Good examples are 'rivers', 'watersamples' and so"
+" on."
+msgstr ""
+"Poslednji korak u pravljenju shapefile datoteke (kao što je prikazano u "
+":numref:`figure_save_shapefile`) jeste određivanje naziva i mesta na čvrstom"
+" disku računara gde će biti napravljena. I ovde je dobro dati shapefile "
+"datoteci kratak i smislen naziv. Dobri primeri su „reke“, „uzorcivode“ i "
+"slično."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:205
+msgid ""
+"After defining our new layer’s geometry and attributes, we need to save it "
+"to disk. It is important to give a short but meaningful name to your "
+"shapefile."
+msgstr ""
+"Nakon definisanja geometrije i atributa novog sloja potrebno je da ga "
+"sačuvamo na disk. Važno je da shapefile datoteci date kratak, ali smislen "
+"naziv."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:208
+msgid ""
+"Let's recap the process again quickly. To create a shapefile you first say "
+"what kind of geometry it will hold, then you create one or more fields for "
+"the attribute table, and then you save the shapefile to the hard disk using "
+"an easy to recognise name. Easy as 1-2-3!"
+msgstr ""
+"Ponovimo ukratko postupak. Da biste napravili shapefile, najpre određujete "
+"kakvu će geometriju sadržati, zatim pravite jedno ili više polja u tabeli "
+"atributa i na kraju čuvate shapefile na čvrstom disku pod lako "
+"prepoznatljivim nazivom. Jednostavno kao 1-2-3!"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:214
+msgid "Adding data to your shapefile"
+msgstr "Dodavanje podataka u shapefile datoteku"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:216
+msgid ""
+"So far we have only created an empty shapefile. Now we need to enable "
+"editing in the shapefile using the 'enable editing' menu option or tool bar "
+"icon in the GIS Application. Shapefiles are not enabled for editing by "
+"default to prevent accidentally changing or deleting the data they contain. "
+"Next we need to start adding data. There are two steps we need to complete "
+"for each record we add to the shapefile:"
+msgstr ""
+"Do sada smo napravili samo praznu shapefile datoteku. Sada treba da "
+"omogućimo njeno uređivanje pomoću opcije menija „omogući uređivanje“ ili "
+"ikone na traci sa alatkama u GIS aplikaciji. Uređivanje shapefile datoteka "
+"podrazumevano je isključeno da bi se sprečilo slučajno menjanje ili brisanje"
+" podataka koje sadrže. Zatim treba da počnemo da dodajemo podatke. Za svaki "
+"zapis koji dodajemo u shapefile potrebno je izvršiti dva koraka:"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:223
+msgid "Capturing geometry"
+msgstr "Snimanje geometrije"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:224
+msgid "Entering attributes"
+msgstr "Unos atributa"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:226
+msgid ""
+"The process of capturing geometry is different for points, polylines and "
+"polygons."
+msgstr ""
+"Postupak snimanja geometrije razlikuje se za tačke, polilinije i poligone."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:228
+msgid ""
+"To **capture a point**, you first use the map pan and zoom tools to get to "
+"the correct geographical area that you are going to be recording data for. "
+"Next you will need to enable the point capture tool. Having done that, the "
+"next place you click with the **left mouse button** in the map view, is "
+"where you want your new point **geometry** to appear. After you click on the"
+" map, a window will appear and you can enter all of the **attribute data** "
+"for that point (see :numref:`figure_attribute_dialog`). If you are unsure of"
+" the data for a given field you can usually leave it blank, but be aware "
+"that if you leave a lot of fields blank it will be hard to make a useful map"
+" from your data!"
+msgstr ""
+"Da biste **snimili tačku**, prvo alatkama za pomeranje i zumiranje karte "
+"pređite na odgovarajuće geografsko područje za koje ćete unositi podatke. "
+"Zatim uključite alatku za snimanje tačaka. Nakon toga, sledeće mesto na koje"
+" kliknete **levim tasterom miša** u prikazu karte biće mesto nove tačkaste "
+"**geometrije**. Posle klika na kartu pojaviće se prozor u koji možete uneti "
+"sve **podatke o atributima** te tačke (pogledajte "
+":numref:`figure_attribute_dialog`). Ako niste sigurni u podatak za neko "
+"polje, obično ga možete ostaviti praznim, ali imajte u vidu da je teško "
+"napraviti korisnu kartu ako mnogo polja ostane prazno!"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:244
+msgid ""
+"After you have captured the point geometry, you will be asked to describe "
+"its attributes. The attribute form is based on the fields you specified when"
+" you created the vector layer."
+msgstr ""
+"Nakon što snimite geometriju tačke, biće zatraženo da opišete njene "
+"atribute. Obrazac atributa zasniva se na poljima koja ste naveli pri "
+"pravljenju vektorskog sloja."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:248
+msgid ""
+"To **capture a polyline** the process is similar to that of a point, in that"
+" you need to first use the pan and zoom tools to move the map in the map "
+"view to the correct geographical area. You should be zoomed in enough so "
+"that your new vector polyline feature will have an appropriate scale (see "
+":ref:`gentle_gis_vector_data` for more details on scale issues). When you "
+"are ready, you can click the polyline capture icon in the tool bar and then "
+"start drawing your line by clicking on the map. After you make your first "
+"click, you will notice that the line stretches like an elastic band to "
+"follow the mouse cursor around as you move it. Each time you click with the "
+"**left mouse button**, a new vertex will be added to the map. This process "
+"is shown in :numref:`figure_capture_polyline`."
+msgstr ""
+"Postupak **snimanja polilinije** sličan je snimanju tačke jer prvo pomoću "
+"alatki za pomeranje i zumiranje treba da pređete na odgovarajuće geografsko "
+"područje. Prikaz treba dovoljno približiti kako bi novi vektorski "
+"polilinijski objekat bio odgovarajuće razmere (više o pitanjima razmere "
+"potražite u :ref:`gentle_gis_vector_data`). Kada budete spremni, kliknite na"
+" ikonu za snimanje polilinije na traci sa alatkama, pa započnite crtanje "
+"linije klikovima na kartu. Posle prvog klika primetićete da se linija "
+"rasteže poput elastične trake i prati pokazivač miša dok ga pomerate. Svakim"
+" klikom **levim tasterom miša** dodaje se novo teme na kartu. Ovaj postupak "
+"prikazan je u :numref:`figure_capture_polyline`."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:265
+msgid ""
+"Capturing lines for a tourism map. When editing a line layer, the vertices "
+"are shown with circular markers which you can move about with the mouse to "
+"adjust the line's geometry. When adding a new line (shown in red), each "
+"click of the mouse will add a new vertex."
+msgstr ""
+"Snimanje linija za turističku kartu. Pri uređivanju linijskog sloja temena "
+"su prikazana kružnim oznakama koje možete pomerati mišem da biste "
+"prilagodili geometriju linije. Pri dodavanju nove linije (prikazane crveno),"
+" svaki klik mišem dodaje novo teme."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:270
+msgid ""
+"When you have finished defining your line, use the **right mouse button** to"
+" tell the GIS Application that you have completed your edits. As with the "
+"procedure for capturing a point feature, you will then be asked to enter in "
+"the attribute data for your new polyline feature."
+msgstr ""
+"Kada završite definisanje linije, **desnim tasterom miša** obavestite GIS "
+"aplikaciju da ste dovršili izmene. Kao i pri snimanju tačkastog objekta, "
+"zatim će biti zatraženo da unesete podatke o atributima novog polilinijskog "
+"objekta."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:275
+msgid ""
+"The process for **capturing a polygon** is almost the same as capturing a "
+"polyline except that you need to use the polygon capture tool in the "
+"toolbar. Also, you will notice that when you draw your geometry on the "
+"screen, the GIS Application always creates an enclosed area."
+msgstr ""
+"Postupak **snimanja poligona** gotovo je isti kao snimanje polilinije, s tim"
+" što treba koristiti alatku za snimanje poligona na traci sa alatkama. "
+"Takođe ćete primetiti da GIS aplikacija pri crtanju geometrije na ekranu "
+"uvek pravi zatvorenu površinu."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:280
+msgid ""
+"To add a new feature after you have created your first one, you can simply "
+"click again on the map with the point, polyline or polygon capture tool "
+"active and start to draw your next feature."
+msgstr ""
+"Da biste dodali novi objekat nakon prvog, jednostavno ponovo kliknite na "
+"kartu dok je aktivna alatka za snimanje tačke, polilinije ili poligona i "
+"počnite da crtate sledeći objekat."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:284
+msgid ""
+"When you have no more features to add, always be sure to click the 'allow "
+"editing' icon to toggle it off. The GIS Application will then save your "
+"newly created layer to the hard disk."
+msgstr ""
+"Kada više nemate objekata za dodavanje, obavezno kliknite na ikonu „dozvoli "
+"uređivanje“ da biste ga isključili. GIS aplikacija će zatim sačuvati "
+"novonapravljeni sloj na čvrsti disk."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:289
+msgid "Heads-up digitising"
+msgstr "Digitalizacija na ekranu"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:291
+msgid ""
+"As you have probably discovered by now if you followed the steps above, it "
+"is pretty hard to draw the features so that they are **spatially correct** "
+"if you do not have other features that you can use as a point of reference. "
+"One common solution to this problem is to use a raster layer (such as an "
+"aerial photograph or a satellite image) as a backdrop layer. You can then "
+"use this layer as a reference map, or even trace the features off the raster"
+" layer into your vector layer if they are visible. This process is known as "
+"'heads-up digitising' and is shown in :numref:`figure_headsup_digitizing`."
+msgstr ""
+"Kao što ste verovatno već uočili ako ste pratili gornje korake, prilično je "
+"teško nacrtati objekte tako da budu **prostorno tačni** ako nemate druge "
+"objekte kao orijentir. Uobičajeno rešenje je korišćenje rasterskog sloja "
+"(kao što je aerosnimak ili satelitski snimak) kao pozadinskog sloja. Taj "
+"sloj zatim možete koristiti kao referentnu kartu ili čak iscrtavati vidljive"
+" objekte sa rasterskog sloja u vektorski sloj. Ovaj postupak naziva se "
+"„digitalizacija na ekranu“ i prikazan je u "
+":numref:`figure_headsup_digitizing`."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:306
+msgid ""
+"Heads-up digitising using a satellite image as a backdrop. The image is used"
+" as a reference for capturing polyline features by tracing over them."
+msgstr ""
+"Digitalizacija na ekranu sa satelitskim snimkom kao pozadinom. Snimak služi "
+"kao osnova za snimanje polilinijskih objekata iscrtavanjem preko njih."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:310
+msgid "Digitising using a digitising table"
+msgstr "Digitalizacija pomoću digitalizatorskog stola"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:312
+msgid ""
+"Another method of capturing vector data is to use a digitising table. This "
+"approach is less commonly used except by GIS professionals, and it requires "
+"expensive equipment. The process of using a digitising table, is to place a "
+"paper map on the table. The paper map is held securely in place using clips."
+" Then a special device called a 'puck' is used to trace features from the "
+"map. Tiny cross-hairs in the puck are used to ensure that lines and points "
+"are drawn accurately. The puck is connected to a computer and each feature "
+"that is captured using the puck gets stored in the computer's memory. You "
+"can see what a digitising puck looks like in "
+":numref:`figure_digitizing_table`."
+msgstr ""
+"Drugi način snimanja vektorskih podataka jeste upotreba digitalizatorskog "
+"stola. Ovaj pristup ređe se koristi van profesionalnog GIS rada i zahteva "
+"skupu opremu. Postupak podrazumeva postavljanje papirne karte na sto i njeno"
+" učvršćivanje štipaljkama. Zatim se posebnim uređajem, takozvanim „puck“ "
+"pokazivačem, prate objekti na karti. Mali nišan na pokazivaču obezbeđuje "
+"precizno iscrtavanje linija i tačaka. Pokazivač je povezan sa računarom i "
+"svaki snimljeni objekat čuva se u memoriji računara. Izgled "
+"digitalizatorskog pokazivača možete videti u "
+":numref:`figure_digitizing_table`."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:328
+msgid ""
+"A digitising table and puck are used by GIS professionals when they want to "
+"digitise features from existing maps."
+msgstr ""
+"Profesionalni GIS korisnici upotrebljavaju digitalizatorski sto i pokazivač "
+"kada žele da digitalizuju objekte sa postojećih karata."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:332
+msgid "After your features are digitised..."
+msgstr "Nakon digitalizacije objekata..."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:334
+msgid ""
+"Once your features are digitised, you can use the techniques you learned in "
+"the previous topic to set the symbology for your layer. Choosing an "
+"appropriate symbology will allow you to better understand the data you have "
+"captured when you look at the map."
+msgstr ""
+"Kada digitalizujete objekte, možete primeniti tehnike iz prethodne teme da "
+"podesite simbologiju sloja. Izbor odgovarajuće simbologije pomoći će vam da "
+"pri pregledanju karte bolje razumete snimljene podatke."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:340
+msgid "Common problems / things to be aware of"
+msgstr "Uobičajeni problemi / na šta treba obratiti pažnju"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:342
+msgid ""
+"If you are digitising using a backdrop raster layer such as an aerial "
+"photograph or satellite image, it is very important that the raster layer is"
+" properly georeferenced. A layer that is georeferenced properly displays in "
+"the correct position in the map view based on the GIS Application's internal"
+" model of the Earth. We can see the effect of a poorly georeferenced image "
+"in :numref:`figure_georeference_issue`."
+msgstr ""
+"Ako digitalizujete na osnovu pozadinskog rasterskog sloja, kao što su "
+"aerosnimak ili satelitski snimak, veoma je važno da raster bude pravilno "
+"georeferenciran. Pravilno georeferenciran sloj prikazuje se na odgovarajućem"
+" položaju na karti, na osnovu unutrašnjeg modela Zemlje u GIS aplikaciji. "
+"Posledice lošeg georeferenciranja snimka mogu se videti u "
+":numref:`figure_georeference_issue`."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:355
+msgid ""
+"The importance of using properly georeferenced raster images for heads-up "
+"digitising. On the left we can see the image is properly georegistered and "
+"the road features (in orange) overlap perfectly. If the image is poorly "
+"georeferenced (as shown on the right) the features will not be well aligned."
+" Worse still, if the image on the right is used as a reference when "
+"capturing new features, the newly captured data will be inaccurate!"
+msgstr ""
+"Značaj pravilno georeferenciranih rasterskih snimaka za digitalizaciju na "
+"ekranu. Levo vidimo da je snimak pravilno georeferenciran i da se putni "
+"objekti (narandžasto) savršeno preklapaju. Ako je snimak loše "
+"georeferenciran (kao desno), objekti neće biti dobro poravnati. Što je još "
+"gore, ako se desni snimak koristi kao osnova pri snimanju novih objekata, "
+"novi podaci biće netačni!"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:362
+msgid ""
+"Also remember that it is important that you are zoomed in to an appropriate "
+"scale so that the vector features you create are useful. As we saw in the "
+"previous topic on vector geometry, it is a bad idea to digitise your data "
+"when you are zoomed out to a scale of 1:1000 000 if you intend to use the "
+"data you capture at a scale of 1:50 000 later."
+msgstr ""
+"Imajte u vidu i da je važno približiti prikaz na odgovarajuću razmeru kako "
+"bi napravljeni vektorski objekti bili korisni. Kao što smo videli u "
+"prethodnoj temi o vektorskoj geometriji, nije dobro digitalizovati podatke u"
+" razmeri 1:1000 000 ako nameravate da ih kasnije koristite u razmeri 1:50 "
+"000."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:369
+msgid "What have we learned?"
+msgstr "Šta smo naučili?"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:371
+msgid "Let's wrap up what we covered in this worksheet:"
+msgstr "Podsetimo se onoga što smo obradili u ovom radnom listu:"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:373
+msgid ""
+"**Digitising** is the process of capturing knowledge of a feature's "
+"**geometry** and **attributes** into a **digital format** stored on the "
+"computer's disk."
+msgstr ""
+"**Digitalizacija** je postupak unošenja saznanja o **geometriji** i "
+"**atributima** objekta u **digitalni oblik** sačuvan na disku računara."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:375
+msgid "GIS Data can be stored in a **database** or as **files**."
+msgstr "GIS podaci mogu se čuvati u **bazi podataka** ili kao **datoteke**."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:376
+msgid ""
+"One commonly used file format is the **shapefile** which is actually a group"
+" of three or more files (:file:`.shp`, :file:`.dbf` and :file:`.shx`)."
+msgstr ""
+"Često korišćen format datoteke je **shapefile**, koji zapravo predstavlja "
+"grupu od tri ili više datoteka (:file:`.shp`, :file:`.dbf` i :file:`.shx`)."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:378
+msgid ""
+"Before you create a new vector layer you need to plan both what **geometry**"
+" type and **attribute** fields it will contain."
+msgstr ""
+"Pre pravljenja novog vektorskog sloja potrebno je isplanirati **tip "
+"geometrije** i polja **atributa** koje će sadržati."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:380
+msgid "Geometry can be point, polyline or polygon."
+msgstr "Geometrija može biti tačka, polilinija ili poligon."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:381
+msgid ""
+"Attributes can be **integers** (whole numbers), **floating points** (decimal"
+" numbers), **strings** (words) or **dates**."
+msgstr ""
+"Atributi mogu biti **celi brojevi**, **brojevi sa pokretnim zarezom** "
+"(decimalni brojevi), **niske** (reči) ili **datumi**."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:383
+msgid ""
+"The digitising process consists of **drawing** the geometry in the map view "
+"and then entering its attributes. This is repeated for each feature."
+msgstr ""
+"Postupak digitalizacije obuhvata **crtanje** geometrije u prikazu karte, a "
+"zatim unos njenih atributa. To se ponavlja za svaki objekat."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:385
+msgid ""
+"**Heads-up digitising** is often used to provide orientation during "
+"digitising by using a raster image in the background."
+msgstr ""
+"**Digitalizacija na ekranu** često koristi rasterski snimak u pozadini radi "
+"lakše orijentacije tokom digitalizacije."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:387
+msgid ""
+"Professional GIS users sometimes use a **digitising table** to capture "
+"information from paper maps."
+msgstr ""
+"Profesionalni GIS korisnici ponekad koriste **digitalizatorski sto** za "
+"snimanje informacija sa papirnih karata."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:391
+msgid "Now you try!"
+msgstr "Sada pokušajte sami!"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:393
+msgid "Here are some ideas for you to try with your learners:"
+msgstr "Evo nekoliko ideja koje možete isprobati sa polaznicima:"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:395
+msgid ""
+"Draw up a list of features in and around your school that you think would be"
+" interesting to capture. For example: the school boundary, the position of "
+"fire assembly points, the layout of each class room, and so on. Try to use a"
+" mix of different geometry types. Now split your learners into groups and "
+"assign each group a few features to capture. Have them symbolise their "
+"layers so that they are more meaningful to look at. Combine the layers from "
+"all the groups to create a nice map of your school and its surroundings!"
+msgstr ""
+"Sastavite listu objekata u školi i njenoj okolini za koje mislite da bi bilo"
+" zanimljivo snimiti ih. Na primer: granicu škole, položaje mesta okupljanja "
+"u slučaju požara, raspored svake učionice i slično. Pokušajte da uključite "
+"različite tipove geometrije. Zatim podelite učenike u grupe i svakoj grupi "
+"dodelite nekoliko objekata za snimanje. Neka primene simbole na svoje "
+"slojeve kako bi bili jasniji za pregled. Spojite slojeve svih grupa da "
+"napravite lepu kartu škole i njene okoline!"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:402
+msgid ""
+"Find a local river and take water samples along its length. Make a careful "
+"note of the position of each sample using a GPS or by marking it on a "
+"toposheet. For each sample take measurements such as pH, dissolved oxygen "
+"etc. Capture the data using the GIS application and make maps that show the "
+"samples with a suitable symbology. Could you identify any areas of concern? "
+"Was the GIS Application able to help you to identify these areas?"
+msgstr ""
+"Pronađite lokalnu reku i uzmite uzorke vode duž njenog toka. Pažljivo "
+"zabeležite položaj svakog uzorka pomoću GPS-a ili ga označite na "
+"topografskoj karti. Za svaki uzorak izmerite, na primer, pH, rastvoreni "
+"kiseonik i slično. Unesite podatke u GIS aplikaciju i napravite karte sa "
+"prikladnom simbologijom uzoraka. Možete li prepoznati neka problematična "
+"područja? Da li vam je GIS aplikacija pomogla da ih prepoznate?"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:410
+msgid "Something to think about"
+msgstr "Za razmišljanje"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:412
+msgid ""
+"If you don't have a computer available, you can follow the same process by "
+"using transparency sheets and a notebook. Use an aerial photo, orthosheet or"
+" satellite image printout as your background layer. Draw columns down the "
+"page in your notebook and write in the column headings for each attribute "
+"field you want to store information about. Now trace the geometry of "
+"features onto the transparency sheet, writing a number next to each feature "
+"so that it can be identified. Now write the same number in the first column "
+"in your table in your notebook, and then fill in all the additional "
+"information you want to record."
+msgstr ""
+"Ako nemate računar, isti postupak možete pratiti pomoću providnih folija i "
+"sveske. Kao pozadinski sloj koristite odštampanu aerofotografiju, ortofoto "
+"kartu ili satelitski snimak. U svesci nacrtajte kolone i upišite zaglavlje "
+"za svako atributsko polje u kom želite da čuvate informacije. Zatim "
+"precrtajte geometriju objekata na providnu foliju i pored svakog objekta "
+"upišite broj za njegovu identifikaciju. Isti broj upišite u prvu kolonu "
+"tabele u svesci, a zatim popunite sve dodatne informacije koje želite da "
+"zabeležite."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:422
+msgid "Further reading"
+msgstr "Dodatna literatura"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:424
+msgid ""
+"The QGIS User Guide has more detailed information on :ref:`digitising vector"
+" data <editingvector>` in QGIS."
+msgstr ""
+"QGIS Korisnički priručnik sadrži detaljnije informacije o "
+":ref:`digitalizaciji vektorskih podataka <editingvector>` u QGIS-u."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:428
+msgid "What's next?"
+msgstr "Šta sledi?"
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:430
+msgid ""
+"In the section that follows we will take a closer look at **raster data** to"
+" learn all about how image data can be used in a GIS."
+msgstr ""
+"U sledećem odeljku detaljnije ćemo razmotriti **rasterske podatke** da bismo"
+" naučili kako se slikovni podaci koriste u GIS-u."
