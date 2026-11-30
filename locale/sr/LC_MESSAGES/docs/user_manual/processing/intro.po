@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,6 +35,141 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/processing/intro.rst:4
+msgid "Introduction"
+msgstr "Uvod"
+
+#: ../../docs/user_manual/processing/intro.rst:6
+msgid ""
+"This chapter introduces the QGIS processing framework, a geoprocessing "
+"environment that can be used to call native and third-party algorithms from "
+"QGIS, making your spatial analysis tasks more productive and easy to "
+"accomplish."
+msgstr ""
+"Ovo poglavlje predstavlja QGIS okruženje Obrada za geoobradu, koje omogućava"
+" pozivanje ugrađenih algoritama i algoritama drugih proizvođača iz QGIS-a, "
+"radi jednostavnije i produktivnije prostorne analize."
+
+#: ../../docs/user_manual/processing/intro.rst:10
+msgid ""
+"As a :ref:`Core plugin <core_plugins>`, Processing is installed by default "
+"but you need to activate it:"
+msgstr ""
+"Kao :ref:`osnovni dodatak <core_plugins>`, Obrada je podrazumevano "
+"instalirana, ali je treba aktivirati:"
+
+#: ../../docs/user_manual/processing/intro.rst:13
+msgid "Go to :menuselection:`Plugins --> Manage and install plugins...`"
+msgstr ""
+"Otvorite :menuselection:`Dodaci --> Upravljaj dodacima i instaliraj...`"
+
+#: ../../docs/user_manual/processing/intro.rst:14
+msgid "Click on the :guilabel:`Installed` tab at the left"
+msgstr "Kliknite na karticu :guilabel:`Instalirani` sa leve strane"
+
+#: ../../docs/user_manual/processing/intro.rst:15
+msgid ""
+"Check the box next to the |processingAlgorithm| :guilabel:`Processing` entry"
+msgstr "Označite polje pored stavke |processingAlgorithm| :guilabel:`Obrada`"
+
 #: ../../docs/user_manual/processing/intro.rst:87
 msgid "processingAlgorithm"
 msgstr "processingAlgorithm"
+
+#: ../../docs/user_manual/processing/intro.rst:16
+msgid "Close the dialog."
+msgstr "Zatvorite dijalog."
+
+#: ../../docs/user_manual/processing/intro.rst:18
+msgid ""
+"A :menuselection:`Processing` menu is now available in the top menu bar. "
+"From there you can reach the main components of this framework."
+msgstr ""
+"Na gornjoj traci menija sada je dostupan meni :menuselection:`Obrada`. Iz "
+"njega pristupate glavnim komponentama okruženja."
+
+#: ../../docs/user_manual/processing/intro.rst:21
+msgid ""
+"In the following sections, we will review how to use the graphical elements "
+"of this framework and make the most out of each one of them."
+msgstr ""
+"U narednim odeljcima pokazaćemo kako se grafički elementi ovog okruženja "
+"koriste i kako da iskoristite njihove mogućnosti."
+
+#: ../../docs/user_manual/processing/intro.rst:24
+msgid ""
+"There are four basic elements in the framework GUI, which are used to run "
+"algorithms for different purposes. Choosing one tool or another will depend "
+"on the kind of analysis that is to be performed and the particular "
+"characteristics of each user and project. All of them (except for the batch "
+"processing interface, which is called from the toolbox or the algorithm "
+"execution dialog, as we will see) can be accessed from the "
+":menuselection:`Processing` menu item (you will see more entries; the "
+"remaining ones are not used to execute algorithms and will be explained "
+"later in this chapter)."
+msgstr ""
+"Grafički interfejs okvira ima četiri osnovna elementa za pokretanje "
+"algoritama u različite svrhe. Izbor alata zavisi od vrste analize i posebnih"
+" osobina korisnika i projekta. Svi (osim interfejsa paketne obrade, koji se "
+"poziva iz alatnice ili dijaloga izvršavanja algoritma) dostupni su iz menija"
+" :menuselection:`Obrada` (videćete i druge stavke, koje ne služe izvršavanju"
+" algoritama i biće objašnjene kasnije u poglavlju)."
+
+#: ../../docs/user_manual/processing/intro.rst:33
+msgid ""
+"The :guilabel:`Toolbox`: The main element of the GUI, it is used to execute "
+"a single algorithm or run a batch process based on that algorithm."
+msgstr ""
+":guilabel:`Alatnica`: glavni element interfejsa za izvršavanje jednog "
+"algoritma ili paketne obrade zasnovane na njemu."
+
+#: ../../docs/user_manual/processing/intro.rst:41
+msgid "Processing Toolbox"
+msgstr "Alatnica obrade"
+
+#: ../../docs/user_manual/processing/intro.rst:43
+msgid ""
+"The :guilabel:`Model Designer`: Several algorithms can be combined "
+"graphically using the modeler to define a workflow, creating a single "
+"process that involves several subprocesses."
+msgstr ""
+":guilabel:`Dizajner modela`: modelar omogućava grafičko kombinovanje više "
+"algoritama u radni tok, odnosno jedan proces sa više potprocesa."
+
+#: ../../docs/user_manual/processing/intro.rst:53
+msgid "Processing Modeler"
+msgstr "Modelar obrade"
+
+#: ../../docs/user_manual/processing/intro.rst:55
+msgid ""
+"The :guilabel:`History` manager: All actions performed using any of the "
+"aforementioned elements are stored in a history file and can be later easily"
+" reproduced using the history manager."
+msgstr ""
+"Upravljač :guilabel:`Istorijom`: sve radnje obavljene prethodnim elementima "
+"čuvaju se u datoteci istorije i mogu se kasnije lako ponoviti pomoću "
+"upravljača istorijom."
+
+#: ../../docs/user_manual/processing/intro.rst:64
+msgid "Processing History"
+msgstr "Istorija obrade"
+
+#: ../../docs/user_manual/processing/intro.rst:66
+msgid ""
+"The :guilabel:`Batch Processing` interface: This interface allows you to "
+"execute batch processes and automate the execution of a single algorithm on "
+"multiple datasets."
+msgstr ""
+"Interfejs :guilabel:`Paketne obrade`: omogućava paketne procese i "
+"automatizaciju izvršavanja jednog algoritma nad više skupova podataka."
+
+#: ../../docs/user_manual/processing/intro.rst:76
+msgid "Batch Processing interface"
+msgstr "Interfejs paketne obrade"
+
+#: ../../docs/user_manual/processing/intro.rst:78
+msgid ""
+"In the following sections, we will review each one of these elements in "
+"detail."
+msgstr ""
+"U narednim odeljcima detaljno ćemo razmotriti svaki od ovih elemenata."
