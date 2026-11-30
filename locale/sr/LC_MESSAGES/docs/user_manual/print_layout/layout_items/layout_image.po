@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,13 +35,152 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:4
+msgid "The Marker, Picture and North Arrow Items"
+msgstr "Stavke oznake, slike i strelice severa"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:11
+msgid ""
+"Along with the map or legend items in the print layout, you may want to "
+"decorate your realization with images or annotations. QGIS provides "
+"different tools to achieve this:"
+msgstr ""
+"Pored karte ili legende u rasporedu za štampu, možda želite da svoj rad "
+"dopunite slikama ili napomenama. QGIS za to pruža različite alatke:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:15
+msgid ""
+"the :ref:`picture item <layout_picture_item>`: decorates the layout with an "
+"image raster or SVG file (e.g. logos, pictures, north arrows, ...)"
+msgstr ""
+":ref:`stavku slike <layout_picture_item>`: dopunjuje raspored rasterskom ili"
+" SVG slikom (npr. logotipima, slikama, strelicama severa...)"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:17
+msgid ""
+"the :ref:`north arrow item <layout_northarrow_item>`: a picture item "
+"predefined with a north arrow image"
+msgstr ""
+":ref:`stavku strelice severa <layout_northarrow_item>`: stavku slike unapred"
+" podešenu sa slikom strelice severa"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:19
+msgid ""
+"the :ref:`marker item <layout_marker_item>`: decorates the layout with QGIS "
+"vector :ref:`symbols <symbol-selector>`. It can be used to place markers "
+"over a map item or for creation of advanced custom legends."
+msgstr ""
+":ref:`stavku oznake <layout_marker_item>`: dopunjuje raspored QGIS "
+"vektorskim :ref:`simbolima <symbol-selector>`. Može služiti za postavljanje "
+"oznaka preko stavke karte ili izradu naprednih prilagođenih legendi."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:26
+msgid "The Picture Item"
+msgstr "Stavka slike"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:28
+msgid ""
+"You can add a picture by dragging it from your file manager onto the canvas,"
+" pasting it directly into the layout by using :kbd:`Ctrl+V` or "
+":menuselection:`Edit --> Paste` and by using the |addImage| :sup:`Add "
+"Picture`, following :ref:`items creation instructions <create_layout_item>`."
+" Then you can manipulate it, as explained in :ref:`interact_layout_item`."
+msgstr ""
+"Sliku možete dodati prevlačenjem iz upravljača datotekama na platno, "
+"lepljenjem neposredno u raspored pomoću :kbd:`Ctrl+V` ili "
+":menuselection:`Uređivanje --> Nalepi` ili pomoću |addImage| :sup:`Dodaj "
+"sliku`, prateći :ref:`uputstva za pravljenje stavki <create_layout_item>`. "
+"Zatim njome možete upravljati kao što je objašnjeno u "
+":ref:`interact_layout_item`."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:220
 msgid "addImage"
 msgstr "addImage"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:37
+msgid ""
+"When using |addImage| :sup:`Add Picture`, the picture item will be a blank "
+"frame that you can customize using its :guilabel:`Item Properties` panel. "
+"Other than the :ref:`items common properties <item_common_properties>`, this"
+" feature has the following functionalities:"
+msgstr ""
+"Kada koristite |addImage| :sup:`Dodaj sliku`, stavka slike biće prazan okvir"
+" koji možete prilagoditi pomoću panela :guilabel:`Svojstva stavke`. Pored "
+":ref:`zajedničkih svojstava stavki <item_common_properties>`, ima sledeće "
+"funkcije:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:44
+msgid "Main properties"
+msgstr "Glavna svojstva"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:51
+msgid "Picture Item Properties panel"
+msgstr "Panel svojstava stavke slike"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:53
+msgid "The picture item supports two types of images:"
+msgstr "Stavka slike podržava dva tipa slika:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:55
+msgid ""
+":guilabel:`Raster Image`: a file selector widget can be used to fetch the "
+"data. Use the :guilabel:`...` :sup:`Browse` button to select a file on your "
+"computer or enter the path directly in the text field. You can even provide "
+"a remote URL that points to a picture. The associated image can also be "
+":ref:`embedded <embedded_file_selector>` in the layout."
+msgstr ""
+":guilabel:`Rasterska slika`: podaci se mogu preuzeti pomoću kontrole za "
+"izbor datoteke. Dugmetom :guilabel:`...` :sup:`Pregledaj` izaberite datoteku"
+" na računaru ili unesite putanju neposredno u tekstualno polje. Možete "
+"zadati čak i udaljeni URL koji upućuje na sliku. Pridružena slika može biti "
+"i :ref:`ugrađena <embedded_file_selector>` u raspored."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:62
+msgid ""
+"Use the |dataDefine| :sup:`data defined override` button to set the image "
+"source from a feature attribute or using a regular expression."
+msgstr ""
+"Pomoću dugmeta |dataDefine| :sup:`zamena definisana podacima` postavite "
+"izvor slike iz atributa objekta ili pomoću regularnog izraza."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:226
 msgid "dataDefine"
 msgstr "dataDefine"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:64
+msgid ""
+":guilabel:`SVG Image`: using by default the SVG libraries provided in "
+":menuselection:`Settings --> Options --> System --> SVG Paths`. You can "
+"however use any other file, and the file selection follows the same rules as"
+" for the raster image. The SVG parameters can as well be set dynamic."
+msgstr ""
+":guilabel:`SVG slika`: podrazumevano koristi SVG biblioteke navedene u "
+":menuselection:`Podešavanja --> Opcije --> Sistem --> SVG putanje`. Ipak, "
+"možete koristiti bilo koju drugu datoteku, a izbor prati ista pravila kao za"
+" rastersku sliku. SVG parametri takođe se mogu zadavati dinamički."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:71
+msgid ""
+"The QGIS provided (default) :file:`.SVG` files are customizable, meaning "
+"that you can easily apply other :guilabel:`Fill color`, :guilabel:`Stroke "
+"color` (including opacity) and :guilabel:`Stroke width` than the original, "
+"using their corresponding feature in the :guilabel:`SVG Parameters` group. "
+"These properties can also be :ref:`data-defined <data_defined>`."
+msgstr ""
+"Datoteke :file:`.SVG` koje QGIS podrazumevano pruža mogu se prilagođavati, "
+"pa lako možete promeniti :guilabel:`Boju popune`, :guilabel:`Boju konture` "
+"(uključujući neprozirnost) i :guilabel:`Širinu konture` u odnosu na izvorne,"
+" pomoću odgovarajućih opcija u grupi :guilabel:`SVG parametri`. Ova svojstva"
+" mogu biti i :ref:`definisana podacima <data_defined>`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:78
+msgid ""
+"If you add an :file:`.SVG` file that does not enable these properties, you "
+"may need to add the following tags to the file in order to add support e.g. "
+"for transparency:"
+msgstr ""
+"Ako dodate datoteku :file:`.SVG` koja ne podržava ova svojstva, možda ćete "
+"morati da u nju dodate sledeće oznake da omogućite, na primer, providnost:"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:82
 msgid "`fill-opacity=\"param(fill-opacity)\"`"
@@ -50,14 +190,240 @@ msgstr "`fill-opacity=\"param(fill-opacity)\"`"
 msgid "`stroke-opacity=\"param(outline-opacity)\"`"
 msgstr "`stroke-opacity=\"param(outline-opacity)\"`"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:85
+msgid "More details at :ref:`svg_symbol`."
+msgstr "Više detalja u :ref:`svg_symbol`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:87
+msgid ""
+"Drag-and-drop an image file (raster or SVG) into the layout page will create"
+" a layout picture item with corresponding settings."
+msgstr ""
+"Prevlačenjem datoteke slike (rastera ili SVG-a) na stranicu rasporeda pravi "
+"se stavka slike sa odgovarajućim podešavanjima."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:92
+msgid "Size and placement"
+msgstr "Veličina i položaj"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:99
+msgid "Layout pictures size and placement properties"
+msgstr "Svojstva veličine i položaja slika u rasporedu"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:101
+msgid ""
+"With the :guilabel:`Resize mode` option, you can set how the image is "
+"displayed when the frame is resized:"
+msgstr ""
+"Opcijom :guilabel:`Režim promene veličine` određujete kako se slika "
+"prikazuje kada se promeni veličina okvira:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:104
+msgid ""
+"``Zoom``: enlarges/reduces the image to the frame while maintaining the "
+"aspect ratio of picture"
+msgstr ""
+"``Zoom``: uvećava/smanjuje sliku prema okviru uz očuvanje odnosa širine i "
+"visine slike"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:106
+msgid "``Stretch``: stretches the image to fit inside the frame"
+msgstr "``Stretch``: razvlači sliku da stane u okvir"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:107
+msgid ""
+"``Clip``: use this mode for raster images only, it sets the size of the "
+"image to the original image size without scaling, and the frame is used to "
+"clip the image. So only the part of the image that is inside the frame will "
+"be visible."
+msgstr ""
+"``Clip``: ovaj režim koristite samo za rasterske slike; zadržava izvornu "
+"veličinu slike bez skaliranja, a okvir služi za odsecanje. Zato je vidljiv "
+"samo deo slike unutar okvira."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:112
+msgid ""
+"``Zoom and resize frame``: enlarges the image to fit the frame, and then "
+"resizes frame to fit the resulting image dimensions"
+msgstr ""
+"``Zoom and resize frame``: uvećava sliku da popuni okvir, a zatim menja "
+"veličinu okvira prema dobijenim dimenzijama slike"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:114
+msgid ""
+"``Resize frame to image size``: sets the size of the frame to match the "
+"original size of the image (no scaling)"
+msgstr ""
+"``Resize frame to image size``: postavlja veličinu okvira na izvornu "
+"veličinu slike (bez skaliranja)"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:117
+msgid ""
+"Depending on the selected :guilabel:`Resize mode`, the :guilabel:`Placement`"
+" and :guilabel:`Image rotation` options may be disabled. "
+":guilabel:`Placement` lets you select the position of the image inside its "
+"frame (top/middle/bottom and left/center/right)."
+msgstr ""
+"U zavisnosti od izabranog :guilabel:`Režima promene veličine`, opcije "
+":guilabel:`Položaj` i :guilabel:`Rotacija slike` mogu biti onemogućene. "
+":guilabel:`Položaj` omogućava izbor položaja slike u okviru "
+"(gore/sredina/dole i levo/centar/desno)."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:126
+msgid "Image rotation"
+msgstr "Rotacija slike"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:128
+msgid ""
+"Images can be rotated with the :guilabel:`Image rotation` field. Activating "
+"the |checkbox| :guilabel:`Sync with map` checkbox synchronizes the rotation "
+"of the image with the rotation applied to the selected map item. This is a "
+"convenient feature to make any picture behave as a north arrow. The "
+":guilabel:`North alignment` can be:"
+msgstr ""
+"Slike se mogu rotirati pomoću polja :guilabel:`Rotacija slike`. "
+"Uključivanjem |checkbox| :guilabel:`Sinhronizuj sa kartom` rotacija slike "
+"usklađuje se sa rotacijom izabrane stavke karte. To je praktično za "
+"korišćenje bilo koje slike kao strelice severa. :guilabel:`Poravnanje "
+"severa` može biti:"
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:224
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:135
+msgid ""
+"**Grid north**: the direction of a grid line which is parallel to the "
+"central meridian of the national/local grid"
+msgstr ""
+"**Mrežni sever**: pravac linije mreže paralelne sa centralnim meridijanom "
+"nacionalne/lokalne mreže"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:137
+msgid "**True north**: direction of a meridian of longitude."
+msgstr "**Pravi sever**: pravac meridijana geografske dužine."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:139
+msgid ""
+"You can also apply a declination :guilabel:`Offset` to the picture rotation."
+msgstr "Na rotaciju slike možete primeniti i :guilabel:`Pomeraj` deklinacije."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:146
+msgid "Layout pictures image rotation properties"
+msgstr "Svojstva rotacije slika u rasporedu"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:153
+msgid "The North Arrow Item"
+msgstr "Stavka strelice severa"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:155
+msgid ""
+"You can add a north arrow with the |northArrow| :sup:`Add North Arrow` "
+"button, following :ref:`items creation instructions <create_layout_item>` "
+"and manipulate it the same way as exposed in :ref:`interact_layout_item`."
+msgstr ""
+"Strelicu severa možete dodati dugmetom |northArrow| :sup:`Dodaj strelicu "
+"severa`, prateći :ref:`uputstva za pravljenje stavki <create_layout_item>`, "
+"a zatim njome upravljati kao što je opisano u :ref:`interact_layout_item`."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:228
 msgid "northArrow"
 msgstr "northArrow"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:160
+msgid ""
+"Since north arrows are images, the :guilabel:`North Arrow` item has the same"
+" properties as the :ref:`picture item <layout_picture_item>`. The main "
+"differences are:"
+msgstr ""
+"Pošto su strelice severa slike, stavka :guilabel:`Strelica severa` ima ista "
+"svojstva kao :ref:`stavka slike <layout_picture_item>`. Glavne razlike su:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:164
+msgid ""
+"A default north arrow is used when adding the item, instead of a blank frame"
+msgstr ""
+"Pri dodavanju stavke koristi se podrazumevana strelica severa umesto praznog"
+" okvira"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:166
+msgid ""
+"The north arrow item is synced with a map item by default: the "
+":guilabel:`Sync with map` property is the map over which the north arrow "
+"item is drawn. If none, it falls back to the :ref:`reference map "
+"<reference_map>`."
+msgstr ""
+"Stavka strelice severa podrazumevano se sinhronizuje sa stavkom karte: "
+"svojstvo :guilabel:`Sinhronizuj sa kartom` koristi kartu preko koje je "
+"strelica iscrtana. Ako takve karte nema, koristi se :ref:`referentna karta "
+"<reference_map>`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:173
+msgid ""
+"Many of the north arrows do not have an 'N' added in the north arrow. This "
+"is done on purpose, since there are languages that do not use an 'N' for "
+"North."
+msgstr ""
+"Mnoge strelice severa nemaju dodato slovo „N“. To je namerno jer neki jezici"
+" ne koriste „N“ za sever."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:183
+msgid "North arrows available for selection in provided SVG library"
+msgstr "Strelice severa dostupne za izbor u priloženoj SVG biblioteci"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:188
+msgid "The Marker Item"
+msgstr "Stavka oznake"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:190
+msgid ""
+"To add a marker item, select the |addMarker| :sup:`Add Marker` button, and "
+"click on the page. A default point marker symbol is added. Then you can "
+"manipulate it, as explained in :ref:`interact_layout_item`. But note that "
+"unlike most of the other items, you resize the item given that its size is "
+"controlled by the embedded symbols properties."
+msgstr ""
+"Da biste dodali stavku oznake, izaberite dugme |addMarker| :sup:`Dodaj "
+"oznaku` i kliknite na stranicu. Dodaje se podrazumevani tačkasti simbol "
+"oznake. Zatim njime možete upravljati kao što je objašnjeno u "
+":ref:`interact_layout_item`. Imajte u vidu da, za razliku od većine drugih "
+"stavki, veličinu ove stavke određuju svojstva ugrađenih simbola."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:222
 msgid "addMarker"
 msgstr "addMarker"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:196
+msgid ""
+"The marker item can be customized from the :guilabel:`Item Properties` "
+"panel. Other than the :ref:`items common properties "
+"<item_common_properties>`, you can also:"
+msgstr ""
+"Stavku oznake možete prilagoditi u panelu :guilabel:`Svojstva stavke`. Pored"
+" :ref:`zajedničkih svojstava stavki <item_common_properties>`, možete i:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:200
+msgid ""
+"modify the :guilabel:`Symbol`, relying on all the symbol :ref:`widget "
+"capabilities <symbol-selector>`"
+msgstr ""
+"izmeniti :guilabel:`Simbol` pomoću svih :ref:`mogućnosti kontrole simbola "
+"<symbol-selector>`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:202
+msgid ""
+"sync the marker item rotation with the map's (see "
+":ref:`layout_images_rotation`), acting as a north arrow. The map rotation is"
+" added to any existing marker symbol level rotation (so .e.g if you have to "
+"rotate the triangle marker 90° to get it pointing straight up, it will still"
+" work nicely in north arrow mode!)"
+msgstr ""
+"sinhronizovati rotaciju stavke oznake sa rotacijom karte (pogledajte "
+":ref:`layout_images_rotation`), tako da služi kao strelica severa. Rotacija "
+"karte dodaje se svakoj postojećoj rotaciji na nivou simbola oznake (npr. ako"
+" trouglastu oznaku morate rotirati za 90° da pokazuje pravo nagore, i dalje "
+"će pravilno raditi u režimu strelice severa!)"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:212
+msgid "The marker item custom properties"
+msgstr "Prilagođena svojstva stavke oznake"
