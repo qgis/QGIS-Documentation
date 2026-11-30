@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# Vladimir Vukovic, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Vladimir Vukovic, 2026\n"
 "Language-Team: Serbian (https://app.transifex.com/qgis/teams/6144/sr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,21 +35,194 @@ msgstr ""
 "<translation_guidelines>`. Ova stranica je trenutno prevedena na "
 "|translation progress|."
 
+#: ../../docs/user_manual/plugins/plugins.rst:7
+msgid "QGIS Plugins"
+msgstr "QGIS dodaci"
+
+#: ../../docs/user_manual/plugins/plugins.rst:14
+msgid ""
+"QGIS has been designed with a plugin architecture. This allows many new "
+"features and functions to be easily added to the application. Some of the "
+"features in QGIS are actually implemented as plugins."
+msgstr ""
+"QGIS je projektovan sa arhitekturom dodataka. To omogućava lako dodavanje "
+"mnogih novih mogućnosti i funkcija aplikaciji. Neke QGIS funkcije zapravo su"
+" implementirane kao dodaci."
+
+#: ../../docs/user_manual/plugins/plugins.rst:21
+msgid "Core and External plugins"
+msgstr "Osnovni i spoljni dodaci"
+
+#: ../../docs/user_manual/plugins/plugins.rst:23
+msgid ""
+"QGIS plugins are implemented either as **Core Plugins** or **External "
+"Plugins**."
+msgstr ""
+"QGIS dodaci implementirani su kao **Osnovni dodaci** ili **Spoljni dodaci**."
+
+#: ../../docs/user_manual/plugins/plugins.rst:25
+msgid ""
+":ref:`Core Plugins <core_plugins>` are maintained by the QGIS Development "
+"Team and are automatically part of every QGIS distribution. They are written"
+" in one of two languages: **C++** or **Python**."
+msgstr ""
+":ref:`Osnovne dodatke <core_plugins>` održava QGIS razvojni tim i automatski"
+" su deo svake QGIS distribucije. Napisani su na jednom od dva jezika: "
+"**C++** ili **Python**."
+
+#: ../../docs/user_manual/plugins/plugins.rst:29
+msgid ""
+"Most of External Plugins are currently written in Python. They are stored "
+"either in the 'Official' QGIS Repository at "
+"https://plugins.qgis.org/plugins/ or in external repositories and are "
+"maintained by the individual authors. Detailed documentation about the "
+"usage, minimum QGIS version, home page, authors, and other important "
+"information are provided for the plugins in the Official repository. For "
+"other external repositories, documentation might be available with the "
+"external plugins themselves. External plugins documentation is not included "
+"in this manual."
+msgstr ""
+"Većina spoljnih dodataka trenutno je napisana na Python-u. Čuvaju se u "
+"'zvaničnom' QGIS repozitorijumu na https://plugins.qgis.org/plugins/ ili u "
+"spoljnim repozitorijumima, a održavaju ih pojedinačni autori. Za dodatke u "
+"zvaničnom repozitorijumu dostupna je detaljna dokumentacija o korišćenju, "
+"najmanjoj QGIS verziji, početnoj stranici, autorima i drugim važnim "
+"informacijama. Za druge repozitorijume dokumentacija može biti dostupna uz "
+"same dodatke. Dokumentacija spoljnih dodataka nije uključena u ovaj "
+"priručnik."
+
+#: ../../docs/user_manual/plugins/plugins.rst:38
+msgid ""
+"To install or activate a plugin, go to :menuselection:`Plugins` menu and "
+"select |showPluginManager| :menuselection:`Manage and install plugins...`. "
+"Installed external python plugins are placed under the "
+":file:`python/plugins` folder of the active :ref:`user profile "
+"<user_profiles>` path."
+msgstr ""
+"Da biste instalirali ili uključili dodatak, u meniju :menuselection:`Dodaci`"
+" izaberite |showPluginManager| :menuselection:`Upravljanje i instaliranje "
+"dodataka...`. Instalirani spoljni Python dodaci smeštaju se u fasciklu "
+":file:`python/plugins` aktivnog :ref:`korisničkog profila <user_profiles>`."
+
 #: ../../docs/user_manual/plugins/plugins.rst:224
 msgid "showPluginManager"
 msgstr "showPluginManager"
+
+#: ../../docs/user_manual/plugins/plugins.rst:43
+msgid ""
+"Paths to Custom C++ plugins libraries can also be added under "
+":menuselection:`Settings --> Options --> System`."
+msgstr ""
+"Putanje do biblioteka prilagođenih C++ dodataka mogu se dodati i u "
+":menuselection:`Podešavanja --> Opcije --> Sistem`."
+
+#: ../../docs/user_manual/plugins/plugins.rst:53
+msgid "The Plugins Dialog"
+msgstr "Dijalog dodataka"
+
+#: ../../docs/user_manual/plugins/plugins.rst:58
+msgid "The Settings tab"
+msgstr "Kartica Podešavanja"
+
+#: ../../docs/user_manual/plugins/plugins.rst:60
+msgid ""
+"At the bottom of the left panel, the |transformSettings| "
+":guilabel:`Settings` tab is the main place you can configure which plugins "
+"can be displayed in your application. You can use the following options:"
+msgstr ""
+"Pri dnu levog panela, kartica |transformSettings| :guilabel:`Podešavanja` "
+"glavno je mesto za određivanje dodataka koji se mogu prikazivati u "
+"aplikaciji. Dostupne su sledeće opcije:"
 
 #: ../../docs/user_manual/plugins/plugins.rst:232
 msgid "transformSettings"
 msgstr "transformSettings"
 
+#: ../../docs/user_manual/plugins/plugins.rst:64
+msgid ""
+"|checkbox| :guilabel:`Check for Updates on Startup`. QGIS will automatically"
+" check for plugin updates at startup, at most once every 3 days. Whenever an"
+" installed plugin has an update available, QGIS will inform you."
+msgstr ""
+"|checkbox| :guilabel:`Proveri ažuriranja pri pokretanju`. QGIS automatski "
+"proverava ažuriranja dodataka pri pokretanju, najviše jednom u 3 dana. Kad "
+"god je dostupno ažuriranje instaliranog dodatka, QGIS će vas obavestiti."
+
 #: ../../docs/user_manual/plugins/plugins.rst:210
 msgid "checkbox"
 msgstr "checkbox"
 
+#: ../../docs/user_manual/plugins/plugins.rst:67
+msgid ""
+"|checkbox| :guilabel:`Show also Experimental Plugins`. QGIS will show you "
+"plugins in early stages of development, which are generally unsuitable for "
+"production use. For these plugins, you can install either the stable or the "
+"experimental version, and at any moment switch from one to the other."
+msgstr ""
+"|checkbox| :guilabel:`Prikaži i eksperimentalne dodatke`. QGIS prikazuje "
+"dodatke u ranim fazama razvoja, uglavnom nepogodne za radnu upotrebu. Za "
+"njih možete instalirati stabilnu ili eksperimentalnu verziju i u svakom "
+"trenutku prelaziti sa jedne na drugu."
+
+#: ../../docs/user_manual/plugins/plugins.rst:71
+msgid ""
+"|checkbox| :guilabel:`Show also Deprecated Plugins`. These plugins are "
+"usually unmaintained because they have replacement functions in QGIS, a lack"
+" of maintainers, they rely on functions that are no longer available in "
+"QGIS... They are generally unsuitable for production use and appear grayed "
+"in the plugins list."
+msgstr ""
+"|checkbox| :guilabel:`Prikaži i zastarele dodatke`. Ovi dodaci se obično ne "
+"održavaju jer su njihove funkcije zamenjene u QGIS-u, nedostaju održavaoci "
+"ili zavise od funkcija koje više nisu dostupne... Uglavnom nisu pogodni za "
+"radnu upotrebu i na spisku su zasivljeni."
+
+#: ../../docs/user_manual/plugins/plugins.rst:77
+msgid ""
+"By default, in the :guilabel:`Plugin Repositories` section, QGIS provides "
+"you with its official plugin repository with the URL "
+"``https://plugins.qgis.org/plugins/plugins.xml?qgis=version`` (where "
+"``<version>`` represents the exact QGIS version you are running). To add "
+"external author repositories, click |symbologyAdd| :guilabel:`Add...` and "
+"fill in the :guilabel:`Repository Details` form with a name and the URL. The"
+" URL can be of ``http://`` or ``file://`` protocol type."
+msgstr ""
+"U odeljku :guilabel:`Repozitorijumi dodataka`, QGIS podrazumevano nudi "
+"zvanični repozitorijum sa URL-om "
+"``https://plugins.qgis.org/plugins/plugins.xml?qgis=version`` (gde "
+"``<version>`` predstavlja tačnu verziju QGIS-a koju koristite). Za dodavanje"
+" spoljnih repozitorijuma autora kliknite na |symbologyAdd| "
+":guilabel:`Dodaj...` i popunite obrazac :guilabel:`Pojedinosti "
+"repozitorijuma` nazivom i URL-om. URL može koristiti protokol ``http://`` "
+"ili ``file://``."
+
 #: ../../docs/user_manual/plugins/plugins.rst:226
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
+
+#: ../../docs/user_manual/plugins/plugins.rst:85
+msgid ""
+"The default QGIS repository is an open repository and you don't need any "
+"authentication to access it. You can however deploy your own plugin "
+"repository and require an authentication (basic authentication, PKI). You "
+"can get more information on QGIS authentication support in "
+":ref:`authentication` chapter."
+msgstr ""
+"Podrazumevani QGIS repozitorijum je otvoren i za pristup nije potrebna "
+"autentifikacija. Ipak, možete postaviti sopstveni repozitorijum i zahtevati "
+"autentifikaciju (osnovnu autentifikaciju, PKI). Više informacija o QGIS "
+"podršci za autentifikaciju nalazi se u poglavlju :ref:`authentication`."
+
+#: ../../docs/user_manual/plugins/plugins.rst:90
+msgid ""
+"If you do not want one or more of the added repositories, they can be "
+"disabled from the Settings tab via the |symbologyEdit| :guilabel:`Edit...` "
+"button, or completely removed with the |symbologyRemove| :guilabel:`Delete` "
+"button."
+msgstr ""
+"Ako vam neki dodati repozitorijumi nisu potrebni, možete ih isključiti na "
+"kartici Podešavanja dugmetom |symbologyEdit| :guilabel:`Izmeni...` ili "
+"potpuno ukloniti dugmetom |symbologyRemove| :guilabel:`Obriši`."
 
 #: ../../docs/user_manual/plugins/plugins.rst:228
 msgid "symbologyEdit"
@@ -58,26 +232,318 @@ msgstr "symbologyEdit"
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
 
+#: ../../docs/user_manual/plugins/plugins.rst:99
+msgid "The |transformSettings| :guilabel:`Settings` tab"
+msgstr "Kartica |transformSettings| :guilabel:`Podešavanja`"
+
+#: ../../docs/user_manual/plugins/plugins.rst:102
+msgid "Browsing the plugins"
+msgstr "Pregledanje dodataka"
+
+#: ../../docs/user_manual/plugins/plugins.rst:105
+msgid "The tabs"
+msgstr "Kartice"
+
+#: ../../docs/user_manual/plugins/plugins.rst:107
+msgid ""
+"The upper tabs in the :guilabel:`Plugins` dialog provide you with lists of "
+"plugins based on their install, creation or update status. Depending on the "
+"plugins settings, available tabs can be:"
+msgstr ""
+"Gornje kartice dijaloga :guilabel:`Dodaci` prikazuju spiskove prema stanju "
+"instalacije, pravljenja ili ažuriranja dodataka. U zavisnosti od "
+"podešavanja, dostupne kartice mogu biti:"
+
+#: ../../docs/user_manual/plugins/plugins.rst:111
+msgid ""
+"|showPluginManager| :guilabel:`All`: shows all the available plugins in the "
+"enabled repositories"
+msgstr ""
+"|showPluginManager| :guilabel:`Svi`: prikazuje sve dostupne dodatke "
+"uključenih repozitorijuma"
+
+#: ../../docs/user_manual/plugins/plugins.rst:113
+msgid ""
+"|pluginInstalled| :guilabel:`Installed`: shows both the plugins you "
+"installed and the core plugins that are installed by default and you can not"
+" uninstall"
+msgstr ""
+"|pluginInstalled| :guilabel:`Instalirani`: prikazuje dodatke koje ste "
+"instalirali i osnovne dodatke koji su podrazumevano instalirani i ne mogu se"
+" deinstalirati"
+
 #: ../../docs/user_manual/plugins/plugins.rst:222
 msgid "pluginInstalled"
 msgstr "pluginInstalled"
+
+#: ../../docs/user_manual/plugins/plugins.rst:115
+msgid ""
+"|plugin| :guilabel:`Not installed`: shows uninstalled or not yet installed "
+"plugins in the enabled repositories"
+msgstr ""
+"|plugin| :guilabel:`Neinstalirani`: prikazuje deinstalirane ili još "
+"neinstalirane dodatke uključenih repozitorijuma"
 
 #: ../../docs/user_manual/plugins/plugins.rst:214
 msgid "plugin"
 msgstr "plugin"
 
+#: ../../docs/user_manual/plugins/plugins.rst:117
+msgid ""
+"|plugin-new| :guilabel:`New`: shows plugins released since the last "
+":guilabel:`Check for Updates on Startup`"
+msgstr ""
+"|plugin-new| :guilabel:`Novi`: prikazuje dodatke objavljene od poslednje "
+":guilabel:`Provere ažuriranja pri pokretanju`"
+
 #: ../../docs/user_manual/plugins/plugins.rst:216
 msgid "plugin-new"
 msgstr "plugin-new"
+
+#: ../../docs/user_manual/plugins/plugins.rst:119
+msgid ""
+"|plugin-upgrade| :guilabel:`Upgradeable`: shows installed plugins that have "
+"published a more recent version in the repository"
+msgstr ""
+"|plugin-upgrade| :guilabel:`Za nadogradnju`: prikazuje instalirane dodatke "
+"za koje je u repozitorijumu objavljena novija verzija"
 
 #: ../../docs/user_manual/plugins/plugins.rst:218
 msgid "plugin-upgrade"
 msgstr "plugin-upgrade"
 
+#: ../../docs/user_manual/plugins/plugins.rst:121
+msgid ""
+"|pluginIncompatible| :guilabel:`Invalid`: shows all installed plugins that "
+"are currently broken for any reason (missing dependency, errors while "
+"loading, incompatible functions with QGIS version...)"
+msgstr ""
+"|pluginIncompatible| :guilabel:`Neispravni`: prikazuje sve instalirane "
+"dodatke koji trenutno ne rade iz bilo kog razloga (nedostajuća zavisnost, "
+"greške pri učitavanju, funkcije nekompatibilne sa verzijom QGIS-a...)"
+
 #: ../../docs/user_manual/plugins/plugins.rst:220
 msgid "pluginIncompatible"
 msgstr "pluginIncompatible"
 
+#: ../../docs/user_manual/plugins/plugins.rst:125
+msgid ""
+"At the top of the tabs, a :guilabel:`Search` function helps you find any "
+"plugin using metadata information (author, name, description, tag,...)."
+msgstr ""
+"Pri vrhu kartica funkcija :guilabel:`Pretraga` pomaže da pronađete dodatak "
+"prema metapodacima (autor, naziv, opis, oznaka...)."
+
+#: ../../docs/user_manual/plugins/plugins.rst:133
+msgid "Searching a plugin from the |showPluginManager| :guilabel:`All` tab"
+msgstr "Pretraga dodatka na kartici |showPluginManager| :guilabel:`Svi`"
+
+#: ../../docs/user_manual/plugins/plugins.rst:136
+msgid "The Plugins"
+msgstr "Dodaci"
+
+#: ../../docs/user_manual/plugins/plugins.rst:138
+msgid ""
+"Select a plugin and you will have some metadata displayed in the right "
+"panel:"
+msgstr "Izaberite dodatak i na desnom panelu prikazaće se metapodaci:"
+
+#: ../../docs/user_manual/plugins/plugins.rst:140
+msgid ""
+"information on whether the plugin is experimental or has an experimental "
+"version available (if :guilabel:`Show also Experimental Plugins` is checked)"
+msgstr ""
+"informacija o tome da li je dodatak eksperimentalan ili ima dostupnu "
+"eksperimentalnu verziju (ako je označeno :guilabel:`Prikaži i "
+"eksperimentalne dodatke`)"
+
+#: ../../docs/user_manual/plugins/plugins.rst:142
+msgid "summary and description"
+msgstr "sažetak i opis"
+
+#: ../../docs/user_manual/plugins/plugins.rst:143
+msgid "rating vote(s) (you can vote for your preferred plugin!)"
+msgstr "ocene (možete glasati za omiljeni dodatak!)"
+
+#: ../../docs/user_manual/plugins/plugins.rst:144
+msgid "tags"
+msgstr "oznake"
+
+#: ../../docs/user_manual/plugins/plugins.rst:145
+msgid "some useful links to the home page, tracker and code repository"
+msgstr ""
+"korisne veze ka početnoj stranici, sistemu za prijavu problema i "
+"repozitorijumu koda"
+
+#: ../../docs/user_manual/plugins/plugins.rst:146
+msgid "author(s)"
+msgstr "autori"
+
+#: ../../docs/user_manual/plugins/plugins.rst:147
+msgid ""
+"version(s) available with link to download page in the repository, or path "
+"to local folder for installed plugins"
+msgstr ""
+"dostupne verzije sa vezom ka stranici preuzimanja u repozitorijumu ili "
+"putanjom do lokalne fascikle instaliranih dodataka"
+
+#: ../../docs/user_manual/plugins/plugins.rst:150
+msgid ""
+"The :guilabel:`Plugin Manager` dialog allows you to interact with the latest"
+" version of the plugins. When enabled, the experimental version can be shown"
+" only if it is more recent than the latest stable version. Depending on the "
+"active tab, whether the selected plugin is installed, you will be given some"
+" of the following options:"
+msgstr ""
+"Dijalog :guilabel:`Upravljač dodacima` omogućava rad sa najnovijim verzijama"
+" dodataka. Kada je uključena, eksperimentalna verzija prikazuje se samo ako "
+"je novija od poslednje stabilne. U zavisnosti od aktivne kartice i toga da "
+"li je dodatak instaliran, dostupne su neke od sledećih opcija:"
+
+#: ../../docs/user_manual/plugins/plugins.rst:156
+msgid ""
+":guilabel:`Install`: installs the latest stable version of the selected "
+"plugin"
+msgstr ""
+":guilabel:`Instaliraj`: instalira poslednju stabilnu verziju izabranog "
+"dodatka"
+
+#: ../../docs/user_manual/plugins/plugins.rst:157
+msgid ""
+":guilabel:`Install Experimental Plugin`: installs the experimental version "
+"of the selected plugin"
+msgstr ""
+":guilabel:`Instaliraj eksperimentalni dodatak`: instalira eksperimentalnu "
+"verziju izabranog dodatka"
+
+#: ../../docs/user_manual/plugins/plugins.rst:159
+msgid ""
+":guilabel:`Reinstall Plugin`: installs the same stable version of the plugin"
+" e.g. after it has failed to load"
+msgstr ""
+":guilabel:`Ponovo instaliraj dodatak`: instalira istu stabilnu verziju, npr."
+" nakon neuspelog učitavanja"
+
+#: ../../docs/user_manual/plugins/plugins.rst:161
+msgid ""
+":guilabel:`Reinstall Experimental Plugin`: installs the same experimental "
+"version of the plugin e.g. after it has failed to load"
+msgstr ""
+":guilabel:`Ponovo instaliraj eksperimentalni dodatak`: instalira istu "
+"eksperimentalnu verziju, npr. nakon neuspelog učitavanja"
+
+#: ../../docs/user_manual/plugins/plugins.rst:163
+msgid ""
+":guilabel:`Upgrade Plugin`: upgrades selected plugin to its latest stable "
+"version"
+msgstr ""
+":guilabel:`Nadogradi dodatak`: nadograđuje izabrani dodatak na najnoviju "
+"stabilnu verziju"
+
+#: ../../docs/user_manual/plugins/plugins.rst:164
+msgid ""
+":guilabel:`Upgrade Experimental Plugin`: upgrades selected plugin to its "
+"experimental version"
+msgstr ""
+":guilabel:`Nadogradi eksperimentalni dodatak`: nadograđuje izabrani dodatak "
+"na eksperimentalnu verziju"
+
+#: ../../docs/user_manual/plugins/plugins.rst:166
+msgid ""
+":guilabel:`Upgrade All`: upgrades all installed plugins to their more recent"
+" stable or experimental version (depending on whether their previously "
+"installed version was stable or experimental)."
+msgstr ""
+":guilabel:`Nadogradi sve`: nadograđuje sve instalirane dodatke na noviju "
+"stabilnu ili eksperimentalnu verziju (prema tome da li je prethodno "
+"instalirana verzija bila stabilna ili eksperimentalna)."
+
+#: ../../docs/user_manual/plugins/plugins.rst:169
+msgid ""
+":guilabel:`Downgrade Plugin`: moves from the experimental version of the "
+"plugin to its previous stable version"
+msgstr ""
+":guilabel:`Vrati stariju verziju dodatka`: prelazi sa eksperimentalne na "
+"prethodnu stabilnu verziju"
+
+#: ../../docs/user_manual/plugins/plugins.rst:171
+msgid ""
+":guilabel:`Downgrade Experimental Plugin`: moves from an experimental "
+"version of the plugin to its latest published experimental version. This may"
+" occur when playing with a not yet published version."
+msgstr ""
+":guilabel:`Vrati stariju eksperimentalnu verziju`: prelazi sa "
+"eksperimentalne verzije na poslednju objavljenu eksperimentalnu verziju. To "
+"se može desiti pri radu sa još neobjavljenom verzijom."
+
+#: ../../docs/user_manual/plugins/plugins.rst:174
+msgid ""
+":guilabel:`Uninstall Plugin`: removes the installed plugin from the user "
+"profile"
+msgstr ""
+":guilabel:`Deinstaliraj dodatak`: uklanja instalirani dodatak iz korisničkog"
+" profila"
+
+#: ../../docs/user_manual/plugins/plugins.rst:176
+msgid ""
+"An installed plugin displays a |checkbox| checkbox on its left. Uncheck it "
+"to temporarily deactivate the plugin."
+msgstr ""
+"Instalirani dodatak ima polje za potvrdu |checkbox| sa leve strane. Uklonite"
+" oznaku da ga privremeno isključite."
+
+#: ../../docs/user_manual/plugins/plugins.rst:179
+msgid ""
+"Right-click on a plugin in the list and you will be able to sort the plugins"
+" list by various metadata. The new order applies to all the tabs. Sort "
+"options are:"
+msgstr ""
+"Kliknite desnim tasterom na dodatak na spisku da sortirate dodatke prema "
+"različitim metapodacima. Novi redosled važi za sve kartice. Opcije "
+"sortiranja su:"
+
+#: ../../docs/user_manual/plugins/plugins.rst:182
+msgid ":guilabel:`Sort by Name`"
+msgstr ":guilabel:`Sortiraj po nazivu`"
+
+#: ../../docs/user_manual/plugins/plugins.rst:183
+msgid ":guilabel:`Sort by Downloads`"
+msgstr ":guilabel:`Sortiraj po broju preuzimanja`"
+
+#: ../../docs/user_manual/plugins/plugins.rst:184
+msgid ":guilabel:`Sort by Vote`"
+msgstr ":guilabel:`Sortiraj po oceni`"
+
+#: ../../docs/user_manual/plugins/plugins.rst:185
+msgid ":guilabel:`Sort by Status`"
+msgstr ":guilabel:`Sortiraj po stanju`"
+
+#: ../../docs/user_manual/plugins/plugins.rst:186
+msgid ":guilabel:`Sort by Date Created`"
+msgstr ":guilabel:`Sortiraj po datumu pravljenja`"
+
+#: ../../docs/user_manual/plugins/plugins.rst:187
+msgid ":guilabel:`Sort by Date Updated`"
+msgstr ":guilabel:`Sortiraj po datumu ažuriranja`"
+
+#: ../../docs/user_manual/plugins/plugins.rst:191
+msgid "The Install from ZIP tab"
+msgstr "Kartica Instaliraj iz ZIP-a"
+
+#: ../../docs/user_manual/plugins/plugins.rst:193
+msgid ""
+"The |installPluginFromZip| :guilabel:`Install from ZIP` tab provides a file "
+"selector widget to import plugins in a zipped format, e.g. plugins "
+"downloaded directly from their repository. Encrypted files are supported."
+msgstr ""
+"Kartica |installPluginFromZip| :guilabel:`Instaliraj iz ZIP-a` pruža birač "
+"datoteka za uvoz dodataka u zip formatu, npr. preuzetih neposredno iz "
+"repozitorijuma. Podržane su šifrovane datoteke."
+
 #: ../../docs/user_manual/plugins/plugins.rst:212
 msgid "installPluginFromZip"
 msgstr "installPluginFromZip"
+
+#: ../../docs/user_manual/plugins/plugins.rst:202
+msgid "The |installPluginFromZip| :guilabel:`Install from zip` tab"
+msgstr "Kartica |installPluginFromZip| :guilabel:`Instaliraj iz zip-a`"
