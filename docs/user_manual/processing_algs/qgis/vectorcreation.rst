@@ -1302,7 +1302,7 @@ Outputs
 Python code
 ...........
 
-**Algorithm ID**: ``qgis:randompointsinlayerbounds``
+**Algorithm ID**: ``native:randompointsinlayerbounds``
 
 .. include:: ../algs_include.rst
   :start-after: **algorithm_code_section**
