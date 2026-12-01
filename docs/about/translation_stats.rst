@@ -165,10 +165,10 @@ Statistics of translation
 
 .. list of substitutions for the statistics:
 
-.. |stats_today| replace:: *2026-11-24*
+.. |stats_today| replace:: *2026-12-01*
 .. |stats_total_strings| replace:: **32593**
 .. |stats_nb_languages| replace:: **64**
-.. |stats_global_percentage| replace:: **16.02%**
+.. |stats_global_percentage| replace:: **16.93%**
 
 .. |stats_ar| replace:: 4.87
 .. |stats_az| replace:: 0.11
@@ -193,7 +193,7 @@ Statistics of translation
 .. |stats_hu| replace:: 22.73
 .. |stats_id| replace:: 3.8
 .. |stats_ig| replace:: 0.04
-.. |stats_it| replace:: 99.99
+.. |stats_it| replace:: 100.0
 .. |stats_ja| replace:: 92.92
 .. |stats_ka| replace:: 0.16
 .. |stats_kab| replace:: 0.17
@@ -221,7 +221,7 @@ Statistics of translation
 .. |stats_sk| replace:: 1.32
 .. |stats_sl| replace:: 2.5
 .. |stats_sq| replace:: 0.55
-.. |stats_sr| replace:: 42.9
+.. |stats_sr| replace:: 100.0
 .. |stats_sv| replace:: 91.08
 .. |stats_sw| replace:: 0.24
 .. |stats_ta| replace:: 10.74
@@ -232,5 +232,5 @@ Statistics of translation
 .. |stats_uk| replace:: 3.26
 .. |stats_ur| replace:: 0.03
 .. |stats_vi| replace:: 1.68
-.. |stats_zh-Hans| replace:: 26.53
+.. |stats_zh-Hans| replace:: 27.1
 .. |stats_zh-Hant| replace:: 2.85
