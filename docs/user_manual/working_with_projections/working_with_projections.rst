@@ -466,6 +466,8 @@ When the project CRS is set to a compound CRS, the user can only check the verti
    :width: 1.5em
 .. |customProjection| image:: /static/common/mActionCustomProjection.png
    :width: 1.5em
+.. |elevationscale| image:: /static/common/elevationscale.png
+   :width: 1.5em
 .. |indicatorNoCRS| image:: /static/common/mIndicatorNoCRS.png
    :width: 1.5em
 .. |options| image:: /static/common/mActionOptions.png
