@@ -134,10 +134,19 @@ Return the first matching position matching a regular expression within an unico
      - regexp_match(input_string, regex)
    * - Arguments
      - * **input_string** - the string to test against the regular expression
-       * **regex** - The regular expression to test against. Backslash characters must be double escaped (e.g., "\\\\s" to match a white space character or  "\\\\b" to match a word boundary).
+       * **regex** - The regular expression to test against. Backslash characters must be double escaped (e.g., "\\\\s" to match a white space character or  "\\\\b" to match a word boundary). The syntax is Perl-compatible (see `QRegularExpression <https://doc.qt.io/qt-6/qregularexpression.html>`_). Unicode support is enabled, so "\\\\d" and "\\\\w" also match non-ASCII digits and letters (e.g. 'ș'); use [0-9] or [A-Za-z] to match only ASCII characters.
    * - Examples
      - * ``regexp_match('QGIS ROCKS','\\sROCKS')`` → 5
        * ``regexp_match('Budač','udač\\b')`` → 2
+       * ``regexp_match('94204', '^[0-9]+$') > 0`` → TRUE
+
+         checks that the string contains only digits
+       * ``regexp_match('-30.510', '^-?[0-9]+(\\.[0-9]+)?$') > 0`` → TRUE
+
+         checks that the string is a valid number, with an optional minus sign and an optional decimal part (a dot followed by at least one digit)
+       * ``regexp_match('București', '^[A-Za-z]+$') > 0`` → FALSE
+
+         checks that the string contains only letters of the English alphabet (A-Z, a-z); 'București' fails because of the letter 'ș'
 
 
 .. end_regexp_match_section
