@@ -446,7 +446,7 @@ When the project CRS is a horizontal CRS, then the user can specify the vertical
 
 When the project CRS is set to a compound CRS, the user can only check the vertical CRS specified, without modifying it:
 
-     .. figure:: img/vertCRS-compound.png
+.. figure:: img/vertCRS-compound.png
         :align: center
 
         Checking a vertical CRS when the project has a compound CRS
