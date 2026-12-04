@@ -439,7 +439,7 @@ If the project CRS is a compound CRS (horizontal + vertical), then the vertical 
 Users can specify the vertical CRS through the :menuselection:`Project --> Project Properties` dialog, |elevationscale| :menuselection:`Elevation` tab.
 When the project CRS is a horizontal CRS, then the user can specify the vertical CRS for their project:
 
-     .. figure:: img/vertCRS-separate.png
+.. figure:: img/vertCRS-separate.png
         :align: center
 
         Specifying a vertical CRS when the project has a horizontal CRS
