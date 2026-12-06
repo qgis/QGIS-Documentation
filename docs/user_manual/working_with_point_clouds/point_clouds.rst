@@ -528,15 +528,6 @@ to modify the rendering of the layer:
   The pixels of your overlaying and underlying layers are mixed through the settings
   described in :ref:`blend-modes`.
 
-* :guilabel:`Eye dome lighting`: this applies shading effects to the map canvas for a better depth rendering.
-  Rendering quality depends on the :ref:`draw order <point_cloud_draw_order>` property;
-  the :guilabel:`Default` draw order may give sub-optimal results.
-  Following parameters can be controlled:
-
-  * :guilabel:`Strength`: increases the contrast, allowing for better depth perception
-  * :guilabel:`Distance`: represents the distance of the used pixels off the center pixel
-    and has the effect of making edges thicker.
-
 
 .. _point_clouds_3d:
 
