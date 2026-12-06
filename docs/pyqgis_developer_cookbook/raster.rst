@@ -82,7 +82,7 @@ The following code assumes ``rlayer`` is a
 .. testcode:: raster
 
     rlayer = QgsProject.instance().mapLayersByName('srtm')[0]
-    # get the resolution of the raster in layer unit
+    # This prints the image's width and height in pixels.
     print(rlayer.width(), rlayer.height())
 
 .. testoutput:: raster
