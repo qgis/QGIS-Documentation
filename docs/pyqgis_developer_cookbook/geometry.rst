@@ -345,6 +345,7 @@ The following code assumes ``layer`` is a :class:`QgsVectorLayer
   d.setEllipsoid('WGS84')
 
   layer = QgsProject.instance().mapLayersByName('countries')[0]
+  d.setSourceCrs(layer.crs(), QgsProject.instance().transformContext())
 
   # let's filter for countries that begin with Z, then get their features
   query = '"name" LIKE \'Z%\''
