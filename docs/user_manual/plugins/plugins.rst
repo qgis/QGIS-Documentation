@@ -140,7 +140,7 @@ Select a plugin and you will have some metadata displayed in the right panel:
 * information on whether the plugin is experimental or has an experimental
   version available (if :guilabel:`Show also Experimental Plugins` is checked)
 * summary and description
-* rating vote(s) (you can vote for your preferred plugin!)
+* number of downloads
 * tags
 * some useful links to the home page, tracker and code repository
 * author(s)
@@ -181,7 +181,6 @@ by various metadata. The new order applies to all the tabs. Sort options are:
 
 * :guilabel:`Sort by Name`
 * :guilabel:`Sort by Downloads`
-* :guilabel:`Sort by Vote`
 * :guilabel:`Sort by Status`
 * :guilabel:`Sort by Date Created`
 * :guilabel:`Sort by Date Updated`
