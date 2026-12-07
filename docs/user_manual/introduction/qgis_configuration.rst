@@ -122,11 +122,12 @@ displayed at the bottom of the frame.
 
 * :guilabel:`Open project on launch` defines the behavior whenever QGIS starts:
 
-  * 'New': opens a new project based on the :ref:`default project file <default_project_file>`, if set.
-    If no project is set as default, QGIS starts with an empty project.
-  * 'Most recent': reopens the last saved project
-  * and 'Specific': opens a particular project at startup.
+  * 'None': QGIS starts with an empty project
+  * 'Reopen Most Recent Project': reopens the last saved project
+  * 'Open a Specific Project': opens a particular project at startup.
     Use the |fileOpen| :sup:`Select File` button to define the project to use by default.
+  * 'Create a New Project': opens a new project based on the :ref:`default project file <default_project_file>`, if set.
+    If no project is set as default, QGIS starts with an empty project.
 
 .. _default_project_file:
 
@@ -136,14 +137,18 @@ displayed at the bottom of the frame.
   or :menuselection:`Project -->` |fileNew| :menuselection:`New Project`.
   The project file to use is indicated using the :guilabel:`Set current project as default` button.
   To start new projects as empty project, either uncheck the option or press :guilabel:`Reset default`.
+  You can also choose to use the default :guilabel:`Blank project` template from the Welcome page,
+  which is a project with no layers and no settings applied.
 * :guilabel:`Template folders`: you can define **multiple folders** containing
   user-defined project templates. All projects found across the listed folders are made
-  available under :menuselection:`Project --> New From Template` and as sections in the
+  available under :menuselection:`Project --> New From Template`, under |fileNewFromTemplate| :guilabel:`New from Template` button
+  in the :guilabel:`Project Toolbar` and as sections in the
   welcome page. Use the |symbologyAdd| :sup:`Add new path` and |symbologyRemove| :sup:`Remove path` buttons
   to manage the list, you can also use |arrowUp| :sup:`Move selected path up`
   and |arrowDown| :sup:`Move selected path down` buttons to change the order of the paths.
-  The |undo| :sup:`Reset to default` button resets the list to the
-  default profile templates directory.
+  This order will be used to display the templates in all the places where they are listed.
+  The |undo| :sup:`Reset to default` button restores the default
+  project template directory for the active user profile.
 * |checkbox| :guilabel:`Prompt to save project and data source changes when
   required` to avoid losing changes you made.
 * |checkbox| :guilabel:`Prompt for confirmation when a layer is to be removed`
@@ -2988,6 +2993,8 @@ in the QGIS user profile.
 .. |expression| image:: /static/common/mIconExpression.png
    :width: 1.5em
 .. |fileNew| image:: /static/common/mActionFileNew.png
+   :width: 1.5em
+.. |fileNewFromTemplate| image:: /static/common/mActionFileNewFromTemplate.png
    :width: 1.5em
 .. |fileOpen| image:: /static/common/mActionFileOpen.png
    :width: 1.5em
