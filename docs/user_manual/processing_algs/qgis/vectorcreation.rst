@@ -1119,13 +1119,12 @@ Python code
 
 Random points in extent
 -----------------------
-Creates a new point layer with a given number of random points, all
-of them within a given extent.
+Creates a new point layer with a given number of random points,
+all of them within a given extent.
 
-A distance factor can be specified, to avoid points being too close to each
-other. If the minimum distance between points makes it impossible to create new
-points, either distance can be decreased or the maximum number of attempts may
-be increased.
+A minimum distance can be specified, to avoid points being too close to each other.
+If the minimum distance between points makes it impossible to create new points,
+either the distance must be decreased or the maximum number of attempts must be increased.
 
 **Default menu**: :menuselection:`Vector --> Research Tools`
 
@@ -1158,7 +1157,7 @@ Basic parameters
      - [numeric: integer]
 
        Default: 1
-     - Number of point to create
+     - Number of points to create
    * - **Minimum distance between points**
      - ``MIN_DISTANCE``
      - [numeric: double]
@@ -1466,11 +1465,12 @@ Outputs
    * - **Number of features with empty or no geometry**
      - ``FEATURES_WITH_EMPTY_OR_NO_GEOMETRY``
      - [numeric: integer]
-     -
+     - The number of input features that do not have geometry assigned,
+       thus skipped by the execution.
    * - **Total number of points generated**
      - ``OUTPUT_POINTS``
      - [numeric: integer]
-     -
+     - Total number of points added.
    * - **Number of missed points**
      - ``POINTS_MISSED``
      - [numeric: integer]
@@ -1479,7 +1479,7 @@ Outputs
    * - **Number of features with missed points**
      - ``POLYGONS_WITH_MISSED_POINTS``
      - [numeric: integer]
-     - Not including features with empty or no geometry
+     - The number of input polygon features with no points on them.
 
 Python code
 ...........
@@ -1747,15 +1747,16 @@ Outputs
    * - **Number of features with empty or no geometry**
      - ``FEATURES_WITH_EMPTY_OR_NO_GEOMETRY``
      - [numeric: integer]
-     -
+     - The number of input features that do not have geometry assigned,
+       thus skipped by the execution.
    * - **Number of features with missed points**
      - ``LINES_WITH_MISSED_POINTS``
      - [numeric: integer]
-     - Not including features with empty or no geometry
+     - The number of input line features with no points on them.
    * - **Total number of points generated**
      - ``POINTS_GENERATED``
      - [numeric: integer]
-     -
+     - Total number of points added.
    * - **Number of missed points**
      - ``POINTS_MISSED``
      - [numeric: integer]
@@ -1781,7 +1782,7 @@ raster layer.
 
 Converts a raster layer to a vector layer, by creating point features
 for each individual pixel's center in the raster layer.
-Any NoData  pixels are skipped in the output.
+Any NoData pixels are skipped in the output.
 
 Parameters
 ..........
