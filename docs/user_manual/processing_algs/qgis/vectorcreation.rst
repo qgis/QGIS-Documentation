@@ -1234,8 +1234,9 @@ Random points in layer bounds
 Creates a new point layer with a given number of random points,
 all of them within the extent of a given layer.
 
-A minimum distance can be specified, to avoid points being too
-close to each other.
+A minimum distance can be specified, to avoid points being too close to each other.
+If the minimum distance between points makes it impossible to create new points,
+either the distance must be decreased or the maximum number of attempts must be increased.
 
 **Default menu**: :menuselection:`Vector --> Research Tools`
 
@@ -1244,6 +1245,9 @@ close to each other.
 
 Parameters
 ..........
+
+Basic parameters
+^^^^^^^^^^^^^^^^
 
 .. list-table::
    :header-rows: 1
@@ -1280,6 +1284,29 @@ Parameters
        .. include:: ../algs_include.rst
           :start-after: **layer_output_types**
           :end-before: **end_layer_output_types**
+
+Advanced parameters
+^^^^^^^^^^^^^^^^^^^
+
+.. list-table::
+   :header-rows: 1
+   :widths: 20 20 20 40
+   :class: longtable
+
+   * - Label
+     - Name
+     - Type
+     - Description
+   * - **Maximum number of search attempts given the minimum distance**
+
+       Optional
+
+       ``Added in 4.6``
+     - ``MAX_ATTEMPTS``
+     - [numeric: integer]
+
+       Default: 200
+     - Maximum number of attempts to place the points.
 
 Outputs
 .......
