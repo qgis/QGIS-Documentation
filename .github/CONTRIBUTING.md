@@ -9,7 +9,7 @@ Please follow the guidelines below to ensure a smooth contribution process.
 
 ### Reporting issues
 
-- We do not accept text in issues/comments that are LLM (AI) generated as part of our policy (please see the [Using AI](#-using-ai-large-language-models) section for more details).
+- We do not accept text in issues/comments that are LLM (AI) generated as part of our policy (please see the [Using AI](https://github.com/qgis/QGIS-Enhancement-Proposals/blob/master/qep-408-ai-tool-policy.md) section for more details).
 - **This repository is only for the main QGIS documentation (docs.qgis.org/latest)** and we would appreciate if you could only report issues that are related to this website here.
 Any issue related to other websites (e.g qgis.org) or the QGIS Desktop should be reported to their respective repository.
 - Before opening an issue, **please check whether the issue is not ready reported**. We have automated processes that generate issues in the repo as soon as new features are created in QGIS Desktop repository.
@@ -20,7 +20,7 @@ Any issue related to other websites (e.g qgis.org) or the QGIS Desktop should be
 
 When submitting a PR, we are expecting you take into consideration the following guidelines:
 
-- We do not accept text in PR title/descriptions/comments that are LLM (AI) generated as part of our policy (please see the [Using AI](#-using-ai-large-language-models) section for more details).
+- We do not accept text in PR title/descriptions/comments that are LLM (AI) generated as part of our policy (please see the [Using AI](https://github.com/qgis/QGIS-Enhancement-Proposals/blob/master/qep-408-ai-tool-policy.md) section for more details).
 - If this is your first time checkout the [Documentation Guidelines][1] and our [welcoming issue reports][2].
 - Make small, atomic changes. As far as possible, try to include an open issue reference (e.g Fixes #1234) unless the changes have been already discussed and the full context is provided.
 - Any content, UI/UX changes must always have screenshots attached. Screenshots are also very welcome on any other changes whenever possible.
