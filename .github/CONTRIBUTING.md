@@ -16,7 +16,7 @@ Any issue related to other websites (e.g qgis.org) or the QGIS Desktop should be
 - If you are considering to open an issue, we also recommend attaching any relevant details like screenshots, error logs,... that could help us have more context about the issue.
 - When submitting an issue, you should be always responsive to any questions and concerns. If we do not get a timely response, we reserve the right to close the issue so that we can keep the list of in-play issues we have to deal with small.
 
-### Submitting a pull request 
+### Submitting a pull request
 
 When submitting a PR, we are expecting you take into consideration the following guidelines:
 
