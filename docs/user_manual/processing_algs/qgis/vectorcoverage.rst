@@ -195,11 +195,11 @@ Extract coverage edges
 ----------------------
 ``Added in 4.6``
 
-Extracts unique edges from a polygon coverage. The input coverage must
+Extracts  all unique edges from a polygon coverage. The input coverage must
 consist of polygon features with exactly matching edge geometries.
 
 Extracted edges can be filtered to include all edges, exterior edges
-(not shared between multiple features) or interior edges (shared between
+(edges not shared between multiple features) or interior edges (edges shared between
 multiple features).
 
 .. attention:: Running this algorithm requires QGIS installed with GEOS_ >= 3.15
