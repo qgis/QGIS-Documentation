@@ -101,9 +101,9 @@ Python code
 
 .. _qgishttprequest:
 
-HTTP(S) POST/GET request
+HTTP(S) request
 ------------------------
-``Added in 3.40``
+``Added in 4.6``
 
 Performs a HTTP(S) POST/GET request and returns the HTTP status code and the reply data.
 If an error occurs then the error code and the message will be returned.
@@ -135,13 +135,17 @@ Parameters
 
        * 0 --- GET
        * 1 --- POST
-   * - **POST Data**
+       * 2 --- HEAD
+       * 3 --- PUT
+       * 4 --- DELETE
+       * 5 --- PATCH
+   * - **POST/PUT/PATCH Data**
 
        Optional
      - ``DATA``
      - [string]
 
-     - The data to add in the body if the request is a POST.
+     - The data to add in the body if the request is a POST/PUT/PATCH.
    * - **Authentication**
 
        Optional
