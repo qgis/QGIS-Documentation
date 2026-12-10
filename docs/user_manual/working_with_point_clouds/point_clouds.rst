@@ -394,8 +394,8 @@ field called ``Classification``. This usually contains data determined
 automatically by post-processing, e.g. about vegetation. With
 :guilabel:`Attribute` you can select the field from the attribute table that
 will be used for the classification. By default, QGIS uses the definitions of
-the LAS specification (see table 'ASPRS Standard Point Classes' in the PDF on
-`ASPRS home page <https://www.asprs.org/divisions-committees/lidar-division/laser-las-file-format-exchange-activities>`_).
+the LAS specification (see table 'ASPRS Standard Point Classes' in the
+`ASPRS LAS specification <https://github.com/ASPRSorg/LAS>`_).
 However, the data may deviate from this schema; in case of doubt, you have to
 ask the person or institution from which you received the data for the
 definitions.
