@@ -101,7 +101,7 @@ Python code
 
 .. _qgishttprequest:
 
-HTTP(S) POST/GET request
+HTTP(S) request
 ------------------------
 ``Added in 3.40``
 
@@ -135,13 +135,20 @@ Parameters
 
        * 0 --- GET
        * 1 --- POST
-   * - **POST Data**
+       * 2 --- HEAD
+       * 3 --- PUT
+       * 4 --- DELETE
+       * 5 --- PATCH
+
+       .. attention:: HEAD, PUT, DELETE and PATCH methods are added in QGIS 4.6.
+
+   * - **POST/PUT/PATCH Data**
 
        Optional
      - ``DATA``
      - [string]
 
-     - The data to add in the body if the request is a POST.
+     - The data to add in the body if the request is a POST/PUT/PATCH.
    * - **Authentication**
 
        Optional

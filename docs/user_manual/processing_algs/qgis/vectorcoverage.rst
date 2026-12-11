@@ -188,6 +188,89 @@ Python code
   :end-before: **end_algorithm_code_section**
 
 
+
+.. _qgisextractcoverageedges:
+
+Extract coverage edges
+----------------------
+``Added in 4.6``
+
+Extracts  all unique edges from a polygon coverage. The input coverage must
+consist of polygon features with exactly matching edge geometries.
+
+Extracted edges can be filtered to include all edges, exterior edges
+(edges not shared between multiple features) or interior edges (edges shared between
+multiple features).
+
+.. attention:: Running this algorithm requires QGIS installed with GEOS_ >= 3.15
+   (see :menuselection:`Help --> About` menu).
+
+Parameters
+..........
+
+.. list-table::
+   :header-rows: 1
+   :widths: 20 20 20 40
+   :class: longtable
+
+   * - Label
+     - Name
+     - Type
+     - Description
+   * - **Input layer**
+     - ``INPUT``
+     - [vector: polygon]
+     - Polygon layer representing a coverage, with exactly matching
+       edge geometries between features.
+   * - **Edge type**
+     - ``EDGE_TYPE``
+     - [enumeration]
+
+       Default: 0
+     - Specifies which edges to extract:
+
+       * 0 --- All Edges: extracts all unique edges of the coverage.
+       * 1 --- Exterior Edges: extracts edges that are not shared between
+         multiple features.
+       * 2 --- Interior Edges: extracts edges shared between multiple
+         features.
+
+   * - **Edges**
+     - ``OUTPUT``
+     - [vector: line]
+
+       Default: ``[Create temporary layer]``
+     - Specify the output vector layer. :ref:`One of <output_parameter_widget>`:
+
+       .. include:: ../algs_include.rst
+          :start-after: **layer_output_types**
+          :end-before: **end_layer_output_types**
+
+Outputs
+.......
+
+.. list-table::
+   :header-rows: 1
+   :widths: 20 20 20 40
+
+   * - Label
+     - Name
+     - Type
+     - Description
+   * - **Edges**
+     - ``OUTPUT``
+     - [vector: line]
+     - Line layer containing the extracted coverage edges.
+
+Python code
+...........
+
+**Algorithm ID**: ``native:coverageedges``
+
+.. include:: ../algs_include.rst
+  :start-after: **algorithm_code_section**
+  :end-before: **end_algorithm_code_section**
+
 .. _qgiscoveragesimplify:
 
 Simplify coverage
