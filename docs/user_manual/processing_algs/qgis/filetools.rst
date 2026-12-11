@@ -139,6 +139,9 @@ Parameters
        * 3 --- PUT
        * 4 --- DELETE
        * 5 --- PATCH
+
+       .. attention:: HEAD, PUT, DELETE and PATCH methods are added in QGIS 4.6.
+
    * - **POST/PUT/PATCH Data**
 
        Optional
