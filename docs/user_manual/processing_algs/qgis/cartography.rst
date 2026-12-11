@@ -1454,7 +1454,7 @@ Parameters
      - Name
      - Type
      - Description
-   * - **Input Layer**
+   * - **Layer**
      - ``INPUT``
      - [layer]
      - Input layer you want to apply the style to
@@ -1462,6 +1462,38 @@ Parameters
      - ``STYLE``
      - [file]
      - Path to the ``.qml`` file of the style
+   * - **Save as default style for layer**
+
+       Optional
+     - ``SAVE_AS DEFAULT``
+     - [boolean]
+
+       Default: False
+     - If checked, the style will also be saved as the
+       default style for the layer's data source. By default,
+       the style will be saved to the layer's database whenever
+       supported.
+
+Advanced parameters
+...................
+
+.. list-table::
+   :header-rows: 1
+   :widths: 20 20 20 40
+   :class: longtable
+
+   * - Label
+     - Name
+     - Type
+     - Description
+   * - **Save style to database as**
+
+       Optional
+     - ``DB_STYLE_NAME``
+     - [string]
+     - Allows the style to be saved to the layer's database source as a named style.
+       This is only available for supported database providers.
+
 
 Outputs
 ..........
@@ -1489,6 +1521,85 @@ Python code
   :start-after: **algorithm_code_section**
   :end-before: **end_algorithm_code_section**
 
+
+.. _qgissetmultiplelayerstyles:
+
+Set multiple layer styles
+--------------------------
+
+Applies multiple styles to a layer. The styles must be defined as QML files.
+A style preset will be created for the layer corresponding to each of the selected QML files.
+Optionally, all existing styles can be removed prior to loading the new styles.
+If this option is not selected then the new styles will be added to all the existing layer styles.
+
+Parameters
+..........
+
+.. list-table::
+   :header-rows: 1
+   :widths: 20 20 20 40
+   :class: longtable
+
+   * - Label
+     - Name
+     - Type
+     - Description
+   * - **Layer**
+     - ``INPUT``
+     - [layer]
+     - Input layer you want to apply the style to
+   * - **Style files**
+
+       Optional
+     - ``STYLE``
+     - [file]
+     - Path to the ``.qml`` file of the style
+   * - **Remove existing styles**
+
+       Optional
+     - ``REMOVE_EXISTING``
+     - [boolean]
+
+       Default: False
+     - Remove all existing styles from the layer before loading
+       the new styles. If not selected, the new styles are added
+       to the existing layer styles.
+   * - **Save style to database as**
+
+       Optional
+     - ``DB_STYLE_NAME``
+     - [boolean]
+
+       Default: False
+     - Allows the style to be saved to the layer's database source as a named style.
+       This is only available for supported database providers.
+
+
+Outputs
+..........
+
+.. list-table::
+   :header-rows: 1
+   :widths: 20 20 20 40
+   :class: longtable
+
+   * - Label
+     - Name
+     - Type
+     - Description
+   * -
+     - ``OUTPUT``
+     - [same as input]
+     - The input layer with the new style assigned. No new layer is created.
+
+Python code
+...........
+
+**Algorithm ID**: ``native:setmultiplelayerstyles``
+
+.. include:: ../algs_include.rst
+  :start-after: **algorithm_code_section**
+  :end-before: **end_algorithm_code_section**
 
 .. _qgistopologicalcoloring:
 
