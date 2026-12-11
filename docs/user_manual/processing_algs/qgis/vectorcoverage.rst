@@ -226,13 +226,13 @@ Parameters
      - ``EDGE_TYPE``
      - [enumeration]
 
-       Default: All Edges
+       Default: 0
      - Specifies which edges to extract:
 
-       * All Edges: extracts all unique edges of the coverage.
-       * Exterior Edges: extracts edges that are not shared between
+       * 0 --- All Edges: extracts all unique edges of the coverage.
+       * 1 --- Exterior Edges: extracts edges that are not shared between
          multiple features.
-       * Interior Edges: extracts edges shared between multiple
+       * 2 --- Interior Edges: extracts edges shared between multiple
          features.
 
    * - **Edges**

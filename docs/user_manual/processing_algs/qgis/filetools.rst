@@ -103,7 +103,7 @@ Python code
 
 HTTP(S) request
 ------------------------
-``Added in 4.6``
+``Added in 3.40``
 
 Performs a HTTP(S) POST/GET request and returns the HTTP status code and the reply data.
 If an error occurs then the error code and the message will be returned.
