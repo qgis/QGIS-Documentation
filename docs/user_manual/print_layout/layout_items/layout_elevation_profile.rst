@@ -78,10 +78,23 @@ Chart ranges
    Elevation Profile Chart Ranges Properties
 
 A layout elevation profile item does not necessarily display the full extent of the elevation profile view it is based on.
-You can limit the area to render, providing:
+:guilabel:`Manual Ranges` option allows you to limit the area to render, providing:
 
 * on the X axis, the :guilabel:`Minimum distance` and :guilabel:`Maximum distance` from the profile curve starting point
-* On the Y axis, the :guilabel:`Minimum elevation` and :guilabel:`Maximum elevation`
+* on the Y axis, the :guilabel:`Minimum elevation` and :guilabel:`Maximum elevation`
+
+Select :guilabel:`Fixed Scales` if you wish to set an explicit
+:guilabel:`Distance scale` and :guilabel:`Elevation scale` separately.
+You can also set a :guilabel:`Minimum elevation` value to choose
+where the elevation axis starts and use the fixed scale to determine the maximum elevation for this axis.
+
+Use :guilabel:`Fixed Scales` when you want profiles to keep the same proportions,
+for instance when several layouts must be comparable.
+Set the same value for :guilabel:`Distance scale` and :guilabel:`Elevation scale` to get a profile
+without vertical exaggeration. Use a smaller :guilabel:`Elevation scale` value
+to make the relief easier to see.
+To avoid wasted space, set the :guilabel:`Minimum elevation` close to the
+lowest value of your data.
 
 Distance and elevation axes
 ---------------------------
