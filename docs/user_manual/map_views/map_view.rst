@@ -318,12 +318,32 @@ clicking on the :guilabel:`Data Filtering` in the :guilabel:`View` menu. The
 side of the map canvas. At the top of the slider, there is a |settings| :sup:`Settings` menu
 where you can:
 
-* Set the :guilabel:`Fixed Range Size` value to lock the elevation range to a specific size.
-  This setting is saved within the project and retained across sessions, ensuring consistency
-  for your elevation filter. Use the |checkbox| :guilabel:`Invert Direction` option to reverse
-  the elevation filter slider, so that it moves from high values at the bottom to low values at the top.
-* :guilabel:`Set Elevation Range` to open the project elevation tab, where you can set dedicated lower and upper bounds for the elevation range
-* :guilabel:`Disable Elevation Filter` to remove the elevation filter from the map canvas
+* Set the :guilabel:`Limits`, the lowest and highest elevation values of the slider. You can:
+
+  * enter the values manually
+  * calculate them from the current layer. For raster layers, the range comes from the band statistics of the elevation
+    surface
+  * calculate them from all project layers
+  * use the elevation range defined in the :ref:`project properties <project_terrain>`.
+
+  By default, the slider limits are, in order of priority, filled from the project
+  elevation range if available, computed from the elevation of the visible layers or set to [0 - 100]
+* Define :guilabel:`Range` value to set size of the elevation range,
+  i.e., the difference between the lower and upper handles of the slider.
+  Only pixels or points with elevation value between the handles of the slider
+  are visible in the map canvas.
+  Move the slider to modify the range limits.
+  Select and drag a handle to modify the range size.
+  Click the |locked| :sup:`Lock the elevation range to a fixed size` button
+  to avoid modifying the range size while moving the slider handles.
+  Press |clearText| button to reset the slider range to its full size.
+  While you drag the slider, it snaps to round values.
+  It also snaps to significant elevations of the layers in the map when one is
+  closer than the round value, so you can place a handle exactly on a layer surface
+* Use the |checkbox| :guilabel:`Invert Direction` option to reverse
+  the elevation filter slider, so that it moves from high values at the bottom to low values at the top
+* :guilabel:`Disable Elevation Filter` to remove the elevation filter from the map canvas.
+
 
 .. index::
    single: Bookmarks
@@ -1442,6 +1462,8 @@ In the dialog that opens:
    :width: 1.5em
 .. |checkbox| image:: /static/common/checkbox.png
    :width: 1.3em
+.. |clearText| image:: /static/common/mIconClearText.png
+   :width: 1.5em
 .. |copyrightLabel| image:: /static/common/copyright_label.png
    :width: 1.5em
 .. |createAnnotationLayer| image:: /static/common/mActionCreateAnnotationLayer.png
@@ -1459,6 +1481,8 @@ In the dialog that opens:
 .. |htmlAnnotation| image:: /static/common/mActionHtmlAnnotation.png
    :width: 1.5em
 .. |indicatorTemporal| image:: /static/common/mIndicatorTemporal.png
+   :width: 1.5em
+.. |locked| image:: /static/common/locked.png
    :width: 1.5em
 .. |mapIdentification| image:: /static/common/mActionMapIdentification.png
    :width: 1.5em
