@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Mark Obrembalski, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Mark Obrembalski, 2026\n"
 "Language-Team: German (https://app.transifex.com/qgis/teams/6144/de/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,9 +34,157 @@ msgstr ""
 "<translation_guidelines>`. Diese Seite ist aktuell zu |translation progress|"
 " übersetzt."
 
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:2
+msgid "Lesson: Creating a New Vector Dataset"
+msgstr "Lektion: Einen neuen Vektordatensatz anlegen"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:4
+msgid ""
+"The data that you use has to come from somewhere. For most common "
+"applications, the data exists already; but the more particular and "
+"specialized the project, the less likely it is that the data will already be"
+" available. In such cases, you'll need to create your own new data."
+msgstr ""
+"Die Daten, mit denen Sie arbeiten, müssen irgendwoher kommen. Für die "
+"meisten üblichen Anwendungen gibt es bereits Daten, aber je spezieller das "
+"Projekt ist, desto unwahrscheinlicher ist es, dass die Daten schon verfügbar"
+" sin. In solchen Fällen werden Sie Ihre eigenen, neuen Daten erstellen "
+"müssen."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:9
+msgid "**The goal for this lesson:** To create a new vector dataset."
+msgstr "**Das Ziel dieser Lektion:** Einen neuen Vektordatensatz anlegen."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:14
+msgid ""
+"Before you can add new vector data, you need a vector dataset to add it to. "
+"In our case, you'll begin by creating new data entirely, rather than editing"
+" an existing dataset. Therefore, you'll need to define your own new dataset "
+"first."
+msgstr ""
+"Bevor Sie neue Vektordaten hinzufügen können, brauchen Sie einen "
+"Vektordatensatz, dem Sie sie hinzufügen können. In unserem Fall werden Sie "
+"nicht einen vorhandenen Datensatz bearbeiten, sondern ganz neue Daten von "
+"Anfang an erstellen. Daher müssen Sie zunächst Ihren eigenen neuen Datensatz"
+" definieren."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:18
+msgid "Open QGIS and create a new blank project."
+msgstr "Öffnen Sie QGIS und legen Sie ein neues leeres Projekt an."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:29
+msgid "Navigate to the :file:`exercise_data` directory."
+msgstr "Wechseln Sie ins Verzeichnis :file:`exercise_data`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:30
+msgid "Save your new layer as :file:`school_property.shp`."
+msgstr "Speichern Sie Ihren neuen Layer als :file:`school_property.shp`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:32
+msgid ""
+"It's important to decide which kind of dataset you want at this stage. Each "
+"different vector layer type is \"built differently\" in the background, so "
+"once you've created the layer, you can't change its type."
+msgstr ""
+"Es ist wichtig, dass Sie schon jetzt entscheiden, welche Art von Datensatz "
+"Sie haben wollen. Jeder besondere Typ von Vektorlayer ist intern in einer "
+"ganz bestimmten Weise aufgebaut. Daher können Sie den Typ eines Layers nicht"
+" mehr ändern, nachdem Sie ihn angelegt haben."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:36
+msgid ""
+"For the next exercise, we're going to create new features which describe "
+"areas. For such features, you'll need to create a polygon dataset."
+msgstr ""
+"In der nun folgenden Übung werden wir Elemente erstellen, die Flächen "
+"darstellen. Für solche Elemente müssen Sie einen Polygondatensatz anlegen."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:39
+msgid ""
+"For :guilabel:`Geometry Type`, select :guilabel:`Polygon` from the drop down"
+" menu:"
+msgstr ""
+"Als :guilabel:`Geometrietyp` wählen Sie also :guilabel:`Polygon` aus dem "
+"Drop-Down-Menü."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:44
+msgid ""
+"This has no impact on the rest of the dialog, but it will cause the correct "
+"type of geometry to be used when the vector dataset is created."
+msgstr ""
+"Dies bewirkt keine Änderungen am Rest des Dialogfensters, wird aber dafür "
+"sorgen, dass beim Erstellen des Vektordatensatzes der passende Geometrietyp "
+"verwendet wird."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:47
+msgid ""
+"The next field allows you to specify the Coordinate Reference System, or "
+"CRS. CRS is a method of associating numerical coordinates with a position on"
+" the surface of the Earth. See the User Manual on :ref:`Working with "
+"Projections <label_projections>` to learn more."
+msgstr ""
+"Im nächsten Feld können Sie das Koordinatenbezugssystem (abgekürzt KBS, "
+"teilweise auch \"Koordinatenreferenzsystem\" genannt) bestimmen. Das KBS ist"
+" ein Verfahren, um in Zahlen angegebene Koordinaten einer Position auf der "
+"Erdoberfläche zuzuordnen. Näheres finden Sie im Benutzerhandbuch unter "
+":ref:`Arbeiten mit Projektionen<label_projections> ` "
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:53
+msgid ""
+"For this example we will use the default CRS associated with this project, "
+"which is WGS84."
+msgstr ""
+"In diesem Beispiel werden wir das Standard-KBS für das Projekt benutzen, "
+"nämlich WGS84."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:59
+msgid ""
+"Next there is a collection of fields grouped under :guilabel:`New Field`. By"
+" default, a new layer has only one attribute, the ``id`` field (which you "
+"should see in the :guilabel:`Fields list`) below. However, in order for the "
+"data you create to be useful, you actually need to say something about the "
+"features you'll be creating in this new layer. For our current purposes, it "
+"will be enough to add one field called ``name`` that will hold ``Text data``"
+" and will be limited to text length of ``80`` characters."
+msgstr ""
+"Als nächstes findet sich eine Reihe von Eingabefeldern, die unter  "
+":guilabel:`Neues Feld` zusammengefasst sind. Standardmäßig hat ein neuer "
+"Layer nur ein Attribut, das Feld \"id\", das Sie schon unter  "
+":guilabel:`Feldliste` sehen sollten. Damit die Daten, die Sie erstellen, "
+"etwas nützen, müssen Sie über die Elemente, die Sie in dem neuen Layer "
+"anlegen, auch etwas aussagen. Für unsere jetzigen Zwecke genügt es, ein Feld"
+" ``name`` anzulegen, das ``Text`` enthält und dessen Länge auf  ``80`` "
+"Zeichen beschränkt ist."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:67
+msgid ""
+"Replicate the setup below, then click the :guilabel:`Add to Fields List` "
+"button:"
+msgstr ""
+"Nehmen Sie die unten gezeigten Einstellungen vor, dann klicken Sie auf den "
+"Knopf  :guilabel:`Zur Feldliste hinzufügen`."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:72
+msgid "Check that your dialog now looks like this:"
+msgstr "Ihr Dialogfenster sollte nun so aussehen:"
+
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:77
 msgid "Click :guilabel:`OK`"
 msgstr "Klicken Sie auf :guilabel:`OK`"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:79
+msgid "The new layer should appear in your :guilabel:`Layers` panel."
+msgstr "Der neue Layer sollte jetzt in der :guilabel:`Layerliste` erscheinen."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:86
+msgid ""
+"When you create new data, it obviously has to be about objects that really "
+"exist on the ground. Therefore, you'll need to get your information from "
+"somewhere."
+msgstr ""
+"Wenn Sie neue Daten erstellen, sollten sie natürlich Objekte beschreiben, "
+"die wirklich auf der Erde (\"on the ground\") existieren. Die Informationen "
+"darüber müssen Sie sich also irgendwoher beschaffen."
 
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:381
 msgid "dataSourceManager"
@@ -68,6 +217,14 @@ msgstr "saveEdits"
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:390
 msgid "undo"
 msgstr "undo"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:238
+msgid ":abbr:`★☆☆ (Basic level)` Try Yourself: Digitizing Polygons"
+msgstr "Probieren Sie es selbst aus: Polygone digitalisieren"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:306
+msgid ":abbr:`★☆☆ (Basic level)` Try Yourself: Digitizing Lines"
+msgstr "Probieren Sie es selbst aus: Linien digitalisieren"
 
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:377
 msgid "captureLine"
