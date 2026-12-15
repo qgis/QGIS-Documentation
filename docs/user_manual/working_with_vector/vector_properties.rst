@@ -3318,7 +3318,8 @@ You then need to fill a number of properties:
   You have following choices:
 
   #. :guilabel:`Field`: the action is available when right-clicking a cell in the attribute table
-     (using table view).
+     (using table view). :ref:`Variables <expression_variables>` such as ``@field_value``,
+     ``@field_index`` and ``@field_name`` are made available for use in this context.
   #. :guilabel:`Feature`: the action is available:
 
      * when right-clicking the feature with the :guilabel:`Identify` tool,
@@ -3329,6 +3330,7 @@ You then need to fill a number of properties:
      * in the :guilabel:`Actions` menu of the feature form
   #. :guilabel:`Canvas`: the action is available in the |action| :sup:`Actions` menu
      of the :guilabel:`Attributes Toolbar`.
+     The ``@click_x`` and ``@click_y`` variables are also available.
   #. :guilabel:`Form`: the action is available only in a feature form designed
      using the :ref:`drag-and-drop <drag_drop_designer>` mode.
   #. :guilabel:`Layer`: the action is available in the |action| :sup:`Actions` menu
