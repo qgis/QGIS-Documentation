@@ -270,6 +270,8 @@ Some of these entries are not available when multiple selections are made
   :menuselection:`--> Rename Current…`                                            |checkbox|      |checkbox|      |checkbox|    |checkbox|           |checkbox|
   :menuselection:`--> Load Style`                                   |checkbox|    |checkbox|      |checkbox|      |checkbox|    |checkbox|           |checkbox|
   :menuselection:`--> Save Style`                                                 |checkbox|      |checkbox|      |checkbox|    |checkbox|           |checkbox|
+  :menuselection:`--> Save as Default`                                            |checkbox|      |checkbox|      |checkbox|    |checkbox|           |checkbox|
+  :menuselection:`--> Restore Default`                                            |checkbox|      |checkbox|      |checkbox|    |checkbox|           |checkbox|
   :menuselection:`--> Edit symbol…`                                               |checkbox|
   :menuselection:`--> Copy Symbol`                                                |checkbox|
   :menuselection:`--> Paste Symbol`                                               |checkbox|
@@ -1413,6 +1415,13 @@ to copy, paste, add, remove, rename, load or save layer styles.
 * :guilabel:`Save Style...`: saves the current layer style to an
   external style file for reuse.
 
+* :guilabel:`Save as Default`: saves the current layer style as the default style.
+  If the layer supports storing styles in a database, then you can choose
+  between storing the style in the local database or the datasource database.
+
+* :guilabel:`Restore Default`: restores the saved default style for the layer.
+  If the layer supports loading styles from a database,
+  then you can choose which database to restore the style from.
 
 .. _store_style:
 
