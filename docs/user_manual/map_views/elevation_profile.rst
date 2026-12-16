@@ -176,7 +176,7 @@ pushing the |layerTree| :guilabel:`Show Layer Tree` button.
 This can be kept synchronized with the actual main :guilabel:`Layers` panel
 (using the |options| :sup:`Options` :menuselection:`-->`
 |checkbox| :guilabel:`Synchronize Layers to Project` checkbox),
-or be an independent widget, with its own set of visible layers,
+or be an independent widget, with its own set of visible layers and groups,
 in a custom stack order.
 It allows you to control layers rendering and behavior within the plot canvas:
 
@@ -185,8 +185,9 @@ It allows you to control layers rendering and behavior within the plot canvas:
   to be shown or hidden from the elevation profile at once.
   Selecting multiple layers or groups in the view and right click also allows to
   :guilabel:`Group selected` items.
-  Right-clicking over a group allows to :guilabel:`Rename Group` or :guilabel:`Remove Group`.
-  A removed group will remove the group node from the layers tree while keeping its child layers
+  Right-clicking over a group allows to :guilabel:`Rename Group` or :guilabel:`Ungroup Selected`.
+  After clicking on :guilabel:`Ungroup Selected`, all the layers of the chosen group will be moved
+  outside of it and the group itself will be deleted.
 * Drag-and-drop layers or groups up or down to change the rendering order
 * style rendering of layers in the profile view: double-click a layer or right-click
   and select :guilabel:`Properties...` to open the layer's :guilabel:`Elevation` properties tab
