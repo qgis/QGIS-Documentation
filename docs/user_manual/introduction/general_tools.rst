@@ -255,6 +255,7 @@ Some of these entries are not available when multiple selections are made
   |unchecked| :guilabel:`Mutually Exclusive Group`                  |checkbox|
   :guilabel:`Check and all its children` (:kbd:`Ctrl-click`)        |checkbox|
   :guilabel:`Uncheck and all its children` (:kbd:`Ctrl-click`)      |checkbox|
+  :guilabel:`Ungroup Selected`                                      |checkbox|
   :guilabel:`Make Permanent`                                                      |checkbox|
   :menuselection:`Export -->`                                       |checkbox|    |checkbox|      |checkbox|      |checkbox|    |checkbox|           |checkbox|
   :menuselection:`--> Save As…`                                                                   |checkbox|
@@ -332,6 +333,10 @@ all selected layers to a new group at the same time.
 You may also delete more than one layer or group at once by selecting
 several items with the :kbd:`Ctrl` key and then pressing :kbd:`Ctrl+D`:
 all selected layers or groups will be removed from the layers list.
+
+It is possible to ungroup an existing group of layers by right-clicking on it
+and choosing :guilabel:`Ungroup Selected`. All the layers of the chosen group will be moved
+outside of it and the group itself will be deleted.
 
 More information on layers and groups using indicator icon
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
