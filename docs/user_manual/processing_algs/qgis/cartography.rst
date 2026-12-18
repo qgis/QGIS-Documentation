@@ -1492,7 +1492,7 @@ Advanced parameters
      - ``DB_STYLE_NAME``
      - [string]
      - Allows the style to be saved to the layer's database source as a named style.
-       This is only available for supported database providers.     
+       This is only available for supported database providers.
 
 
 Outputs
@@ -1507,7 +1507,7 @@ Outputs
      - Name
      - Type
      - Description
-   * - 
+   * -
      - ``OUTPUT``
      - [same as input]
      - The input layer with the new style assigned. No new layer is created.
