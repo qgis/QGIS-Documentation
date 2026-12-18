@@ -1522,13 +1522,13 @@ Python code
   :end-before: **end_algorithm_code_section**
 
 
-.. _qgissetmultiplelayerstyles:
+.. _qgissetlayerstyles:
 
 Set multiple layer styles
 --------------------------
 
 Applies multiple styles to a layer. The styles must be defined as QML files.
-A style preset will be created for the layer corresponding to each of the selected QML files.
+A style preset corresponding to each of the selected QML files will be created for the layer.
 Optionally, all existing styles can be removed prior to loading the new styles.
 If this option is not selected then the new styles will be added to all the existing layer styles.
 
@@ -1547,13 +1547,13 @@ Parameters
    * - **Layer**
      - ``INPUT``
      - [layer]
-     - Input layer you want to apply the style to
+     - Input layer you want to load the styles to
    * - **Style files**
 
        Optional
-     - ``STYLE``
-     - [file]
-     - Path to the ``.qml`` file of the style
+     - ``STYLES``
+     - [file][list]
+     - List of ``.qml`` style file paths
    * - **Remove existing styles**
 
        Optional
@@ -1564,14 +1564,15 @@ Parameters
      - Remove all existing styles from the layer before loading
        the new styles. If not selected, the new styles are added
        to the existing layer styles.
-   * - **Save style to database as**
+   * - **Save styles to database**
 
        Optional
-     - ``DB_STYLE_NAME``
+     - ``SAVE_TO_DATABASE``
      - [boolean]
 
        Default: False
-     - Allows the style to be saved to the layer's database source as a named style.
+     - Allows the styles to be saved to the layer's database source as a named styles.
+       Each style is named after the QML file it is loaded from.
        This is only available for supported database providers.
 
 
@@ -1590,12 +1591,12 @@ Outputs
    * -
      - ``OUTPUT``
      - [same as input]
-     - The input layer with the new style assigned. No new layer is created.
+     - The input layer with the new styles loaded. No new layer is created.
 
 Python code
 ...........
 
-**Algorithm ID**: ``native:setmultiplelayerstyles``
+**Algorithm ID**: ``native:setlayerstyles``
 
 .. include:: ../algs_include.rst
   :start-after: **algorithm_code_section**
