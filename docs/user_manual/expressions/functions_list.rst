@@ -1376,6 +1376,10 @@ To use these variables in an expression, they should be preceded by the
    project's geographical coordinates"
    "chart_category", "The chart item category, e.g. 'fruit' or 'june'."
    "chart_value", "The chart item value."
+   "click_x", "X coordinate value of the clicked location in map canvas.
+   This can be used in actions of canvas scope."
+   "click_y", "Y coordinate value of the clicked location in map canvas.
+   This can be used in actions of canvas scope."
    "cluster_color", "The color of symbols within a cluster, or NULL if
    symbols have mixed colors"
    "cluster_size", "The number of symbols contained within a cluster"
@@ -1388,6 +1392,12 @@ To use these variables in an expression, they should be preceded by the
    "current_parent_geometry", "represents the geometry of the feature currently being
    edited in the parent form. Only usable in an embedded form context."
    "EdgeOfFlightLine", "Point cloud attribute: EdgeOfFlightLine"
+   "field_index", "Index of the field in the layer attribute table.
+   This can be used in actions of field scope."
+   "field_name", "Name of the field in the layer attribute table.
+   This can be used in actions of field scope."
+   "field_value", "Value of the field in the layer attribute table.
+   This can be used in actions of field scope."
    "form_mode", "What the form is used for, like AddFeatureMode, SingleEditMode, MultiEditMode,
    SearchMode, AggregateSearchMode or IdentifyMode as string."
    "feature", "The current feature being evaluated. This can be used with the 'attribute'
