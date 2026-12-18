@@ -740,6 +740,7 @@ guidelines:
   Color                                     ``color``
   Scale                                     ``scale``
   Map theme                                 ``map theme``
+  Symbol                                    ``symbol``
   ========================================  =========================  ====================
 
 
