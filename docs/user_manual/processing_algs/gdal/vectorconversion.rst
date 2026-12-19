@@ -309,7 +309,7 @@ Converts vector geometries (points, lines and polygons) into a raster image.
 This algorithm is derived from the
 `GDAL rasterize utility <https://gdal.org/en/latest/programs/gdal_rasterize.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Conversion`
+**Default menu**: :menuselection:`Raster --> Conversion Tools`
 
 Parameters
 ..........

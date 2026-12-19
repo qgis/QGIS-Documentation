@@ -25,7 +25,7 @@ solar radiation (higher azimuth from 180°-270°).
 This algorithm is derived from the
 `GDAL DEM utility <https://gdal.org/en/latest/programs/gdaldem.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Analysis`
+**Default menu**: :menuselection:`Raster --> Analysis Tools`
 
 Parameters
 ..........
@@ -287,7 +287,7 @@ point data.
 This algorithm is derived from the
 `GDAL fillnodata utility <https://gdal.org/en/latest/programs/gdal_fillnodata.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Analysis`
+**Default menu**: :menuselection:`Raster --> Analysis Tools`
 
 Parameters
 ..........
@@ -422,7 +422,7 @@ geometry.
 This algorithm is derived from the
 `GDAL grid utility <https://gdal.org/en/latest/programs/gdal_grid.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Analysis`
+**Default menu**: :menuselection:`Raster --> Analysis Tools`
 
 .. seealso:: `GDAL grid tutorial <https://gdal.org/en/latest/tutorials/gdal_grid_tut.html>`_
 
@@ -772,7 +772,7 @@ The function will compute interpolated value for the given position in output gr
 This algorithm is derived from the
 `GDAL grid utility <https://gdal.org/en/latest/programs/gdal_grid.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Analysis`
+**Default menu**: :menuselection:`Raster --> Analysis Tools`
 
 .. seealso:: `GDAL grid tutorial <https://gdal.org/en/latest/tutorials/gdal_grid_tut.html>`_
 
@@ -1100,7 +1100,7 @@ will be filled with specified NoData value.
 This algorithm is derived from the
 `GDAL grid utility <https://gdal.org/en/latest/programs/gdal_grid.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Analysis`
+**Default menu**: :menuselection:`Raster --> Analysis Tools`
 
 .. seealso:: `GDAL grid tutorial <https://gdal.org/en/latest/tutorials/gdal_grid_tut.html>`_
 
@@ -1263,7 +1263,7 @@ returned.
 This algorithm is derived from the
 `GDAL grid utility <https://gdal.org/en/latest/programs/gdal_grid.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Analysis`
+**Default menu**: :menuselection:`Raster --> Analysis Tools`
 
 .. seealso:: `GDAL grid tutorial <https://gdal.org/en/latest/tutorials/gdal_grid_tut.html>`_
 
@@ -1418,7 +1418,7 @@ for differences between vertical and horizontal units.
 This algorithm is derived from the
 `GDAL DEM utility <https://gdal.org/en/latest/programs/gdaldem.html>`__ .
 
-**Default menu**: :menuselection:`Raster --> Analysis`
+**Default menu**: :menuselection:`Raster --> Analysis Tools`
 
 Parameters
 ..........
@@ -1589,7 +1589,7 @@ color pixels can be treated as transparent when mosaicking.
 This algorithm is derived from the
 `GDAL nearblack utility <https://gdal.org/en/latest/programs/nearblack.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Analysis`
+**Default menu**: :menuselection:`Raster --> Analysis Tools`
 
 Parameters
 ..........
@@ -1712,7 +1712,7 @@ pixel value is in the set of target pixel values.
 This algorithm is derived from the
 `GDAL proximity utility <https://gdal.org/en/latest/programs/gdal_proximity.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Analysis`
+**Default menu**: :menuselection:`Raster --> Analysis Tools`
 
 Parameters
 ..........
@@ -1888,7 +1888,7 @@ morphology, in climatology and physical geography in general.
 This algorithm is derived from the
 `GDAL DEM utility <https://gdal.org/en/latest/programs/gdaldem.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Analysis`
+**Default menu**: :menuselection:`Raster --> Analysis Tools`
 
 Parameters
 ..........
@@ -1999,7 +1999,7 @@ It is useful if you have a large amount of small areas on your raster map.
 This algorithm is derived from the
 `GDAL sieve utility <https://gdal.org/en/latest/programs/gdal_sieve.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Analysis`
+**Default menu**: :menuselection:`Raster --> Analysis Tools`
 
 Parameters
 ..........
@@ -2117,7 +2117,7 @@ degrees or percent slope.
 This algorithm is derived from the
 `GDAL DEM utility <https://gdal.org/en/latest/programs/gdaldem.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Analysis`
+**Default menu**: :menuselection:`Raster --> Analysis Tools`
 
 Parameters
 ..........
@@ -2255,7 +2255,7 @@ surrounding cells.
 This algorithm is derived from the
 `GDAL DEM utility <https://gdal.org/en/latest/programs/gdaldem.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Analysis`
+**Default menu**: :menuselection:`Raster --> Analysis Tools`
 
 Parameters
 ..........
@@ -2367,7 +2367,7 @@ cells.
 This algorithm is derived from the
 `GDAL DEM utility <https://gdal.org/en/latest/programs/gdaldem.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Analysis`
+**Default menu**: :menuselection:`Raster --> Analysis Tools`
 
 Parameters
 ..........
