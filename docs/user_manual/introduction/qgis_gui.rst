@@ -1419,15 +1419,7 @@ This is what the :guilabel:`Raster` menu looks like if all the core plugins are 
      - Shortcut
      - Toolbar
      - Reference
-   * - |showRasterCalculator| :guilabel:`Raster calculator...`
-     -
-     -
-     - :ref:`label_raster_calc`
-   * - :guilabel:`Align Rasters...`
-     -
-     -
-     - :ref:`qgisalignrasters`
-   * - :menuselection:`Analysis -->`
+   * - :menuselection:`Analysis Tools -->`
      -
      -
      -
@@ -1487,7 +1479,7 @@ This is what the :guilabel:`Raster` menu looks like if all the core plugins are 
      -
      -
      - :ref:`gdaltriterrainruggednessindex`
-   * - :menuselection:`Projections -->`
+   * - :menuselection:`Projections Tools -->`
      -
      -
      -
@@ -1503,7 +1495,7 @@ This is what the :guilabel:`Raster` menu looks like if all the core plugins are 
      -
      -
      - :ref:`gdalwarpreproject`
-   * - :menuselection:`Miscellaneous -->`
+   * - :menuselection:`Miscellaneous Tools -->`
      -
      -
      -
@@ -1527,7 +1519,7 @@ This is what the :guilabel:`Raster` menu looks like if all the core plugins are 
      -
      -
      - :ref:`gdaltileindex`
-   * - :menuselection:`Extraction -->`
+   * - :menuselection:`Extraction Tools -->`
      -
      -
      -
@@ -1543,7 +1535,7 @@ This is what the :guilabel:`Raster` menu looks like if all the core plugins are 
      -
      -
      - :ref:`gdalcontour`
-   * - :menuselection:`Conversion -->`
+   * - :menuselection:`Conversion Tools -->`
      -
      -
      -
@@ -1567,6 +1559,14 @@ This is what the :guilabel:`Raster` menu looks like if all the core plugins are 
      -
      -
      - :ref:`gdaltranslate`
+   * - :guilabel:`Align Rasters...`
+     -
+     -
+     - :ref:`qgisalignrasters`
+   * - |showRasterCalculator| :guilabel:`Raster calculator...`
+     -
+     -
+     - :ref:`label_raster_calc`
 
 
 Database
