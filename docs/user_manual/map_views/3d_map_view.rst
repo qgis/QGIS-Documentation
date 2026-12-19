@@ -165,6 +165,11 @@ the 3D canvas panel to open the :guilabel:`3D configuration` window.
 In the 3D Configuration window there are various options to fine-tune the 3D scene.
 Their availability depends on whether you have a 3D map view or 3D globe view.
 
+The title of the :guilabel:`3D Configuration` window includes the name of
+the 3D map view it applies to. This helps identify which view you are
+configuring, especially when several 3D map views are open and their
+configuration windows are displayed at the same time.
+
 .. _scene_extent:
 
 General
