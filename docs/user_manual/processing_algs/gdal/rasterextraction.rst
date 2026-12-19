@@ -17,7 +17,7 @@ Clips any GDAL-supported raster file to a given extent.
 This algorithm is derived from the
 `GDAL translate utility <https://gdal.org/en/latest/programs/gdal_translate.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Extraction`
+**Default menu**: :menuselection:`Raster --> Extraction Tools`
 
 Parameters
 ..........
@@ -161,7 +161,7 @@ Clips any GDAL-supported raster by a vector mask layer.
 This algorithm is derived from the
 `GDAL warp utility <https://gdal.org/en/latest/programs/gdalwarp.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Extraction`
+**Default menu**: :menuselection:`Raster --> Extraction Tools`
 
 Parameters
 ..........
@@ -361,7 +361,7 @@ Extracts contour lines from any GDAL-supported elevation raster.
 This algorithm is derived from the
 `GDAL contour utility <https://gdal.org/en/latest/programs/gdal_contour.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Extraction`
+**Default menu**: :menuselection:`Raster --> Extraction Tools`
 
 Parameters
 ..........
