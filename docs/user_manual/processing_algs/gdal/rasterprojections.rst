@@ -17,7 +17,7 @@ Applies a coordinate system to a raster dataset.
 This algorithm is derived from the
 `GDAL edit utility <https://gdal.org/en/latest/programs/gdal_edit.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Projections`
+**Default menu**: :menuselection:`Raster --> Projections Tools`
 
 Parameters
 ..........
@@ -77,7 +77,7 @@ file with extension :file:`.wld`.
 This algorithm is derived from the
 `GDAL srsinfo utility <https://gdal.org/en/latest/programs/gdalsrsinfo.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Projections`
+**Default menu**: :menuselection:`Raster --> Projections Tools`
 
 Parameters
 ..........
@@ -151,7 +151,7 @@ The output file resolution and the resampling method can be chosen.
 This algorithm is derived from the
 `GDAL warp utility <https://gdal.org/en/latest/programs/gdalwarp.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Projections`
+**Default menu**: :menuselection:`Raster --> Projections Tools`
 
 Parameters
 ..........

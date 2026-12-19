@@ -29,7 +29,7 @@ a *hillshade*, which is a raster that maps the terrain using light and
 shadow to create a 3D-looking image.
 
 We are going to use algorithms in the
-:menuselection:`Raster --> Raster terrain analysis` menu.
+:menuselection:`Raster --> Terrain analysis tools` menu.
 
 #. Click on the :menuselection:`Hillshade` menu
 #. The algorithm allows you to specify the position of the light

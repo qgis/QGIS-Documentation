@@ -225,7 +225,7 @@ an RGB file of the desired format.
 This algorithm is derived from the
 `GDAL pct2rgb utility <https://gdal.org/en/latest/programs/pct2rgb.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Conversion`
+**Default menu**: :menuselection:`Raster --> Conversion Tools`
 
 Parameters
 ..........
@@ -306,7 +306,7 @@ attribute indicating the pixel value of that polygon.
 This algorithm is derived from the
 `GDAL polygonize utility <https://gdal.org/en/latest/programs/gdal_polygonize.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Conversion`
+**Default menu**: :menuselection:`Raster --> Conversion Tools`
 
 Parameters
 ..........
@@ -540,7 +540,7 @@ before.
 This algorithm is derived from the
 `GDAL rgb2pct utility <https://gdal.org/en/latest/programs/rgb2pct.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Conversion`
+**Default menu**: :menuselection:`Raster --> Conversion Tools`
 
 Parameters
 ..........
@@ -613,7 +613,7 @@ Converts raster data between different formats.
 This algorithm is derived from the
 `GDAL translate utility <https://gdal.org/en/latest/programs/gdal_translate.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Conversion`
+**Default menu**: :menuselection:`Raster --> Conversion Tools`
 
 Parameters
 ..........

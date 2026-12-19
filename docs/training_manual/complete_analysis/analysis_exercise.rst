@@ -445,7 +445,7 @@ Try Yourself: Aspect
 
 Use the same approach as for calculating the slope, choosing
 :guilabel:`Aspect...` in the
-:menuselection:`Raster --> Analysis` menu.
+:menuselection:`Raster --> Analysis Tools` menu.
 
 Remember to save the project periodically.
 
