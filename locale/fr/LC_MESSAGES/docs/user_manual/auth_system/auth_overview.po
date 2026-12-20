@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# voanhtam <anhtamvo@hotmail.fr>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: voanhtam <anhtamvo@hotmail.fr>, 2026\n"
 "Language-Team: French (https://app.transifex.com/qgis/teams/6144/fr/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -88,9 +89,149 @@ msgstr ""
 msgid "Custom authentication databases"
 msgstr "Bases de données d'authentification spécifique"
 
+#: ../../docs/user_manual/auth_system/auth_overview.rst:43
+msgid ""
+"QGIS can be configured to use a custom authentication database instead of "
+"the above mentioned default SQLite one: any database supported by the Qt SQL"
+" module can be used (e.g. PostgreSQL, MySQL, etc), provided that the "
+"corresponding Qt SQL driver is available in the system."
+msgstr ""
+"QGIS peut être configuré pour utiliser une base de données "
+"d'authentification personnalisée au lieu de la base de données SQLite par "
+"défaut comme mentionnée ci-dessus : toutes les bases de données prise en "
+"charge par le module Qt SQL peuvent être utilisées (par exemple PostgreSQL, "
+"MySQL, etc), à condition que le pilote Qt SQL correspondant soit disponible "
+"sur le système."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:48
+msgid ""
+"This can be useful in scenarios where a user wants to share the same "
+"authentication database between multiple QGIS installations, or when a user "
+"wants to use a different authentication database than the default SQLite one"
+" or when a centralized authentication database is used by QGIS server."
+msgstr ""
+"Cela peut être utile dans le cas où un utilisateur souhaite partager la même"
+" base de données d'authentification entre plusieurs installations de QGIS, "
+"ou quand l'utilisateur veut utiliser une base de données d'authentification "
+"différente de la base SQLite par défaut ou quand une base de données "
+"d'authentification centralisée est utilisée par QGIS server."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:53
+msgid ""
+"The only way to configure a custom authentication database is by setting the"
+" ``QGIS_AUTH_DB_URI`` environment variable to the URI of the connection, the"
+" URI is in the form of "
+"``driver://username:password@hostname:port/database?options``."
+msgstr ""
+"La seule manière de configurer une base de données d'authentification "
+"personnalisée est en définissant ``QGIS_AUTH_DB_URI`` comme variable "
+"d'environnement avec l'URI de la connexion, cet URI est sous la forme  "
+"``driver://username:password@hostname:port/database?options``."
+
 #: ../../docs/user_manual/auth_system/auth_overview.rst:64
 msgid "Where:"
 msgstr "Où:"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:58
+msgid ""
+"``driver`` is the name of the Qt SQL driver to use, e.g. ``QPSQL`` for "
+"PostgreSQL, ``QMYSQL`` for MySQL, etc."
+msgstr ""
+"``driver``  est le nom du driver Qt SQL à utiliser,par exemple ``QPSQL`` "
+"pour PostgreSQL, ``QMYSQL``  pour MySQL, etc."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:59
+msgid "``username`` is the username to use to connect to the database"
+msgstr ""
+"``username``: Nom d'utilisateur utilisé pour se connecter à la base de "
+"données."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:60
+msgid "``password`` is the password to use to connect to the database"
+msgstr ""
+"``password`` : Mot de passe utilisé pour se connecter à la base de données"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:61
+msgid "``hostname`` is the hostname of the database server"
+msgstr "``hostname`` est le nom d'hôte du serveur de base de données"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:62
+msgid "``port`` is the port of the database server"
+msgstr "``port`` est le port du serveur de base de données"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:63
+msgid "``database`` is the name of the database to use"
+msgstr "``database`` est le nom de la base de données à utiliser"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:64
+msgid ""
+"``options`` are the options to pass to the driver, e.g. ``sslmode=require`` "
+"for PostgreSQL"
+msgstr ""
+"``options`` sont les options à transmettre au driver, par exemple par "
+"exemple `sslmode=require`` pour PostgreSQL"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:68
+msgid ""
+"The ``schema`` can be specified in the URI options, e.g. "
+"``QPSQL://username:password@hostname:port/database?schema=schema_name``"
+msgstr ""
+"Le ``schema`` peut être spécifié dans les options de l'URI par exemple "
+"``QPSQL://username:password@hostname:port/database?schema=schema_name``"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:70
+msgid ""
+"The database must exist before starting QGIS, and the user must have the "
+"necessary permissions to connect to the database and to create the required "
+"tables if they do not exist."
+msgstr ""
+"La base de données doit exister avant le lancement de QGIS, et l'utilisateur"
+" doit disposer des droits suffisant pour se connecter à la base de données "
+"et créer les tables nécessaires si elles n'existent pas"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:76
+msgid ""
+"The password in the URI is stored in plain text in the environment variable,"
+" so it is recommended to use a passwordless user or a user with limited "
+"permissions to connect to the database."
+msgstr ""
+"Le mot dans passe dans l'URI est stocké en clair dans la variable "
+"d'environnement, il est donc recommandé d'utiliser un utilisateur sans mot "
+"de passe ou un utilisateur disposant de permissions limitées pour se "
+"connecter à la base de données"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:82
+msgid ""
+"Any database not based on SQLite is considered to be read-only (this can be "
+"changed by Python plugins if necessary)."
+msgstr ""
+"N'importe quelle base de données qui n'est pas basée sur SQLite est "
+"considérée comme étant en lecture seule (cela peut être changé par des "
+"extensions Python si nécessaire)."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:85
+msgid ""
+"This is an advanced feature, designed to allow one or more custom "
+"authentication databases or even custom Python implementations of "
+"credentials storages to be used by QGIS."
+msgstr ""
+"Il s'agit d'une fonctionnalité avancée, conçue pour permettre une ou "
+"plusieurs base de données d'authentification voire des implémentations "
+"Python personnalisées pour le stockage des identifiants qui doivent être "
+"utilisés par QGIS."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:88
+msgid ""
+"The system is also designed to allow for multiple authentication databases "
+"to be used but there is currently no user facing interface to manage "
+"multiple credential storages so its usage requires manual configuration and "
+"management, typically from a Python plugin."
+msgstr ""
+"Le système est également conçu pour permettre l'utilisation de plusieurs "
+"base de données d'authentification, toutefois il n'existe actuellement "
+"aucune interface pour gérer ces différents espaces de stockage "
+"d'identifiants. Leur utilisation nécessite donc une configuration et une "
+"gestion manuelle, généralement effectuée via un plugin Python."
 
 #: ../../docs/user_manual/auth_system/auth_overview.rst:94
 msgid "Master password"
@@ -202,13 +343,71 @@ msgstr ""
 msgid "Configurations editor"
 msgstr "Editeur de configuration"
 
+#: ../../docs/user_manual/auth_system/auth_overview.rst:165
+msgid "To create a new authentication configuration:"
+msgstr "Pour créer une nouvelle configuration d'authentification:"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:167
+msgid "Press the |symbologyAdd| :sup:`Add a new authentication configuration`"
+msgstr ""
+"Appuyez sur |symbologyAdd| :sup:`Ajouter une nouvelle configuration "
+"d'authentification`"
+
 #: ../../docs/user_manual/auth_system/auth_overview.rst:460
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
 
+#: ../../docs/user_manual/auth_system/auth_overview.rst:168
+msgid "Provide a :guilabel:`Name` and optional :guilabel:`Resource` URL"
+msgstr ""
+"Indiquez un :guilabel:`Nom` et éventuellement une URL de "
+":guilabel:`Resource`"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:169
+msgid ""
+"A seven-characters :guilabel:`ID` will be assigned to the configuration for "
+"identification purpose. It can be customized after you pressed the |locked| "
+":sup:`Unlock to edit ID` button. Be aware that updating that ID may break "
+"things."
+msgstr ""
+"Un :guilabel:`ID` de sept caractères sera attribué à la configuration pour "
+"permettre son identification. Il peut être personnalisé après avoir cliqué "
+"sur le boutton |locked| :sup:`Déverrouiller pour éditer l'ID` . Attention : "
+"la modification de l'identifiant peut entraîner des dysfonctionnements."
+
 #: ../../docs/user_manual/auth_system/auth_overview.rst:456
 msgid "locked"
 msgstr "locked"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:172
+msgid ""
+"Select the :ref:`target method <authentication_methods>` and fill the "
+"corresponding connection details"
+msgstr ""
+"Sélectionnez la :ref:`méthode d'authentification <authentication_methods>` "
+"et complétez les informations de connexion correspondante"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:173
+msgid ""
+"Once done, click :guilabel:`Save` to save the configuration. The saved "
+"configuration appears in the list of authentication configurations and can "
+"be used with supported connections."
+msgstr ""
+"Une fois fait, cliquez sur :guilabel:`Enregistrer` pour enregistrer la "
+"configuration. La configuration enregistrée apparaît dans la liste des "
+"configuration d'authentification et peut être utilisé avec les connexions "
+"prises en charge."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:177
+msgid ""
+"The saved configuration can later be edited using |symbologyEdit| :sup:`Edit"
+" selected configuration` or removed using |symbologyRemove| :sup:`Delete "
+"selected configuration`."
+msgstr ""
+"La configuration sauvegardée pourra être éditée plus tard en utilisant  "
+"|symbologyEdit| :sup:`Éditer la configuration d'authentification "
+"sélectionnée ` ou supprimée en utilisant |symbologyRemove| :sup:`Supprimer "
+"la configuration d'authentification sélectionnée`."
 
 #: ../../docs/user_manual/auth_system/auth_overview.rst:462
 msgid "symbologyEdit"
@@ -221,6 +420,34 @@ msgstr "symbologyRemove"
 #: ../../docs/user_manual/auth_system/auth_overview.rst:185
 msgid "Adding config from within Configuration editor"
 msgstr "Ajouter une configuration avec l'éditeur de configuration"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:187
+msgid ""
+"The same type of operations for authentication configuration management "
+"(Add, Edit and Remove) can be done when configuring a given service "
+"connection, such as configuring an OWS service connection. For that, there "
+"are action buttons within the :ref:`configuration selector <authentication>`"
+" for fully managing configurations found within the authentication database."
+" In this case, there is no need to go to the :guilabel:`configurations` in "
+":guilabel:`Authentication` tab of QGIS options unless you need to do more "
+"comprehensive configuration management."
+msgstr ""
+"Les mêmes opérations que pour la gestion des configurations "
+"d'authentification (Ajouter, Modifier et Supprimer) sont disponibles pour la"
+" configuration de la connexion à un service, comme par exemple la "
+"configuration de la connexion à un service OWS. Des boutons dédiés à ces "
+"actions dans le :ref:`sélecteur de configuration <authentication>` "
+"permettent de gérer les configurations présentes dans la base "
+"d'authentification. Il n'est pas nécessaire de se rendre dans "
+":guilabel:`Configurations` de l'onglet :guilabel:`Authentification` des "
+"options de QGIS, sauf si vous avez besoin de gérer les configurations de "
+"manière plus complète."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:200
+msgid "WMS connection dialog showing authentication configuration widget"
+msgstr ""
+"Boîte de dialogue de connexion WMS montrant la configuration du widget "
+"d'authentification"
 
 #: ../../docs/user_manual/auth_system/auth_overview.rst:202
 msgid ""
@@ -290,21 +517,137 @@ msgstr ""
 "version cible de QGIS si vous avez l'intention de l'ajouter à une "
 "installation cible existante"
 
+#: ../../docs/user_manual/auth_system/auth_overview.rst:237
+msgid "API Header Authentication"
+msgstr "Authentification API Header"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:238
+msgid ""
+"The API Header authentication method allows you to connect to services that "
+"require custom HTTP headers, such as API keys. For example, if a WMS service"
+" requires an API key sent as a header (e.g. ``X-API-KEY``), you can use this"
+" method to provide it."
+msgstr ""
+"La méthode d'authentification par en-tête API permet de se connecter à des "
+"services qui exigent des en-têtes HTTP personnalisés, comme des clés API. "
+"Par exemple, si un service WMS nécessite une clé API envoyée sous forme "
+"d'en-tête (par exemple,``X-API-KEY``), vous pouvez utiliser cette méthode "
+"pour la fournir."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:243
+msgid ""
+"You can add one or more headers with the |symbologyAdd| button; provide a "
+":guilabel:`Header Name` and :guilabel:`Header Value` for each entry. Use "
+"|symbologyRemove| to delete the selected header or the :guilabel:`Clear` "
+"button to remove all entries."
+msgstr ""
+"Vous pouvez ajouter un ou plusieurs en-tête avec le bouton  |symbologyAdd| "
+"button; indiquez un :guilabel:`Nom d'en-tête` et une :guilabel:`Valeur d'en-"
+"tête` pour chaque entrée. Utilisez  |symbologyRemove| pour supprimer l'en-"
+"tête sélectionné ou le bouton  :guilabel:`Effacer` pour supprimer toutes les"
+" entrées."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:253
+msgid "API Header authentication configs"
+msgstr "Configuration de l'authentification API Header"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:256
+msgid "AWS S3 Authentication"
+msgstr "Authentification AWS S3"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:258
+msgid ""
+"The AWS S3 authentication method allows you to connect to Amazon S3 "
+"resources by providing a :guilabel:`Name`, :guilabel:`Resource`, "
+":guilabel:`Username`, :guilabel:`Password`, and :guilabel:`Region`."
+msgstr ""
+"La méthode d'authentification AWS S3 permet de se connecter à des ressources"
+" Amazon S3 en fournissant un :guilabel:`Nom`, :guilabel:`Ressource`, "
+":guilabel:`Nom d'utilisateur`, :guilabel:`Mot de passe`, and "
+":guilabel:`Region`."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:266
+msgid "AWS S3 authentication configs"
+msgstr "Configuration de l'authentification AWS S3"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:269
+msgid "Basic Authentication"
+msgstr "Basic Authentification"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:271
+msgid ""
+"The Basic authentication method is used for services that require standard "
+"HTTP authentication with a :guilabel:`Username`, :guilabel:`Password` and "
+":guilabel:`Realm`."
+msgstr ""
+"La méthode d'authentification Basic est utilisée pou les services qui "
+"nécessite une authentification HTTP standard avec un :guilabel:`Nom "
+"d'utilisateur`, :guilabel:`Mot de passe` et un :guilabel:`Domaine`."
+
 #: ../../docs/user_manual/auth_system/auth_overview.rst:279
 msgid "Basic HTTP authentication configs"
 msgstr "Configuration Authentification basique HTTP"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:282
+msgid "ESRI Token Authentication"
+msgstr "Jeton d'Authentification ESRI"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:284
+msgid ""
+"The ESRI token authentication method is used for :ref:`ArcGIS REST Servers "
+"<arcgis_rest>` that require token-based authentication."
+msgstr ""
+"La méthode d’authentification par jeton ESRI est utilisée pour  :ref:`ArcGIS"
+" REST Servers <arcgis_rest>` qui nécessite une authentification par jeton."
 
 #: ../../docs/user_manual/auth_system/auth_overview.rst:291
 msgid "ESRI Token authentication configs"
 msgstr "Configuration Authentification ESRI Token"
 
+#: ../../docs/user_manual/auth_system/auth_overview.rst:294
+msgid "Identity certificate authentication"
+msgstr "Authentification par certificat d'identité"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:296
+msgid ""
+"The Identity certificate authentication method allows you to connect using a"
+" client :ref:`identity certificate <authentication_identities>`."
+msgstr ""
+"La méthode authentification par certificat d'identité vous permet de vous "
+"connecter en utilisant un  :ref:`certificat d'identité "
+"<authentication_identities>`."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:303
+msgid "Identity-cert authentication configs"
+msgstr "Configuration de l'authentification Identity-cert"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:306
+msgid "MapTiler HMAC-SHA256 Authentication"
+msgstr "Authentification MapTiler HMAC-SHA256"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:315
+msgid "MapTiler HmacSha256 authentication configs"
+msgstr "Configuration authentification MapTiler HmacSha256"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:318
+msgid "OAuth2 Authentication"
+msgstr "Authentification OAuth2"
+
 #: ../../docs/user_manual/auth_system/auth_overview.rst:334
 msgid "OAuth2 authentication configs"
 msgstr "Configuration Authentification OAuth2"
 
+#: ../../docs/user_manual/auth_system/auth_overview.rst:337
+msgid "PKI-Paths Authentication"
+msgstr "Authentification PKI-Paths"
+
 #: ../../docs/user_manual/auth_system/auth_overview.rst:346
 msgid "PKI paths authentication configs"
 msgstr "Configuration Authentification par chemin PKI"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:349
+msgid "PKI-PKCS#12 Authentication"
+msgstr "Authentification PKI-PKCS#12"
 
 #: ../../docs/user_manual/auth_system/auth_overview.rst:359
 msgid "PKI PKCS#12 file paths authentication configs"
