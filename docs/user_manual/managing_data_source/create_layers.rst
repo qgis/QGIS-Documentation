@@ -673,6 +673,8 @@ You can then fill the following options:
     By default, it is taken from the source layer name but can be modified.
     You can also use the |checkbox| :guilabel:`Replace destination table (if exists)`
     to overwrite an existing table.
+  * |checkbox| :guilabel:`Save current source layer style to database`: saves the current style
+    of the source layer to the database and sets it as the default style of the destination table.
 * :guilabel:`Options` for handling the data:
 
   * :guilabel:`Primary key`: when supported by the database, sets the primary key name for the created table.
