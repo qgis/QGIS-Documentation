@@ -165,7 +165,7 @@ Statistics of translation
 
 .. list of substitutions for the statistics:
 
-.. |stats_today| replace:: *2026-12-15*
+.. |stats_today| replace:: *2026-12-22*
 .. |stats_total_strings| replace:: **32590**
 .. |stats_nb_languages| replace:: **64**
 .. |stats_global_percentage| replace:: **16.93%**
@@ -184,7 +184,7 @@ Statistics of translation
 .. |stats_eu| replace:: 1.16
 .. |stats_fa| replace:: 0.78
 .. |stats_fi| replace:: 1.3
-.. |stats_fr| replace:: 77.91
+.. |stats_fr| replace:: 78.23
 .. |stats_gl| replace:: 0.6
 .. |stats_he| replace:: 0.8
 .. |stats_hi| replace:: 0.36
