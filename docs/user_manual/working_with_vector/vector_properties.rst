@@ -2275,6 +2275,41 @@ To display a layer in 3D, select from the combobox at the top of the tab, either
  :ref:`Elevation properties <vectorelevationmenu>` and should preferably be set
  from within the :guilabel:`Elevation` tab.
 
+When using :guilabel:`Single symbol`, :guilabel:`Categorized` or
+:guilabel:`Rule-based` rendering, the 3D symbol settings include
+the following options:
+
+* :guilabel:`Shading`: controls the appearance of the symbol material.
+  The available settings depend on the selected shading model.
+* :guilabel:`Transformation`: controls the translation, scale and
+  rotation of the symbol along the X, Y and Z axes.
+* A preview of the :ref:`symbols library <vector_style_manager>` displays
+  symbols of the same type. Use the editable drop-down list
+  above the preview to filter symbols by free-form text
+  or by :ref:`categories <group_symbols>`.
+  To manage the symbols in the library, click the |styleManager| :sup:`Style Manager` button.
+  This opens the :ref:`vector_style_manager` dialog.
+  Once you have selected a symbol or created a new one,
+  you can save it by clicking the :guilabel:`Save Symbol` button.
+
+  In this dialog you can also find an :guilabel:`Advanced` button to access the following options:
+
+* :guilabel:`Advanced Material Settings...`: opens the advanced
+  settings for the selected material.
+  More about material textures and their properties find at :ref:`shading_texture`.
+* :guilabel:`Update Symbol from 2D Single Symbol Renderer`:
+  creates 3D symbology based on the layer's current 2D symbology.
+  This is useful for quickly reproducing categories or rules
+  and using similar colors in both 2D and 3D representations.
+  If 3D symbology already exists, it is replaced by the new one.
+  This option is disabled if the current 2D renderer has no 3D equivalent.
+
+  .. note::
+
+     As there is no exact match between 2D and 3D symbol properties,
+     only basic properties, such as fill color, opacity and symbol
+     size, can be transferred.
+
 For better performance, data from vector layers are loaded in the background,
 using multithreading, and rendered in tiles whose size can be controlled from
 the :guilabel:`Layer rendering` section of the tab:
@@ -4396,6 +4431,8 @@ To do so:
 .. |stackedBar| image:: /static/common/stacked-bar.png
    :width: 1.5em
 .. |stackedDiagram| image:: /static/common/stacked-diagram.png
+   :width: 1.5em
+.. |styleManager| image:: /static/common/mActionStyleManager.png
    :width: 1.5em
 .. |symbology| image:: /static/common/symbology.png
    :width: 2em
