@@ -19,7 +19,7 @@ QGIS uses depending of the level of zoom.
 This algorithm is derived from the
 `GDAL addo utility <https://gdal.org/en/latest/programs/gdaladdo.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Miscellaneous Tools`
+**Default menu**: :menuselection:`Raster --> Miscellaneous`
 
 Parameters
 ..........
@@ -149,7 +149,7 @@ With a mosaic you can merge several raster files.
 This algorithm is derived from the
 `GDAL buildvrt utility <https://gdal.org/en/latest/programs/gdalbuildvrt.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Miscellaneous Tools`
+**Default menu**: :menuselection:`Raster --> Miscellaneous`
 
 Parameters
 ..........
@@ -524,7 +524,7 @@ the images must be in the same coordinate system.
 This algorithm is derived from the
 `GDAL merge utility <https://gdal.org/en/latest/programs/gdal_merge.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Miscellaneous Tools`
+**Default menu**: :menuselection:`Raster --> Miscellaneous`
 
 Parameters
 ..........
@@ -1047,7 +1047,7 @@ raster dataset.
 This algorithm is derived from the
 `GDAL info utility <https://gdal.org/en/latest/programs/gdalinfo.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Miscellaneous Tools`
+**Default menu**: :menuselection:`Raster --> Miscellaneous`
 
 Parameters
 ..........
@@ -1371,7 +1371,7 @@ This output is suitable for use with MapServer as a raster tileindex.
 This algorithm is derived from the
 `GDAL Tile Index utility <https://gdal.org/en/latest/programs/gdaltindex.html>`_.
 
-**Default menu**: :menuselection:`Raster --> Miscellaneous Tools`
+**Default menu**: :menuselection:`Raster --> Miscellaneous`
 
 Parameters
 ..........
