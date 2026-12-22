@@ -1495,7 +1495,7 @@ This is what the :guilabel:`Raster` menu looks like if all the core plugins are 
      -
      -
      - :ref:`gdalwarpreproject`
-   * - :menuselection:`Miscellaneous Tools -->`
+   * - :menuselection:`Miscellaneous -->`
      -
      -
      -
