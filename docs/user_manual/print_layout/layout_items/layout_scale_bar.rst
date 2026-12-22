@@ -143,13 +143,15 @@ You can define how the scale bar will be displayed in its frame.
 * :guilabel:`Distance label placement` defines the position of the text relative to the scale bar segments:
   :guilabel:`Above Segment Edges`, :guilabel:`Above Segment Centers`,
   :guilabel:`Below Segment Edges` or :guilabel:`Below Segment Centers`
-* :guilabel:`Unit label placement` controls where the unit text (such as
-  ``km``) appears. Select one or more positions in the list. You can place
-  the unit before or after the bar, at the left, center, or right above or
-  below it, or on the bar after the first division. You can also place the
-  unit before the first distance label, after the last distance label,
-  or before or after every distance label. For example, select only
-  :guilabel:`After Every Distance Label` to include the unit on each label.
+* :guilabel:`Unit label placement` sets where the unit (for example, ``km``)
+  appears. Select one or more positions:
+
+  * Relative to the bar, place the unit before or after the bar, above or
+    below it (left, center or right), or on the bar after the first division.
+  * Relative to the distance labels, place the unit before the first label,
+    after the last label, or before or after each label. For example, select
+    :guilabel:`After Every Distance Label` to show ``km`` after each distance.
+
 * :guilabel:`Primary fill` and :guilabel:`Secondary fill` of the scale bar
   drawing using :ref:`fill symbols properties <vector_fill_symbols>`
   (color, opacity, patterns, effects...) --- for *Single Box*, *Double Box*
