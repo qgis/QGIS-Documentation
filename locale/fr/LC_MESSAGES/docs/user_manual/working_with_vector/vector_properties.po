@@ -5,6 +5,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
+# Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
 # 
 #, fuzzy
@@ -95,17 +96,33 @@ msgstr "|system| :ref:`Source <vectorsourcemenu>`"
 msgid "system"
 msgstr "system"
 
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:31
+msgid "|symbology| :ref:`Symbology <vector_style_menu>` ([1]_)"
+msgstr "|symbology| :ref:`Symbologie <vector_style_menu>` ([1]_)"
+
 #: ../../docs/user_manual/working_with_vector/vector_properties.rst:4234
 msgid "symbology"
 msgstr "symbology"
+
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:32
+msgid "|labelingSingle| :ref:`Labels <vector_labels_tab>` ([1]_)"
+msgstr "|labelingSingle| :ref:`Étiquettes <vector_labels_tab>` ([1]_)"
 
 #: ../../docs/user_manual/working_with_vector/vector_properties.rst:4161
 msgid "labelingSingle"
 msgstr "labelingSingle"
 
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:33
+msgid "|labelmask| :ref:`Mask <vector_mask_menu>` ([1]_)"
+msgstr "|labelmask| :ref:`Masque <vector_mask_menu>` ([1]_)"
+
 #: ../../docs/user_manual/working_with_vector/vector_properties.rst:4163
 msgid "labelmask"
 msgstr "labelmask"
+
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:34
+msgid "|3d| :ref:`3D View <sec_3_d_view>` ([1]_)"
+msgstr "|3d| :ref:`Vue 3D <sec_3_d_view>` ([1]_)"
 
 #: ../../docs/user_manual/working_with_vector/vector_properties.rst:4079
 msgid "3d"
@@ -240,6 +257,16 @@ msgstr "|digitizing| :ref:`Numérisation<digitizingmenu>`"
 msgid "digitizing"
 msgstr "digitizing"
 
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:51
+msgid ":ref:`External plugins <plugins>` ([2]_) tabs"
+msgstr "Onglets d':ref:`extensions tierces <plugins>` ([2]_)"
+
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:55
+msgid "Also available in the :ref:`Layer styling panel <layer_styling_panel>`"
+msgstr ""
+"Aussi disponible dans le :ref:`panneau Style de Couche "
+"<layer_styling_panel>`"
+
 #: ../../docs/user_manual/working_with_vector/vector_properties.rst:60
 msgid "**Share full or partial properties of the layer styles**"
 msgstr "**Partager tout ou partie des propriétés des styles de la couche**"
@@ -359,6 +386,10 @@ msgid ""
 msgstr ""
 "En fonction du format des données, sélectionnez le :guilabel:`Data source "
 "encoding` s'il n'est pas correctement détecté par QGIS."
+
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:126
+msgid "Coordinate Reference System"
+msgstr "Système de Coordonnées de Référence"
 
 #: ../../docs/user_manual/working_with_vector/vector_properties.rst:128
 msgid ""
@@ -3558,6 +3589,16 @@ msgstr ""
 "Étiquette basée sur deux champs 'nom' et' place' avec une virgule comme "
 "séparateur: :"
 
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:1656
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:1670
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:1683
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:1702
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:1717
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:1731
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:1744
+msgid "Returns:"
+msgstr "Renvoie :"
+
 #: ../../docs/user_manual/working_with_vector/vector_properties.rst:1662
 msgid "Label based on two fields 'name' and 'place' with other texts:"
 msgstr ""
@@ -3570,6 +3611,10 @@ msgid ""
 msgstr ""
 "Étiquette basée sur deux champs 'nom' et 'lieu' avec d'autres textes "
 "combinant différentes fonctions de concaténation :"
+
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:1689
+msgid "Or, if the field 'place' is NULL, returns:"
+msgstr "Ou, si le champ 'place' est NULL, renvoie :"
 
 #: ../../docs/user_manual/working_with_vector/vector_properties.rst:1695
 msgid ""
@@ -4674,9 +4719,9 @@ msgid ""
 "The |3d| :guilabel:`3D View` tab provides settings for vector layers that "
 "should be depicted in the :ref:`3D Map view <label_3dmapview>` tool."
 msgstr ""
-"L'onglet |3d| :guilabel:`3D View` fournit des paramètres pour les couches "
-"vectorielles qui doivent être représentées dans l'outil :ref:`3D Map view "
-"<label_3dmapview>`."
+"L'onglet |3d| :guilabel:`Vue 3D` fournit des paramètres pour les couches "
+"vectorielles qui doivent être représentées dans l'outil de :ref:`Vue "
+"cartographique 3D <label_3dmapview>`."
 
 #: ../../docs/user_manual/working_with_vector/vector_properties.rst:2227
 msgid ""
@@ -4729,12 +4774,12 @@ msgid ""
 "values from the layer's :ref:`Elevation properties <vectorelevationmenu>` "
 "and should preferably be set from within the :guilabel:`Elevation` tab."
 msgstr ""
-"Les propriétés d'élévation et d'altitude des entités (:guilabel:`Altitude "
-"clamping`, :guilabel:`Altitude binding`, :guilabel:`Extrusion` ou "
-":guilabel:`Height`) dans l'onglet :guilabel:`3D View` héritent de leurs "
-"valeurs par défaut des  :ref:`Propriétés d'élevation <vectorelevationmenu>` "
+"Les propriétés d'élévation et d'altitude des entités (:guilabel:`Restriction"
+" d'altitude`, :guilabel:`Fixation d'altitude`, :guilabel:`Extrusion` ou "
+":guilabel:`Hauteur`) dans l'onglet :guilabel:`Vue 3D` héritent de leurs "
+"valeurs par défaut des :ref:`Propriétés d’élévation <vectorelevationmenu>` "
 "de la couche et doivent de préférence être définies à partir de l'onglet "
-":guilabel:`Elevation`."
+":guilabel:`Élévation`."
 
 #: ../../docs/user_manual/working_with_vector/vector_properties.rst:2251
 msgid ""
@@ -5049,6 +5094,10 @@ msgstr ""
 "``Fournir un fichier ui``: permet d'utiliser un fichier de conception Qt, "
 "donc un modèle potentiellement plus complexe et complet, comme formulaire "
 "d'entité."
+
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:4248
+msgid "toggleAliases"
+msgstr "toggleAliases"
 
 #: ../../docs/user_manual/working_with_vector/vector_properties.rst:2398
 msgid "The autogenerated form"
@@ -6095,6 +6144,14 @@ msgstr ""
 "augmente la portabilité d'un projet :file:`.qgs` avec des informations "
 "multimédias attachées."
 
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:2852
+msgid "Paste"
+msgstr "Coller"
+
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:2853
+msgid "Clear"
+msgstr "Effacer"
+
 #: ../../docs/user_manual/working_with_vector/vector_properties.rst:2855
 msgid ""
 "**Hidden**: A hidden attribute column is invisible. The user is not able to "
@@ -6926,6 +6983,10 @@ msgstr ""
 msgid "Two example actions are shown below:"
 msgstr "Deux exemples d'action sont proposés ci-dessous :"
 
+#: ../../docs/user_manual/working_with_vector/vector_properties.rst:3275
+msgid "``konqueror https://www.google.com/search?q=%name``"
+msgstr "``konqueror https://www.google.com/search?q=%name``"
+
 #: ../../docs/user_manual/working_with_vector/vector_properties.rst:3276
 #, python-format
 msgid "``konqueror https://www.google.com/search?q=%%``"
@@ -7410,10 +7471,11 @@ msgstr ""
 "Le panneau :guilabel:`Infobulle HTML` fournit un éditeur HTML complet pour "
 "les infobulles, combinant les expressions QGIS avec les styles et balises "
 "HTML (multiligne, polices, images, hyperliens, tableaux, ...). Vous pouvez "
-"prévisualiser le résultat de votre code dans le panneau :guilabel:`Preview`"
-"  ( qui permet également de visualiser le résultat du :guilabel:`Nom "
-"d'affichage`). Vous pouvez par ailleurs sélectionner et éditer des "
-"expressions en utilisant le bouton :guilabel:`Insert/Edit Expression`."
+"prévisualiser le résultat de votre code dans le panneau "
+":guilabel:`Prévisualisation` (qui permet également de visualiser le résultat"
+" du :guilabel:`Nom d'affichage`). Vous pouvez par ailleurs sélectionner et "
+"éditer des expressions en utilisant le bouton :guilabel:`Insérer/Éditer "
+"l'expression`."
 
 #: ../../docs/user_manual/working_with_vector/vector_properties.rst:3522
 msgid "Understanding the :guilabel:`Insert/Edit Expression` button behavior"
