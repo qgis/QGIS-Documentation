@@ -2292,7 +2292,7 @@ the following options:
   Once you have selected a symbol or created a new one,
   you can save it by clicking the :guilabel:`Save Symbol` button.
 
-  In this dialog you can also find an :guilabel:`Advanced` button to access the following options:
+  Here you can also find an :guilabel:`Advanced` button to access the following options:
 
 * :guilabel:`Advanced Material Settings...`: opens the advanced
   settings for the selected material.
