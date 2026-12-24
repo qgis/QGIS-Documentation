@@ -1490,6 +1490,109 @@ Python code
   :end-before: **end_algorithm_code_section**
 
 
+.. _qgissetlayersymbol:
+
+Set layer symbol
+-----------------
+
+Sets the symbol for a layer. The layer will be set to a 'Single Symbol' renderer with the matching symbol.
+A marker, fill and line :ref:`symbol <symbol-selector>` must be specified.
+Clicking a symbol button opens the symbol selector where you can customise the symbol's appearance.
+The symbol matching the layer's geometry type will be used as the new symbol for the layer.
+
+
+Parameters
+..........
+
+Basic parameters
+^^^^^^^^^^^^^^^^
+
+.. list-table::
+   :header-rows: 1
+   :widths: 20 20 20 40
+   :class: longtable
+
+   * - Label
+     - Name
+     - Type
+     - Description
+   * - **Input Layer**
+     - ``INPUT``
+     - [vector: any]
+     - Input layer you want to apply the symbol to
+   * - **Marker symbol**
+     - ``MARKER_SYMBOL``
+     - [symbol]
+     - Symbol to apply to point layers
+   * - **Line symbol**
+     - ``LINE_SYMBOL``
+     - [symbol]
+     - Symbol to apply to line layers
+   * - **Fill symbol**
+     - ``FILL_SYMBOL``
+     - [symbol]
+     - Symbol to apply to polygon layers
+   * - **Save as default style for layer**
+     - ``SAVE_AS_DEFAULT``
+     - [boolean]
+
+       Default: False
+     - If checked, the single symbol renderer will also be saved
+       as the default style for the layer's data source. By default,
+       the single symbol renderer will be saved, under the data source file name, to the layer's database
+       whenever supported.
+       If a default style of the same name exists, it is overwritten.
+
+
+Advanced parameters
+^^^^^^^^^^^^^^^^^^^
+
+.. list-table::
+   :header-rows: 1
+   :widths: 20 20 20 40
+   :class: longtable
+
+   * - Label
+     - Name
+     - Type
+     - Description
+   * - **Save style to database as**
+
+       Optional
+     - ``DB_STYLE_NAME``
+     - [string]
+     - Allows the single symbol renderer to be saved to the layer's
+       database source as a named style. This is only available for
+       supported database provider. If a style of the same name exists,
+       it is overwritten. A style with different name is kept as a new entry.
+
+Outputs
+..........
+
+.. list-table::
+   :header-rows: 1
+   :widths: 20 20 20 40
+   :class: longtable
+
+   * - Label
+     - Name
+     - Type
+     - Description
+   * -
+     - ``OUTPUT``
+     - [same as input]
+     - The input layer with the new symbol assigned. No new layer is created.
+
+Python code
+...........
+
+**Algorithm ID**: ``native:setlayersymbol``
+
+.. include:: ../algs_include.rst
+  :start-after: **algorithm_code_section**
+  :end-before: **end_algorithm_code_section**
+
+
 .. _qgistopologicalcoloring:
 
 Topological coloring
