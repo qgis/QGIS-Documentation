@@ -151,6 +151,7 @@ The following tools are provided at the top of the 3D view panel:
 * The |options| :sup:`Configure...` button opens the dialog to configure
   the 3D map view :ref:`settings <scene_configuration>`.
 * |dock| :sup:`Dock 3D Map View`: switch from docked widget to top level window.
+* |helpContents| :sup:`Help`: opens the online help for the 3D map view.
 
 .. _`scene_configuration`:
 
@@ -163,6 +164,11 @@ the 3D canvas panel to open the :guilabel:`3D configuration` window.
 
 In the 3D Configuration window there are various options to fine-tune the 3D scene.
 Their availability depends on whether you have a 3D map view or 3D globe view.
+
+The title of the :guilabel:`3D Configuration` window includes the name of
+the 3D map view it applies to. This helps identify which view you are
+configuring, especially when several 3D map views are open and their
+configuration windows are displayed at the same time.
 
 .. _scene_extent:
 
@@ -689,6 +695,8 @@ See :ref:`Elevation profile view<label_elevation_profile_view>` for more details
 .. |fileSave| image:: /static/common/mActionFileSave.png
    :width: 1.5em
 .. |general| image:: /static/common/general.png
+   :width: 1.5em
+.. |helpContents| image:: /static/common/mActionHelpContents.png
    :width: 1.5em
 .. |identify| image:: /static/common/mActionIdentify.png
    :width: 1.5em
