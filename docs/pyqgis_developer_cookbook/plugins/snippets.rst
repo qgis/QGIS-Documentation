@@ -78,6 +78,7 @@ To :func:`unload()` add
 .. testcode:: plugin_snippets
 
   self.iface.unregisterMainWindowAction(self.key_action)
+  self.iface.removePluginMenu("&Test plugins", self.key_action)
 
 The method that is called when CTRL+I is pressed
 
@@ -166,6 +167,7 @@ Finally we are adding the imports and modifying the ``__init__`` function:
 
 .. testcode:: plugin_snippets
 
+    from qgis.PyQt.QtCore import QCoreApplication
     from qgis.PyQt.QtWidgets import QHBoxLayout
     from qgis.gui import QgsOptionsWidgetFactory, QgsOptionsPageWidget
 
@@ -184,14 +186,17 @@ Finally we are adding the imports and modifying the ``__init__`` function:
             # Save reference to the QGIS interface
             self.iface = iface
 
+        def tr(self, message):
+            """Return the translated message."""
+            return QCoreApplication.translate('MyPlugin', message)
 
         def initGui(self):
             self.options_factory = MyPluginOptionsFactory()
             self.options_factory.setTitle(self.tr('My Plugin'))
-            iface.registerOptionsWidgetFactory(self.options_factory)
+            self.iface.registerOptionsWidgetFactory(self.options_factory)
 
         def unload(self):
-            iface.unregisterOptionsWidgetFactory(self.options_factory)
+            self.iface.unregisterOptionsWidgetFactory(self.options_factory)
 
 .. tip:: **Add custom tabs to layer properties dialog**
 
