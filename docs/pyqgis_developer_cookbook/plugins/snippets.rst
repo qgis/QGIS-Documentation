@@ -166,6 +166,7 @@ adding two classes into the main :file:`mainPlugin.py` file.
 Finally we are adding the imports and modifying the ``__init__`` function:
 
 .. testcode:: plugin_snippets
+
     from qgis.PyQt.QtCore import QCoreApplication
     from qgis.PyQt.QtWidgets import QHBoxLayout
     from qgis.gui import QgsOptionsWidgetFactory, QgsOptionsPageWidget
@@ -184,6 +185,7 @@ Finally we are adding the imports and modifying the ``__init__`` function:
             """
             # Save reference to the QGIS interface
             self.iface = iface
+            
         def tr(self, message):
             """Return the translated message."""
             return QCoreApplication.translate('MyPlugin', message)
