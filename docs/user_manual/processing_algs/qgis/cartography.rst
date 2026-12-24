@@ -1496,11 +1496,16 @@ Set layer symbol
 -----------------
 
 Sets the symbol for a layer. The layer will be set to a 'Single Symbol' renderer with the matching symbol.
-A marker, fill and line symbol must be specified.
+A marker, fill and line :ref:`symbol <symbol-selector>` must be specified.
+Clicking a symbol button opens the symbol selector where you can customise the symbol's appearance.
 The symbol matching the layer's geometry type will be used as the new symbol for the layer.
+
 
 Parameters
 ..........
+
+Basic parameters
+^^^^^^^^^^^^^^^^
 
 .. list-table::
    :header-rows: 1
@@ -1534,12 +1539,13 @@ Parameters
        Default: False
      - If checked, the single symbol renderer will also be saved
        as the default style for the layer's data source. By default,
-       the single symbol renderer will be saved to the layer's database
+       the single symbol renderer will be saved, under the data source file name, to the layer's database
        whenever supported.
+       If a default style of the same name exists, it is overwritten.
 
 
 Advanced parameters
-...................
+^^^^^^^^^^^^^^^^^^^
 
 .. list-table::
    :header-rows: 1
@@ -1557,7 +1563,8 @@ Advanced parameters
      - [string]
      - Allows the single symbol renderer to be saved to the layer's
        database source as a named style. This is only available for
-       supported database provider.
+       supported database provider. If a style of the same name exists,
+       it is overwritten. A style with different name is kept as a new entry.
 
 Outputs
 ..........
