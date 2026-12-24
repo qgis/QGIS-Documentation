@@ -7,6 +7,168 @@ Database
       :local:
       :depth: 1
 
+.. _qgisdatabaseexecutesql:
+
+Execute SQL on Database
+-------------------------------
+
+Executes a SQL command on a database.
+Prior to this a connection between QGIS
+and the database has to be created (for example through the QGIS Browser panel).
+
+Parameters
+..........
+
+.. list-table::
+   :header-rows: 1
+   :widths: 20 20 20 40
+   :class: longtable
+
+   * - Label
+     - Name
+     - Type
+     - Description
+   * - **Connection type**
+     - ``CONNECTION_TYPE``
+     - [string]
+     - Name of the database provider.
+       Existing providers will be shown in the combobox.
+   * - **Database (connection name)**
+     - ``DATABASE``
+     - [string]
+     - The database connection (not the database name).
+       Existing connections will be shown in the combobox.
+   * - **SQL query**
+     - ``SQL``
+     - [string]
+     - Defines the SQL query, for example
+       ``'UPDATE my_table SET field=10'``.
+
+Outputs
+.......
+
+.. list-table::
+   :header-rows: 1
+   :widths: 20 20 20 40
+   :class: longtable
+
+   * - Label
+     - Name
+     - Type
+     - Description
+   * - **SQL layer**
+     - ``OUTPUT``
+     - [vector: any]
+     - The resulting vector layer to be loaded into QGIS.
+
+Python code
+...........
+
+**Algorithm ID**: ``native:databaseexecutesql``
+
+.. include:: ../algs_include.rst
+  :start-after: **algorithm_code_section**
+  :end-before: **end_algorithm_code_section**
+
+
+.. _qgisimportintodb:
+
+Export to Database
+--------------------
+
+Exports a vector layer to a database, creating a new table.
+Prior to this a connection between QGIS and the database has to be
+created (for example through the QGIS Browser panel).
+
+Parameters
+..........
+
+.. list-table::
+   :header-rows: 1
+   :widths: 20 20 20 40
+   :class: longtable
+
+   * - Label
+     - Name
+     - Type
+     - Description
+   * - **Layer to export**
+     - ``INPUT``
+     - [vector: any]
+     - Vector layer to add to the database
+   * - **Connection type**
+     - ``CONNECTION_TYPE``
+     - [string]
+     - Name of the database provider.
+       Existing providers will be shown in the combobox.
+   * - **Database (connection name)**
+     - ``DATABASE``
+     - [string]
+     - Name of the database connection (not the database name).
+       Existing connections will be shown in the combobox.
+   * - **Schema (schema name)**
+
+       Optional
+     - ``SCHEMA``
+     - [string]
+
+       Default: 'public'
+     - Name of the schema to store the data.
+       It can be a new one or already exist.
+   * - **Table to export to (leave blank to use layer name)**
+
+       Optional
+     - ``TABLENAME``
+     - [string]
+
+       Default: ''
+     - Defines a table name for the exported vector file.
+       If nothing is added, the layer name will be used.
+   * - **Primary key field**
+
+       Optional
+     - ``PRIMARY_KEY``
+     - [tablefield: any]
+     - Sets the primary key field from an existing field
+       in the vector layer.
+       A column with **unique** values can be used as
+       Primary key for the database.
+   * - **Geometry column**
+     - ``GEOMETRY_COLUMN``
+     - [string]
+
+       Default: 'geom'
+     - Defines the name of the geometry column in the
+       new PostgreSQL table.
+       Geometry information for the features is stored
+       in this column.
+   * - **Overwrite**
+     - ``OVERWRITE``
+     - [boolean]
+
+       Default: True
+     - If the specified table exists, setting this option to
+       ``True`` will make sure that it is deleted and a new
+       table will be created before the features are added.
+       If this option is ``False`` and the table exists, the
+       algorithm will throw an exception ("relation already
+       exists").
+
+Outputs
+.......
+
+The algorithm has no output.
+
+Python code
+...........
+
+**Algorithm ID**: ``native:importintodb``
+
+.. include:: ../algs_include.rst
+  :start-after: **algorithm_code_section**
+  :end-before: **end_algorithm_code_section**
+
+
 .. _qgisimportintopostgis:
 
 Export to PostgreSQL
