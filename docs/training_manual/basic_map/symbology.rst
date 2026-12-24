@@ -264,7 +264,6 @@ You'll notice that this happens:
 
 Well, roads have now a *street* like symbology, but you see that lines are
 overlapping each others at each cross. That's not what we want at all!
-
 This happens because QGIS draws the features one by one, each with all its
 symbol layers. To prevent it, you can enable symbol levels: QGIS then draws
 the first level for all the features in the layer, then the next level for all
