@@ -185,7 +185,7 @@ Finally we are adding the imports and modifying the ``__init__`` function:
             """
             # Save reference to the QGIS interface
             self.iface = iface
-            
+
         def tr(self, message):
             """Return the translated message."""
             return QCoreApplication.translate('MyPlugin', message)
