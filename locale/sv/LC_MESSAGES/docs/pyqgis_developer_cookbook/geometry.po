@@ -52,8 +52,8 @@ msgid ""
 "commonly referred to as geometries. In QGIS they are represented with the "
 ":class:`QgsGeometry <qgis.core.QgsGeometry>` class."
 msgstr ""
-"Punkter, linjestrengar och polygoner som representerar en spatial egenskap "
-"kallas vanligen geometrier. I QGIS representeras de med klassen "
+"Punkter, linjesträngar och polygoner som representerar ett rumsligt objekt "
+"kallas vanligen geometrier. I QGIS representeras de av klassen "
 ":class:`QgsGeometry <qgis.core.QgsGeometry>`."
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:55
@@ -64,11 +64,11 @@ msgid ""
 "or multi-polygon. For example, a country consisting of multiple islands can "
 "be represented as a multi-polygon."
 msgstr ""
-"Ibland är en geometri i själva verket en samling enkla (endelade) "
-"geometrier. En sådan geometri kallas en flerdelsgeometri. Om den bara "
-"innehåller en typ av enkel geometri kallar vi den multipunkt, "
-"multilinjestring eller multipolygon. Till exempel kan ett land som består av"
-" flera öar representeras som en multipolygon."
+"En geometri kan vara en samling enkla (endelade) geometrier. En sådan "
+"geometri kallas en flerdelsgeometri. Om den bara innehåller en typ av enkel "
+"geometri kallas den flerpunktsgeometri, flerlinjesträng eller flerdelad "
+"polygon. Ett land som består av flera öar kan till exempel representeras som"
+" en flerdelad polygon."
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:61
 msgid ""
@@ -76,9 +76,9 @@ msgid ""
 "(CRS). When fetching features from a layer, associated geometries will have "
 "coordinates in CRS of the layer."
 msgstr ""
-"Geometriernas koordinater kan vara i valfritt koordinatreferenssystem (CRS)."
-" När funktioner hämtas från ett lager kommer associerade geometrier att ha "
-"koordinater i lagrets CRS."
+"Geometriers koordinater kan anges i valfritt koordinatreferenssystem (CRS). "
+"När objekt hämtas från ett lager har deras geometrier koordinater i lagrets "
+"CRS."
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:65
 msgid ""
@@ -92,7 +92,7 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:72
 msgid "Geometry Construction"
-msgstr "Geometri Konstruktion"
+msgstr "Konstruktion av geometrier"
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:74
 msgid "PyQGIS provides several options for creating a geometry:"
@@ -116,7 +116,7 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:99
 msgid "A Polyline (Linestring) is represented by a list of points."
-msgstr "En Polyline (Linjestring) representeras av en lista med punkter."
+msgstr "En polylinje (linjesträng) representeras av en lista med punkter."
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:101
 msgid ""
@@ -126,11 +126,10 @@ msgid ""
 "QGIS will close the ring for you so there is no need to duplicate the first "
 "point as the last."
 msgstr ""
-"En polygon representeras av en lista med linjära ringar (dvs. slutna "
-"linjestringar). Den första ringen är den yttre ringen (gränsen), valfria "
-"efterföljande ringar är hål i polygonen. Observera att till skillnad från "
-"vissa program kommer QGIS att stänga ringen åt dig så att du inte behöver "
-"duplicera den första punkten som den sista."
+"En polygon representeras av en lista med linjära ringar, det vill säga "
+"slutna linjesträngar. Den första är ytterringen (gränsen) och eventuella "
+"följande ringar är hål i polygonen. Till skillnad från vissa program sluter "
+"QGIS ringen åt dig, så du behöver inte upprepa den första punkten sist."
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:107
 msgid ""
@@ -138,9 +137,9 @@ msgid ""
 " multi-linestring is a list of linestrings and multi-polygon is a list of "
 "polygons."
 msgstr ""
-"Geometrier med flera delar går en nivå längre: multi-point är en lista med "
-"punkter, multi-linestring är en lista med linestrings och multi-polygon är "
-"en lista med polygoner."
+"Flerdelsgeometrier går en nivå längre. En flerpunktsgeometri är en lista med"
+" punkter, en flerlinjesträng är en lista med linjesträngar och en flerdelad "
+"polygon är en lista med polygoner."
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:111
 msgid "from well-known text (WKT)"
@@ -183,8 +182,8 @@ msgid ""
 "geometry type."
 msgstr ""
 "Du kan använda funktionen :meth:`displayString() "
-"<qgis.core.QgsWkbTypes.displayString>` för att få en geometrityp som är "
-"läsbar för människor."
+"<qgis.core.QgsWkbTypes.displayString>` för att få geometritypen i läsbar "
+"textform."
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:197
 msgid ""
@@ -192,18 +191,16 @@ msgid ""
 "<qgis.core.QgsGeometry.isMultipart>` to find out whether a geometry is "
 "multipart or not."
 msgstr ""
-"Det finns också en hjälpfunktion :meth:`isMultipart() "
-"<qgis.core.QgsGeometry.isMultipart>` för att ta reda på om en geometri är "
-"multipart eller inte."
+"Hjälpfunktionen :meth:`isMultipart() <qgis.core.QgsGeometry.isMultipart>` "
+"visar också om en geometri består av flera delar."
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:200
 msgid ""
 "To extract information from a geometry there are accessor functions for "
 "every vector type. Here's an example on how to use these accessors:"
 msgstr ""
-"För att extrahera information från en geometri finns det accessorfunktioner "
-"för varje vektortyp. Här är ett exempel på hur man använder dessa "
-"accessorer:"
+"För att hämta information från en geometri finns åtkomstfunktioner för varje"
+" vektortyp. Här är ett exempel på hur du använder dem:"
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:220
 msgid ""
@@ -211,9 +208,9 @@ msgid ""
 "<qgis.core.QgsPoint>` objects, the values are accessible with :meth:`x() "
 "<qgis.core.QgsPoint.x>` and :meth:`y() <qgis.core.QgsPoint.y>` methods."
 msgstr ""
-"Tuplerna (x,y) är inte riktiga tupler, de är :class:`QgsPoint "
-"<qgis.core.QgsPoint>`-objekt, värdena är tillgängliga med :meth:`x() "
-"<qgis.core.QgsPoint.x>` och :meth:`y() <qgis.core.QgsPoint.y>`-metoder."
+"Tuplerna (x,y) är inte riktiga tupler utan :class:`QgsPoint "
+"<qgis.core.QgsPoint>`-objekt. Du kan komma åt värdena med metoderna "
+":meth:`x() <qgis.core.QgsPoint.x>` och :meth:`y() <qgis.core.QgsPoint.y>`."
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:224
 msgid ""
@@ -245,7 +242,7 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:287
 msgid "Geometry Predicates and Operations"
-msgstr "Geometri Predikat och operationer"
+msgstr "Geometripredikat och operationer"
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:289
 msgid ""
@@ -272,11 +269,8 @@ msgid ""
 "The below code will compute and print the area and perimeter of each country"
 " in the ``countries`` layer within our tutorial QGIS project."
 msgstr ""
-"Låt oss se ett exempel som kombinerar iterering över funktionerna i ett "
-"visst lager och utförande av några geometriska beräkningar baserat på deras "
-"geometrier. Nedanstående kod kommer att beräkna och skriva ut arean och "
-"omkretsen för varje land i lagret ``countries`` i vårt QGIS-projekt för "
-"handledning."
+"Här är ett exempel som kombinerar genomgång av objekten i ett lager med "
+"geometriska beräkningar utifrån deras geometrier."
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:300
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:339
@@ -285,7 +279,7 @@ msgid ""
 "<qgis.core.QgsVectorLayer>` object that has Polygon feature type."
 msgstr ""
 "Följande kod förutsätter att ``layer`` är ett :class:`QgsVectorLayer "
-"<qgis.core.QgsVectorLayer>`-objekt som har funktionstypen Polygon."
+"<qgis.core.QgsVectorLayer>`-objekt med polygoner som objekttyp."
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:330
 msgid ""
@@ -317,9 +311,9 @@ msgid ""
 "these methods to analyze and transform vector data. Here are some links to "
 "the code of a few of them."
 msgstr ""
-"Du kan hitta många exempel på algoritmer som ingår i QGIS och använda dessa "
-"metoder för att analysera och omvandla vektordata. Här är några länkar till "
-"koden för några av dem."
+"Det finns många algoritmer i QGIS som använder dessa metoder för att "
+"analysera och omvandla vektordata. Här är länkar till koden för några av "
+"dem."
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:399
 msgid ""
@@ -327,9 +321,9 @@ msgid ""
 "<qgis.core.QgsDistanceArea>` class: :source:`Distance matrix algorithm "
 "<python/plugins/processing/algs/qgis/PointDistance.py>`"
 msgstr ""
-"Avstånd och area med hjälp av :class:`QgsDistanceArea "
-"<qgis.core.QgsDistanceArea>` class: :source:`Distance matrix algorithm "
-"<python/tillägg/processing/algs/qgis/PointDistance.py>`"
+"Avstånd och area med klassen :class:`QgsDistanceArea "
+"<qgis.core.QgsDistanceArea>`: :source:`Algoritm för avståndsmatris "
+"<python/plugins/processing/algs/qgis/PointDistance.py>`"
 
 #: ../../docs/pyqgis_developer_cookbook/geometry.rst:401
 msgid ""
@@ -337,4 +331,4 @@ msgid ""
 "<python/plugins/processing/algs/qgis/LinesToPolygons.py>`"
 msgstr ""
 ":source:`Algoritm för linjer till polygoner "
-"<python/tillägg/processing/algs/qgis/LinesToPolygons.py>`"
+"<python/plugins/processing/algs/qgis/LinesToPolygons.py>`"
