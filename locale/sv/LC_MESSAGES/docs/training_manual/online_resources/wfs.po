@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -120,9 +121,25 @@ msgstr ""
 "visningsomfånget` under lagerlistan, eftersom din nuvarande kartduk kanske "
 "inte täcker vårt intresseområde: Antarktis."
 
+#: ../../docs/training_manual/online_resources/wfs.rst:35
+msgid ""
+"Find the layer ``antarctica_country_border``. You can use the "
+":guilabel:`Filter` box at the top."
+msgstr ""
+"Hitta lagret ``antarctica_country_border``. Du kan använda fältet "
+":guilabel:`Filter` längst upp."
+
 #: ../../docs/training_manual/online_resources/wfs.rst:37
 msgid "Click on the layer to select it:"
 msgstr "Klicka på lagret för att markera det:"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:38
+msgid ""
+"Find and select also the layer ``south_poles_wfs``. You might need to hold "
+":kbd:`Ctrl`."
+msgstr ""
+"Hitta och markera även lagret ``south_poles_wfs``. Du kan behöva hålla ned "
+":kbd:`Ctrl`."
 
 #: ../../docs/training_manual/online_resources/wfs.rst:44
 msgid "Click :guilabel:`Add`."
@@ -147,6 +164,14 @@ msgid ""
 msgstr ""
 "Om du väljer något av lagren ser du att verktygen Feature Selection och "
 "Attribute Table är aktiverade. Det här är vektorlager."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:56
+msgid ""
+"Select the ``south_poles_wfs`` layer and open its attribute table. You "
+"should see this:"
+msgstr ""
+"Markera lagret ``south_poles_wfs`` och öppna dess attributtabell. Du bör se "
+"följande:"
 
 #: ../../docs/training_manual/online_resources/wfs.rst:62
 msgid ""
@@ -193,6 +218,32 @@ msgstr ""
 "du bara de funktioner du vill ha, vilket innebär att du använder mycket "
 "mindre bandbredd."
 
+#: ../../docs/training_manual/online_resources/wfs.rst:87
+msgid ""
+"For example, on the WFS server we're currently using, there is a layer "
+"called ``countries (excluding Antarctica)``. Let's say that we want to know "
+"where South Africa is relative to the ``south_poles_wfs`` layer (and perhaps"
+" also the ``antarctica_country_border`` layer) that's already been loaded."
+msgstr ""
+"På WFS-servern vi använder finns exempelvis ett lager som heter ``countries "
+"(excluding Antarctica)``. Säg att vi vill veta var Sydafrika ligger i "
+"förhållande till lagret ``south_poles_wfs`` (och kanske även "
+"``antarctica_country_border``) som redan har lästs in."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:93
+msgid ""
+"There are two ways to do this. You can load the whole ``countries ...`` "
+"layer, and then build a query as usual once it's loaded. However, "
+"transmitting the data for all the countries in the world and then only using"
+" the data for South Africa seems a bit wasteful of bandwidth. Depending on "
+"your connection, this dataset can take several minutes to load."
+msgstr ""
+"Det finns två sätt att göra detta. Du kan läsa in hela lagret ``countries "
+"...`` och sedan bygga en fråga som vanligt när det har lästs in. Men att "
+"överföra data för alla världens länder och sedan bara använda uppgifterna "
+"för Sydafrika slösar en del bandbredd. Beroende på anslutningen kan det ta "
+"flera minuter att läsa in datamängden."
+
 #: ../../docs/training_manual/online_resources/wfs.rst:99
 msgid ""
 "The alternative is to build the query as a filter before even loading the "
@@ -216,6 +267,18 @@ msgid ""
 msgstr ""
 "Anslut till den server som vi använde tidigare och du bör se listan över "
 "tillgängliga lager."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:105
+msgid ""
+"Find and double-click the ``countries (excluding Antarctica)`` layer. The "
+"layer name is ``country_borders_excluding_antarctica``. You can also select "
+"the layer and press :guilabel:`Build query` button at the bottom of the "
+"dialog:"
+msgstr ""
+"Leta upp och dubbelklicka på lagret ``countries (excluding Antarctica)``. "
+"Lagrets namn är ``country_borders_excluding_antarctica``. Du kan också "
+"markera lagret och trycka på knappen :guilabel:`Build query` längst ned i "
+"dialogrutan:"
 
 #: ../../docs/training_manual/online_resources/wfs.rst:113
 msgid ""
