@@ -37,40 +37,44 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:7
 msgid "Structuring Python Plugins"
-msgstr "Strukturering av Python-tillägg"
+msgstr "Strukturera Python-insticksmoduler"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:15
 msgid "The main steps for creating a plugin are:"
-msgstr "De viktigaste stegen för att skapa ett plugin är:"
+msgstr "De viktigaste stegen för att skapa en insticksmodul är"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:17
 msgid ""
 "*Idea*: Have an idea about what you want to do with your new QGIS plugin."
-msgstr "*Idé*: Ha en idé om vad du vill göra med ditt nya QGIS-plugin."
+msgstr ""
+"*Idé*: Fundera på vad du vill att din nya QGIS-insticksmodul ska göra."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:18
 msgid ""
 "*Setup*: :ref:`Create the files for your plugin <plugin_setup>`. Depending "
 "on the plugin type, some are mandatory while others are optional"
 msgstr ""
-"*Setup*: :ref:`Skapa filerna för ditt tillägg <plugin_setup>`. Beroende på "
-"typen av plugin är vissa obligatoriska medan andra är valfria"
+"*Konfigurera*: :ref:`Skapa filerna för din insticksmodul <plugin_setup>`. "
+"Beroende på typen av insticksmodul är vissa filer obligatoriska medan andra "
+"är valfria."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:20
 msgid ""
 "*Develop*: :ref:`Write the code <plugin_development>` in appropriate files"
-msgstr "*Develop*: :ref:`Skriv koden <plugin_development>` i lämpliga filer"
+msgstr "*Utveckla*: :ref:`Skriv koden <plugin_development>` i lämpliga filer"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:21
 msgid "*Document*: :ref:`Write the plugin documentation <plugin_docs>`"
-msgstr "*Dokument*: :ref:`Skriva dokumentationen för tillägget <plugin_docs>`"
+msgstr ""
+"*Dokumentera*: :ref:`Skriv dokumentationen för insticksmodulen "
+"<plugin_docs>`"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:22
 msgid ""
 "Optionally: *Translate*: :ref:`Translate your plugin <plugin_translation>` "
 "into different languages"
 msgstr ""
-"Valfritt: *Translate*: :ref:`Översätt ditt tillägg <plugin_translation>` "
+"Valfritt *Översätt*: :ref:`Översätt din insticksmodul <plugin_translation>` "
 "till olika språk"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:23
@@ -78,16 +82,16 @@ msgid ""
 "*Test*: :ref:`Reload your plugin <plugin_reloader_trick>` to check if "
 "everything is OK"
 msgstr ""
-"*Test*: :ref:`Ladda om ditt tillägg <plugin_reloader_trick>` för att "
-"kontrollera om allt är OK"
+"*Testa*: :ref:`Ladda om din insticksmodul <plugin_reloader_trick>` för att "
+"kontrollera att allt fungerar"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:25
 msgid ""
 "*Publish*: Publish your plugin in QGIS repository or make your own "
 "repository as an \"arsenal\" of personal \"GIS weapons\"."
 msgstr ""
-"*Publicera*: Publicera din plugin i QGIS repository eller skapa din egen "
-"repository som en \"arsenal\" av personliga \"GIS-vapen\"."
+"*Publicera*: Publicera din insticksmodul i QGIS arkiv eller skapa ett eget "
+"arkiv som en ”arsenal” av personliga ”GIS-vapen”."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:33
 msgid "Getting started"
@@ -101,28 +105,29 @@ msgid ""
 "plugin already exists and you may be able to extend it or at least build on "
 "it to develop your own."
 msgstr ""
-"Innan du börjar skriva ett nytt tillägg, ta en titt på "
-":ref:`official_pyqgis_repository`. Källkoden för befintliga tillägg kan "
-"hjälpa dig att lära dig mer om programmering. Du kanske också upptäcker att "
-"ett liknande plugin redan finns och att du kanske kan utöka det eller "
-"åtminstone bygga vidare på det för att utveckla ditt eget."
+"Innan du börjar skriva en ny insticksmodul bör du titta i "
+":ref:`official_pyqgis_repository`. Källkoden för befintliga insticksmoduler "
+"kan hjälpa dig att lära dig mer om programmering. Det kanske redan finns en "
+"liknande insticksmodul som du kan utöka eller bygga vidare på när du "
+"utvecklar din egen."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:44
 msgid "Set up plugin file structure"
-msgstr "Konfigurera plugin-filens struktur"
+msgstr "Förbered filstrukturen för insticksmodulen"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:46
 msgid ""
 "To get started with a new plugin, we need to set up the necessary plugin "
 "files."
 msgstr ""
-"För att komma igång med ett nytt plugin måste vi konfigurera de nödvändiga "
-"plugin-filerna."
+"För att komma igång med en ny insticksmodul behöver vi förbereda de "
+"nödvändiga filerna."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:48
 msgid "There are two plugin template resources that can help get you started:"
 msgstr ""
-"Det finns två resurser för plugin-mallar som kan hjälpa dig att komma igång:"
+"Det finns två resurser med mallar för insticksmoduler som kan hjälpa dig att"
+" komma igång:"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:50
 msgid ""
@@ -131,10 +136,10 @@ msgid ""
 "plugin>`_ provides the basic files (skeleton) necessary to create a valid "
 "QGIS Python plugin."
 msgstr ""
-"För utbildningsändamål eller när ett minimalistiskt tillvägagångssätt "
-"önskas, tillhandahåller `minimal plugin-mall <https://github.com/wonder-"
-"sk/qgis-minimal-plugin>`_ de grundläggande filer (skelett) som krävs för att"
-" skapa ett giltigt QGIS Python-plugin."
+"För utbildningsändamål eller när du vill ha en så enkel lösning som möjligt "
+"innehåller `minimal plugin template <https://github.com/wonder-sk/qgis-"
+"minimal-plugin>`_ de grundläggande filer som behövs för att skapa en giltig "
+"Python-insticksmodul för QGIS."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:53
 msgid ""
@@ -143,23 +148,23 @@ msgid ""
 "for multiple different plugin types, including features such as localization"
 " (translation) and testing."
 msgstr ""
-"För en plugin-mall med mer fullständiga funktioner kan `Plugin Builder "
-"<https://tillägg.qgis.org/tillägg/pluginbuilder3/>`_ skapa mallar för flera "
-"olika plugin-typer, inklusive funktioner som lokalisering (översättning) och"
-" testning."
+"För mer avancerade insticksmodulsmallar kan `Plugin Builder "
+"<https://plugins.qgis.org/plugins/pluginbuilder3/>`_ skapa mallar för flera "
+"olika typer av insticksmoduler med stöd för bland annat lokalisering "
+"(översättning) och testning."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:58
 msgid "A typical plugin directory includes the following files:"
-msgstr "En typisk plugin-katalog innehåller följande filer:"
+msgstr "En typisk katalog för en insticksmodul innehåller följande filer:"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:60
 msgid ""
 ":file:`metadata.txt` - *required* - Contains general info, version, name and"
 " some other metadata used by plugins website and plugin infrastructure."
 msgstr ""
-":file:`metadata.txt` - *krävs* - Innehåller allmän information, version, "
-"namn och några andra metadata som används av tillägg webbplats och plugin-"
-"infrastruktur."
+":file:`metadata.txt` – *obligatorisk* – Innehåller allmän information, "
+"version, namn och andra metadata som används av webbplatsen för "
+"insticksmoduler och dess infrastruktur."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:62
 msgid ""
@@ -176,41 +181,41 @@ msgid ""
 "Contains all the information about the actions of the plugin and the main "
 "code."
 msgstr ""
-":file:`mainPlugin.py` - *kärnkod* - Den huvudsakliga arbetskoden för "
-"tillägget. Innehåller all information om pluginets åtgärder och huvudkoden."
+":file:`mainPlugin.py` – *kärnkod* – Innehåller insticksmodulens huvudsakliga"
+" kod och all information om dess åtgärder."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:66
 msgid ""
 ":file:`form.ui` - *for plugins with custom GUI* -  The GUI created by Qt "
 "Designer."
 msgstr ""
-":file:`form.ui` - *för tillägg med eget grafiskt gränssnitt* - Det grafiska "
-"gränssnitt som skapats av Qt Designer."
+":file:`form.ui` – *för insticksmoduler med eget grafiskt gränssnitt* – "
+"Gränssnittet som skapats i Qt Designer."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:67
 msgid ""
 ":file:`form.py` - *compiled GUI* - The translation of the form.ui described "
 "above to Python."
 msgstr ""
-":file:`form.py` - *kompilerat grafiskt gränssnitt* - Översättningen av "
-"form.ui som beskrivs ovan till Python."
+":file:`form.py` – *kompilerat grafiskt gränssnitt* – Filen form.ui ovan "
+"konverterad till Python."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:68
 msgid ""
 ":file:`resources.qrc` - *optional* - An .xml document created by Qt "
 "Designer. Contains relative paths to resources used in the GUI forms."
 msgstr ""
-":file:`resources.qrc` - *valfritt* - Ett .xml-dokument som skapats av Qt "
-"Designer. Innehåller relativa sökvägar till resurser som används i de "
-"grafiska gränssnittsformulären."
+":file:`resources.qrc` – *valfri* – Ett XML-dokument som skapats av Qt "
+"Designer. Det innehåller relativa sökvägar till resurser som används i "
+"gränssnittsformulären."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:70
 msgid ""
 ":file:`resources.py` - *compiled resources, optional* - The translation of "
 "the .qrc file described above to Python."
 msgstr ""
-":file:`resources.py` - *kompilerade resurser, valfritt* - Översättningen av "
-"den ovan beskrivna .qrc-filen till Python."
+":file:`resources.py` – *kompilerade resurser, valfri* – Filen .qrc ovan "
+"konverterad till Python."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:72
 msgid ""
@@ -218,9 +223,9 @@ msgid ""
 "QGIS Plugins Directory, otherwise *optional*. File should be a plain text "
 "file with no file extension in the filename."
 msgstr ""
-":file:`LICENSE` - *krävs* om tillägget ska publiceras eller uppdateras i "
-"QGIS Tillägg Directory, annars *valfritt*. Filen ska vara en ren textfil "
-"utan filtillägg i filnamnet."
+":file:`LICENSE` – *obligatorisk* om insticksmodulen ska publiceras eller "
+"uppdateras i QGIS insticksmodulskatalog, annars *valfri*. Filen ska vara en "
+"vanlig textfil utan filändelse."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:77
 msgid ""
@@ -228,22 +233,21 @@ msgid ""
 "you must check that your plugin follows some additional rules, required for "
 "plugin :ref:`official_pyqgis_repository_validation`."
 msgstr ""
-"Om du planerar att ladda upp tillägget till "
-":ref:`official_pyqgis_repository` måste du kontrollera att ditt tillägg "
-"följer några ytterligare regler, som krävs för tillägget "
-":ref:`official_pyqgis_repository_validation`."
+"Om du tänker ladda upp insticksmodulen till "
+":ref:`official_pyqgis_repository` måste du kontrollera att den följer de "
+"ytterligare reglerna i :ref:`official_pyqgis_repository_validation`."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:86
 msgid "Writing plugin code"
-msgstr "Skriva plugin-kod"
+msgstr "Skriva kod för insticksmodulen"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:88
 msgid ""
 "The following section shows what content should be added in each of the "
 "files introduced above."
 msgstr ""
-"I följande avsnitt visas vilket innehåll som ska läggas till i var och en av"
-" de filer som introducerades ovan."
+"Följande avsnitt visar vilket innehåll du ska lägga till i var och en av "
+"filerna ovan."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:95
 msgid "metadata.txt"
@@ -255,8 +259,8 @@ msgid ""
 " plugin such as its name, description etc. This information is stored in "
 ":file:`metadata.txt`."
 msgstr ""
-"Först måste Tilläggshanterare hämta grundläggande information om tillägget, "
-"t.ex. dess namn, beskrivning osv. Denna information lagras i "
+"Först behöver instickshanteraren hämta grundläggande information om "
+"insticksmodulen, till exempel namn och beskrivning. Informationen lagras i "
 ":file:`metadata.txt`."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:100
@@ -300,7 +304,7 @@ msgstr "qgisMinimumVersion"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:108
 msgid "dotted notation of minimum QGIS version"
-msgstr "prickad notation av minsta QGIS-version"
+msgstr "minsta QGIS-version med punkter mellan versionsnumren"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:109
 msgid "qgisMaximumVersion"
@@ -323,7 +327,7 @@ msgstr "Falskt"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:109
 msgid "dotted notation of maximum QGIS version"
-msgstr "streckad notation av maximal QGIS-version"
+msgstr "högsta QGIS-version med punkter mellan versionsnumren"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:110
 msgid "description"
@@ -331,7 +335,7 @@ msgstr "description"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:110
 msgid "short text which describes the plugin, no HTML allowed"
-msgstr "kort text som beskriver tillägget, ingen HTML tillåten"
+msgstr "kort text som beskriver insticksmodulen, HTML är inte tillåtet"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:111
 msgid "about"
@@ -339,7 +343,7 @@ msgstr "about"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:111
 msgid "longer text which describes the plugin in details, no HTML allowed"
-msgstr "längre text som beskriver tillägget i detalj, ingen HTML tillåten"
+msgstr "utförligare beskrivning av insticksmodulen, HTML är inte tillåtet"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:112
 msgid "version"
@@ -347,7 +351,7 @@ msgstr "version"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:112
 msgid "short string with the version dotted notation"
-msgstr "kort sträng med versionen prickad notation"
+msgstr "kort sträng med versionsnumret i punktnotation"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:113
 msgid "author"
@@ -366,8 +370,9 @@ msgid ""
 "email of the author, only shown on the website to logged in users, but "
 "visible in the Plugin Manager after the plugin is installed"
 msgstr ""
-"författarens e-postadress, visas endast på webbplatsen för inloggade "
-"användare, men syns i Tilläggshanterare efter att tillägget har installerats"
+"författarens e-postadress, som bara visas för inloggade användare på "
+"webbplatsen men är synlig i instickshanteraren när insticksmodulen har "
+"installerats"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:116
 msgid "changelog"
@@ -375,7 +380,7 @@ msgstr "changelog"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:116
 msgid "string, can be multiline, no HTML allowed"
-msgstr "sträng, kan vara flerradig, ingen HTML tillåten"
+msgstr "sträng som kan sträcka sig över flera rader, HTML är inte tillåtet"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:117
 msgid "experimental"
@@ -386,8 +391,8 @@ msgid ""
 "boolean flag, :const:`True` or :const:`False` - :const:`True` if this "
 "version is experimental"
 msgstr ""
-"boolean flagga, :const:`True` eller :const:`False` - :const:`True` om denna "
-"version är experimentell"
+"boolesk flagga, :const:`True` eller :const:`False` – :const:`True` om "
+"versionen är experimentell"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:119
 msgid "deprecated"
@@ -398,8 +403,8 @@ msgid ""
 "boolean flag, :const:`True` or :const:`False`, applies to the whole plugin "
 "and not just to the uploaded version"
 msgstr ""
-"boolesk flagga, :const:`True` eller :const:`False`, gäller för hela "
-"tillägget och inte bara för den uppladdade versionen"
+"boolesk flagga, :const:`True` eller :const:`False`, som gäller hela "
+"insticksmodulen och inte bara den uppladdade versionen"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:121
 msgid "tags"
@@ -407,7 +412,7 @@ msgstr "tags"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:121
 msgid "comma separated list, spaces are allowed inside individual tags"
-msgstr "kommaseparerad lista, mellanslag är tillåtna inom enskilda taggar"
+msgstr "kommaseparerad lista, där enskilda taggar får innehålla blanksteg"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:122
 msgid "homepage"
@@ -415,7 +420,7 @@ msgstr "homepage"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:122
 msgid "a valid URL pointing to the homepage of your plugin"
-msgstr "en giltig URL som pekar på hemsidan för ditt plugin"
+msgstr "en giltig URL till insticksmodulens webbplats"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:123
 msgid "repository"
@@ -423,7 +428,7 @@ msgstr "repository"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:123
 msgid "a valid URL for the source code repository"
-msgstr "en giltig URL för källkodsarkivet"
+msgstr "en giltig URL till källkodsarkivet"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:124
 msgid "tracker"
@@ -442,8 +447,8 @@ msgid ""
 "a file name or a relative path (relative to the base folder of the plugin's "
 "compressed package) of a web friendly image (PNG, JPEG)"
 msgstr ""
-"ett filnamn eller en relativ sökväg (i förhållande till basmappen i "
-"tilläggets komprimerade paket) för en webbvänlig bild (PNG, JPEG)"
+"ett filnamn eller en relativ sökväg (relativ till baskatalogen i "
+"insticksmodulens komprimerade paket) till en webbanpassad bild (PNG, JPEG)"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:128
 msgid "category"
@@ -462,8 +467,8 @@ msgid ""
 "PIP-like comma separated list of other plugins to install, use plugin names "
 "coming from their metadata's name field"
 msgstr ""
-"PIP-liknande kommaseparerad lista över andra tillägg som ska installeras, "
-"använd tilläggens namn från deras metadatas namnfält"
+"kommaseparerad lista, som i pip, över andra insticksmoduler som ska "
+"installeras. Använd namnen från deras metadatafält name."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:131
 msgid "server"
@@ -474,8 +479,8 @@ msgid ""
 "boolean flag, :const:`True` or :const:`False`, determines if the plugin has "
 "a server interface"
 msgstr ""
-"boolean flagga, :const:`True` eller :const:`False`, avgör om tillägget har "
-"ett servergränssnitt"
+"boolesk flagga, :const:`True` eller :const:`False`, som anger om "
+"insticksmodulen har ett servergränssnitt"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:133
 msgid "hasProcessingProvider"
@@ -486,8 +491,8 @@ msgid ""
 "boolean flag, :const:`True` or :const:`False`, determines if the plugin "
 "provides processing algorithms"
 msgstr ""
-"boolean flagga, :const:`True` eller :const:`False`, avgör om tillägget "
-"tillhandahåller bearbetningsalgoritmer"
+"boolesk flagga, :const:`True` eller :const:`False`, som anger om "
+"insticksmodulen tillhandahåller bearbetningsalgoritmer"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:137
 msgid ""
@@ -497,9 +502,9 @@ msgid ""
 ":menuselection:`Database`, :menuselection:`Mesh` and :menuselection:`Web` "
 "menus."
 msgstr ""
-"Som standard placeras tillägg i menyn :menuselection:`Tillägg` (vi kommer i "
-"nästa avsnitt att se hur du lägger till en menypost för ditt plugin) men de "
-"kan också placeras i menyerna :menuselection:`Raster`, "
+"Som standard placeras insticksmoduler i menyn :menuselection:`Plugins`. I "
+"nästa avsnitt ser vi hur du lägger till en menypost för din insticksmodul. "
+"Du kan också placera den i menyerna :menuselection:`Raster`, "
 ":menuselection:`Vector`, :menuselection:`Database`, :menuselection:`Mesh` "
 "och :menuselection:`Web`."
 
@@ -512,25 +517,24 @@ msgid ""
 "if your plugin will be available from `Raster` menu, add this to "
 ":file:`metadata.txt`"
 msgstr ""
-"En motsvarande \"kategori\" metadatapost finns för att ange detta, så att "
-"tillägget kan klassificeras i enlighet därmed. Denna metadatapost används "
-"som tips för användare och talar om för dem var (i vilken meny) tillägget "
-"kan hittas. Tillåtna värden för \"category\" är: Vektor, Raster, Databas "
-"eller Webb. Till exempel, om ditt plugin kommer att finnas tillgängligt från"
-" `Raster`-menyn, lägg till detta i :file:`metadata.txt`"
+"Med metadataposten ”category” anger du vilken kategori insticksmodulen "
+"tillhör. Den ger användarna en ledtråd om i vilken meny de hittar "
+"insticksmodulen. Tillåtna värden för ”category” är Vector, Raster, Database "
+"och Web. Om insticksmodulen ska finnas i menyn Raster lägger du till "
+"följande i :file:`metadata.txt`"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:153
 msgid ""
 "If `qgisMaximumVersion` is empty, it will be automatically set to the major "
 "version plus `.99` when uploaded to the :ref:`official_pyqgis_repository`."
 msgstr ""
-"Om `qgisMaximumVersion` är tom, kommer den automatiskt att sättas till "
-"huvudversionen plus `.99` när den laddas upp till "
+"Om `qgisMaximumVersion` är tomt sätts det automatiskt till huvudversionen "
+"plus `.99` när insticksmodulen laddas upp till "
 ":ref:`official_pyqgis_repository`."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:157
 msgid "An example for this metadata.txt"
-msgstr "Ett exempel på detta är metadata.txt"
+msgstr "Exempel på innehåll i metadata.txt"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:219
 msgid "__init__.py"
@@ -546,12 +550,12 @@ msgid ""
 "called ``TestPlugin`` (see below). This is how :file:`__init__.py` should "
 "look like"
 msgstr ""
-"Denna fil krävs av Pythons importsystem. QGIS kräver också att denna fil "
-"innehåller en :func:`classFactory()`-funktion, som anropas när tillägget "
-"laddas in i QGIS. Den får en referens till instansen av "
-":class:`QgisInterface <qgis.gui.QgisInterface>` och måste returnera ett "
-"objekt av din tillägg klass från :file:`mainplugin.py` --- i vårt fall heter"
-" den ``TestPlugin`` (se nedan). Så här bör :file:`__init__.py` se ut"
+"Filen krävs av Pythons importsystem. QGIS kräver också att den innehåller "
+"funktionen :func:`classFactory()`, som anropas när insticksmodulen läses in "
+"i QGIS. Funktionen får en referens till instansen av :class:`QgisInterface "
+"<qgis.gui.QgisInterface>` och måste returnera ett objekt av insticksmodulens"
+" klass från :file:`mainplugin.py`. I vårt fall heter klassen ``TestPlugin`` "
+"(se nedan). Så här ska :file:`__init__.py` se ut"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:238
 msgid "mainPlugin.py"
@@ -562,20 +566,20 @@ msgid ""
 "This is where the magic happens and this is how magic looks like: (e.g. "
 ":file:`mainPlugin.py`)"
 msgstr ""
-"Det är här det magiska händer och det är så här det magiska ser ut: (t.ex. "
-":file:`mainPlugin.py`)"
+"Här sker det magiska, och så här ser det ut (till exempel i "
+":file:`mainPlugin.py`):"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:292
 msgid ""
 "The only plugin functions that must exist in the main plugin source file "
 "(e.g. :file:`mainPlugin.py`) are:"
 msgstr ""
-"De enda plugin-funktioner som måste finnas i plugin-huvudkällfilen (t.ex. "
-":file:`mainPlugin.py`) är"
+"De enda funktioner som måste finnas i insticksmodulens huvudsakliga "
+"källkodsfil (till exempel :file:`mainPlugin.py`) är"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:295
 msgid "``__init__`` which gives access to QGIS interface"
-msgstr "``__init__`` som ger tillgång till QGIS-gränssnittet"
+msgstr "``__init__`` som ger åtkomst till QGIS-gränssnittet"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:296
 msgid "``initGui()`` called when the plugin is loaded"
@@ -594,10 +598,9 @@ msgid ""
 " methods:"
 msgstr ""
 "I exemplet ovan används :meth:`addPluginToMenu() "
-"<qgis.gui.QgisInterface.addPluginToMenu>`. Detta kommer att lägga till "
-"motsvarande menyåtgärd till menyn :menuselection:`Tillägg`. Det finns "
-"alternativa metoder för att lägga till åtgärden i en annan meny. Här är en "
-"lista över dessa metoder:"
+"<qgis.gui.QgisInterface.addPluginToMenu>` för att lägga till motsvarande "
+"åtgärd i menyn :menuselection:`Plugins`. Du kan också lägga till åtgärden i "
+"en annan meny med någon av följande metoder:"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:304
 msgid ""
@@ -644,18 +647,18 @@ msgid ""
 "your custom menu group directly to the menu bar, as the next example "
 "demonstrates:"
 msgstr ""
-"Att lägga till din plugin-meny till en av dessa fördefinierade metoder "
-"rekommenderas för att hålla konsekvens i hur plugin-poster organiseras. Du "
-"kan dock lägga till din anpassade menygrupp direkt i menyfältet, vilket "
-"nästa exempel visar:"
+"Vi rekommenderar att du använder någon av de fördefinierade metoderna för "
+"att lägga till insticksmodulens meny. Då organiseras menyposterna enhetligt."
+" Du kan också lägga till din egen menygrupp direkt i menyfältet, som i nästa"
+" exempel:"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:339
 msgid ""
 "Don't forget to set :class:`QAction` and :class:`QMenu` ``objectName`` to a "
 "name specific to your plugin so that it can be customized."
 msgstr ""
-"Glöm inte att ställa in :class:`QAction` och :class:`QMenu` ``objectName`` "
-"till ett namn som är specifikt för ditt plugin så att det kan anpassas."
+"Glöm inte att ge ``objectName`` i :class:`QAction` och :class:`QMenu` namn "
+"som är specifika för insticksmodulen, så att den kan anpassas."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:342
 msgid ""
@@ -664,10 +667,10 @@ msgid ""
 ":menuselection:`Help --> Plugins` menu. This is done using the "
 ":meth:`pluginHelpMenu() <qgis.gui.QgisInterface.pluginHelpMenu>` method."
 msgstr ""
-"Även om hjälp och om-åtgärder också kan läggas till i din anpassade meny, är"
-" en bekväm plats att göra dem tillgängliga i QGIS huvudmeny "
-":menuselection:``Help --> Tillägg``. Detta görs med hjälp av "
-":meth:`pluginHelpMenu() <qgis.gui.QgisInterface.pluginHelpMenu>`-metoden."
+"Du kan lägga till åtgärder för hjälp och programinformation i din egen meny."
+" Ett lämpligt alternativ är QGIS huvudmeny :menuselection:`Help --> "
+"Plugins`. Det gör du med metoden :meth:`pluginHelpMenu() "
+"<qgis.gui.QgisInterface.pluginHelpMenu>`."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:372
 msgid ""
@@ -675,13 +678,13 @@ msgid ""
 "(working) directory and create a makefile which will generate UI + resource "
 "files and install the plugin into your QGIS installation."
 msgstr ""
-"När du arbetar med ett riktigt tillägg är det klokt att skriva tillägget i "
-"en annan (arbets)katalog och skapa en makefile som genererar UI + "
-"resursfiler och installerar tillägget i din QGIS-installation."
+"När du arbetar med en riktig insticksmodul är det klokt att skriva den i en "
+"separat arbetskatalog och skapa en makefile som genererar gränssnitts- och "
+"resursfiler samt installerar insticksmodulen i din QGIS-installation."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:381
 msgid "Documenting plugins"
-msgstr "Dokumentera tillägg"
+msgstr "Dokumentera insticksmoduler"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:383
 msgid ""
@@ -689,9 +692,9 @@ msgid ""
 ":mod:`qgis.utils` module provides a function, :func:`showPluginHelp` which "
 "will open the help file browser, in the same way as other QGIS help."
 msgstr ""
-"Dokumentationen för tillägget kan skrivas som HTML-hjälpfiler. Modulen "
-":mod:`qgis.utils` tillhandahåller en funktion, :func:`showPluginHelp`, som "
-"öppnar webbläsaren för hjälpfiler på samma sätt som annan QGIS-hjälp."
+"Du kan skriva dokumentationen för insticksmodulen som HTML-hjälpfiler. "
+"Modulen :mod:`qgis.utils` tillhandahåller funktionen :func:`showPluginHelp`,"
+" som öppnar webbläsaren för hjälpfiler på samma sätt som övrig QGIS-hjälp."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:387
 msgid ""
@@ -702,12 +705,12 @@ msgid ""
 "Here ``ll_cc`` is the QGIS locale. This allows multiple translations of the "
 "documentation to be included with the plugin."
 msgstr ""
-"Funktionen :func:`showPluginHelp` letar efter hjälpfiler i samma katalog som"
-" den anropande modulen. Den letar i tur och ordning efter :file:`index-"
+"Funktionen :func:`showPluginHelp` söker efter hjälpfiler i samma katalog som"
+" den anropande modulen. Den söker i tur och ordning efter :file:`index-"
 "ll_cc.html`, :file:`index-ll.html`, :file:`index-en.html`, :file:`index-"
-"en_us.html` och :file:`index.html`, och visar den som hittas först. Här är "
-"``ll_cc`` QGIS-landets språk. Detta gör att flera översättningar av "
-"dokumentationen kan inkluderas med tillägget."
+"en_us.html` och :file:`index.html` och visar den första fil den hittar. Här "
+"anger ``ll_cc`` QGIS språkområde. På så sätt kan flera översättningar av "
+"dokumentationen följa med insticksmodulen."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:394
 msgid ""
@@ -717,14 +720,14 @@ msgid ""
 "and section, which is the name of an html anchor tag in the document on "
 "which the browser will be positioned."
 msgstr ""
-"Funktionen :func:`showPluginHelp` kan också ta parametrar packageName, som "
-"identifierar ett specifikt plugin för vilket hjälpen ska visas, filename, "
-"som kan ersätta \"index\" i namnen på de filer som söks, och section, som är"
-" namnet på en html-ankartagg i det dokument som webbläsaren ska placeras på."
+"Funktionen :func:`showPluginHelp` kan också ta parametrarna packageName, som"
+" identifierar den insticksmodul vars hjälp ska visas, filename, som kan "
+"ersätta ”index” i filnamnen som söks, och section, som anger namnet på det "
+"HTML-ankare som webbläsaren ska visa."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:405
 msgid "Translating plugins"
-msgstr "Översättning av tillägg"
+msgstr "Översätta insticksmoduler"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:407
 msgid ""
@@ -732,9 +735,9 @@ msgid ""
 "so that depending on the locale settings of your computer the plugin will be"
 " loaded in different languages."
 msgstr ""
-"Med några få steg kan du ställa in miljön för plugin-lokalisering så att "
-"tillägget laddas på olika språk beroende på lokalinställningarna på din "
-"dator."
+"Med några enkla steg kan du konfigurera miljön för lokalisering av "
+"insticksmodulen så att den läses in på olika språk beroende på datorns "
+"språkinställningar."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:412
 msgid "Software requirements"
@@ -759,8 +762,8 @@ msgid ""
 "When you create the plugin you will find the ``i18n`` folder within the main"
 " plugin directory."
 msgstr ""
-"När du skapar tillägget hittar du mappen ``i18n`` i huvudkatalogen för "
-"tillägget."
+"När du skapar insticksmodulen hittar du mappen ``i18n`` i insticksmodulens "
+"huvudkatalog."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:426
 msgid "**All the translation files have to be within this directory.**"
@@ -775,8 +778,8 @@ msgid ""
 "First you should create a ``.pro`` file, that is a *project* file that can "
 "be managed by **Qt Linguist**."
 msgstr ""
-"Först bör du skapa en ``.pro``-fil, det vill säga en *projekt*-fil som kan "
-"hanteras av **Qt Linguist**."
+"Skapa först en fil med ändelsen ``.pro``, en *projektfil* som du kan hantera"
+" med **Qt Linguist**."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:434
 msgid ""
@@ -785,10 +788,10 @@ msgid ""
 "variables. A possible project file, matching the structure of our "
 ":ref:`example plugin <plugin_files_architecture>`:"
 msgstr ""
-"I den här filen ``.pro`` måste du ange alla filer och formulär som du vill "
-"översätta. Den här filen används för att konfigurera lokaliseringsfilerna "
-"och variablerna. En möjlig projektfil som matchar strukturen i vårt "
-":ref:`exempelplugin <plugin_files_architecture>`:"
+"I filen ``.pro`` anger du alla filer och formulär som du vill översätta. "
+"Filen används för att konfigurera lokaliseringsfilerna och variablerna. Så "
+"här kan en projektfil se ut för vårt :ref:`exempel med en insticksmodul "
+"<plugin_files_architecture>`."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:445
 msgid ""
@@ -799,11 +802,11 @@ msgid ""
 "place every file explicitly in the ``.pro`` file. Your project file might "
 "then look like something like this:"
 msgstr ""
-"Ditt tillägg kan ha en mer komplex struktur och kan vara distribuerat över "
-"flera filer. Om så är fallet, kom ihåg att ``pylupdate5``, det program vi "
-"använder för att läsa filen ``.pro`` och uppdatera den översättningsbara "
-"strängen, inte expanderar jokertecken, så du måste placera varje fil "
-"uttryckligen i filen ``.pro``. Din projektfil kan då se ut ungefär så här:"
+"Din insticksmodul kan ha en mer komplex struktur och vara uppdelad i flera "
+"filer. Programmet ``pylupdate5``, som vi använder för att läsa filen "
+"``.pro`` och uppdatera de översättningsbara strängarna, expanderar inte "
+"jokertecken. Därför måste du ange varje fil uttryckligen i ``.pro``-filen. "
+"Projektfilen kan då se ut ungefär så här:"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:459
 msgid ""
@@ -811,17 +814,16 @@ msgid ""
 "menu and sub-menus of your plugin in the QGIS toolbar and you want to "
 "translate them all."
 msgstr ""
-"Dessutom är filen ``your_plugin.py`` den fil som *kallar* alla menyer och "
-"undermenyer för ditt plugin i QGIS verktygsfält och du vill översätta dem "
-"alla."
+"Filen ``your_plugin.py`` anropar dessutom alla menyer och undermenyer för "
+"insticksmodulen i QGIS verktygsfält. Du vill översätta dem alla."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:463
 msgid ""
 "Finally with the *TRANSLATIONS* variable you can specify the translation "
 "languages you want."
 msgstr ""
-"Slutligen kan du med variabeln *TRANSLATIONS* ange vilka översättningsspråk "
-"du vill ha."
+"Slutligen anger du med variabeln *TRANSLATIONS* vilka språk du vill "
+"översätta till."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:468
 msgid ""
@@ -829,21 +831,21 @@ msgid ""
 "``.ts`` otherwise the language loading will fail! Use the 2 letter shortcut "
 "for the language (**it** for Italian, **de** for German, etc...)"
 msgstr ""
-"Var noga med att namnge filen ``ts`` som ``ditt_plugin_`` + ``language`` + "
-"``.ts`` annars kommer språkinläsningen att misslyckas! Använd genvägen med 2"
-" bokstäver för språket (**it** för italienska, **de** för tyska, etc ...)"
+"Se till att namnge ``ts``-filen enligt mönstret ``your_plugin_`` + "
+"``language`` + ``.ts``, annars misslyckas inläsningen av språket. Använd "
+"språkets tvåbokstavskod (**it** för italienska, **de** för tyska etc.)."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:473
 msgid ".ts file"
-msgstr ".ts fil"
+msgstr "TS-fil"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:475
 msgid ""
 "Once you have created the ``.pro`` you are ready to generate the ``.ts`` "
 "file(s) for the language(s) of your plugin."
 msgstr ""
-"När du har skapat ``.pro`` är du redo att generera ``.ts``-filen för språken"
-" i ditt tillägg."
+"När du har skapat ``.pro``-filen kan du generera ``.ts``-filerna för "
+"insticksmodulens språk."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:478
 msgid "Open a terminal, go to ``your_plugin/i18n`` directory and type::"
@@ -851,7 +853,8 @@ msgstr "Öppna en terminal, gå till katalogen ``your_plugin/i18n`` och skriv::"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:482
 msgid "you should see the ``your_plugin_language.ts`` file(s)."
-msgstr "bör du se filen ``your_plugin_language.ts``."
+msgstr ""
+"Du bör se en eller flera filer med namnet ``your_plugin_language.ts``."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:484
 msgid "Open the ``.ts`` file with **Qt Linguist** and start to translate."
@@ -867,20 +870,19 @@ msgid ""
 "the source language for those strings will be used) you have to create the "
 "``.qm`` file (the compiled ``.ts`` file that will be used by QGIS)."
 msgstr ""
-"När du är klar med att översätta ditt tillägg (om vissa strängar inte är "
-"färdiga kommer källspråket för dessa strängar att användas) måste du skapa "
-"filen ``.qm`` (den kompilerade ``.ts``-filen som kommer att användas av "
-"QGIS)."
+"När du har översatt insticksmodulen måste du skapa filen ``.qm``, den "
+"kompilerade ``.ts``-fil som QGIS använder. För strängar som inte har "
+"översatts används källspråket."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:493
 msgid "Just open a terminal cd in ``your_plugin/i18n`` directory and type::"
-msgstr ""
-"Öppna bara en terminal cd i katalogen ``your_plugin/i18n`` och skriv::"
+msgstr "Öppna en terminal, gå till katalogen ``your_plugin/i18n`` och skriv::"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:497
 msgid ""
 "now, in the ``i18n`` directory you will see the ``your_plugin.qm`` file(s)."
-msgstr "nu, i katalogen ``i18n`` kommer du att se filen ``ditt_tillägg.qm``."
+msgstr ""
+"Nu ser du filen eller filerna ``your_plugin.qm`` i katalogen ``i18n``."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:500
 msgid "Translate using Makefile"
@@ -892,24 +894,23 @@ msgid ""
 "and Qt dialogs, if you created your plugin with Plugin Builder. At the "
 "beginning of the Makefile there is a LOCALES variable::"
 msgstr ""
-"Alternativt kan du använda makefilen för att extrahera meddelanden från "
-"pythonkod och Qt-dialogrutor, om du har skapat ditt tillägg med Plugin "
-"Builder. I början av Makefile finns det en LOCALES-variabel::"
+"Om du skapade insticksmodulen med Plugin Builder kan du också använda "
+"makefilen för att extrahera meddelanden från Python-koden och Qt-"
+"dialogrutorna. I början av Makefile finns variabeln LOCALES::"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:508
 msgid ""
 "Add the abbreviation of the language to this variable, for example for "
 "Hungarian language::"
-msgstr ""
-"Lägg till förkortningen för språket i denna variabel, t.ex. för ungerska::"
+msgstr "Lägg till språkets kod i variabeln, till exempel för ungerska::"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:513
 msgid ""
 "Now you can generate or update the :file:`hu.ts` file (and the :file:`en.ts`"
 " too) from the sources by::"
 msgstr ""
-"Nu kan du generera eller uppdatera filen :file:`hu.ts` (och även "
-":file:`en.ts`) från källorna genom att::"
+"Nu kan du generera eller uppdatera :file:`hu.ts` (och även :file:`en.ts`) "
+"från källfilerna med::"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:518
 msgid ""
@@ -918,14 +919,13 @@ msgid ""
 "Finishing the translation the ``.qm`` files can be created by the "
 "transcompile::"
 msgstr ""
-"Efter detta har du uppdaterat filen ``.ts`` för alla språk som anges i "
-"variabeln LOCALES. Använd **Qt Linguist** för att översätta "
-"programmeddelandena. När översättningen är klar kan filerna ``.qm`` skapas "
-"av transcompile::"
+"Nu har du uppdaterat ``.ts``-filerna för alla språk i variabeln LOCALES. "
+"Använd **Qt Linguist** för att översätta programmets meddelanden. När "
+"översättningen är klar kan du skapa ``.qm``-filerna med transcompile::"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:525
 msgid "You have to distribute ``.ts`` files with your plugin."
-msgstr "Du måste distribuera ``.ts``-filer med ditt tillägg."
+msgstr "Du måste distribuera ``.ts``-filerna med din insticksmodul."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:528
 msgid "Load the plugin"
@@ -951,13 +951,13 @@ msgid ""
 "to **generate again** the update version of both ``.ts`` and ``.qm`` file, "
 "so run again the command of above."
 msgstr ""
-"Om du ändrar något i ditt tillägg (nya UIs, ny meny, etc..) måste du ** "
-"generera igen ** uppdateringsversionen av både ``.ts`` och ``.qm``-filen, så"
-" kör kommandot ovan igen."
+"Om du ändrar något i insticksmodulen, till exempel lägger till gränssnitt "
+"eller menyer, måste du **skapa nya versioner** av både ``.ts``- och "
+"``.qm``-filerna. Kör därför kommandona ovan igen."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:542
 msgid "Sharing your plugin"
-msgstr "Dela ditt tillägg"
+msgstr "Dela din insticksmodul"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:544
 msgid ""
@@ -966,26 +966,26 @@ msgid ""
 "able to learn from your code. All hosted plugins can be found and installed "
 "from within QGIS with the Plugin Manager."
 msgstr ""
-"QGIS är värd för hundratals tillägg i tilläggsarkivet. Överväg att dela med "
-"dig av din! Det kommer att utöka möjligheterna med QGIS och människor kommer"
-" att kunna lära sig av din kod. Alla tillägg som finns i QGIS kan hittas och"
-" installeras från QGIS med tilläggshanteraren."
+"QGIS har hundratals insticksmoduler i sitt arkiv. Överväg att dela din egen!"
+" Då utökar du möjligheterna med QGIS och andra kan lära sig av din kod. Alla"
+" insticksmoduler i arkivet kan hittas och installeras direkt i QGIS med "
+"instickshanteraren."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:549
 msgid ""
 "Information and requirements are here: `plugins.qgis.org "
 "<https://plugins.qgis.org/>`_."
 msgstr ""
-"Information och krav finns här: `tillägg.qgis.org "
-"<https://tillägg.qgis.org/>`_."
+"Information och krav finns på `plugins.qgis.org "
+"<https://plugins.qgis.org/>`_."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:553
 msgid "Tips and Tricks"
-msgstr "Tips och tricks"
+msgstr "Tips och knep"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:558
 msgid "Plugin Reloader"
-msgstr "Omladdare för tillägg"
+msgstr "Plugin Reloader"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:560
 msgid ""
@@ -993,13 +993,14 @@ msgid ""
 "QGIS for testing. This is very easy using the **Plugin Reloader** plugin. "
 "You can find it with the :ref:`Plugin Manager <plugins>`."
 msgstr ""
-"Under utvecklingen av ditt tillägg kommer du ofta att behöva ladda om det i "
-"QGIS för testning. Detta är mycket enkelt med hjälp av tillägget **Plugin "
-"Reloader**. Du kan hitta det med :ref:`Tilläggshanterare <plugins>`."
+"När du utvecklar din insticksmodul behöver du ofta ladda om den i QGIS för "
+"att testa den. Det går enkelt med insticksmodulen **Plugin Reloader**. Du "
+"hittar den i :ref:`instickshanteraren <plugins>`."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:565
 msgid "Automate packaging, release and translation with qgis-plugin-ci"
-msgstr "Automatisera paketering, release och översättning med qgis-plugin-ci"
+msgstr ""
+"Automatisera paketering, publicering och översättning med qgis-plugin-ci"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:567
 msgid ""
@@ -1008,30 +1009,31 @@ msgid ""
 "continuous integration like `GitHub workflows`_ or `Gitlab-CI`_ as well as "
 "`Transifex`_ for translation."
 msgstr ""
-"`qgis-plugin-ci`_ tillhandahåller ett kommandoradsgränssnitt för att utföra "
-"automatiserad paketering och distribution för QGIS-tillägg på din dator, "
-"eller med hjälp av kontinuerlig integration som `GitHub workflows`_ eller "
-"`Gitlab-CI`_ samt `Transifex`_ för översättning."
+"`qgis-plugin-ci`_ har ett kommandoradsgränssnitt för att automatisera "
+"paketering och distribution av QGIS-insticksmoduler på din dator eller med "
+"kontinuerlig integration, till exempel `GitHub workflows`_ eller `Gitlab-"
+"CI`_, samt för att översätta med `Transifex`_."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:573
 msgid ""
 "It allows releasing, translating, publishing or generating an XML plugin "
 "repository file via CLI or in CI actions."
 msgstr ""
-"Det gör det möjligt att släppa, översätta, publicera eller generera en XML-"
-"tilläggsarkivfil via CLI eller i CI-åtgärder."
+"Du kan publicera versioner, översätta, publicera insticksmoduler eller skapa"
+" en XML-fil för ett insticksmodulsarkiv via kommandoradsgränssnittet eller i"
+" CI-jobb."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:576
 msgid "Accessing Plugins"
-msgstr "Tillgång till tillägg"
+msgstr "Åtkomst till insticksmoduler"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:578
 msgid ""
 "You can access all the classes of installed plugins from within QGIS using "
 "python, which can be handy for debugging purposes."
 msgstr ""
-"Du kan komma åt alla klasser av installerade tillägg från QGIS med hjälp av "
-"python, vilket kan vara praktiskt för felsökning."
+"Du kan komma åt alla klasser i installerade insticksmoduler från QGIS med "
+"Python, vilket kan vara användbart vid felsökning."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:586
 msgid "Log Messages"
@@ -1039,7 +1041,7 @@ msgstr "Loggmeddelanden"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:588
 msgid "Plugins have their own tab within the :ref:`log_message_panel`."
-msgstr "Tillägg har en egen flik inom :ref:`log_message_panel`."
+msgstr "Insticksmoduler har en egen flik i :ref:`log_message_panel`."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:594
 msgid "Resource File"
@@ -1050,8 +1052,9 @@ msgid ""
 "Some plugins use resource files, for example :file:`resources.qrc` which "
 "define resources for the GUI, such as icons:"
 msgstr ""
-"Vissa tillägg använder resursfiler, t.ex. :file:`resources.qrc` som "
-"definierar resurser för grafiska gränssnitt, t.ex. ikoner:"
+"Vissa insticksmoduler använder resursfiler, till exempel "
+":file:`resources.qrc`, som definierar resurser för det grafiska "
+"gränssnittet, exempelvis ikoner:"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:607
 msgid ""
@@ -1060,10 +1063,9 @@ msgid ""
 "just need to generate a Python file that will contain the resources. It's "
 "done with :command:`pyrcc5` command:"
 msgstr ""
-"Det är bra att använda ett prefix som inte kolliderar med andra tillägg "
-"eller delar av QGIS, annars kan du få resurser som du inte vill ha. Nu "
-"behöver du bara generera en Python-fil som kommer att innehålla resurserna. "
-"Det görs med kommandot :command:`pyrcc5`:"
+"Använd gärna ett prefix som inte krockar med andra insticksmoduler eller "
+"delar av QGIS. Annars kan du få resurser som du inte vill ha. Generera sedan"
+" en Python-fil med resurserna med kommandot :command:`pyrcc5`:"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/plugins.rst:618
 msgid ""
@@ -1077,7 +1079,7 @@ msgid ""
 msgstr ""
 "I Windows leder ett försök att köra :command:`pyrcc5` från Kommandotolken "
 "eller PowerShell troligen till felet ”Windows kan inte komma åt den angivna "
-"enheten, sökvägen eller filen [...]”. Den enklaste lösningen är förmodligen "
-"att använda OSGeo4W Shell, men om du är bekväm med att ändra miljövariabeln "
-"PATH eller ange sökvägen till den körbara filen uttryckligen kan du göra det"
-" också."
+"enheten, sökvägen eller filen [...]”. Enklast är det troligen att använda "
+"OSGeo4W Shell. Om du är van vid att ändra miljövariabeln PATH eller ange "
+"sökvägen till den körbara filen direkt hittar du den på :file:`<Your QGIS "
+"Install Directory>\\bin\\pyrcc5.exe`."
