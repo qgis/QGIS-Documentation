@@ -45,11 +45,10 @@ msgid ""
 "Default data sets are provided with the Training Manual, but you may follow "
 "these instructions if you wish to replace the default data sets."
 msgstr ""
-"Den här processen är avsedd för kursansvariga eller mer erfarna QGIS-"
-"användare som vill skapa lokala exempeldatauppsättningar för sin kurs. "
-"Standarddatauppsättningar tillhandahålls med utbildningshandboken, men du "
-"kan följa dessa instruktioner om du vill ersätta "
-"standarddatauppsättningarna."
+"Anvisningarna riktar sig till kursansvariga eller mer erfarna QGIS-användare"
+" som vill skapa lokala exempeldata för sin kurs. Standarddata följer med "
+"utbildningshandboken, men du kan följa dessa anvisningar om du vill ersätta "
+"dem."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:11
 msgid ""
@@ -59,11 +58,11 @@ msgid ""
 "Cape of South Africa. The dataset contains feature names in both English and"
 " Afrikaans."
 msgstr ""
-"Den :ref:`exempeldata som tillhandahålls <data_downloadlink>` med "
-"träningsmanualen hänvisar till staden |majorUrbanName| och dess omgivningar."
-" |majorUrbanName| ligger cirka 2 timmar öster om Kapstaden i Västra "
-"Kapprovinsen i Sydafrika. Datasetet innehåller funktionsnamn på både "
-"engelska och afrikaans."
+"De :ref:`exempeldata som följer med <data_downloadlink>` "
+"utbildningshandboken gäller staden |majorUrbanName| och dess omgivningar. "
+"|majorUrbanName| ligger cirka två timmars resa öster om Kapstaden i "
+"provinsen Västra Kapprovinsen i Sydafrika. Datamängden innehåller objektnamn"
+" på både engelska och afrikaans."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:16
 msgid ""
@@ -73,11 +72,10 @@ msgid ""
 "Later modules use more complex data sources which may or may not be "
 "available for your region."
 msgstr ""
-"Vem som helst kan använda detta dataset utan problem, men du kanske föredrar"
-" att använda data från ditt eget land eller din hemstad. Om du väljer att "
-"göra det kommer dina lokaliserade data att användas i alla lektioner från "
-"modul 3 till modul 7.2. I senare moduler används mer komplexa datakällor som"
-" kanske inte är tillgängliga för din region."
+"Alla kan använda dessa data utan problem, men du kanske föredrar data från "
+"ditt eget land eller din hemstad. Om du väljer lokala data används de i alla"
+" lektioner från modul 3 till modul 7.2. Senare moduler använder mer komplexa"
+" datakällor som kanske inte finns för din region."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:21
 msgid ""
@@ -99,11 +97,11 @@ msgid ""
 "roads of differing significance, area boundaries (such as nature reserves or"
 " farms) and surface water, such as streams and rivers."
 msgstr ""
-"Om du vill ersätta standarddatauppsättningen med lokala data för din kurs "
-"kan detta enkelt göras med hjälp av verktyg som är inbyggda i QGIS. Den "
-"region du väljer att använda bör ha en bra blandning av stads- och "
-"landsbygdsområden, innehålla vägar av olika betydelse, områdesgränser (t.ex."
-" naturreservat eller gårdar) och ytvatten, t.ex. bäckar och floder."
+"Om du vill ersätta standarddata med lokala data för kursen kan du enkelt "
+"göra det med verktygen i QGIS. Regionen du väljer bör ha en bra blandning av"
+" stads- och landsbygdsområden med vägar av olika betydelse, områdesgränser "
+"(till exempel för naturreservat eller gårdar) och ytvatten som bäckar och "
+"floder."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:33
 msgid "Open a new QGIS project"
@@ -142,8 +140,8 @@ msgid ""
 "Now that we have the area we'll extract the data from, let's enable the "
 "extraction tools."
 msgstr ""
-"Nu när vi har det område som vi ska extrahera data från aktiverar vi "
-"extraktionsverktygen."
+"Nu när vi har området som vi ska hämta data från aktiverar vi verktygen för "
+"datauttag."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:54
 msgid "Go to :menuselection:`Plugins --> Manage/Install Plugins...`"
@@ -158,16 +156,16 @@ msgid ""
 "Select the QuickOSM plugin, press :guilabel:`Install Plugin` and then "
 ":guilabel:`Close` the dialog."
 msgstr ""
-"Välj QuickOSM-tillägget, tryck på :guilabel:`Installera tillägg` och sedan "
-"på :guilabel:`Stäng` i dialogrutan."
+"Välj insticksmodulen QuickOSM, tryck på :guilabel:`Install Plugin` och sedan"
+" på :guilabel:`Close` i dialogrutan."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:62
 msgid ""
 "Execute the new plugin from :menuselection:`Vector --> QuickOSM --> "
 "QuickOSM...` menu"
 msgstr ""
-"Kör det nya tillägget från :menuselection:`Vector --> QuickOSM --> "
-"QuickOSM...`-menyn"
+"Starta den nya insticksmodulen via menyn :menuselection:`Vector --> QuickOSM"
+" --> QuickOSM...`"
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:63
 msgid ""
@@ -175,15 +173,14 @@ msgid ""
 ":guilabel:`Key` drop-down menu"
 msgstr ""
 "På fliken :guilabel:`Quick query` väljer du ``building`` i rullgardinsmenyn "
-":guilabel:`Nyckel`"
+":guilabel:`Key`"
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:65
 msgid ""
 "Leave the :guilabel:`Value` field empty, meaning that you are querying all "
 "buildings."
 msgstr ""
-"Lämna fältet :guilabel:`Value` tomt, vilket innebär att du frågar efter alla"
-" byggnader."
+"Lämna fältet :guilabel:`Value` tomt för att söka efter alla byggnader."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:67
 msgid "Select :guilabel:`Canvas Extent` in the next drop-down menu"
@@ -195,7 +192,7 @@ msgid ""
 "on the right except :guilabel:`Multipolygons`."
 msgstr ""
 "Expandera gruppen :guilabel:`Advanced` nedan och avmarkera alla "
-"geometrityper till höger utom :guilabel:`Multipolygoner`."
+"geometrityper till höger utom :guilabel:`Multipolygons`."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:70
 msgid "Press :guilabel:`Run query`"
@@ -206,16 +203,16 @@ msgid ""
 "A new ``building`` layer is added to the :guilabel:`Layers` panel, showing "
 "buildings in the selected extent."
 msgstr ""
-"Ett nytt lager, ``building``, läggs till i :guilabel:`Lager`-panelen och "
-"visar byggnader i det valda området."
+"Ett nytt lager, ``building``, läggs till i panelen :guilabel:`Layers` och "
+"visar byggnader i den valda utbredningen."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:77
 msgid "Proceed as above to extract other data:"
-msgstr "Fortsätt enligt ovan för att extrahera andra data:"
+msgstr "Fortsätt på samma sätt för att hämta andra data:"
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:79
 msgid "``Key = landuse`` and ``Multipolygons`` geometry type."
-msgstr "``Key = landuse`` och geometritypen ``Multipolygoner``."
+msgstr "``Key = landuse`` och geometritypen ``Multipolygons``."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:80
 msgid ""
@@ -223,7 +220,7 @@ msgid ""
 "geometry type."
 msgstr ""
 "``Key = boundary``, ``Value = protected_area`` och geometritypen "
-"``Multipolygoner``."
+"``Multipolygons``."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:82
 msgid ""
@@ -235,16 +232,15 @@ msgstr ""
 msgid ""
 "``Key = highway`` and check ``Lines`` and ``Multilines`` geometry types."
 msgstr ""
-"``Key = highway`` och kontrollera geometrityperna ``Lines`` och "
-"``Multilines``."
+"``Key = highway`` och markera geometrityperna ``Lines`` och ``Multilines``."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:84
 msgid ""
 "``Key = waterway``, ``Value = river`` and check ``Lines`` and ``Multilines``"
 " geometry types."
 msgstr ""
-"``Key = waterway``, ``Value = river`` och kontrollera geometrityperna "
-"``Lines`` och ``Multilines``."
+"``Key = waterway``, ``Value = river`` och markera geometrityperna ``Lines`` "
+"och ``Multilines``."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:86
 msgid "``Key = place`` and ``Points`` geometry type."
@@ -267,8 +263,8 @@ msgid ""
 "You can sample the data your region contains in order to see what kind of "
 "results your region will yield."
 msgstr ""
-"Du kan göra ett urval av de data som din region innehåller för att se vilken"
-" typ av resultat din region kommer att ge."
+"Du kan göra ett urval av regionens data för att se vilka slags resultat du "
+"får."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:97
 msgid ""
@@ -300,10 +296,11 @@ msgid ""
 "contextual menu instead, and ensure the :guilabel:`Add saved file to map` "
 "option is checked. This adds a new layer."
 msgstr ""
-"Om du behöver ändra något av det tillfälliga lagrets egenskaper (CRS, "
-"utsträckning, fält...), använd istället :menuselection:`Exportera --> Spara "
-"funktioner som...` kontextmenyn och se till att alternativet :guilabel:`Lägg"
-" till sparad fil till karta` är markerat. Detta lägger till ett nytt lager."
+"Om du behöver ändra egenskaper för det tillfälliga lagret "
+"(koordinatreferenssystem, utbredning, fält med mera) använder du i stället "
+"snabbmenyn :menuselection:`Export --> Save Features as...` och ser till att "
+"alternativet :guilabel:`Add saved file to map` är markerat. Då läggs ett "
+"nytt lager till."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:111
 msgid "Select the :guilabel:`ESRI Shapefile` format"
@@ -340,9 +337,9 @@ msgid ""
 "Source` tab and update the :guilabel:`Layer name` property to match the file"
 " name."
 msgstr ""
-"Dubbelklicka på lagret för att öppna dess flik "
-":menuselection:`Lageregenskaper --> Source` och uppdatera egenskapen "
-":guilabel:`Layer name` så att den matchar filnamnet."
+"Dubbelklicka på lagret för att öppna fliken :menuselection:`Layer Properties"
+" --> Source` och ändra egenskapen :guilabel:`Layer name` så att den stämmer "
+"med filnamnet."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:127
 msgid "Repeat the process for other layers, renaming them as follows:"
@@ -350,7 +347,7 @@ msgstr "Upprepa processen för övriga lager och döp om dem enligt följande:"
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:129
 msgid "``natural_water`` into ``water``"
-msgstr "``naturligt_vatten`` till ``vatten``"
+msgstr "``natural_water`` till ``water``"
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:130
 msgid "``waterway_river`` into ``rivers``"
@@ -365,7 +362,7 @@ msgid ""
 "Each resulting data set should be saved in the "
 ":file:`exercise_data/shapefile/` directory."
 msgstr ""
-"Varje resulterande dataset ska sparas i katalogen "
+"Varje resulterande datamängd ska sparas i katalogen "
 ":file:`exercise_data/shapefile/`."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:136
@@ -397,12 +394,12 @@ msgid ""
 "By default, the :guilabel:`Layer name` is filled as the file name. Replace "
 "it with ``buildings``."
 msgstr ""
-"Som standard fylls :guilabel:`Layer name` i som filnamn. Ersätt det med "
-"``buildings``."
+"Som standard får :guilabel:`Layer name` samma namn som filen. Ändra det till"
+" ``buildings``."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:150
 msgid "Rename the layer in its properties dialog"
-msgstr "Byt namn på lagret i dess egenskapsdialog"
+msgstr "Byt namn på lagret i dialogrutan med dess egenskaper"
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:151
 msgid ""
@@ -416,7 +413,7 @@ msgstr ""
 msgid ""
 "The last step is to save the remaining temporary file as a SpatiaLite file."
 msgstr ""
-"Det sista steget är att spara den återstående temporära filen som en "
+"Det sista steget är att spara den återstående tillfälliga filen som en "
 "SpatiaLite-fil."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:156
@@ -425,7 +422,7 @@ msgstr "Klicka på ikonen |indicatorMemory| bredvid lagret ``landuse``"
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:157
 msgid "Select the :guilabel:`SpatiaLite` format"
-msgstr "Välj :guilabel:`SpatiaLite` -format"
+msgstr "Välj formatet :guilabel:`SpatiaLite`"
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:158
 msgid ""
@@ -434,7 +431,8 @@ msgid ""
 "Do not change it."
 msgstr ""
 "Spara filen som :file:`landuse.sqlite` under mappen :file:`exercise_data/`. "
-"Som standard fylls :guilabel:`Layernamn` i som filnamn. Ändra inte detta."
+"Som standard får :guilabel:`Layer name` samma namn som filen. Ändra det "
+"inte."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:167
 msgid ""
@@ -451,12 +449,12 @@ msgid ""
 "The important thing is that you have 7 vector layers matching those shown "
 "above and that all those layers have some data."
 msgstr ""
-"Det viktiga är att du har 7 vektorlager som matchar dem som visas ovan och "
-"att alla dessa lager har data."
+"Det viktiga är att du har sju vektorlager som motsvarar dem som visas ovan "
+"och att alla lagren innehåller data."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:178
 msgid "Create SRTM DEM tiff files"
-msgstr "Skapa SRTM DEM tiff-filer"
+msgstr "Skapa SRTM DEM-filer i TIFF-format"
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:180
 msgid ""
@@ -485,12 +483,12 @@ msgid ""
 "filled, click on the :guilabel:`Click here to Begin Search >>` button and "
 "download the file(s)."
 msgstr ""
-"Du behöver bilder som täcker hela den region som du har valt att använda. "
-"För att hitta utbredningskoordinaterna, i QGIS, |zoomToLayer| zooma till "
-"utbredning av det största lagret och välj värdena i rutan |extents| "
+"Du behöver bilder som täcker hela den valda regionen. För att hitta "
+"utbredningskoordinaterna i QGIS zoomar du till det största lagrets "
+"utbredning med |zoomToLayer| och hämtar värdena från rutan |extents| "
 ":guilabel:`Extents` i statusfältet. Behåll formatet :file:`GeoTiff`. När "
-"formuläret är ifyllt klickar du på knappen :guilabel:`Klicka här för att "
-"börja söka >>` och laddar ner filen/filerna."
+"formuläret är ifyllt klickar du på :guilabel:`Click here to Begin Search >>`"
+" och laddar ner filerna."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:246
 msgid "zoomToLayer"
@@ -505,12 +503,12 @@ msgid ""
 "Once you have downloaded the required file(s), they should be saved in the "
 ":file:`exercise_data` directory, under :file:`raster/SRTM` subfolders."
 msgstr ""
-"När du har laddat ner de nödvändiga filerna ska de sparas i katalogen "
-":file:`exercise_data` under undermapparna :file:`raster/SRTM`."
+"När du har laddat ner filerna ska de sparas under :file:`raster/SRTM` i "
+"katalogen :file:`exercise_data`."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:198
 msgid "Create imagery tiff files"
-msgstr "Skapa tiff-filer med bilder"
+msgstr "Skapa bildfiler i TIFF-format"
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:201
 msgid ""
@@ -521,12 +519,12 @@ msgid ""
 "any three school land-use types can be used (e.g. different school "
 "buildings, playgrounds or car parks)."
 msgstr ""
-"I modul :ref:`tm_create_vector_data`, :ref:`tm_datasources` lektion visar "
-"närbilder av tre skolidrottsplatser som eleverna uppmanas att digitalisera. "
-"Du måste därför reproducera dessa bilder med hjälp av din nya SRTM DEM tiff-"
-"fil(er). Det finns ingen skyldighet att använda skolidrottsplatser: alla tre"
-" typer av skolmarkanvändning kan användas (t.ex. olika skolbyggnader, "
-"lekplatser eller parkeringsplatser)."
+"I lektionen :ref:`tm_datasources` i modul :ref:`tm_create_vector_data` visas"
+" närbilder av tre skolidrottsplatser som eleverna ska digitalisera. Du "
+"behöver därför återskapa bilderna med dina nya SRTM DEM-filer i TIFF-format."
+" Du behöver inte använda skolidrottsplatser. Tre valfria typer av "
+"markanvändning vid skolor fungerar, till exempel olika skolbyggnader, "
+"lekplatser eller parkeringsplatser."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:208
 msgid "For reference, the image in the example data is:"
@@ -534,7 +532,7 @@ msgstr "Som referens är bilden i exempeldata:"
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:215
 msgid "Replace tokens"
-msgstr "Byt ut symbolerna"
+msgstr "Byt ut platshållarna"
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:217
 msgid ""
@@ -542,29 +540,29 @@ msgid ""
 "tokens in the :file:`substitutions.txt` file so that the appropriate names "
 "will appear in your localized version of the Training Manual."
 msgstr ""
-"När du har skapat din lokaliserade dataset är det sista steget att ersätta "
-"tokens i filen :file:`substitutions.txt` så att de rätta namnen visas i din "
-"lokaliserade version av Training Manual."
+"När du har skapat din lokala datamängd återstår att byta ut platshållarna i "
+":file:`substitutions.txt` så att rätt namn visas i din lokala version av "
+"utbildningshandboken."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:221
 msgid "The tokens you need to replace are as follows:"
-msgstr "De polletter du behöver byta ut är följande:"
+msgstr "Följande platshållare behöver bytas ut:"
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:223
 msgid ""
 "``majorUrbanName``: this defaults to \"Swellendam\". Replace with the name "
 "of the major town in your region."
 msgstr ""
-"``majorUrbanName``: detta är standardvärdet för \"Swellendam\". Ersätt med "
-"namnet på den större staden i din region."
+"``majorUrbanName``: standardvärdet är \"Swellendam\". Ersätt det med namnet "
+"på den större staden i din region."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:225
 msgid ""
 "``schoolAreaType1``: this defaults to \"athletics field\". Replace with the "
 "name of the largest school area type in your region."
 msgstr ""
-"``schoolAreaType1``: standardvärdet är \"friidrottsfält\". Ersätt med namnet"
-" på den största skolområdestypen i din region."
+"``schoolAreaType1``: standardvärdet är \"athletics field\". Ersätt det med "
+"namnet på den största typen av skolområde i din region."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:227
 msgid ""
@@ -588,5 +586,5 @@ msgid ""
 "``localCRS``: this defaults to ``WGS 84 / UTM 34S``. You should replace this"
 " with the correct CRS for your region."
 msgstr ""
-"``localCRS``: detta är standardvärdet för ``WGS 84 / UTM 34S``. Du bör "
-"ersätta detta med rätt CRS för din region."
+"``localCRS``: standardvärdet är ``WGS 84 / UTM 34S``. Ersätt det med rätt "
+"koordinatreferenssystem för din region."
