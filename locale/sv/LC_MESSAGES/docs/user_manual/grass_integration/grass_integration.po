@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-23 13:04+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -535,6 +535,16 @@ msgstr ""
 "exemplet. På fliken :guilabel:`Output` ser du det pågående GRASS-kommandot "
 "``v.in.ogr -o dsn=/path/to/lakes.gml output=lakes\\_grass``."
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:200
+msgid ""
+"When it says **Successfully finished**, click :guilabel:`View Output`. The "
+":file:`lakes_grass` vector layer is now imported into GRASS and will be "
+"visualized in the QGIS canvas."
+msgstr ""
+"När det står **Successfully finished** klickar du på :guilabel:`View "
+"Output`. Vektorlagret :file:`lakes_grass` har nu importerats till GRASS och "
+"visas på QGIS-kartytan."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:207
 msgid "Creating a new GRASS LOCATION"
 msgstr "Skapa en ny GRASS LOCATION"
@@ -788,6 +798,23 @@ msgstr ""
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:304
 msgid "The GRASS vector data model"
 msgstr "GRASS-vektordatamodellen"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:306
+msgid ""
+"It is important to understand the GRASS vector data model prior to "
+"digitizing. In general, GRASS uses a topological vector model. This means "
+"that areas are not represented as closed polygons, but by one or more "
+"boundaries. A boundary between two adjacent areas is digitized only once, "
+"and it is shared by both areas. Boundaries must be connected and closed "
+"without gaps. An area is identified (and labelled) by the **centroid** of "
+"the area."
+msgstr ""
+"Det är viktigt att förstå GRASS vektordatamodell innan du digitaliserar. "
+"GRASS använder i allmänhet en topologisk vektormodell. Det innebär att "
+"områden representeras av en eller flera gränser i stället för slutna "
+"polygoner. En gemensam gräns mellan två intilliggande områden digitaliseras "
+"bara en gång. Gränserna måste vara sammanhängande och slutna utan glapp. Ett"
+" område identifieras och etiketteras med sin **centroid**."
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:313
 msgid ""
@@ -1044,6 +1071,10 @@ msgid ""
 msgstr ""
 "Verktygsfältet \"Digitizing Toolbar\" har några specifika verktyg när ett "
 "GRASS-lager redigeras:"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:427
+msgid "GRASS Digitizing Tools"
+msgstr "Digitaliseringsverktyg i GRASS"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:430
 msgid "Icon"
@@ -1450,6 +1481,24 @@ msgstr "GRASS verktygslåda och modulträd"
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:590
 msgid "Working with GRASS modules"
 msgstr "Arbeta med GRASS-moduler"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:592
+msgid ""
+"The GRASS plugin provides a user-friendly toolbox with about 200 of the "
+"available GRASS modules and functionalities."
+msgstr ""
+"Insticksmodulen för GRASS tillhandahåller en lättanvänd verktygslåda med "
+"omkring 200 av de tillgängliga GRASS-modulerna och deras funktioner."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:595
+msgid ""
+"A complete list of GRASS modules available in the graphical Toolbox in QGIS "
+"is available in the GRASS wiki at https://grasswiki.osgeo.org/wiki/GRASS-"
+"QGIS_relevant_module_list."
+msgstr ""
+"En fullständig lista över GRASS-moduler som finns i den grafiska "
+"verktygslådan i QGIS finns på GRASS-wikin på "
+"https://grasswiki.osgeo.org/wiki/GRASS-QGIS_relevant_module_list."
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:599
 msgid ""
