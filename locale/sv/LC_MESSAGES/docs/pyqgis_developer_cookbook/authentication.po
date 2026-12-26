@@ -6,17 +6,17 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-04-13 21:12+0000\n"
+"POT-Creation-Date: 2026-05-13 19:45+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -143,6 +143,17 @@ msgstr ""
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:90
 msgid "Authentication Database"
 msgstr "Autentiseringsdatabas"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:92
+msgid ""
+"A :term:`Master Password` encrypted SQLite db :file:`qgis-auth.db` where "
+":term:`Authentication Configuration` are stored. e.g user/password, personal"
+" certificates and keys, Certificate Authorities"
+msgstr ""
+"En SQLite-databas, :file:`qgis-auth.db`, som krypteras med ett :term:`Master"
+" Password` och lagrar :term:`Authentication Configuration`, till exempel "
+"användarnamn och lösenord, personliga certifikat och nycklar samt "
+"certifikatutfärdare."
 
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:95
 msgid "Authentication DB"
@@ -280,13 +291,112 @@ msgstr ""
 ":term:`Authentication Method`-bibliotek laddas dynamiskt under init av "
 "autentiseringshanteraren. Tillgängliga autentiseringsmetoder är:"
 
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:217
+msgid "Method"
+msgstr "Metod"
+
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:218
 msgid "Description"
 msgstr "Beskrivning"
 
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:219
+msgid "Target providers"
+msgstr "Målproviders"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:220
+msgid "``Basic``"
+msgstr "``Basic``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:221
+msgid "User and password authentication"
+msgstr "Autentisering med användarnamn och lösenord"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:222
+msgid "postgres, oracle, ows, wfs, wcs, wms, ogr, gdal, proxy"
+msgstr "postgres, oracle, ows, wfs, wcs, wms, ogr, gdal, proxy"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:223
+msgid "``APIHeader``"
+msgstr "``APIHeader``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:224
+msgid "HTTP headers"
+msgstr "HTTP-huvuden"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:225
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:240
+msgid "ows, wfs, wcs, wms"
+msgstr "ows, wfs, wcs, wms"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:226
+msgid "``AWSS3``"
+msgstr "``AWSS3``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:227
+msgid "AWS Simple Storage Service"
+msgstr "AWS Simple Storage Service"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:228
+msgid "awss3"
+msgstr "awss3"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:229
+msgid "``EsriToken``"
+msgstr "``EsriToken``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:230
+msgid "ESRI token based authentication for ArcGIS REST servers"
+msgstr "Tokenbaserad Esri-autentisering för ArcGIS REST-servrar"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:231
+msgid "arcgismapserver, arcgisfeatureserver"
+msgstr "arcgismapserver, arcgisfeatureserver"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:232
+msgid "``Identity-Cert``"
+msgstr "``Identity-Cert``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:233
+msgid "Identity certificate authentication"
+msgstr "Autentisering med identitetscertifikat"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:234
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:243
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:246
+msgid "ows, wfs, wcs, wms, postgres"
+msgstr "ows, wfs, wcs, wms, postgres"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:235
+msgid "``MapTilerHmacSha256``"
+msgstr "``MapTilerHmacSha256``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:236
+msgid "MapTiler HMAC-SHA256"
+msgstr "MapTiler HMAC-SHA256"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:237
+msgid "wms, vectortile, xyzvectortiles"
+msgstr "wms, vectortile, xyzvectortiles"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:238
+msgid "``OAuth2``"
+msgstr "``OAuth2``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:239
+msgid "OAuth2 authentication"
+msgstr "OAuth2-autentisering"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:241
+msgid "``PKI-Paths``"
+msgstr "``PKI-Paths``"
+
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:242
 msgid "PKI paths authentication"
 msgstr "Autentisering av PKI-sökvägar"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:244
+msgid "``PKI-PKCS#12``"
+msgstr "``PKI-PKCS#12``"
 
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:245
 msgid "PKI PKCS#12 authentication"
