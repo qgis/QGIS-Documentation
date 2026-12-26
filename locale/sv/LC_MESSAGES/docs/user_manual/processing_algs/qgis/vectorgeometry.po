@@ -8447,8 +8447,8 @@ msgid ""
 "Creates tapered buffer along line geometries, using a specified start and "
 "end buffer diameter."
 msgstr ""
-"Skapar avsmalnande buffert längs linjegeometrier med hjälp av en angiven "
-"start- och slutdiameter för bufferten."
+"Skapar en avsmalnande buffert längs linjegeometrier med angiven diameter vid"
+" början och slutet."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7097
 msgid "Tapered buffer example"
@@ -8470,9 +8470,7 @@ msgstr "``START_WIDTH``"
 msgid ""
 "Represents the radius of the buffer applied at the start point of the line "
 "feature"
-msgstr ""
-"Representerar radien för den buffert som används vid startpunkten för "
-"linjefunktionen"
+msgstr "Radie för bufferten vid linjeobjektets startpunkt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7125
 msgid "**End width**"
@@ -8486,9 +8484,7 @@ msgstr "``END_WIDTH``"
 msgid ""
 "Represents the radius of the buffer applied at the end point of the line "
 "feature."
-msgstr ""
-"Representerar radien för den buffert som appliceras vid slutpunkten för "
-"linjefunktionen."
+msgstr "Radie för bufferten vid linjeobjektets slutpunkt."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7136
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7492
@@ -8501,24 +8497,23 @@ msgstr "**Algoritm-ID**: ``native:taperedbuffer``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7181
 msgid "Tessellate"
-msgstr "Tessellat"
+msgstr "Tessellera"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7182
 msgid ""
 "Tessellates a polygon geometry layer, dividing the geometries into "
 "triangular components."
 msgstr ""
-"Tessellerar ett lager med polygongeometrier genom att dela upp geometrierna "
-"i triangulära komponenter."
+"Tessellerar ett lager med polygongeometrier genom att dela upp dem i "
+"trianglar."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7185
 msgid ""
 "The output layer consists of multipolygon geometries for each input feature,"
 " with each multipolygon consisting of multiple triangle component polygons."
 msgstr ""
-"Utmatningslagret består av multipolygongeometrier för varje inmatad "
-"funktion, där varje multipolygon består av flera polygoner med "
-"triangelkomponenter."
+"Utdatalagret innehåller en multipolygongeometri för varje indataobjekt. "
+"Varje multipolygon består av flera triangelformade polygoner."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7192
 msgid "Tessellated polygon (right)"
@@ -8531,11 +8526,11 @@ msgstr "**Tessellerad**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7241
 msgid "Output multipolygonZ layer"
-msgstr "Utmatning av multipolygonZ-lager"
+msgstr "MultipolygonZ-lager för utdata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7246
 msgid "**Algorithm ID**: ``3d:tessellate``"
-msgstr "**Algoritm ID**: ``3d:tessellate``"
+msgstr "**Algoritm-ID**: ``3d:tessellate``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7256
 msgid "Transect"
@@ -8543,15 +8538,17 @@ msgstr "Transekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7257
 msgid "Creates transects on vertices for (multi)linestring."
-msgstr "Skapar transekter på hörn för (multi)linjestring."
+msgstr ""
+"Skapar transekter vid brytpunkterna i enkel- eller flerdelade "
+"linjegeometrier."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7259
 msgid ""
 "A transect is a line oriented from an angle (by default perpendicular) to "
 "the input polylines (at vertices)."
 msgstr ""
-"En transekt är en linje som är orienterad från en vinkel (som standard "
-"vinkelrät) mot de inmatade polylinjerna (vid hörnen)."
+"En transekt är en linje som bildar en angiven vinkel mot indatans polylinjer"
+" vid brytpunkterna. Som standard är vinkeln rät."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7262
 msgid ""
@@ -8560,7 +8557,7 @@ msgstr "Fält från objekt returneras i transekten med dessa nya fält:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7265
 msgid "TR_FID: ID of the original feature"
-msgstr "TR_FID: ID för den ursprungliga funktionen"
+msgstr "TR_FID: ID för det ursprungliga objektet"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7266
 msgid "TR_ID: ID of the transect. Each transect have an unique ID"
@@ -8568,11 +8565,12 @@ msgstr "TR_ID: ID för transekten. Varje transekt har ett unikt ID"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7267
 msgid "TR_SEGMENT: ID of the segment of the linestring"
-msgstr "TR_SEGMENT: ID för segmentet av linjesträngen"
+msgstr "TR_SEGMENT: ID för linjesträngens segment"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7268
 msgid "TR_ANGLE: Angle in degrees from the original line at the vertex"
-msgstr "TR_ANGLE: Vinkel i grader från den ursprungliga linjen vid toppunktet"
+msgstr ""
+"TR_ANGLE: vinkel i grader från den ursprungliga linjen vid brytpunkten"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7269
 msgid "TR_LENGTH: Total length of the transect returned"
@@ -8583,13 +8581,11 @@ msgid ""
 "TR_ORIENT: Side of the transect (only on the left or right of the line, or "
 "both side)"
 msgstr ""
-"TR_ORIENT: Transektens sida (endast till vänster eller höger om linjen, "
-"eller båda sidorna)"
+"TR_ORIENT: transektens sida (vänster, höger eller båda sidor om linjen)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7279
 msgid "Dashed red lines represent the transect of the input line layer"
-msgstr ""
-"Streckade röda linjer representerar transekten för det ingående linjelagret"
+msgstr "Streckade röda linjer visar transekten för linjelagret för indata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7297
 msgid "**Length of the transect**"
@@ -8597,11 +8593,11 @@ msgstr "**Transektens längd**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7302
 msgid "Length in map unit of the transect"
-msgstr "Transektens längd i kartanhet"
+msgstr "Transektens längd i kartenheter"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7303
 msgid "**Angle in degrees from the original line at the vertices**"
-msgstr "**Vinkel i grader från den ursprungliga linjen vid hörnen**"
+msgstr "**Vinkel i grader från den ursprungliga linjen vid brytpunkterna**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7307
 msgid "Default: 90.0"
@@ -8613,11 +8609,12 @@ msgstr "Ändra vinkeln på transekten"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7309
 msgid "**Side to create the transect**"
-msgstr "**Sida för att skapa transekten**"
+msgstr "**Sida för transekten**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7312
 msgid "Choose the side of the transect. Available options are:"
-msgstr "Välj sida av transekten. Tillgängliga alternativ är:"
+msgstr ""
+"Välj på vilken sida transekten ska skapas. Tillgängliga alternativ är:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7314
 msgid "0 --- Left"
@@ -8639,38 +8636,36 @@ msgstr "**Transekt**"
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7323
 msgid ""
 "Specify the output line layer. :ref:`One of <output_parameter_widget>`:"
-msgstr "Ange utmatningens linjelager. :ref:`En av <output_parameter_widget>`:"
+msgstr "Ange linjelagret för utdata. :ref:`One of <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7345
 msgid "Output line layer"
-msgstr "Utgående linje lager"
+msgstr "Linjelager för utdata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7350
 msgid "**Algorithm ID**: ``native:transect``"
-msgstr "**Algoritm-ID**: ``original:transekt``"
+msgstr "**Algoritm-ID**: ``native:transect``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7360
 msgid "Translate"
-msgstr "Översätt"
+msgstr "Förskjut"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7361
 msgid ""
 "Moves the geometries within a layer, by offsetting with a predefined X and Y"
 " displacement."
 msgstr ""
-"Flyttar geometrierna inom ett lager genom att förskjuta dem med en "
-"fördefinierad X- och Y-förskjutning."
+"Flyttar geometrierna i ett lager med angivna förskjutningar i X- och Y-led."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7364
 msgid "Z and M values present in the geometry can also be translated."
-msgstr "Z- och M-värden som finns i geometrin kan också översättas."
+msgstr "Geometrins Z- och M-värden kan också förskjutas."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7369
 msgid ""
 "Features in red represent the translated geometry of the input (blue) layer"
 msgstr ""
-"Funktioner i rött representerar den översatta geometrin för inmatningslagret"
-" (blått)"
+"Röda objekt visar de förskjutna geometrierna från indatalagret (blått)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7375
 msgid ""
@@ -8682,7 +8677,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7394
 msgid "**Offset distance (x-axis)**"
-msgstr "**Förskjutet avstånd (x-axel)**"
+msgstr "**Förskjutningsavstånd (X-axeln)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7399
 msgid "Displacement to apply on the X axis"
@@ -8690,7 +8685,7 @@ msgstr "Förskjutning som ska tillämpas på X-axeln"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7400
 msgid "**Offset distance (y-axis)**"
-msgstr "**Offset-avstånd (y-axeln)**"
+msgstr "**Förskjutningsavstånd (Y-axeln)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7405
 msgid "Displacement to apply on the Y axis"
@@ -8698,7 +8693,7 @@ msgstr "Förskjutning som ska tillämpas på Y-axeln"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7406
 msgid "**Offset distance (z-axis)**"
-msgstr "**Offset-avstånd (z-axel)**"
+msgstr "**Förskjutningsavstånd (Z-axeln)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7411
 msgid "Displacement to apply on the Z axis"
@@ -8706,7 +8701,7 @@ msgstr "Förskjutning som ska tillämpas på Z-axeln"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7412
 msgid "**Offset distance (m values)**"
-msgstr "**Offset-avstånd (m-värden)**"
+msgstr "**Förskjutningsavstånd (M-värden)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7417
 msgid "Displacement to apply on the M axis"
@@ -8715,7 +8710,7 @@ msgstr "Förskjutning som ska appliceras på M-axeln"
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7418
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7442
 msgid "**Translated**"
-msgstr "**Översatt**"
+msgstr "**Förskjutet**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7450
 msgid "**Algorithm ID**: ``native:translategeometry``"
@@ -8723,19 +8718,19 @@ msgstr "**Algoritm-ID**: ``native:translategeometry``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7460
 msgid "Variable width buffer (by M value)"
-msgstr "Buffert med variabel bredd (av M-värde)"
+msgstr "Buffert med variabel bredd (efter M-värde)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7461
 msgid ""
 "Creates variable width buffers along lines, using the M value of the line "
 "geometries as the diameter of the buffer at each vertex."
 msgstr ""
-"Skapar buffertar med variabel bredd längs linjerna och använder M-värdet för"
-" linjegeometrierna som buffertens diameter vid varje toppunkt."
+"Skapar buffertar med variabel bredd längs linjerna och använder "
+"linjegeometrier­nas M-värden som buffertens diameter vid varje brytpunkt."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7467
 msgid "Variable buffer example"
-msgstr "Exempel på variabel buffert"
+msgstr "Exempel på buffert med variabel bredd"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7469
 msgid ""
@@ -8751,13 +8746,12 @@ msgid ""
 "(same value for all the features), or it can be taken from features data "
 "(the value can depend on feature attributes)."
 msgstr ""
-"Antal buffertsegment per kvartscirkel. Det kan vara ett unikt värde (samma "
-"värde för alla objekt), eller så kan det hämtas från objektdata (värdet kan "
-"bero på objektattribut)."
+"Antal buffertsegment per kvartscirkel. Värdet kan vara detsamma för alla "
+"objekt eller hämtas från objektens attribut."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7524
 msgid "Variable buffer polygon layer"
-msgstr "Polygonlager med variabel buffert"
+msgstr "Polygonlager med buffertar av varierande bredd"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7529
 msgid "**Algorithm ID**: ``native:bufferbym``"
@@ -8774,16 +8768,15 @@ msgid ""
 "polygons (known also as Thiessen polygons) corresponding to those input "
 "points."
 msgstr ""
-"Tar ett punktlager och genererar ett polygonlager som innehåller Voronoi-"
-"polygonerna (även kända som Thiessen-polygoner) som motsvarar dessa "
-"inmatningspunkter."
+"Tar ett punktlager och skapar ett polygonlager med de Voronoi-polygoner "
+"(även kallade Thiessen-polygoner) som motsvarar indatapunkterna."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7544
 msgid ""
 "Any location within a Voronoi polygon is closer to the associated point than"
 " to any other point."
 msgstr ""
-"Varje plats inom en Voronoi-polygon är närmare den associerade punkten än "
+"Varje plats i en Voronoi-polygon ligger närmare den tillhörande punkten än "
 "någon annan punkt."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7570
@@ -8800,20 +8793,19 @@ msgid ""
 "The extent of the output layer will be this much bigger than the extent of "
 "the input layer"
 msgstr ""
-"Utmatningslagrets omfattning kommer att vara så här mycket större än "
-"inmatningslagrets omfattning"
+"Utdatalagrets utsträckning blir så här mycket större än indatalagrets."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7586
 msgid ""
 "Specifies an optional snapping tolerance which can be used to improve the "
 "robustness of the voronoi."
 msgstr ""
-"Anger en valfri snäpptolerans som kan användas för att förbättra robustheten"
-" hos voronoi."
+"Anger en valfri snäpptolerans som kan förbättra Voronoi-polygonernas "
+"robusthet."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7587
 msgid "**Copy attributes from input features**"
-msgstr "**Kopiera attribut från inmatade funktioner**"
+msgstr "**Kopiera attribut från indataobjekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7590
 msgid "``COPY_ATTRIBUTES``"
@@ -8825,8 +8817,8 @@ msgid ""
 "to the output. If False, an ``id`` field is created to identify the "
 "polygons."
 msgstr ""
-"Anger om fält som lagrar ID för involverade punktfunktioner ska läggas till "
-"i utdata. Om False, skapas ett fält med \"id\" för att identifiera "
+"Anger om fält med ID för de berörda punktobjekten ska läggas till i utdata. "
+"Om värdet är False skapas ett fält med namnet ``id`` för att identifiera "
 "polygonerna."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7596
@@ -8844,8 +8836,8 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7623
 msgid "Voronoi polygons of the input point vector layer"
-msgstr "Voronoi-polygoner för inmatningspunktens vektorlager"
+msgstr "Voronoi-polygoner för vektorlagret med indatapunkter"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeometry.rst:7628
 msgid "**Algorithm ID**: ``native:voronoipolygons``"
-msgstr "**Algoritm-ID**: ``native:voronoipolygoner``"
+msgstr "**Algoritm-ID**: ``native:voronoipolygons``"
