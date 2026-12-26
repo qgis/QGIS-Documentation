@@ -5,9 +5,9 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-02 00:01+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -2478,6 +2478,15 @@ msgstr "Returnerar de vanligaste värdena i en array."
 msgid "array_majority(array, [option:='all'])"
 msgstr "array_majority(array, [option:='all'])"
 
+#: ../../docs/user_manual/expressions/expression_help/Arrays.rst:102
+#: ../../docs/user_manual/expressions/expression_help/Arrays.rst:220
+msgid ""
+"**option** - a string specifying the return values handling. Valid options "
+"are:"
+msgstr ""
+"**option** – en sträng som anger hur returvärdena hanteras. Giltiga "
+"alternativ är"
+
 #: ../../docs/user_manual/expressions/expression_help/Arrays.rst:104
 msgid "all: Default, all most common values are returned in an array."
 msgstr "all: Standard, alla de vanligaste värdena returneras i en array."
@@ -3051,6 +3060,15 @@ msgid ""
 msgstr ""
 "**delimiter** - den strängavgränsare som används för att separera "
 "sammanlänkade arrayelement"
+
+#: ../../docs/user_manual/expressions/expression_help/Arrays.rst:20
+#: ../../docs/user_manual/expressions/expression_help/Arrays.rst:68
+#: ../../docs/user_manual/expressions/expression_help/Arrays.rst:112
+msgid ""
+"**emptyvalue** - the optional string to use as replacement for empty (zero "
+"length) matches"
+msgstr ""
+"**emptyvalue** – valfri sträng som ersätter tomma träffar (med längden noll)"
 
 #: ../../docs/user_manual/expressions/expression_help/Arrays.rst:114
 msgid "``array_to_string(array('1','2','3'))`` → '1,2,3'"
@@ -4762,9 +4780,21 @@ msgstr "``to_base64('QGIS')`` → 'UUdJUw=='"
 msgid "to_bool"
 msgstr "to_bool"
 
+#: ../../docs/user_manual/expressions/expression_help/Conversions.rst:128
+msgid ""
+"Converts a given value to a boolean. The function will return false if the "
+"value is NULL, an empty string, an empty list, or 0."
+msgstr ""
+"Omvandlar ett angivet värde till ett booleskt värde. Funktionen returnerar "
+"false om värdet är NULL, en tom sträng, en tom lista eller 0."
+
 #: ../../docs/user_manual/expressions/expression_help/Conversions.rst:134
 msgid "to_bool(value)"
 msgstr "to_bool(value)"
+
+#: ../../docs/user_manual/expressions/expression_help/Conversions.rst:136
+msgid "**value** - value to convert to boolean"
+msgstr "**value** – värdet som ska omvandlas till ett booleskt värde"
 
 #: ../../docs/user_manual/expressions/expression_help/Conversions.rst:138
 msgid "``to_bool('')`` → false"
@@ -4794,6 +4824,21 @@ msgstr "``to_bool(null)`` → false"
 #: ../../docs/user_manual/expressions/expression_help/Date_and_Time.rst:494
 msgid "to_date"
 msgstr "to_date"
+
+#: ../../docs/user_manual/expressions/expression_help/Conversions.rst:153
+#: ../../docs/user_manual/expressions/expression_help/Date_and_Time.rst:496
+msgid ""
+"Converts a string into a date object. An optional format string can be "
+"provided to parse the string; see `QDate::fromString "
+"<https://doc.qt.io/archives/qt-5.15/qdate.html#fromString-2>`_ or the "
+"documentation of the format_date function for additional documentation on "
+"the format. By default the current QGIS user locale is used."
+msgstr ""
+"Omvandlar en sträng till ett datumobjekt. En valfri formatsträng kan anges "
+"för att tolka strängen. Se `QDate::fromString "
+"<https://doc.qt.io/archives/qt-5.15/qdate.html#fromString-2>`_ eller "
+"dokumentationen för funktionen format_date för mer information om formatet. "
+"Som standard används den aktuella QGIS-användarens språkområde."
 
 #: ../../docs/user_manual/expressions/expression_help/Conversions.rst:159
 #: ../../docs/user_manual/expressions/expression_help/Date_and_Time.rst:502
@@ -4855,6 +4900,25 @@ msgstr ""
 #: ../../docs/user_manual/expressions/expression_help/Date_and_Time.rst:6
 msgid "to_datetime"
 msgstr "to_datetime"
+
+#: ../../docs/user_manual/expressions/expression_help/Conversions.rst:8
+#: ../../docs/user_manual/expressions/expression_help/Date_and_Time.rst:8
+msgid ""
+"Converts a string into a datetime object. An optional format string can be "
+"provided to parse the string; see `QDate::fromString "
+"<https://doc.qt.io/archives/qt-5.15/qdate.html#fromString-2>`_, "
+"`QTime::fromString "
+"<https://doc.qt.io/archives/qt-5.15/qtime.html#fromString-1>`_ or the "
+"documentation of the format_date function for additional documentation on "
+"the format. By default the current QGIS user locale is used."
+msgstr ""
+"Omvandlar en sträng till ett datum- och tidsobjekt. En valfri formatsträng "
+"kan anges för att tolka strängen. Se `QDate::fromString "
+"<https://doc.qt.io/archives/qt-5.15/qdate.html#fromString-2>`_, "
+"`QTime::fromString "
+"<https://doc.qt.io/archives/qt-5.15/qtime.html#fromString-1>`_ eller "
+"dokumentationen för funktionen format_date för mer information om formatet. "
+"Som standard används den aktuella QGIS-användarens språkområde."
 
 #: ../../docs/user_manual/expressions/expression_help/Conversions.rst:14
 #: ../../docs/user_manual/expressions/expression_help/Date_and_Time.rst:14
@@ -5109,6 +5173,15 @@ msgstr "``to_real('123.45')`` → 123.45"
 msgid "to_string"
 msgstr "to_string"
 
+#: ../../docs/user_manual/expressions/expression_help/Conversions.rst:144
+#: ../../docs/user_manual/expressions/expression_help/String.rst:8
+msgid ""
+"Converts a number to string. The conversion is not locale-aware, see "
+"'format_number' for a locale-aware alternative."
+msgstr ""
+"Omvandlar ett tal till en sträng. Omvandlingen är inte språkområdesberoende."
+" Se 'format_number' för ett språkområdesberoende alternativ."
+
 #: ../../docs/user_manual/expressions/expression_help/Conversions.rst:150
 #: ../../docs/user_manual/expressions/expression_help/String.rst:14
 msgid "to_string(number)"
@@ -5135,6 +5208,20 @@ msgstr "Ytterligare läsning: :ref:`expression_function_String_format_number`"
 #: ../../docs/user_manual/expressions/expression_help/Date_and_Time.rst:28
 msgid "to_time"
 msgstr "to_time"
+
+#: ../../docs/user_manual/expressions/expression_help/Conversions.rst:8
+#: ../../docs/user_manual/expressions/expression_help/Date_and_Time.rst:30
+msgid ""
+"Converts a string into a time object. An optional format string can be "
+"provided to parse the string; see `QTime::fromString "
+"<https://doc.qt.io/archives/qt-5.15/qtime.html#fromString-1>`_ for "
+"additional documentation on the format."
+msgstr ""
+"Omvandlar en sträng till ett tidsobjekt. En valfri formatsträng kan anges "
+"för att tolka strängen. Se `QTime::fromString "
+"<https://doc.qt.io/archives/qt-5.15/qtime.html#fromString-1>`_ eller "
+"dokumentationen för funktionen format_date för mer information om formatet. "
+"Som standard används den aktuella QGIS-användarens språkområde."
 
 #: ../../docs/user_manual/expressions/expression_help/Conversions.rst:14
 #: ../../docs/user_manual/expressions/expression_help/Date_and_Time.rst:36
@@ -5176,21 +5263,73 @@ msgstr "``to_time('12:34','HH:mm')`` → 12:34:00"
 msgid "``to_time('12:34','HH:mm','fr')`` → 12:34:00"
 msgstr "``to_time('12:34','HH:mm','fr')`` → 12:34:00"
 
+#: ../../docs/user_manual/expressions/functions_list.rst:181
+msgid "CRS Functions"
+msgstr "Referenssystemfunktioner"
+
+#: ../../docs/user_manual/expressions/functions_list.rst:183
+msgid ""
+"This group contains functions to operate on coordinate reference system "
+"objects."
+msgstr ""
+"Den här gruppen innehåller funktioner för att arbeta med objekt som "
+"representerar koordinatreferenssystem."
+
 #: ../../docs/user_manual/expressions/expression_help/CRS.rst:12
 msgid "crs_from_text"
 msgstr "crs_from_text"
+
+#: ../../docs/user_manual/expressions/expression_help/CRS.rst:14
+msgid ""
+"Creates a coordinate reference system from a string definition. The string "
+"can represent an authority ID, a WKT definition, or a PROJ string definition"
+" of the CRS."
+msgstr ""
+"Skapar ett koordinatreferenssystem från en strängdefinition. Strängen kan "
+"representera ett auktoritets-ID, en WKT-definition eller en PROJ-sträng som "
+"definierar referenssystemet."
 
 #: ../../docs/user_manual/expressions/expression_help/CRS.rst:20
 msgid "crs_from_text(definition)"
 msgstr "crs_from_text(definition)"
 
+#: ../../docs/user_manual/expressions/expression_help/CRS.rst:22
+msgid "**definition** - CRS definition"
+msgstr "**definition** – definition av koordinatreferenssystemet"
+
+#: ../../docs/user_manual/expressions/expression_help/CRS.rst:24
+msgid ""
+"``crs_from_text('EPSG:3857')`` → crs value 'EPSG:3857 - WGS 84 / Pseudo-"
+"Mercator'"
+msgstr ""
+"``crs_from_text('EPSG:3857')`` → CRS-värdet ”EPSG:3857 - WGS 84 / Pseudo-"
+"Mercator”"
+
+#: ../../docs/user_manual/expressions/expression_help/CRS.rst:25
+msgid ""
+"``crs_from_text('PROJ:+proj=merc +a=6378137 +b=6378137 +lat_ts=0 +lon_0=0 "
+"+x_0=0 +y_0=0 +k=1 +units=m +nadgrids=@null +wktext +no_defs +type=crs')`` →"
+" crs value 'EPSG:3857 - WGS 84 / Pseudo-Mercator'"
+msgstr ""
+"``crs_from_text('PROJ:+proj=merc +a=6378137 +b=6378137 +lat_ts=0 +lon_0=0 "
+"+x_0=0 +y_0=0 +k=1 +units=m +nadgrids=@null +wktext +no_defs +type=crs')`` →"
+" CRS-värdet ”EPSG:3857 - WGS 84 / Pseudo-Mercator”"
+
 #: ../../docs/user_manual/expressions/expression_help/CRS.rst:33
 msgid "crs_to_authid"
 msgstr "crs_to_authid"
 
+#: ../../docs/user_manual/expressions/expression_help/CRS.rst:35
+msgid "Returns the authority ID string for a coordinate reference system."
+msgstr "Returnerar koordinatreferenssystemets auktoritets-ID som en sträng."
+
 #: ../../docs/user_manual/expressions/expression_help/CRS.rst:41
 msgid "crs_to_authid(crs)"
 msgstr "crs_to_authid(crs)"
+
+#: ../../docs/user_manual/expressions/expression_help/CRS.rst:43
+msgid "**crs** - crs value"
+msgstr "**crs** – CRS-värde"
 
 #: ../../docs/user_manual/expressions/expression_help/CRS.rst:45
 msgid ""
@@ -5483,6 +5622,17 @@ msgstr "``epoch(to_date('2017-01-01'))`` → 1483203600000"
 #: ../../docs/user_manual/expressions/expression_help/String.rst:28
 msgid "format_date"
 msgstr "format_date"
+
+#: ../../docs/user_manual/expressions/expression_help/Date_and_Time.rst:149
+#: ../../docs/user_manual/expressions/expression_help/String.rst:30
+msgid ""
+"Formats a date type or string into a custom string format. Uses Qt date/time"
+" format strings. See `QDateTime::toString "
+"<https://doc.qt.io/archives/qt-5.15/qdatetime.html#toString>`_."
+msgstr ""
+"Formaterar ett datumvärde eller en sträng till ett anpassat strängformat. "
+"Använder Qts formatsträngar för datum och tid. Se `QDateTime::toString "
+"<https://doc.qt.io/archives/qt-5.15/qdatetime.html#toString>`_."
 
 #: ../../docs/user_manual/expressions/expression_help/Date_and_Time.rst:155
 #: ../../docs/user_manual/expressions/expression_help/String.rst:36
@@ -6402,6 +6552,15 @@ msgid ""
 msgstr ""
 "**path** - En sökväg till en bildfil eller ett värde för ett kartlager. Om "
 "ett värde för ett kartlager anges kommer filkällan för lagret att användas."
+
+#: ../../docs/user_manual/expressions/expression_help/Files_and_Paths.rst:45
+msgid ""
+"**tag** - The tag to return. If empty, a map with all possible Exif `tag "
+"values <https://exiftool.org/TagNames/EXIF.html>`_ will be returned."
+msgstr ""
+"**tag** – taggen som ska returneras. Om värdet är tomt returneras en "
+"mappning med alla möjliga Exif-`taggvärden "
+"<https://exiftool.org/TagNames/EXIF.html>`_."
 
 #: ../../docs/user_manual/expressions/expression_help/Files_and_Paths.rst:47
 msgid "``exif('/my/photo.jpg','Exif.Image.Orientation')`` → 0"
@@ -7393,6 +7552,25 @@ msgstr ""
 #: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:167
 msgid "bearing(point_a, point_b, [source_crs], [ellipsoid])"
 msgstr "bearing(point_a, point_b, [source_crs], [ellipsoid])"
+
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:173
+msgid ""
+"**source_crs** - an optional string or CRS object representing the source "
+"CRS of the points. By default the current layer's CRS is used."
+msgstr ""
+"**source_crs** – en valfri sträng eller ett CRS-objekt som anger punkternas "
+"ursprungliga koordinatreferenssystem. Som standard används det aktuella "
+"lagrets CRS."
+
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:174
+msgid ""
+"**ellipsoid** - an optional string representing the acronym or the authority"
+" ID (e.g., 'EPSG:7030') of the ellipsoid on which the bearing should be "
+"measured. By default the current project's ellipsoid setting is used."
+msgstr ""
+"**ellipsoid** – en valfri sträng som anger förkortningen eller auktoritets-"
+"ID:t (till exempel ”EPSG:7030”) för den ellipsoid på vilken bäringen ska "
+"mätas. Som standard används det aktuella projektets ellipsoidinställning."
 
 #: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:176
 msgid ""
@@ -11191,10 +11369,88 @@ msgstr ""
 msgid "overlay_equals"
 msgstr "overlay_equals"
 
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:8
+msgid ""
+"Returns whether the current feature's geometry is exactly equal to at least "
+"one feature's geometry from a target layer, or an array of expression-based "
+"results for the features in the target layer whose geometry is exactly equal"
+" to the current feature's geometry. Note that the order of vertices matters."
+msgstr ""
+"Returnerar om det aktuella objektets geometri är exakt lika med geometrin "
+"för minst ett objekt i ett mållager, eller en lista med uttrycksbaserade "
+"resultat för de objekt i mållagret vars geometri är exakt lika med det "
+"aktuella objektets. Brytpunkternas ordning har betydelse."
+
 #: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:14
 msgid "overlay_equals(layer, [expression], [filter], [limit], [cache:=false])"
 msgstr ""
 "overlay_equals(layer, [expression], [filter], [limit], [cache:=false])"
+
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:24
+msgid ""
+"``overlay_equals('regions')`` → TRUE if the current feature's geometry is "
+"exactly the same as the geometry of a region"
+msgstr ""
+"``overlay_equals('regions')`` → TRUE om det aktuella objektets geometri är "
+"exakt densamma som en regions geometri"
+
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:25
+msgid ""
+"``overlay_equals('regions', filter:= population > 10000)`` → TRUE if the "
+"current feature's geometry is exactly the same as the geometry of a region "
+"whose population is greater than 10000"
+msgstr ""
+"``overlay_equals('regions', filter:= population > 10000)`` → TRUE om det "
+"aktuella objektets geometri är exakt lika med geometrin för en region vars "
+"befolkning överstiger 10000"
+
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:26
+msgid ""
+"``overlay_equals('regions', name)`` → an array of names, for the regions "
+"exactly equal to the current feature"
+msgstr ""
+"``overlay_equals('regions', name)`` → en lista med namn för de regioner som "
+"är exakt lika med det aktuella objektet"
+
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:27
+msgid ""
+"``array_to_string(overlay_equals('regions', name))`` → a string as a comma "
+"separated list of names, for the regions exactly equal to the current "
+"feature"
+msgstr ""
+"``array_to_string(overlay_equals('regions', name))`` → en sträng med en "
+"kommaseparerad lista över namn för de regioner som är exakt lika med det "
+"aktuella objektet"
+
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:28
+msgid ""
+"``array_sort(overlay_equals(layer:='regions', expression:=\"name\", filter:="
+" population > 10000))`` → an ordered array of names, for the regions exactly"
+" equal to the current feature and with a population greater than 10000"
+msgstr ""
+"``array_sort(overlay_equals(layer:='regions', expression:=\"name\", filter:="
+" population > 10000))`` → en sorterad lista med namn för de regioner som är "
+"exakt lika med det aktuella objektet och har en befolkning över 10000"
+
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:29
+msgid ""
+"``overlay_equals(layer:='regions', expression:= geom_to_wkt(@geometry), "
+"limit:=2)`` → an array of geometries (in WKT), for up to two regions exactly"
+" equal to the current feature"
+msgstr ""
+"``overlay_equals(layer:='regions', expression:= geom_to_wkt(@geometry), "
+"limit:=2)`` → en lista med geometrier (i WKT) för högst två regioner som är "
+"exakt lika med det aktuella objektet"
+
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:31
+msgid ""
+"This function requires exact equality of geometries, meaning that the "
+"geometries 'LINESTRING( 0 0, 1 1 )' and 'LINESTRING( 1 1, 0 0 )' are "
+"different."
+msgstr ""
+"Funktionen kräver exakt likhet mellan geometrierna, vilket innebär att "
+"geometrierna 'LINESTRING( 0 0, 1 1 )' och 'LINESTRING( 1 1, 0 0 )' skiljer "
+"sig åt."
 
 #: ../../docs/user_manual/expressions/functions_list.rst:630
 msgid ""
@@ -12019,10 +12275,30 @@ msgstr ""
 msgid "reverse"
 msgstr "reverse"
 
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:50
+#: ../../docs/user_manual/expressions/expression_help/String.rst:8
+msgid "Reverses the direction of a line string or reverses a string of text."
+msgstr "Vänder riktningen på en linjesträng eller ordningen i en textsträng."
+
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:54
+#: ../../docs/user_manual/expressions/expression_help/String.rst:12
+msgid "Reverses the order of characters in a string."
+msgstr "Vänder ordningen på tecknen i en sträng."
+
 #: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:60
 #: ../../docs/user_manual/expressions/expression_help/String.rst:18
 msgid "reverse(string)"
 msgstr "reverse(string)"
+
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:62
+#: ../../docs/user_manual/expressions/expression_help/String.rst:20
+msgid "**string** - string to reverse"
+msgstr "**string** – strängen som ska vändas"
+
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:64
+#: ../../docs/user_manual/expressions/expression_help/String.rst:22
+msgid "``reverse('hello')`` → 'olleh'"
+msgstr "``reverse('hello')`` → 'olleh'"
 
 #: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:69
 #: ../../docs/user_manual/expressions/expression_help/String.rst:27
@@ -12913,6 +13189,14 @@ msgstr ""
 msgid "transform(geometry, source_auth_id, dest_auth_id)"
 msgstr "transform(geometry, source_auth_id, dest_auth_id)"
 
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:17
+msgid "**source_auth_id** - the source CRS definition or CRS object"
+msgstr "**source_auth_id** – definitionen av källans CRS eller ett CRS-objekt"
+
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:18
+msgid "**dest_auth_id** - the destination CRS definition or CRS object"
+msgstr "**dest_auth_id** – definitionen av målets CRS eller ett CRS-objekt"
+
 #: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:20
 msgid ""
 "``geom_to_wkt( transform( make_point(488995.53240249, 7104473.38600835), "
@@ -13336,6 +13620,10 @@ msgid ""
 msgstr ""
 "**vertex** - index för vertexen i den aktuella geometrin (index börjar på 0;"
 " negativa värden gäller från det sista indexet, med början på -1)"
+
+#: ../../docs/user_manual/expressions/expression_help/GeometryGroup.rst:39
+msgid "``$x_at(1)`` → 5"
+msgstr "``$x_at(1)`` → 5"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:795
 msgid "Further reading: :ref:`expression_function_GeometryGroup_x_at`"
@@ -13992,6 +14280,17 @@ msgid ""
 msgstr ""
 "sökväg: Filsökväg till lagrets datakälla. Endast tillgängligt för "
 "filbaserade lager."
+
+#: ../../docs/user_manual/expressions/expression_help/Map_Layers.rst:77
+msgid ""
+"**translate** - whether to return translated string. Currently affects only "
+"'type' property. By default translated strings are returned. Setting this to"
+" false will disable translation, always returning English strings."
+msgstr ""
+"**translate** – om en översatt sträng ska returneras. Påverkar för "
+"närvarande endast egenskapen 'type'. Som standard returneras översatta "
+"strängar. Om värdet sätts till false inaktiveras översättningen och "
+"strängarna returneras alltid på engelska."
 
 #: ../../docs/user_manual/expressions/expression_help/Map_Layers.rst:79
 msgid "``layer_property('streets','title')`` → 'Basemap Streets'"
@@ -17556,6 +17855,16 @@ msgstr ""
 msgid "uuid"
 msgstr "uuid"
 
+#: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:8
+msgid ""
+"Generates a Universally Unique Identifier (UUID) for each row using the Qt "
+"`QUuid::createUuid "
+"<https://doc.qt.io/archives/qt-5.15/quuid.html#createUuid>`_ method."
+msgstr ""
+"Genererar en universellt unik identifierare (UUID) för varje rad med Qt-"
+"metoden `QUuid::createUuid "
+"<https://doc.qt.io/archives/qt-5.15/quuid.html#createUuid>`_."
+
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:14
 msgid "uuid([format:='WithBraces'])"
 msgstr "uuid([format:='WithBraces'])"
@@ -18140,9 +18449,25 @@ msgstr ""
 msgid "repeat"
 msgstr "repeat"
 
+#: ../../docs/user_manual/expressions/expression_help/String.rst:8
+msgid "Repeats a string a specified number of times."
+msgstr "Upprepar en sträng ett angivet antal gånger."
+
 #: ../../docs/user_manual/expressions/expression_help/String.rst:14
 msgid "repeat(string, number)"
 msgstr "repeat(string, number)"
+
+#: ../../docs/user_manual/expressions/expression_help/String.rst:16
+msgid "**string** - string to repeat"
+msgstr "**string** – strängen som ska upprepas"
+
+#: ../../docs/user_manual/expressions/expression_help/String.rst:17
+msgid "**number** - number of times to repeat string"
+msgstr "**number** – antalet gånger strängen ska upprepas"
+
+#: ../../docs/user_manual/expressions/expression_help/String.rst:19
+msgid "``repeat('Hello', 3)`` → 'HelloHelloHello'"
+msgstr "``repeat('Hello', 3)`` → 'HelloHelloHello'"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:27
 msgid "replace"
