@@ -5,9 +5,9 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-04 08:49+0000\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -327,6 +327,11 @@ msgstr "**Statistik**"
 #: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1740
 msgid "Optional"
 msgstr "Valfritt"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:50
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:88
+msgid "``Added in 3.40``"
+msgstr "``Tillagt i 3.40``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:51
 #: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:89
@@ -729,6 +734,10 @@ msgstr "``IQR``"
 msgid "Python code"
 msgstr "Python-kod"
 
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:180
+msgid "**Algorithm ID**: ``native:basicstatisticsforfields``"
+msgstr "**Algoritm-ID**: ``native:basicstatisticsforfields``"
+
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid ""
 "The *algorithm id* is displayed when you hover over the algorithm in the "
@@ -878,6 +887,10 @@ msgstr "``MAXELEVATION``"
 #: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:266
 msgid "The maximum elevation for the geometries in the layer"
 msgstr "Den maximala höjden för geometrierna i lagret"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:271
+msgid "**Algorithm ID**: ``native:climbalongline``"
+msgstr "**Algoritm-ID**: ``native:climbalongline``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:281
 msgid "Count points in polygon"
@@ -1175,6 +1188,15 @@ msgid ""
 "Distance beyond which two features can not belong to the same cluster (eps)"
 msgstr ""
 "Avstånd bortom vilket två funktioner inte kan tillhöra samma kluster (eps)"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:434
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:492
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1023
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1073
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1637
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1695
+msgid "**Clusters**"
+msgstr "**Kluster**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:439
 #: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1642
@@ -1917,6 +1939,42 @@ msgstr "**Metod**"
 msgid "``METHOD``"
 msgstr "``METHOD``"
 
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1011
+msgid "Initial centers selection method. Possible values are:"
+msgstr "Metod för val av inledande centrum. Möjliga värden är"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1014
+msgid ""
+"0 --- Farthest points: the initial centers are selected as the farthest "
+"points from each other."
+msgstr ""
+"0 --- Mest avlägsna punkter: de inledande centrumen väljs som de punkter som"
+" ligger längst från varandra."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1015
+msgid ""
+"1 --- K-means++: The first center is selected uniformly at random from the "
+"set of input features. Subsequent centers are chosen based on a weighted "
+"probability distribution that favors features farther from existing centers."
+" This ensures that the initial centers are well-dispersed, reducing the "
+"likelihood of poor clustering and improving the algorithm's performance."
+msgstr ""
+"1 --- K-means++: Det första centrumet väljs slumpmässigt med likformig "
+"fördelning bland indataobjekten. Följande centrum väljs enligt en viktad "
+"sannolikhetsfördelning som gynnar objekt längre från befintliga centrum. Det"
+" gör att de inledande centrumen sprids väl, minskar risken för dålig "
+"klustring och förbättrar algoritmens prestanda."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1020
+msgid ""
+"*References: Arthur, David & Vassilvitskii, Sergei. (2007). K-Means++: The "
+"Advantages of Careful Seeding. Proc. of the Annu. ACM-SIAM Symp. on Discrete"
+" Algorithms. 8.*"
+msgstr ""
+"*Referenser: Arthur, David och Vassilvitskii, Sergei (2007). K-Means++: The "
+"Advantages of Careful Seeding. Proc. of the Annu. ACM-SIAM Symp. on Discrete"
+" Algorithms. 8.*"
+
 #: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1025
 #: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1075
 msgid "[vector: same as input]"
@@ -2041,6 +2099,10 @@ msgstr ""
 "En sträng med en kommaseparerad lista över unika värden som finns i "
 "inmatningsfältet"
 
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1178
+msgid "**Algorithm ID**: ``native:listuniquevalues``"
+msgstr "**Algoritm-ID**: ``native:listuniquevalues``"
+
 #: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1188
 msgid "Mean coordinate(s)"
 msgstr "Medelkoordinat(er)"
@@ -2155,6 +2217,20 @@ msgstr "Index för närmaste granne"
 #: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1362
 msgid "Number of points"
 msgstr "Antal poäng"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1282
+msgid ""
+"Z-Score: Comparing the Z-Score with the normal distribution tells you how "
+"your data are distributed. A low Z-Score means that the data are likely to "
+"be the result of a spatially random process, while a high Z-Score means that"
+" your data A Z-Score close to 0 means that the data are likely to be the "
+"result of a spatially random process, while a Z-Score far from 0 means that "
+"the data are unlikely to be the result of a spatially random process."
+msgstr ""
+"Z-poäng: Genom att jämföra Z-poängen med normalfördelningen kan du se hur "
+"dina data är fördelade. En Z-poäng nära 0 innebär att data sannolikt är "
+"resultatet av en rumsligt slumpmässig process, medan en Z-poäng långt från 0"
+" innebär att det är osannolikt."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1290
 #: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1390
@@ -2300,6 +2376,14 @@ msgstr "``GRID_SIZE``"
 #: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1445
 msgid "Default: Not set"
 msgstr "Standard: Ej inställd"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1446
+msgid ""
+"If provided, the input geometries are snapped to a grid of the given size, "
+"and the result vertices are computed on that same grid."
+msgstr ""
+"Om en rutnätsstorlek anges fästs indatageometrierna vid ett rutnät av den "
+"storleken och resultatets brytpunkter beräknas på samma rutnät."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoranalysis.rst:1464
 msgid ""
