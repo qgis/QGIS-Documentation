@@ -98,12 +98,12 @@ msgid ""
 "Also add a constraint to prevent any geometries being added that are not "
 "LINESTRINGS or null."
 msgstr ""
-"Lägg också till en begränsning för att förhindra att geometrier läggs till "
-"som inte är LINESTRINGS eller null."
+"Lägg också till en begränsning som hindrar att andra geometrier än "
+"LINESTRINGS eller null läggs till."
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:30
 msgid "Create a spatial index on the new geometry column"
-msgstr "Skapa ett spatialt index på den nya geometrikolumnen"
+msgstr "Skapa ett rumsligt index på den nya geometrikolumnen"
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:32
 #: ../../docs/training_manual/spatial_databases/geometry.rst:132
@@ -124,15 +124,15 @@ msgid ""
 "Take a look at the results in QGIS. (You may need to right-click on the "
 "streets layer in the 'Layers' panel, and choose 'Zoom to layer extent'.)"
 msgstr ""
-"Ta en titt på resultaten i QGIS (du kan behöva högerklicka på gatulagret i "
-"panelen \"Lager\" och välja \"Zooma till lagrets omfattning\")"
+"Ta en titt på resultaten i QGIS. Du kan behöva högerklicka på gatulagret i "
+"panelen :guilabel:`Layers` och välja :guilabel:`Zoom to Layer Extent`."
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:60
 msgid ""
 "Now create some more streets entries - some in QGIS and some from the "
 "command line."
 msgstr ""
-"Skapa nu några fler gatuposter - några i QGIS och några från kommandoraden."
+"Skapa nu några fler gatuposter, några i QGIS och några från kommandoraden."
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:65
 msgid "Creating Polygons"
@@ -178,7 +178,7 @@ msgstr "För denna övning ska du göra följande:"
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:97
 msgid "Delete all data from your people table."
-msgstr "Ta bort alla data från din personaltabell."
+msgstr "Ta bort alla data från tabellen people."
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:98
 msgid ""
@@ -190,7 +190,7 @@ msgstr ""
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:100
 msgid "Use QGIS to capture some cities."
-msgstr "Använd QGIS för att fånga några städer."
+msgstr "Använd QGIS för att digitalisera några städer."
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:101
 msgid ""
@@ -232,7 +232,7 @@ msgstr "Vid det här laget bör vårt schema se ut så här:"
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:192
 msgid "Try Yourself: :abbr:`★★★ (Advanced level)`"
-msgstr "Prova själv: :abbr:`★★★★ (Avancerad nivå)`"
+msgstr "Prova själv: :abbr:`★★★ (Avancerad nivå)`"
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:194
 msgid ""
@@ -244,7 +244,7 @@ msgstr ""
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:200
 msgid "Add some people in 'Tokyo Outer Wards' city"
-msgstr "Lägg till några personer i staden \"Tokyo Outer Wards"
+msgstr "Lägg till några personer i staden ”Tokyo Outer Wards”"
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:228
 msgid "Create myPolygonTable table"
@@ -286,7 +286,7 @@ msgid ""
 "PostGIS supports all OGC SFS/MM standard conform functions. All these "
 "functions start with ``ST_``."
 msgstr ""
-"PostGIS stöder alla OGC SFS/MM standardkonforma funktioner. Alla dessa "
+"PostGIS stöder alla funktioner som följer OGC:s SFS/MM-standard. Alla dessa "
 "funktioner börjar med ``ST_``."
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:291
@@ -298,8 +298,8 @@ msgid ""
 "To clip a subpart of your data you can use the ``ST_INTERSECT()`` function. "
 "To avoid empty geometries, use:"
 msgstr ""
-"Om du vill klippa ut en del av dina data kan du använda funktionen "
-"``ST_INTERSECT()``. För att undvika tomma geometrier, använd:"
+"För att klippa ut en del av dina data kan du använda funktionen "
+"``ST_INTERSECT()``. För att undvika tomma geometrier använder du"
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:314
 msgid "Building Geometries from Other Geometries"
@@ -331,13 +331,13 @@ msgid ""
 "command on the 'people' layer, although of course it would make little real-"
 "world sense to do this."
 msgstr ""
-"För att se hur det fungerar utan att skapa ett nytt lager kan du också köra "
-"kommandot på lagret \"people\", även om det naturligtvis inte skulle vara "
-"särskilt meningsfullt att göra det i verkligheten."
+"Du kan också köra kommandot på lagret ”people” för att se hur det fungerar "
+"utan att skapa ett nytt lager, även om det knappast vore meningsfullt i "
+"praktiken."
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:344
 msgid "Geometry Cleaning"
-msgstr "Rengöring av geometri"
+msgstr "Rensa geometrier"
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:346
 msgid ""
@@ -356,7 +356,7 @@ msgid ""
 "To detect the difference between two tables with the same structure, you can"
 " use the PostgreSQL keyword ``EXCEPT``:"
 msgstr ""
-"För att upptäcka skillnaden mellan två tabeller med samma struktur kan du "
+"För att hitta skillnaden mellan två tabeller med samma struktur kan du "
 "använda PostgreSQL-nyckelordet ``EXCEPT``:"
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:361
@@ -368,23 +368,23 @@ msgstr ""
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:365
 msgid "Tablespaces"
-msgstr "Tablespaces"
+msgstr "Tabellutrymmen"
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:367
 msgid ""
 "You can define where postgres should store its data on disk by creating "
 "tablespaces:"
 msgstr ""
-"Du kan definiera var postgres ska lagra sina data på disken genom att skapa "
-"tablespaces:"
+"Du kan ange var PostgreSQL ska lagra sina data på disken genom att skapa "
+"tabellutrymmen:"
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:374
 msgid ""
 "When you create a database, you can then specify which tablespace to use "
 "e.g.:"
 msgstr ""
-"När du skapar en databas kan du sedan ange vilket tablespace som ska "
-"användas, t.ex:"
+"När du skapar en databas kan du sedan ange vilket tabellutrymme som ska "
+"användas, till exempel:"
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:381
 msgid "In Conclusion"
