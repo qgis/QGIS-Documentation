@@ -44,9 +44,8 @@ msgid ""
 "There are many ways to use containerized application, from the most simple "
 "(simple Docker images) to sophisticated (Kubernetes and so on)."
 msgstr ""
-"Det finns många sätt att använda containeriserade applikationer, från de "
-"mest enkla (enkla Docker-bilder) till sofistikerade (Kubernetes och så "
-"vidare)."
+"Det finns många sätt att använda containerbaserade program, från enkla "
+"Docker-avbildningar till mer avancerade lösningar med Kubernetes."
 
 #: ../../docs/server_manual/containerized_deployment.rst:14
 msgid ""
@@ -54,9 +53,9 @@ msgid ""
 "<https://www.docker.com>`_ to be installed and running. Check this `tutorial"
 " <https://www.docker.com/101-tutorial>`_."
 msgstr ""
-"Den här typen av distribution kräver att `docker-applikationen "
-"<https://www.docker.com>`_ är installerad och igång. Kolla in denna "
-"`handledning <https://www.docker.com/101-tutorial>`_."
+"För den här typen av driftsättning måste `docker application "
+"<https://www.docker.com>`_ vara installerat och igång. Se denna `handledning"
+" <https://www.docker.com/101-tutorial>`_."
 
 #: ../../docs/server_manual/containerized_deployment.rst:19
 msgid ""
@@ -64,9 +63,9 @@ msgid ""
 "sources (Dockerfile and resources) to build or already built from registries"
 " (private or public)."
 msgstr ""
-"Docker kör färdigpaketerade applikationer (även kallade avbildningar) som "
-"kan hämtas som källor (Dockerfile och resurser) för att bygga eller redan "
-"byggas från register (privata eller offentliga)."
+"Docker kör färdigpaketerade program, så kallade avbildningar. De kan hämtas "
+"som källfiler (Dockerfile och resurser) för att byggas lokalt eller som "
+"färdiga avbildningar från privata eller offentliga register."
 
 #: ../../docs/server_manual/containerized_deployment.rst:23
 msgid ""
@@ -75,14 +74,14 @@ msgid ""
 "<https://www.qgis.org/resources/installation-guide/#debian--ubuntu>`_ to "
 "update the following Dockerfile."
 msgstr ""
-"QGIS Debian-Ubuntu-paketnedladdningar behöver en giltig gpg-"
-"autentiseringsnyckel. Se installationssidorna "
+"För att hämta QGIS-paket för Debian och Ubuntu behövs en giltig GPG-nyckel "
+"för autentisering. Se `installationssidorna "
 "<https://www.qgis.org/resources/installation-guide/#debian--ubuntu>`_ för "
 "att uppdatera följande Dockerfile."
 
 #: ../../docs/server_manual/containerized_deployment.rst:30
 msgid "Simple docker images"
-msgstr "Enkla dockeravbildningar"
+msgstr "Enkla Docker-avbildningar"
 
 #: ../../docs/server_manual/containerized_deployment.rst:32
 msgid ""
@@ -90,9 +89,8 @@ msgid ""
 "build it. To do so create a directory :file:`qgis-server` and within its "
 "directory:"
 msgstr ""
-"Eftersom dockeravbildningen inte finns i ett offentligt register måste du "
-"bygga den. För att göra det skapar du en katalog :file:`qgis-server` och i "
-"dess katalog:"
+"Eftersom Docker-avbildningen inte finns i något offentligt register måste du"
+" bygga den. Skapa en katalog :file:`qgis-server` och gör följande i den."
 
 #: ../../docs/server_manual/containerized_deployment.rst:35
 msgid "create a file :file:`Dockerfile` with this content:"
@@ -104,7 +102,7 @@ msgstr "skapa en fil :file:`cmd.sh` med detta innehåll:"
 
 #: ../../docs/server_manual/containerized_deployment.rst:101
 msgid "build the image with:"
-msgstr "bygga upp bilden med:"
+msgstr "bygg avbildningen med:"
 
 #: ../../docs/server_manual/containerized_deployment.rst:109
 msgid "First run"
@@ -129,9 +127,9 @@ msgid ""
 "server` and copy your file in it. To comply with the following explanations,"
 " rename it to :file:`osm.qgs`."
 msgstr ""
-"För att göra det, skapa en katalog :file:`data` inom katalogen :file:`qgis-"
-"server` och kopiera din fil till den. För att följa följande förklaringar, "
-"byt namn på den till :file:`osm.qgs`."
+"Skapa en katalog :file:`data` i katalogen :file:`qgis-server` och kopiera "
+"filen dit. Byt namn på den till :file:`osm.qgs` för att följa de "
+"efterföljande anvisningarna."
 
 #: ../../docs/server_manual/containerized_deployment.rst:120
 msgid ""
@@ -142,12 +140,11 @@ msgid ""
 "information available in section :ref:`Creatingwmsfromproject` and "
 "subsequent."
 msgstr ""
-"Du kan behöva lägga till annonserade URL:er under fliken :guilabel:`QGIS "
-"Server` i :menuselection:`Projekt --> Egenskaper` om GetCapabilites är "
-"trasiga. Till exempel om din server är exponerad på port 8080, kommer du att"
-" lägga till detta för annonserad URL ``http://localhost:8080/qgis-server/``."
-" Mer information finns i avsnitt :ref:`Creatingwmsfromproject` och "
-"efterföljande."
+"Du kan behöva ange publicerade URL:er under fliken :guilabel:`QGIS Server` i"
+" :menuselection:`Project --> Properties` om GetCapabilities inte fungerar. "
+"Om servern till exempel är tillgänglig på port 8080 anger du "
+"``http://localhost:8080/qgis-server/`` som publicerad URL. Mer information "
+"finns i avsnitt :ref:`Creatingwmsfromproject` och de följande avsnitten."
 
 #: ../../docs/server_manual/containerized_deployment.rst:127
 msgid "Now, you can run the server with:"
@@ -167,23 +164,23 @@ msgstr "**--rm**: ta bort behållaren när den är stoppad"
 
 #: ../../docs/server_manual/containerized_deployment.rst:141
 msgid "**--name**: name of the container to be created"
-msgstr "**--namn**: namn på den container som ska skapas"
+msgstr "**--name**: namn på containern som ska skapas"
 
 #: ../../docs/server_manual/containerized_deployment.rst:142
 msgid "**--net**: (previously created) sub network"
-msgstr "**--nät**: (tidigare skapat) undernätverk"
+msgstr "**--net**: (tidigare skapat) undernätverk"
 
 #: ../../docs/server_manual/containerized_deployment.rst:143
 msgid "**--hostname**: container hostname, for later referencing"
-msgstr "**--hostname**: behållarens värdnamn, för senare referenser"
+msgstr "**--hostname**: containerns värdnamn för senare referens"
 
 #: ../../docs/server_manual/containerized_deployment.rst:144
 msgid "**-v**: local data directory to be mounted in the container"
-msgstr "**-v**: lokal datakatalog som ska monteras i behållaren"
+msgstr "**-v**: lokal datakatalog som ska monteras i containern"
 
 #: ../../docs/server_manual/containerized_deployment.rst:145
 msgid "**-p**: host/container port mapping"
-msgstr "**-p**: mappning av port för värd/behållare"
+msgstr "**-p**: portmappning mellan värd och container"
 
 #: ../../docs/server_manual/containerized_deployment.rst:146
 msgid "**-e**: environment variable to be used in the container"
@@ -194,12 +191,12 @@ msgid ""
 "To check, type ``docker ps | grep qgis-server`` and you should see a line "
 "with **qgis-server**::"
 msgstr ""
-"För att kontrollera, skriv ``docker ps | grep qgis-server`` och du bör se en"
-" rad med **qgis-server**::"
+"Kontrollera detta genom att skriva ``docker ps | grep qgis-server``. Du bör "
+"då se en rad med **qgis-server**::"
 
 #: ../../docs/server_manual/containerized_deployment.rst:157
 msgid "Usable sample"
-msgstr "Användbart prov"
+msgstr "Användbart exempel"
 
 #: ../../docs/server_manual/containerized_deployment.rst:159
 msgid ""
@@ -207,9 +204,9 @@ msgid ""
 " that handles this protocol. To do so we have to create a simple Nginx "
 "configuration file and start a Nginx image."
 msgstr ""
-"Eftersom servern bara accepterar fastcgi-anslutningar behöver du en HTTP-"
-"server som hanterar det här protokollet. För att göra det måste vi skapa en "
-"enkel Nginx-konfigurationsfil och starta en Nginx-image."
+"Eftersom servern bara tar emot FastCGI-anslutningar behöver du en HTTP-"
+"server som hanterar protokollet. Skapa en enkel konfigurationsfil för Nginx "
+"och starta en Nginx-avbildning."
 
 #: ../../docs/server_manual/containerized_deployment.rst:164
 msgid ""
@@ -219,7 +216,7 @@ msgstr ""
 
 #: ../../docs/server_manual/containerized_deployment.rst:185
 msgid "And type this command:"
-msgstr "Och skriv det här kommandot:"
+msgstr "Skriv sedan det här kommandot:"
 
 #: ../../docs/server_manual/containerized_deployment.rst:193
 msgid ""
@@ -227,9 +224,9 @@ msgid ""
 "http://localhost:8080/qgis-"
 "server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
 msgstr ""
-"För att kontrollera tillgängligheten, skriv in i en webbläsare "
+"Kontrollera att funktionerna är tillgängliga genom att öppna "
 "http://localhost:8080/qgis-"
-"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities i en webbläsare."
 
 #: ../../docs/server_manual/containerized_deployment.rst:197
 #: ../../docs/server_manual/containerized_deployment.rst:293
@@ -239,7 +236,7 @@ msgstr "Rensa upp"
 
 #: ../../docs/server_manual/containerized_deployment.rst:199
 msgid "To cleanup the running images, type:"
-msgstr "Om du vill rensa de avbildningar som körs skriver du :"
+msgstr "Rensa de avbildningar som körs genom att skriva:"
 
 #: ../../docs/server_manual/containerized_deployment.rst:208
 msgid "Docker stacks"
@@ -261,11 +258,11 @@ msgid ""
 "other workers. There are many orchestrators, for example Swarm, Kubernetes "
 "and Mesos."
 msgstr ""
-"För att arbeta med en docker-imageuppsättning kan du använda en docker-stack"
-" som hanteras av en orkestrator. I en stack arbetar avbildningarna i samma "
-"privata nätverk, och du kan starta/stoppa hela stacken eller distribuera "
-"stacken till andra arbetare. Det finns många orkestratorer, till exempel "
-"Swarm, Kubernetes och Mesos."
+"För att arbeta med en uppsättning Docker-avbildningar kan du använda en "
+"Docker-stack som hanteras av en orkestrerare. I en stack körs avbildningarna"
+" i samma privata nätverk. Du kan starta och stoppa hela stacken eller "
+"driftsätta den på andra arbetsnoder. Det finns flera orkestrerare, till "
+"exempel Swarm, Kubernetes och Mesos."
 
 #: ../../docs/server_manual/containerized_deployment.rst:220
 msgid ""
@@ -292,7 +289,7 @@ msgstr ""
 
 #: ../../docs/server_manual/containerized_deployment.rst:235
 msgid "Stack description"
-msgstr "Beskrivning av stapeln"
+msgstr "Stackbeskrivning"
 
 #: ../../docs/server_manual/containerized_deployment.rst:237
 msgid ""
@@ -318,16 +315,15 @@ msgstr ""
 
 #: ../../docs/server_manual/containerized_deployment.rst:280
 msgid "Something like:"
-msgstr "Nåt i den stilen:"
+msgstr "Ungefär så här:"
 
 #: ../../docs/server_manual/containerized_deployment.rst:289
 msgid ""
 "To check WMS capabilities, type in a web browser http://localhost:8080/qgis-"
 "server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
 msgstr ""
-"För att kontrollera WMS-funktioner, skriv in i en webbläsare "
-"http://localhost:8080/qgis-"
-"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+"Kontrollera WMS-funktionerna genom att öppna http://localhost:8080/qgis-"
+"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities i en webbläsare."
 
 #: ../../docs/server_manual/containerized_deployment.rst:295
 msgid "To cleanup, type:"
@@ -368,9 +364,9 @@ msgid ""
 "aspects used by this demo. For further / deeper information, check the "
 "`official documentation <https://kubernetes.io/docs/home/>`_."
 msgstr ""
-"Eftersom installationen av Kubernetes kan vara mycket komplex kommer vi "
-"endast att fokusera på de aspekter som används i detta demo. För ytterligare"
-" / djupare information, se den officiella dokumentationen "
+"Eftersom Kubernetes kan vara mycket komplicerat att installera fokuserar vi "
+"bara på de delar som används i den här demonstrationen. Mer information "
+"finns i den `officiella dokumentationen "
 "<https://kubernetes.io/docs/home/>`_."
 
 #: ../../docs/server_manual/containerized_deployment.rst:322
@@ -382,8 +378,8 @@ msgid ""
 "microk8s needs extra steps: you have to enable the registry and tag the "
 "qgis-server image in order to have Kubernetes to find the created images."
 msgstr ""
-"microk8s kräver extra steg: du måste aktivera registret och tagga qgis-"
-"serveravbildningen för att Kubernetes ska hitta de skapade avbildningarna."
+"För microk8s behövs några extra steg. Aktivera registret och tagga "
+"avbildningen qgis-server så att Kubernetes hittar de skapade avbildningarna."
 
 #: ../../docs/server_manual/containerized_deployment.rst:328
 msgid "First, enable the registry:"
@@ -391,16 +387,15 @@ msgstr "Först måste du aktivera registret:"
 
 #: ../../docs/server_manual/containerized_deployment.rst:334
 msgid "Then, tag and push the image to your newly created registry:"
-msgstr "Tagga sedan bilden och skicka den till ditt nyskapade register:"
+msgstr "Tagga sedan avbildningen och skicka den till det nyskapade registret:"
 
 #: ../../docs/server_manual/containerized_deployment.rst:340
 msgid ""
 "Finally, add or complete the :file:`/etc/docker/daemon.json` to have your "
 "registry **127.0.0.1:32000** listed in the **insecure-registries** field:"
 msgstr ""
-"Slutligen, lägg till eller komplettera :file:`/etc/docker/daemon.json` för "
-"att få ditt register **127.0.0.1:32000** listat i fältet **insecure-"
-"registries**:"
+"Lägg slutligen till eller komplettera :file:`/etc/docker/daemon.json` så att"
+" registret **127.0.0.1:32000** finns med i fältet **insecure-registries**:"
 
 #: ../../docs/server_manual/containerized_deployment.rst:353
 msgid "Creating manifests"
@@ -413,10 +408,10 @@ msgid ""
 " images) and services to expose the deployments to internal or external "
 "purposes."
 msgstr ""
-"Kubernetes beskriver de objekt som ska distribueras i yaml-manifest. Det "
-"finns många olika typer, men vi kommer bara att använda deployments (hantera"
-" pods, dvs. docker-avbildningar) och services för att exponera deployments "
-"för interna eller externa ändamål."
+"Kubernetes beskriver objekten som ska driftsättas i YAML-manifest. Det finns"
+" många typer, men vi använder bara driftsättningar (som hanterar poddar med "
+"Docker-avbildningar) och tjänster som gör driftsättningarna tillgängliga "
+"internt eller externt."
 
 #: ../../docs/server_manual/containerized_deployment.rst:361
 msgid "Deployment manifests"
@@ -436,15 +431,15 @@ msgstr "Skapa en fil :file:`services.yaml` med detta innehåll:"
 
 #: ../../docs/server_manual/containerized_deployment.rst:493
 msgid "Deploying manifests"
-msgstr "Distribuera manifest"
+msgstr "Driftsätta manifest"
 
 #: ../../docs/server_manual/containerized_deployment.rst:495
 msgid ""
 "To deploy the images and services in Kubernetes, one can use the dashboard "
 "(click on the **+** on the upper right) or the command line."
 msgstr ""
-"För att distribuera bilderna och tjänsterna i Kubernetes kan man använda "
-"instrumentpanelen (klicka på **+** längst upp till höger) eller "
+"För att driftsätta avbildningarna och tjänsterna i Kubernetes kan du använda"
+" instrumentpanelen (klicka på **+** längst upp till höger) eller "
 "kommandoraden."
 
 #: ../../docs/server_manual/containerized_deployment.rst:499
@@ -452,8 +447,8 @@ msgid ""
 "When using the command line with microk8s you will have to prefix each "
 "command with `microk8s`."
 msgstr ""
-"När du använder kommandoraden med microk8s måste du prefixera varje kommando"
-" med `microk8s`."
+"När du använder kommandoraden med microk8s måste du lägga till prefixet "
+"`microk8s` framför varje kommando."
 
 #: ../../docs/server_manual/containerized_deployment.rst:502
 msgid "To deploy or update your manifests:"
@@ -461,7 +456,7 @@ msgstr "För att distribuera eller uppdatera dina manifest:"
 
 #: ../../docs/server_manual/containerized_deployment.rst:508
 msgid "To check what is currently deployed:"
-msgstr "För att kontrollera vad som för närvarande är utplacerat:"
+msgstr "Kontrollera vad som är driftsatt just nu:"
 
 #: ../../docs/server_manual/containerized_deployment.rst:514
 msgid "You should obtain something like::"
@@ -469,7 +464,7 @@ msgstr "Du bör få något i stil med::"
 
 #: ../../docs/server_manual/containerized_deployment.rst:530
 msgid "To read nginx/qgis logs, type:"
-msgstr "Om du vill läsa nginx/qgis-loggar skriver du :"
+msgstr "Läs loggarna för Nginx och QGIS genom att skriva:"
 
 #: ../../docs/server_manual/containerized_deployment.rst:536
 msgid ""
@@ -477,9 +472,8 @@ msgid ""
 "http://localhost:30080/qgis-"
 "server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
 msgstr ""
-"För att kontrollera WMS-funktioner, skriv in i en webbläsare "
-"http://localhost:30080/qgis-"
-"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+"Kontrollera WMS-funktionerna genom att öppna http://localhost:30080/qgis-"
+"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities i en webbläsare."
 
 #: ../../docs/server_manual/containerized_deployment.rst:542
 msgid "To clean up, type:"
@@ -495,9 +489,9 @@ msgid ""
 "containerized applications, is a complex job. You have to handle multiple "
 "issues, such as hardware, bandwidth and security at different levels."
 msgstr ""
-"Att hantera ett eget kluster av servrar för att hantera distributionen av "
-"containeriserade applikationer är ett komplext jobb. Du måste hantera flera "
-"olika frågor, t.ex. hårdvara, bandbredd och säkerhet på olika nivåer."
+"Att hantera ett eget serverkluster för driftsättning av containerbaserade "
+"program är ett komplext arbete. Du behöver bland annat hantera hårdvara, "
+"bandbredd och säkerhet på olika nivåer."
 
 #: ../../docs/server_manual/containerized_deployment.rst:556
 msgid ""
@@ -513,13 +507,13 @@ msgid ""
 "compatible with the stages explained previously (:ref:`docker images "
 "<simple-docker-images>` and :ref:`stack management <docker-stacks>`)."
 msgstr ""
-"En molndriftsättning kan använda proprietära mekanismer, men de är också "
-"kompatibla med de steg som förklarats tidigare (:ref:`docker images <simple-"
+"En driftsättning i molnet kan använda proprietära mekanismer som också är "
+"kompatibla med de steg som beskrivits tidigare (:ref:`docker images <simple-"
 "docker-images>` och :ref:`stack management <docker-stacks>`)."
 
 #: ../../docs/server_manual/containerized_deployment.rst:565
 msgid "AWS usecase"
-msgstr "AWS användningsfall"
+msgstr "Användningsfall för AWS"
 
 #: ../../docs/server_manual/containerized_deployment.rst:567
 msgid ""
@@ -530,12 +524,11 @@ msgid ""
 "<https://console.aws.amazon.com/ecr/home>`_ for your custom images to be "
 "accessible."
 msgstr ""
-"Med Amazon AWS, genom `ECS (Elastic Container Service) "
-"<https://console.aws.amazon.com/ecs/home>`_-funktioner, kan du använda "
-"docker-compose eller Kubernetes-kompatibla omslag för att hantera din stack."
-" Du måste skapa ett \"avbildningsregister\" "
-"<https://console.aws.amazon.com/ecr/home>`_ för att dina anpassade "
-"avbildningar ska vara tillgängliga."
+"Med funktionerna i `Amazon ECS (Elastic Container Service) "
+"<https://console.aws.amazon.com/ecs/home>`_ kan du använda docker-compose "
+"eller Kubernetes-kompatibla skal för att hantera stacken. Du måste skapa ett"
+" `avbildningsregister <https://console.aws.amazon.com/ecr/home>`_ för att "
+"dina egna avbildningar ska vara tillgängliga."
 
 #: ../../docs/server_manual/containerized_deployment.rst:575
 msgid ""
@@ -546,12 +539,12 @@ msgid ""
 "ecs-cli>`_ commands, you can reuse the :ref:`stack description <docker-"
 "compose-file>`."
 msgstr ""
-"För att använda docker-compose liknande funktioner måste du installera "
-"**ecs-cli**-klienten och ha `korrekta behörigheter / roller "
+"För funktioner som liknar docker-compose behöver du installera klienten "
+"**ecs-cli** och ha `rätt behörigheter och roller "
 "<https://docs.aws.amazon.com/AmazonECS/latest/developerguide/task_execution_IAM_role.html>`_."
-" Sedan kan du med hjälp av kommandona `ecs-cli compose "
-"<https://github.com/aws/amazon-ecs-cli>`_ återanvända :ref:`stack "
-"description <docker-compose-file>`."
+" Med kommandona för `ecs-cli compose <https://github.com/aws/amazon-ecs-"
+"cli>`_ kan du sedan återanvända :ref:`stackbeskrivningen <docker-compose-"
+"file>`."
 
 #: ../../docs/server_manual/containerized_deployment.rst:581
 msgid ""
@@ -564,5 +557,5 @@ msgstr ""
 "För att använda Kubernetes kan du använda AWS webbkonsol eller "
 "kommandoradsverktyget `eksctl "
 "<https://docs.aws.amazon.com/eks/latest/userguide/getting-started.html>`_ "
-"och ha rätt behörigheter / roller. Med en välkonfigurerad kubectl-miljö kan "
-"du sedan återanvända :ref:`Kubernetes manifest <k8s-manifests>`."
+"och ha rätt behörigheter och roller. Med en välkonfigurerad kubectl-miljö "
+"kan du sedan återanvända :ref:`Kubernetes-manifesten <k8s-manifests>`."
