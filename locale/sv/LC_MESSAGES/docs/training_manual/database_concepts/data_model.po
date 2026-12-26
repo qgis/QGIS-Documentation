@@ -44,9 +44,8 @@ msgid ""
 "database will be used for our exercises for the lessons that will follow "
 "afterwards."
 msgstr ""
-"Nu när vi har gått igenom all teori ska vi skapa en ny databas. Denna "
-"databas kommer att användas för våra övningar för de lektioner som kommer "
-"att följa efteråt."
+"Nu när vi har gått igenom teorin ska vi skapa en ny databas. Vi ska använda "
+"den i övningarna i de följande lektionerna."
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:8
 msgid ""
@@ -54,7 +53,7 @@ msgid ""
 " implement our example database."
 msgstr ""
 "**Målet för den här lektionen:** Att installera den programvara som krävs "
-"och använda den för att implementera vår exempeldatabas."
+"och använda den för att skapa vår exempeldatabas."
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:12
 msgid "Install PostgreSQL"
@@ -96,8 +95,8 @@ msgid ""
 "PostgreSQL has very good `online "
 "<https://www.postgresql.org/docs/9.1/index.html>`_ documentation."
 msgstr ""
-"PostgreSQL har mycket bra `online "
-"<https://www.postgresql.org/docs/9.1/index.html>`_ dokumentation."
+"PostgreSQL har mycket bra `dokumentation på nätet "
+"<https://www.postgresql.org/docs/9.1/index.html>`_."
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:54
 msgid "Create a database user"
@@ -108,8 +107,8 @@ msgid ""
 "After the installation is complete, run this command to become the postgres "
 "user and then create a new database user:"
 msgstr ""
-"När installationen är klar kör du det här kommandot för att bli postgres-"
-"användare och sedan skapa en ny databasanvändare:"
+"När installationen är klar kör du följande kommando för att bli användaren "
+"postgres och sedan skapa en ny databasanvändare:"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:65
 msgid ""
@@ -126,10 +125,10 @@ msgid ""
 "easier, as postgres will automatically authenticate you when you are logged "
 "in as that user:"
 msgstr ""
-"Skapa nu databasanvändaren i postgres-användarens bash-prompt. Se till att "
-"användarnamnet matchar ditt unix-inloggningsnamn: det kommer att göra ditt "
-"liv mycket enklare, eftersom postgres automatiskt autentiserar dig när du är"
-" inloggad som den användaren:"
+"Skapa nu databasanvändaren vid postgres-användarens bash-prompt. Se till att"
+" användarnamnet motsvarar ditt inloggningsnamn i Unix. Då blir det enklare "
+"eftersom postgres automatiskt autentiserar dig när du är inloggad som den "
+"användaren:"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:76
 msgid ""
@@ -146,7 +145,7 @@ msgstr "Vad innebär dessa alternativ?"
 #: ../../docs/training_manual/database_concepts/data_model.rst:91
 msgid ""
 "Now you should leave the postgres user's bash shell environment by typing:"
-msgstr "Nu ska du lämna postgres-användarens bash-skalmiljö genom att skriva:"
+msgstr "Lämna nu postgres-användarens bash-skal genom att skriva:"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:99
 msgid "Verify the new account"
@@ -154,7 +153,7 @@ msgstr "Verifiera det nya kontot"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:105
 msgid "Should return something like this::"
-msgstr "Bör returnera något liknande detta::"
+msgstr "Resultatet bör se ut ungefär så här::"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:115
 #: ../../docs/training_manual/database_concepts/data_model.rst:145
@@ -170,8 +169,8 @@ msgid ""
 "The ``createdb`` command is used to create a new database. It should be run "
 "from the bash shell prompt:"
 msgstr ""
-"Kommandot ``createdb`` används för att skapa en ny databas. Det bör köras "
-"från skalprompten bash:"
+"Kommandot ``createdb`` skapar en ny databas. Kör det vid bash-skalets "
+"prompt:"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:127
 msgid ""
@@ -186,7 +185,7 @@ msgstr "Vilket borde ge något i stil med detta:"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:148
 msgid "Starting a database shell session"
-msgstr "Starta en shell-session för en databas"
+msgstr "Starta en databassession i skalet"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:150
 msgid "You can connect to your database easily like this::"
@@ -194,15 +193,15 @@ msgstr "Du kan enkelt ansluta till din databas på följande sätt::"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:154
 msgid "To exit out of the psql database shell, type::"
-msgstr "Om du vill lämna psql-databasens skal skriver du::"
+msgstr "För att lämna psql-skalet skriver du::"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:158
 msgid "For help in using the shell, type::"
-msgstr "Om du vill ha hjälp med att använda skalet skriver du::"
+msgstr "För att få hjälp med skalet skriver du::"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:162
 msgid "For help in using sql commands, type::"
-msgstr "Om du vill ha hjälp med att använda sql-kommandon skriver du::"
+msgstr "För att få hjälp med SQL-kommandon skriver du::"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:166
 msgid "To get help on a specific command, type (for example)::"
@@ -214,7 +213,7 @@ msgid ""
 "See also the `Psql cheat sheet "
 "<http://www.postgresonline.com/downloads/special_feature/postgresql90_cheatsheet_A4.pdf>`_."
 msgstr ""
-"Se även `Psql fuskblad "
+"Se även `snabbreferensen för psql "
 "<http://www.postgresonline.com/downloads/special_feature/postgresql90_cheatsheet_A4.pdf>`_."
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:173
@@ -226,8 +225,8 @@ msgid ""
 "Let's start making some tables! We will use our ER Diagram as a guide. "
 "First, connect to the address db:"
 msgstr ""
-"Låt oss börja skapa några tabeller! Vi kommer att använda vårt ER-diagram "
-"som en guide. Anslut först till adressdatabasen:"
+"Nu ska vi skapa några tabeller med vårt ER-diagram som vägledning. Anslut "
+"först till adressdatabasen:"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:182
 msgid "Then create a ``streets`` table:"
@@ -279,7 +278,7 @@ msgstr "Så här kan du visa ditt tabellschema:"
 #: ../../docs/training_manual/database_concepts/data_model.rst:218
 #: ../../docs/training_manual/database_concepts/data_model.rst:237
 msgid "Which should show something like this:"
-msgstr "Vilket borde visa något liknande detta:"
+msgstr "Resultatet bör se ut ungefär så här:"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:231
 msgid "To view your table contents, you can do this:"
@@ -295,8 +294,7 @@ msgstr "Prova själv: :abbr:`★★☆ (Måttlig nivå)`"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:250
 msgid "Use the approach shown above to make a table called people:"
-msgstr ""
-"Använd metoden som visas ovan för att skapa en tabell som heter personer:"
+msgstr "Använd metoden ovan för att skapa en tabell som heter ``people``:"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:252
 msgid ""
@@ -304,9 +302,9 @@ msgid ""
 "valid names: change them to make them valid). Make sure you give the table "
 "an ID column with the same data-type as above."
 msgstr ""
-"Lägg till fält som telefonnummer, hemadress, namn etc. (alla dessa namn är "
-"inte giltiga, ändra dem så att de blir giltiga). Se till att du ger tabellen"
-" en ID-kolumn med samma datatyp som ovan."
+"Lägg till fält för exempelvis telefonnummer, hemadress och namn. Alla dessa "
+"namn är inte giltiga som fältnamn, så ändra dem vid behov. Ge tabellen en "
+"ID-kolumn med samma datatyp som ovan."
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:256
 #: ../../docs/training_manual/database_concepts/data_model.rst:385
@@ -315,16 +313,18 @@ msgstr "Svar"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:259
 msgid "The SQL required to create the correct people table is::"
-msgstr "Den SQL som krävs för att skapa rätt persontabell är::"
+msgstr "SQL-koden för att skapa tabellen ``people`` är::"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:267
 msgid "The schema for the table (enter ``\\\\d people``) looks like this::"
-msgstr "Schemat för tabellen (ange ``d människor``) ser ut så här::"
+msgstr "Tabellens schema (ange ``\\\\d people``) ser ut så här::"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:282
 msgid ""
 "For illustration purposes, we have purposely omitted the fkey constraint."
-msgstr "I illustrationssyfte har vi avsiktligt utelämnat fkey-begränsningen."
+msgstr ""
+"För att tydliggöra exemplet har vi avsiktligt utelämnat främmande "
+"nyckelvillkoret."
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:285
 msgid "Create Keys in SQL"
@@ -337,10 +337,10 @@ msgid ""
 "relationship, we have to define a foreign key that points to the primary key"
 " of the streets table."
 msgstr ""
-"Problemet med vår lösning ovan är att databasen inte vet att människor och "
-"gator har en logisk relation. För att uttrycka detta förhållande måste vi "
-"definiera en främmande nyckel som pekar på den primära nyckeln i tabellen "
-"streets."
+"Problemet med lösningen ovan är att databasen inte vet att det finns en "
+"logisk relation mellan tabellerna ``people`` och ``streets``. För att "
+"uttrycka relationen behöver vi definiera en främmande nyckel som pekar på "
+"primärnyckeln i tabellen ``streets``."
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:295
 msgid "There are two ways to do this:"
@@ -352,7 +352,7 @@ msgstr "Lägg till nyckeln efter att tabellen har skapats"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:298
 msgid "Define the key at time of table creation"
-msgstr "Definiera nyckeln vid tidpunkten för skapandet av tabellen"
+msgstr "Definiera nyckeln när tabellen skapas"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:300
 msgid "Our table has already been created, so let's do it the first way:"
@@ -364,21 +364,20 @@ msgid ""
 "That tells the ``people`` table that its ``street_id`` fields must match a "
 "valid street ``id`` from the ``streets`` table."
 msgstr ""
-"Det anger att fälten ``street_id`` i tabellen ``people`` måste motsvara ett "
-"giltigt gatu-``id`` i tabellen ``streets``."
+"Det anger att fältet ``street_id`` i tabellen ``people`` måste motsvara ett "
+"giltigt ``id`` i tabellen ``streets``."
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:311
 msgid ""
 "The more usual way to create a constraint is to do it when you create the "
 "table:"
 msgstr ""
-"Det vanligaste sättet att skapa en constraint är att göra det när du skapar "
-"tabellen:"
+"Det vanligaste sättet att skapa ett villkor är att definiera det när du "
+"skapar tabellen:"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:323
 msgid "After adding the constraint, our table schema looks like this now:"
-msgstr ""
-"Efter att ha lagt till begränsningen ser vårt tabellschema ut så här nu:"
+msgstr "Efter att vi har lagt till villkoret ser tabellschemat ut så här:"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:343
 msgid "Create Indexes in SQL"
@@ -389,8 +388,8 @@ msgid ""
 "We want lightning fast searches on peoples names. To provide for this, we "
 "can create an index on the name column of our people table:"
 msgstr ""
-"Vi vill ha blixtsnabba sökningar på personers namn. För att åstadkomma detta"
-" kan vi skapa ett index på namnkolumnen i vår tabell över personer:"
+"Vi vill kunna söka mycket snabbt efter personernas namn. Därför kan vi skapa"
+" ett index på namnkolumnen i tabellen ``people``:"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:354
 msgid "Which results in:"
@@ -398,7 +397,7 @@ msgstr "Vilket resulterar i:"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:375
 msgid "Dropping Tables in SQL"
-msgstr "Borttagning av tabeller i SQL"
+msgstr "Ta bort tabeller i SQL"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:377
 msgid "If you want to get rid of a table you can use the ``DROP`` command:"
@@ -406,9 +405,7 @@ msgstr "Om du vill ta bort en tabell kan du använda kommandot ``DROP``:"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:383
 msgid "In our current example, the above command would not work. Why not?"
-msgstr ""
-"I vårt aktuella exempel skulle ovanstående kommando inte fungera. Varför "
-"skulle det inte det?"
+msgstr "I vårt exempel skulle kommandot ovan inte fungera. Varför inte?"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:388
 msgid ""
@@ -447,11 +444,12 @@ msgid ""
 "exercises."
 msgstr ""
 "Om du faktiskt körde kommandot och tog bort tabellen ``people`` är det nu "
-"lämpligt att återskapa den, eftersom du behöver den i nästa övningar."
+"lämpligt att återskapa den, eftersom du behöver den i de följande "
+"övningarna."
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:411
 msgid "A word on pgAdmin III"
-msgstr "Ett ord om pgAdmin III"
+msgstr "Några ord om pgAdmin III"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:413
 msgid ""
@@ -461,11 +459,10 @@ msgid ""
 "you can create, drop, alter etc tables using 'point and click' operations in"
 " a GUI."
 msgstr ""
-"Vi visar dig SQL-kommandona från `psql`-prompten eftersom det är ett mycket "
-"användbart sätt att lära sig om databaser. Det finns dock snabbare och "
-"enklare sätt att göra mycket av det vi visar dig. Installera pgAdmin III så "
-"kan du skapa, släppa, ändra etc tabeller med hjälp av \"peka och "
-"klicka\"-operationer i ett grafiskt gränssnitt."
+"Vi visar SQL-kommandona vid `psql`-prompten eftersom det är ett bra sätt att"
+" lära sig om databaser. Många av uppgifterna går dock snabbare och enklare "
+"att göra på andra sätt. Med pgAdmin III kan du skapa, ta bort och ändra "
+"tabeller genom att klicka i ett grafiskt gränssnitt."
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:418
 msgid "Under Ubuntu, you can install it like this:"
@@ -492,4 +489,5 @@ msgstr "Vad händer härnäst?"
 #: ../../docs/training_manual/database_concepts/data_model.rst:435
 msgid "Next you'll learn how to use the DBMS to add new data."
 msgstr ""
-"Därefter får du lära dig hur du använder DBMS för att lägga till nya data."
+"I nästa avsnitt får du lära dig att använda databashanteraren (DBMS) för att"
+" lägga till nya data."
