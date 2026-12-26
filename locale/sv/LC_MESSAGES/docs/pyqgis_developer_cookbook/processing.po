@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-12 22:04+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -29,13 +30,13 @@ msgid ""
 "<translation_guidelines>`. This page is currently translated at |translation"
 " progress|."
 msgstr ""
-"Översättning är en gemenskapsinsats :ref:`du kan gå med i "
+"Översättningen är ett gemensamt arbete som du kan :ref:`delta i "
 "<translation_guidelines>`. Den här sidan är för närvarande översatt till "
 "|translation progress|."
 
 #: ../../docs/pyqgis_developer_cookbook/processing.rst:16
 msgid "Writing a Processing plugin"
-msgstr "Skriva ett Processing-tillägg"
+msgstr "Skriva en Processing-insticksmodul"
 
 #: ../../docs/pyqgis_developer_cookbook/processing.rst:23
 msgid ""
@@ -46,13 +47,12 @@ msgid ""
 "the modeler or the batch processing interface), and a quicker development "
 "time (since Processing will take of a large part of the work)."
 msgstr ""
-"Beroende på vilken typ av plugin du ska utveckla kan det vara ett bättre "
-"alternativ att lägga till dess funktionalitet som en Processing-algoritm "
-"(eller en uppsättning av dem). Det skulle ge en bättre integration i QGIS, "
-"ytterligare funktionalitet (eftersom den kan köras i komponenterna i "
-"Processing, t.ex. modelleraren eller batchbehandlingsgränssnittet) och en "
-"snabbare utvecklingstid (eftersom Processing kommer att ta en stor del av "
-"arbetet)."
+"Beroende på vilken typ av insticksmodul du utvecklar kan det vara bättre att"
+" lägga till funktionaliteten som en eller flera Processing-algoritmer. Det "
+"ger bättre integration i QGIS och fler möjligheter, eftersom algoritmerna "
+"kan köras i exempelvis modelleraren och gränssnittet för batchbearbetning. "
+"Utvecklingen går också snabbare eftersom Processing tar hand om en stor del "
+"av arbetet."
 
 #: ../../docs/pyqgis_developer_cookbook/processing.rst:30
 msgid ""
@@ -60,21 +60,21 @@ msgid ""
 "them to the Processing Toolbox. The plugin should contain an algorithm "
 "provider, which has to be registered when the plugin is instantiated."
 msgstr ""
-"För att distribuera dessa algoritmer bör du skapa ett nytt tillägg som "
-"lägger till dem i Processing Toolbox. Tillägget ska innehålla en "
-"algoritmleverantör som måste registreras när tillägget instansieras."
+"För att distribuera algoritmerna bör du skapa en ny insticksmodul som lägger"
+" till dem i bearbetningsverktygslådan. Insticksmodulen ska innehålla en "
+"algoritmleverantör som måste registreras när insticksmodulen instansieras."
 
 #: ../../docs/pyqgis_developer_cookbook/processing.rst:35
 msgid "Updating a plugin"
-msgstr "Uppdatering av ett tillägg"
+msgstr "Uppdatera en insticksmodul"
 
 #: ../../docs/pyqgis_developer_cookbook/processing.rst:37
 msgid ""
 "If you want to add your existing plugin to Processing, you need to add some "
 "code."
 msgstr ""
-"Om du vill lägga till ditt befintliga plugin till Processing måste du lägga "
-"till lite kod."
+"Om du vill lägga till din befintliga insticksmodul i Processing behöver du "
+"lägga till en del kod."
 
 #: ../../docs/pyqgis_developer_cookbook/processing.rst:39
 msgid "In your :file:`metadata.txt` file, you need to add a variable:"
@@ -85,8 +85,8 @@ msgid ""
 "In the Python file where your plugin is setup with the ``initGui`` method, "
 "you need to adapt some lines like this:"
 msgstr ""
-"I Python-filen där ditt tillägg konfigureras med ``initGui``-metoden måste "
-"du anpassa några rader så här:"
+"I Python-filen där du konfigurerar insticksmodulen med metoden ``initGui`` "
+"behöver du anpassa några rader så här:"
 
 #: ../../docs/pyqgis_developer_cookbook/processing.rst:69
 msgid ""
@@ -98,16 +98,16 @@ msgid ""
 ":file:`__init__.py` with nothing in it. This is necessary to make a valid "
 "Python package."
 msgstr ""
-":file:`__init__.py` med ingenting i den. Detta är nödvändigt för att skapa "
-"ett giltigt Python-paket."
+":file:`__init__.py` ska vara tom. Det krävs för att skapa ett giltigt "
+"Python-paket."
 
 #: ../../docs/pyqgis_developer_cookbook/processing.rst:73
 msgid ""
 ":file:`provider.py` which will create the Processing provider and expose "
 "your algorithms."
 msgstr ""
-":file:`provider.py` som skapar Processing-providern och exponerar dina "
-"algoritmer."
+":file:`provider.py` skapar Processing-leverantören och gör dina algoritmer "
+"tillgängliga."
 
 #: ../../docs/pyqgis_developer_cookbook/processing.rst:116
 msgid ""
@@ -116,10 +116,10 @@ msgid ""
 "<python/plugins/processing/script/ScriptTemplate.py>` and update it "
 "according to your needs."
 msgstr ""
-":file:`example_processing_algorithm.py` som innehåller exempelalgoritmfilen."
-" Kopiera/klistra in innehållet i :source:`skriptmallfilen "
-"<python/tillägg/processing/script/ScriptTemplate.py>` och uppdatera den "
-"efter dina behov."
+":file:`example_processing_algorithm.py` innehåller exempelalgoritmen. "
+"Kopiera innehållet i :source:`skriptmallfilen "
+"<python/plugins/processing/script/ScriptTemplate.py>` och anpassa det efter "
+"dina behov."
 
 #: ../../docs/pyqgis_developer_cookbook/processing.rst:121
 msgid "You should have a tree similar to this:"
@@ -130,8 +130,8 @@ msgid ""
 "Now you can reload your plugin in QGIS and you should see your example "
 "script in the Processing toolbox and modeler."
 msgstr ""
-"Nu kan du ladda om ditt plugin i QGIS och du bör se ditt exempelskript i "
-"verktygslådan Processing och modelleraren."
+"Ladda nu om insticksmodulen i QGIS. Exempelskriptet ska då visas i "
+"bearbetningsverktygslådan och modelleraren."
 
 #: ../../docs/pyqgis_developer_cookbook/processing.rst:138
 msgid "Creating a custom algorithm"
