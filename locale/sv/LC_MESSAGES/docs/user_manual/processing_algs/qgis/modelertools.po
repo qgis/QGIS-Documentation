@@ -894,8 +894,8 @@ msgid ""
 "Controls the number of line segments to use to approximate a quarter circle "
 "when creating rounded offsets."
 msgstr ""
-"Styr antalet linjesegment som ska användas för att approximera en "
-"kvartscirkel när man skapar avrundade offsets."
+"Anger hur många linjesegment som används för att approximera en kvartscirkel"
+" när rundade förskjutningar skapas."
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:744
 msgid "**Dissolve result**"
@@ -907,27 +907,27 @@ msgstr "``DISSOLVE``"
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:746
 msgid "[boolean]"
-msgstr "[boolean]"
+msgstr "[booleskt värde]"
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:748
 msgid "Default: *False*"
-msgstr "Standard: *Falskt*"
+msgstr "Standard: *False*"
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:749
 msgid ""
 "Choose to dissolve the final buffer, resulting in a single feature covering "
 "all input features."
 msgstr ""
-"Välj att lösa upp den sista bufferten, vilket resulterar i en enda funktion "
-"som täcker alla ingående funktioner."
+"Välj att slå samman buffertarna till ett enda objekt som täcker alla "
+"indataobjekt."
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:755
 msgid "Normal and dissolved buffer"
-msgstr "Normal och upplöst buffert"
+msgstr "Separata och sammanslagna buffertar"
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:756
 msgid "**End cap style**"
-msgstr "**Typ av slutlock**"
+msgstr "**Typ av ändavslutning**"
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:757
 msgid "``END_CAP_STYLE``"
@@ -945,15 +945,15 @@ msgstr "Standard: Rund"
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:761
 msgid "Controls how line endings are handled in the buffer."
-msgstr "Styr hur radavslut ska hanteras i bufferten."
+msgstr "Styr hur linjeändar utformas i bufferten."
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:766
 msgid "Round, flat and square cap styles"
-msgstr "Runda, platta och fyrkantiga lock"
+msgstr "Rund, platt eller fyrkantig ändavslutning"
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:767
 msgid "**Join style**"
-msgstr "**Join style**"
+msgstr "**Typ av hörnfog**"
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:768
 msgid "``JOIN_STYLE``"
@@ -964,12 +964,12 @@ msgid ""
 "Specifies whether round, miter or beveled joins should be used when "
 "offsetting corners in a line."
 msgstr ""
-"Anger om runda, geringade eller avfasade skarvar ska användas vid "
-"förskjutning av hörn i en linje."
+"Anger om hörnen vid förskjutning av en linje ska vara rundade, spetsiga "
+"eller avfasade."
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:774
 msgid "**Miter limit**"
-msgstr "**Mitergräns**"
+msgstr "**Gränsvärde för spetsiga hörn**"
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:775
 msgid "``MITER_LIMIT``"
@@ -977,7 +977,7 @@ msgstr "``MITER_LIMIT``"
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:776
 msgid "[numeric: double]"
-msgstr "[numerisk: dubbel]"
+msgstr "[numeriskt värde: dubbelprecision]"
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:778
 msgid "Default: 2.0"
@@ -988,8 +988,8 @@ msgid ""
 "Only applicable for mitered join styles, and controls the maximum distance "
 "from the offset curve to use when creating a mitered join."
 msgstr ""
-"Gäller endast för gjutna skarvar och styr det maximala avståndet från "
-"offsetkurvan som ska användas när en gjuten skarv skapas."
+"Gäller bara spetsiga hörnfogar och anger det största avståndet från den "
+"förskjutna kurvan som får användas för en sådan fog."
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:795
 msgid "**Buffer**"
@@ -1001,7 +1001,7 @@ msgstr "[vektor: polygon]"
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:798
 msgid "Buffer polygon vector layer."
-msgstr "Vektorlager med buffertpolygon."
+msgstr "Vektorlager med buffertpolygoner."
 
 #: ../../docs/user_manual/processing_algs/qgis/modelertools.rst:803
 msgid "**Algorithm ID**: ``qgis:variabledistancebuffer``"
