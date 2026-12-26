@@ -41,7 +41,7 @@ msgstr "Rasteranalys"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:15
 msgid "Aspect"
-msgstr "Bildförhållande"
+msgstr "Exposition"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:17
 msgid ""
@@ -52,12 +52,12 @@ msgid ""
 " from 0°-90°), while the southern side receives more solar radiation (higher"
 " azimuth from 180°-270°)."
 msgstr ""
-"Genererar en aspektkarta från alla höjdraster med GDAL-stöd. Aspect är den "
-"kompassriktning som en sluttning vetter mot. Pixlarna kommer att ha ett "
-"värde från 0-360° mätt i grader från norr som anger azimut. På norra "
-"halvklotet är den norra sidan av sluttningar ofta skuggad (liten azimut från"
-" 0°-90°), medan den södra sidan får mer solstrålning (högre azimut från "
-"180°-270°)."
+"Skapar en karta över sluttningarnas väderstrecksriktning från valfritt "
+"höjdraster som GDAL stöder. Exposition anger den kompassriktning som en "
+"sluttning vetter mot. Varje pixel får ett värde mellan 0 och 360°, mätt i "
+"grader från norr, som anger azimuten. På norra halvklotet är nordvända "
+"sluttningar ofta skuggade (azimut nära 0–90°), medan sydvända sluttningar "
+"får mer solstrålning (azimut 180–270°)."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:25
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:163
@@ -337,7 +337,7 @@ msgstr "Beskrivning"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2275
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2387
 msgid "**Input layer**"
-msgstr "**Inmatningslager**"
+msgstr "**Indatalager**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:43
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:179
@@ -416,7 +416,7 @@ msgstr "[raster]"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2278
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2390
 msgid "Input elevation raster layer"
-msgstr "Inmatat höjdrasterlager"
+msgstr "Höjdrasterlager för indata"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:46
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:182
@@ -472,11 +472,11 @@ msgstr "Standard: 1"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1917
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2284
 msgid "The number of the band to use as elevation"
-msgstr "Numret på bandet som ska användas som höjd"
+msgstr "Nummer på bandet som ska användas för höjdvärden"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:52
 msgid "**Return trigonometric angle instead of azimuth**"
-msgstr "**Returnera trigonometrisk vinkel istället för azimut**"
+msgstr "**Returnera trigonometrisk vinkel i stället för azimut**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:53
 msgid "``TRIG_ANGLE``"
@@ -501,7 +501,7 @@ msgstr "``TRIG_ANGLE``"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2287
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2399
 msgid "[boolean]"
-msgstr "[boolean]"
+msgstr "[booleskt värde]"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:56
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:63
@@ -522,19 +522,19 @@ msgstr "[boolean]"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2289
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2401
 msgid "Default: False"
-msgstr "Standard: Falsk"
+msgstr "Standard: False"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:57
 msgid ""
 "Activating the trigonometric angle results in different categories: 0° "
 "(East), 90° (North), 180° (West), 270° (South)."
 msgstr ""
-"Om du aktiverar den trigonometriska vinkeln får du olika kategorier: 0° "
-"(öst), 90° (nord), 180° (väst), 270° (syd)."
+"Om du aktiverar trigonometrisk vinkel används 0° för öster, 90° för norr, "
+"180° för väster och 270° för söder."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:59
 msgid "**Return 0 for flat instead of -9999**"
-msgstr "**Returnera 0 för platt i stället för -9999**"
+msgstr "**Returnera 0 för plana ytor i stället för -9999**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:60
 msgid "``ZERO_FLAT``"
@@ -544,9 +544,7 @@ msgstr "``ZERO_FLAT``"
 msgid ""
 "Activating this option will insert a 0-value for the value -9999 on flat "
 "areas."
-msgstr ""
-"Om du aktiverar detta alternativ kommer ett 0-värde att infogas för värdet "
-"-9999 på plana ytor."
+msgstr "Med det här alternativet får plana ytor värdet 0 i stället för -9999."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:66
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:188
@@ -576,11 +574,11 @@ msgstr "``COMPUTE_EDGES``"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2290
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2402
 msgid "Generates edges from the elevation raster"
-msgstr "Skapar kanter från höjdrastret"
+msgstr "Beräknar kanterna från höjdrastret"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:72
 msgid "**Use Zevenbergen&Thorne formula instead of the Horn's one**"
-msgstr "**Använd Zevenbergen&Thorne-formeln istället för Horns formel**"
+msgstr "**Använd Zevenbergen–Thorne-formeln i stället för Horns formel**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:73
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1485
@@ -592,12 +590,12 @@ msgstr "``ZEVENBERGEN``"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1489
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2170
 msgid "Activates Zevenbergen&Thorne formula for smooth landscapes"
-msgstr "Aktiverar Zevenbergen&Thorne formula för mjuka landskap"
+msgstr "Aktiverar Zevenbergen–Thorne-formeln för flacka landskap"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:78
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:137
 msgid "**Aspect**"
-msgstr "**Aspekt**"
+msgstr "**Exposition**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:79
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:138
@@ -659,7 +657,7 @@ msgstr "Standard: ``[Spara till temporär fil]``"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:83
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:237
 msgid "Output raster layer. :ref:`One of <output_parameter_widget>`:"
-msgstr "Rasterlager för utdata. :ref:`En av <output_parameter_widget>`:"
+msgstr "Rasterlager för utdata. :ref:`One of <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Save to a Temporary File"
@@ -705,7 +703,7 @@ msgstr "Avancerade parametrar"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2314
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2426
 msgid "**Additional creation options**"
-msgstr "**Andra alternativ för skapande**"
+msgstr "**Ytterligare skapandealternativ**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:103
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:118
@@ -846,10 +844,10 @@ msgid ""
 "rely on predefined profiles (see :ref:`GDAL driver options section "
 "<gdal_createoptions>`)."
 msgstr ""
-"För att lägga till ett eller flera skapandealternativ som styr det raster "
-"som ska skapas (färger, blockstorlek, filkomprimering ...). För enkelhetens "
-"skull kan du förlita dig på fördefinierade profiler (se :ref:`GDAL driver "
-"options section <gdal_createoptions>`)."
+"Lägg till ett eller flera skapandealternativ som styr rastret som skapas "
+"(färger, blockstorlek, filkomprimering med mera). Du kan använda "
+"fördefinierade profiler, se :ref:`GDAL driver options section "
+"<gdal_createoptions>`."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:114
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:222
@@ -871,8 +869,8 @@ msgid ""
 "Batch Process and Model Designer: separate multiple options with a pipe "
 "character (``|``)."
 msgstr ""
-"Batch Process and Model Designer: separera flera alternativ med ett pipe-"
-"tecken (``|``)."
+"I Batch Process och Model Designer skiljer du flera alternativ åt med ett "
+"lodstreck (``|``)."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:116
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:224
@@ -960,11 +958,11 @@ msgstr "Lägg till extra GDAL-kommandoradsalternativ"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2331
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2443
 msgid "Outputs"
-msgstr "Utgångar"
+msgstr "Utdata"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:140
 msgid "Output raster with angle values in degrees"
-msgstr "Utmatningsraster med vinkelvärden i grader"
+msgstr "Utdataraster med vinkelvärden i grader"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:143
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:262
@@ -988,7 +986,7 @@ msgstr "Python-kod"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:145
 msgid "**Algorithm ID**: ``gdal:aspect``"
-msgstr "**Algoritm ID**: ``gdal:aspekt``"
+msgstr "**Algoritm-ID**: ``gdal:aspect``"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid ""
@@ -997,14 +995,14 @@ msgid ""
 "and values. See :ref:`processing_console` for details on how to run "
 "processing algorithms from the Python console."
 msgstr ""
-"*algoritm id* visas när du håller muspekaren över algoritmen i verktygslådan"
-" Processing Toolbox. I *parameter dictionary* finns parameternamn och "
-"värden. Se :ref:`processing_console` för information om hur du kör "
-"bearbetningsalgoritmer från Python-konsolen."
+"*Algoritmens ID* visas när du håller muspekaren över algoritmen i "
+"Processing-verktygslådan. *Parametersamlingen* anger parameternamn och "
+"värden i en ordbok. Se :ref:`processing_console` för information om hur du "
+"kör bearbetningsalgoritmer från Python-konsolen."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:155
 msgid "Color relief"
-msgstr "Färgavlastning"
+msgstr "Färgrelief"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:156
 msgid ""
@@ -1015,11 +1013,11 @@ msgid ""
 "elevation values are blended smoothly and the result is a nice colorized "
 "elevation raster."
 msgstr ""
-"Genererar en reliefkarta i färg från alla höjdraster som stöds av GDAL. "
-"Färgreliefer kan särskilt användas för att beskriva höjder. Algoritmen matar"
-" ut ett 4-bandsraster med värden som beräknats från höjden och en "
-"textbaserad färgkonfigurationsfil. Som standard blandas färgerna mellan de "
-"angivna höjdvärdena smidigt och resultatet är ett snyggt färgat höjdraster."
+"Skapar en färglagd reliefkarta från valfritt höjdraster som GDAL stöder. "
+"Färgrelief kan användas för att visa höjdskillnader. Algoritmen skapar ett "
+"raster med fyra band utifrån höjdvärdena och en textbaserad "
+"färgkonfigurationsfil. Som standard övergår färgerna gradvis i varandra "
+"mellan de angivna höjdvärdena, vilket ger ett färglagt höjdraster."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:194
 msgid "**Color configuration file**"
@@ -1031,7 +1029,7 @@ msgstr "``COLOR_TABLE``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:196
 msgid "[file]"
-msgstr "&Arkiv"
+msgstr "[fil]"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:197
 msgid "A text-based color configuration file"
@@ -1065,7 +1063,7 @@ msgstr "Standard: 2"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:203
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:453
 msgid "One of:"
-msgstr "En av:"
+msgstr "Ett av följande:"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:205
 msgid "0 --- Use strict color matching"
@@ -1073,11 +1071,11 @@ msgstr "0 --- Använd strikt färgmatchning"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:206
 msgid "1 --- Use closest RGBA quadruples"
-msgstr "1 --- Använd närmaste RGBA-kvadrupler"
+msgstr "1 --- Använd närmaste RGBA-färgkombination"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:207
 msgid "2 --- Use smoothly blended colours"
-msgstr "2 --- Använd mjukt blandade färger"
+msgstr "2 --- Använd gradvis blandade färger"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:232
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:256
@@ -1086,15 +1084,15 @@ msgstr "**Färgrelief**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:259
 msgid "A 4-band output raster"
-msgstr "Ett 4-bands utmatningsraster"
+msgstr "Ett utdataraster med fyra band"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:264
 msgid "**Algorithm ID**: ``gdal:colorrelief``"
-msgstr "**Algoritm-ID**: ``gdal:färgavlastning``"
+msgstr "**Algoritm-ID**: ``gdal:colorrelief``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:274
 msgid "Fill NoData"
-msgstr "Fylla NoData"
+msgstr "Fyll NoData"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:275
 msgid ""
@@ -1108,15 +1106,14 @@ msgid ""
 " images (like airphotos). It is generally not so great for interpolating a "
 "raster from sparse point data."
 msgstr ""
-"Fyll rasterregioner med NoData-värden genom interpolering från kanterna. "
-"Värdena för NoData-regionerna beräknas utifrån de omgivande pixelvärdena med"
-" hjälp av invers avståndsviktning. Efter interpoleringen sker en utjämning "
-"av resultaten. Indata kan vara vilket GDAL-stöttat rasterlager som helst. "
-"Den här algoritmen är i allmänhet lämplig för interpolering av saknade "
-"regioner i raster som varierar ganska kontinuerligt (t.ex. höjdmodeller). "
-"Den är också lämplig för att fylla små hål och sprickor i mer oregelbundet "
-"varierande bilder (t.ex. flygfoton). Det är i allmänhet inte så bra för att "
-"interpolerar ett raster från glesa punktdata."
+"Fyll områden med NoData-värden i rastret genom att interpolera från "
+"kanterna. Värdena beräknas från omgivande pixlar med invers "
+"avståndsviktning. Efter interpoleringen jämnas resultatet ut. Indata kan "
+"vara valfritt rasterlager som GDAL stöder. Algoritmen passar i allmänhet för"
+" att interpolera områden med saknade värden i raster som varierar relativt "
+"kontinuerligt, till exempel höjdmodeller. Den passar också för att fylla små"
+" hål och sprickor i mer oregelbundna bilder, som flygfoton. Den lämpar sig "
+"däremot sämre för att interpolera ett raster från glesa punktdata."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:287
 msgid ""
@@ -1145,19 +1142,17 @@ msgstr "Grundläggande parametrar"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:315
 msgid "Input raster layer"
-msgstr "Inmatat rasterlager"
+msgstr "Indatarasterlager"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:321
 msgid ""
 "The band to operate on. NoData values must be represented by the value 0."
-msgstr ""
-"Det band som ska användas. NoData-värden måste representeras av värdet 0."
+msgstr "Bandet som ska bearbetas. NoData-värden måste anges som 0."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:323
 msgid ""
 "**Maximum distance (in pixels) to search out for values to interpolate**"
-msgstr ""
-"**Maximalt avstånd (i pixlar) för att söka efter värden att interpolera**"
+msgstr "**Största sökavstånd för interpolering (i pixlar)**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:324
 msgid "``DISTANCE``"
@@ -1173,7 +1168,7 @@ msgstr "``DISTANCE``"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1615
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2025
 msgid "[numeric: integer]"
-msgstr "[numerisk: heltal]"
+msgstr "[numeriskt värde: heltal]"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:327
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2027
@@ -1185,12 +1180,11 @@ msgid ""
 "The number of pixels to search in all directions to find values to "
 "interpolate from"
 msgstr ""
-"Antalet pixlar som ska sökas i alla riktningar för att hitta värden att "
-"interpoleras från"
+"Antal pixlar att söka i alla riktningar efter värden att interpolera från"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:330
 msgid "**Number of smoothing iterations to run after the interpolation**"
-msgstr "**Antal utjämningsiterationer som ska köras efter interpoleringen**"
+msgstr "**Antal utjämningsiterationer efter interpoleringen**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:331
 msgid "``ITERATIONS``"
@@ -1210,13 +1204,13 @@ msgid ""
 "The number of 3x3 filter passes to run (0 or more) to smoothen the results "
 "of the interpolation."
 msgstr ""
-"Antalet 3x3-filterpass som ska köras (0 eller fler) för att jämna ut "
-"resultatet av interpoleringen."
+"Antal gånger ett 3 × 3-filter ska tillämpas för att jämna ut "
+"interpoleringsresultatet (0 eller fler)."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:337
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2043
 msgid "**Validity mask**"
-msgstr "**Validitetsmask**"
+msgstr "**Giltighetsmask**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:338
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2046
@@ -1230,22 +1224,21 @@ msgstr "Ett rasterlager som definierar de områden som ska fyllas."
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:341
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:400
 msgid "**Filled**"
-msgstr "**Befylld**"
+msgstr "**Ifyllt raster**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:346
 msgid ""
 "Specification of the output raster layer. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Specifikation av rasterlagret för utdata. :ref:`En av "
-"<output_parameter_widget>`:"
+"Ange rasterlagret för utdata. :ref:`One of <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:403
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1690
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1864
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2233
 msgid "Output raster"
-msgstr "Utgångsraster"
+msgstr "Raster för utdata"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:408
 msgid "**Algorithm ID**: ``gdal:fillnodata``"
@@ -1253,15 +1246,14 @@ msgstr "**Algoritm ID**: ``gdal:fillnodata``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:418
 msgid "Grid (Data metrics)"
-msgstr "Grid (datamätningar)"
+msgstr "Rutnät (datamått)"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:419
 msgid ""
 "Computes some data metrics using the specified window and output grid "
 "geometry."
 msgstr ""
-"Beräknar vissa datamått med hjälp av den angivna geometrin för fönster och "
-"utdatagaller."
+"Beräknar datamått med det angivna fönstret och utdatarutnätets geometri."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:422
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:609
@@ -1313,11 +1305,11 @@ msgstr "[vektor: punkt]"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1125
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1288
 msgid "Input point vector layer"
-msgstr "Vektorlager för inmatningspunkt"
+msgstr "Indatapunktlager (vektor)"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:448
 msgid "**Data metric to use**"
-msgstr "**Datamätning som ska användas**"
+msgstr "**Datamått som ska användas**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:449
 msgid "``METRIC``"
@@ -1325,27 +1317,23 @@ msgstr "``METRIC``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:455
 msgid "0 --- Minimum, minimum value found in grid node search ellipse"
-msgstr ""
-"0 --- Minimum, minsta värde som hittats i ellipsen för sökning av gridnod"
+msgstr "0 --- Minimum, minsta värde i rutnätsnodens sökellips"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:457
 msgid "1 --- Maximum, maximum value found in grid node search ellipse"
-msgstr ""
-"1 --- Maximum, maximalt värde som hittats i ellipsen för sökning av gridnod"
+msgstr "1 --- Maximum, största värde i rutnätsnodens sökellips"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:459
 msgid ""
 "2 --- Range, a difference between the minimum and maximum values found in "
 "grid node search ellipse"
 msgstr ""
-"2 --- Range, en skillnad mellan minimi- och maximivärdena i ellipsen för "
-"sökning av gridnod"
+"2 --- Range, skillnaden mellan största och minsta värdet i rutnätsnodens "
+"sökellips"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:461
 msgid "3 --- Count, a number of data points found in grid node search ellipse"
-msgstr ""
-"3 --- Count, ett antal datapunkter som hittats i ellipsen för sökning av "
-"gridnod"
+msgstr "3 --- Count, antal datapunkter i rutnätsnodens sökellips"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:463
 msgid ""
@@ -1353,8 +1341,8 @@ msgid ""
 " the search ellipse) and all of the data points found in grid node search "
 "ellipse"
 msgstr ""
-"4 --- Medelavstånd, ett medelavstånd mellan gridnoden (mitten av "
-"sökellipsen) och alla datapunkter som finns i gridnodens sökellips"
+"4 --- Average distance, medelavståndet från rutnätsnoden (sökellipsens "
+"centrum) till alla datapunkter i sökellipsen"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:466
 msgid ""
@@ -1363,17 +1351,16 @@ msgid ""
 "points within ellipse is calculated and average of all distances is set as a"
 " grid node value"
 msgstr ""
-"5 --- Genomsnittligt avstånd mellan punkter, ett genomsnittligt avstånd "
-"mellan de datapunkter som finns i ellipsen för gridnodssökning. Avståndet "
-"mellan varje punktpar inom ellipsen beräknas och genomsnittet av alla "
-"avstånd anges som ett värde för gridnoden"
+"5 --- Average distance between points, medelavståndet mellan datapunkterna i"
+" rutnätsnodens sökellips. Avståndet mellan varje punktpar i ellipsen "
+"beräknas och medelvärdet används som rutnätsnodens värde."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:472
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:811
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1126
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1289
 msgid "**The first radius of search ellipse**"
-msgstr "**Den första radien för sökellips**"
+msgstr "**Sökellipsens första radie**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:473
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:812
@@ -1416,7 +1403,7 @@ msgstr "``RADIUS_1``"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1785
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2149
 msgid "[numeric: double]"
-msgstr "[numerisk: dubbel]"
+msgstr "[numeriskt värde: dubbelprecision]"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:476
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:483
@@ -1450,14 +1437,14 @@ msgstr "Standard: 0,0"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1131
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1294
 msgid "The first radius (X axis if rotation angle is 0) of the search ellipse"
-msgstr "Den första radien (X-axeln om rotationsvinkeln är 0) för sökellipsens"
+msgstr "Sökellipsens första radie (i X-led om rotationsvinkeln är 0)"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:479
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:818
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1133
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1296
 msgid "**The second radius of search ellipse**"
-msgstr "**Den andra radien för sökellips**"
+msgstr "**Sökellipsens andra radie**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:480
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:819
@@ -1472,14 +1459,14 @@ msgstr "``RADIUS_2``"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1301
 msgid ""
 "The second radius (Y axis if rotation angle is 0) of the search ellipse"
-msgstr "Den andra radien (Y-axeln om rotationsvinkeln är 0) för sökellipsens"
+msgstr "Sökellipsens andra radie (i Y-led om rotationsvinkeln är 0)"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:486
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:825
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1140
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1303
 msgid "**Angle of search ellipse rotation in degrees (counter clockwise)**"
-msgstr "**Rotationsvinkel för sökellips i grader (moturs)**"
+msgstr "**Sökellipsens rotationsvinkel i grader (moturs)**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:487
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:826
@@ -1494,7 +1481,7 @@ msgstr "``ANGLE``"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1308
 msgid ""
 "Angle of ellipse rotation in degrees. Ellipse rotated counter clockwise."
-msgstr "Vinkel för ellipsens rotation i grader. Ellipsen roterad moturs."
+msgstr "Ellipsens rotationsvinkel i grader, räknad moturs."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:493
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:654
@@ -1518,8 +1505,8 @@ msgid ""
 "Minimum number of data points to average. If less amount of points found the"
 " grid node considered empty and will be filled with NoData marker."
 msgstr ""
-"Minsta antal datapunkter att beräkna medelvärdet för. Om ett mindre antal "
-"punkter hittas anses rutnätsnoden vara tom och fylls med NoData-markören."
+"Minsta antal datapunkter som krävs för att beräkna medelvärdet. Om färre "
+"punkter hittas räknas rutnätsnoden som tom och får NoData-värdet."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:502
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:663
@@ -1528,7 +1515,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1156
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1310
 msgid "**NoData**"
-msgstr "**Inga uppgifter**"
+msgstr "**NoData**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:503
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:664
@@ -1547,12 +1534,12 @@ msgstr "``NODATA``"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1161
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1315
 msgid "NoData marker to fill empty points"
-msgstr "NoData-markör för att fylla tomma punkter"
+msgstr "NoData-värde för tomma noder"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:508
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:585
 msgid "**Interpolated (data metrics)**"
-msgstr "**Interpolerad (datamätningar)**"
+msgstr "**Interpolerade datamått**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:513
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:674
@@ -1564,7 +1551,7 @@ msgid ""
 "Specify the output raster layer with interpolated values. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange det utgående rasterlagret med interpolerade värden. :ref:`En av "
+"Ange rasterlagret för utdata med interpolerade värden. :ref:`One of "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:532
@@ -1592,7 +1579,7 @@ msgstr "``Z_FIELD``"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1189
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1344
 msgid "[tablefield: numeric]"
-msgstr "[tabellfält: numerisk]"
+msgstr "[tabellfält: numeriskt]"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:537
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:698
@@ -1611,7 +1598,7 @@ msgstr "Fält för interpolering"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1369
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1837
 msgid "**Output data type**"
-msgstr "**Typ av utdata**"
+msgstr "**Datatyp för utdata**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:562
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:723
@@ -1641,63 +1628,63 @@ msgstr "Standard: 5"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1374
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1842
 msgid "Defines the data type of the output raster file. Options:"
-msgstr "Definierar datatypen för den utgående rasterfilen. Alternativ för:"
+msgstr "Anger datatypen för rasterfilen som skapas. Alternativ:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "0 --- Byte        (Eight bit unsigned integer (quint8))"
-msgstr "0 --- Byte (Åtta bitars osignerat heltal (quint8))"
+msgstr "0 --- Byte (8-bitars heltal utan tecken (quint8))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:10
 msgid "1 --- Int16       (Sixteen bit signed integer (qint16))"
-msgstr "1 --- Int16 (Sexton bitars signerat heltal (qint16))"
+msgstr "1 --- Int16 (16-bitars heltal med tecken (qint16))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:11
 msgid "2 --- UInt16      (Sixteen bit unsigned integer (quint16))"
-msgstr "2 --- UInt16 (Sexton bitars osignerat heltal (quint16))"
+msgstr "2 --- UInt16 (16-bitars heltal utan tecken (quint16))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:12
 msgid "3 --- UInt32      (Thirty two bit unsigned integer (quint32))"
-msgstr "3 --- UInt32 (Trettio tvåbitars osignerat heltal (quint32))"
+msgstr "3 --- UInt32 (32-bitars heltal utan tecken (quint32))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:13
 msgid "4 --- Int32       (Thirty two bit signed integer (qint32))"
-msgstr "4 --- Int32 (trettio tvåbitars signerade heltal (qint32))"
+msgstr "4 --- Int32 (32-bitars heltal med tecken (qint32))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:14
 msgid "5 --- Float32     (Thirty two bit floating point (float))"
-msgstr "5 --- Float32 (trettio tvåbitars flyttal (float))"
+msgstr "5 --- Float32 (32-bitars flyttal (float))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:15
 msgid "6 --- Float64     (Sixty four bit floating point (double))"
-msgstr "6 --- Float64 (Sextiofyra bitars flyttal (dubbel))"
+msgstr "6 --- Float64 (64-bitars flyttal (double))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:16
 msgid "7 --- CInt16      (Complex Int16)"
-msgstr "7 --- CInt16 (Komplex Int16)"
+msgstr "7 --- CInt16 (komplext 16-bitars heltal)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:17
 msgid "8 --- CInt32      (Complex Int32)"
-msgstr "8 --- CInt32 (Komplex Int32)"
+msgstr "8 --- CInt32 (komplext 32-bitars heltal)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:18
 msgid "9 --- CFloat32    (Complex Float32)"
-msgstr "9 --- CFloat32 (komplex float32)"
+msgstr "9 --- CFloat32 (komplext 32-bitars flyttal)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:19
 msgid "10 --- CFloat64   (Complex Float64)"
-msgstr "10 --- CFloat64 (komplex float64)"
+msgstr "10 --- CFloat64 (komplext 64-bitars flyttal)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:20
 msgid "11 --- Int8       (Eight bit signed integer (qint8))"
-msgstr "11 --- Int8 (Åtta bitars signerat heltal (qint8))"
+msgstr "11 --- Int8 (8-bitars heltal med tecken (qint8))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:22
 msgid ""
 "Available options depend on the GDAL version built with QGIS (see "
 ":menuselection:`Help --> About` menu)"
 msgstr ""
-"Tillgängliga alternativ beror på vilken GDAL-version som byggts med QGIS (se"
-" :menuselection:`Hjälp --> Om`-menyn)"
+"Tillgängliga alternativ beror på vilken GDAL-version QGIS byggts med (se "
+":menuselection:`Help --> About`)"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:588
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:749
@@ -1707,15 +1694,15 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1396
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1565
 msgid "Output raster with interpolated values"
-msgstr "Utmatningsraster med interpolerade värden"
+msgstr "Utdataraster med interpolerade värden"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:593
 msgid "**Algorithm ID**: ``gdal:griddatametrics``"
-msgstr "**Algoritm ID**: ``gdal:griddatametrics``"
+msgstr "**Algoritm-ID**: ``gdal:griddatametrics``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:603
 msgid "Grid (IDW with nearest neighbor searching)"
-msgstr "Rutnät (IDW med närmaste granne-sökning)"
+msgstr "Rutnät (IDW med sökning efter närmaste grannar)"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:605
 msgid ""
@@ -1723,14 +1710,14 @@ msgid ""
 "neighbor method. Ideal when a maximum number of data points to use is "
 "required."
 msgstr ""
-"Beräknar det omvända avståndet till en Power gridding i kombination med "
-"närmaste granne-metoden. Idealisk när ett maximalt antal datapunkter ska "
-"användas."
+"Beräknar ett rutnät med invers avståndsviktning upphöjd till en exponent i "
+"kombination med sökning efter närmaste grannar. Metoden passar när antalet "
+"datapunkter som ska användas behöver begränsas."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:630
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:799
 msgid "**Weighting power**"
-msgstr "**Vägningskraft**"
+msgstr "**Viktningsexponent**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:631
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:800
@@ -1745,7 +1732,7 @@ msgstr "Standard: 2,0"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:635
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:804
 msgid "Weighting power"
-msgstr "Viktningseffekt"
+msgstr "Viktningsexponent"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:636
 msgid "**Smoothing**"
@@ -1763,7 +1750,7 @@ msgstr "Parameter för utjämning"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:642
 msgid "**The radius of the search circle**"
-msgstr "**Radien för sökcirkeln**"
+msgstr "**Sökcirkelns radie**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:643
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:979
@@ -1779,7 +1766,7 @@ msgstr "Standard: 1,0"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:647
 msgid "The radius of the search circle"
-msgstr "Radien för sökcirkeln"
+msgstr "Sökcirkelns radie"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:648
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:832
@@ -1798,12 +1785,12 @@ msgstr "Standard: 12"
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:653
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:837
 msgid "Do not search for more points than this number."
-msgstr "Sök inte efter fler poäng än detta antal."
+msgstr "Sök inte efter fler punkter än det angivna antalet."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:669
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:746
 msgid "**Interpolated (IDW with NN search)**"
-msgstr "**Interpolerad (IDW med NN-sökning)**"
+msgstr "**Interpolerade värden (IDW med sökning efter närmaste grannar)**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:754
 msgid "**Algorithm ID**: ``gdal:gridinversedistancenearestneighbor``"
@@ -1811,15 +1798,15 @@ msgstr "**Algoritm-ID**: ``gdal:gridinversedistancenearestneighbor``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:764
 msgid "Grid (Inverse distance to a power)"
-msgstr "Grid (omvänt avstånd till en kraft)"
+msgstr "Rutnät (invers avståndsviktning)"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:765
 msgid ""
 "The Inverse Distance to a Power gridding method is a weighted average "
 "interpolator."
 msgstr ""
-"Gridningsmetoden Inverse Distance to a Power är en viktad "
-"medelvärdesinterpolator."
+"Metoden invers avståndsviktning skapar ett rutnät genom att beräkna viktade "
+"medelvärden."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:768
 msgid ""
@@ -1827,14 +1814,13 @@ msgid ""
 "coordinates of every data point and output grid geometry. The function will "
 "compute interpolated value for the given position in output grid."
 msgstr ""
-"Du bör förse indmatningsarrayerna med de spridda datavärdena, inklusive "
-"koordinater för varje datapunkt och geometri för utmatningsgallret. "
-"Funktionen beräknar ett interpolerat värde för den givna positionen i "
-"utmatningsgallret."
+"Ange indatamatriserna med de spridda datavärdena, koordinaterna för varje "
+"datapunkt och utdatarutnätets geometri. Funktionen beräknar ett interpolerat"
+" värde för den angivna positionen i utdatarutnätet."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:805
 msgid "**Smothing**"
-msgstr "**Smygande**"
+msgstr "**Utjämning**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:853
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:930
@@ -1858,12 +1844,11 @@ msgid ""
 "triangle, depending on the radius, the algorithm will use the value of the "
 "nearest point or the NoData value."
 msgstr ""
-"Linear-metoden utför linjär interpolation genom att beräkna en Delaunay-"
-"triangulering av punktmolnet, ta reda på i vilken triangel i trianguleringen"
-" punkten befinner sig och utföra linjär interpolation från dess "
-"barycentriska koordinater i triangeln. Om punkten inte ligger i någon "
-"triangel, beroende på radien, kommer algoritmen att använda värdet för den "
-"närmaste punkten eller NoData-värdet."
+"Metoden Linear utför linjär interpolation genom att Delaunay-triangulera "
+"punktmolnet, hitta triangeln som innehåller punkten och interpolera utifrån "
+"punktens barycentriska koordinater i triangeln. Om punkten ligger utanför "
+"alla trianglar använder algoritmen värdet för närmaste punkt eller NoData-"
+"värdet, beroende på radien."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:978
 msgid "**Search distance**"
@@ -1880,16 +1865,15 @@ msgid ""
 "neighbour, or use NoData otherwise. If set to ``-1``, the search distance is"
 " infinite. If set to ``0``, NoData value will be used."
 msgstr ""
-"Om den punkt som ska interpoleras inte passar in i en triangel i Delaunay-"
-"trianguleringen används det maximala avståndet för att söka efter en "
-"närmaste granne, annars används NoData. Om värdet är satt till ``-1`` är "
-"sökavståndet oändligt. Om det sätts till ``0`` kommer NoData-värdet att "
-"användas."
+"Om punkten som ska interpoleras ligger utanför Delaunay-trianguleringen "
+"används detta största avstånd vid sökning efter närmaste granne. Annars "
+"används NoData. Med värdet ``-1`` är sökavståndet oändligt. Med ``0`` "
+"används NoData-värdet."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:995
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1072
 msgid "**Interpolated (Linear)**"
-msgstr "**Interpolerad (linjär)**"
+msgstr "**Interpolerade värden (linjär)**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1080
 msgid "**Algorithm ID**: ``gdal:gridlinear``"
@@ -1919,7 +1903,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1162
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1238
 msgid "**Interpolated (moving average)**"
-msgstr "**Interpolerad (glidande medelvärde)**"
+msgstr "**Interpolerade värden (glidande medelvärde)**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1167
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1633
@@ -1939,7 +1923,7 @@ msgstr "**Algoritm-ID**: ``gdal:gridaverage``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1256
 msgid "Grid (Nearest neighbor)"
-msgstr "Grid (Närmaste granne)"
+msgstr "Rutnät (närmaste granne)"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1257
 msgid ""
@@ -1948,15 +1932,14 @@ msgid ""
 "and returns it as a result. If there are no points found, the specified "
 "NoData value will be returned."
 msgstr ""
-"Metoden Nearest Neighbor utför ingen interpolering eller utjämning, den tar "
-"bara värdet för den närmaste punkten som hittas i ellipsen för sökning av "
-"rutnätsnoden och returnerar det som ett resultat. Om inga punkter hittas "
-"returneras det angivna NoData-värdet."
+"Metoden Nearest Neighbor interpolerar eller jämnar inte ut värden. Den "
+"hämtar värdet för den närmaste punkten i rutnätsnodens sökellips. Om inga "
+"punkter hittas returneras det angivna NoData-värdet."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1316
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1393
 msgid "**Interpolated (Nearest neighbour)**"
-msgstr "**Interpolerad (närmaste granne)**"
+msgstr "**Interpolerade värden (närmaste granne)**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1401
 msgid "**Algorithm ID**: ``gdal:gridnearestneighbor``"
@@ -1973,10 +1956,9 @@ msgid ""
 " of the light source, a vertical exaggeration factor and a scaling factor to"
 " account for differences between vertical and horizontal units."
 msgstr ""
-"Utmatar ett raster med en fin skuggad relief-effekt. Det är mycket "
-"användbart för att visualisera terrängen. Du kan eventuellt ange ljuskällans"
-" azimut och höjd, en vertikal överdimensioneringsfaktor och en "
-"skalningsfaktor för att ta hänsyn till skillnader mellan vertikala och "
+"Skapar ett raster med terrängskuggning som gör terrängen lättare att "
+"visualisera. Du kan ange ljuskällans azimut och höjdvinkel, en faktor för "
+"vertikal överdrift och en skalfaktor för skillnader mellan vertikala och "
 "horisontella enheter."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1418
@@ -1992,7 +1974,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1735
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2140
 msgid "Input Elevation raster layer"
-msgstr "Ingång Höjd rasterlager"
+msgstr "Höjdrasterlager för indata"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1447
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1741
@@ -2010,7 +1992,7 @@ msgstr "``Z_FACTOR``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1453
 msgid "The factor exaggerates the height of the output elevation raster"
-msgstr "Faktorn överdriver höjden på det utgående höjdrastret"
+msgstr "Faktorn förstärker höjdskillnaderna i höjdrastret för utdata."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1455
 msgid "**Scale (ratio of vertical units to horizontal)**"
@@ -2044,13 +2026,12 @@ msgid ""
 " If it comes from the top of the raster the value is 0, if it comes from the"
 " east it is 90 a.s.o."
 msgstr ""
-"Definierar azimuten för ljuset som skiner på höjdrastret i grader. Om det "
-"kommer från toppen av rastret är värdet 0, om det kommer från öster är det "
-"90 a.s.o."
+"Anger azimuten för ljuset som lyser på höjdrastret, i grader. Om ljuset "
+"kommer från rastrets överkant är värdet 0, från öster 90 och så vidare."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1470
 msgid "**Altitude of the light**"
-msgstr "**Ljusets höjd över havet**"
+msgstr "**Ljusets höjdvinkel**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1471
 msgid "``ALTITUDE``"
@@ -2065,8 +2046,8 @@ msgid ""
 "Defines the altitude of the light, in degrees. 90 if the light comes from "
 "above the elevation raster, 0 if it is raking light."
 msgstr ""
-"Definierar ljusets höjd i grader. 90 om ljuset kommer från ovanför "
-"höjdrastret, 0 om det är rakljus."
+"Anger ljusets höjdvinkel i grader. Värdet 90 innebär att ljuset kommer rakt "
+"ovanifrån och 0 att det faller längs horisontalplanet."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1484
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2165
@@ -2096,7 +2077,7 @@ msgstr "**Terrängskuggning**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1570
 msgid "**Algorithm ID**: ``gdal:hillshade``"
-msgstr "**Algoritm-id**: ``gdal:hillshade``"
+msgstr "**Algoritm-ID**: ``gdal:hillshade``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1580
 msgid "Near black"
@@ -2104,7 +2085,7 @@ msgstr "Nära svart"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1581
 msgid "Converts nearly black/white borders to black."
-msgstr "Konverterar nästan svartvita kanter till svarta."
+msgstr "Omvandlar nästan svarta eller vita bildkanter till svarta."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1583
 msgid ""
@@ -2113,11 +2094,11 @@ msgid ""
 "black or white. This is often used to \"fix up\" lossy compressed airphotos "
 "so that color pixels can be treated as transparent when mosaicking."
 msgstr ""
-"Den här algoritmen skannar en bild och försöker ställa in alla pixlar som är"
-" nästan eller exakt svarta, vita eller en eller flera anpassade färger runt "
-"kragen till svart eller vitt. Detta används ofta för att \"fixa till\" "
-"komprimerade luftfotografier med förlust så att färgpixlar kan behandlas som"
-" transparenta vid mosaikläggning."
+"Algoritmen söker igenom en bild och försöker sätta alla pixlar längs "
+"kanterna som är nästan eller helt svarta, vita eller har någon av de angivna"
+" färgerna till svart eller vitt. Det används ofta för att korrigera "
+"förlustkomprimerade flygfoton så att färgpixlar kan behandlas som "
+"transparenta vid mosaikläggning."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1589
 msgid ""
@@ -2129,7 +2110,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1613
 msgid "**How far from black (white)**"
-msgstr "**Hur långt från svart (vitt)**"
+msgstr "**Avstånd från svart (vitt)**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1614
 msgid "``NEAR``"
@@ -2144,12 +2125,12 @@ msgid ""
 "Select how far from black, white or custom colors the pixel values can be "
 "and still considered near black, white or custom color."
 msgstr ""
-"Välj hur långt från svart, vitt eller anpassade färger pixelvärdena kan vara"
-" och fortfarande anses vara nära svart, vitt eller anpassad färg."
+"Ange hur mycket pixelvärdena får avvika från svart, vitt eller de angivna "
+"färgerna och ändå räknas som närliggande dessa färger."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1621
 msgid "**Search for nearly white pixels instead of nearly black**"
-msgstr "**Sök efter nästan vita pixlar istället för nästan svarta**"
+msgstr "**Sök efter nästan vita pixlar i stället för nästan svarta**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1622
 msgid "``WHITE``"
@@ -2166,7 +2147,7 @@ msgstr "**Nästan svart**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1695
 msgid "**Algorithm ID**: ``gdal:nearblack``"
-msgstr "**Algoritm ID**: ``gdal:nära svart``"
+msgstr "**Algoritm-ID**: ``gdal:nearblack``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1705
 msgid "Proximity (raster distance)"
@@ -2179,10 +2160,9 @@ msgid ""
 "Target pixels are those in the source raster for which the raster pixel "
 "value is in the set of target pixel values."
 msgstr ""
-"Skapar en närhetskarta för raster som anger avståndet från mitten av varje "
-"pixel till mitten av den närmaste pixel som identifierats som en målpixel. "
-"Målpixlar är de i källrastret för vilka rasterpixelvärdet finns i "
-"uppsättningen av målpixelvärden."
+"Skapar en avståndskarta som anger avståndet från mitten av varje pixel till "
+"mitten av närmaste målpunktspixel. Målpixlarna är de pixlar i källrastret "
+"vars värden ingår i mängden angivna målvärden."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1712
 msgid ""
@@ -2206,9 +2186,9 @@ msgid ""
 "target pixels. If not specified, all non-zero pixels will be considered "
 "target pixels."
 msgstr ""
-"Kommaseparerad lista med pixelvärden i källbilden som ska betraktas som "
-"målpixlar. Om inget anges betraktas alla pixlar med värden skilda från noll "
-"som målpixlar."
+"Kommaseparerad lista över de pixelvärden i källbilden som ska räknas som "
+"målpixlar. Om inget anges räknas alla pixlar med värden skilda från noll som"
+" målpixlar."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1751
 msgid "**Distance units**"
@@ -2236,7 +2216,7 @@ msgstr "1 --- Pixelkoordinater"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1762
 msgid "**The maximum distance to generate**"
-msgstr "**Största avstånd som ska beräknas**"
+msgstr "**Största avstånd som ska skapas**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1765
 msgid "``MAX_DISTANCE``"
@@ -2249,12 +2229,11 @@ msgid ""
 "of the *Distance units* parameter."
 msgstr ""
 "Det största avstånd som ska beräknas. Pixlar bortom detta avstånd får "
-"NoData-värdet. Avståndet tolkas enligt värdet på parametern *Distance "
-"units*."
+"NoData-värdet. Avståndet tolkas enligt parametern *Avståndsenheter*."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1772
 msgid "**Value to apply to pixels within the maximum distance**"
-msgstr "**Värde som ska tilldelas pixlar inom det största avståndet**"
+msgstr "**Värde för pixlar inom det största avståndet**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1775
 msgid "``REPLACE``"
@@ -2266,12 +2245,12 @@ msgid ""
 "from target pixels (including the target pixels) instead of a distance "
 "value."
 msgstr ""
-"Ange ett värde som ska användas i stället för avståndsvärdet för alla pixlar"
-" inom det största avståndet från målpixlarna, inklusive målpixlarna själva."
+"Ange ett värde som ska ersätta avståndsvärdet för alla pixlar inom det "
+"största avståndet från målpixlarna, inklusive målpixlarna själva."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1781
 msgid "**NoData value to use for the destination proximity raster**"
-msgstr "**NoData-värde att använda för destinationens närhetsraster**"
+msgstr "**NoData-värde för avståndsrastret**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1788
 msgid ""
@@ -2280,9 +2259,9 @@ msgid ""
 "NoData value. If the output band does not have a NoData value, then the "
 "value ``65535`` will be used."
 msgstr ""
-"Ange vilket NoData-värde som ska användas för pixlar bortom det största "
-"avståndet. Om inget värde anges hämtas det från utdatabandet. Om bandet "
-"saknar ett NoData-värde används värdet ``65535``."
+"Ange NoData-värdet för pixlar bortom det största avståndet. Om inget värde "
+"anges används NoData-värdet från utdatabandet. Om även det saknas används "
+"``65535``."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1791
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1861
@@ -2291,7 +2270,7 @@ msgstr "**Närhetskarta**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1869
 msgid "**Algorithm ID**: ``gdal:proximity``"
-msgstr "**Algoritm-ID**: ``gdal:närhet``"
+msgstr "**Algoritm-ID**: ``gdal:proximity``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1879
 msgid "Roughness"
@@ -2306,33 +2285,32 @@ msgid ""
 "terrain elevation data, it's useful for calculations of the river "
 "morphology, in climatology and physical geography in general."
 msgstr ""
-"Utmatar ett raster med enstaka band med värden som beräknats från höjden. "
-"Grovhet är graden av oregelbundenhet hos ytan. Den beräknas genom den "
-"största skillnaden mellan cellerna i en central pixel och dess omgivande "
-"cell. Bestämningen av ojämnheten spelar en roll i analysen av "
-"terränghöjdsdata, den är användbar för beräkningar av flodmorfologin, i "
-"klimatologi och fysisk geografi i allmänhet."
+"Skapar ett enbandsraster med värden beräknade från höjderna. Ytans ojämnhet "
+"är ett mått på hur oregelbunden den är. Måttet beräknas som den största "
+"skillnaden mellan en central pixel och dess omgivande celler. Det används "
+"vid analys av terränghöjder och flodmorfologi samt inom klimatologi och "
+"fysisk geografi."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1924
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1975
 msgid "**Roughness**"
-msgstr "**Roughness**"
+msgstr "**Ojämnhet**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1978
 msgid ""
 "Single-band output roughness raster. The value -9999 is used as NoData "
 "value."
 msgstr ""
-"Raster för ojämnhet i utmatning med en bandbredd. Värdet -9999 används som "
-"NoData-värde."
+"Enbandsraster med ojämnhet som utdata. Värdet -9999 används som NoData-"
+"värde."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1984
 msgid "**Algorithm ID**: ``gdal:roughness``"
-msgstr "**Algoritm-ID**: ``gdal:ojämnhet``"
+msgstr "**Algoritm-ID**: ``gdal:roughness``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1994
 msgid "Sieve"
-msgstr "Sikt"
+msgstr "Sålla"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1995
 msgid ""
@@ -2340,16 +2318,16 @@ msgid ""
 "and replaces them with the pixel value of the largest neighbour polygon. It "
 "is useful if you have a large amount of small areas on your raster map."
 msgstr ""
-"Tar bort rasterpolygoner som är mindre än en angiven tröskelstorlek (i "
-"pixlar) och ersätter dem med pixelvärdet för den största grannpolygonen. Det"
-" är användbart om du har en stor mängd små områden på din rasterkarta."
+"Tar bort rasterpolygoner som är mindre än ett angivet tröskelvärde (i "
+"pixlar) och ersätter dem med pixelvärdet för den största angränsande "
+"polygonen. Det är användbart om rasterkartan innehåller många små områden."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1999
 msgid ""
 "This algorithm is derived from the `GDAL sieve utility "
 "<https://gdal.org/en/latest/programs/gdal_sieve.html>`_."
 msgstr ""
-"Den här algoritmen är hämtad från `GDAL sieve utility "
+"Den här algoritmen bygger på verktyget `GDAL sieve utility "
 "<https://gdal.org/en/latest/programs/gdal_sieve.html>`_."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2023
@@ -2362,8 +2340,7 @@ msgstr "``THRESHOLD``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2028
 msgid "Only raster polygons smaller than this size will be removed"
-msgstr ""
-"Endast rasterpolygoner som är mindre än denna storlek kommer att tas bort"
+msgstr "Endast rasterpolygoner som är mindre än denna storlek tas bort"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2030
 msgid "**Use 8-connectedness**"
@@ -2379,13 +2356,13 @@ msgid ""
 "horizontally or vertically. If True, every pixel that touches an edge or a "
 "corner is considered as neighbour."
 msgstr ""
-"Om False, betraktas endast de (4) pixlar som förbinder kanterna horisontellt"
-" eller vertikalt som grannar. Om True, betraktas varje pixel som vidrör en "
-"kant eller ett hörn som granne."
+"Om värdet är False räknas endast de fyra pixlar som delar en horisontell "
+"eller vertikal kant med pixeln som grannar. Om värdet är True räknas alla "
+"pixlar som delar en kant eller ett hörn med pixeln som grannar."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2037
 msgid "**Do not use the default validity mask for the input band**"
-msgstr "**Använd inte standardvaliditetsmasken för inmatningsbandet**"
+msgstr "**Använd inte standardmasken för giltighet för indatabandet**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2038
 msgid "``NO_MASK``"
@@ -2393,16 +2370,16 @@ msgstr "``NO_MASK``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2048
 msgid "Validity mask to use instead of the default"
-msgstr "Giltighetsmask som ska användas istället för standardvärdet"
+msgstr "Giltighetsmask som ska användas i stället för standardmasken"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2049
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2093
 msgid "**Sieved**"
-msgstr "**Siktad**"
+msgstr "**Sållat**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2096
 msgid "Output raster layer."
-msgstr "Utgående rasterlager."
+msgstr "Rasterlager med utdata."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2101
 msgid "**Algorithm ID**: ``gdal:sieve``"
@@ -2418,13 +2395,13 @@ msgid ""
 " angle of inclination to the horizontal. You have the option of specifying "
 "the type of slope value you want: degrees or percent slope."
 msgstr ""
-"Genererar en lutningskarta från alla GDAL-stödda höjdraster. Lutning är "
-"lutningsvinkeln mot horisontalplanet. Du har möjlighet att ange vilken typ "
-"av lutningsvärde du vill ha: grader eller procentuell lutning."
+"Skapar en lutningskarta från ett höjdraster som stöds av GDAL. Lutningen är "
+"vinkeln mot horisontalplanet. Du kan ange om lutningen ska uttryckas i "
+"grader eller procent."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2147
 msgid "**Ratio of vertical units to horizontal**"
-msgstr "**Förhållandet mellan vertikala enheter och horisontella**"
+msgstr "**Förhållandet mellan vertikala och horisontella enheter**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2153
 msgid "**Express slope as percent (instead of degrees)**"
@@ -2436,20 +2413,20 @@ msgstr "``AS_PERCENT``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2158
 msgid "Express slope as percent instead of degrees"
-msgstr "Uttryck lutning som procent istället för grader"
+msgstr "Ange lutningen i procent i stället för grader"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2171
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2230
 msgid "**Slope**"
-msgstr "**Slope**"
+msgstr "**Lutning**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2238
 msgid "**Algorithm ID**: ``gdal:slope``"
-msgstr "**Algoritm-ID**: ``gdal:sluttning``"
+msgstr "**Algoritm-ID**: ``gdal:slope``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2248
 msgid "Terrain Ruggedness Index (TRI)"
-msgstr "Index för terrängens robusthet (TRI)"
+msgstr "Terrängens ojämnhetsindex (TRI)"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2249
 msgid ""
@@ -2457,29 +2434,29 @@ msgid ""
 "stands for Terrain Ruggedness Index, which is defined as the mean difference"
 " between a central pixel and its surrounding cells."
 msgstr ""
-"Ger ett raster med enstaka band med värden som beräknats från höjden. TRI "
-"står för Terrain Ruggedness Index, som definieras som den genomsnittliga "
-"skillnaden mellan en central pixel och dess omgivande celler."
+"Skapar ett enbandsraster med värden som beräknats från höjden. TRI står för "
+"Terrain Ruggedness Index och definieras som medelskillnaden mellan en "
+"central pixel och dess omgivande celler."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2291
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2342
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2403
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2454
 msgid "**Terrain Ruggedness Index**"
-msgstr "**Terrains robusthetsindex**"
+msgstr "**Terrängens ojämnhetsindex**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2345
 msgid "Output ruggedness raster. The value -9999 is used as NoData value."
 msgstr ""
-"Raster för utmatningens robusthet. Värdet -9999 används som NoData-värde."
+"Raster med ojämnhet som utdata. Värdet -9999 används som NoData-värde."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2351
 msgid "**Algorithm ID**: ``gdal:triterrainruggednessindex``"
-msgstr "**Algoritm ID**: ``gdal:triterrainruggednessindex``"
+msgstr "**Algoritm-ID**: ``gdal:triterrainruggednessindex``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2361
 msgid "Topographic Position Index (TPI)"
-msgstr "Index för topografisk position (TPI)"
+msgstr "Topografiskt positionsindex (TPI)"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2362
 msgid ""
@@ -2487,17 +2464,17 @@ msgid ""
 "stands for Topographic Position Index, which is defined as the difference "
 "between a central pixel and the mean of its surrounding cells."
 msgstr ""
-"Utmatar ett raster med enstaka band med värden som beräknats från höjden. "
-"TPI står för Topographic Position Index, som definieras som skillnaden "
-"mellan en central pixel och medelvärdet av dess omgivande celler."
+"Skapar ett enbandsraster med värden som beräknats från höjden. TPI står för "
+"Topographic Position Index och definieras som skillnaden mellan en central "
+"pixel och medelvärdet för dess omgivande celler."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2396
 msgid "The number of the band to use for elevation values"
-msgstr "Numret på det band som ska användas för höjdvärden"
+msgstr "Numret på det band som ska användas för höjdvärdena"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2457
 msgid "Output raster."
-msgstr "Utgångsraster."
+msgstr "Raster med utdata."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2462
 msgid "**Algorithm ID**: ``gdal:tpitopographicpositionindex``"
