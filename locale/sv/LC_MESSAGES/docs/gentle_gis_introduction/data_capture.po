@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -80,6 +80,14 @@ msgstr ""
 "medan **attributen** för en vektorfunktion beskriver dess **egenskaper** "
 "(färg, storlek, ålder etc.)."
 
+#: ../../docs/gentle_gis_introduction/data_capture.rst:21
+msgid ""
+"In this section we will look more closely at the process of creating and "
+"editing vector data --- both the geometry and attributes of vector features."
+msgstr ""
+"I det här avsnittet tittar vi närmare på hur man skapar och redigerar "
+"vektordata, både vektorobjektens geometri och attribut."
+
 #: ../../docs/gentle_gis_introduction/data_capture.rst:25
 msgid "How does GIS digital data get stored?"
 msgstr "Hur lagras digitala GIS-data?"
@@ -99,6 +107,26 @@ msgstr ""
 " en JPEG-bild i formatet :file:`.jpg`, i ordbehandlingsprogram kan du spara "
 "ditt dokument som ett OpenDocument i formatet :file:`.odt` eller ett Word-"
 "dokument i formatet :file:`.doc` osv."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:33
+msgid ""
+"Just like these other applications, GIS Applications can store their data in"
+" files on the computer hard disk. There are a number of different file "
+"formats for GIS data, but the most common one is probably the 'shape file'. "
+"The name is a little odd in that although we call it a shape file "
+"(singular), it actually consists of at least three different files that work"
+" together to store your digital vector data, as shown in "
+":numref:`table_shapefile`."
+msgstr ""
+"Precis som andra program kan GIS-program lagra sina data i filer på datorns "
+"hårddisk. Det finns flera filformat för GIS-data, men det vanligaste är "
+"förmodligen shapefilen. Namnet är lite märkligt eftersom det som vi kallar "
+"en shapefil i själva verket består av minst tre olika filer som tillsammans "
+"lagrar dina digitala vektordata, vilket visas i :numref:`table_shapefile`."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:42
+msgid "The Basic Files that make up a 'Shapefile'"
+msgstr "De grundläggande filerna som utgör en shapefil"
 
 #: ../../docs/gentle_gis_introduction/data_capture.rst:45
 msgid "Extension"
@@ -295,6 +323,20 @@ msgstr ""
 "punktgeometri är meningsfullt här eftersom varje prov som tas representerar "
 "förhållandena på en mycket specifik plats."
 
+#: ../../docs/gentle_gis_introduction/data_capture.rst:134
+msgid ""
+"For the attributes we would want a **field** for each thing that describes "
+"the sample site. So we may end up with an attribute table that looks "
+"something like :numref:`table_river_attributes`."
+msgstr ""
+"För attributen vill vi ha ett **fält** för varje egenskap som beskriver "
+"provtagningsplatsen. Vi kan då få en attributtabell som ser ut ungefär som "
+":numref:`table_river_attributes`."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:140
+msgid "River Attributes"
+msgstr "Attribut för vattendrag"
+
 #: ../../docs/gentle_gis_introduction/data_capture.rst:143
 msgid "SampleNo"
 msgstr "Provnr"
@@ -395,6 +437,18 @@ msgstr "Hög"
 msgid "Victor"
 msgstr "Victor"
 
+#: ../../docs/gentle_gis_introduction/data_capture.rst:152
+msgid ""
+"Drawing a table like :numref:`table_river_attributes` before you create your"
+" vector layer will let you decide what attribute fields (columns) you will "
+"need. Note that the geometry (positions where samples were taken) is not "
+"shown in the attribute table --- the GIS Application stores it separately!"
+msgstr ""
+"Om du ritar upp en tabell som :numref:`table_river_attributes` innan du "
+"skapar vektorlagret kan du avgöra vilka attributfält (kolumner) du behöver. "
+"Observera att geometrin, alltså positionerna där proverna togs, inte visas i"
+" attributtabellen. GIS-programmet lagrar den separat!"
+
 #: ../../docs/gentle_gis_introduction/data_capture.rst:158
 msgid "Creating an empty shapefile"
 msgstr "Skapa en tom shapefil"
@@ -432,6 +486,21 @@ msgstr ""
 "uppgifter i ett formulär. Först väljer du geometrityp och sedan lägger du "
 "till attributfälten."
 
+#: ../../docs/gentle_gis_introduction/data_capture.rst:178
+msgid ""
+"Next you will add fields to the attribute table. Normally we give field "
+"names that are short, have no spaces and indicate what type of information "
+"is being stored in that field. Example field names may be 'pH', "
+"'RoofColour', 'RoadType' and so on. As well as choosing a name for each "
+"field, you need to indicate how the information should be stored in that "
+"field --- i.e. is it a number, a word or a sentence, or a date?"
+msgstr ""
+"Nu ska du lägga till fält i attributtabellen. Fältnamn brukar vara korta, "
+"sakna blanksteg och ange vilken typ av information som lagras i fältet. "
+"Exempel på fältnamn är 'pH', 'RoofColour' och 'RoadType'. Förutom att välja "
+"namn för varje fält behöver du ange hur informationen ska lagras, exempelvis"
+" som ett tal, ett ord, en mening eller ett datum."
+
 #: ../../docs/gentle_gis_introduction/data_capture.rst:185
 msgid ""
 "Computer programs usually call information that is made up of words or "
@@ -441,6 +510,18 @@ msgstr ""
 "Datorprogram kallar vanligtvis information som består av ord eller meningar "
 "för \"**strings**\", så om du behöver lagra något som ett gatunamn eller "
 "namnet på en flod ska du använda \"String\" som fälttyp."
+
+#: ../../docs/gentle_gis_introduction/data_capture.rst:189
+msgid ""
+"The shapefile format allows you to store the numeric field information as "
+"either a whole number (**integer**) or a decimal number (**floating point**)"
+" --- so you need to think before hand whether the numeric data you are going"
+" to capture will have decimal places or not."
+msgstr ""
+"Shapefilsformatet låter dig lagra numeriska fält som antingen heltal "
+"(**integer**) eller decimaltal (**floating point**). Du behöver därför i "
+"förväg tänka på om de numeriska data du ska registrera kommer att ha "
+"decimaler eller inte."
 
 #: ../../docs/gentle_gis_introduction/data_capture.rst:194
 msgid ""
