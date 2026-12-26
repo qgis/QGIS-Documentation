@@ -52,8 +52,8 @@ msgid ""
 "a given vector dataset. QGIS includes many useful tools for statistical "
 "analysis."
 msgstr ""
-"Spatial statistik gör att du kan analysera och förstå vad som händer i en "
-"given vektordatauppsättning. QGIS innehåller många användbara verktyg för "
+"Med rumslig statistik kan du analysera och förstå mönster i en "
+"vektordatauppsättning. QGIS innehåller många användbara verktyg för "
 "statistisk analys."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:11
@@ -61,8 +61,8 @@ msgid ""
 "**The goal for this lesson:** To know how to use QGIS' spatial statistics "
 "tools within the :guilabel:`Processing Toolbox`."
 msgstr ""
-"**Målet för den här lektionen:** Att veta hur man använder QGIS spatiala "
-"statistikverktyg i verktygslådan :guilabel:`Processing Toolbox`."
+"**Målet för den här lektionen:** Att lära dig använda QGIS verktyg för "
+"rumslig statistik i :guilabel:`Processing Toolbox`."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:15
 msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Create a Test Dataset"
@@ -96,8 +96,8 @@ msgid ""
 "Add your ``roads`` dataset, as well as ``srtm_41_19`` (elevation data) found"
 " in :file:`exercise_data/raster/SRTM/`."
 msgstr ""
-"Lägg till din ``roads``-datauppsättning samt ``rtm_41_19`` (höjddata) som "
-"finns i :file:`exercise_data/raster/SRTM/`."
+"Lägg till datauppsättningen ``roads`` och höjddatauppsättningen "
+"``srtm_41_19`` som finns i :file:`exercise_data/raster/SRTM/`."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:28
 msgid ""
@@ -121,9 +121,9 @@ msgid ""
 "to generate an area enclosing all the roads by selecting ``Convex Hull`` as "
 "the :guilabel:`Geometry Type`:"
 msgstr ""
-"Använd verktyget :menuselection:`Vektorgeometri --> Minimum bounding "
-"geometry` för att generera ett område som omsluter alla vägar genom att "
-"välja ``Convex Hull`` som :guilabel:`Geometrityp`:"
+"Använd verktyget :menuselection:`Vector Geometry --> Minimum bounding "
+"geometry` för att skapa ett område som omsluter alla vägar. Välj ``Convex "
+"Hull`` som :guilabel:`Geometry Type`:"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:43
 msgid ""
@@ -165,8 +165,8 @@ msgid ""
 "If needed, move the generated random point to the top of the legend to see "
 "them better:"
 msgstr ""
-"Om det behövs kan du flytta den genererade slumpmässiga punkten till toppen "
-"av förklaringen för att se dem bättre:"
+"Flytta vid behov de slumpmässiga punkterna överst i lagerlistan så att de "
+"syns bättre:"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:71
 msgid "Sampling the data"
@@ -179,10 +179,10 @@ msgid ""
 "tool samples the raster at the locations of the points and adds the raster "
 "values in new field(s) depending on the number of bands in the raster."
 msgstr ""
-"För att skapa en provdatauppsättning från rastret måste du använda "
-"algoritmen :menuselection:`Raster Analysis --> Sample raster values`. Detta "
-"verktyg samplar rastret på punkternas platser och lägger till rastervärdena "
-"i nya fält beroende på antalet band i rastret."
+"För att skapa en provdatauppsättning från rastret använder du algoritmen "
+":menuselection:`Raster Analysis --> Sample raster values`. Verktyget hämtar "
+"rastervärdena vid punkternas positioner och lägger till dem i nya fält. "
+"Antalet fält beror på hur många band rastret har."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:77
 msgid "Open the :guilabel:`Sample raster values` algorithm dialog"
@@ -195,10 +195,9 @@ msgid ""
 "field is ``rvalue_N``, where ``N`` is the number of the raster band. You can"
 " change the name of the prefix if you want."
 msgstr ""
-"Välj ``Random_points`` som det lager som innehåller provtagningspunkter och "
-"SRTM-rastret som det band som värdena ska hämtas från. Standardnamnet på det"
-" nya fältet är ``rvalue_N``, där ``N`` är numret på rasterbandet. Du kan "
-"ändra namnet på prefixet om du vill."
+"Välj ``Random_points`` som lager med provtagningspunkter och SRTM-rastret "
+"som källa till värdena. Det nya fältet får som standard namnet ``rvalue_N``,"
+" där ``N`` är rasterbandets nummer. Du kan ändra prefixet om du vill."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:87
 msgid "Press :guilabel:`Run`"
@@ -210,9 +209,9 @@ msgid ""
 "table of the ``Sampled Points`` layer. They will be in a new field with the "
 "name you have chosen."
 msgstr ""
-"Nu kan du kontrollera samplingsdata från rasterfilen i attributtabellen för "
-"lagret ``Sampled Points``. De kommer att finnas i ett nytt fält med det namn"
-" du har valt."
+"Nu kan du granska de samplade värdena från rasterfilen i attributtabellen "
+"för lagret ``Sampled Points``. Värdena finns i ett nytt fält med det namn du"
+" valde."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:93
 msgid "A possible sample layer is shown here:"
@@ -272,8 +271,8 @@ msgid ""
 "The :guilabel:`Statistics` Panel will be automatically updated with the "
 "calculated statistics:"
 msgstr ""
-"Panelen :guilabel:`Statistics` kommer automatiskt att uppdateras med den "
-"beräknade statistiken:"
+"Panelen :guilabel:`Statistics` uppdateras automatiskt med den beräknade "
+"statistiken:"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:122
 msgid ""
@@ -293,7 +292,7 @@ msgstr "Stäng :guilabel:`Statistics`-panelen när du är klar"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:128
 msgid "Many different statistics are available:"
-msgstr "Många olika statistiska uppgifter finns tillgängliga:"
+msgstr "Flera olika statistiska mått finns tillgängliga:"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:130
 msgid "Count"
@@ -305,7 +304,7 @@ msgstr "Antalet prover/värden."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:133
 msgid "Sum"
-msgstr "Sum"
+msgstr "Summa"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:134
 msgid "The values added together."
@@ -313,15 +312,13 @@ msgstr "Värdena läggs samman."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:136
 msgid "Mean"
-msgstr "Genomsnitt"
+msgstr "Medelvärde"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:137
 msgid ""
 "The mean (average) value is simply the sum of the values divided by the "
 "number of values."
-msgstr ""
-"Medelvärdet (genomsnittet) är helt enkelt summan av värdena dividerat med "
-"antalet värden."
+msgstr "Medelvärdet är summan av värdena dividerad med antalet värden."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:140
 msgid "Median"
@@ -339,7 +336,7 @@ msgstr ""
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:145
 msgid "St Dev (pop)"
-msgstr "St Dev (pop)"
+msgstr "Standardavvikelse (population)"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:146
 msgid ""
@@ -361,19 +358,19 @@ msgstr "Det lägsta värdet."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:155
 msgid "Maximum"
-msgstr "Maximal"
+msgstr "Maximum"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:156
 msgid "The maximum value."
-msgstr "Det maximala värdet."
+msgstr "Det högsta värdet."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:158
 msgid "Range"
-msgstr "Intervall"
+msgstr "Variationsbredd"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:159
 msgid "The difference between the minimum and maximum values."
-msgstr "Skillnaden mellan minimi- och maximivärdena."
+msgstr "Skillnaden mellan det lägsta och det högsta värdet."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:161
 msgid "Q1"
@@ -381,7 +378,7 @@ msgstr "Q1"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:162
 msgid "First quartile of the data."
-msgstr "Första kvartilen av uppgifterna."
+msgstr "Datamaterialets första kvartil."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:164
 msgid "Q3"
@@ -389,7 +386,7 @@ msgstr "Q3"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:165
 msgid "Third quartile of the data."
-msgstr "Tredje kvartilen av uppgifterna."
+msgstr "Datamaterialets tredje kvartil."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:167
 msgid "Missing (null) values"
@@ -434,11 +431,11 @@ msgstr "Spara det nya lagret som ``distance_points`` i önskat format."
 msgid ""
 "To generate statistics on the distances between points in the two layers:"
 msgstr ""
-"För att generera statistik över avstånden mellan punkter i de två lagren:"
+"Så här skapar du statistik över avstånden mellan punkterna i de två lagren:"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:186
 msgid "Open the :menuselection:`Vector Analysis --> Distance matrix` tool."
-msgstr "Öppna verktyget :menuselection:`Vektoranalys --> Avståndsmatris`."
+msgstr "Öppna verktyget :menuselection:`Vector Analysis --> Distance matrix`."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:187
 msgid ""
@@ -450,22 +447,20 @@ msgstr ""
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:189
 msgid "Set their ``id`` field as unique field references"
-msgstr "Ange deras fält ``id`` som unika fältreferenser"
+msgstr "Ange fältet ``id`` som unikt referensfält för respektive lager."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:190
 msgid ""
 "Change the :guilabel:`Output matrix type` option into :guilabel:`Summary "
 "distance matrix`."
 msgstr ""
-"Ändra alternativet :guilabel:`Output matrix type` till :guilabel:`Summary "
-"distance matrix`."
+"Ändra :guilabel:`Output matrix type` till :guilabel:`Summary distance "
+"matrix`."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:191
 msgid ""
 "set value of :guilabel:`Use only the nearest (k) target points` to ``2``."
-msgstr ""
-"ställ in värdet för :guilabel:`Use only the nearest (k) target points` till "
-"``2``."
+msgstr "Ställ in :guilabel:`Use only the nearest (k) target points` på ``2``."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:192
 msgid ""
@@ -524,7 +519,7 @@ msgstr "För att göra en närmaste granne-analys av ett punktlager:"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:220
 msgid "Choose :menuselection:`Vector analysis --> Nearest neighbor analysis`."
-msgstr "Välj :menuselection:`Vektoranalys --> Närmaste granne analys`."
+msgstr "Välj :menuselection:`Vector analysis --> Nearest neighbor analysis`."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:222
 msgid ""
@@ -546,7 +541,7 @@ msgstr "Klicka på den blå länken för att öppna ``html``-sidan med resultate
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:236
 msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Mean Coordinates"
-msgstr ":abbr:`★☆☆ (Grundläggande nivå)` Följ med: Genomsnittliga koordinater"
+msgstr ":abbr:`★☆☆ (Basic level)` Följ med: Medelkoordinater"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:238
 msgid "To get the mean coordinates of a dataset:"
@@ -554,7 +549,7 @@ msgstr "För att få fram medelkoordinaterna för en dataset:"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:240
 msgid "Start :menuselection:`Vector analysis --> Mean coordinate(s)`"
-msgstr "Start :menuselection:`Vektoranalys --> Medelkoordinat(er)`"
+msgstr "Starta :menuselection:`Vector analysis --> Mean coordinate(s)`"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:241
 msgid ""
@@ -591,8 +586,8 @@ msgid ""
 "As you can see, the mean coordinates (pink point) and the center of the "
 "study area (in green) don't necessarily coincide."
 msgstr ""
-"Som du kan se sammanfaller inte nödvändigtvis medelkoordinaterna (rosa "
-"punkt) och studieområdets centrum (i grönt)."
+"Som du ser sammanfaller medelkoordinaterna (rosa punkt) inte nödvändigtvis "
+"med studieområdets mittpunkt (grön)."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:255
 msgid ""
@@ -600,9 +595,9 @@ msgid ""
 "the center of the square) while the mean coordinates represent the average "
 "of all node coordinates."
 msgstr ""
-"Centroiden är lagrets barycentrum (barycentrum i en kvadrat är kvadratens "
-"centrum) medan medelkoordinaterna representerar genomsnittet av alla "
-"nodkoordinater."
+"Centroiden är lagrets geometriska tyngdpunkt. För en kvadrat är det "
+"kvadratens mittpunkt. Medelkoordinaterna är däremot medelvärdet av alla "
+"noders koordinater."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:263
 msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Image Histograms"
@@ -615,9 +610,9 @@ msgid ""
 "available in the :guilabel:`Layer Properties` dialog of any image layer "
 "(raster dataset)."
 msgstr ""
-"Histogrammet för en datauppsättning visar fördelningen av dess värden. Det "
-"enklaste sättet att visa detta i QGIS är via bildhistogrammet, som finns i "
-"dialogrutan :guilabel:`Lageregenskaper` för alla bildlager (rasterdataset)."
+"Ett histogram visar hur värdena i en datauppsättning fördelar sig. I QGIS "
+"ser du detta enklast i bildens histogram, som finns i dialogrutan "
+":guilabel:`Layer Properties` för alla bildlager (rasterdatauppsättningar)."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:270
 msgid ""
@@ -634,9 +629,9 @@ msgid ""
 ":guilabel:`Compute Histogram` button to generate the graphic. You will see a"
 " graph that shows the frequency distribution for the raster values."
 msgstr ""
-"Välj fliken :guilabel:`Histogram`. Du kan behöva klicka på knappen "
-":guilabel:`Compute Histogram` för att generera grafiken. Du kommer att se en"
-" graf som visar frekvensfördelningen för rastervärdena."
+"Välj fliken :guilabel:`Histogram`. Du kan behöva klicka på "
+":guilabel:`Compute Histogram` för att skapa diagrammet. Du ser då en graf "
+"som visar rastervärdenas frekvensfördelning."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:282
 msgid ""
@@ -667,11 +662,10 @@ msgid ""
 "vertically. By zooming in to cover everything but the peak at ``0``, you "
 "will see more details:"
 msgstr ""
-"Medelvärdet är ``332,8`` (uppskattat till 324,3), och det maximala värdet är"
-" ``1699`` (uppskattat till 1548)! Du kan zooma in i histogrammet. Eftersom "
-"det finns många pixlar med värdet ``0`` ser histogrammet ut att vara "
-"komprimerat vertikalt. Genom att zooma in så att allt utom toppen vid ``0`` "
-"täcks, ser du fler detaljer:"
+"Medelvärdet är ``332,8`` (uppskattat till 324,3) och det högsta värdet är "
+"``1699`` (uppskattat till 1548)! Du kan zooma i histogrammet. Eftersom många"
+" pixlar har värdet ``0`` ser histogrammet hoptryckt ut i höjdled. Zooma in "
+"så att du ser allt utom toppen vid ``0`` för att få fler detaljer:"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:300
 msgid ""
@@ -680,10 +674,11 @@ msgid ""
 " the :guilabel:`Min / Max Value Settings` menu. Choose "
 "|radioButtonOn|:guilabel:`Min / max` and click on :guilabel:`Apply`."
 msgstr ""
-"Om medel- och maxvärdena inte är desamma som ovan kan det bero på "
-"beräkningen av min/max-värdet. Öppna fliken :guilabel:`Symbology` och "
-"expandera menyn :guilabel:`Min / Max Value Settings`. Välj "
-"|radioButtonOn|:guilabel:`Min / max` och klicka på :guilabel:`Apply`."
+"Om medelvärdet och det högsta värdet skiljer sig från dem ovan kan det bero "
+"på hur minimi- och maximivärdena beräknas. Öppna fliken "
+":guilabel:`Symbology` och fäll ut menyn :guilabel:`Min / Max Value "
+"Settings`. Välj |radioButtonOn|:guilabel:`Min / max` och klicka på "
+":guilabel:`Apply`."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:393
 msgid "radioButtonOn"
@@ -699,7 +694,7 @@ msgstr ""
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:312
 msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Spatial Interpolation"
-msgstr ":abbr:`★☆☆ (Grundläggande nivå)` Följ med: Spatial interpolation"
+msgstr ":abbr:`★☆☆ (Basic level)` Följ med: Rumslig interpolation"
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:314
 msgid ""
@@ -817,8 +812,8 @@ msgid ""
 "This is a better representation of the terrain, due to the greater density "
 "of sample points. Remember, larger samples give better results."
 msgstr ""
-"Detta är en bättre representation av terrängen, eftersom provpunkterna har "
-"större täthet. Kom ihåg att större stickprov ger bättre resultat."
+"Det här ger en bättre återgivning av terrängen eftersom provpunkterna ligger"
+" tätare. Kom ihåg att större stickprov ger bättre resultat."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:369
 msgid "In Conclusion"
@@ -829,8 +824,8 @@ msgid ""
 "QGIS has a number of tools for analyzing the spatial statistical properties "
 "of datasets."
 msgstr ""
-"QGIS har ett antal verktyg för att analysera de spatiala statistiska "
-"egenskaperna hos datauppsättningar."
+"QGIS har flera verktyg för att analysera datauppsättningars rumsliga "
+"statistiska egenskaper."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:376
 msgid "What's Next?"
