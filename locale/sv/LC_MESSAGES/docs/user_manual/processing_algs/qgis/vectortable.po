@@ -41,15 +41,15 @@ msgstr "Vektortabell"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:14
 msgid "Add autoincremental field"
-msgstr "Lägg till autoinkrementellt fält"
+msgstr "Lägg till ett automatiskt numrerat fält"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:15
 msgid ""
 "Adds a new integer field to a vector layer, with a sequential value for each"
 " feature."
 msgstr ""
-"Lägger till ett nytt heltalsfält till ett vektorlager, med ett sekventiellt "
-"värde för varje objekt."
+"Lägger till ett heltalsfält i ett vektorlager med ett löpnummer för varje "
+"objekt."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:18
 msgid ""
@@ -57,9 +57,8 @@ msgid ""
 "attribute is not added to the input layer but a new layer is generated "
 "instead."
 msgstr ""
-"Detta fält kan användas som ett unikt ID för objekten i lagret. Det nya "
-"attributet läggs inte till i inmatningslagret utan ett nytt lager genereras "
-"istället."
+"Fältet kan användas som ett unikt ID för lagrets objekt. Ett nytt lager "
+"skapas i stället för att attributet läggs till i indatalagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:22
 msgid ""
@@ -67,9 +66,8 @@ msgid ""
 "Optionally, the incremental series can be based on grouping fields and a "
 "sort order for features can also be specified."
 msgstr ""
-"Det initiala startvärdet för den inkrementella serien kan specificeras. Som "
-"tillval kan den inkrementella serien baseras på grupperingsfält och en "
-"sorteringsordning för funktioner kan också anges."
+"Du kan ange startvärdet för nummerserien. Du kan också basera serien på "
+"grupperingsfält och ange en sorteringsordning för objekten."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:28
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:149
@@ -217,7 +215,7 @@ msgstr "Beskrivning"
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1161
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1234
 msgid "**Input layer**"
-msgstr "**Inmatningslager**"
+msgstr "**Indatalager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:40
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:162
@@ -247,17 +245,17 @@ msgstr "``INPUT``"
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1163
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1236
 msgid "[vector: any]"
-msgstr "[vektor: vilken som helst]"
+msgstr "[vektor: valfri]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:42
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1237
 msgid "The input vector layer."
-msgstr "Ingångsvektorlagret."
+msgstr "Vektorlagret med indata."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:43
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:165
 msgid "**Field name**"
-msgstr "**Fältets namn**"
+msgstr "**Fältnamn**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:44
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:166
@@ -284,15 +282,15 @@ msgstr "[sträng]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:47
 msgid "Default: 'AUTO'"
-msgstr "Standard: \"AUTO"
+msgstr "Standard: 'AUTO'"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:48
 msgid "Name of the field with autoincremental values"
-msgstr "Namn på fältet med autoinkrementella värden"
+msgstr "Namnet på fältet med automatiskt numrerade värden"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:49
 msgid "**Start values at**"
-msgstr "**Startvärden vid**"
+msgstr "**Startvärde**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:51
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:59
@@ -334,7 +332,7 @@ msgstr "Standard: 0"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:56
 msgid "Choose the initial number of the incremental count"
-msgstr "Välj det inledande numret för den stegvisa räkningen"
+msgstr "Välj startvärdet för nummerserien"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:57
 msgid "**Modulus value**"
@@ -349,8 +347,8 @@ msgid ""
 "Specifying an optional modulus value will restart the count to START "
 "whenever the field value reaches the modulus value. ``0`` means no restart."
 msgstr ""
-"Om du anger ett valfritt modulusvärde startar räkningen om till START när "
-"fältvärdet når modulusvärdet. ``0`` innebär ingen omstart."
+"Om du anger ett modulusvärde börjar räkningen om från START när fältvärdet "
+"når modulusvärdet. ``0`` innebär att räkningen inte börjar om."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:66
 msgid "**Group values by**"
@@ -372,13 +370,12 @@ msgid ""
 " a separate count is processed for each value returned by the combination of"
 " these fields."
 msgstr ""
-"Välj grupperingsfält: istället för en enda räkning för hela lagret, görs en "
-"separat räkning för varje värde som returneras genom kombinationen av dessa "
-"fält."
+"Välj grupperingsfält. I stället för en enda nummerserie för hela lagret "
+"skapas en separat serie för varje värdekombination i fälten."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:75
 msgid "**Sort expression**"
-msgstr "**Sortera uttryck**"
+msgstr "**Sorteringsuttryck**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:78
 msgid "``SORT_EXPRESSION``"
@@ -395,8 +392,8 @@ msgid ""
 "Use an expression to sort the features in the layer either globally or if "
 "set, based on group fields."
 msgstr ""
-"Använd ett uttryck för att sortera objekten i lagret antingen globalt eller,"
-" om det är inställt, baserat på gruppfält."
+"Använd ett uttryck för att sortera objekten i hela lagret eller inom "
+"grupperingsfälten om sådana har angetts."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:82
 msgid "**Sort ascending**"
@@ -415,19 +412,19 @@ msgstr "[boolean]"
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:86
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:862
 msgid "Default: True"
-msgstr "Standard: Sann"
+msgstr "Standard: True"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:87
 msgid ""
 "When a ``sort expression`` is set, use this option to control the order in "
 "which features are assigned values."
 msgstr ""
-"När ett \"sorteringsuttryck\" har angetts kan du använda det här "
-"alternativet för att styra i vilken ordning funktioner tilldelas värden."
+"När ett ``sort expression`` har angetts kan du använda alternativet för att "
+"styra i vilken ordning objekten tilldelas värden."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:90
 msgid "**Sort nulls first**"
-msgstr "**Sortera nollor först**"
+msgstr "**Sortera NULL först**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:91
 msgid "``SORT_NULLS_FIRST``"
@@ -435,20 +432,20 @@ msgstr "``SORT_NULLS_FIRST``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:94
 msgid "Default: False"
-msgstr "Standard: Falsk"
+msgstr "Standard: False"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:95
 msgid ""
 "When a ``sort expression`` is set, use this option to set whether *Null* "
 "values are counted first or last."
 msgstr ""
-"När ett \"sorteringsuttryck\" har angetts kan du använda det här "
-"alternativet för att ange om *Null*-värden ska räknas först eller sist."
+"När ett ``sort expression`` har angetts kan du välja om *Null*-värden ska "
+"räknas först eller sist."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:98
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:123
 msgid "**Incremented**"
-msgstr "**Inkrementellt**"
+msgstr "**Löpnumrerat**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:99
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:124
@@ -500,7 +497,7 @@ msgstr "``OUTPUT``"
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1245
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1268
 msgid "[same as input]"
-msgstr "[samma som inmatning]"
+msgstr "[samma som indata]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:102
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:220
@@ -521,8 +518,8 @@ msgid ""
 "Specify the output vector layer with the auto increment field. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange utmatningsvektorskiktet med fältet för automatisk ökning. :ref:`En av "
-"<output_parameter_widget>`:"
+"Ange vektorlagret med utdata och det automatiskt numrerade fältet. :ref:`Ett"
+" av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 #: ../../docs/user_manual/processing_algs/algs_include.rst:4
@@ -537,7 +534,7 @@ msgstr "Spara till fil…"
 #: ../../docs/user_manual/processing_algs/algs_include.rst:5
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid "Save to Geopackage…"
-msgstr "Spara till Geopackage…"
+msgstr "Spara till GeoPackage…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 #: ../../docs/user_manual/processing_algs/algs_include.rst:7
@@ -546,7 +543,7 @@ msgstr "Spara till databastabell…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:7
 msgid "Append to Layer…"
-msgstr "Lägg till lager…"
+msgstr "Lägg till i lager…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
@@ -567,11 +564,11 @@ msgstr "Här kan du också ändra filkodningen."
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1182
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1255
 msgid "Outputs"
-msgstr "Utgångar"
+msgstr "Utdata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:126
 msgid "Vector layer with auto incremental field"
-msgstr "Vektorlager med automatiskt inkrementellt fält"
+msgstr "Vektorlager med automatiskt numrerat fält"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:129
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:246
@@ -591,7 +588,7 @@ msgstr "Python-kod"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:131
 msgid "**Algorithm ID**: ``native:addautoincrementalfield``"
-msgstr "**Algoritm-ID**: ```native:addautoincrementalfield``"
+msgstr "**Algoritm-ID**: ``native:addautoincrementalfield``"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid ""
@@ -600,10 +597,10 @@ msgid ""
 "and values. See :ref:`processing_console` for details on how to run "
 "processing algorithms from the Python console."
 msgstr ""
-"*algoritm id* visas när du håller muspekaren över algoritmen i verktygslådan"
-" Processing Toolbox. I *parameter dictionary* finns parameternamn och "
-"värden. Se :ref:`processing_console` för information om hur du kör "
-"bearbetningsalgoritmer från Python-konsolen."
+"*Algoritmens ID* visas när du håller muspekaren över algoritmen i "
+"verktygslådan för bearbetning. *Parameter dictionary* innehåller "
+"parameternamn och värden. Se :ref:`processing_console` för information om "
+"hur du kör bearbetningsalgoritmer från Python-konsolen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:141
 msgid "Add field to attributes table"
@@ -611,7 +608,7 @@ msgstr "Lägg till fält i attributtabellen"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:142
 msgid "Adds a new field to a vector layer."
-msgstr "Lägger till ett nytt fält till ett vektorlager."
+msgstr "Lägger till ett nytt fält i ett vektorlager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:144
 msgid ""
@@ -624,12 +621,12 @@ msgid ""
 "The new attribute is not added to the input layer but a new layer is "
 "generated instead."
 msgstr ""
-"Det nya attributet läggs inte till i inmatningslagret utan ett nytt lager "
-"genereras i stället."
+"Ett nytt lager skapas i stället för att attributet läggs till i "
+"indatalagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:164
 msgid "The input layer"
-msgstr "Det ingående lagret"
+msgstr "Indatalagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:168
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:472
@@ -655,7 +652,7 @@ msgstr "[uppräkning]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:174
 msgid "Type of the new field. You can choose between:"
-msgstr "Typ av det nya fältet. Du kan välja mellan:"
+msgstr "Datatyp för det nya fältet. Du kan välja mellan:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:176
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:480
@@ -665,7 +662,7 @@ msgstr "0 --- Heltal (32 bitar)"
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:177
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:481
 msgid "1 --- Decimal (double)"
-msgstr "1 --- Decimal (dubbel)"
+msgstr "1 --- Decimaltal (dubbelprecision)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:178
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:482
@@ -676,7 +673,7 @@ msgstr "2 --- Text (sträng)"
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:179
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:483
 msgid "3 --- Boolean"
-msgstr "3 --- Boolean"
+msgstr "3 --- Boolesk"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:180
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:484
@@ -715,7 +712,7 @@ msgstr "9 --- Heltalslista"
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:490
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:844
 msgid "10 --- Decimal (double) List"
-msgstr "10 --- Decimal (dubbel) Lista"
+msgstr "10 --- Lista med decimaltal (dubbelprecision)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:188
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:492
@@ -753,11 +750,11 @@ msgstr "``FIELD_PRECISION``"
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:199
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:503
 msgid "Precision of the field. Useful with Float field type."
-msgstr "Precision för fältet. Användbar med fälttypen Float."
+msgstr "Fältets precision. Användbart för fält av typen Float."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:200
 msgid "**Field alias**"
-msgstr "**alias för fält**"
+msgstr "**Fältalias**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:204
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:212
@@ -792,25 +789,25 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:216
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:240
 msgid "**Added**"
-msgstr "**Tillägg**"
+msgstr "**Tillagt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:221
 msgid ""
 "Specify the output vector layer. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Ange det utgående vektorlagret. :ref:`En av <output_parameter_widget>`:"
+"Ange vektorlagret med utdata. :ref:`Ett av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:243
 msgid "Vector layer with new field added"
-msgstr "Vektorlager med nytt fält tillagt"
+msgstr "Vektorlager med ett nytt fält"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:248
 msgid "**Algorithm ID**: ``native:addfieldtoattributestable``"
-msgstr "**Algoritm-ID**: ```native:addfieldtoattributestable``"
+msgstr "**Algoritm-ID**: ``native:addfieldtoattributestable``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:258
 msgid "Add unique value index field"
-msgstr "Lägg till indexfält för unikt värde"
+msgstr "Lägg till ett indexfält för unika värden"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:259
 msgid "Takes a vector layer and an attribute and adds a new numeric field."
@@ -824,22 +821,21 @@ msgid ""
 "features with the same value for the attribute will have the same value in "
 "the new numeric field."
 msgstr ""
-"Värdena i det här fältet motsvarar värdena i det angivna attributet, så "
-"funktioner med samma värde för attributet kommer att ha samma värde i det "
-"nya numeriska fältet."
+"Värdena i fältet motsvarar värdena i det angivna attributet. Objekt med "
+"samma attributvärde får därför samma värde i det nya numeriska fältet."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:265
 msgid ""
 "This creates a numeric equivalent of the specified attribute, which defines "
 "the same classes."
 msgstr ""
-"Detta skapar en numerisk motsvarighet till det angivna attributet, som "
-"definierar samma klasser."
+"Detta skapar en numerisk motsvarighet till det angivna attributet med samma "
+"indelning i klasser."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:286
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:383
 msgid "The input layer."
-msgstr "Det ingående lagret."
+msgstr "Indatalagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:287
 msgid "**Class field**"
@@ -858,13 +854,12 @@ msgstr "``FIELD``"
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:749
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1094
 msgid "[tablefield: any]"
-msgstr "[tabellfält: alla]"
+msgstr "[tabellfält: valfritt]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:290
 msgid ""
 "Features that have the same value for this field will get the same index."
-msgstr ""
-"Funktioner som har samma värde för detta fält kommer att få samma index."
+msgstr "Objekt med samma värde i detta fält får samma index."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:292
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:823
@@ -877,7 +872,7 @@ msgstr "Standard: 'NUM_FIELD'"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:297
 msgid "Name of the new field containing the indexes."
-msgstr "Namn på det nya fältet som innehåller indexen."
+msgstr "Namnet på det nya fältet som innehåller indexen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:298
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:335
@@ -889,12 +884,12 @@ msgid ""
 "Vector layer with the numeric field containing indexes. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Vektorlager med det numeriska fältet som innehåller index. :ref:`En av "
+"Vektorlager med det numeriska fält som innehåller indexen. :ref:`Ett av "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Skip Output"
-msgstr "Hoppa över utmatning"
+msgstr "Hoppa över utdata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:310
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:339
@@ -920,9 +915,8 @@ msgid ""
 "Specify the table to contain the summary of the class field mapped to the "
 "corresponding unique value. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Ange den tabell som ska innehålla sammanfattningen av klassfältet som "
-"mappats till motsvarande unika värde. :ref:`One of "
-"<output_parameter_widget>`:"
+"Ange tabellen som ska innehålla en sammanfattning av klassfältet med "
+"motsvarande unika värde. :ref:`Ett av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:338
 msgid "Vector layer with the numeric field containing indexes."
@@ -933,12 +927,11 @@ msgid ""
 "Table with summary of the class field mapped to the corresponding unique "
 "value."
 msgstr ""
-"Tabell med sammanfattning av klassfältet som mappats till motsvarande unika "
-"värde."
+"Tabell med en sammanfattning av klassfältet med motsvarande unika värde."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:348
 msgid "**Algorithm ID**: ``native:adduniquevalueindexfield``"
-msgstr "**Algoritm-ID**: ```native:adduniquevalueindexfield``"
+msgstr "**Algoritm-ID**: ``native:adduniquevalueindexfield``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:358
 msgid "Add X/Y fields to layer"
@@ -950,17 +943,18 @@ msgid ""
 " can be calculated in a different CRS to the layer (e.g. creating "
 "latitude/longitude fields for a layer in a projected CRS)."
 msgstr ""
-"Lägger till X- och Y-fält (eller latitud/longitud) till ett punktlager. "
-"X/Y-fälten kan beräknas i ett annat CRS än lagret (t.ex. genom att skapa "
-"latitud/longitud-fält för ett lager i ett projicerat CRS)."
+"Lägger till X- och Y-fält (eller latitud och longitud) i ett punktlager. "
+"X/Y-fälten kan beräknas i ett annat referenssystem än lagrets, till exempel "
+"för att skapa latitud- och longitudfält för ett lager i ett projicerat "
+"referenssystem."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:364
 msgid ""
 "|checkbox| Allows :ref:`features in-place modification "
 "<processing_inplace_edit>` of point features"
 msgstr ""
-"|checkbox| Tillåter :ref:`features in-place modification "
-"<processing_inplace_edit>` av punktfunktioner"
+"|checkbox| Tillåter :ref:`redigering av punktobjekt på plats "
+"<processing_inplace_edit>`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1292
 msgid "checkbox"
@@ -990,9 +984,7 @@ msgstr "Standard: \"EPSG:4326\""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:389
 msgid "Coordinate reference system to use for the generated x and y fields."
-msgstr ""
-"Referenssystem för koordinater som ska användas för de genererade x- och "
-"y-fälten."
+msgstr "Referenssystem som ska användas för de genererade X- och Y-fälten."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:391
 msgid "**Field prefix**"
@@ -1007,8 +999,8 @@ msgid ""
 "Prefix to add to the new field names to avoid name collisions with fields in"
 " the input layer."
 msgstr ""
-"Prefix som ska läggas till de nya fältnamnen för att undvika namnkollisioner"
-" med fält i inmatningslagret."
+"Prefix som läggs till de nya fältnamnen för att undvika namnkonflikter med "
+"fält i indatalagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:398
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:422
@@ -1018,19 +1010,19 @@ msgstr "**Tillagda fält**"
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:403
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1248
 msgid "Specify the output layer. :ref:`One of <output_parameter_widget>`:"
-msgstr "Ange utdatalagret. :ref:`En av <output_parameter_widget>`:"
+msgstr "Ange lagret med utdata. :ref:`Ett av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:425
 msgid ""
 "The output layer - identical to the input layer but with two new double "
 "fields, ``x`` and ``y``."
 msgstr ""
-"Utmatningslagret - identiskt med inmatningslagret men med två nya dubbla "
-"fält, ``x`` och ``y``."
+"Lagret med utdata är identiskt med indatalagret men har två nya fält med "
+"dubbelprecision, ``x`` och ``y``."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:431
 msgid "**Algorithm ID**: ``native:addxyfields``"
-msgstr "**Algoritm-ID**: ```native:addxyfields```"
+msgstr "**Algoritm-ID**: ``native:addxyfields``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:441
 msgid "Advanced Python field calculator"
@@ -1041,8 +1033,8 @@ msgid ""
 "Adds a new attribute to a vector layer, with values resulting from applying "
 "an expression to each feature."
 msgstr ""
-"Lägger till ett nytt attribut till ett vektorlager, med värden som erhålls "
-"genom att tillämpa ett uttryck på varje egenskap."
+"Lägger till ett nytt attribut i ett vektorlager med värden som beräknas "
+"genom att tillämpa ett uttryck på varje objekt."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:445
 msgid "The expression is defined as a Python function."
@@ -1059,19 +1051,19 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:466
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:669
 msgid "Input vector layer"
-msgstr "Ingångsvektorlager"
+msgstr "Vektorlager med indata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:467
 msgid "**Result field name**"
-msgstr "**Namn på fält för resultat**"
+msgstr "**Resultatfältets namn**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:471
 msgid "Default: 'NewField'"
-msgstr "Standard: 'Nytt fält'"
+msgstr "Standard: 'NewField'"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:478
 msgid "Type of the new field. One of:"
-msgstr "Typ av det nya fältet. Ett av:"
+msgstr "Datatyp för det nya fältet. Något av följande"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:502
 msgid "Default: 3"
@@ -1092,15 +1084,15 @@ msgid ""
 " Therefore, this is the correct place to import necessary modules or to "
 "calculate variables that will be used in subsequent calculations."
 msgstr ""
-"Koden i avsnittet med det globala uttrycket kommer bara att köras en gång "
-"innan räknaren börjar iterera genom alla funktioner i inmatningslagret. "
-"Därför är detta rätt plats för att importera nödvändiga moduler eller "
-"beräkna variabler som ska användas i efterföljande beräkningar."
+"Koden i avsnittet med det globala uttrycket körs en gång innan beräknaren "
+"går igenom alla objekt i indatalagret. Där kan du därför importera "
+"nödvändiga moduler eller beräkna variabler som ska användas i efterföljande "
+"beräkningar."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:515
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:864
 msgid "**Formula**"
-msgstr "**Formula**"
+msgstr "**Formel**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:516
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:865
@@ -1112,8 +1104,8 @@ msgid ""
 "The Python formula to evaluate. Example: To calculate the area of an input "
 "polygon layer you can add::"
 msgstr ""
-"Python-formeln som ska utvärderas. Exempel::: För att beräkna arean av ett "
-"polygonlager kan du lägga till::"
+"Python-formeln som ska utvärderas. Exempel: För att beräkna arean av ett "
+"polygonlager med indata kan du lägga till::"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:524
 msgid ""
@@ -1121,8 +1113,8 @@ msgid ""
 " example, to uppercase values of the \"address\" field::"
 msgstr ""
 "För att komma åt ett befintligt fält anger du dess namn inom "
-"vinkelparenteser. Så här skriver du exempelvis värdena i fältet ”address” "
-"med stora bokstäver::"
+"vinkelparenteser. För att till exempel ändra värdena i fältet ”address” till"
+" versaler::"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:529
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:553
@@ -1133,7 +1125,7 @@ msgstr "**Beräknad**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:534
 msgid "Specify the vector layer with the new calculated field. One of:"
-msgstr "Ange vektorlagret med det nya beräknade fältet. Ett av följande:"
+msgstr "Ange vektorlagret med det nya beräknade fältet. Välj ett av följande:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:556
 msgid "Vector layer with the new calculated field"
@@ -1145,15 +1137,15 @@ msgstr "**Algoritm ID**: ``qgis:advancedpythonfieldcalculator``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:571
 msgid "Drop field(s)"
-msgstr "Släpp fält(en)"
+msgstr "Ta bort fält"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:572
 msgid ""
 "Takes a vector layer and generates a new one that has the same features but "
 "without the selected columns."
 msgstr ""
-"Tar ett vektorlager och genererar ett nytt som har samma egenskaper men utan"
-" de valda kolumnerna."
+"Tar ett vektorlager och skapar ett nytt med samma objekt men utan de valda "
+"kolumnerna."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:575
 msgid ":ref:`qgisretainfields`"
@@ -1161,11 +1153,11 @@ msgstr ":ref:`qgisretainfields`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:592
 msgid "Input vector layer to drop field(s) from"
-msgstr "Ingångsvektorlager för att ta bort fält(en) från"
+msgstr "Vektorlager som fälten ska tas bort från"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:593
 msgid "**Fields to drop**"
-msgstr "**Fält att släppa**"
+msgstr "**Fält att ta bort**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:594
 msgid "``COLUMN``"
@@ -1179,7 +1171,7 @@ msgstr "Det eller de fält som ska tas bort"
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:597
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:621
 msgid "**Remaining fields**"
-msgstr "**Resterande fält**"
+msgstr "**Återstående fält**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:602
 msgid ""
@@ -1199,15 +1191,15 @@ msgstr "**Algoritm-ID**: ``native:deletecolumn``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:639
 msgid "Explode HStore Field"
-msgstr "Explodera HStore-fältet"
+msgstr "Dela upp HStore-fält"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:640
 msgid ""
 "Creates a copy of the input layer and adds a new field for every unique key "
 "in the HStore field."
 msgstr ""
-"Skapar en kopia av inmatningslagret och lägger till ett nytt fält för varje "
-"unik nyckel i HStore-fältet."
+"Skapar en kopia av indatalagret och lägger till ett nytt fält för varje unik"
+" nyckel i HStore-fältet."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:643
 msgid ""
@@ -1226,10 +1218,10 @@ msgid ""
 "file <https://gdal.org/en/latest/drivers/vector/osm.html#other-tags-field>`_"
 " with the ``other_tags`` field."
 msgstr ""
-"PostgreSQL `HStore <https://www.postgresql.org/docs/10/hstore.html>`_ är en "
-"enkel nyckelvärdesbutik som används i PostgreSQL och GDAL (när du läser en "
-"`OSM-fil <https://gdal.org/en/latest/drivers/vector/osm.html#other-tags-"
-"field>`_ med fältet ``other_tags``."
+"PostgreSQLs `HStore <https://www.postgresql.org/docs/10/hstore.html>`_ är "
+"ett enkelt nyckelvärdeslager som används i PostgreSQL och GDAL (vid läsning "
+"av en `OSM-fil <https://gdal.org/en/latest/drivers/vector/osm.html#other-"
+"tags-field>`_ med fältet ``other_tags``)."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:668
 msgid "[vector: geometry]"
@@ -1237,11 +1229,11 @@ msgstr "[vektor: geometri]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:670
 msgid "**HStore field**"
-msgstr "**Store fält**"
+msgstr "**HStore-fält**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:674
 msgid "**Expected list of fields separated by a comma**"
-msgstr "**Väntad lista över fält separerade med ett kommatecken**"
+msgstr "**Förväntad lista över fält, avgränsade med kommatecken**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:677
 msgid "``EXPECTED_FIELDS``"
@@ -1256,17 +1248,18 @@ msgid ""
 "Comma-separated list of fields to extract. The HStore field will be updated "
 "by removing these keys."
 msgstr ""
-"Kommaseparerad lista över fält som ska extraheras. HStore-fältet kommer att "
-"uppdateras genom att dessa nycklar tas bort."
+"Kommaseparerad lista över fält som ska extraheras. Dessa nycklar tas bort "
+"från HStore-fältet."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:684
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:707
 msgid "**Exploded**"
-msgstr "**Exploded**"
+msgstr "**Uppdelat**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:689
 msgid "Specify the output vector layer. One of:"
-msgstr "Ange det utgående vektorlagret. Ett av följande:"
+msgstr ""
+"Ange vektorlagret med utdata. :ref:`Ett av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:710
 msgid "Output vector layer"
@@ -1274,7 +1267,7 @@ msgstr "Utgående vektorlager"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:715
 msgid "**Algorithm ID**: ``native:explodehstorefield``"
-msgstr "**Algoritm-id**: ``native:explodehstorefield``"
+msgstr "**Algoritm-ID**: ``native:explodehstorefield``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:725
 msgid "Extract binary field"
@@ -1286,13 +1279,13 @@ msgid ""
 "Filenames can be generated using values taken from an attribute in the "
 "source table or based on a more complex expression."
 msgstr ""
-"Extraherar innehåll från ett binärt fält och sparar det i enskilda filer. "
-"Filnamnen kan genereras med hjälp av värden som hämtas från ett attribut i "
-"källtabellen eller baserat på ett mer komplext uttryck."
+"Extraherar innehållet i ett binärt fält och sparar det i separata filer. "
+"Filnamnen kan hämtas från ett attribut i källtabellen eller skapas med ett "
+"mer komplext uttryck."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:746
 msgid "Input vector layer containing the binary data"
-msgstr "Ingångsvektorlager som innehåller binära data"
+msgstr "Vektorlager med de binära data som ska extraheras"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:747
 msgid "**Binary field**"
@@ -1312,11 +1305,11 @@ msgstr "``FILENAME``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:754
 msgid "Field or expression-based text to name each output file"
-msgstr "Fält eller uttrycksbaserad text för att namnge varje utdatafil"
+msgstr "Fält eller uttrycksbaserad text som anger namnet på varje utdatafil"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:755
 msgid "**Destination folder**"
-msgstr "**Destinationsmapp**"
+msgstr "**Målkatalog**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:756
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:779
@@ -1337,7 +1330,8 @@ msgid ""
 "Folder in which to store the output files. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Mapp där utdatafilerna ska lagras. :ref:`En av <output_parameter_widget>`:"
+"Katalog där utdatafilerna ska sparas. :ref:`Ett av "
+"<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Save to a Temporary Directory"
@@ -1353,11 +1347,11 @@ msgstr "**Mapp**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:781
 msgid "The folder that contains the output files."
-msgstr "Den mapp som innehåller utdatafilerna."
+msgstr "Katalogen som innehåller utdatafilerna."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:786
 msgid "**Algorithm ID**: ``native:extractbinary``"
-msgstr "**Algoritm-ID**: ``native:extraherabinär``"
+msgstr "**Algoritm-ID**: ``native:extractbinary``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:796
 msgid "Field calculator"
@@ -1388,12 +1382,12 @@ msgid ""
 "This algorithm uses ellipsoid based measurements and respects the current "
 ":ref:`ellipsoid settings <measurements_ellipsoid>`."
 msgstr ""
-"Den här algoritmen använder ellipsoidbaserade mätningar och respekterar de "
-"aktuella :ref:`ellipsoidinställningarna <measurements_ellipsoid>`."
+"Den här algoritmen använder ellipsoidbaserade mätningar och tar hänsyn till "
+"aktuella :ref:`ellipsoidinställningar <measurements_ellipsoid>`."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:822
 msgid "The layer to calculate on"
-msgstr "Lagret att beräkna på"
+msgstr "Lagret som beräkningen ska utföras på"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:826
 msgid "The name of the field for the results"
@@ -1405,11 +1399,11 @@ msgstr "**Typ av utdatafält**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:832
 msgid "The type of the field.  One of:"
-msgstr "Typ av fält.  En av:"
+msgstr "Fältets typ. Något av följande"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:834
 msgid "0 --- Decimal (double)"
-msgstr "0 --- Decimal (dubbel)"
+msgstr "0 --- Decimaltal (dubbelprecision)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:835
 msgid "1 --- Integer (32 bit)"
@@ -1429,11 +1423,11 @@ msgstr "5 --- Datum och tid"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:840
 msgid "6 --- Boolean"
-msgstr "6 --- Boolean"
+msgstr "6 --- Boolesk"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:846
 msgid "**Output field width**"
-msgstr "**Utmatningsfältets bredd**"
+msgstr "**Fältbredd för utdata**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:851
 msgid "The length of the result field (minimum 0)"
@@ -1441,7 +1435,7 @@ msgstr "Resultatfältets längd (minst 0)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:857
 msgid "The precision of the result field (minimum 0, maximum 15)"
-msgstr "Resultatfältets precision (minimum 0, maximum 15)"
+msgstr "Resultatfältets precision (minst 0, högst 15)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:858
 msgid "**Create new field**"
@@ -1453,7 +1447,7 @@ msgstr "``NEW_FIELD``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:863
 msgid "Should the result field be a new field"
-msgstr "Bör resultatfältet vara ett nytt fält"
+msgstr "Ska resultatfältet vara ett nytt fält"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:867
 msgid "The formula to use to calculate the result"
@@ -1461,19 +1455,19 @@ msgstr "Formeln som ska användas för att beräkna resultatet"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:873
 msgid "Specification of the output layer."
-msgstr "Specifikation av det utgående lagret."
+msgstr "Anger lagret med utdata."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:894
 msgid "Output layer with the calculated field values"
-msgstr "Utmatningslager med de beräknade fältvärdena"
+msgstr "Lager med de beräknade fältvärdena"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:899
 msgid "**Algorithm ID**: ``native:fieldcalculator``"
-msgstr "**Algoritm-ID**: ``native:fältberäknare``"
+msgstr "**Algoritm-ID**: ``native:fieldcalculator``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:909
 msgid "Refactor fields"
-msgstr "Refaktorisera fält"
+msgstr "Omstrukturera fält"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:910
 msgid "Allows editing the structure of the attribute table of a vector layer."
@@ -1483,17 +1477,15 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:912
 msgid "Fields can be modified in their type and name, using a fields mapping."
-msgstr ""
-"Fälten kan ändras i fråga om typ och namn med hjälp av en fältmappning."
+msgstr "Fältens typ och namn kan ändras med hjälp av en fältmappning."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:914
 msgid ""
 "The original layer is not modified. A new layer is generated, which contains"
 " a modified attribute table, according to the provided fields mapping."
 msgstr ""
-"Det ursprungliga lagret ändras inte. Ett nytt lager genereras, som "
-"innehåller en modifierad attributtabell, enligt den tillhandahållna "
-"fältmappningen."
+"Det ursprungliga lagret ändras inte. Ett nytt lager med en attributtabell "
+"enligt den angivna fältmappningen skapas."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:918
 msgid ""
@@ -1503,15 +1495,14 @@ msgid ""
 "constraints will be added on an output layer nor will they be checked or "
 "enforced by the algorithm."
 msgstr ""
-"När du använder ett mallager med :ref:`constraints <constraints>` på fält "
-"visas informationen i widgeten med en färgad bakgrund och verktygstips. "
-"Behandla denna information som en ledtråd under konfigurationen. Inga "
-"begränsningar kommer att läggas till i ett utdatalager och de kommer inte "
-"heller att kontrolleras eller upprätthållas av algoritmen."
+"När du använder ett mallager med :ref:`villkor <constraints>` för fält visas"
+" informationen i widgeten med färgad bakgrund och ett verktygstips. Använd "
+"informationen som vägledning vid konfigurationen. Algoritmen lägger inte "
+"till villkoren i utdatalagret och kontrollerar eller tillämpar dem inte."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:925
 msgid "The Refactor fields algorithm allows to:"
-msgstr "Refactor-fältalgoritmen gör det möjligt att:"
+msgstr "Algoritmen för att omstrukturera fält gör det möjligt att:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:927
 msgid "Change field names and types"
@@ -1531,11 +1522,11 @@ msgstr "Beräkna nya fält baserat på uttryck"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:931
 msgid "Load field list from another layer"
-msgstr "Ladda fältlista från ett annat lager"
+msgstr "Läs in en fältlista från ett annat lager"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:939
 msgid "Refactor fields dialog"
-msgstr "Dialog Refactor-fält"
+msgstr "Dialogrutan för att omstrukturera fält"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:956
 msgid "The layer to modify"
@@ -1551,15 +1542,15 @@ msgstr "``FIELDS_MAPPING``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:959
 msgid "[list]"
-msgstr "Konfigurationens id %1 finns redan i listan"
+msgstr "[lista]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:960
 msgid ""
 "List of output fields with their definitions. The embedded table lists all "
 "the fields of the source layer and allows you to edit them:"
 msgstr ""
-"Lista över utdatafält med deras definitioner. Den inbäddade tabellen visar "
-"alla fält i källagret och gör det möjligt att redigera dem:"
+"Lista över fält med utdata och deras definitioner. Den inbäddade tabellen "
+"visar alla fält i källagret och låter dig redigera dem:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:964
 msgid "Click |newAttribute| to create a new field."
@@ -1580,7 +1571,8 @@ msgstr "deleteAttribute"
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:966
 msgid "Use |arrowUp| and |arrowDown| to change the selected field order."
 msgstr ""
-"Använd |arrowUp| och |arrowDown| för att ändra den valda fältordningen."
+"Använd |arrowUp| och |arrowDown| för att ändra ordningen på de markerade "
+"fälten."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1290
 msgid "arrowUp"
@@ -1600,7 +1592,8 @@ msgstr "clearText"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:968
 msgid "Click |invertSelection| to invert the selection in the fields list."
-msgstr "Klicka på |invertSelection| för att invertera urvalet i fältlistan."
+msgstr ""
+"Klicka på |invertSelection| för att invertera markeringen i fältlistan."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1298
 msgid "invertSelection"
@@ -1610,28 +1603,25 @@ msgstr "invertSelection"
 msgid ""
 "For each of the fields you'd like to reuse, you need to fill the following "
 "options:"
-msgstr ""
-"För vart och ett av de fält som du vill återanvända måste du fylla i "
-"följande alternativ:"
+msgstr "För varje fält som du vill återanvända behöver du ange följande:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:973
 msgid ":guilabel:`Source expression` (``expression``) [expression]"
-msgstr ":guilabel:`Källa uttryck` (``uttryck``) [uttryck]"
+msgstr ":guilabel:`Källuttryck` (``expression``) [uttryck]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:973
 msgid "Field or expression from the input layer."
-msgstr "Fält eller uttryck från inmatningslagret."
+msgstr "Fält eller uttryck från indatalagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:977
 msgid ":guilabel:`Name` (``name``) [string]"
-msgstr ":guilabel:`Namn` (``namn``) [sträng]"
+msgstr ":guilabel:`Name` (``name``) [sträng]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:976
 msgid ""
 "Name of the field in the output layer. By default input field name is kept."
 msgstr ""
-"Namn på fältet i utdatalagret. Som standard behålls namnet på "
-"inmatningsfältet."
+"Namnet på fältet i utdatalagret. Som standard behålls indatfältets namn."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:991
 msgid ":guilabel:`Type` (``type``) [enumeration]"
@@ -1642,8 +1632,8 @@ msgid ""
 "Data type of the output field. Available types may not be compatible with "
 "the output layer provider. One of:"
 msgstr ""
-"Datatyp för utdatafältet. Tillgängliga typer kanske inte är kompatibla med "
-"leverantören av utdatalagret. En av följande:"
+"Datatyp för utdatafältet. Alla tillgängliga typer är kanske inte kompatibla "
+"med utdatalagrets leverantör. Något av följande:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:984
 msgid ""
@@ -1659,7 +1649,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid "1 --- Boolean"
-msgstr "1 --- Boolean"
+msgstr "1 --- Boolesk"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:7
 msgid "2 --- Integer (32bit)"
@@ -1671,7 +1661,7 @@ msgstr "4 --- Heltal (64bit)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "6 --- Decimal (double)"
-msgstr "6 --- Decimal (dubbel)"
+msgstr "6 --- Decimaltal (dubbelprecision)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:10
 msgid "9 --- Integer list"
@@ -1679,11 +1669,11 @@ msgstr "9 --- Heltalslista"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:11
 msgid "9 --- Integer (64bit) list"
-msgstr "9 --- Heltalslista (64bit)"
+msgstr "9 --- Lista med 64-bitars heltal"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:12
 msgid "9 --- Decimal (double) list"
-msgstr "9 --- Decimal (dubbel) lista"
+msgstr "9 --- Lista med decimaltal (dubbelprecision)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:13
 msgid "10 --- Text (string)"
@@ -1711,7 +1701,7 @@ msgstr "16 --- Datum och tid"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1001
 msgid ":guilabel:`Sub-type` (``sub_type``) [enumeration]"
-msgstr ":guilabel:`Sub-type` (``sub_type``) [uppräkning]"
+msgstr ":guilabel:`Undertyp` (``sub_type``) [uppräkning]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:994
 msgid ""
@@ -1720,10 +1710,10 @@ msgid ""
 " needed if you're running the algorithm in Python or from the command line. "
 ":ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"För vissa fälttyper, t.ex. listor, hjälper den här parametern till att "
-"avgränsa den specifika \"typen\" av data. Den ställs in automatiskt i det "
-"grafiska gränssnittet men kan behövas om du kör algoritmen i Python eller "
-"från kommandoraden. :ref:`One of <output_parameter_widget>`:"
+"För vissa fälttyper, till exempel listor, hjälper den här parametern till "
+"att precisera datans ``type``. Den ställs in automatiskt i det grafiska "
+"gränssnittet men kan behövas om du kör algoritmen i Python eller från "
+"kommandoraden. :ref:`Ett av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid "2 --- Integer list"
@@ -1731,11 +1721,11 @@ msgstr "2 --- Lista över heltal"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:7
 msgid "4 --- Integer (64bit) list"
-msgstr "4 --- Heltal (64bit) lista"
+msgstr "4 --- Lista med 64-bitars heltal"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid "6 --- Decimal (double) list"
-msgstr "6 --- Decimal (dubbel) lista"
+msgstr "6 --- Lista med decimaltal (dubbelprecision)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "10 --- String list"
@@ -1747,7 +1737,7 @@ msgstr "0 --- Alla andra typer"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1004
 msgid ":guilabel:`Length` (``length``) [numeric: integer]"
-msgstr ":guilabel:`Längd` (``längd``) [numerisk: heltal]"
+msgstr ":guilabel:`Längd` (``length``) [numerisk: heltal]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1004
 msgid "Length of the output field."
@@ -1755,7 +1745,7 @@ msgstr "Längd på utdatafältet."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1007
 msgid ":guilabel:`Precision` (``precision``) [numeric: integer]"
-msgstr ":guilabel:`Precision` (``precision``) [numeric: heltal]"
+msgstr ":guilabel:`Precision` (``precision``) [numerisk: heltal]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1007
 msgid "Precision of the output field."
@@ -1763,15 +1753,15 @@ msgstr "Precision för utdatafältet."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1011
 msgid ":guilabel:`Constraints` (``constraints``) [string]"
-msgstr ":guilabel:`Constraints` (``constraints``) [string]"
+msgstr ":guilabel:`Villkor` (``constraints``) [sträng]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1010
 msgid ""
 "When using a template layer, indicates whether there are constraints applied"
 " to the template field. Hover over the cell to display the constraints."
 msgstr ""
-"När du använder ett mallager anger du om det finns begränsningar för "
-"mallfältet. Håll muspekaren över cellen för att visa begränsningarna."
+"När du använder ett mallager visar detta om mallfältet har några villkor. "
+"Håll muspekaren över cellen för att visa villkoren."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1015
 msgid ":guilabel:`Alias` (``field_alias``) [string] --- ``Added in 3.32``"
@@ -1790,7 +1780,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1019
 msgid ":guilabel:`Comment` (``field_comment``) [string] --- ``Added in 3.32``"
 msgstr ""
-":guilabel:`Comment` (``field_comment``) [sträng] --- ``Tillagt i 3.32``"
+":guilabel:`Kommentar` (``field_comment``) [sträng] --- ``Tillagt i 3.32``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1018
 msgid ""
@@ -1804,7 +1794,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1024
 msgid ":guilabel:`Load fields from template layer`"
-msgstr ":guilabel:`Ladda fält från mallagret`"
+msgstr ":guilabel:`Läs in fält från mallager`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1022
 msgid ""
@@ -1812,30 +1802,29 @@ msgid ""
 ":guilabel:`Load fields`) fill the above \"Fields mapping\" options with its "
 "fields and their definitions."
 msgstr ""
-"Gör det möjligt att välja ett lager från det aktuella projektet som mall och"
-" (med :guilabel:`Load fields`) fylla i ovanstående alternativ för "
-"\"Fältmappning\" med dess fält och deras definitioner."
+"Gör det möjligt att välja ett lager i det aktuella projektet som mall och "
+"med :guilabel:`Load fields` fylla i alternativen under ”Fältmappning” med "
+"lagrets fält och deras definitioner."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1026
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1050
 msgid "**Refactored**"
-msgstr "**Refaktoriserad**"
+msgstr "**Omstrukturerat**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1031
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1105
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1174
 msgid ""
 "Specification of the output layer. :ref:`One of <output_parameter_widget>`:"
-msgstr ""
-"Specifikation av utdatalagret. :ref:`En av <output_parameter_widget>`:"
+msgstr "Anger lagret med utdata. :ref:`Ett av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1053
 msgid "Output layer with refactored fields"
-msgstr "Utmatningslager med omarbetade fält"
+msgstr "Lager med omstrukturerade fält"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1058
 msgid "**Algorithm ID**: ``native:refactorfields``"
-msgstr "**Algoritm-ID**: ```native:refactorfields```"
+msgstr "**Algoritm-ID**: ``native:refactorfields``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1068
 msgid "Rename field"
@@ -1843,15 +1832,15 @@ msgstr "Byt namn på fält"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1069
 msgid "Renames an existing field from a vector layer."
-msgstr "Byter namn på ett befintligt fält från ett vektorlager."
+msgstr "Byter namn på ett befintligt fält i ett vektorlager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1071
 msgid ""
 "The original layer is not modified. A new layer is generated where the "
 "attribute table contains the renamed field."
 msgstr ""
-"Det ursprungliga lagret ändras inte. Ett nytt lager genereras där "
-"attributtabellen innehåller det omdöpta fältet."
+"Det ursprungliga lagret ändras inte. Ett nytt lager med det namnändrade "
+"fältet i attributtabellen skapas."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1074
 msgid ":ref:`qgisrefactorfields`"
@@ -1860,7 +1849,7 @@ msgstr ":ref:`qgisrefactorfields`"
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1091
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1164
 msgid "The input vector layer"
-msgstr "Ingångsvektorlagret"
+msgstr "Vektorlager med indata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1092
 msgid "**Field to rename**"
@@ -1885,11 +1874,11 @@ msgstr "Det nya fältnamnet"
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1100
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1124
 msgid "**Renamed**"
-msgstr "**Nytt namn**"
+msgstr "**Namnändrat**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1127
 msgid "Output layer with the renamed field"
-msgstr "Utmatningslager med det omdöpta fältet"
+msgstr "Lager med det namnändrade fältet"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1132
 msgid "**Algorithm ID**: ``native:renametablefield``"
@@ -1897,15 +1886,15 @@ msgstr "**Algoritm-ID**: ``native:renametablefield``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1142
 msgid "Retain fields"
-msgstr "Behålla fält"
+msgstr "Behåll fält"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1144
 msgid ""
 "Takes a vector layer and generates a new one that retains only the selected "
 "fields. All other fields will be dropped."
 msgstr ""
-"Tar ett vektorlager och genererar ett nytt som endast behåller de markerade "
-"fälten. Alla andra fält kommer att tas bort."
+"Tar ett vektorlager och skapar ett nytt som bara innehåller de valda fälten."
+" Alla andra fält tas bort."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1147
 msgid ":ref:`qgisdeletecolumn`"
@@ -1926,19 +1915,19 @@ msgstr "Lista över fält som ska behållas i lagret"
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1169
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1193
 msgid "**Retained fields**"
-msgstr "**Retained fields**"
+msgstr "**Behållna fält**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1196
 msgid "Output layer with the retained fields"
-msgstr "Utgående lager med de bibehållna fälten"
+msgstr "Lager med de behållna fälten"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1201
 msgid "**Algorithm ID**: ``native:retainfields``"
-msgstr "**Algoritm-ID**: ``native:behålla fält``"
+msgstr "**Algoritm-ID**: ``native:retainfields``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1211
 msgid "Text to float"
-msgstr "Text som ska flyta"
+msgstr "Konvertera text till flyttal"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1212
 msgid ""
@@ -1946,14 +1935,15 @@ msgid ""
 "attribute containing numeric strings into a numeric attribute (e.g. '1' to "
 "``1.0``)."
 msgstr ""
-"Ändrar typen av ett givet attribut i ett vektorlager och konverterar ett "
-"textattribut som innehåller numeriska strängar till ett numeriskt attribut "
-"(t.ex. '1' till ``1.0``)."
+"Ändrar typen för ett angivet attribut i ett vektorlager och konverterar ett "
+"textattribut med numeriska strängar till ett numeriskt attribut (t.ex. '1' "
+"till ``1.0``)."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1216
 msgid ""
 "The algorithm creates a new vector layer so the source one is not modified."
-msgstr "Algoritmen skapar ett nytt vektorlager så att källan inte ändras."
+msgstr ""
+"Algoritmen skapar ett nytt vektorlager så att källagret förblir oförändrat."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1219
 msgid ""
@@ -1965,7 +1955,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1238
 msgid "**Text attribute to convert to float**"
-msgstr "**Textattribut som ska konverteras till float**"
+msgstr "**Textattribut som ska konverteras till flyttal**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1240
 msgid "[tablefield: string]"
@@ -1976,12 +1966,12 @@ msgid ""
 "The string field for the input layer that is to be converted to a float "
 "field."
 msgstr ""
-"Strängfältet för inmatningslagret som ska konverteras till ett floatfält."
+"Strängfältet i indatalagret som ska konverteras till ett flyttalsfält."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1243
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1266
 msgid "**Float from text**"
-msgstr "**Flata från text**"
+msgstr "**Flyttal från text**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1247
 msgid "Default: ``[Create Temporary Layer]``"
@@ -1989,8 +1979,8 @@ msgstr "Standard: ``[Create Temporary Layer]``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1269
 msgid "Output vector layer with the string field converted into a float field"
-msgstr "Utgående vektorlager med strängfältet omvandlat till ett floatfält"
+msgstr "Vektorlager med strängfältet konverterat till ett flyttalsfält"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectortable.rst:1275
 msgid "**Algorithm ID**: ``qgis:texttofloat``"
-msgstr "**Algoritm ID**: ``qgis:textofloat``"
+msgstr "**Algoritm-ID**: ``qgis:texttofloat``"
