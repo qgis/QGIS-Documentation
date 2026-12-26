@@ -58,13 +58,53 @@ msgstr ""
 msgid "Insert statement"
 msgstr "Infoga uttalande"
 
+#: ../../docs/training_manual/database_concepts/adding_data.rst:13
+msgid ""
+"How do you add data to a table? The sql ``INSERT`` statement provides the "
+"functionality for this:"
+msgstr ""
+"Hur lägger du till data i en tabell? SQL-satsen ``INSERT`` har stöd för "
+"detta:"
+
 #: ../../docs/training_manual/database_concepts/adding_data.rst:20
 msgid "A couple of things to note:"
 msgstr "Ett par saker att notera:"
 
+#: ../../docs/training_manual/database_concepts/adding_data.rst:22
+msgid ""
+"After the table name (``streets``), you list the column names that you will "
+"be populating (in this case only the ``name`` column)."
+msgstr ""
+"Efter tabellnamnet (``streets``) listar du namnen på kolumnerna som ska "
+"fyllas i, i det här fallet bara kolumnen ``name``."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:24
+msgid "After the ``values`` keyword, place the list of field values."
+msgstr "Efter nyckelordet ``values`` anger du listan med fältvärden."
+
 #: ../../docs/training_manual/database_concepts/adding_data.rst:25
 msgid "Strings should be quoted using single quotes."
 msgstr "Strängar ska citeras med enkla citattecken."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:26
+msgid ""
+"Note that we did not insert a value for the ``id`` column; this is because "
+"it is a sequence and will be auto-generated."
+msgstr ""
+"Observera att vi inte lade in något värde för kolumnen ``id``. Det beror på "
+"att den är en sekvens och att värdet genereras automatiskt."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:28
+msgid ""
+"If you do manually set the ``id``, you may cause serious problems with the "
+"integrity of your database."
+msgstr ""
+"Om du anger ``id`` manuellt kan du orsaka allvarliga problem med databasens "
+"integritet."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:31
+msgid "You should see ``INSERT 0 1`` if it is successful."
+msgstr "Om det lyckas bör du se ``INSERT 0 1``."
 
 #: ../../docs/training_manual/database_concepts/adding_data.rst:33
 msgid ""
@@ -81,6 +121,13 @@ msgstr "Resultat:"
 #: ../../docs/training_manual/database_concepts/adding_data.rst:52
 msgid "Try Yourself: :abbr:`★☆☆ (Basic level)`"
 msgstr "Prova själv: :abbr:`★☆☆☆ (Grundläggande nivå)`"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:54
+msgid ""
+"Use the ``INSERT`` command to add a new street to the ``streets`` table."
+msgstr ""
+"Använd kommandot ``INSERT`` för att lägga till en ny gata i tabellen "
+"``streets``."
 
 #: ../../docs/training_manual/database_concepts/adding_data.rst:56
 #: ../../docs/training_manual/database_concepts/adding_data.rst:96
@@ -103,6 +150,14 @@ msgstr "Sekvensering av datatillägg enligt begränsningar"
 msgid "Try Yourself: :abbr:`★★☆ (Moderate level)`"
 msgstr "Prova själv: :abbr:`★★☆ (Måttlig nivå)`"
 
+#: ../../docs/training_manual/database_concepts/adding_data.rst:71
+msgid ""
+"Try to add a person object to the ``people`` table with the following "
+"details::"
+msgstr ""
+"Försök lägga till en personpost i tabellen ``people`` med följande "
+"uppgifter::"
+
 #: ../../docs/training_manual/database_concepts/adding_data.rst:78
 msgid ""
 "Recall that in this example, we defined phone numbers as strings, not "
@@ -111,6 +166,14 @@ msgstr ""
 "Kom ihåg att vi i det här exemplet definierade telefonnummer som strängar, "
 "inte heltal."
 
+#: ../../docs/training_manual/database_concepts/adding_data.rst:81
+msgid ""
+"At this point, you should have an error report if you try to do this without"
+" first creating a record for Main Street in the ``streets`` table."
+msgstr ""
+"Om du försöker göra detta utan att först skapa en post för Main Street i "
+"tabellen ``streets`` bör du nu få ett felmeddelande."
+
 #: ../../docs/training_manual/database_concepts/adding_data.rst:84
 msgid "You should have also noticed that:"
 msgstr "Det borde du också ha märkt:"
@@ -118,6 +181,14 @@ msgstr "Det borde du också ha märkt:"
 #: ../../docs/training_manual/database_concepts/adding_data.rst:86
 msgid "You can't add the street using its name"
 msgstr "Du kan inte lägga till gatan genom att använda dess namn"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:87
+msgid ""
+"You can't add a street using a street ``id`` before first creating the "
+"street record on the ``streets`` table"
+msgstr ""
+"Du kan inte lägga till en gata med ett gatu-``id`` innan du har skapat "
+"gatuposten i tabellen ``streets``"
 
 #: ../../docs/training_manual/database_concepts/adding_data.rst:90
 msgid ""
@@ -196,6 +267,14 @@ msgstr ""
 "Vad händer om du vill göra en ändring i befintliga data? Till exempel om ett"
 " gatunamn ändras:"
 
+#: ../../docs/training_manual/database_concepts/adding_data.rst:147
+msgid ""
+"Be very careful using such update statements - if more than one record "
+"matches your ``WHERE`` clause, they will all be updated!"
+msgstr ""
+"Var mycket försiktig med sådana uppdateringssatser. Om fler än en post "
+"matchar din ``WHERE``-sats uppdateras alla dessa poster!"
+
 #: ../../docs/training_manual/database_concepts/adding_data.rst:150
 msgid ""
 "A better solution is to use the primary key of the table to reference the "
@@ -204,9 +283,25 @@ msgstr ""
 "En bättre lösning är att använda tabellens primärnyckel för att referera "
 "till den post som ska ändras:"
 
+#: ../../docs/training_manual/database_concepts/adding_data.rst:157
+msgid "It should return ``UPDATE 1``."
+msgstr "Det bör returnera ``UPDATE 1``."
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:159
+msgid ""
+"The ``WHERE`` statement criteria are case sensitive, ``Main Road`` is not "
+"the same as ``Main road``."
+msgstr ""
+"Villkoren i ``WHERE`` skiljer på stora och små bokstäver. ``Main Road`` är "
+"inte samma sak som ``Main road``."
+
 #: ../../docs/training_manual/database_concepts/adding_data.rst:163
 msgid "Delete Data"
 msgstr "Radera data"
+
+#: ../../docs/training_manual/database_concepts/adding_data.rst:165
+msgid "In order to delete an object from a table, use the ``DELETE`` command:"
+msgstr "Använd kommandot ``DELETE`` för att radera en post från en tabell:"
 
 #: ../../docs/training_manual/database_concepts/adding_data.rst:171
 msgid "Let's look at our people table now:"
