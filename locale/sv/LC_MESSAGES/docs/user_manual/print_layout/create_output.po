@@ -5,23 +5,23 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-09-30 15:13+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: sv\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -75,7 +75,7 @@ msgstr ""
 "ansluten skrivare eller en PostScript-fil, beroende på vilka "
 "skrivardrivrutiner som är installerade."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:643
+#: ../../docs/user_manual/print_layout/create_output.rst:671
 msgid "filePrint"
 msgstr "filePrint"
 
@@ -89,7 +89,7 @@ msgstr ""
 " bildformat som :file:`PNG`, :file:`BMP`, :file:`TIF`, :file:`JPG` och många"
 " andra..."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:651
+#: ../../docs/user_manual/print_layout/create_output.rst:679
 msgid "saveMapAsImage"
 msgstr "saveMapAsImage"
 
@@ -101,7 +101,7 @@ msgstr ""
 "Ikonen |saveAsSVG| :sup:`Export as SVG` sparar utskriftslayouten som en "
 ":file:`SVG` (Scalable Vector Graphic)."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:649
+#: ../../docs/user_manual/print_layout/create_output.rst:677
 msgid "saveAsSVG"
 msgstr "saveAsSVG"
 
@@ -113,7 +113,7 @@ msgstr ""
 "Ikonen |saveAsPDF| :sup:`Export as PDF` sparar den definierade "
 "utskriftslayouten direkt som en :file:`PDF`-fil (Portable Document Format)."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:647
+#: ../../docs/user_manual/print_layout/create_output.rst:675
 msgid "saveAsPDF"
 msgstr "saveAsPDF"
 
@@ -174,18 +174,74 @@ msgstr ""
 "varning som informerar dig om problemet."
 
 #: ../../docs/user_manual/print_layout/create_output.rst:69
+msgid "**Exported maps can leak the location of individual points**"
+msgstr "**Exporterade kartor kan avslöja enskilda punkters lägen**"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:71
+msgid ""
+"Anti-aliasing blends the edge of a symbol with the background to make it "
+"appear smooth. Studies have shown that those anti-aliasing artifacts can be "
+"exploited to recover the individual locations represented by the symbols to "
+"within meter precision, even on small-scale maps such as one covering a "
+"whole country (`Du et al., ACM CCS 2026 "
+"<https://arxiv.org/abs/2609.07623>`_). Be careful when publishing a map of "
+"individual-level sensitive locations, such as patient residences or crime "
+"incidents."
+msgstr ""
+"Kantutjämning blandar symbolens kant med bakgrunden så att den ser jämn ut. "
+"Studier har visat att artefakterna från kantutjämningen kan utnyttjas för "
+"att återskapa enskilda symbolers lägen med en meters noggrannhet, även på "
+"kartor i liten skala som täcker ett helt land (`Du m.fl., ACM CCS 2026 "
+"<https://arxiv.org/abs/2609.07623>`_). Var försiktig när du publicerar "
+"kartor över känsliga platser på individnivå, till exempel patienters "
+"bostäder eller brottsplatser."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:81
+msgid "To reduce this risk, please consider:"
+msgstr "Överväg följande för att minska risken."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:83
+msgid ""
+"Reducing the precision of the point locations in the layer, so that any "
+"coordinates read from the exported map are no more precise than the level "
+"you chose."
+msgstr ""
+"Minska precisionen hos punktlägena i lagret så att koordinater som avläses "
+"från den exporterade kartan inte blir mer precisa än den valda nivån."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:86
+msgid ""
+"Exporting as a raster image with :guilabel:`Enable antialiasing` unchecked "
+"in the :guilabel:`Image Export Options`, since the leak comes from the anti-"
+"aliased pixels at the edge of the symbol."
+msgstr ""
+"Exportera som rasterbild med :guilabel:`Enable antialiasing` avmarkerat i "
+":guilabel:`Image Export Options`. Läckaget uppstår nämligen i de "
+"kantutjämnade pixlarna längs symbolens kant."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:89
+msgid ""
+"Avoiding SVG and PDF output, and the :guilabel:`Always export as vectors` "
+"option in particular, since vector output writes the exact coordinates into "
+"the output map."
+msgstr ""
+"Undvik SVG- och PDF-utdata, i synnerhet alternativet :guilabel:`Always "
+"export as vectors`. Vektorutdata skriver de exakta koordinaterna till den "
+"exporterade kartan."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:97
 msgid "Export as Image"
 msgstr "Exportera som bild"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:71
+#: ../../docs/user_manual/print_layout/create_output.rst:99
 msgid "To export a layout as an image:"
 msgstr "Så här exporterar du en layout som en bild:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:73
+#: ../../docs/user_manual/print_layout/create_output.rst:101
 msgid "Click the |saveMapAsImage| :sup:`Export as image` icon"
 msgstr "Klicka på ikonen |saveMapAsImage| :sup:`Exportera som bild`"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:74
+#: ../../docs/user_manual/print_layout/create_output.rst:102
 msgid ""
 "Select the image format, the folder and filename (e.g. :file:`myill.png`) to"
 " use. If the layout contains more than one page, each page will be exported "
@@ -197,11 +253,11 @@ msgstr ""
 "till en fil med det angivna filnamnet med sidnumret som tillägg (t.ex. "
 ":file:`myill_2.png`)."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:79
+#: ../../docs/user_manual/print_layout/create_output.rst:107
 msgid "In the next (:guilabel:`Image Export Options`) dialog:"
 msgstr "I nästa (:guilabel:`Bildexportalternativ`) dialogruta:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:81
+#: ../../docs/user_manual/print_layout/create_output.rst:109
 msgid ""
 "You can override the print layout :guilabel:`Export resolution` and the "
 "exported page dimensions (as set in :guilabel:`Layout` panel)."
@@ -209,7 +265,15 @@ msgstr ""
 "Du kan åsidosätta utskriftslayouten :guilabel:`Export resolution` och de "
 "exporterade sidornas mått (som anges i panelen :guilabel:`Layout`)."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:85
+#: ../../docs/user_manual/print_layout/create_output.rst:111
+msgid ""
+"For JPEG and JPG image formats, you can set the :guilabel:`JPEG Quality` of "
+"the output image."
+msgstr ""
+"För bildformaten JPEG och JPG kan du ställa in :guilabel:`JPEG Quality` för "
+"utdatabilden."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:113
 msgid ""
 "Image rendering can also be improved with the :guilabel:`Enable "
 "antialiasing` option."
@@ -217,7 +281,7 @@ msgstr ""
 "Bildrenderingen kan också förbättras med alternativet :guilabel:`Enable "
 "antialiasing`."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:87
+#: ../../docs/user_manual/print_layout/create_output.rst:115
 msgid ""
 "If you want to export your layout as a **georeferenced image** (e.g., to "
 "share with other projects), check the |unchecked| :guilabel:`Generate world "
@@ -234,11 +298,11 @@ msgstr ""
 "alternativet kan också markeras som standard i :ref:`layoutpanel "
 "<layout_panel>`."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:655
+#: ../../docs/user_manual/print_layout/create_output.rst:683
 msgid "unchecked"
 msgstr "unchecked"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:97
+#: ../../docs/user_manual/print_layout/create_output.rst:125
 msgid ""
 "For multi-page output, only the page that contains the :ref:`reference map "
 "<reference_map>` will get a world file (assuming that the "
@@ -248,7 +312,7 @@ msgstr ""
 ":ref:`referenskarta <reference_map>` att få en världsfil (förutsatt att "
 "alternativet :guilabel:`Generera världsfil` är markerat)."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:105
+#: ../../docs/user_manual/print_layout/create_output.rst:133
 msgid ""
 "By checking |checkbox| :guilabel:`Crop to content` option, the image output "
 "by the layout will include the minimal area enclosing all the items (map, "
@@ -259,11 +323,11 @@ msgstr ""
 "omsluter alla objekt (karta, teckenförklaring, skalstreck, former, etikett, "
 "bild...) på varje sida i kompositionen:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:639
+#: ../../docs/user_manual/print_layout/create_output.rst:667
 msgid "checkbox"
 msgstr "checkbox"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:109
+#: ../../docs/user_manual/print_layout/create_output.rst:137
 msgid ""
 "If the composition includes a single page, then the output is resized to "
 "include EVERYTHING on the composition. The page can then be reduced or "
@@ -275,7 +339,7 @@ msgstr ""
 "till alla objekt beroende på deras position (på, ovanför, under, till "
 "vänster eller höger om sidan)."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:113
+#: ../../docs/user_manual/print_layout/create_output.rst:141
 msgid ""
 "In case of a multi-page layout, each page will be resized to include items "
 "in its area (left and right sides for all pages, plus top for the first page"
@@ -287,7 +351,7 @@ msgstr ""
 "sidor, plus toppen för den första sidan och botten för den sista sidan). "
 "Varje storleksändrad sida exporteras till en separat fil."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:117
+#: ../../docs/user_manual/print_layout/create_output.rst:145
 msgid ""
 "The :guilabel:`Crop to content` dialog also lets you add margins around the "
 "cropped bounds."
@@ -295,7 +359,7 @@ msgstr ""
 "I dialogrutan :guilabel:`Crop to content` kan du också lägga till marginaler"
 " runt de beskurna gränserna."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:120
+#: ../../docs/user_manual/print_layout/create_output.rst:148
 msgid ""
 "By checking |checkbox| :guilabel:`Open file after exporting` the exported "
 "file will automatically open in the default image viewer."
@@ -303,11 +367,11 @@ msgstr ""
 "Genom att markera |checkbox| :guilabel:`Öppna fil efter export` kommer den "
 "exporterade filen automatiskt att öppnas i standardbildvisaren."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:128
+#: ../../docs/user_manual/print_layout/create_output.rst:156
 msgid "Image Export Options"
 msgstr "Alternativ för bildexport"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:131
+#: ../../docs/user_manual/print_layout/create_output.rst:159
 msgid ""
 "**Use image formats that support transparency when items extend beyond the "
 "paper extent**"
@@ -315,7 +379,7 @@ msgstr ""
 "**Använd bildformat som stöder transparens när objekten sträcker sig utanför"
 " pappersytan**"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:134
+#: ../../docs/user_manual/print_layout/create_output.rst:162
 msgid ""
 "Layout items may be placed outside the paper extent. When exporting with the"
 " :guilabel:`Crop to content` option, the resulting image may therefore "
@@ -333,7 +397,7 @@ msgstr ""
 " (t.ex. ``BMP`` och ``JPG``), vilket \"förstör\" bilden. Använd transparens-"
 "kompatibla format (t.ex. ``TIFF`` och ``PNG``) i sådana fall."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:144
+#: ../../docs/user_manual/print_layout/create_output.rst:172
 msgid ""
 "When supported by the format (e.g. :file:`PNG`) and the underlying Qt "
 "library, the exported image may include :ref:`project metadata "
@@ -343,19 +407,19 @@ msgstr ""
 "biblioteket kan den exporterade bilden innehålla :ref:`projektmetadata "
 "<project_metadata>` (författare, titel, datum, beskrivning...)"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:152
+#: ../../docs/user_manual/print_layout/create_output.rst:180
 msgid "Export as SVG"
 msgstr "Exportera som SVG"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:154
+#: ../../docs/user_manual/print_layout/create_output.rst:182
 msgid "To export a layout as SVG:"
 msgstr "Så här exporterar du en layout som SVG:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:156
+#: ../../docs/user_manual/print_layout/create_output.rst:184
 msgid "Click the |saveAsSVG| :sup:`Export as SVG` icon"
 msgstr "Klicka på ikonen |saveAsSVG| :sup:`Exportera som SVG`"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:157
+#: ../../docs/user_manual/print_layout/create_output.rst:185
 msgid ""
 "Fill in the path and filename (used as a base name for all the files in case"
 " of multi-page composition, as for image export)"
@@ -363,7 +427,7 @@ msgstr ""
 "Fyll i sökvägen och filnamnet (används som ett basnamn för alla filer vid "
 "flersidig komposition, som vid bildexport)"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:159
+#: ../../docs/user_manual/print_layout/create_output.rst:187
 msgid ""
 "In the next :guilabel:`SVG Export Options` dialog, you can override the "
 "layout default :ref:`export settings <layout_export_settings>` or configure "
@@ -373,7 +437,7 @@ msgstr ""
 "layoutens standardinställningar :ref:`export settings "
 "<layout_export_settings>` eller konfigurera nya:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:163
+#: ../../docs/user_manual/print_layout/create_output.rst:191
 msgid ""
 "|unchecked| :guilabel:`Export map layers as SVG groups`: exported items are "
 "grouped within layers whose name matches the layer names from QGIS, making "
@@ -383,8 +447,8 @@ msgstr ""
 "objekt grupperas inom lager vars namn matchar lagernamnen från QGIS, vilket "
 "gör det mycket lättare att förstå innehållet i dokumentet."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:166
-#: ../../docs/user_manual/print_layout/create_output.rst:219
+#: ../../docs/user_manual/print_layout/create_output.rst:194
+#: ../../docs/user_manual/print_layout/create_output.rst:247
 msgid ""
 "|unchecked| :guilabel:`Always export as vectors`: some rendering options "
 "require items to be rasterized for a better rendering. Check this option to "
@@ -399,8 +463,8 @@ msgstr ""
 "överens med förhandsgranskningen av utskriftslayouten (för mer information, "
 "se :ref:`layout_export_settings`)."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:171
-#: ../../docs/user_manual/print_layout/create_output.rst:234
+#: ../../docs/user_manual/print_layout/create_output.rst:199
+#: ../../docs/user_manual/print_layout/create_output.rst:262
 msgid ""
 "|checkbox| :guilabel:`Export RDF metadata` of the document such as the "
 "title, author, date, description..."
@@ -408,7 +472,7 @@ msgstr ""
 "|checkbox| :guilabel:`Exportera RDF-metadata` för dokumentet, t.ex. titel, "
 "författare, datum, beskrivning ..."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:173
+#: ../../docs/user_manual/print_layout/create_output.rst:201
 msgid ""
 "|checkbox| :guilabel:`Simplify geometries to reduce output file size`: this "
 "avoids exporting ALL geometry vertices, which can result in a ridiculously "
@@ -426,8 +490,8 @@ msgstr ""
 "exportupplösningen (t.ex. om exportupplösningen är ``300 dpi``, kommer hörn "
 "som är mindre än ``1/600 tum`` från varandra att tas bort)."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:180
-#: ../../docs/user_manual/print_layout/create_output.rst:236
+#: ../../docs/user_manual/print_layout/create_output.rst:208
+#: ../../docs/user_manual/print_layout/create_output.rst:264
 msgid ""
 "Set the :guilabel:`Text export`: controls whether text labels are always or "
 "preferably exported as :ref:`text or outline objects <render_labels_text>`."
@@ -435,14 +499,14 @@ msgstr ""
 "Ange :guilabel:`Text export`: styr om textetiketter alltid eller helst ska "
 "exporteras som :ref:`text- eller konturobjekt <render_labels_text>`."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:182
+#: ../../docs/user_manual/print_layout/create_output.rst:210
 msgid ""
 "Apply |checkbox| :guilabel:`Crop to content` :ref:`option <crop_to_content>`"
 msgstr ""
 "Tillämpa |checkbox| :guilabel:`Beskär till innehåll` :ref:`alternativ "
 "<crop_to_content>`"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:183
+#: ../../docs/user_manual/print_layout/create_output.rst:211
 msgid ""
 "|unchecked| :guilabel:`Disable tiled raster layer exports`: When exporting "
 "files, QGIS uses a built-in raster layer tiled rendering that saves memory. "
@@ -456,7 +520,7 @@ msgstr ""
 "genererade filer. Om du markerar det här alternativet åtgärdas detta, till "
 "priset av en högre minnesanvändning under exporten."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:188
+#: ../../docs/user_manual/print_layout/create_output.rst:216
 msgid ""
 "By checking |checkbox| :guilabel:`Open file after exporting` the exported "
 "file will automatically open in the default SVG viewer."
@@ -464,11 +528,11 @@ msgstr ""
 "Genom att markera |checkbox| :guilabel:`Öppna fil efter export` kommer den "
 "exporterade filen automatiskt att öppnas i standard SVG-visningsprogrammet."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:196
+#: ../../docs/user_manual/print_layout/create_output.rst:224
 msgid "SVG Export Options"
 msgstr "Alternativ för SVG-export"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:200
+#: ../../docs/user_manual/print_layout/create_output.rst:228
 msgid ""
 "Currently, the SVG output is very basic. This is not a QGIS problem, but a "
 "problem with the underlying Qt library. This will hopefully be sorted out in"
@@ -478,19 +542,19 @@ msgstr ""
 "problem, utan ett problem med det underliggande Qt-biblioteket. "
 "Förhoppningsvis kommer detta att lösas i framtida versioner."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:208
+#: ../../docs/user_manual/print_layout/create_output.rst:236
 msgid "Export as PDF"
 msgstr "Exportera som PDF"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:210
+#: ../../docs/user_manual/print_layout/create_output.rst:238
 msgid "To export a layout as PDF:"
 msgstr "Så här exporterar du en layout som PDF:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:212
+#: ../../docs/user_manual/print_layout/create_output.rst:240
 msgid "Click the |saveAsPDF| :sup:`Export as PDF` icon"
 msgstr "Klicka på ikonen |saveAsPDF| :sup:``Exportera som PDF``"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:213
+#: ../../docs/user_manual/print_layout/create_output.rst:241
 msgid ""
 "Fill in the path and filename: unlike for image and SVG export, all the "
 "pages in the layout are exported to a single PDF file."
@@ -498,7 +562,7 @@ msgstr ""
 "Fyll i sökväg och filnamn: till skillnad från bild- och SVG-export "
 "exporteras alla sidor i layouten till en enda PDF-fil."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:215
+#: ../../docs/user_manual/print_layout/create_output.rst:243
 msgid ""
 "In the next :guilabel:`PDF Export Options` dialog, you can override the "
 "layout default :ref:`export settings <layout_export_settings>` or configure "
@@ -508,11 +572,11 @@ msgstr ""
 "layoutens standardinställningar :ref:`export settings "
 "<layout_export_settings>` eller konfigurera nya:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:225
+#: ../../docs/user_manual/print_layout/create_output.rst:253
 msgid "**Mind opacity settings for vector layers**"
 msgstr "**Tänk på opacitetsinställningar för vektorlager**"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:227
+#: ../../docs/user_manual/print_layout/create_output.rst:255
 msgid ""
 "When you set a layer-wide opacity (or opacity for any vector symbology) to "
 "less than 100%, it forces a rasterized rendering of those objects during PDF"
@@ -524,7 +588,7 @@ msgstr ""
 " av dessa objekt under PDF-exporten. Beroende på lagrets storlek kan detta "
 "öka PDF-filens storlek avsevärt."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:231
+#: ../../docs/user_manual/print_layout/create_output.rst:259
 msgid ""
 "|checkbox| :guilabel:`Append georeference information`: available only if "
 "the :ref:`reference map <reference_map>`, from which the information is "
@@ -534,15 +598,15 @@ msgstr ""
 "om :ref:`referenskarta <reference_map>`, från vilken informationen hämtas, "
 "finns på första sidan."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:238
+#: ../../docs/user_manual/print_layout/create_output.rst:266
 msgid "Control the PDF :guilabel:`Image compression` using:"
 msgstr "Styr PDF :guilabel:`Bildkomprimering` med hjälp av:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:240
+#: ../../docs/user_manual/print_layout/create_output.rst:268
 msgid ":guilabel:`Lossy (JPEG)`, which is the default compression mode"
 msgstr ":guilabel:`Lossy (JPEG)`, vilket är standardkomprimeringsläget"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:241
+#: ../../docs/user_manual/print_layout/create_output.rst:269
 msgid ""
 "or :guilabel:`Lossless`, which creates bigger files in most cases, but is "
 "much more suitable for printing outputs or for post-production in external "
@@ -552,7 +616,7 @@ msgstr ""
 " är mycket mer lämpligt för utskrift eller för efterbehandling i externa "
 "program (kräver Qt 5.13 eller senare)."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:244
+#: ../../docs/user_manual/print_layout/create_output.rst:272
 msgid ""
 "|unchecked| :guilabel:`Create Geospatial PDF`: Generate a georeferenced PDF "
 "file."
@@ -560,7 +624,7 @@ msgstr ""
 "|unchecked| :guilabel:`Skapa geospatial PDF`: Genererar en georefererad PDF-"
 "fil."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:246
+#: ../../docs/user_manual/print_layout/create_output.rst:274
 msgid ""
 "|unchecked| :guilabel:`Disable tiled raster layer exports`: When exporting "
 "files, QGIS uses tiled based rendering that saves memory. Sometimes, this "
@@ -574,7 +638,7 @@ msgstr ""
 " Om du markerar det här alternativet åtgärdas detta, till priset av en högre"
 " minnesanvändning under exporten."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:251
+#: ../../docs/user_manual/print_layout/create_output.rst:279
 msgid ""
 "|checkbox| :guilabel:`Simplify geometries to reduce output file size`: "
 "Geometries will be simplified while exporting the layout by removing "
@@ -590,7 +654,7 @@ msgstr ""
 "tum`` från varandra att tas bort). Detta kan minska exportfilens storlek och"
 " komplexitet (mycket stora filer kan inte laddas i andra program)."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:258
+#: ../../docs/user_manual/print_layout/create_output.rst:286
 msgid ""
 "By checking |checkbox| :guilabel:`Open file after exporting` the exported "
 "file will automatically open in the default PDF viewer."
@@ -598,11 +662,11 @@ msgstr ""
 "Genom att markera |checkbox| :guilabel:`Öppna fil efter export` kommer den "
 "exporterade filen automatiskt att öppnas i standard PDF-visningsprogrammet."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:267
+#: ../../docs/user_manual/print_layout/create_output.rst:295
 msgid "PDF Export Options"
 msgstr "Alternativ för PDF-export"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:269
+#: ../../docs/user_manual/print_layout/create_output.rst:297
 msgid ""
 "Geospatial PDF export is supported, and a number of Geospatial PDF specific "
 "options are available:"
@@ -610,20 +674,20 @@ msgstr ""
 "Geospatial PDF-export stöds och ett antal specifika alternativ för "
 "Geospatial PDF finns tillgängliga:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:272
+#: ../../docs/user_manual/print_layout/create_output.rst:300
 msgid ""
 ":guilabel:`Format` (Geospatial PDF format - there are some variations),"
 msgstr ""
 ":guilabel:`Format` (Geospatialt PDF-format - det finns vissa variationer),"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:273
+#: ../../docs/user_manual/print_layout/create_output.rst:301
 msgid ""
 ":guilabel:`Include multiple map themes` (specify map themes to include),"
 msgstr ""
 ":guilabel:`Inkludera flera kartteman` (ange vilka kartteman som ska "
 "inkluderas),"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:274
+#: ../../docs/user_manual/print_layout/create_output.rst:302
 msgid ""
 ":guilabel:`Include vector feature information` (choose the layers and group "
 "them into logical PDF groups)."
@@ -631,7 +695,7 @@ msgstr ""
 ":guilabel:`Include vector feature information` (välj lager och gruppera dem "
 "i logiska PDF-grupper)."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:280
+#: ../../docs/user_manual/print_layout/create_output.rst:308
 msgid ""
 "Exporting a print layout to formats that supports georeferencing (e.g. "
 "``PDF`` and ``TIFF``) creates a georeferenced output by default."
@@ -639,11 +703,25 @@ msgstr ""
 "Om du exporterar en utskriftslayout till format som stöder georeferenser "
 "(t.ex. ``PDF`` och ``TIFF``) skapas en georefererad utskrift som standard."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:295
+#: ../../docs/user_manual/print_layout/create_output.rst:312
+msgid ""
+"When exporting maps or layouts to vector formats such as PDF or SVG, line "
+"pattern fills are rendered using a line-by-line vector-based approach "
+"instead of rasterized tiles. This change results in smaller and higher-"
+"quality output files, with individual pattern lines remaining fully editable"
+" in external vector graphics software."
+msgstr ""
+"När kartor eller layouter exporteras till vektorformat som PDF eller SVG "
+"återges linjemönsterfyllningar som enskilda vektorlinjer i stället för "
+"rasteriserade plattor. Det ger mindre filer med högre kvalitet, och "
+"mönstrets enskilda linjer kan fortfarande redigeras fullt ut i externa "
+"vektorgrafikprogram."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:323
 msgid "Generate an Atlas"
 msgstr "Skapa en Atlas"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:297
+#: ../../docs/user_manual/print_layout/create_output.rst:325
 msgid ""
 "Atlas functions allow you to create map books in an automated way. Atlas "
 "uses the features of a table or vector layer (:guilabel:`Coverage layer`) to"
@@ -658,7 +736,7 @@ msgstr ""
 "zooma ett kartobjekt till den aktuella atlasfunktionen. Ytterligare "
 "användningsfall inkluderar:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:305
+#: ../../docs/user_manual/print_layout/create_output.rst:333
 msgid ""
 "a map item showing, for another layer, only features that share the same "
 "attribute as the atlas feature or are within its geometry."
@@ -666,14 +744,14 @@ msgstr ""
 "ett kartobjekt som för ett annat lager endast visar objekt som har samma "
 "attribut som atlasobjektet eller som ligger inom dess geometri."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:307
+#: ../../docs/user_manual/print_layout/create_output.rst:335
 msgid ""
 "a label or HTML item whose text is replaced as features are iterated over"
 msgstr ""
 "en etikett eller ett HTML-objekt vars text ersätts när funktioner itereras "
 "över"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:308
+#: ../../docs/user_manual/print_layout/create_output.rst:336
 msgid ""
 "a table item showing attributes of associated :ref:`parent or children "
 "<vector_relations>` features of the current atlas feature..."
@@ -681,7 +759,7 @@ msgstr ""
 "ett tabellobjekt som visar attribut för associerade :ref:`föräldrar eller "
 "barn <vector_relations>`-objekt för det aktuella atlasobjektet..."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:311
+#: ../../docs/user_manual/print_layout/create_output.rst:339
 msgid ""
 "For each feature, the output is processed for all pages and items according "
 "to their exports settings."
@@ -689,11 +767,11 @@ msgstr ""
 "För varje funktion bearbetas utdata för alla sidor och artiklar i enlighet "
 "med deras exportinställningar."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:314
+#: ../../docs/user_manual/print_layout/create_output.rst:342
 msgid "**Use variables for more flexibility**"
 msgstr "**Använd variabler för mer flexibilitet**"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:316
+#: ../../docs/user_manual/print_layout/create_output.rst:344
 msgid ""
 "QGIS provides a large panel of functions and :ref:`variables "
 "<general_tools_variables>`, including atlas related ones, that you can use "
@@ -707,7 +785,7 @@ msgstr ""
 "enligt atlasstatus. Kombinationen av dessa funktioner ger dig mycket "
 "flexibilitet och hjälper dig att enkelt producera avancerade kartor."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:323
+#: ../../docs/user_manual/print_layout/create_output.rst:351
 msgid ""
 "To enable the generation of an atlas and access atlas parameters, refer to "
 "the :guilabel:`Atlas` panel. This panel contains the following (see "
@@ -717,11 +795,11 @@ msgstr ""
 "panelen :guilabel:`Atlas`. Denna panel innehåller följande (se "
 ":numref:`figure_layout_atlas`):"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:332
+#: ../../docs/user_manual/print_layout/create_output.rst:360
 msgid "Atlas Panel"
 msgstr "Atlaspanelen"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:334
+#: ../../docs/user_manual/print_layout/create_output.rst:362
 msgid ""
 "|checkbox| :guilabel:`Generate an atlas` enables or disables atlas "
 "generation."
@@ -729,11 +807,11 @@ msgstr ""
 "|checkbox| :guilabel:`Generera en atlas` aktiverar eller inaktiverar "
 "generering av atlas."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:336
+#: ../../docs/user_manual/print_layout/create_output.rst:364
 msgid ":guilabel:`Configuration`"
 msgstr ":guilabel:`Konfiguration`"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:338
+#: ../../docs/user_manual/print_layout/create_output.rst:366
 msgid ""
 "A :guilabel:`Coverage layer` |selectString| combo box that allows you to "
 "choose the table or vector layer containing the features to iterate over."
@@ -742,11 +820,11 @@ msgstr ""
 "välja det tabell- eller vektorlager som innehåller de funktioner som ska "
 "itereras över."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:653
+#: ../../docs/user_manual/print_layout/create_output.rst:681
 msgid "selectString"
 msgstr "selectString"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:340
+#: ../../docs/user_manual/print_layout/create_output.rst:368
 msgid ""
 "An optional |checkbox| :guilabel:`Hidden coverage layer` that, if checked, "
 "will hide the coverage layer (but not the other layers) during the "
@@ -756,7 +834,7 @@ msgstr ""
 "markerad, kommer att dölja täckningslagret (men inte de andra lagren) under "
 "genereringen."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:342
+#: ../../docs/user_manual/print_layout/create_output.rst:370
 msgid ""
 "An optional :guilabel:`Page name` combo box to specify the name for the "
 "feature page(s). You can select a field of the coverage layer or set an "
@@ -770,7 +848,7 @@ msgstr ""
 " tomt kommer QGIS att använda ett internt ID, enligt det filter och/eller "
 "den sorteringsordning som tillämpas på lagret."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:348
+#: ../../docs/user_manual/print_layout/create_output.rst:376
 msgid ""
 "An optional |checkbox| :guilabel:`Filter with` text area that allows you to "
 "specify an expression for filtering features from the coverage layer. If the"
@@ -782,7 +860,7 @@ msgstr ""
 " är tomt kommer endast funktioner som utvärderas till ``True`` att "
 "bearbetas."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:352
+#: ../../docs/user_manual/print_layout/create_output.rst:380
 msgid ""
 "An optional |checkbox| :guilabel:`Sort by` that allows you to sort features "
 "of the coverage layer (and the output), using a field of the coverage layer "
@@ -795,13 +873,13 @@ msgstr ""
 "eller fallande) anges av den tvådelade knappen *Sort direction* som visar en"
 " uppåt- eller nedåtpil."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:358
+#: ../../docs/user_manual/print_layout/create_output.rst:386
 msgid ""
 ":guilabel:`Output` - this is where the output of the atlas can be "
 "configured:"
 msgstr ":guilabel:`Output` - här kan atlasens utdata konfigureras:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:360
+#: ../../docs/user_manual/print_layout/create_output.rst:388
 msgid ""
 "An :guilabel:`Output filename expression` textbox that is used to generate a"
 " filename for each atlas feature. It is based on expressions. is meaningful "
@@ -811,7 +889,7 @@ msgstr ""
 "generera ett filnamn för varje atlasfunktion. Den är baserad på uttryck. är "
 "endast meningsfull för rendering till flera filer."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:363
+#: ../../docs/user_manual/print_layout/create_output.rst:391
 msgid ""
 "A |checkbox| :guilabel:`Single file export when possible` that allows you to"
 " force the generation of a single file if this is possible with the chosen "
@@ -823,7 +901,7 @@ msgstr ""
 "valda utdataformatet (t.ex. ``PDF``). Om det här fältet är markerat är "
 "värdet i fältet :guilabel:`Output filename expression` meningslöst."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:367
+#: ../../docs/user_manual/print_layout/create_output.rst:395
 msgid ""
 "An :guilabel:`Image export format` drop-down list to select the output "
 "format when using the |saveMapAsImage| :sup:`Export atlas as Images...` "
@@ -833,11 +911,11 @@ msgstr ""
 "utdataformat när du använder knappen |saveMapAsImage| :sup:`Exportera atlas "
 "som bilder...`."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:371
+#: ../../docs/user_manual/print_layout/create_output.rst:399
 msgid "Control map by atlas"
 msgstr "Kontroll karta efter atlas"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:373
+#: ../../docs/user_manual/print_layout/create_output.rst:401
 msgid ""
 "The most common usage of atlas is with the map item, zooming to the current "
 "atlas feature, as iteration goes over the coverage layer. This behavior is "
@@ -851,11 +929,11 @@ msgstr ""
 "kartobjektet. Se :ref:`controlled_atlas` för olika inställningar som du kan "
 "tillämpa på kartobjektet."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:381
+#: ../../docs/user_manual/print_layout/create_output.rst:409
 msgid "Customize labels with expression"
 msgstr "Anpassa etiketter med uttryck"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:383
+#: ../../docs/user_manual/print_layout/create_output.rst:411
 msgid ""
 "In order to adapt labels to the feature the atlas iterates over, you can "
 "include expressions. Make sure that you place the expression part (including"
@@ -867,7 +945,7 @@ msgstr ""
 "funktioner, fält eller variabler) mellan ``[%`` och ``%]`` (se "
 ":ref:`layout_label_item` för mer information)."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:388
+#: ../../docs/user_manual/print_layout/create_output.rst:416
 msgid ""
 "For example, for a city layer with fields ``CITY_NAME`` and ``ZIPCODE``, you"
 " could insert this:"
@@ -875,11 +953,11 @@ msgstr ""
 "För ett stadslager med fälten ``CITY_NAME`` och ``ZIPCODE`` kan du till "
 "exempel infoga detta:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:396
+#: ../../docs/user_manual/print_layout/create_output.rst:424
 msgid "or, another combination:"
 msgstr "eller en annan kombination:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:403
+#: ../../docs/user_manual/print_layout/create_output.rst:431
 #, python-format
 msgid ""
 "The information ``[% concat( upper(CITY_NAME), ',', ZIPCODE, ' is ',  "
@@ -892,11 +970,11 @@ msgstr ""
 "etiketten. Båda uttrycken skulle resultera i följande typ av etikett i den "
 "genererade atlasen::"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:415
+#: ../../docs/user_manual/print_layout/create_output.rst:443
 msgid "Explore Data-defined override buttons with atlas"
 msgstr "Utforska datadefinierade åsidosättningsknappar med atlas"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:417
+#: ../../docs/user_manual/print_layout/create_output.rst:445
 msgid ""
 "There are several places where you can use a |dataDefine| :sup:`Data defined"
 " override` button to override the selected setting. This is particularly "
@@ -908,11 +986,11 @@ msgstr ""
 " särskilt användbart vid atlasgenerering. Se :ref:`data_defined` för mer "
 "information om den här widgeten."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:641
+#: ../../docs/user_manual/print_layout/create_output.rst:669
 msgid "dataDefine"
 msgstr "dataDefine"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:422
+#: ../../docs/user_manual/print_layout/create_output.rst:450
 msgid ""
 "For the following examples the :file:`Regions` layer of the QGIS sample "
 "dataset is used and selected as :guilabel:`Coverage layer` for the atlas "
@@ -924,7 +1002,7 @@ msgstr ""
 "är en layout med en enda sida som innehåller ett kartobjekt och ett "
 "etikettobjekt."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:428
+#: ../../docs/user_manual/print_layout/create_output.rst:456
 msgid ""
 "When the height (north-south) of a region extent is greater than its width "
 "(east-west), you should use *Portrait* instead of *Landscape* orientation to"
@@ -936,7 +1014,7 @@ msgstr ""
 "pappersanvändningen. Med knappen |dataDefine| :sup:`Data Defined Override` "
 "kan du dynamiskt ställa in pappersorienteringen."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:434
+#: ../../docs/user_manual/print_layout/create_output.rst:462
 msgid ""
 "Right-click on the page and select :guilabel:`Page Properties` to open the "
 "panel. We want to set the orientation dynamically, using an expression "
@@ -951,7 +1029,7 @@ msgstr ""
 ":guilabel:`Orientation`, välj :guilabel:`Edit...` för att öppna dialogrutan "
 ":guilabel:`Expression string builder` och ange följande uttryck:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:446
+#: ../../docs/user_manual/print_layout/create_output.rst:474
 msgid ""
 "Now if you :ref:`preview the atlas <atlas_preview>`, the paper orients "
 "itself automatically, but item placements may not be ideal. For each Region "
@@ -965,7 +1043,7 @@ msgstr ""
 "du använda knappen |dataDefine| för dess egenskap :guilabel:`Width` för att "
 "ställa in den dynamiskt med hjälp av följande uttryck:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:456
+#: ../../docs/user_manual/print_layout/create_output.rst:484
 msgid ""
 "Likewise, use the |dataDefine| button of the :guilabel:`Height` property to "
 "provide the following expression to constrain map item size:"
@@ -974,7 +1052,7 @@ msgstr ""
 ":guilabel:`Height` för att ange följande uttryck för att begränsa "
 "kartobjektets storlek:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:463
+#: ../../docs/user_manual/print_layout/create_output.rst:491
 msgid ""
 "To ensure the map item is centered in the page, set its :guilabel:`Reference"
 " point` to the upper left radio button and enter ``10`` for its "
@@ -984,7 +1062,7 @@ msgstr ""
 "dess :guilabel:`Reference point` på den övre vänstra alternativknappen och "
 "anger ``10`` för dess :guilabel:`X`- och :guilabel:`Y`-positioner."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:467
+#: ../../docs/user_manual/print_layout/create_output.rst:495
 msgid ""
 "Let's add a title above the map in the center of the page. Select the label "
 "item and set the horizontal alignment to |radioButtonOn| :guilabel:`Center`."
@@ -998,11 +1076,11 @@ msgstr ""
 "position, välj mittknappen för :guilabel:`Reference point` och ange följande"
 " uttryck för fältet :guilabel:`X`:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:645
+#: ../../docs/user_manual/print_layout/create_output.rst:673
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:477
+#: ../../docs/user_manual/print_layout/create_output.rst:505
 msgid ""
 "For all other layout items you can set the position in a similar way so they"
 " are correctly positioned both for portrait and landscape. You can also do "
@@ -1016,7 +1094,7 @@ msgstr ""
 " exemplet :ref:`atlas_labels`), ändra bilder, ändra antalet kolumner i "
 "teckenförklaringen beroende på sidans orientering, ..."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:484
+#: ../../docs/user_manual/print_layout/create_output.rst:512
 msgid ""
 "The information provided here is an update of the excellent blog (in English"
 " and Portuguese) on the Data Defined Override options "
@@ -1026,7 +1104,7 @@ msgstr ""
 "engelska och portugisiska) om de datadefinierade åsidosättningsalternativen "
 "Multiple_format_map_series_using_QGIS_2.6_ ."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:488
+#: ../../docs/user_manual/print_layout/create_output.rst:516
 msgid ""
 "Another example for using data-defined override buttons is the usage of a "
 "dynamic picture. For the following examples we use a geopackage layer "
@@ -1048,7 +1126,7 @@ msgstr ""
 "atlaskontexten. Där kan du hitta en datadefinierad åsidosättningsknapp i "
 "avsnittet :guilabel:`Image source` i :guilabel:`Main Properties`."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:503
+#: ../../docs/user_manual/print_layout/create_output.rst:531
 msgid ""
 "In the following window choose :guilabel:`Edit` so that the "
 ":guilabel:`Expression String Builder` opens. From the :guilabel:`Fields and "
@@ -1061,7 +1139,7 @@ msgstr ""
 "and values` hittar du det BLOB-fält som definierades i geopackage-lagret. "
 "Dubbelklicka på fältnamnet :file:`logo` och klicka på :guilabel:`OK`."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:512
+#: ../../docs/user_manual/print_layout/create_output.rst:540
 msgid ""
 "The atlas iterates over the entries in the BLOB field provided that you "
 "choose the geopackage layer as :guilabel:`Coverage layer` (further "
@@ -1071,7 +1149,7 @@ msgstr ""
 "geopackage-lagret som :guilabel:`Coverage layer` (ytterligare instruktioner "
 "finns i :ref:`atlas_preview`)."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:515
+#: ../../docs/user_manual/print_layout/create_output.rst:543
 msgid ""
 "These are just two examples of how you can use some advanced settings with "
 "atlas."
@@ -1079,15 +1157,15 @@ msgstr ""
 "Det här är bara två exempel på hur du kan använda avancerade inställningar "
 "med Atlas."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:520
+#: ../../docs/user_manual/print_layout/create_output.rst:548
 msgid "Preview and generate an atlas"
 msgstr "Förhandsgranska och skapa en atlas"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:527
+#: ../../docs/user_manual/print_layout/create_output.rst:555
 msgid "Atlas Preview toolbar"
 msgstr "Atlas verktygsfält för förhandsgranskning"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:529
+#: ../../docs/user_manual/print_layout/create_output.rst:557
 msgid ""
 "Once the atlas settings have been configured, and layout items (map, table, "
 "image...) linked to it, you can create a preview of all the pages by "
@@ -1101,43 +1179,43 @@ msgstr ""
 "på ikonen |atlas| :sup:`Preview Atlas`. Du kan sedan använda pilarna för att"
 " navigera genom alla funktioner:"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:629
+#: ../../docs/user_manual/print_layout/create_output.rst:657
 msgid "atlas"
 msgstr "atlas"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:535
+#: ../../docs/user_manual/print_layout/create_output.rst:563
 msgid "|atlasFirst| :sup:`First feature`"
 msgstr "|atlasFirst| :sup:`Första funktionen`"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:631
+#: ../../docs/user_manual/print_layout/create_output.rst:659
 msgid "atlasFirst"
 msgstr "atlasFirst"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:536
+#: ../../docs/user_manual/print_layout/create_output.rst:564
 msgid "|atlasPrev| :sup:`Previous feature`"
 msgstr "|atlasPrev| :sup:`Föregående funktion`"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:637
+#: ../../docs/user_manual/print_layout/create_output.rst:665
 msgid "atlasPrev"
 msgstr "atlasPrev"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:537
+#: ../../docs/user_manual/print_layout/create_output.rst:565
 msgid "|atlasNext| :sup:`Next feature`"
 msgstr "|atlasNext| :sup:`Nästa funktion`"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:635
+#: ../../docs/user_manual/print_layout/create_output.rst:663
 msgid "atlasNext"
 msgstr "atlasNext"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:538
+#: ../../docs/user_manual/print_layout/create_output.rst:566
 msgid "|atlasLast| :sup:`Last feature`"
 msgstr "|atlasLast| :sup:`Sista funktion`"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:633
+#: ../../docs/user_manual/print_layout/create_output.rst:661
 msgid "atlasLast"
 msgstr "atlasLast"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:540
+#: ../../docs/user_manual/print_layout/create_output.rst:568
 msgid ""
 "You can also use the combo box to select and preview a specific feature. The"
 " combo box shows atlas feature names according to the expression set in the "
@@ -1147,7 +1225,7 @@ msgstr ""
 "specifik funktion. Kombinationsrutan visar namn på atlasfunktioner enligt "
 "det uttryck som anges i alternativet atlas :guilabel:`Sidnamn`."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:544
+#: ../../docs/user_manual/print_layout/create_output.rst:572
 msgid ""
 "As for simple compositions, an atlas can be generated in different ways (see"
 " :ref:`create-output` for more information - just use tools from the "
@@ -1159,7 +1237,7 @@ msgstr ""
 ":menuselection:`Atlas`-menyn eller verktygsfältet istället för "
 ":menuselection:`Layout`-menyn."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:549
+#: ../../docs/user_manual/print_layout/create_output.rst:577
 msgid ""
 "This means that you can directly print your compositions with "
 ":menuselection:`Atlas --> Print Atlas`. You can also create a PDF using "
@@ -1175,7 +1253,7 @@ msgstr ""
 " om kryssrutan :guilabel:`Export av enstaka filer när det är möjligt` har "
 "valts. I så fall kommer du att uppmanas att ange ett filnamn."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:556
+#: ../../docs/user_manual/print_layout/create_output.rst:584
 msgid ""
 "With :menuselection:`Atlas --> Export Atlas as Images...` or "
 ":menuselection:`Atlas --> Export Atlas as SVG...` tool, you're also prompted"
@@ -1187,7 +1265,7 @@ msgstr ""
 "att välja en mapp. Varje sida i varje atlasfunktionskomposition exporteras "
 "till det bildfilformat som anges i :guilabel:`Atlas`-panelen eller till SVG."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:562
+#: ../../docs/user_manual/print_layout/create_output.rst:590
 msgid ""
 "With multi-page output, an atlas behaves like a layout in that only the page"
 " that contains the :ref:`reference_map` will get a world file (for each "
@@ -1197,11 +1275,11 @@ msgstr ""
 "endast den sida som innehåller :ref:`reference_map` får en world-fil (för "
 "varje funktion som matas ut)."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:566
+#: ../../docs/user_manual/print_layout/create_output.rst:594
 msgid "**Print a specific atlas feature**"
 msgstr "**Skriv ut en specifik atlasfunktion**"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:568
+#: ../../docs/user_manual/print_layout/create_output.rst:596
 msgid ""
 "If you want to print or export the composition of only one feature of the "
 "atlas, simply start the preview, select the desired feature in the drop-down"
@@ -1213,11 +1291,11 @@ msgstr ""
 "rullgardinsmenyn och klickar på :menuselection:`Layout --> Print` (eller "
 ":menuselection:`Export...` till valfritt filformat)."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:579
+#: ../../docs/user_manual/print_layout/create_output.rst:607
 msgid "Use project defined relations for atlas creation"
 msgstr "Använd projektdefinierade relationer för att skapa atlaser"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:581
+#: ../../docs/user_manual/print_layout/create_output.rst:609
 msgid ""
 "For users with HTML and Javascript knowledge it is possible to operate on "
 "GeoJSON objects and use project defined relations from the QGIS project. The"
@@ -1234,7 +1312,7 @@ msgstr ""
 " Javascript-bibliotek och funktioner som arbetar med GeoJSON-"
 "objektrepresentationer."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:589
+#: ../../docs/user_manual/print_layout/create_output.rst:617
 msgid ""
 "The following code includes all related child features from the defined "
 "relation. Using the JavaScript ``setFeature`` function it allows you to make"
@@ -1248,7 +1326,7 @@ msgstr ""
 "vill (listor, tabeller etc.). I kodexemplet skapar vi en dynamisk punktlista"
 " över de relaterade underordnade funktionerna."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:618
+#: ../../docs/user_manual/print_layout/create_output.rst:646
 msgid ""
 "During atlas creation there will be an iteration over the coverage layer "
 "containing the parent features. On each page, you will see a bullet list of "
