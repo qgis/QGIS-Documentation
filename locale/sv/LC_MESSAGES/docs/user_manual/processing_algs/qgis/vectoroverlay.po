@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -47,15 +47,16 @@ msgstr "Klipp"
 msgid ""
 "Clips a vector layer using the features of an additional polygon layer."
 msgstr ""
-"Klipper ett vektorlager med hjälp av funktionerna i ett extra polygonlager."
+"Klipper ett vektorlager med hjälp av objekten i ett ytterligare "
+"polygonlager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:18
 msgid ""
 "Only the parts of the features in the input layer that fall within the "
 "polygons of the overlay layer will be added to the resulting layer."
 msgstr ""
-"Endast de delar av objekten i inmatningslagret som faller inom polygonerna i"
-" överlagringslagret läggs till i det resulterande lagret."
+"Endast de delar av objekten i indatalagret som ligger inom polygonerna i "
+"överlagringslagret läggs till i det nya lagret."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "**Geometry modification only**"
@@ -69,10 +70,10 @@ msgid ""
 "properties are stored as attributes, those attributes will have to be "
 "manually updated."
 msgstr ""
-"Denna operation modifierar endast objektens geometri. Attributvärdena för "
-"objekten **ändras inte**, även om egenskaper som area eller längd för "
-"objekten kommer att ändras av overlay-operationen. Om sådana egenskaper är "
-"lagrade som attribut måste dessa uppdateras manuellt."
+"Den här åtgärden ändrar bara objektens geometri. Attributvärdena för "
+"objekten **ändras inte**, även om egenskaper som area och längd ändras genom"
+" överlagringen. Om sådana egenskaper lagras som attribut behöver du beräkna "
+"om dem."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:25
 msgid ""
@@ -90,9 +91,9 @@ msgid ""
 "feature overlay layer 'b' (left) - resulting in a new layer with the "
 "modified 'a' features (right)"
 msgstr ""
-"Klippning mellan ett inmatningslager med två funktioner \"a\" och ett "
-"överlagringslager med en funktion \"b\" (vänster) - resulterar i ett nytt "
-"lager med de modifierade funktionerna från \"a\" (höger)"
+"Klippning av ett indatalager med två objekt ”a” med ett överlagringslager "
+"med ett objekt ”b” (vänster) ger ett nytt lager med de ändrade objekten från"
+" ”a” (höger)."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:36
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:126
@@ -100,8 +101,8 @@ msgid ""
 "|checkbox| Allows :ref:`features in-place modification "
 "<processing_inplace_edit>` of point, line, and polygon features"
 msgstr ""
-"|checkbox| Tillåter :ref:`features in-place modification "
-"<processing_inplace_edit>` av punkt-, linje- och polygonfeatures"
+"|checkbox| Tillåter :ref:`redigering av punkt-, linje- och polygonobjekt på "
+"plats <processing_inplace_edit>`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1262
 msgid "checkbox"
@@ -273,7 +274,7 @@ msgstr "Beskrivning"
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1043
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1182
 msgid "**Input layer**"
-msgstr "**Inmatningslager**"
+msgstr "**Indatalager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:56
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:149
@@ -307,7 +308,7 @@ msgstr "[vektor: geometri]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:58
 msgid "Layer containing the features to be clipped"
-msgstr "Lager som innehåller de funktioner som ska klippas"
+msgstr "Lager med de objekt som ska klippas"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:59
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:152
@@ -315,7 +316,7 @@ msgstr "Lager som innehåller de funktioner som ska klippas"
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:908
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1047
 msgid "**Overlay layer**"
-msgstr "**Överläggslager**"
+msgstr "**Överlagringslager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:60
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:153
@@ -331,7 +332,7 @@ msgstr "[vektor: polygon]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:62
 msgid "Layer containing the clipping features"
-msgstr "Lager som innehåller klippfunktionerna"
+msgstr "Lager med de klippande objekten"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:63
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:89
@@ -382,7 +383,7 @@ msgstr "``OUTPUT``"
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1195
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1241
 msgid "[same as input]"
-msgstr "[samma som inmatning]"
+msgstr "[samma som indata]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:67
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:165
@@ -403,9 +404,8 @@ msgid ""
 "inside the overlay (clipping) layer. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange det lager som ska innehålla de funktioner från inmatningslagret som "
-"finns i överlagringslagret (klippning). :ref:`One of "
-"<output_parameter_widget>`:"
+"Ange lagret som ska innehålla de delar av objekten i indatalagret som ligger"
+" inom klipplagret. :ref:`Ett av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Create Temporary Layer (``TEMPORARY_OUTPUT``)"
@@ -417,7 +417,7 @@ msgstr "Spara till fil…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:5
 msgid "Save to Geopackage…"
-msgstr "Spara till Geopackage…"
+msgstr "Spara till GeoPackage…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid "Save to Database Table…"
@@ -439,14 +439,12 @@ msgstr "Här kan du också ändra filkodningen."
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1097
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1228
 msgid "Outputs"
-msgstr "Utmatningar"
+msgstr "Utdata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:92
 msgid ""
 "Layer containing features from the input layer split by the overlay layer."
-msgstr ""
-"Lager som innehåller funktioner från inmatningslagret som delats av "
-"överlagringslagret."
+msgstr "Lager med objekt från indatalagret som delats av överlagringslagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:95
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:215
@@ -462,6 +460,10 @@ msgstr ""
 msgid "Python code"
 msgstr "Python-kod"
 
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:97
+msgid "**Algorithm ID**: ``native:clip``"
+msgstr "**Algoritm-ID**: ``native:clip``"
+
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid ""
 "The *algorithm id* is displayed when you hover over the algorithm in the "
@@ -476,15 +478,15 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:107
 msgid "Difference"
-msgstr "Skillnad"
+msgstr "Differens"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:108
 msgid ""
 "Extracts features from the input layer that don't fall within the boundaries"
 " of the overlay layer."
 msgstr ""
-"Extraherar funktioner från inmatningslagret som inte faller inom gränserna "
-"för överlagringslagret."
+"Extraherar objekt från indatalagret som inte ligger inom överlagringslagrets"
+" gränser."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:111
 msgid ""
@@ -492,9 +494,9 @@ msgid ""
 " split along the boundary of those feature(s) and only the portions outside "
 "the overlay layer features are retained."
 msgstr ""
-"Inmatningslagerfunktioner som delvis överlappar "
-"överlagringslagerfunktionerna delas längs gränsen för dessa funktioner och "
-"endast de delar som ligger utanför överlagringslagerfunktionerna behålls."
+"Objekt i indatalagret som delvis överlappar objekten i överlagringslagret "
+"delas längs dessas gränser. Endast delarna utanför överlagringslagrets "
+"objekt behålls."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:122
 msgid ""
@@ -502,9 +504,9 @@ msgid ""
 "feature overlay layer 'b' (left) - resulting in a new layer with the "
 "modified 'a' features (right)"
 msgstr ""
-"Skillnadsoperation mellan ett inmatningslager med två funktioner \"a\" och "
-"ett överlagringslager med en funktion \"b\" (vänster) - resulterar i ett "
-"nytt lager med de modifierade funktionerna från \"a\" (höger)"
+"Differens mellan ett indatalager med två objekt ”a” och ett "
+"överlagringslager med ett objekt ”b” (vänster) ger ett nytt lager med de "
+"ändrade objekten från ”a” (höger)."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:131
 msgid ""
@@ -530,7 +532,7 @@ msgstr "Grundläggande parametrar"
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:459
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:601
 msgid "Layer to extract (parts of) features from."
-msgstr "Lager att extrahera (delar av) funktioner från."
+msgstr "Lager att extrahera objekt eller delar av objekt från."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:156
 msgid ""
@@ -547,7 +549,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:274
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:299
 msgid "**Difference**"
-msgstr "**Skillnad**"
+msgstr "**Differens**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:166
 msgid ""
@@ -555,8 +557,8 @@ msgid ""
 "that are not inside the overlay layer. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange det lager som ska innehålla de (delar av) funktioner från "
-"inmatningslagret som inte finns i överlagringslagret. :ref:`One of "
+"Ange lagret som ska innehålla de objekt eller delar av objekt i indatalagret"
+" som ligger utanför överlagringslagret. :ref:`Ett av "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:175
@@ -607,7 +609,7 @@ msgstr "``GRID_SIZE``"
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:950
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1090
 msgid "[numeric: double]"
-msgstr "[numerisk: dubbel]"
+msgstr "[numeriskt: dubbelprecision]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:192
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:473
@@ -620,25 +622,40 @@ msgstr "[numerisk: dubbel]"
 msgid "Default: Not set"
 msgstr "Standard: Ej inställd"
 
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:193
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:526
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:953
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1093
+msgid ""
+"If provided, the input geometries are snapped to a grid of the given size, "
+"and the result vertices are computed on that same grid."
+msgstr ""
+"Om en rutnätsstorlek anges fästs indatageometrierna vid ett rutnät av den "
+"storleken och resultatets brytpunkter beräknas på samma rutnät."
+
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:211
 msgid ""
 "Layer containing (parts of) features from the input layer not overlapping "
 "the overlay layer."
 msgstr ""
-"Lager som innehåller (delar av) funktioner från inmatningslagret som inte "
+"Lager med de objekt eller delar av objekt från indatalagret som inte "
 "överlappar överlagringslagret."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:217
+msgid "**Algorithm ID**: ``native:difference``"
+msgstr "**Algoritm-ID**: ``native:difference``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:227
 msgid "Difference (multiple)"
-msgstr "Skillnad (flera)"
+msgstr "Differens (flera lager)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:229
 msgid ""
 "Extracts features from the input layer that fall completely outside or only "
 "partially overlap the features from any of the overlay layer(s)."
 msgstr ""
-"Extraherar funktioner från inmatningslagret som ligger helt utanför eller "
-"endast delvis överlappar funktionerna från något av överlagringslagren."
+"Extraherar objekt från indatalagret som ligger helt utanför eller bara "
+"delvis överlappar objekten i något av överlagringslagren."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:232
 msgid ""
@@ -674,7 +691,13 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:602
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1186
 msgid "**Overlay layers**"
-msgstr "**Överläggslager**"
+msgstr "**Överlagringslager**"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:268
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:603
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1189
+msgid "``OVERLAYS``"
+msgstr "``OVERLAYS``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:269
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:604
@@ -700,21 +723,25 @@ msgid ""
 "that do not overlap features of the overlay layers. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange det lager som ska innehålla de (delar av) funktioner från "
-"inmatningslagret som inte överlappar funktioner i överlagringslagren. "
-":ref:`One of <output_parameter_widget>`:"
+"Ange lagret som ska innehålla de objekt eller delar av objekt i indatalagret"
+" som inte överlappar överlagringslagrens objekt. :ref:`Ett av "
+"<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:302
 msgid ""
 "Layer containing (parts of) features from the input layer not overlapping "
 "features from the overlay layers."
 msgstr ""
-"Lager som innehåller (delar av) funktioner från inmatningslagret som inte "
-"överlappar funktioner från överlagringslagren."
+"Lager med de objekt eller delar av objekt från indatalagret som inte "
+"överlappar överlagringslagrens objekt."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:308
+msgid "**Algorithm ID**: ``native:multidifference``"
+msgstr "**Algoritm-ID**: ``native:multidifference``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:318
 msgid "Extract/clip by extent"
-msgstr "Extrahera/klippa efter omfattning"
+msgstr "Extrahera/klipp efter utbredning"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:319
 msgid ""
@@ -722,9 +749,8 @@ msgid ""
 "specified extent. Any features which intersect the extent will be included "
 "by default."
 msgstr ""
-"Skapar ett nytt vektorlager som endast innehåller objekt som faller inom en "
-"angiven utsträckning. Alla objekt som korsar utbredningen inkluderas som "
-"standard."
+"Skapar ett nytt vektorlager med enbart objekt inom en angiven utbredning. "
+"Som standard ingår alla objekt som skär utbredningen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:326
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:334
@@ -739,7 +765,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:329
 msgid "Optionally, feature geometries can also be clipped to the extent."
 msgstr ""
-"Eventuellt kan geometrier för objekten också klippas till omfattningen."
+"Du kan också välja att klippa objektens geometrier efter utbredningen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:337
 msgid ":ref:`qgisclip`"
@@ -747,7 +773,7 @@ msgstr ":ref:`qgisclip`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:355
 msgid "**Extent (xmin, xmax, ymin, ymax)**"
-msgstr "**Extent (xmin, xmax, ymin, ymax)**"
+msgstr "**Utbredning (xmin, xmax, ymin, ymax)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:356
 msgid "``EXTENT``"
@@ -755,11 +781,11 @@ msgstr "``EXTENT``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:357
 msgid "[extent]"
-msgstr "[omfattning]"
+msgstr "[utbredning]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:358
 msgid "Extent for clipping."
-msgstr "Utsträckning för klippning."
+msgstr "Utbredning för klippning."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Available methods are:"
@@ -790,15 +816,15 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "Use map canvas extent"
-msgstr "Använd kartans omfattning"
+msgstr "Använd kartdukens utbredning"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:10
 msgid ""
 "Draw on canvas: click and drag a rectangle delimiting the area to take into "
 "account"
 msgstr ""
-"Rita på duken: klicka och dra en rektangel som avgränsar det område som ska "
-"tas med i beräkningen"
+"Rita på kartduken: klicka och dra en rektangel som avgränsar området som ska"
+" beaktas"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:11
 msgid "Enter the coordinates as ``xmin, xmax, ymin, ymax``"
@@ -806,7 +832,11 @@ msgstr "Ange koordinaterna som ``xmin, xmax, ymin, ymax``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:364
 msgid "**Clip features to extent**"
-msgstr "**Klipp funktioner till omfattning**"
+msgstr "**Klipp objekt efter utbredning**"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:365
+msgid "``CLIP``"
+msgstr "``CLIP``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:366
 msgid "[boolean]"
@@ -822,10 +852,9 @@ msgid ""
 "taking the whole geometry as output. Moreover, output geometries will be "
 "automatically converted to multi geometries to ensure uniform output types."
 msgstr ""
-"Om detta markeras kommer geometrierna att klippas i den utsträckning som "
-"valts istället för att hela geometrin tas med i utdata. Dessutom konverteras"
-" utdatageometrierna automatiskt till multigeometrier för att säkerställa "
-"enhetliga utdatatyper."
+"Om alternativet är markerat klipps geometrierna efter den valda utbredningen"
+" i stället för att hela geometrin tas med i utdata. Dessutom konverteras "
+"utdatageometrierna automatiskt till flergeometrier."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:373
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:398
@@ -837,8 +866,8 @@ msgid ""
 "Specify the layer to contain the features from the input layer that are "
 "inside the clip extent. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Ange det lager som ska innehålla de funktioner från inmatningslagret som "
-"ligger inom klippets utsträckning. :ref:`One of <output_parameter_widget>`:"
+"Ange lagret som ska innehålla objekten i indatalagret som ligger inom "
+"klipputbredningen. :ref:`Ett av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:401
 msgid "Layer containing the clipped features."
@@ -846,19 +875,19 @@ msgstr "Lager som innehåller de klippta objekten."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:406
 msgid "**Algorithm ID**: ``native:extractbyextent``"
-msgstr "**Algoritm-ID**: ``native:extraherabyextent``"
+msgstr "**Algoritm-ID**: ``native:extractbyextent``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:416
 msgid "Intersection"
-msgstr "Korsningar"
+msgstr "Intersektion"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:417
 msgid ""
 "Extracts the portions of features from the input layer that overlap features"
 " in the overlay layer."
 msgstr ""
-"Extraherar de delar av funktioner från inmatningslagret som överlappar "
-"funktioner i överlagringslagret."
+"Extraherar de delar av objekten i indatalagret som överlappar objekt i "
+"överlagringslagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:420
 msgid ""
@@ -874,9 +903,9 @@ msgid ""
 "feature overlay layer 'b' (left) - overlapping areas become a new two-"
 "feature layer with both layers' attributes (right)"
 msgstr ""
-"Intersektion mellan ett inmatningslager med två funktioner \"a\" och ett "
-"överlagringslager med en funktion \"b\" (vänster) - överlappande områden "
-"blir ett nytt lager med två funktioner med båda lagrens attribut (höger)"
+"Intersektion mellan ett indatalager med två objekt ”a” och ett "
+"överlagringslager med ett objekt ”b” (vänster) ger ett nytt lager med två "
+"objekt med båda lagrens attribut (höger)."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:437
 msgid ""
@@ -904,7 +933,12 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:697
 msgid "**Input fields to keep (leave empty to keep all fields)**"
 msgstr ""
-"**Inmatningsfält som ska behållas (lämna tomt för att behålla alla fält)**"
+"**Indatafält som ska behållas (lämna tomt för att behålla alla fält)**"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:470
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:700
+msgid "``INPUT_FIELDS``"
+msgstr "``INPUT_FIELDS``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:471
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:480
@@ -925,7 +959,11 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:476
 msgid "**Overlay fields to keep (leave empty to keep all fields)**"
 msgstr ""
-"**Overlay-fält som ska behållas (lämna tomt för att behålla alla fält)**"
+"**Överlagringsfält som ska behållas (lämna tomt för att behålla alla fält)**"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:479
+msgid "``OVERLAY_FIELDS``"
+msgstr "``OVERLAY_FIELDS``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:483
 msgid ""
@@ -933,9 +971,9 @@ msgid ""
 " all fields are taken. Duplicate field names will be appended a count suffix"
 " to avoid collision."
 msgstr ""
-"Fält för det överliggande lagret som ska behållas i utdata. Om inga fält "
-"väljs tas alla fält med. Duplicerade fältnamn kommer att få ett räknesuffix "
-"för att undvika kollision."
+"De fält i överlagringslagret som ska behållas i utdata. Om inga fält väljs "
+"tas alla med. Dubblerade fältnamn får ett löpnummer som suffix för att "
+"undvika namnkonflikter."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:486
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:541
@@ -950,9 +988,9 @@ msgid ""
 "layer that overlap one or more features from the overlay layer. :ref:`One of"
 " <output_parameter_widget>`:"
 msgstr ""
-"Ange det lager som ska innehålla (de delar av) funktionerna från "
-"inmatningslagret som överlappar en eller flera funktioner från "
-"överlagringslagret. :ref:`One of <output_parameter_widget>`:"
+"Ange lagret som ska innehålla de delar av objekten i indatalagret som "
+"överlappar ett eller flera objekt i överlagringslagret. :ref:`Ett av "
+"<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:512
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:622
@@ -961,6 +999,14 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1218
 msgid "**Overlay fields prefix**"
 msgstr "**Prefix för överlagringsfält**"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:515
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:625
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:942
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1082
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1221
+msgid "``OVERLAY_FIELDS_PREFIX``"
+msgstr "``OVERLAY_FIELDS_PREFIX``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:516
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:626
@@ -978,37 +1024,41 @@ msgid ""
 "Add a prefix to identify fields of the overlay layer. Duplicate field names "
 "will be appended a count suffix to avoid collision."
 msgstr ""
-"Lägg till ett prefix för att identifiera fält i överlagringslagret. "
-"Duplicerade fältnamn kommer att få ett räknesuffix för att undvika "
-"kollisioner."
+"Lägg till ett prefix för att identifiera fälten i överlagringslagret. "
+"Dubblerade fältnamn får ett löpnummer som suffix för att undvika "
+"namnkonflikter."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:544
 msgid ""
 "Layer containing (parts of) features from the input layer that overlap the "
 "overlay layer."
 msgstr ""
-"Lager som innehåller (delar av) funktioner från inmatningslagret som "
-"överlappar överlagringslagret."
+"Lager med de objekt eller delar av objekt från indatalagret som överlappar "
+"överlagringslagret."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:550
+msgid "**Algorithm ID**: ``native:intersection``"
+msgstr "**Algoritm-ID**: ``native:intersection``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:560
 msgid "Intersection (multiple)"
-msgstr "Korsning (flera)"
+msgstr "Intersektion (flera lager)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:562
 msgid ""
 "Extracts the overlapping portions of features in the input and all overlay "
 "layers."
 msgstr ""
-"Extraherar de överlappande delarna av funktioner i indata och alla "
-"överliggande lager."
+"Extraherar de delar av objekten i indatalagret som överlappar objekten i "
+"samtliga överlagringslager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:564
 msgid ""
 "Features in the output layer are assigned the attributes of the overlapping "
 "features from both the input and overlay layers."
 msgstr ""
-"Funktionerna i utdatalagret tilldelas attributen för de överlappande "
-"funktionerna från både inmatnings- och överlagringslagret."
+"Objekten i utdatalagret får attributen från de överlappande objekten i både "
+"indata- och överlagringslagren."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:574
 msgid ""
@@ -1016,10 +1066,9 @@ msgid ""
 "feature overlay layers 'b' and 'c' (left) - overlapping areas become a new "
 "two-feature layer with all layers' attributes (right)"
 msgstr ""
-"Skärningsoperation mellan ett inmatningslager med två funktioner \"a\" och "
-"överlagringslager med en funktion \"b\" och \"c\" (vänster) - överlappande "
-"områden blir ett nytt lager med två funktioner med alla lagrens attribut "
-"(höger)"
+"Intersektion mellan ett indatalager med två objekt ”a” och överlagringslager"
+" med ett objekt vardera, ”b” och ”c” (vänster), ger ett nytt lager med två "
+"objekt och attribut från alla lager (höger)."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:579
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:672
@@ -1054,17 +1103,21 @@ msgid ""
 "Add a prefix to identify fields of the overlay layers. Duplicate field names"
 " will be appended a count suffix to avoid collision."
 msgstr ""
-"Lägg till ett prefix för att identifiera fält i överlagringslagren. "
-"Duplicerade fältnamn kommer att få ett räknesuffix för att undvika "
-"kollisioner."
+"Lägg till ett prefix för att identifiera fälten i överlagringslagren. "
+"Dubblerade fältnamn får ett löpnummer som suffix för att undvika "
+"namnkonflikter."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:645
 msgid ""
 "Layer containing (parts of) features from the input layer that overlap all "
 "the overlay layers."
 msgstr ""
-"Lager som innehåller (delar av) funktioner från inmatningslagret som "
-"överlappar alla överlagringslager."
+"Lager med de objekt eller delar av objekt från indatalagret som överlappar "
+"samtliga överlagringslager."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:651
+msgid "**Algorithm ID**: ``native:multiintersection``"
+msgstr "**Algoritm-ID**: ``native:multiintersection``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:661
 msgid "Line intersections"
@@ -1072,8 +1125,7 @@ msgstr "Korsningar mellan linjer"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:662
 msgid "Creates point features where the lines from the two layers intersect."
-msgstr ""
-"Skapar punktfunktioner där linjerna från de två lagren korsar varandra."
+msgstr "Skapar punktobjekt där linjerna från de två lagren korsar varandra."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:667
 msgid "Points of intersection"
@@ -1090,11 +1142,11 @@ msgstr "[vektor: linje]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:692
 msgid "Input line layer."
-msgstr "Inmatningslinje lager."
+msgstr "Indatalager med linjer."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:693
 msgid "**Intersect layer**"
-msgstr "**Snittlager**"
+msgstr "**Skärningslager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:694
 msgid "``INTERSECT``"
@@ -1102,13 +1154,17 @@ msgstr "``INTERSECT``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:696
 msgid "Layer to use to find line intersections."
-msgstr "Lager att använda för att hitta linjers skärningspunkter."
+msgstr "Lager att använda för att hitta linjernas skärningspunkter."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:706
 msgid "**Intersect fields to keep (leave empty to keep all fields)**"
 msgstr ""
-"**Intersektera fält som ska behållas (lämna tomt om alla fält ska "
-"behållas)**"
+"**Fält från skärningslagret som ska behållas (lämna tomt för att behålla "
+"alla fält)**"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:709
+msgid "``INTERSECT_FIELDS``"
+msgstr "``INTERSECT_FIELDS``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:713
 msgid ""
@@ -1116,9 +1172,9 @@ msgid ""
 "chosen all fields are taken. Duplicate field names will be appended a count "
 "suffix to avoid collision."
 msgstr ""
-"Fält i intersect-lagret som ska behållas i utdata. Om inga fält väljs tas "
-"alla fält med. Duplicerade fältnamn kommer att få ett räknesuffix för att "
-"undvika kollision."
+"Fält i skärningslagret som ska behållas i utdata. Om inga fält väljs tas "
+"alla med. Dubblerade fältnamn får ett löpnummer som suffix för att undvika "
+"namnkonflikter."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:718
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:762
@@ -1135,25 +1191,33 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:741
 msgid "**Intersect fields prefix**"
-msgstr "**Intersektera fält prefix**"
+msgstr "**Prefix för skärningslagrets fält**"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:744
+msgid "``INTERSECT_FIELDS_PREFIX``"
+msgstr "``INTERSECT_FIELDS_PREFIX``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:746
 msgid "Add a prefix to identify fields of the intersect layer."
-msgstr "Lägg till ett prefix för att identifiera fält i intersect-lagret."
+msgstr "Lägg till ett prefix för att identifiera fälten i skärningslagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:760
 msgid "**Intersections**"
-msgstr "**Snitt**"
+msgstr "**Skärningspunkter**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:763
 msgid ""
 "Point vector layer of the lines intersections, with both layers' attributes."
 msgstr ""
-"Punktvektorlager av linjernas skärningspunkter, med båda lagrens attribut."
+"Punktvektorlager med linjernas skärningspunkter och båda lagrens attribut."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:769
+msgid "**Algorithm ID**: ``native:lineintersections``"
+msgstr "**Algoritm-ID**: ``native:lineintersections``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:779
 msgid "Split with lines"
-msgstr "Delad med linjer"
+msgstr "Dela med linjer"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:780
 msgid ""
@@ -1168,7 +1232,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:785
 msgid "Output will contain multi geometries for split features."
-msgstr "Utdata kommer att innehålla flera geometrier för delade funktioner."
+msgstr "Utdata innehåller flergeometrier för de delade objekten."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:790
 msgid "Split lines"
@@ -1179,8 +1243,8 @@ msgid ""
 "|checkbox| Allows :ref:`features in-place modification "
 "<processing_inplace_edit>` of line and polygon features"
 msgstr ""
-"|checkbox| Tillåter :ref:`features in-place modification "
-"<processing_inplace_edit>` av linje- och polygonfeatures"
+"|checkbox| Tillåter :ref:`redigering av linje- och polygonobjekt på plats "
+"<processing_inplace_edit>`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:812
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:816
@@ -1193,7 +1257,7 @@ msgstr "Lager som innehåller de linjer eller polygoner som ska delas."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:814
 msgid "**Split layer**"
-msgstr "**Delat lager**"
+msgstr "**Delningslager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:815
 msgid "``LINES``"
@@ -1209,24 +1273,36 @@ msgstr ""
 msgid "**Split**"
 msgstr "**Dela**"
 
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:823
+msgid ""
+"Specify the layer to contain the split (in case they are intersected by a "
+"line in the split layer) line/polygon features from the input layer. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Ange lagret som ska innehålla de delade linje- eller polygonobjekten från "
+"indatalagret, om de skärs av en linje i delningslagret. :ref:`Ett av "
+"<output_parameter_widget>`:"
+
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:847
 msgid "Output vector layer with split lines or polygons from input layer."
 msgstr ""
-"Utgående vektorlager med delade linjer eller polygoner från "
-"inmatningslagret."
+"Utgående vektorlager med delade linjer eller polygoner från indatalagret."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:853
+msgid "**Algorithm ID**: ``native:splitwithlines``"
+msgstr "**Algoritm-ID**: ``native:splitwithlines``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:863
 msgid "Symmetrical difference"
-msgstr "Symmetrisk skillnad"
+msgstr "Symmetrisk differens"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:864
 msgid ""
 "Creates a layer containing features from both the input and overlay layers "
 "but with the overlapping areas between the two layers removed."
 msgstr ""
-"Skapar ett lager som innehåller funktioner från både indata- och "
-"överlagringslagret, men där de överlappande områdena mellan de två lagren "
-"har tagits bort."
+"Skapar ett lager med objekt från både indata- och överlagringslagret, men "
+"tar bort de områden där lagren överlappar varandra."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:867
 msgid ""
@@ -1265,7 +1341,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:913
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:968
 msgid "**Symmetrical difference**"
-msgstr "**Symmetrisk skillnad**"
+msgstr "**Symmetrisk differens**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:918
 msgid ""
@@ -1273,17 +1349,21 @@ msgid ""
 "overlay layers that do not overlap features from the other layer. :ref:`One "
 "of <output_parameter_widget>`:"
 msgstr ""
-"Ange det lager som ska innehålla (de delar av) funktionerna från indata- och"
-" överlagringslagren som inte överlappar funktioner från det andra lagret. "
-":ref:`One of <output_parameter_widget>`:"
+"Ange lagret som ska innehålla de delar av objekten i indata- och "
+"överlagringslagren som inte överlappar objekt i det andra lagret. :ref:`Ett "
+"av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:971
 msgid ""
 "Layer containing (parts of) features from each layer not overlapping the "
 "other layer, with both layers' attributes."
 msgstr ""
-"Lager som innehåller (delar av) egenskaper från varje lager som inte "
+"Lager med de objekt eller delar av objekt från varje lager som inte "
 "överlappar det andra lagret, med båda lagrens attribut."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:977
+msgid "**Algorithm ID**: ``native:symmetricaldifference``"
+msgstr "**Algoritm-ID**: ``native:symmetricaldifference``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:987
 msgid "Union"
@@ -1309,9 +1389,8 @@ msgid ""
 "(left) - resulting in four features (middle) - features moved for clarity "
 "(right)"
 msgstr ""
-"Unionsoperation med ett enda inmatningslager med två överlappande funktioner"
-" (vänster) - resulterar i fyra funktioner (mitten) - funktioner flyttade för"
-" tydlighetens skull (höger)"
+"Union av ett enda indatalager med två överlappande objekt (vänster) ger fyra"
+" objekt (mitten). Objekten har flyttats för tydlighetens skull (höger)."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:999
 msgid ""
@@ -1365,15 +1444,15 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1046
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1185
 msgid "Input vector layer to split at any intersections."
-msgstr "Ingångsvektorlager för att dela vid alla korsningar."
+msgstr "Indatavektorlager som ska delas vid alla skärningar."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1052
 msgid ""
 "Layer that will be combined to the first one. Ideally the geometry type "
 "should be the same as input layer."
 msgstr ""
-"Lager som kommer att kombineras med det första lagret. Helst ska "
-"geometritypen vara densamma som input-lagret."
+"Lager som ska kombineras med det första. Helst ska geometritypen vara "
+"densamma som i indatalagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1054
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1108
@@ -1387,8 +1466,8 @@ msgid ""
 "Specify the layer to contain the (split and duplicated) features from the "
 "input layer and the overlay layer. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Ange det lager som ska innehålla (delade och duplicerade) funktioner från "
-"inmatningslagret och överlagringslagret. :ref:`One of "
+"Ange lagret som ska innehålla de delade och duplicerade objekten från "
+"indatalagret och överlagringslagret. :ref:`Ett av "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1111
@@ -1398,6 +1477,10 @@ msgid ""
 msgstr ""
 "Lager som innehåller alla överlappande och icke-överlappande delar från "
 "det/de bearbetade lagret/lagren."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1117
+msgid "**Algorithm ID**: ``native:union``"
+msgstr "**Algoritm-ID**: ``native:union``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1127
 msgid "Union (multiple)"
@@ -1413,13 +1496,12 @@ msgid ""
 " original layer for non-overlapping features, and attribute values from "
 "overlay layers for overlapping features."
 msgstr ""
-"Flera överlagringslager kan också användas, i vilket fall funktioner från "
-"varje lager delas vid överlappningen med funktioner från alla andra lager, "
-"vilket skapar ett lager som innehåller alla delar från både inmatnings- och "
-"överlagringslager. Funktioner i samma lager kommer inte att dela varandra. "
-"Attributtabellen i Union-lagret fylls med attributvärden från respektive "
-"originallager för icke-överlappande funktioner och attributvärden från "
-"överlagringslager för överlappande funktioner."
+"Du kan också använda flera överlagringslager. Då delas objekten i varje "
+"lager där de överlappar objekten i alla andra lager. Det nya lagret "
+"innehåller alla delar från både indata- och överlagringslagren. Objekt i "
+"samma lager delar inte varandra. Attributtabellen för unionen får "
+"attributvärden från respektive originallager för objekt som inte överlappar "
+"och från överlagringslagren för överlappande objekt."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1151
 msgid ""
@@ -1427,9 +1509,9 @@ msgid ""
 "overlay layers 'b' and 'c' (left) - resulting eleven-feature layer with "
 "attributes from all layers (right)"
 msgstr ""
-"Unionsoperation mellan ett inmatningslager med två funktioner \"a\" och "
-"överlagringslager med en funktion \"b\" och \"c\" (vänster) - resulterande "
-"lager med elva funktioner med attribut från alla lager (höger)"
+"Union av ett indatalager med två objekt ”a” och överlagringslager med ett "
+"objekt vardera, ”b” och ”c” (vänster), ger ett lager med elva objekt och "
+"attribut från alla lager (höger)."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1164
 msgid ""
@@ -1444,16 +1526,16 @@ msgid ""
 "Layers that will be combined to the first one. Ideally the geometry type "
 "should be the same as input layer."
 msgstr ""
-"Lager som kommer att kombineras med det första lagret. Helst ska "
-"geometritypen vara densamma som input-lagret."
+"Lager som ska kombineras med det första. Helst ska geometritypen vara "
+"densamma som i indatalagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1198
 msgid ""
 "Specify the layer to contain the (split and duplicated) features from the "
 "input layer and the overlay layers. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Ange det lager som ska innehålla (delade och duplicerade) funktioner från "
-"inmatningslagret och överlagringslagren. :ref:`One of "
+"Ange lagret som ska innehålla de delade och duplicerade objekten från "
+"indatalagret och överlagringslagren. :ref:`Ett av "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1242
@@ -1461,5 +1543,9 @@ msgid ""
 "Layer containing all the overlapping and non-overlapping parts from the "
 "processed layer(s), with all layers' attributes."
 msgstr ""
-"Lager som innehåller alla överlappande och icke-överlappande delar från "
-"det/de bearbetade lagret/lagren, med alla lagrens attribut."
+"Lager med alla överlappande och icke överlappande delar från de bearbetade "
+"lagren, med alla lagrens attribut."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1249
+msgid "**Algorithm ID**: ``native:multiunion``"
+msgstr "**Algoritm-ID**: ``native:multiunion``"
