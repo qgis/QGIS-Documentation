@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -51,13 +52,39 @@ msgstr ""
 "digitaliseringsverktyg, men att förstå hur de formuleras kan vara praktiskt "
 "när du skriver frågor och förstår hur databasen är uppbyggd."
 
+#: ../../docs/training_manual/spatial_databases/geometry.rst:10
+msgid ""
+"**The goal of this lesson:** To better understand how to create spatial "
+"entities directly in PostgreSQL."
+msgstr ""
+"**Målet med den här lektionen:** Att bättre förstå hur man skapar "
+"geografiska objekt direkt i PostgreSQL."
+
 #: ../../docs/training_manual/spatial_databases/geometry.rst:15
 msgid "Creating Linestrings"
 msgstr "Skapa linjestring"
 
+#: ../../docs/training_manual/spatial_databases/geometry.rst:17
+msgid ""
+"Going back to our ``address`` database, let's get our streets table matching"
+" the others; i.e., having a constraint on the geometry, an index and an "
+"entry in the ``geometry_columns`` table."
+msgstr ""
+"Låt oss återgå till databasen ``address`` och ge tabellen streets samma "
+"egenskaper som de andra, det vill säga ett geometrivillkor, ett index och en"
+" post i tabellen ``geometry_columns``."
+
 #: ../../docs/training_manual/spatial_databases/geometry.rst:22
 msgid "Try Yourself: :abbr:`★★☆ (Moderate level)`"
 msgstr "Prova själv: :abbr:`★★☆ (Måttlig nivå)`"
+
+#: ../../docs/training_manual/spatial_databases/geometry.rst:24
+msgid ""
+"Modify the ``streets`` table so that it has a geometry column of type "
+"ST_LineString."
+msgstr ""
+"Ändra tabellen ``streets`` så att den får en geometrikolumn av typen "
+"ST_LineString."
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:26
 msgid ""
@@ -185,6 +212,16 @@ msgstr "(fånga städer i QGIS)"
 msgid "If you're getting the following error message:"
 msgstr "Om du får följande felmeddelande:"
 
+#: ../../docs/training_manual/spatial_databases/geometry.rst:176
+msgid ""
+"then it means that while experimenting with creating polygons for the cities"
+" table, you must have deleted some of them and started over. Just check the "
+"entries in your cities table and use any ``id`` which exists."
+msgstr ""
+"Då betyder det att du måste ha tagit bort några polygoner ur tabellen cities"
+" och börjat om när du experimenterade. Kontrollera posterna i tabellen "
+"cities och använd något av de ``id`` som finns."
+
 #: ../../docs/training_manual/spatial_databases/geometry.rst:183
 msgid "Looking at Our Schema"
 msgstr "En titt på vårt schema"
@@ -221,6 +258,17 @@ msgstr "Skapa och ladda de konvexa skroven"
 msgid "Access Sub-Objects"
 msgstr "Åtkomst till underobjekt"
 
+#: ../../docs/training_manual/spatial_databases/geometry.rst:262
+msgid ""
+"With the SFS-Model functions, you have a wide variety of options to access "
+"sub-objects of SFS Geometries. When you want to select the first vertex "
+"point of every polygon geometry in the table ``myPolygonTable``, you have to"
+" do this in this way:"
+msgstr ""
+"Med funktionerna i SFS-modellen har du många möjligheter att komma åt "
+"delobjekt i SFS-geometrier. Om du vill välja den första brytpunkten i varje "
+"polygongeometri i tabellen ``myPolygonTable`` gör du så här:"
+
 #: ../../docs/training_manual/spatial_databases/geometry.rst:267
 msgid "Transform the polygon boundary to a linestring:"
 msgstr "Omvandla polygongränsen till en linjestring:"
@@ -256,6 +304,18 @@ msgstr ""
 #: ../../docs/training_manual/spatial_databases/geometry.rst:314
 msgid "Building Geometries from Other Geometries"
 msgstr "Bygga geometrier från andra geometrier"
+
+#: ../../docs/training_manual/spatial_databases/geometry.rst:316
+msgid ""
+"From a given point table, you want to generate a linestring. The order of "
+"the points is defined by their ``id``. Another ordering method could be a "
+"timestamp, such as the one you get when you capture waypoints with a GPS "
+"receiver."
+msgstr ""
+"Du vill skapa en linjesträng från en tabell med punkter. Punkternas ordning "
+"bestäms av deras ``id``. En annan möjlighet är att använda en tidsstämpel, "
+"till exempel den som skapas när du registrerar brytpunkter med en GPS-"
+"mottagare."
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:324
 msgid ""
@@ -298,6 +358,13 @@ msgid ""
 msgstr ""
 "För att upptäcka skillnaden mellan två tabeller med samma struktur kan du "
 "använda PostgreSQL-nyckelordet ``EXCEPT``:"
+
+#: ../../docs/training_manual/spatial_databases/geometry.rst:361
+msgid ""
+"As the result, you will get all records from ``table_a`` which are not "
+"stored in ``table_b``."
+msgstr ""
+"Resultatet blir alla poster i ``table_a`` som inte finns i ``table_b``."
 
 #: ../../docs/training_manual/spatial_databases/geometry.rst:365
 msgid "Tablespaces"
