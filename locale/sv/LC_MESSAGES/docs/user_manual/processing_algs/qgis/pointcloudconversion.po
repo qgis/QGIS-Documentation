@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-19 21:53+0000\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -30,7 +30,7 @@ msgid ""
 "<translation_guidelines>`. This page is currently translated at |translation"
 " progress|."
 msgstr ""
-"Översättning är en gemenskapsinsats :ref:`du kan gå med i "
+"Översättningen är ett gemensamt arbete som du kan :ref:`delta i "
 "<translation_guidelines>`. Den här sidan är för närvarande översatt till "
 "|translation progress|."
 
@@ -38,16 +38,31 @@ msgstr ""
 msgid "Point Cloud Conversion"
 msgstr "Konvertering av punktmoln"
 
+#: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:10
+msgid ""
+"Running these algorithms requires QGIS installed with PDAL_ >= 2.5.0 (see "
+":menuselection:`Help --> About` menu)."
+msgstr ""
+"För att köra dessa algoritmer krävs en QGIS-installation med PDAL_ >= 2.5.0 "
+"(se menyn :menuselection:`Help --> About`)."
+
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:16
 msgid "Convert format"
 msgstr "Konvertera format"
+
+#: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:17
+#: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:80
+#: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:209
+#: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:338
+msgid "``Added in 3.32``"
+msgstr "``Tillagt i 3.32``"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:19
 msgid ""
 "Converts a point cloud to a different file format, e.g. creates a compressed"
 " :file:`.LAZ`."
 msgstr ""
-"Konverterar ett punktmoln till ett annat filformat, t.ex. skapar en "
+"Konverterar ett punktmoln till ett annat filformat, till exempel till en "
 "komprimerad :file:`.LAZ`."
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:22
@@ -118,7 +133,7 @@ msgstr "Beskrivning"
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:237
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:363
 msgid "**Input layer**"
-msgstr "**Inmatningslager**"
+msgstr "**Indatalager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:34
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:106
@@ -138,12 +153,12 @@ msgstr "[punktmoln]"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:36
 msgid "Input point cloud layer to convert"
-msgstr "Inmatat punktmolnslager som ska konverteras"
+msgstr "Punktmolnslager som ska konverteras"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:37
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:60
 msgid "**Converted**"
-msgstr "**Konverterad**"
+msgstr "**Konverterat lager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:38
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:61
@@ -168,7 +183,7 @@ msgid ""
 "Specify the point cloud file to use as output. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange den punktmolnsfil som ska användas som utdata. :ref:`En av "
+"Ange punktmolnsfilen som ska användas som utdata. :ref:`Ett av följande "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
@@ -184,16 +199,15 @@ msgstr "Spara till fil…"
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:307
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:414
 msgid "Outputs"
-msgstr "Utgångar"
+msgstr "Utdata"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:63
 msgid ""
 "Output point cloud layer in a modified file format. Currently supported "
 "formats are :file:`.LAS`, :file:`.LAZ`, :file:`.COPC.LAZ` and :file:`.VPC`."
 msgstr ""
-"Utmatning av punktmolnslager i ett modifierat filformat. Format som stöds "
-"för närvarande är :file:`.LAS`, :file:`.LAZ`, :file:`.COPC.LAZ` och "
-":file:`.VPC`."
+"Punktmolnslager i ett annat filformat. Format som stöds är för närvarande "
+":file:`.LAS`, :file:`.LAZ`, :file:`.COPC.LAZ` och :file:`.VPC`."
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:67
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:197
@@ -213,8 +227,8 @@ msgid ""
 "and values. See :ref:`processing_console` for details on how to run "
 "processing algorithms from the Python console."
 msgstr ""
-"*algoritm id* visas när du håller muspekaren över algoritmen i verktygslådan"
-" Processing Toolbox. I *parameter dictionary* finns parameternamn och "
+"*Algoritmens ID* visas när du håller muspekaren över algoritmen i "
+"bearbetningsverktygslådan. *Parameterordboken* innehåller parameternamn och "
 "värden. Se :ref:`processing_console` för information om hur du kör "
 "bearbetningsalgoritmer från Python-konsolen."
 
@@ -227,12 +241,12 @@ msgid ""
 "Exports point cloud data to a 2D raster grid having cell size of given "
 "resolution, writing values from the specified attribute."
 msgstr ""
-"Exporterar punktmolnsdata till ett 2D-rasterrutnät med cellstorlek med given"
-" upplösning och skriver värden från det angivna attributet."
+"Exporterar punktmolnsdata till ett 2D-raster med angiven cellstorlek och "
+"skriver värden från det angivna attributet."
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:88
 msgid "Raster output using Intensity attribute of points"
-msgstr "Rasterutmatning med hjälp av punkternas attribut Intensity"
+msgstr "Rasterutdata med punkternas attribut Intensity"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:94
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:226
@@ -244,12 +258,17 @@ msgstr "Grundläggande parametrar"
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:240
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:366
 msgid "Input point cloud layer to export"
-msgstr "Inmatning av punktmolnslager för export"
+msgstr "Punktmolnslager som ska exporteras"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:109
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:367
 msgid "**Attribute**"
 msgstr "**Attribut**"
+
+#: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:110
+#: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:370
+msgid "``ATTRIBUTE``"
+msgstr "``ATTRIBUTE``"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:111
 msgid "[field] [enumeration]"
@@ -257,12 +276,12 @@ msgstr "[fält] [uppräkning]"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:112
 msgid "A Field of the point cloud layer to extract the values from"
-msgstr "Ett fält i punktmolnslagret för att extrahera värdena från"
+msgstr "Fält i punktmolnslagret som värdena ska hämtas från"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:113
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:241
 msgid "**Resolution of the density raster**"
-msgstr "**Upplösning av täthetsrastret**"
+msgstr "**Täthetsrastrets upplösning**"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:114
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:242
@@ -276,7 +295,7 @@ msgstr "``RESOLUTION``"
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:297
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:303
 msgid "[numeric: double]"
-msgstr "[numerisk: dubbel]"
+msgstr "[numeriskt: dubbelt precisionstal]"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:117
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:245
@@ -286,12 +305,12 @@ msgstr "Standard: 1,0"
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:118
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:246
 msgid "Cell size of the output raster"
-msgstr "Cellstorlek på utmatningsrastret"
+msgstr "Cellstorlek för utdat rastret"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:119
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:247
 msgid "**Tile size for parallel runs**"
-msgstr "**Storlek på plattor för parallella körningar**"
+msgstr "**Plattstorlek för parallella körningar**"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:120
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:248
@@ -314,7 +333,7 @@ msgstr "Standard: 1000"
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:373
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:425
 msgid "**Exported**"
-msgstr "**Exporterad**"
+msgstr "**Exporterat lager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:127
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:192
@@ -329,7 +348,7 @@ msgid ""
 "Specify the raster file to export the data to. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange den rasterfil som data ska exporteras till. :ref:`En av "
+"Ange rasterfilen som data ska exporteras till. :ref:`Ett av följande "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:137
@@ -378,13 +397,13 @@ msgid ""
 "features in the point cloud data"
 msgstr ""
 "Ett :ref:`PDAL-uttryck <pdal_expressions>` för att välja en delmängd av "
-"funktioner i punktmolnsdata"
+"objekten i punktmolnsdata"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:154
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:282
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:402
 msgid "**Cropping extent**"
-msgstr "**Klippningens omfattning**"
+msgstr "**Utbredning för beskärning**"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:157
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:285
@@ -396,7 +415,7 @@ msgstr "``FILTER_EXTENT``"
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:286
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:406
 msgid "[extent]"
-msgstr "[omfattning]"
+msgstr "[utbredning]"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:159
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:287
@@ -404,7 +423,7 @@ msgstr "[omfattning]"
 msgid ""
 "A map extent for selecting a subset of features in the point cloud data"
 msgstr ""
-"En kartutsträckning för att välja en delmängd av funktioner i punktmolnsdata"
+"En kartutbredning för att välja en delmängd av objekten i punktmolnsdata"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Available methods are:"
@@ -414,15 +433,15 @@ msgstr "Tillgängliga metoder är:"
 msgid ""
 "Calculate from layer…: uses extent of a layer loaded in the current project"
 msgstr ""
-"Beräkna från lager...: använder omfattningen av ett lager som laddats i det "
-"aktuella projektet"
+"Beräkna från lager…: använder utbredningen för ett lager som är inläst i det"
+" aktuella projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid ""
 "Calculate from layout map…: uses extent of a :ref:`layout map item "
 "<layout_map_item>` in the active project"
 msgstr ""
-"Beräkna från layoutkarta...: använder omfattningen av ett "
+"Beräkna från layoutkarta…: använder utbredningen för ett "
 ":ref:`layoutkartobjekt <layout_map_item>` i det aktiva projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
@@ -430,8 +449,8 @@ msgid ""
 "Calculate from bookmark…: uses extent of a saved :ref:`bookmark "
 "<sec_bookmarks>`"
 msgstr ""
-"Beräkna från bokmärke...: använder omfattningen av ett sparat :ref:`bokmärke"
-" <sec_bookmarks>`"
+"Beräkna från bokmärke…: använder utbredningen för ett sparat :ref:`bokmärke "
+"<sec_bookmarks>`"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "Use map canvas extent"
@@ -442,8 +461,8 @@ msgid ""
 "Draw on canvas: click and drag a rectangle delimiting the area to take into "
 "account"
 msgstr ""
-"Rita på duken: klicka och dra en rektangel som avgränsar det område som ska "
-"tas med i beräkningen"
+"Rita på kartvyn: klicka och dra en rektangel som avgränsar området som ska "
+"tas med"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:11
 msgid "Enter the coordinates as ``xmin, xmax, ymin, ymax``"
@@ -452,7 +471,7 @@ msgstr "Ange koordinaterna som ``xmin, xmax, ymin, ymax``"
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:165
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:293
 msgid "**X origin of a tile for parallel runs**"
-msgstr "**X-ursprung för en bricka för parallella körningar**"
+msgstr "**X-koordinat för en plattas ursprung vid parallella körningar**"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:168
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:296
@@ -462,7 +481,7 @@ msgstr "``ORIGIN_X``"
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:171
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:299
 msgid "**Y origin of a tile for parallel runs**"
-msgstr "**Y-ursprung för en kakelplatta för parallella körningar**"
+msgstr "**Y-koordinat för en plattas ursprung vid parallella körningar**"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:174
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:302
@@ -475,21 +494,24 @@ msgid ""
 "Output raster layer features of the point cloud layer are exported to. "
 "Currently supported format is :file:`.TIF`."
 msgstr ""
-"Utgående rasterlager som funktioner i punktmolnslagret exporteras till. "
-"Format som stöds för närvarande är :file:`.TIF`."
+"Utdatarasterlager som punktmolnslagrets objekt exporteras till. Formatet som"
+" stöds är för närvarande :file:`.TIF`."
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:199
 msgid "**Algorithm ID**: ``pdal:exportraster``"
 msgstr "**Algoritm-ID**: ``pdal:exportraster``"
+
+#: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:208
+msgid "Export to raster (using triangulation)"
+msgstr "Exportera till raster (med triangulering)"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:211
 msgid ""
 "Exports point cloud data to a 2D raster grid using a triangulation of points"
 " and then interpolating cell values from triangles."
 msgstr ""
-"Exporterar punktmolnsdata till ett 2D-rasterraster med hjälp av en "
-"triangulering av punkter och sedan interpolering av cellvärden från "
-"trianglar."
+"Exporterar punktmolnsdata till ett 2D-raster genom att triangulera punkterna"
+" och sedan interpolera cellvärden från trianglarna."
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:214
 msgid ""
@@ -497,9 +519,9 @@ msgid ""
 "If your point cloud is dense, you can export your ground points as a raster "
 "using the :ref:`pdalexportraster` algorithm."
 msgstr ""
-"Den här algoritmen kan vara långsammare om du har att göra med en stor "
-"datamängd. Om ditt punktmoln är tätt kan du exportera dina markpunkter som "
-"ett raster med hjälp av algoritmen :ref:`pdalexportraster`."
+"Algoritmen kan vara långsammare för stora datamängder. Om punktmolnet är "
+"tätt kan du exportera markpunkterna till ett raster med algoritmen "
+":ref:`pdalexportraster`."
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:220
 msgid "Terrain raster output generated by point cloud triangulation"
@@ -507,7 +529,7 @@ msgstr "Terrängraster som genereras genom triangulering av punktmoln"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:318
 msgid "**Exported (using triangulation)**"
-msgstr "**Exporterad (med hjälp av triangulering)**"
+msgstr "**Exporterat lager (med triangulering)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:327
 msgid "**Algorithm ID**: ``pdal:exportrastertin``"
@@ -530,8 +552,8 @@ msgid ""
 "Exporting point cloud (ground points) to a vector layer styled based on the "
 "elevation"
 msgstr ""
-"Exportera punktmoln (markpunkter) till ett vektorlager som stylas baserat på"
-" höjden"
+"Export av punktmoln (markpunkter) till ett vektorlager med höjdbaserad "
+"symbolisering"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:371
 msgid "[field] [list]"
@@ -552,7 +574,7 @@ msgid ""
 "Specify the vector file to export the data to. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange den vektorfil som data ska exporteras till. :ref:`En av "
+"Ange vektorfilen som data ska exporteras till. :ref:`Ett av följande "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:428
@@ -560,8 +582,8 @@ msgid ""
 "Output vector layer features of the point cloud layer are exported to. "
 "Currently supported format is :file:`.GPKG`."
 msgstr ""
-"Utgångsvektorlager som funktioner i punktmolnslagret exporteras till. Format"
-" som stöds för närvarande är :file:`.GPKG`."
+"Vektorutdata som punktmolnslagrets objekt exporteras till. Formatet som "
+"stöds är för närvarande :file:`.GPKG`."
 
 #: ../../docs/user_manual/processing_algs/qgis/pointcloudconversion.rst:434
 msgid "**Algorithm ID**: ``pdal:exportvector``"
