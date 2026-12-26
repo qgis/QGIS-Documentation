@@ -5,9 +5,9 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -39,15 +39,28 @@ msgstr ""
 msgid "Setting a label"
 msgstr "Ställa in en etikett"
 
+#: ../../docs/user_manual/style_library/label_settings.rst:12
+msgid ""
+"Labels are textual information you can display on maps. They add details you"
+" could not necessarily represent using symbols, and may refer to vector "
+"features, raster cells, mesh elements, or simple annotations on the map... "
+"Two types of text-related items are available in QGIS:"
+msgstr ""
+"Etiketter är textinformation som du kan visa på kartor. De tillför detaljer "
+"som du kanske inte kan visa med symboler och kan avse vektorobjekt, "
+"rasterceller, nätelement eller enkla kartanteckningar. I QGIS finns två "
+"typer av textrelaterade objekt:"
+
 #: ../../docs/user_manual/style_library/label_settings.rst:17
 msgid ""
 ":guilabel:`Text Format`: defines the appearance of the text, including "
 ":ref:`font, size, colors <labels_text>`, :ref:`shadow <labels_shadow>`, "
 ":ref:`background <labels_background>`, :ref:`buffer <labels_buffer>`, ..."
 msgstr ""
-":guilabel:`Textformat`: definierar utseendet på texten, inklusive "
-":ref:`font, storlek, färger <labels_text>`, :ref:`skugga <labels_shadow>`, "
-":ref:`bakgrund <labels_background>`, :ref:`buffert <labels_buffer>`, ..."
+":guilabel:`Text Format`: anger textens utseende, däribland :ref:`typsnitt, "
+"storlek och färger <labels_text>`, :ref:`skugga <labels_shadow>`, "
+":ref:`bakgrund <labels_background>`, :ref:`buffert <labels_buffer>` med "
+"mera."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:21
 msgid ""
@@ -55,18 +68,18 @@ msgid ""
 "decorations, scale bar, ...), usually through the :ref:`font "
 "<font_selector>` widget."
 msgstr ""
-"De kan användas för att rendera texter över kartan (layout/karttitel, "
-"dekorationer, skalfält, ...), vanligtvis genom widgeten :ref:`font "
-"<font_selector>`."
+"De kan användas för att återge texter ovanpå kartan (layout- eller "
+"karttitel, dekorationer, skalstock med mera), vanligen via widgeten "
+":ref:`typsnitt <font_selector>`."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:25
 msgid "To create a :guilabel:`Text Format` item:"
-msgstr "Så här skapar du en :guilabel:`Text Format`-artikel:"
+msgstr "Så här skapar du ett objekt av typen :guilabel:`Text Format`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:27
 #: ../../docs/user_manual/style_library/label_settings.rst:53
 msgid "Open the |styleManager| :guilabel:`Style Manager` dialog"
-msgstr "Öppna dialogrutan |styleManager| :guilabel:`Stilhanterare`"
+msgstr "Öppna dialogrutan |styleManager| :guilabel:`Style Manager`."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1178
 msgid "styleManager"
@@ -74,7 +87,7 @@ msgstr "styleManager"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:28
 msgid "Activate the :guilabel:`Text format` tab"
-msgstr "Aktivera fliken :guilabel:`Textformat`"
+msgstr "Aktivera fliken :guilabel:`Text format`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:35
 msgid "Text formats in Style Manager dialog"
@@ -93,6 +106,20 @@ msgstr ""
 #: ../../docs/user_manual/style_library/label_settings.rst:1180
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
+
+#: ../../docs/user_manual/style_library/label_settings.rst:41
+msgid ""
+":guilabel:`Label Settings`: extend the text format settings with properties "
+"related to the location or the interaction with other texts or features "
+"(:ref:`callouts <labels_callouts>`, :ref:`placement <labels_placement>`, "
+":ref:`overlay, scale visibility <labels_rendering>`, :ref:`mask "
+"<labels_mask>` ...)."
+msgstr ""
+":guilabel:`Label Settings`: utökar textformatets inställningar med "
+"egenskaper som rör placeringen eller samspelet med andra texter eller objekt"
+" (:ref:`hänvisningslinjer <labels_callouts>`, :ref:`placering "
+"<labels_placement>`, :ref:`överlappning och skalvisning <labels_rendering>`,"
+" :ref:`maskning <labels_mask>` med mera)."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:46
 msgid ""
@@ -144,6 +171,20 @@ msgstr ""
 msgid "Formatting the label text"
 msgstr "Formatering av etikettexten"
 
+#: ../../docs/user_manual/style_library/label_settings.rst:75
+msgid ""
+"Whether you are configuring a :guilabel:`Text Format` or :guilabel:`Label "
+"Settings` item, and depending on the type of layer you are configuring, you "
+"will be given the following options:"
+msgstr ""
+"När du konfigurerar ett objekt av typen :guilabel:`Text Format` eller "
+":guilabel:`Label Settings` visas följande alternativ beroende på vilken typ "
+"av lager du konfigurerar."
+
+#: ../../docs/user_manual/style_library/label_settings.rst:78
+msgid "Label properties by data type"
+msgstr "Etiketternas egenskaper efter datatyp"
+
 #: ../../docs/user_manual/style_library/label_settings.rst:82
 msgid "Properties tab"
 msgstr "Fliken Egenskaper"
@@ -155,6 +196,14 @@ msgstr "Textformat"
 #: ../../docs/user_manual/style_library/label_settings.rst:84
 msgid "Label settings"
 msgstr "Inställningar för etiketter"
+
+#: ../../docs/user_manual/style_library/label_settings.rst:85
+msgid "Vector or mesh layer"
+msgstr "Vektor- eller nätlager"
+
+#: ../../docs/user_manual/style_library/label_settings.rst:86
+msgid "raster layer"
+msgstr "Rasterlager"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:87
 msgid ":guilabel:`Text`"
@@ -228,6 +277,16 @@ msgstr ":guilabel:`Placering`"
 #: ../../docs/user_manual/style_library/label_settings.rst:127
 msgid ":guilabel:`Rendering`"
 msgstr ":guilabel:`Rendering`"
+
+#: ../../docs/user_manual/style_library/label_settings.rst:133
+msgid ""
+"While for legibility, \"feature\" is the name used below to indicate the "
+"item being labeled, depending on the underlying layer type, it can be "
+"replaced by \"pixel\", \"face\" or \"vertex\"."
+msgstr ""
+"För läsbarhetens skull används ”objekt” nedan om det som etiketten avser. "
+"Beroende på underliggande lagertyp kan det ersättas med ”pixel”, ”yta” eller"
+" ”brytpunkt”."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:140
 msgid "Text tab"
@@ -310,6 +369,25 @@ msgstr ""
 #: ../../docs/user_manual/style_library/label_settings.rst:176
 msgid "Allow HTML Formatting"
 msgstr "Tillåt HTML-formatering"
+
+#: ../../docs/user_manual/style_library/label_settings.rst:178
+msgid ""
+"With :guilabel:`Allow HTML Formatting` enabled, you need to provide the HTML"
+" code in the :guilabel:`Value` field. Use whitespaces instead of tabs for "
+"any kind of indentation. The expression is parsed and any supported HTML tag"
+" overrides its corresponding setting in the labels properties. Because it is"
+" impossible to list and detail every HTML tag and CSS property that QGIS "
+"currently supports, we invite you to explore and test in your labels `the "
+"ones supported <https://doc.qt.io/archives/qt-5.15/richtext-html-"
+"subset.html>`_ by the underlying Qt library."
+msgstr ""
+"När :guilabel:`Allow HTML Formatting` är aktiverat anger du HTML-koden i "
+"fältet :guilabel:`Value`. Använd blanksteg i stället för tabbar för indrag. "
+"Uttrycket tolkas och varje HTML-tagg som stöds åsidosätter motsvarande "
+"inställning för etikettegenskaperna. Det går inte att lista och beskriva "
+"varje HTML-tagg och CSS-egenskap som QGIS stöder. Prova gärna `de som stöds "
+"<https://doc.qt.io/archives/qt-5.15/richtext-html-subset.html>`_ av det "
+"underliggande Qt-biblioteket i dina etiketter."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:185
 msgid "**Examples of supported HTML tags:**"
@@ -402,6 +480,48 @@ msgstr ""
 "Textjustering (``vertical-align``, ``text-align``). Horisontell justering "
 "kan inte användas för böjda etiketter."
 
+#: ../../docs/user_manual/style_library/label_settings.rst:236
+msgid ""
+"Line height, in ``points`` or ``percent`` unit, e.g. \"line-height: 40pt\" "
+"or \"line-height: 40%\""
+msgstr ""
+"Radhöjd i enheten ``points`` eller ``percent``, till exempel ”line-height: "
+"40pt” eller ”line-height: 40%”"
+
+#: ../../docs/user_manual/style_library/label_settings.rst:237
+msgid ""
+"Background properties such as ``background-color`` and ``background-image``."
+" They are supported for block type items (e.g. ``div``) or inline items "
+"(e.g. ``span``). For images, the CSS should be formatted as ``background-"
+"image: url(xx)`` and supports local file paths, HTTP links, or base64 "
+"embedded content."
+msgstr ""
+"Bakgrundsegenskaper som ``background-color`` och ``background-image``. De "
+"stöds för blockelement (till exempel ``div``) och infogade element (till "
+"exempel ``span``). För bilder ska CSS anges som ``background-image: "
+"url(xx)``. Lokala filsökvägar, HTTP-länkar och base64-inbäddat innehåll "
+"stöds."
+
+#: ../../docs/user_manual/style_library/label_settings.rst:242
+msgid ""
+"Backgrounds are not supported for curved text and are always rendered above "
+"any background shape for the label, and below drop shadows/buffers "
+"properties."
+msgstr ""
+"Bakgrunder stöds inte för böjd text och återges alltid ovanpå etikettens "
+"bakgrundsform och under skuggor och buffertar."
+
+#: ../../docs/user_manual/style_library/label_settings.rst:245
+msgid ""
+"Margin properties, available for block type items only, such as ``div``, "
+"``p``, ``h1``,... They can be specified in either the longhand or shorthand "
+"way, in ``points`` unit only. Negative values can be set for the bottom "
+"margin."
+msgstr ""
+"Marginalegenskaper finns bara för blockelement, till exempel ``div``, ``p`` "
+"och ``h1``. De kan anges i fullständig form eller kortform och endast i "
+"enheten ``points``. Negativa värden kan anges för den nedre marginalen."
+
 #: ../../docs/user_manual/style_library/label_settings.rst:256
 msgid ""
 "CSS properties can be set on HTML tags with the ``style`` attribute. The "
@@ -465,6 +585,18 @@ msgstr ":guilabel:`Alla versaler`"
 msgid ":guilabel:`All lowercase`"
 msgstr ":guilabel:`Alla gemener`"
 
+#: ../../docs/user_manual/style_library/label_settings.rst:305
+msgid ":guilabel:`Small Caps`: renders lowercase characters as small caps."
+msgstr ":guilabel:`Small Caps`: återger gemener som kapitäler."
+
+#: ../../docs/user_manual/style_library/label_settings.rst:306
+msgid ""
+":guilabel:`All Small Caps`: renders all characters as small caps regardless "
+"of their original case."
+msgstr ""
+":guilabel:`All Small Caps`: återger alla tecken som kapitäler oavsett "
+"ursprunglig skiftläge."
+
 #: ../../docs/user_manual/style_library/label_settings.rst:308
 msgid ""
 ":guilabel:`Title case`: modifies the first letter of each word into capital,"
@@ -502,6 +634,20 @@ msgstr ""
 "Med :guilabel:`Tab distance` kan du justera ersättningsavståndet för "
 ":kbd:`Tab`-tecken i etiketten, i alla enheter som stöds. Detta gör det t.ex."
 " möjligt att separera eller vertikalt anpassa element i en layouttext."
+
+#: ../../docs/user_manual/style_library/label_settings.rst:322
+msgid ""
+"Pressing the |options| :sup:`Configure tab stops` button on the right, you "
+"can add a list of tab positions, instead of a single distance. This allows "
+"e.g. the creation of table-like multiline labels, where texts are split over"
+" different \"columns\" and lined up nicely, based on the :kbd:`Tab` "
+"characters."
+msgstr ""
+"Om du trycker på knappen |options| :sup:`Configure tab stops` till höger kan"
+" du lägga till en lista med tabulatorpositioner i stället för ett enda "
+"avstånd. Det gör det exempelvis möjligt att skapa tabelliknande etiketter på"
+" flera rader där texten delas upp i olika ”kolumner” och justeras med hjälp "
+"av :kbd:`Tab`."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1172
 msgid "options"
@@ -1948,6 +2094,55 @@ msgid ""
 msgstr ""
 "Vissa inställningar för etikettplacering är tillgängliga för alla typer av "
 "lagergeometrier:"
+
+#: ../../docs/user_manual/style_library/label_settings.rst:890
+msgid "Label Spacing"
+msgstr "Etikettavstånd"
+
+#: ../../docs/user_manual/style_library/label_settings.rst:892
+msgid ""
+"The :guilabel:`Label Spacing` option allows you to set the margin around the"
+" label, preventing all other labels from being placed within that area. You "
+"can dynamically control :guilabel:`Margin around label` using the "
+"|dataDefine| :sup:`Data-defined override` button. Choose unit from the unit "
+"selector, and there you can also :ref:`adjust scaling range "
+"<unit_selector>`."
+msgstr ""
+"Med alternativet :guilabel:`Label Spacing` kan du ange marginalen runt "
+"etiketten så att inga andra etiketter placeras inom området. Du kan styra "
+":guilabel:`Margin around label` dynamiskt med knappen |dataDefine| "
+":sup:`Data-defined override`. Välj enhet i enhetsväljaren, där du också kan "
+":ref:`justera skalningsintervallet <unit_selector>`."
+
+#: ../../docs/user_manual/style_library/label_settings.rst:898
+#: ../../docs/user_manual/style_library/label_settings.rst:910
+msgid ""
+"This option is only available on QGIS installed with GEOS_ >= 3.10 (see "
+":menuselection:`Help --> About` menu)."
+msgstr ""
+"Det här alternativet är bara tillgängligt i QGIS som installerats med GEOS_ "
+">= 3.10 (se menyn :menuselection:`Help --> About`)."
+
+#: ../../docs/user_manual/style_library/label_settings.rst:902
+msgid "Duplicate Labels"
+msgstr "Dubbletter av etiketter"
+
+#: ../../docs/user_manual/style_library/label_settings.rst:904
+msgid ""
+"Use |checkbox| :guilabel:`Avoid duplicate labels` to improve label "
+"appearance in situations like road networks, where features such as dual "
+"carriageways or service roads can result in many identical labels appearing "
+"close together. When active, it prevents placing labels with the exact same "
+"text (case-sensitive) closer than the minimum distance defined in the "
+":guilabel:`Settings...` option. The setting applies across layers, so "
+"duplicate text from any layer will be considered."
+msgstr ""
+"Använd |checkbox| :guilabel:`Avoid duplicate labels` för att förbättra "
+"etiketternas utseende, exempelvis i vägnät där objekt som separata körbanor "
+"eller servicevägar kan ge många identiska etiketter nära varandra. När "
+"alternativet är aktivt förhindras etiketter med exakt samma text "
+"(skiftlägeskänsligt) från att placeras närmare varandra än minimiavståndet "
+"som anges i inställningarna."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:914
 msgid "Geometry Generator"
