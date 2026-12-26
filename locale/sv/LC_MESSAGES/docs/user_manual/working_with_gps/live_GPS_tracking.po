@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -46,10 +46,10 @@ msgid ""
 ":ref:`device configuration <gps_options>` may be needed before connecting "
 "QGIS and the GPS receiver."
 msgstr ""
-"QGIS kan hjälpa dig att göra fältkartläggning med en GPS-mottagare. En sådan"
-" live-spårning görs med hjälp av :ref:`GPS Toolbar <gps_toolbar>`. Viss "
-":ref:`enhetskonfiguration <gps_options>` kan behövas innan QGIS och GPS-"
-"mottagaren ansluts."
+"QGIS kan hjälpa dig med fältkartläggning med en GPS-mottagare. Spårning i "
+"realtid styrs med :ref:`GPS-verktygsfältet <gps_toolbar>`. Viss "
+":ref:`enhetskonfiguration <gps_options>` kan behövas innan du ansluter GPS-"
+"mottagaren till QGIS."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:21
 msgid "GPS toolbar"
@@ -63,11 +63,11 @@ msgid ""
 "and enables actions only when they make sense. Once a device is detected by "
 "QGIS, you will be able to interact with it:"
 msgstr ""
-"Verktygsfältet :guilabel:`GPS` innehåller de viktigaste verktygen för att "
-"styra en live tracking-session. Det kan aktiveras från :menuselection:`View "
-"--> Toolbars --> GPS`. Det följer projektets, GPS:ens och det aktuella GPS-"
-"spårets tillstånd och aktiverar åtgärder endast när de är meningsfulla. När "
-"en enhet har upptäckts av QGIS kommer du att kunna interagera med den:"
+"Verktygsfältet :guilabel:`GPS Toolbar` innehåller de viktigaste verktygen "
+"för spårning i realtid. Du aktiverar det via :menuselection:`View --> "
+"Toolbars --> GPS`. Det följer tillståndet för projektet, GPS-enheten och det"
+" aktuella GPS-spåret och aktiverar bara de åtgärder som är tillgängliga. När"
+" QGIS har upptäckt enheten kan du använda följande verktyg:"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:29
 msgid "|gpsConnect| :sup:`Connect to GPS`"
@@ -91,9 +91,9 @@ msgid ""
 "recenter on the current GPS position regardless of the :ref:`automatic "
 "recentering parameter <gps_recenter>`."
 msgstr ""
-"|recenter| :sup:`Recentrera kartan på GPS-positionen`: kartan kommer "
-"omedelbart att recentreras på den aktuella GPS-positionen oavsett "
-":ref:`parametern för automatisk recentrering <gps_recenter>`."
+"|recenter| :sup:`Centrera kartan på GPS-positionen`: kartan centreras "
+"omedelbart på den aktuella GPS-positionen oavsett :ref:`inställningen för "
+"automatisk centrering <gps_recenter>`."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:351
 msgid "recenter"
@@ -112,17 +112,15 @@ msgid ""
 " switch depending on your needs. Exposed tools will adapt as well to the "
 "selected layer type."
 msgstr ""
-"|gpsDestinationLayer| :sup:`Ställ in destinationslager för GPS-"
-"digitaliserade funktioner`: Som standard kommer QGIS att :guilabel:`Follow "
-"active layer` för digitalisering av funktioner, vilket innebär att GPS-"
-"digitaliseringsverktyg kommer att anpassa sig till det lager som valts i "
-":guilabel:`Layers`-panelen och skapade funktioner kommer att lagras i det i "
-"enlighet med detta. Detta kan vara användbart i vissa sammanhang, men det "
-"innebär också att man måste vara noga med att interagera med andra lager för"
-" att undvika att funktioner oavsiktligt lagras i oönskade lager. Med det här"
-" alternativet kan du uttryckligen ange ett lager för datalagring under live "
-"tracking-sessionen, och du kan växla beroende på dina behov. Exponerade "
-"verktyg kommer också att anpassas till den valda lagertypen."
+"|gpsDestinationLayer| :sup:`Ange mållager för GPS-digitaliserade objekt`: "
+"Som standard använder QGIS :guilabel:`Follow active layer` vid "
+"digitalisering av objekt. GPS-verktygen anpassas då till lagret som valts i "
+"panelen :guilabel:`Layers`, och de skapade objekten lagras i det lagret. Det"
+" kan vara användbart, men du måste vara försiktig när du arbetar med andra "
+"lager så att objekt inte av misstag lagras i fel lager. Med det här "
+"alternativet kan du uttryckligen ange ett lager för data under spårningen i "
+"realtid och byta lager efter behov. Verktygen anpassas också till den valda "
+"lagertypen."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:337
 msgid "gpsDestinationLayer"
@@ -133,12 +131,12 @@ msgid ""
 "The GPS destination layer is made automatically editable when a feature is "
 "being created, and the user is notified accordingly."
 msgstr ""
-"GPS-destinationslagret görs automatiskt redigerbart när en funktion skapas, "
-"och användaren meddelas om detta."
+"GPS-mållagret görs automatiskt redigerbart när ett objekt skapas, och "
+"användaren får ett meddelande om det."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:47
 msgid "actions for feature creation:"
-msgstr "åtgärder för skapande av funktioner:"
+msgstr "Åtgärder för att skapa objekt:"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:49
 msgid ""
@@ -155,7 +153,8 @@ msgstr "addTrackPoint"
 msgid ""
 "|capturePoint| :sup:`Create a new point feature at current GPS location`"
 msgstr ""
-"|capturePoint| :sup:`Skapa en ny punktfunktion på aktuell GPS-position`"
+"|capturePoint| :sup:`Skapa ett nytt punktobjekt vid den aktuella GPS-"
+"positionen`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:331
 msgid "capturePoint"
@@ -165,8 +164,7 @@ msgstr "capturePoint"
 msgid ""
 "|captureLine| :sup:`Create a new line feature using the current GPS track`"
 msgstr ""
-"|captureLine| :sup:`Skapa en ny linjefunktion med hjälp av det aktuella GPS-"
-"spåret`"
+"|captureLine| :sup:`Skapa ett nytt linjeobjekt med det aktuella GPS-spåret`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:329
 msgid "captureLine"
@@ -177,8 +175,8 @@ msgid ""
 "|capturePolygon| :sup:`Create a new polygon feature using the current GPS "
 "track`"
 msgstr ""
-"|capturePolygon| :sup:`Skapa en ny polygonfunktion med hjälp av det aktuella"
-" GPS-spåret`"
+"|capturePolygon| :sup:`Skapa ett nytt polygonobjekt med det aktuella GPS-"
+"spåret`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:333
 msgid "capturePolygon"
@@ -208,9 +206,7 @@ msgstr "metadata"
 msgid ""
 "a display box for quick access to some GPS information components you may "
 "need:"
-msgstr ""
-"en displaylåda för snabb åtkomst till vissa GPS-informationskomponenter som "
-"du kan behöva:"
+msgstr "en visningsruta med snabb åtkomst till viss GPS-information:"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:60
 msgid "|unchecked| :sup:`Show location`"
@@ -222,11 +218,11 @@ msgstr "unchecked"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:61
 msgid "|unchecked| :sup:`Show altitude (Geoid)`"
-msgstr "|unchecked| :sup:`Visa höjd (Geoid)`"
+msgstr "|unchecked| :sup:`Visa höjd (geoid)`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:62
 msgid "|unchecked| :sup:`Show altitude (WGS 84 ellipsoid)`"
-msgstr "|unchecked| :sup:`Visa höjd (WGS 84 ellipsoid)`"
+msgstr "|unchecked| :sup:`Visa höjd (WGS 84-ellipsoid)`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:63
 msgid "|unchecked| :sup:`Show ground speed`"
@@ -238,11 +234,11 @@ msgstr "|unchecked| :sup:`Visa bäring`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:65
 msgid "|unchecked| :sup:`Show total track length`"
-msgstr "|unchecked| :sup:`Visa total spårlängd`"
+msgstr "|unchecked| :sup:`Visa spårets totala längd`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:66
 msgid "|unchecked| :sup:`Show distance from start of track`"
-msgstr "|unchecked| :sup:`Visa avstånd från spårets början`"
+msgstr "|unchecked| :sup:`Visa avståndet från spårets början`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:70
 msgid ""
@@ -250,7 +246,7 @@ msgid ""
 "settings which are expected to be modified mid-session:"
 msgstr ""
 "Knappen |options| :sup:`Settings` öppnar en rullgardinsmeny med vanliga "
-"inställningar som förväntas ändras mitt under sessionen:"
+"inställningar som kan behöva ändras under spårningen:"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:345
 msgid "options"
@@ -266,11 +262,11 @@ msgstr "|unchecked| :guilabel:`Visa bäringslinje`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:75
 msgid "|unchecked| :guilabel:`Rotate map to match GPS direction`"
-msgstr "|unchecked| :guilabel:`Rotera kartan för att matcha GPS-riktningen`"
+msgstr "|unchecked| :guilabel:`Rotera kartan efter GPS-riktningen`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:79
 msgid "Options to control map recentering:"
-msgstr "Alternativ för att styra kartans återställning:"
+msgstr "Alternativ för att styra centreringen av kartan:"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:81
 msgid ""
@@ -278,8 +274,8 @@ msgid ""
 "offset from the map canvas center by a certain distance (as a ratio of the "
 "map canvas extent)"
 msgstr ""
-"|radioButtonOff| :guilabel:`Alltid centrera om kartan` när GPS-positionen är"
-" förskjuten från kartans mitt med ett visst avstånd (som en kvot av kartans "
+"|radioButtonOff| :guilabel:`Centrera alltid om kartan` när GPS-positionen "
+"ligger ett visst avstånd från kartans mitt (angivet som en andel av kartans "
 "utbredning)"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:347
@@ -289,7 +285,8 @@ msgstr "radioButtonOff"
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:83
 msgid "|radioButtonOn| :guilabel:`Recenter map when leaving extent`"
 msgstr ""
-"|radioButtonOn| :guilabel:`Återställ kartan när du lämnar omfattningen`"
+"|radioButtonOn| :guilabel:`Centrera om kartan när positionen lämnar "
+"utbredningen`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:349
 msgid "radioButtonOn"
@@ -297,15 +294,15 @@ msgstr "radioButtonOn"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:84
 msgid "|radioButtonOff| :guilabel:`Never recenter`"
-msgstr "|radioButtonOff| :guilabel:`Aldrig återgå till centrum`"
+msgstr "|radioButtonOff| :guilabel:`Centrera aldrig om`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:86
 msgid ""
 "|unchecked| :guilabel:`Automatically add track vertices` whenever new "
 "locations are received from the GPS device."
 msgstr ""
-"|unchecked| :guilabel:`Automatiskt lägga till spårkorsningar` när nya "
-"platser tas emot från GPS-enheten."
+"|unchecked| :guilabel:`Lägg automatiskt till brytpunkter i spåret` när nya "
+"positioner tas emot från GPS-enheten."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:88
 msgid ""
@@ -313,16 +310,16 @@ msgid ""
 "from GPS locations are immediately committed to their target layers "
 "(skipping the usual layer edit buffer)"
 msgstr ""
-"|unchecked| :guilabel:`Automatiskt spara tillagda funktioner`: funktioner "
-"som skapas från GPS-positioner kopplas omedelbart till sina mållager (hoppar"
-" över den vanliga lagerredigeringsbufferten)"
+"|unchecked| :guilabel:`Spara automatiskt tillagda objekt`: objekt som skapas"
+" från GPS-positioner sparas omedelbart i mållagren utan att passera lagrets "
+"vanliga redigeringsbuffert"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:91
 msgid ""
 ":guilabel:`Time stamp destination` to adjust the field for time fix storage"
 msgstr ""
-":guilabel:`Tidsstämpel destination` för att justera fältet för tidsbestämd "
-"lagring"
+":guilabel:`Time stamp destination` för att ange fältet där tidsstämpeln ska "
+"lagras"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:95
 msgid ""
@@ -331,10 +328,10 @@ msgid ""
 "enter a new file name. A ``gps_points`` and ``gps_tracks`` table will be "
 "created in the file with a predefined structure."
 msgstr ""
-"|unchecked| :guilabel:`Logga in på GeoPackage/SpatiaLite...`: När funktionen"
-" är aktiverad uppmanas användaren att välja en befintlig "
-"GeoPackage/SpatiaLite-fil eller ange ett nytt filnamn. I filen skapas "
-"tabellerna ``gps_points`` och ``gps_tracks`` med en fördefinierad struktur."
+"|unchecked| :guilabel:`Log to GeoPackage/SpatiaLite...`: När alternativet "
+"aktiveras uppmanas användaren att välja en befintlig GeoPackage- eller "
+"SpatiaLite-fil eller ange ett nytt filnamn. Tabellerna ``gps_points`` och "
+"``gps_tracks`` skapas i filen med en fördefinierad struktur."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:101
 msgid ""
@@ -342,7 +339,7 @@ msgid ""
 "with speed, bearing, altitude and accuracy information from the GPS."
 msgstr ""
 "Alla inkommande GPS-meddelanden loggas i lagret ``gps_points`` tillsammans "
-"med information om hastighet, bäring, höjd och noggrannhet från GPS:en."
+"med information om hastighet, bäring, höjd och noggrannhet från GPS-enheten."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:104
 msgid ""
@@ -350,16 +347,16 @@ msgid ""
 " will be added to the ``gps_tracks`` table (along with some calculated "
 "information like track length, start and end times)."
 msgstr ""
-"När GPS:en kopplas bort (eller QGIS stängs) läggs hela det inspelade GPS-"
-"spåret till i tabellen ``gps_tracks`` (tillsammans med viss beräknad "
-"information som spårlängd, start- och sluttider)."
+"När GPS-enheten kopplas från eller QGIS stängs läggs hela det registrerade "
+"GPS-spåret till i tabellen ``gps_tracks`` tillsammans med beräknad "
+"information som spårlängd samt start- och sluttider."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:108
 msgid ""
 "|unchecked| :guilabel:`Log NMEA sentences...`: enables logging all raw NMEA "
 "strings from the device to a text file"
 msgstr ""
-"|unchecked| :guilabel:`Logga NMEA-meningar...`: aktiverar loggning av alla "
+"|unchecked| :guilabel:`Log NMEA sentences...`: aktiverar loggning av alla "
 "råa NMEA-strängar från enheten till en textfil"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:110
@@ -367,12 +364,12 @@ msgid ""
 "|options| :guilabel:`GPS settings...` to access the GPS :ref:`global options"
 " <gps_options>` dialog"
 msgstr ""
-"|options| :guilabel:`GPS-inställningar...` för att komma till GPS "
-":ref:`globala alternativ <gps_options>`-dialogrutan"
+"|options| :guilabel:`GPS settings...` öppnar dialogrutan med GPS-enhetens "
+":ref:`globala alternativ <gps_options>`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:114
 msgid "**Live status bar information on position**"
-msgstr "**Live status bar information om position**"
+msgstr "**Positionsinformation i statusfältet i realtid**"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:116
 msgid ""
@@ -382,11 +379,11 @@ msgid ""
 "respected in this display. On a touch screen device, use a tap-and-hold "
 "event to trigger the live status bar message."
 msgstr ""
-"När en GPS-enhet är ansluten och användaren flyttar markören över "
-"kartbilden, visas ett statusfält som visar avstånd och bäring från markören "
-"till GPS-positionen. Projektets inställningar för avstånd och bäring "
-"respekteras i den här visningen. På en pekskärmsenhet kan du använda en "
-"tryck-och-håll-händelse för att utlösa statusfältmeddelandet i realtid."
+"När en GPS-enhet är ansluten och användaren flyttar markören över kartbilden"
+" visar statusfältet i realtid avståndet och bäringen från markören till GPS-"
+"positionen. Visningen följer projektets inställningar för avstånd och "
+"bäring. På en pekskärm kan du trycka och hålla kvar för att visa meddelandet"
+" i statusfältet."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:125
 msgid "GPS Information Panel"
@@ -398,9 +395,9 @@ msgid ""
 "the :guilabel:`GPS Information Panel` (:menuselection:`View --> Panels -->` "
 "or press :kbd:`Ctrl+0`)."
 msgstr ""
-"För fullständig övervakning av en live GPS-spårning i QGIS kan du behöva "
-"aktivera :guilabel:`GPS Information Panel` (:menuselection:`Visa --> Paneler"
-" -->` eller tryck på :kbd:`Ctrl+0`)."
+"För att följa GPS-spårningen i realtid i QGIS kan du behöva aktivera "
+":guilabel:`GPS Information Panel` via :menuselection:`View --> Panels -->` "
+"eller trycka på :kbd:`Ctrl+0`."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:131
 msgid ""
@@ -421,7 +418,8 @@ msgstr ""
 msgid ""
 "|metadata| :sup:`Position`: live details on the GPS position and sensors"
 msgstr ""
-"|metadata| :sup:`Position`: live-detaljer om GPS-position och sensorer"
+"|metadata| :sup:`Position`: uppgifter i realtid om GPS-positionen och "
+"sensorerna"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:138
 msgid ""
@@ -438,8 +436,9 @@ msgid ""
 "|options| :sup:`Settings`: drop-down menu to :ref:`live tracking options "
 "<tracking_settings>` you may need to modify during a session"
 msgstr ""
-"|options| :sup:`Inställningar`: rullgardinsmeny till :ref:`alternativ för "
-"live-spårning <tracking_settings>` som du kan behöva ändra under en session"
+"|options| :sup:`Inställningar`: rullgardinsmeny med :ref:`alternativ för "
+"spårning i realtid <tracking_settings>` som du kan behöva ändra under "
+"spårningen"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:144
 msgid "Position and additional attributes"
@@ -451,13 +450,13 @@ msgid ""
 "satellites, you will see your position in latitude, longitude and altitude "
 "together with additional attributes."
 msgstr ""
-"På fliken |metadata| :sup:`Position`, om GPS:en tar emot signaler från "
-"satelliter, visas din position i latitud, longitud och höjd tillsammans med "
-"ytterligare attribut."
+"På fliken |metadata| :sup:`Position` visas din latitud, longitud och höjd "
+"tillsammans med ytterligare attribut om GPS-enheten tar emot "
+"satellitsignaler."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:155
 msgid "GPS tracking position and additional attributes"
-msgstr "GPS-spårning av position och ytterligare attribut"
+msgstr "Position och ytterligare attribut vid GPS-spårning"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:158
 msgid ":guilabel:`Latitude`"
@@ -471,17 +470,15 @@ msgstr ":guilabel:`Longitud`"
 msgid ""
 ":guilabel:`Altitude (Geoid)`: Altitude/elevation above or below the mean sea"
 " level"
-msgstr ""
-":guilabel:`Altitud (Geoid)`: Altitud/höjd över eller under havets "
-"medelvattennivå"
+msgstr ":guilabel:`Altitude (Geoid)`: höjd över eller under havets medelnivå"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:161
 msgid ""
 ":guilabel:`Altitude (WGS 84 ellipsoid)`: Altitude/elevation above or below "
 "the WGS-84 Earth ellipsoid"
 msgstr ""
-":guilabel:`Altitud (WGS 84 ellipsoid)`: Altitud/höjd över eller under WGS-84"
-" jordellipsoiden"
+":guilabel:`Altitude (WGS 84 ellipsoid)`: höjd över eller under WGS "
+"84-ellipsoiden"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:163
 msgid ""
@@ -489,37 +486,39 @@ msgid ""
 "ellipsoid and mean sea level (geoid), ``-`` means mean sea level is below "
 "ellipsoid"
 msgstr ""
-":guilabel:`Geoidal separation`: Skillnaden mellan WGS-84 jordellipsoiden och"
-" havets medelnivå (geoiden), ``-`` betyder att havets medelnivå ligger under"
-" ellipsoiden"
+":guilabel:`Geoidal separation`: skillnaden mellan WGS 84-ellipsoiden och "
+"havets medelnivå (geoiden). Tecknet ``-`` betyder att havets medelnivå "
+"ligger under ellipsoiden"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:165
 msgid ":guilabel:`Time of fix`"
-msgstr ":guilabel:`Tidpunkt för fixering`"
+msgstr ":guilabel:`Time of fix`"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:166
 msgid ":guilabel:`Speed`: Ground speed"
-msgstr ":guilabel:`Hastighet`: Hastighet på marken"
+msgstr ":guilabel:`Speed`: hastighet över marken"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:167
 msgid ""
 ":guilabel:`Direction`: Bearing measured in degrees clockwise from true north"
 " to the direction of travel"
 msgstr ""
-":guilabel:`Riktning`: Bäring mätt i grader medurs från nordlig riktning i "
-"förhållande till färdriktningen"
+":guilabel:`Direction`: bäring i grader medurs från geografiskt norr till "
+"färdriktningen"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:169
 msgid ":guilabel:`HDOP`: Horizontal dilution of precision"
-msgstr ":guilabel:`HDOP`: Horisontell utspädning av precision"
+msgstr ":guilabel:`HDOP`: horisontell precisionsförsämring"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:170
 msgid ":guilabel:`VDOP`: Vertical dilution of precision"
-msgstr ":guilabel:`VDOP`: Vertikal utspädning av precision"
+msgstr ":guilabel:`VDOP`: vertikal precisionsförsämring"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:171
 msgid ":guilabel:`PDOP`: Dilution of precision"
-msgstr ":guilabel:`PDOP`: Utspädning av precision"
+msgstr ""
+":guilabel:`PDOP`: mått på positionsprecisionens försämring till följd av "
+"satelliternas geometri"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:172
 msgid ":guilabel:`H accuracy`: Horizontal accuracy in meters"
@@ -531,23 +530,25 @@ msgstr ":guilabel:`V noggrannhet`: Vertikal noggrannhet i meter"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:174
 msgid ":guilabel:`3D accuracy`: 3D Root Mean Square (RMS) in meters"
-msgstr ":guilabel:`3D-noggrannhet`: 3D Root Mean Square (RMS) i meter"
+msgstr ""
+":guilabel:`3D accuracy`: tredimensionellt kvadratiskt medelvärde (RMS) i "
+"meter"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:175
 msgid ""
 ":guilabel:`Mode`: GPS receiver configuration 2D/3D mode, can be "
 "``automatic`` or ``manual``"
 msgstr ""
-":guilabel:`Mode`: GPS-mottagarens konfiguration 2D/3D-läge, kan vara "
-"``automatisk`` eller ``manuell``"
+":guilabel:`Mode`: GPS-mottagarens konfigurerade 2D-/3D-läge, antingen "
+"``automatic`` eller ``manual``"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:176
 msgid ""
 ":guilabel:`Dimensions`: Position fix dimension, can be ``2D``, ``3D`` or "
 "``No fix``"
 msgstr ""
-":guilabel:`Dimensioner`: Dimension för positionsfixering, kan vara ``2D``, "
-"``3D`` eller ``No fix``"
+":guilabel:`Dimensions`: positioneringens dimension, antingen ``2D``, ``3D`` "
+"eller ``No fix``"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:177
 msgid ":guilabel:`Quality`: Positioning quality indicator"
@@ -557,25 +558,26 @@ msgstr ":guilabel:`Kvalitet`: Kvalitetsindikator för positionering"
 msgid ""
 ":guilabel:`Status`: Position fix status, can be ``Valid`` or ``Invalid``"
 msgstr ""
-":guilabel:`Status`: Status för positionsfixering, kan vara ``Valid`` eller "
+":guilabel:`Status`: positioneringens status, antingen ``Valid`` eller "
 "``Invalid``"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:179
 msgid ":guilabel:`Satellites`: Count of satellites used in obtaining the fix"
 msgstr ""
-":guilabel:`Satelliter`: Antal satelliter som använts för att erhålla fixen"
+":guilabel:`Satellites`: antal satelliter som används för "
+"positionsbestämningen"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:180
 msgid ":guilabel:`Total track length`: Total distance of current GPS track"
-msgstr ":guilabel:`Total spårlängd`: Totalt avstånd för aktuellt GPS-spår"
+msgstr ":guilabel:`Total track length`: det aktuella GPS-spårets totala längd"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:181
 msgid ""
 ":guilabel:`Distance from start of track`: Direct distance from first vertex "
 "in current GPS track to latest vertex"
 msgstr ""
-":guilabel:`Avstånd från början av spåret`: Direkt avstånd från första "
-"toppunkten i aktuellt GPS-spår till senaste toppunkten"
+":guilabel:`Distance from start of track`: fågelvägsavståndet från den första"
+" till den senaste brytpunkten i det aktuella GPS-spåret"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:186
 msgid "Signal"
@@ -603,9 +605,9 @@ msgid ""
 "perform this task you need a GPS Bluetooth device and a Bluetooth receiver "
 "on your computer."
 msgstr ""
-"Med QGIS kan du ansluta en Bluetooth GPS för insamling av fältdata. För att "
-"utföra den här uppgiften behöver du en Bluetooth GPS-enhet och en Bluetooth-"
-"mottagare på din dator."
+"Med QGIS kan du ansluta en GPS-mottagare via Bluetooth för att samla in "
+"fältdata. Du behöver en GPS-enhet med Bluetooth och en Bluetooth-mottagare i"
+" datorn."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:206
 msgid ""
@@ -613,9 +615,9 @@ msgid ""
 "computer. Turn on the GPS, go to the Bluetooth icon on your notification "
 "area and search for a New Device."
 msgstr ""
-"Först måste du låta din GPS-enhet identifieras och kopplas ihop med datorn. "
-"Slå på GPS:en, gå till Bluetooth-ikonen i meddelandefältet och sök efter en "
-"ny enhet."
+"Börja med att låta datorn identifiera och parkoppla GPS-enheten. Slå på GPS-"
+"enheten, öppna Bluetooth-ikonen i meddelandefältet och sök efter en ny "
+"enhet."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:210
 msgid ""
@@ -624,17 +626,17 @@ msgid ""
 " the next step a serial connection service should be available, select it "
 "and click on :guilabel:`Configure` button."
 msgstr ""
-"Se till att alla enheter är valda på höger sida av Device selection mask, så"
-" att din GPS-enhet förmodligen visas bland de tillgängliga enheterna. I "
-"nästa steg bör en seriell anslutningstjänst finnas tillgänglig, välj den och"
-" klicka på :guilabel:`Configure`-knappen."
+"Kontrollera att alla enheter är valda till höger i enhetsvalet så att GPS-"
+"enheten visas bland de tillgängliga enheterna. Därefter bör en tjänst för "
+"seriell anslutning vara tillgänglig. Välj den och klicka på "
+":guilabel:`Configure`."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:215
 msgid ""
 "Remember the number of the COM port assigned to the GPS connection as "
 "resulting by the Bluetooth properties."
 msgstr ""
-"Kom ihåg numret på den COM-port som tilldelats GPS-anslutningen enligt "
+"Notera numret på COM-porten som tilldelats GPS-anslutningen enligt "
 "Bluetooth-egenskaperna."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:218
@@ -642,8 +644,8 @@ msgid ""
 "After the GPS has been recognized, make the pairing for the connection. "
 "Usually the authorization code is ``0000``."
 msgstr ""
-"Efter att GPS:en har identifierats, gör du parningen för anslutningen. "
-"Vanligtvis är auktoriseringskoden ``0000``."
+"När GPS-enheten har identifierats parkopplar du den för anslutningen. "
+"Auktoriseringskoden är vanligtvis ``0000``."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:221
 msgid ""
@@ -676,7 +678,7 @@ msgstr "Exempel på anslutning av GPS-enheter i QGIS"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:235
 msgid "Using GPSMAP 60cs"
-msgstr "Använda GPSMAP 60cs"
+msgstr "Ansluta GPSMAP 60cs"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:238
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:288
@@ -688,26 +690,25 @@ msgid ""
 "Easiest way to make it work is to use a middleware (freeware, not open) "
 "called `GPSGate <https://gpsgate.com/gpsgate-splitter>`_."
 msgstr ""
-"Det enklaste sättet att få det att fungera är att använda ett mellanprogram "
-"(freeware, inte öppet) som heter `GPSGate <https://gpsgate.com/gpsgate-"
-"splitter>`_."
+"Det enklaste sättet att få det att fungera är att använda mellanprogrammet "
+"`GPSGate <https://gpsgate.com/gpsgate-splitter>`_, som är gratis men har "
+"sluten källkod."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:243
 msgid ""
 "Launch the program, make it scan for GPS devices (works for both USB and BT "
 "ones) and then in QGIS:"
 msgstr ""
-"Starta programmet, låt det söka efter GPS-enheter (fungerar för både USB- "
-"och BT-enheter) och sedan i QGIS:"
+"Starta programmet och låt det söka efter GPS-enheter (det fungerar för både "
+"USB och Bluetooth). Gör sedan följande i QGIS:"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:246
 msgid ""
 "In :menuselection:`Settings --> Options --> GPS`, detect the plugged-in "
 "device. You can use the |radioButtonOn| :guilabel:`Autodetect` mode."
 msgstr ""
-"I :menuselection:`Inställningar --> Alternativ --> GPS`, upptäck den "
-"inkopplade enheten. Du kan använda läget |radioButtonOn| "
-":guilabel:`Autodetect`."
+"I :menuselection:`Settings --> Options --> GPS` söker du efter den anslutna "
+"enheten. Du kan använda läget |radioButtonOn| :guilabel:`Autodetect`."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:248
 msgid "Press :guilabel:`Connect` in the :guilabel:`GPS Information` panel"
@@ -723,8 +724,8 @@ msgid ""
 "As for Windows the easiest way is to use a server in the middle, in this "
 "case GPSD, so"
 msgstr ""
-"När det gäller Windows är det enklaste sättet att använda en server i "
-"mitten, i det här fallet GPSD, så"
+"Precis som i Windows är det enklast att använda en mellanliggande server, i "
+"det här fallet GPSD. Gör så här:"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:256
 msgid "Install the program"
@@ -739,8 +740,8 @@ msgid ""
 "And then connect the unit and check with ``dmesg`` the actual device being "
 "used by the unit, for example ``/dev/ttyUSB0``."
 msgstr ""
-"Anslut sedan enheten och kontrollera med ``dmesg`` den faktiska enhet som "
-"används av enheten, till exempel ``/dev/ttyUSB0``."
+"Anslut sedan enheten och kontrollera med `dmesg` vilken enhetsfil som "
+"används, till exempel `/dev/ttyUSB0`."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:271
 msgid "Now you can launch gpsd"
@@ -748,11 +749,11 @@ msgstr "Nu kan du starta gpsd"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:277
 msgid "And finally connect with the QGIS live tracking tool."
-msgstr "Och slutligen ansluta till QGIS live tracking-verktyg."
+msgstr "Anslut slutligen med QGIS-verktyget för spårning i realtid."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:280
 msgid "Using BTGP-38KM datalogger (only Bluetooth)"
-msgstr "Använda BTGP-38KM datalogger (endast Bluetooth)"
+msgstr "Ansluta dataloggern BTGP-38KM (endast Bluetooth)"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:282
 msgid "Using GPSD (under Linux) or GPSGate (under Windows) is effortless."
@@ -761,7 +762,7 @@ msgstr ""
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:285
 msgid "Using BlueMax GPS-4044 datalogger (both BT and USB)"
-msgstr "Använder BlueMax GPS-4044 datalogger (både BT och USB)"
+msgstr "Ansluta dataloggern BlueMax GPS-4044 (både Bluetooth och USB)"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:290
 msgid ""
@@ -769,9 +770,9 @@ msgid ""
 "without it, just use the |radioButtonOn| :guilabel:`Autodetect` mode, or "
 "point the tool to the right port."
 msgstr ""
-"Live-spårningen fungerar för både USB- och BT-lägen, genom att använda "
-"GPSGate eller till och med utan det, använd bara läget |radioButtonOn| "
-":guilabel:`Autodetect` eller rikta verktyget mot rätt port."
+"Spårning i realtid fungerar via både USB och Bluetooth, med eller utan "
+"GPSGate. Använd läget |radioButtonOn| :guilabel:`Autodetect` eller välj rätt"
+" port för verktyget."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:298
 msgid "**For USB**"
@@ -780,15 +781,15 @@ msgstr "**För USB**"
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:300
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:311
 msgid "The live tracking works both with GPSD"
-msgstr "Live tracking fungerar både med GPSD"
+msgstr "Spårningen i realtid fungerar med GPSD"
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:306
 msgid ""
 "or without it, by connecting the QGIS live tracking tool directly to the "
 "device (for example ``/dev/ttyACM3``)."
 msgstr ""
-"eller utan, genom att ansluta QGIS live tracking tool direkt till enheten "
-"(t.ex. ``/dev/ttyACM3``)."
+"eller utan GPSD genom att ansluta QGIS-verktyget för spårning i realtid "
+"direkt till enheten, till exempel ``/dev/ttyACM3``."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:309
 msgid "**For Bluetooth**"
@@ -799,5 +800,5 @@ msgid ""
 "or without it, by connecting the QGIS live tracking tool directly to the "
 "device (for example ``/dev/rfcomm0``)."
 msgstr ""
-"eller utan, genom att ansluta QGIS live tracking tool direkt till enheten "
-"(t.ex. ``/dev/rfcomm0``)."
+"eller utan GPSD genom att ansluta QGIS-verktyget för spårning i realtid "
+"direkt till enheten, till exempel ``/dev/rfcomm0``."
