@@ -7,20 +7,21 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-19 21:53+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: sv\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -45,11 +46,9 @@ msgid ""
 "<https://devguide.python.org/documenting/>`_. For convenience, we provide a "
 "set of general rules we rely on for writing QGIS documentation below."
 msgstr ""
-"I allmänhet, när du skapar reST-dokumentation för QGIS-projektet, vänligen "
-"följ `Python documentation style guidelines "
-"<https://devguide.python.org/documenting/>`_. För enkelhetens skull "
-"tillhandahåller vi en uppsättning allmänna regler som vi förlitar oss på för"
-" att skriva QGIS-dokumentation nedan."
+"När du skapar reST-dokumentation för QGIS-projektet bör du följa `Python "
+"documentation style guidelines <https://devguide.python.org/documenting/>`_."
+" Nedan finns de allmänna regler som vi använder för QGIS-dokumentationen."
 
 #: ../../docs/documentation_guidelines/writing.rst:19
 msgid "Writing Documentation"
@@ -61,7 +60,21 @@ msgstr "Rubriker"
 
 #: ../../docs/documentation_guidelines/writing.rst:24
 msgid "To each webpage of the documentation corresponds a ``.rst`` file."
-msgstr "Till varje webbsida i dokumentationen hör en fil med namnet ``.rst``."
+msgstr "Varje webbsida i dokumentationen motsvarar en ``.rst``-fil."
+
+#: ../../docs/documentation_guidelines/writing.rst:26
+msgid ""
+"Sections used to structure the text are identified through their title which"
+" is underlined (and overlined for the first level). Same level titles must "
+"use same character for underline adornment. Precede section titles with a "
+"blank line. In QGIS Documentation, you should use following styles for "
+"chapter, section, subsection and minisec."
+msgstr ""
+"Avsnitten som strukturerar texten identifieras genom sina understrukna "
+"rubriker. På den första nivån har rubrikerna även en överstrykning. Rubriker"
+" på samma nivå ska ha samma tecken för understrykningen. Lämna en tom rad "
+"före avsnittsrubrikerna. I QGIS-dokumentationen ska du använda följande "
+"stilar för kapitel, avsnitt, underavsnitt och minirubriker."
 
 #: ../../docs/documentation_guidelines/writing.rst:52
 msgid "Lists"
@@ -72,8 +85,8 @@ msgid ""
 "Lists are useful for structuring the text.  Here are some simple rules "
 "common to all lists:"
 msgstr ""
-"Listor är användbara för att strukturera texten.  Här är några enkla regler "
-"som är gemensamma för alla listor:"
+"Listor hjälper till att strukturera texten. Följande enkla regler gäller för"
+" alla listor:"
 
 #: ../../docs/documentation_guidelines/writing.rst:57
 msgid "Start all list items with a capital letter"
@@ -92,16 +105,27 @@ msgid ""
 "Use period ( ``.`` ) as punctuation for list items that consist of several "
 "sentences or a single compound sentence"
 msgstr ""
-"Använd punkt ( ``.``` ) som skiljetecken för listobjekt som består av flera "
-"meningar eller en enda sammansatt mening"
+"Använd punkt ( ``.`` ) efter listobjekt som består av flera meningar eller "
+"en enda sammansatt mening"
 
 #: ../../docs/documentation_guidelines/writing.rst:66
 msgid "Indentation"
 msgstr "Indrag"
 
+#: ../../docs/documentation_guidelines/writing.rst:68
+msgid ""
+"Indentation in reStructuredText should be aligned with the list or markup "
+"*marker*. It is also possible to create block quotes with indentation. See "
+"the `Specification "
+"<https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#indentation>`__"
+msgstr ""
+"Indrag i reStructuredText ska vara i linje med listans eller märkningens "
+"*markör*. Du kan också skapa blockcitat med indrag. Se `specifikationen "
+"<https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#indentation>`__"
+
 #: ../../docs/documentation_guidelines/writing.rst:92
 msgid "Inline Tags"
-msgstr "Inline-taggar"
+msgstr "Infogade taggar"
 
 #: ../../docs/documentation_guidelines/writing.rst:94
 msgid "You can use tags to emphasize items."
@@ -113,18 +137,16 @@ msgid ""
 "selecting submenus and choosing a specific operation, or any subsequence of "
 "such a sequence."
 msgstr ""
-"**Menyns grafiska gränssnitt**: för att markera en komplett sekvens av "
-"menyval, inklusive val av undermenyer och val av en specifik åtgärd, eller "
-"en delsekvens av en sådan sekvens."
+"**Menyer**: markerar en hel följd av menyval, inklusive val av undermenyer "
+"och en viss åtgärd, eller en del av följden."
 
 #: ../../docs/documentation_guidelines/writing.rst:104
 msgid ""
 "**Dialogs and Tab titles**: Labels presented as part of an interactive user "
 "interface including window titles, tab titles, button and option labels."
 msgstr ""
-"**Dialog- och fliktitlar**: Etiketter som presenteras som en del av ett "
-"interaktivt användargränssnitt, inklusive fönstertitlar, fliktitlar, knapp- "
-"och alternativetiketter."
+"**Dialog- och fliktitlar**: texter i ett interaktivt gränssnitt, inklusive "
+"fönster- och fliktitlar samt knapp- och alternativtexter."
 
 #: ../../docs/documentation_guidelines/writing.rst:111
 msgid "**Filenames and directories**"
@@ -140,7 +162,7 @@ msgstr "(se `bild`_ nedan)."
 
 #: ../../docs/documentation_guidelines/writing.rst:125
 msgid "**Keyboard shortcuts**"
-msgstr "**Kortkommandon för tangentbord**"
+msgstr "**Kortkommandon**"
 
 #: ../../docs/documentation_guidelines/writing.rst:131
 msgid "will show :kbd:`Ctrl+B`"
@@ -154,11 +176,11 @@ msgstr "Vid beskrivning av kortkommandon bör följande konventioner användas:"
 
 #: ../../docs/documentation_guidelines/writing.rst:136
 msgid "Letter keys are displayed using uppercase: :kbd:`S`"
-msgstr "Bokstavsknappar visas med versaler: :kbd:`S`"
+msgstr "Bokstavstangenter visas med versaler: :kbd:`S`"
 
 #: ../../docs/documentation_guidelines/writing.rst:137
 msgid "Special keys are displayed with an uppercase first letter: :kbd:`Esc`"
-msgstr "Specialknappar visas med en versal första bokstav: :kbd:`Esc`"
+msgstr "Specialtangenter visas med stor begynnelsebokstav: :kbd:`Esc`"
 
 #: ../../docs/documentation_guidelines/writing.rst:138
 msgid ""
@@ -171,6 +193,18 @@ msgstr ""
 #: ../../docs/documentation_guidelines/writing.rst:141
 msgid "**User text**"
 msgstr "**Användarens text**"
+
+#: ../../docs/documentation_guidelines/writing.rst:147
+msgid "**Layers, databases, tables or columns names**"
+msgstr "**Namn på lager, databaser, tabeller eller kolumner**"
+
+#: ../../docs/documentation_guidelines/writing.rst:149
+msgid ""
+"When referring to layers, databases, tables or columns, format as inline "
+"code:"
+msgstr ""
+"När du hänvisar till lager, databaser, tabeller eller kolumner ska du "
+"formatera namnen som kod i löptext:"
 
 #: ../../docs/documentation_guidelines/writing.rst:162
 msgid "Labels/references"
@@ -194,11 +228,11 @@ msgstr ""
 
 #: ../../docs/documentation_guidelines/writing.rst:176
 msgid "To call the reference in the **same page**, use"
-msgstr "För att ringa upp referensen på **samme sida**, använd"
+msgstr "För att hänvisa till en etikett på **samma sida** använder du"
 
 #: ../../docs/documentation_guidelines/writing.rst:182
 msgid "which will return:"
-msgstr "som kommer att återvända:"
+msgstr "som visar:"
 
 #: ../../docs/documentation_guidelines/writing.rst:184
 msgid "see my_anchor_ for more information."
@@ -210,9 +244,9 @@ msgid ""
 "not need to use apostrophes, but you do need to have empty lines after the "
 "anchor."
 msgstr ""
-"Observera att den kommer att hoppa till raden/det som följer efter "
-"\"ankaret\". Du behöver inte använda apostrofer, men du måste ha tomma rader"
-" efter ankaret."
+"Observera att länken går till raden eller elementet efter ankaret. Du "
+"behöver inte använda citationstecken, men du måste lämna tomma rader efter "
+"ankaret."
 
 #: ../../docs/documentation_guidelines/writing.rst:190
 msgid ""
@@ -227,8 +261,8 @@ msgid ""
 "which will create a link with the caption instead (in this case the title of"
 " this section!):"
 msgstr ""
-"vilket skapar en länk med bildtexten istället (i det här fallet titeln på "
-"det här avsnittet!):"
+"som i stället skapar en länk med rubriken (här rubriken på det här "
+"avsnittet):"
 
 #: ../../docs/documentation_guidelines/writing.rst:200
 msgid "see :ref:`my_anchor` for more information."
@@ -241,14 +275,13 @@ msgid ""
 "the word *section*. Note that you can also use a custom caption to describe "
 "the reference:"
 msgstr ""
-"Alltså, referens 1 (my_anchor_) och referens 2 (:ref:`my_anchor`). Eftersom "
-"referensen ofta visar en fullständig bildtext är det egentligen inte "
-"nödvändigt att använda ordet *sektion*. Observera att du också kan använda "
-"en anpassad bildtext för att beskriva referensen:"
+"Alltså referens 1 (my_anchor_) och referens 2 (:ref:`my_anchor`). Eftersom "
+"referensen ofta visar hela rubriken behöver du inte använda ordet *avsnitt*."
+" Du kan också ange en egen länktext:"
 
 #: ../../docs/documentation_guidelines/writing.rst:211
 msgid "which returns:"
-msgstr "som återvänder:"
+msgstr "som visar:"
 
 #: ../../docs/documentation_guidelines/writing.rst:213
 msgid "see :ref:`Label and reference <my_anchor>` for more information."
@@ -256,7 +289,7 @@ msgstr "se :ref:`Märkning och referens <my_anchor>` för mer information."
 
 #: ../../docs/documentation_guidelines/writing.rst:219
 msgid "Figures and Images"
-msgstr "Siffror och bilder"
+msgstr "Figurer och bilder"
 
 #: ../../docs/documentation_guidelines/writing.rst:223
 msgid "Pictures"
@@ -268,19 +301,73 @@ msgstr "Om du vill infoga en bild använder du"
 
 #: ../../docs/documentation_guidelines/writing.rst:232
 msgid "which returns"
-msgstr "som returnerar"
+msgstr "som visar"
+
+#: ../../docs/documentation_guidelines/writing.rst:238
+msgid "Icon substitution"
+msgstr "Ikonersättning"
+
+#: ../../docs/documentation_guidelines/writing.rst:240
+msgid ""
+"You can add an image inside a text paragraph (e.g., as a tool icon). To do "
+"so, you first need to create an alias (also named substitution), which is a "
+"reference name used to display the icon. To ensure consistency across the "
+"documents and help in the use of the icons, we maintain a list in the "
+":file:`substitutions.txt` file at the root of this repository. Find more "
+"details in the :ref:`substitutions` chapter."
+msgstr ""
+"Du kan lägga in en bild i ett textstycke, exempelvis som verktygsikon. Då "
+"måste du först skapa ett alias, även kallat en substitution, som är ett "
+"referensnamn för att visa ikonen. För att säkerställa enhetlighet mellan "
+"dokumenten och underlätta användningen av ikoner underhåller vi en lista i "
+"filen :file:`substitutions.txt` i repositoryts rot. Läs mer i kapitlet "
+":ref:`substitutions`."
+
+#: ../../docs/documentation_guidelines/writing.rst:247
+msgid "Using an icon substitution is usually achieved through these steps:"
+msgstr "En ikonsubstitution används vanligtvis i följande steg:"
+
+#: ../../docs/documentation_guidelines/writing.rst:249
+msgid ""
+"Add the icon substitution in the :file:`substitutions.txt` file as below. If"
+" a substitution already exists for the icon you want to use, then skip this "
+"step."
+msgstr ""
+"Lägg till ikonsubstitutionen i filen :file:`substitutions.txt` enligt "
+"exemplet nedan. Om det redan finns en substitution för ikonen du vill "
+"använda kan du hoppa över det här steget."
+
+#: ../../docs/documentation_guidelines/writing.rst:257
+msgid "Call it in your paragraph:"
+msgstr "Anropa den i ditt stycke:"
+
+#: ../../docs/documentation_guidelines/writing.rst:263
+msgid ""
+"Add (again) the icon substitution at the end of the file you are modifying. "
+"This helps connecting the replacement text with the actual image, and can be"
+" done by copy-pasting it from :file:`substitutions.txt` or by executing the "
+":file:`scripts/find_set_subst.py` script."
+msgstr ""
+"Lägg återigen till ikonsubstitutionen i slutet av filen du ändrar. Det "
+"kopplar ersättningstexten till den faktiska bilden. Du kan kopiera den från "
+":file:`substitutions.txt` eller köra skriptet "
+":file:`scripts/find_set_subst.py`."
 
 #: ../../docs/documentation_guidelines/writing.rst:268
 msgid "This is how the example will be displayed:"
-msgstr "Det är så här exemplet kommer att visas:"
+msgstr "Så här visas exemplet:"
 
-#: ../../docs/documentation_guidelines/writing.rst:852
+#: ../../docs/documentation_guidelines/writing.rst:270
+msgid "My paragraph begins here with |logo|."
+msgstr "Mitt stycke börjar här med |logo|."
+
+#: ../../docs/documentation_guidelines/writing.rst:867
 msgid "logo"
 msgstr "logo"
 
 #: ../../docs/documentation_guidelines/writing.rst:273
 msgid "Figure"
-msgstr "Media"
+msgstr "Figur"
 
 #: ../../docs/documentation_guidelines/writing.rst:286
 msgid "The result looks like this:"
@@ -328,7 +415,7 @@ msgstr ""
 #: ../../docs/documentation_guidelines/writing.rst:314
 #: ../../docs/documentation_guidelines/writing.rst:331
 msgid "renders like this:"
-msgstr "renderingar så här:"
+msgstr "återges så här:"
 
 #: ../../docs/documentation_guidelines/writing.rst:316
 msgid "see :numref:`figure_logo`"
@@ -357,6 +444,10 @@ msgstr "se :ref:`figure_logo`"
 #: ../../docs/documentation_guidelines/writing.rst:337
 msgid "Tables"
 msgstr "Tabeller"
+
+#: ../../docs/documentation_guidelines/writing.rst:339
+msgid "You can make a simple table like this:"
+msgstr "Du kan skapa en enkel tabell så här:"
 
 #: ../../docs/documentation_guidelines/writing.rst:350
 msgid "It will render like this:"
@@ -394,11 +485,59 @@ msgstr "4"
 msgid "5"
 msgstr "5"
 
+#: ../../docs/documentation_guidelines/writing.rst:359
+msgid ""
+"Tables should have a caption. You can use an explicit reST `\"table\" "
+"directive "
+"<https://docutils.sourceforge.io/docs/ref/rst/directives.html#table>`_ to "
+"add a caption to `simple tables "
+"<https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#simple-"
+"tables>`_ or `grid tables "
+"<https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#grid-"
+"tables>`_. Add the caption on the same line as the directive and indent the "
+"table at least one space."
+msgstr ""
+"Tabeller bör ha en bildtext. Du kan använda det uttryckliga reST-direktivet "
+"`”table” "
+"<https://docutils.sourceforge.io/docs/ref/rst/directives.html#table>`_ för "
+"att lägga till en bildtext till `enkla tabeller "
+"<https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#simple-"
+"tables>`_ eller `rutnätstabeller "
+"<https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#grid-"
+"tables>`_. Lägg bildtexten på samma rad som direktivet och dra in tabellen "
+"minst ett blanksteg."
+
+#: ../../docs/documentation_guidelines/writing.rst:365
+msgid ""
+"You can also add a `hyperlink target "
+"<https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#hyperlink-"
+"targets>`_ before a table in order to reference it elsewhere.  To avoid "
+"conflicts with other references, always begin hyperlink targets with "
+"``_table_`` and use terms relevant to the table caption."
+msgstr ""
+"Du kan också lägga till ett `länkmål "
+"<https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#hyperlink-"
+"targets>`_ före en tabell för att kunna hänvisa till den från andra ställen."
+" För att undvika konflikter med andra referenser ska länkmål alltid börja "
+"med ``_table_`` och innehålla ord som är relevanta för tabellens bildtext."
+
+#: ../../docs/documentation_guidelines/writing.rst:370
+msgid ""
+"Here is an example of a more complicated grid table with a caption and a "
+"hyperlink target:"
+msgstr ""
+"Här är ett exempel på en mer komplicerad rutnätstabell med bildtext och "
+"länkmål:"
+
 #: ../../docs/documentation_guidelines/writing.rst:387
 #: ../../docs/documentation_guidelines/writing.rst:428
 #: ../../docs/documentation_guidelines/writing.rst:454
 msgid "The result:"
-msgstr "Resultatet blev..:"
+msgstr "Resultatet:"
+
+#: ../../docs/documentation_guidelines/writing.rst:391
+msgid "Grid table with caption"
+msgstr "Rutnätstabell med bildtext"
 
 #: ../../docs/documentation_guidelines/writing.rst:394
 msgid "Windows"
@@ -412,7 +551,7 @@ msgstr "macOS"
 msgid "|win|"
 msgstr "|win|"
 
-#: ../../docs/documentation_guidelines/writing.rst:872
+#: ../../docs/documentation_guidelines/writing.rst:887
 msgid "win"
 msgstr "win"
 
@@ -420,7 +559,7 @@ msgstr "win"
 msgid "|osx|"
 msgstr "|osx|"
 
-#: ../../docs/documentation_guidelines/writing.rst:856
+#: ../../docs/documentation_guidelines/writing.rst:871
 msgid "osx"
 msgstr "osx"
 
@@ -428,9 +567,34 @@ msgstr "osx"
 msgid "and of course not to forget |nix|"
 msgstr "och naturligtvis inte att förglömma |nix|"
 
-#: ../../docs/documentation_guidelines/writing.rst:854
+#: ../../docs/documentation_guidelines/writing.rst:869
 msgid "nix"
 msgstr "nix"
+
+#: ../../docs/documentation_guidelines/writing.rst:401
+msgid ""
+"You may find it easier to use `list tables "
+"<https://docutils.sourceforge.io/docs/ref/rst/directives.html#list-"
+"table-1>`_ or `CSV tables "
+"<https://docutils.sourceforge.io/docs/ref/rst/directives.html#csv-table-1>`_"
+" to make complex tables. Add the caption after the ``list-table`` or ``csv-"
+"table`` directive."
+msgstr ""
+"Det kan vara enklare att skapa komplexa tabeller med `listtabeller "
+"<https://docutils.sourceforge.io/docs/ref/rst/directives.html#list-"
+"table-1>`_ eller `CSV-tabeller "
+"<https://docutils.sourceforge.io/docs/ref/rst/directives.html#csv-"
+"table-1>`_. Lägg bildtexten efter direktivet ``list-table`` eller ``csv-"
+"table``."
+
+#: ../../docs/documentation_guidelines/writing.rst:406
+msgid ""
+"Here is an example of a list table with a caption and a hyperlink target:"
+msgstr "Här är ett exempel på en listtabell med bildtext och länkmål:"
+
+#: ../../docs/documentation_guidelines/writing.rst:432
+msgid "List table with caption"
+msgstr "Listtabell med bildtext"
 
 #: ../../docs/documentation_guidelines/writing.rst:436
 msgid "What"
@@ -445,7 +609,7 @@ msgid "Key word"
 msgstr "Nyckelord"
 
 #: ../../docs/documentation_guidelines/writing.rst:439
-#: ../../docs/documentation_guidelines/writing.rst:688
+#: ../../docs/documentation_guidelines/writing.rst:703
 msgid "Description"
 msgstr "Beskrivning"
 
@@ -471,7 +635,23 @@ msgstr "Punkt"
 
 #: ../../docs/documentation_guidelines/writing.rst:446
 msgid "Line"
-msgstr "Rad"
+msgstr "Linje"
+
+#: ../../docs/documentation_guidelines/writing.rst:448
+msgid "Use ``:numref:`` roles to reference tables like this:"
+msgstr "Använd rollerna ``:numref:`` för att hänvisa till tabeller så här:"
+
+#: ../../docs/documentation_guidelines/writing.rst:456
+msgid "see :numref:`table-grid-caption` or :numref:`table-list-caption`"
+msgstr "se :numref:`table-grid-caption` eller :numref:`table-list-caption`"
+
+#: ../../docs/documentation_guidelines/writing.rst:460
+msgid ""
+"You must add a caption to your table in order to create a cross reference "
+"with the ``:numref:`` role."
+msgstr ""
+"Du måste lägga till en bildtext till tabellen för att kunna skapa en "
+"korsreferens med rollen ``:numref:``."
 
 #: ../../docs/documentation_guidelines/writing.rst:464
 msgid "Index"
@@ -484,11 +664,9 @@ msgid ""
 "that help us provide a set of indices that are really useful (coherent, "
 "consistent and really connected to each other):"
 msgstr ""
-"Ett index är ett praktiskt sätt att hjälpa läsaren att hitta information i "
-"ett dokument. QGIS-dokumentationen innehåller några viktiga index. Det finns"
-" några regler som hjälper oss att tillhandahålla en uppsättning index som är"
-" riktigt användbara (sammanhängande, konsekventa och verkligen kopplade till"
-" varandra):"
+"Ett index hjälper läsaren att hitta information i ett dokument. QGIS-"
+"dokumentationen har några viktiga index. Några regler hjälper oss att skapa "
+"användbara, enhetliga och sammanhängande index:"
 
 #: ../../docs/documentation_guidelines/writing.rst:471
 msgid ""
@@ -497,10 +675,10 @@ msgid ""
 "``-``... characters to link them i.e., ``Loading layers`` instead of "
 "``loading_layers`` or ``loadingLayers``."
 msgstr ""
-"Ett index ska vara läsbart för människor, förståeligt och översättningsbart;"
-" ett index kan göras av många ord men du bör undvika onödiga ``_``, ``-``..."
-" tecken för att länka dem, t.ex. ``Loading layers`` istället för "
-"``loading_layers`` eller ``loadingLayers``."
+"Ett indexord ska vara lättläst, begripligt och möjligt att översätta. Det "
+"kan bestå av flera ord, men undvik onödiga tecken som ``_`` och ``-`` mellan"
+" dem. Skriv exempelvis ``Loading layers`` i stället för ``loading_layers`` "
+"eller ``loadingLayers``."
 
 #: ../../docs/documentation_guidelines/writing.rst:475
 msgid ""
@@ -508,9 +686,9 @@ msgid ""
 "particular spelling. E.g., ``Loading layers``, ``Atlas generation``, "
 "``WMS``, ``pgsql2shp``."
 msgstr ""
-"Använd endast stor bokstav på första bokstaven i indexet om inte ordet har "
-"en särskild stavning. T.ex. ``Laddning av lager``, ``Atlasgenerering``, "
-"``WMS``, ``pgsql2shp``."
+"Använd stor begynnelsebokstav endast i det första ordet, om inte ordets "
+"stavning kräver annat. Exempel är ``Loading layers``, ``Atlas generation``, "
+"``WMS`` och ``pgsql2shp``."
 
 #: ../../docs/documentation_guidelines/writing.rst:478
 msgid ""
@@ -523,6 +701,14 @@ msgstr ""
 "<https://docs.qgis.org/testing/en/genindex.html>`_ för att kunna återanvända"
 " det mest lämpliga uttrycket med rätt stavning och undvika onödiga "
 "dubbletter."
+
+#: ../../docs/documentation_guidelines/writing.rst:482
+msgid ""
+"Several index tags exist in reST. You can use the inline ``:index:`` tag "
+"within normal text:"
+msgstr ""
+"Det finns flera indextaggar i reST. Du kan använda taggen ``:index:`` på en "
+"rad i vanlig text:"
 
 #: ../../docs/documentation_guidelines/writing.rst:489
 msgid ""
@@ -542,11 +728,11 @@ msgid ""
 "doc.org/en/master/usage/restructuredtext/directives.html#index-generating-"
 "markup>`_ for more information on index creation."
 msgstr ""
-"Det är också rekommenderat att använda indexparametrar som ``ingle``, "
-"``pair`` och ``see`` för att skapa en mer strukturerad och sammankopplad "
-"indextabell. Se `Indexgenerering <https://www.sphinx-"
+"Använd gärna indexparametrarna ``single``, ``pair`` och ``see`` för att "
+"skapa ett mer strukturerat och sammanlänkat index. Se `Index generating "
+"<https://www.sphinx-"
 "doc.org/en/master/usage/restructuredtext/directives.html#index-generating-"
-"markup>`_ för mer information om hur du skapar index."
+"markup>`_ för mer information."
 
 #: ../../docs/documentation_guidelines/writing.rst:504
 msgid "Special Comments"
@@ -563,15 +749,14 @@ msgid ""
 "markup>`_ for more information. A clear and appropriate title is required "
 "for both warnings and tips."
 msgstr ""
-"Ibland kanske du vill betona vissa punkter i beskrivningen, antingen för att"
-" varna, påminna eller ge några ledtrådar till användaren. I QGIS "
-"Documentation använder vi reST-specialdirektiv som ``... warning::``, ``... "
-"seealso::``, ``... note::`` och ``... tip::``. Dessa direktiv genererar "
-"ramar som markerar dina kommentarer. Se `Paragraph Level markup "
+"Ibland vill du betona något i en beskrivning för att varna, påminna eller ge"
+" läsaren tips. I QGIS-dokumentationen använder vi särskilda reST-direktiv "
+"som ``.. warning::``, ``.. seealso::``, ``.. note::`` och ``.. tip::``. De "
+"skapar ramar som framhäver kommentarerna. Se `Paragraph Level markup "
 "<https://www.sphinx-"
 "doc.org/en/master/usage/restructuredtext/directives.html#paragraph-level-"
-"markup>`_ för mer information. En tydlig och lämplig titel krävs för både "
-"varningar och tips."
+"markup>`_ för mer information. Både varningar och tips behöver en tydlig och"
+" lämplig rubrik."
 
 #: ../../docs/documentation_guidelines/writing.rst:524
 msgid "Code Snippets"
@@ -594,6 +779,16 @@ msgstr ""
 "information finns på `Visa kod <https://www.sphinx-"
 "doc.org/en/master/usage/restructuredtext/directives.html#showing-code-"
 "examples>`_."
+
+#: ../../docs/documentation_guidelines/writing.rst:535
+msgid ""
+"Text in special comments will be translated, but text in code-block frames "
+"will not be translated. So keep comments in code blocks as short as possible"
+" and avoid comments unrelated to code."
+msgstr ""
+"Text i särskilda kommentarer översätts, men text i kodblock översätts inte. "
+"Håll därför kommentarerna i kodblock så korta som möjligt och undvik "
+"kommentarer som saknar anknytning till koden."
 
 #: ../../docs/documentation_guidelines/writing.rst:541
 msgid "Footnotes"
@@ -629,13 +824,30 @@ msgstr ""
 "placeras i en bildmapp (:file:`img/`) som ligger i samma mapp som den "
 "refererande :file:`.rst`-filen."
 
+#: ../../docs/documentation_guidelines/writing.rst:566
+msgid ""
+"You can find some prepared QGIS projects that are used to create screenshots"
+" in the :file:`./qgis-projects` folder of this repository. This makes it "
+"easier to reproduce screenshots for the next version of QGIS. These projects"
+" use the QGIS `Sample Data <https://github.com/qgis/QGIS-Sample-"
+"Data/archive/master.zip>`_ (aka Alaska Dataset), which should be unzipped "
+"and placed in the same folder as the QGIS-Documentation Repository."
+msgstr ""
+"I mappen :file:`./qgis-projects` i detta kodförråd finns några förberedda "
+"QGIS-projekt som används för skärmbilder. Det gör det lättare att återskapa "
+"skärmbilderna för nästa QGIS-version. Projekten använder QGIS :`Sample Data "
+"<https://github.com/qgis/QGIS-Sample-Data/archive/master.zip>`_ (även "
+"kallade Alaska Dataset), som ska packas upp och placeras i samma mapp som "
+"kodförrådet QGIS-Documentation."
+
 #: ../../docs/documentation_guidelines/writing.rst:572
 msgid ""
 "Reduce the window to the minimal space needed to show the feature (taking "
 "the whole screen for a small modal window > overkill)"
 msgstr ""
-"Minska fönstret till det minimala utrymme som behövs för att visa funktionen"
-" (ta hela skärmen för ett litet modalt fönster > överdrivet)"
+"Gör fönstret så litet som möjligt men behåll utrymmet som behövs för att "
+"visa funktionen. Ett litet modalt fönster behöver exempelvis inte fylla hela"
+" skärmen."
 
 #: ../../docs/documentation_guidelines/writing.rst:574
 msgid "The less clutter, the better (no need to activate all the toolbars)"
@@ -649,9 +861,9 @@ msgid ""
 ":file:`.rst` files if necessary (downscaling the dimensions without properly"
 " upping the resolution > ugly)"
 msgstr ""
-"Ändra inte storlek på dem i en bildredigerare; storleken kommer att ställas "
-"in i :file:`.rst`-filerna om det behövs (nedskalning av dimensionerna utan "
-"att öka upplösningen ordentligt > ful)"
+"Ändra inte bildstorleken i en bildredigerare. Vid behov anges storleken i "
+":file:`.rst`-filerna. Om du minskar bildmåtten utan att anpassa upplösningen"
+" blir resultatet fult."
 
 #: ../../docs/documentation_guidelines/writing.rst:578
 msgid "Cut the background"
@@ -660,6 +872,20 @@ msgstr "Klipp ut bakgrunden"
 #: ../../docs/documentation_guidelines/writing.rst:579
 msgid "Make the top corners transparent if the background is not white"
 msgstr "Gör de övre hörnen genomskinliga om bakgrunden inte är vit"
+
+#: ../../docs/documentation_guidelines/writing.rst:580
+msgid ""
+"Set print size resolution to ``135 dpi`` (e.g., in GIMP scale down the image"
+" using :menuselection:`Image --> Scale Image` and setting \"X/Y\" to ``135 "
+"pixels/in``, and export it through :menuselection:`File --> Export...`). "
+"This way, images will be at original size in HTML and at a good print "
+"resolution in the PDF."
+msgstr ""
+"Ange upplösningen för utskriftsstorleken till ``135 dpi``. I GIMP kan du "
+"till exempel skala ned bilden via :menuselection:`Image --> Scale Image`, "
+"ange ”X/Y” till ``135 pixels/in`` och exportera via :menuselection:`File -->"
+" Export...`. Då får bilderna sin ursprungliga storlek i HTML och en bra "
+"utskriftsupplösning i PDF."
 
 #: ../../docs/documentation_guidelines/writing.rst:586
 msgid "You can also use ImageMagick convert command to do a batch of images:"
@@ -698,6 +924,14 @@ msgstr ""
 "Här är några ytterligare tips för dig som vill skapa skärmdumpar för en "
 "översatt användarhandbok:"
 
+#: ../../docs/documentation_guidelines/writing.rst:610
+msgid ""
+"Translated images should be placed in a :file:`img/<your_language>/` folder."
+" Use the same filename as the 'original' English screenshot."
+msgstr ""
+"Översatta bilder ska placeras i mappen :file:`img/<your_language>/`. Använd "
+"samma filnamn som för den ursprungliga engelska skärmbilden."
+
 #: ../../docs/documentation_guidelines/writing.rst:615
 msgid "Documenting Processing algorithms"
 msgstr "Dokumentation av bearbetningsalgoritmer"
@@ -710,6 +944,14 @@ msgstr ""
 "Om du vill skriva dokumentation för bearbetningsalgoritmer bör du tänka på "
 "dessa riktlinjer:"
 
+#: ../../docs/documentation_guidelines/writing.rst:620
+msgid ""
+"Processing algorithm help files are part of QGIS User Guide, so use the same"
+" formatting as the User Guide and other documentation."
+msgstr ""
+"Hjälpfilerna för bearbetningsalgoritmer ingår i QGIS användarhandbok. Använd"
+" därför samma formatering som i handboken och övrig dokumentation."
+
 #: ../../docs/documentation_guidelines/writing.rst:623
 msgid ""
 "Each algorithm documentation should be placed in the corresponding "
@@ -718,10 +960,9 @@ msgid ""
 "correct file to add the description is: "
 ":file:`source/docs/user_manual/processing_algs/qgis/vectorgeometry.rst`."
 msgstr ""
-"Varje algoritmdokumentation ska placeras i motsvarande **provider**-mapp och"
-" **group**-fil, t.ex. algoritmen `Voronoi polygon` tillhör `QGIS`-providern "
-"och gruppen `vectorgeometry`. Så den korrekta filen för att lägga till "
-"beskrivningen är: "
+"Varje algoritmbeskrivning ska placeras i motsvarande **provider**-mapp och "
+"**group**-fil. Algoritmen `Voronoi polygon` tillhör exempelvis leverantören "
+"`QGIS` och gruppen `vectorgeometry`. Beskrivningen ska därför läggas i "
 ":file:`source/docs/user_manual/processing_algs/qgis/vectorgeometry.rst`."
 
 #: ../../docs/documentation_guidelines/writing.rst:628
@@ -732,6 +973,19 @@ msgstr ""
 "Innan du börjar skriva guiden bör du kontrollera om algoritmen redan finns "
 "beskriven. I så fall kan du förbättra den befintliga beskrivningen."
 
+#: ../../docs/documentation_guidelines/writing.rst:631
+msgid ""
+"It is **extremely** important that each algorithm has an *anchor* that "
+"corresponds to the provider name + the unique name of the algorithm itself. "
+"This allows the Help button to open the Help page of the correct section. "
+"The anchor should be placed **above** the title, e.g. (see also the "
+":ref:`my_anchor` section):"
+msgstr ""
+"Det är **ytterst** viktigt att varje algoritm har ett *ankare* som motsvarar"
+" leverantörens namn och algoritmens unika namn. Då kan hjälpknappen öppna "
+"hjälpsidan för rätt avsnitt. Ankaret ska placeras **ovanför** rubriken, "
+"exempelvis så här (se även avsnittet :ref:`my_anchor`):"
+
 #: ../../docs/documentation_guidelines/writing.rst:643
 msgid ""
 "To find out the algorithm name you can just hover the mouse on the algorithm"
@@ -740,7 +994,27 @@ msgstr ""
 "För att ta reda på algoritmens namn kan du bara hålla muspekaren på "
 "algoritmen i verktygslådan Processing."
 
-#: ../../docs/documentation_guidelines/writing.rst:652
+#: ../../docs/documentation_guidelines/writing.rst:645
+msgid "Mention the QGIS version in which the algorithm was introduced:"
+msgstr "Ange i vilken QGIS-version algoritmen infördes:"
+
+#: ../../docs/documentation_guidelines/writing.rst:651
+msgid ""
+"Likewise, mention if the algorithm requires a specific optional dependency "
+"(and version)."
+msgstr ""
+"Ange på samma sätt om algoritmen kräver ett visst valfritt beroende och "
+"vilken version som behövs."
+
+#: ../../docs/documentation_guidelines/writing.rst:658
+msgid ""
+"Avoid using \"This algorithm does this and that...\" as the first sentence "
+"in the algorithm description. Try to use more general expressions like:"
+msgstr ""
+"Undvik att börja algoritmbeskrivningen med ”Den här algoritmen gör det här "
+"och det där …”. Försök i stället använda mer allmänna formuleringar som:"
+
+#: ../../docs/documentation_guidelines/writing.rst:665
 msgid ""
 "Avoid describing what the algorithm does by replicating its name and please "
 "don't replicate the name of the parameter in the description of the "
@@ -753,7 +1027,7 @@ msgstr ""
 "Till exempel om algoritmen är ``Voronoi polygon`` överväga att beskriva "
 "``Input layer`` som ``Layer to calculate the polygon from``."
 
-#: ../../docs/documentation_guidelines/writing.rst:656
+#: ../../docs/documentation_guidelines/writing.rst:669
 msgid ""
 "Indicate in the description whether the algorithm has a default shortcut in "
 "QGIS or supports in-place editing."
@@ -761,7 +1035,7 @@ msgstr ""
 "Ange i beskrivningen om algoritmen har en standardgenväg i QGIS eller stöd "
 "för redigering på plats."
 
-#: ../../docs/documentation_guidelines/writing.rst:658
+#: ../../docs/documentation_guidelines/writing.rst:671
 msgid ""
 "Add images! A picture is worth a thousand words! Use :file:`.png` format and"
 " follow the general guidelines for documentation (see the :ref:`image` "
@@ -773,7 +1047,7 @@ msgstr ""
 "avsnittet :ref:`image` för mer information). Placera bildfilen i rätt mapp, "
 "dvs. i mappen :file:`img` bredvid filen :file:`.rst` som du redigerar."
 
-#: ../../docs/documentation_guidelines/writing.rst:662
+#: ../../docs/documentation_guidelines/writing.rst:675
 msgid ""
 "If necessary, add links in the \"See also\" section that provide additional "
 "information about the algorithm  (e.g., publications or web-pages).  Only "
@@ -781,13 +1055,12 @@ msgid ""
 "practice, the \"See also\" section can be filled with links to similar "
 "algorithms."
 msgstr ""
-"Om det behövs kan du lägga till länkar i avsnittet \"Se även\" som ger "
-"ytterligare information om algoritmen (t.ex. publikationer eller webbsidor)."
-"  Lägg bara till avsnittet \"Se även\" om det verkligen finns något att se. "
-"Som en god praxis kan avsnittet \"Se även\" fyllas med länkar till liknande "
-"algoritmer."
+"Lägg vid behov till länkar i avsnittet ”Se även” till mer information om "
+"algoritmen, exempelvis publikationer eller webbsidor. Ta bara med avsnittet "
+"om det finns relevant material. Länkar till liknande algoritmer kan också "
+"vara användbara."
 
-#: ../../docs/documentation_guidelines/writing.rst:666
+#: ../../docs/documentation_guidelines/writing.rst:679
 msgid ""
 "Give clear explanation for algorithm parameters and outputs: take "
 "inspiration from existing algorithms."
@@ -795,15 +1068,15 @@ msgstr ""
 "Ge en tydlig förklaring av algoritmens parametrar och utdata: hämta "
 "inspiration från befintliga algoritmer."
 
-#: ../../docs/documentation_guidelines/writing.rst:668
+#: ../../docs/documentation_guidelines/writing.rst:681
 msgid ""
 "Avoid duplicating detailed description of algorithm options. Add this "
 "information in the parameter description."
 msgstr ""
-"Undvik att duplicera den detaljerade beskrivningen av algoritmalternativen. "
-"Lägg till denna information i parameterbeskrivningen."
+"Undvik att upprepa den detaljerade beskrivningen av algoritmens alternativ. "
+"Lägg informationen i parameterbeskrivningen."
 
-#: ../../docs/documentation_guidelines/writing.rst:670
+#: ../../docs/documentation_guidelines/writing.rst:683
 msgid ""
 "Avoid adding information about the vector geometry type in the algorithm or "
 "parameter description, as this information is already available in the "
@@ -813,424 +1086,446 @@ msgstr ""
 "parameterbeskrivningen, eftersom denna information redan finns i "
 "parameterbeskrivningarna."
 
-#: ../../docs/documentation_guidelines/writing.rst:684
+#: ../../docs/documentation_guidelines/writing.rst:685
+msgid "Add the default value of the parameter, e.g.:"
+msgstr "Lägg till parameterns standardvärde, till exempel:"
+
+#: ../../docs/documentation_guidelines/writing.rst:696
+msgid ""
+"When a parameter or a parameter's value is added to an already existing "
+"algorithm, indicate the QGIS version in which it is introduced. If it "
+"requires a specific library, also indicate its minimal requirements."
+msgstr ""
+"När en parameter eller ett parametervärde läggs till i en befintlig algoritm"
+" ska du ange i vilken QGIS-version det infördes. Om det kräver ett visst "
+"bibliotek ska du också ange den lägsta version som behövs."
+
+#: ../../docs/documentation_guidelines/writing.rst:699
 msgid ""
 "Describe the *type* of input supported the parameters. There are several "
 "types available you can pick one from:"
 msgstr ""
-"Beskriv *typen* av indata som stöder parametrarna. Det finns flera typer "
-"tillgängliga som du kan välja en av:"
+"Beskriv vilken *typ* av indata parametrarna stöder. Du kan välja mellan "
+"flera typer:"
 
-#: ../../docs/documentation_guidelines/writing.rst:688
+#: ../../docs/documentation_guidelines/writing.rst:703
 msgid "Parameter/Output type"
 msgstr "Parameter/utgångstyp"
 
-#: ../../docs/documentation_guidelines/writing.rst:688
+#: ../../docs/documentation_guidelines/writing.rst:703
 msgid "Visual indicator"
 msgstr "Visuell indikator"
 
-#: ../../docs/documentation_guidelines/writing.rst:690
+#: ../../docs/documentation_guidelines/writing.rst:705
 msgid "Point vector layer"
 msgstr "Punktvektorlager"
 
-#: ../../docs/documentation_guidelines/writing.rst:690
+#: ../../docs/documentation_guidelines/writing.rst:705
 msgid "``vector: point``"
-msgstr "``vektor: punkt``"
+msgstr "``vector: point``"
 
-#: ../../docs/documentation_guidelines/writing.rst:690
+#: ../../docs/documentation_guidelines/writing.rst:705
 msgid "|pointLayer|"
 msgstr "|pointLayer|"
 
-#: ../../docs/documentation_guidelines/writing.rst:858
+#: ../../docs/documentation_guidelines/writing.rst:873
 msgid "pointLayer"
 msgstr "pointLayer"
 
-#: ../../docs/documentation_guidelines/writing.rst:691
+#: ../../docs/documentation_guidelines/writing.rst:706
 msgid "Line vector layer"
 msgstr "Linjevektorlager"
 
-#: ../../docs/documentation_guidelines/writing.rst:691
+#: ../../docs/documentation_guidelines/writing.rst:706
 msgid "``vector: line``"
-msgstr "``vektor: linje``"
+msgstr "``vector: line``"
 
-#: ../../docs/documentation_guidelines/writing.rst:691
+#: ../../docs/documentation_guidelines/writing.rst:706
 msgid "|lineLayer|"
 msgstr "|lineLayer|"
 
-#: ../../docs/documentation_guidelines/writing.rst:850
+#: ../../docs/documentation_guidelines/writing.rst:865
 msgid "lineLayer"
 msgstr "lineLayer"
 
-#: ../../docs/documentation_guidelines/writing.rst:692
+#: ../../docs/documentation_guidelines/writing.rst:707
 msgid "Polygon vector layer"
 msgstr "Polygon vektorlager"
 
-#: ../../docs/documentation_guidelines/writing.rst:692
+#: ../../docs/documentation_guidelines/writing.rst:707
 msgid "``vector: polygon``"
 msgstr "``vektor: polygon``"
 
-#: ../../docs/documentation_guidelines/writing.rst:692
+#: ../../docs/documentation_guidelines/writing.rst:707
 msgid "|polygonLayer|"
 msgstr "|polygonLayer|"
 
-#: ../../docs/documentation_guidelines/writing.rst:860
+#: ../../docs/documentation_guidelines/writing.rst:875
 msgid "polygonLayer"
 msgstr "polygonLayer"
 
-#: ../../docs/documentation_guidelines/writing.rst:693
+#: ../../docs/documentation_guidelines/writing.rst:708
 msgid "All spatial vector layers"
-msgstr "Alla spatiala vektorlager"
+msgstr "Alla vektorlager med geometri"
 
-#: ../../docs/documentation_guidelines/writing.rst:693
+#: ../../docs/documentation_guidelines/writing.rst:708
 msgid "``vector: geometry``"
 msgstr "``vektor: geometri``"
 
-#: ../../docs/documentation_guidelines/writing.rst:694
+#: ../../docs/documentation_guidelines/writing.rst:709
 msgid "Geometryless vector layer"
-msgstr "Geometrilöst vektorlager"
+msgstr "Vektorlager utan geometri"
 
-#: ../../docs/documentation_guidelines/writing.rst:694
+#: ../../docs/documentation_guidelines/writing.rst:709
 msgid "``vector: table``"
 msgstr "``vektor: tabell``"
 
-#: ../../docs/documentation_guidelines/writing.rst:694
+#: ../../docs/documentation_guidelines/writing.rst:709
 msgid "|tableLayer|"
 msgstr "|tableLayer|"
 
-#: ../../docs/documentation_guidelines/writing.rst:870
+#: ../../docs/documentation_guidelines/writing.rst:885
 msgid "tableLayer"
 msgstr "tableLayer"
 
-#: ../../docs/documentation_guidelines/writing.rst:695
+#: ../../docs/documentation_guidelines/writing.rst:710
 msgid "Generic vector layer"
-msgstr "Generiskt vektorlager"
+msgstr "Valfritt vektorlager"
 
-#: ../../docs/documentation_guidelines/writing.rst:695
+#: ../../docs/documentation_guidelines/writing.rst:710
 msgid "``vector: any``"
 msgstr "``vektor: valfri``"
 
-#: ../../docs/documentation_guidelines/writing.rst:696
+#: ../../docs/documentation_guidelines/writing.rst:711
 msgid "Vector field numeric"
-msgstr "Vektorfält numerisk"
+msgstr "Numeriskt vektorfält"
 
-#: ../../docs/documentation_guidelines/writing.rst:696
+#: ../../docs/documentation_guidelines/writing.rst:711
 msgid "``tablefield: numeric``"
 msgstr "``tabellfält: numerisk``"
 
-#: ../../docs/documentation_guidelines/writing.rst:696
+#: ../../docs/documentation_guidelines/writing.rst:711
 msgid "|fieldFloat|"
 msgstr "|fieldFloat|"
 
-#: ../../docs/documentation_guidelines/writing.rst:845
+#: ../../docs/documentation_guidelines/writing.rst:860
 msgid "fieldFloat"
 msgstr "fieldFloat"
 
-#: ../../docs/documentation_guidelines/writing.rst:697
+#: ../../docs/documentation_guidelines/writing.rst:712
 msgid "Vector field string"
-msgstr "Vektorfält sträng"
+msgstr "Vektorfält med textvärden"
 
-#: ../../docs/documentation_guidelines/writing.rst:697
+#: ../../docs/documentation_guidelines/writing.rst:712
 msgid "``tablefield: string``"
 msgstr "``tabellfält: sträng``"
 
-#: ../../docs/documentation_guidelines/writing.rst:697
+#: ../../docs/documentation_guidelines/writing.rst:712
 msgid "|fieldText|"
 msgstr "|fieldText|"
 
-#: ../../docs/documentation_guidelines/writing.rst:847
+#: ../../docs/documentation_guidelines/writing.rst:862
 msgid "fieldText"
 msgstr "fieldText"
 
-#: ../../docs/documentation_guidelines/writing.rst:698
+#: ../../docs/documentation_guidelines/writing.rst:713
 msgid "Vector field generic"
-msgstr "Vektorfält generisk"
+msgstr "Generiskt vektorfält"
 
-#: ../../docs/documentation_guidelines/writing.rst:698
+#: ../../docs/documentation_guidelines/writing.rst:713
 msgid "``tablefield: any``"
 msgstr "``tabellfält: valfritt``"
 
-#: ../../docs/documentation_guidelines/writing.rst:699
+#: ../../docs/documentation_guidelines/writing.rst:714
 msgid "Raster layer"
-msgstr "Ett rasterlager"
+msgstr "Rasterlager"
 
-#: ../../docs/documentation_guidelines/writing.rst:699
+#: ../../docs/documentation_guidelines/writing.rst:714
 msgid "``raster``"
 msgstr "``raster``"
 
-#: ../../docs/documentation_guidelines/writing.rst:699
+#: ../../docs/documentation_guidelines/writing.rst:714
 msgid "|rasterLayer|"
 msgstr "|rasterLayer|"
 
-#: ../../docs/documentation_guidelines/writing.rst:862
+#: ../../docs/documentation_guidelines/writing.rst:877
 msgid "rasterLayer"
 msgstr "rasterLayer"
 
-#: ../../docs/documentation_guidelines/writing.rst:700
+#: ../../docs/documentation_guidelines/writing.rst:715
 msgid "Raster band"
 msgstr "Rasterband"
 
-#: ../../docs/documentation_guidelines/writing.rst:700
+#: ../../docs/documentation_guidelines/writing.rst:715
 msgid "``raster band``"
 msgstr "``rasterband``"
 
-#: ../../docs/documentation_guidelines/writing.rst:701
+#: ../../docs/documentation_guidelines/writing.rst:716
 msgid "HTML file"
 msgstr "HTML-fil"
 
-#: ../../docs/documentation_guidelines/writing.rst:701
+#: ../../docs/documentation_guidelines/writing.rst:716
 msgid "``html``"
 msgstr "``html``"
 
-#: ../../docs/documentation_guidelines/writing.rst:702
+#: ../../docs/documentation_guidelines/writing.rst:717
 msgid "Expression"
 msgstr "Uttryck"
 
-#: ../../docs/documentation_guidelines/writing.rst:702
+#: ../../docs/documentation_guidelines/writing.rst:717
 msgid "``expression``"
-msgstr "``uttryck``"
+msgstr "``expression``"
 
-#: ../../docs/documentation_guidelines/writing.rst:702
+#: ../../docs/documentation_guidelines/writing.rst:717
 msgid "|expression|"
 msgstr "|expression|"
 
-#: ../../docs/documentation_guidelines/writing.rst:843
+#: ../../docs/documentation_guidelines/writing.rst:858
 msgid "expression"
 msgstr "expression"
 
-#: ../../docs/documentation_guidelines/writing.rst:704
+#: ../../docs/documentation_guidelines/writing.rst:718
+msgid "Line geometry"
+msgstr "Linjegeometri"
+
+#: ../../docs/documentation_guidelines/writing.rst:718
+msgid "``geometry: line``"
+msgstr "``geometry: line``"
+
+#: ../../docs/documentation_guidelines/writing.rst:719
 msgid "Point geometry"
 msgstr "Punktgeometri"
 
-#: ../../docs/documentation_guidelines/writing.rst:704
+#: ../../docs/documentation_guidelines/writing.rst:719
 msgid "``coordinates``"
-msgstr "``koordinater``"
+msgstr "``coordinates``"
 
-#: ../../docs/documentation_guidelines/writing.rst:705
+#: ../../docs/documentation_guidelines/writing.rst:720
 msgid "Extent"
-msgstr "Utsträckning"
+msgstr "Utbredning"
 
-#: ../../docs/documentation_guidelines/writing.rst:705
+#: ../../docs/documentation_guidelines/writing.rst:720
 msgid "``extent``"
 msgstr "``extent``"
 
-#: ../../docs/documentation_guidelines/writing.rst:706
+#: ../../docs/documentation_guidelines/writing.rst:721
 msgid "CRS"
-msgstr "Koordinatsystem"
+msgstr "Koordinatreferenssystem"
 
-#: ../../docs/documentation_guidelines/writing.rst:706
+#: ../../docs/documentation_guidelines/writing.rst:721
 msgid "``crs``"
 msgstr "``crs``"
 
-#: ../../docs/documentation_guidelines/writing.rst:706
+#: ../../docs/documentation_guidelines/writing.rst:721
 msgid "|setProjection|"
 msgstr "|setProjection|"
 
-#: ../../docs/documentation_guidelines/writing.rst:868
+#: ../../docs/documentation_guidelines/writing.rst:883
 msgid "setProjection"
 msgstr "setProjection"
 
-#: ../../docs/documentation_guidelines/writing.rst:707
+#: ../../docs/documentation_guidelines/writing.rst:722
 msgid "Enumeration"
-msgstr "Uppräkning"
+msgstr "Uppräknad typ"
 
-#: ../../docs/documentation_guidelines/writing.rst:707
+#: ../../docs/documentation_guidelines/writing.rst:722
 msgid "``enumeration``"
-msgstr "``uppräkning``"
+msgstr "``enumeration``"
 
-#: ../../docs/documentation_guidelines/writing.rst:707
+#: ../../docs/documentation_guidelines/writing.rst:722
 msgid "|selectString|"
 msgstr "|selectString|"
 
-#: ../../docs/documentation_guidelines/writing.rst:866
+#: ../../docs/documentation_guidelines/writing.rst:881
 msgid "selectString"
 msgstr "selectString"
 
-#: ../../docs/documentation_guidelines/writing.rst:708
+#: ../../docs/documentation_guidelines/writing.rst:723
 msgid "List"
 msgstr "Lista"
 
-#: ../../docs/documentation_guidelines/writing.rst:708
+#: ../../docs/documentation_guidelines/writing.rst:723
 msgid "``list``"
-msgstr "Konfigurationens id %1 finns redan i listan"
+msgstr "``list``"
 
-#: ../../docs/documentation_guidelines/writing.rst:709
+#: ../../docs/documentation_guidelines/writing.rst:724
 msgid "Integer value"
 msgstr "Heltalsvärde"
 
-#: ../../docs/documentation_guidelines/writing.rst:709
+#: ../../docs/documentation_guidelines/writing.rst:724
 msgid "``numeric: integer``"
-msgstr "``numerisk: heltal``"
+msgstr "``numeric: integer``"
 
-#: ../../docs/documentation_guidelines/writing.rst:709
-#: ../../docs/documentation_guidelines/writing.rst:710
+#: ../../docs/documentation_guidelines/writing.rst:724
+#: ../../docs/documentation_guidelines/writing.rst:725
 msgid "|selectNumber|"
 msgstr "|selectNumber|"
 
-#: ../../docs/documentation_guidelines/writing.rst:864
+#: ../../docs/documentation_guidelines/writing.rst:879
 msgid "selectNumber"
 msgstr "selectNumber"
 
-#: ../../docs/documentation_guidelines/writing.rst:710
+#: ../../docs/documentation_guidelines/writing.rst:725
 msgid "Decimal value"
 msgstr "Decimalvärde"
 
-#: ../../docs/documentation_guidelines/writing.rst:710
+#: ../../docs/documentation_guidelines/writing.rst:725
 msgid "``numeric: double``"
-msgstr "``numerisk: dubbel``"
+msgstr "``numeric: double``"
 
-#: ../../docs/documentation_guidelines/writing.rst:711
+#: ../../docs/documentation_guidelines/writing.rst:726
 msgid "String"
 msgstr "Text"
 
-#: ../../docs/documentation_guidelines/writing.rst:711
+#: ../../docs/documentation_guidelines/writing.rst:726
 msgid "``string``"
 msgstr "``string``"
 
-#: ../../docs/documentation_guidelines/writing.rst:711
+#: ../../docs/documentation_guidelines/writing.rst:726
 msgid "|inputText|"
 msgstr "|inputText|"
 
-#: ../../docs/documentation_guidelines/writing.rst:849
+#: ../../docs/documentation_guidelines/writing.rst:864
 msgid "inputText"
 msgstr "inputText"
 
-#: ../../docs/documentation_guidelines/writing.rst:712
+#: ../../docs/documentation_guidelines/writing.rst:727
 msgid "Boolean"
 msgstr "Boolean"
 
-#: ../../docs/documentation_guidelines/writing.rst:712
+#: ../../docs/documentation_guidelines/writing.rst:727
 msgid "``boolean``"
 msgstr "``boolean``"
 
-#: ../../docs/documentation_guidelines/writing.rst:712
+#: ../../docs/documentation_guidelines/writing.rst:727
 msgid "|checkbox|"
 msgstr "|checkbox|"
 
-#: ../../docs/documentation_guidelines/writing.rst:841
+#: ../../docs/documentation_guidelines/writing.rst:856
 msgid "checkbox"
 msgstr "checkbox"
 
-#: ../../docs/documentation_guidelines/writing.rst:713
+#: ../../docs/documentation_guidelines/writing.rst:728
 msgid "Folder path"
-msgstr "Mappens sökväg"
+msgstr "Mappsökväg"
 
-#: ../../docs/documentation_guidelines/writing.rst:713
+#: ../../docs/documentation_guidelines/writing.rst:728
 msgid "``folder``"
-msgstr "``mapp``"
+msgstr "``folder``"
 
-#: ../../docs/documentation_guidelines/writing.rst:714
+#: ../../docs/documentation_guidelines/writing.rst:729
 msgid "File"
 msgstr "Fil"
 
-#: ../../docs/documentation_guidelines/writing.rst:714
+#: ../../docs/documentation_guidelines/writing.rst:729
 msgid "``file``"
 msgstr "``file``"
 
-#: ../../docs/documentation_guidelines/writing.rst:715
+#: ../../docs/documentation_guidelines/writing.rst:730
 msgid "Matrix"
 msgstr "Matris"
 
-#: ../../docs/documentation_guidelines/writing.rst:715
+#: ../../docs/documentation_guidelines/writing.rst:730
 msgid "``matrix``"
 msgstr "``matrix``"
 
-#: ../../docs/documentation_guidelines/writing.rst:716
+#: ../../docs/documentation_guidelines/writing.rst:731
 msgid "Layer"
 msgstr "Lager"
 
-#: ../../docs/documentation_guidelines/writing.rst:716
+#: ../../docs/documentation_guidelines/writing.rst:731
 msgid "``layer``"
-msgstr "``lager``"
+msgstr "``layer``"
 
-#: ../../docs/documentation_guidelines/writing.rst:717
+#: ../../docs/documentation_guidelines/writing.rst:732
 msgid "Same output type as input type"
 msgstr "Samma utgångstyp som ingångstyp"
 
-#: ../../docs/documentation_guidelines/writing.rst:717
+#: ../../docs/documentation_guidelines/writing.rst:732
 msgid "``same as input``"
 msgstr "``same as input``"
 
-#: ../../docs/documentation_guidelines/writing.rst:718
+#: ../../docs/documentation_guidelines/writing.rst:733
 msgid "Definition"
 msgstr "Definition"
 
-#: ../../docs/documentation_guidelines/writing.rst:718
+#: ../../docs/documentation_guidelines/writing.rst:733
 msgid "``definition``"
 msgstr "``definition``"
 
-#: ../../docs/documentation_guidelines/writing.rst:719
+#: ../../docs/documentation_guidelines/writing.rst:734
 msgid "Map layers"
 msgstr "Kartlager"
 
-#: ../../docs/documentation_guidelines/writing.rst:719
+#: ../../docs/documentation_guidelines/writing.rst:734
 msgid "``layer`` ``list``"
-msgstr "``lager`` ``lista``"
+msgstr "``layer`` ``list``"
 
-#: ../../docs/documentation_guidelines/writing.rst:720
+#: ../../docs/documentation_guidelines/writing.rst:735
 msgid "Range"
 msgstr "Intervall"
 
-#: ../../docs/documentation_guidelines/writing.rst:720
+#: ../../docs/documentation_guidelines/writing.rst:735
 msgid "``range``"
 msgstr "``range``"
 
-#: ../../docs/documentation_guidelines/writing.rst:721
+#: ../../docs/documentation_guidelines/writing.rst:736
 msgid "AuthConfig"
 msgstr "AuthConfig"
 
-#: ../../docs/documentation_guidelines/writing.rst:721
+#: ../../docs/documentation_guidelines/writing.rst:736
 msgid "``authconfig``"
 msgstr "``authconfig``"
 
-#: ../../docs/documentation_guidelines/writing.rst:722
+#: ../../docs/documentation_guidelines/writing.rst:737
 msgid "Mesh"
 msgstr "Nät"
 
-#: ../../docs/documentation_guidelines/writing.rst:722
+#: ../../docs/documentation_guidelines/writing.rst:737
 msgid "``mesh``"
 msgstr "``mesh``"
 
-#: ../../docs/documentation_guidelines/writing.rst:723
+#: ../../docs/documentation_guidelines/writing.rst:738
 msgid "Layout"
 msgstr "Layout"
 
-#: ../../docs/documentation_guidelines/writing.rst:723
+#: ../../docs/documentation_guidelines/writing.rst:738
 msgid "``layout``"
 msgstr "``layout``"
 
-#: ../../docs/documentation_guidelines/writing.rst:724
+#: ../../docs/documentation_guidelines/writing.rst:739
 msgid "LayoutItem"
 msgstr "LayoutItem"
 
-#: ../../docs/documentation_guidelines/writing.rst:724
+#: ../../docs/documentation_guidelines/writing.rst:739
 msgid "``layoutitem``"
 msgstr "``layoutitem``"
 
-#: ../../docs/documentation_guidelines/writing.rst:725
+#: ../../docs/documentation_guidelines/writing.rst:740
 msgid "Color"
 msgstr "Färg"
 
-#: ../../docs/documentation_guidelines/writing.rst:725
+#: ../../docs/documentation_guidelines/writing.rst:740
 msgid "``color``"
 msgstr "``color``"
 
-#: ../../docs/documentation_guidelines/writing.rst:726
+#: ../../docs/documentation_guidelines/writing.rst:741
 msgid "Scale"
 msgstr "Skala"
 
-#: ../../docs/documentation_guidelines/writing.rst:726
+#: ../../docs/documentation_guidelines/writing.rst:741
 msgid "``scale``"
 msgstr "``scale``"
 
-#: ../../docs/documentation_guidelines/writing.rst:727
+#: ../../docs/documentation_guidelines/writing.rst:742
 msgid "Map theme"
 msgstr "Karttema"
 
-#: ../../docs/documentation_guidelines/writing.rst:727
+#: ../../docs/documentation_guidelines/writing.rst:742
 msgid "``map theme``"
-msgstr "``mapp tema``"
+msgstr "``map theme``"
 
-#: ../../docs/documentation_guidelines/writing.rst:731
+#: ../../docs/documentation_guidelines/writing.rst:746
 msgid ""
 "Study an existing and well documented algorithm, and copy all the useful "
 "layouts."
@@ -1238,10 +1533,19 @@ msgstr ""
 "Studera en befintlig och väldokumenterad algoritm och kopiera alla "
 "användbara layouter."
 
-#: ../../docs/documentation_guidelines/writing.rst:733
+#: ../../docs/documentation_guidelines/writing.rst:748
 msgid ""
 "When you are finished, just follow the guidelines described in "
 ":ref:`step_by_step` to commit your changes and make a Pull Request"
 msgstr ""
 "När du är klar följer du bara de riktlinjer som beskrivs i "
 ":ref:`step_by_step` för att överföra dina ändringar och göra en Pull Request"
+
+#: ../../docs/documentation_guidelines/writing.rst:751
+msgid ""
+"Here is an example of an :ref:`existing algorithm "
+"<qgiscountpointsinpolygon>` to help you with the layout and the description:"
+msgstr ""
+"Här är ett exempel på en :ref:`befintlig algoritm "
+"<qgiscountpointsinpolygon>` som kan hjälpa dig med layouten och "
+"beskrivningen:"
