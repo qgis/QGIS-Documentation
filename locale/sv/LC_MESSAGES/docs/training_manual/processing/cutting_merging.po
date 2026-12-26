@@ -36,15 +36,15 @@ msgstr ""
 
 #: ../../docs/training_manual/processing/cutting_merging.rst:2
 msgid "Clipping and merging raster layers"
-msgstr "Klippning och sammanslagning av rasterlager"
+msgstr "Klippa och sammanfoga rasterlager"
 
 #: ../../docs/training_manual/processing/cutting_merging.rst:4
 msgid ""
 "In this lesson we will see another example of spatial data preparation, to "
 "continue using geoalgorithms in real-world scenarios."
 msgstr ""
-"I den här lektionen kommer vi att se ett annat exempel på förberedelse av "
-"spatiala data för att fortsätta använda geoalgoritmer i verkliga scenarier."
+"I den här lektionen ska vi se ytterligare ett exempel på hur spatiala data "
+"förbereds och fortsätta använda geoalgoritmer i praktiska situationer."
 
 #: ../../docs/training_manual/processing/cutting_merging.rst:7
 msgid ""
@@ -55,11 +55,11 @@ msgid ""
 "you open the project corresponding to this lesson, you will see something "
 "like this."
 msgstr ""
-"I den här lektionen ska vi beräkna ett lutningslager för ett område som "
-"omger en stad, vilket ges i ett vektorlager med en enda polygon. DEM-basen "
-"är uppdelad i två rasterlager som tillsammans täcker ett område som är "
-"mycket större än området runt den stad som vi vill arbeta med. Om du öppnar "
-"projektet som motsvarar den här lektionen kommer du att se ungefär så här."
+"I den här lektionen ska vi beräkna ett lutningslager för ett område runt en "
+"stad. Området anges i ett vektorlager med en enda polygon. Den ursprungliga "
+"digitala höjdmodellen (DEM) är uppdelad i två rasterlager som tillsammans "
+"täcker ett mycket större område än det runt staden som vi vill arbeta med. "
+"Om du öppnar projektet för lektionen ser du ungefär följande."
 
 #: ../../docs/training_manual/processing/cutting_merging.rst:16
 msgid "These layers have two problems:"
@@ -70,16 +70,16 @@ msgid ""
 "They cover an area that is too large for what we want (we are interested in "
 "a smaller region around the city center)"
 msgstr ""
-"De täcker ett område som är för stort för det vi vill ha (vi är intresserade"
-" av en mindre region runt stadens centrum)"
+"De täcker ett för stort område. Vi är intresserade av ett mindre område runt"
+" stadens centrum."
 
 #: ../../docs/training_manual/processing/cutting_merging.rst:20
 msgid ""
 "They are in two different files (the city limits fall into just one single "
 "raster layer, but, as it's been said, we want some extra area around it)."
 msgstr ""
-"De ligger i två olika filer (stadsgränsen ligger i ett enda rasterlager, men"
-" som sagt, vi vill ha lite extra yta runtomkring)."
+"De ligger i två olika filer. Stadsgränsen ligger inom ett enda rasterlager, "
+"men vi vill också ha med ett område runt staden."
 
 #: ../../docs/training_manual/processing/cutting_merging.rst:23
 msgid "Both of them are easily solvable with the appropriate geoalgorithms."
@@ -92,10 +92,10 @@ msgid ""
 "the city area, and then we buffer it, so as to have a raster layer that "
 "covers a bit more that the strictly necessary."
 msgstr ""
-"Först skapar vi en rektangel som definierar det område vi vill ha. För att "
-"göra det skapar vi ett lager som innehåller begränsningsrutan för lagret med"
-" gränserna för stadsområdet, och sedan buffrar vi det så att vi får ett "
-"rasterlager som täcker lite mer än vad som är absolut nödvändigt."
+"Först skapar vi en rektangel som avgränsar området vi vill ha. Vi skapar ett"
+" lager med begränsningsrutan för lagret som anger stadsområdets gränser och "
+"lägger sedan till en buffert, så att rasterlagret täcker lite mer än "
+"nödvändigt."
 
 #: ../../docs/training_manual/processing/cutting_merging.rst:30
 msgid ""
@@ -117,15 +117,13 @@ msgstr ""
 msgid ""
 "Syntax changed in recent versions; set both Distance and Arc vertex to .25"
 msgstr ""
-"Syntaxen har ändrats i de senaste versionerna; ställ in både Distance och "
-"Arc vertex till .25"
+"Syntaxen har ändrats i senare versioner. Ange .25 för både Distance och Arc "
+"vertex."
 
 #: ../../docs/training_manual/processing/cutting_merging.rst:40
 msgid ""
 "Here is the resulting bounding box obtained using the parameters shown above"
-msgstr ""
-"Här är den resulterande begränsningsrutan som erhålls med hjälp av "
-"parametrarna som visas ovan"
+msgstr "Här är begränsningsrutan som vi får med parametrarna ovan"
 
 #: ../../docs/training_manual/processing/cutting_merging.rst:44
 msgid ""
@@ -186,18 +184,15 @@ msgid ""
 "automate that operation. In this example, we just have two layers, so you "
 "shouldn't worry about that now."
 msgstr ""
-"Du kan spara tid genom att först sammanfoga och sedan beskära, och du "
-"undviker att anropa beskärningsalgoritmen två gånger. Men om det finns flera"
-" lager att slå samman och de har en ganska stor storlek, kommer du att få "
-"ett stort lager som det senare kan vara svårt att bearbeta. I det fallet kan"
-" du behöva anropa klippalgoritmen flera gånger, vilket kan vara "
-"tidskrävande, men oroa dig inte, vi kommer snart att se att det finns några "
-"ytterligare verktyg för att automatisera den operationen. I det här exemplet"
-" har vi bara två lager, så du behöver inte oroa dig för det nu."
+"Du kan spara tid genom att först sammanfoga och sedan klippa. Då slipper du "
+"köra klippalgoritmen två gånger. Om flera stora lager ska sammanfogas kan "
+"det dock resultera i ett lager som är svårt att bearbeta. Då kan du behöva "
+"köra klippalgoritmen flera gånger, vilket kan ta tid. Vi ska snart se "
+"verktyg som automatiserar detta. I exemplet har vi bara två lager."
 
 #: ../../docs/training_manual/processing/cutting_merging.rst:76
 msgid "With that, we get the final DEM we want."
-msgstr "Därmed får vi den slutliga DEM som vi vill ha."
+msgstr "Därmed får vi den slutliga höjdmodellen (DEM)."
 
 #: ../../docs/training_manual/processing/cutting_merging.rst:80
 msgid "Now it is time to compute the slope layer."
@@ -224,11 +219,11 @@ msgstr ""
 
 #: ../../docs/training_manual/processing/cutting_merging.rst:90
 msgid "With the new DEM, slope can now be computed."
-msgstr "Med den nya DEM kan lutningen nu beräknas."
+msgstr "Med den nya höjdmodellen kan vi nu beräkna lutningen."
 
 #: ../../docs/training_manual/processing/cutting_merging.rst:94
 msgid "And here is the resulting slope layer."
-msgstr "Och här är det resulterande sluttningslageret."
+msgstr "Och här är det resulterande lutningslagret."
 
 #: ../../docs/training_manual/processing/cutting_merging.rst:98
 msgid ""
@@ -259,7 +254,7 @@ msgid ""
 " outside the bounding box that we calculated in one of the first steps. This"
 " can be solved by clipping it again, as we did to obtain the base DEM."
 msgstr ""
-"Reprojektionsprocesserna kan ha lett till att det slutliga lagret innehåller"
-" data utanför den avgränsande box som vi beräknade i ett av de första "
-"stegen. Detta kan lösas genom att klippa det igen, precis som vi gjorde för "
-"att få fram bas-DEM."
+"Omprojektionerna kan ha gjort att det slutliga lagret innehåller data "
+"utanför begränsningsrutan som vi beräknade tidigare. Det kan vi åtgärda "
+"genom att klippa lagret igen, precis som när vi tog fram den ursprungliga "
+"höjdmodellen."
