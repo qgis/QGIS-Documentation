@@ -37,7 +37,7 @@ msgstr ""
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:2
 msgid "Lesson: Feature Topology"
-msgstr "Lektion: Topologi för funktioner"
+msgstr "Lektion: Objektens topologi"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:4
 msgid ""
@@ -54,10 +54,10 @@ msgid ""
 "carefully line up the borders so that they match. Instead, you can edit "
 "their shared border and both features will change at the same time."
 msgstr ""
-"Till exempel: om två funktioner delar en gräns och du redigerar gränsen med "
-"hjälp av topologi, behöver du inte redigera först en funktion och sedan en "
-"annan och noggrant rada upp gränserna så att de matchar. Istället kan du "
-"redigera deras gemensamma gräns så att båda funktionerna ändras samtidigt."
+"Om två objekt delar en gräns och du redigerar den med topologisk redigering "
+"behöver du exempelvis inte ändra först det ena och sedan det andra objektet "
+"och noggrant passa ihop gränserna. Du kan redigera den gemensamma gränsen så"
+" ändras båda objekten samtidigt."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:12
 msgid "**The goal for this lesson:** To understand topology using examples."
@@ -66,16 +66,16 @@ msgstr ""
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:15
 msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Snapping"
-msgstr ":abbr:`★★☆ (Måttlig nivå)` Följ med: Snapping"
+msgstr ":abbr:`★★☆ (Måttlig nivå)` Följ med – snäppning"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:17
 msgid ""
 "Snapping makes topological editing easier. This will allow your mouse cursor"
 " to snap to other objects while you digitize. To set snapping options:"
 msgstr ""
-"Snapping gör topologisk redigering enklare. Detta gör att muspekaren kan "
-"snäppas till andra objekt medan du digitaliserar. För att ställa in "
-"snapping-alternativ:"
+"Snäppning underlättar topologisk redigering. Muspekaren kan då snäppa till "
+"andra objekt medan du digitaliserar. Så här ställer du in "
+"snäppningsalternativen:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:22
 msgid ""
@@ -90,10 +90,10 @@ msgid ""
 "Configuration`, activate the ``landuse`` layer with :guilabel:`Type` "
 "*vertex* and tolerance ``12`` pixels:"
 msgstr ""
-"Ställ in dina :guilabel:`Snapping options`: aktivera snapping med knappen "
-"|snapping| :sup:`Enable Snapping`, välj :guilabel:`Advanced Configuration`, "
-"aktivera lagret ``landuse`` med :guilabel:`Type` *vertex* och tolerans "
-"``12`` pixlar:"
+"Ställ in :guilabel:`Snapping options`. Aktivera snäppning med knappen "
+"|snapping| :sup:`Enable Snapping`, välj :guilabel:`Advanced Configuration` "
+"och aktivera lagret ``landuse`` med :guilabel:`Type` *vertex* och toleransen"
+" ``12`` pixlar:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:370
 msgid "snapping"
@@ -171,7 +171,7 @@ msgstr "redo"
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:63
 msgid ""
 ":abbr:`★★☆ (Moderate level)` Follow Along: Correct Topological Features"
-msgstr ":abbr:`★★☆ (Måttlig nivå)` Följ med: Korrigera topologiska egenskaper"
+msgstr ":abbr:`★★☆ (Måttlig nivå)` Följ med – korrigera objektens topologi"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:65
 msgid ""
@@ -179,10 +179,9 @@ msgid ""
 "area has been turned into forest, so the ``landuse`` layer need an update. "
 "We will therefore expand and join some forest features in this area:"
 msgstr ""
-"Topologifunktioner kan ibland behöva uppdateras. I vårt studieområde har ett"
-" område förvandlats till skog, så lagret ``markanvändning`` behöver "
-"uppdateras. Vi kommer därför att utöka och sammanfoga vissa skogsfunktioner "
-"i detta område:"
+"Objektens topologi kan ibland behöva uppdateras. I vårt studieområde har ett"
+" område blivit skog, så lagret ``landuse`` behöver uppdateras. Vi ska därför"
+" utöka och sammanfoga några skogsobjekt i området:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:74
 msgid ""
@@ -210,8 +209,8 @@ msgid ""
 "Choose an area of forest, select a vertex, and move it to an adjoining "
 "vertex so that the two forest features meet:"
 msgstr ""
-"Välj ett skogsområde, välj ett toppunkt och flytta det till ett angränsande "
-"toppunkt så att de två skogsfunktionerna möts:"
+"Välj ett skogsområde, markera en brytpunkt och flytta den till en "
+"angränsande brytpunkt så att de två skogsobjekten möts:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:85
 msgid "Click on the other vertices and snap them into place."
@@ -235,9 +234,9 @@ msgid ""
 "automatically if your new polygon overlaps the existing ones."
 msgstr ""
 "Du kan också använda verktyget |capturePolygon| :sup:`Add Polygon Feature` "
-"för att fylla ut mellanrummet mellan de två skogspolygonerna. Om du har "
-"aktiverat *Avoid overlap* behöver du inte lägga till varje enskild vertex - "
-"de läggs till automatiskt om din nya polygon överlappar de befintliga."
+"för att fylla mellanrummet mellan de två skogspolygonerna. Om du har "
+"aktiverat *Avoid overlap* behöver du inte lägga till varje brytpunkt. De "
+"läggs till automatiskt om den nya polygonen överlappar de befintliga."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:351
 msgid "capturePolygon"
@@ -255,12 +254,11 @@ msgstr ""
 msgid ""
 "Don't worry if you have joined more, less or different areas of forest."
 msgstr ""
-"Oroa dig inte om du har anslutit dig till fler, färre eller olika "
-"skogsområden."
+"Det gör inget om du har sammanfogat fler, färre eller andra skogsområden."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:110
 msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Tool: Simplify Feature"
-msgstr ":abbr:`★★☆ (Måttlig nivå)` Följ med: Verktyg: Förenkla funktionen"
+msgstr ":abbr:`★★☆ (Måttlig nivå)` Följ med – verktyget Förenkla objekt"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:112
 msgid ""
@@ -290,11 +288,11 @@ msgstr ""
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:123
 msgid "Modify the :guilabel:`Tolerance` and watch what happens:"
-msgstr "Modifiera :guilabel:`Tolerance` och se vad som händer:"
+msgstr "Ändra :guilabel:`Tolerance` och se vad som händer:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:128
 msgid "This allows you to reduce the number of vertices."
-msgstr "Detta gör att du kan minska antalet toppar."
+msgstr "Det gör att du kan minska antalet brytpunkter."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:130
 msgid "Click :guilabel:`OK`"
@@ -308,11 +306,11 @@ msgid ""
 "adjacent polygons, as it should. So this tool is better suited for stand-"
 "alone features."
 msgstr ""
-"Fördelen med det här verktyget är att det ger dig ett enkelt och intuitivt "
-"gränssnitt för generalisering. Men lägg märke till att verktyget förstör "
-"topologin. Den förenklade polygonen delar inte längre gränser med sina "
-"intilliggande polygoner, som den borde. Så det här verktyget är bättre "
-"lämpat för fristående funktioner."
+"Fördelen med verktyget är att det har ett enkelt och intuitivt gränssnitt "
+"för generalisering. Lägg dock märke till att topologin förstörs. Den "
+"förenklade polygonen delar inte längre gränser med de angränsande "
+"polygonerna, vilket den borde göra. Verktyget passar därför bättre för "
+"fristående objekt."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:139
 msgid ""
@@ -334,11 +332,11 @@ msgid ""
 "example, if you have digitized the outer boundaries of South Africa and you "
 "need to add a hole for Lesotho, you would use this tool."
 msgstr ""
-"Med verktyget |addRing| :sup:`Add Ring` kan du lägga till en inre ring till "
-"en polygonfunktion (skära ett hål i polygonen), så länge som hålet är helt "
-"inneslutet i polygonen (att röra vid gränsen är OK). Om du t.ex. har "
-"digitaliserat Sydafrikas yttre gränser och behöver lägga till ett hål för "
-"Lesotho, använder du det här verktyget."
+"Med verktyget |addRing| :sup:`Add Ring` kan du lägga till en inre ring i ett"
+" polygonobjekt och därmed skära ut ett hål, förutsatt att hålet helt ryms i "
+"polygonen. Det får vidröra gränsen. Om du exempelvis har digitaliserat "
+"Sydafrikas yttergränser och behöver skära ut ett hål för Lesotho använder du"
+" det här verktyget."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:349
 msgid "addRing"
@@ -350,17 +348,17 @@ msgid ""
 "can prevent you from creating a ring inside a polygon. So you are advised to"
 " turn off snapping before cutting a hole."
 msgstr ""
-"Om du experimenterar med verktyget kanske du märker att snapping-"
-"alternativen kan hindra dig från att skapa en ring inuti en polygon. Vi "
-"rekommenderar därför att du stänger av snäppningen innan du skär ett hål."
+"När du provar verktyget kan du märka att snäppningsalternativen hindrar dig "
+"från att skapa en ring inuti en polygon. Stäng därför av snäppningen innan "
+"du skär ut ett hål."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:158
 msgid ""
 "Disable snapping for the ``landuse`` layer using the |snapping| :sup:`Enable"
 " Snapping` button (or use the shortcut :kbd:`s`)."
 msgstr ""
-"Inaktivera snapping för lagret ``landuse`` med knappen |snapping| "
-":sup:`Enable Snapping` (eller använd genvägen :kbd:`s`)."
+"Inaktivera snäppning för lagret ``landuse`` med knappen |snapping| "
+":sup:`Enable Snapping` eller kortkommandot :kbd:`S`."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:160
 msgid ""
@@ -405,8 +403,8 @@ msgid ""
 "The exact shape doesn't matter, but you should be getting a hole in the "
 "middle of your feature, like this one:"
 msgstr ""
-"Den exakta formen spelar ingen roll, men du bör få ett hål i mitten av din "
-"funktion, som den här:"
+"Den exakta formen spelar ingen roll, men du bör få ett hål i mitten av "
+"objektet, ungefär så här:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:178
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:212
@@ -426,10 +424,10 @@ msgid ""
 " yet added the Prince Edward Islands, you would use this tool to create "
 "them."
 msgstr ""
-"Med verktyget |addPart| :sup:`Add Part` kan du lägga till en ny del i en "
-"funktion som inte är direkt kopplad till huvudfunktionen. Om du t.ex. har "
-"digitaliserat gränserna för Sydafrikas fastland, men ännu inte har lagt till"
-" Prince Edward Islands, kan du använda det här verktyget för att skapa dem."
+"Med verktyget |addPart| :sup:`Add Part` kan du lägga till en ny del i ett "
+"objekt utan att delen är direkt förbunden med huvuddelen. Om du exempelvis "
+"har digitaliserat Sydafrikas fastlandsgränser men ännu inte lagt till Prince"
+" Edward Islands kan du använda verktyget för att skapa dem."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:347
 msgid "addPart"
@@ -440,8 +438,8 @@ msgid ""
 "Select the polygon to which you wish to add the part by using the "
 "|selectRectangle| :sup:`Select Features by area or single click` tool."
 msgstr ""
-"Välj den polygon som du vill lägga till delen i med hjälp av verktyget "
-"|selectRectangle| :sup:``Select Features by area or single click``."
+"Markera polygonen som du vill lägga till delen i med verktyget "
+"|selectRectangle| :sup:`Select Features by area or single click`."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:366
 msgid "selectRectangle"
@@ -471,7 +469,7 @@ msgstr "Klicka inuti delen för att ta bort den."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:202
 msgid "First select the |largeLandUseArea|:"
-msgstr "Välj först det stora området för markanvändning (LargeLandUseArea):"
+msgstr "Välj först |largeLandUseArea|:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:207
 msgid "Now add your new part:"
@@ -479,15 +477,15 @@ msgstr "Lägg nu till din nya del:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:216
 msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Tool: Reshape Features"
-msgstr ":abbr:`★★☆ (Måttlig nivå)` Följ med: Verktyg: Omforma funktioner"
+msgstr ":abbr:`★★☆ (Måttlig nivå)` Följ med – verktyget Omforma objekt"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:218
 msgid ""
 "The |reshape| :sup:`Reshape Features` tool is used to extend a polygon "
 "feature or cut away a part of it (along the boundary)."
 msgstr ""
-"Verktyget |reshape| :sup:`Reshape Features` används för att förlänga en "
-"polygonfunktion eller skära bort en del av den (längs gränsen)."
+"Verktyget |reshape| :sup:`Reshape Features` används för att utöka ett "
+"polygonobjekt eller skära bort en del av det längs gränsen."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:364
 msgid "reshape"
@@ -503,8 +501,8 @@ msgid ""
 "Select the polygon using the |selectRectangle| :sup:`Select Features by area"
 " or single click` tool."
 msgstr ""
-"Välj polygonen med hjälp av verktyget |selectRectangle| :sup:``Select "
-"Features by area or single click``."
+"Markera polygonen med verktyget |selectRectangle| :sup:`Select Features by "
+"area or single click`."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:225
 msgid "Left-click inside the polygon to start drawing."
@@ -515,8 +513,8 @@ msgid ""
 "Draw a shape outside the polygon. The last vertex should be back inside the "
 "polygon."
 msgstr ""
-"Rita en form utanför polygonen. Det sista toppunktet ska vara tillbaka inuti"
-" polygonen."
+"Rita en form utanför polygonen. Den sista brytpunkten ska ligga inuti "
+"polygonen igen."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:228
 msgid "Right-click to finish the shape:"
@@ -524,7 +522,7 @@ msgstr "Högerklicka för att avsluta formen:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:233
 msgid "This will give a result similar to:"
-msgstr "Detta kommer att ge ett resultat som liknar:"
+msgstr "Det ger ett resultat som liknar:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:238
 msgid "Cut away a part:"
@@ -539,8 +537,8 @@ msgid ""
 "Draw a shape inside the polygon. The last vertex must be back outside the "
 "polygon."
 msgstr ""
-"Rita en form inuti polygonen. Det sista toppunktet måste vara tillbaka "
-"utanför polygonen."
+"Rita en form inuti polygonen. Den sista brytpunkten måste ligga utanför "
+"polygonen igen."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:245
 msgid "Right-click outside the polygon:"
@@ -548,11 +546,11 @@ msgstr "Högerklicka utanför polygonen:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:250
 msgid "The result of the above:"
-msgstr "Resultatet av ovanstående:"
+msgstr "Resultatet av detta:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:257
 msgid ":abbr:`★★☆ (Moderate level)` Try Yourself: Tool: Split Features"
-msgstr ":abbr:`★★☆ (Måttlig nivå)` Prova själv: Verktyg: Delade funktioner"
+msgstr ":abbr:`★★☆ (Måttlig nivå)` Prova själv – verktyget Dela objekt"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:259
 msgid ""
@@ -560,9 +558,9 @@ msgid ""
 ":sup:`Reshape Features` tool, except that it does not delete either of the "
 "two parts. Instead, it keeps them both."
 msgstr ""
-"Verktyget |splitFeatures| :sup:`Split Features` liknar verktyget |reshape| "
-":sup:`Reshape Features`, förutom att det inte tar bort någon av de två "
-"delarna. Istället behåller det dem båda."
+"Verktyget |splitFeatures| :sup:`Split Features` liknar |reshape| "
+":sup:`Reshape Features`, men behåller båda delarna i stället för att ta bort"
+" någon av dem."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:372
 msgid "splitFeatures"
@@ -570,12 +568,11 @@ msgstr "splitFeatures"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:264
 msgid "We will use the tool to split a corner from a polygon."
-msgstr ""
-"Vi kommer att använda verktyget för att dela ett hörn från en polygon."
+msgstr "Vi ska använda verktyget för att dela av ett hörn från en polygon."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:266
 msgid "First, select the ``landuse`` layer and re-enable snapping for it."
-msgstr "Välj först lagret ``landuse`` och aktivera snapping för det igen."
+msgstr "Markera först lagret ``landuse`` och aktivera snäppning för det igen."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:268
 msgid ""
@@ -583,7 +580,7 @@ msgid ""
 "to begin drawing a line."
 msgstr ""
 "Välj verktyget |splitFeatures| :sup:`Split Features` och klicka på en "
-"toppunkt för att börja dra en linje."
+"brytpunkt för att börja rita en linje."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:271
 msgid "Draw the bounding line."
@@ -594,8 +591,8 @@ msgid ""
 "Click a vertex on the \"opposite\" side of the polygon you wish to split and"
 " right-click to complete the line:"
 msgstr ""
-"Klicka på ett toppunkt på den \"motsatta\" sidan av polygonen som du vill "
-"dela och högerklicka för att slutföra linjen:"
+"Klicka på en brytpunkt på den ”motsatta” sidan av polygonen du vill dela och"
+" högerklicka för att slutföra linjen:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:279
 msgid ""
@@ -613,22 +610,22 @@ msgid ""
 "tool to select the part you just split out; the new feature will now be "
 "highlighted:"
 msgstr ""
-"Använd verktyget |selectRectangle| :sup:``Select Features by area or single "
-"click`` för att markera den del som du just delade ut; den nya funktionen "
-"kommer nu att markeras:"
+"Använd verktyget |selectRectangle| :sup:`Select Features by area or single "
+"click` för att markera delen du just delade av. Det nya objektet markeras "
+"nu:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:293
 msgid ":abbr:`★★★ (Advanced level)` Try Yourself: Tool: Merge Features"
 msgstr ""
-":abbr:`★★★★ (Avancerad nivå)` Prova själv: Verktyg: Sammanfoga funktioner"
+":abbr:`★★★ (Avancerad nivå)` Prova själv – verktyget Slå samman objekt"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:295
 msgid ""
 "Now we will re-join the feature you just split out to the remaining part of "
 "the polygon:"
 msgstr ""
-"Nu ska vi återansluta den funktion som du just delade ut till den "
-"återstående delen av polygonen:"
+"Nu ska vi slå samman objektet som du just delade av med den återstående "
+"delen av polygonen:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:298
 msgid ""
@@ -664,9 +661,9 @@ msgid ""
 "attributes (click on its entry in the dialog, then click the :guilabel:`Take"
 " attributes from selected feature` button):"
 msgstr ""
-"Använd funktionen med :guilabel:`OGC_FID` ``1`` som källa för dina attribut "
-"(klicka på dess post i dialogrutan och klicka sedan på :guilabel:`Ta "
-"attribut från vald funktion`-knappen):"
+"Använd objektet med :guilabel:`OGC_FID` ``1`` som källa för attributen. "
+"Klicka på dess rad i dialogrutan och sedan på knappen :guilabel:`Take "
+"attributes from selected feature`:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:313
 msgid ""
@@ -674,9 +671,9 @@ msgid ""
 "polygon's :guilabel:`OGC_FID` will not be ``1``. Just choose the feature "
 "which has an :guilabel:`OGC_FID`."
 msgstr ""
-"Om du använder en annan dataset är det mycket troligt att din ursprungliga "
-"polygons :guilabel:`OGC_FID` inte kommer att vara ``1``. Välj bara den "
-"funktion som har en :guilabel:`OGC_FID`."
+"Om du använder en annan datamängd är det mycket troligt att den ursprungliga"
+" polygonens :guilabel:`OGC_FID` inte är ``1``. Välj då det objekt som har "
+"ett :guilabel:`OGC_FID`."
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:320
 msgid ""
@@ -711,6 +708,6 @@ msgid ""
 "attributes is still a bit of a headache! Next we will show you how to use "
 "forms, making attribute editing simpler and more effective."
 msgstr ""
-"Nu vet du hur du enkelt kan digitalisera objektens form, men att lägga till "
-"attribut är fortfarande lite av en huvudvärk! Nu ska vi visa dig hur du "
-"använder formulär för att göra attributredigeringen enklare och effektivare."
+"Nu vet du hur du enkelt digitaliserar objektens form, men det kan "
+"fortfarande vara besvärligt att lägga till attribut. Härnäst får du lära dig"
+" att använda formulär för enklare och effektivare attributredigering."
