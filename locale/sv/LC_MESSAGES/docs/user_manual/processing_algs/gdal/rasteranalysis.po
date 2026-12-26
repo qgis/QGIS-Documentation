@@ -2192,9 +2192,23 @@ msgstr ""
 "Den här algoritmen är hämtad från `GDAL proximity utility "
 "<https://gdal.org/en/latest/programs/gdal_proximity.html>`_."
 
+#: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1742
+msgid "**List of target pixels**"
+msgstr "**Lista över målpixlar**"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1745
 msgid "``VALUES``"
 msgstr "``VALUES``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1749
+msgid ""
+"Comma-separated list of pixel values in the source image to consider as "
+"target pixels. If not specified, all non-zero pixels will be considered "
+"target pixels."
+msgstr ""
+"Kommaseparerad lista med pixelvärden i källbilden som ska betraktas som "
+"målpixlar. Om inget anges betraktas alla pixlar med värden skilda från noll "
+"som målpixlar."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1751
 msgid "**Distance units**"
@@ -2220,17 +2234,55 @@ msgstr "0 --- Georefererade koordinater"
 msgid "1 --- Pixel coordinates"
 msgstr "1 --- Pixelkoordinater"
 
+#: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1762
+msgid "**The maximum distance to generate**"
+msgstr "**Största avstånd som ska beräknas**"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1765
 msgid "``MAX_DISTANCE``"
 msgstr "``MAX_DISTANCE``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1769
+msgid ""
+"The maximum distance to be generated. The NoData value will be used for "
+"pixels beyond this distance. Distance is interpreted according to the value "
+"of the *Distance units* parameter."
+msgstr ""
+"Det största avstånd som ska beräknas. Pixlar bortom detta avstånd får "
+"NoData-värdet. Avståndet tolkas enligt värdet på parametern *Distance "
+"units*."
+
+#: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1772
+msgid "**Value to apply to pixels within the maximum distance**"
+msgstr "**Värde som ska tilldelas pixlar inom det största avståndet**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1775
 msgid "``REPLACE``"
 msgstr "``REPLACE``"
 
+#: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1779
+msgid ""
+"Specify a value to apply to all pixels that are within the maximum distance "
+"from target pixels (including the target pixels) instead of a distance "
+"value."
+msgstr ""
+"Ange ett värde som ska användas i stället för avståndsvärdet för alla pixlar"
+" inom det största avståndet från målpixlarna, inklusive målpixlarna själva."
+
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1781
 msgid "**NoData value to use for the destination proximity raster**"
 msgstr "**NoData-värde att använda för destinationens närhetsraster**"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1788
+msgid ""
+"Specify the NoData value to use for the pixels beyond the maximum distance. "
+"If a NoData value is not provided, the output band will be queried for its "
+"NoData value. If the output band does not have a NoData value, then the "
+"value ``65535`` will be used."
+msgstr ""
+"Ange vilket NoData-värde som ska användas för pixlar bortom det största "
+"avståndet. Om inget värde anges hämtas det från utdatabandet. Om bandet "
+"saknar ett NoData-värde används värdet ``65535``."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1791
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:1861
@@ -2373,6 +2425,10 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2147
 msgid "**Ratio of vertical units to horizontal**"
 msgstr "**Förhållandet mellan vertikala enheter och horisontella**"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2153
+msgid "**Express slope as percent (instead of degrees)**"
+msgstr "**Ange lutningen i procent (i stället för grader)**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasteranalysis.rst:2154
 msgid "``AS_PERCENT``"
