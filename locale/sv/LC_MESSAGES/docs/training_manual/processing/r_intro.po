@@ -51,8 +51,8 @@ msgid ""
 "Processing (with the :guilabel:`Processing R Provider` plugin) makes it "
 "possible to write and run R scripts inside QGIS."
 msgstr ""
-"Bearbetningsverktygen (med insticksmodulen :guilabel:`Processing R "
-"Provider`) gör det möjligt att skriva och köra R-skript i QGIS."
+"Med Processing (och insticksmodulen :guilabel:`Processing R Provider`) kan "
+"du skriva och köra R-skript i QGIS."
 
 #: ../../docs/training_manual/processing/r_intro.rst:14
 msgid ""
@@ -101,27 +101,28 @@ msgid ""
 "If you cannot see R in Processing, you have to activate it in "
 ":menuselection:`Processing --> Options --> Providers`"
 msgstr ""
-"Om du inte kan se R i Processing måste du aktivera det i "
-":menuselection:`Processing --> Options --> Datakällor`"
+"Om R inte visas i Processing måste du aktivera det under "
+":menuselection:`Processing --> Options --> Providers`."
 
 #: ../../docs/training_manual/processing/r_intro.rst:42
 msgid ""
 "It opens a :guilabel:`R Script Editor` in which you have to specify some "
 "parameters before you can add the script body."
 msgstr ""
-"Då öppnas en :guilabel:`R Script Editor` där du behöver ange några "
-"parametrar innan du kan lägga till själva skriptet."
+"Då öppnas :guilabel:`R Script Editor` där du måste ange några parametrar "
+"innan du kan lägga till själva skriptet."
 
 #: ../../docs/training_manual/processing/r_intro.rst:50
 msgid "Creating plots"
-msgstr "Skapa tomter"
+msgstr "Skapa diagram"
 
 #: ../../docs/training_manual/processing/r_intro.rst:52
 msgid ""
 "In this tutorial we are going to create a **boxplot** of a vector layer "
 "field."
 msgstr ""
-"I den här handledningen ska vi skapa en **boxplot** av ett vektorlagerfält."
+"I den här handledningen ska vi skapa ett **lådagram** av ett fält i ett "
+"vektorlager."
 
 #: ../../docs/training_manual/processing/r_intro.rst:54
 msgid ""
@@ -138,7 +139,7 @@ msgstr "Parametrar för skript"
 
 #: ../../docs/training_manual/processing/r_intro.rst:61
 msgid "Open the editor and start writing at the beginning of it."
-msgstr "Öppna redigeringsprogrammet och börja skriva i början av det."
+msgstr "Öppna redigeraren och börja skriva högst upp."
 
 #: ../../docs/training_manual/processing/r_intro.rst:63
 msgid "You **must** specify some parameters **before** the script body:"
@@ -182,8 +183,8 @@ msgid ""
 "You also need to tell Processing about your input data. In this example we "
 "want to create a plot from a field of a vector layer::"
 msgstr ""
-"Du måste också berätta för Processing om dina indata. I det här exemplet "
-"vill vi skapa en plott från ett fält i ett vektorlager::"
+"Du behöver också ange dina indata för Processing. I det här exemplet vill vi"
+" skapa ett diagram från ett fält i ett vektorlager::"
 
 #: ../../docs/training_manual/processing/r_intro.rst:85
 msgid ""
@@ -198,8 +199,8 @@ msgid ""
 "Finally, you have to specify the input field of the vector layer (using the "
 "name you have provided above - *Layer*)::"
 msgstr ""
-"Slutligen måste du ange indatafältet för vektorlagret (med det namn du angav"
-" ovan - *Lager*)::"
+"Slutligen måste du ange indatafältet i vektorlagret (med det namn du angav "
+"ovan, *Layer*)::"
 
 #: ../../docs/training_manual/processing/r_intro.rst:93
 msgid ""
@@ -223,14 +224,14 @@ msgstr ""
 #: ../../docs/training_manual/processing/r_intro.rst:103
 #: ../../docs/training_manual/processing/r_intro.rst:206
 msgid "Script body"
-msgstr "Skriptets kropp"
+msgstr "Skriptets innehåll"
 
 #: ../../docs/training_manual/processing/r_intro.rst:105
 msgid ""
 "Now that you have set up the *heading* of the script you can add the "
 "function::"
 msgstr ""
-"Nu när du har skapat *huvudet* i skriptet kan du lägga till funktionen::"
+"Nu när du har ställt in skriptets *huvud* kan du lägga till funktionen::"
 
 #: ../../docs/training_manual/processing/r_intro.rst:109
 msgid ""
@@ -259,10 +260,9 @@ msgid ""
 "heading, the file name you choose will become the name of the script in the "
 "Processing toolbox."
 msgstr ""
-"Spara skriptet i den standardsökväg som föreslås av Processing "
-"(processing/rscripts). Om du inte har definierat ett ``namn`` i skriptets "
-"rubrik kommer det filnamn du väljer att bli namnet på skriptet i "
-"verktygslådan Processing."
+"Spara skriptet på den standardsökväg som Processing föreslår "
+"(processing/rscripts). Om du inte har angett ett ``name`` i skripthuvudet "
+"blir filnamnet du väljer skriptets namn i verktygslådan för bearbetning."
 
 #: ../../docs/training_manual/processing/r_intro.rst:131
 msgid ""
@@ -270,15 +270,13 @@ msgid ""
 "able to include it in the processing toolbox automatically, so you have to "
 "upload it manually."
 msgstr ""
-"Du kan spara skriptet var du vill, men Processing kommer då inte att kunna "
-"inkludera det i verktygslådan för bearbetning automatiskt, så du måste ladda"
-" upp det manuellt."
+"Du kan spara skriptet var du vill, men då kan Processing inte lägga till det"
+" automatiskt i verktygslådan för bearbetning. Du måste då läsa in det "
+"manuellt."
 
 #: ../../docs/training_manual/processing/r_intro.rst:135
 msgid "Now just run it using the button on the top of the editor window:"
-msgstr ""
-"Nu är det bara att köra den med hjälp av knappen längst upp i "
-"redigeringsfönstret:"
+msgstr "Kör nu skriptet med knappen högst upp i redigeringsfönstret:"
 
 #: ../../docs/training_manual/processing/r_intro.rst:139
 msgid ""
@@ -292,7 +290,8 @@ msgstr ""
 msgid ""
 "You can now fill the parameters required in the Processing algorithm window:"
 msgstr ""
-"Du kan nu fylla i de parametrar som krävs i fönstret Processing algorithm:"
+"Du kan nu fylla i de parametrar som krävs i fönstret för "
+"bearbetningsalgoritmen:"
 
 #: ../../docs/training_manual/processing/r_intro.rst:146
 msgid "for **Layer** choose ``sample_points``"
@@ -311,21 +310,21 @@ msgid ""
 "The **Result window** should be automatically opened, if not, just click on "
 ":menuselection:`Processing --> Result Viewer...`."
 msgstr ""
-"Fönstret **Result** bör öppnas automatiskt, om inte, klicka bara på "
-":menuselection:`Processing --> Result Viewer...`."
+"Fönstret **Result** bör öppnas automatiskt. Om det inte gör det klickar du "
+"på :menuselection:`Processing --> Result Viewer...`."
 
 #: ../../docs/training_manual/processing/r_intro.rst:156
 msgid "Click on the link in the viewer and you will see:"
-msgstr "Klicka på länken i visaren så kommer du att se:"
+msgstr "Klicka på länken i resultatvisaren så ser du följande:"
 
 #: ../../docs/training_manual/processing/r_intro.rst:161
 msgid "You can open, copy and save the image by right clicking on the plot."
 msgstr ""
-"Du kan öppna, kopiera och spara bilden genom att högerklicka på plotten."
+"Du kan öppna, kopiera och spara bilden genom att högerklicka på diagrammet."
 
 #: ../../docs/training_manual/processing/r_intro.rst:164
 msgid "Create a vector"
-msgstr "Skapa en vektor"
+msgstr "Skapa ett vektorlager"
 
 #: ../../docs/training_manual/processing/r_intro.rst:166
 msgid ""
@@ -351,8 +350,8 @@ msgid ""
 "input vector layer to restrict the extent using the ``spsample`` function of"
 " the ``sp`` package."
 msgstr ""
-"Syftet med denna övning är att skapa ett slumpmässigt punktvektorlager med "
-"hjälp av ett ingångsvektorlager för att begränsa omfattningen med hjälp av "
+"Syftet med övningen är att skapa ett vektorlager med slumpmässiga punkter "
+"och använda ett indatavektorlager för att begränsa utbredningen med "
 "funktionen ``spsample`` i paketet ``sp``."
 
 #: ../../docs/training_manual/processing/r_intro.rst:182
@@ -394,7 +393,8 @@ msgstr ""
 
 #: ../../docs/training_manual/processing/r_intro.rst:201
 msgid "Specify that there is an output vector layer (called ``Output``)::"
-msgstr "Ange att det finns ett utmatningsvektorlager (kallat ``Output``)::"
+msgstr ""
+"Ange att det finns ett vektorlager för utdata (med namnet ``Output``)::"
 
 #: ../../docs/training_manual/processing/r_intro.rst:208
 msgid "Now you can add the body of the function:"
@@ -412,10 +412,10 @@ msgid ""
 "The number of points is taken from the *Size* parameter. The sampling method"
 " is *random*."
 msgstr ""
-"Funktionen använder *Lager* för att begränsa punkternas placering (om det är"
-" ett linjelager måste en punkt ligga på en av linjerna i lagret, om det är "
-"ett polygonlager måste en punkt ligga inom en polygon). Antalet punkter "
-"hämtas från parametern *Storlek*. Provtagningsmetoden är *slumpmässig*."
+"Funktionen använder *Layer* för att begränsa punkternas placering. För ett "
+"linjelager måste varje punkt ligga på en av linjerna i lagret och för ett "
+"polygonlager måste den ligga inom en polygon. Antalet punkter hämtas från "
+"parametern *Size*. Samplingsmetoden är *random*."
 
 #: ../../docs/training_manual/processing/r_intro.rst:221
 msgid "Generate the output (the ``Output`` parameter)::"
@@ -438,33 +438,33 @@ msgid ""
 "The result layer will be added to the table of contents and its points will "
 "be displayed on the map canvas:"
 msgstr ""
-"Resultatlagret läggs till i innehållsförteckningen och dess punkter visas på"
-" kartbilden:"
+"Resultatlagret läggs till i innehållsförteckningen och dess punkter visas i "
+"kartvyn:"
 
 #: ../../docs/training_manual/processing/r_intro.rst:251
 msgid "Text and graph output from R - syntax"
-msgstr "Text- och grafutmatning från R - syntax"
+msgstr "Text- och diagramutdata från R – syntax"
 
 #: ../../docs/training_manual/processing/r_intro.rst:253
 msgid ""
 "Processing (with the ``Processing R Provider plugin``) uses special syntax "
 "to get the results out of R:"
 msgstr ""
-"Processing (med tillägget ``Processing R Provider``) använder speciell "
-"syntax för att få ut resultaten från R:"
+"Processing (med insticksmodulen ``Processing R Provider plugin``) använder "
+"särskild syntax för att hämta resultaten från R:"
 
 #: ../../docs/training_manual/processing/r_intro.rst:256
 msgid ""
 "``>`` before your command, as in ``>lillie.test(Layer[[Field]])`` means the "
 "result should be sent to R output (Result viewer)"
 msgstr ""
-"``>`` före ditt kommando, som i ``>lillie.test(Layer[[Field]])`` betyder att"
-" resultatet ska skickas till R-utdata (Result viewer)"
+"``>`` före kommandot, som i ``>lillie.test(Layer[[Field]])``, betyder att "
+"resultatet ska skickas till R-utdata (Result viewer)"
 
 #: ../../docs/training_manual/processing/r_intro.rst:258
 msgid ""
 "``+`` after a plot enables overlay plots. For example ``plot(Layer[[X]], "
 "Layer[[Y]]) + abline(h=mean(Layer[[X]]))``"
 msgstr ""
-"``+`` efter en plott aktiverar överlagrade plottar. Till exempel "
-"``plot(Lager[[X]], Lager[[Y]]) + abline(h=medelvärde(Lager[[X]]))``"
+"``+`` efter ett diagram gör det möjligt att lägga diagram ovanpå varandra. "
+"Till exempel ``plot(Layer[[X]], Layer[[Y]]) + abline(h=mean(Layer[[X]]))``"
