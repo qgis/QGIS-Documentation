@@ -5,9 +5,9 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -37,11 +37,11 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:2
 msgid "Vector creation"
-msgstr "Skapande av vektor"
+msgstr "Skapa vektordata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:15
 msgid "Array of offset (parallel) lines"
-msgstr "Array av förskjutna (parallella) linjer"
+msgstr "Matris av förskjutna (parallella) linjer"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:16
 msgid ""
@@ -49,9 +49,9 @@ msgid ""
 "versions of each feature. Each new version is incrementally offset by a "
 "specified distance."
 msgstr ""
-"Skapar kopior av linjefunktioner i ett lager genom att skapa flera "
-"förskjutna versioner av varje funktion. Varje ny version förskjuts stegvis "
-"med ett angivet avstånd."
+"Skapar kopior av linjeobjekt i ett lager genom att skapa flera förskjutna "
+"versioner av varje objekt. Varje ny version förskjuts stegvis med ett "
+"angivet avstånd."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:20
 msgid ""
@@ -63,15 +63,15 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:26
 msgid "In blue the source layer, in red the offset one"
-msgstr "I blått källagret, i rött det förskjutna lagret"
+msgstr "Källagret visas i blått och det förskjutna lagret i rött"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:28
 msgid ""
 "|checkbox| Allows :ref:`features in-place modification "
 "<processing_inplace_edit>` of line features"
 msgstr ""
-"|checkbox| Tillåter :ref:`funktioner på plats modifiering "
-"<processing_inplace_edit>` av linjefunktioner"
+"|checkbox| Tillåter :ref:`redigering av objekt på plats "
+"<processing_inplace_edit>` för linjeobjekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:2043
 msgid "checkbox"
@@ -310,7 +310,7 @@ msgstr "Beskrivning"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1259
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1529
 msgid "**Input layer**"
-msgstr "**Inmatningslager**"
+msgstr "**Indatalager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:52
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:200
@@ -340,12 +340,12 @@ msgstr "[vektor: linje]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:54
 msgid "Input line vector layer to use for the offsets."
-msgstr "Vektorlager för inmatningslinje som ska användas för offsets."
+msgstr "Vektorlager med linjer som ska användas för förskjutningarna."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:55
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:203
 msgid "**Number of features to create**"
-msgstr "**Antal funktioner att skapa**"
+msgstr "**Antal objekt att skapa**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:56
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:204
@@ -374,11 +374,11 @@ msgstr "Standard: 10"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:60
 msgid "Number of offset copies to generate for each feature"
-msgstr "Antal offsetkopior som ska genereras för varje funktion"
+msgstr "Antal förskjutna kopior som ska skapas för varje objekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:61
 msgid "**Offset step distance**"
-msgstr "**Offset stegavstånd**"
+msgstr "**Avstånd mellan förskjutningarna**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:62
 msgid "``OFFSET``"
@@ -395,7 +395,7 @@ msgstr "``OFFSET``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1669
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1700
 msgid "[numeric: double] |dataDefine|"
-msgstr "[numerisk: dubbel] |dataDefine|"
+msgstr "[numeriskt: decimaltal] |dataDefine|"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:65
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:333
@@ -406,12 +406,12 @@ msgstr "Standard: 1,0"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:66
 msgid "Distance between two consecutive offset copies"
-msgstr "Avstånd mellan två på varandra följande offsetkopior"
+msgstr "Avstånd mellan två på varandra följande förskjutna kopior"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:67
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:142
 msgid "**Offset lines**"
-msgstr "**Offset-linjer**"
+msgstr "**Förskjutna linjer**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:68
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:143
@@ -481,7 +481,7 @@ msgid ""
 "Specify the output line layer with offset features. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange det utgående linjelagret med förskjutna funktioner. :ref:`En av "
+"Ange linjelagret för utdata med förskjutna objekt. :ref:`En av "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
@@ -497,7 +497,7 @@ msgstr "Spara till fil…"
 #: ../../docs/user_manual/processing_algs/algs_include.rst:5
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid "Save to Geopackage…"
-msgstr "Spara till Geopackage…"
+msgstr "Spara till GeoPackage…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 #: ../../docs/user_manual/processing_algs/algs_include.rst:7
@@ -506,7 +506,7 @@ msgstr "Spara till databastabell…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:7
 msgid "Append to Layer…"
-msgstr "Lägg till lager…"
+msgstr "Lägg till i lager…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
@@ -540,7 +540,7 @@ msgstr "``SEGMENTS``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1552
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1976
 msgid "[numeric: double]"
-msgstr "[numerisk: dubbel]"
+msgstr "[numeriskt: decimaltal]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:94
 msgid "Default: 8"
@@ -551,12 +551,12 @@ msgid ""
 "Number of line segments to use to approximate a quarter circle when creating"
 " rounded offsets"
 msgstr ""
-"Antal linjesegment som ska användas för att approximera en kvartscirkel när "
-"man skapar avrundade offsets"
+"Antal linjesegment som används för att approximera en kvartscirkel när "
+"avrundade förskjutningar skapas"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:97
 msgid "**Join style**"
-msgstr "**Join style**"
+msgstr "**Sammanfogningsstil**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:98
 msgid "``JOIN_STYLE``"
@@ -584,23 +584,23 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:105
 msgid "0 --- Round"
-msgstr "0 --- Omgång"
+msgstr "0 --- Rund"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:106
 msgid "1 --- Miter"
-msgstr "1 --- Miter"
+msgstr "1 --- Gerad"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:107
 msgid "2 --- Bevel"
-msgstr "2 --- Avfasning"
+msgstr "2 --- Fasad"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:113
 msgid "Round, miter, and bevel join styles"
-msgstr "Runda, geringade och fasade fogningsstilar"
+msgstr "Runda, gerade och fasade sammanfogningar"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:114
 msgid "**Miter limit**"
-msgstr "**Mitergräns**"
+msgstr "**Gräns för gering**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:115
 msgid "``MITER_LIMIT``"
@@ -616,14 +616,13 @@ msgid ""
 "mitered join as a factor of the offset distance (only applicable for miter "
 "join styles). Minimum: 1.0"
 msgstr ""
-"Ställer in det maximala avståndet från offsetgeometrin som ska användas när "
-"man skapar en geringad fog som en faktor av offsetavståndet (gäller endast "
-"för geringade fogstilar). Minsta värde: 1.0"
+"Anger det största avståndet från den förskjutna geometrin vid en gerad "
+"sammanfogning som en faktor av förskjutningsavståndet (gäller endast gerad "
+"sammanfogning). Minimum är 1,0."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:128
 msgid "A 10m buffer with a limit of 2 and a 10m buffer with a limit of 1"
-msgstr ""
-"En 10 m buffert med en gräns på 2 och en 10 m buffert med en gräns på 1"
+msgstr "En buffert på 10 m med gränsen 2 och en buffert på 10 m med gränsen 1"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:131
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:247
@@ -645,7 +644,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1902
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:2011
 msgid "Outputs"
-msgstr "Utgångar"
+msgstr "Utdata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:145
 msgid ""
@@ -654,10 +653,11 @@ msgid ""
 " input parameters will be added: ``instance`` indexing the ``COUNT`` offset "
 "lines and ``offset`` designating the offset distance from the original line."
 msgstr ""
-"Utgående linjelager med original- och offsetfunktioner. Attributen kopieras "
-"till motsvarande utgångar. Följande attribut relaterade till inparametrarna "
-"läggs till: ``instance`` indexerar ``COUNT`` offsetlinjerna och ``offset`` "
-"betecknar offsetavståndet från den ursprungliga linjen."
+"Linjelager med ursprungliga och förskjutna objekt. Attributen kopieras till "
+"motsvarande objekt i utdata. Följande attribut som hör till "
+"indataparametrarna läggs till: ``instance`` som numrerar de ``COUNT`` "
+"förskjutna linjerna och ``offset`` som anger avståndet från den ursprungliga"
+" linjen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:152
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:266
@@ -692,14 +692,14 @@ msgid ""
 "and values. See :ref:`processing_console` for details on how to run "
 "processing algorithms from the Python console."
 msgstr ""
-"*algoritm id* visas när du håller muspekaren över algoritmen i verktygslådan"
-" Processing Toolbox. I *parameter dictionary* finns parameternamn och "
-"värden. Se :ref:`processing_console` för information om hur du kör "
+"*Algoritmens ID* visas när du håller muspekaren över algoritmen i "
+"verktygslådan för bearbetning. *Parameterlexikonet* anger parametrarnas namn"
+" och värden. Se :ref:`processing_console` för information om hur du kör "
 "bearbetningsalgoritmer från Python-konsolen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:164
 msgid "Array of translated features"
-msgstr "En rad översatta funktioner"
+msgstr "Matris av förskjutna objekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:165
 msgid ""
@@ -707,29 +707,28 @@ msgid ""
 "versions of each. Each copy is incrementally displaced by a preset amount in"
 " the X, Y and/or Z axis."
 msgstr ""
-"Skapar kopior av features i ett lager genom att skapa flera översatta "
-"versioner av varje feature. Varje kopia förskjuts stegvis med en förinställd"
-" mängd i X-, Y- och/eller Z-axeln."
+"Skapar kopior av objekt i ett lager genom att skapa flera förskjutna "
+"versioner av varje objekt. Varje kopia förskjuts stegvis med ett förinställt"
+" avstånd längs X-, Y- och/eller Z-axeln."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:170
 msgid "M values present in the geometry can also be translated."
-msgstr "M-värden som finns i geometrin kan också översättas."
+msgstr "M-värden i geometrin kan också förskjutas."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:175
 msgid ""
 "Input layers in blue tones, output layers with translated features in red "
 "tones"
 msgstr ""
-"Inmatningslager i blå toner, utmatningslager med översatta funktioner i röda"
-" toner"
+"Indatalager i blå toner, utdatalager med förskjutna objekt i röda toner"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:178
 msgid ""
 "|checkbox| Allows :ref:`features in-place modification "
 "<processing_inplace_edit>` of point, line, and polygon features"
 msgstr ""
-"|checkbox| Tillåter :ref:`features in-place modification "
-"<processing_inplace_edit>` av punkt-, linje- och polygonfeatures"
+"|checkbox| Tillåter :ref:`redigering av objekt på plats "
+"<processing_inplace_edit>` för punkt-, linje- och polygonobjekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:185
 msgid ":ref:`qgistranslategeometry`, :ref:`qgisarrayoffsetlines`"
@@ -743,11 +742,11 @@ msgstr "[vektor: geometri]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:202
 msgid "Input vector layer to translate"
-msgstr "Ingångsvektorlager för att översätta"
+msgstr "Vektorlager med objekt som ska förskjutas"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:208
 msgid "Number of copies to generate for each feature"
-msgstr "Antal kopior som ska genereras för varje funktion"
+msgstr "Antal kopior som ska skapas för varje objekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:209
 msgid "**Step distance (x-axis)**"
@@ -813,38 +812,37 @@ msgstr "``DELTA_M``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:232
 msgid "Displacement to apply on M"
-msgstr "Förskjutning att applicera på M"
+msgstr "Förskjutning som ska tillämpas på M-värdet"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:233
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:258
 msgid "**Translated**"
-msgstr "**Översatt**"
+msgstr "**Förskjutna objekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:235
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:260
 msgid "[same as input]"
-msgstr "[samma som inmatning]"
+msgstr "[samma som indata]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:238
 msgid ""
 "Output vector layer with translated (moved) copies of the features. The "
 "original features are also copied. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Utgående vektorlager med översatta (flyttade) kopior av funktionerna. De "
-"ursprungliga funktionerna kopieras också. :ref:`En av "
-"<output_parameter_widget>`:"
+"Vektorlager med förskjutna (flyttade) kopior av objekten. De ursprungliga "
+"objekten kopieras också. :ref:`En av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:261
 msgid ""
 "Output vector layer with translated (moved) copies of the features. The "
 "original features are also copied."
 msgstr ""
-"Utgående vektorlager med översatta (flyttade) kopior av funktionerna. De "
-"ursprungliga funktionerna kopieras också."
+"Vektorlager med förskjutna (flyttade) kopior av objekten. De ursprungliga "
+"objekten kopieras också."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:268
 msgid "**Algorithm ID**: ``native:arraytranslatedfeatures``"
-msgstr "**Algoritm-ID**: ``native:arrayöversatta funktioner``"
+msgstr "**Algoritm-ID**: ``native:arraytranslatedfeatures``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:278
 msgid "Create grid"
@@ -862,8 +860,7 @@ msgstr ""
 msgid ""
 "Different grid cell shapes applied to the same extent, without overlaps"
 msgstr ""
-"Olika former av rutnätsceller appliceras i samma utsträckning, utan "
-"överlappningar"
+"Olika former på rutnätsceller inom samma utbredning, utan överlappning"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:287
 msgid ""
@@ -883,7 +880,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1510
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1944
 msgid "**Default menu**: :menuselection:`Vector --> Research Tools`"
-msgstr "**Standardmeny**: :menuselection:`Vektor --> Forskningsverktyg`"
+msgstr "**Standardmeny**: :menuselection:`Vector --> Research Tools`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:307
 msgid "**Grid type**"
@@ -895,7 +892,7 @@ msgstr "``TYPE``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:312
 msgid "Shape of the grid. One of:"
-msgstr "Formen på rutnätet. En av:"
+msgstr "Rutnätets form. Ett av följande:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:314
 msgid "0 --- Point"
@@ -911,7 +908,7 @@ msgstr "2 --- Rektangel (polygon)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:317
 msgid "3 --- Diamond (polygon)"
-msgstr "3 --- Diamant (polygon)"
+msgstr "3 --- Romb (polygon)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:318
 msgid "4 --- Hexagon (polygon)"
@@ -919,7 +916,7 @@ msgstr "4 --- Hexagon (polygon)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:320
 msgid "**Grid extent**"
-msgstr "**Grid utsträckning**"
+msgstr "**Rutnätets utbredning**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:321
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1149
@@ -932,7 +929,7 @@ msgstr "``EXTENT``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1150
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1960
 msgid "[extent]"
-msgstr "[omfattning]"
+msgstr "[utbredning]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:323
 msgid "Extent of the grid"
@@ -946,36 +943,35 @@ msgstr "Tillgängliga metoder är:"
 msgid ""
 "Calculate from layer…: uses extent of a layer loaded in the current project"
 msgstr ""
-"Beräkna från lager...: använder omfattningen av ett lager som laddats i det "
-"aktuella projektet"
+"Beräkna från lager…: använder utbredningen för ett lager som har lästs in i "
+"det aktuella projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid ""
 "Calculate from layout map…: uses extent of a :ref:`layout map item "
 "<layout_map_item>` in the active project"
 msgstr ""
-"Beräkna från layoutkarta...: använder omfattningen av ett "
-":ref:`layoutkartobjekt <layout_map_item>` i det aktiva projektet"
+"Beräkna från layoutkarta…: använder utbredningen för ett :ref:`kartobjekt i "
+"en layout <layout_map_item>` i det aktiva projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid ""
 "Calculate from bookmark…: uses extent of a saved :ref:`bookmark "
 "<sec_bookmarks>`"
 msgstr ""
-"Beräkna från bokmärke...: använder omfattningen av ett sparat :ref:`bokmärke"
-" <sec_bookmarks>`"
+"Beräkna från bokmärke…: använder utbredningen för ett sparat :ref:`bokmärke "
+"<sec_bookmarks>`"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "Use map canvas extent"
-msgstr "Använd kartans omfattning"
+msgstr "Använd kartvyns utbredning"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:10
 msgid ""
 "Draw on canvas: click and drag a rectangle delimiting the area to take into "
 "account"
 msgstr ""
-"Rita på duken: klicka och dra en rektangel som avgränsar det område som ska "
-"tas med i beräkningen"
+"Rita i kartvyn: klicka och dra för att avgränsa området med en rektangel"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:11
 msgid "Enter the coordinates as ``xmin, xmax, ymin, ymax``"
@@ -1029,11 +1025,12 @@ msgstr "``VOVERLAY``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:353
 msgid "Overlay distance between two consecutive grid cells on the Y-axis"
 msgstr ""
-"Överlagra avståndet mellan två på varandra följande rutnätsceller på Y-axeln"
+"Överlappningsavstånd mellan två på varandra följande rutnätsceller på "
+"Y-axeln"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:355
 msgid "**Grid CRS**"
-msgstr "**Grid CRS**"
+msgstr "**Rutnätets CRS**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:356
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1994
@@ -1051,31 +1048,22 @@ msgstr "[crs]"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1173
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1997
 msgid "Default: *Project CRS*"
-msgstr "Standard: *Projekt CRS*"
+msgstr "Standard: *Projektets CRS*"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:360
 msgid "Coordinate reference system to apply to the grid"
-msgstr "Referenssystem för koordinater som ska tillämpas på nätet"
+msgstr "Koordinatreferenssystem som ska användas för rutnätet"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:361
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:384
 msgid "**Grid**"
-msgstr ""
-"Denna algoritm skapar ett vektorlager med ett rutnät som täcker en angiven "
-"utsträckning. Elementen i rutnätet kan vara punkter, linjer eller polygoner."
-" Storleken och/eller placeringen av varje elementen i rutnätet bestäms av de"
-" horisontella och vertikala avstånden. Koordinatsystemet i utdata måste "
-"anges. Rutnätets utsträckning och avståndsvärden måste anges i koordinaterna"
-" och enheterna för koordinatsystemet. Den övre vänstra punkten (minX, maxY) "
-"används som referenspunkt. Det betyder att, vid den punkten, är ett element "
-"garanterat att placeras. Om inte bredden och höjden av den valda "
-"utsträckningen är en multipel av de valda avstånden, är detta inte sant för "
-"de andra punkterna som definierar den utsträckningen."
+msgstr "**Rutnät**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:366
 msgid "Resulting vector grid layer. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Resulterande vektorrasterlager. :ref:`En av <output_parameter_widget>`:"
+"Det resulterande vektorlagret med rutnätet. :ref:`En av "
+"<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:387
 msgid ""
@@ -1083,42 +1071,41 @@ msgid ""
 "polygon) depends on the :guilabel:`Grid type`. Features are created from top"
 " to bottom, left to right. The attribute table is filled with:"
 msgstr ""
-"Resulterande vektornätskikt. Geometritypen för utdata (punkt, linje eller "
-"polygon) beror på :guilabel:`Grid type`. Funktioner skapas från topp till "
-"botten, från vänster till höger. Attributtabellen är fylld med:"
+"Det resulterande vektorlagret med rutnätet. Utdatans geometrityp (punkt, "
+"linje eller polygon) beror på :guilabel:`Grid type`. Objekten skapas "
+"uppifrån och ned och från vänster till höger. Attributtabellen fylls med:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:392
 msgid "an ``id``"
-msgstr "Raderade objektet $ID$ permanent"
+msgstr "ett ``id``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:393
 msgid "coordinates on the ``left``, ``right``, ``top`` and ``bottom`` sides"
-msgstr ""
-"koordinater på sidorna ``vänster``, ``höger``, ``överst`` och `` nederst``"
+msgstr "koordinater för sidorna ``left``, ``right``, ``top`` och ``bottom``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:394
 msgid ""
 "and their placement in the grid: ``row_index`` and ``column_index`` "
 "(available for point, rectangle and hexagon grid types)"
 msgstr ""
-"och deras placering i rutnätet: ``row_index`` och ``column_index`` "
-"(tillgängligt för rutnätstyperna punkt, rektangel och hexagon)"
+"och deras placering i rutnätet: ``row_index`` och ``column_index`` (för "
+"rutnät med punkter, rektanglar och hexagoner)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:400
 msgid "**Algorithm ID**: ``native:creategrid``"
-msgstr "**Algoritm-ID**: ```native:creategrid```"
+msgstr "**Algoritm-ID**: ``native:creategrid``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:410
 msgid "Create layer from extent"
-msgstr "Skapa lager från utsträckning"
+msgstr "Skapa lager från utbredning"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:411
 msgid ""
 "Creates a new vector layer that contains a single feature with geometry "
 "matching the extent of the input layer."
 msgstr ""
-"Skapar ett nytt vektorlager som innehåller en enda funktion med geometri som"
-" matchar omfattningen av inmatningslagret."
+"Skapar ett nytt vektorlager med ett enda objekt vars geometri motsvarar "
+"indatalagrets utbredning."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:414
 msgid ""
@@ -1126,9 +1113,9 @@ msgid ""
 "``ymin``, ``ymax`` format) into a layer which can be used for other "
 "algorithms which require a layer based input."
 msgstr ""
-"Den kan användas i modeller för att konvertera en bokstavlig utsträckning "
-"(formatet ``xmin``, ``xmax``, ``ymin``, ``ymax``) till ett lager som kan "
-"användas för andra algoritmer som kräver en lagerbaserad indata."
+"I modeller kan den användas för att omvandla en angiven utbredning (formatet"
+" ``xmin``, ``xmax``, ``ymin``, ``ymax``) till ett lager som kan användas av "
+"andra algoritmer som kräver ett lager som indata."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:418
 msgid ":ref:`qgispointtolayer`"
@@ -1136,16 +1123,16 @@ msgstr ":ref:`qgispointtolayer`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:432
 msgid "**Extent (xmin, xmax, ymin, ymax)**"
-msgstr "**Extent (xmin, xmax, ymin, ymax)**"
+msgstr "**Utbredning (xmin, xmax, ymin, ymax)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:435
 msgid "Input extent"
-msgstr "Inmatningens omfattning"
+msgstr "Utbredning för indata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:441
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:465
 msgid "**Extent**"
-msgstr "**Omfattning**"
+msgstr "**Utbredning**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:443
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:467
@@ -1165,7 +1152,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:468
 msgid "The output (extent) vector layer"
-msgstr "Vektorlagret för utdata (omfattning)"
+msgstr "Vektorlagret för utdata (utbredning)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:473
 msgid "**Algorithm ID**: ``native:extenttolayer``"
@@ -1181,10 +1168,9 @@ msgid ""
 "matching a point parameter. It can be used in models to convert a point into"
 " a point layer for algorithms which require a layer based input."
 msgstr ""
-"Skapar ett nytt vektorlager som innehåller en enda funktion med geometri som"
-" matchar en punktparameter. Det kan användas i modeller för att konvertera "
-"en punkt till ett punktlager för algoritmer som kräver en lagerbaserad "
-"inmatning."
+"Skapar ett nytt vektorlager med ett enda objekt vars geometri motsvarar en "
+"punktparameter. I modeller kan det användas för att omvandla en punkt till "
+"ett punktlager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:490
 msgid ":ref:`qgisextenttolayer`"
@@ -1204,16 +1190,16 @@ msgstr "[koordinater]"
 msgid ""
 "Input point, including CRS info (example: ``397254,6214446 [EPSG:32632]``)."
 msgstr ""
-"Inmatningspunkt, inklusive CRS-information (exempel: ``397254,6214446 "
+"Punkt för indata, inklusive CRS-information (exempel: ``397254,6214446 "
 "[EPSG:32632]``)."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:510
 msgid "If the CRS is not provided, the Project CRS will be used."
-msgstr "Om CRS inte tillhandahålls kommer projektets CRS att användas."
+msgstr "Om inget CRS anges används projektets CRS."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:512
 msgid "The point can be specified by clicking on the map canvas."
-msgstr "Punkten kan anges genom att klicka på kartbilden."
+msgstr "Punkten kan anges genom att klicka i kartvyn."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:515
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:539
@@ -1251,7 +1237,7 @@ msgstr "Ange utdatalagret. :ref:`En av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:540
 msgid "The output point vector layer containing the input point."
-msgstr "Vektorlagret för utdatapunkten som innehåller inmatningspunkten."
+msgstr "Vektorlagret med punkten från indata."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:545
 msgid "**Algorithm ID**: ``native:pointtolayer``"
@@ -1266,8 +1252,7 @@ msgid ""
 "Creates points layer from a table with columns that contain coordinates "
 "fields."
 msgstr ""
-"Skapar ett punktlager från en tabell med kolumner som innehåller "
-"koordinatfält."
+"Skapar ett punktlager från en tabell med fält som innehåller koordinater."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:559
 msgid "Besides X and Y coordinates you can also specify Z and M fields."
@@ -1275,7 +1260,7 @@ msgstr "Förutom X- och Y-koordinater kan du också ange Z- och M-fält."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:578
 msgid "[vector: any]"
-msgstr "[vektor: vilken som helst]"
+msgstr "[vektor: valfri geometri]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:579
 msgid "Input vector layer or a table."
@@ -1345,7 +1330,7 @@ msgstr "Fält som innehåller Z-koordinaten"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:594
 msgid "**M field**"
-msgstr "**M fält**"
+msgstr "**M-fält**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:597
 msgid "``MFIELD``"
@@ -1358,7 +1343,7 @@ msgstr "Fält som innehåller M-värdet"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:600
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1169
 msgid "**Target CRS**"
-msgstr "**Mål CRS**"
+msgstr "**Mål-CRS**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:601
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1170
@@ -1374,13 +1359,13 @@ msgid ""
 "Coordinate reference system to use for layer. The provided coordinates are "
 "assumed to be compliant."
 msgstr ""
-"Koordinatreferenssystem att använda för lagret. De angivna koordinaterna "
-"antas vara kompatibla."
+"Koordinatreferenssystem som ska användas för lagret. De angivna "
+"koordinaterna antas följa detta system."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:608
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:631
 msgid "**Points from table**"
-msgstr "**Pekar från bordet**"
+msgstr "**Punkter från tabell**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:613
 msgid ""
@@ -1394,15 +1379,16 @@ msgstr "Det resulterande punktlagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:639
 msgid "**Algorithm ID**: ``native:createpointslayerfromtable``"
-msgstr "**Algoritm-id**: ``native:createpointslayerfromtable``"
+msgstr "**Algoritm-ID**: ``native:createpointslayerfromtable``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:649
 msgid "Generate points (pixel centroids) along line"
-msgstr "Generera punkter (pixelcentrum) längs linjen"
+msgstr "Skapa punkter (pixelcentroider) längs linje"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:650
 msgid "Generates a point vector layer from an input raster and line layer."
-msgstr "Genererar ett punktvektorlager från ett raster- och linjelager."
+msgstr ""
+"Skapar ett vektorlager med punkter från ett rasterlager och ett linjelager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:652
 msgid ""
@@ -1412,14 +1398,14 @@ msgstr "Punkterna motsvarar de pixelcentroider som skär linjelagret."
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:659
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:735
 msgid "Points of the pixel centroids"
-msgstr "Punkter för pixel-centroiderna"
+msgstr "Punkter i pixlarnas centroider"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:673
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:749
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1799
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1875
 msgid "**Raster layer**"
-msgstr "Ett rasterlager"
+msgstr "**Rasterlager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:674
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:750
@@ -1440,12 +1426,12 @@ msgstr "[raster]"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1802
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1878
 msgid "Input raster layer"
-msgstr "Inmatat rasterlager"
+msgstr "Rasterlager för indata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:677
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:753
 msgid "**Vector layer**"
-msgstr "Ett vektorlager"
+msgstr "**Vektorlager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:678
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:754
@@ -1456,12 +1442,12 @@ msgstr "``INPUT_VECTOR``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1068
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1658
 msgid "Input line vector layer"
-msgstr "Ingångslinje vektorlager"
+msgstr "Vektorlager med linjer för indata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:681
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:704
 msgid "**Points along line**"
-msgstr "**Pekar ut längs linjen**"
+msgstr "**Punkter längs linjen**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:686
 msgid ""
@@ -1473,7 +1459,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:707
 msgid "Resulting point layer with pixel centroids"
-msgstr "Resulterande punktlager med pixel-centroider"
+msgstr "Resulterande punktlager med pixelcentroider"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:712
 msgid "**Algorithm ID**: ``qgis:generatepointspixelcentroidsalongline``"
@@ -1481,11 +1467,13 @@ msgstr "**Algoritm-ID**: ``qgis:generatepointspixelcentroidsalongline``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:722
 msgid "Generate points (pixel centroids) inside polygon"
-msgstr "Generera punkter (pixelcentrum) inuti polygonen"
+msgstr "Skapa punkter (pixelcentroider) inuti polygon"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:723
 msgid "Generates a point vector layer from an input raster and polygon layer."
-msgstr "Genererar ett punktvektorskikt från ett raster- och polygonlager."
+msgstr ""
+"Skapar ett vektorlager med punkter från ett rasterlager och ett "
+"polygonlager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:725
 msgid ""
@@ -1497,7 +1485,7 @@ msgstr "Punkterna motsvarar de pixelcentroider som skär polygonlagret."
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1377
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1532
 msgid "Input polygon vector layer"
-msgstr "Vektorlager för inmatad polygon"
+msgstr "Vektorlager med polygoner för indata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:757
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:780
@@ -1520,7 +1508,7 @@ msgstr "Resulterande punktlager av pixel-centroider"
 msgid ""
 "**Algorithm ID**: ``native:generatepointspixelcentroidsinsidepolygons``"
 msgstr ""
-"**Algoritm-ID**: ```native:genererapunktspixelcentroiderinsidepolygoner``"
+"**Algoritm-ID**: ``native:generatepointspixelcentroidsinsidepolygons``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:798
 msgid "Import geotagged photos"
@@ -1540,9 +1528,9 @@ msgid ""
 "which the geotags could be read. Any altitude information from the geotags "
 "will be used to set the point's Z value."
 msgstr ""
-"Punktlagret kommer att innehålla en enda PointZ-funktion per indatafil från "
-"vilken geotaggarna kan läsas. Eventuell höjdinformation från geotaggarna "
-"kommer att användas för att ställa in punktens Z-värde."
+"Punktlagret innehåller ett PointZ-objekt per indatafil vars geotaggar kunde "
+"läsas. Om geotaggarna innehåller höjdinformation används den för att ange "
+"punktens Z-värde."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:807
 msgid ""
@@ -1555,7 +1543,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:823
 msgid "**Input folder**"
-msgstr "**Inmatningsmapp**"
+msgstr "**Indatamapp**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:824
 msgid "``FOLDER``"
@@ -1565,7 +1553,7 @@ msgstr "``FOLDER``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:974
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1002
 msgid "[folder]"
-msgstr "mapp"
+msgstr "[mapp]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:826
 msgid "Path to the source folder containing the geotagged photos"
@@ -1573,7 +1561,7 @@ msgstr "Sökväg till källmappen som innehåller de geotaggade bilderna"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:827
 msgid "**Scan recursively**"
-msgstr "**Scanning rekursivt**"
+msgstr "**Sök rekursivt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:828
 msgid "``RECURSIVE``"
@@ -1598,7 +1586,7 @@ msgstr "Standard: Falsk"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:832
 msgid "If checked, the folder and its subfolders will be scanned"
-msgstr "Om den är markerad kommer mappen och dess undermappar att skannas"
+msgstr "Om alternativet är markerat genomsöks även undermapparna."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:833
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:873
@@ -1615,12 +1603,12 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Skip Output"
-msgstr "Hoppa över utmatning"
+msgstr "Hoppa över utdata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:847
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:879
 msgid "**Invalid photos table**"
-msgstr "**Invalid photos table** (ogiltig bildtabell)"
+msgstr "**Tabell över ogiltiga foton**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:850
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:882
@@ -1650,8 +1638,8 @@ msgid ""
 "Point vector layer with geotagged photos. The form of the layer is "
 "automatically filled with paths and photo previews settings."
 msgstr ""
-"Punktvektorlager med geotaggade foton. Lagrets form fylls automatiskt med "
-"banor och inställningar för förhandsgranskning av foton."
+"Vektorlager med punkter för geotaggade foton. Lagrets formulär fylls "
+"automatiskt med sökvägar och inställningar för förhandsvisning av foton."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:884
 msgid "Table of unreadable or non-geotagged photos can also be created."
@@ -1663,24 +1651,24 @@ msgstr "**Algoritm-ID**: ``native:importphotos``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:900
 msgid "Points to path"
-msgstr "Pekar ut vägen"
+msgstr "Punkter till linje"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:902
 msgid ""
 "Converts a point layer to a line layer, by joining points in an order "
 "defined by an expression or a field in the input point layer."
 msgstr ""
-"Konverterar ett punktlager till ett linjelager genom att sammanfoga punkter "
-"i en ordning som definieras av ett uttryck eller ett fält i det ingående "
-"punktlagret."
+"Omvandlar ett punktlager till ett linjelager genom att sammanfoga punkterna "
+"i den ordning som anges av ett uttryck eller ett fält i punktlagret för "
+"indata."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:905
 msgid ""
 "Points can be grouped by a field or an expression to distinguish line "
 "features."
 msgstr ""
-"Punkterna kan grupperas efter ett fält eller ett uttryck för att särskilja "
-"linjefunktioner."
+"Punkterna kan grupperas efter ett fält eller ett uttryck för att skilja "
+"mellan linjeobjekt."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:907
 msgid ""
@@ -1688,9 +1676,9 @@ msgid ""
 "the resulting line as a start point and a sequence of bearings / directions "
 "(relative to azimuth) and distances."
 msgstr ""
-"Förutom linjevektorlagret matas en textfil ut som beskriver den resulterande"
-" linjen som en startpunkt och en sekvens av bäringar / riktningar (relativt "
-"azimut) och avstånd."
+"Utöver vektorlagret med linjer skapas en textfil som beskriver den "
+"resulterande linjen med en startpunkt och en följd av bäringar (riktningar "
+"relativt azimuten) och avstånd."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:911
 msgid ""
@@ -1703,15 +1691,15 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:926
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1065
 msgid "**Input point layer**"
-msgstr "**Inmatningspunktlager**"
+msgstr "**Punktlager för indata**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:929
 msgid "Input point vector layer"
-msgstr "Vektorlager för inmatningspunkt"
+msgstr "Vektorlager med punkter för indata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:930
 msgid "**Create closed paths**"
-msgstr "**Skapa stängda vägar**"
+msgstr "**Skapa slutna banor**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:931
 msgid "``CLOSE_PATH``"
@@ -1722,12 +1710,12 @@ msgid ""
 "If checked, the first and last points of the line will be connected and "
 "close the generated path"
 msgstr ""
-"Om den är markerad kommer linjens första och sista punkt att anslutas och "
-"stänga den genererade sökvägen"
+"Om alternativet är markerat kopplas linjens första och sista punkt samman så"
+" att den skapade banan sluts."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:937
 msgid "**Order expression**"
-msgstr "**Orderuttryck**"
+msgstr "**Ordningsuttryck**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:940
 msgid "``ORDER_EXPRESSION``"
@@ -1743,8 +1731,8 @@ msgid ""
 "Field or expression providing the order to connect the points in the path. "
 "If not set, the feature ID (``$id``) is used."
 msgstr ""
-"Fält eller uttryck som anger i vilken ordning punkterna i sökvägen ska "
-"kopplas samman. Om det inte anges används funktionens ID (``$id``)."
+"Fält eller uttryck som anger i vilken ordning punkterna i banan ska kopplas "
+"samman. Om inget anges används objektets ID (``$id``)."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:944
 msgid "**Sort text containing numbers naturally**"
@@ -1759,12 +1747,12 @@ msgid ""
 "If checked, naturally sorts the features based on the provided expression "
 "(i.e., 'a9' < 'a10')."
 msgstr ""
-"Om markerad sorteras funktionerna naturligt utifrån det angivna uttrycket "
-"(t.ex. 'a9' < 'a10')."
+"Om alternativet är markerat sorteras objekten naturligt utifrån det angivna "
+"uttrycket (till exempel kommer 'a9' före 'a10')."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:951
 msgid "**Path group expression**"
-msgstr "**Stiggruppsuttryck**"
+msgstr "**Uttryck för gruppering av banor**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:954
 msgid "``GROUP_EXPRESSION``"
@@ -1776,14 +1764,13 @@ msgid ""
 "in the same line. If not set, a single path is drawn with all the input "
 "points."
 msgstr ""
-"Punktfunktioner med samma värde i fältet eller uttrycket kommer att "
-"grupperas i samma linje. Om den inte är inställd ritas en enda bana med alla"
-" inmatade punkter."
+"Punktobjekt med samma värde i fältet eller uttrycket grupperas i samma "
+"linje. Om inget anges ritas en enda bana med alla punkter från indata."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:959
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:996
 msgid "**Paths**"
-msgstr "**Stigar**"
+msgstr "**Banor**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:964
 msgid ""
@@ -1795,7 +1782,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:970
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1000
 msgid "**Directory for text output**"
-msgstr "**Directory för textutmatning**"
+msgstr "**Katalog för textutdata**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:973
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1001
@@ -1846,24 +1833,24 @@ msgid ""
 "For each line in the input layer, a given number of points is added to the "
 "resulting layer. The procedure for adding a point is to:"
 msgstr ""
-"För varje rad i inmatningslagret läggs ett givet antal punkter till i det "
-"resulterande lagret. Proceduren för att lägga till en punkt är att:"
+"För varje linje i indatalagret läggs ett angivet antal punkter till i det "
+"resulterande lagret. För att lägga till en punkt görs följande:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1026
 msgid "randomly select a line feature from the input layer"
-msgstr "slumpmässigt välja en linjefunktion från inmatningslagret"
+msgstr "välj ett slumpmässigt linjeobjekt från indatalagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1027
 msgid "if the feature is multi-part, randomly select a part of it"
-msgstr "om objektet består av flera delar, slumpmässigt välja en del av det"
+msgstr "om objektet består av flera delar, välj en slumpmässig del av det"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1028
 msgid "randomly select a segment of that line"
-msgstr "slumpmässigt välja ett segment av den linjen"
+msgstr "välj ett slumpmässigt segment av linjen"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1029
 msgid "randomly select a position on that segment."
-msgstr "slumpmässigt välja en position på det segmentet."
+msgstr "välj en slumpmässig position på segmentet."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1031
 msgid ""
@@ -1907,7 +1894,7 @@ msgstr ":ref:`qgisrandompointsonlines`"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1157
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1263
 msgid "**Number of points**"
-msgstr "**Antal poäng**"
+msgstr "**Antal punkter**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1070
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1158
@@ -1948,7 +1935,7 @@ msgstr "Standard: 1"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1383
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1664
 msgid "Number of points to create"
-msgstr "Antal poäng att skapa"
+msgstr "Antal punkter som ska skapas"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1075
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1163
@@ -1983,7 +1970,7 @@ msgstr "Det minsta avståndet mellan punkter"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1556
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1579
 msgid "**Random points**"
-msgstr "**Slumpmässiga poäng**"
+msgstr "**Slumpmässiga punkter**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1086
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1180
@@ -2034,12 +2021,12 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1148
 msgid "**Input extent**"
-msgstr "**Input omfattning**"
+msgstr "**Utbredning för indata**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1151
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1961
 msgid "Map extent for the random points"
-msgstr "Kartutbredning för slumpmässiga punkter"
+msgstr "Kartans utbredning för de slumpmässiga punkterna"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1162
 msgid "Number of point to create"
@@ -2052,7 +2039,7 @@ msgstr "CRS för lagret med slumpmässiga punkter"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1198
 msgid "**Maximum number of search attempts given the minimum distance**"
-msgstr "**Maximalt antal sökförsök givet minsta möjliga avstånd**"
+msgstr "**Högsta antal sökförsök vid angivet minimiavstånd**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1199
 msgid "``MAX_ATTEMPTS``"
@@ -2064,7 +2051,7 @@ msgstr "Standard: 200"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1203
 msgid "Maximum number of attempts to place the points"
-msgstr "Maximalt antal försök att placera ut poängen"
+msgstr "Högsta antal försök att placera ut punkterna"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1225
 msgid "**Algorithm ID**: ``native:randompointsinextent``"
@@ -2072,7 +2059,7 @@ msgstr "**Algoritm-ID**: ``native:randompointsinextent``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1235
 msgid "Random points in layer bounds"
-msgstr "Slumpmässiga punkter i lagergränser"
+msgstr "Slumpmässiga punkter inom lagrets utbredning"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1236
 msgid ""
@@ -2084,7 +2071,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1262
 msgid "Input polygon layer defining the area"
-msgstr "Polygonlager för inmatning som definierar området"
+msgstr "Polygonlager för indata som definierar området"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1306
 msgid "**Algorithm ID**: ``qgis:randompointsinlayerbounds``"
@@ -2107,8 +2094,8 @@ msgid ""
 "For each feature (polygon / multi-polygon) geometry in the input layer, the "
 "given number of points is added to the result layer."
 msgstr ""
-"För varje geometri (polygon/multipolygon) i inmatningslagret läggs det "
-"angivna antalet punkter till i resultatlagret."
+"För varje polygon- eller multipolygonobjekt i indatalagret läggs det angivna"
+" antalet punkter till i resultatlagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1324
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1605
@@ -2150,8 +2137,8 @@ msgid ""
 "The maximum number of tries per point can be specified. This is only "
 "relevant for non-zero minimum distance."
 msgstr ""
-"Det maximala antalet försök per punkt kan anges. Detta är endast relevant "
-"för minsta avstånd som inte är noll."
+"Du kan ange det högsta antalet försök per punkt. Detta är bara relevant om "
+"minimiavståndet är större än noll."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1346
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1627
@@ -2160,8 +2147,8 @@ msgid ""
 "to get identical random number sequences for different runs of the "
 "algorithm."
 msgstr ""
-"Ett frö för slumptalsgeneratorn kan tillhandahållas, vilket gör det möjligt "
-"att få identiska slumptalssekvenser för olika körningar av algoritmen."
+"Du kan ange ett startvärde för slumptalsgeneratorn så att olika körningar av"
+" algoritmen ger samma följd av slumptal."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1350
 msgid ""
@@ -2177,9 +2164,8 @@ msgid ""
 "can data-define the number of points using the area of the polygon feature "
 "geometry."
 msgstr ""
-"Om du vill ha ungefär samma punkttäthet för alla funktioner kan du "
-"datadefiniera antalet punkter med hjälp av ytan för polygonfunktionens "
-"geometri."
+"Om du vill ha ungefär samma punkttäthet för alla objekt kan du låta antalet "
+"punkter styras av polygonobjektets area."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1357
 msgid ":ref:`qgisrandompointsinsidepolygons`"
@@ -2187,16 +2173,16 @@ msgstr ":ref:`qgisrandompointsinsidepolygons`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1374
 msgid "**Input polygon layer**"
-msgstr "**Polygonlager för inmatning**"
+msgstr "**Polygonlager för indata**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1378
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1659
 msgid "**Number of points for each feature**"
-msgstr "**Antal poäng för varje funktion**"
+msgstr "**Antal punkter per objekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1391
 msgid "The minimum distance between points within one polygon feature"
-msgstr "Det minsta avståndet mellan punkter inom en polygonfunktion"
+msgstr "Det minsta avståndet mellan punkter inom ett polygonobjekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1392
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1463
@@ -2206,7 +2192,7 @@ msgstr "**Slumpmässiga punkter i polygoner**"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1415
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1696
 msgid "**Global minimum distance between points**"
-msgstr "**Globalt minsta avstånd mellan punkter**"
+msgstr "**Globalt minimiavstånd mellan punkter**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1418
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1699
@@ -2220,8 +2206,8 @@ msgid ""
 "*Minimum distance between points (per feature)* for that parameter to have "
 "an effect."
 msgstr ""
-"Det globala minsta avståndet mellan punkter. Bör vara mindre än *Minsta "
-"avstånd mellan punkter (per funktion)* för att den parametern ska ha någon "
+"Det globala minimiavståndet mellan punkter. Det bör vara mindre än *Minsta "
+"avstånd mellan punkter (per objekt)* för att den parametern ska ha någon "
 "effekt."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1425
@@ -2246,7 +2232,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1435
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1716
 msgid "**Random seed**"
-msgstr "**Slumpmässigt frö**"
+msgstr "**Startvärde för slumpgeneratorn**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1438
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1719
@@ -2261,7 +2247,7 @@ msgstr "Standard: Ej inställd"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1442
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1723
 msgid "The seed to use for the random number generator."
-msgstr "Det frö som ska användas för slumptalsgeneratorn."
+msgstr "Startvärde som ska användas för slumptalsgeneratorn."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1443
 msgid "**Include polygon attributes**"
@@ -2288,7 +2274,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1467
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1748
 msgid "**Number of features with empty or no geometry**"
-msgstr "**Antal funktioner med tom eller ingen geometri**"
+msgstr "**Antal objekt med tom eller saknad geometri**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1468
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1749
@@ -2298,7 +2284,7 @@ msgstr "``FEATURES_WITH_EMPTY_OR_NO_GEOMETRY``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1471
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1756
 msgid "**Total number of points generated**"
-msgstr "**Totalt antal genererade poäng**"
+msgstr "**Totalt antal skapade punkter**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1472
 msgid "``OUTPUT_POINTS``"
@@ -2307,7 +2293,7 @@ msgstr "``OUTPUT_POINTS``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1475
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1760
 msgid "**Number of missed points**"
-msgstr "**Antal missade poäng**"
+msgstr "**Antal punkter som inte kunde skapas**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1476
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1761
@@ -2326,7 +2312,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1480
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1752
 msgid "**Number of features with missed points**"
-msgstr "**Antal funktioner med missade poäng**"
+msgstr "**Antal objekt med punkter som inte kunde skapas**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1481
 msgid "``POLYGONS_WITH_MISSED_POINTS``"
@@ -2335,7 +2321,7 @@ msgstr "``POLYGONS_WITH_MISSED_POINTS``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1483
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1755
 msgid "Not including features with empty or no geometry"
-msgstr "Inkluderar inte funktioner med tom eller ingen geometri"
+msgstr "Objekt med tom eller saknad geometri räknas inte med"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1488
 msgid "**Algorithm ID**: ``native:randompointsinpolygons``"
@@ -2350,8 +2336,8 @@ msgid ""
 "Creates a new point layer with a given number of random points inside each "
 "polygon of the input polygon layer."
 msgstr ""
-"Skapar ett nytt punktlager med ett givet antal slumpmässiga punkter i varje "
-"polygon i det inmatade polygonlagret."
+"Skapar ett nytt punktlager med ett angivet antal slumpmässiga punkter i "
+"varje polygon i polygonlagret för indata."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1502
 msgid "Two sampling strategies are available:"
@@ -2359,11 +2345,11 @@ msgstr "Två provtagningsstrategier finns tillgängliga:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1504
 msgid "Points count: number of points for each feature"
-msgstr "Antal poäng: antal poäng för varje funktion"
+msgstr "Punktantal: antal punkter per objekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1505
 msgid "Points density: density of points for each feature"
-msgstr "Poängtäthet: täthet av poäng för varje funktion"
+msgstr "Punkttäthet: täthet av punkter per objekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1515
 msgid ":ref:`qgisrandompointsinpolygons`"
@@ -2371,7 +2357,7 @@ msgstr ":ref:`qgisrandompointsinpolygons`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1533
 msgid "**Sampling strategy**"
-msgstr "**Strategi för urval**"
+msgstr "**Provtagningsstrategi**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1534
 msgid "``STRATEGY``"
@@ -2379,15 +2365,15 @@ msgstr "``STRATEGY``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1538
 msgid "Sampling strategy to use. One of:"
-msgstr "Samplingsstrategi att använda. En av:"
+msgstr "Provtagningsstrategi som ska användas. Ett av följande:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1540
 msgid "0 --- Points count: number of points for each feature"
-msgstr "0 --- Antal poäng: antal poäng för varje funktion"
+msgstr "0 --- Punktantal: antal punkter per objekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1541
 msgid "1 --- Points density: density of points for each feature"
-msgstr "1 --- Poängtäthet: antal poäng för varje funktion"
+msgstr "1 --- Punkttäthet: täthet av punkter per objekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1543
 msgid "**Point count or density**"
@@ -2402,8 +2388,8 @@ msgid ""
 "The number or density of points, depending on the chosen :guilabel:`Sampling"
 " strategy`."
 msgstr ""
-"Antalet punkter eller deras täthet, beroende på vald "
-":guilabel:`Samplingsstrategi`."
+"Antalet punkter eller deras täthet, beroende på vald :guilabel:`Sampling "
+"strategy`."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1587
 msgid "**Algorithm ID**: ``qgis:randompointsinsidepolygons``"
@@ -2425,16 +2411,16 @@ msgid ""
 "For each feature (line / multi-line) geometry in the input layer, the given "
 "number of points is added to the result layer."
 msgstr ""
-"För varje geometrisk funktion (linje/flertal linjer) i inmatningslagret "
-"läggs det angivna antalet punkter till i resultatlagret."
+"För varje linje- eller flerdelat linjeobjekt i indatalagret läggs det "
+"angivna antalet punkter till i resultatlagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1620
 msgid ""
 "Five points per line feature, *left*: min. distances = 0, *middle*: "
 "min.distances != 0, *right*: min. distance != 0, global min. distance = 0"
 msgstr ""
-"Funktion med fem punkter per linje, *vänster*: min. avstånd = 0, *mitt*: "
-"min.avstånd != 0, *höger*: min. avstånd != 0, globalt min. avstånd = 0"
+"Fem punkter per linjeobjekt, *vänster*: minimiavstånd = 0, *mitten*: "
+"minimiavstånd != 0, *höger*: minimiavstånd != 0, globalt minimiavstånd = 0"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1631
 msgid ""
@@ -2450,9 +2436,8 @@ msgid ""
 "you can data-define the number of points using the length of the line "
 "feature geometry."
 msgstr ""
-"Om du vill ha ungefär samma punkttäthet för alla linjefunktioner kan du "
-"datadefiniera antalet punkter med hjälp av längden på linjefunktionens "
-"geometri."
+"Om du vill ha ungefär samma punkttäthet för alla linjeobjekt kan du låta "
+"antalet punkter styras av längden på linjeobjektets geometri."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1638
 msgid ":ref:`qgisrandompointsalongline`"
@@ -2460,7 +2445,7 @@ msgstr ":ref:`qgisrandompointsalongline`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1655
 msgid "**Input line layer**"
-msgstr "**Inmatningslinjelager**"
+msgstr "**Linjelager för indata**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1665
 msgid "**Minimum distance between points (per feature)**"
@@ -2468,7 +2453,7 @@ msgstr "**Minsta avstånd mellan punkterna (per funktion)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1672
 msgid "The minimum distance between points within one line feature"
-msgstr "Det minsta avståndet mellan punkter inom en linjefunktion"
+msgstr "Det minsta avståndet mellan punkter inom ett linjeobjekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1673
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1744
@@ -2513,9 +2498,9 @@ msgid ""
 "each individual pixel's center in the raster layer. Any NoData  pixels are "
 "skipped in the output."
 msgstr ""
-"Konverterar ett rasterlager till ett vektorlager genom att skapa "
-"punktfunktioner för varje enskild pixels centrum i rasterlagret. Alla "
-"NoData-pixlar hoppas över i utdata."
+"Omvandlar ett rasterlager till ett vektorlager genom att skapa ett "
+"punktobjekt i varje pixels mitt i rasterlagret. Pixlar med NoData hoppas "
+"över."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1803
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1879
@@ -2555,7 +2540,7 @@ msgstr "[sträng]"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1811
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1887
 msgid "Default: 'VALUE'"
-msgstr "Standard: 'VÄRDE'"
+msgstr "Standard: 'VALUE'"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1812
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1888
@@ -2601,9 +2586,9 @@ msgid ""
 "each individual pixel's extent in the raster layer. Any NoData  pixels are "
 "skipped in the output."
 msgstr ""
-"Konverterar ett rasterlager till ett vektorlager genom att skapa "
-"polygonfunktioner för varje enskild pixels utbredning i rasterlagret. "
-"Eventuella NoData-pixlar hoppas över i utdata."
+"Omvandlar ett rasterlager till ett vektorlager genom att skapa polygonobjekt"
+" som motsvarar varje pixels utbredning i rasterlagret. Pixlar med NoData "
+"hoppas över."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1889
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1913
@@ -2620,7 +2605,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1916
 msgid "Resulting polygon layer of pixel extents"
-msgstr "Resulterande polygonlager med pixelexterienter"
+msgstr "Resulterande polygonlager med pixlarnas utbredning"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1921
 msgid "**Algorithm ID**: ``native:pixelstopolygons``"
@@ -2628,7 +2613,7 @@ msgstr "**Algoritm-id**: ``native:pixelstopolygons``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1931
 msgid "Regular points"
-msgstr "Regelbundna poäng"
+msgstr "Regelbundet placerade punkter"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1932
 msgid ""
@@ -2662,7 +2647,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1958
 msgid "**Input extent (xmin, xmax, ymin, ymax)**"
-msgstr "**Input omfattning (xmin, xmax, ymin, ymax)**"
+msgstr "**Utbredning för indata (xmin, xmax, ymin, ymax)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1967
 msgid "**Point spacing/count**"
@@ -2686,7 +2671,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1974
 msgid "**Initial inset from corner (LH side)**"
-msgstr "**Initialinsats från hörn (vänster sida)**"
+msgstr "**Inledande avstånd från hörnet (vänster sida)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1975
 msgid "``INSET``"
@@ -2727,24 +2712,24 @@ msgstr "Om den inte är markerad tas ingen hänsyn till punktavståndet"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1993
 msgid "**Output layer CRS**"
-msgstr "**Utgående lager CRS**"
+msgstr "**Utdatalagrets CRS**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:1999
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:2022
 msgid "**Regular points**"
-msgstr "**Regelbundna poäng**"
+msgstr "**Regelbundet placerade punkter**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:2004
 msgid ""
 "Specify the output regular point layer. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange utmatningen för det reguljära punktlagret. :ref:`En av "
+"Ange punktlagret med regelbundet placerade punkter som utdata. :ref:`En av "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:2025
 msgid "The output regular point layer."
-msgstr "Det utgående vanliga punktlagret."
+msgstr "Utdatalagret med regelbundet placerade punkter"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcreation.rst:2030
 msgid "**Algorithm ID**: ``qgis:regularpoints``"
