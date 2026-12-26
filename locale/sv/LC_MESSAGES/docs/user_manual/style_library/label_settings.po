@@ -99,9 +99,10 @@ msgid ""
 " dialog opens for :ref:`configuration <text_format>`. As usual, these "
 "properties are :ref:`data-definable <data_defined>`."
 msgstr ""
-"Tryck på knappen |symbologyAdd| :sup:`Add item`. Dialogrutan :guilabel:`Text"
-" Format` öppnas för :ref:`konfiguration <text_format>`. Som vanligt är dessa"
-" egenskaper :ref:`data-definierbar <data_defined>`."
+"Klicka på knappen |symbologyAdd| :sup:`Add item`. Dialogrutan "
+":guilabel:`Text Format` öppnas så att du kan göra :ref:`inställningarna "
+"<text_format>`. Som vanligt kan du ange :ref:`datadefinierade värden "
+"<data_defined>` för dessa egenskaper."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1180
 msgid "symbologyAdd"
@@ -129,10 +130,10 @@ msgid ""
 "using the |labelingSingle| :sup:`Layer Labeling Options` button of the "
 ":ref:`Label toolbar <label_toolbar>`."
 msgstr ""
-"De används för att konfigurera smart märkning för vektor- och mesh-lager via"
-" fliken |labelingSingle| :guilabel:`Labels` i vektor- eller mesh-dialogrutan"
-" :guilabel:`Lageregenskaper` eller panelen :guilabel:`Layer Styling` eller "
-"med knappen |labelingSingle| :sup:`Layer Labeling Options` i verktygsfältet "
+"De används för att konfigurera smart etikettering för vektor- och nätlager "
+"via fliken |labelingSingle| :guilabel:`Labels` i lagrets dialogruta "
+":guilabel:`Layer Properties`, panelen :guilabel:`Layer Styling` eller "
+"knappen |labelingSingle| :sup:`Layer Labeling Options` i verktygsfältet "
 ":ref:`Label <label_toolbar>`."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1162
@@ -169,7 +170,7 @@ msgstr ""
 
 #: ../../docs/user_manual/style_library/label_settings.rst:73
 msgid "Formatting the label text"
-msgstr "Formatering av etikettexten"
+msgstr "Formatera etiketttexten"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:75
 msgid ""
@@ -313,8 +314,8 @@ msgid ""
 "the :guilabel:`Style`: along with the common styles of the font, you can set"
 " whether the text should be underlined or striked through"
 msgstr ""
-":guilabel:`Style`: tillsammans med de vanliga stilarna för teckensnittet kan"
-" du ställa in om texten ska vara understruken eller genomstruken"
+":guilabel:`Style`: utöver teckensnittets vanliga stilar kan du ange om "
+"texten ska vara understruken eller genomstruken"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:154
 msgid "the :guilabel:`Size` in any :ref:`supported unit <unit_selector>`"
@@ -345,13 +346,12 @@ msgid ""
 "Press the :guilabel:`Save format...` or :guilabel:`Save settings...` button "
 "and provide a name and tag(s)."
 msgstr ""
-"Längst ner på fliken finns en widget som visar en filtrerbar lista över "
-"kompatibla objekt som finns lagrade i din :ref:`stilhanteringsdatabas "
-"<vector_style_manager>`. Detta gör att du enkelt kan konfigurera det "
-"aktuella textformatet eller etikettinställningen baserat på en befintlig "
-"inställning och även spara ett nytt objekt i stildatabasen: Tryck på knappen"
-" :guilabel:`Spara format...` eller :guilabel:`Spara inställningar...` och "
-"ange ett namn och en eller flera taggar."
+"Längst ned på fliken finns en widget med en filtrerbar lista över kompatibla"
+" objekt i din :ref:`stilhanteringsdatabas <vector_style_manager>`. Där kan "
+"du enkelt basera det aktuella textformatet eller etikettinställningen på ett"
+" befintligt objekt och spara ett nytt objekt i stildatabasen. Klicka på "
+":guilabel:`Save format...` eller :guilabel:`Save settings...` och ange ett "
+"namn och en eller flera taggar."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:166
 msgid ""
@@ -360,11 +360,10 @@ msgid ""
 ":ref:`textual properties <text_format>` of the label. Likewise, you can "
 "create/overwrite a text format from there."
 msgstr ""
-"När du konfigurerar ett :guilabel:`Etikettinställningar`-objekt är "
-"textformatsobjekt också tillgängliga i den här widgeten. Välj ett för att "
-"snabbt skriva över den aktuella :ref:`textuella egenskaper <text_format>` "
-"för etiketten. På samma sätt kan du skapa/skriva över ett textformat "
-"därifrån."
+"När du konfigurerar ett objekt av typen :guilabel:`Label Settings` finns "
+"även textformat i widgeten. Välj ett för att snabbt ersätta etikettens "
+"aktuella :ref:`textegenskaper <text_format>`. Du kan också skapa ett "
+"textformat eller skriva över ett befintligt där."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:176
 msgid "Allow HTML Formatting"
@@ -404,11 +403,10 @@ msgid ""
 "You can also set a fixed font size for the superscript/subscript by "
 "including css rules, e.g.:"
 msgstr ""
-"Superscript och subscript, där texten kommer att vara vertikalt :sup:`super`"
-" eller :sub:`sub` justerad och automatiskt dimensionerad till 2/3 av den "
-"överordnade teckensnittsstorleken. Du kan också ställa in en fast "
-"teckenstorlek för superscript/subscript genom att inkludera css-regler, "
-"t.ex:"
+"Upphöjd och nedsänkt text, där texten placeras vertikalt som :sup:`super` "
+"eller :sub:`sub` och automatiskt får en storlek på 2/3 av den överordnade "
+"teckenstorleken. Du kan också ange en fast teckenstorlek för upphöjd eller "
+"nedsänkt text med CSS-regler, till exempel:"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:202
 msgid ""
@@ -442,13 +440,13 @@ msgid ""
 "be calculated from the original image size. Images are placed inline only, "
 "not as floating images, and not on curved text labels."
 msgstr ""
-"Bildinläggning: alla bildformat som kan läsas av QGIS kan användas i HTML-"
-"etikettinnehåll. De kan hämtas från lokala filsökvägar, HTTP-länkar eller "
-"inbäddat innehåll i base64 med attributet ``src=\"xxx\"``. Bildstorlekar kan"
-" anges via attributen ``width=\"##\"`` och ``height=\"##\"``, i enheten "
-"``points``. Om bredd eller höjd inte anges kommer den automatiskt att "
-"beräknas utifrån originalbildens storlek. Bilder placeras endast inline, "
-"inte som flytande bilder och inte på böjda textetiketter."
+"Bildinfogning: HTML-etiketter kan använda alla bildformat som QGIS kan läsa."
+" Bilden kan anges med attributet ``src=\"xxx\"`` som en lokal filsökväg, "
+"HTTP-länk eller inbäddade base64-data. Bildstorleken kan anges med "
+"attributen ``width=\"##\"`` och ``height=\"##\"`` i enheten ``points``. Om "
+"bredd eller höjd saknas beräknas den automatiskt utifrån originalbildens "
+"storlek. Bilder placeras bara i textraden, inte fritt flytande eller i böjda"
+" etiketter."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:229
 msgid "**Examples of supported CSS properties:**"
@@ -460,9 +458,9 @@ msgid ""
 " ``font-style``, ``word-spacing``). Note that ``word-spacing`` will always "
 "use unit points."
 msgstr ""
-"Font-egenskaper (``färg``, ``font-familj``, ``font-storlek``, ``font-vikt``,"
-" ``font-stil``, ``ordavstånd``). Observera att ``word-spacing`` alltid "
-"kommer att använda enhetspunkter."
+"Teckensnittsegenskaper (``color``, ``font-family``, ``font-size``, ``font-"
+"weight``, ``font-style``, ``word-spacing``). Observera att ``word-spacing`` "
+"alltid anges i punkter."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:233
 msgid ""
@@ -530,11 +528,10 @@ msgid ""
 "value are separated by a colon (``:``). Multiple CSS properties are "
 "separated by semicolon (``;``), e.g.:"
 msgstr ""
-"CSS-egenskaper kan ställas in på HTML-taggar med attributet ``style``. HTML-"
-"taggen ``span`` tillämpar inte någon formatering av text i sig och är "
-"idealisk om du bara vill tillämpa CSS-styling. Ett namn på en CSS-egenskap "
-"och dess värde separeras med ett kolon (``:``). Flera CSS-egenskaper "
-"separeras med semikolon (``;``), t.ex:"
+"CSS-egenskaper kan anges på HTML-taggar med attributet ``style``. Taggen "
+"``span`` formaterar inte texten i sig och passar därför när du bara vill "
+"tillämpa CSS. Ett CSS-egenskapsnamn och dess värde skiljs åt med kolon "
+"(``:``). Flera CSS-egenskaper skiljs åt med semikolon (``;``), till exempel:"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:267
 msgid ""
@@ -570,8 +567,8 @@ msgid ""
 "Use the :guilabel:`Type case` option to change the capitalization style of "
 "the text. You have the possibility to render the text as:"
 msgstr ""
-"Använd alternativet :guilabel:`Type case` för att ändra stilen för versaler "
-"i texten. Du har möjlighet att återge texten som:"
+"Använd :guilabel:`Type case` för att ändra hur texten använder stora och små"
+" bokstäver. Du kan återge texten så här:"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:302
 msgid ":guilabel:`No change`"
@@ -604,10 +601,10 @@ msgid ""
 " single type case. In case of mixed type cases in the text, the other "
 "letters are left untouched."
 msgstr ""
-":guilabel:`Title case`: ändrar den första bokstaven i varje ord till versal "
-"och gör de andra bokstäverna till gemener om originaltexten använder en enda"
-" typ av versaler. Om det finns blandade versaler i texten lämnas de andra "
-"bokstäverna orörda."
+":guilabel:`Title case`: gör den första bokstaven i varje ord till versal och"
+" resten till gemener om originaltexten har en enhetlig användning av stora "
+"och små bokstäver. Om texten har en blandning lämnas övriga bokstäver "
+"orörda."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:312
 msgid ""
@@ -631,9 +628,9 @@ msgid ""
 ":kbd:`Tab` characters in the label, in any supported unit. This allows e.g. "
 "to properly separate or vertically align elements of a layout legend text."
 msgstr ""
-"Med :guilabel:`Tab distance` kan du justera ersättningsavståndet för "
-":kbd:`Tab`-tecken i etiketten, i alla enheter som stöds. Detta gör det t.ex."
-" möjligt att separera eller vertikalt anpassa element i en layouttext."
+"Med :guilabel:`Tab distance` kan du ange avståndet för :kbd:`Tab`-tecken i "
+"etiketten i valfri enhet som stöds. Det gör det till exempel möjligt att "
+"skilja åt eller lodrätt justera element i en teckenförklaring i layouten."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:322
 msgid ""
@@ -674,19 +671,18 @@ msgid ""
 " a label (e.g., to properly label line features in :ref:`parallel "
 "<labels_line_placement>` placement mode)."
 msgstr ""
-"Ställ in :guilabel:`Text orientation` som kan vara :guilabel:`Horizontal` "
-"eller :guilabel:`Vertical`. Den kan också vara :guilabel:`Rotation-based` "
-"när du ställer in en etikett (t.ex. för att korrekt märka linjefunktioner i "
-":ref:`parallel <labels_line_placement>` placeringsläge)."
+"Ställ in :guilabel:`Text orientation` på :guilabel:`Horizontal` eller "
+":guilabel:`Vertical`. För etiketter kan du också välja :guilabel:`Rotation-"
+"based`, till exempel för att placera etiketter på linjeobjekt i läget "
+":ref:`parallel <labels_line_placement>`."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:335
 msgid ""
 "Use the :guilabel:`Blend mode` option to determine how your labels will mix "
 "with the map features below them (more details at :ref:`blend-modes`)."
 msgstr ""
-"Använd alternativet :guilabel:`Blend mode` för att bestämma hur dina "
-"etiketter ska blandas med kartfunktionerna under dem (mer information finns "
-"i :ref:`blend-modes`)."
+"Använd :guilabel:`Blend mode` för att bestämma hur etiketterna blandas med "
+"kartobjekten under dem (se :ref:`blend-modes`)."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:337
 msgid ""
@@ -696,11 +692,11 @@ msgid ""
 "labels on the map. Users can also export and import lists of substitutes to "
 "make reuse and sharing easier."
 msgstr ""
-"Med alternativet :guilabel:`Apply label text substitutes` (ej markerat) kan "
-"du ange en lista med texter som ska ersätta texter i funktionsetiketter "
-"(t.ex. förkortning av gatutyper). Ersättningstexter används när etiketter "
-"visas på kartan. Användare kan även exportera och importera listor med "
-"ersättningstexter för att underlätta återanvändning och delning."
+"Med alternativet |unchecked| :guilabel:`Apply label text substitutes` kan du"
+" ange en lista med texter som ersätter text i objektens etiketter, till "
+"exempel för att förkorta gatutyper. Ersättningstexterna används när "
+"etiketterna visas på kartan. Du kan också exportera och importera listor med"
+" ersättningstexter för att återanvända och dela dem."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1184
 msgid "unchecked"
@@ -724,9 +720,9 @@ msgid ""
 " option. The size can represent either the :guilabel:`Maximum line length` "
 "or the :guilabel:`Minimum line length`."
 msgstr ""
-"Ange en idealisk linjestorlek för automatisk lindning med alternativet "
-":guilabel:`Wrap lines to`. Storleken kan representera antingen "
-":guilabel:`Maximala linjelängden` eller :guilabel:`Minimala linjelängden`."
+"Ange önskad radlängd för automatisk radbrytning med :guilabel:`Wrap lines "
+"to`. Storleken kan avse antingen :guilabel:`Maximum line length` eller "
+":guilabel:`Minimum line length`."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:349
 msgid ""
@@ -786,12 +782,11 @@ msgid ""
 ":guilabel:`Placement` tab. There are options to set the symbols position, "
 "and to |unchecked| :guilabel:`Reverse direction`."
 msgstr ""
-"För linjeetiketter kan du inkludera :guilabel:`Line direction symbol` för "
-"att hjälpa till att bestämma linjens riktning, med symboler att använda för "
-"att ange :guilabel:`Left` eller :guilabel:`Right`. De fungerar särskilt bra "
-"när de används med placeringsalternativen *curved* eller *Parallel* från "
-"fliken :guilabel:`Placement`. Det finns alternativ för att ställa in "
-"symbolens position och för att avmarkera :guilabel:`Reverse direction`."
+"För linjeetiketter kan du använda :guilabel:`Line direction symbol` för att "
+"visa linjernas riktning med symboler för :guilabel:`Left` eller "
+":guilabel:`Right`. De fungerar särskilt bra med placeringsalternativen "
+"*curved* eller *Parallel* på fliken :guilabel:`Placement`. Du kan ange "
+"symbolens position och välja |unchecked| :guilabel:`Reverse direction`."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:372
 msgid ""
@@ -800,10 +795,10 @@ msgid ""
 "``3`` decimal places will be used. Use the |checkbox| :guilabel:`Show plus "
 "sign` if you want to show the plus sign for positive numbers."
 msgstr ""
-"Använd alternativet :guilabel:`Formatted numbers` för att formatera "
-"numeriska texter. Du kan ställa in antalet :guilabel:`Decimaler`. Som "
-"standard kommer ``3`` decimaler att användas. Använd kryssrutan "
-":guilabel:`Visa plustecken` om du vill visa plustecknet för positiva tal."
+"Använd alternativet |unchecked| :guilabel:`Formatted numbers` för att "
+"formatera tal i texten. Du kan ange antalet :guilabel:`Decimal places`. Som "
+"standard används ``3`` decimaler. Markera |checkbox| :guilabel:`Show plus "
+"sign` om du vill visa plustecken för positiva tal."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:381
 msgid "Buffer tab"
@@ -848,12 +843,12 @@ msgid ""
 " Unchecking the option (while using totally transparent labels) will allow "
 "you to create outlined text labels."
 msgstr ""
-"|checkbox| :guilabel:`Färg buffertens fyllning`: Bufferten expanderar från "
-"etikettens kontur, så om alternativet är aktiverat fylls etikettens inre. "
-"Detta kan vara relevant när du använder delvis transparenta etiketter eller "
-"med icke-normala blandningslägen, vilket gör det möjligt att se bakom "
-"etikettens text. Om du avmarkerar alternativet (när du använder helt "
-"transparenta etiketter) kan du skapa konturerade textetiketter."
+"|checkbox| :guilabel:`Color buffer's fill`: Bufferten växer ut från "
+"etikettens kontur. Om alternativet är aktiverat fylls även etikettens inre. "
+"Det kan vara relevant när du använder delvis transparenta etiketter eller "
+"andra blandningslägen än det normala, eftersom innehållet bakom texten då "
+"kan synas. Om du avmarkerar alternativet och använder helt transparenta "
+"etiketter kan du skapa textetiketter med enbart konturer."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:401
 msgid "Define the buffer's :guilabel:`Opacity`"
@@ -883,9 +878,9 @@ msgid ""
 ":ref:`paint effects <draw_effects>` for improving text readability, eg "
 "through outer glows and blurs."
 msgstr ""
-"Check |unchecked| :guilabel:`Draw effects` för att lägga till avancerade "
-"|paintEffects| :ref:`paint effects <draw_effects>` för att förbättra textens"
-" läsbarhet, t.ex. genom yttre glöd och oskärpa."
+"Markera |unchecked| :guilabel:`Draw effects` för att lägga till avancerade "
+"|paintEffects| :ref:`målingseffekter <draw_effects>` som förbättrar textens "
+"läsbarhet, till exempel yttre glöd och oskärpa."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1174
 msgid "paintEffects"
@@ -903,9 +898,9 @@ msgid ""
 ":guilabel:`Shape` type. It can be:"
 msgstr ""
 "På fliken |labelbackground| :guilabel:`Background` kan du konfigurera en "
-"form som ligger under varje etikett. För att lägga till en bakgrund "
-"aktiverar du kryssrutan :guilabel:`Draw Background` och väljer typen "
-":guilabel:`Shape`. Den kan vara:"
+"form som ligger under varje etikett. Markera |unchecked| :guilabel:`Draw "
+"Background` för att lägga till en bakgrund och välj typ under "
+":guilabel:`Shape`. Du kan välja"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1154
 msgid "labelbackground"
@@ -934,7 +929,7 @@ msgid ""
 "or a :guilabel:`Marker Symbol` you can create or select from the "
 ":ref:`symbol library <vector_marker_symbols>`."
 msgstr ""
-"eller en :guilabel:`Markeringssymbol` som du kan skapa eller välja från "
+"eller en :guilabel:`Marker Symbol` som du kan skapa eller välja från "
 ":ref:`symbolbiblioteket <vector_marker_symbols>`."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:435
@@ -951,7 +946,7 @@ msgstr ""
 
 #: ../../docs/user_manual/style_library/label_settings.rst:440
 msgid "The :guilabel:`Size type` of the frame, which can be:"
-msgstr "Ramens :guilabel:`Storlekstyp`, som kan vara:"
+msgstr "Ramens :guilabel:`Size type` kan vara"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:442
 msgid ""
@@ -970,8 +965,8 @@ msgid ""
 "The :guilabel:`Size` of the frame in X and Y directions, using any "
 ":ref:`supported units <unit_selector>`"
 msgstr ""
-"Ramens :guilabel:`Storlek` i X- och Y-riktningarna, med hjälp av alla "
-":ref:`enheter som stöds <unit_selector>`"
+"Ramens :guilabel:`Size` i X- och Y-riktningen, i valfri :ref:`enhet som "
+"stöds <unit_selector>`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:447
 msgid ""
@@ -1001,14 +996,14 @@ msgstr ""
 
 #: ../../docs/user_manual/style_library/label_settings.rst:453
 msgid "An :guilabel:`Opacity` of the background"
-msgstr "En :guilabel:`Opacity` för bakgrunden"
+msgstr "Bakgrundens :guilabel:`Opacity`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:454
 msgid ""
 "A :guilabel:`Blend mode` to mix the background with the other items in the "
 "rendering (see :ref:`blend-modes`)."
 msgstr ""
-"En :guilabel:`Blend mode` för att blanda bakgrunden med de andra objekten i "
+"Ett :guilabel:`Blend mode` för att blanda bakgrunden med övriga objekt i "
 "renderingen (se :ref:`blend-modes`)."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:456
@@ -1028,8 +1023,8 @@ msgid ""
 "through outer glows and blurs."
 msgstr ""
 "|unchecked| :guilabel:`Draw effects` för att lägga till avancerade "
-"|paintEffects| :ref:`paint effects <draw_effects>` för att förbättra textens"
-" läsbarhet, t.ex. genom yttre glöd och oskärpa."
+"|paintEffects| :ref:`målningseffekter <draw_effects>` som förbättrar textens"
+" läsbarhet, till exempel yttre glöd och oskärpa."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:467
 msgid "Shadow tab"
@@ -1044,9 +1039,9 @@ msgid ""
 "To add a shadow to the text, enable the |labelshadow| :guilabel:`Shadow` tab"
 " and activate the |checkbox| :guilabel:`Draw drop shadow`. Then you can:"
 msgstr ""
-"För att lägga till en skugga till texten, aktivera fliken |labelshadow| "
-":guilabel:`Skugga` och aktivera kryssrutan |checkbox| :guilabel:`Rita "
-"släppskugga`. Då kan du göra:"
+"För att lägga till en skugga till texten aktiverar du fliken |labelshadow| "
+":guilabel:`Shadow` och markerar |checkbox| :guilabel:`Draw drop shadow`. Då "
+"kan du"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1168
 msgid "labelshadow"
@@ -1071,7 +1066,7 @@ msgstr ""
 
 #: ../../docs/user_manual/style_library/label_settings.rst:485
 msgid "The angle: clockwise, it depends on the underlying item orientation"
-msgstr "Vinkeln: medurs, det beror på det underliggande objektets orientering"
+msgstr "Vinkeln medurs, som beror på det underliggande objektets orientering"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:486
 msgid "The distance of offset from the item being shadowed"
@@ -1079,7 +1074,7 @@ msgstr "Förskjutningens avstånd från det objekt som skuggas"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:487
 msgid "The units of the offset"
-msgstr "Enheterna för offset"
+msgstr "Förskjutningens enheter"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:489
 msgid ""
@@ -1117,9 +1112,8 @@ msgid ""
 "will mix with the map components below them (more details at :ref:`blend-"
 "modes`)."
 msgstr ""
-"Använd alternativet :guilabel:`Blend mode` för att bestämma hur skuggan av "
-"din etikett ska blandas med kartkomponenterna under dem (mer information "
-"finns i :ref:`blend-modes`)."
+"Använd :guilabel:`Blend mode` för att bestämma hur etikettens skugga ska "
+"blandas med kartkomponenterna under den (se :ref:`blend-modes`)."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:523
 msgid "Configuring interaction with labels"
@@ -1130,8 +1124,8 @@ msgid ""
 "Other than the text formatting settings exposed above, you can also set how "
 "labels interact with each others or with the features."
 msgstr ""
-"Utöver de inställningar för textformatering som beskrivs ovan kan du också "
-"ställa in hur etiketter ska interagera med varandra eller med funktionerna."
+"Utöver inställningarna för textformatering ovan kan du ange hur etiketter "
+"ska samverka med varandra och med objekten."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:532
 msgid "Mask tab"
@@ -1201,15 +1195,15 @@ msgstr ":guilabel:`Opacity` för maskområdet runt etiketten"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:559
 msgid "a :guilabel:`Pen Join Style`"
-msgstr "a :guilabel:`Pen Join Style`"
+msgstr "en :guilabel:`Pen Join Style`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:560
 msgid ""
 ":ref:`paint effects <draw_effects>` through the |checkbox| :guilabel:`Draw "
 "effects` checkbox."
 msgstr ""
-":ref:`målningseffekter <draw_effects>` genom kryssrutan |checkbox| "
-":guilabel:`Rita effekter`."
+":ref:`målningseffekter <draw_effects>` via kryssrutan |checkbox| "
+":guilabel:`Draw effects`."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:563
 msgid ""
@@ -1231,24 +1225,23 @@ msgid ""
 "and the feature. If one of the two endings (either the label or the feature)"
 " is moved, the shape of the connector is recomputed."
 msgstr ""
-"En vanlig metod för att placera ut etiketter på en fullsatt karta är att "
-"använda **callouts** - etiketter som placeras utanför (eller förskjuts från)"
-" sin tillhörande funktion identifieras med en dynamisk linje som förbinder "
-"etiketten och funktionen. Om en av de två ändarna (antingen etiketten eller "
-"objektet) flyttas, beräknas formen på kopplingen på nytt."
+"Ett vanligt sätt att placera etiketter på en tät karta är att använda "
+"**hänvisningslinjer**. En dynamisk linje förbinder en etikett som placerats "
+"utanför eller förskjutits från sitt objekt med objektet. Om etiketten eller "
+"objektet flyttas beräknas linjens form på nytt."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:583
 msgid "Labels with various callouts settings"
-msgstr "Etiketter med olika inställningar för callouts"
+msgstr "Etiketter med olika inställningar för hänvisningslinjer"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:585
 msgid ""
 "To add a callout to a label, enable the |labelcallout| :guilabel:`Callouts` "
 "tab and activate the |checkbox| :guilabel:`Draw callouts`. Then you can:"
 msgstr ""
-"Om du vill lägga till en bildtext på en etikett aktiverar du fliken "
-"|labelcallout| :guilabel:`Callouts` och kryssrutan |checkbox| "
-":guilabel:`Draw callouts`. Då kan du göra det:"
+"För att lägga till en hänvisningslinje till en etikett aktiverar du fliken "
+"|labelcallout| :guilabel:`Callouts` och markerar |checkbox| :guilabel:`Draw "
+"callouts`. Då kan du"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1158
 msgid "labelcallout"
@@ -1256,15 +1249,15 @@ msgstr "labelcallout"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:588
 msgid "Select the :guilabel:`Style` of connector, one of:"
-msgstr "Välj :guilabel:`Style` av kontaktdon, en av:"
+msgstr "Välj linjens :guilabel:`Style` bland följande alternativ"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:590
 msgid ":guilabel:`Simple lines`: a straight line, the shortest path"
-msgstr ":guilabel:`Enkla linjer`: en rak linje, den kortaste vägen"
+msgstr ":guilabel:`Simple lines`: en rak linje som visar den kortaste vägen"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:591
 msgid ":guilabel:`Manhattan style`: a 90° broken line"
-msgstr ":guilabel:`Manhattan style`: en 90° bruten linje"
+msgstr ":guilabel:`Manhattan style`: en bruten linje med 90° vinkel"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:592
 msgid ":guilabel:`Curved lines`: a curved line"
@@ -1276,19 +1269,19 @@ msgid ""
 "the feature. It can have rounded corners."
 msgstr ""
 ":guilabel:`Balloons`: en pratbubbla som omger etiketten och pekar på "
-"funktionen. Den kan ha rundade hörn."
+"objektet. Den kan ha rundade hörn."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:596
 msgid ""
 "Set the properties of the callout. The following table shows the different "
 "properties, with description and compatible connector style."
 msgstr ""
-"Ställ in egenskaperna för callouten. I följande tabell visas de olika "
-"egenskaperna, med beskrivning och kompatibel anslutningstyp."
+"Ställ in hänvisningslinjens egenskaper. Tabellen nedan beskriver de olika "
+"egenskaperna och vilka linjestilar de fungerar med."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:600
 msgid "Label callout properties"
-msgstr "Egenskaper för etikettutrop"
+msgstr "Egenskaper för etikettens hänvisningslinje"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:605
 msgid "Property"
@@ -1296,7 +1289,7 @@ msgstr "Egenskap"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:605
 msgid "Style of callout"
-msgstr "Typ av bildtext"
+msgstr "Typ av hänvisningslinje"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:605
 msgid "Description"
@@ -1309,7 +1302,7 @@ msgstr ":guilabel:`Fyllnadsstil`"
 #: ../../docs/user_manual/style_library/label_settings.rst:607
 #: ../../docs/user_manual/style_library/label_settings.rst:655
 msgid "Balloons"
-msgstr "Ballonger"
+msgstr "Pratbubblor"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:607
 msgid ""
@@ -1317,9 +1310,9 @@ msgid ""
 "including layer effects, data-defined settings, ... for drawing the balloon "
 "shape."
 msgstr ""
-"En :ref:`fill-symbol <vector_fill_symbols>` med fullständiga "
-"visningsmöjligheter, inklusive lagereffekter, datadefinierade inställningar,"
-" ... för att rita ballongformen."
+"En :ref:`fyllnadssymbol <vector_fill_symbols>` med alla visningsmöjligheter,"
+" inklusive lagereffekter och datadefinierade inställningar, för att rita "
+"pratbubblans form."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:610
 msgid ":guilabel:`Corner radius`"
@@ -1331,13 +1324,12 @@ msgstr "Hörnradie för pratbubblan"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:612
 msgid ":guilabel:`Wedge width`"
-msgstr ":guilabel:`Kantbredd`"
+msgstr ":guilabel:`Wedge width`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:612
 msgid ""
 "Sets how large the bubble speech connection with feature's pointer should be"
-msgstr ""
-"Ställer in hur stor bubblan talanslutning med funktionens pekare ska vara"
+msgstr "Anger bredden på spetsen som förbinder pratbubblan med objektet"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:614
 msgid ":guilabel:`Margins`"
@@ -1354,7 +1346,7 @@ msgstr ":guilabel:`Linjestil`"
 #: ../../docs/user_manual/style_library/label_settings.rst:616
 #: ../../docs/user_manual/style_library/label_settings.rst:625
 msgid "All but balloons"
-msgstr "Allt utom ballonger"
+msgstr "Alla utom pratbubblor"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:616
 msgid ""
@@ -1362,9 +1354,9 @@ msgid ""
 "including layer effects, data-defined settings, ... for drawing the "
 "connector line."
 msgstr ""
-"En :ref:`linjesymbol <vector_line_symbols>` med fullständiga "
-"visningsmöjligheter, inklusive lagereffekter, datadefinierade inställningar,"
-" ... för att rita anslutningslinjen."
+"En :ref:`linjesymbol <vector_line_symbols>` med alla visningsmöjligheter, "
+"inklusive lagereffekter och datadefinierade inställningar, för att rita "
+"förbindelselinjen."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:619
 msgid ":guilabel:`Curvature`"
@@ -1388,9 +1380,9 @@ msgid ""
 ":guilabel:`Clockwise`, :guilabel:`Counter-clockwise`, or "
 ":guilabel:`Automatic` (determining an optimal orientation for each label)."
 msgstr ""
-"Orientering, med början från etiketten till objektet. Den kan vara "
-":guilabel:`Medurs`, :guilabel:`Moturs` eller :guilabel:`Automatisk` "
-"(bestämmer en optimal orientering för varje etikett)."
+"Riktning från etiketten mot objektet. Den kan vara :guilabel:`Clockwise`, "
+":guilabel:`Counter-clockwise` eller :guilabel:`Automatic` (som avgör lämplig"
+" riktning för varje etikett)."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:625
 msgid ":guilabel:`Minimum length`"
@@ -1398,11 +1390,11 @@ msgstr ":guilabel:`Minsta längd`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:625
 msgid "Minimum length of the connector line"
-msgstr "Minsta längd på anslutningsledningen"
+msgstr "Förbindelselinjens minsta längd"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:627
 msgid ":guilabel:`Draw lines to all feature parts`"
-msgstr ":guilabel:`Rita linjer till alla delar av funktionen`"
+msgstr ":guilabel:`Draw lines to all feature parts`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:627
 msgid ""
@@ -1414,7 +1406,7 @@ msgstr ""
 
 #: ../../docs/user_manual/style_library/label_settings.rst:630
 msgid ":guilabel:`Label anchor point`"
-msgstr ":guilabel:`Labelns ankarpunkt`"
+msgstr ":guilabel:`Label anchor point`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:630
 msgid ""
@@ -1447,19 +1439,19 @@ msgstr ""
 
 #: ../../docs/user_manual/style_library/label_settings.rst:640
 msgid ":guilabel:`Offset from label area`"
-msgstr ":guilabel:`Offset från etikettområdet`"
+msgstr ":guilabel:`Offset from label area`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:640
 msgid ""
 "Controls the distance from the label anchor point (where the callout line "
 "ends). This avoids drawing lines right up against the text."
 msgstr ""
-"Styr avståndet från etikettens ankarpunkt (där callout-linjen slutar). På så"
-" sätt undviker man att dra linjer rakt upp mot texten."
+"Styr avståndet från etikettens ankarpunkt där hänvisningslinjen slutar. Då "
+"undviker du att dra linjer ända fram till texten."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:643
 msgid ":guilabel:`Offset from feature`"
-msgstr ":guilabel:`Offset från funktion`"
+msgstr ":guilabel:`Offset from feature`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:643
 #: ../../docs/user_manual/style_library/label_settings.rst:659
@@ -1472,13 +1464,13 @@ msgid ""
 "where callout lines end. E.g., this avoids drawing lines right up against "
 "the edges of the features."
 msgstr ""
-"Styr avståndet från objektet (eller dess ankarpunkt om det är en polygon) "
-"där callout-linjerna slutar. På så sätt undviker man t.ex. att dra linjer "
-"precis intill kanterna på objekten."
+"Styr avståndet från objektet, eller från dess ankarpunkt om det är en "
+"polygon, där hänvisningslinjerna slutar. Då undviker du till exempel att dra"
+" linjer precis intill objektens kanter."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:647
 msgid ":guilabel:`Feature anchor point`"
-msgstr ":guilabel:`Funktionens ankarpunkt`"
+msgstr ":guilabel:`Feature anchor point`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:647
 msgid ""
@@ -1488,7 +1480,7 @@ msgstr ""
 
 #: ../../docs/user_manual/style_library/label_settings.rst:649
 msgid ":guilabel:`Pole of inaccessibility`"
-msgstr ":guilabel:`Stolpe av otillgänglighet`"
+msgstr ":guilabel:`Pole of inaccessibility`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:650
 msgid ":guilabel:`Point on exterior`"
@@ -1508,9 +1500,9 @@ msgid ""
 "capabilities including layer effects, data-defined, ... for rendering a "
 "marker symbol below the endpoint of the balloon callout."
 msgstr ""
-"En :ref:`markörsymbol <vector_marker_symbols>` med fullständiga "
-"visningsfunktioner inklusive lagereffekter, datadefinierad, ... för att "
-"rendera en markörsymbol under ballongropens slutpunkt."
+"En :ref:`markörsymbol <vector_marker_symbols>` med alla visningsmöjligheter,"
+" inklusive lagereffekter och datadefinierade inställningar, för att visa en "
+"markör under pratbubblans slutpunkt."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:659
 msgid ":guilabel:`Blend mode`"
@@ -1518,7 +1510,7 @@ msgstr ":guilabel:`Blandningsläge`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:659
 msgid "Controls the :ref:`blending <blend-modes>` of the callout."
-msgstr "Styr :ref:`blending <blend-modes>` för utropet."
+msgstr "Styr :ref:`blandningen <blend-modes>` för hänvisningslinjen."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:663
 msgid ""
@@ -1532,16 +1524,15 @@ msgid ""
 " can be held during the movement. This will snap the point in a way that the"
 " angle between the two callout points increments by 15 degrees."
 msgstr ""
-"Under gruppen :guilabel:`Datadefinierad placering` kan koordinaterna för "
-"punkterna :guilabel:`Origin` (på etikett-sidan) och/eller "
-":guilabel:`Destination` (på feature-sidan) för callouten kontrolleras. "
-"Callouts kan också styras manuellt med hjälp av verktyget |moveLabel| "
-":sup:`Move Label, Diagram or Callout` i :ref:`Labeling Toolbar "
-"<label_toolbar>`. Start- och slutpunkterna för varje callout kan flyttas på "
-"detta sätt. Noderna bör vara markerade när muspekaren är i närheten. Om det "
-"behövs kan :kbd:`Shift`-tangenten hållas nedtryckt under förflyttningen. Då "
-"snäpps punkten på ett sådant sätt att vinkeln mellan de två callout-"
-"punkterna ökar med 15 grader."
+"Under :guilabel:`Data defined placement` kan du styra koordinaterna för "
+":guilabel:`Origin` på etikettsidan och/eller :guilabel:`Destination` på "
+"objektsidan. Du kan också styra hänvisningslinjer manuellt med verktyget "
+"|moveLabel| :sup:`Move Label, Diagram or Callout` i "
+":ref:`etikettverktygsfältet <label_toolbar>`. Då kan du flytta linjens "
+"start- och slutpunkt. Noderna bör markeras när muspekaren är nära dem. Om "
+"det behövs kan du hålla ned :kbd:`Shift` medan du flyttar en punkt. Då "
+"fäster punkten så att vinkeln mellan de två punkterna ändras i steg om 15 "
+"grader."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1170
 msgid "moveLabel"
@@ -1583,9 +1574,9 @@ msgid ""
 "relationship with the point feature, following ideal cartographic placement "
 "rules. Labels can be placed:"
 msgstr ""
-":guilabel:`Cartographic`: Punktetiketter genereras med ett bättre visuellt "
-"förhållande till punktfunktionen, enligt idealiska kartografiska "
-"placeringsregler. Etiketter kan placeras:"
+":guilabel:`Cartographic`: Punktetiketter placeras i ett bättre visuellt "
+"förhållande till punktobjektet enligt vedertagna kartografiska "
+"placeringsregler. Etiketterna kan placeras"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:695
 msgid ""
@@ -1596,13 +1587,12 @@ msgid ""
 " it's set by a data defined size or when using different symbols in a "
 ":ref:`categorized <categorized_renderer>` renderer."
 msgstr ""
-"på ett inställt :guilabel:`Distance` i :ref:`supported units "
-"<unit_selector>`, antingen från själva punktfunktionen eller från gränserna "
-"för den symbol som används för att representera funktionen (inställd i "
-":guilabel:`Distance offset from`). Det senare alternativet är särskilt "
-"användbart när symbolstorleken inte är fast, t.ex. om den är inställd på en "
-"datadefinierad storlek eller när olika symboler används i en "
-":ref:`categorized <categorized_renderer>`-renderare."
+"på ett angivet :guilabel:`Distance` i valfri :ref:`enhet som stöds "
+"<unit_selector>`, antingen från själva punktobjektet eller från gränsen för "
+"symbolen som visar objektet (välj under :guilabel:`Distance offset from`). "
+"Det senare är särskilt användbart när symbolstorleken varierar, till exempel"
+" vid datadefinierad storlek eller när olika symboler används i en "
+":ref:`kategoriserad <categorized_renderer>` renderare."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:701
 msgid ""
@@ -1613,13 +1603,10 @@ msgid ""
 "labels more effectively, especially on busy maps, ensuring they fit neatly "
 "around their corresponding features."
 msgstr ""
-"inom ett :guilabel:`Maximum Distance` från objektet, vilket är en valfri "
-"inställning som gör att du kan styra hur långt en etikett kan placeras från "
-"objektet som den märker. Detta fungerar tillsammans med inställningen "
-":guilabel:`Distance` för att skapa ett intervall för etikettplacering, "
-"vilket ger flexibilitet för att placera etiketter mer effektivt, särskilt på"
-" upptagna kartor, och se till att de passar snyggt runt sina motsvarande "
-"funktioner."
+"inom :guilabel:`Maximum Distance` från objektet. Den valfria inställningen "
+"styr hur långt från objektet dess etikett får placeras. Tillsammans med "
+":guilabel:`Distance` ger den ett intervall som gör det lättare att placera "
+"etiketterna väl, särskilt på kartor med många objekt."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:706
 msgid ""
@@ -1634,7 +1621,7 @@ msgid ""
 ":guilabel:`Prefer closer labels`: By default, labels are kept close to the "
 "feature."
 msgstr ""
-":guilabel:`Företräda närmare etiketter`: Som standard hålls etiketter nära "
+":guilabel:`Prefer closer labels`: Som standard placeras etiketterna nära "
 "objektet."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:710
@@ -1644,11 +1631,11 @@ msgid ""
 "away from the feature. The label only moves to other positions if there's no"
 " room within the maximum distance at your preferred position."
 msgstr ""
-":guilabel:`Företräda positionsordning`: Etiketten försöker hålla sig i en "
-"viss position (t.ex. längst upp till vänster eller längst upp till höger), "
-"även om den är lite längre bort från funktionen. Etiketten flyttas bara till"
-" andra positioner om det inte finns plats inom det maximala avståndet på din"
-" föredragna position."
+":guilabel:`Prefer position ordering`: Etiketten försöker hålla sig till en "
+"viss position, till exempel övre vänstra eller övre högra hörnet, även om "
+"den då hamnar något längre från objektet. Den flyttas till en annan position"
+" bara om det inte finns plats inom det maximala avståndet vid den föredragna"
+" positionen."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:714
 msgid ""
@@ -1659,12 +1646,11 @@ msgid ""
 "<https://www.researchgate.net/publication/44463780_Making_maps_a_visual_guide_to_map_design_for_GIS_John_Krygier_Denis_Wood>`_"
 " and other cartographic textbooks, is as follows:"
 msgstr ""
-"efter en :guilabel:`Position priority` som dikterar placeringskandidater för"
-" att förankra etiketter runt och (centrerat) över punktfunktionen, och den "
-"ordning i vilken positionerna testas. Standardordningen, som baseras på "
-"`riktlinjer från Krygier och Wood (2011) "
+"enligt :guilabel:`Position priority`, som anger möjliga positioner runt och "
+"centrerat över punktobjektet samt i vilken ordning de prövas. "
+"Standardordningen bygger på `riktlinjer från Krygier och Wood (2011) "
 "<https://www.researchgate.net/publication/44463780_Making_maps_a_visual_guide_to_map_design_for_GIS_John_Krygier_Denis_Wood>`_"
-" och andra kartografiska läroböcker, är följande:"
+" och andra kartografiska läroböcker och är följande:"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:721
 msgid "top right"
@@ -1705,11 +1691,10 @@ msgid ""
 "only certain placements to be used, for certain features only, so e.g., for "
 "coastal features you can prevent labels being placed over the land."
 msgstr ""
-"Med hjälp av knappen |dataDefine| :sup:`Data-defined override` kan du ange "
-"en kommaseparerad lista med placeringar i prioritetsordning. Detta gör det "
-"också möjligt att endast använda vissa placeringar, endast för vissa "
-"funktioner, så t.ex. för kustnära funktioner kan du förhindra att etiketter "
-"placeras över land."
+"Med knappen |dataDefine| :sup:`Data-defined override` kan du ange en "
+"kommaseparerad lista med positioner i prioritetsordning. Du kan också "
+"begränsa vilka positioner som används för vissa objekt. För kustnära objekt "
+"kan du till exempel undvika att etiketterna hamnar över land."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1144
 msgid "dataDefine"
@@ -1724,12 +1709,12 @@ msgid ""
 "clockwise from the \"top right\". The position can be constrained using the "
 "data-defined :guilabel:`Quadrant` option."
 msgstr ""
-":guilabel:`Around Point`: etiketter placeras i en cirkel runt objektet med "
-"en lika stor radie som anges i :guilabel:`Distance`. Dessutom kan du ställa "
-"in :guilabel:`Maximum Distance` från objektet för att styra hur långt en "
-"etikett kan placeras från objektet som den märker. Placeringsprioriteten är "
-"medurs från \"längst upp till höger\". Positionen kan begränsas med hjälp av"
-" det datadefinierade alternativet :guilabel:`Quadrant`."
+":guilabel:`Around Point`: Etiketterna placeras på en cirkel runt objektet "
+"med radien som anges i :guilabel:`Distance`. Du kan också ange "
+":guilabel:`Maximum Distance` för att styra hur långt från objektet dess "
+"etikett får placeras. Positionerna prioriteras medurs från övre högra "
+"hörnet. Du kan begränsa positionen med det datadefinierade alternativet "
+":guilabel:`Quadrant`."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:742
 msgid ""
@@ -1738,10 +1723,11 @@ msgid ""
 "the feature. You can use a data-defined :guilabel:`Quadrant` to constrain "
 "the placement and can assign a :guilabel:`Rotation` to the label."
 msgstr ""
-":guilabel:`Offset from Point`: etiketter placeras på ett :guilabel:`Offset "
-"X,Y`-avstånd från punktobjektet, i olika enheter, eller helst över objektet."
-" Du kan använda en datadefinierad :guilabel:`Quadrant` för att begränsa "
-"placeringen och du kan tilldela etiketten en :guilabel:`Rotation`."
+":guilabel:`Offset from Point`: Etiketterna placeras på avståndet "
+":guilabel:`Offset X,Y` från punktobjektet, i olika enheter, eller vid behov "
+"över objektet. Du kan använda det datadefinierade alternativet "
+":guilabel:`Quadrant` för att begränsa placeringen och ange en "
+":guilabel:`Rotation` för etiketten."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:751
 msgid "Placement for line layers"
@@ -1757,9 +1743,9 @@ msgid ""
 "representing the feature, with preference for placement over straighter "
 "portions of the line. You can define:"
 msgstr ""
-":guilabel:`Parallel`: ritar etiketten parallellt med en generaliserad linje "
-"som representerar objektet, med preferens för placering över rakare delar av"
-" linjen. Du kan definiera:"
+":guilabel:`Parallel`: Ritar etiketten parallellt med en generaliserad linje "
+"som visar objektet och föredrar placering vid rakare delar av linjen. Du kan"
+" ange"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:759
 msgid ""
@@ -1769,15 +1755,14 @@ msgid ""
 "select several options at once. In that case, QGIS will look for the optimal"
 " label position."
 msgstr ""
-":guilabel:`Tillåtna positioner`: :guilabel:`Above line`, :guilabel:`On "
-"line`, :guilabel:`Below line` och :guilabel:`Line orientation dependent "
-"position` (placerar etiketten till vänster eller höger om linjen). Det är "
-"möjligt att välja flera alternativ samtidigt. I så fall kommer QGIS att leta"
-" efter den optimala etikettpositionen."
+":guilabel:`Allowed positions`: :guilabel:`Above line`, :guilabel:`On line`, "
+":guilabel:`Below line` och :guilabel:`Line orientation dependent position` "
+"(placerar etiketten till vänster eller höger om linjen). Du kan välja flera "
+"alternativ samtidigt. QGIS söker då efter den bästa etikettpositionen."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:764
 msgid ":guilabel:`Distance` between the label and the line"
-msgstr ":guilabel:`Avståndet` mellan etiketten och linjen"
+msgstr ":guilabel:`Distance` mellan etiketten och linjen"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:765
 msgid ""
@@ -1796,8 +1781,7 @@ msgid ""
 ":guilabel:`Horizontal`: draws labels horizontally along the length of the "
 "line feature."
 msgstr ""
-":guilabel:`Horizontal`: ritar etiketter horisontellt längs längden på "
-"linjefunktionen."
+":guilabel:`Horizontal`: Ritar etiketterna horisontellt längs linjeobjektet."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:777
 msgid "Label placement examples for lines"
@@ -1815,8 +1799,8 @@ msgid ""
 "and ``Inches``."
 msgstr ""
 ":guilabel:`Repeating Labels` :guilabel:`Distance` för att visa etiketten "
-"flera gånger över längden på objektet. Avståndet kan anges i ``Millimeter``,"
-" ``Punkter``, ``Pixlar``, ``Meter i skala``, ``Kartenheter`` och ``Tum``."
+"flera gånger längs objektet. Avståndet kan anges i ``Millimeters``, "
+"``Points``, ``Pixels``, ``Meters at scale``, ``Map Units`` och ``Inches``."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:785
 msgid ""
@@ -1825,19 +1809,18 @@ msgid ""
 "past the end (or start) of line features. Increasing this value can allow "
 "for labels to be shown for shorter line features."
 msgstr ""
-"En :guilabel:`Label Overrun` :guilabel:`Distance` (inte tillgänglig för "
-"horisontellt läge): anger det maximala tillåtna avståndet som en etikett får"
-" passera förbi slutet (eller början) av linjefunktionerna. Om detta värde "
-"ökas kan etiketter visas för kortare linjefunktioner."
+"Med :guilabel:`Label Overrun` :guilabel:`Distance` (inte tillgängligt i "
+"horisontellt läge) anger du hur långt en etikett får sträcka sig förbi "
+"slutet eller början av ett linjeobjekt. Ett högre värde gör att även kortare"
+" linjeobjekt kan få etiketter."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:789
 msgid ""
 ":guilabel:`Label Anchoring`: controls the placement of the labels along the "
 "line feature they refer to. Click on :guilabel:`Settings ...` to choose:"
 msgstr ""
-":guilabel:`Label Anchoring`: styr placeringen av etiketterna längs den "
-"linjefunktion som de hänvisar till. Klicka på :guilabel:`Settings ...` för "
-"att välja:"
+":guilabel:`Label Anchoring`: Styr placeringen av etiketterna längs det "
+"linjeobjekt de avser. Klicka på :guilabel:`Settings ...` för att välja"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:792
 msgid ""
@@ -1849,7 +1832,7 @@ msgstr ""
 
 #: ../../docs/user_manual/style_library/label_settings.rst:795
 msgid "|labelAnchorCenter| :guilabel:`Center of Line`"
-msgstr "|labelAnchorCenter| :guilabel:`Linjens mittpunkt`"
+msgstr "|labelAnchorCenter| :guilabel:`Center of Line`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1146
 msgid "labelAnchorCenter"
@@ -1857,7 +1840,7 @@ msgstr "labelAnchorCenter"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:796
 msgid "|labelAnchorStart| :guilabel:`Start of Line`"
-msgstr "|labelAnchorStart| :guilabel:`Start på linjen`"
+msgstr "|labelAnchorStart| :guilabel:`Start of Line`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1152
 msgid "labelAnchorStart"
@@ -1865,7 +1848,7 @@ msgstr "labelAnchorStart"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:797
 msgid "|labelAnchorEnd| :guilabel:`End of Line`"
-msgstr "|labelAnchorEnd| :guilabel:`Slutet på linjen`"
+msgstr "|labelAnchorEnd| :guilabel:`End of Line`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1150
 msgid "labelAnchorEnd"
@@ -1904,24 +1887,24 @@ msgid ""
 "For labels anchored near the start of the line (0-25%), the anchor placement"
 " will be the **start** of the label text"
 msgstr ""
-"För etiketter som är förankrade nära början av raden (0-25%) kommer "
-"förankringsplatsen att vara **starten** av etiketttexten"
+"För etiketter som förankras nära linjens början (0–25 %) placeras "
+"förankringspunkten vid etiketttextens **början**"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:809
 msgid ""
 "For labels anchored near the end of the line (75-100%), the anchor placement"
 " will be the **end** of the label text"
 msgstr ""
-"För etiketter som är förankrade nära slutet av raden (75-100%) kommer "
-"förankringsplatsen att vara **slutet** av etikettexten"
+"För etiketter som förankras nära linjens slut (75–100 %) placeras "
+"förankringspunkten vid etiketttextens **slut**"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:811
 msgid ""
 "For labels anchored near the center of the line (25-75%), the anchor "
 "placement will be the **center** of the label text"
 msgstr ""
-"För etiketter som är förankrade nära mitten av raden (25-75%) kommer "
-"förankringsplatsen att vara **centrum** av etikettexten"
+"För etiketter som förankras nära linjens mitt (25–75 %) placeras "
+"förankringspunkten vid etiketttextens **mitt**"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:813
 msgid ""
@@ -1929,10 +1912,9 @@ msgid ""
 "treat the label anchor only as a hint for the label placement. By choosing "
 ":guilabel:`Strict`, labels are placed exactly on the label anchor."
 msgstr ""
-":guilabel:`Placement Behavior`: använd :guilabel:`Preferred Placement Hint` "
-"för att behandla etikettankaret endast som en ledtråd för "
-"etikettplaceringen. Genom att välja :guilabel:`Strict` placeras etiketter "
-"exakt på etikettankaret."
+":guilabel:`Placement Behavior`: Med :guilabel:`Preferred Placement Hint` "
+"används etikettens ankarpunkt bara som vägledning för placeringen. Med "
+":guilabel:`Strict` placeras etiketterna exakt vid ankarpunkten."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:820
 msgid "Placement for polygon layers"
@@ -1966,7 +1948,7 @@ msgstr ""
 
 #: ../../docs/user_manual/style_library/label_settings.rst:839
 msgid "force the centroid point to lay inside their polygon"
-msgstr "tvinga centroidpunkten att ligga inom deras polygon"
+msgstr "tvinga centroidpunkten att ligga inuti respektive polygon"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:840
 msgid "place the label within a specific quadrant"
@@ -1974,7 +1956,7 @@ msgstr "placera etiketten inom en specifik kvadrant"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:841
 msgid "assign a rotation"
-msgstr "tilldela en rotation"
+msgstr "ange en rotation"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:842
 msgid ""
@@ -1983,11 +1965,9 @@ msgid ""
 "makes possible to either allow outside labels, prevent outside labels, or "
 "force outside labels on a feature-by-feature basis."
 msgstr ""
-":guilabel:`Tillåt placering av etiketter utanför polygoner` när det inte är "
-"möjligt att placera dem inuti polygonen. Tack vare datadefinierade "
-"egenskaper är det möjligt att antingen tillåta externa etiketter, förhindra "
-"externa etiketter eller tvinga fram externa etiketter för varje enskild "
-"funktion."
+":guilabel:`Allow placing labels outside of polygons` när det inte går att "
+"placera etiketterna inuti polygonen. Med datadefinierade egenskaper kan du "
+"för varje objekt tillåta, förhindra eller kräva placering utanför polygonen."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:847
 msgid ""
@@ -1997,11 +1977,11 @@ msgid ""
 ":guilabel:`visible polygon` or the :guilabel:`whole polygon`, and whether to"
 " force the centroid point inside the polygon."
 msgstr ""
-":guilabel:`Around Centroid`: placerar etiketten inom ett förinställt avstånd"
-" runt centroiden, med en preferens för placering direkt över centroiden. "
-"Återigen kan du definiera om centroiden är den i :guilabel:`visible polygon`"
-" eller :guilabel:`whole polygon`, och om du vill tvinga centroidpunkten "
-"inuti polygonen."
+":guilabel:`Around Centroid`: Placerar etiketten inom ett förinställt avstånd"
+" från centroiden och föredrar placering direkt över den. Du kan ange om "
+"centroiden ska beräknas för :guilabel:`visible polygon` eller "
+":guilabel:`whole polygon` och om centroidpunkten måste ligga inuti "
+"polygonen."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:853
 msgid ""
@@ -2010,10 +1990,9 @@ msgid ""
 " polygon. It's possible to :guilabel:`Allow placing labels outside of "
 "polygons`."
 msgstr ""
-":guilabel:`Horizontal`: placerar en horisontell etikett på bästa möjliga "
-"plats inuti polygonen. Den föredragna placeringen är längre från polygonens "
-"kanter. Det är möjligt att :guilabel:`Allow placing labels outside of "
-"polygons`."
+":guilabel:`Horizontal`: Placerar en horisontell etikett på bästa möjliga "
+"plats inuti polygonen, helst långt från kanterna. Du kan välja "
+":guilabel:`Allow placing labels outside of polygons`."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:857
 msgid ""
@@ -2022,10 +2001,10 @@ msgid ""
 "preferred placement is further from the edges of the polygon. It's possible "
 "to :guilabel:`Allow placing labels outside of polygons`."
 msgstr ""
-":guilabel:`Free (Angled)`: placerar en roterad etikett inuti polygonen i "
-"bästa möjliga position. Rotationen respekterar polygonens orientering och "
-"den föredragna placeringen är längre från polygonens kanter. Det är möjligt "
-"att :guilabel:`Allow placing labels outside of polygons`."
+":guilabel:`Free (Angled)`: Placerar en roterad etikett på bästa möjliga "
+"plats inuti polygonen. Rotationens riktning följer polygonens orientering "
+"och placering långt från kanterna föredras. Du kan välja :guilabel:`Allow "
+"placing labels outside of polygons`."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:862
 msgid ""
@@ -2033,9 +2012,9 @@ msgid ""
 "representing the polygon boundary, with preference for straighter portions "
 "of the perimeter. You can define:"
 msgstr ""
-":guilabel:`Using Perimeter`: ritar etiketten parallellt med en generaliserad"
-" linje som representerar polygongränsen, med preferens för rakare delar av "
-"omkretsen. Du kan definiera:"
+":guilabel:`Using Perimeter`: Ritar etiketten parallellt med en generaliserad"
+" linje som visar polygonens gräns och föredrar rakare delar av omkretsen. Du"
+" kan ange"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:866
 msgid ""
@@ -2053,7 +2032,7 @@ msgstr ""
 
 #: ../../docs/user_manual/style_library/label_settings.rst:871
 msgid ":guilabel:`Distance` between the label and the polygon's outline"
-msgstr ":guilabel:`Avståndet` mellan etiketten och polygonens kontur"
+msgstr ":guilabel:`Distance` mellan etiketten och polygonens kontur"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:872
 msgid ""
@@ -2071,10 +2050,10 @@ msgid ""
 ":guilabel:`Maximum angle between curved characters polygon`, either inside "
 "or outside."
 msgstr ""
-":guilabel:`Using Perimeter (Curved)`: ritar etiketten så att den följer "
-"krökningen i polygonens gräns. Förutom de parametrar som är tillgängliga i "
-"läget :guilabel:`Using Perimeter` kan du ställa in :guilabel:`Maximala "
-"vinkeln mellan polygonens krökta tecken`, antingen inuti eller utanför."
+":guilabel:`Using Perimeter (Curved)`: Ritar etiketten så att den följer "
+"krökningen i polygonens gräns. Utöver parametrarna i läget :guilabel:`Using "
+"Perimeter` kan du ange :guilabel:`Maximum angle between curved characters "
+"polygon` för insidan eller utsidan."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:881
 msgid ""
@@ -2142,11 +2121,12 @@ msgstr ""
 "eller servicevägar kan ge många identiska etiketter nära varandra. När "
 "alternativet är aktivt förhindras etiketter med exakt samma text "
 "(skiftlägeskänsligt) från att placeras närmare varandra än minimiavståndet "
-"som anges i inställningarna."
+"som anges i inställningarna. Inställningen gäller över lagergränserna, så "
+"identisk text från alla lager räknas med."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:914
 msgid "Geometry Generator"
-msgstr "Geometri-generator"
+msgstr "Geometrigenerator"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:916
 msgid ""
@@ -2172,7 +2152,7 @@ msgstr "Markera alternativet |checkbox| :guilabel:`Geometrigenerator`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:924
 msgid "Enter the expression generating the geometry to rely on"
-msgstr "Ange det uttryck som genererar geometrin att förlita sig på"
+msgstr "Ange uttrycket som genererar geometrin du vill använda"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:925
 msgid ""
@@ -2213,23 +2193,22 @@ msgid ""
 "Combined with the curved placement mode, creates a circular label around a "
 "point feature::"
 msgstr ""
-"I kombination med läget för böjd placering skapas en cirkulär etikett runt "
-"en punktfunktion::"
+"I kombination med böjd placering skapar detta en cirkulär etikett runt ett "
+"punktobjekt::"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:938
 msgid "Add a label at the start and the end of a line feature::"
-msgstr "Lägg till en etikett i början och slutet av en radfunktion::"
+msgstr "Lägg till en etikett i början och slutet av ett linjeobjekt::"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:941
 msgid ""
 "Rely on a smoothed line of a river to get more room for label placement::"
 msgstr ""
-"Förlita dig på en utjämnad linje av en flod för att få mer utrymme för "
-"etikettplacering::"
+"Använd en utjämnad flodlinje för att få mer utrymme för etikettplacering::"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:946
 msgid "Data Defined"
-msgstr "Data definierad"
+msgstr "Datadefinierade inställningar"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:948
 msgid ""
@@ -2237,9 +2216,9 @@ msgid ""
 "placement, on a feature-by-feature basis. It relies on their attributes or "
 "an expression to set:"
 msgstr ""
-"Gruppen :guilabel:`Data Defined` ger direkt kontroll över etiketternas "
-"placering, funktion för funktion. Den förlitar sig på deras attribut eller "
-"ett uttryck för att ställa in:"
+"Gruppen :guilabel:`Data Defined` ger direkt kontroll över varje objekts "
+"etikettplacering. Du använder objektets attribut eller ett uttryck för att "
+"ange"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:952
 msgid "the :guilabel:`X` and :guilabel:`Y` coordinate"
@@ -2247,7 +2226,7 @@ msgstr "koordinaterna :guilabel:`X` och :guilabel:`Y`"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:953
 msgid "the text alignment over the custom position set above:"
-msgstr "textinriktningen över den anpassade positionen som anges ovan:"
+msgstr "textens justering vid den anpassade position som anges ovan"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:955
 msgid ":guilabel:`Horizontal`: it can be **Left**, **Center** or **Right**"
@@ -2304,8 +2283,8 @@ msgid ""
 "Data-defined rotation with polygon features is currently supported only with"
 " the :guilabel:`Around centroid` placement mode."
 msgstr ""
-"Datadefinierad rotation med polygonfunktioner stöds för närvarande endast "
-"med placeringsläget :guilabel:`Around centroid`."
+"Datadefinierad rotation för polygonobjekt stöds för närvarande bara i "
+"placeringsläget :guilabel:`Around centroid`."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:975
 msgid ""
@@ -2331,19 +2310,17 @@ msgid ""
 "for the same location, the item with the higher priority will be displayed "
 "and the others could be left out."
 msgstr ""
-"I avsnittet :guilabel:`Priority` kan du definiera placeringsprioriteten för "
-"varje etikett, dvs. om det finns olika diagram eller etiketter som är "
-"kandidater för samma plats, kommer objektet med den högsta prioriteten att "
-"visas och de andra kan utelämnas."
+"I avsnittet :guilabel:`Priority` anger du varje etiketts "
+"placeringsprioritet. Om flera diagram eller etiketter konkurrerar om samma "
+"plats visas det med högst prioritet och de andra kan utelämnas."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:991
 msgid ""
 "The priority rank is also used to evaluate whether a label could be omitted "
 "due to a greater weighted :ref:`obstacle feature <labels_obstacles>`."
 msgstr ""
-"Prioritetsrangordningen används också för att utvärdera om en etikett kan "
-"utelämnas på grund av en högre viktad :ref:`obstacle feature "
-"<labels_obstacles>`."
+"Prioriteten används också för att avgöra om en etikett ska utelämnas på "
+"grund av ett högre viktat :ref:`hinderobjekt <labels_obstacles>`."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:997
 msgid "Obstacles"
@@ -2354,9 +2331,8 @@ msgid ""
 "In some contexts (eg, high density labels, overlapping features...), the "
 "labels placement can result in labels being placed over unrelated features."
 msgstr ""
-"I vissa sammanhang (t.ex. etiketter med hög densitet, överlappande "
-"funktioner ...) kan etikettplaceringen leda till att etiketter placeras över"
-" orelaterade funktioner."
+"I vissa fall, till exempel när det finns många etiketter eller överlappande "
+"objekt, kan etiketter hamna ovanpå orelaterade objekt."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1002
 msgid ""
@@ -2364,8 +2340,8 @@ msgid ""
 "labels or diagrams. This can be controlled from the :guilabel:`Obstacles` "
 "section:"
 msgstr ""
-"Ett hinder är en funktion över vilken QGIS undviker att placera andra "
-"funktioners etiketter eller diagram. Detta kan styras från avsnittet "
+"Ett hinder är ett objekt som QGIS undviker att placera andra objekts "
+"etiketter eller diagram över. Du styr detta i avsnittet "
 ":guilabel:`Obstacles`:"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1005
@@ -2374,10 +2350,9 @@ msgid ""
 "decide that features of the layer should act as obstacles for any label and "
 "diagram (including items from other features in the same layer)."
 msgstr ""
-"Aktivera alternativet |checkbox| :guilabel:`Funktioner fungerar som hinder` "
-"för att bestämma att funktioner i lagret ska fungera som hinder för alla "
-"etiketter och diagram (inklusive objekt från andra funktioner i samma "
-"lager)."
+"Aktivera |checkbox| :guilabel:`Features act as obstacles` för att låta "
+"lagrets objekt fungera som hinder för alla etiketter och diagram, även för "
+"andra objekt i samma lager."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1009
 msgid ""
@@ -2385,9 +2360,9 @@ msgid ""
 "obstacles, using the |dataDefine| :sup:`Data-defined override` control next "
 "to the option."
 msgstr ""
-"I stället för hela lagret kan du välja en delmängd av funktioner som ska "
-"användas som hinder med hjälp av kontrollen |dataDefine| :sup:`Data-defined "
-"override` bredvid alternativet."
+"I stället för hela lagret kan du välja en delmängd av objekten som ska "
+"fungera som hinder med kontrollen |dataDefine| :sup:`Data-defined override` "
+"bredvid alternativet."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1013
 msgid "Use the :guilabel:`Settings` button to tweak the obstacle's weighting."
@@ -2402,10 +2377,10 @@ msgid ""
 "value can be placed over. Labels or diagrams with lower rank will be omitted"
 " if no other placement is possible."
 msgstr ""
-"För varje potentiell hinderfunktion kan du tilldela en :guilabel:`Obstacle "
-"weight`: alla :ref:`label <labels_priority>` eller :ref:`diagram "
-"<diagram_placement>` vars placeringsprioritet är större än detta värde kan "
-"placeras över. Etiketter eller diagram med lägre rang kommer att utelämnas "
+"För varje möjligt hinderobjekt kan du ange en :guilabel:`Obstacle weight`. "
+"En :ref:`etikett <labels_priority>` eller ett :ref:`diagram "
+"<diagram_placement>` med högre placeringsprioritet än detta värde kan "
+"placeras över objektet. Etiketter och diagram med lägre prioritet utelämnas "
 "om ingen annan placering är möjlig."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1021
@@ -2413,13 +2388,15 @@ msgid ""
 "This weighting can also be data-defined, so that within the same layer, "
 "certain features are more likely to be covered than others."
 msgstr ""
-"Denna viktning kan också vara datadefinierad, så att det inom samma lager är"
-" mer sannolikt att vissa funktioner täcks än andra."
+"Du kan också ange viktningen datadefinierat, så att vissa objekt i samma "
+"lager oftare får täckas än andra."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1023
 msgid ""
 "For polygon layers, you can choose the kind of obstacle the feature is:"
-msgstr "För polygonlager kan du välja vilken typ av hinder som funktionen är:"
+msgstr ""
+"För polygonlager kan du välja vilken del av objektet som ska fungera som "
+"hinder."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1025
 msgid ""
@@ -2427,9 +2404,8 @@ msgid ""
 "the polygon (prefers placing labels totally outside or just slightly inside "
 "the polygon)"
 msgstr ""
-"**over the feature's interior**: undviker att placera etiketter över "
-"polygonens inre (föredrar att placera etiketter helt utanför eller bara "
-"något innanför polygonen)"
+"**över objektets inre**: undviker att placera etiketter över polygonens inre"
+" och föredrar placering helt utanför eller bara något innanför polygonen"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1028
 msgid ""
@@ -2440,13 +2416,12 @@ msgid ""
 " impossible to avoid placing labels within these features, and it looks much"
 " better when placing them over the boundaries between features is avoided."
 msgstr ""
-"or **over the feature's boundary**: undviker att placera etiketter över "
-"polygonens gräns (föredrar att placera etiketter utanför eller helt inuti "
-"polygonen). Detta kan vara användbart för lager där funktionerna täcker hela"
-" området (administrativa enheter, kategoriska täckningar, ...). I detta fall"
-" är det omöjligt att undvika att placera etiketter inom dessa funktioner, "
-"och det ser mycket bättre ut när man undviker att placera dem över gränserna"
-" mellan funktionerna."
+"eller **över objektets gräns**: undviker att placera etiketter över "
+"polygonens gräns och föredrar placering utanför eller helt inuti polygonen. "
+"Det är användbart när objekten täcker hela området, till exempel "
+"administrativa enheter eller heltäckande kategorier. Då går det inte att "
+"undvika placering inuti objekten, och kartan blir tydligare om etiketterna "
+"inte korsar gränserna mellan dem."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1040
 msgid "Rendering tab"
@@ -2457,8 +2432,8 @@ msgid ""
 "In the |render| :guilabel:`Rendering` tab, you can tune when the labels can "
 "be rendered and their interaction with other labels and features."
 msgstr ""
-"På fliken |render| :guilabel:`Rendering` kan du ställa in när etiketterna "
-"ska renderas och hur de ska interagera med andra etiketter och funktioner."
+"På fliken |render| :guilabel:`Rendering` kan du ange när etiketterna ska "
+"återges och hur de ska samverka med andra etiketter och objekt."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1046
 msgid "Label options"
@@ -2484,11 +2459,10 @@ msgid ""
 "with a higher z-index are rendered on top of labels (from any layer) with "
 "lower z-index."
 msgstr ""
-":guilabel:`Label z-index` bestämmer i vilken ordning etiketter återges, både"
-" i förhållande till andra funktionsetiketter i lagret (med hjälp av "
-"datadefinierade åsidosättningsuttryck) och till etiketter från andra lager. "
-"Etiketter med ett högre z-index återges ovanpå etiketter (från vilket lager "
-"som helst) med lägre z-index."
+":guilabel:`Label z-index` bestämmer i vilken ordning etiketter återges i "
+"förhållande till andra objekts etiketter i samma lager, med datadefinierade "
+"uttryck, och till etiketter från andra lager. Etiketter med högre z-index "
+"återges ovanpå etiketter med lägre z-index från vilket lager som helst."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1058
 msgid ""
@@ -2535,12 +2509,11 @@ msgid ""
 "then the label may be placed horizontally just over the feature's center "
 "point."
 msgstr ""
-":guilabel:`Tillåt sämre reservplaceringar`: Som standard försöker QGIS att "
-"rendera etiketter på bästa möjliga plats, enligt dina inställningar. Markera"
-" detta läge för att tillåta funktioner att fallbacka till sämre "
-"placeringsalternativ när det inte finns något annat val, t.ex. när en linje "
-"är för kort för att passa en böjd etikettext kan etiketten placeras "
-"horisontellt precis över funktionens mittpunkt."
+":guilabel:`Allow inferior fallback placements`: Som standard försöker QGIS "
+"placera etiketterna så bra som möjligt enligt dina inställningar. Aktivera "
+"läget för att tillåta sämre placeringar när inga andra är möjliga. Om en "
+"linje till exempel är för kort för en böjd etikett kan etiketten placeras "
+"horisontellt över objektets mittpunkt."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1076
 msgid ""
@@ -2555,8 +2528,8 @@ msgid ""
 "Allow to :guilabel:`Show upside-down labels`: alternatives are **never**, "
 "**when rotation defined** or **always**."
 msgstr ""
-"Tillåt att :guilabel:`Visa upp-och-nedvända etiketter`: alternativen är "
-"**aldrig**, **när rotation definieras** eller **alltid**."
+"Med :guilabel:`Show upside-down labels` kan du välja **aldrig**, **när "
+"rotation är definierad** eller **alltid**."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1081
 msgid "**never** - default setting, screen readability is prioritized,"
@@ -2638,25 +2611,24 @@ msgid ""
 "guarantee that all features in the layer are labeled... not necessarily at "
 "their best rendering!"
 msgstr ""
-"Genom att tillåta både överlappande etiketter och alternativ för "
-"reservplaceringar garanteras att alla funktioner i lagret är märkta ... inte"
-" nödvändigtvis med sin bästa rendering!"
+"Om du tillåter både överlappande etiketter och reservplaceringar får alla "
+"objekt i lagret etiketter, även om placeringen inte alltid blir optimal!"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1116
 msgid "Feature options"
-msgstr "Alternativ för funktioner"
+msgstr "Objektalternativ"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1118
 msgid "Under :guilabel:`Feature options`:"
-msgstr "Under :guilabel:`Funktionsalternativ`:"
+msgstr "Under :guilabel:`Feature options`:"
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1120
 msgid ""
 "You can choose to :guilabel:`Label every part of a multi-part features` and "
 ":guilabel:`Limit number of features to be labeled to`."
 msgstr ""
-"Du kan välja att :guilabel:`Märka varje del av en flerdelad funktion` och "
-":guilabel:`Limitera antalet funktioner som ska märkas till`."
+"Du kan välja :guilabel:`Label every part of a multi-part features` och "
+":guilabel:`Limit number of features to be labeled to`."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1122
 msgid ""
@@ -2673,8 +2645,8 @@ msgid ""
 "For polygon features, you can also filter the labels to show according to "
 "whether they completely fit within their feature or not."
 msgstr ""
-"För polygonfunktioner kan du också filtrera de etiketter som ska visas "
-"beroende på om de passar helt inom funktionen eller inte."
+"För polygonobjekt kan du också filtrera vilka etiketter som visas efter om "
+"de ryms helt inom sina objekt."
 
 #: ../../docs/user_manual/style_library/label_settings.rst:1127
 msgid ""
@@ -2683,7 +2655,7 @@ msgid ""
 ":guilabel:`Distance` or :guilabel:`Repeat` options in the :ref:`Placement "
 "<labels_line_placement>` tab."
 msgstr ""
-"För linjefunktioner kan du välja att :guilabel:`Merge connected lines to "
-"avoid duplicate labels`, vilket ger en ganska luftig karta i kombination med"
-" alternativen :guilabel:`Distance` eller :guilabel:`Repeat` på fliken "
-":ref:`Placement <labels_line_placement>`."
+"För linjeobjekt kan du välja :guilabel:`Merge connected lines to avoid "
+"duplicate labels`. Tillsammans med :guilabel:`Distance` eller "
+":guilabel:`Repeat` på fliken :ref:`Placement <labels_line_placement>` ger "
+"det en luftigare karta."
