@@ -5,9 +5,9 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -94,6 +94,22 @@ msgid ""
 msgstr ""
 "Öppna QGIS-projektet från föregående lektion :file:`forest_inventory.qgs`. "
 "Du bör ha minst följande lager:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:27
+msgid ""
+"``forest_stands_2012`` (with a 50% transparency, green fill and darker green"
+" border lines)"
+msgstr ""
+"``forest_stands_2012`` (med 50 % genomskinlighet, grön fyllning och mörkare "
+"gröna kantlinjer)"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:29
+msgid "``systematic_plots_clip``"
+msgstr "``systematic_plots_clip``"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:30
+msgid "``rautjarvi_aerial``"
+msgstr "``rautjarvi_aerial``"
 
 #: ../../docs/training_manual/forestry/forest_maps.rst:32
 msgid "Save the project with a new name, :file:`map_creation.qgs`."
@@ -407,6 +423,10 @@ msgstr ""
 "``forest_stands_2012``. För att behålla det och ha en visualisering av det "
 "som bara visar montergränserna:"
 
+#: ../../docs/training_manual/forestry/forest_maps.rst:141
+msgid "Right click on ``forest_stands_2012`` and select :guilabel:`Duplicate`"
+msgstr "Högerklicka på ``forest_stands_2012`` och välj :guilabel:`Duplicate`"
+
 #: ../../docs/training_manual/forestry/forest_maps.rst:142
 msgid ""
 "You get a new layer named ``forest_stands_2012 copy`` that you can use to "
@@ -575,6 +595,19 @@ msgstr ""
 #: ../../docs/training_manual/forestry/forest_maps.rst:215
 msgid "Go back to the map, but don't close the :guilabel:`Print Layout`."
 msgstr "Gå tillbaka till kartan, men stäng inte :guilabel:`Print Layout`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:216
+msgid ""
+"Right click the ``forest_stands_2012`` layer and click on :guilabel:`Zoom to"
+" Layer Extent`."
+msgstr ""
+"Högerklicka på lagret ``forest_stands_2012`` och klicka på :guilabel:`Zoom "
+"to Layer Extent`."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:218
+msgid ""
+"Deactivate all layers except for ``basic_map`` and ``forest_stands_2012``."
+msgstr "Inaktivera alla lager utom ``basic_map`` och ``forest_stands_2012``."
 
 #: ../../docs/training_manual/forestry/forest_maps.rst:219
 msgid ""
@@ -837,6 +870,17 @@ msgstr "Välj det största kartelementet (``Map 0``)."
 msgid "In the list, check :guilabel:`Controlled by atlas`."
 msgstr "I listan, kontrollera :guilabel:`Kontrolleras av atlas`."
 
+#: ../../docs/training_manual/forestry/forest_maps.rst:326
+#, python-format
+msgid ""
+"And set the :guilabel:`Margin around feature` to ``10%``. The view extent "
+"will be 10% bigger than the polygons, which means that your detail maps will"
+" have a 10% overlap."
+msgstr ""
+"Ställ sedan in :guilabel:`Margin around feature` på ``10%``. Vyns utbredning"
+" blir 10 % större än polygonerna, vilket innebär att detaljkartorna "
+"överlappar varandra med 10 %."
+
 #: ../../docs/training_manual/forestry/forest_maps.rst:333
 msgid ""
 "Now you can use the preview tool for Atlas maps to review what your maps "
@@ -893,6 +937,10 @@ msgstr ""
 msgid "Go back to the map view."
 msgstr "Gå tillbaka till kartvyn."
 
+#: ../../docs/training_manual/forestry/forest_maps.rst:354
+msgid "Enable editing for the ``atlas_coverage`` layer."
+msgstr "Aktivera redigering för lagret ``atlas_coverage``."
+
 #: ../../docs/training_manual/forestry/forest_maps.rst:355
 msgid "Select the polygons that are selected (in yellow) in the image below."
 msgstr "Välj de polygoner som är markerade (i gult) i bilden nedan."
@@ -927,6 +975,10 @@ msgstr ""
 "första steget är att skapa dem, du kan t.ex. lägga till en zonkod för "
 "polygonområdena och ett fält med några kommentarer som fältteamen kan ta "
 "hänsyn till:"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:370
+msgid "Open the :guilabel:`Attribute table` for the ``atlas_coverage`` layer."
+msgstr "Öppna :guilabel:`Attribute table` för lagret ``atlas_coverage``."
 
 #: ../../docs/training_manual/forestry/forest_maps.rst:371
 msgid "Enable editing."
@@ -972,6 +1024,21 @@ msgstr ""
 "I rutan :guilabel:`Expression` skriver du ``'No remarks.'``. Detta kommer "
 "att ställa in alla standardvärden för alla polygoner."
 
+#: ../../docs/training_manual/forestry/forest_maps.rst:380
+msgid ""
+"The forest manager will have some information about the area that might be "
+"useful when visiting the area. For example, the existence of a bridge, a "
+"swamp or the location of a protected species. The ``atlas_coverage`` layer "
+"is probably in edit mode still, add the following text in the "
+":guilabel:`Remarks` field to the corresponding polygons (double click the "
+"cell to edit it):"
+msgstr ""
+"Skogsförvaltaren har information om området som kan vara användbar vid ett "
+"besök, till exempel var det finns en bro, ett kärr eller en skyddad art. "
+"Lagret ``atlas_coverage`` är troligen fortfarande i redigeringsläge. Lägg "
+"till följande text i fältet :guilabel:`Remarks` för motsvarande polygoner "
+"(dubbelklicka på cellen för att redigera den):"
+
 #: ../../docs/training_manual/forestry/forest_maps.rst:387
 msgid ""
 "For the :guilabel:`Zone` 2: ``Bridge to the North of plot 19. Siberian "
@@ -979,6 +1046,12 @@ msgid ""
 msgstr ""
 "För :guilabel:`Zone` 2: ``Bro norr om tomt 19. Sibirisk ekorre mellan p_13 "
 "och p_14.``"
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:389
+msgid ""
+"For the :guilabel:`Zone` 6: ``Difficult to transit in swamp to the North of "
+"the lake.``"
+msgstr "För :guilabel:`Zone` 6: ``Svårframkomligt kärr norr om sjön.``"
 
 #: ../../docs/training_manual/forestry/forest_maps.rst:390
 msgid ""
@@ -988,6 +1061,16 @@ msgstr "För :guilabel:`Zone` 7: ``Siberisk ekorre sydost om p_94.``"
 #: ../../docs/training_manual/forestry/forest_maps.rst:391
 msgid "Disable editing and save your edits."
 msgstr "Inaktivera redigering och spara dina ändringar."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:393
+msgid ""
+"Almost ready, now you have to tell the Atlas tool that you want some of the "
+"text labels to use the information from the ``atlas_coverage`` layer's "
+"attribute table."
+msgstr ""
+"Nu är det nästan klart. Du behöver tala om för atlasverktyget att vissa "
+"textetiketter ska använda informationen från attributtabellen för lagret "
+"``atlas_coverage``."
 
 #: ../../docs/training_manual/forestry/forest_maps.rst:396
 msgid "Go back to the :guilabel:`Print Layout`."
@@ -1025,6 +1108,18 @@ msgstr ""
 msgid "Click :guilabel:`OK`."
 msgstr "Klicka på :guilabel:`OK`."
 
+#: ../../docs/training_manual/forestry/forest_maps.rst:405
+msgid ""
+"The text inside the box in the :guilabel:`Item properties` should show "
+"``Detail map inventory zone: [% \"Zone\" %]``. Note that the ``[% \"Zone\" "
+"%]`` will be substituted by the value of the field ``Zone`` for the "
+"corresponding feature from the layer ``atlas_coverage``."
+msgstr ""
+"Texten i rutan under :guilabel:`Item properties` ska visa ``Detail map "
+"inventory zone: [% \"Zone\" %]``. Observera att ``[% \"Zone\" %]`` ersätts "
+"med värdet i fältet ``Zone`` för motsvarande objekt i lagret "
+"``atlas_coverage``."
+
 #: ../../docs/training_manual/forestry/forest_maps.rst:410
 msgid ""
 "Test the contents of the label by looking at the different Atlas preview "
@@ -1032,6 +1127,17 @@ msgid ""
 msgstr ""
 "Testa innehållet på etiketten genom att titta på de olika Atlas-"
 "förhandsgranskningskartorna."
+
+#: ../../docs/training_manual/forestry/forest_maps.rst:411
+msgid ""
+"Do the same for the labels with the text ``Remarks:`` using the field with "
+"the zone information. You can leave a break line before you enter the "
+"expression. You can see the result for the preview of zone 2 in the image "
+"below:"
+msgstr ""
+"Gör likadant för etiketterna med texten ``Remarks:`` och använd fältet med "
+"zoninformationen. Du kan lämna en radbrytning innan du anger uttrycket. "
+"Bilden nedan visar resultatet i förhandsvisningen av zon 2:"
 
 #: ../../docs/training_manual/forestry/forest_maps.rst:418
 msgid ""
