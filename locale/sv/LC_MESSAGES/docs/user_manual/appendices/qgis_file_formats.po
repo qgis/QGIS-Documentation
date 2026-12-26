@@ -36,11 +36,11 @@ msgstr ""
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:5
 msgid "Appendix C: QGIS File Formats"
-msgstr "Bilaga C: QGIS-filformat"
+msgstr "Bilaga C: QGIS filformat"
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:14
 msgid "QGS/QGZ - The QGIS Project File Format"
-msgstr "QGS/QGZ - QGIS-projektets filformat"
+msgstr "QGS/QGZ – QGIS projektfilformat"
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:16
 msgid ""
@@ -50,11 +50,10 @@ msgid ""
 "contain auxiliary data for the project. If there are no auxiliary data, the "
 "QGD file will be empty."
 msgstr ""
-"Formatet **QGS** är ett XML-format för lagring av QGIS-projekt. Formatet "
-"**QGZ** är ett komprimerat (zip) arkiv som innehåller en QGS-fil och en QGD-"
-"fil. Filen **QGD** är den associerade sqlite-databasen för qgis-projektet "
-"som innehåller hjälpdata för projektet. Om det inte finns några hjälpdata "
-"kommer QGD-filen att vara tom."
+"Formatet **QGS** är ett XML-format för att lagra QGIS-projekt. Formatet "
+"**QGZ** är ett komprimerat zip-arkiv som innehåller en QGS-fil och en QGD-"
+"fil. **QGD** är den tillhörande SQLite-databasen med hjälpdata för QGIS-"
+"projektet. Om det inte finns några hjälpdata är QGD-filen tom."
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:23
 msgid ""
@@ -70,7 +69,7 @@ msgstr "projektets titel"
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:27
 msgid "project CRS"
-msgstr "projekt CRS"
+msgstr "projektets koordinatreferenssystem"
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:28
 msgid "the layer tree"
@@ -86,7 +85,7 @@ msgstr "relationer"
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:31
 msgid "the map canvas extent"
-msgstr "kartans omfattning"
+msgstr "kartbildens utbredning"
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:32
 msgid "project models"
@@ -98,7 +97,7 @@ msgstr "legend"
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:34
 msgid "mapview docks (2D and 3D)"
-msgstr "mapview-dockor (2D och 3D)"
+msgstr "dockningspaneler för kartvyer (2D och 3D)"
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:35
 msgid ""
@@ -106,9 +105,9 @@ msgid ""
 "layer properties including extent, SRS, joins, styles, renderer, blend mode,"
 " opacity and more."
 msgstr ""
-"lagren med länkar till de underliggande dataseten (datakällorna) och andra "
-"lageregenskaper, t.ex. utsträckning, SRS, sammanfogningar, stilar, "
-"rendering, blandningsläge, opacitet m.m."
+"lagren med länkar till underliggande dataset (datakällor) och andra "
+"lageregenskaper, till exempel utbredning, SRS, kopplingar, stilar, "
+"renderare, blandningsläge och opacitet."
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:38
 msgid "project properties"
@@ -124,23 +123,23 @@ msgstr ""
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:48
 msgid "The top level tags in a QGS file"
-msgstr "Taggarna på högsta nivå i en QGS-fil"
+msgstr "Taggar på översta nivån i en QGS-fil"
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:55
 msgid "The expanded top level ProjectLayers tag of a QGS file"
-msgstr "Den expanderade ProjectLayers-taggen på högsta nivån för en QGS-fil"
+msgstr "Den utökade ProjectLayers-taggen på översta nivån i en QGS-fil"
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:63
 msgid "QLR - The QGIS Layer Definition file"
-msgstr "QLR - QGIS-skiktdefinitionsfilen"
+msgstr "QLR – QGIS lagerdefinitionsfil"
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:65
 msgid ""
 "A Layer Definition file (QLR) is an XML file that contains a pointer to the "
 "layer data source in addition to QGIS style information for the layer."
 msgstr ""
-"En skiktdefinitionsfil (QLR) är en XML-fil som innehåller en pekare till "
-"lagrets datakälla samt QGIS-stilinformation för lagret."
+"En lagerdefinitionsfil (QLR) är en XML-fil som innehåller en hänvisning till"
+" lagrets datakälla och stilinformation för lagret i QGIS."
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:69
 msgid ""
@@ -148,9 +147,9 @@ msgid ""
 "data source and bringing in all the related style information. QLR files "
 "also allow you to mask the underlying datasource in an easy to open file."
 msgstr ""
-"Användningsfallet för den här filen är enkelt: Att ha en enda fil för att "
-"öppna en datakälla och ta in all relaterad stilinformation. Med QLR-filer "
-"kan du också maskera den underliggande datakällan i en fil som är lätt att "
+"Filen har ett enkelt användningsområde. Med en enda fil kan du öppna en "
+"datakälla och läsa in all tillhörande stilinformation. Med QLR-filer kan du "
+"också dölja den underliggande datakällan bakom en fil som är enkel att "
 "öppna."
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:75
@@ -160,10 +159,10 @@ msgid ""
 " you can simply add a .qlr file that points to the correct MS SQL layer with"
 " all the necessary style included."
 msgstr ""
-"Ett exempel på QLR-användning är för att öppna MS SQL-lager. I stället för "
-"att behöva gå till MS SQL-anslutningsdialogen, ansluta, välja, ladda och "
-"slutligen formatera, kan du helt enkelt lägga till en .qlr-fil som pekar på "
-"rätt MS SQL-lager med alla nödvändiga formateringar inkluderade."
+"Du kan till exempel använda QLR för att öppna MS SQL-lager. Då slipper du "
+"öppna anslutningsdialogrutan för MS SQL, ansluta, välja lager, läsa in det "
+"och slutligen ange stil. Lägg i stället till en .qlr-fil som pekar på rätt "
+"MS SQL-lager och innehåller all nödvändig stilinformation."
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:81
 msgid "In the future a .qlr file may hold a reference to more than one layer."
@@ -172,15 +171,15 @@ msgstr ""
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:88
 msgid "The top level tags of a QLR file"
-msgstr "De översta nivåtaggarna för en QLR-fil"
+msgstr "Taggar på översta nivån i en QLR-fil"
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:96
 msgid "QML - The QGIS Style File Format"
-msgstr "QML - QGIS Style File Format"
+msgstr "QML – QGIS stilfilformat"
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:98
 msgid "QML is an XML format for storing layer styling."
-msgstr "QML är ett XML-format för lagring av lagerstyling."
+msgstr "QML är ett XML-format för att lagra lagerstilar."
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:100
 msgid ""
@@ -188,22 +187,22 @@ msgid ""
 " feature geometries including symbol definitions, sizes and rotations, "
 "labelling, opacity and blend mode and more."
 msgstr ""
-"En QML-fil innehåller all information som QGIS kan hantera för rendering av "
-"objektgeometrier, inklusive symboldefinitioner, storlekar och rotationer, "
-"märkning, opacitet och blandningsläge med mera."
+"En QML-fil innehåller all information som QGIS kan hantera för att rendera "
+"objektens geometrier, bland annat symboldefinitioner, storlekar, rotationer,"
+" etikettering, opacitet och blandningsläge."
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:104
 msgid ""
 "The figure below shows the top level tags of a QML file (with only "
 "``renderer_v2`` and its ``symbol`` tag expanded)."
 msgstr ""
-"Bilden nedan visar toppnivåtaggarna i en QML-fil (med endast ``renderer_v2``"
-" och dess ``symbol`` tagg expanderade)."
+"Bilden nedan visar taggarna på översta nivån i en QML-fil. Endast "
+"``renderer_v2`` och dess ``symbol``-tagg är expanderade."
 
 #: ../../docs/user_manual/appendices/qgis_file_formats.rst:112
 msgid ""
 "The top level tags of a QML file (only the renderer_v2 tag with its symbol "
 "tag is expanded)"
 msgstr ""
-"Toppnivåtaggarna för en QML-fil (endast taggen renderer_v2 med dess "
-"symboltagg expanderas)"
+"Taggar på översta nivån i en QML-fil (endast taggen renderer_v2 med dess "
+"symboltagg är expanderad)"
