@@ -115,6 +115,23 @@ msgstr ""
 "Varje funktion har egenskaper som vi kan beskriva. Det kan vara synliga "
 "saker eller saker som vi vet om funktionen (t.ex. byggår)."
 
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:45
+msgid ""
+"The geometry of these house features is a polygon (based on the floor plan "
+"of the house), the attributes we have recorded are roof colour, whether "
+"there is a balcony, and the year the house was built. Note that attributes "
+"don't have to be visible things --- they can describe things we know about "
+"the feature such as the year it was built. In a GIS Application, we can "
+"represent this feature type in a houses polygon layer, and the attributes in"
+" an attribute table (see :numref:`figure_house_gis`)."
+msgstr ""
+"Husobjektens geometri är en polygon som bygger på husets planritning. "
+"Attributen vi har registrerat är takfärg, om det finns en balkong och året "
+"då huset byggdes. Observera att attribut inte behöver vara synliga. De kan "
+"beskriva sådant vi vet om objektet, exempelvis byggåret. I ett GIS-program "
+"kan vi representera den här objekttypen i ett polygonlager med hus och "
+"attributen i en attributtabell (se :numref:`figure_house_gis`)."
+
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:58
 msgid ""
 "A houses layer. House features have attributes that describe the houses’ "
@@ -243,6 +260,34 @@ msgstr "Vektorfunktioner i en överblick."
 msgid "Attributes in detail"
 msgstr "Attribut i detalj"
 
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:128
+msgid ""
+"Attributes for a vector feature are stored in a **table**. A table is like a"
+" spreadsheet. Each column in the table is called a **field**. Each row in "
+"the table is a **record**. :numref:`table_house_attributes` shows a simple "
+"example of how an attribute table looks in a GIS. The records in the "
+"attribute table in a GIS each correspond to one feature. Usually the "
+"information in the attribute table is stored in some kind of database. The "
+"GIS application links the attribute records with the feature geometry so "
+"that you can find records in the table by selecting features on the map, and"
+" find features on the map by selecting features in the table."
+msgstr ""
+"Attribut för ett vektorobjekt lagras i en **tabell**. En tabell liknar ett "
+"kalkylblad. Varje kolumn i tabellen kallas ett **fält** och varje rad en "
+"**post**. :numref:`table_house_attributes` visar ett enkelt exempel på hur "
+"en attributtabell ser ut i ett GIS. Varje post i attributtabellen motsvarar "
+"ett objekt. Informationen i attributtabellen lagras vanligtvis i någon form "
+"av databas. GIS-programmet länkar attributposterna till objektens geometri "
+"så att du kan hitta poster i tabellen genom att välja objekt på kartan och "
+"hitta objekt på kartan genom att välja poster i tabellen."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:140
+msgid ""
+"House Attributes: An attribute table has fields (columns) and records (in "
+"rows)."
+msgstr ""
+"Husattribut: en attributtabell har fält (kolumner) och poster (rader)."
+
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:143
 msgid "Attribute Table"
 msgstr "Attributtabell"
@@ -303,6 +348,21 @@ msgstr "2001"
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:149
 msgid "Silver"
 msgstr "Silver"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:152
+msgid ""
+"Each field in the attribute table contains a specific type of data --- text,"
+" numeric or date. Deciding what attributes to use for a feature requires "
+"some thought and planning. In our house example earlier on in this topic, we"
+" chose roof colour, presence of a balcony and year of construction as "
+"attributes of interest. We could just as easily have chosen other aspects of"
+" a house such as:"
+msgstr ""
+"Varje fält i attributtabellen innehåller en viss typ av data, till exempel "
+"text, tal eller datum. Det krävs eftertanke och planering för att avgöra "
+"vilka attribut ett objekt ska ha. I husexemplet tidigare i ämnet valde vi "
+"takfärg, förekomst av balkong och byggår som intressanta attribut. Vi kunde "
+"lika gärna ha valt andra egenskaper hos ett hus, till exempel:"
 
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:158
 msgid "number of levels"
@@ -459,6 +519,29 @@ msgstr ""
 msgid "Our map after setting graduated colours for our contours."
 msgstr "Vår karta efter att vi ställt in graderade färger för våra konturer."
 
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:246
+msgid ""
+"Setting colours based on discrete groups of attribute values is called "
+"Graduated Symbology in QGIS. The process is shown in Illustrations "
+":numref:`figure_graduated_symbol` and :numref:`figure_graduated_symbol_map`."
+" **Graduated symbols** are most useful when you want to show clear "
+"differences between features with attribute values in different value "
+"ranges. The GIS Application will analyse the attribute data (e.g. height) "
+"and, based on the number of classes you request, create groupings for you. "
+"This process is illustrated in :numref:`table_graduated`: graduated colour "
+"breaks up the attribute value ranges into the number of classes you select; "
+"each class is represented by a different colour."
+msgstr ""
+"Att ange färger utifrån åtskilda grupper av attributvärden kallas graderad "
+"symbologi i QGIS. Processen visas i :numref:`figure_graduated_symbol` och "
+":numref:`figure_graduated_symbol_map`. **Graderade symboler** är särskilt "
+"användbara när du vill visa tydliga skillnader mellan objekt med "
+"attributvärden i olika intervall. GIS-programmet analyserar attributdata, "
+"exempelvis höjd, och skapar grupper utifrån det antal klasser du anger. "
+"Detta visas i :numref:`table_graduated`: graderad färg delar upp attributens"
+" värdeintervall i det antal klasser du väljer. Varje klass representeras av "
+"en annan färg."
+
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:261
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:302
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:374
@@ -536,6 +619,32 @@ msgstr "9"
 msgid "Continuous Colour Symbols"
 msgstr "Kontinuerliga färgsymboler"
 
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:286
+msgid ""
+"In the previous section on Graduated Colour symbols we saw that we can draw "
+"features in discrete groups or classes. Sometimes it is useful to draw "
+"features in a **colour range** from one colour to another. The GIS "
+"Application will use a numerical attribute value from a feature (e.g. "
+"contour heights or pollution levels in a stream) to decide which colour to "
+"use. :numref:`table_continuous` shows how the attribute value is used to "
+"define a continuous range of colours. Continuous colour symbology uses a "
+"start colour (e.g. light orange shown here) and an end colour (e.g. dark "
+"brown shown here) and creates a series of shades between those colours."
+msgstr ""
+"I föregående avsnitt om graderade färgsymboler såg vi att vi kan rita objekt"
+" i åtskilda grupper eller klasser. Ibland är det användbart att rita objekt "
+"med ett **färgintervall** från en färg till en annan. GIS-programmet "
+"använder ett numeriskt attributvärde för objektet, exempelvis höjdkurvornas "
+"höjd eller föroreningsnivåer i ett vattendrag, för att avgöra vilken färg "
+"som ska användas. :numref:`table_continuous` visar hur attributvärdet "
+"används för att definiera ett kontinuerligt färgintervall. Kontinuerlig "
+"färgsymbologi använder en startfärg, här ljusorange, och en slutfärg, här "
+"mörkbrun, och skapar en serie nyanser mellan dem."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:299
+msgid "Continuous colour symbology"
+msgstr "Kontinuerlig färgsymbolik"
+
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:302
 msgid "Colour (no classes or grouping)"
 msgstr "Färg (inga klasser eller grupperingar)"
@@ -593,6 +702,31 @@ msgstr "En höjdkurva ritad med kontinuerlig färgsymbologi"
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:357
 msgid "Unique Value Symbols"
 msgstr "Unika värdesymboler"
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:359
+msgid ""
+"Sometimes the attributes of features are not numeric, but instead "
+"**strings** are used. 'String' is a computer term meaning a group of "
+"letters, numbers and other writing symbols. Strings attributes are often "
+"used to classify things by name. We can tell the GIS Application to give "
+"each unique string or number its own colour and symbol. Road features may "
+"have different classes (e.g. 'street', 'secondary road', 'main road' etc.), "
+"each drawn in the map view of the GIS with different colours or symbols. "
+"This is illustrated in :numref:`table_unique`: unique attribute values for a"
+" feature type (e.g. roads) can each have their own symbol."
+msgstr ""
+"Ibland är objektens attribut inte numeriska utan består av **strängar**. I "
+"datorsammanhang är en sträng en följd av bokstäver, siffror och andra "
+"skrivtecken. Strängattribut används ofta för att klassificera saker efter "
+"namn. Vi kan be GIS-programmet att ge varje unik sträng eller varje unikt "
+"tal en egen färg och symbol. Vägobjekt kan ha olika klasser, exempelvis "
+"'gata', 'sekundärväg' och 'huvudväg', och varje klass ritas i GIS-kartvyn "
+"med olika färger eller symboler. Det visas i :numref:`table_unique`: unika "
+"attributvärden för en objekttyp, exempelvis vägar, kan ha var sin symbol."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:371
+msgid "Unique values and symbols"
+msgstr "Unika värden och symboler"
 
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:374
 msgid "Colour class and symbol"
@@ -770,6 +904,18 @@ msgstr "Nu får du försöka!"
 msgid "Here are some ideas for you to try with your learners:"
 msgstr "Här är några idéer som du kan prova med dina elever:"
 
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:452
+msgid ""
+"Using the table that you created in the last topic, add a new column for the"
+" symbology type you would use for each feature type and have the learners "
+"identify which symbology type they would use (see "
+":numref:`table_example_symbols` for an example)."
+msgstr ""
+"Utgå från tabellen som du skapade i föregående avsnitt och lägg till en ny "
+"kolumn för den typ av symbologi du skulle använda för varje objekttyp. Låt "
+"eleverna ange vilken typ av symbologi de skulle använda (se "
+":numref:`table_example_symbols` för ett exempel)."
+
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:456
 msgid ""
 "Try to identify which symbology types you would use for the following types "
@@ -793,6 +939,10 @@ msgid ""
 msgstr ""
 "polygoner för hus med ett attribut som visar om det är byggt av tegel, trä "
 "eller \"annat\" material."
+
+#: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:466
+msgid "Example Feature Types and Symbology"
+msgstr "Exempel på objekttyper och symbolik"
 
 #: ../../docs/gentle_gis_introduction/vector_attribute_data.rst:469
 msgid "Real world feature"
