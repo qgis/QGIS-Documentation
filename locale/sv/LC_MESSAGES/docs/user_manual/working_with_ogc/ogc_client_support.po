@@ -5,9 +5,9 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -107,6 +107,18 @@ msgstr "**GML** --- Geografiskt Markup Language"
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:37
 msgid "**SensorThings API** --- SensorThings API (:ref:`sensor_things`)"
 msgstr "**SensorThings API** --- SensorThings API (:ref:`sensor_things`)"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:39
+msgid ""
+"OGC services are increasingly being used to exchange geospatial data between"
+" different GIS implementations and data stores. QGIS can deal with the above"
+" specifications as a client, being **SFS** (through support of the "
+"PostgreSQL data provider, see section :ref:`label_postgis`)."
+msgstr ""
+"OGC-tjänster används allt oftare för att utbyta geodata mellan olika GIS-"
+"implementationer och datalager. QGIS kan som klient hantera "
+"specifikationerna ovan, däribland **SFS** genom stödet för PostgreSQL-"
+"dataleverantören (se avsnittet :ref:`label_postgis`)."
 
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:44
 msgid ""
@@ -793,6 +805,22 @@ msgstr ""
 "förklaringen för den aktuella kartvyns omfattning och inkluderar således "
 "inte legendobjekt för objekt som du inte kan se på den aktuella kartan."
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:342
+msgid ""
+"You can select several layers at once, but only one image style per layer. "
+"When several layers are selected, they will be combined at the WMS server "
+"and transmitted to QGIS in one go, as a single layer. The default name is a "
+"slash (``/``) separated list of their original title. You can however opt to"
+" |checkbox| :guilabel:`Load as separate layers`, in which case each layer is"
+" added to the map canvas using its default name from the queried service."
+msgstr ""
+"Du kan välja flera lager samtidigt, men bara en bildstil per lager. När du "
+"väljer flera lager kombineras de på WMS-servern och överförs till QGIS på en"
+" gång som ett enda lager. Standardnamnet består av ursprungstitlarna "
+"åtskilda av snedstreck (``/``). Du kan dock välja |checkbox| :guilabel:`Load"
+" as separate layers`, så läggs varje lager till i kartvyn med sitt "
+"standardnamn från den tillfrågade tjänsten."
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:351
 msgid "**Layer Order**"
 msgstr "**Lagerordning**"
@@ -1378,6 +1406,17 @@ msgstr ""
 "network\", \"always network\"), och leverantören stöder också val av "
 "tidsposition, om tidsdomän erbjuds av servern."
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:653
+msgid "**Loading a WCS Layer**"
+msgstr "**Läsa in ett WCS-lager**"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:655
+msgid ""
+"To be able to load a WCS Layer, first create a connection to the WCS server:"
+msgstr ""
+"Skapa först en anslutning till WCS-servern för att kunna läsa in ett WCS-"
+"lager."
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:657
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:752
 msgid ""
@@ -1387,9 +1426,62 @@ msgstr ""
 "Öppna dialogrutan :guilabel:`Data Source Manager` genom att trycka på "
 "knappen |dataSourceManager| :sup:`Open Data Source Manager`"
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:659
+msgid "Enable the |addWcsLayer| :guilabel:`WCS` tab"
+msgstr "Aktivera fliken |addWcsLayer| :guilabel:`WCS`"
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1133
 msgid "addWcsLayer"
 msgstr "addWcsLayer"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:660
+msgid ""
+"Click on :guilabel:`New...` to open the :guilabel:`Create a New WCS "
+"Connection` dialog"
+msgstr ""
+"Klicka på :guilabel:`New...` för att öppna dialogrutan :guilabel:`Create a "
+"New WCS Connection`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:668
+msgid "Creating a connection to a WCS server"
+msgstr "Skapa en anslutning till en WCS-server"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:670
+msgid ""
+":guilabel:`Name`: A name for the connection. This name will be used in the "
+"Server Connections drop-down box so that you can distinguish it from other "
+"WCS servers."
+msgstr ""
+":guilabel:`Name`: Ett namn för anslutningen. Namnet visas i "
+"rullgardinslistan Server Connections så att du kan skilja anslutningen från "
+"andra WCS-servrar."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:693
+msgid ""
+"|unchecked| :guilabel:`Ignore GetCoverage URI reported in capabilities`: if "
+"checked, use given URI from the :guilabel:`URL` field above."
+msgstr ""
+"|unchecked| :guilabel:`Ignore GetCoverage URI reported in capabilities`: om "
+"alternativet markeras används URI:n från fältet :guilabel:`URL` ovan."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:695
+msgid ""
+"|unchecked| :guilabel:`Ignore reported layer extents`: because the extent "
+"reported by raster layers may be smaller than the actual area which can be "
+"rendered (notably for WCS servers with symbology which takes more space than"
+" the data extent), check this option to avoid cropping raster layers to "
+"their reported extents, resulting in truncated symbols on the borders of "
+"these layers."
+msgstr ""
+"|unchecked| :guilabel:`Ignore reported layer extents`: rasterlagrens angivna"
+" utbredning kan vara mindre än den yta som faktiskt kan renderas, särskilt "
+"på WCS-servrar där symboliseringen tar större plats än datas utbredning. "
+"Markera alternativet för att undvika att rasterlagren beskärs till sin "
+"angivna utbredning och att symbolerna därmed kapas vid kanterna."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:701
+msgid "|unchecked| :guilabel:`Ignore axis orientation`"
+msgstr "|unchecked| :guilabel:`Ignore axis orientation`"
 
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:705
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:809
@@ -1408,6 +1500,10 @@ msgstr ""
 "inställningar också beaktas. Observera också att det är möjligt att "
 ":guilabel:`Load` anslutningsparametrarna från en :file:`.XML`-fil eller "
 ":guilabel:`Save` dem till en :file:`.XML`-fil."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:711
+msgid "Now we are ready to load WCS layers from the above connection."
+msgstr "Nu kan vi läsa in WCS-lager från anslutningen ovan."
 
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:717
 msgid "WFS and WFS-T Client"
@@ -1494,13 +1590,38 @@ msgstr ""
 "Klicka på :guilabel:`New...` för att öppna dialogrutan :guilabel:`Create a "
 "New WFS Connection`"
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:757
+msgid ""
+"In the :guilabel:`Connection Details` group, enter ``Gateway Geomatics`` as "
+"name"
+msgstr ""
+"Ange ``Gateway Geomatics`` som namn i gruppen :guilabel:`Connection Details`"
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:758
 msgid "Enter the URL (see above)"
 msgstr "Ange webbadressen (se ovan)"
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:759
+msgid "Optionally, enter the :guilabel:`Authentication` settings"
+msgstr "Ange vid behov inställningarna under :guilabel:`Authentication`"
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:766
 msgid "Creating a connection to a WFS server"
 msgstr "Skapa en anslutning till en WFS-server"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:768
+msgid ""
+"In case of an OGC API - Features (OAPIF), the URL to provide should be the "
+":ref:`landing page <oapif_endpoints>`, i.e., the main page from which it is "
+"possible to navigate to all the available service endpoints."
+msgstr ""
+"För OGC API – Features (OAPIF) ska du ange webbadressen till "
+":ref:`landningssidan <oapif_endpoints>`, alltså huvudsidan som du kan "
+"navigera från till alla tillgängliga tjänsteslutpunkter."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:772
+msgid "In the :guilabel:`WFS Options` group, you can:"
+msgstr "I gruppen :guilabel:`WFS Options` kan du"
 
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:774
 msgid ""
@@ -1509,6 +1630,73 @@ msgid ""
 msgstr ""
 "Anger serverns WFS-version. Om den är okänd, tryck på knappen "
 ":guilabel:`Detect` för att automatiskt hämta den."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:776
+msgid ""
+"Select the :guilabel:`Preferred HTTP method` to use for requests. The "
+"default is :guilabel:`GET`, but you can also select :guilabel:`POST`."
+msgstr ""
+"Välj vilken :guilabel:`Preferred HTTP method` som ska användas för "
+"begäranden. Standardvärdet är :guilabel:`GET`, men du kan också välja "
+":guilabel:`POST`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:778
+msgid ""
+"Define the :guilabel:`Maximum number of features` retrieved in a single "
+"GetFetFeature request. If empty, no limit is set."
+msgstr ""
+"Ange :guilabel:`Maximum number of features` som ska hämtas i en enskild "
+"GetFeature-begäran. Om fältet lämnas tomt anges ingen gräns."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:780
+msgid ""
+":guilabel:`Feature mode (simple vs complex)`: helps determine how to handle "
+"servers serving data with simple or complex GML schemas. Available options "
+"are:"
+msgstr ""
+":guilabel:`Feature mode (simple vs complex)`: hjälper dig att avgöra hur "
+"servrar som tillhandahåller data med enkla eller komplexa GML-scheman ska "
+"hanteras. Tillgängliga alternativ är"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:783
+msgid ""
+":guilabel:`Default`: if the server supports editing capabilities, this is "
+"the same as using :guilabel:`Simple Features`. If not, it fallbacks to using"
+" :guilabel:`Complex Features` mode."
+msgstr ""
+":guilabel:`Default`: om servern stöder redigering motsvarar detta "
+":guilabel:`Simple Features`. Annars används läget :guilabel:`Complex "
+"Features`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:785
+msgid ":guilabel:`Simple Features`: returns data as simple features only"
+msgstr ":guilabel:`Simple Features`: returnerar endast enkla objekt"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:786
+msgid ""
+":guilabel:`Complex Features`: uses the `OGR GMLAS "
+"<https://gdal.org/en/stable/drivers/vector/gmlas.html>`, potentially "
+"returning complex features, depending on the data schema, where nested data "
+"structures are exposed by QGIS as JSON."
+msgstr ""
+":guilabel:`Complex Features`: använder `OGR GMLAS "
+"<https://gdal.org/en/stable/drivers/vector/gmlas.html>`_ och kan returnera "
+"komplexa objekt beroende på dataschemat. QGIS visar då nästlade "
+"datastrukturer som JSON."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:790
+msgid "Depending on the WFS version, indicate whether to:"
+msgstr "Beroende på WFS-version kan du ange om du vill"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:792
+msgid ""
+"Enable :guilabel:`Feature paging` and specify the maximum number of features"
+" to retrieve with :guilabel:`Page size`. If no limit is defined, then the "
+"server default is applied."
+msgstr ""
+"Aktivera :guilabel:`Feature paging` och ange det största antalet objekt som "
+"ska hämtas med :guilabel:`Page size`. Om ingen gräns anges används serverns "
+"standardvärde."
 
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:795
 msgid "Force to :guilabel:`Ignore axis orientation (WFS 1.1/WFS 2.0)`"
@@ -1575,9 +1763,30 @@ msgstr ""
 "tjänsten, med sortering och filtrering och en mängd SQL-funktioner, spatiala"
 " predikat och operatorer."
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:830
+msgid ""
+"The query you build will appear after validation in the :guilabel:`SQL` "
+"column within the :guilabel:`WFS / OGC API - Features` table, and the "
+"filtered layer will display the |indicatorFilter| icon next to it in the "
+":guilabel:`Layers` panel. It is thus possible to adjust the query at any "
+"moment."
+msgstr ""
+"När frågan har validerats visas den i kolumnen :guilabel:`SQL` i tabellen "
+":guilabel:`WFS / OGC API - Features`. Det filtrerade lagret får ikonen "
+"|indicatorFilter| bredvid sig i panelen :guilabel:`Layers`. Du kan därför "
+"justera frågan när som helst."
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1145
 msgid "indicatorFilter"
 msgstr "indicatorFilter"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:835
+msgid ""
+"Click :guilabel:`Add` to add the layer to the map, using its default name "
+"from the queried service."
+msgstr ""
+"Klicka på :guilabel:`Add` för att lägga till lagret i kartvyn med dess "
+"standardnamn från den tillfrågade tjänsten."
 
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:843
 msgid "Adding a WFS layer"
@@ -1593,6 +1802,31 @@ msgstr ""
 "vänster i QGIS huvudfönster. När lagret har laddats kan du identifiera och "
 "välja ett par funktioner och visa attributtabellen."
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:854
+msgid "SensorThings"
+msgstr "SensorThings"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:856
+msgid ""
+"QGIS supports connections to `OGC SensorThings API "
+"<https://www.ogc.org/standards/sensorthings/>`_, a standard providing an "
+"open and unified framework to interconnect IoT sensing devices, data, and "
+"applications over the Web. It is an open standard addressing the syntactic "
+"and semantic interoperability of the Internet of Things. It is based on the "
+"`Observations and Measurements <https://www.ogc.org/standards/om/>`_ data "
+"model, a standardized model for observations, and for features involved in "
+"sampling when making observations."
+msgstr ""
+"QGIS stöder anslutningar till `OGC SensorThings API "
+"<https://www.ogc.org/standards/sensorthings/>`_, en standard som ger ett "
+"öppet och enhetligt ramverk för att koppla samman IoT-sensorer, data och "
+"applikationer via webben. Det är en öppen standard som möjliggör syntaktisk "
+"och semantisk interoperabilitet för sakernas internet. Den bygger på "
+"datamodellen `Observations and Measurements "
+"<https://www.ogc.org/standards/om/>`_, en standardiserad modell för "
+"observationer och för de objekt som ingår i provtagningen när observationer "
+"görs."
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:864
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1003
 msgid "Setting connection"
@@ -1606,6 +1840,10 @@ msgstr ""
 "Lägg till SensorThings data i QGIS genom att använda fliken "
 "|addSensorThingsLayer| :guilabel:`SensorThings` i dialogrutan "
 ":guilabel:`Data Source Manager`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1131
+msgid "addSensorThingsLayer"
+msgstr "addSensorThingsLayer"
 
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:869
 msgid ""
@@ -1847,6 +2085,400 @@ msgid "Use Data plotly to plot the air quality observations at a location"
 msgstr ""
 "Använd Data plotly för att plotta luftkvalitetsobservationerna på en plats"
 
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:969
+msgid "STAC (SpatioTemporal Asset Catalogs)"
+msgstr "STAC (SpatioTemporal Asset Catalogs)"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:971
+msgid ""
+"STAC (SpatioTemporal Asset Catalog) is a specification for describing "
+"geospatial data in a consistent and accessible way. It defines a standard "
+"structure for organizing and indexing spatial-temporal assets such as "
+"satellite imagery, drone photos, or sensor data so that you can search, "
+"preview, and use these datasets across different platforms and tools."
+msgstr ""
+"STAC (SpatioTemporal Asset Catalog) är en specifikation för att beskriva "
+"geospatiala data på ett enhetligt och lättillgängligt sätt. Den definierar "
+"en standardstruktur för att organisera och indexera rumsliga och "
+"tidsanknutna resurser, till exempel satellitbilder, drönarbilder eller "
+"sensordata, så att du kan söka efter, förhandsgranska och använda dessa "
+"datamängder på olika plattformar och med olika verktyg."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:976
+msgid ""
+"STAC enables QGIS users to connect to and browse geospatial datasets, either"
+" from static catalogs or dynamic APIs, and download or stream assets such as"
+" imagery or other spatial data."
+msgstr ""
+"Med STAC kan QGIS-användare ansluta till och bläddra bland geospatiala "
+"datamängder från statiska kataloger eller dynamiska API:er samt ladda ner "
+"eller strömma resurser som bilder eller andra rumsliga data."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:979
+msgid "More information at https://stacspec.org/en."
+msgstr "Mer information finns på https://stacspec.org/en."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:981
+msgid "Key components of STAC in QGIS include:"
+msgstr "Viktiga delar av STAC i QGIS är"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:983
+msgid ""
+"**STAC Items**: The basic unit of a STAC catalog. Each item represents one "
+"geospatial asset or a group of related assets (e.g. image bands) at a "
+"specific time and location. It includes metadata such as geometry, datetime,"
+" links to assets (e.g., TIFFs, JSON, COG), and properties."
+msgstr ""
+"**STAC-objekt**: Den grundläggande enheten i en STAC-katalog. Varje objekt "
+"representerar en geospatial resurs eller en grupp relaterade resurser, till "
+"exempel bildband, vid en viss tidpunkt och plats. Det innehåller metadata "
+"som geometri, datum och tid, länkar till resurser (till exempel TIFF, JSON "
+"och COG) samt egenskaper."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:986
+msgid ""
+"**STAC Collections**: A grouping of items that share common characteristics "
+"and metadata (e.g. satellite mission). Collections may define spatial and "
+"temporal extents, licensing, and keywords."
+msgstr ""
+"**STAC-samlingar**: Grupper av objekt som delar egenskaper och metadata, "
+"till exempel en satellitmission. Samlingar kan ange rumslig och tidsmässig "
+"utbredning, licensiering och nyckelord."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:988
+msgid ""
+"**STAC Catalogs**: A hierarchical container that organizes items and/or "
+"collections. Catalogs allow navigation of STAC datasets but do not "
+"necessarily include search capabilities."
+msgstr ""
+"**STAC-kataloger**: Hierarkiska behållare som organiserar objekt och/eller "
+"samlingar. Katalogerna gör det möjligt att navigera bland STAC-datamängder "
+"men har inte nödvändigtvis sökfunktioner."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:990
+msgid ""
+"**STAC API**: An implementation of the STAC specification that allows "
+"querying and filtering of STAC items using spatial and temporal based "
+"filters, as well as searching within specific collections. STAC APIs follow "
+"the OGC API - Features pattern and support dynamic access to datasets."
+msgstr ""
+"**STAC API**: En implementation av STAC-specifikationen som gör det möjligt "
+"att fråga efter och filtrera STAC-objekt utifrån rumsliga och tidsmässiga "
+"villkor samt söka inom särskilda samlingar. STAC-API:er följer mönstret för "
+"OGC API – Features och stöder dynamisk åtkomst till datamängder."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:994
+msgid ""
+"There is an important distinction between static STAC catalogs and STAC API "
+"endpoints:"
+msgstr ""
+"Det finns en viktig skillnad mellan statiska STAC-kataloger och STAC API-"
+"slutpunkter."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:996
+msgid ""
+"**Static STAC Catalogs**: are collections of JSON files without search "
+"capabilities. They can be browsed via the Browser panel."
+msgstr ""
+"**Statiska STAC-kataloger**: Samlingar av JSON-filer utan sökfunktioner. Du "
+"kan bläddra i dem via webbläsarpanelen."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:998
+msgid ""
+"**STAC API**: provide search capabilities and can be accessed in QGIS "
+"through both the Browser panel and the Data Source Manager."
+msgstr ""
+"**STAC API**: Erbjuder sökfunktioner och kan nås i QGIS via både "
+"webbläsarpanelen och datahanteraren."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1005
+msgid ""
+"STAC connections can be added in QGIS using either the :guilabel:`Browser "
+"panel` or the :guilabel:`Data Source Manager`:"
+msgstr ""
+"Du kan lägga till STAC-anslutningar i QGIS via antingen :guilabel:`Browser "
+"panel` eller :guilabel:`Data Source Manager`:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1007
+msgid ""
+"**Browser Panel:** In the :guilabel:`Browser panel`, right-click on the "
+"|stac| :guilabel:`STAC` entry and select :guilabel:`New STAC Connection...`."
+" In the dialog that appears, enter a :guilabel:`Name` for the connection, "
+"the :guilabel:`URL` of the STAC catalog and optionally fill in "
+":guilabel:`Authentication` credentials and a :guilabel:`Referer`. Then click"
+" :guilabel:`OK`."
+msgstr ""
+"**Webbläsarpanelen:** Högerklicka på |stac| :guilabel:`STAC` i "
+":guilabel:`Browser panel` och välj :guilabel:`New STAC Connection...`. Ange "
+"ett :guilabel:`Name` för anslutningen och katalogens :guilabel:`URL` i "
+"dialogrutan som visas. Vid behov anger du inloggningsuppgifter under "
+":guilabel:`Authentication` och en :guilabel:`Referer`. Klicka sedan på "
+":guilabel:`OK`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1161
+msgid "stac"
+msgstr "stac"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1013
+msgid ""
+"Use this method for browsing static STAC catalogs that do not support search"
+" or filtering."
+msgstr ""
+"Använd den här metoden för att bläddra i statiska STAC-kataloger som saknar "
+"stöd för sökning och filtrering."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1015
+msgid ""
+"**Data Source Manager:** For STAC APIs you can use |dataSourceManager| "
+":guilabel:`Data Source Manager` dialog."
+msgstr ""
+"**Datahanteraren:** För STAC-API:er kan du använda dialogrutan "
+"|dataSourceManager| :guilabel:`Data Source Manager`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1018
+msgid ""
+"Open the |dataSourceManager| :guilabel:`Data Source Manager`, choose the "
+"|stac| :guilabel:`STAC` tab and click the :guilabel:`New` button. Fill in "
+"the :guilabel:`Name` and :guilabel:`URL` fields, and (optional) the "
+":guilabel:`Authentication` credentials and a :guilabel:`Referer`. Press "
+":guilabel:`OK` and then :guilabel:`Connect` to establish the connection, "
+"after that you will be able to:"
+msgstr ""
+"Öppna |dataSourceManager| :guilabel:`Data Source Manager`, välj fliken "
+"|stac| :guilabel:`STAC` och klicka på :guilabel:`New`. Fyll i fälten "
+":guilabel:`Name` och :guilabel:`URL` samt vid behov inloggningsuppgifterna "
+"under :guilabel:`Authentication` och en :guilabel:`Referer`. Klicka på "
+":guilabel:`OK` och sedan på :guilabel:`Connect` för att upprätta "
+"anslutningen. Därefter kan du"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1025
+msgid ":guilabel:`Edit` the STAC connection settings"
+msgstr ":guilabel:`Edit` inställningarna för STAC-anslutningen"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1026
+msgid ":guilabel:`Remove` the STAC connection"
+msgstr ":guilabel:`Remove` STAC-anslutningen"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1031
+msgid "Creating a connection to a STAC server"
+msgstr "Skapa en anslutning till en STAC-server"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1034
+msgid "Browsing STAC Catalogs"
+msgstr "Bläddra i STAC-kataloger"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1036
+msgid ""
+"Static STAC catalogs are displayed as hierarchical structures within the "
+":guilabel:`Browser panel`. Once connected, the STAC catalog appears under "
+"|stac|:guilabel:`STAC` in the :guilabel:`Browser` panel. You can expand the "
+"catalog node to see its :guilabel:`Collections`. Expanding a collection "
+"reveals the individual :guilabel:`Items` it contains."
+msgstr ""
+"Statiska STAC-kataloger visas som hierarkiska strukturer i "
+":guilabel:`Browser panel`. När du har anslutit visas STAC-katalogen under "
+"|stac|:guilabel:`STAC` i panelen :guilabel:`Browser`. Expandera katalogen "
+"för att se dess :guilabel:`Collections`. När du expanderar en samling visas "
+"de enskilda :guilabel:`Items` som den innehåller."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1044
+msgid "STAC connection expanded in the Browser, showing Collections and Items"
+msgstr "Utvidgad STAC-anslutning i webbläsaren med samlingar och objekt"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1046
+msgid ""
+"Right-click any STAC :guilabel:`Item` and choose :guilabel:`Details...` to "
+"view its metadata. The details panel shows the item’s JSON content and a map"
+" of its coverage. If an item’s asset is a cloud-optimized format (e.g. a "
+":file:`.COG`), you can add it directly to the map canvas. Otherwise, "
+":guilabel:`Download Assets...` to save it locally before use."
+msgstr ""
+"Högerklicka på ett STAC-:guilabel:`Item` och välj :guilabel:`Details...` för"
+" att visa dess metadata. Detaljpanelen visar objektets JSON-innehåll och en "
+"karta över dess täckning. Om en av objektets resurser har ett molnoptimerat "
+"format, till exempel :file:`.COG`, kan du lägga till den direkt i kartvyn. "
+"Annars väljer du :guilabel:`Download Assets...` för att spara den lokalt "
+"innan du använder den."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1053
+msgid "Filtering and Searching STAC Items"
+msgstr "Filtrera och söka efter STAC-objekt"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1055
+msgid ""
+"For STAC API endpoints, QGIS supports spatial and temporal filtering, as "
+"well as limiting searches to specific collections."
+msgstr ""
+"För STAC API-slutpunkter stöder QGIS rumslig och tidsmässig filtrering samt "
+"begränsning av sökningar till särskilda samlingar."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1057
+msgid "To search for items:"
+msgstr "Så här söker du efter objekt:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1059
+msgid "Open :guilabel:`Data Source Manager` and go to the :guilabel:`STAC`"
+msgstr "Öppna :guilabel:`Data Source Manager` och gå till :guilabel:`STAC`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1060
+msgid ""
+"Select the STAC connection you created earlier and click "
+":guilabel:`Filters…`"
+msgstr ""
+"Välj STAC-anslutningen som du skapade tidigare och klicka på "
+":guilabel:`Filters…`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1065
+msgid "Define spatial and temporal filters for a STAC catalog search"
+msgstr "Ange rumsliga och tidsmässiga filter för en sökning i en STAC-katalog"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1067
+msgid "In the filter dialog, you can:"
+msgstr "I filterdialogrutan kan du"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1069
+msgid ""
+"Enable |checkbox| :guilabel:`Spatial Extent` to restrict results to a "
+"bounding box or drawn area."
+msgstr ""
+"Aktivera |checkbox| :guilabel:`Spatial Extent` för att begränsa resultaten "
+"till en begränsningsruta eller ett utritat område."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1070
+msgid ""
+"Enable |checkbox| :guilabel:`Temporal Extent` and define a date or range."
+msgstr ""
+"Aktivera |checkbox| :guilabel:`Temporal Extent` och ange ett datum eller "
+"intervall."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1071
+msgid ""
+"Limit to specific collections using |checkbox| :guilabel:`Only search within"
+" specific collections`"
+msgstr ""
+"Begränsa sökningen till särskilda samlingar med |checkbox| :guilabel:`Only "
+"search within specific collections`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1073
+msgid ""
+"After applying filters, results will be listed in the main :guilabel:`Data "
+"Source Manager` panel."
+msgstr ""
+"När du har tillämpat filtren visas resultaten i huvudpanelen i "
+":guilabel:`Data Source Manager`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1074
+msgid ""
+"Optionally check |checkbox|:guilabel:`Show Footprints` to display the "
+"footprints of the results on the map."
+msgstr ""
+"Markera vid behov |checkbox|:guilabel:`Show Footprints` för att visa "
+"resultatens geografiska utbredning på kartan."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1076
+msgid "Right-click a result item to access actions:"
+msgstr "Högerklicka på ett resultatobjekt för att komma åt åtgärderna:"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1078
+msgid ":guilabel:`Zoom to Item`"
+msgstr ":guilabel:`Zoom to Item`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1079
+msgid ":guilabel:`Pan to Item`"
+msgstr ":guilabel:`Pan to Item`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1080
+msgid ":guilabel:`Download Assets`"
+msgstr ":guilabel:`Download Assets`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1081
+msgid ":guilabel:`Details...`"
+msgstr ":guilabel:`Details...`"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1083
+msgid ""
+"If the item’s asset requires download, use the :guilabel:`Download Assets` "
+"option."
+msgstr ""
+"Om objektets resurs behöver laddas ner använder du alternativet "
+":guilabel:`Download Assets`."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1088
+msgid "Download STAC item assets"
+msgstr "Ladda ner resurser för STAC-objekt"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1090
+msgid ""
+"Downloaded assets include the main dataset and any auxiliary files such as "
+"thumbnails or style files. After download, use standard QGIS tools (e.g., "
+"|raster|:guilabel:`Add Raster Layer...`) to load and display the data."
+msgstr ""
+"De nedladdade resurserna omfattar huvuddatasetet och eventuella hjälpfiler, "
+"till exempel miniatyrbilder eller stilfiler. Använd vanliga QGIS-verktyg, "
+"till exempel |raster|:guilabel:`Add Raster Layer...`, för att läsa in och "
+"visa data efter nedladdningen."
+
 #: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1151
 msgid "raster"
 msgstr "raster"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1098
+msgid "ArcGIS REST Server"
+msgstr "ArcGIS REST-server"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1100
+msgid ""
+"An `ArcGIS REST Server`_ can host many different types of web services "
+"(feature service, map service, image service, ...). Read :ref:`arcgis_rest` "
+"for instructions to connect to an ArcGIS REST server."
+msgstr ""
+"En `ArcGIS REST Server`_ kan tillhandahålla många olika typer av "
+"webbtjänster, till exempel objekt-, kart- och bildtjänster. Läs "
+":ref:`arcgis_rest` för anvisningar om hur du ansluter till en ArcGIS REST-"
+"server."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1104
+msgid ""
+"When loading layers from an ArcGIS Feature Service, symbols are "
+"automatically converted to QGIS-native symbology, allowing QGIS to visually "
+"reproduce the same appearance as ArcGIS web maps."
+msgstr ""
+"När du läser in lager från en ArcGIS-objekttjänst konverteras symbolerna "
+"automatiskt till QGIS egen symbolisering. På så sätt kan QGIS återge samma "
+"utseende som i ArcGIS webbkartor."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1108
+msgid "Layers from an ArcGIS Feature Service can be editable in QGIS if:"
+msgstr "Lager från en ArcGIS-objekttjänst kan vara redigerbara i QGIS om"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1110
+msgid "The ArcGIS service has editing enabled"
+msgstr "redigering är aktiverad i ArcGIS-tjänsten"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1111
+msgid "Your credentials grant write access"
+msgstr "dina inloggningsuppgifter ger dig skrivåtkomst"
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1112
+msgid ""
+"And the remote layer supports editing operations (Create, Update, or Delete "
+"capabilities). If these options are disabled on the server, the layer will "
+"be read-only in QGIS."
+msgstr ""
+"och fjärrlagret stöder redigering (skapa, uppdatera eller ta bort). Om dessa"
+" alternativ är inaktiverade på servern blir lagret skrivskyddat i QGIS."
+
+#: ../../docs/user_manual/working_with_ogc/ogc_client_support.rst:1115
+msgid ""
+"Editing these layers follow the :ref:`same procedure "
+"<sec_edit_existing_layer>` as for other vector layers. To update your map "
+"with the latest changes, use :menuselection:`View --> Refresh` or press "
+":kbd:`F5`. If multiple users edit the same layer concurrently, it is "
+"recommended to refresh your data before performing edits to avoid conflicts."
+msgstr ""
+"Du redigerar dessa lager enligt :ref:`samma förfarande "
+"<sec_edit_existing_layer>` som för andra vektorlager. Uppdatera kartan med "
+"de senaste ändringarna genom att välja :menuselection:`View --> Refresh` "
+"eller trycka på :kbd:`F5`. Om flera användare redigerar samma lager "
+"samtidigt bör du uppdatera dina data innan du redigerar för att undvika "
+"konflikter."
