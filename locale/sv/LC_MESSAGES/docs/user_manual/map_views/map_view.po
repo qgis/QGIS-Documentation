@@ -31,7 +31,7 @@ msgid ""
 "<translation_guidelines>`. This page is currently translated at |translation"
 " progress|."
 msgstr ""
-"Översättning är en gemenskapsinsats :ref:`du kan gå med i "
+"Översättningen är ett gemensamt arbete som du kan :ref:`delta i "
 "<translation_guidelines>`. Den här sidan är för närvarande översatt till "
 "|translation progress|."
 
@@ -47,11 +47,11 @@ msgid ""
 "panel. That window reflects the rendering (symbology, labeling, "
 "visibilities...) you applied to the loaded layers."
 msgstr ""
-"2D-kartvyn (även kallad **Map canvas**) är den centrala plats där kartor "
-"visas. QGIS öppnas som standard med en enda kartvy (kallad ``huvudkarta``), "
-"som visar lager i 2D och är tätt knuten till panelen :guilabel:`Layers`. Det"
-" fönstret återspeglar den rendering (symbologi, märkning, synlighet ...) som"
-" du har tillämpat på de laddade lagren."
+"2D-kartvyn (även kallad **Map canvas**) är den centrala ytan där kartor "
+"visas. Som standard öppnas QGIS med en enda kartvy (kallad ``main map``) som"
+" visar lager i 2D och är nära knuten till panelen :guilabel:`Layers`. "
+"Kartvyn återger de inställningar för symbolisering, etikettering och "
+"synlighet som du har tillämpat på de inlästa lagren."
 
 #: ../../docs/user_manual/map_views/map_view.rst:26
 msgid "QGIS GUI"
@@ -71,13 +71,13 @@ msgid ""
 "canvas resize is performed, so only features falling within the current map "
 "canvas extent will be visible."
 msgstr ""
-"När du lägger till ett lager (se t.ex. :ref:`opening_data`) letar QGIS "
-"automatiskt efter dess CRS. Om en annan CRS är inställd som standard för "
-"projektet (se :ref:`project_crs`) översätts lagrets omfattning \"i farten\" "
-"till den CRS:en och kartvyn zoomas till den omfattningen om du börjar med "
-"ett tomt QGIS-projekt. Om det redan finns lager i projektet utförs ingen "
-"storleksändring av kartvyn, så endast funktioner som faller inom den "
-"aktuella kartvyns utsträckning kommer att vara synliga."
+"När du lägger till ett lager (se t.ex. :ref:`opening_data`) söker QGIS "
+"automatiskt efter dess koordinatreferenssystem. Om projektet som standard "
+"använder ett annat koordinatreferenssystem (se :ref:`project_crs`) "
+"omprojiceras lagrets utbredning dynamiskt till det systemet. Om du börjar "
+"med ett tomt QGIS-projekt zoomas kartvyn till den utbredningen. Finns det "
+"redan lager i projektet ändras inte kartvyns utbredning, så bara objekten "
+"inom den aktuella kartvyn visas."
 
 #: ../../docs/user_manual/map_views/map_view.rst:44
 msgid ""
@@ -86,14 +86,14 @@ msgid ""
 ":guilabel:`Navigation Toolbar` and in the :menuselection:`View` menu, with "
 "handful shortcuts from the keyboard or the mouse buttons."
 msgstr ""
-"Klicka på kartvyn och du bör kunna interagera med den genom att panorera "
-"eller zooma till olika delar av kartan. Dedikerade verktyg finns i "
-":guilabel:`Navigation Toolbar` och i :menuselection:`View`-menyn, med "
-"praktiska genvägar från tangentbordet eller musknapparna."
+"Klicka i kartvyn för att panorera eller zooma till olika delar av kartan. "
+"Verktygen finns i :guilabel:`Navigation Toolbar` och på menyn "
+":menuselection:`View`. Du kan också använda tangentbordet eller musknapparna"
+" för olika genvägar."
 
 #: ../../docs/user_manual/map_views/map_view.rst:51
 msgid "Map canvas navigation tools"
-msgstr "Navigationsverktyg för kartor"
+msgstr "Navigeringsverktyg för kartvyn"
 
 #: ../../docs/user_manual/map_views/map_view.rst:56
 #: ../../docs/user_manual/map_views/map_view.rst:776
@@ -118,11 +118,12 @@ msgid ""
 "Single left click: the map is centered on the clicked point, at the same "
 "scale"
 msgstr ""
-"Ett vänsterklick: kartan centreras på den klickade punkten, i samma skala"
+"Ett vänsterklick centrerar kartan på den klickade punkten utan att ändra "
+"skalan"
 
 #: ../../docs/user_manual/map_views/map_view.rst:60
 msgid "Hold down the left mouse button and drag the map canvas."
-msgstr "Håll ned vänster musknapp och dra i kartbilden."
+msgstr "Håll ned vänster musknapp och dra kartvyn."
 
 #: ../../docs/user_manual/map_views/map_view.rst:62
 msgid "|zoomIn| :sup:`Zoom In`"
@@ -137,22 +138,22 @@ msgid ""
 "Single left click: the map is centered on the clicked point, while the scale"
 " gets doubled"
 msgstr ""
-"Enbart vänsterklick: kartan centreras på den klickade punkten, medan skalan "
-"fördubblas"
+"Ett vänsterklick centrerar kartan på den klickade punkten och fördubblar "
+"skalan"
 
 #: ../../docs/user_manual/map_views/map_view.rst:65
 msgid ""
 "Drag a rectangle on the map canvas with the left mouse button to zoom in to "
 "an area."
 msgstr ""
-"Dra en rektangel på kartbilden med vänster musknapp för att zooma in på ett "
+"Dra en rektangel i kartvyn med vänster musknapp för att zooma in på ett "
 "område."
 
 #: ../../docs/user_manual/map_views/map_view.rst:67
 msgid ""
 "Hold the :kbd:`Alt` key to switch to the |zoomOut| :sup:`Zoom Out` tool."
 msgstr ""
-"Håll ned :kbd:`Alt` för att växla till verktyget |zoomOut| :sup:`Zooma ut`."
+"Håll ned :kbd:`Alt` för att växla till verktyget |zoomOut| :sup:`Zoom Out`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1501
 msgid "zoomOut"
@@ -167,16 +168,16 @@ msgid ""
 "Single left click: the map is centered on the clicked point, while the scale"
 " gets halved"
 msgstr ""
-"Enbart vänsterklick: kartan centreras på den klickade punkten, medan skalan "
-"halveras"
+"Ett vänsterklick centrerar kartan på den klickade punkten och halverar "
+"skalan"
 
 #: ../../docs/user_manual/map_views/map_view.rst:72
 msgid ""
 "Drag a rectangle on the map canvas with the left mouse button to zoom out "
 "from an area."
 msgstr ""
-"Dra en rektangel på kartbilden med vänster musknapp för att zooma ut från "
-"ett område."
+"Dra en rektangel i kartvyn med vänster musknapp för att zooma ut från ett "
+"område."
 
 #: ../../docs/user_manual/map_views/map_view.rst:74
 msgid "Hold the :kbd:`Alt` key to switch to the |zoomIn| :sup:`Zoom In` tool."
@@ -185,7 +186,7 @@ msgstr ""
 
 #: ../../docs/user_manual/map_views/map_view.rst:76
 msgid "|panToSelected| :sup:`Pan Map to Selection`"
-msgstr "|panToSelected| :sup:`Pan Map till urval`"
+msgstr "|panToSelected| :sup:`Pan Map to Selection`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1436
 msgid "panToSelected"
@@ -201,7 +202,7 @@ msgstr ""
 
 #: ../../docs/user_manual/map_views/map_view.rst:79
 msgid "|zoomToSelected| :sup:`Zoom To Selection`"
-msgstr "|zoomToSelected| :sup:`Zoom till val`"
+msgstr "|zoomToSelected| :sup:`Zoom To Selection`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1507
 msgid "zoomToSelected"
@@ -219,11 +220,11 @@ msgstr ""
 #: ../../docs/user_manual/map_views/map_view.rst:88
 #: ../../docs/user_manual/map_views/map_view.rst:100
 msgid "*Also available in the layer contextual menu*"
-msgstr "*Finns även i lagrets kontextuella meny*"
+msgstr "*Finns även i lagrets snabbmeny*"
 
 #: ../../docs/user_manual/map_views/map_view.rst:84
 msgid "|zoomToLayer| :sup:`Zoom To Layer(s)`"
-msgstr "|zoomToLayer| :sup:`Zooma till lager``"
+msgstr "|zoomToLayer| :sup:`Zoom To Layer(s)`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1505
 msgid "zoomToLayer"
@@ -234,7 +235,7 @@ msgid ""
 "Zoom to the extent of all the selected layers in the :guilabel:`Layers` "
 "panel."
 msgstr ""
-"Zooma till omfattningen av alla markerade lager i panelen "
+"Zooma till utbredningen för alla markerade lager i panelen "
 ":guilabel:`Layers`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:89
@@ -250,12 +251,12 @@ msgid ""
 "Zoom to the extent of all the layers in the project or to the :ref:`project "
 "full extent <project_full_extent>`."
 msgstr ""
-"Zooma till omfattningen av alla lager i projektet eller till "
-":ref:`projektets fulla omfattning <project_full_extent>`."
+"Zooma till utbredningen för alla lager i projektet eller till "
+":ref:`projektets fulla utbredning <project_full_extent>`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:92
 msgid "|zoomLast| :sup:`Zoom Last`"
-msgstr "|zoomLast| :sup:`Zoom Sista`"
+msgstr "|zoomLast| :sup:`Zoom Last`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1497
 msgid "zoomLast"
@@ -263,11 +264,11 @@ msgstr "zoomLast"
 
 #: ../../docs/user_manual/map_views/map_view.rst:93
 msgid "Zoom the map to the previous extent in history."
-msgstr "Zooma kartan till den tidigare omfattningen i historiken."
+msgstr "Zooma kartan till föregående utbredning i historiken."
 
 #: ../../docs/user_manual/map_views/map_view.rst:94
 msgid "|zoomNext| :sup:`Zoom Next`"
-msgstr "|zoomNext| :sup:`Zoom Nästa`"
+msgstr "|zoomNext| :sup:`Zoom Next`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1499
 msgid "zoomNext"
@@ -275,11 +276,11 @@ msgstr "zoomNext"
 
 #: ../../docs/user_manual/map_views/map_view.rst:95
 msgid "Zoom the map to the next extent in history."
-msgstr "Zooma kartan till nästa utbredning i historien."
+msgstr "Zooma kartan till nästa utbredning i historiken."
 
 #: ../../docs/user_manual/map_views/map_view.rst:96
 msgid "|zoomActual| :sup:`Zoom to Native Resolution`"
-msgstr "|zoomActual| :sup:`Zoom till ursprunglig upplösning`"
+msgstr "|zoomActual| :sup:`Zoom to Native Resolution`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1491
 msgid "zoomActual"
@@ -290,32 +291,30 @@ msgid ""
 "Zoom the map to a level where one pixel of the active raster layer covers "
 "one screen pixel."
 msgstr ""
-"Zooma kartan till en nivå där en pixel i det aktiva rasterlagret täcker en "
-"skärmpixel."
+"Zooma kartan till en nivå där en pixel i det aktiva rasterlagret motsvarar "
+"en skärmpixel."
 
 #: ../../docs/user_manual/map_views/map_view.rst:101
 msgid "Mouse wheel"
-msgstr "Musens hjul"
+msgstr "Mushjul"
 
 #: ../../docs/user_manual/map_views/map_view.rst:102
 msgid "Pan map: Hold and drag the mouse wheel."
-msgstr "Panorera över kartan: Håll mushjulet nedtryckt och dra det."
+msgstr "Panorera kartan: håll ned mushjulet och dra."
 
 #: ../../docs/user_manual/map_views/map_view.rst:103
 msgid ""
 "Zoom: Roll the mouse wheel to zoom in or zoom out. With :kbd:`Ctrl` key "
 "pressed while rolling the mouse wheel results in a finer zoom."
 msgstr ""
-"Zooma in: Rulla mushjulet för att zooma in eller zooma ut. Om "
-":kbd:`Ctrl`-tangenten hålls nedtryckt medan mushjulet rullar får du en "
-"finare zoom."
+"Zooma: rulla mushjulet för att zooma in eller ut. Håll ned :kbd:`Ctrl` medan"
+" du rullar för finare zoomning."
 
 #: ../../docs/user_manual/map_views/map_view.rst:106
 msgid ""
 "Press the back or forward button to browse the map canvas zoom history."
 msgstr ""
-"Tryck på bakåt- eller framåtknappen för att bläddra i zoomhistoriken för "
-"kartbilden."
+"Tryck på bakåt- eller framåtknappen för att bläddra i kartvyns zoomhistorik."
 
 #: ../../docs/user_manual/map_views/map_view.rst:107
 msgid "Keyboard"
@@ -343,9 +342,9 @@ msgid ""
 " down :kbd:`Shift` and drag a rectangle on the map to zoom to that area. Not"
 " compatible with active selection or edit tools."
 msgstr ""
-"Zooma till område: När vissa kartverktyg är aktiva (Identifiera, Mäta...) "
-"kan du hålla ned :kbd:`Shift` och dra en rektangel på kartan för att zooma "
-"till det området. Inte kompatibel med aktiva markerings- eller "
+"Zooma till område: När vissa kartverktyg är aktiva, exempelvis Identifiera "
+"eller Mäta, kan du hålla ned :kbd:`Shift` och dra en rektangel på kartan för"
+" att zooma till området. Det fungerar inte med aktiva markerings- eller "
 "redigeringsverktyg."
 
 #: ../../docs/user_manual/map_views/map_view.rst:116
@@ -355,10 +354,10 @@ msgid ""
 "or in a custom CRS. The copied information can then be pasted in an "
 "expression, a script, text editor or spreadsheet..."
 msgstr ""
-"Högerklicka på kartan och du bör kunna |editCopy| :guilabel:`Kopiera "
-"koordinater` för den klickade punkten i kartans CRS, i WGS84 eller i en "
-"anpassad CRS. Den kopierade informationen kan sedan klistras in i ett "
-"uttryck, ett skript, en textredigerare eller ett kalkylblad..."
+"Högerklicka på kartan och välj |editCopy| :guilabel:`Copy coordinates` för "
+"att kopiera punktens koordinater i kartans koordinatreferenssystem, WGS84 "
+"eller ett anpassat system. Du kan sedan klistra in dem i ett uttryck, ett "
+"skript, en textredigerare eller ett kalkylblad …"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1404
 msgid "editCopy"
@@ -366,39 +365,39 @@ msgstr "editCopy"
 
 #: ../../docs/user_manual/map_views/map_view.rst:127
 msgid "Controlling map rendering"
-msgstr "Styrning av kartrendering"
+msgstr "Styra kartrenderingen"
 
 #: ../../docs/user_manual/map_views/map_view.rst:129
 msgid ""
 "By default, QGIS renders all visible layers whenever the map canvas is "
 "refreshed. The events that trigger a refresh of the map canvas include:"
 msgstr ""
-"Som standard återger QGIS alla synliga lager när kartbilden uppdateras. De "
-"händelser som utlöser en uppdatering av kartbilden inkluderar:"
+"Som standard renderar QGIS alla synliga lager när kartvyn uppdateras. "
+"Kartvyn uppdateras bland annat när du"
 
 #: ../../docs/user_manual/map_views/map_view.rst:132
 msgid "changing the visibility of a layer"
-msgstr "ändra synligheten för ett lager"
+msgstr "ändrar ett lagers synlighet"
 
 #: ../../docs/user_manual/map_views/map_view.rst:133
 msgid "modifying symbology of a visible layer"
-msgstr "ändra symbologi för ett synligt lager"
+msgstr "ändrar symboliseringen för ett synligt lager"
 
 #: ../../docs/user_manual/map_views/map_view.rst:134
 msgid "adding a layer"
-msgstr "lägga till ett lager"
+msgstr "lägger till ett lager"
 
 #: ../../docs/user_manual/map_views/map_view.rst:135
 msgid "panning or zooming"
-msgstr "panorering eller zoomning"
+msgstr "panorerar eller zoomar"
 
 #: ../../docs/user_manual/map_views/map_view.rst:136
 msgid "resizing the QGIS window"
-msgstr "ändra storlek på QGIS-fönstret"
+msgstr "ändrar storlek på QGIS-fönstret"
 
 #: ../../docs/user_manual/map_views/map_view.rst:138
 msgid "QGIS allows you to control the rendering process in a number of ways."
-msgstr "Med QGIS kan du styra renderingsprocessen på flera olika sätt."
+msgstr "I QGIS kan du styra renderingen på flera sätt."
 
 #: ../../docs/user_manual/map_views/map_view.rst:140
 msgid "at the :ref:`global level <rendering_options>`"
@@ -409,7 +408,7 @@ msgid ""
 "per layer, using e.g. the :ref:`scale dependent rendering "
 "<label_scaledepend>`"
 msgstr ""
-"per lager, t.ex. med hjälp av :ref:`skalaberoende rendering "
+"per lager, till exempel med :ref:`skalberoende rendering "
 "<label_scaledepend>`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:142
@@ -422,9 +421,9 @@ msgid ""
 "refresh of the map canvas and leave the map partially drawn. It may however "
 "take a bit of time after pressing :kbd:`Esc` for the map drawing to halt."
 msgstr ""
-"För att stoppa kartritningen, tryck på :kbd:`Esc`-tangenten. Detta stoppar "
-"uppdateringen av kartbilden och lämnar kartan delvis ritad. Det kan dock ta "
-"lite tid efter att du tryckt på :kbd:`Esc` innan kartritningen stoppas."
+"Tryck på :kbd:`Esc` för att stoppa kartritningen. Då avbryts uppdateringen "
+"av kartvyn och kartan förblir delvis ritad. Det kan dock ta en stund efter "
+"att du tryckt på :kbd:`Esc` innan ritningen stoppas."
 
 #: ../../docs/user_manual/map_views/map_view.rst:148
 msgid ""
@@ -434,11 +433,10 @@ msgid ""
 " to any of the usual triggers mentioned earlier. Examples of when you might "
 "want to suspend rendering include:"
 msgstr ""
-"Om du vill avbryta renderingen klickar du på kryssrutan |checkbox| "
-":guilabel:`Rendera` i det nedre högra hörnet av statusfältet. När kryssrutan"
-" |checkbox| :guilabel:`Rendera` är avmarkerad, ritar QGIS inte om duken som "
-"svar på någon av de vanliga utlösarna som nämnts tidigare. Exempel på när du"
-" kanske vill avbryta rendering inkluderar:"
+"Klicka på kryssrutan |checkbox| :guilabel:`Render` längst ned till höger i "
+"statusfältet för att pausa renderingen. När rutan är avmarkerad ritar QGIS "
+"inte om kartvyn vid de vanliga händelserna som nämndes ovan. Du kan till "
+"exempel vilja pausa renderingen när du"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1396
 msgid "checkbox"
@@ -446,47 +444,46 @@ msgstr "checkbox"
 
 #: ../../docs/user_manual/map_views/map_view.rst:154
 msgid "adding many layers and symbolizing them prior to drawing"
-msgstr "lägga till många lager och symbolisera dem innan de ritas"
+msgstr "lägger till många lager och symboliserar dem innan kartan ritas"
 
 #: ../../docs/user_manual/map_views/map_view.rst:155
 msgid ""
 "adding one or more large layers and setting scale dependency before drawing"
 msgstr ""
-"lägga till ett eller flera stora lager och ställa in skalberoende innan du "
-"ritar"
+"lägger till ett eller flera stora lager och ställer in skalberoendet innan "
+"kartan ritas"
 
 #: ../../docs/user_manual/map_views/map_view.rst:156
 msgid ""
 "adding one or more large layers and zooming to a specific view before "
 "drawing"
 msgstr ""
-"lägga till ett eller flera stora lager och zooma till en specifik vy innan "
-"du ritar"
+"lägger till ett eller flera stora lager och zoomar till en viss vy innan "
+"kartan ritas"
 
 #: ../../docs/user_manual/map_views/map_view.rst:157
 msgid "any combination of the above"
-msgstr "någon kombination av ovanstående"
+msgstr "gör en kombination av ovanstående"
 
 #: ../../docs/user_manual/map_views/map_view.rst:159
 msgid ""
 "Checking the |checkbox| :guilabel:`Render` checkbox enables rendering and "
 "causes an immediate refresh of the map canvas."
 msgstr ""
-"Om du markerar kryssrutan |checkbox| :guilabel:`Rendera` aktiveras rendering"
-" och en omedelbar uppdatering av kartbilden görs."
+"När du markerar kryssrutan |checkbox| :guilabel:`Render` aktiveras "
+"renderingen och kartvyn uppdateras omedelbart."
 
 #: ../../docs/user_manual/map_views/map_view.rst:166
 msgid "Time-based control on the map canvas"
-msgstr "Tidsbaserad kontroll på kartbilden"
+msgstr "Tidsbaserad styrning av kartvyn"
 
 #: ../../docs/user_manual/map_views/map_view.rst:168
 msgid ""
 "QGIS can handle temporal control on loaded layers, i.e. modify the map "
 "canvas rendering based on a time variation. To achieve this, you need:"
 msgstr ""
-"QGIS kan hantera temporal kontroll på laddade lager, dvs. ändra renderingen "
-"av kartans canvas baserat på en tidsvariation. För att uppnå detta behöver "
-"du:"
+"QGIS kan styra tidsvisningen för inlästa lager och därmed ändra kartvyns "
+"rendering över tid. För att göra det behöver du"
 
 #: ../../docs/user_manual/map_views/map_view.rst:171
 msgid ""
@@ -494,42 +491,40 @@ msgid ""
 "control for different data providers, with custom settings. It's mainly "
 "about setting the time range in which the layer would display:"
 msgstr ""
-"Lager som har dynamiska temporala egenskaper inställda. QGIS stöder temporal"
-" kontroll för olika dataleverantörer, med anpassade inställningar. Det "
-"handlar främst om att ställa in det tidsintervall inom vilket lagret ska "
-"visas:"
+"Lager med dynamiska tidsegenskaper inställda. QGIS stöder tidsstyrning för "
+"olika dataleverantörer med anpassade inställningar. Framför allt anger du "
+"det tidsintervall då lagret ska visas:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:175
 msgid ""
 ":ref:`raster layers <raster_temporal>`: controls whether to display or not "
 "the layer."
 msgstr ""
-":ref:`raster layers <raster_temporal>`: kontrollerar om lagret ska visas "
-"eller inte."
+":ref:`rasterlager <raster_temporal>`: styr om lagret ska visas eller inte."
 
 #: ../../docs/user_manual/map_views/map_view.rst:177
 msgid ""
 ":ref:`WMTS layers <wmts_temporal>`: controls whether the data should be "
 "rendered based on a static time range or following a dynamic temporal range"
 msgstr ""
-":ref:`WMTS-lager <wmts_temporal>`: styr om data ska återges baserat på ett "
-"statiskt tidsintervall eller efter ett dynamiskt tidsintervall"
+":ref:`WMTS-lager <wmts_temporal>`: styr om data ska renderas utifrån ett "
+"statiskt eller ett dynamiskt tidsintervall"
 
 #: ../../docs/user_manual/map_views/map_view.rst:179
 msgid ""
 ":ref:`vector layers <vectortemporalmenu>`: features are filtered based on "
 "time values associated to their attributes"
 msgstr ""
-":ref:`vektorlager <vectortemporalmenu>`: funktioner filtreras baserat på "
-"tidsvärden som är associerade med deras attribut"
+":ref:`vektorlager <vectortemporalmenu>`: objekten filtreras utifrån "
+"tidsvärden kopplade till deras attribut"
 
 #: ../../docs/user_manual/map_views/map_view.rst:181
 msgid ""
 ":ref:`mesh layers <meshtemporal>`: displays dynamically the active dataset "
 "groups values"
 msgstr ""
-":ref:`mesh layers <meshtemporal>`: visar dynamiskt de aktiva "
-"datasetgruppernas värden"
+":ref:`meshlager <meshtemporal>`: visar dynamiskt värdena för de aktiva "
+"datamängdsgrupperna"
 
 #: ../../docs/user_manual/map_views/map_view.rst:184
 msgid ""
@@ -538,10 +533,10 @@ msgid ""
 ":guilabel:`Layers` panel to remind you that the layer is temporally "
 "controlled. Click the icon to update the temporal settings."
 msgstr ""
-"När dynamiska temporala alternativ är aktiverade för ett lager visas en ikon"
-" |indicatorTemporal| bredvid lagret i panelen :guilabel:`Lager` för att "
-"påminna dig om att lagret är temporalt kontrollerat. Klicka på ikonen för "
-"att uppdatera de temporala inställningarna."
+"När dynamiska tidsalternativ är aktiverade för ett lager visas ikonen "
+"|indicatorTemporal| bredvid lagret i panelen :guilabel:`Layers` för att visa"
+" att lagret är tidsstyrt. Klicka på ikonen för att uppdatera "
+"tidsinställningarna."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1414
 msgid "indicatorTemporal"
@@ -552,9 +547,8 @@ msgid ""
 "Enable the temporal navigation of the map canvas using the :ref:`Temporal "
 "controller panel <temporal_controller>`. The panel is activated:"
 msgstr ""
-"Aktivera den temporala navigeringen av kartbilden med hjälp av "
-":ref:`Temporal controller panel <temporal_controller>`. Panelen är "
-"aktiverad:"
+"Aktivera tidsnavigeringen i kartvyn med :ref:`panelen för tidsstyrning "
+"<temporal_controller>`. Du öppnar panelen"
 
 #: ../../docs/user_manual/map_views/map_view.rst:192
 msgid ""
@@ -573,7 +567,7 @@ msgid ""
 "or from the :menuselection:`View --> Panels --> Temporal controller panel` "
 "menu"
 msgstr ""
-"eller från menyn :menuselection:`Visa --> Paneler --> Temporal controller "
+"eller via menyn :menuselection:`View --> Panels --> Temporal controller "
 "panel`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:196
@@ -581,12 +575,12 @@ msgid ""
 "or from the :menuselection:`View --> Data Filtering --> Temporal controller "
 "panel` menu"
 msgstr ""
-"eller från menyn :menuselection:`Visa --> Datafiltrering --> Temporal "
-"kontrollpanel`"
+"eller via menyn :menuselection:`View --> Data Filtering --> Temporal "
+"controller panel`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:202
 msgid "The temporal controller panel"
-msgstr "Den temporala kontrollpanelen"
+msgstr "Panelen för tidsstyrning"
 
 #: ../../docs/user_manual/map_views/map_view.rst:204
 msgid "The :guilabel:`Temporal controller` panel has the following modes:"
@@ -594,15 +588,15 @@ msgstr "Panelen :guilabel:`Temporal controller` har följande lägen:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:209
 msgid "Temporal Controller Panel in navigation mode"
-msgstr "Temporal Controller Panel i navigeringsläge"
+msgstr "Panelen för tidsstyrning i navigeringsläge"
 
 #: ../../docs/user_manual/map_views/map_view.rst:211
 msgid ""
 "|temporalNavigationOff| :sup:`Turn off temporal navigation`: all the "
 "temporal settings are disabled and visible layers are rendered as usual"
 msgstr ""
-"|temporalNavigationOff| :sup:`Stäng av temporal navigering`: alla temporala "
-"inställningar inaktiveras och synliga lager återges som vanligt"
+"|temporalNavigationOff| :sup:`Turn off temporal navigation`: alla "
+"tidsinställningar inaktiveras och synliga lager renderas som vanligt"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1479
 msgid "temporalNavigationOff"
@@ -614,9 +608,9 @@ msgid ""
 "time range is set and only layers (or features) whose temporal range "
 "overlaps with this range are displayed on the map."
 msgstr ""
-"|temporalNavigationFixedRange| :sup:``Fixed range temporal navigation``: ett"
-" tidsintervall anges och endast lager (eller funktioner) vars tidsintervall "
-"överlappar detta intervall visas på kartan."
+"|temporalNavigationFixedRange| :sup:`Fixed range temporal navigation`: du "
+"anger ett tidsintervall och endast lager eller objekt vars tidsintervall "
+"överlappar det visas på kartan."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1475
 msgid "temporalNavigationFixedRange"
@@ -628,9 +622,9 @@ msgid ""
 "range is set, split into steps, and only layers (or features) whose temporal"
 " range overlaps with each frame are displayed on the map"
 msgstr ""
-"|temporalNavigationAnimated| :sup:`Animerad temporal navigering`: ett "
-"tidsintervall anges, delas upp i steg och endast lager (eller funktioner) "
-"vars tidsintervall överlappar varje ram visas på kartan"
+"|temporalNavigationAnimated| :sup:`Animated temporal navigation`: du anger "
+"ett tidsintervall som delas upp i steg. Endast lager eller objekt vars "
+"tidsintervall överlappar respektive bildrutas intervall visas på kartan"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1473
 msgid "temporalNavigationAnimated"
@@ -643,10 +637,10 @@ msgid ""
 "displaying the progression frame by frame without any time-based filtering "
 "of data."
 msgstr ""
-"|temporalNavigationMovie| :sup:`Animerad film`: ett totalt antal bildrutor "
-"anges för animeringen, där kartinställningarna flyttas fram i varje steg och"
-" visar utvecklingen bildruta för bildruta utan någon tidsbaserad filtrering "
-"av data."
+"|temporalNavigationMovie| :sup:`Animated movie`: du anger det totala antalet"
+" bildrutor för animeringen. Kartinställningarna förs framåt för varje steg "
+"och förloppet visas bildruta för bildruta utan tidsbaserad filtrering av "
+"data."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1477
 msgid "temporalNavigationMovie"
@@ -654,7 +648,7 @@ msgstr "temporalNavigationMovie"
 
 #: ../../docs/user_manual/map_views/map_view.rst:223
 msgid "|settings| :sup:`Settings` for general control of the animation"
-msgstr "|settings| :sup:`Inställningar` för allmän kontroll av animeringen"
+msgstr "|settings| :sup:`Settings` för allmän styrning av animeringen"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1459
 msgid "settings"
@@ -671,10 +665,10 @@ msgid ""
 "you wish to accumulate data in your temporal visualization instead of "
 "showing a ‘moving time window’ across your data."
 msgstr ""
-"|unchecked| :guilabel:`Kumulativt intervall`: alla animationsrutor kommer "
-"att ha samma startdatum och -tid men olika slutdatum och -tider. Detta är "
-"användbart om du vill ackumulera data i din temporala visualisering i "
-"stället för att visa ett \"rörligt tidsfönster\" över dina data."
+"|unchecked| :guilabel:`Cumulative range`: alla bildrutor får samma "
+"startdatum och starttid men olika slutdatum och sluttider. Det är användbart"
+" om du vill visa alltmer data över tid i stället för ett tidsfönster som "
+"förflyttas genom dina data."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1489
 msgid "unchecked"
@@ -682,31 +676,31 @@ msgstr "unchecked"
 
 #: ../../docs/user_manual/map_views/map_view.rst:235
 msgid "Animating a temporal navigation"
-msgstr "Animera en temporal navigering"
+msgstr "Animera tidsnavigeringen"
 
 #: ../../docs/user_manual/map_views/map_view.rst:237
 msgid ""
 "An animation is based on a varying set of visible layers at particular times"
 " within a time range. To create a temporal animation:"
 msgstr ""
-"En animation baseras på en varierande uppsättning synliga lager vid vissa "
-"tidpunkter inom ett tidsintervall. Så här skapar du en temporal animering:"
+"En animering visar olika synliga lager vid olika tidpunkter inom ett "
+"tidsintervall. Så här skapar du en tidsbaserad animering"
 
 #: ../../docs/user_manual/map_views/map_view.rst:241
 msgid ""
 "Toggle on the |temporalNavigationAnimated| :sup:`Animated temporal "
 "navigation`, displaying the animation player widget"
 msgstr ""
-"Slå på |temporalNavigationAnimated| :sup:`Animerad temporal navigering`, "
-"visar widgeten för animationsspelaren"
+"Aktivera |temporalNavigationAnimated| :sup:`Animated temporal navigation` "
+"för att visa animeringsspelaren"
 
 #: ../../docs/user_manual/map_views/map_view.rst:243
 msgid ""
 "Enter the :guilabel:`Time range` to consider. Using the |refresh| button, "
 "this can be defined as:"
 msgstr ""
-"Ange det :guilabel:`Tidsintervall` som ska beaktas. Med hjälp av "
-"|refresh|-knappen kan detta definieras som:"
+"Ange det :guilabel:`Time range` som ska användas. Med knappen |refresh| kan "
+"du ange det på följande sätt"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1444
 msgid "refresh"
@@ -714,21 +708,24 @@ msgstr "refresh"
 
 #: ../../docs/user_manual/map_views/map_view.rst:246
 msgid ":guilabel:`Set to full range` of all the time enabled layers"
-msgstr ":guilabel:`Set to full range` av alla tidsaktiverade lager"
+msgstr ""
+":guilabel:`Set to full range` för att använda hela tidsintervallet för alla "
+"tidsaktiverade lager"
 
 #: ../../docs/user_manual/map_views/map_view.rst:247
 msgid ""
 ":guilabel:`Set to preset project range` as defined in the :ref:`project "
 "properties <project_temporal>`"
 msgstr ""
-":guilabel:`Sätt till förinställt projektintervall` enligt definitionen i "
-":ref:`projektegenskaper <project_temporal>`"
+":guilabel:`Set to preset project range` för att använda intervallet i "
+":ref:`projektegenskaperna <project_temporal>`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:249
 msgid ""
 ":guilabel:`Set to single layer's range` taken from a time-enabled layer"
 msgstr ""
-":guilabel:`Set to single layer's range` hämtat från ett tidsaktiverat lager"
+":guilabel:`Set to single layer's range` för att använda intervallet från ett"
+" tidsaktiverat lager"
 
 #: ../../docs/user_manual/map_views/map_view.rst:250
 msgid ""
@@ -741,15 +738,12 @@ msgid ""
 "available at irregular dates. This option will allow you to only step "
 "between time ranges where the next available image is shown."
 msgstr ""
-"Fyll i tiden :guilabel:`Step` för att dela upp tidsintervallet. Olika "
-"enheter stöds, från ``sekunder`` till ``hundratal``. Alternativet "
-"``källtidstämplar`` finns också tillgängligt som steg: när det väljs får det"
-" den temporala navigeringen att stega mellan alla tillgängliga tidsintervall"
-" från lager i projektet. Det är användbart när ett projekt innehåller lager "
-"med icke sammanhängande tillgängliga tider, t.ex. en WMS-T-tjänst som "
-"tillhandahåller bilder som är tillgängliga vid oregelbundna datum. Med det "
-"här alternativet kan du bara stega mellan tidsintervall där nästa "
-"tillgängliga bild visas."
+"Ange ett tidssteg med :guilabel:`Step` för att dela upp intervallet. Flera "
+"enheter stöds, från ``seconds`` till ``centuries``. Du kan också välja "
+"``source timestamps`` som steg. Då går tidsnavigeringen igenom alla "
+"tillgängliga tidsintervall i projektets lager. Det är användbart när lagren "
+"har tidsluckor, till exempel en WMS-T-tjänst med bilder från oregelbundna "
+"datum. Då visas bara intervall där nästa bild finns tillgänglig."
 
 #: ../../docs/user_manual/map_views/map_view.rst:259
 msgid ""
@@ -757,9 +751,9 @@ msgid ""
 "using the layers rendering at the set times. Layers display depends on "
 "whether they overlap any individual time frame."
 msgstr ""
-"Klicka på knappen |play| för att förhandsgranska animeringen. QGIS kommer "
-"att generera scener med hjälp av de lager som renderas vid de inställda "
-"tiderna. Lagrens visning beror på om de överlappar någon enskild tidsram."
+"Klicka på |play| för att förhandsgranska animeringen. QGIS skapar scener med"
+" de lager som renderas vid de angivna tidpunkterna. Vilka lager som visas "
+"beror på om deras tidsintervall överlappar respektive bildrutas intervall."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1438
 msgid "play"
@@ -767,7 +761,7 @@ msgstr "play"
 
 #: ../../docs/user_manual/map_views/map_view.rst:268
 msgid "Temporal navigation through a layer"
-msgstr "Temporal navigering genom ett lager"
+msgstr "Tidsnavigering genom ett lager"
 
 #: ../../docs/user_manual/map_views/map_view.rst:270
 msgid ""
@@ -776,10 +770,10 @@ msgid ""
 "while clicking |play| stops a running animation. A full set of video player "
 "buttons is available."
 msgstr ""
-"Animationen kan också förhandsgranskas genom att flytta tidsreglaget. Om du "
-"markerar kryssrutan |unchecked| :guilabel:`Loop` kommer animationen att "
-"köras upprepade gånger medan du klickar på |play| för att stoppa en pågående"
-" animation. En komplett uppsättning videospelarknappar finns tillgänglig."
+"Du kan också förhandsgranska animeringen genom att flytta tidsreglaget. Om "
+"du markerar kryssrutan |unchecked| :guilabel:`Loop` upprepas animeringen. "
+"Klicka på |play| för att stoppa en pågående animering. Det finns en "
+"fullständig uppsättning knappar för videouppspelning."
 
 #: ../../docs/user_manual/map_views/map_view.rst:275
 msgid ""
@@ -787,9 +781,8 @@ msgid ""
 " on the map canvas will also allow you to navigate, or “scrub”, the temporal"
 " navigation slider backwards and forwards."
 msgstr ""
-"Horisontell skrollning med mushjulet (där det stöds) med markören på "
-"kartbilden gör det också möjligt att navigera, eller \"skrubba\", det "
-"temporala navigeringsreglaget framåt och bakåt."
+"Om horisontell rullning stöds kan du hålla muspekaren över kartvyn och rulla"
+" i sidled för att flytta tidsreglaget framåt och bakåt."
 
 #: ../../docs/user_manual/map_views/map_view.rst:279
 msgid ""
@@ -807,34 +800,35 @@ msgstr "fileSave"
 
 #: ../../docs/user_manual/map_views/map_view.rst:286
 msgid "Exporting map canvas animation scenes to images"
-msgstr "Exportera animationsscener från Map Canvas till bilder"
+msgstr "Exportera kartvyns animeringsscener till bilder"
 
 #: ../../docs/user_manual/map_views/map_view.rst:288
 msgid ""
 "The filename :guilabel:`Template`: the ``####`` are replaced with frame "
 "sequence number"
 msgstr ""
-"Filnamnet :guilabel:`Template`: ``####`` ersätts med bildsekvensnummer"
+":guilabel:`Template` för filnamnet: ``####`` ersätts med bildrutans "
+"ordningsnummer"
 
 #: ../../docs/user_manual/map_views/map_view.rst:290
 msgid "The :guilabel:`Output directory`"
-msgstr "Den :guilabel:`Utmatningskatalog`"
+msgstr ":guilabel:`Output directory`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:291
 msgid "Under :guilabel:`Map settings`, you can:"
-msgstr "Under :guilabel:`Kartinställningar` kan du:"
+msgstr "Under :guilabel:`Map settings` kan du"
 
 #: ../../docs/user_manual/map_views/map_view.rst:293
 msgid "redefine the :ref:`spatial extent <extent_selector>` to use"
 msgstr ""
-"omdefiniera :ref:`spatial utsträckning <extent_selector>` för att använda"
+"ändra den :ref:`geografiska utbredning <extent_selector>` som ska användas"
 
 #: ../../docs/user_manual/map_views/map_view.rst:294
 msgid ""
 "control the :guilabel:`Resolution` of the image (:guilabel:`Output width` "
 "and :guilabel:`Output height`)"
 msgstr ""
-"kontrollera bildens :guilabel:`Resolution` (:guilabel:`Output width` och "
+"styra bildens :guilabel:`Resolution` (:guilabel:`Output width` och "
 ":guilabel:`Output height`)"
 
 #: ../../docs/user_manual/map_views/map_view.rst:296
@@ -843,23 +837,23 @@ msgid ""
 "<decorations>` should be kept in the output"
 msgstr ""
 ":guilabel:`Draw active decorations`: om aktiva :ref:`dekorationer "
-"<decorations>` ska sparas i utdata"
+"<decorations>` ska behållas i utdata"
 
 #: ../../docs/user_manual/map_views/map_view.rst:298
 msgid "Under :guilabel:`Temporal settings`, you can redefine:"
-msgstr "Under :guilabel:`Temporal settings` kan du omdefiniera:"
+msgstr "Under :guilabel:`Temporal settings` kan du ändra"
 
 #: ../../docs/user_manual/map_views/map_view.rst:300
 msgid "the time :guilabel:`Range` for the animation"
-msgstr "tiden :guilabel:`Range` för animeringen"
+msgstr "tidsintervallet :guilabel:`Range` för animeringen"
 
 #: ../../docs/user_manual/map_views/map_view.rst:301
 msgid "the :guilabel:`Step (frame length)` in the unit of your choice"
-msgstr ":guilabel:`Steg (ramlängd)` i den enhet som du väljer"
+msgstr ":guilabel:`Step (frame length)` i valfri enhet"
 
 #: ../../docs/user_manual/map_views/map_view.rst:306
 msgid "The Elevation Controller panel"
-msgstr "Panelen för höjdkontroll"
+msgstr "Panelen för höjdstyrning"
 
 #: ../../docs/user_manual/map_views/map_view.rst:308
 msgid ""
@@ -868,10 +862,10 @@ msgid ""
 "and raster DEMs. Use the panel to visualize and interact with elevation data"
 " in the map canvas."
 msgstr ""
-"|elevation| :guilabel:`Elevation Controller` låter dig hantera data för höjd"
-" z-område i 2D-kartor. Detta alternativ stöder för närvarande "
-"punktmolnslager och raster-DEM:er. Använd panelen för att visualisera och "
-"interagera med höjddata i kartbilden."
+"Med |elevation| :guilabel:`Elevation Controller` kan du hantera data inom "
+"ett höjdintervall längs Z-axeln i 2D-kartor. För närvarande stöds "
+"punktmolnslager och rasterbaserade digitala höjdmodeller (DEM). Använd "
+"panelen för att visa och arbeta med höjddata i kartvyn."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1406
 msgid "elevation"
@@ -885,11 +879,10 @@ msgid ""
 "slider on the left side of the map canvas. At the top of the slider, there "
 "is a |settings| :sup:`Settings` menu where you can:"
 msgstr ""
-"Aktivera panelen |elevation| :guilabel:`Elevation Controller` i kartbilden "
-"genom att klicka på :guilabel:`Data Filtering` i menyn :guilabel:`Visa`. "
-"|elevation| :guilabel:`Elevation Controller` visas som ett skjutreglage för "
-"intervall på vänster sida av kartbilden. Längst upp på skjutreglaget finns "
-"menyn |settings| :sup:`Inställningar` där du kan:"
+"Aktivera panelen |elevation| :guilabel:`Elevation Controller` genom att "
+"klicka på :guilabel:`Data Filtering` på menyn :guilabel:`View`. Panelen "
+"visas som ett intervallreglage till vänster i kartvyn. Överst på reglaget "
+"finns menyn |settings| :sup:`Settings`, där du kan"
 
 #: ../../docs/user_manual/map_views/map_view.rst:318
 msgid ""
@@ -899,20 +892,18 @@ msgid ""
 " :guilabel:`Invert Direction` option to reverse the elevation filter slider,"
 " so that it moves from high values at the bottom to low values at the top."
 msgstr ""
-"Ställ in värdet :guilabel:`Fixed Range Size` för att låsa höjdintervallet "
-"till en viss storlek. Den här inställningen sparas i projektet och behålls "
-"under alla sessioner, vilket gör att höjdfiltret blir konsekvent. Använd "
-"alternativet |checkbox| :guilabel:`Invert Direction` för att vända "
-"höjdfilterreglaget, så att det rör sig från höga värden längst ned till låga"
-" värden längst upp."
+"ange :guilabel:`Fixed Range Size` för att låsa höjdintervallet till en viss "
+"storlek. Inställningen sparas i projektet och finns kvar mellan sessionerna."
+" Använd |checkbox| :guilabel:`Invert Direction` för att vända reglaget så "
+"att höga värden ligger längst ned och låga längst upp."
 
 #: ../../docs/user_manual/map_views/map_view.rst:322
 msgid ""
 ":guilabel:`Set Elevation Range` to open the project elevation tab, where you"
 " can set dedicated lower and upper bounds for the elevation range"
 msgstr ""
-":guilabel:`Set Elevation Range` för att öppna projektets höjdflik, där du "
-"kan ställa in dedikerade nedre och övre gränser för höjdintervallet"
+":guilabel:`Set Elevation Range` för att öppna projektets höjdflik och ange "
+"nedre och övre gränser för höjdintervallet"
 
 #: ../../docs/user_manual/map_views/map_view.rst:323
 msgid ""
@@ -920,11 +911,11 @@ msgid ""
 " map canvas"
 msgstr ""
 ":guilabel:`Disable Elevation Filter` för att ta bort höjdfiltret från "
-"kartbilden"
+"kartvyn"
 
 #: ../../docs/user_manual/map_views/map_view.rst:331
 msgid "Bookmarking extents on the map"
-msgstr "Lägga till bokmärken för extenter på kartan"
+msgstr "Spara kartutbredningar som bokmärken"
 
 #: ../../docs/user_manual/map_views/map_view.rst:333
 msgid ""
@@ -935,12 +926,12 @@ msgid ""
 ":guilabel:`Project Bookmarks`) and stored within the project file, which can"
 " be helpful if the project is to be shared with other users."
 msgstr ""
-"Med Spatial Bookmarks kan du \"bokmärka\" en geografisk plats och återvända "
-"till den senare. Som standard sparas bokmärkena i användarens profil (som "
-":guilabel:`User Bookmarks`), vilket innebär att de är tillgängliga i alla "
-"projekt som användaren öppnar. De kan också sparas för ett enskilt projekt "
-"(med namnet :guilabel:`Project Bookmarks`) och lagras i projektfilen, vilket"
-" kan vara till hjälp om projektet ska delas med andra användare."
+"Med geografiska bokmärken kan du spara en geografisk plats och återvända "
+"till den senare. Som standard sparas bokmärken i användarprofilen (som "
+":guilabel:`User Bookmarks`) och är då tillgängliga i alla projekt som "
+"användaren öppnar. Du kan också spara dem för ett enskilt projekt (som "
+":guilabel:`Project Bookmarks`) i projektfilen. Det är användbart när "
+"projektet ska delas med andra."
 
 #: ../../docs/user_manual/map_views/map_view.rst:341
 msgid "Creating a Bookmark"
@@ -952,7 +943,7 @@ msgstr "Så här skapar du ett bokmärke:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:345
 msgid "Zoom and pan to the area of interest."
-msgstr "Zooma och panorera till det område som är av intresse."
+msgstr "Zooma och panorera till det område du vill spara."
 
 #: ../../docs/user_manual/map_views/map_view.rst:346
 msgid ""
@@ -978,7 +969,7 @@ msgstr "showBookmarks"
 
 #: ../../docs/user_manual/map_views/map_view.rst:358
 msgid "The Bookmark Editor Dialog"
-msgstr "Dialogrutan för redigering av bokmärken"
+msgstr "Dialogrutan för bokmärkesredigering"
 
 #: ../../docs/user_manual/map_views/map_view.rst:360
 msgid "Enter a descriptive name for the bookmark"
@@ -986,23 +977,23 @@ msgstr "Ange ett beskrivande namn för bokmärket"
 
 #: ../../docs/user_manual/map_views/map_view.rst:361
 msgid "Enter or select a group name in which to store related bookmarks"
-msgstr "Ange eller välj ett gruppnamn där du vill lagra relaterade bokmärken"
+msgstr "Ange eller välj ett gruppnamn för att samla relaterade bokmärken."
 
 #: ../../docs/user_manual/map_views/map_view.rst:362
 msgid ""
 "Select the extent of the area you wish to save, using the :ref:`extent "
 "selector <extent_selector>` widget"
 msgstr ""
-"Välj omfattningen av det område som du vill spara med hjälp av widgeten "
-":ref:`extent selector <extent_selector>`"
+"Välj utbredningen för området du vill spara med hjälp av "
+":ref:`utbredningsväljaren <extent_selector>`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:364
 msgid "Change the map :guilabel:`Rotation`"
-msgstr "Ändra kartan :guilabel:`Rotation`"
+msgstr "Ändra kartans :guilabel:`Rotation`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:365
 msgid "Indicate the :guilabel:`CRS` to use for the extent"
-msgstr "Ange vilken :guilabel:`CRS` som ska användas för omfattningen"
+msgstr "Ange vilket :guilabel:`CRS` som ska användas för utbredningen"
 
 #: ../../docs/user_manual/map_views/map_view.rst:366
 msgid ""
@@ -1010,9 +1001,9 @@ msgid ""
 "Bookmarks` or :guilabel:`Project Bookmarks` (by default, this drop-down list"
 " is set to :guilabel:`User Bookmarks`)"
 msgstr ""
-"Välj om bokmärket ska :guilabel:`Sparas i` :guilabel:`Användarens bokmärken`"
-" eller :guilabel:`Projektets bokmärken` (som standard är den här listrutan "
-"inställd på :guilabel:`Användarens bokmärken`)"
+"Välj om bokmärket ska sparas i :guilabel:`User Bookmarks` eller "
+":guilabel:`Project Bookmarks` med listrutan :guilabel:`Saved in` "
+"(standardvalet är :guilabel:`User Bookmarks`)"
 
 #: ../../docs/user_manual/map_views/map_view.rst:369
 msgid "Press :guilabel:`Save` to add the bookmark to the list"
@@ -1068,11 +1059,11 @@ msgstr "Uppgift"
 
 #: ../../docs/user_manual/map_views/map_view.rst:393
 msgid "Spatial Bookmark Manager"
-msgstr "Spatial bokmärkeshanterare"
+msgstr "Spatial Bookmark Manager"
 
 #: ../../docs/user_manual/map_views/map_view.rst:394
 msgid "Browser"
-msgstr "Bläddrare"
+msgstr "Browser"
 
 #: ../../docs/user_manual/map_views/map_view.rst:395
 msgid "**Zoom to a Bookmark**"
@@ -1083,8 +1074,8 @@ msgid ""
 "Double-click on it, or select the bookmark and press the |zoomToBookmark| "
 ":guilabel:`Zoom to bookmark` button."
 msgstr ""
-"Dubbelklicka på det, eller markera bokmärket och tryck på knappen "
-"|zoomToBookmark| :guilabel:`Zooma till bokmärke`."
+"Dubbelklicka på bokmärket eller markera det och klicka på knappen "
+"|zoomToBookmark| :guilabel:`Zoom to bookmark`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1503
 msgid "zoomToBookmark"
@@ -1095,8 +1086,8 @@ msgid ""
 "Double-click on it, drag and drop it to the map canvas, or right-click the "
 "bookmark and select :guilabel:`Zoom to Bookmark`."
 msgstr ""
-"Dubbelklicka på det, dra och släpp det på kartbilden eller högerklicka på "
-"bokmärket och välj :guilabel:`Zoom to Bookmark`."
+"Dubbelklicka på bokmärket, dra det till kartvyn eller högerklicka på det och"
+" välj :guilabel:`Zoom to Bookmark`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:400
 msgid "**Delete a bookmark**"
@@ -1107,8 +1098,8 @@ msgid ""
 "Select the bookmark and click the |deleteSelected| :guilabel:`Delete "
 "bookmark` button. Confirm your choice."
 msgstr ""
-"Markera bokmärket och klicka på knappen |deleteSelected| :guilabel:`Ta bort "
-"bokmärke`. Bekräfta ditt val."
+"Markera bokmärket och klicka på knappen |deleteSelected| :guilabel:`Delete "
+"bookmark`. Bekräfta ditt val."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1402
 msgid "deleteSelected"
@@ -1132,9 +1123,9 @@ msgid ""
 "|sharingExport| :guilabel:`Export`. All the bookmarks (user or project) are "
 "saved in an xml file."
 msgstr ""
-"Klicka på knappen |sharing| :guilabel:`Importera/Exportera bokmärken` och "
-"välj |sharingExport| :guilabel:`Exportera`. Alla bokmärken (användare eller "
-"projekt) sparas i en xml-fil."
+"Klicka på |sharing| :guilabel:`Import/Export Bookmarks` och välj "
+"|sharingExport| :guilabel:`Export`. Alla bokmärken, för användaren eller "
+"projektet, sparas i en XML-fil."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1461
 msgid "sharing"
@@ -1151,8 +1142,8 @@ msgid ""
 "Bookmarks...`. The selected bookmark subset is saved."
 msgstr ""
 "Välj en eller flera mappar (användare eller projekt) eller undermappar "
-"(grupper), högerklicka sedan och välj |sharingExport| :guilabel:`Exportera "
-"spatiala bokmärken...`. Den valda delmängden bokmärken sparas."
+"(grupper). Högerklicka sedan och välj |sharingExport| :guilabel:`Export "
+"Spatial Bookmarks...`. De valda bokmärkena sparas."
 
 #: ../../docs/user_manual/map_views/map_view.rst:412
 msgid "**Import bookmarks from XML**"
@@ -1164,9 +1155,9 @@ msgid ""
 "|sharingImport| :guilabel:`Import`. All bookmarks in the XML file are "
 "imported as user bookmarks."
 msgstr ""
-"Klicka på knappen |sharing| :guilabel:`Importera/Exportera bokmärken` och "
-"välj |sharingImport| :guilabel:`Importera`. Alla bokmärken i XML-filen "
-"importeras som användarens bokmärken."
+"Klicka på |sharing| :guilabel:`Import/Export Bookmarks` och välj "
+"|sharingImport| :guilabel:`Import`. Alla bokmärken i XML-filen importeras "
+"som användarbokmärken."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1465
 msgid "sharingImport"
@@ -1180,12 +1171,11 @@ msgid ""
 " If performed on the :guilabel:`Spatial Bookmarks` entry, the bookmarks are "
 "added to :guilabel:`User Bookmarks`."
 msgstr ""
-"Högerklicka på posten :guilabel:`Spatiala bokmärken` eller en av dess mappar"
-" (användare eller projekt) eller undermappar (grupper) för att avgöra var "
-"bokmärkena ska importeras och välj sedan |sharingImport| "
-":guilabel:`Importera spatiala bokmärken`. Om detta utförs på posten "
-":guilabel:`Spatiala bokmärken` läggs bokmärkena till i :guilabel:`User "
-"Bookmarks`."
+"Högerklicka på posten :guilabel:`Spatial Bookmarks` eller på en av dess "
+"mappar (användare eller projekt) eller undermappar (grupper) för att välja "
+"var bokmärkena ska importeras. Välj sedan |sharingImport| :guilabel:`Import "
+"Spatial Bookmarks`. Om du gör detta på posten :guilabel:`Spatial Bookmarks` "
+"läggs bokmärkena till i :guilabel:`User Bookmarks`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:421
 msgid "**Edit bookmark**"
@@ -1196,9 +1186,8 @@ msgid ""
 "You can change a bookmark by changing the values in the table. You can edit "
 "the name, the group, the extent and if it is stored in the project or not."
 msgstr ""
-"Du kan ändra ett bokmärke genom att ändra värdena i tabellen. Du kan "
-"redigera namnet, gruppen, omfattningen och om det ska lagras i projektet "
-"eller inte."
+"Du kan ändra ett bokmärkes namn, grupp och utbredning i tabellen, liksom om "
+"det ska lagras i projektet."
 
 #: ../../docs/user_manual/map_views/map_view.rst:425
 msgid ""
@@ -1207,9 +1196,9 @@ msgid ""
 "redefine every aspect of the bookmark as if you were creating it for the "
 "first time."
 msgstr ""
-"Högerklicka på önskat bokmärke och välj :guilabel:`Edit Spatial "
-"Bookmark...`. Då öppnas :guilabel:`Bookmark Editor`, där du kan omdefiniera "
-"alla aspekter av bokmärket som om du skapade det för första gången."
+"Högerklicka på bokmärket och välj :guilabel:`Edit Spatial Bookmark...`. Då "
+"öppnas :guilabel:`Bookmark Editor`, där du kan ändra alla bokmärkets "
+"egenskaper på samma sätt som när du skapar ett nytt."
 
 #: ../../docs/user_manual/map_views/map_view.rst:430
 msgid ""
@@ -1225,9 +1214,9 @@ msgid ""
 "the :guilabel:`Spatial Bookmarks Manager`. You can also zoom to bookmarks by"
 " typing the bookmark name in the :ref:`locator <label_statusbar>`."
 msgstr ""
-"Du kan hantera bokmärkesåtgärder genom att högerklicka på önskat bokmärke i "
-":guilabel:`Spatial Bookmarks Manager`. Du kan också zooma till bokmärken "
-"genom att skriva in bokmärkets namn i :ref:`locator <label_statusbar>`."
+"Du kan hantera bokmärken genom att högerklicka på önskat bokmärke i "
+":guilabel:`Spatial Bookmarks Manager`. Du kan också zooma till ett bokmärke "
+"genom att skriva dess namn i :ref:`sökrutan <label_statusbar>`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:441
 msgid "Decorating the map"
@@ -1239,9 +1228,9 @@ msgid ""
 "Scale Bar and Layout Extents. They are used to 'decorate' the map by adding "
 "cartographic elements."
 msgstr ""
-"Dekorationer inkluderar rutnät, titeletikett, copyrightetikett, bild, "
-"norrpil, skalstreck och layoutextens. De används för att \"dekorera\" kartan"
-" genom att lägga till kartografiska element."
+"Dekorationer omfattar rutnät, titeltext, upphovsrättstext, bild, norrpil, "
+"skalstock och layoututbredningar. De lägger till kartografiska element på "
+"kartan."
 
 #: ../../docs/user_manual/map_views/map_view.rst:450
 msgid "Grid"
@@ -1252,8 +1241,8 @@ msgid ""
 "|addGrid| :guilabel:`Grid` allows you to add a coordinate grid and "
 "coordinate annotations to the map canvas."
 msgstr ""
-"|addGrid| :guilabel:`Grid` gör att du kan lägga till ett koordinatnät och "
-"koordinatanteckningar i kartbilden."
+"Med |addGrid| :guilabel:`Grid` kan du lägga till ett koordinatnät och "
+"koordinatetiketter i kartvyn."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1382
 msgid "addGrid"
@@ -1264,8 +1253,8 @@ msgid ""
 "Select menu option :menuselection:`View --> Decorations --> Grid...` to open"
 " the dialog."
 msgstr ""
-"Välj menyalternativet :menuselection:`Visa --> Dekorationer --> Rutnät...` "
-"för att öppna dialogen."
+"Välj menyalternativet :menuselection:`View --> Decorations --> Grid...` för "
+"att öppna dialogrutan."
 
 #: ../../docs/user_manual/map_views/map_view.rst:462
 msgid "The Grid Dialog"
@@ -1276,45 +1265,41 @@ msgid ""
 "Tick |checkbox| :guilabel:`Enable grid` and set grid definitions according "
 "to the layers loaded in the map canvas:"
 msgstr ""
-"Tick |checkbox| :guilabel:`Aktivera rutnät` och ställ in rutnätsdefinitioner"
-" enligt de lager som laddats i kartbilden:"
+"Markera |checkbox| :guilabel:`Enable grid` och ställ in rutnätet efter "
+"lagren som är inlästa i kartvyn:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:467
 msgid ""
 "The :guilabel:`Grid type`: it can be :guilabel:`Line` or :guilabel:`Marker`"
-msgstr ""
-"Typ av :guilabel:`Grid`: den kan vara :guilabel:`Line` eller "
-":guilabel:`Marker`"
+msgstr ":guilabel:`Grid type`: välj :guilabel:`Line` eller :guilabel:`Marker`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:468
 msgid ""
 "The associated :ref:`Line symbol <vector_line_symbols>` or :ref:`marker "
 "symbol <vector_marker_symbols>` used to represent the grid marks"
 msgstr ""
-"Den associerade :ref:`linjesymbol <vector_line_symbols>` eller "
-":ref:`markörsymbol <vector_marker_symbols>` som används för att representera"
-" rutnätsmarkeringarna"
+"Den :ref:`linjesymbol <vector_line_symbols>` eller :ref:`markörsymbol "
+"<vector_marker_symbols>` som används för rutnätets markeringar"
 
 #: ../../docs/user_manual/map_views/map_view.rst:470
 msgid ""
 "The :guilabel:`Interval X` and :guilabel:`Interval Y` between the grid "
 "marks, in map units"
 msgstr ""
-":guilabel:`Intervall X` och :guilabel:`Intervall Y` mellan "
-"rutnätsmarkeringarna, i kartenheter"
+":guilabel:`Interval X` och :guilabel:`Interval Y` mellan "
+"rutnätsmarkeringarna, i kartans enheter"
 
 #: ../../docs/user_manual/map_views/map_view.rst:472
 msgid ""
 "An :guilabel:`Offset X` and :guilabel:`Offset Y` distance of the grid marks "
 "from the bottom left corner of the map canvas, in map units"
 msgstr ""
-"Ett :guilabel:`Offset X` och :guilabel:`Offset Y` avstånd för "
-"rutnätsmarkeringarna från det nedre vänstra hörnet av kartbilden, i "
-"kartenheter"
+":guilabel:`Offset X` och :guilabel:`Offset Y` anger rutnätsmarkeringarnas "
+"avstånd från kartvyns nedre vänstra hörn i kartans enheter"
 
 #: ../../docs/user_manual/map_views/map_view.rst:474
 msgid "The interval and offset parameters can be set based on the:"
-msgstr "Parametrarna för intervall och offset kan ställas in baserat på:"
+msgstr "Du kan ange intervall och förskjutning utifrån"
 
 #: ../../docs/user_manual/map_views/map_view.rst:476
 msgid ""
@@ -1326,51 +1311,52 @@ msgstr ""
 
 #: ../../docs/user_manual/map_views/map_view.rst:478
 msgid ":guilabel:`Active Raster Layer` resolution"
-msgstr ":guilabel:`Aktivt rasterlager`-upplösning"
+msgstr "upplösningen för :guilabel:`Active Raster Layer`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:479
 msgid ""
 "Tick |checkbox| :guilabel:`Draw annotations` to display the coordinates of "
 "the grid marks and set:"
 msgstr ""
-"Tick |checkbox| :guilabel:`Draw annotations` för att visa koordinaterna för "
-"rutnätets markeringar och uppsättning:"
+"Markera |checkbox| :guilabel:`Draw annotations` för att visa "
+"rutnätsmarkeringarnas koordinater och ange följande"
 
 #: ../../docs/user_manual/map_views/map_view.rst:482
 msgid ""
 "The :guilabel:`Annotation direction`, ie how the labels would be placed "
 "relative to their grid line. It can be:"
 msgstr ""
-":guilabel:`Annotation direction`, dvs. hur etiketterna ska placeras i "
-"förhållande till rutnätslinjen. Den kan vara:"
+":guilabel:`Annotation direction` anger hur etiketterna placeras i "
+"förhållande till rutnätslinjen. Du kan välja"
 
 #: ../../docs/user_manual/map_views/map_view.rst:485
 msgid ":guilabel:`Horizontal` or :guilabel:`Vertical` for all the labels"
-msgstr ":guilabel:`Horisontal` eller :guilabel:`Vertikal` för alla etiketter"
+msgstr ":guilabel:`Horizontal` eller :guilabel:`Vertical` för alla etiketter"
 
 #: ../../docs/user_manual/map_views/map_view.rst:486
 msgid ""
 ":guilabel:`Horizontal and Vertical`, ie each label is parallel to the grid "
 "mark it refers to"
 msgstr ""
-":guilabel:`Horisontell och vertikal`, dvs. varje etikett är parallell med "
-"det rutnätsmärke som den hänvisar till"
+":guilabel:`Horizontal and Vertical`: varje etikett är parallell med "
+"rutnätsmarkeringen som den avser"
 
 #: ../../docs/user_manual/map_views/map_view.rst:488
 msgid ""
 ":guilabel:`Boundary direction`, ie each label follows the canvas boundary, "
 "and is perpendicular to the grid mark it refers to"
 msgstr ""
-":guilabel:`Begränsningsriktning`, dvs. varje etikett följer dukens "
-"begränsning och är vinkelrät mot den rutnätsmarkering som den hänvisar till"
+":guilabel:`Boundary direction`: varje etikett följer kartvyns kant och är "
+"vinkelrät mot rutnätsmarkeringen som den avser"
 
 #: ../../docs/user_manual/map_views/map_view.rst:490
 msgid ""
 "The :guilabel:`Annotation font` (text formatting, buffer, shadow...) using "
 "the :ref:`font selector widget <font_selector>`"
 msgstr ""
-"Teckensnittet :guilabel:`Annotation` (textformatering, buffert, skugga...) "
-"med hjälp av widgeten :ref:`fontselector <font_selector>`"
+"Med :guilabel:`Annotation font` kan du ange teckensnitt och textformatering,"
+" inklusive buffert och skugga, via :ref:`teckensnittsväljaren "
+"<font_selector>`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:492
 msgid ""
@@ -1379,14 +1365,14 @@ msgid ""
 "<exportingmapcanvas>` eg to an image format or PDF, and avoid annotations to"
 " be on the \"paper\" limits."
 msgstr ""
-":guilabel:`Distance to map frame`, marginalen mellan anteckningar och "
-"kartans gränser. Praktiskt när man :ref:`exporterar kartbilden "
-"<exportingmapcanvas>` t.ex. till ett bildformat eller PDF, och undviker att "
-"anteckningar hamnar på \"pappers\"-gränserna."
+":guilabel:`Distance to map frame` anger marginalen mellan etiketterna och "
+"kartvyns kanter. Det är användbart när du exempelvis :ref:`exporterar "
+"kartvyn <exportingmapcanvas>` till ett bildformat eller PDF och vill undvika"
+" att etiketterna hamnar vid sidans kanter."
 
 #: ../../docs/user_manual/map_views/map_view.rst:495
 msgid "The :guilabel:`Coordinate precision`"
-msgstr "Den :guilabel:`Koordinatprecision`"
+msgstr ":guilabel:`Coordinate precision` anger koordinatprecisionen"
 
 #: ../../docs/user_manual/map_views/map_view.rst:497
 #: ../../docs/user_manual/map_views/map_view.rst:537
@@ -1401,15 +1387,15 @@ msgstr ""
 
 #: ../../docs/user_manual/map_views/map_view.rst:504
 msgid "Title Label"
-msgstr "Titelmärke"
+msgstr "Titeletikett"
 
 #: ../../docs/user_manual/map_views/map_view.rst:506
 msgid ""
 "|titleLabel| :guilabel:`Title Label` allows you to decorate your map with a "
 "**Title**."
 msgstr ""
-"|titleLabel| :guilabel:`Title Label` låter dig dekorera din karta med en "
-"**Title**."
+"Med |titleLabel| :guilabel:`Title Label` kan du lägga till en **titel** på "
+"kartan."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1485
 msgid "titleLabel"
@@ -1417,19 +1403,19 @@ msgstr "titleLabel"
 
 #: ../../docs/user_manual/map_views/map_view.rst:508
 msgid "To add a Title Label decoration:"
-msgstr "Så här lägger du till en dekoration för titeletikett:"
+msgstr "Så här lägger du till en titeletikett:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:510
 msgid ""
 "Select menu option :menuselection:`View --> Decorations --> Title Label...` "
 "to open the dialog."
 msgstr ""
-"Välj menyalternativet :menuselection:`Visa --> Dekorationer --> "
-"Titellabel...` för att öppna dialogen."
+"Välj :menuselection:`View --> Decorations --> Title Label...` för att öppna "
+"dialogrutan."
 
 #: ../../docs/user_manual/map_views/map_view.rst:518
 msgid "The Title Decoration Dialog"
-msgstr "Dialogrutan för dekorering av titlar"
+msgstr "Dialogrutan för titelutsmyckning"
 
 #: ../../docs/user_manual/map_views/map_view.rst:520
 msgid "Make sure |checkbox| :guilabel:`Enable Title Label` is checked"
@@ -1451,11 +1437,11 @@ msgid ""
 "<text_format>` options. Quickly set the font color and opacity by clicking "
 "the black arrow to the right of the font combo box."
 msgstr ""
-"Välj :guilabel:`Font` för etiketten med hjälp av :ref:`font selector widget "
-"<font_selector>` med full tillgång till QGIS :ref:`text formatting "
-"<text_format>` alternativ. Du kan snabbt ställa in teckensnittets färg och "
-"opacitet genom att klicka på den svarta pilen till höger om "
-"kombinationsrutan för teckensnitt."
+"Välj :guilabel:`Font` för etiketten via :ref:`teckensnittsväljaren "
+"<font_selector>`, där du har tillgång till QGIS alternativ för "
+":ref:`textformatering <text_format>`. Du kan snabbt ange färg och opacitet "
+"genom att klicka på den svarta pilen till höger om teckensnittets "
+"kombinationsruta."
 
 #: ../../docs/user_manual/map_views/map_view.rst:528
 msgid ""
@@ -1472,7 +1458,7 @@ msgid ""
 "Right`, :guilabel:`Bottom left`, :guilabel:`Bottom Center` and "
 ":guilabel:`Bottom Right`."
 msgstr ""
-"Välj :guilabel:`Placement` för etiketten på duken: alternativen är "
+"Välj etikettens :guilabel:`Placement` i kartvyn. Alternativen är "
 ":guilabel:`Top left`, :guilabel:`Top Center` (standard), :guilabel:`Top "
 "Right`, :guilabel:`Bottom left`, :guilabel:`Bottom Center` och "
 ":guilabel:`Bottom Right`."
@@ -1485,22 +1471,22 @@ msgid ""
 "**Pixels** or set as a **Percentage** of the width or height of the map "
 "canvas."
 msgstr ""
-"Förfina placeringen av objektet genom att ange en horisontell och/eller "
-"vertikal :guilabel:`Marginal från kant`. Dessa värden kan vara i "
-"**Millimeter** eller **Pixel** eller anges som en **Procent** av kartans "
-"bredd eller höjd."
+"Finjustera placeringen genom att ange en horisontell eller vertikal "
+":guilabel:`Margin from Edge`, eller båda. Värdena kan anges i "
+"**millimeter**, **pixlar** eller som **procent** av kartvyns bredd eller "
+"höjd."
 
 #: ../../docs/user_manual/map_views/map_view.rst:544
 msgid "Copyright Label"
-msgstr "Copyright Etikett"
+msgstr "Upphovsrättsetikett"
 
 #: ../../docs/user_manual/map_views/map_view.rst:546
 msgid ""
 "|copyrightLabel| :guilabel:`Copyright Label` can be used to decorate your "
 "map with a **Copyright** label."
 msgstr ""
-"|copyrightLabel| :guilabel:`Copyright Label` kan användas för att dekorera "
-"din karta med en **Copyright**-etikett."
+"Med |copyrightLabel| :guilabel:`Copyright Label` kan du lägga till en "
+"**upphovsrättsetikett** på kartan."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1398
 msgid "copyrightLabel"
@@ -1508,19 +1494,19 @@ msgstr "copyrightLabel"
 
 #: ../../docs/user_manual/map_views/map_view.rst:549
 msgid "To add this decoration:"
-msgstr "För att lägga till denna dekoration:"
+msgstr "Så här lägger du till etiketten:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:551
 msgid ""
 "Select menu option :menuselection:`View --> Decorations --> Copyright "
 "Label...` to open the dialog."
 msgstr ""
-"Välj menyalternativet :menuselection:`Visa --> Dekorationer --> Copyright "
-"Label...` för att öppna dialogen."
+"Välj :menuselection:`View --> Decorations --> Copyright Label...` för att "
+"öppna dialogrutan."
 
 #: ../../docs/user_manual/map_views/map_view.rst:559
 msgid "The Copyright Decoration Dialog"
-msgstr "Dialogrutan för dekorering av upphovsrätt"
+msgstr "Dialogrutan för upphovsrättsetiketten"
 
 #: ../../docs/user_manual/map_views/map_view.rst:561
 msgid "Make sure |checkbox| :guilabel:`Enable Copyright Label` is checked"
@@ -1532,8 +1518,8 @@ msgid ""
 "Enter the copyright text you want to place on the map. You can make it "
 "dynamic using the :guilabel:`Insert or Edit an Expression...` button."
 msgstr ""
-"Ange den copyright-text som du vill placera på kartan. Du kan göra den "
-"dynamisk med hjälp av knappen :guilabel:`Insert or Edit an Expression...`."
+"Ange den upphovsrättstext du vill placera på kartan. Du kan göra den "
+"dynamisk med knappen :guilabel:`Insert or Edit an Expression...`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:569
 msgid ""
@@ -1542,22 +1528,22 @@ msgid ""
 ":guilabel:`Bottom left`, :guilabel:`Bottom Center`, and :guilabel:`Bottom "
 "Right` (default for Copyright decoration)"
 msgstr ""
-"Välj :guilabel:`Placement` för etiketten i duken: alternativen är "
+"Välj etikettens :guilabel:`Placement` i kartvyn. Alternativen är "
 ":guilabel:`Top left`, :guilabel:`Top Center`, :guilabel:`Top Right`, "
 ":guilabel:`Bottom left`, :guilabel:`Bottom Center` och :guilabel:`Bottom "
-"Right` (standard för Copyright-dekoration)"
+"Right` (standard för upphovsrättsetiketten)."
 
 #: ../../docs/user_manual/map_views/map_view.rst:583
 msgid "Image Decoration"
-msgstr "Dekoration av bilder"
+msgstr "Bilddekoration"
 
 #: ../../docs/user_manual/map_views/map_view.rst:585
 msgid ""
 "|addImage| :guilabel:`Image` allows you to add an image (logo, legend, ..) "
 "on the map canvas."
 msgstr ""
-"|addImage| :guilabel:`Image` gör att du kan lägga till en bild (logotyp, "
-"förklaring, ...) på kartbilden."
+"Med |addImage| :guilabel:`Image` kan du lägga till en bild, till exempel en "
+"logotyp eller teckenförklaring, i kartvyn."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1384
 msgid "addImage"
@@ -1565,15 +1551,15 @@ msgstr "addImage"
 
 #: ../../docs/user_manual/map_views/map_view.rst:587
 msgid "To add an image:"
-msgstr "Lägga till en bild:"
+msgstr "Så här lägger du till en bild:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:589
 msgid ""
 "Select menu option :menuselection:`View --> Decorations --> Image...` to "
 "open the dialog."
 msgstr ""
-"Välj menyalternativet :menuselection:`Visa --> Dekorationer --> Bild...` för"
-" att öppna dialogrutan."
+"Välj :menuselection:`View --> Decorations --> Image...` för att öppna "
+"dialogrutan."
 
 #: ../../docs/user_manual/map_views/map_view.rst:597
 msgid "The Image Decoration Dialog"
@@ -1588,8 +1574,8 @@ msgid ""
 "Select a bitmap (e.g. png or jpg) or SVG image using the :guilabel:`...` "
 ":sup:`Browse` button"
 msgstr ""
-"Välj en bitmapp (t.ex. png eller jpg) eller SVG-bild med hjälp av "
-":guilabel:`...` :sup:`Browse`-knappen"
+"Välj en bitmappsbild (t.ex. PNG eller JPG) eller en SVG-bild med knappen "
+":guilabel:`...` :sup:`Browse`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:602
 msgid ""
@@ -1597,17 +1583,17 @@ msgid ""
 ":guilabel:`Fill` or :guilabel:`Stroke` (outline) color. For bitmap images, "
 "the color settings are disabled."
 msgstr ""
-"Om du har valt en parameter som aktiverar SVG kan du också ange en "
-":guilabel:`Fill`- eller :guilabel:`Stroke`-färg (kontur). För bitmappsbilder"
-" är färginställningarna inaktiverade."
+"Om du har valt en SVG-bild med stöd för parametrar kan du också ange färg "
+"för :guilabel:`Fill` eller :guilabel:`Stroke` (kontur). För bitmappsbilder "
+"är färginställningarna inaktiverade."
 
 #: ../../docs/user_manual/map_views/map_view.rst:605
 msgid ""
 "Set a :guilabel:`Size` of the image in mm. The width of selected image is "
 "used to resize it to given :guilabel:`Size`."
 msgstr ""
-"Ställ in en :guilabel:`Size` för bilden i mm. Bredden på den valda bilden "
-"används för att ändra storlek på den till angiven :guilabel:`Size`."
+"Ange bildens :guilabel:`Size` i millimeter. Bilden skalas till den angivna "
+"bredden."
 
 #: ../../docs/user_manual/map_views/map_view.rst:607
 msgid ""
@@ -1615,8 +1601,8 @@ msgid ""
 ":guilabel:`Placement` combo box. The default position is :guilabel:`Top "
 "Left`."
 msgstr ""
-"Välj var du vill placera bilden på kartbilden med hjälp av kombinationsrutan"
-" :guilabel:`Placement`. Standardpositionen är :guilabel:`Top Left`."
+"Välj bildens placering i kartvyn med kombinationsrutan "
+":guilabel:`Placement`. Standardpositionen är :guilabel:`Top Left`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:609
 msgid ""
@@ -1624,9 +1610,9 @@ msgid ""
 "Edge`. These values can be set in **Millimeters**, **Pixels** or as a "
 "**Percentage** of the width or height of the map canvas."
 msgstr ""
-"Ställ in :guilabel:`Horizontal` och :guilabel:`Vertical Margin from (Canvas)"
-" Edge`. Dessa värden kan anges i **Millimeter**, **Pixel** eller som en "
-"**Procent** av kartans bredd eller höjd."
+"Ange :guilabel:`Horizontal` och :guilabel:`Vertical Margin from (Canvas) "
+"Edge`. Värdena kan anges i **millimeter**, **pixlar** eller som **procent** "
+"av kartvyns bredd eller höjd."
 
 #: ../../docs/user_manual/map_views/map_view.rst:612
 #: ../../docs/user_manual/map_views/map_view.rst:643
@@ -1640,15 +1626,15 @@ msgstr ""
 
 #: ../../docs/user_manual/map_views/map_view.rst:619
 msgid "North Arrow"
-msgstr "Nordpilen"
+msgstr "Norrpil"
 
 #: ../../docs/user_manual/map_views/map_view.rst:621
 msgid ""
 "|northArrow| :guilabel:`North Arrow` allows you to add a north arrow on the "
 "map canvas."
 msgstr ""
-"|northArrow| :guilabel:`North Arrow` gör att du kan lägga till en norrpil på"
-" kartbilden."
+"Med |northArrow| :guilabel:`North Arrow` kan du lägga till en norrpil i "
+"kartvyn."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1430
 msgid "northArrow"
@@ -1656,15 +1642,15 @@ msgstr "northArrow"
 
 #: ../../docs/user_manual/map_views/map_view.rst:623
 msgid "To add a north arrow:"
-msgstr "Lägga till en norrpil:"
+msgstr "Så här lägger du till en norrpil:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:625
 msgid ""
 "Select menu option :menuselection:`View --> Decorations --> North Arrow...` "
 "to open the dialog."
 msgstr ""
-"Välj menyalternativet :menuselection:`Vy --> Dekorationer --> Nordpil...` "
-"för att öppna dialogrutan."
+"Välj :menuselection:`View --> Decorations --> North Arrow...` för att öppna "
+"dialogrutan."
 
 #: ../../docs/user_manual/map_views/map_view.rst:633
 msgid "The North Arrow Dialog"
@@ -1683,12 +1669,12 @@ msgid ""
 "Optionally change the angle or choose **Automatic** to let QGIS determine "
 "the direction"
 msgstr ""
-"Ändra vinkeln eller välj **Automatisk** för att låta QGIS bestämma "
-"riktningen"
+"Ändra vid behov vinkeln eller välj **Automatic** så att QGIS bestämmer "
+"riktningen."
 
 #: ../../docs/user_manual/map_views/map_view.rst:639
 msgid "Optionally choose the placement from the Placement combo box"
-msgstr "Du kan även välja placering i kombinationsrutan Placering"
+msgstr "Du kan också välja placering i kombinationsrutan Placement."
 
 #: ../../docs/user_manual/map_views/map_view.rst:640
 msgid ""
@@ -1697,14 +1683,13 @@ msgid ""
 " or **Pixels** or set as a **Percentage** of the width or height of the map "
 "canvas."
 msgstr ""
-"Förfina eventuellt pilens placering genom att ange en horisontell och/eller "
-"vertikal \"marginal från (Canvas) Edge\". Dessa värden kan vara i "
-"**Millimeter** eller **Pixel** eller anges som en **Procent** av kartans "
-"bredd eller höjd."
+"Finjustera vid behov pilens placering med en horisontell eller vertikal "
+"`Margin from (Canvas) Edge`, eller båda. Värdena kan anges i **millimeter**,"
+" **pixlar** eller som **procent** av kartvyns bredd eller höjd."
 
 #: ../../docs/user_manual/map_views/map_view.rst:650
 msgid "Scale Bar"
-msgstr "Skala Bar"
+msgstr "Skalstock"
 
 #: ../../docs/user_manual/map_views/map_view.rst:652
 msgid ""
@@ -1714,12 +1699,11 @@ msgid ""
 "<measurements_ellipsoid>` as defined in :menuselection:`Project properties "
 "--> General --> Units for distance measurement`."
 msgstr ""
-"|scaleBar| :guilabel:`Scale Bar` lägger till ett enkelt skalstreck i "
-"kartbilden. Du kan styra stilen och placeringen samt märkningen av stapeln. "
-"Skalstapeln respekterar det aktiva :ref:`projektets avståndsenhet "
-"<measurements_ellipsoid>` enligt definitionen i "
-":menuselection:`Projektegenskaper --> Allmänt --> Enheter för "
-"avståndsmätning`."
+"Med |scaleBar| :guilabel:`Scale Bar` lägger du till en skalstock i kartvyn. "
+"Du kan styra dess stil, placering och etiketter. Skalstocken använder den "
+"aktiva :ref:`avståndsenheten för projektet <measurements_ellipsoid>` som "
+"anges under :menuselection:`Project properties --> General --> Units for "
+"distance measurement`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1450
 msgid "scaleBar"
@@ -1727,7 +1711,7 @@ msgstr "scaleBar"
 
 #: ../../docs/user_manual/map_views/map_view.rst:657
 msgid "To add a scale bar:"
-msgstr "För att lägga till en skalstreck:"
+msgstr "Så här lägger du till en skalstock:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:659
 msgid ""
@@ -1739,7 +1723,7 @@ msgstr ""
 
 #: ../../docs/user_manual/map_views/map_view.rst:667
 msgid "The Scale Bar Dialog"
-msgstr "Dialogrutan för skalfält"
+msgstr "Dialogrutan för skalstocken"
 
 #: ../../docs/user_manual/map_views/map_view.rst:669
 msgid "Make sure |checkbox| :guilabel:`Enable scale bar` is checked"
@@ -1749,8 +1733,7 @@ msgstr "Kontrollera att |checkbox| :guilabel:`Enable scale bar` är markerad"
 msgid ""
 "Choose a style from the :guilabel:`Scale bar style` |selectString| combo box"
 msgstr ""
-"Välj en stil från kombinationsrutan :guilabel:`Scale bar style` "
-"|selectString| (välj sträng)"
+"Välj en stil i kombinationsrutan |selectString| :guilabel:`Scale bar style`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1455
 msgid "selectString"
@@ -1763,10 +1746,10 @@ msgid ""
 "and outline can be made opaque by clicking on the down arrow to the right of"
 " the color input."
 msgstr ""
-"Välj :guilabel:`Color of bar` |selectColor| genom att välja en fyllningsfärg"
-" (standard: svart) och en konturfärg (standard: vit). Skalstapelns fyllning "
-"och kontur kan göras ogenomskinliga genom att klicka på nedåtpilen till "
-"höger om färginmatningen."
+"Välj |selectColor| :guilabel:`Color of bar` genom att ange en fyllningsfärg "
+"(standard svart) och en konturfärg (standard vit). Skalstockens fyllning och"
+" kontur kan göras ogenomskinliga genom att klicka på nedåtpilen till höger "
+"om färgfältet."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1454
 msgid "selectColor"
@@ -1777,20 +1760,20 @@ msgid ""
 "Select the font for the scale bar from the :guilabel:`Font of bar` "
 "|selectString| combo box"
 msgstr ""
-"Välj teckensnitt för skalstrecket från kombinationsrutan "
-":guilabel:`Teckensnitt för streck` |selectString|"
+"Välj teckensnitt för skalstocken i kombinationsrutan |selectString| "
+":guilabel:`Font of bar`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:676
 msgid "Set the :guilabel:`Size of bar` in the active unit"
-msgstr "Ställ in :guilabel:`Storleken på baren` i den aktiva enheten"
+msgstr "Ange :guilabel:`Size of bar` i den aktiva enheten"
 
 #: ../../docs/user_manual/map_views/map_view.rst:677
 msgid ""
 "Optionally check |checkbox| :guilabel:`Automatically snap to round number on"
 " resize` to display easy-to-read values"
 msgstr ""
-"Markera valfritt |checkbox| :guilabel:`Automatiskt avrunda tal vid "
-"storleksändring` för att visa lättlästa värden"
+"Markera vid behov |checkbox| :guilabel:`Automatically snap to round number "
+"on resize` för att visa lättlästa värden"
 
 #: ../../docs/user_manual/map_views/map_view.rst:679
 msgid ""
@@ -1805,14 +1788,13 @@ msgid ""
 " or **Pixels** or set as a **Percentage** of the width or height of the map "
 "canvas."
 msgstr ""
-"Du kan förfina placeringen av objektet genom att ange en horisontell "
-"och/eller vertikal `Marginal från (Canvas) Edge`. Dessa värden kan anges i "
-"**Millimeter** eller **Pixel** eller ställas in som en **Procent** av "
-"bredden eller höjden på kartbilden."
+"Du kan finjustera placeringen genom att ange en horisontell eller vertikal "
+"`Margin from (Canvas) Edge`, eller båda. Värdena kan anges i **millimeter**,"
+" **pixlar** eller som **procent** av kartvyns bredd eller höjd."
 
 #: ../../docs/user_manual/map_views/map_view.rst:689
 msgid "Layout Extents"
-msgstr "Layout Extents"
+msgstr "Layouternas utbredningar"
 
 #: ../../docs/user_manual/map_views/map_view.rst:691
 msgid ""
@@ -1824,14 +1806,13 @@ msgid ""
 "decoration is useful when you are tweaking the positioning of map elements "
 "such as labels, and need to know the actual visible region of print layouts."
 msgstr ""
-"|addMap| :guilabel:`Layout Extents` lägger till utbredning av "
-":ref:`kartobjekt <layout_map_item>` i utskriftslayout(er) på duken. När "
-"funktionen är aktiverad visas utdragen av alla kartobjekt i alla "
-"utskriftslayouter med en lätt prickad kant som är märkt med namnet på "
-"utskriftslayouten och kartobjektet. Du kan styra stilen och märkningen av de"
-" layoututbredningar som visas. Denna dekoration är användbar när du justerar"
-" positioneringen av kartelement, t.ex. etiketter, och behöver veta den "
-"faktiska synliga regionen för utskriftslayouter."
+"|addMap| :guilabel:`Layout Extents` visar utbredningarna för "
+":ref:`kartobjekt <layout_map_item>` i utskriftslayouterna i kartvyn. När "
+"funktionen är aktiverad visas alla kartobjekts utbredningar med en svagt "
+"prickad ram märkt med utskriftslayoutens och kartobjektets namn. Du kan "
+"styra stil och etikettering. Det är användbart när du justerar placeringen "
+"av kartelement, till exempel etiketter, och behöver känna till "
+"utskriftslayouternas faktiska synliga områden."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1386
 msgid "addMap"
@@ -1843,37 +1824,38 @@ msgid ""
 "layouts. The print layout named 'Sights' contains two map items, while the "
 "other print layout contains one map item."
 msgstr ""
-"Exempel på layoutextent som visas i ett QGIS-projekt med två "
-"utskriftslayouter. Utskriftslayouten med namnet \"Sights\" innehåller två "
-"kartobjekt, medan den andra utskriftslayouten innehåller ett kartobjekt."
+"Exempel på layoututbredningar i ett QGIS-projekt med två utskriftslayouter. "
+"Utskriftslayouten ”Sights” innehåller två kartobjekt, medan den andra "
+"innehåller ett."
 
 #: ../../docs/user_manual/map_views/map_view.rst:707
 msgid "To add layout extent(s):"
-msgstr "För att lägga till layoututsträckning(ar):"
+msgstr "Så här lägger du till layoututbredningar:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:709
 msgid ""
 "Select :menuselection:`View --> Decorations --> Layout Extents` to open the "
 "dialog"
 msgstr ""
-"Välj :menuselection:`Vy --> Dekorationer --> Layoututbredning` för att öppna"
-" dialogrutan"
+"Välj :menuselection:`View --> Decorations --> Layout Extents` för att öppna "
+"dialogrutan"
 
 #: ../../docs/user_manual/map_views/map_view.rst:717
 msgid "The Layout Extents Dialog"
-msgstr "Dialogrutan Layoututbredning"
+msgstr "Dialogrutan för layoututbredningar"
 
 #: ../../docs/user_manual/map_views/map_view.rst:719
 msgid "Make sure |checkbox| :guilabel:`Show layout extents` is checked."
-msgstr "Se till att |checkbox| :guilabel:`Visa layoututdrag` är markerad."
+msgstr ""
+"Kontrollera att |checkbox| :guilabel:`Show layout extents` är markerad."
 
 #: ../../docs/user_manual/map_views/map_view.rst:720
 msgid "Optionally change the symbol and labeling of the extents."
-msgstr "Ändra eventuellt symbolen och märkningen av extenterna."
+msgstr "Ändra vid behov symbolen och etiketteringen för utbredningarna."
 
 #: ../../docs/user_manual/map_views/map_view.rst:727
 msgid "**Decorations Settings**"
-msgstr "**Dekorationer Inställningar**"
+msgstr "**Inställningar för dekorationer**"
 
 #: ../../docs/user_manual/map_views/map_view.rst:729
 msgid ""
@@ -1881,9 +1863,9 @@ msgid ""
 "Arrow, Scale Bar, Copyright and Layout Extents will be saved in the project "
 "and restored the next time you load the project."
 msgstr ""
-"När du sparar en QGIS-projektfil sparas alla ändringar som du har gjort i "
-"rutnät, norrpil, skalstreck, copyright och layoutextens i projektet och "
-"återställs nästa gång du laddar projektet."
+"När du sparar en QGIS-projektfil sparas ändringar av rutnät, norrpil, "
+"skalstock, upphovsrätt och layoututbredningar i projektet och återställs "
+"nästa gång du läser in det."
 
 #: ../../docs/user_manual/map_views/map_view.rst:740
 msgid "Annotation Tools"
@@ -1897,15 +1879,14 @@ msgid ""
 "values stored in vector layers, annotations are independent details, stored "
 "within the project file itself."
 msgstr ""
-"Annotationer är en annan typ av element som läggs till i kartbilden för att "
-"ge ytterligare information som inte kan visas av de renderade lagren. Till "
-"skillnad från :ref:`labels <vector_labels_tab>` som förlitar sig på "
-"attributvärden som lagras i vektorlager, är annotationer oberoende detaljer "
-"som lagras i själva projektfilen."
+"Annoteringar är element som läggs till i kartvyn för att ge ytterligare "
+"information som de renderade lagren inte kan visa. Till skillnad från "
+":ref:`etiketter <vector_labels_tab>`, som bygger på attributvärden i "
+"vektorlager, är annoteringar fristående och lagras i själva projektfilen."
 
 #: ../../docs/user_manual/map_views/map_view.rst:748
 msgid "Two families of annotations are available in QGIS:"
-msgstr "Det finns två typer av annoteringar tillgängliga i QGIS:"
+msgstr "I QGIS finns två typer av annoteringar:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:750
 msgid ""
@@ -1916,12 +1897,10 @@ msgid ""
 "won’t cause your annotations to jump around the map. Rather, they’ll be "
 "locked in place to the location you’ve drawn them."
 msgstr ""
-"**Feature annotations**: de är faktiska georefererade funktioner av text-, "
-"markör-, linje- eller polygontyp som lagras i en speciell lagertyp som "
-"kallas \"annotation layer\". De är knutna till en viss geografisk plats, "
-"vilket innebär att om du flyttar kartan, ändrar skala eller projektion "
-"kommer dina anteckningar inte att hoppa runt på kartan. De kommer snarare "
-"att vara låsta till den plats där du har ritat dem."
+"**Objektannoteringar**: georefererade objekt av typen text, markör, linje "
+"eller polygon som lagras i en särskild lagertyp, ett ”annoteringslager”. De "
+"är knutna till en geografisk plats och ligger kvar där du ritade dem även om"
+" du flyttar kartan eller ändrar skala eller projektion."
 
 #: ../../docs/user_manual/map_views/map_view.rst:755
 msgid ""
@@ -1930,54 +1909,52 @@ msgid ""
 "and drawn on top of the map canvas. The size is dependent from the map "
 "canvas scale, and its position can be anchored."
 msgstr ""
-"**Balloon annotations**: detta är individuella HTML- eller formannoteringar "
-"inuti en bubbla. De kan kopplas till valfritt lager för att synas och ritas "
-"ovanpå kartbilden. Storleken är beroende av kartans skala och dess position "
-"kan förankras."
+"**Ballongannoteringar**: enskilda HTML- eller formulärannoteringar i en "
+"bubbla. Du kan knyta deras synlighet till valfritt lager och rita dem ovanpå"
+" kartvyn. Storleken beror på kartvyns skala och positionen kan förankras."
 
 #: ../../docs/user_manual/map_views/map_view.rst:759
 msgid "**Layout the map with annotations**"
-msgstr "**Layout av kartan med anteckningar**"
+msgstr "**Utforma kartan med annoteringar**"
 
 #: ../../docs/user_manual/map_views/map_view.rst:761
 msgid ""
 "You can print or export annotations with your map to various formats using:"
 msgstr ""
-"Du kan skriva ut eller exportera anteckningar med din karta till olika "
-"format med hjälp av:"
+"Du kan skriva ut eller exportera kartan med annoteringar till olika format "
+"med hjälp av"
 
 #: ../../docs/user_manual/map_views/map_view.rst:763
 msgid "map canvas export tools available in the :menuselection:`Project` menu"
-msgstr ""
-"verktyg för export av kartbilder som finns i menyn :menuselection:`Projekt`"
+msgstr "verktygen för export av kartvyn på menyn :menuselection:`Project`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:764
 msgid ""
 ":ref:`print layout <create-output>`, in which case you need to check "
 ":guilabel:`Draw map canvas items` in the corresponding map item properties"
 msgstr ""
-":ref:`print layout <create-output>`, i vilket fall du måste markera "
-":guilabel:`Draw map canvas items` i motsvarande kartobjektsegenskaper"
+"en :ref:`utskriftslayout <create-output>`, där du behöver markera "
+":guilabel:`Draw map canvas items` i motsvarande kartobjekts egenskaper"
 
 #: ../../docs/user_manual/map_views/map_view.rst:768
 msgid ""
 "The :guilabel:`Annotations Toolbar` provides a set of tools to create and "
 "interact with both families of annotations."
 msgstr ""
-"Verktygsfältet :guilabel:`Annotations Toolbar` innehåller en uppsättning "
-"verktyg för att skapa och interagera med båda typerna av annoteringar."
+"Verktygsfältet :guilabel:`Annotations Toolbar` innehåller verktyg för att "
+"skapa och arbeta med båda typerna av annoteringar."
 
 #: ../../docs/user_manual/map_views/map_view.rst:771
 msgid "The Annotations Toolbar actions"
-msgstr "Åtgärder i verktygsfältet Anteckningar"
+msgstr "Åtgärder i verktygsfältet för annoteringar"
 
 #: ../../docs/user_manual/map_views/map_view.rst:776
 msgid "Scope"
-msgstr "Omfång"
+msgstr "Omfattning"
 
 #: ../../docs/user_manual/map_views/map_view.rst:778
 msgid "|createAnnotationLayer| :sup:`New Annotation Layer`"
-msgstr "|createAnnotationLayer| :sup:`Nytt annoteringslager`"
+msgstr "|createAnnotationLayer| :sup:`New Annotation Layer`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1400
 msgid "createAnnotationLayer"
@@ -1985,7 +1962,7 @@ msgstr "createAnnotationLayer"
 
 #: ../../docs/user_manual/map_views/map_view.rst:778
 msgid "Create a new layer to store annotations"
-msgstr "Skapa ett nytt lager för att lagra anteckningar"
+msgstr "Skapa ett nytt lager för annoteringar"
 
 #: ../../docs/user_manual/map_views/map_view.rst:778
 msgid ":ref:`Feature annotations <annotation_layer>`"
@@ -1993,15 +1970,15 @@ msgstr ":ref:`Objektanteckningar <annotation_layer>`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:780
 msgid ":sup:`Main Annotation Layer Properties`"
-msgstr ":sup:`Egenskaper för huvudlager för annoteringar`"
+msgstr ":sup:`Main Annotation Layer Properties`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:780
 msgid "Control settings of the Main Annotation Layer"
-msgstr "Kontrollinställningar för Main Annotation Layer"
+msgstr "Styr inställningarna för huvudlagret för annoteringar"
 
 #: ../../docs/user_manual/map_views/map_view.rst:782
 msgid "|select| :sup:`Modify Annotations`"
-msgstr "|select| :sup:`Modifiera anteckningar`"
+msgstr "|select| :sup:`Modify Annotations`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1452
 msgid "select"
@@ -2010,13 +1987,13 @@ msgstr "select"
 #: ../../docs/user_manual/map_views/map_view.rst:782
 msgid "Select, move, resize and modify symbology properties of annotations"
 msgstr ""
-"Välj, flytta, ändra storlek på och modifiera symbologiegenskaper för "
-"anteckningar"
+"Markera, flytta och ändra storlek på annoteringar samt ändra deras "
+"symboliseringsegenskaper"
 
 #: ../../docs/user_manual/map_views/map_view.rst:784
 #: ../../docs/user_manual/map_views/map_view.rst:896
 msgid "|addPolygon| :sup:`Create Polygon Annotation`"
-msgstr "|addPolygon| :sup:`Skapa Polygon Annotation`"
+msgstr "|addPolygon| :sup:`Create Polygon Annotation`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1390
 msgid "addPolygon"
@@ -2024,12 +2001,12 @@ msgstr "addPolygon"
 
 #: ../../docs/user_manual/map_views/map_view.rst:784
 msgid "Create an annotation as a polygon feature"
-msgstr "Skapa en annotation som en polygonfunktion"
+msgstr "Skapa en annotering som ett polygonobjekt"
 
 #: ../../docs/user_manual/map_views/map_view.rst:786
 #: ../../docs/user_manual/map_views/map_view.rst:899
 msgid "|addPolyline| :sup:`Create Line Annotation`"
-msgstr "|addPolyline| :sup:`Skapa linjeannotering`"
+msgstr "|addPolyline| :sup:`Create Line Annotation`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1392
 msgid "addPolyline"
@@ -2037,12 +2014,12 @@ msgstr "addPolyline"
 
 #: ../../docs/user_manual/map_views/map_view.rst:786
 msgid "Create an annotation as a polyline feature"
-msgstr "Skapa en annotation som en polylinjefunktion"
+msgstr "Skapa en annotering som ett polylinjeobjekt"
 
 #: ../../docs/user_manual/map_views/map_view.rst:788
 #: ../../docs/user_manual/map_views/map_view.rst:902
 msgid "|addMarker| :sup:`Create Marker Annotation`"
-msgstr "|addMarker| :sup:`Skapa markörannotering`"
+msgstr "|addMarker| :sup:`Create Marker Annotation`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1388
 msgid "addMarker"
@@ -2050,7 +2027,7 @@ msgstr "addMarker"
 
 #: ../../docs/user_manual/map_views/map_view.rst:788
 msgid "Create an annotation as a point feature"
-msgstr "Skapa en annotation som en punktfunktion"
+msgstr "Skapa en annotering som ett punktobjekt"
 
 #: ../../docs/user_manual/map_views/map_view.rst:790
 #: ../../docs/user_manual/map_views/map_view.rst:905
@@ -2076,7 +2053,7 @@ msgstr "textAlongLine"
 
 #: ../../docs/user_manual/map_views/map_view.rst:792
 msgid "Create an annotation as a curved text along a line feature"
-msgstr "Skapa en annotering som en böjd text längs en linjefunktion"
+msgstr "Skapa en annotering som böjd text längs ett linjeobjekt"
 
 #: ../../docs/user_manual/map_views/map_view.rst:794
 msgid "|textInsideRect| :sup:`Create Text Annotation in Rectangle`"
@@ -2093,7 +2070,7 @@ msgstr "Skapa en anteckning som text i en rektangulär textruta"
 #: ../../docs/user_manual/map_views/map_view.rst:796
 #: ../../docs/user_manual/map_views/map_view.rst:914
 msgid "|addImage| :sup:`Create Picture Annotation`"
-msgstr "|addImage| :sup:`Skapa bildannotering`"
+msgstr "|addImage| :sup:`Create Picture Annotation`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:796
 msgid "Create an annotation representing an :file:`.SVG` or raster image"
@@ -2117,7 +2094,7 @@ msgstr ":ref:`Ballonganteckningar <balloon_annotations>`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:800
 msgid "|formAnnotation| :sup:`Form Annotation`"
-msgstr "|FormAnnotation| :sup:`FormAnnotation`"
+msgstr "|formAnnotation| :sup:`Form Annotation`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1410
 msgid "formAnnotation"
@@ -2128,7 +2105,7 @@ msgid ""
 "Select and create annotation showing attributes of a vector layer in a "
 "custom form file"
 msgstr ""
-"Välj och skapa en annotering som visar attribut för ett vektorlager i en "
+"Välj och skapa en annotering som visar attribut från ett vektorlager i en "
 "anpassad formulärfil"
 
 #: ../../docs/user_manual/map_views/map_view.rst:806
@@ -2145,7 +2122,7 @@ msgstr ""
 
 #: ../../docs/user_manual/map_views/map_view.rst:813
 msgid "Feature Annotations"
-msgstr "Funktionskommentarer"
+msgstr "Objektannoteringar"
 
 #: ../../docs/user_manual/map_views/map_view.rst:815
 msgid ""
@@ -2226,8 +2203,8 @@ msgid ""
 ":guilabel:`Source`: defines general settings for the annotation layer. You "
 "can:"
 msgstr ""
-":guilabel:`Source`: definierar allmänna inställningar för anteckningslagret."
-" Du kan göra följande:"
+":guilabel:`Source`: anger allmänna inställningar för annoteringslagret. Du "
+"kan"
 
 #: ../../docs/user_manual/map_views/map_view.rst:847
 msgid ""
@@ -2306,10 +2283,10 @@ msgid ""
 " from graphics programs. The pixels of your overlaying and underlying layers"
 " are mixed through the settings described in :ref:`blend-modes`."
 msgstr ""
-":guilabel:`Blending mode` på nivån :guilabel:`Layer`: Med dessa verktyg kan "
-"du uppnå speciella renderingseffekter som du kanske tidigare bara kände till"
-" från grafikprogram. Pixlarna i de överliggande och underliggande lagren "
-"blandas med hjälp av de inställningar som beskrivs i :ref:`blend-modes`."
+":guilabel:`Blending mode` på nivån :guilabel:`Layer`: med dessa verktyg kan "
+"du skapa särskilda renderingseffekter som du kanske känner igen från "
+"grafikprogram. Pixlarna i överliggande och underliggande lager blandas "
+"enligt inställningarna i :ref:`blend-modes`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:877
 msgid ""
@@ -2329,27 +2306,26 @@ msgstr ""
 
 #: ../../docs/user_manual/map_views/map_view.rst:884
 msgid "Interacting with features"
-msgstr "Interagera med funktioner"
+msgstr "Arbeta med objekt"
 
 #: ../../docs/user_manual/map_views/map_view.rst:886
 msgid ""
 "The Feature annotations have dedicated tools for creation depending on their"
 " type."
 msgstr ""
-"Feature-annoteringarna har särskilda verktyg för skapande beroende på vilken"
-" typ de är."
+"För varje typ av objektannotering finns särskilda verktyg för att skapa den."
 
 #: ../../docs/user_manual/map_views/map_view.rst:888
 msgid "Creating feature annotation"
-msgstr "Skapa anteckningar om funktioner"
+msgstr "Skapa objektannoteringar"
 
 #: ../../docs/user_manual/map_views/map_view.rst:893
 msgid "Family / based on"
-msgstr "Familj / baserat på"
+msgstr "Typ / baserad på"
 
 #: ../../docs/user_manual/map_views/map_view.rst:893
 msgid "Annotation tool"
-msgstr "Verktyg för anteckningar"
+msgstr "Annoteringsverktyg"
 
 #: ../../docs/user_manual/map_views/map_view.rst:893
 msgid "Procedure"
@@ -2362,7 +2338,8 @@ msgstr "Geometri"
 #: ../../docs/user_manual/map_views/map_view.rst:896
 msgid "This is like digitizing a point, line or polygon vector feature."
 msgstr ""
-"Detta är som att digitalisera en punkt, linje eller polygon vektorfunktion."
+"Det fungerar som när du digitaliserar ett punkt-, linje- eller polygonobjekt"
+" i ett vektorlager."
 
 #: ../../docs/user_manual/map_views/map_view.rst:898
 msgid ""
@@ -2388,7 +2365,7 @@ msgstr "Text"
 
 #: ../../docs/user_manual/map_views/map_view.rst:905
 msgid "Left-click on the map canvas."
-msgstr "Vänsterklicka på kartbilden."
+msgstr "Vänsterklicka i kartvyn."
 
 #: ../../docs/user_manual/map_views/map_view.rst:907
 msgid ""
@@ -2421,9 +2398,8 @@ msgid ""
 "corner and left-clicking again to add the opposite one. Then pick an image "
 "or SVG file from the file explorer."
 msgstr ""
-"Rita upp bildens rektangel genom att vänsterklicka för att lägga till ett "
-"första hörn och vänsterklicka igen för att lägga till det motsatta. Välj "
-"sedan en bild eller SVG-fil från filutforskaren."
+"Rita bildens rektangel genom att vänsterklicka i ett hörn och sedan i det "
+"motsatta. Välj därefter en bild- eller SVG-fil i filhanteraren."
 
 #: ../../docs/user_manual/map_views/map_view.rst:919
 msgid ""
@@ -2461,11 +2437,11 @@ msgstr ""
 
 #: ../../docs/user_manual/map_views/map_view.rst:933
 msgid ":kbd:`Shift+key` for big movement"
-msgstr ":kbd:`Shift+tangent` för stor rörelse"
+msgstr ":kbd:`Shift+key` för större förflyttning"
 
 #: ../../docs/user_manual/map_views/map_view.rst:934
 msgid ":kbd:`Alt+key` for ``1 px`` movement"
-msgstr ":kbd:`Alt+tangent` för ``1 px`` rörelse"
+msgstr ":kbd:`Alt+key` för förflyttning med ``1 px``"
 
 #: ../../docs/user_manual/map_views/map_view.rst:935
 msgid ""
@@ -2474,26 +2450,26 @@ msgid ""
 "move and click again. For linear or polygonal annotations, double-clicking a"
 " segment will add a new vertex."
 msgstr ""
-"**Geometrimodifiering**: flytta över en annotation och lila fyrkanter visas "
-"på noder i dess underliggande geometri. Vänsterklicka på fyrkanten, flytta "
-"och klicka igen. För linjära eller polygonala annotationer kan du "
-"dubbelklicka på ett segment för att lägga till en ny vertex."
+"**Ändra geometri**: för muspekaren över en annotering så visas lila "
+"fyrkanter vid geometrins noder. Vänsterklicka på en fyrkant, flytta den och "
+"klicka igen. För linje- och polygonannoteringar kan du dubbelklicka på ett "
+"segment för att lägga till en brytpunkt."
 
 #: ../../docs/user_manual/map_views/map_view.rst:939
 msgid ""
 "**Delete**: Pressing the :kbd:`Del` or :kbd:`Backspace` key while an "
 "annotation is selected will delete that annotation"
 msgstr ""
-"**Radera**: Om du trycker på :kbd:`Del` eller :kbd:`Backspace` medan en "
-"annotation är markerad raderas den annotationen"
+"**Ta bort**: tryck på :kbd:`Del` eller :kbd:`Backspace` för att ta bort en "
+"markerad annotering"
 
 #: ../../docs/user_manual/map_views/map_view.rst:941
 msgid ":ref:`Change feature symbology <annotation_feature_symbology>`"
-msgstr ":ref:`Ändra funktionssymbologi <annotation_feature_symbology>`"
+msgstr ":ref:`Ändra objektets symbolisering <annotation_feature_symbology>`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:946
 msgid "Feature symbology"
-msgstr "Funktionssymbologi"
+msgstr "Objektets symbolisering"
 
 #: ../../docs/user_manual/map_views/map_view.rst:948
 msgid ""
@@ -2508,8 +2484,8 @@ msgid ""
 "For polygon, polyline and marker annotations, you can modify the appearance "
 "using full capabilities of the :ref:`symbol properties <symbol-selector>`"
 msgstr ""
-"För polygon-, polylinje- och marköranteckningar kan du ändra utseendet med "
-"hjälp av alla funktioner i :ref:`symbolegenskaperna <symbol-selector>`"
+"För polygon-, polylinje- och markörannoteringar kan du ändra utseendet med "
+"alla alternativ i :ref:`symbolegenskaperna <symbol-selector>`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:953
 msgid ""
@@ -2519,28 +2495,25 @@ msgid ""
 "appearance using full capabilities of the :ref:`text format properties "
 "<text_format>`."
 msgstr ""
-"För textbaserade annoteringar finns ett område med textredigeringsverktyg "
-"som hjälper dig att konstruera strängen som ska visas. Den kan vara "
-"flerlinjig, använda HTML-formatering och förlita sig på QGIS "
-"uttrycksfunktioner. Du kan dessutom ändra utseendet med hjälp av alla "
-"funktioner i :ref:`textformategenskaperna <text_format>`."
+"För textannoteringar finns textredigeringsverktyg där du kan skapa texten "
+"som ska visas. Den kan omfatta flera rader, ha HTML-formatering och använda "
+"QGIS uttrycksfunktioner. Du kan också ändra utseendet med alla alternativ i "
+":ref:`textformategenskaperna <text_format>`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:958
 msgid "Depending on the type of annotation, additional options are available."
-msgstr ""
-"Beroende på vilken typ av anteckning det gäller finns ytterligare alternativ"
-" tillgängliga."
+msgstr "Beroende på annoteringstyp finns ytterligare alternativ."
 
 #: ../../docs/user_manual/map_views/map_view.rst:960
 msgid "For text annotation at point, it is also possible to:"
-msgstr "För textannotering vid punkt är det också möjligt att:"
+msgstr "För en textannotering vid en punkt kan du också"
 
 #: ../../docs/user_manual/map_views/map_view.rst:962
 msgid ""
 "set the text :guilabel:`Alignment` (left, center or right of the anchor "
 "point)"
 msgstr ""
-"ange texten :guilabel:`Alignment` (vänster, mitt eller höger om "
+"ange textens :guilabel:`Alignment` (vänster, centrerad eller höger om "
 "ankarpunkten)"
 
 #: ../../docs/user_manual/map_views/map_view.rst:963
@@ -2549,21 +2522,21 @@ msgid ""
 ":guilabel:`Rotate with map`. In both cases, a custom :guilabel:`Angle` can "
 "be set for the feature orientation."
 msgstr ""
-"konfigurerar om texten ska :guilabel:`Ignore map rotation` eller "
-":guilabel:`Rotate with map`. I båda fallen kan en anpassad :guilabel:`Angle`"
-" ställas in för funktionens orientering."
+"välja om texten ska :guilabel:`Ignore map rotation` eller :guilabel:`Rotate "
+"with map`. I båda fallen kan du ange en egen :guilabel:`Angle` för objektets"
+" orientering."
 
 #: ../../docs/user_manual/map_views/map_view.rst:965
 msgid ""
 "For text annotation along a line, configure an :guilabel:`Offset from line` "
 "in the unit of your choice"
 msgstr ""
-"För textanteckning längs en linje, konfigurera en :guilabel:`Offset from "
-"line` i valfri enhet"
+"För textannotering längs en linje kan du ange :guilabel:`Offset from line` i"
+" valfri enhet"
 
 #: ../../docs/user_manual/map_views/map_view.rst:967
 msgid "For text annotation in rectangle, it is also possible to:"
-msgstr "För textannotering i rektangel är det också möjligt att:"
+msgstr "För textannotering i en rektangel kan du också"
 
 #: ../../docs/user_manual/map_views/map_view.rst:969
 msgid ""
@@ -2571,17 +2544,17 @@ msgid ""
 "justify) and :guilabel:`Vertical alignment` (top, vertical center or bottom)"
 " in the rectangle box"
 msgstr ""
-"ange texten :guilabel:`Horizontal alignment` (vänster, mitt, höger eller "
-"justify) och :guilabel:`Vertical alignment` (topp, vertikal mitt eller "
-"botten) i rektangelrutan"
+"ange :guilabel:`Horizontal alignment` (vänster, centrerad, höger eller "
+"marginaljusterad) och :guilabel:`Vertical alignment` (överst, centrerad "
+"eller nederst) i rektangeln"
 
 #: ../../docs/user_manual/map_views/map_view.rst:971
 msgid ""
 "configure for the rectangle, the :guilabel:`Margins` distance in the units "
 "of your choice, the :guilabel:`Frame` and :guilabel:`Background` colors."
 msgstr ""
-"konfigurera för rektangeln, avståndet :guilabel:`Margins` i de enheter du "
-"väljer, färgerna :guilabel:`Frame` och :guilabel:`Background`."
+"ange avståndet för :guilabel:`Margins` i valfri enhet samt färgerna för "
+":guilabel:`Frame` och :guilabel:`Background` för rektangeln."
 
 #: ../../docs/user_manual/map_views/map_view.rst:973
 msgid ""
@@ -2589,9 +2562,9 @@ msgid ""
 ":guilabel:`SVG image`, using the :ref:`embedded_file_selector`. The "
 "placement and size of the picture can be set as:"
 msgstr ""
-"Med bildkommentarer kan du visa en :guilabel:`Rasterbild` eller en "
-":guilabel:`SVG-bild` med hjälp av :ref:`embedded_file_selector`. Bildens "
-"placering och storlek kan ställas in enligt följande:"
+"Med bildannoteringar kan du visa en :guilabel:`Raster image` eller en "
+":guilabel:`SVG image` via :ref:`embedded_file_selector`. Bildens placering "
+"och storlek kan anges på följande sätt:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:977
 msgid ""
@@ -2602,12 +2575,12 @@ msgid ""
 "keep the annotation size proportional to the embedded picture size, or "
 "stretch the picture to fill the annotation extent."
 msgstr ""
-":guilabel:`Skalaberoende storlek`: bilden skalas med kartan och blir större "
-"när man zoomar in och mindre när man zoomar ut. Storleken definieras av en "
-"enda referensstorlek i kartans enheter (t.ex. meter eller grader, beroende "
-"på lagrets CRS). Med |checkbox| :guilabel:`Lock aspect ratio` kan du hålla "
-"annoteringsstorleken proportionell mot den inbäddade bildens storlek eller "
-"sträcka ut bilden så att den fyller annoteringsområdet."
+":guilabel:`Scale dependent size`: bilden skalas med kartan och blir större "
+"när du zoomar in och mindre när du zoomar ut. Storleken anges som ett enda "
+"referensmått i kartans enheter, exempelvis meter eller grader beroende på "
+"lagrets koordinatreferenssystem. Med |checkbox| :guilabel:`Lock aspect "
+"ratio` kan du behålla bildens proportioner eller låta bilden fylla "
+"annoteringens utbredning."
 
 #: ../../docs/user_manual/map_views/map_view.rst:983
 msgid ""
@@ -2616,10 +2589,10 @@ msgid ""
 "scale. The :guilabel:`Width` and :guilabel:`Height` of the annotation can be"
 " filled separatey or adjusted proportionally to the embedded picture size."
 msgstr ""
-":guilabel:`Fixed size`: bildannoteringen behåller en konstant storlek i "
-"skärm- eller utdataenheter (t.ex. pixlar eller millimeter), oavsett kartans "
-"skala. Annotationens :guilabel:`Width` och :guilabel:`Height` kan fyllas i "
-"separat eller justeras proportionellt mot den inbäddade bildens storlek."
+":guilabel:`Fixed size`: bildannoteringen har en konstant storlek i skärm- "
+"eller utdataenheter, exempelvis pixlar eller millimeter, oavsett kartans "
+"skala. Ange :guilabel:`Width` och :guilabel:`Height` var för sig eller "
+"anpassa dem proportionellt till den inbäddade bilden."
 
 #: ../../docs/user_manual/map_views/map_view.rst:987
 msgid ""
@@ -2629,10 +2602,10 @@ msgid ""
 "can be filled separatey or adjusted proportionally to the embedded picture "
 "size."
 msgstr ""
-":guilabel:`Relative to map`: bildannoteringen kommer alltid att återges i "
-"samma position i förhållande till kartans canvasgränser, oavsett kartans "
-"skala. Annotationens :guilabel:`Width` och :guilabel:`Height` kan fyllas "
-"separat eller justeras proportionellt mot den inbäddade bildens storlek."
+":guilabel:`Relative to map`: bildannoteringen visas alltid på samma plats i "
+"förhållande till kartvyns kanter, oavsett kartans skala. Ange "
+":guilabel:`Width` och :guilabel:`Height` var för sig eller anpassa dem "
+"proportionellt till den inbäddade bilden."
 
 #: ../../docs/user_manual/map_views/map_view.rst:992
 msgid ""
@@ -2640,9 +2613,9 @@ msgid ""
 ":guilabel:`Background` of the rectangle box, and configure them using "
 ":ref:`fill symbols <vector_fill_symbols>`."
 msgstr ""
-"Dessutom kan du aktivera visning av :guilabel:`Frame` och "
-":guilabel:`Background` för rektangelboxen och konfigurera dem med :ref:`fill"
-" symbols <vector_fill_symbols>`."
+"Du kan också visa :guilabel:`Frame` och :guilabel:`Background` för "
+"rektangeln och ställa in dem med :ref:`fyllningssymboler "
+"<vector_fill_symbols>`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:995
 msgid ""
@@ -2650,37 +2623,37 @@ msgid ""
 ":guilabel:`Show callout` when the picture or text anchor point is offset "
 "from its default placement. To create a callout for an annotation:"
 msgstr ""
-"För text vid punkt, text inom rektangel och bildannoteringar kan du "
-":guilabel:`Visa upprop` när bildens eller textens ankarpunkt förskjuts från "
-"standardplaceringen. Så här skapar du en bildtext för en annotation:"
+"För text vid punkt, text i rektangel och bildannoteringar kan du välja "
+":guilabel:`Show callout` när textens eller bildens ankarpunkt har flyttats "
+"från standardläget. Så här skapar du en hänvisning för en annotering:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:999
 msgid "Select the annotation item"
-msgstr "Välj anteckningsobjekt"
+msgstr "Markera annoteringsobjektet"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1000
 msgid ""
 "Move the anchor point, i.e., click the central and green :kbd:`X` node and "
 "click at the new placement"
 msgstr ""
-"Flytta ankarpunkten, d.v.s. klicka på den centrala och gröna :kbd:`X`-noden "
-"och klicka på den nya placeringen"
+"Flytta ankarpunkten genom att klicka på den centrala gröna :kbd:`X`-noden "
+"och sedan på den nya platsen"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1001
 msgid ""
 "In the annotation properties, press the :guilabel:`...` button to configure "
 "the :ref:`callout properties <labels_callouts>`."
 msgstr ""
-"I anteckningsegenskaperna trycker du på knappen :guilabel:`...` för att "
-"konfigurera :ref:`callout properties <labels_callouts>`."
+"Klicka på knappen :guilabel:`...` i annoteringens egenskaper för att ställa "
+"in :ref:`hänvisningens egenskaper <labels_callouts>`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1004
 msgid ""
 "Applying a balloon callout to a text or picture annotation will make you get"
 " their old-style balloon annotation display."
 msgstr ""
-"Om du lägger till en ballongtext till en text- eller bildtext får du den "
-"gamla ballongtextvisningen."
+"Om du använder en ballonghänvisning för en text- eller bildannotering visas "
+"den som en äldre ballongannotering."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1007
 msgid ""
@@ -2691,12 +2664,11 @@ msgid ""
 "feature wide of 2mm at 1:2000 :guilabel:`Reference scale` will be rendered "
 "using 4mm when the map is viewed at 1:1000."
 msgstr ""
-"Konfigurera en |unchecked| :guilabel:`Referensskala`: anger den kartskala "
-"som symbol- eller textstorlekar som använder pappersbaserade enheter (t.ex. "
-"millimeter eller punkter) relaterar till. Storlekarna kommer att skalas i "
-"enlighet med detta när kartan visas i en annan skala. Till exempel kommer en"
-" linje som är 2 mm bred i skala 1:2000 :guilabel:`Referensskala` att återges"
-" med 4 mm när kartan visas i skala 1:1000."
+"Ange en |unchecked| :guilabel:`Reference scale` för att definiera den "
+"kartskala som symbol- och textstorlekar i pappersbaserade enheter, såsom "
+"millimeter eller punkter, utgår från. Storlekarna skalas när kartan visas i "
+"en annan skala. En linje som är 2 mm bred vid :guilabel:`Reference scale` "
+"1:2000 blir till exempel 4 mm bred när kartan visas i skala 1:1000."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1012
 msgid ""
@@ -2704,29 +2676,28 @@ msgid ""
 " features with lower index. A convenient setting for both feature display "
 "and selection."
 msgstr ""
-"Ange ett :guilabel:`Z-index`: en funktion med ett högre index placeras "
-"ovanpå funktioner med lägre index. En praktisk inställning för både visning "
-"och val av funktioner."
+"Ange ett :guilabel:`Z-index`. Ett objekt med högre index placeras ovanpå "
+"objekt med lägre index. Det är användbart när du visar och markerar objekt."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1015
 msgid ""
 "Modify some of the :ref:`Layer rendering <annotationslayer_rendering>` "
 "settings"
 msgstr ""
-"Ändra några av :ref:`Layer rendering "
-"<annotationslayer_rendering>`-inställningarna"
+"Ändra några av inställningarna för :ref:`lagerrendering "
+"<annotationslayer_rendering>`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1020
 msgid "Balloon annotations"
-msgstr "Anteckningar om ballonger"
+msgstr "Ballongannoteringar"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1022
 msgid ""
 "You can add balloon annotations through :menuselection:`Edit --> Add "
 "Annotation -->` menu or from the :guilabel:`Annotations Toolbar`:"
 msgstr ""
-"Du kan lägga till ballonganteckningar genom :menuselection:`Edit --> Add "
-"Annotation -->` menyn eller från :guilabel:`Annotations Toolbar`:"
+"Du kan lägga till ballongannoteringar via menyn :menuselection:`Edit --> Add"
+" Annotation -->` eller från :guilabel:`Annotations Toolbar`:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1025
 msgid ""
@@ -2759,10 +2730,10 @@ msgid ""
 " with various options. This dialog is almost the same for all the annotation"
 " types:"
 msgstr ""
-"För att lägga till en ballongannotation väljer du motsvarande verktyg och "
-"klickar på kartbilden. En tom ballong läggs till. Dubbelklicka på den så "
-"öppnas en dialogruta med olika alternativ. Denna dialog är nästan densamma "
-"för alla typer av anteckningar:"
+"Välj motsvarande verktyg och klicka i kartvyn för att lägga till en "
+"ballongannotering. En tom ballong läggs till. Dubbelklicka på den för att "
+"öppna en dialogruta med olika alternativ. Dialogrutan är nästan likadan för "
+"alla annoteringstyper:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1044
 msgid ""
@@ -2796,8 +2767,8 @@ msgid ""
 ":guilabel:`Linked layer`: associates the annotation with a map layer, making"
 " it visible only when that layer is visible."
 msgstr ""
-":guilabel:`Linked layer`: associerar anteckningen med ett kartlager och gör "
-"den synlig endast när det lagret är synligt."
+":guilabel:`Linked layer`: kopplar annoteringen till ett kartlager så att den"
+" bara visas när lagret är synligt."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1053
 msgid ""
@@ -2805,17 +2776,17 @@ msgid ""
 "the symbol to display at the balloon anchor position (shown only when "
 ":guilabel:`Fixed map position` is checked)."
 msgstr ""
-":guilabel:`Kartmarkör`: använder :ref:`QGIS-symboler <symbol-selector>`, "
-"ställer in symbolen som ska visas vid ballongens ankarposition (visas endast"
-" när :guilabel:`Fixerad kartposition` är markerad)."
+":guilabel:`Map marker`: anger med :ref:`QGIS-symboler <symbol-selector>` "
+"vilken symbol som visas vid ballongens ankarpunkt. Den visas bara när "
+":guilabel:`Fixed map position` är markerat."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1056
 msgid ""
 ":guilabel:`Frame style`: sets the frame background color, transparency, "
 "stroke color or width of the balloon using QGIS symbols."
 msgstr ""
-":guilabel:`Frame style`: anger ramens bakgrundsfärg, transparens, streckfärg"
-" eller bredd för ballongen som använder QGIS-symboler."
+":guilabel:`Frame style`: anger ballongens bakgrundsfärg, genomskinlighet, "
+"konturfärg eller konturbredd med hjälp av QGIS-symboler."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1058
 msgid ""
@@ -2832,24 +2803,23 @@ msgstr ""
 
 #: ../../docs/user_manual/map_views/map_view.rst:1061
 msgid "When a balloon annotation tool is active, you can also:"
-msgstr ""
-"När ett verktyg för ballonganteckningar är aktivt kan du också göra det:"
+msgstr "När ett verktyg för ballongannoteringar är aktivt kan du också"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1063
 msgid "Select an annotation"
-msgstr "Välj en anteckning"
+msgstr "markera en annotering"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1064
 msgid "Resize an annotation"
-msgstr "Ändra storlek på en annotering"
+msgstr "ändra storlek på en annotering"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1065
 msgid ""
 "Move an annotation by map position (by dragging the map marker) or by moving"
 " only the balloon."
 msgstr ""
-"Flytta en annotation efter kartposition (genom att dra kartmarkören) eller "
-"genom att bara flytta ballongen."
+"flytta en annotering genom att dra kartmarkören till en ny kartposition "
+"eller genom att bara flytta ballongen."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1066
 msgid ""
@@ -2857,29 +2827,29 @@ msgid ""
 ":kbd:`Backspace` button, or double-click it and press the :guilabel:`Delete`"
 " button in the properties dialog."
 msgstr ""
-"Ta bort en annotation: markera den och tryck antingen på knappen :kbd:`Del` "
-"eller :kbd:`Backspace`, eller dubbelklicka på den och tryck på knappen "
-":guilabel:`Delete` i dialogrutan Egenskaper."
+"Ta bort en annotering genom att markera den och trycka på :kbd:`Del` eller "
+":kbd:`Backspace`. Du kan också dubbelklicka på den och klicka på "
+":guilabel:`Delete` i egenskapsdialogrutan."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1068
 msgid "Right-click and in the contextual menu:"
-msgstr "Högerklicka och i den kontextuella menyn:"
+msgstr "Högerklicka och välj i snabbmenyn"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1070
 msgid ""
 "|editCopy| :guilabel:`Copy coordinate` of the annotation's map marker in "
 "various CRS"
 msgstr ""
-"|editCopy| :guilabel:`Kopieringskoordinat` för anteckningens kartmarkör i "
-"olika CRS"
+"|editCopy| :guilabel:`Copy coordinate` för att kopiera kartmarkörens "
+"koordinater i olika koordinatreferenssystem"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1071
 msgid ""
 "|toggleEditing| :guilabel:`Edit` properties of the annotation. Same as "
 "double-clicking the annotation."
 msgstr ""
-"|toggleEditing| :guilabel:`Edit` egenskaper för annotationen. Samma sak som "
-"att dubbelklicka på annotationen."
+"|toggleEditing| :guilabel:`Edit` för att redigera annoteringens egenskaper, "
+"vilket du också kan göra genom att dubbelklicka på den."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1487
 msgid "toggleEditing"
@@ -2887,7 +2857,7 @@ msgstr "toggleEditing"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1072
 msgid "|deleteSelected| :guilabel:`Delete` the annotation"
-msgstr "|deleteSelected| :guilabel:`Ta bort` anteckningen"
+msgstr "|deleteSelected| :guilabel:`Delete` för att ta bort annoteringen"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1080
 msgid "Measuring"
@@ -2911,7 +2881,7 @@ msgstr "measure"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1088
 msgid "measuring in the |calculateField| :sup:`Field Calculator`"
-msgstr "mätning i fältet |calculateField| :sup:`Fältkalkylator`"
+msgstr "mätning i |calculateField| :sup:`Field Calculator`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1394
 msgid "calculateField"
@@ -2935,9 +2905,9 @@ msgid ""
 "unprojected data. The first three measuring tools behave equally to global "
 "project settings:"
 msgstr ""
-"Mätning fungerar inom projicerade koordinatsystem (t.ex. UTM) och icke-"
-"projicerade data. De tre första mätverktygen fungerar lika bra i globala "
-"projektinställningar:"
+"Du kan mäta både i projicerade koordinatsystem (t.ex. UTM) och i data utan "
+"projektion. De tre första mätverktygen följer projektets globala "
+"inställningar:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1096
 msgid ""
@@ -2946,10 +2916,10 @@ msgid ""
 "General`. This is true both when geographic and projected coordinate systems"
 " are defined for the project."
 msgstr ""
-"Till skillnad från de flesta andra GIS är standardmätmetriken ellipsoid, med"
-" hjälp av den ellipsoid som definieras i :menuselection:`Projekt --> "
-"Egenskaper... --> Allmänt`. Detta gäller både när geografiska och "
-"projicerade koordinatsystem definieras för projektet."
+"Till skillnad från de flesta andra GIS använder QGIS som standard "
+"ellipsoidisk mätning med den ellipsoid som anges under "
+":menuselection:`Project --> Properties... --> General`. Det gäller både "
+"geografiska och projicerade koordinatsystem i projektet."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1100
 msgid ""
@@ -2959,12 +2929,11 @@ msgid ""
 "General`). However, with a geographic (ie unprojected) CRS defined for the "
 "data and project, area and distance measurement will be ellipsoidal."
 msgstr ""
-"Om du vill beräkna den projicerade/planimetriska ytan eller avståndet med "
-"hjälp av cartesisk matematik måste mätellipsoiden ställas in på "
-"\"None/Planimetric\" (:menuselection:`Projekt --> Egenskaper... --> "
-"General`). Men med ett geografiskt (dvs. icke-projicerat) CRS definierat för"
-" data och projekt kommer mätning av område och avstånd att vara "
-"ellipsoidisk."
+"Om du vill beräkna projicerad, planimetrisk area eller sträcka med kartesisk"
+" matematik måste mätellipsoiden ställas in på ”None/Planimetric” under "
+":menuselection:`Project --> Properties... --> General`. Om data och projekt "
+"använder ett geografiskt, alltså oprojicerat, koordinatreferenssystem blir "
+"dock mätningen av area och avstånd ellipsoidisk."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1106
 msgid ""
@@ -2974,15 +2943,15 @@ msgid ""
 "Geometry Tools --> Add Geometry Attributes...`. Here, measurement is "
 "planimetric, unless you choose the ellipsoidal measurement."
 msgstr ""
-"Varken identifieringsverktyget eller fältkalkylatorn kommer dock att "
-"omvandla dina data till projektets CRS före mätningen. Om du vill uppnå "
-"detta måste du använda vektoranalysverktyget: :menuselection:`Vector --> "
-"Geometry Tools --> Add Geometry Attributes...`. Här är mätningen "
-"planimetrisk, om du inte väljer ellipsoidmätning."
+"Varken identifieringsverktyget eller fältkalkylatorn omvandlar dock dina "
+"data till projektets koordinatreferenssystem före mätningen. För att göra "
+"det behöver du använda vektoranalysverktyget :menuselection:`Vector --> "
+"Geometry Tools --> Add Geometry Attributes...`. Där är mätningen "
+"planimetrisk om du inte väljer ellipsoidisk mätning."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1113
 msgid "Measure length, areas, bearings and angles interactively"
-msgstr "Mät längd, ytor, lager och vinklar interaktivt"
+msgstr "Mät längder, areor, bäringar och vinklar interaktivt"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1115
 msgid ""
@@ -2992,11 +2961,11 @@ msgid ""
 "used in the dialog is the one set in :menuselection:`Project --> "
 "Properties... --> General` menu."
 msgstr ""
-"Klicka på ikonen |measure| i verktygsfältet Attribute för att påbörja "
-"mätningen. Nedåtpilen nära ikonen växlar mellan |measure| längd, "
-"|measureArea| yta, |measureBearing| bäring eller |measureAngle| vinkel. "
-"Standardenheten som används i dialogrutan är den som anges i "
-":menuselection:`Projekt --> Egenskaper... --> Allmänt` menyn."
+"Klicka på ikonen |measure| i verktygsfältet Attribute för att börja mäta. "
+"Med nedåtpilen vid ikonen växlar du mellan |measure| längd, |measureArea| "
+"area, |measureBearing| bäring och |measureAngle| vinkel. Standardenheten i "
+"dialogrutan anges under :menuselection:`Project --> Properties... --> "
+"General`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1422
 msgid "measureArea"
@@ -3016,9 +2985,9 @@ msgid ""
 "measurements can be done in |radioButtonOn| :guilabel:`Cartesian` or "
 "|radioButtonOn| :guilabel:`Ellipsoidal` measure."
 msgstr ""
-"För :guilabel:`Mätlinje` och :guilabel:`Mätområde` kan mätningarna göras med"
-" |radioButtonOn| :guilabel:`Cartesian` eller |radioButtonOn| "
-":guilabel:`Ellipsoidal` mått."
+"För :guilabel:`Measure Line` och :guilabel:`Measure Area` kan du välja "
+"|radioButtonOn| :guilabel:`Cartesian` eller |radioButtonOn| "
+":guilabel:`Ellipsoidal` för mätningen."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1442
 msgid "radioButtonOn"
@@ -3039,14 +3008,12 @@ msgid ""
 ":menuselection:`Project --> Properties... --> General` menu, and by the "
 "selection made in the measurement widget."
 msgstr ""
-"När du mäter längd eller yta kan du klicka på knappen "
-":guilabel:`Configuration` längst ned i widgeten för att öppna menyn "
-":menuselection:` `Inställningar --> Alternativ --> Map Tools`, där du kan "
-"välja färg på gummibandet, precisionen i mätningarna och enhetens beteende. "
-"Du kan också välja önskade mät- eller vinkelenheter, men kom ihåg att dessa "
-"värden åsidosätts i det aktuella projektet av det val som görs i menyn "
-":menuselection:`Projekt --> Egenskaper... -> General... --> General` och "
-"genom det val som görs i mätwidgeten."
+"När du mäter längd eller area kan du klicka på :guilabel:`Configuration` "
+"längst ned i verktyget för att öppna :menuselection:`Settings --> Options "
+"--> Map Tools`. Där kan du välja färg på hjälplinjen, mätprecision och hur "
+"enheter hanteras. Du kan också välja mät- och vinkelenheter. Valen under "
+":menuselection:`Project --> Properties... --> General` för det aktuella "
+"projektet och i mätverktyget har dock företräde."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1136
 msgid ""
@@ -3056,11 +3023,10 @@ msgid ""
 "snapping tolerance. Now, when using the measuring tools, each mouse click "
 "(within the tolerance setting) will snap to that layer."
 msgstr ""
-"Alla mätmoduler använder snappinginställningarna från digitaliseringsmodulen"
-" (se avsnitt :ref:`snapping_tolerance`). Om du vill mäta exakt längs en "
-"linjefunktion eller runt en polygonfunktion måste du alltså först ställa in "
-"toleransen för snäppning av lagret. När du nu använder mätverktygen kommer "
-"varje musklick (inom toleransinställningen) att snäppas till det lagret."
+"Alla mätverktyg använder digitaliseringsmodulens inställningar för snäppning"
+" (se :ref:`snapping_tolerance`). Om du vill mäta exakt längs ett linjeobjekt"
+" eller runt ett polygonobjekt anger du först lagrets snäpptolerans. När du "
+"sedan mäter snäpper varje musklick inom toleransen till lagret."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1148
 msgid ""
@@ -3075,16 +3041,14 @@ msgid ""
 "Copy Settings` where you can set up :ref:`copy options "
 "<measure_copy_settings>`. To stop measuring, click the right mouse button."
 msgstr ""
-"Verktyget |measure| :sup:`Mätlinje` mäter avstånd mellan givna punkter. "
-"Verktyget låter dig sedan klicka på punkter på kartan. Varje segmentlängd, "
-"liksom den totala, visas i mätfönstret. I mätfönstret visas koordinater för "
-"alla dina punkter och avstånd. Tänk på att den första raden endast "
-"innehåller koordinater, eftersom den representerar din startpunkt. Nu är det"
-" möjligt att kopiera alla linjemätningar på en gång till urklipp med hjälp "
-"av knappen :guilabel:`Kopiera`. Om du klickar på knappen "
-":guilabel:`Configuration` kommer du till :guilabel:`Measure Tool Copy "
-"Settings` där du kan ställa in :ref:`copy options <measure_copy_settings>`. "
-"För att stoppa mätningen, klicka på höger musknapp."
+"Med |measure| :sup:`Measure Line` mäter du avstånd mellan punkter. Klicka på"
+" kartan för att ange punkterna. I mätfönstret visas varje segments längd och"
+" den sammanlagda längden, liksom punkternas koordinater och avstånd. Den "
+"första raden innehåller bara startpunktens koordinater. Med :guilabel:`Copy`"
+" kan du kopiera alla linjemätningar till urklipp på en gång. Via "
+":guilabel:`Configuration` öppnar du :guilabel:`Measure Tool Copy Settings`, "
+"där du kan ange :ref:`kopieringsalternativ <measure_copy_settings>`. "
+"Högerklicka för att avsluta mätningen."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1159
 msgid ""
@@ -3093,10 +3057,9 @@ msgid ""
 "working with the measure tool. This unit is retained for the widget until a "
 "new project is created or another project is opened."
 msgstr ""
-"Observera att du kan använda rullgardinsmenyn nära totalen för att ändra "
-":ref:`mätningsenheter <measurements_ellipsoid>` interaktivt medan du arbetar"
-" med mätverktyget. Denna enhet behålls för widgeten tills ett nytt projekt "
-"skapas eller ett annat projekt öppnas."
+"Du kan ändra :ref:`mätenheterna <measurements_ellipsoid>` direkt i listrutan"
+" vid totalen medan du arbetar med mätverktyget. Enheten behålls i verktyget "
+"tills du skapar eller öppnar ett annat projekt."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1165
 msgid ""
@@ -3117,14 +3080,14 @@ msgid ""
 "drawing. The Info section is also available as well as the ability to switch"
 " between different :ref:`area units <measurements_ellipsoid>`."
 msgstr ""
-"|measureArea| :sup:`Mät yta`: Områden kan också mätas. I mätfönstret visas "
-"den ackumulerade områdesstorleken. Högerklicka för att stoppa ritningen. "
-"Infoavsnittet är också tillgängligt, liksom möjligheten att växla mellan "
-"olika :ref:`area units <measurements_ellipsoid>`."
+"|measureArea| :sup:`Measure Area`: du kan också mäta areor. Den sammanlagda "
+"arean visas i mätfönstret. Högerklicka för att avsluta ritningen. Avsnittet "
+"Info finns även här och du kan växla mellan olika :ref:`areaenheter "
+"<measurements_ellipsoid>`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1186
 msgid "Measure Area"
-msgstr "Mätområde"
+msgstr "Mät area"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1188
 msgid ""
@@ -3133,14 +3096,13 @@ msgid ""
 "then move the cursor to draw the second point. The measurement is displayed "
 "in a pop-up dialog."
 msgstr ""
-"|measureBearing| :sup:`Mätbäring`: Du kan också mäta lager. Markören blir "
-"korsformad. Klicka för att rita den första punkten i lagret och flytta sedan"
-" markören för att rita den andra punkten. Mätningen visas i en popup-"
-"dialogruta."
+"|measureBearing| :sup:`Measure Bearing`: du kan också mäta bäringar. "
+"Markören blir korsformad. Klicka för att ange den första punkten och flytta "
+"sedan markören för att ange den andra. Mätningen visas i en dialogruta."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1199
 msgid "Measure Bearing"
-msgstr "Mätning av lager"
+msgstr "Mät bäring"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1201
 msgid ""
@@ -3171,13 +3133,12 @@ msgid ""
 "You can add as many map views as you need. They can be kept floating, placed"
 " side by side or stacked on top of each other."
 msgstr ""
-"Det är också möjligt att öppna ytterligare kartvyer vars innehåll kan avvika"
-" från :guilabel:`Layers`-panelens nuvarande tillstånd. För att lägga till en"
-" ny kartvy, gå till :menuselection:`View -->` |newMap| :menuselection:`New "
-"Map View`. En ny flytande widget, som efterliknar renderingen av "
-"huvudkartvyn, läggs till i QGIS. Du kan lägga till så många kartvyer som du "
-"behöver. De kan hållas flytande, placeras sida vid sida eller staplas ovanpå"
-" varandra."
+"Du kan också öppna ytterligare kartvyer vars innehåll kan skilja sig från "
+"det som visas i panelen :guilabel:`Layers`. Lägg till en vy via "
+":menuselection:`View -->` |newMap| :menuselection:`New Map View`. En ny "
+"flytande vy som återger huvudkartvyns innehåll läggs till i QGIS. Du kan "
+"lägga till så många vyer du behöver och låta dem flyta, placera dem sida vid"
+" sida eller stapla dem."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1428
 msgid "newMap"
@@ -3200,7 +3161,7 @@ msgid ""
 " and |zoomToLayer| :sup:`Zoom to Layer(s)` to navigate within the view"
 msgstr ""
 "|zoomFullExtent| :sup:`Zoom Full`, |zoomToSelected| :sup:`Zoom to Selection`"
-" och |zoomToLayer| :sup:`Zoom to Layer(s)` för att navigera inom vyn"
+" och |zoomToLayer| :sup:`Zoom to Layer(s)` för att navigera i vyn"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1241
 msgid ""
@@ -3208,9 +3169,9 @@ msgid ""
 "<map_themes>` to display in the map view. If set to ``(none)``, the view "
 "will follow the :guilabel:`Layers` panel changes."
 msgstr ""
-"|showPresets| :sup:`Set View Theme` för att välja det :ref:`karttema "
-"<map_themes>` som ska visas i kartvyn. Om inställningen är ``(none)`` kommer"
-" vyn att följa paneländringarna i :guilabel:`Layers`."
+"|showPresets| :sup:`Set View Theme` för att välja vilket :ref:`karttema "
+"<map_themes>` som ska visas i kartvyn. Med värdet ``(none)`` följer vyn "
+"ändringarna i panelen :guilabel:`Layers`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1469
 msgid "showPresets"
@@ -3230,9 +3191,9 @@ msgid ""
 " center of the map views without changing the scale. This allows you to have"
 " an overview style or magnified map which follows the main canvas center."
 msgstr ""
-"|radioButtonOn| :guilabel:`Synkronisera vycentrum med huvudkartan`: "
-"synkroniserar centrum för kartvyerna utan att ändra skalan. Detta gör att du"
-" kan ha en översiktsstil eller förstorad karta som följer huvudkartans "
+"|radioButtonOn| :guilabel:`Synchronize view center with main map`: "
+"synkroniserar kartvyns centrum med huvudkartans utan att ändra skalan. Du "
+"kan då ha en översiktskarta eller en förstorad vy som följer huvudkartans "
 "centrum."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1250
@@ -3240,8 +3201,8 @@ msgid ""
 "|radioButtonOff| :guilabel:`Synchronize view to selection`: same as zoom to "
 "selection"
 msgstr ""
-"|radioButtonOff| :guilabel:`Synkronisera vy till urval`: samma som zoom till"
-" urval"
+"|radioButtonOff| :guilabel:`Synchronize view to selection`: samma som att "
+"zooma till markeringen"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1440
 msgid "radioButtonOff"
@@ -3257,7 +3218,7 @@ msgstr ":guilabel:`Rotation`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1254
 msgid ":guilabel:`Magnification`"
-msgstr ":guilabel:`förstoring`"
+msgstr ":guilabel:`Magnification`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1255
 msgid ""
@@ -3265,33 +3226,33 @@ msgid ""
 ":guilabel:`Scale factor` can then be applied, allowing you to have a view "
 "which is e.g. always 2x the scale of the main canvas."
 msgstr ""
-"|unchecked| :guilabel:`Synkronisera skalan` med huvudkartans skala. En "
-":guilabel:`Skalfaktor` kan sedan tillämpas, vilket gör att du kan ha en vy "
-"som t.ex. alltid är 2x skalan på huvudkartan."
+"|unchecked| :guilabel:`Synchronize scale` med huvudkartans skala. Med "
+":guilabel:`Scale factor` kan du till exempel låta vyn alltid använda dubbla "
+"huvudkartans skala."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1258
 msgid "|checkbox| :guilabel:`Show annotations`"
-msgstr "|checkbox| :guilabel:`Visa anteckningar`"
+msgstr "|checkbox| :guilabel:`Show annotations`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1259
 msgid "|checkbox| :guilabel:`Show cursor position`"
-msgstr "|checkbox| :guilabel:`Visa markörens position`"
+msgstr "|checkbox| :guilabel:`Show cursor position`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1260
 msgid "|unchecked| :guilabel:`Show main canvas extent`"
-msgstr "|unchecked| :guilabel:`Visa huvuddukens utsträckning`"
+msgstr "|unchecked| :guilabel:`Show main canvas extent`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1261
 msgid ""
 "|checkbox| :guilabel:`Show labels`: allows to hide labels regardless they "
 "are set in the displayed layers' properties"
 msgstr ""
-"|checkbox| :guilabel:`Visa etiketter`: gör det möjligt att dölja etiketter "
-"oavsett om de är inställda i de visade lagrens egenskaper"
+"|checkbox| :guilabel:`Show labels`: du kan dölja etiketter oavsett "
+"inställningarna i de visade lagrens egenskaper"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1263
 msgid ":guilabel:`Change map CRS...`"
-msgstr ":guilabel:`Ändra karta CRS...`"
+msgstr ":guilabel:`Change map CRS...`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1264
 msgid ":guilabel:`Rename view...`"
@@ -3309,11 +3270,10 @@ msgid ""
 "rendering, without a layout. This quick \"screenshot\" of the map view has "
 "some convenient features."
 msgstr ""
-"Kartor som du skapar kan layoutas och exporteras till olika format med hjälp"
-" av de avancerade funktionerna i :ref:`print layout eller report "
-"<label_printlayout>`. Det är också möjligt att direkt exportera den aktuella"
-" renderingen utan layout. Den här snabba \"skärmdumpen\" av kartvyn har "
-"några praktiska funktioner."
+"Du kan utforma kartor och exportera dem till olika format med de avancerade "
+"funktionerna i :ref:`utskriftslayouten eller rapporten <label_printlayout>`."
+" Du kan också exportera den aktuella vyn direkt utan layout. Den här snabba "
+"”skärmbilden” av kartvyn har några användbara funktioner."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1279
 msgid "**Exported maps can leak the location of individual points**"
@@ -3331,11 +3291,11 @@ msgstr ""
 
 #: ../../docs/user_manual/map_views/map_view.rst:1285
 msgid "To export the map canvas with the current rendering:"
-msgstr "För att exportera kartbilden med den aktuella renderingen:"
+msgstr "Så här exporterar du kartvyn med aktuell rendering:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1287
 msgid "Go to :menuselection:`Project --> Import/Export`"
-msgstr "Gå till :menuselection:`Projekt --> Importera/Exportera`"
+msgstr "Gå till :menuselection:`Project --> Import/Export`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1288
 msgid "Depending on your output format, select either"
@@ -3343,7 +3303,7 @@ msgstr "Beroende på ditt utmatningsformat väljer du antingen"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1290
 msgid "|saveMapAsImage| :guilabel:`Export Map to Image...`"
-msgstr "|saveMapAsImage| :guilabel:`Exportera karta till bild...`"
+msgstr "|saveMapAsImage| :guilabel:`Export Map to Image...`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1448
 msgid "saveMapAsImage"
@@ -3351,7 +3311,7 @@ msgstr "saveMapAsImage"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1291
 msgid "or |saveAsPDF| :guilabel:`Export Map to PDF...`"
-msgstr "eller |saveAsPDF| :guilabel:`Exportera karta till PDF...`"
+msgstr "eller |saveAsPDF| :guilabel:`Export Map to PDF...`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1446
 msgid "saveAsPDF"
@@ -3362,8 +3322,8 @@ msgid ""
 "The two tools provide you with a common set of options. In the dialog that "
 "opens:"
 msgstr ""
-"De två verktygen ger dig en gemensam uppsättning alternativ. I den "
-"dialogruta som öppnas:"
+"De två verktygen har samma grundläggande alternativ. I dialogrutan som "
+"öppnas"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1301
 msgid "The Save Map as Image dialog"
@@ -3376,10 +3336,10 @@ msgid ""
 "canvas. Coordinates of the selected area are displayed and manually "
 "editable."
 msgstr ""
-"Välj den :guilabel:`Extent` som ska exporteras: det kan vara den aktuella "
-"vyns utsträckning (standard), ett lagers utsträckning eller en anpassad "
-"utsträckning som ritas över kartbilden. Koordinaterna för det valda området "
-"visas och kan redigeras manuellt."
+"Välj den :guilabel:`Extent` som ska exporteras. Det kan vara den aktuella "
+"vyns utbredning (standard), ett lagers utbredning eller en egen utbredning "
+"som du ritar i kartvyn. Det valda områdets koordinater visas och kan "
+"redigeras manuellt."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1307
 msgid ""
@@ -3387,9 +3347,9 @@ msgid ""
 ":ref:`predefined scales <predefinedscales>`: changing the scale will resize "
 "the extent to export (from the center)."
 msgstr ""
-"Ange :guilabel:`Skala` för kartan eller välj den från :ref:`fördefinierade "
-"skalor <predefinedscales>`: om du ändrar skalan ändras storleken på den "
-"utsträckning som ska exporteras (från mitten)."
+"Ange kartans :guilabel:`Scale` eller välj en av de :ref:`fördefinierade "
+"skalorna <predefinedscales>`. När du ändrar skalan ändras utbredningens "
+"storlek runt dess centrum."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1310
 msgid "Set the :guilabel:`Resolution` of the output"
@@ -3403,11 +3363,10 @@ msgid ""
 " ratio can be locked, which may be particularly convenient when drawing the "
 "extent on the canvas."
 msgstr ""
-"Styr :guilabel:`Output width` och :guilabel:`Output height` i pixlar för "
-"bilden: som standard baseras de på den aktuella upplösningen och "
-"omfattningen, men de kan anpassas och ändrar storleken på kartans omfattning"
-" (från mitten). Storleksförhållandet kan låsas, vilket kan vara särskilt "
-"praktiskt när man ritar utbredning på duken."
+"Ange bildens :guilabel:`Output width` och :guilabel:`Output height` i "
+"pixlar. Som standard utgår de från aktuell upplösning och utbredning. Om du "
+"ändrar dem ändras kartans utbredning runt centrum. Du kan låsa "
+"proportionerna, vilket är användbart när du ritar utbredningen i kartvyn."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1317
 msgid ""
@@ -3415,8 +3374,9 @@ msgid ""
 "<decorations>` (scale bar, title, grid, north arrow...) are exported with "
 "the map"
 msgstr ""
-"|checkbox| :guilabel:`Draw active decorations`: in use :ref:`dekorationer "
-"<decorations>` (skalstreck, titel, rutnät, norrpil...) exporteras med kartan"
+"|checkbox| :guilabel:`Draw active decorations`: de :ref:`dekorationer "
+"<decorations>` som används, exempelvis skalstock, titel, rutnät och norrpil,"
+" exporteras med kartan"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1320
 msgid ""
@@ -3424,7 +3384,7 @@ msgid ""
 "<sec_annotations>`"
 msgstr ""
 "|checkbox| :guilabel:`Draw annotations` för att exportera alla "
-":ref:`annotation <sec_annotations>`"
+":ref:`annoteringar <sec_annotations>`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1322
 msgid ""
@@ -3434,11 +3394,10 @@ msgid ""
 "in the same folder as your image. The ``PDF`` format embeds the information "
 "in the PDF file."
 msgstr ""
-"|checkbox| :guilabel:`Lägg till georeferensinformation (inbäddad eller via "
-"världsfil)`: beroende på utdataformat sparas en världsfil med samma namn "
-"(med tillägget ``PNGW`` för ``PNG``-bilder, ``JPGW`` för ``JPG``, ...) i "
-"samma mapp som din bild. I formatet ``PDF`` bäddas informationen in i PDF-"
-"filen."
+"|checkbox| :guilabel:`Append georeference information (embedded or via world"
+" file)`: beroende på utdataformat sparas en världsfil med samma namn i "
+"bildens mapp, med filändelsen ``PNGW`` för ``PNG``-bilder, ``JPGW`` för "
+"``JPG`` osv. I formatet ``PDF`` bäddas informationen in i PDF-filen."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1327
 msgid ""
@@ -3457,20 +3416,20 @@ msgid ""
 "|checkbox| :guilabel:`Export RDF metadata` of the document such as the "
 "title, author, date, description..."
 msgstr ""
-"|checkbox| :guilabel:`Exportera RDF-metadata` för dokumentet, t.ex. titel, "
-"författare, datum, beskrivning ..."
+"|checkbox| :guilabel:`Export RDF metadata` för dokumentet, exempelvis titel,"
+" författare, datum och beskrivning …"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1339
 msgid ""
 "|unchecked| :guilabel:`Create Geospatial PDF`: Generate a `georeferenced PDF"
 " file <https://gdal.org/en/latest/drivers/raster/pdf.html>`_. You can:"
 msgstr ""
-"|unchecked| :guilabel:`Skapa geospatial PDF`: Generera en `georefererad PDF-"
-"fil <https://gdal.org/en/latest/drivers/raster/pdf.html>`_. Det kan du göra:"
+"|unchecked| :guilabel:`Create Geospatial PDF`: skapa en `georefererad PDF-"
+"fil <https://gdal.org/en/latest/drivers/raster/pdf.html>`_. Du kan"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1343
 msgid "Choose the Geospatial PDF :guilabel:`Format`"
-msgstr "Välj geospatial PDF :guilabel:`Format`"
+msgstr "välja geospatial PDF :guilabel:`Format`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1344
 msgid ""
@@ -3478,9 +3437,9 @@ msgid ""
 "PDF file: will include all the geometry and attribute information from "
 "features visible within the map in the output Geospatial PDF file."
 msgstr ""
-"|checkbox| :guilabel:`Include vector feature information` in the Geospatial "
-"PDF file: kommer att inkludera all geometri- och attributinformation från "
-"funktioner som är synliga på kartan i den utmatade Geospatial PDF-filen."
+"|checkbox| :guilabel:`Include vector feature information` i den geospatiala "
+"PDF-filen: all geometri- och attributinformation för objekt som visas på "
+"kartan tas med i utdatafilen."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1351
 msgid ""
@@ -3505,20 +3464,21 @@ msgid ""
 " apart will be removed). This can reduce the size and complexity of the "
 "export file (very large files can fail to load in other applications)."
 msgstr ""
-"|checkbox| :guilabel:`Förenkla geometrier för att minska storleken på "
-"utdatafilen`: Geometrier kommer att förenklas vid export av kartan genom att"
-" ta bort hörn som inte är märkbart olika vid exportupplösningen (t.ex. om "
-"exportupplösningen är ``300 dpi``, kommer hörn som är mindre än ``1/600 "
-"tum`` från varandra att tas bort). Detta kan minska exportfilens storlek och"
-" komplexitet (mycket stora filer kan inte laddas i andra program)."
+"|checkbox| :guilabel:`Simplify geometries to reduce output file size`: vid "
+"export förenklas geometrierna genom att brytpunkter som inte går att skilja "
+"åt vid exportupplösningen tas bort. Vid ``300 dpi`` tas exempelvis "
+"brytpunkter med mindre än ``1/600 tum`` mellanrum bort. Det kan minska "
+"exportfilens storlek och komplexitet. Mycket stora filer kan annars vara "
+"omöjliga att öppna i andra program."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1363
 msgid ""
 "Set the :guilabel:`Text export`: controls whether text labels are always or "
 "preferably exported as :ref:`text or outline objects <render_labels_text>`."
 msgstr ""
-"Ange :guilabel:`Text export`: styr om textetiketter alltid eller helst ska "
-"exporteras som :ref:`text- eller konturobjekt <render_labels_text>`."
+"Ange :guilabel:`Text export` för att styra om textetiketter alltid eller "
+"helst ska exporteras som :ref:`text- eller konturobjekt "
+"<render_labels_text>`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1366
 msgid "Click :guilabel:`Save` to select file location, name and format."
@@ -3531,6 +3491,6 @@ msgid ""
 " the expected result of the above settings and paste the map in another "
 "application such as LibreOffice, GIMP..."
 msgstr ""
-"När du exporterar till bild är det också möjligt att :guilabel:`Kopiera till"
-" klippbord` det förväntade resultatet av ovanstående inställningar och "
-"klistra in kartan i ett annat program som LibreOffice, GIMP ..."
+"När du exporterar till bild kan du också välja :guilabel:`Copy to clipboard`"
+" för att kopiera resultatet av inställningarna och klistra in kartan i ett "
+"annat program, exempelvis LibreOffice eller GIMP."
