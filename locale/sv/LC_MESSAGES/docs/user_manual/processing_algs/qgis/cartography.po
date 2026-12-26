@@ -41,7 +41,7 @@ msgstr "Kartografi"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:14
 msgid "Align points to features"
-msgstr "Rikta in punkter mot funktioner"
+msgstr "Rikta in punkter mot objekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:16
 msgid ""
@@ -50,9 +50,9 @@ msgid ""
 "layer which is filled with the angle (in degrees, clockwise) to the nearest "
 "reference feature."
 msgstr ""
-"Beräknar den rotation som krävs för att rikta in punktelement med deras "
-"närmaste element från ett annat referenslager. Ett nytt fält läggs till i "
-"utdatalagret som fylls med vinkeln (i grader, medurs) till närmaste "
+"Beräknar den rotation som krävs för att rikta in punktobjekt mot deras "
+"närmaste objekt i ett annat referenslager. Ett nytt fält läggs till i "
+"utdatalagret och fylls med vinkeln i grader, medurs, till närmaste "
 "referensobjekt."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:21
@@ -62,19 +62,18 @@ msgid ""
 "distance to use when aligning points can be set, to avoid aligning isolated "
 "points to distant features."
 msgstr ""
-"Alternativt kan utdataskiktets symbologi ställas in så att det beräknade "
-"rotationsfältet automatiskt används för att rotera markörsymboler. Om så "
-"önskas kan ett maximalt avstånd som ska användas när punkter riktas in "
-"ställas in för att undvika att isolerade punkter riktas in mot avlägsna "
-"objekt."
+"Du kan också ställa in symbologin för utdatalagret så att det beräknade "
+"rotationsfältet automatiskt används för att rotera markörsymbolerna. Om du "
+"vill kan du ange ett största avstånd vid inriktningen så att isolerade "
+"punkter inte riktas in mot avlägsna objekt."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:26
 msgid ""
 "This algorithm is designed for use cases like aligning building point "
 "symbols to follow the nearest road direction."
 msgstr ""
-"Denna algoritm är utformad för användningsfall som att rikta in byggnaders "
-"punktsymboler för att följa närmaste vägriktning."
+"Algoritmen är avsedd för exempelvis inriktning av byggnaders punktsymboler "
+"efter riktningen på närmaste väg."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:29
 msgid ""
@@ -261,7 +260,7 @@ msgstr "Beskrivning"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:233
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1525
 msgid "**Input layer**"
-msgstr "**Inmatningslager**"
+msgstr "**Indatalager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:45
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:136
@@ -282,11 +281,11 @@ msgstr "[vektor: punkt]"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:47
 msgid "Point features to calculate the rotation for"
-msgstr "Punktfunktioner för att beräkna rotationen för"
+msgstr "Punktobjekt som rotationen ska beräknas för"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:48
 msgid "**Reference layer**"
-msgstr "**Reference layer**"
+msgstr "**Referenslager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:49
 msgid "``REFERENCE_LAYER``"
@@ -301,7 +300,7 @@ msgstr "[vektor: geometri]"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:51
 msgid "Layer to find the closest feature from for rotation calculation"
-msgstr "Lager för att hitta den närmaste funktionen för rotationsberäkning"
+msgstr "Lager där det närmaste objektet för rotationsberäkningen söks"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:52
 msgid "**Maximum distance to consider**"
@@ -352,7 +351,7 @@ msgstr "``MAX_DISTANCE``"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1422
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1538
 msgid "[numeric: double]"
-msgstr "[numerisk: dubbel]"
+msgstr "[numeriskt: decimaltal]"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:58
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:521
@@ -368,8 +367,8 @@ msgid ""
 "If no reference feature is found within this distance, no rotation is "
 "assigned to the point feature."
 msgstr ""
-"Om ingen referensfunktion hittas inom detta avstånd tilldelas ingen rotation"
-" till punktfunktionen."
+"Om inget referensobjekt hittas inom detta avstånd tilldelas punktobjektet "
+"ingen rotation."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:61
 msgid "**Angle field name**"
@@ -386,7 +385,7 @@ msgstr "[sträng]"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:65
 msgid "Default: 'rotation'"
-msgstr "Standard: \"rotation"
+msgstr "Standard: 'rotation'"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:66
 msgid "Field in which to store the rotation value."
@@ -394,7 +393,7 @@ msgstr "Fält där rotationsvärdet ska lagras."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:67
 msgid "**Automatically apply symbology**"
-msgstr "**Automatiskt tillämpa symbologi**"
+msgstr "**Tillämpa symbologi automatiskt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:68
 msgid "``APPLY_SYMBOLOGY``"
@@ -457,13 +456,12 @@ msgstr "Standard: Sann"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:72
 msgid "Rotates the symbol marker of the features using the angle field value"
-msgstr ""
-"Roterar symbolmarkören för funktionerna med hjälp av fältvärdet för vinkel"
+msgstr "Roterar objektens markörsymboler med hjälp av vinkelfältets värde"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:73
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:96
 msgid "**Aligned layer**"
-msgstr "**Justerat lager**"
+msgstr "**Inriktat lager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:74
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:97
@@ -545,7 +543,7 @@ msgstr "Här kan du också ändra filkodningen."
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1584
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1638
 msgid "Outputs"
-msgstr "Utgångar"
+msgstr "Utdata"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:99
 msgid ""
@@ -553,9 +551,9 @@ msgid ""
 "applied by default the input layer symbology, with a data-defined rotation "
 "of its marker symbol."
 msgstr ""
-"Punktlagret med ett rotationsfält som tillägg. Om det laddas till QGIS "
-"tillämpas som standard symbologin för inmatningslagret, med en "
-"datadefinierad rotation av dess markörsymbol."
+"Punktlagret med ett tillagt rotationsfält. Om det läses in i QGIS används "
+"som standard indatalagrets symbologi med datadefinierad rotation av dess "
+"markörsymbol."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:104
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:196
@@ -585,14 +583,14 @@ msgid ""
 "and values. See :ref:`processing_console` for details on how to run "
 "processing algorithms from the Python console."
 msgstr ""
-"*algoritm id* visas när du håller muspekaren över algoritmen i verktygslådan"
-" Processing Toolbox. I *parameter dictionary* finns parameternamn och "
-"värden. Se :ref:`processing_console` för information om hur du kör "
+"*Algoritmens ID* visas när du håller muspekaren över algoritmen i "
+"verktygslådan för bearbetning. *Parameterlexikonet* anger parametrarnas namn"
+" och värden. Se :ref:`processing_console` för information om hur du kör "
 "bearbetningsalgoritmer från Python-konsolen."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:116
 msgid "Combine style databases"
-msgstr "Kombinera stildatabaser"
+msgstr "Slå samman stildatabaser"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:117
 msgid ""
@@ -601,9 +599,9 @@ msgid ""
 "databases these will be renamed to have unique names in the output combined "
 "database."
 msgstr ""
-"Kombinerar flera QGIS-stildatabaser till en enda stildatabas. Om objekt av "
-"samma typ med samma namn finns i olika källdatabaser kommer dessa att döpas "
-"om så att de får unika namn i den kombinerade utdatadatabasen."
+"Slår samman flera QGIS-stildatabaser till en enda stildatabas. Om objekt av "
+"samma typ har samma namn i olika källdatabaser får de unika namn i den "
+"sammanslagna databasen."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:121
 msgid ":ref:`qgisstylefromproject`"
@@ -611,7 +609,7 @@ msgstr ":ref:`qgisstylefromproject`"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:135
 msgid "**Input databases**"
-msgstr "**Ingångsdatabaser**"
+msgstr "**Indatabaser**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:137
 msgid "[file] [list]"
@@ -623,7 +621,7 @@ msgstr "Filer som innehåller QGIS-stilobjekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:139
 msgid "**Objects to combine**"
-msgstr "**Objekt att kombinera**"
+msgstr "**Objekt att slå samman**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:140
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:363
@@ -651,7 +649,7 @@ msgstr "0 --- :ref:`Symboler <edit_symbol>`"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:146
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:369
 msgid "1 --- :ref:`Color ramps <color-ramp>`"
-msgstr "1 --- :ref:`Färgramper <color-ramp>`"
+msgstr "1 --- :ref:`Färgövergångar <color-ramp>`"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:147
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:370
@@ -668,7 +666,7 @@ msgstr "3 --- :ref:`Labelinställningar <showlabels>`"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:373
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:405
 msgid "**Output style database**"
-msgstr "**Databas för utmatningsstil**"
+msgstr "**Stildatabas för utdata**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:152
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:184
@@ -686,14 +684,14 @@ msgstr "**Databas för utmatningsstil**"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1175
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1463
 msgid "[file]"
-msgstr "&Arkiv"
+msgstr "[fil]"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:155
 msgid ""
 "Output :file:`.XML` file combining the selected style items. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Utdata :file:`.XML`-fil som kombinerar de valda stilobjekten. :ref:`En av "
+"Den `:file:`.XML`-fil som innehåller de valda stilobjekten. :ref:`En av "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
@@ -703,7 +701,7 @@ msgstr "Spara till en temporär fil"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:174
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:397
 msgid "**Color ramp count**"
-msgstr "**Antal färgramper**"
+msgstr "**Antal färgövergångar**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:175
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:398
@@ -725,12 +723,12 @@ msgstr "[numerisk: heltal]"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:177
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:400
 msgid "Number of color ramps"
-msgstr "Antal färgramper"
+msgstr "Antal färgövergångar"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:178
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:401
 msgid "**Label settings count**"
-msgstr "**Etikettinställningar räknas**"
+msgstr "**Antal etikettinställningar**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:179
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:402
@@ -744,7 +742,7 @@ msgstr "Antal etikettinställningar"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:185
 msgid "Output :file:`.XML` file combining the selected style items"
-msgstr "Utdata :file:`.XML`-fil som kombinerar de valda stilelementen"
+msgstr "Den `:file:`.XML`-fil som innehåller de valda stilobjekten"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:186
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:409
@@ -764,7 +762,7 @@ msgstr "Antal symboler"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:190
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:413
 msgid "**Text format count**"
-msgstr "**Textformat räkning**"
+msgstr "**Antal textformat**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:191
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:414
@@ -778,7 +776,7 @@ msgstr "Antal textformat"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:198
 msgid "**Algorithm ID**: ``native:combinestyles``"
-msgstr "**Algoritm-ID**: ``native:kombinationer``"
+msgstr "**Algoritm-ID**: ``native:combinestyles``"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:208
 msgid "Create categorized renderer from styles"
@@ -820,11 +818,11 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:235
 msgid "[vector: any]"
-msgstr "[vektor: vilken som helst]"
+msgstr "[vektor: valfri geometri]"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:236
 msgid "Vector layer to apply a categorized style to"
-msgstr "Vektorlager för att tillämpa en kategoriserad stil på"
+msgstr "Vektorlager som den kategoriserade stilen ska tillämpas på"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:237
 msgid "**Categorize using expression**"
@@ -848,7 +846,7 @@ msgstr "[uttryck]"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:240
 msgid "Field or expression to categorize the features"
-msgstr "Fält eller uttryck för att kategorisera funktionerna"
+msgstr "Fält eller uttryck för att kategorisera objekten"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:241
 msgid "**Style database (leave blank to use saved symbols)**"
@@ -970,8 +968,8 @@ msgid ""
 "Output table for symbols from the provided style database which do not match"
 " any category. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Utmatningstabell för symboler från den angivna stildatabasen som inte "
-"matchar någon kategori. :ref:`En av <output_parameter_widget>`:"
+"Utdatatabell för symboler i den angivna stildatabasen som inte matchar någon"
+" kategori. :ref:`En av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:308
 msgid ""
@@ -986,8 +984,8 @@ msgid ""
 "Lists symbols from the provided style database which could not match any "
 "category"
 msgstr ""
-"Listar symboler från den tillhandahållna stildatabasen som inte kunde matcha"
-" någon kategori"
+"Listar symboler i den angivna stildatabasen som inte kunde matchas mot någon"
+" kategori"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:315
 msgid "**Categorized layer**"
@@ -1003,8 +1001,8 @@ msgid ""
 "The input vector layer with the categorized style applied. No new layer is "
 "output."
 msgstr ""
-"Det ingående vektorlagret med den kategoriserade stilen tillämpad. Inget "
-"nytt lager matas ut."
+"Vektorlagret för indata med den kategoriserade stilen tillämpad. Inget nytt "
+"lager skapas."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:324
 msgid "**Algorithm ID**: ``native:categorizeusingstyle``"
@@ -1019,7 +1017,7 @@ msgid ""
 "Extracts all style objects (symbols, color ramps, text formats and label "
 "settings) from a QGIS project."
 msgstr ""
-"Extraherar alla stilobjekt (symboler, färgramper, textformat och "
+"Extraherar alla stilobjekt (symboler, färgövergångar, textformat och "
 "etikettinställningar) från ett QGIS-projekt."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:338
@@ -1038,11 +1036,11 @@ msgstr ":ref:`qgiscombinestyles`"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:356
 msgid "**Input project (leave blank to use current)**"
-msgstr "**Inmatningsprojekt (lämna tomt för att använda nuvarande)**"
+msgstr "**Projekt för indata (lämna tomt för att använda det aktuella)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:361
 msgid "A QGIS project file to extract the style items from"
-msgstr "En QGIS-projektfil för att extrahera stilobjekten från"
+msgstr "QGIS-projektfil att extrahera stilobjekten från"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:362
 msgid "**Objects to extract**"
@@ -1061,16 +1059,16 @@ msgid ""
 "Specify the output :file:`.XML` file for the selected style items. :ref:`One"
 " of <output_parameter_widget>`:"
 msgstr ""
-"Ange utdata :file:`.XML`-filen för de valda stilobjekten. :ref:`En av "
-"<output_parameter_widget>`:"
+"Ange den :file:`.XML`-fil som ska skapas för de valda stilobjekten. :ref:`En"
+" av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:408
 msgid "Output :file:`.XML` file for the selected style items"
-msgstr "Utdata :file:`.XML`-fil för de valda stilobjekten"
+msgstr ":file:`.XML`-fil med de valda stilobjekten"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:421
 msgid "**Algorithm ID**: ``native:stylefromproject``"
-msgstr "**Algoritm ID**: ``native:stylefromproject``"
+msgstr "**Algoritm-ID**: ``native:stylefromproject``"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:431
 msgid "Export atlas layout as image"
@@ -1111,7 +1109,7 @@ msgstr "Grundläggande parametrar"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:596
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:772
 msgid "**Atlas layout**"
-msgstr "**Atlas layout**"
+msgstr "**Atlaslayout**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:454
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:597
@@ -1136,7 +1134,7 @@ msgstr "[layout]"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:947
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1055
 msgid "Layout to export"
-msgstr "Layout för export"
+msgstr "Layout som ska exporteras"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:457
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:600
@@ -1172,13 +1170,13 @@ msgstr "``FILTER_EXPRESSION``"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:609
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:785
 msgid "Expression to use to filter out atlas features"
-msgstr "Uttryck att använda för att filtrera bort atlasfunktioner"
+msgstr "Uttryck som används för att filtrera atlasobjekten"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:467
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:610
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:786
 msgid "**Sort expression**"
-msgstr "**Sortera uttryck**"
+msgstr "**Sorteringsuttryck**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:470
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:613
@@ -1190,7 +1188,7 @@ msgstr "``SORTBY_EXPRESSION``"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:615
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:791
 msgid "Expression to use to sort the atlas features"
-msgstr "Uttryck att använda för att sortera atlasfunktionerna"
+msgstr "Uttryck som används för att sortera atlasobjekten"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:473
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:616
@@ -1211,7 +1209,7 @@ msgid ""
 "Determines if sorting should be inverted. Used when a sort expression is "
 "provided."
 msgstr ""
-"Avgör om sorteringen ska vara inverterad. Används när ett sorteringsuttryck "
+"Avgör om sorteringsordningen ska vändas. Används när ett sorteringsuttryck "
 "anges."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:480
@@ -1233,7 +1231,7 @@ msgstr "Uttryck som används för att generera filnamn"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:486
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:629
 msgid "**Output folder**"
-msgstr "**Utmatningsmapp**"
+msgstr "**Utdatamapp**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:487
 msgid "``FOLDER``"
@@ -1246,7 +1244,7 @@ msgstr "[mapp]"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:489
 msgid "Destination folder where the images will be generated"
-msgstr "Destinationsmapp där bilderna kommer att genereras"
+msgstr "Målmapp där bilderna skapas"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:492
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:635
@@ -1264,7 +1262,7 @@ msgstr "Avancerade parametrar"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:971
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1079
 msgid "**Map layers to assign to unlocked map item(s)**"
-msgstr "**Kartlager som ska tilldelas till olåsta kartobjekt**"
+msgstr "**Kartlager som ska tilldelas olåsta kartobjekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:506
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:649
@@ -1288,7 +1286,7 @@ msgstr "[uppräkning] [lager]"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:976
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1084
 msgid "Layers to display in the map item(s) whose contents are not locked"
-msgstr "Lager som ska visas i kartan objekt vars innehåll inte är låst"
+msgstr "Lager som ska visas i de kartobjekt vars innehåll inte är låst"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:509
 msgid "**Image format**"
@@ -1320,8 +1318,8 @@ msgid ""
 "File format of the generated output(s). The list of available formats varies"
 " depending on OS and installed drivers."
 msgstr ""
-"Filformat för den eller de genererade utdata. Listan över tillgängliga "
-"format varierar beroende på operativsystem och installerade drivrutiner."
+"Filformat för de skapade filerna. Vilka format som är tillgängliga beror på "
+"operativsystemet och de installerade drivrutinerna."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:516
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:652
@@ -1349,8 +1347,8 @@ msgid ""
 "DPI of the output file(s). If not set, the value in the print layout "
 "settings will be used."
 msgstr ""
-"DPI för utdatafil(er). Om detta inte anges kommer värdet i inställningarna "
-"för utskriftslayouten att användas."
+"DPI för utdatafilerna. Om inget värde anges används värdet i "
+"utskriftslayoutens inställningar."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:524
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:985
@@ -1452,7 +1450,7 @@ msgstr "``OUTPUT_FOLDER``"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:632
 msgid "Destination folder for the output PDF files."
-msgstr "Målmapp för de PDF-filer som ska skrivas ut."
+msgstr "Målmapp för PDF-filerna"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:660
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:836
@@ -1470,7 +1468,7 @@ msgstr "``FORCE_VECTOR``"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:841
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1098
 msgid "Determines if vectorial data should be left as vectors"
-msgstr "Bestämmer om vektoriell data ska lämnas som vektorer"
+msgstr "Avgör om vektordata ska behållas som vektorer"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:666
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:842
@@ -1491,20 +1489,20 @@ msgid ""
 "Forces all the items in the map to be rasterized. This parameter takes "
 "precedence over the ``FORCE_VECTOR`` parameter."
 msgstr ""
-"Tvingar alla objekt i kartan att rasteriseras. Denna parameter har företräde"
-" framför parametern ``FORCE_VECTOR``."
+"Tvingar fram rasterisering av alla objekt i kartan. Den här parametern har "
+"företräde framför parametern ``FORCE_VECTOR``."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:673
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:849
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1106
 msgid "**Append georeference information**"
-msgstr "**Lägga till information om georeferens**"
+msgstr "**Lägg till georeferensinformation**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:685
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:861
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1118
 msgid "**Disable tiled raster layer exports**"
-msgstr "**Avaktivera export av rasterlager med kaklade lager**"
+msgstr "**Inaktivera export av rasterlager i rutor**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:686
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:862
@@ -1516,7 +1514,7 @@ msgstr "``DISABLE_TILED``"
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:866
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1123
 msgid "Determines if raster should be tiled"
-msgstr "Avgör om rastret ska vara kaklat"
+msgstr "Avgör om rastret ska delas upp i rutor"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:691
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:867
@@ -1567,20 +1565,20 @@ msgid ""
 "Determines if text should be exported as path or text objects. "
 ":ref:`Possible options <render_labels_text>` are:"
 msgstr ""
-"Bestämmer om text ska exporteras som sökväg eller textobjekt. :ref:`Möjliga "
-"alternativ för <render_labels_text>` är:"
+"Avgör om text ska exporteras som banor eller textobjekt. :ref:`Möjliga "
+"alternativ <render_labels_text>` är:"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:705
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:881
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1138
 msgid "0 - Always export text as paths (recommended)"
-msgstr "0 - Exportera alltid text som sökvägar (rekommenderas)"
+msgstr "0 - Exportera alltid text som banor (rekommenderas)"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:706
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:882
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1139
 msgid "1 - Always export texts as text objects"
-msgstr "1 - Exportera alltid texter som textobjekt"
+msgstr "1 - Exportera alltid text som textobjekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:707
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:883
@@ -1642,7 +1640,7 @@ msgstr "**Algoritm-ID**: ``native:atlaslayouttomultiplepdf``"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:750
 msgid "Export atlas layout as PDF (single file)"
-msgstr "Exportera atlaslayout som PDF (enstaka fil)"
+msgstr "Exportera atlaslayout som PDF (en fil)"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:751
 msgid "Exports the atlas of a print layout as a single PDF file."
@@ -1680,7 +1678,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:944
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1343
 msgid "**Print layout**"
-msgstr "**Print layout**"
+msgstr "**Utskriftslayout**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1019
 msgid "Image file corresponding to the exported print layout"
@@ -1688,7 +1686,7 @@ msgstr "Bildfil som motsvarar den exporterade utskriftslayouten"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1024
 msgid "**Algorithm ID**: ``native:printlayouttoimage``"
-msgstr "**Algoritm-ID**: ``native:utskriftlayouttillbild``"
+msgstr "**Algoritm-ID**: ``native:printlayouttoimage``"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1034
 msgid "Export print layout as PDF"
@@ -1700,7 +1698,7 @@ msgstr "Exporterar en utskriftslayout som en PDF-fil."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1052
 msgid "**Print Layout**"
-msgstr "**Print Layout**"
+msgstr "**Utskriftslayout**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1152
 msgid "**Export layers as separate PDF files**"
@@ -1728,7 +1726,7 @@ msgstr "PDF-fil(er) som motsvarar den exporterade utskriftslayouten"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1181
 msgid "**Algorithm ID**: ``native:printlayouttopdf``"
-msgstr "**Algoritm-ID**: ```native:printlayouttopdf```"
+msgstr "**Algoritm-ID**: ``native:printlayouttopdf``"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1191
 msgid "Extract labels"
@@ -1738,8 +1736,8 @@ msgstr "Extrahera etiketter"
 msgid ""
 "Extracts label information from a rendered map at a given extent and scale."
 msgstr ""
-"Extraherar etikettinformation från en renderad karta i en given omfattning "
-"och skala."
+"Extraherar etikettsinformation från en renderad karta med angiven utbredning"
+" och skala."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1195
 msgid ""
@@ -1766,7 +1764,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1220
 msgid "**Map extent**"
-msgstr "**Karta omfattning**"
+msgstr "**Kartans utbredning**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1221
 msgid "``EXTENT``"
@@ -1774,11 +1772,11 @@ msgstr "``EXTENT``"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1222
 msgid "[extent]"
-msgstr "[omfattning]"
+msgstr "[utbredning]"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1223
 msgid "Extent of the map to extract the labels from"
-msgstr "Kartans utbredning för att extrahera etiketterna från"
+msgstr "Utbredning för kartan som etiketterna ska extraheras från"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Available methods are:"
@@ -1788,36 +1786,35 @@ msgstr "Tillgängliga metoder är:"
 msgid ""
 "Calculate from layer…: uses extent of a layer loaded in the current project"
 msgstr ""
-"Beräkna från lager...: använder omfattningen av ett lager som laddats i det "
-"aktuella projektet"
+"Beräkna från lager…: använder utbredningen för ett lager som har lästs in i "
+"det aktuella projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid ""
 "Calculate from layout map…: uses extent of a :ref:`layout map item "
 "<layout_map_item>` in the active project"
 msgstr ""
-"Beräkna från layoutkarta...: använder omfattningen av ett "
-":ref:`layoutkartobjekt <layout_map_item>` i det aktiva projektet"
+"Beräkna från layoutkarta…: använder utbredningen för ett :ref:`kartobjekt i "
+"en layout <layout_map_item>` i det aktiva projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid ""
 "Calculate from bookmark…: uses extent of a saved :ref:`bookmark "
 "<sec_bookmarks>`"
 msgstr ""
-"Beräkna från bokmärke...: använder omfattningen av ett sparat :ref:`bokmärke"
-" <sec_bookmarks>`"
+"Beräkna från bokmärke…: använder utbredningen för ett sparat :ref:`bokmärke "
+"<sec_bookmarks>`"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "Use map canvas extent"
-msgstr "Använd kartans omfattning"
+msgstr "Använd kartvyns utbredning"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:10
 msgid ""
 "Draw on canvas: click and drag a rectangle delimiting the area to take into "
 "account"
 msgstr ""
-"Rita på duken: klicka och dra en rektangel som avgränsar det område som ska "
-"tas med i beräkningen"
+"Rita i kartvyn: klicka och dra för att avgränsa området med en rektangel"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:11
 msgid "Enter the coordinates as ``xmin, xmax, ymin, ymax``"
@@ -1841,8 +1838,8 @@ msgstr "[skala]"
 msgid ""
 "Extracted labels will be rendered using their properties set at this scale."
 msgstr ""
-"Extraherade etiketter kommer att renderas med hjälp av deras egenskaper som "
-"ställts in i denna skala."
+"De extraherade etiketterna renderas med de egenskaper som har ställts in för"
+" denna skala."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1233
 msgid "**Map theme**"
@@ -1862,8 +1859,8 @@ msgid ""
 "labels of the currently visible layers are extracted."
 msgstr ""
 "Ett karttema som visar de lager som etiketterna ska extraheras från. Om "
-"inställningen inte ändras extraheras etiketterna för de lager som är synliga"
-" för tillfället."
+"inget tema anges extraheras etiketterna för de lager som för närvarande är "
+"synliga."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1240
 msgid "**Include unplaced labels**"
@@ -1878,8 +1875,8 @@ msgid ""
 "Specify whether all overlapping labels should be extracted, including the "
 "conflicting (thus unplaced) ones."
 msgstr ""
-"Ange om alla överlappande etiketter ska extraheras, även de som strider mot "
-"varandra (och därmed inte är placerade)."
+"Ange om alla överlappande etiketter ska extraheras, även de som står i "
+"konflikt med varandra och därför inte har placerats."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1247
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1291
@@ -1898,8 +1895,8 @@ msgid ""
 "Specify the output vector layer for the extent(s). :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange utdatavektorlagret för omfattningen/omfattningarna. :ref:`Ett av "
-"<output_parameter_widget>`:"
+"Ange vektorlagret för utdata för den eller de angivna utbredningarna. "
+":ref:`En av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1270
 msgid "**Map resolution (in DPI)**"
@@ -1916,10 +1913,10 @@ msgid ""
 "labeling properties (text, font, size, rotation, ...). A default style with "
 "labeling and null symbol is also applied to the layer."
 msgstr ""
-"Punktvektorlager som representerar de hämtade etiketterna. Varje objekt har "
-"attribut som identifierar källan (lager, objekt-ID) och de tilldelade "
-"märkningsegenskaperna (text, teckensnitt, storlek, rotation, ...). En "
-"standardstil med märkning och nollsymbol tillämpas också på lagret."
+"Vektorlager med punkter som representerar de hämtade etiketterna. Varje "
+"objekt har attribut som identifierar källan (lager och objekt-ID) och de "
+"tilldelade etikettegenskaperna (text, teckensnitt, storlek, rotation med "
+"mera). Lagret får också en standardstil med etiketter och en nullsymbol."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1299
 msgid ""
@@ -1927,17 +1924,17 @@ msgid ""
 " using the ESRI shapefile format (:file:`.SHP`) to store the output may lead"
 " to unexpected rendering while loading the layer in QGIS."
 msgstr ""
-"Eftersom vissa av de genererade fälten har namn med mer än 10 tecken kan "
-"användning av ESRI shapefile-format (:file:`.SHP`) för att lagra utdata leda"
-" till oväntad rendering när lagret laddas i QGIS."
+"Eftersom vissa av de skapade fälten har namn med fler än 10 tecken kan ESRI "
+"Shapefile-formatet (:file:`.SHP`) ge oväntad rendering när utdata lagras i "
+"det formatet och lagret läses in i QGIS."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1306
 msgid "**Algorithm ID**: ``native:extractlabels``"
-msgstr "**Algoritm-ID**: ``native:extrahera etiketter``"
+msgstr "**Algoritm-ID**: ``native:extractlabels``"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1316
 msgid "Print layout map extent to layer"
-msgstr "Skriv ut layoutkartans utsträckning till lager"
+msgstr "Utskriftslayoutens kartutbredning till lager"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1318
 msgid ""
@@ -1945,10 +1942,10 @@ msgid ""
 " items), with attributes specifying the map size (in layout units, i.e. the "
 ":ref:`reference map <reference_map>` units), scale and rotation."
 msgstr ""
-"Skapar ett polygonlager som innehåller omfattningen av ett (eller flera) "
-"kartobjekt för utskriftslayouten, med attribut som anger kartans storlek (i "
-"layoutenheter, dvs. :ref:`reference map <reference_map>`-enheterna), skala "
-"och rotation."
+"Skapar ett polygonlager med utbredningen för ett eller flera kartobjekt i en"
+" utskriftslayout. Attributen anger kartans storlek i layoutenheter, det vill"
+" säga enheterna för :ref:`referenskartan <reference_map>`, samt skala och "
+"rotation."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1322
 msgid ""
@@ -1956,16 +1953,16 @@ msgid ""
 "will be exported. If it is not specified, all map extents from the layout "
 "will be exported."
 msgstr ""
-"Om parametern map item anges kommer endast den matchande kartutbredningen "
-"att exporteras. Om den inte anges exporteras alla kartutsnitt från layouten."
+"Om parametern för kartobjekt anges exporteras endast motsvarande "
+"kartutbredning. Annars exporteras alla kartutbredningar från layouten."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1325
 msgid ""
 "Optionally, a specific output CRS can be specified. If it is not specified, "
 "the original map item CRS will be used."
 msgstr ""
-"Alternativt kan en specifik CRS för utdata anges. Om det inte anges kommer "
-"CRS för det ursprungliga kartobjektet att användas."
+"Du kan ange ett särskilt CRS för utdata. Om inget anges används det "
+"ursprungliga kartobjektets CRS."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1346
 msgid "A print layout in the current project"
@@ -1973,7 +1970,7 @@ msgstr "En utskriftslayout i det aktuella projektet"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1347
 msgid "**Map item**"
-msgstr "**Karta objekt**"
+msgstr "**Kartobjekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1350
 msgid "``MAP``"
@@ -1981,7 +1978,7 @@ msgstr "``MAP``"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1353
 msgid "Default: *All the map items*"
-msgstr "Standard: *Alla objekt på kartan*"
+msgstr "Standard: *Alla kartobjekt*"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1354
 msgid ""
@@ -1994,7 +1991,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1358
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1407
 msgid "**Extent**"
-msgstr "**Omfattning**"
+msgstr "**Utbredning**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1360
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1409
@@ -2018,12 +2015,12 @@ msgstr "[crs]"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1387
 msgid "Default: *The layout CRS*"
-msgstr "Standard: *Layouten CRS*"
+msgstr "Standard: *Layoutens CRS*"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1388
 msgid ""
 "Select the CRS for the layer in which the information will be reported."
-msgstr "Välj CRS för det lager i vilket informationen ska rapporteras."
+msgstr "Välj CRS för det lager där informationen ska redovisas."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1403
 msgid "**Map height**"
@@ -2038,12 +2035,12 @@ msgid ""
 "Output polygon vector layer containing extents of all the input layout map "
 "item(s)"
 msgstr ""
-"Utgående polygonvektorskikt som innehåller utbredning av alla inmatade "
-"layoutkartobjekt"
+"Vektorlager med polygoner som innehåller utbredningen för alla kartobjekt i "
+"layouten som anges som indata"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1412
 msgid "**Map rotation**"
-msgstr "**Rotation av karta**"
+msgstr "**Kartrotation**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1413
 msgid "``ROTATION``"
@@ -2063,7 +2060,7 @@ msgstr "**Algoritm-ID**: ``native:printlayoutmapextenttolayer``"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1438
 msgid "Set layer style"
-msgstr "Ange stil för lager"
+msgstr "Ange lagerstil"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1440
 msgid ""
@@ -2076,11 +2073,11 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1443
 msgid ""
 "No new output are created: the style is immediately assigned to the layer."
-msgstr "Inga nya utdata skapas: stilen tilldelas omedelbart till lagret."
+msgstr "Inga nya utdata skapas. Stilen tilldelas omedelbart till lagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1457
 msgid "**Input Layer**"
-msgstr "**Inmatningslager**"
+msgstr "**Indatalager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1459
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1651
@@ -2089,11 +2086,11 @@ msgstr "[lager]"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1460
 msgid "Input layer you want to apply the style to"
-msgstr "Inmatningslager som du vill använda stilen på"
+msgstr "Indatalager som du vill tillämpa stilen på"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1461
 msgid "**Style file**"
-msgstr "**Style-fil**"
+msgstr "**Stilfil**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1464
 msgid "Path to the ``.qml`` file of the style"
@@ -2101,7 +2098,7 @@ msgstr "Sökväg till filen ``.qml`` för stilen"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1481
 msgid "The input layer with the new style assigned. No new layer is created."
-msgstr "Ingångslagret med den nya stilen tilldelas. Inget nytt lager skapas."
+msgstr "Indatalagret med den nya stilen. Inget nytt lager skapas."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1486
 msgid "**Algorithm ID**: ``native:setlayerstyle``"
@@ -2117,9 +2114,8 @@ msgid ""
 "polygons share the same color index, whilst minimizing the number of colors "
 "required."
 msgstr ""
-"Tilldelar ett färgindex till polygonfunktioner på ett sådant sätt att inga "
-"intilliggande polygoner delar samma färgindex, samtidigt som antalet färger "
-"som krävs minimeras."
+"Tilldelar polygonobjekten färgindex så att inga intilliggande polygoner har "
+"samma färgindex, samtidigt som antalet färger som behövs minimeras."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1500
 msgid "The algorithm allows choice of method to use when assigning colors."
@@ -2140,8 +2136,8 @@ msgid ""
 "The following example shows the algorithm with four different colors chosen;"
 " as you can see each color class has the same amount of features."
 msgstr ""
-"I följande exempel visas algoritmen med fyra olika färger valda; som du kan "
-"se har varje färgklass samma antal funktioner."
+"I följande exempel används fyra färger. Varje färgklass har lika många "
+"objekt."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1511
 msgid "Topological colors example"
@@ -2149,7 +2145,7 @@ msgstr "Exempel på topologiska färger"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1528
 msgid "The input polygon layer"
-msgstr "Det ingående polygonlagret"
+msgstr "Polygonlagret för indata"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1529
 msgid "**Minimum number of colors**"
@@ -2169,7 +2165,7 @@ msgstr "Det minsta antalet färger som ska tilldelas. Minst 1, högst 1000."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1536
 msgid "**Minimum distance between features**"
-msgstr "**Minsta avstånd mellan funktioner**"
+msgstr "**Minsta avstånd mellan objekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1537
 msgid "``MIN_DISTANCE``"
@@ -2184,8 +2180,8 @@ msgid ""
 "Prevent nearby (but non-touching) features from being assigned equal colors."
 " Minimum 0.0."
 msgstr ""
-"Förhindra att funktioner i närheten (men som inte rör vid varandra) "
-"tilldelas samma färg. Minimum 0,0."
+"Förhindrar att närliggande objekt som inte vidrör varandra tilldelas samma "
+"färg. Minimum är 0,0."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1544
 msgid "**Balance color assignment**"
@@ -2197,25 +2193,23 @@ msgstr "``BALANCE``"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1549
 msgid "Options are:"
-msgstr ""
-"Menyalternativ: :menuselection:`Lager --> Lägg till ett rasterlager` eller "
-":menuselection:`Inställningar --> Verktygsrader --> Digitalisering`"
+msgstr "Alternativen är:"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1551
 msgid "0 --- By feature count"
-msgstr "0 --- Enligt antal funktioner"
+msgstr "0 --- Efter antal objekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1553
 msgid ""
 "Attempts to assign colors so that the count of features assigned to each "
 "individual color index is balanced."
 msgstr ""
-"Försök att tilldela färger så att antalet funktioner som tilldelas varje "
-"enskilt färgindex är balanserat."
+"Försöker fördela färgerna så att varje färgindex tilldelas lika många "
+"objekt."
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1557
 msgid "1 --- By assigned area"
-msgstr "1 --- Per tilldelat område"
+msgstr "1 --- Efter tilldelad area"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1559
 msgid ""
@@ -2229,7 +2223,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1565
 msgid "2 --- By distance between colors"
-msgstr "2 --- Avståndet mellan färgerna"
+msgstr "2 --- Efter avstånd mellan färger"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1567
 msgid ""
@@ -2256,11 +2250,11 @@ msgstr "Polygonvektorlager med en tillagd kolumn ``color_id``"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1603
 msgid "**Algorithm ID**: ``qgis:topologicalcoloring``"
-msgstr "**Algoritm-ID**: ``qgis:topologisk kolorering``"
+msgstr "**Algoritm-ID**: ``qgis:topologicalcoloring``"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1613
 msgid "Transfer annotations from main layer"
-msgstr "Överför anteckningar från huvudlagret"
+msgstr "Överför annoteringar från huvudlagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1615
 msgid ""
@@ -2283,7 +2277,7 @@ msgstr "``LAYER_NAME``"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1634
 msgid "Default: 'Annotations'"
-msgstr "Standard: \"Anteckningar"
+msgstr "Standard: 'Annotations'"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1635
 msgid "Name of the annotations layer to create"
@@ -2291,8 +2285,8 @@ msgstr "Namn på det annoteringslager som ska skapas"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1652
 msgid "A layer with items from the main annotation layer"
-msgstr "Ett lager med objekt från det huvudsakliga annoteringslagret"
+msgstr "Ett lager med objekt från huvudlagret för annoteringar"
 
 #: ../../docs/user_manual/processing_algs/qgis/cartography.rst:1657
 msgid "**Algorithm ID**: ``native:transferannotationsfrommain``"
-msgstr "**Algoritm-ID**: ```native:överförannotationerfrånhuvudet``"
+msgstr "**Algoritm-ID**: ``native:transferannotationsfrommain``"
