@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -434,6 +435,24 @@ msgstr ""
 msgid ":menuselection:`--> Tolerance`"
 msgstr ":menuselection:`--> Tolerans`"
 
+#: ../../docs/user_manual/map_views/elevation_profile.rst:116
+msgid ""
+"Sets how far from the actual profile line a feature (vector point, line or "
+"polygon, point cloud) can reside to be included in the results. Uses the map"
+" units and is ignored by other layer or geometry types. For some layer types"
+" (e.g. points, lines, polygons), a custom tolerance can be set in the "
+"layer's Elevation properties tab, which replaces the global tolerance and "
+"allows more control over feature inclusion based on distance to the profile "
+"line."
+msgstr ""
+"Anger hur långt från själva profillinjen ett objekt (vektorpunkt, linje, "
+"polygon eller punktmoln) får ligga för att tas med i resultaten. Avståndet "
+"anges i kartenheter och inställningen ignoreras för andra lager- eller "
+"geometrityper. För vissa lagertyper, till exempel punkter, linjer och "
+"polygoner, kan du ange en egen tolerans på fliken Höjd i lagrets egenskaper."
+" Den ersätter den globala toleransen och ger bättre kontroll över vilka "
+"objekt som tas med utifrån avståndet till profillinjen."
+
 #: ../../docs/user_manual/map_views/elevation_profile.rst:122
 msgid ":menuselection:`--> Rename Profile...`"
 msgstr ":menuselection:`--> Byt namn på profil...`"
@@ -657,9 +676,44 @@ msgstr ""
 "Profilvyn börjar rendera terräng eller funktioner i aktiva lager som korsar "
 "den givna profilkurvan, så snart de har konfigurerade höjdegenskaper."
 
+#: ../../docs/user_manual/map_views/elevation_profile.rst:202
+msgid "Under |options| :sup:`Options` drop-down menu, you can:"
+msgstr "I rullgardinsmenyn |options| :sup:`Options` kan du"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:204
+msgid ""
+"set the :guilabel:`Tolerance` value. This value is used to create a flat "
+"buffer around the elevation profile line, visible in the main map canvas. "
+"Any visible feature (point, line, polygon, etc.) overlapping that buffer "
+"will be captured in the plot canvas."
+msgstr ""
+"ställa in värdet för :guilabel:`Tolerance`. Värdet används för att skapa en "
+"plan buffert runt höjdprofillinjen, som visas i huvudkartvyn. Alla synliga "
+"objekt (punkter, linjer, polygoner med mera) som överlappar bufferten tas "
+"med i diagramvyn."
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:206
+msgid ""
+"select the |checkbox| :guilabel:`Show Subsections Indicator` to display "
+"vertical lines at the distance of the vertices of the profile curve. This "
+"highlights the position of the vertices of the curve on the Elevation "
+"Profile."
+msgstr ""
+"välja |checkbox| :guilabel:`Show Subsections Indicator` för att visa lodräta"
+" linjer vid profilkurvans brytpunkter. Det framhäver brytpunkternas lägen i "
+"höjdprofilen."
+
 #: ../../docs/user_manual/map_views/elevation_profile.rst:336
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:208
+msgid ""
+"select the :guilabel:`Subsections Symbology` to set the color, opacity, "
+"width and style of the Subsections Indicator lines."
+msgstr ""
+"välja :guilabel:`Subsections Symbology` för att ange färg, opacitet, bredd "
+"och stil för linjerna som visar delavsnitten."
 
 #: ../../docs/user_manual/map_views/elevation_profile.rst:210
 msgid "**Limitations with polygon extrusion**"
