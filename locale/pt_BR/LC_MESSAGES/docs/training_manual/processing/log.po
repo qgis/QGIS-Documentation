@@ -6,20 +6,21 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Narcélio de Sá <narceliosapereira@gmail.com>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Narcélio de Sá <narceliosapereira@gmail.com>, 2026\n"
 "Language-Team: Portuguese (Brazil) (https://app.transifex.com/qgis/teams/6144/pt_BR/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: pt_BR\n"
 "Plural-Forms: nplurals=3; plural=(n == 0 || n == 1) ? 0 : n != 0 && n % 1000000 == 0 ? 1 : 2;\n"
 
@@ -41,6 +42,39 @@ msgstr "O log do processamento"
 msgid "This lesson describes the processing log."
 msgstr "Esta lição descreve o log de processamento."
 
+#: ../../docs/training_manual/processing/log.rst:6
+msgid ""
+"All the analysis performed with the processing framework is logged in QGIS "
+"logging system. This allows you to know more about what has been done with "
+"the processing tools, to solve problems when they happen, and also to re--"
+"run previous operations, since the logging system also implements some "
+"interactivity."
+msgstr ""
+"Todas as análises realizadas com a estrutura de processamento são "
+"registradas no sistema de registro de log do QGIS. Isso permite que você "
+"saiba mais sobre o que foi feito com as ferramentas de processamento, "
+"resolva problemas quando eles ocorrerem e também execute novamente operações"
+" anteriores, já que o sistema de log também implementa alguma "
+"interatividade."
+
+#: ../../docs/training_manual/processing/log.rst:11
+msgid ""
+"To open the log, click on the balloon at the bottom right, on the QGIS "
+"status bar. Some algorithms might leave here information about their "
+"execution. For instance, those algorithms that call an external application "
+"usually log the console output of that application to this entry. If you "
+"have a look at it, you will see that the output of the SAGA algorithm that "
+"we just run (and that fails to execute because input data was not correct) "
+"is stored here."
+msgstr ""
+"Para abrir o log, clique no balão no canto inferior direito, na barra de "
+"status do QGIS. Alguns algoritmos podem deixar aqui informações sobre sua "
+"execução. Por exemplo, os algoritmos que chamam uma aplicação externa "
+"geralmente registram a saída do console dessa aplicação nesta entrada. Se "
+"você der uma olhada nela, verá que a saída do algoritmo SAGA que acabamos de"
+" executar (e que falha ao executar porque os dados de entrada não estavam "
+"corretos) está armazenada aqui."
+
 #: ../../docs/training_manual/processing/log.rst:18
 msgid ""
 "This is helpful to understand what is going on. Advanced users will be able "
@@ -56,6 +90,42 @@ msgstr ""
 "problema na instalação do software externo ou um problema com os dados que "
 "você forneceu."
 
+#: ../../docs/training_manual/processing/log.rst:23
+msgid ""
+"Even if the algorithm could be executed, some algorithms might leave "
+"warnings in case the result might not be right. For instance, when executing"
+" an interpolation algorithm with a very small amount of points, the "
+"algorithm can run and will produce a result, but it is likely that it will "
+"not be correct, since more points should be used. It's a good idea to "
+"regularly check for this type of warnings if you are not sure about some "
+"aspect of a given algorithm."
+msgstr ""
+"Mesmo que o algoritmo possa ser executado, alguns algoritmos podem deixar "
+"avisos caso o resultado possa não estar correto. Por exemplo, ao executar um"
+" algoritmo de interpolação com uma quantidade muito pequena de pontos, o "
+"algoritmo pode ser executado e produzirá um resultado, mas é provável que "
+"não esteja correto, pois mais pontos deveriam ser usados. É uma boa ideia "
+"verificar regularmente esse tipo de aviso se você não tiver certeza sobre "
+"algum aspecto de um determinado algoritmo."
+
+#: ../../docs/training_manual/processing/log.rst:28
+msgid ""
+"From the :menuselection:`Processing --> History...` menu, you'll find "
+"*algorithms* that are executed, regardless of they are executed from the GUI"
+" or from the console (which will be explained later in this manual). The "
+"execution is stored in this dialog as a console call. That means that every "
+"time you run an algorithm, a console command is added to the log, and you "
+"have the full history of your working session. Here is how that history "
+"looks like:"
+msgstr ""
+"No menu :menuselection:`Processamento --> Histórico...`, você encontrará os "
+"*algoritmos* que são executados, independentemente de serem executados pela "
+"interface gráfica (GUI) ou pelo console (o que será explicado mais adiante "
+"neste manual). A execução é armazenada neste diálogo como uma chamada de "
+"console. Isso significa que, toda vez que você executa um algoritmo, um "
+"comando de console é adicionado ao log, e você tem o histórico completo da "
+"sua sessão de trabalho. Veja como esse histórico se parece:"
+
 #: ../../docs/training_manual/processing/log.rst:37
 msgid ""
 "This can be very useful when starting working with the console, to learn "
@@ -65,3 +135,75 @@ msgstr ""
 "Isto pode ser muito útil quando começar a trabalhar com a console, para "
 "aprender sobre a sintaxe dos algoritmos. Vamos usá-lo quando discutirmos "
 "como executar comandos de análise a partir da console."
+
+#: ../../docs/training_manual/processing/log.rst:41
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along"
+msgstr ":abbr:`★☆☆ (Nível básico)` Acompanhe"
+
+#: ../../docs/training_manual/processing/log.rst:43
+msgid ""
+"The history is also interactive, and you can run any previous algorithm just"
+" by double-clicking on its entry. This is an easy way of replicating the "
+"work we already did before."
+msgstr ""
+"O histórico também é interativo, e você pode executar qualquer algoritmo "
+"anterior apenas dando um duplo-clique em sua entrada. Essa é uma maneira "
+"fácil de replicar o trabalho que já fizemos anteriormente."
+
+#: ../../docs/training_manual/processing/log.rst:46
+msgid "For instance, try the following:"
+msgstr "Por exemplo, tente o seguinte:"
+
+#: ../../docs/training_manual/processing/log.rst:48
+msgid ""
+"Open the data corresponding to the first chapter of this manual and run the "
+"algorithm explained there."
+msgstr ""
+"Abra os dados correspondentes ao primeiro capítulo deste manual e execute o "
+"algoritmo explicado lá."
+
+#: ../../docs/training_manual/processing/log.rst:50
+msgid ""
+"Now go to the History dialog and locate the last algorithm in the list, "
+"which corresponds to the algorithm you have just run."
+msgstr ""
+"Agora vá para o diálogo Histórico e localize o último algoritmo na lista, "
+"que corresponde ao algoritmo que você acabou de executar."
+
+#: ../../docs/training_manual/processing/log.rst:52
+msgid ""
+"Double-click on it and a new result should be produced, just like when you "
+"run it using the normal dialog and calling it from the toolbox."
+msgstr ""
+"Dê um duplo-clique nele e um novo resultado deverá ser produzido, assim como"
+" quando você o executa usando o diálogo normal e o chama pela caixa de "
+"ferramentas."
+
+#: ../../docs/training_manual/processing/log.rst:56
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along"
+msgstr ":abbr:`★★☆ (Nível moderado)` Acompanhe"
+
+#: ../../docs/training_manual/processing/log.rst:58
+msgid "You can also modify the algorithm."
+msgstr "Você também pode modificar o algoritmo."
+
+#: ../../docs/training_manual/processing/log.rst:60
+msgid "Copy the algorithm call"
+msgstr "Copiar a chamada do algoritmo"
+
+#: ../../docs/training_manual/processing/log.rst:61
+msgid "Open the :menuselection:`Plugins --> Python console`"
+msgstr "Abrir o :menuselection:`Complementos --> Console Python`"
+
+#: ../../docs/training_manual/processing/log.rst:62
+msgid "Paste your copy to run the analysis; change the parameters at will."
+msgstr ""
+"Colar sua cópia para executar a análise; alterar os parâmetros como desejar."
+
+#: ../../docs/training_manual/processing/log.rst:63
+msgid ""
+"To display the resulting file, you may want to replace ``processing.run`` in"
+" the pasted command with ``processing.runAndLoadResults``."
+msgstr ""
+"Para exibir o arquivo resultante, você pode substituir ``processing.run`` no"
+" comando colado por ``processing.runAndLoadResults``."
