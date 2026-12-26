@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -87,6 +88,18 @@ msgstr ""
 #: ../../docs/user_manual/auth_system/auth_overview.rst:41
 msgid "Custom authentication databases"
 msgstr "Anpassade autentiseringsdatabaser"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:43
+msgid ""
+"QGIS can be configured to use a custom authentication database instead of "
+"the above mentioned default SQLite one: any database supported by the Qt SQL"
+" module can be used (e.g. PostgreSQL, MySQL, etc), provided that the "
+"corresponding Qt SQL driver is available in the system."
+msgstr ""
+"QGIS kan konfigureras att använda en anpassad autentiseringsdatabas i "
+"stället för standarddatabasen i SQLite som nämndes ovan. Du kan använda "
+"vilken databas som helst som stöds av Qt SQL-modulen, exempelvis PostgreSQL "
+"eller MySQL, förutsatt att motsvarande Qt SQL-drivrutin finns i systemet."
 
 #: ../../docs/user_manual/auth_system/auth_overview.rst:48
 msgid ""
@@ -320,13 +333,67 @@ msgstr ""
 msgid "Configurations editor"
 msgstr "Redaktör för konfigurationer"
 
+#: ../../docs/user_manual/auth_system/auth_overview.rst:165
+msgid "To create a new authentication configuration:"
+msgstr "Så här skapar du en ny autentiseringskonfiguration."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:167
+msgid "Press the |symbologyAdd| :sup:`Add a new authentication configuration`"
+msgstr ""
+"Tryck på |symbologyAdd| :sup:`Add a new authentication configuration`."
+
 #: ../../docs/user_manual/auth_system/auth_overview.rst:460
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
 
+#: ../../docs/user_manual/auth_system/auth_overview.rst:168
+msgid "Provide a :guilabel:`Name` and optional :guilabel:`Resource` URL"
+msgstr ""
+"Ange ett :guilabel:`Name` och vid behov en webbadress för "
+":guilabel:`Resource`."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:169
+msgid ""
+"A seven-characters :guilabel:`ID` will be assigned to the configuration for "
+"identification purpose. It can be customized after you pressed the |locked| "
+":sup:`Unlock to edit ID` button. Be aware that updating that ID may break "
+"things."
+msgstr ""
+"Konfigurationen tilldelas ett sjuteckens :guilabel:`ID` för identifiering. "
+"Du kan anpassa det när du har tryckt på |locked| :sup:`Unlock to edit ID`. "
+"Observera att en ändring av detta ID kan göra att saker slutar fungera."
+
 #: ../../docs/user_manual/auth_system/auth_overview.rst:456
 msgid "locked"
 msgstr "locked"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:172
+msgid ""
+"Select the :ref:`target method <authentication_methods>` and fill the "
+"corresponding connection details"
+msgstr ""
+"Välj :ref:`önskad metod <authentication_methods>` och fyll i motsvarande "
+"anslutningsuppgifter."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:173
+msgid ""
+"Once done, click :guilabel:`Save` to save the configuration. The saved "
+"configuration appears in the list of authentication configurations and can "
+"be used with supported connections."
+msgstr ""
+"Klicka på :guilabel:`Save` när du är klar för att spara konfigurationen. Den"
+" sparade konfigurationen visas i listan över autentiseringskonfigurationer "
+"och kan användas med anslutningar som stöds."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:177
+msgid ""
+"The saved configuration can later be edited using |symbologyEdit| :sup:`Edit"
+" selected configuration` or removed using |symbologyRemove| :sup:`Delete "
+"selected configuration`."
+msgstr ""
+"Du kan senare redigera den sparade konfigurationen med |symbologyEdit| "
+":sup:`Edit selected configuration` eller ta bort den med |symbologyRemove| "
+":sup:`Delete selected configuration`."
 
 #: ../../docs/user_manual/auth_system/auth_overview.rst:462
 msgid "symbologyEdit"
@@ -339,6 +406,26 @@ msgstr "symbologyRemove"
 #: ../../docs/user_manual/auth_system/auth_overview.rst:185
 msgid "Adding config from within Configuration editor"
 msgstr "Lägga till konfiguration från konfigurationsredigeraren"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:187
+msgid ""
+"The same type of operations for authentication configuration management "
+"(Add, Edit and Remove) can be done when configuring a given service "
+"connection, such as configuring an OWS service connection. For that, there "
+"are action buttons within the :ref:`configuration selector <authentication>`"
+" for fully managing configurations found within the authentication database."
+" In this case, there is no need to go to the :guilabel:`configurations` in "
+":guilabel:`Authentication` tab of QGIS options unless you need to do more "
+"comprehensive configuration management."
+msgstr ""
+"Du kan hantera autentiseringskonfigurationer på samma sätt (lägga till, "
+"redigera och ta bort) när du konfigurerar en tjänsteanslutning, exempelvis "
+"en OWS-anslutning. I :ref:`konfigurationsväljaren <authentication>` finns "
+"åtgärdsknappar för att hantera konfigurationerna i autentiseringsdatabasen."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:200
+msgid "WMS connection dialog showing authentication configuration widget"
+msgstr "WMS-anslutningsdialog med widget för autentiseringskonfiguration"
 
 #: ../../docs/user_manual/auth_system/auth_overview.rst:202
 msgid ""
@@ -404,21 +491,189 @@ msgstr ""
 "användaren. Se till att ditt tillägg är kompilerat mot samma målversion av "
 "QGIS om du tänker lägga till det i en befintlig målinstallation."
 
+#: ../../docs/user_manual/auth_system/auth_overview.rst:237
+msgid "API Header Authentication"
+msgstr "Autentisering med API-huvud"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:238
+msgid ""
+"The API Header authentication method allows you to connect to services that "
+"require custom HTTP headers, such as API keys. For example, if a WMS service"
+" requires an API key sent as a header (e.g. ``X-API-KEY``), you can use this"
+" method to provide it."
+msgstr ""
+"Autentiseringsmetoden API Header låter dig ansluta till tjänster som kräver "
+"anpassade HTTP-huvuden, till exempel för API-nycklar. Om en WMS-tjänst "
+"kräver att en API-nyckel skickas som ett huvud (till exempel ``X-API-KEY``) "
+"kan du ange den med den här metoden."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:243
+msgid ""
+"You can add one or more headers with the |symbologyAdd| button; provide a "
+":guilabel:`Header Name` and :guilabel:`Header Value` for each entry. Use "
+"|symbologyRemove| to delete the selected header or the :guilabel:`Clear` "
+"button to remove all entries."
+msgstr ""
+"Du kan lägga till ett eller flera huvuden med knappen |symbologyAdd|. Ange "
+":guilabel:`Header Name` och :guilabel:`Header Value` för varje post. Använd "
+"|symbologyRemove| för att ta bort det markerade huvudet eller knappen "
+":guilabel:`Clear` för att ta bort alla poster."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:253
+msgid "API Header authentication configs"
+msgstr "Autentiseringskonfigurationer för API Header"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:256
+msgid "AWS S3 Authentication"
+msgstr "AWS S3-autentisering"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:258
+msgid ""
+"The AWS S3 authentication method allows you to connect to Amazon S3 "
+"resources by providing a :guilabel:`Name`, :guilabel:`Resource`, "
+":guilabel:`Username`, :guilabel:`Password`, and :guilabel:`Region`."
+msgstr ""
+"Autentiseringsmetoden AWS S3 låter dig ansluta till Amazon S3-resurser genom"
+" att ange :guilabel:`Name`, :guilabel:`Resource`, :guilabel:`Username`, "
+":guilabel:`Password` och :guilabel:`Region`."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:266
+msgid "AWS S3 authentication configs"
+msgstr "AWS S3-autentiseringskonfigurationer"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:269
+msgid "Basic Authentication"
+msgstr "Grundläggande autentisering"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:271
+msgid ""
+"The Basic authentication method is used for services that require standard "
+"HTTP authentication with a :guilabel:`Username`, :guilabel:`Password` and "
+":guilabel:`Realm`."
+msgstr ""
+"Metoden för grundläggande autentisering används för tjänster som kräver "
+"vanlig HTTP-autentisering med :guilabel:`Username`, :guilabel:`Password` och"
+" :guilabel:`Realm`."
+
 #: ../../docs/user_manual/auth_system/auth_overview.rst:279
 msgid "Basic HTTP authentication configs"
 msgstr "Konfigurationer för grundläggande HTTP-autentisering"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:282
+msgid "ESRI Token Authentication"
+msgstr "ESRI-tokenautentisering"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:284
+msgid ""
+"The ESRI token authentication method is used for :ref:`ArcGIS REST Servers "
+"<arcgis_rest>` that require token-based authentication."
+msgstr ""
+"Metoden för ESRI-tokenautentisering används för :ref:`ArcGIS REST-servrar "
+"<arcgis_rest>` som kräver tokenbaserad autentisering."
 
 #: ../../docs/user_manual/auth_system/auth_overview.rst:291
 msgid "ESRI Token authentication configs"
 msgstr "Konfigurationer för ESRI Token-autentisering"
 
+#: ../../docs/user_manual/auth_system/auth_overview.rst:294
+msgid "Identity certificate authentication"
+msgstr "Autentisering med identitetscertifikat"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:296
+msgid ""
+"The Identity certificate authentication method allows you to connect using a"
+" client :ref:`identity certificate <authentication_identities>`."
+msgstr ""
+"Metoden för autentisering med identitetscertifikat låter dig ansluta med ett"
+" :ref:`identitetscertifikat <authentication_identities>` för klienten."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:303
+msgid "Identity-cert authentication configs"
+msgstr "Konfigurationer för autentisering med identitetscertifikat"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:306
+msgid "MapTiler HMAC-SHA256 Authentication"
+msgstr "MapTiler HMAC-SHA256-autentisering"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:308
+msgid ""
+"The MapTiler HMAC-SHA256 authentication method is used to connect to "
+"MapTiler services that require HMAC-SHA256 authorization."
+msgstr ""
+"Metoden MapTiler HMAC-SHA256 används för att ansluta till MapTiler-tjänster "
+"som kräver HMAC-SHA256-auktorisering."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:315
+msgid "MapTiler HmacSha256 authentication configs"
+msgstr "MapTiler HmacSha256-autentiseringskonfigurationer"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:318
+msgid "OAuth2 Authentication"
+msgstr "OAuth2-autentisering"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:320
+msgid ""
+"The OAuth2 authentication method is used to connect to services that require"
+" OAuth2 2.0 authorization, allowing secure access using client credential "
+"and token-based authentication."
+msgstr ""
+"OAuth2-metoden används för att ansluta till tjänster som kräver OAuth "
+"2.0-auktorisering och ger säker åtkomst med klientuppgifter och tokenbaserad"
+" autentisering."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:323
+msgid ""
+"It supports using ``localhost`` as the redirect host, providing "
+"compatibility with services that do not accept ``http://127.0.0.1`` "
+"redirects (for example, Microsoft SharePoint)."
+msgstr ""
+"Metoden stöder ``localhost`` som omdirigeringsvärd och fungerar därför med "
+"tjänster som inte accepterar omdirigeringar till ``http://127.0.0.1``, "
+"exempelvis Microsoft SharePoint."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:326
+msgid ""
+"An advanced OAuth2 configuration option, :guilabel:`Extra token header(s)`, "
+"allows attaching additional tokens returned by the OAuth2 token endpoint as "
+"HTTP(S) request headers."
+msgstr ""
+"Ett avancerat OAuth2-alternativ, :guilabel:`Extra token header(s)`, låter "
+"dig bifoga ytterligare token som OAuth2-tokenändpunkten returnerar som "
+"HTTP(S)-begärandehuvuden."
+
 #: ../../docs/user_manual/auth_system/auth_overview.rst:334
 msgid "OAuth2 authentication configs"
 msgstr "Konfigurationer för OAuth2-autentisering"
 
+#: ../../docs/user_manual/auth_system/auth_overview.rst:337
+msgid "PKI-Paths Authentication"
+msgstr "PKI-Paths-autentisering"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:339
+msgid ""
+"The PKI-Paths authentication method allows you to connect using separate "
+"certificate and key files stored on your system."
+msgstr ""
+"Metoden PKI-Paths låter dig ansluta med separata certifikat- och nyckelfiler"
+" som lagras på ditt system."
+
 #: ../../docs/user_manual/auth_system/auth_overview.rst:346
 msgid "PKI paths authentication configs"
 msgstr "PKI-sökvägar autentisering konfigurationer"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:349
+msgid "PKI-PKCS#12 Authentication"
+msgstr "PKI-PKCS#12-autentisering"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:351
+msgid ""
+"The PKI-PKCS#12 authentication method allows you to connect using a single "
+"bundle file containing both the certificate and private key, with an "
+"optional passphrase for the key."
+msgstr ""
+"Metoden PKI-PKCS#12 låter dig ansluta med en enda paketfil som innehåller "
+"både certifikatet och den privata nyckeln, med en valfri lösenfras för "
+"nyckeln."
 
 #: ../../docs/user_manual/auth_system/auth_overview.rst:359
 msgid "PKI PKCS#12 file paths authentication configs"
@@ -442,6 +697,137 @@ msgstr ""
 msgid "Utilities menu"
 msgstr "Verktygsmeny"
 
+#: ../../docs/user_manual/auth_system/auth_overview.rst:376
+msgid ""
+":guilabel:`Input master password…`: opens the master password input dialog, "
+"independent of performing any authentication database command"
+msgstr ""
+":guilabel:`Input master password…`: öppnar dialogrutan för att ange "
+"huvudlösenordet, oberoende av eventuella kommandon för "
+"autentiseringsdatabasen"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:378
+msgid ""
+":guilabel:`Clear cached master password`: unsets the master password if it "
+"has been set"
+msgstr ""
+":guilabel:`Clear cached master password`: tar bort det angivna "
+"huvudlösenordet"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:380
+msgid ""
+":guilabel:`Reset master password…`: opens a dialog to change the master "
+"password (the current password must be known) and optionally back up the "
+"current database"
+msgstr ""
+":guilabel:`Reset master password…`: öppnar en dialogruta för att ändra "
+"huvudlösenordet (det nuvarande måste vara känt) och vid behov "
+"säkerhetskopiera den aktuella databasen"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:382
+msgid ""
+":guilabel:`Clear network authentication access cache`: clears the "
+"authentication cache of all connections"
+msgstr ""
+":guilabel:`Clear network authentication access cache`: tömmer "
+"autentiseringscachen för alla anslutningar"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:384
+msgid ""
+":guilabel:`Automatically clear network authentication access cache on SSL "
+"errors`: the connection cache stores all authentication data for "
+"connections, also when the connection fails. If you change authentication "
+"configurations or certification authorities, you should clear the "
+"authentication cache or restart QGIS. When this option is checked, the "
+"authentication cache will be automatically cleared every time an SSL error "
+"occurs and you choose to abort the connection"
+msgstr ""
+":guilabel:`Automatically clear network authentication access cache on SSL "
+"errors`: anslutningscachen lagrar alla autentiseringsuppgifter för "
+"anslutningar, även när anslutningen misslyckas. Om du ändrar "
+"autentiseringskonfigurationer eller certifikatutfärdare bör du tömma "
+"autentiseringscachen eller starta om QGIS. När alternativet är markerat töms"
+" cachen automatiskt varje gång ett SSL-fel inträffar och du väljer att "
+"avbryta anslutningen."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:391
+msgid ""
+":guilabel:`Integrate master password with the Wallet`: adds the master "
+"password to your personal Wallet/Keyring"
+msgstr ""
+":guilabel:`Integrate master password with the Wallet`: lägger till "
+"huvudlösenordet i din personliga plånbok eller nyckelring"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:393
+msgid ""
+":guilabel:`Clear the master password from the Wallet…`: deletes the master "
+"password from your Wallet/Keyring"
+msgstr ""
+":guilabel:`Clear the master password from the Wallet…`: tar bort "
+"huvudlösenordet från din plånbok eller nyckelring"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:395
+msgid ""
+":guilabel:`Enable password helper debug log`: enables a debug tool that will"
+" contain all the log information of the authentication methods"
+msgstr ""
+":guilabel:`Enable password helper debug log`: aktiverar ett "
+"felsökningsverktyg som innehåller all logginformation om "
+"autentiseringsmetoderna"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:397
+msgid ""
+":guilabel:`Clear cached authentication configurations`: clears the internal "
+"lookup cache for configurations, used to speed up network connections. This "
+"does not clear QGIS’s core network access manager’s cache, which requires a "
+"relaunch of QGIS."
+msgstr ""
+":guilabel:`Clear cached authentication configurations`: tömmer den interna "
+"sökcachen för konfigurationer som används för snabbare nätverksanslutningar."
+" Det tömmer inte cachen i QGIS centrala nätverksövergång, vilket kräver att "
+"QGIS startas om."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:400
+msgid ""
+":guilabel:`Remove all authentication configurations…`: clears the database "
+"of all configuration records, without removing other stored records."
+msgstr ""
+":guilabel:`Remove all authentication configurations…`: rensar alla "
+"konfigurationsposter i databasen utan att ta bort andra lagrade poster."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:402
+msgid ""
+":guilabel:`Import authentication configurations from file…`: imports from an"
+" :file:`.XML` file details for creating custom authentication "
+"configurations."
+msgstr ""
+":guilabel:`Import authentication configurations from file…`: importerar "
+"uppgifter från en :file:`.XML`-fil för att skapa anpassade "
+"autentiseringskonfigurationer."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:404
+msgid ""
+":guilabel:`Export selected authentication configurations to file…`: exports "
+"the selected items to a possibly encrypted :file:`.XML` file."
+msgstr ""
+":guilabel:`Export selected authentication configurations to file…`: "
+"exporterar de markerade posterna till en eventuellt krypterad "
+":file:`.XML`-fil."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:406
+msgid ""
+":guilabel:`Erase authentication database…`: schedules a backup of the "
+"current database and complete rebuild of the database table structure. The "
+"actions are scheduled for a later time, to ensure that other operations, "
+"like project loading, do not interrupt the operation or cause errors due to "
+"a temporarily missing database."
+msgstr ""
+":guilabel:`Erase authentication database…`: schemalägger en säkerhetskopia "
+"av den aktuella databasen och en fullständig ombyggnad av databastabellernas"
+" struktur. Åtgärderna schemaläggs till senare så att andra åtgärder, som "
+"inläsning av projekt, inte avbryts eller orsakar fel när databasen "
+"tillfälligt saknas."
+
 #: ../../docs/user_manual/auth_system/auth_overview.rst:414
 msgid "Using authentication configurations"
 msgstr "Använda autentiseringskonfigurationer"
@@ -458,6 +844,23 @@ msgstr ""
 " helst där autentisering behövs eller i icke-kärnfunktioner, som i PyQGIS- "
 "eller C++-tillägg från tredje part."
 
+#: ../../docs/user_manual/auth_system/auth_overview.rst:421
+msgid ""
+"When using the selector, :guilabel:`No authentication` is displayed in the "
+"pop-up menu control when nothing is selected, when there are no "
+"configurations to choose from, or when a previously assigned configuration "
+"can no longer be found in the database. Use the drop-down menu to select an "
+"existing authentication configuration or press |symbologyAdd| :sup:`Create a"
+" new authentication configuration` to create a configuration you could use. "
+"More details at :ref:`authentication`."
+msgstr ""
+"När inget är valt, inga konfigurationer finns eller en tidigare tilldelad "
+"konfiguration inte längre finns i databasen visas :guilabel:`No "
+"authentication` i popupmenyn. Välj en befintlig autentiseringskonfiguration "
+"i listrutan eller tryck på |symbologyAdd| :sup:`Create a new authentication "
+"configuration` för att skapa en. Mer information finns i "
+":ref:`authentication`."
+
 #: ../../docs/user_manual/auth_system/auth_overview.rst:434
 msgid "Authentication configuration selector with selected config"
 msgstr "Konfigurationsväljare för autentisering med vald konfiguration"
@@ -465,6 +868,18 @@ msgstr "Konfigurationsväljare för autentisering med vald konfiguration"
 #: ../../docs/user_manual/auth_system/auth_overview.rst:437
 msgid "Python bindings"
 msgstr "Python-bindningar"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:439
+msgid ""
+"All classes and public functions have sip bindings, except "
+":api:`QgsAuthCrypto <classQgsAuthCrypto.html>`, since management of the "
+"master password hashing and auth database encryption should be handled by "
+"the main app, and not via Python."
+msgstr ""
+"Alla klasser och offentliga funktioner har SIP-bindningar utom "
+":api:`QgsAuthCrypto <classQgsAuthCrypto.html>`, eftersom huvudprogrammet ska"
+" hantera hashning av huvudlösenordet och kryptering av "
+"autentiseringsdatabasen, inte Python."
 
 #: ../../docs/user_manual/auth_system/auth_overview.rst:443
 msgid ""
