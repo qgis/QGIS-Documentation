@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -163,6 +164,43 @@ msgstr "Börja med att skapa en ny databas (avsluta psql-skalet först):"
 msgid "Remember to install the postgis extensions:"
 msgstr "Kom ihåg att installera postgis-tilläggen:"
 
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:125
+msgid ""
+"Next, import the data provided in the :file:`exercise_data/postgis/` "
+"directory. Refer back to the previous lesson for instructions, but remember "
+"that you'll need to create a new PostGIS connection to the new database. You"
+" can import from the terminal or via DB Manager. Import the files into the "
+"following database tables:"
+msgstr ""
+"Importera sedan data från katalogen :file:`exercise_data/postgis/`. Se "
+"anvisningarna i föregående lektion, men kom ihåg att du behöver skapa en ny "
+"PostGIS-anslutning till den nya databasen. Du kan importera från terminalen "
+"eller via DB Manager. Importera filerna till följande databastabeller:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:131
+msgid ":file:`points.shp` into ``building``"
+msgstr ":file:`points.shp` till ``building``"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:132
+msgid ":file:`lines.shp` into ``road``"
+msgstr ":file:`lines.shp` till ``road``"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:133
+msgid ":file:`polygons.shp` into ``region``"
+msgstr ":file:`polygons.shp` till ``region``"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:135
+msgid ""
+"Load these three database layers into QGIS via the :guilabel:`Add PostGIS "
+"Layers` dialog, as usual. When you open their attribute tables, you'll note "
+"that they have both an ``id`` field and a ``gid`` field created by the "
+"PostGIS import."
+msgstr ""
+"Läs in de tre databaslagren i QGIS via dialogrutan :guilabel:`Add PostGIS "
+"Layers` som vanligt. När du öppnar attributtabellerna ser du att de har både"
+" ett fält med namnet ``id`` och ett fält med namnet ``gid`` som skapades vid"
+" PostGIS-importen."
+
 #: ../../docs/training_manual/spatial_databases/spatial_queries.rst:140
 msgid ""
 "Now that the tables are imported, we can use PostGIS to query the data. Go "
@@ -237,6 +275,20 @@ msgstr "Det mörkare området är bufferten:"
 #: ../../docs/training_manual/spatial_databases/spatial_queries.rst:245
 msgid "Select using the buffer:"
 msgstr "Välj med hjälp av bufferten:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:260
+msgid ""
+"In this query, the original buffer view is used as any other table would be."
+" It is given the alias ``a``, and its geometry field, ``a.geom``, is used to"
+" select any polygon in the ``region`` table (alias ``b``) that intersects "
+"it. However, Hokkaido itself is excluded from this select statement, because"
+" we don't want it; we only want the regions adjoining it."
+msgstr ""
+"I den här frågan används den ursprungliga buffertvyn som vilken annan tabell"
+" som helst. Den får aliaset ``a``, och dess geometrifält ``a.geom`` används "
+"för att välja alla polygoner i tabellen ``region`` (alias ``b``) som skär "
+"den. Hokkaido självt utesluts dock från urvalet eftersom vi bara vill ha "
+"regionerna som gränsar till det."
 
 #: ../../docs/training_manual/spatial_databases/spatial_queries.rst:271
 msgid ""
