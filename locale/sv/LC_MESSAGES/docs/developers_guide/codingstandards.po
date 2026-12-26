@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -67,13 +67,12 @@ msgid ""
 "appropriate, this may require that cached value type member variables are "
 "marked with ``mutable``."
 msgstr ""
-"Se till att accessorer är korrekt markerade med ``const``. I förekommande "
-"fall kan detta kräva att medlemsvariabler av typen cached value markeras med"
-" ``mutable``."
+"Se till att åtkomstfunktioner är korrekt markerade med ``const``. Vid behov "
+"ska medlemsvariabler som lagrar cachade värden markeras med ``mutable``."
 
 #: ../../docs/developers_guide/codingstandards.rst:27
 msgid "Function Arguments"
-msgstr "Funktion Arguments"
+msgstr "Funktionsargument"
 
 #: ../../docs/developers_guide/codingstandards.rst:29
 msgid ""
@@ -84,15 +83,15 @@ msgid ""
 "``setTitle( const QString& title )`` instead of ``setTitle( QString title "
 ")``."
 msgstr ""
-"Var noga med när argument ska skickas med referens. Om inte argumentobjekten"
-" är små och trivialt kopierade (t.ex. QPoint-objekt) bör de skickas med "
-"const-referens. För att vara konsekvent med Qt API, skickas även implicit "
-"delade objekt med const-referens (t.ex. ``setTitle( const QString& title )``"
-" istället för ``setTitle( QString title )``."
+"Var noga med när argument ska skickas med referens. Om argumentobjekten inte"
+" är små och enkla att kopiera, som QPoint-objekt, bör de skickas med const-"
+"referens. För att följa Qt API skickas även implicit delade objekt med "
+"const-referens, till exempel ``setTitle( const QString& title )`` i stället "
+"för ``setTitle( QString title )``."
 
 #: ../../docs/developers_guide/codingstandards.rst:38
 msgid "Function Return Values"
-msgstr "Funktion Returvärden"
+msgstr "Funktioners returvärden"
 
 #: ../../docs/developers_guide/codingstandards.rst:40
 msgid ""
@@ -101,10 +100,10 @@ msgid ""
 "shared objects, which are always returned by value. Return ``QObject`` or "
 "subclassed objects as pointers."
 msgstr ""
-"Returnera små och trivialt kopierade objekt som värden. Större objekt bör "
-"returneras med const-referens. Det enda undantaget från detta är implicit "
-"delade objekt, som alltid returneras som värde. Returnera ``QObject`` eller "
-"underklassade objekt som pekare."
+"Returnera små objekt som är enkla att kopiera som värden. Större objekt bör "
+"returneras med const-referens. Undantaget är implicit delade objekt, som "
+"alltid returneras som värden. Returnera objekt av typen ``QObject`` eller "
+"dess underklasser som pekare."
 
 #: ../../docs/developers_guide/codingstandards.rst:45
 msgid "``int maximumValue() const``"
@@ -116,13 +115,13 @@ msgstr "``const LayerSet& layers() const``"
 
 #: ../../docs/developers_guide/codingstandards.rst:47
 msgid "``QString title() const`` (``QString`` is implicitly shared)"
-msgstr "``QString title() const`` (``QString`` är implicit delad)"
+msgstr "``QString title() const`` (``QString`` är implicit delat)"
 
 #: ../../docs/developers_guide/codingstandards.rst:48
 msgid ""
 "``QList< QgsMapLayer* > layers() const`` (``QList`` is implicitly shared)"
 msgstr ""
-"``QList< QgsMapLayer* > layers() const`` (``QList`` är implicit delad)"
+"``QList< QgsMapLayer* > layers() const`` (``QList`` är implicit delat)"
 
 #: ../../docs/developers_guide/codingstandards.rst:49
 msgid ""
@@ -136,7 +135,7 @@ msgid ""
 "abstract and will probably need to be casted)"
 msgstr ""
 "``QgsAbstractGeometry *geometry() const;`` (``QgsAbstractGeometry`` är "
-"abstrakt och kommer förmodligen att behöva castas)"
+"abstrakt och behöver förmodligen typkonverteras)"
 
 #: ../../docs/developers_guide/codingstandards.rst:55
 msgid "API Documentation"
@@ -158,14 +157,14 @@ msgid ""
 "interfaces he could be looking for, best practices and code samples."
 msgstr ""
 "QGIS använder `Doxygen <https://www.doxygen.nl/index.html>`_ för "
-"dokumentation. Skriv beskrivande och meningsfulla kommentarer som ger "
-"läsaren information om vad han eller hon kan förvänta sig, vad som händer i "
-"undantagsfall och ger tips om andra gränssnitt som han eller hon kan leta "
-"efter, bästa praxis och kodexempel."
+"dokumentation. Skriv beskrivande och meningsfulla kommentarer som förklarar "
+"vad läsaren kan förvänta sig och vad som händer i gränsfall. Tipsa också om "
+"andra gränssnitt som kan vara användbara, rekommenderad praxis och "
+"kodexempel."
 
 #: ../../docs/developers_guide/codingstandards.rst:67
 msgid "Members Variables"
-msgstr "Medlemmar Variabler"
+msgstr "Medlemsvariabler"
 
 #: ../../docs/developers_guide/codingstandards.rst:69
 msgid ""
@@ -175,9 +174,9 @@ msgid ""
 "with an ``m``."
 msgstr ""
 "Medlemsvariabler ska normalt ligga i avsnittet ``private`` och göras "
-"tillgängliga via getters och setters. Ett undantag från detta är för "
-"datacontainrar som för felrapportering. I sådana fall ska man inte prefixera"
-" medlemmen med ett ``m``."
+"tillgängliga via get- och set-metoder. Ett undantag är databehållare, till "
+"exempel för felrapportering. I sådana fall ska medlemsvariabeln inte ha "
+"prefixet ``m``."
 
 #: ../../docs/developers_guide/codingstandards.rst:75
 msgid "Qt Designer"
@@ -226,8 +225,8 @@ msgid ""
 "Ensure that the tab order for widgets is updated whenever the layout of a "
 "dialog changes."
 msgstr ""
-"Se till att flikordningen för widgetar uppdateras när layouten för en dialog"
-" ändras."
+"Se till att tabbordningen för gränssnittselementen uppdateras när "
+"dialogrutans layout ändras."
 
 #: ../../docs/developers_guide/codingstandards.rst:101
 msgid "C++ Files"
@@ -251,23 +250,23 @@ msgid ""
 " the mail address and - if required - the name and configure QtCreator to "
 "use it: :menuselection:`Tools --> Options --> C++ --> File Naming`."
 msgstr ""
-"Det finns en mall för Qt Creator i git-repository. För att använda den, "
-"kopiera den från :source:`qt_creator_license_template "
-"<editors/QtCreator/qt_creator_license_template>` till en lokal plats, "
-"justera e-postadressen och - om så krävs - namnet och konfigurera QtCreator "
-"att använda den: :menuselection:`Tools --> Options --> C++ --> File Naming`."
+"Det finns en mall för Qt Creator i Git-arkivet. Kopiera den från "
+":source:`qt_creator_license_template "
+"<editors/QtCreator/qt_creator_license_template>` till en lokal plats, ändra "
+"e-postadressen och vid behov namnet och konfigurera Qt Creator att använda "
+"den under :menuselection:`Tools --> Options --> C++ --> File Naming`."
 
 #: ../../docs/developers_guide/codingstandards.rst:133
 msgid "Editing"
-msgstr "Ändrar"
+msgstr "Redigering"
 
 #: ../../docs/developers_guide/codingstandards.rst:135
 msgid ""
 "Any text editor/IDE can be used to edit QGIS code, providing the following "
 "requirements are met."
 msgstr ""
-"Alla textredigerare/IDE kan användas för att redigera QGIS-kod, förutsatt "
-"att följande krav är uppfyllda."
+"Du kan använda valfri textredigerare eller utvecklingsmiljö för att redigera"
+" QGIS-kod, så länge följande krav är uppfyllda."
 
 #: ../../docs/developers_guide/codingstandards.rst:139
 msgid "Tabs"
@@ -297,11 +296,11 @@ msgid ""
 " committing. You can also use :source:`astyle.sh <scripts/astyle.sh>` to "
 "indent individual files."
 msgstr ""
-"Källkod bör vara indragen för att förbättra läsbarheten. Det finns en "
-":source:`prepare_commit.sh <scripts/prepare_commit.sh>`-fil som letar upp de"
-" ändrade filerna och indenterar dem på nytt med hjälp av astyle. Detta bör "
-"köras innan du skickar. Du kan också använda :source:`astyle.sh "
-"<scripts/astyle.sh>` för att indentera enskilda filer."
+"Källkoden bör ha indrag för att bli lättare att läsa. Filen "
+":source:`prepare_commit.sh <scripts/prepare_commit.sh>` letar upp ändrade "
+"filer och formaterar om deras indrag med astyle. Kör den innan du gör en "
+"incheckning. Du kan också använda :source:`astyle.sh <scripts/astyle.sh>` "
+"för enskilda filer."
 
 #: ../../docs/developers_guide/codingstandards.rst:155
 msgid ""
@@ -310,10 +309,10 @@ msgid ""
 "version, that we include in our repository (enable ``WITH_ASTYLE`` in cmake "
 "to include it in the build)."
 msgstr ""
-"Eftersom nyare versioner av astyle indenterar på ett annat sätt än den "
-"version som används för att göra en fullständig omindentering av källan, "
-"använder skriptet en gammal astyle-version som vi inkluderar i vårt arkiv "
-"(aktivera ``WITH_ASTYLE`` i cmake för att inkludera den i byggandet)."
+"Nyare versioner av astyle gör andra indrag än versionen som användes när "
+"hela källkoden formaterades om. Därför använder skriptet en äldre version av"
+" astyle som ingår i vårt arkiv. Aktivera ``WITH_ASTYLE`` i CMake för att ta "
+"med den i bygget."
 
 #: ../../docs/developers_guide/codingstandards.rst:162
 msgid "API Compatibility"
@@ -343,7 +342,7 @@ msgstr ""
 
 #: ../../docs/developers_guide/codingstandards.rst:212
 msgid "Header pre-processing"
-msgstr "Förbehandling av rubriker"
+msgstr "Förbehandling av huvudfiler"
 
 #: ../../docs/developers_guide/codingstandards.rst:215
 msgid ""
@@ -368,7 +367,7 @@ msgstr "Använd ``SIP_SKIP`` för att förkasta en rad"
 
 #: ../../docs/developers_guide/codingstandards.rst:222
 msgid "The following annotations are handled:"
-msgstr "Följande anteckningar hanteras:"
+msgstr "Följande annoteringar hanteras:"
 
 #: ../../docs/developers_guide/codingstandards.rst:224
 msgid "``SIP_FACTORY``: ``/Factory/``"
@@ -407,8 +406,8 @@ msgid ""
 "``private`` sections are not displayed, except if you use a ``#ifdef "
 "SIP_RUN`` statement in this block."
 msgstr ""
-"``privata`` sektioner visas inte, förutom om du använder en ``#ifdef "
-"SIP_RUN``-sats i detta block."
+"Avsnittet ``private`` visas inte, såvida du inte använder en ``#ifdef "
+"SIP_RUN``-sats i blocket."
 
 #: ../../docs/developers_guide/codingstandards.rst:235
 msgid ""
@@ -416,9 +415,9 @@ msgid ""
 "value of the python method. If the default value contains a comma ``,``, the"
 " value should be surrounded by single quotes ``'``"
 msgstr ""
-"``SIP_PYDEFAULTVALUE(value)`` kan användas för att definiera ett alternativt"
-" standardvärde för pythonmetoden. Om standardvärdet innehåller ett "
-"kommatecken ``,``, ska värdet omges av enkla citattecken ``'``"
+"``SIP_PYDEFAULTVALUE(value)`` kan användas för att ange ett alternativt "
+"standardvärde för Python-metoden. Om standardvärdet innehåller ett "
+"kommatecken ``,`` ska värdet omges av enkla citattecken ``'``"
 
 #: ../../docs/developers_guide/codingstandards.rst:238
 msgid ""
@@ -426,9 +425,9 @@ msgid ""
 "argument of the python method. If the type contains a comma ``,``, the type "
 "should be surrounded by single quotes ``'``"
 msgstr ""
-"``SIP_PYTYPE(type)`` kan användas för att definiera en alternativ typ för "
-"ett argument i pythonmetoden. Om typen innehåller ett kommatecken ``,``, ska"
-" typen omges av enkla citattecken ``'``"
+"``SIP_PYTYPE(type)`` kan användas för att ange en alternativ typ för ett "
+"argument till Python-metoden. Om typen innehåller ett kommatecken ``,`` ska "
+"typen omges av enkla citattecken ``'``"
 
 #: ../../docs/developers_guide/codingstandards.rst:242
 msgid ""
@@ -464,12 +463,12 @@ msgid ""
 "automatically. A test will ensure that this file is up to date with its "
 "corresponding header."
 msgstr ""
-"Så snart en SIP-fil läggs till i en av källfilerna (:source:`core_auto.sip "
-"<python/core/core_auto.sip>`, :source:`gui_auto.sip "
+"Så snart en SIP-fil läggs till i någon av källfilerna "
+"(:source:`core_auto.sip <python/core/core_auto.sip>`, :source:`gui_auto.sip "
 "<python/gui/gui_auto.sip>` eller :source:`analysis_auto.sip "
-"<python/analysis/analysis_auto.sip>`) kommer den att betraktas som "
-"automatiskt genererad. Ett test kommer att säkerställa att filen är "
-"uppdaterad med motsvarande header."
+"<python/analysis/analysis_auto.sip>`) betraktas den som automatiskt "
+"genererad. Ett test säkerställer att filen är i synk med motsvarande "
+"huvudfil."
 
 #: ../../docs/developers_guide/codingstandards.rst:264
 msgid ""
@@ -491,11 +490,11 @@ msgid ""
 ":file:`sipifyheader.expected.sip` file. This will also be automatically "
 "tested as a unit test of the script itself."
 msgstr ""
-"Om några förbättringar krävs för sipify-skriptet, lägg till de saknade "
-"bitarna i demofilen :source:`sipifyheader.h "
-"<tests/code_layout/sipify/sipifyheader.h>` och skapa den förväntade rubriken"
-" :file:`sipifyheader.expected.sip`-filen. Detta kommer också att testas "
-"automatiskt som ett enhetstest av själva skriptet."
+"Om sipify-skriptet behöver förbättras ska du lägga till de delar som saknas "
+"i demofilen :source:`sipifyheader.h "
+"<tests/code_layout/sipify/sipifyheader.h>` och skapa den förväntade "
+"huvudfilen :file:`sipifyheader.expected.sip`. Det testas också automatiskt i"
+" skriptets enhetstest."
 
 #: ../../docs/developers_guide/codingstandards.rst:277
 msgid "Settings"
@@ -541,7 +540,7 @@ msgstr ""
 
 #: ../../docs/developers_guide/codingstandards.rst:289
 msgid "the setting key should be using a ``kebab-case``."
-msgstr "inställningsnyckeln bör använda ett ``kebab-fodral``."
+msgstr "Inställningsnyckeln bör använda formatet ``kebab-case``."
 
 #: ../../docs/developers_guide/codingstandards.rst:292
 msgid "Coding Style"
@@ -564,8 +563,8 @@ msgid ""
 "If you are cut-n-pasting code, or otherwise writing the same thing more than"
 " once, consider consolidating the code into a single function."
 msgstr ""
-"Om du klipper och klistrar kod eller på annat sätt skriver samma sak mer än "
-"en gång kan du överväga att konsolidera koden till en enda funktion."
+"Om du klipper och klistrar kod eller på annat sätt skriver samma sak flera "
+"gånger bör du överväga att samla koden i en enda funktion."
 
 #: ../../docs/developers_guide/codingstandards.rst:305
 msgid "This will:"
@@ -579,15 +578,15 @@ msgstr ""
 
 #: ../../docs/developers_guide/codingstandards.rst:308
 msgid "help prevent code bloat"
-msgstr "hjälpa till att förhindra uppsvälld kod"
+msgstr "hjälpa till att undvika onödigt stor kodmassa"
 
 #: ../../docs/developers_guide/codingstandards.rst:309
 msgid ""
 "make it more difficult for multiple copies to evolve differences over time, "
 "thus making it harder to understand and maintain for others"
 msgstr ""
-"göra det svårare för flera kopior att utveckla skillnader över tiden, vilket"
-" gör det svårare att förstå och underhålla för andra"
+"göra det svårare för olika kopior av koden att utvecklas åt skilda håll med "
+"tiden, vilket försvårar förståelse och underhåll för andra"
 
 #: ../../docs/developers_guide/codingstandards.rst:314
 msgid "Put commands on separate lines"
@@ -609,12 +608,12 @@ msgstr ""
 
 #: ../../docs/developers_guide/codingstandards.rst:321
 msgid "Consider:"
-msgstr "Tänk på det:"
+msgstr "Betrakta följande:"
 
 #: ../../docs/developers_guide/codingstandards.rst:329
 msgid "It's very easy to miss part of what the flow of control. Instead use"
 msgstr ""
-"Det är mycket lätt att missa en del av vad kontrollflödet. Använd istället"
+"Det är mycket lätt att missa delar av kontrollflödet. Använd i stället"
 
 #: ../../docs/developers_guide/codingstandards.rst:342
 msgid "Book recommendations"
@@ -657,40 +656,40 @@ msgid ""
 "You should also really read this article from Qt Quarterly on `designing Qt "
 "style (APIs) <https://doc.qt.io/archives/qq/qq13-apis.html>`_"
 msgstr ""
-"Du bör också verkligen läsa den här artikeln från Qt Quarterly om `designing"
-" Qt style (APIs) <https://doc.qt.io/archives/qq/qq13-apis.html>`_"
+"Läs gärna också artikeln i Qt Quarterly om `designing Qt style (APIs) "
+"<https://doc.qt.io/archives/qq/qq13-apis.html>`_"
 
 #: ../../docs/developers_guide/codingstandards.rst:355
 msgid "Credits for contributions"
-msgstr "Tillgodoräknande av bidrag"
+msgstr "Tack till bidragsgivare"
 
 #: ../../docs/developers_guide/codingstandards.rst:357
 msgid ""
 "Contributors of new functions are encouraged to let people know about their "
 "contribution by:"
 msgstr ""
-"De som bidrar med nya funktioner uppmanas att informera andra om sitt bidrag"
-" genom att göra detta:"
+"De som bidrar med nya funktioner uppmuntras att uppmärksamma sina bidrag "
+"genom att"
 
 #: ../../docs/developers_guide/codingstandards.rst:360
 msgid ""
 "adding a note to the changelog for the first version where the code has been"
 " incorporated, of the type::"
 msgstr ""
-"lägga till en anteckning i ändringsloggen för den första versionen där koden"
-" har införlivats, av typen::"
+"lägga till en notering av följande typ i ändringsloggen för den första "
+"version där koden ingår::"
 
 #: ../../docs/developers_guide/codingstandards.rst:366
 msgid ""
 "writing an article about the new feature on a blog, and add it to `QGIS "
 "Planet <https://planet.qgis.org/>`_"
 msgstr ""
-"skriva en artikel om den nya funktionen på en blogg och lägga till den i "
-"`QGIS Planet <https://planet.qgis.org/>`_"
+"skriva en bloggartikel om den nya funktionen och lägga till den i `QGIS "
+"Planet <https://planet.qgis.org/>`_"
 
 #: ../../docs/developers_guide/codingstandards.rst:368
 msgid "adding their name to:"
-msgstr "lägga till sitt namn till:"
+msgstr "lägga till sitt namn i"
 
 #: ../../docs/developers_guide/codingstandards.rst:370
 msgid ":source:`doc/CONTRIBUTORS`"
