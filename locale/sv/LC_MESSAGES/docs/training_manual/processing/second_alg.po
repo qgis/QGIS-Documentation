@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-22 20:55+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -63,6 +64,19 @@ msgstr ""
 "hittar inget polygonlager. Oroa dig inte, vi kommer att skapa det med hjälp "
 "av en bearbetningsgeoalgoritm."
 
+#: ../../docs/training_manual/processing/second_alg.rst:9
+msgid ""
+"The first thing we are going to do is to create a points layer from the "
+"coordinates in the table, using the :guilabel:`Create points layer from "
+"table` algorithm. You now know how to use the search box, so it should not "
+"be hard for you to find it. Double-click on it to run it and get to its "
+"following dialog."
+msgstr ""
+"Det första vi ska göra är att skapa ett punktlager från koordinaterna i "
+"tabellen med algoritmen :guilabel:`Create points layer from table`. Du vet "
+"nu hur sökrutan fungerar och bör därför enkelt kunna hitta algoritmen. "
+"Dubbelklicka på den för att köra den och öppna följande dialogruta."
+
 #: ../../docs/training_manual/processing/second_alg.rst:11
 msgid ""
 "This algorithm, like the one from the previous lesson, just generates a "
@@ -78,6 +92,18 @@ msgid ""
 msgstr ""
 "*Tabell*: tabellen med koordinaterna. Du bör här välja tabellen från "
 "lektionsdata."
+
+#: ../../docs/training_manual/processing/second_alg.rst:14
+msgid ""
+"*X and Y fields*: these two parameters are linked to the first one. The "
+"corresponding selector will show the name of those fields that are available"
+" in the selected table. Select the ``XCOORD`` field for the *X* parameter, "
+"and the ``YCOORD`` field for the *Y* parameter."
+msgstr ""
+"*X- och Y-fält*: Dessa två parametrar är knutna till den första. I "
+"respektive väljare visas namnen på de fält som är tillgängliga i den valda "
+"tabellen. Välj fältet ``XCOORD`` för parametern *X* och fältet ``YCOORD`` "
+"för parametern *Y*."
 
 #: ../../docs/training_manual/processing/second_alg.rst:15
 msgid ""
@@ -98,6 +124,25 @@ msgstr ""
 #: ../../docs/training_manual/processing/second_alg.rst:17
 msgid "Your dialog should look like this."
 msgstr "Din dialog bör se ut så här."
+
+#: ../../docs/training_manual/processing/second_alg.rst:21
+msgid ""
+"Now press the :guilabel:`Run` button to get the following layer (you may "
+"need to zoom full to reenter the map around the newly created points):"
+msgstr ""
+"Tryck nu på knappen :guilabel:`Run` för att skapa följande lager. Du kan "
+"behöva zooma till full utbredning för att centrera kartan kring de nyskapade"
+" punkterna."
+
+#: ../../docs/training_manual/processing/second_alg.rst:25
+msgid ""
+"The next thing we need is the polygon layer. We are going to create a "
+"regular grid of polygons using the :guilabel:`Create grid` algorithm, which "
+"has the following parameters dialog."
+msgstr ""
+"Därefter behöver vi polygonlagret. Vi skapar ett regelbundet rutnät av "
+"polygoner med algoritmen :guilabel:`Create grid`, som har följande "
+"parameterdialogruta."
 
 #: ../../docs/training_manual/processing/second_alg.rst:29
 msgid ""
@@ -149,6 +194,12 @@ msgstr ""
 "matematik kan du försöka göra det själv med hjälp av kalkylatordialogen och "
 "konstanterna från lageret med inmatningspunkter."
 
+#: ../../docs/training_manual/processing/second_alg.rst:39
+msgid ""
+"Select :guilabel:`Rectangles (polygons)` in the :guilabel:`Grid type` field."
+msgstr ""
+"Välj :guilabel:`Rectangles (polygons)` i fältet :guilabel:`Grid type`."
+
 #: ../../docs/training_manual/processing/second_alg.rst:41
 msgid ""
 "As in the case of the last algorithm, we have to enter the CRS here as well."
@@ -160,6 +211,34 @@ msgstr ""
 #: ../../docs/training_manual/processing/second_alg.rst:43
 msgid "In the end, you should have a parameters dialog like this:"
 msgstr "I slutändan bör du ha en parameterdialog som ser ut så här:"
+
+#: ../../docs/training_manual/processing/second_alg.rst:47
+msgid ""
+"(Better add one spacing on the width and height: :guilabel:`Horizontal "
+"spacing`: ``0.0001``, :guilabel:`Vertical spacing`: ``0.0001``, "
+":guilabel:`Width`: ``0.001004``, :guilabel:`Height`: ``0.000651``, "
+":guilabel:`Center X`: ``-5.695674``, :guilabel:`Center Y`: ``40.2477955``) "
+"The case of X center is a bit tricky, see: -5.696126+(( -5.695222+ "
+"5.696126)/2)"
+msgstr ""
+"(Lägg gärna till ett steg i bredd och höjd. :guilabel:`Horizontal spacing`: "
+"``0.0001``, :guilabel:`Vertical spacing`: ``0.0001``, :guilabel:`Width`: "
+"``0.001004``, :guilabel:`Height`: ``0.000651``, :guilabel:`Center X`: "
+"``-5.695674``, :guilabel:`Center Y`: ``40.2477955``) X-koordinaten för "
+"mittpunkten är lite knepig att beräkna, se -5.696126+(( -5.695222+ "
+"5.696126)/2)"
+
+#: ../../docs/training_manual/processing/second_alg.rst:50
+msgid "Press :guilabel:`Run` and you will get the graticule layer."
+msgstr "Tryck på :guilabel:`Run` så får du gradnätet."
+
+#: ../../docs/training_manual/processing/second_alg.rst:54
+msgid ""
+"The last step is to count the points in each one of the rectangles of that "
+"graticule. We will use the :guilabel:`Count points in polygons` algorithm."
+msgstr ""
+"Det sista steget är att räkna punkterna i varje rektangel i gradnätet. Vi "
+"använder algoritmen :guilabel:`Count points in polygons`."
 
 #: ../../docs/training_manual/processing/second_alg.rst:58
 msgid "Now we have the result we were looking for."
@@ -179,3 +258,35 @@ msgstr ""
 "mappnamnet varje gång. Gå istället till bearbetningsmenyn och välj "
 "alternativet *Options and configuration*. Då öppnas dialogrutan för "
 "konfiguration."
+
+#: ../../docs/training_manual/processing/second_alg.rst:64
+msgid ""
+"In the :guilabel:`Output folder` entry that you will find in the "
+":guilabel:`General` group, type the path to your destination folder."
+msgstr ""
+"Ange sökvägen till målkatalogen under :guilabel:`Output folder` i gruppen "
+":guilabel:`General`."
+
+#: ../../docs/training_manual/processing/second_alg.rst:68
+msgid ""
+"Now when you run an algorithm, just use the filename instead of the full "
+"path. For instance, with the configuration shown above, if you enter "
+":file:`graticule.shp` as the output path for the algorithm that we have just"
+" used, the result will be saved in "
+":file:`D:\\processing_output\\graticule.shp`. You can still enter a full "
+"path in case you want a result to be saved in a different folder."
+msgstr ""
+"När du sedan kör en algoritm kan du ange bara filnamnet i stället för hela "
+"sökvägen. Med konfigurationen ovan sparas till exempel resultatet i "
+":file:`D:\\processing_output\\graticule.shp` om du anger "
+":file:`graticule.shp` som utdatasökväg för algoritmen vi just använde. Du "
+"kan fortfarande ange en fullständig sökväg om du vill spara resultatet i en "
+"annan katalog."
+
+#: ../../docs/training_manual/processing/second_alg.rst:71
+msgid ""
+"Try yourself the :guilabel:`Create grid` algorithm with different grid "
+"sizes, and also with different types of grids."
+msgstr ""
+"Prova själv algoritmen :guilabel:`Create grid` med olika rutnätsstorlekar "
+"och rutnätstyper."
