@@ -50,7 +50,7 @@ msgid ""
 "**The goal of this lesson:** To learn how to create queries that will return"
 " useful information."
 msgstr ""
-"**Målet med den här lektionen:** Att lära dig hur du skapar frågor som ger "
+"**Målet med den här lektionen:** Att lära dig skapa frågor som returnerar "
 "användbar information."
 
 #: ../../docs/training_manual/database_concepts/queries.rst:10
@@ -66,7 +66,7 @@ msgstr ""
 
 #: ../../docs/training_manual/database_concepts/queries.rst:28
 msgid "Ordering Results"
-msgstr "Beställning av resultat"
+msgstr "Sortera resultat"
 
 #: ../../docs/training_manual/database_concepts/queries.rst:30
 msgid "Let's retrieve a list of people ordered by their house numbers:"
@@ -87,7 +87,7 @@ msgstr "Du kan sortera resultaten efter värdena i mer än en kolumn:"
 
 #: ../../docs/training_manual/database_concepts/queries.rst:68
 msgid "Filtering"
-msgstr "FIltrering"
+msgstr "Filtrering"
 
 #: ../../docs/training_manual/database_concepts/queries.rst:70
 msgid ""
@@ -146,7 +146,7 @@ msgstr ""
 
 #: ../../docs/training_manual/database_concepts/queries.rst:133
 msgid "Joins"
-msgstr "Anslutningar"
+msgstr "Sammanfogningar"
 
 #: ../../docs/training_manual/database_concepts/queries.rst:135
 msgid ""
@@ -166,11 +166,11 @@ msgid ""
 "will get a list of all possible combinations of people and streets, but no "
 "way to know who actually lives on which street!"
 msgstr ""
-"Med joins anger du alltid de två tabeller som informationen kommer från, i "
-"det här fallet personer och gator. Du måste också ange vilka två nycklar som"
-" måste matcha (främmande nyckel och primärnyckel). Om du inte anger det får "
-"du en lista med alla möjliga kombinationer av personer och gator, men inget "
-"sätt att veta vem som faktiskt bor på vilken gata!"
+"Vid sammanfogningar anger du alltid de två tabeller som informationen hämtas"
+" från, i det här fallet people och streets. Du måste också ange vilka två "
+"nycklar som ska matcha (främmande nyckel och primärnyckel). Annars får du en"
+" lista över alla möjliga kombinationer av personer och gator, men kan inte "
+"avgöra vem som faktiskt bor på vilken gata."
 
 #: ../../docs/training_manual/database_concepts/queries.rst:151
 msgid "Here is what the correct output will look like:"
@@ -182,13 +182,13 @@ msgid ""
 " they provide a simple way to combine the information from two or more "
 "tables."
 msgstr ""
-"Vi kommer att återkomma till joins när vi skapar mer komplexa frågor senare."
+"Vi återkommer till sammanfogningar när vi senare skapar mer komplexa frågor."
 " Kom bara ihåg att de är ett enkelt sätt att kombinera information från två "
 "eller flera tabeller."
 
 #: ../../docs/training_manual/database_concepts/queries.rst:167
 msgid "Sub-Select"
-msgstr "Välj under"
+msgstr "Underfråga"
 
 #: ../../docs/training_manual/database_concepts/queries.rst:169
 msgid ""
@@ -196,9 +196,9 @@ msgid ""
 "from another table which is linked via a foreign key relationship. In our "
 "case, we want to find people who live on a specific street."
 msgstr ""
-"Med hjälp av underval kan du välja objekt från en tabell baserat på data "
-"från en annan tabell som är länkad via en främmande nyckelrelation. I vårt "
-"fall vill vi hitta personer som bor på en viss gata."
+"Med underfrågor kan du välja objekt från en tabell utifrån data i en annan "
+"tabell som är kopplad till den via en främmande nyckel. I vårt fall vill vi "
+"hitta personer som bor på en viss gata."
 
 #: ../../docs/training_manual/database_concepts/queries.rst:173
 msgid "First, let's do a little tweaking of our data:"
@@ -226,9 +226,9 @@ msgid ""
 "sets, it illustrates how useful and important sub-selections can be when "
 "querying large and complex data-sets."
 msgstr ""
-"Även om detta är ett mycket enkelt exempel och onödigt med våra små "
-"datamängder, illustrerar det hur användbara och viktiga underval kan vara "
-"när man söker efter stora och komplexa datamängder."
+"Även om detta är ett mycket enkelt exempel som är onödigt för våra små "
+"datamängder visar det hur användbara och viktiga underfrågor kan vara när du"
+" söker i stora och komplexa datamängder."
 
 #: ../../docs/training_manual/database_concepts/queries.rst:232
 msgid "Aggregate Queries"
@@ -241,16 +241,14 @@ msgid ""
 "typical example which tells us how many people objects are in our people "
 "table:"
 msgstr ""
-"En av de kraftfulla egenskaperna hos en databas är dess förmåga att "
-"sammanfatta data i dess tabeller. Dessa sammanfattningar kallas aggregerade "
-"frågor. Här är ett typiskt exempel som talar om för oss hur många "
-"personobjekt som finns i vår tabell People:"
+"En av databasens kraftfulla egenskaper är förmågan att sammanfatta data i "
+"tabellerna. Dessa sammanfattningar kallas aggregeringsfrågor. Här är ett "
+"typiskt exempel som visar hur många personobjekt som finns i tabellen "
+"people:"
 
 #: ../../docs/training_manual/database_concepts/queries.rst:251
 msgid "If we want the counts to be summarised by street name we can do this:"
-msgstr ""
-"Om vi vill att räkningarna ska sammanfattas efter gatunamn kan vi göra "
-"detta:"
+msgstr "Om vi vill sammanfatta antalen per gatunamn kan vi göra så här:"
 
 #: ../../docs/training_manual/database_concepts/queries.rst:270
 msgid ""
@@ -290,9 +288,9 @@ msgid ""
 "people.name and streets.name). This needs to be done whenever the field name"
 " is ambiguous (i.e. not unique across all tables in the database)."
 msgstr ""
-"Du kommer att märka att vi har prefixerat fältnamn med tabellnamn (t.ex. "
-"people.name och streets.name). Detta måste göras när fältnamnet är tvetydigt"
-" (dvs. inte unikt för alla tabeller i databasen)."
+"Du ser att vi har lagt till tabellnamn som prefix till fältnamnen, "
+"exempelvis people.name och streets.name. Det behövs när fältnamnet är "
+"tvetydigt, det vill säga inte är unikt bland databasens tabeller."
 
 #: ../../docs/training_manual/database_concepts/queries.rst:304
 msgid "In Conclusion"
@@ -303,8 +301,8 @@ msgid ""
 "You've seen how to use queries to return the data in your database in a way "
 "that allows you to extract useful information from it."
 msgstr ""
-"Du har sett hur du kan använda frågor för att returnera data i din databas "
-"på ett sätt som gör att du kan extrahera användbar information från den."
+"Du har sett hur du kan använda frågor för att returnera data från databasen "
+"så att du kan få fram användbar information."
 
 #: ../../docs/training_manual/database_concepts/queries.rst:310
 msgid "What's Next?"
