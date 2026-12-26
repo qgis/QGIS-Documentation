@@ -36,7 +36,7 @@ msgstr ""
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:2
 msgid "Lesson: Simple Feature Model"
-msgstr "Lektion: Enkel funktionsmodell"
+msgstr "Lektion: Modellen för enkla objekt"
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:4
 msgid ""
@@ -44,17 +44,17 @@ msgid ""
 "lesson we'll cover one approach, the Simple Feature Model as defined by the "
 "OGC."
 msgstr ""
-"Hur kan vi lagra och representera geografiska funktioner i en databas? I den"
-" här lektionen går vi igenom ett tillvägagångssätt, Simple Feature Model, "
-"som definieras av OGC."
+"Hur kan vi lagra och representera geografiska objekt i en databas? I den här"
+" lektionen går vi igenom en metod som bygger på OGC:s modell för enkla "
+"objekt, Simple Feature Model."
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:8
 msgid ""
 "**The goal for this lesson:** To learn what the SFS Model is and how to use "
 "it."
 msgstr ""
-"**Målet för den här lektionen:** Att lära sig vad SFS-modellen är och hur "
-"man använder den."
+"**Målet med den här lektionen** är att lära sig vad SFS-modellen är och hur "
+"den används."
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:11
 msgid "What is OGC"
@@ -69,11 +69,11 @@ msgid ""
 "implementation of standards for geospatial content and services, GIS data "
 "processing and data sharing. *- Wikipedia*"
 msgstr ""
-"Open Geospatial Consortium (OGC), en internationell frivillig "
-"konsensusorganisation för standarder, bildades 1994. I OGC samarbetar mer än"
-" 370+ kommersiella, statliga, ideella och forskningsorganisationer över hela"
-" världen i en öppen konsensusprocess som uppmuntrar utveckling och "
-"implementering av standarder för geospatialt innehåll och tjänster, GIS-"
+"Open Geospatial Consortium (OGC) är en internationell organisation för "
+"frivilliga konsensusstandarder som bildades 1994. I OGC samarbetar fler än "
+"370 kommersiella, offentliga, ideella och forskningsorganisationer världen "
+"över i en öppen konsensusprocess som främjar utveckling och införande av "
+"standarder för geospatialt innehåll och geospatiala tjänster, GIS-"
 "databehandling och datadelning. *- Wikipedia*"
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:21
@@ -87,16 +87,16 @@ msgid ""
 "operating, and constructing these data."
 msgstr ""
 "SFS-modellen (Simple Feature for SQL) är ett *icke-topologiskt* sätt att "
-"lagra geospatiala data i en databas och definierar funktioner för åtkomst, "
-"drift och konstruktion av dessa data."
+"lagra geospatiala data i en databas. Den definierar också funktioner för att"
+" komma åt, bearbeta och skapa dessa data."
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:30
 msgid ""
 "The model defines geospatial data from Point, Linestring, and Polygon types "
 "(and aggregations of them to Multi objects)."
 msgstr ""
-"Modellen definierar geospatiala data från typerna Point, Linestring och "
-"Polygon (och aggregeringar av dem till Multi-objekt)."
+"Modellen definierar geospatiala data utifrån typerna Point, Linestring och "
+"Polygon samt samlingar av dessa i Multi-objekt."
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:33
 msgid ""
@@ -116,27 +116,27 @@ msgstr "Låt oss lägga till ett punktfält i vår persontabell:"
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:47
 msgid "Add a constraint based on geometry type"
-msgstr "Lägg till en begränsning baserad på geometrityp"
+msgstr "Lägg till ett villkor baserat på geometritypen"
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:49
 msgid ""
 "You will notice that the geometry field type does not implicitly specify "
 "what *type* of geometry for the field - for that we need a constraint:"
 msgstr ""
-"Du kommer att märka att fälttypen geometry inte implicit anger vilken *typ* "
-"av geometri som ska användas för fältet - för det behövs en begränsning:"
+"Fälttypen geometry anger inte i sig vilken *typ* av geometri fältet ska "
+"innehålla. För det behövs ett villkor:"
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:59
 msgid ""
 "This adds a constraint to the table so that it will only accept a point "
 "geometry or a null value."
 msgstr ""
-"Detta lägger till en begränsning i tabellen så att den endast accepterar en "
-"punktgeometri eller ett nollvärde."
+"Detta lägger till ett villkor i tabellen så att den endast godtar en "
+"punktgeometri eller värdet null."
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:63
 msgid ":abbr:`★★★ (Advanced level)` Try Yourself:"
-msgstr ":abbr:`★★★★ (Avancerad nivå)` Prova själv:"
+msgstr ":abbr:`★★★ (Avancerad nivå)` Prova själv:"
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:65
 msgid ""
@@ -145,8 +145,8 @@ msgid ""
 "sure it has a constraint enforcing geometries to be polygons."
 msgstr ""
 "Skapa en ny tabell som heter cities och ge den några lämpliga kolumner, "
-"inklusive ett geometrifält för lagring av polygoner (stadsgränserna). Se "
-"till att den har en begränsning som tvingar geometrier att vara polygoner."
+"däribland ett geometrifält för att lagra polygoner (stadsgränserna). Se till"
+" att ett villkor kräver att geometrierna är polygoner."
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:69
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:121
@@ -162,9 +162,7 @@ msgstr "Fyll i tabellen geometry_columns"
 msgid ""
 "At this point you should also add an entry into the ``geometry_columns`` "
 "table:"
-msgstr ""
-"Vid denna tidpunkt bör du också lägga till en post i tabellen "
-"``geometry_columns``:"
+msgstr "Nu bör du också lägga till en post i tabellen ``geometry_columns``:"
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:93
 msgid ""
@@ -178,7 +176,7 @@ msgstr ""
 msgid ""
 "If the above ``INSERT`` statement causes an error, run this query first:"
 msgstr ""
-"Om ovanstående ``INSERT``-sats orsakar ett fel, kör den här frågan först:"
+"Om ovanstående ``INSERT``-sats orsakar ett fel kör du den här frågan först:"
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:105
 msgid ""
@@ -217,11 +215,13 @@ msgstr ""
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:132
 msgid "Add geometry record to table using SQL"
-msgstr "Lägga till geometripost i tabell med SQL"
+msgstr "Lägg till en geometripost i tabellen med SQL"
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:134
 msgid "Now that our tables are geo-enabled, we can store geometries in them:"
-msgstr "Nu när våra tabeller är geoaktiverade kan vi lagra geometrier i dem:"
+msgstr ""
+"Nu när tabellerna har stöd för geografiska data kan vi lagra geometrier i "
+"dem:"
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:145
 msgid ""
@@ -231,11 +231,11 @@ msgid ""
 "projection information. Obviously, the new point needs to use the same SRID "
 "as the data-set it is being added to, so you need to specify it."
 msgstr ""
-"I den nya posten ovan måste du ange vilken projektion (SRID) du vill "
-"använda. Detta beror på att du angav geometrin för den nya punkten med hjälp"
-" av en vanlig textsträng, som inte automatiskt lägger till rätt "
-"projektionsinformation. Självklart måste den nya punkten använda samma SRID "
-"som den datauppsättning den läggs till i, så du måste ange det."
+"I den nya posten ovan behöver du ange vilken projektion (SRID) du vill "
+"använda. Det beror på att du angav den nya punktens geometri som en vanlig "
+"textsträng, som inte automatiskt lägger till rätt projektionsinformation. "
+"Den nya punkten måste använda samma SRID som den datauppsättning den läggs "
+"till i, så du behöver ange det."
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:151
 msgid ""
@@ -245,11 +245,10 @@ msgid ""
 "every point you want to add if you've already specified it for that data-"
 "set, as we did earlier."
 msgstr ""
-"Om du vid det här laget till exempel använder ett grafiskt gränssnitt skulle"
-" det vara automatiskt att ange projektionen för varje punkt. Med andra ord "
-"behöver du vanligtvis inte oroa dig för att använda rätt projektion för "
-"varje punkt som du vill lägga till om du redan har angett den för den "
-"aktuella datauppsättningen, som vi gjorde tidigare."
+"Om du till exempel använde ett grafiskt gränssnitt skulle projektionen för "
+"varje punkt anges automatiskt. Har du redan angett projektionen för "
+"datauppsättningen, som vi gjorde tidigare, behöver du alltså vanligtvis inte"
+" ange den igen för varje punkt."
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:157
 msgid ""
@@ -331,7 +330,7 @@ msgstr "Resultat::"
 msgid ""
 "As you can see, our constraint allows nulls to be added into the database."
 msgstr ""
-"Som du kan se tillåter vår begränsning att nollor läggs till i databasen."
+"Som du ser tillåter vårt villkor att nullvärden läggs till i databasen."
 
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:226
 msgid "In Conclusion"
