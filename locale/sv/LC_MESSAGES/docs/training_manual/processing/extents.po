@@ -67,6 +67,16 @@ msgstr ""
 "också andra mer praktiska och mer intressanta sätt att göra det på. Vi "
 "kommer att se dem alla i den här lektionen."
 
+#: ../../docs/training_manual/processing/extents.rst:15
+msgid ""
+"First, let's open an algorithm that requires an extent to be defined. Open "
+"the :guilabel:`Rasterize (vector to raster)` algorithm, which creates a "
+"raster layer from a vector layer."
+msgstr ""
+"Öppna först en algoritm som kräver att ett utbredningsområde anges. Öppna "
+"algoritmen :guilabel:`Rasterize (vector to raster)`, som skapar ett "
+"rasterlager från ett vektorlager."
+
 #: ../../docs/training_manual/processing/extents.rst:20
 msgid ""
 "All the parameters, except for the last two ones, are used to define which "
@@ -109,6 +119,14 @@ msgstr ""
 msgid "Let's see what each one of them does."
 msgstr "Låt oss se vad var och en av dem gör."
 
+#: ../../docs/training_manual/processing/extents.rst:42
+msgid ""
+"The first option is :guilabel:`Use layer/canvas extent`, which will show the"
+" selection dialog shown below."
+msgstr ""
+"Det första alternativet är :guilabel:`Use layer/canvas extent`, som visar "
+"urvalsdialogrutan nedan."
+
 #: ../../docs/training_manual/processing/extents.rst:47
 msgid ""
 "Here you can select the extent of the canvas (the extent covered by the "
@@ -120,6 +138,16 @@ msgstr ""
 " zoomen) eller förlängningen av något av de tillgängliga lagren. Markera det"
 " och klicka på *OK*, så fylls textrutan automatiskt med motsvarande värden."
 
+#: ../../docs/training_manual/processing/extents.rst:51
+msgid ""
+"The second option is :guilabel:`Select extent on canvas`. In this case, the "
+"algorithm dialog disappears and you can click and drag on the QGIS canvas to"
+" define the desired extent."
+msgstr ""
+"Det andra alternativet är :guilabel:`Select extent on canvas`. Då försvinner"
+" algoritmens dialogruta och du kan klicka och dra på QGIS-kartytan för att "
+"ange önskat område."
+
 #: ../../docs/training_manual/processing/extents.rst:57
 msgid ""
 "Once you release the mouse button, the dialog will reappear and the text box"
@@ -128,11 +156,47 @@ msgstr ""
 "När du släpper musknappen visas dialogrutan igen och textrutan har redan de "
 "värden som motsvarar den definierade omfattningen."
 
+#: ../../docs/training_manual/processing/extents.rst:60
+msgid ""
+"The last option is :guilabel:`Use min covering extent from input layers`, "
+"which is the default option. This will compute the min covering extent of "
+"all layers used to run the algorithm, and there is no need to enter any "
+"value in the text box. In the case of a single input layer, as in the "
+"algorithm we are running, the same extent can be obtained by selecting that "
+"same input layer in the :guilabel:`Use layer/canvas extent` that we already "
+"saw. However, when there are several input layers, the min covering extent "
+"does not correspond to any of the input layer extent, since it is computed "
+"from all of them together."
+msgstr ""
+"Det sista alternativet är :guilabel:`Use min covering extent from input "
+"layers`, som är standardalternativet. Det beräknar det minsta område som "
+"täcker alla lager som används för att köra algoritmen, så du behöver inte "
+"ange något värde i textrutan. Om du bara har ett indatalager, som i "
+"algoritmen vi kör, kan du få samma område genom att välja lagret i "
+":guilabel:`Use layer/canvas extent`, som vi redan har sett. Med flera "
+"indatalager motsvarar det minsta täckande området däremot inte något enskilt"
+" lagers utbredning, eftersom det beräknas utifrån alla lagren tillsammans."
+
 #: ../../docs/training_manual/processing/extents.rst:69
 msgid "We will use this last method to execute our rasterization algorithm."
 msgstr ""
 "Vi kommer att använda den sista metoden för att utföra vår "
 "rasteriseringsalgoritm."
+
+#: ../../docs/training_manual/processing/extents.rst:71
+msgid "Fill the parameters dialog as shown next, and press :guilabel:`OK`."
+msgstr ""
+"Fyll i parameterdialogrutan enligt bilden nedan och tryck på :guilabel:`OK`."
+
+#: ../../docs/training_manual/processing/extents.rst:75
+msgid ""
+"In this case, better use an ``Integer (1 byte)`` instead of a ``Floating "
+"point (4 byte)``, since the ``NAME`` is an integer with maximum value=64. "
+"This will result in a smaller file size and faster computations."
+msgstr ""
+"Här är det bättre att använda ``Integer (1 byte)`` i stället för ``Floating "
+"point (4 byte)``, eftersom ``NAME`` är ett heltal med maxvärdet 64. Det ger "
+"en mindre fil och snabbare beräkningar."
 
 #: ../../docs/training_manual/processing/extents.rst:79
 msgid ""
@@ -141,6 +205,19 @@ msgid ""
 msgstr ""
 "Du får ett rastrerat lager som täcker exakt det område som täcks av det "
 "ursprungliga vektorlagret."
+
+#: ../../docs/training_manual/processing/extents.rst:84
+msgid ""
+"In some cases, the last option, :guilabel:`Use min covering extent from "
+"input layers`, might not be available. This will happen in those algorithm "
+"that do not have input layers, but just parameters of other types. In that "
+"case, you will have to enter the value manually or use any of the other "
+"options."
+msgstr ""
+"I vissa fall är det sista alternativet, :guilabel:`Use min covering extent "
+"from input layers`, kanske inte tillgängligt. Det inträffar för algoritmer "
+"som saknar indatalager och bara har andra typer av parametrar. Då måste du "
+"ange värdet manuellt eller använda något av de andra alternativen."
 
 #: ../../docs/training_manual/processing/extents.rst:89
 msgid ""
