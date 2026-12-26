@@ -42,8 +42,8 @@ msgid ""
 "The code snippets on this page need the following imports if you're outside "
 "the pyqgis console:"
 msgstr ""
-"Kodsnuttarna på den här sidan behöver följande import om du befinner dig "
-"utanför pyqgis-konsolen:"
+"Om du arbetar utanför pyqgis-konsolen behöver du följande importer för "
+"kodexemplen på den här sidan:"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:40
 msgid ""
@@ -66,24 +66,24 @@ msgstr "Tre grundläggande typer stöds:"
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:48
 msgid ""
 "number --- both whole numbers and decimal numbers, e.g. ``123``, ``3.14``"
-msgstr "tal --- både heltal och decimaltal, t.ex. ``123``, ``3,14``"
+msgstr "tal --- både heltal och decimaltal, t.ex. ``123``, ``3.14``"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:49
 msgid ""
 "string --- they have to be enclosed in single quotes: ``'hello world'``"
-msgstr "sträng --- måste de omslutas av enkla citattecken: ``'hej världen'``"
+msgstr "sträng --- ska omges av enkla citattecken: ``'hello world'``"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:50
 msgid ""
 "column reference --- when evaluating, the reference is substituted with the "
 "actual value of the field. The names are not escaped."
 msgstr ""
-"kolumnreferens --- vid utvärdering ersätts referensen med fältets faktiska "
-"värde. Namnen är inte escapade."
+"kolumnreferens --- vid utvärderingen ersätts referensen med fältets faktiska"
+" värde. Namnen maskeras inte."
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:53
 msgid "The following operations are available:"
-msgstr "Följande funktioner är tillgängliga:"
+msgstr "Följande operationer är tillgängliga:"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:55
 msgid "arithmetic operators: ``+``, ``-``, ``*``, ``/``, ``^``"
@@ -91,7 +91,8 @@ msgstr "aritmetiska operatorer: ``+``, ``-``, ``*``, ``/``, ``^``"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:56
 msgid "parentheses: for enforcing the operator precedence: ``(1 + 1) * 3``"
-msgstr "parenteser: för att förstärka operatörens företräde: ``(1 + 1) * 3``"
+msgstr ""
+"parenteser: för att styra operatorernas prioritetsordning: ``(1 + 1) * 3``"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:57
 msgid "unary plus and minus: ``-12``, ``+5``"
@@ -102,7 +103,7 @@ msgid ""
 "mathematical functions: ``sqrt``, ``sin``, ``cos``, ``tan``, ``asin``, "
 "``acos``, ``atan``"
 msgstr ""
-"matematiska funktioner: ``qrt``, ``sin``, ``cos``, ``tan``, ``asin``, "
+"matematiska funktioner: ``sqrt``, ``sin``, ``cos``, ``tan``, ``asin``, "
 "``acos``, ``atan``"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:60
@@ -113,15 +114,15 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:61
 msgid "geometry functions: ``$area``, ``$length``"
-msgstr "geometrifunktioner: ``$area``, ``$längd``"
+msgstr "geometrifunktioner: ``$area``, ``$length``"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:62
 msgid ""
 "geometry handling functions: ``$x``, ``$y``, ``$geometry``, "
 "``num_geometries``, ``centroid``"
 msgstr ""
-"funktioner för geometrihantering: ``$x``, ``$y``, ``$geometri``, "
-"``num_geometrier``, ``centroid``"
+"funktioner för geometrisk hantering: ``$x``, ``$y``, ``$geometry``, "
+"``num_geometries``, ``centroid``"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:64
 msgid "And the following predicates are supported:"
@@ -134,12 +135,11 @@ msgstr "jämförelse: ``=``, ``!=``, ``>``, ``>=``, ``<``, ``<=``"
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:67
 msgid ""
 "pattern matching: ``LIKE`` (using % and _), ``~`` (regular expressions)"
-msgstr ""
-"mönstermatchning: ``LIKE`` (använder % and _), ``~`` (reguljära uttryck)"
+msgstr "mönstermatchning: ``LIKE`` (med % och _), ``~`` (reguljära uttryck)"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:68
 msgid "logical predicates: ``AND``, ``OR``, ``NOT``"
-msgstr "logiska predikat: ``OCH``, ``ELLER``, ``INTE``"
+msgstr "logiska predikat: ``AND``, ``OR``, ``NOT``"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:69
 msgid "NULL value checking: ``IS NULL``, ``IS NOT NULL``"
@@ -155,7 +155,7 @@ msgstr "``1 + 2 = 3``"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:74
 msgid "``sin(angle) > 0``"
-msgstr "``sin(vinkel) > 0``"
+msgstr "``sin(angle) > 0``"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:75
 msgid "``'Hello' LIKE 'He%'``"
@@ -163,7 +163,7 @@ msgstr "``'Hello' LIKE 'He%'``"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:76
 msgid "``(x > 10 AND y > 10) OR z = 0``"
-msgstr "``(x > 10 OCH y > 10) ELLER z = 0``"
+msgstr "``(x > 10 AND y > 10) OR z = 0``"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:78
 msgid "Examples of scalar expressions:"
@@ -179,7 +179,7 @@ msgstr "``sqrt(val)``"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:82
 msgid "``$length + 1``"
-msgstr "``$längd + 1``"
+msgstr "``$length + 1``"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:87
 msgid "Parsing Expressions"
@@ -205,11 +205,9 @@ msgid ""
 "specified computational steps, which can range from simple arithmetic to "
 "aggregate expressions."
 msgstr ""
-"Uttryck kan användas i olika sammanhang, t.ex. för att filtrera funktioner "
-"eller för att beräkna nya fältvärden. I vilket fall som helst måste "
-"uttrycket utvärderas. Det innebär att dess värde beräknas genom att utföra "
-"de angivna beräkningsstegen, som kan variera från enkel aritmetik till "
-"aggregerade uttryck."
+"Uttryck kan användas i olika sammanhang, till exempel för att filtrera "
+"objekt eller beräkna nya fältvärden. I båda fallen måste uttrycket "
+"utvärderas."
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:113
 msgid "Basic Expressions"
@@ -229,7 +227,7 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:139
 msgid "Expressions with features"
-msgstr "Uttryck med funktioner"
+msgstr "Uttryck med objekt"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:141
 msgid ""
@@ -248,8 +246,8 @@ msgid ""
 "The following example shows how to create a feature with a field called "
 "\"Column\" and how to add this feature to the expression context."
 msgstr ""
-"I följande exempel visas hur man skapar en funktion med ett fält som heter "
-"\"Column\" och hur man lägger till denna funktion i uttryckskontexten."
+"I följande exempel visas hur du skapar ett objekt med ett fält som heter "
+"”Column” och lägger till objektet i uttryckskontexten."
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:164
 msgid ""
@@ -269,7 +267,7 @@ msgid ""
 "that matches a predicate."
 msgstr ""
 "Följande exempel kan användas för att filtrera ett lager och returnera alla "
-"funktioner som matchar ett predikat."
+"objekt som matchar ett predikat."
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:264
 msgid "Handling expression errors"
