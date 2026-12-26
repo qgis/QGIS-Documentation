@@ -30,9 +30,9 @@ msgid ""
 "<translation_guidelines>`. This page is currently translated at |translation"
 " progress|."
 msgstr ""
-"Översättning är en gemenskapsinsats :ref:`du kan gå med i "
-"<translation_guidelines>`. Den här sidan är för närvarande översatt till "
-"|translation progress|."
+"Översättning är ett gemensamt arbete som du kan delta i :ref:`här "
+"<translation_guidelines>`. Den här sidan är till |translation progress| "
+"översatt."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:18
 msgid "Network analysis library"
@@ -43,8 +43,8 @@ msgid ""
 "The code snippets on this page need the following imports if you're outside "
 "the pyqgis console:"
 msgstr ""
-"Kodsnuttarna på den här sidan behöver följande import om du befinner dig "
-"utanför pyqgis-konsolen:"
+"Kodexemplen på den här sidan kräver följande importer om du arbetar utanför "
+"PyQGIS-konsolen:"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:34
 msgid "The network analysis library can be used to:"
@@ -54,7 +54,7 @@ msgstr "Biblioteket för nätverksanalys kan användas för att:"
 msgid ""
 "create mathematical graph from geographical data (polyline vector layers)"
 msgstr ""
-"skapa en matematisk graf från geografiska data (polylinje-vektorlager)"
+"skapa en matematisk graf från geografiska data (vektorlager med polylinjer)"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:37
 msgid ""
@@ -70,11 +70,11 @@ msgstr "Kortfattat kan ett typiskt användningsfall beskrivas som:"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:41
 msgid "create graph from geodata (usually polyline vector layer)"
-msgstr "skapa graf från geodata (vanligtvis polylinjevektorlager)"
+msgstr "skapa en graf från geodata (vanligen ett vektorlager med polylinjer)"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:42
 msgid "run graph analysis"
-msgstr "analys av körgrafer"
+msgstr "köra en grafanalys"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:43
 msgid "use analysis results (for example, visualize them)"
@@ -90,9 +90,8 @@ msgid ""
 "convert a vector layer into a graph. All further actions will use this "
 "graph, not the layer."
 msgstr ""
-"Det första du behöver göra --- är att förbereda indata, det vill säga att "
-"konvertera ett vektorlager till en graf. Alla ytterligare åtgärder kommer "
-"att använda denna graf, inte lagret."
+"Först behöver du förbereda indata genom att omvandla ett vektorlager till en"
+" graf. Alla fortsatta åtgärder använder grafen i stället för lagret."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:52
 msgid ""
@@ -101,10 +100,10 @@ msgid ""
 "several nodes have the same coordinates then they are the same graph vertex."
 " So two lines that have a common node become connected to each other."
 msgstr ""
-"Som källa kan vi använda valfritt polylinjevektorlager. Polylinjernas noder "
-"blir grafens hörn och deras segment blir grafens kanter. Om flera noder har "
-"samma koordinater motsvarar de samma grafhörn. Två linjer med en gemensam "
-"nod blir alltså förbundna med varandra."
+"Som källa kan vi använda valfritt vektorlager med polylinjer. Polylinjernas "
+"noder blir hörn i grafen och segmenten blir kanter. Noder med samma "
+"koordinater motsvarar samma hörn i grafen. Två linjer som delar en nod blir "
+"alltså förbundna."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:57
 msgid ""
@@ -113,19 +112,18 @@ msgid ""
 "point a match will be found --- the closest graph vertex or closest graph "
 "edge. In the latter case the edge will be split and a new vertex added."
 msgstr ""
-"Under skapandet av grafen är det dessutom möjligt att \"fixera\" (\"knyta\")"
-" ytterligare ett antal punkter till det ingående vektorlagret. För varje "
-"ytterligare punkt hittas en matchning --- den närmaste grafvertexen eller "
-"den närmaste grafkanten. I det senare fallet delas kanten och ett nytt "
-"vertex läggs till."
+"När grafen skapas kan du dessutom knyta valfritt antal ytterligare punkter "
+"till indatavektorlagret. För varje punkt hittas det närmaste hörnet eller "
+"den närmaste kanten i grafen. I det senare fallet delas kanten och ett nytt "
+"hörn läggs till."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:62
 msgid ""
 "Vector layer attributes and length of an edge can be used as the properties "
 "of an edge."
 msgstr ""
-"Vektorlagrets attribut och längden på en kant kan användas som egenskaper "
-"för en kant."
+"Vektorlagrets attribut och en kants längd kan användas som egenskaper för "
+"kanten."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:65
 msgid ""
@@ -180,17 +178,16 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:87
 msgid "It's time to dive into the process."
-msgstr "Det är dags att dyka in i processen."
+msgstr "Nu går vi vidare till själva arbetet."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:89
 msgid ""
 "First of all, to use this library we should import the analysis module:"
-msgstr ""
-"Först måste vi importera analysmodulen för att kunna använda biblioteket:"
+msgstr "För att använda biblioteket behöver vi först importera analysmodulen:"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:95
 msgid "Then some examples for creating a director:"
-msgstr "Här är sedan några exempel på hur du skapar en vägledare:"
+msgstr "Här är några exempel på hur du skapar en Director:"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:116
 msgid ""
@@ -200,45 +197,43 @@ msgid ""
 "direction). The call looks like this (find more details on the parameters at"
 " :class:`qgis.analysis.QgsVectorLayerDirector`):"
 msgstr ""
-"För att skapa en vägledare anger vi ett vektorlager som källa för "
-"grafstrukturen och information om tillåten färdriktning på varje vägsegment "
-"(enkelriktat eller dubbelriktat, i linjens riktning eller motsatt). Anropet "
-"ser ut så här. Mer information om parametrarna finns i "
+"För att skapa en Director behöver vi skicka med ett vektorlager som anger "
+"grafens struktur och tillåtna färdriktningar på varje vägsegment "
+"(enkelriktat eller dubbelriktat, framåt eller bakåt). Anropet ser ut så här."
+" Mer information om parametrarna finns i "
 ":class:`qgis.analysis.QgsVectorLayerDirector`:"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:133
 msgid ""
 "It is necessary then to create a strategy for calculating edge properties"
 msgstr ""
-"Det är då nödvändigt att skapa en strategi för att beräkna kantegenskaper"
+"Därefter behöver vi skapa en strategi för att beräkna kanternas egenskaper"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:145
 msgid "And tell the director about this strategy"
-msgstr "Och berätta för chefen om denna strategi"
+msgstr "Och ange strategin för Director"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:152
 msgid ""
 "Now we can use the builder, which will create the graph, using the "
 ":class:`QgsGraphBuilder <qgis.analysis.QgsGraphBuilder>` class constructor."
 msgstr ""
-"Nu kan vi använda konstruktorn för klassen :class:`QgsGraphBuilder "
-"<qgis.analysis.QgsGraphBuilder>` för att skapa grafen."
+"Nu kan vi använda byggaren för att skapa grafen med konstruktorn för klassen"
+" :class:`QgsGraphBuilder <qgis.analysis.QgsGraphBuilder>`."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:160
 msgid ""
 "Also we can define several points, which will be used in the analysis. For "
 "example:"
 msgstr ""
-"Vi kan också definiera flera punkter som ska användas i analysen, till "
-"exempel:"
+"Vi kan också ange flera punkter som ska användas i analysen. Till exempel:"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:168
 msgid ""
 "Now all is in place so we can build the graph and \"tie\" these points to "
 "it:"
 msgstr ""
-"Nu är allt på plats så att vi kan bygga grafen och ”knyta” punkterna till "
-"den:"
+"Nu är allt på plats så att vi kan bygga grafen och knyta punkterna till den:"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:174
 msgid ""
@@ -248,22 +243,21 @@ msgid ""
 msgstr ""
 "Det kan ta en stund att bygga grafen, beroende på antalet objekt i lagret "
 "och lagrets storlek. ``tiedPoints`` är en lista med koordinater för de "
-"”knutna” punkterna."
+"knutna punkterna."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:177
 msgid ""
 "When the build operation is finished we can get the graph and use it for the"
 " analysis:"
-msgstr ""
-"När konstruktionen är klar kan vi hämta grafen och använda den i analysen:"
+msgstr "När grafen har byggts kan vi hämta den och använda den i analysen:"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:183
 msgid "With the next code we can get the vertex indexes of our points:"
-msgstr "Med följande kod kan vi hämta indexen för våra punkters grafhörn:"
+msgstr "Med följande kod kan vi hämta hörnindexen för våra punkter:"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:192
 msgid "Graph analysis"
-msgstr "Grafisk analys"
+msgstr "Grafanalys"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:194
 msgid ""
@@ -272,8 +266,8 @@ msgid ""
 "network analysis library provides Dijkstra's algorithm."
 msgstr ""
 "Nätverksanalys används för att besvara två frågor. Vilka hörn är förbundna "
-"och hur hittar man en kortaste väg? För att lösa dessa problem "
-"tillhandahåller nätverksanalysbiblioteket Dijkstras algoritm."
+"och hur hittar man den kortaste vägen? För detta tillhandahåller biblioteket"
+" för nätverksanalys Dijkstras algoritm."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:198
 msgid ""
@@ -282,8 +276,8 @@ msgid ""
 "The results can be represented as a shortest path tree."
 msgstr ""
 "Dijkstras algoritm hittar den kortaste vägen från ett av grafens hörn till "
-"alla andra och värdena för optimeringsparametrarna. Resultaten kan visas som"
-" ett träd av kortaste vägar."
+"alla andra och beräknar värdena för optimeringsparametrarna. Resultatet kan "
+"representeras som ett kortaste vägträd."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:202
 msgid ""
@@ -295,19 +289,19 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:205
 msgid "only one vertex has no incoming edges — the root of the tree"
-msgstr "endast ett toppunkt har inga inkommande kanter - trädets rot"
+msgstr "Endast ett hörn saknar inkommande kanter. Det är trädets rot."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:206
 msgid "all other vertices have only one incoming edge"
-msgstr "alla andra hörn har bara en inkommande kant"
+msgstr "Alla andra hörn har exakt en inkommande kant."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:207
 msgid ""
 "if vertex B is reachable from vertex A, then the path from A to B is the "
 "single available path and it is optimal (shortest) on this graph"
 msgstr ""
-"om toppunkt B kan nås från toppunkt A, så är vägen från A till B den enda "
-"tillgängliga vägen och den är optimal (kortast) i denna graf"
+"Om hörn B kan nås från hörn A är vägen från A till B den enda tillgängliga "
+"vägen i grafen och den är optimal, det vill säga kortast."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:210
 msgid ""
@@ -334,23 +328,24 @@ msgid ""
 "<qgis.analysis.QgsGraph>`) and accepts three variables:"
 msgstr ""
 "Metoden :meth:`shortestTree() <qgis.analysis.QgsGraphAnalyzer.shortestTree>`"
-" är användbar när du vill gå igenom trädet av kortaste vägar. Den skapar "
+" är användbar när du vill gå igenom det kortaste vägträdet. Den skapar "
 "alltid ett nytt grafobjekt (:class:`QgsGraph <qgis.analysis.QgsGraph>`) och "
 "tar tre variabler:"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:222
 msgid "``source`` --- input graph"
-msgstr "``source`` --- ingångsgraf"
+msgstr "``source`` --- indatagraf"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:223
 msgid ""
 "``startVertexIdx`` --- index of the point on the tree (the root of the tree)"
-msgstr "``startVertexIdx`` --- index för punkten på trädet (trädets rot)"
+msgstr "``startVertexIdx`` --- index för punkten i trädet (trädets rot)"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:224
 msgid "``criterionNum`` --- number of edge property to use (started from 0)."
 msgstr ""
-"``criterionNum`` --- antal edge-egenskaper som ska användas (börjar från 0)."
+"``criterionNum`` --- index för den kantegenskap som ska användas (räknat "
+"från 0)."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:230
 msgid ""
@@ -395,9 +390,8 @@ msgid ""
 "Use this code only as an example, it creates a lot of :class:`QgsRubberBand "
 "<qgis.gui.QgsRubberBand>` objects and may be slow on large datasets."
 msgstr ""
-"Använd denna kod endast som ett exempel, den skapar många "
-":class:`QgsRubberBand <qgis.gui.QgsRubberBand>`-objekt och kan vara långsam "
-"på stora datamängder."
+"Använd koden enbart som exempel. Den skapar många :class:`QgsRubberBand "
+"<qgis.gui.QgsRubberBand>`-objekt och kan gå långsamt för stora datamängder."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:252
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:371
@@ -424,14 +418,12 @@ msgid ""
 "point B and start to walk through the tree from point B to point A. The "
 "whole algorithm can be written as:"
 msgstr ""
-"För att hitta den optimala vägen mellan två punkter används följande "
-"tillvägagångssätt. Båda punkterna (start A och slut B) är \"bundna\" till "
-"grafen när den byggs. Sedan använder vi metoden :meth:`shortestTree() "
-"<qgis.analysis.QgsGraphAnalyzer.shortestTree>` eller :meth:`dijkstra() "
-"<qgis.analysis.QgsGraphAnalyzer.dijkstra>` för att bygga trädet med den "
-"kortaste vägen med roten i startpunkten A. I samma träd hittar vi också "
-"slutpunkten B och börjar gå genom trädet från punkt B till punkt A. Hela "
-"algoritmen kan skrivas som:"
+"För att hitta den optimala vägen mellan två punkter knyter vi startpunkten A"
+" och slutpunkten B till grafen när den byggs. Med metoden "
+":meth:`shortestTree() <qgis.analysis.QgsGraphAnalyzer.shortestTree>` eller "
+":meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>` bygger vi sedan"
+" det kortaste vägträdet med A som rot. I trädet hittar vi B och följer "
+"kanterna tillbaka till A. Hela algoritmen kan skrivas så här:"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:360
 msgid ""
@@ -439,8 +431,8 @@ msgid ""
 " (vertices are listed in reversed order from end point to start point) that "
 "will be visited during traveling by this path."
 msgstr ""
-"Nu har vi vägen som en omvänd lista över hörn, från sluthörnet till "
-"starthörnet, som man passerar längs vägen."
+"Nu har vi vägen som en lista över hörnen i omvänd ordning, från slutpunkten "
+"till startpunkten."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:364
 msgid ""
@@ -450,11 +442,11 @@ msgid ""
 "<qgis.analysis.QgsGraphAnalyzer.shortestTree>` or :meth:`dijkstra() "
 "<qgis.analysis.QgsGraphAnalyzer.dijkstra>` method:"
 msgstr ""
-"Här är exempelkoden för QGIS Python-konsol som använder metoden "
+"Här är ett exempel för QGIS Python-konsol som använder metoden "
 ":meth:`shortestTree() <qgis.analysis.QgsGraphAnalyzer.shortestTree>` eller "
 ":meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>`. Du kan behöva "
-"läsa in och välja ett linjelager i lagerpanelen och ersätta koordinaterna i "
-"koden med dina egna:"
+"läsa in och välja ett linjelager i panelen :guilabel:`Layers` och ersätta "
+"koordinaterna med dina egna:"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:490
 msgid "Areas of availability"
@@ -466,9 +458,8 @@ msgid ""
 "are accessible from vertex A and the cost of the paths from A to these "
 "vertices are not greater that some value."
 msgstr ""
-"Tillgänglighetsområdet för hörn A är den delmängd av grafens hörn som kan "
-"nås från A och för vilka vägkostnaden från A inte överstiger ett visst "
-"värde."
+"Tillgänglighetsområdet för hörn A består av de hörn i grafen som kan nås "
+"från A till en kostnad som inte överstiger ett visst värde."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:496
 msgid ""
@@ -477,9 +468,8 @@ msgid ""
 "minutes? 15 minutes?\". Answers to these questions are fire station's areas "
 "of availability."
 msgstr ""
-"Detta kan tydliggöras med följande exempel: \"Det finns en brandstation. "
-"Vilka delar av staden kan en brandbil nå på 5 minuter? 10 minuter? 15 "
-"minuter?\". Svaren på dessa frågor är brandstationens "
+"Ett exempel är en brandstation. Vilka delar av staden kan en brandbil nå på "
+"5 minuter? På 10 minuter? På 15 minuter? Svaren anger brandstationens "
 "tillgänglighetsområden."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:500
@@ -491,12 +481,12 @@ msgid ""
 " cost[i] is less than or equal to a predefined value, then vertex i is "
 "inside the area of availability, otherwise it is outside."
 msgstr ""
-"För att hitta områden med tillgänglighet kan vi använda metoden "
+"För att hitta tillgänglighetsområdena kan vi använda metoden "
 ":meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>` i klassen "
-":class:`QgsGraphAnalyzer <qgis.analysis.QgsGraphAnalyzer>`. Det räcker att "
-"jämföra elementen i kostnadsarrayen med ett fördefinierat värde. Om cost[i] "
-"är mindre än eller lika med ett fördefinierat värde, ligger vertex i inom "
-"tillgänglighetsområdet, annars ligger det utanför."
+":class:`QgsGraphAnalyzer <qgis.analysis.QgsGraphAnalyzer>`. Jämför elementen"
+" i kostnadsarrayen med ett fördefinierat värde. Om cost[i] är mindre än "
+"eller lika med värdet ligger hörn i inom tillgänglighetsområdet, annars "
+"utanför."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:507
 msgid ""
@@ -507,10 +497,10 @@ msgid ""
 "path tree for which the source vertex of the edge is accessible and the "
 "target vertex of the edge is not."
 msgstr ""
-"Det är svårare att hitta tillgänglighetsområdets gränser. Den nedre gränsen "
-"utgörs av de hörn som fortfarande kan nås och den övre av de hörn som inte "
-"kan nås. Tillgänglighetsgränsen kan bestämmas utifrån de kanter i trädet av "
-"kortaste vägar vars starthörn kan nås men vars sluthörn inte kan nås."
+"Det är svårare att avgränsa tillgänglighetsområdet. Den nedre gränsen utgörs"
+" av hörn som fortfarande kan nås och den övre av hörn som inte kan nås. "
+"Gränsen kan bestämmas med de kanter i det kortaste vägträdet vars starthörn "
+"kan nås men vars sluthörn inte kan nås."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:515
 msgid "Here is an example:"
