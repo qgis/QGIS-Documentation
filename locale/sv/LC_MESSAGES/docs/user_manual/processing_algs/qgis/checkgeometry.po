@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-19 21:53+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +33,52 @@ msgstr ""
 "Översättning är en gemenskapsinsats :ref:`du kan gå med i "
 "<translation_guidelines>`. Den här sidan är för närvarande översatt till "
 "|translation progress|."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:4
+msgid "Check Geometry"
+msgstr "Kontrollera geometri"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:17
+msgid "Dangle-end lines"
+msgstr "Linjer med lösa ändar"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:18
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:146
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:275
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:397
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:521
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:654
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:782
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:907
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1035
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1166
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1295
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1407
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1519
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1656
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1794
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1952
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2066
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2208
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2382
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2518
+msgid "``Added in 3.42``"
+msgstr "``Tillagt i 3.42``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:20
+msgid ""
+"Detects dangle-end lines in line geometries and reports them as errors. A "
+"dangle-end line is a line feature that terminates at a vertex connected to "
+"only one segment, resulting in an endpoint without a proper connection."
+msgstr ""
+"Upptäcker linjer med lösa ändar i linjegeometrier och rapporterar dem som "
+"fel. En linje med en lös ände är ett linjeobjekt som slutar i en brytpunkt "
+"som bara är ansluten till ett segment, vilket innebär att ändpunkten saknar "
+"en korrekt anslutning."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:27
+msgid "Identifying dangle-end features (in red) and vertices (yellow)."
+msgstr "Identifiering av objekt med lösa ändar (röda) och brytpunkter (gula)."
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:30
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:159
@@ -389,6 +435,71 @@ msgstr "``INPUT``"
 msgid "[vector: line]"
 msgstr "[vektor: linje]"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:47
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:176
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:552
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:808
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:933
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1066
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1195
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1323
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1435
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1557
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1838
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1982
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2102
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2240
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2412
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2543
+msgid "Layer with the geometries to check."
+msgstr "Lagret med geometrierna som ska kontrolleras."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:48
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:177
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:298
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:423
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:553
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:684
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:809
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:934
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1067
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1196
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1324
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1436
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1558
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1695
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1839
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1983
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2103
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2241
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2413
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2544
+msgid "**Unique feature identifier**"
+msgstr "**Unik objektidentifierare**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:49
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:178
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:299
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:424
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:554
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:685
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:810
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:935
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1068
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1197
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1325
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1437
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1559
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1696
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1840
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1984
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2104
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2242
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2414
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2545
+msgid "``UNIQUE_ID``"
+msgstr "``UNIQUE_ID``"
+
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:50
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:179
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:300
@@ -411,6 +522,73 @@ msgstr "[vektor: linje]"
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2546
 msgid "[tablefield: any]"
 msgstr "[tabellfält: alla]"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:51
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:180
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:556
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:812
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:937
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1070
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1199
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1327
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1439
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1561
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1842
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1986
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2106
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2244
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2416
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2547
+msgid "Field storing unique values for feature identification."
+msgstr "Fält som lagrar unika värden för att identifiera objekt."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:52
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:110
+msgid "**Dangle-end errors**"
+msgstr "**Fel vid lösa ändar**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:53
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:111
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:182
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:240
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:303
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:363
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:428
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:487
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:562
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:620
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:689
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:747
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:814
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:872
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:943
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1001
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1072
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1130
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1206
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1264
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1333
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1378
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1445
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1490
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1563
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1621
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1700
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1758
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1859
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1917
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1993
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2038
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2115
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2173
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2283
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2348
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2424
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2483
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2549
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2608
+msgid "``ERRORS``"
+msgstr "``ERRORS``"
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:54
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:112
@@ -481,6 +659,21 @@ msgstr "[vektor: punkt]"
 msgid "Default: ``[Create temporary layer]``"
 msgstr "Standard: ``[Create temporary layer]``"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:57
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:307
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:432
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:693
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1076
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1567
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1704
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1997
+msgid ""
+"Specification of the output layer containing the errors location. :ref:`One "
+"of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med felens positioner. :ref:`Ett av "
+"<output_parameter_widget>`:"
+
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 #: ../../docs/user_manual/processing_algs/algs_include.rst:4
 msgid "Create Temporary Layer (``TEMPORARY_OUTPUT``)"
@@ -505,6 +698,11 @@ msgstr "Spara till databastabell…"
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "The file encoding can also be changed here."
 msgstr "Här kan du också ändra filkodningen."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:63
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:125
+msgid "**Dangle-end features**"
+msgstr "**Objekt med lösa ändar**"
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:65
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:194
@@ -584,6 +782,14 @@ msgstr "``OUTPUT``"
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2565
 msgid "Default: ``[Skip output]``"
 msgstr "Standard: ``[Skip output]``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:70
+msgid ""
+"Line layer containing the identified dangle-end line features. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Linjelager med de identifierade linjeobjekten med lösa ändar. :ref:`Ett av "
+"<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Skip Output"
@@ -704,6 +910,35 @@ msgstr "[numerisk: heltal]"
 msgid "Default: 8"
 msgstr "Standard: 8"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:94
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:223
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:346
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:470
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:603
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:730
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:855
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:984
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1113
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1247
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1361
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1473
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1604
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1741
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1900
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2021
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2156
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2323
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2466
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2591
+msgid ""
+"Numerical precision of geometric operations, given as an integer n, meaning "
+"that two vertices less than 10\\ :sup:`-n` apart (in map units) are "
+"considered to be merged."
+msgstr ""
+"Numerisk precision för geometriska operationer, angiven som ett heltal n. "
+"Två brytpunkter som ligger närmare varandra än 10\\ :sup:`-n` kartenheter "
+"betraktas då som sammanslagna."
+
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:99
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:228
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:351
@@ -726,6 +961,138 @@ msgstr "Standard: 8"
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2596
 msgid "Outputs"
 msgstr "Utgångar"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:113
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:242
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:365
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:489
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:622
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:749
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:874
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1132
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1266
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1380
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1492
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1623
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1760
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1919
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2040
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2175
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2350
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2485
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2610
+msgid ""
+"Output point layer representing the error locations and information. The "
+"output layer contains the following fields:"
+msgstr ""
+"Utdatans punktlager som visar felens positioner och information om dem. "
+"Lagret innehåller följande fält."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:116
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:245
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:368
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:492
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:625
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:752
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:877
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1006
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1135
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1269
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1383
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1495
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1626
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1763
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1922
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2043
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2178
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2353
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2488
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2613
+msgid "``gc_layerid``: the ID of the input layer."
+msgstr "``gc_layerid``: indatalagrets ID."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:117
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:246
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:369
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:493
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:626
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:753
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:878
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1007
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1136
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1270
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1384
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1496
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1627
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1764
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1923
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2044
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2179
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2354
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2489
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2614
+msgid "``gc_layername``: the name of the input layer."
+msgstr "``gc_layername``: indatalagrets namn."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:118
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part containing the "
+"dangle-end."
+msgstr ""
+"``gc_partidx``: index för den geometridel i objektet som innehåller den lösa"
+" änden."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:119
+msgid ""
+"``gc_ringidx``: the index of the feature's geometry ring containing the "
+"dangle-end."
+msgstr ""
+"``gc_ringidx``: index för den geometriring i objektet som innehåller den "
+"lösa änden."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:120
+msgid ""
+"``gc_vertidx``: the vertex index of the dangle-end in the feature's geometry"
+" ring."
+msgstr ""
+"``gc_vertidx``: index för den lösa ändens brytpunkt i objektets "
+"geometriring."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:121
+msgid "``gc_errorx``: the x coordinate of the dangle-end."
+msgstr "``gc_errorx``: den lösa ändens x-koordinat."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:122
+msgid "``gc_errory``: the y coordinate of the dangle-end."
+msgstr "``gc_errory``: den lösa ändens y-koordinat."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:123
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:252
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:499
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:759
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1142
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1390
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1502
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1633
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1770
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2620
+msgid "``gc_error``"
+msgstr "``gc_error``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:124
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature with the dangle-end."
+msgstr "Fältet ``UNIQUE_ID``: unikt ID för indataobjektet med den lösa änden."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:128
+msgid ""
+"Output line layer containing the input dangle-end features. If no dangle-end"
+" features are found, the output layer will be empty. Available fields are "
+"the same as in the ``ERRORS`` output."
+msgstr ""
+"Utdatans linjelager med indataobjekten som har lösa ändar. Om inga sådana "
+"objekt hittas blir utdatalagret tomt. De tillgängliga fälten är desamma som "
+"i utdatalagret ``ERRORS``."
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:133
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:262
@@ -750,6 +1117,10 @@ msgstr "Utgångar"
 msgid "Python code"
 msgstr "Python-kod"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:135
+msgid "**Algorithm ID**: ``native:checkgeometrydangle``"
+msgstr "**Algoritm-ID**: ``native:checkgeometrydangle``"
+
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid ""
 "The *algorithm id* is displayed when you hover over the algorithm in the "
@@ -761,6 +1132,32 @@ msgstr ""
 " Processing Toolbox. I *parameter dictionary* finns parameternamn och "
 "värden. Se :ref:`processing_console` för information om hur du kör "
 "bearbetningsalgoritmer från Python-konsolen."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:145
+msgid "Degenerate polygons"
+msgstr "Degenererade polygoner"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:148
+msgid ""
+"Checks the polygons with less than 3 points, which are degenerate polygons. "
+"Degenerate polygons are errors."
+msgstr ""
+"Kontrollerar om polygoner har färre än 3 punkter. Sådana polygoner är "
+"degenererade och betraktas som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:153
+msgid ""
+"This algorithm detects invalid polygon geometries (degenerate polygons). To "
+"ensure these invalid features are not filtered out before processing, open "
+"|options|:sup:`Advanced options` next to the :guilabel:`Input layer` and set"
+" :guilabel:`Invalid feature filtering` to ``Do not Filter (Better "
+"Performance)``."
+msgstr ""
+"Algoritmen upptäcker ogiltiga polygongeometrier (degenererade polygoner). "
+"För att dessa objekt inte ska filtreras bort före bearbetningen öppnar du "
+"|options|:sup:`Advanced options` bredvid :guilabel:`Input layer` och ställer"
+" in :guilabel:`Invalid feature filtering` på ``Do not Filter (Better "
+"Performance)``."
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2644
 msgid "options"
@@ -791,11 +1188,130 @@ msgstr "options"
 msgid "[vector: polygon]"
 msgstr "[vektor: polygon]"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:181
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:239
+msgid "**Degenerate polygons errors**"
+msgstr "**Felaktiga degenererade polygoner**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:186
+msgid ""
+"Specification of the output layer containing the centroid of the degenerate "
+"polygons. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med de degenererade polygonernas centroider. "
+":ref:`Ett av <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:192
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:254
+msgid "**Degenerate polygons features**"
+msgstr "**Degenererade polygonobjekt**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:199
+msgid ""
+"Specification of the output layer containing the degenerate polygons. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med de degenererade polygonerna. :ref:`Ett av "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:247
+msgid ""
+"``gc_partidx``: the index of the geometry part of the degenerate polygon."
+msgstr "``gc_partidx``: index för den degenererade polygonens geometridel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:248
+msgid "``gc_ringidx``: the index of the ring of the degenerate polygon."
+msgstr "``gc_ringidx``: index för den degenererade polygonens ring."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:249
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:372
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:629
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:756
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:881
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1010
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1139
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1387
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1499
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1767
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1926
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2182
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2357
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2617
+msgid "``gc_vertidx``"
+msgstr "``gc_vertidx``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:250
+msgid ""
+"``gc_errorx``: the x coordinate of the centroid of the degenerate polygon"
+msgstr ""
+"``gc_errorx``: x-koordinaten för den degenererade polygonens centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:251
+msgid ""
+"``gc_errory``: the y coordinate of the centroid of the degenerate polygon"
+msgstr ""
+"``gc_errory``: y-koordinaten för den degenererade polygonens centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:253
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is degenerate."
+msgstr "Fältet ``UNIQUE_ID``: unikt ID för det degenererade indataobjektet."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:257
+msgid ""
+"Output polygon layer with features containing the degenerate polygons. If no"
+" degenerate polygon features are found, the output layer will be empty. "
+"Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Utdatans polygonlager med de degenererade polygonerna. Om inga sådana "
+"polygoner hittas blir utdatalagret tomt. De tillgängliga fälten är desamma "
+"som i utdatalagret ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:264
+msgid "**Algorithm ID**: ``native:checkgeometrydegeneratepolygon``"
+msgstr "**Algoritm-ID**: ``native:checkgeometrydegeneratepolygon``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:274
+msgid "Duplicated geometries"
+msgstr "Duplicerade geometrier"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:277
+msgid ""
+"Checks for duplicated geometries in a vector layer, and reports them as "
+"errors."
+msgstr ""
+"Kontrollerar om det finns duplicerade geometrier i ett vektorlager och "
+"rapporterar dem som fel."
+
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:296
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:551
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2542
 msgid "[vector: geometry]"
 msgstr "[vektor: geometri]"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:297
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:422
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:683
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1694
+msgid "Layer with the geometries to check"
+msgstr "Lagret med geometrierna som ska kontrolleras"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:301
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:426
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:687
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1698
+msgid "Field storing unique values for feature identification"
+msgstr "Fält som lagrar unika värden för att identifiera objekt"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:302
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:362
+msgid "**Duplicate geometries errors**"
+msgstr "**Fel vid duplicerade geometrier**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:313
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:377
+msgid "**Duplicate geometries**"
+msgstr "**Duplicerade geometrier**"
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:317
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:379
@@ -811,6 +1327,93 @@ msgstr "[vektor: geometri]"
 msgid "[vector: same as input]"
 msgstr "[vektor: samma som indata]"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:320
+msgid ""
+"Specification of the output layer containing the geometries that were found "
+"to be duplicated. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med de geometrier som visade sig vara "
+"duplicerade. :ref:`Ett av <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:370
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:627
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1137
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1385
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1497
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1924
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2180
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2355
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2615
+msgid "``gc_partidx``"
+msgstr "``gc_partidx``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:371
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:628
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:880
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1009
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1138
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1386
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1498
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1925
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2181
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2356
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2616
+msgid "``gc_ringidx``"
+msgstr "``gc_ringidx``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:373
+msgid ""
+"``gc_errorx``: the x coordinate of the centroid of the duplicate geometry."
+msgstr "``gc_errorx``: x-koordinaten för den duplicerade geometrins centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:374
+msgid ""
+"``gc_errory``: the y coordinate of the centroid of the duplicate geometry."
+msgstr "``gc_errory``: y-koordinaten för den duplicerade geometrins centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:375
+msgid ""
+"``gc_error``: the indices of the duplicate geometry (all except the highest "
+"index)."
+msgstr ""
+"``gc_error``: indexen för den duplicerade geometrin (alla utom det högsta "
+"indexet)."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:376
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is a duplicate."
+msgstr "Fältet ``UNIQUE_ID``: unikt ID för det duplicerade indataobjektet."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:380
+msgid ""
+"Output layer containing the geometries that were found to be duplicated. "
+"Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Utdatalager med de geometrier som visade sig vara duplicerade. De "
+"tillgängliga fälten är desamma som i utdatalagret ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:386
+msgid "**Algorithm ID**: ``native:checkgeometryduplicate``"
+msgstr "**Algoritm-ID**: ``native:checkgeometryduplicate``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:396
+msgid "Duplicated vertices"
+msgstr "Duplicerade brytpunkter"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:399
+msgid ""
+"Checks for duplicated vertices in line or polygon geometries, and reports "
+"them as errors."
+msgstr ""
+"Kontrollerar om det finns duplicerade brytpunkter i linje- eller "
+"polygongeometrier och rapporterar dem som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:402
+msgid ""
+":ref:`qgisfixgeometryduplicatenodes`, :ref:`qgisremoveduplicatevertices`"
+msgstr ""
+":ref:`qgisfixgeometryduplicatenodes`, :ref:`qgisremoveduplicatevertices`"
+
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:421
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:940
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1556
@@ -821,10 +1424,539 @@ msgstr "[vektor: samma som indata]"
 msgid "[vector: line, polygon]"
 msgstr "[vektor: linje, polygon]"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:427
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:486
+msgid "**Duplicated vertices errors**"
+msgstr "**Fel vid duplicerade brytpunkter**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:438
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:501
+msgid "**Duplicated vertices features**"
+msgstr "**Objekt med duplicerade brytpunkter**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:445
+msgid ""
+"Specification of the output layer containing the features with duplicated "
+"vertices. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med objekten som har duplicerade brytpunkter. "
+":ref:`Ett av <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:494
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part containing the "
+"duplicate vertex."
+msgstr ""
+"``gc_partidx``: index för den geometridel i objektet som innehåller den "
+"duplicerade brytpunkten."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:495
+msgid ""
+"``gc_ringidx``: the index of the feature's geometry ring containing the "
+"duplicate vertex."
+msgstr ""
+"``gc_ringidx``: index för den geometriring i objektet som innehåller den "
+"duplicerade brytpunkten."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:496
+msgid ""
+"``gc_vertidx``: the index of the duplicate vertex in the feature's geometry "
+"ring."
+msgstr ""
+"``gc_vertidx``: index för den duplicerade brytpunkten i objektets "
+"geometriring."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:497
+msgid "``gc_errorx``: the x coordinate of the duplicate vertex."
+msgstr "``gc_errorx``: den duplicerade brytpunktens x-koordinat."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:498
+msgid "``gc_errory``: the y coordinate of the duplicate vertex."
+msgstr "``gc_errory``: den duplicerade brytpunktens y-koordinat."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:500
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that has duplicate "
+"vertices."
+msgstr ""
+"Fältet ``UNIQUE_ID``: unikt ID för indataobjektet som har duplicerade "
+"brytpunkter."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:504
+msgid ""
+"Output layer containing the features with duplicated vertices. Available "
+"fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Utdatalager med objekten som har duplicerade brytpunkter. De tillgängliga "
+"fälten är desamma som i utdatalagret ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:510
+msgid "**Algorithm ID**: ``native:checkgeometryduplicatenodes``"
+msgstr "**Algoritm-ID**: ``native:checkgeometryduplicatenodes``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:520
+msgid "Features inside polygon"
+msgstr "Objekt inuti en polygon"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:523
+msgid ""
+"Checks the input geometries contained in the polygons from the polygon "
+"layers list. A polygon layer can be checked against itself. Any contained "
+"features are reported as errors."
+msgstr ""
+"Kontrollerar vilka indatageometrier som ligger inuti polygonerna i listan "
+"över polygonlager. Ett polygonlager kan kontrolleras mot sig självt. Alla "
+"objekt som ligger inuti rapporteras som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:530
+msgid "Reporting errors on features inside a polygon."
+msgstr "Rapporterar fel för objekt inuti en polygon."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:532
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2392
+msgid ":ref:`qgisfixgeometrydeletefeatures`"
+msgstr ":ref:`qgisfixgeometrydeletefeatures`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:557
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1440
+msgid "**Polygon layers**"
+msgstr "**Polygonlager**"
+
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:558
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1441
 msgid "``POLYGONS``"
 msgstr "``POLYGONS``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:559
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1442
+msgid "[vector: polygon][list]"
+msgstr "[vector: polygon][list]"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:560
+msgid "List of polygon layers to check against."
+msgstr "Lista över polygonlager att kontrollera mot."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:561
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:619
+msgid "**Errors from contained features**"
+msgstr "**Fel från inneslutna objekt**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:566
+msgid ""
+"Point layer representing the contained features. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Punktlager som representerar de inneslutna objekten. :ref:`Ett av "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:572
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:634
+msgid "**Contained features**"
+msgstr "**Inneslutna objekt**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:579
+msgid ""
+"Specification of the output layer containing features within the checked "
+"polygons. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med objekten inuti de kontrollerade "
+"polygonerna. :ref:`Ett av <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:630
+msgid ""
+"``gc_errorx``: the x coordinate of the centroid of the contained feature."
+msgstr "``gc_errorx``: x-koordinaten för det inneslutna objektets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:631
+msgid ""
+"``gc_errory``: the y coordinate of the centroid of the contained feature."
+msgstr "``gc_errory``: y-koordinaten för det inneslutna objektets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:632
+msgid ""
+"``gc_error``: the layer name and feature ID of a polygon that contains the "
+"feature."
+msgstr ""
+"``gc_error``: lagernamnet och objekt-ID:t för en polygon som innehåller "
+"objektet."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:633
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is contained "
+"within another."
+msgstr ""
+"Fältet ``UNIQUE_ID``: unikt ID för indataobjektet som ligger inuti ett annat"
+" objekt."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:637
+msgid ""
+"Output layer containing features within the checked polygons. Available "
+"fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Utdatalager med objekt inuti de kontrollerade polygonerna. De tillgängliga "
+"fälten är desamma som i utdatalagret ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:643
+msgid "**Algorithm ID**: ``native:checkgeometrycontained``"
+msgstr "**Algoritm-ID**: ``native:checkgeometrycontained``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:653
+msgid "Holes"
+msgstr "Hål"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:656
+msgid "Detects holes in polygon geometries and reports them as errors."
+msgstr "Identifierar hål i polygongeometrier och rapporterar dem som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:661
+msgid "Reporting errors for holes on a polygon feature."
+msgstr "Rapporterar fel för hål i ett polygonobjekt."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:663
+msgid ":ref:`qgisfixgeometryhole`"
+msgstr ":ref:`qgisfixgeometryhole`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:688
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:746
+msgid "**Holes errors**"
+msgstr "**Hålfel**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:699
+msgid "**Polygons with holes**"
+msgstr "**Polygoner med hål**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:706
+msgid ""
+"Polygon layer with the features containing holes. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Polygonlager med objekten som innehåller hål. :ref:`Ett av "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:754
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part containing the "
+"hole."
+msgstr ""
+"``gc_partidx``: index för den geometridel i objektet som innehåller hålet."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:755
+msgid ""
+"``gc_ringidx``: the index of the feature's geometry ring containing the "
+"hole."
+msgstr ""
+"``gc_ringidx``: index för den geometriring i objektet som innehåller hålet."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:757
+msgid "``gc_errorx``: the x coordinate of the centroid of the hole."
+msgstr "``gc_errorx``: x-koordinaten för hålets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:758
+msgid "``gc_errory``: the y coordinate of the centroid of the hole."
+msgstr "``gc_errory``: y-koordinaten för hålets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:760
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that has a hole."
+msgstr "Fältet ``UNIQUE_ID``: unikt ID för indataobjektet som har ett hål."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:761
+msgid "**Polygon with holes**"
+msgstr "**Polygon med hål**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:764
+msgid ""
+"Output polygon layer with features containing holes. If no holes are found, "
+"the output layer will be empty. Available fields are the same as in the "
+"``ERRORS`` output."
+msgstr ""
+"Utdatans polygonlager med objekt som innehåller hål. Om inga hål hittas blir"
+" utdatalagret tomt. De tillgängliga fälten är desamma som i utdatalagret "
+"``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:771
+msgid "**Algorithm ID**: ``native:checkgeometryhole``"
+msgstr "**Algoritm-ID**: ``native:checkgeometryhole``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:781
+msgid "Lines intersecting each other"
+msgstr "Linjer som skär varandra"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:784
+msgid ""
+"Checks intersections between line geometries within a layer. Intersections "
+"between two different lines are errors."
+msgstr ""
+"Kontrollerar skärningar mellan linjegeometrier inom ett lager. Skärningar "
+"mellan två olika linjer räknas som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:787
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:912
+msgid ""
+":ref:`qgislineintersections`, :ref:`qgisintersection`, "
+":ref:`qgischeckgeometryselfintersection`"
+msgstr ""
+":ref:`qgislineintersections`, :ref:`qgisintersection`, "
+":ref:`qgischeckgeometryselfintersection`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:813
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:871
+msgid "**Intersection errors**"
+msgstr "**Skärningsfel**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:818
+msgid ""
+"Specification of the output layer containing the intersections location. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med skärningspunkternas lägen. :ref:`Ett av "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:824
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:886
+msgid "**Intersecting feature**"
+msgstr "**Skärande objekt**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:831
+msgid ""
+"Specification of the output layer for features intersecting each other. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret för objekt som skär varandra. :ref:`Ett av "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:879
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1008
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part where the "
+"intersection occurs."
+msgstr ""
+"``gc_partidx``: index för den geometridel i objektet där skärningen sker."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:882
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1011
+msgid "``gc_errorx``: the x coordinate of the intersection point."
+msgstr "``gc_errorx``: skärningspunktens x-koordinat."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:883
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1012
+msgid "``gc_errory``: the y coordinate of the intersection point."
+msgstr "``gc_errory``: skärningspunktens y-koordinat."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:884
+msgid "``UNIQUE_ID`` field: the unique ID of an intersecting input feature."
+msgstr "Fältet ``UNIQUE_ID``: unikt ID för ett skärande indataobjekt."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:885
+msgid ""
+"``gc_error``: the layer name and index of the other intersecting feature."
+msgstr "``gc_error``: lagernamnet och index för det andra objektet som skär."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:889
+msgid ""
+"Output layer containing, for each identified intersection, the feature (with"
+" same ``UNIQUE_ID`` value) it belongs to. If no intersections are found, the"
+" output layer will be empty. Available fields are the same as in the "
+"``ERRORS`` output."
+msgstr ""
+"Utdatalager som för varje identifierad skärning innehåller det objekt (med "
+"samma värde i ``UNIQUE_ID``) som skärningen tillhör. Om inga skärningar "
+"hittas blir utdatalagret tomt. De tillgängliga fälten är desamma som i "
+"utdatalagret ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:896
+msgid "**Algorithm ID**: ``native:checkgeometrylineintersection``"
+msgstr "**Algoritm-ID**: ``native:checkgeometrylineintersection``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:906
+msgid "Lines intersecting other layer"
+msgstr "Linjer som skär ett annat lager"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:909
+msgid ""
+"Checks if the input line layer features intersect with the check layer "
+"features. An input feature that intersects with a check layer feature is an "
+"error."
+msgstr ""
+"Kontrollerar om objekten i indatalagret med linjer skär objekten i "
+"kontrollagret. Ett indataobjekt som skär ett objekt i kontrollagret räknas "
+"som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:938
+msgid "**Check layer**"
+msgstr "**Kontrollager**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:939
+msgid "``CHECK_LAYER``"
+msgstr "``CHECK_LAYER``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:941
+msgid "Layer with the geometries to check against."
+msgstr "Lager med geometrierna att kontrollera mot."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:942
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1000
+msgid "**Line intersecting other layer errors**"
+msgstr "**Fel där linjer skär ett annat lager**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:947
+msgid ""
+"Specification of the output point layer containing the locations of "
+"intersection errors. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatans punktlager med skärningsfelens lägen. :ref:`Ett av"
+" <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:953
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1015
+msgid "**Line intersecting other layer features**"
+msgstr "**Linjeobjekt som skär ett annat lager**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:957
+msgid "[line]"
+msgstr "[line]"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:960
+msgid ""
+"Line layer with the input features that intersect features in the check "
+"layer. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Linjelager med indataobjekten som skär objekt i kontrollagret. :ref:`Ett av "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1003
+msgid ""
+"Output point layer representing the error location and information. The "
+"output layer contains the following fields:"
+msgstr ""
+"Utdatans punktlager som visar felens lägen och information om dem. "
+"Utdatalagret innehåller följande fält:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1013
+msgid "``UNIQUE_ID`` field: the unique ID of the intersecting input feature."
+msgstr "Fältet ``UNIQUE_ID``: unikt ID för det skärande indataobjektet."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1014
+msgid ""
+"``gc_error``: the index of the check layer where the intersection occurs."
+msgstr "``gc_error``: index för det kontrollager där skärningen sker."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1018
+msgid ""
+"Output layer containing, for each identified intersection, the input feature"
+" it belongs to. If no intersections are found, the output layer will be "
+"empty. Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Utdatalager som för varje identifierad skärning innehåller det indataobjekt "
+"som skärningen tillhör. Om inga skärningar hittas blir utdatalagret tomt. De"
+" tillgängliga fälten är desamma som i utdatalagret ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1025
+msgid "**Algorithm ID**: ``native:checkgeometrylinelayerintersection``"
+msgstr "**Algoritm-ID**: ``native:checkgeometrylinelayerintersection``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1034
+msgid "Missing vertices along borders"
+msgstr "Brytpunkter som saknas längs gränser"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1037
+msgid ""
+"Checks for missing vertices along polygon borders. To be topologically "
+"correct, a vertex at the junction of two polygons must be present on both "
+"polygons. Missing vertices are errors."
+msgstr ""
+"Kontrollerar om brytpunkter saknas längs polygonernas gränser. För att "
+"geometrin ska vara topologiskt korrekt måste en brytpunkt i mötet mellan två"
+" polygoner finnas i båda polygonerna. Brytpunkter som saknas räknas som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1044
+msgid "Reporting errors for missing vertices on polygon features."
+msgstr "Rapporterar fel för brytpunkter som saknas i polygonobjekt."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1046
+msgid ":ref:`qgisfixgeometrymissingvertex`"
+msgstr ":ref:`qgisfixgeometrymissingvertex`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1071
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1129
+msgid "**Missing vertices errors**"
+msgstr "**Fel vid saknade brytpunkter**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1082
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1144
+msgid "**Missing vertices features**"
+msgstr "**Objekt med saknade brytpunkter**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1089
+msgid ""
+"Polygon layer with the features whose vertices are missing. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Polygonlager med de objekt som saknar brytpunkter. :ref:`Ett av "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1140
+msgid "``gc_errorx``: the x coordinate of the missing vertex."
+msgstr "``gc_errorx``: x-koordinaten för den saknade brytpunkten."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1141
+msgid "``gc_errory``: the y coordinate of the missing vertex."
+msgstr "``gc_errory``: y-koordinaten för den saknade brytpunkten."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1143
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that has a missing "
+"vertex."
+msgstr ""
+"Fältet ``UNIQUE_ID``: unikt ID för indataobjektet som saknar en brytpunkt."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1147
+msgid ""
+"Output polygon layer with features whose vertices are missing. There will be"
+" as many (duplicate) features as there are missing vertices in each "
+"geometry. If no vertices are missing, the output layer will be empty. "
+"Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Utdatans polygonlager med objekt som saknar brytpunkter. För varje geometri "
+"finns lika många (duplicerade) objekt som det finns saknade brytpunkter. Om "
+"inga brytpunkter saknas blir utdatalagret tomt. De tillgängliga fälten är "
+"desamma som i utdatalagret ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1155
+msgid "**Algorithm ID**: ``native:checkgeometrymissingvertex``"
+msgstr "**Algoritm-ID**: ``native:checkgeometrymissingvertex``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1165
+msgid "Overlaps"
+msgstr "Överlappningar"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1168
+msgid ""
+"Calculates overlapping areas in polygon geometries, and reports areas "
+"smaller than a given minimum as errors."
+msgstr ""
+"Beräknar överlappande ytor i polygongeometrier och rapporterar ytor som är "
+"mindre än ett angivet minimivärde som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1173
+msgid ""
+"Hashed polygons indicate overlapping areas smaller than the specified "
+"minimum."
+msgstr ""
+"Skrafferade polygoner visar överlappande ytor som är mindre än det angivna "
+"minimivärdet."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1175
+msgid ":ref:`qgisfixgeometryoverlap`, :ref:`qgiscoveragevalidate`"
+msgstr ":ref:`qgisfixgeometryoverlap`, :ref:`qgiscoveragevalidate`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1200
+msgid "**Minimum overlap area**"
+msgstr "**Minsta överlappningsyta**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1201
+msgid "``MIN_OVERLAP_AREA``"
+msgstr "``MIN_OVERLAP_AREA``"
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1202
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1845
@@ -837,14 +1969,485 @@ msgstr "``POLYGONS``"
 msgid "[numeric: double]"
 msgstr "[numerisk: dubbel]"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1203
+msgid ""
+"Minimum area of the overlap to be reported as an error. If set to 0, all "
+"overlaps are reported."
+msgstr ""
+"Minsta överlappningsyta som ska rapporteras som fel. Om värdet är 0 "
+"rapporteras alla överlappningar."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1205
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1263
+msgid "**Overlap errors**"
+msgstr "**Överlappningsfel**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1210
+msgid ""
+"Specification of the output layer containing centroid points of the "
+"overlapping areas. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med centroidpunkter för de överlappande "
+"ytorna. :ref:`Ett av <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1216
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1276
+msgid "**Overlap features**"
+msgstr "**Överlappande objekt**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1223
+msgid ""
+"Specification of the output layer for features containing overlaps. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret för objekt som innehåller överlappningar. "
+":ref:`Ett av <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1271
+msgid ""
+"``gc_errorx``: the x coordinate of the centroid of the overlapping area."
+msgstr "``gc_errorx``: x-koordinaten för det överlappande områdets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1272
+msgid ""
+"``gc_errory``: the y coordinate of the centroid of the overlapping area."
+msgstr "``gc_errory``: y-koordinaten för det överlappande områdets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1273
+msgid "``gc_error``: the area of the overlapping geometry."
+msgstr "``gc_error``: den överlappande geometrins area."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1274
+msgid "``UNIQUE_ID`` field: the unique ID of an overlapped input feature."
+msgstr "Fältet ``UNIQUE_ID``: unikt ID för ett indataobjekt som överlappas."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1275
+#, python-brace-format
+msgid ""
+"``gc_overlap_feature_{unique_id}``: the ``UNIQUE_ID`` field value for the "
+"other overlapping feature."
+msgstr ""
+"``gc_overlap_feature_{unique_id}``: värdet i fältet ``UNIQUE_ID`` för det "
+"andra överlappande objektet."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1279
+msgid ""
+"Output layer containing the overlapping areas. Available fields are the same"
+" as in the ``ERRORS`` output."
+msgstr ""
+"Utdatalager med de överlappande ytorna. De tillgängliga fälten är desamma "
+"som i utdatalagret ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1285
+msgid "**Algorithm ID**: ``native:checkgeometryoverlap``"
+msgstr "**Algoritm-ID**: ``native:checkgeometryoverlap``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1294
+msgid "Points outside lines"
+msgstr "Punkter utanför linjer"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1297
+msgid ""
+"Checks if the points in the input layer are covered by a line in the "
+"selected line layers. A point not covered by a line is an error."
+msgstr ""
+"Kontrollerar om punkterna i indatalagret täcks av en linje i de valda "
+"linjelagren. En punkt som inte täcks av någon linje räknas som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1303
+msgid "Reporting errors on points not covered by a line."
+msgstr "Rapporterar fel för punkter som inte täcks av någon linje."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1328
+msgid "**Line layers**"
+msgstr "**Linjelager**"
+
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1329
 msgid "``LINES``"
 msgstr "``LINES``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1330
+msgid "[vector: line][list]"
+msgstr "[vector: line][list]"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1331
+msgid "Layer(s) with the lines to check against."
+msgstr "Lager med linjerna att kontrollera mot."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1332
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1377
+msgid "**Points not covered by a line**"
+msgstr "**Punkter som inte täcks av en linje**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1337
+msgid ""
+"Specification of the output layer containing points not covered by a line. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med punkter som inte täcks av någon linje. "
+":ref:`Ett av <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1388
+msgid "``gc_errorx``: the x coordinate of point outside the lines."
+msgstr ""
+"``gc_errorx``: x-koordinaten för den punkt som ligger utanför linjerna."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1389
+msgid "``gc_errory``: the y coordinate of point outside the lines."
+msgstr ""
+"``gc_errory``: y-koordinaten för den punkt som ligger utanför linjerna."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1391
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is outside the "
+"lines."
+msgstr "Fältet ``UNIQUE_ID``: unikt ID för indataobjektet utanför linjerna."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1396
+msgid "**Algorithm ID**: ``native:checkgeometrypointcoveredbyline``"
+msgstr "**Algoritm-ID**: ``native:checkgeometrypointcoveredbyline``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1406
+msgid "Points outside polygons"
+msgstr "Punkter utanför polygoner"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1409
+msgid ""
+"Checks if points from the input layer are in polygons from the selected "
+"polygon layers. Points that are not fully inside polygons are errors."
+msgstr ""
+"Kontrollerar om punkterna från indatalagret ligger i polygoner från de valda"
+" polygonlagren. Punkter som inte ligger helt inuti polygonerna räknas som "
+"fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1415
+msgid "Reporting errors on points outside polygons."
+msgstr "Rapporterar fel för punkter utanför polygoner."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1443
+msgid "Layer(s) with the polygons to check against."
+msgstr "Lager med polygonerna att kontrollera mot."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1444
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1489
+msgid "**Points outside polygons errors**"
+msgstr "**Fel för punkter utanför polygoner**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1449
+msgid ""
+"Specification of the output layer containing points outside the polygons. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med punkter utanför polygonerna. :ref:`Ett av "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1500
+msgid "``gc_errorx``: the x coordinate of point outside the polygons."
+msgstr "``gc_errorx``: x-koordinaten för punkten utanför polygonerna."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1501
+msgid "``gc_errory``: the y coordinate of point outside the polygons."
+msgstr "``gc_errory``: y-koordinaten för punkten utanför polygonerna."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1503
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is outside the "
+"polygons."
+msgstr ""
+"Fältet ``UNIQUE_ID``: unikt ID för indataobjektet utanför polygonerna."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1508
+msgid "**Algorithm ID**: ``native:checkgeometrypointinpolygon``"
+msgstr "**Algoritm-ID**: ``native:checkgeometrypointinpolygon``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1518
+msgid "Self-contacts"
+msgstr "Självkontakter"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1521
+msgid ""
+"Checks if the geometry has self contact points (in line or polygon), i.e., a"
+" vertex that touches more than two segments of the same ring. Self contacts "
+"are errors."
+msgstr ""
+"Kontrollerar om geometrin har självkontaktpunkter (i en linje eller "
+"polygon), det vill säga brytpunkter som vidrör fler än två segment i samma "
+"ring. Självkontakter räknas som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1527
+msgid ""
+"This algorithm detects invalid polygon geometries (self-contacts). To ensure"
+" these invalid features are not filtered out before processing, open "
+"|options|:sup:`Advanced options` next to the :guilabel:`Input layer` and set"
+" :guilabel:`Invalid feature filtering` to ``Do not Filter (Better "
+"Performance)``."
+msgstr ""
+"Den här algoritmen identifierar ogiltiga polygongeometrier (självkontakter)."
+" För att dessa ogiltiga objekt inte ska filtreras bort före bearbetningen "
+"öppnar du |options|:sup:`Advanced options` bredvid :guilabel:`Input layer` "
+"och ställer in :guilabel:`Invalid feature filtering` på ``Do not Filter "
+"(Better Performance)``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1535
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1672
+msgid "Self-intersection vs self-contact."
+msgstr "Självskärning jämfört med självkontakt."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1537
+msgid ":ref:`qgischeckgeometryselfintersection`"
+msgstr ":ref:`qgischeckgeometryselfintersection`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1562
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1620
+msgid "**Self contact error points**"
+msgstr "**Felpunkter vid självkontakt**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1573
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1635
+msgid "**Self contact features**"
+msgstr "**Objekt med självkontakt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1577
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1714
 msgid "[same as input]"
 msgstr "[samma som inmatning]"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1580
+msgid ""
+"Line or polygon layer containing self-contact features. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Linje- eller polygonlager med objekt som har självkontakt. :ref:`Ett av "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1628
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part where the self-"
+"contact occurs."
+msgstr ""
+"``gc_partidx``: index för den geometridel i objektet där självkontakten "
+"sker."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1629
+msgid "``gc_ringidx``: the index of the ring where the self-contact occurs."
+msgstr "``gc_ringidx``: index för den ring där självkontakten sker."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1630
+msgid "``gc_vertidx``: the index of the vertex where the self-contact occurs."
+msgstr "``gc_vertidx``: index för den brytpunkt där självkontakten sker."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1631
+msgid "``gc_errorx``: the x coordinate of the self-contact."
+msgstr "``gc_errorx``: självkontaktens x-koordinat."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1632
+msgid "``gc_errory``: the y coordinate of the self-contact."
+msgstr "``gc_errory``: självkontaktens y-koordinat."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1634
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the self-contacting input feature."
+msgstr "Fältet ``UNIQUE_ID``: unikt ID för indataobjektet med självkontakt."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1638
+msgid ""
+"Output polygon or line layer with features containing the self-contact "
+"features. If no self-contact features are found, the output layer will be "
+"empty. Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Utdatans polygon- eller linjelager med objekt som har självkontakt. Om inga "
+"sådana objekt hittas blir utdatalagret tomt. De tillgängliga fälten är "
+"desamma som i utdatalagret ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1645
+msgid "**Algorithm ID**: ``native:checkgeometryselfcontact``"
+msgstr "**Algoritm-ID**: ``native:checkgeometryselfcontact``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1655
+msgid "Self-intersections"
+msgstr "Självskärningar"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1658
+msgid ""
+"Detects self-intersections in line or polygon geometries, and reports them "
+"as errors. Self-intersections occur when the segments of a geometry cross "
+"over each other without having a common vertex."
+msgstr ""
+"Identifierar självskärningar i linje- eller polygongeometrier och "
+"rapporterar dem som fel. Självskärningar uppstår när segment i en geometri "
+"korsar varandra utan att ha en gemensam brytpunkt."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1664
+msgid ""
+"This algorithm detects invalid polygon geometries (self-intersections). To "
+"ensure these invalid features are not filtered out before processing, open "
+"|options|:sup:`Advanced options` next to the :guilabel:`Input layer` and set"
+" :guilabel:`Invalid feature filtering` to ``Do not Filter (Better "
+"Performance)``."
+msgstr ""
+"Algoritmen upptäcker ogiltiga polygongeometrier (självskärningar). För att "
+"dessa ogiltiga objekt inte ska filtreras bort före bearbetningen öppnar du "
+"|options|:sup:`Advanced options` bredvid :guilabel:`Input layer` och ställer"
+" in :guilabel:`Invalid feature filtering` på ``Do not Filter (Better "
+"Performance)``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1674
+msgid ""
+":ref:`qgisfixgeometryselfintersection`, :ref:`qgischeckgeometryselfcontact`"
+msgstr ""
+":ref:`qgisfixgeometryselfintersection`, :ref:`qgischeckgeometryselfcontact`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1699
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1757
+msgid "**Self-intersecting errors**"
+msgstr "**Fel vid självskärning**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1710
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1774
+msgid "**Self-intersecting features**"
+msgstr "**Självskärande objekt**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1717
+msgid ""
+"Line or polygon layer containing self-intersected features. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Linje- eller polygonlager med objekt som skär sig själva. :ref:`Ett av "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1765
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part where the self-"
+"intersection occurs."
+msgstr ""
+"``gc_partidx``: index för den geometridel i objektet där självskärningen "
+"sker."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1766
+msgid ""
+"``gc_ringidx``: the index of the feature's geometry ring where the self-"
+"intersection occurs."
+msgstr ""
+"``gc_ringidx``: index för den geometriring i objektet där självskärningen "
+"sker."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1768
+msgid "``gc_errorx``: the x coordinate of the self-intersection."
+msgstr "``gc_errorx``: självskärningens x-koordinat."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1769
+msgid "``gc_errory``: the y coordinate of the self-intersection."
+msgstr "``gc_errory``: självskärningens y-koordinat."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1771
+msgid ""
+"``gc_segment_1``: the index of the first segment involved in the "
+"intersection."
+msgstr "``gc_segment_1``: index för det första segmentet i skärningen."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1772
+msgid ""
+"``gc_segment_2``: the index of the second segment involved in the "
+"intersection."
+msgstr "``gc_segment_2``: index för det andra segmentet i skärningen."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1773
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the self-intersecting input feature."
+msgstr "Fältet ``UNIQUE_ID``: unikt ID för det självskärande indataobjektet."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1777
+msgid ""
+"Output polygon or line layer with features containing the self-intersecting "
+"features. If no self-intersecting features are found, the output layer will "
+"be empty. Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Utdatans polygon- eller linjelager med objekt som skär sig själva. Om inga "
+"sådana objekt hittas blir utdatalagret tomt. De tillgängliga fälten är "
+"desamma som i utdatalagret ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1784
+msgid "**Algorithm ID**: ``native:checkgeometryselfintersection``"
+msgstr "**Algoritm-ID**: ``native:checkgeometryselfintersection``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1793
+msgid "Sliver polygons"
+msgstr "Smala polygoner"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1796
+msgid ""
+"Detects sliver polygons in a polygon layer, i.e., polygons with a thinness "
+"greater than a specified value."
+msgstr ""
+"Identifierar smala polygoner i ett polygonlager, det vill säga polygoner "
+"vars smalhetsvärde överstiger ett angivet värde."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1799
+msgid ""
+"The thinness is the ratio between the area of the minimum square containing "
+"the polygon and the area of the polygon itself (a square has a thinness "
+"value of 1). The thinness value is between 1 and +infinity. A maximum area "
+"can be set for limiting the checks to polygons of a lower area. Polygons "
+"having a thinness higher than the maximum thinness are errors. To fix sliver"
+" polygons, use the :ref:`qgisfixgeometryarea` algorithm."
+msgstr ""
+"Smalhetsvärdet är förhållandet mellan arean av den minsta kvadrat som rymmer"
+" polygonen och polygonens egen area (en kvadrat har smalhetsvärdet 1). "
+"Värdet ligger mellan 1 och plus oändligheten. Du kan ange en maximal area "
+"för att begränsa kontrollerna till polygoner med mindre area. Polygoner vars"
+" smalhetsvärde överstiger det högsta tillåtna värdet räknas som fel. Använd "
+"algoritmen :ref:`qgisfixgeometryarea` för att åtgärda smala polygoner."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1808
+msgid ""
+"This algorithm detects invalid polygon geometries (sliver polygons). To "
+"ensure these invalid features are not filtered out before processing, open "
+"|options|:sup:`Advanced options` next to the :guilabel:`Input layer` and set"
+" :guilabel:`Invalid feature filtering` to ``Do not Filter (Better "
+"Performance)``."
+msgstr ""
+"Den här algoritmen identifierar ogiltiga polygongeometrier (smala "
+"polygoner). För att dessa ogiltiga objekt inte ska filtreras bort före "
+"bearbetningen öppnar du |options|:sup:`Advanced options` bredvid "
+":guilabel:`Input layer` och ställer in :guilabel:`Invalid feature filtering`"
+" på ``Do not Filter (Better Performance)``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1816
+msgid "Reporting errors on features with sliver polygons."
+msgstr "Rapporterar fel för objekt med smala polygoner."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1818
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2082
+msgid ":ref:`qgisfixgeometryarea`"
+msgstr ":ref:`qgisfixgeometryarea`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1843
+msgid "**Maximum thinness**"
+msgstr "**Maximalt smalhetsvärde**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1844
+msgid "``MAX_THINNESS``"
+msgstr "``MAX_THINNESS``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1847
+msgid "Default: 20.0"
+msgstr "Standardvärde: 20,0"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1848
+msgid ""
+"Maximum thinness value of a polygon to be considered valid. Any polygon with"
+" a thinness value above this threshold is reported as error."
+msgstr ""
+"Högsta smalhetsvärde för att en polygon ska anses giltig. Polygoner med ett "
+"högre värde rapporteras som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1850
+msgid "**Maximum area (map units squared)**"
+msgstr "**Maximal area (kartenheter i kvadrat)**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1851
+msgid "``MAX_AREA``"
+msgstr "``MAX_AREA``"
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1854
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2249
@@ -853,9 +2456,365 @@ msgstr "[samma som inmatning]"
 msgid "Default: 0.0"
 msgstr "Standard: 0,0"
 
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1855
+msgid ""
+"Maximum area of a polygon to be checked (in map units). Any polygon with an "
+"area above this threshold is skipped. A value of 0 means all polygons are "
+"checked."
+msgstr ""
+"Största area för en polygon som ska kontrolleras (i kartenheter). Polygoner "
+"med större area hoppas över. Värdet 0 innebär att alla polygoner "
+"kontrolleras."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1858
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1916
+msgid "**Sliver polygon errors**"
+msgstr "**Fel för smala polygoner**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1863
+msgid ""
+"Specification of the output layer containing the centroid points of sliver "
+"polygon features. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med centroidpunkterna för de smala "
+"polygonobjekten. :ref:`Ett av <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1869
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1931
+msgid "**Sliver polygon features**"
+msgstr "**Smala polygonobjekt**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1876
+msgid ""
+"Polygon layer containing sliver polygon features. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Polygonlager med smala polygonobjekt. :ref:`Ett av "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1927
+msgid ""
+"``gc_errorx``: the x coordinate of the centroid of the sliver polygon "
+"feature."
+msgstr "``gc_errorx``: x-koordinaten för det smala polygonobjektets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1928
+msgid ""
+"``gc_errory``: the y coordinate of the centroid of the sliver polygon "
+"feature."
+msgstr "``gc_errory``: y-koordinaten för det smala polygonobjektets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1929
+msgid "``gc_error``: the thinness value of the sliver polygon feature."
+msgstr "``gc_error``: det smala polygonobjektets smalhetsvärde."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1930
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is a sliver "
+"polygon."
+msgstr ""
+"Fältet ``UNIQUE_ID``: unikt ID för indataobjektet som är en smal polygon."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1934
+msgid ""
+"Output layer with features containing the sliver polygons. If no sliver "
+"polygon features are found, the output layer will be empty. Available fields"
+" are the same as in the ``ERRORS`` output."
+msgstr ""
+"Utdatalager med de smala polygonerna. Om inga sådana polygoner hittas blir "
+"utdatalagret tomt. De tillgängliga fälten är desamma som i utdatalagret "
+"``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1941
+msgid "**Algorithm ID**: ``native:checkgeometrysliverpolygon``"
+msgstr "**Algoritm-ID**: ``native:checkgeometrysliverpolygon``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1951
+msgid "Small angles"
+msgstr "Små vinklar"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1954
+msgid ""
+"Compares the angles within line or polygon geometries to a specified "
+"threshold, and reports as error any angle below that value."
+msgstr ""
+"Jämför vinklarna i linje- eller polygongeometrier med ett angivet "
+"tröskelvärde och rapporterar alla mindre vinklar som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1960
+msgid "Reporting errors on a line feature for angles lower than 15°."
+msgstr "Rapporterar fel för vinklar under 15° i ett linjeobjekt."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1962
+msgid ":ref:`qgisfixgeometryangle`"
+msgstr ":ref:`qgisfixgeometryangle`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1987
+msgid "**Minimum angle**"
+msgstr "**Minsta vinkel**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1988
+msgid "``MIN_ANGLE``"
+msgstr "``MIN_ANGLE``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1990
+msgid ""
+"Allowed minimum angle between adjacent segments in a feature's geometry. Any"
+" angle below this threshold is reported as error."
+msgstr ""
+"Minsta tillåtna vinkel mellan intilliggande segment i ett objekts geometri. "
+"Vinklar under tröskelvärdet rapporteras som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:1992
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2037
+msgid "**Small angle errors**"
+msgstr "**Fel vid små vinklar**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2045
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part containing the "
+"small angle."
+msgstr ""
+"``gc_partidx``: index för den geometridel i objektet som innehåller den "
+"lilla vinkeln."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2046
+msgid ""
+"``gc_ringidx``: the index of the feature's geometry ring containing the "
+"small angle."
+msgstr ""
+"``gc_ringidx``: index för den geometriring i objektet som innehåller den "
+"lilla vinkeln."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2047
+msgid ""
+"``gc_vertidx``: the index of the vertex with the small angle in the "
+"feature's geometry ring."
+msgstr ""
+"``gc_vertidx``: index för brytpunkten med den lilla vinkeln i objektets "
+"geometriring."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2048
+msgid "``gc_errorx``: the x coordinate of the vertex with the small angle."
+msgstr "``gc_errorx``: x-koordinaten för brytpunkten med den lilla vinkeln."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2049
+msgid "``gc_errory``: the y coordinate of the vertex with the small angle."
+msgstr "``gc_errory``: y-koordinaten för brytpunkten med den lilla vinkeln."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2050
+msgid "``gc_error``: the error angle value."
+msgstr "``gc_error``: det felaktiga vinkelvärdet."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2051
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature with the small "
+"angle."
+msgstr ""
+"Fältet ``UNIQUE_ID``: unikt ID för indataobjektet med den lilla vinkeln."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2056
+msgid "**Algorithm ID**: ``native:checkgeometryangle``"
+msgstr "**Algoritm-ID**: ``native:checkgeometryangle``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2065
+msgid "Small polygons"
+msgstr "Små polygoner"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2068
+msgid ""
+"Detects polygon features whose area is below a specified value as errors."
+msgstr ""
+"Identifierar polygonobjekt vars area understiger ett angivet värde och "
+"rapporterar dem som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2072
+msgid ""
+"This algorithm detects invalid polygon geometries (small polygons). To "
+"ensure these invalid features are not filtered out before processing, open "
+"|options|:sup:`Advanced options` next to the :guilabel:`Input layer` and set"
+" :guilabel:`Invalid feature filtering` to ``Do not Filter (Better "
+"Performance)``."
+msgstr ""
+"Den här algoritmen identifierar ogiltiga polygongeometrier (små polygoner). "
+"För att dessa ogiltiga objekt inte ska filtreras bort före bearbetningen "
+"öppnar du |options|:sup:`Advanced options` bredvid :guilabel:`Input layer` "
+"och ställer in :guilabel:`Invalid feature filtering` på ``Do not Filter "
+"(Better Performance)``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2080
+msgid ""
+"Reporting errors on features with small polygons (below given area "
+"threshold)."
+msgstr ""
+"Rapporterar fel för objekt med små polygoner (under det angivna "
+"areatröskelvärdet)."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2107
+msgid "**Area threshold**"
+msgstr "**Arealgräns**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2108
+msgid "``AREATHRESHOLD``"
+msgstr "``AREATHRESHOLD``"
+
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2111
 msgid "Default: 0"
 msgstr "Standard: 0"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2112
+msgid ""
+"Minimum area of a polygon to be considered valid, in selected units. Any "
+"polygon with an area below this threshold is reported as error."
+msgstr ""
+"Minsta area för att en polygon ska anses giltig, i valda enheter. Polygoner "
+"med mindre area rapporteras som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2114
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2172
+msgid "**Small polygons errors**"
+msgstr "**Fel för små polygoner**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2119
+msgid ""
+"Specification of the output layer containing centroid points of small "
+"polygons. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med centroidpunkter för små polygoner. "
+":ref:`Ett av <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2125
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2187
+msgid "**Small polygons features**"
+msgstr "**Objekt med små polygoner**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2132
+msgid ""
+"Specification of the output layer for features containing small polygon "
+"features. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret för objekt som innehåller små polygoner. "
+":ref:`Ett av <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2183
+msgid "``gc_errorx``: the x coordinate of the centroid of the small polygon."
+msgstr "``gc_errorx``: x-koordinaten för den lilla polygonens centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2184
+msgid "``gc_errory``: the y coordinate of the centroid of the small polygon."
+msgstr "``gc_errory``: y-koordinaten för den lilla polygonens centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2185
+msgid "``gc_error``: the area of the small polygon."
+msgstr "``gc_error``: den lilla polygonens area."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2186
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is a small "
+"polygon."
+msgstr ""
+"Fältet ``UNIQUE_ID``: unikt ID för indataobjektet som är en liten polygon."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2190
+msgid ""
+"Output polygon layer with features containing the small polygon features. If"
+" no small polygon features are found, the output layer will be empty. "
+"Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Utdatans polygonlager med objekt som innehåller små polygoner. Om inga "
+"sådana objekt hittas blir utdatalagret tomt. De tillgängliga fälten är "
+"desamma som i utdatalagret ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2197
+msgid "**Algorithm ID**: ``native:checkgeometryarea``"
+msgstr "**Algoritm-ID**: ``native:checkgeometryarea``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2207
+msgid "Small gaps"
+msgstr "Små luckor"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2210
+msgid ""
+"Checks for gaps between polygons in the input layer. Gaps with an area "
+"smaller than the gap threshold are reported as errors. If an allowed gaps "
+"layer is provided, the algorithm ignores gaps that fall entirely within "
+"polygons from this layer. An optional buffer can be applied to the allowed "
+"gaps."
+msgstr ""
+"Kontrollerar om det finns luckor mellan polygonerna i indatalagret. Luckor "
+"med en area som understiger tröskelvärdet rapporteras som fel. Om ett lager "
+"med tillåtna luckor anges ignoreras luckor som ligger helt inom polygoner i "
+"det lagret. Du kan även lägga till en buffert kring de tillåtna luckorna."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2218
+msgid ""
+"Reporting errors on polygon features for gaps smaller than the specified "
+"threshold."
+msgstr ""
+"Rapporterar fel för polygonobjekt med luckor som är mindre än det angivna "
+"tröskelvärdet."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2220
+msgid ":ref:`qgisfixgeometrygap`, :ref:`qgiscoveragevalidate`"
+msgstr ":ref:`qgisfixgeometrygap`, :ref:`qgiscoveragevalidate`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2245
+msgid "**Gap threshold**"
+msgstr "**Tröskelvärde för luckor**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2246
+msgid "``GAP_THRESHOLD``"
+msgstr "``GAP_THRESHOLD``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2250
+msgid ""
+"Maximum area of gaps to be reported as errors, in map units. If set to 0, "
+"all the gaps are reported."
+msgstr ""
+"Största area för luckor som ska rapporteras som fel, i kartenheter. Om "
+"värdet är 0 rapporteras alla luckor."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2252
+msgid "**Allowed gaps layer**"
+msgstr "**Lager med tillåtna luckor**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2255
+msgid "``ALLOWED_GAPS_LAYER``"
+msgstr "``ALLOWED_GAPS_LAYER``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2257
+msgid ""
+"Optional layer specifying polygons whose areas should be ignored during the "
+"gap check. Gaps that fall entirely within these polygons will not be "
+"reported as errors."
+msgstr ""
+"Valfritt lager med polygoner vars ytor ska ignoreras vid kontrollen av "
+"luckor. Luckor som ligger helt inom dessa polygoner rapporteras inte som "
+"fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2259
+msgid "**Allowed gaps buffer**"
+msgstr "**Buffert för tillåtna luckor**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2262
+msgid "``ALLOWED_GAPS_BUFFER``"
+msgstr "``ALLOWED_GAPS_BUFFER``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2266
+msgid ""
+"Buffer distance to apply to the allowed gaps layer, in selected units. Gaps "
+"located within this buffered area are ignored. Allows adding a spatial "
+"tolerance around allowed gaps to avoid reporting near-boundary gaps as "
+"errors."
+msgstr ""
+"Buffertavstånd för lagret med tillåtna luckor, i valda enheter. Luckor inom "
+"buffertområdet ignoreras. Med en rumslig tolerans runt tillåtna luckor kan "
+"du undvika att luckor nära gränsen rapporteras som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2269
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2339
+msgid "**Neighbors layer**"
+msgstr "**Grannlager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2270
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2340
@@ -866,3 +2825,273 @@ msgstr "``NEIGHBORS``"
 #: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2341
 msgid "[vector: table]"
 msgstr "[vektor: tabell]"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2274
+msgid ""
+"Specification of the output table representing the gap ID and the unique ID "
+"of its neighbor features. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatatabellen med luckans ID och de angränsande objektens "
+"unika ID. :ref:`Ett av <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2280
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2347
+msgid "**Gap errors**"
+msgstr "**Fel vid luckor**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2287
+msgid ""
+"Specification of the output layer containing the centroid points of the "
+"gaps. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med luckornas centroidpunkter. :ref:`Ett av "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2293
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2362
+msgid "**Gap features**"
+msgstr "**Objekt med luckor**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2298
+msgid ""
+"Specification of the output layer containing the gap geometries. :ref:`One "
+"of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med luckornas geometrier. :ref:`Ett av "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2342
+msgid ""
+"A 1–N relational table, meaning that one gap can be associated with multiple"
+" neighboring polygons. The output table contains the following fields:"
+msgstr ""
+"En 1–N-relationstabell, vilket innebär att en lucka kan vara kopplad till "
+"flera angränsande polygoner. Utdatatabellen innehåller följande fält:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2345
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2361
+msgid "``gc_errorid``: the ID of the gap."
+msgstr "``gc_errorid``: glappets ID."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2346
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of an input feature that is a neighbor of"
+" the gap."
+msgstr ""
+"Fältet ``UNIQUE_ID``: unikt ID för ett indataobjekt som gränsar till luckan."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2358
+msgid "``gc_errorx``: the x coordinate of the centroid of the gap."
+msgstr "``gc_errorx``: x-koordinaten för glappets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2359
+msgid "``gc_errory``: the y coordinate of the centroid of the gap."
+msgstr "``gc_errory``: y-koordinaten för glappets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2360
+msgid "``gc_error``: the area of the gap."
+msgstr "``gc_error``: glappets area."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2365
+msgid ""
+"Output layer containing the gap geometries. Available fields are the same as"
+" in the ``ERRORS`` output."
+msgstr ""
+"Utdatalager med luckornas geometrier. De tillgängliga fälten är desamma som "
+"i utdatalagret ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2371
+msgid "**Algorithm ID**: ``native:checkgeometrygap``"
+msgstr "**Algoritm-ID**: ``native:checkgeometrygap``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2381
+msgid "Small segments"
+msgstr "Korta segment"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2384
+msgid ""
+"Calculates length of individual segments in line or polygon geometries, and "
+"reports segments shorter than a minimum length as errors."
+msgstr ""
+"Beräknar längden på enskilda segment i linje- eller polygongeometrier och "
+"rapporterar segment som är kortare än en angiven minimilängd som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2390
+msgid ""
+"Reporting errors (in red) on single line segments shorter than the given "
+"threshold."
+msgstr ""
+"Rapporterar fel (i rött) för enskilda linjesegment som är kortare än det "
+"angivna tröskelvärdet."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2417
+msgid "**Minimum segment length**"
+msgstr "**Minsta segmentlängd**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2418
+msgid "``MIN_SEGMENT_LENGTH``"
+msgstr "``MIN_SEGMENT_LENGTH``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2422
+msgid "Minimum length of segments to be considered valid, in map units."
+msgstr "Minsta längd för att segment ska anses giltiga, i kartenheter."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2423
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2482
+msgid "**Short segments errors**"
+msgstr "**Fel vid korta segment**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2428
+msgid ""
+"Specification of the output layer containing centroid of short segments. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med de korta segmentens centroider. :ref:`Ett "
+"av <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2434
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2497
+msgid "**Short segments features**"
+msgstr "**Objekt med korta segment**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2441
+msgid ""
+"Specification of the output layer for features containing short segments. "
+":ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret för objekt som innehåller korta segment. "
+":ref:`Ett av <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2490
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part containing the "
+"small segment."
+msgstr ""
+"``gc_partidx``: index för den geometridel i objektet som innehåller det "
+"korta segmentet."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2491
+msgid ""
+"``gc_ringidx``: the index of the feature's geometry ring containing the "
+"small segment."
+msgstr ""
+"``gc_ringidx``: index för den geometriring i objektet som innehåller det "
+"korta segmentet."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2492
+msgid ""
+"``gc_vertidx``: the index of the end vertex of the small segment in the "
+"feature's geometry ring."
+msgstr ""
+"``gc_vertidx``: index för det korta segmentets slutbrytpunkt i objektets "
+"geometriring."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2493
+msgid "``gc_errorx``: the x coordinate of the centroid of the small segment."
+msgstr "``gc_errorx``: x-koordinaten för det korta segmentets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2494
+msgid "``gc_errory``: the y coordinate of the centroid of the small segment."
+msgstr "``gc_errory``: y-koordinaten för det korta segmentets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2495
+msgid "``gc_error``: the error segment length."
+msgstr "``gc_error``: det felaktiga segmentets längd."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2496
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature with the small "
+"segment."
+msgstr ""
+"Fältet ``UNIQUE_ID``: unikt ID för indataobjektet med det korta segmentet."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2500
+msgid ""
+"Output layer containing, for each identified short segment, the feature it "
+"belongs to. Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Utdatalager som för varje identifierat kort segment innehåller objektet som "
+"segmentet tillhör. De tillgängliga fälten är desamma som i utdatalagret "
+"``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2506
+msgid "**Algorithm ID**: ``native:checkgeometrysegmentlength``"
+msgstr "**Algoritm-ID**: ``native:checkgeometrysegmentlength``"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2517
+msgid "Strictly multipart"
+msgstr "Strikt flerdelade geometrier"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2520
+msgid ""
+"Checks if multipart geometries have more than one part. Multipart geometries"
+" with only one part are errors."
+msgstr ""
+"Kontrollerar om flerdelade geometrier har fler än en del. Flerdelade "
+"geometrier med bara en del räknas som fel."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2523
+msgid ":ref:`qgisfixgeometrymultipart`"
+msgstr ":ref:`qgisfixgeometrymultipart`"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2548
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2607
+msgid "**One-part geometry errors**"
+msgstr "**Fel vid geometrier med en enda del**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2553
+msgid ""
+"Specification of the output layer containing centroid of the multipart "
+"geometries that have only one part. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med centroiderna för de flerdelade geometrier "
+"som bara har en del. :ref:`Ett av <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2559
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2622
+msgid "**One-part geometry features**"
+msgstr "**Objekt med geometrier med en enda del**"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2566
+msgid ""
+"Specification of the output layer for features containing multipart "
+"geometries that have only one part. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret för objekt som innehåller flerdelade "
+"geometrier med bara en del. :ref:`Ett av <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2618
+msgid ""
+"``gc_errorx``: the x coordinate of the centroid of the multipart geometry "
+"that has only one part."
+msgstr ""
+"``gc_errorx``: x-koordinaten för centroiden i den flerdelade geometrin som "
+"bara har en del."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2619
+msgid ""
+"``gc_errory``: the y coordinate of the centroid of the multipart geometry "
+"that has only one part."
+msgstr ""
+"``gc_errory``: y-koordinaten för centroiden i den flerdelade geometrin som "
+"bara har en del."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2621
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is multipart "
+"but has only one part."
+msgstr ""
+"Fältet ``UNIQUE_ID``: unikt ID för indataobjektet som är flerdelat men bara "
+"har en del."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2625
+msgid ""
+"Output layer containing features that are multipart but have only one part. "
+"Available fields are the same as in the ``ERRORS`` output."
+msgstr ""
+"Utdatalager med objekt som är flerdelade men bara har en del. De "
+"tillgängliga fälten är desamma som i utdatalagret ``ERRORS``."
+
+#: ../../docs/user_manual/processing_algs/qgis/checkgeometry.rst:2631
+msgid "**Algorithm ID**: ``native:checkgeometrymultipart``"
+msgstr "**Algoritm-ID**: ``native:checkgeometrymultipart``"
