@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -35,7 +36,7 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:5
 msgid "IDE settings for writing and debugging plugins"
-msgstr "IDE-inställningar för skrivning och debuggning av tillägg"
+msgstr "IDE-inställningar för att skriva och felsöka insticksmoduler"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:13
 msgid ""
@@ -43,49 +44,50 @@ msgid ""
 "recommendations for setting up popular IDE's for writing and debugging QGIS "
 "Python plugins."
 msgstr ""
-"Även om varje programmerare har sin föredragna IDE/Textredigerare, följer "
-"här några rekommendationer för att konfigurera populära IDE:er för att "
-"skriva och felsöka QGIS Python-tillägg."
+"Varje programmerare har sin föredragna utvecklingsmiljö eller "
+"textredigerare. Här är några rekommendationer för att ställa in populära "
+"utvecklingsmiljöer för att skriva och felsöka QGIS-insticksmoduler i Python."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:18
 msgid "Useful plugins for writing Python plugins"
-msgstr "Användbara tillägg för att skriva Python-tillägg"
+msgstr "Användbara insticksmoduler för att skriva insticksmoduler i Python"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:20
 msgid ""
 "Some plugins are convenient when writing Python plugins. From "
 ":menuselection:`Plugins --> Manage and Install plugins…`, install:"
 msgstr ""
-"Vissa tillägg är praktiska när man skriver Python-tillägg. Från "
-":menuselection:`Tillägg --> Hantera och installera tillägg...`, installera:"
+"Några insticksmoduler är praktiska när du skriver insticksmoduler i Python. "
+"Välj :menuselection:`Plugins --> Manage and Install plugins…` och installera"
+" följande."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:23
 msgid ""
 "*Plugin reloader*: This will let you reload a plugin and pull new changes "
 "without restarting QGIS."
 msgstr ""
-"*Återladdare för tillägg*: Detta gör att du kan ladda om ett plugin och dra "
-"nya ändringar utan att starta om QGIS."
+"*Plugin reloader*: Med den kan du läsa in en insticksmodul på nytt och hämta"
+" nya ändringar utan att starta om QGIS."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:25
 msgid ""
 "*First Aid*: This will add a Python console and local debugger to inspect "
 "variables when an exception is raised from a plugin."
 msgstr ""
-"*Första hjälpen*: Detta lägger till en Python-konsol och en lokal felsökare "
-"för att inspektera variabler när ett undantag uppstår från ett plugin."
+"*First Aid*: Den lägger till en Python-konsol och en lokal felsökare för att"
+" undersöka variabler när ett undantag uppstår i en insticksmodul."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:28
 msgid ""
 "Despite our constant efforts, information beyond this line may not be "
 "updated for QGIS 3."
 msgstr ""
-"Trots våra ständiga ansträngningar kan det hända att information bortom "
-"denna linje inte uppdateras för QGIS 3."
+"Trots våra ständiga ansträngningar kan informationen efter denna rad vara "
+"inaktuell för QGIS 3."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:31
 msgid "A note on configuring your IDE on Linux and Windows"
-msgstr "En anteckning om hur du konfigurerar din IDE under Linux och Windows"
+msgstr "Om att konfigurera utvecklingsmiljön i Linux och Windows"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:33
 msgid ""
@@ -106,8 +108,7 @@ msgid ""
 "Save the file and implement the environment settings by using the following "
 "shell command:"
 msgstr ""
-"Spara filen och implementera miljöinställningarna med hjälp av följande "
-"shell-kommando:"
+"Spara filen och tillämpa miljöinställningarna med följande skalkommando:"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:49
 msgid ""
@@ -152,7 +153,7 @@ msgstr ""
 msgid ""
 "Open it in an editor. And remove the last line, the one that starts QGIS."
 msgstr ""
-"Öppna den i en editor. Och ta bort den sista raden, den som startar QGIS."
+"Öppna den i en redigerare och ta bort den sista raden, den som startar QGIS."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:65
 msgid ""
@@ -168,9 +169,9 @@ msgid ""
 "the Python dll used by QGIS, you can find this under the bin folder of your "
 "OSGeoW install"
 msgstr ""
-"Lägg också till argumentet som pekar på mappen där Pyscripter kan hitta "
-"Python dll som används av QGIS, du kan hitta den under bin-mappen i din "
-"OSGeoW-installation"
+"Lägg också till argumentet som pekar på mappen där Pyscripter kan hitta det "
+"Python-DLL-bibliotek som QGIS använder. Du hittar det i mappen bin i din "
+"OSGeoW-installation."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:81
 msgid ""
@@ -186,9 +187,9 @@ msgid ""
 "In the following section, we will be explaining how to configure it for "
 "developing and testing plugins."
 msgstr ""
-"Eclipse är mer populärt än Pyscripter och är ett vanligt val bland "
-"utvecklare. I följande avsnitt förklarar vi hur du konfigurerar det för att "
-"utveckla och testa tillägg."
+"Eclipse är mer populärt än Pyscripter och ett vanligt val bland utvecklare. "
+"I nästa avsnitt förklarar vi hur du konfigurerar det för att utveckla och "
+"testa insticksmoduler."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:89
 msgid "Debugging using Eclipse and PyDev"
@@ -226,10 +227,10 @@ msgid ""
 "plugins` under :menuselection:`Plugins --> Manage and Install plugins... -->"
 " Options` beforehand."
 msgstr ""
-"Du kanske också vill installera **Remote Debug**, en QGIS plugin. För "
-"tillfället är det fortfarande experimentellt så aktivera |checkbox| "
-":guilabel:`Experimental tillägg` under :menuselection:`Tillägg --> Hantera "
-"och installera tillägg... --> Alternativ` i förväg."
+"Du kanske också vill installera **Remote Debug**, en insticksmodul för QGIS."
+" Den är fortfarande experimentell, så markera först |checkbox| "
+":guilabel:`Experimental plugins` under :menuselection:`Plugins --> Manage "
+"and Install plugins... --> Options`."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:337
 msgid "checkbox"
@@ -264,8 +265,8 @@ msgid ""
 "Create the following script and use this to start eclipse when developing "
 "QGIS plugins."
 msgstr ""
-"Skapa följande skript och använd det för att starta eclipse när du utvecklar"
-" QGIS-tillägg."
+"Skapa följande skript och använd det för att starta Eclipse när du utvecklar"
+" insticksmoduler för QGIS."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:121
 msgid "Setting up Eclipse"
@@ -277,9 +278,9 @@ msgid ""
 "your real sources later on, so it does not really matter where you place "
 "this project."
 msgstr ""
-"I Eclipse skapar du ett nytt projekt. Du kan välja *General Project* och "
-"länka dina riktiga källor senare, så det spelar egentligen ingen roll var du"
-" placerar det här projektet."
+"Skapa ett nytt projekt i Eclipse. Du kan välja *General Project* och länka "
+"till de faktiska källfilerna senare, så det spelar ingen större roll var du "
+"placerar projektet."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:130
 msgid "Eclipse project"
@@ -289,7 +290,7 @@ msgstr "Eclipse-projekt"
 msgid ""
 "Right-click your new project and choose :menuselection:`New --> Folder`."
 msgstr ""
-"Högerklicka på det nya projektet och välj :menuselection:`Ny --> Mapp`."
+"Högerklicka på det nya projektet och välj :menuselection:`New --> Folder`."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:133
 msgid ""
@@ -297,9 +298,9 @@ msgid ""
 "(Linked Folder)`. In case you already have sources you want to debug, choose"
 " these. In case you don't, create a folder as it was already explained."
 msgstr ""
-"Klicka på :guilabel:`Avancerat` och välj :guilabel:`Länk till alternativ "
-"plats (Länkad mapp)`. Om du redan har källor som du vill felsöka väljer du "
-"dessa. Om du inte har det, skapa en mapp som det redan har förklarats."
+"Klicka på :guilabel:`Advanced` och välj :guilabel:`Link to alternate "
+"location (Linked Folder)`. Om du redan har källfiler som du vill felsöka "
+"väljer du dem. Annars skapar du en mapp enligt den tidigare beskrivningen."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:137
 msgid ""
@@ -324,7 +325,7 @@ msgid ""
 "Switch to the Debug perspective in Eclipse (:menuselection:`Window --> Open "
 "Perspective --> Other --> Debug`)."
 msgstr ""
-"Byt till Debug-perspektivet i Eclipse (:menuselection:`Window --> Open "
+"Byt till felsökningsperspektivet i Eclipse (:menuselection:`Window --> Open "
 "Perspective --> Other --> Debug`)."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:148
@@ -332,8 +333,8 @@ msgid ""
 "start the PyDev debug server by choosing :menuselection:`PyDev --> Start "
 "Debug Server`."
 msgstr ""
-"starta PyDev debug server genom att välja :menuselection:`PyDev --> Start "
-"Debug Server`."
+"Starta PyDevs felsökningsserver genom att välja :menuselection:`PyDev --> "
+"Start Debug Server`."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:150
 msgid ""
@@ -342,10 +343,10 @@ msgid ""
 "python scripts. That's exactly what we installed the *Remote Debug* plugin "
 "for. So start QGIS in case you did not already and click the bug symbol."
 msgstr ""
-"Eclipse väntar nu på en anslutning från QGIS till sin debugserver och när "
-"QGIS ansluter till debugservern kommer den att tillåta den att styra "
-"pythonskripten. Det är precis vad vi installerade *Remote Debug* plugin för."
-" Så starta QGIS om du inte redan gjort det och klicka på buggsymbolen."
+"Eclipse väntar nu på att QGIS ska ansluta till felsökningsservern. När QGIS "
+"ansluter kan Eclipse styra Python-skripten. Det är just därför vi "
+"installerade insticksmodulen *Remote Debug*. Starta därför QGIS om det inte "
+"redan är igång och klicka på skalbaggssymbolen."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:155
 msgid ""
@@ -354,11 +355,10 @@ msgid ""
 "is the green dot in the image below, set one by double clicking in the white"
 " space left to the line you want the breakpoint to be set)."
 msgstr ""
-"Nu kan du ställa in en brytpunkt och så snart koden träffar den kommer "
-"exekveringen att stoppas och du kan inspektera det aktuella tillståndet för "
-"ditt plugin. (Brytpunkten är den gröna pricken i bilden nedan, ställ in en "
-"genom att dubbelklicka i det vita utrymmet till vänster om den rad du vill "
-"att brytpunkten ska ställas in)."
+"Nu kan du ange en brytpunkt. Så snart koden når den stannar körningen och du"
+" kan undersöka insticksmodulens aktuella tillstånd. (Brytpunkten är den "
+"gröna pricken i bilden nedan. Ange en genom att dubbelklicka i marginalen "
+"till vänster om den rad där du vill ha brytpunkten.)"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:163
 msgid "Breakpoint"
@@ -370,9 +370,8 @@ msgid ""
 "sure that the execution is currently stopped at a break point, before you "
 "proceed."
 msgstr ""
-"En mycket intressant sak som du kan använda dig av nu är debug-konsolen. Se "
-"till att exekveringen för närvarande är stoppad vid en brytpunkt innan du "
-"fortsätter."
+"En särskilt intressant funktion är felsökningskonsolen. Se till att "
+"körningen har stannat vid en brytpunkt innan du fortsätter."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:169
 msgid ""
@@ -382,9 +381,8 @@ msgid ""
 "interesting PyDev Debug Console."
 msgstr ""
 "Öppna konsolvyn (:menuselection:`Window --> Show view`). Den visar konsolen "
-":guilabel:`Debug Server` som inte är särskilt intressant. Men det finns en "
-"knapp :guilabel:`Open Console` som låter dig byta till en mer intressant "
-"PyDev Debug Console."
+":guilabel:`Debug Server`, som inte är särskilt intressant här. Med knappen "
+":guilabel:`Open Console` kan du i stället byta till PyDev Debug Console."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:173
 msgid ""
@@ -402,9 +400,9 @@ msgid ""
 "the debugger and select the valid frame, make sure that you've got the "
 "remote debugger attached and are currently on a breakpoint."
 msgstr ""
-"Välj *PyDev Debug Console*. Om den är gråtonad och säger åt dig att starta "
-"felsökaren och välja den giltiga ramen, se till att du har fjärrfelsökaren "
-"ansluten och för närvarande befinner dig på en brytpunkt."
+"Välj *PyDev Debug Console*. Om alternativet är gråtonat och uppmanar dig att"
+" starta felsökaren och välja en giltig stackram ska du kontrollera att "
+"fjärrfelsökaren är ansluten och att körningen har stannat vid en brytpunkt."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:182
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:214
@@ -435,7 +433,7 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:194
 msgid "Making eclipse understand the API"
-msgstr "Få eclipse att förstå API:et"
+msgstr "Få Eclipse att förstå API:et"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:196
 msgid ""
@@ -444,10 +442,9 @@ msgid ""
 "enables Eclipse to help you with autocompletion from the imports to API "
 "calls."
 msgstr ""
-"En mycket praktisk funktion är att Eclipse faktiskt känner till QGIS API. "
-"Detta gör att den kan kontrollera din kod för stavfel. Men inte bara detta, "
-"det gör det också möjligt för Eclipse att hjälpa dig med autokomplettering "
-"från importen till API-anrop."
+"En praktisk funktion är att låta Eclipse känna till QGIS API. Då kan Eclipse"
+" kontrollera din kod efter skrivfel och hjälpa dig att automatiskt "
+"komplettera allt från importer till API-anrop."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:200
 msgid ""
@@ -464,8 +461,8 @@ msgid ""
 "Click :menuselection:`Window --> Preferences --> PyDev --> Interpreter --> "
 "Python`."
 msgstr ""
-"Klicka på :menuselection:`Fönster --> Inställningar --> PyDev --> "
-"Tolkprogram --> Python`."
+"Klicka på :menuselection:`Window --> Preferences --> PyDev --> Interpreter "
+"--> Python`."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:207
 msgid ""
@@ -486,8 +483,8 @@ msgid ""
 "Add a New Folder and choose the python folder of your QGIS installation. If "
 "you do not know where this folder is (it's not the plugins folder):"
 msgstr ""
-"Add a New Folder och välj python-mappen i din QGIS-installation. Om du inte "
-"vet var den här mappen finns (det är inte tillägg-mappen):"
+"Välj New Folder och välj Python-mappen i din QGIS-installation. Om du inte "
+"vet var mappen finns (det är inte mappen för insticksmoduler):"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:220
 msgid "Open QGIS"
@@ -522,8 +519,8 @@ msgid ""
 ":file:`python/plugins` under the :ref:`user profile <user_profiles>` "
 "folder)."
 msgstr ""
-"Du bör också lägga till din tillägg-mapp här (den finns i "
-":file:`python/tillägg` under :ref:`user profile <user_profiles>`-mappen)."
+"Du bör också lägga till mappen för insticksmoduler här. Den finns i "
+":file:`python/plugins` under mappen :ref:`user profile <user_profiles>`."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:229
 msgid ""
@@ -533,10 +530,10 @@ msgid ""
 "builtin. That should probably already be present in your libraries tab."
 msgstr ""
 "Gå sedan till fliken *Forced Builtins*, klicka på *New...* och skriv in "
-"``qgis``. Detta kommer att få Eclipse att analysera QGIS API. Du vill "
-"förmodligen också att Eclipse ska känna till PyQt API. Lägg därför också "
-"till PyQt som forced builtin. Det bör förmodligen redan finnas i din "
-"biblioteksflik."
+"``qgis``. Då kan Eclipse analysera QGIS API. Du vill förmodligen också att "
+"Eclipse ska känna till PyQt API. Lägg därför även till PyQt bland de "
+"inbyggda moduler som ska läsas in. PyQt bör redan finnas på fliken med "
+"bibliotek."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:233
 msgid "Click :guilabel:`OK` and you're done."
@@ -590,11 +587,11 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:256
 msgid "Click the small gear and then :guilabel:`Add`."
-msgstr "Klicka på den lilla kugghjulet och sedan på :guilabel:`Add`."
+msgstr "Klicka på det lilla kugghjulet och sedan på :guilabel:`Add`."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:257
 msgid "Select :guilabel:`Virtualenv environment`."
-msgstr "Välj :guilabel:`Virtualenv-miljö`."
+msgstr "Välj :guilabel:`Virtualenv environment`."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:258
 msgid ""
@@ -602,9 +599,9 @@ msgid ""
 ":file:`~/dev/qgis/venv` because we will use this Python interpreter for all "
 "our plugins."
 msgstr ""
-"Välj en generisk plats för alla dina Python-projekt, t.ex. "
-":file:`~/dev/qgis/venv` eftersom vi kommer att använda denna Python-tolk för"
-" alla våra tillägg."
+"Välj en gemensam plats för alla dina Python-projekt, till exempel "
+":file:`~/dev/qgis/venv`, eftersom vi ska använda den här Pythontolken för "
+"alla våra insticksmoduler."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:260
 msgid ""
@@ -612,17 +609,17 @@ msgid ""
 "next two options :guilabel:`Inherit global site-packages` and "
 ":guilabel:`Make available to all projects`."
 msgstr ""
-"Välj en Python 3-basinterpretator som finns tillgänglig på ditt system och "
-"kontrollera de två följande alternativen :guilabel:`Inherit global site-"
-"packages` och :guilabel:`Make available to all projects`."
+"Välj en tillgänglig grundtolk för Python 3 på ditt system och markera de två"
+" följande alternativen :guilabel:`Inherit global site-packages` och "
+":guilabel:`Make available to all projects`."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:268
 msgid ""
 "Click :guilabel:`OK`, come back on the small gear and click :guilabel:`Show "
 "all`."
 msgstr ""
-"Klicka på :guilabel:`OK`, gå tillbaka till den lilla växeln och klicka på "
-":guilabel:`Visa alla`."
+"Klicka på :guilabel:`OK`, gå tillbaka till det lilla kugghjulet och klicka "
+"på :guilabel:`Show all`."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:269
 msgid ""
@@ -631,7 +628,8 @@ msgid ""
 "interpreter.`"
 msgstr ""
 "I det nya fönstret väljer du din nya tolk ``QGIS`` och klickar på den sista "
-"ikonen i den vertikala menyn :guilabel:`Visa sökvägar för den valda tolken.`"
+"ikonen i den vertikala menyn :guilabel:`Show paths for the selected "
+"interpreter.`"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:271
 msgid ""
@@ -646,8 +644,8 @@ msgid ""
 "Restart PyCharm and you can start using this new Python virtual environment "
 "for all your plugins."
 msgstr ""
-"Starta om PyCharm så kan du börja använda denna nya virtuella Python-miljö "
-"för alla dina tillägg."
+"Starta om PyCharm så kan du börja använda den nya virtuella Python-miljön "
+"för alla dina insticksmoduler."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:281
 msgid ""
@@ -655,9 +653,9 @@ msgid ""
 " provided by QGIS like ``from qgis.PyQt.QtCore import QDir``. The "
 "autocompletion should work and PyCharm can inspect your code."
 msgstr ""
-"PyCharm kommer att vara medveten om QGIS API och även om PyQt API om du "
-"använder Qt som tillhandahålls av QGIS som ``from qgis.PyQt.QtCore import "
-"QDir``. Autokompletteringen bör fungera och PyCharm kan inspektera din kod."
+"PyCharm känner då till QGIS API och även PyQt API om du använder Qt som "
+"följer med QGIS, till exempel ``from qgis.PyQt.QtCore import QDir``. "
+"Autokompletteringen bör fungera och PyCharm kan granska din kod."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:285
 msgid ""
@@ -667,11 +665,11 @@ msgid ""
 "PyCharm (as script or unittest), not in QGIS itself. For Python code running"
 " *in* QGIS, you might use the *First Aid* plugin mentioned above."
 msgstr ""
-"I den professionella versionen av PyCharm fungerar fjärrfelsökning bra. För "
-"Community-utgåvan är fjärrfelsökning inte tillgänglig. Du kan bara ha "
-"tillgång till en lokal felsökare, vilket innebär att koden måste köras "
-"*inom* PyCharm (som skript eller unittest), inte i själva QGIS. För Python-"
-"kod som körs *i* QGIS kan du använda tillägget *First Aid* som nämns ovan."
+"I Professional-utgåvan av PyCharm fungerar fjärrfelsökning bra. Community-"
+"utgåvan saknar stöd för fjärrfelsökning. Du har bara tillgång till en lokal "
+"felsökare, vilket innebär att koden måste köras *i* PyCharm som ett skript "
+"eller enhetstest, och inte i själva QGIS. För Python-kod som körs *i* QGIS "
+"kan du använda insticksmodulen *First Aid* som nämns ovan."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:292
 msgid "Debugging using PDB"
@@ -696,16 +694,16 @@ msgstr "Kör sedan QGIS från kommandoraden."
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:311
 msgid "On Linux do:"
-msgstr "På Linux gör du det:"
+msgstr "På Linux gör du så här:"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:317
 msgid "On macOS do:"
-msgstr "På macOS gör du det:"
+msgstr "På macOS gör du så här:"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:323
 msgid ""
 "And when the application hits your breakpoint you can type in the console!"
-msgstr "Och när programmet når din brytpunkt kan du skriva i konsolen!"
+msgstr "När programmet når din brytpunkt kan du skriva i konsolen!"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:329
 msgid "**TODO:**"
