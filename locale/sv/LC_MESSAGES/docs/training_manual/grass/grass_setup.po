@@ -75,8 +75,8 @@ msgid ""
 "To launch GRASS from within QGIS, you need to activate it as with any other "
 "plugin:"
 msgstr ""
-"För att starta GRASS från QGIS måste du aktivera det som med alla andra "
-"tillägg:"
+"För att starta GRASS inifrån QGIS måste du aktivera det som en "
+"insticksmodul, precis som andra insticksmoduler:"
 
 #: ../../docs/training_manual/grass/grass_setup.rst:20
 msgid "First, open a new QGIS project."
@@ -87,8 +87,8 @@ msgid ""
 "In the :guilabel:`Plugin Manager`, enable |grassTools| :guilabel:`GRASS 8` "
 "in the list:"
 msgstr ""
-"I :guilabel:`Tilläggshanterare`, aktivera |grassTools| :guilabel:`GRASS 8` i"
-" listan:"
+"Aktivera |grassTools| :guilabel:`GRASS 8` i listan i :guilabel:`Plugin "
+"Manager`."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:331
 msgid "grassTools"
@@ -137,13 +137,13 @@ msgid ""
 "more information visit the `GRASS website <https://grass.osgeo.org/grass-"
 "stable/manuals/grass_database.html>`_."
 msgstr ""
-"Kom bara ihåg: ``Location`` innehåller ``Mapset`` som innehåller data. För "
-"mer information besök `GRASS webbplats <https://grass.osgeo.org/grass-"
-"stable/manuals/grass_database.html>`_."
+"Kom ihåg att ``Location`` innehåller ``Mapset``, som i sin tur innehåller "
+"data. Besök `GRASS webbplats <https://grass.osgeo.org/grass-"
+"stable/manuals/grass_database.html>`_ för mer information."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:52
 msgid "GRASS database structure (from GRASS docs)"
-msgstr "GRASS databasstruktur (från GRASS-dokument)"
+msgstr "GRASS-databasens struktur (från GRASS-dokumentationen)"
 
 #: ../../docs/training_manual/grass/grass_setup.rst:55
 msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Start a New GRASS Project"
@@ -210,7 +210,7 @@ msgstr ""
 
 #: ../../docs/training_manual/grass/grass_setup.rst:98
 msgid "Create a mapset, which is the map file that you'll be working with."
-msgstr "Skapa en mapset, som är den kartfil som du kommer att arbeta med."
+msgstr "Skapa en Mapset, den kartuppsättning du ska arbeta med."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:103
 msgid ""
@@ -226,7 +226,7 @@ msgstr "Klicka på :guilabel:`Finish`."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:110
 msgid "Click :guilabel:`OK` on the success dialog."
-msgstr "Klicka på :guilabel:`OK` i dialogrutan för framgång."
+msgstr "Klicka på :guilabel:`OK` i bekräftelsedialogrutan."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:112
 msgid ""
@@ -282,10 +282,9 @@ msgid ""
 " Moreover you will see the |grassMapsetOpen| icon next to the Mapset that is"
 " opened."
 msgstr ""
-"GRASS-data känns igen från QGIS Browser som *verkliga* GRASS-data och du kan"
-" märka det eftersom du ser GRASS-ikonen bredvid GRASS-kartuppsättningen. "
-"Dessutom kommer du att se ikonen |grassMapsetOpen| bredvid det Mapset som "
-"öppnas."
+"QGIS bläddrare känner igen GRASS-data som *äkta* GRASS-data. Det ser du på "
+"GRASS-ikonen bredvid GRASS-kartuppsättningen. Bredvid kartuppsättningen som "
+"är öppen visas dessutom ikonen |grassMapsetOpen|."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:329
 msgid "grassMapsetOpen"
@@ -296,8 +295,8 @@ msgid ""
 "You will see a replication of the GRASS Location as normal folder: GRASS "
 "``Mapset`` data are those within the |grassLogo| folder"
 msgstr ""
-"Du kommer att se en replikering av GRASS Location som en normal mapp: GRASS "
-"``Mapset`` data är de som finns i mappen |grassLogo|"
+"GRASS-platsen visas som en vanlig mapp. Data för GRASS ``Mapset`` finns i "
+"mappen med ikonen |grassLogo|."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:327
 msgid "grassLogo"
@@ -340,8 +339,8 @@ msgid ""
 "You can also load layers from the Layer Legend Panel to Mapset in the "
 "Browser Panel. This will speed up incredibly your workflow!"
 msgstr ""
-"Du kan också ladda lager från Layer Legend Panel till Mapset i Browser "
-"Panel. Detta kommer att påskynda ditt arbetsflöde otroligt!"
+"Du kan också läsa in lager från lagerlegendpanelen till en kartuppsättning i"
+" bläddrarpanelen. Det kan göra ditt arbetsflöde betydligt snabbare!"
 
 #: ../../docs/training_manual/grass/grass_setup.rst:163
 msgid ""
@@ -355,8 +354,8 @@ msgid ""
 "We will use now the *long* method to load the :file:`rivers.shp` layer into "
 "the same Mapset."
 msgstr ""
-"Vi kommer nu att använda *long*-metoden för att ladda "
-":file:`rivers.shp`-lagret i samma Mapset."
+"Nu ska vi använda den *långa* metoden för att läsa in lagret "
+":file:`rivers.shp` i samma Mapset."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:168
 msgid ""
@@ -414,10 +413,9 @@ msgid ""
 ":guilabel:`Advanced Options`. These include the ability to add a WHERE "
 "clause for the SQL query used for importing the data."
 msgstr ""
-":abbr:`★★★★ (Avancerad nivå)` Observera de extra importalternativ som finns "
-"under :guilabel:`Avancerade alternativ`. Dessa inkluderar möjligheten att "
-"lägga till en WHERE-klausul för den SQL-fråga som används för att importera "
-"data."
+":abbr:`★★★ (Avancerad nivå)` Observera de ytterligare importalternativen "
+"under :guilabel:`Advanced Options`. Där kan du bland annat lägga till en "
+"WHERE-sats i SQL-frågan som används för att importera data."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:197
 msgid "Click :guilabel:`Run` to begin the import."
@@ -473,8 +471,9 @@ msgid ""
 "layers in different CRS you must reproject them in the same CRS of the GRASS"
 " Mapset"
 msgstr ""
-"rasterlagret är redan i rätt CRS, ``WGS 84``. Om du har lager i olika CRS "
-"måste du omprojicera dem i samma CRS i GRASS Mapset"
+"Rasterlagret har redan rätt koordinatreferenssystem, ``WGS 84``. Om dina "
+"lager har andra koordinatreferenssystem måste du projicera om dem till samma"
+" system som GRASS-kartuppsättningen."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:220
 msgid "Load the |srtmFileName| layer in QGIS"
@@ -521,8 +520,8 @@ msgid ""
 ":guilabel:`Close` the current tab, and then :guilabel:`Close` the whole "
 "dialog."
 msgstr ""
-":guilabel:`Close` den aktuella fliken, och sedan :guilabel:`Close` hela "
-"dialogen."
+"Klicka på :guilabel:`Close` för att stänga den aktuella fliken och sedan på "
+":guilabel:`Close` för att stänga hela dialogrutan."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:239
 msgid "You may now remove the original |srtmFileName| layer."
@@ -540,10 +539,10 @@ msgid ""
 "did for :file:`rivers` rename the imported layer as :file:`g_water` and "
 ":file:`g_places` to avoid confusion"
 msgstr ""
-"Försök att importera vektorlagren :file:`water.shp` och :file:`places.shp` "
-"från mappen :file:`exercise_data/shapefile/` till GRASS Mapset. Som vi "
-"gjorde för :file:`rivers` byt namn på det importerade lagret till "
-":file:`g_water` och :file:`g_places` för att undvika förvirring"
+"Försök importera vektorlagren :file:`water.shp` och :file:`places.shp` från "
+"mappen :file:`exercise_data/shapefile/` till GRASS-kartuppsättningen. Byt "
+"namn på de importerade lagren till :file:`g_water` och :file:`g_places`, "
+"precis som för :file:`rivers`, för att undvika förväxling."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:249
 msgid "Answer"
@@ -589,7 +588,8 @@ msgstr ""
 
 #: ../../docs/training_manual/grass/grass_setup.rst:268
 msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Using the GRASS plugin"
-msgstr ":abbr:`★☆☆ (Grundläggande nivå)` Följ med: Använda tillägget GRASS"
+msgstr ""
+":abbr:`★☆☆ (Grundläggande nivå)` Följ med: Använd GRASS-insticksmodulen"
 
 #: ../../docs/training_manual/grass/grass_setup.rst:270
 msgid "Click on the :menuselection:`Plugins --> GRASS --> Open Mapset` menu."
@@ -629,8 +629,7 @@ msgstr ":abbr:`★☆☆ (Grundläggande nivå)` Följ med: Använd QGIS-bläddr
 #: ../../docs/training_manual/grass/grass_setup.rst:289
 msgid "Even faster and easier is opening a ``Mapset`` using the QGIS Browser:"
 msgstr ""
-"Ännu snabbare och enklare är att öppna en \"Mapset\" med hjälp av QGIS "
-"Browser:"
+"Det går ännu snabbare och enklare att öppna en ``Mapset`` i QGIS-bläddraren:"
 
 #: ../../docs/training_manual/grass/grass_setup.rst:291
 msgid ""
@@ -679,11 +678,10 @@ msgid ""
 "However, by using QGIS as a frontend, you can make the setup of a GRASS "
 "mapset easier by using existing layers in QGIS as data sources for GRASS."
 msgstr ""
-"GRASS-arbetsflödet för inmatning av data skiljer sig något från QGIS-metoden"
-" eftersom GRASS laddar sina data i en spatial databasstruktur. Genom att "
-"använda QGIS som frontend kan du dock göra installationen av en GRASS-"
-"kartuppsättning enklare genom att använda befintliga lager i QGIS som "
-"datakällor för GRASS."
+"Arbetsflödet för att läsa in data i GRASS skiljer sig något från det i QGIS "
+"eftersom GRASS läser in data i en geografisk databasstruktur. Med QGIS som "
+"gränssnitt kan du dock förenkla uppsättningen av en GRASS-kartuppsättning "
+"genom att använda befintliga lager i QGIS som datakällor för GRASS."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:315
 msgid "What's Next?"
