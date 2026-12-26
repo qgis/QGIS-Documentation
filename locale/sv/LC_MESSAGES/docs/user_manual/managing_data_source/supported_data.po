@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Transifex Bot <>, 2026
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-13 19:39+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,7 +31,7 @@ msgid ""
 "<translation_guidelines>`. This page is currently translated at |translation"
 " progress|."
 msgstr ""
-"Översättning är en gemenskapsinsats :ref:`du kan gå med i "
+"Översättningen är ett gemensamt arbete som du kan :ref:`bidra till "
 "<translation_guidelines>`. Den här sidan är för närvarande översatt till "
 "|translation progress|."
 
@@ -52,12 +52,12 @@ msgid ""
 "data, such as aerial photography, or satellite imagery and modelled data, "
 "such as elevation or temperature."
 msgstr ""
-"GIS-rasterdata är matriser av diskreta celler som representerar "
-"egenskaper/fenomen på, över eller under jordytan. Varje cell i "
+"Rasterdata i GIS består av matriser med separata celler som representerar "
+"objekt eller fenomen på, över eller under jordytan. Varje cell i "
 "rasterrutnätet har samma storlek och cellerna är vanligtvis rektangulära (i "
-"QGIS är de alltid rektangulära). Typiska rasterdatauppsättningar inkluderar "
-"fjärranalysdata, t.ex. flygfotografier eller satellitbilder och modellerade "
-"data, t.ex. höjd eller temperatur."
+"QGIS är de alltid rektangulära). Typiska rasterdatamängder innehåller "
+"fjärranalysdata, exempelvis flygfoton eller satellitbilder, och modellerade "
+"data, exempelvis höjd eller temperatur."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:30
 msgid ""
@@ -66,23 +66,50 @@ msgid ""
 "coordinate of a corner pixel of the raster layer. This allows QGIS to "
 "position the data correctly on the map canvas."
 msgstr ""
-"Till skillnad från vektordata har rasterdata vanligtvis inte en associerad "
-"databaspost för varje cell. De geokodas med hjälp av pixelupplösning och "
-"X/Y-koordinaten för en hörnpixel i rasterlagret. Detta gör att QGIS kan "
-"positionera data korrekt på kartbilden."
+"Till skillnad från vektordata har rasterdata vanligtvis ingen tillhörande "
+"databaspost för varje cell. De geokodas med hjälp av pixelupplösningen och "
+"X/Y-koordinaterna för en hörnpixel i rasterlagret. Det gör att QGIS kan "
+"placera data rätt på kartan."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:36
 msgid ""
 "The GeoPackage format is convenient for storing raster data when working "
 "with QGIS. The popular and powerful GeoTiff format is a good alternative."
 msgstr ""
-"GeoPackage-formatet är praktiskt för lagring av rasterdata när du arbetar "
-"med QGIS. Det populära och kraftfulla GeoTiff-formatet är ett bra "
-"alternativ."
+"GeoPackage-formatet är praktiskt för lagring av rasterdata vid arbete med "
+"QGIS. Det populära och kraftfulla GeoTIFF-formatet är ett bra alternativ."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:40
+msgid ""
+"QGIS makes use of georeference information inside the raster layer (e.g., "
+"GeoTiff) or an associated *world file* to properly display the data."
+msgstr ""
+"QGIS använder georeferensinformation i rasterlagret (exempelvis GeoTIFF) "
+"eller i en tillhörande *världsfil* för att visa data korrekt."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:49
 msgid "Vector Data"
 msgstr "Vektordata"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:51
+msgid ""
+"Many of the features and tools available in QGIS work the same, regardless "
+"of the vector data source. However, because of the differences in format "
+"specifications (GeoPackage, ESRI Shapefile, MapInfo and MicroStation file "
+"formats, AutoCAD DXF, PostgreSQL, SpatiaLite, Oracle Spatial, MS SQL Server,"
+" SAP HANA Spatial databases and many more), QGIS may handle some of their "
+"properties differently. Support is provided by the `GDAL vector drivers "
+"<https://gdal.org/en/latest/drivers/vector/index.html>`_. This section "
+"describes how to work with some of these specifics."
+msgstr ""
+"Många funktioner och verktyg i QGIS fungerar likadant oavsett "
+"vektordatakälla. På grund av skillnader i formatspecifikationerna "
+"(GeoPackage, ESRI Shapefile, MapInfo- och MicroStation-format, AutoCAD DXF, "
+"PostgreSQL, SpatiaLite, Oracle Spatial, MS SQL Server, SAP HANA Spatial med "
+"flera) kan QGIS dock hantera vissa egenskaper olika. Stödet tillhandahålls "
+"av `GDAL:s vektordrivrutiner "
+"<https://gdal.org/en/latest/drivers/vector/index.html>`_. Det här avsnittet "
+"beskriver hur du arbetar med några av dessa särdrag."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:63
 msgid ""
@@ -100,9 +127,9 @@ msgid ""
 "types, like CircularString, CompoundCurve, CurvePolygon, MultiCurve, "
 "MultiSurface feature type. QGIS will convert them."
 msgstr ""
-"Du bör också notera att vissa drivrutiner inte stöder vissa av dessa "
-"funktionstyper, t.ex. funktionstyperna CircularString, CompoundCurve, "
-"CurvePolygon, MultiCurve, MultiSurface. QGIS kommer att konvertera dem."
+"Observera att vissa drivrutiner inte stöder alla dessa objekttyper, "
+"exempelvis CircularString, CompoundCurve, CurvePolygon, MultiCurve och "
+"MultiSurface. QGIS konverterar dem."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:75
 msgid "GeoPackage"
@@ -126,7 +153,7 @@ msgstr "GeoPackage kan användas för att lagra följande i en SQLite-databas:"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:84
 msgid "**vector** features"
-msgstr "**vektor** funktioner"
+msgstr "**vektor**objekt"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:85
 msgid "**tile matrix sets of imagery** and **raster** maps"
@@ -134,11 +161,11 @@ msgstr "**plattmatrisuppsättningar av bildmaterial** och **raster**-kartor"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:86
 msgid "attributes (non-spatial data)"
-msgstr "attribut (icke spatiala data)"
+msgstr "attribut (icke-spatiala data)"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:87
 msgid "extensions"
-msgstr "utökningarnas"
+msgstr "utökningar"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:89
 msgid ""
@@ -171,7 +198,7 @@ msgid ""
 "An ESRI Shapefile format dataset consists of several files. The following "
 "three are required:"
 msgstr ""
-"En dataset i ESRI Shapefile-format består av flera filer. Följande tre "
+"En datamängd i ESRI Shapefile-format består av flera filer. Följande tre "
 "krävs:"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:106
@@ -213,7 +240,7 @@ msgstr ""
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:121
 msgid "**Improving Performance for ESRI Shapefile format datasets**"
-msgstr "**Förbättrad prestanda för dataset i ESRI Shapefile-format**"
+msgstr "**Förbättra prestandan för datamängder i ESRI Shapefile-format**"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:123
 msgid ""
@@ -233,7 +260,7 @@ msgstr "Använd dessa steg för att skapa indexet:"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:130
 msgid "Load an ESRI Shapefile format dataset (see :ref:`browser_panel`)"
-msgstr "Ladda en dataset i ESRI Shapefile-format (se :ref:`browser_panel`)"
+msgstr "Ladda en datamängd i ESRI Shapefile-format (se :ref:`browser_panel`)"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:131
 msgid ""
@@ -331,8 +358,8 @@ msgid ""
 "The file must have a delimited header row of field names. This must be the "
 "first line of the data (ideally the first row in the text file)."
 msgstr ""
-"Filen måste ha en avgränsad rubrikrad med fältnamn. Detta måste vara den "
-"första raden i datan (helst den första raden i textfilen)."
+"Filen måste ha en avgränsad rubrikrad med fältnamn. Det måste vara den "
+"första raden i data, helst den första raden i textfilen."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:181
 msgid ""
@@ -347,8 +374,8 @@ msgid ""
 "The X and Y coordinates fields (if geometry is defined by coordinates) must "
 "be specified as numbers. The coordinate system is not important."
 msgstr ""
-"Fälten för X- och Y-koordinater (om geometrin definieras med koordinater) "
-"måste anges som siffror. Koordinatsystemet är inte viktigt."
+"Fälten för X- och Y-koordinater måste innehålla tal om geometrin definieras "
+"med koordinater. Koordinatsystemet saknar betydelse."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:186
 msgid ""
@@ -363,7 +390,7 @@ msgid ""
 "The elevation point data file :file:`elevp.csv` in the QGIS sample dataset "
 "(see section :ref:`label_sampledata`) is an example of a valid text file:"
 msgstr ""
-"Höjdpunktsdatafilen :file:`elevp.csv` i QGIS exempeldataset (se avsnitt "
+"Höjdpunktsdatafilen :file:`elevp.csv` i QGIS exempeldata (se avsnitt "
 ":ref:`label_sampledata`) är ett exempel på en giltig textfil:"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:201
@@ -413,16 +440,16 @@ msgid ""
 "As coordinates in separate columns (eg. ``Xcol``, ``Ycol``... ), for point "
 "geometry data;"
 msgstr ""
-"Som koordinater i separata kolumner (t.ex. ``Xcol``, ``Ycol``... ), för "
-"punktgeometridata;"
+"Som koordinater i separata kolumner (t.ex. ``Xcol``, ``Ycol``), för "
+"punktgeometrier."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:221
 msgid ""
 "As well-known text (WKT) representation of geometry in a single column, for "
 "any geometry type."
 msgstr ""
-"Som välkänd text (WKT) representation av geometri i en enda kolumn, för alla"
-" geometrityper."
+"Som en representation av geometrin i välkänd text (WKT) i en enda kolumn, "
+"för valfri geometrityp."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:224
 msgid ""
@@ -430,7 +457,7 @@ msgid ""
 "CompoundCurve) are supported. Here are some examples of geometry types in a "
 "delimited text file with geometries coded as WKT::"
 msgstr ""
-"Funktioner med krökta geometrier (CircularString, CurvePolygon och "
+"Objekt med krökta geometrier (CircularString, CurvePolygon och "
 "CompoundCurve) stöds. Här är några exempel på geometrityper i en avgränsad "
 "textfil med geometrier kodade som WKT::"
 
@@ -440,7 +467,7 @@ msgstr "Avgränsade textfiler stöder också Z- och M-koordinater i geometrier::
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:245
 msgid "Using CSVT file to control field formatting"
-msgstr "Använda CSVT-fil för att styra fältformatering"
+msgstr "Använda en CSVT-fil för att styra fältformateringen"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:247
 msgid ""
@@ -478,7 +505,7 @@ msgstr "4"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "Boolean"
-msgstr "Boolean"
+msgstr "Boolesk"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "Integer(Boolean)"
@@ -486,7 +513,7 @@ msgstr "Integer(Boolean)"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "true"
-msgstr "sant"
+msgstr "true"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "Decimal number"
@@ -494,7 +521,7 @@ msgstr "Decimaltal"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "Real"
-msgstr "Verklig"
+msgstr "Flyttal"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "3.456"
@@ -526,11 +553,11 @@ msgstr "18:33:12+00"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "Date & Time"
-msgstr "Datum & Tid"
+msgstr "Datum och tid"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "DateTime (YYYY-MM-DD HH:MM:SS+nn)"
-msgstr "DatumTid (ÅÅÅÅ-MM-DD HH:MM:SS+nn)"
+msgstr "Datum och tid (ÅÅÅÅ-MM-DD HH:MM:SS+nn)"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "2016-07-28 18:33:12+00"
@@ -546,7 +573,7 @@ msgstr "8.8249"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "CoordY"
-msgstr "Samordnare"
+msgstr "CoordY"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "47.2274"
@@ -566,7 +593,7 @@ msgstr "WKT"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "POINT(15 20)"
-msgstr "PUNKT(15 20)"
+msgstr "POINT(15 20)"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:267
 msgid ""
@@ -585,8 +612,8 @@ msgid ""
 "This file is saved in the same folder as the :file:`.csv` file, with the "
 "same name, but :file:`.csvt` as the extension."
 msgstr ""
-"Den här filen sparas i samma mapp som filen :file:`.csv`, med samma namn, "
-"men med :file:`.csvt` som tillägg."
+"Filen sparas i samma mapp som :file:`.csv`-filen, med samma namn men med "
+"filnamnstillägget :file:`.csvt`."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:279
 msgid ""
@@ -598,7 +625,7 @@ msgstr ""
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:284
 msgid "**Detect Field Types**"
-msgstr "**Detektera fälttyper**"
+msgstr "**Identifiera fälttyper**"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:286
 msgid ""
@@ -606,9 +633,36 @@ msgid ""
 "possibility to automatically detect the field types and to change the "
 "assumed field types."
 msgstr ""
-"Istället för att använda en CSVT-fil för att ange datatyperna ger QGIS "
-"möjlighet att automatiskt upptäcka fälttyperna och att ändra de antagna "
-"fälttyperna."
+"I stället för att ange datatyperna i en CSVT-fil kan du låta QGIS "
+"identifiera fälttyperna automatiskt och ändra de antagna typerna."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:295
+msgid "PostgreSQL Database"
+msgstr "PostgreSQL-databas"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:298
+msgid ""
+"In order to process geographical information in a PostgreSQL database, the "
+"PostGIS extension must first be installed. PostGIS extends the capabilities "
+"of the PostgreSQL relational database by adding support for storing, "
+"indexing, and querying geospatial data."
+msgstr ""
+"För att bearbeta geografisk information i en PostgreSQL-databas måste "
+"tillägget PostGIS först installeras. PostGIS utökar relationsdatabasen "
+"PostgreSQL med stöd för lagring, indexering och sökning i geospatiala data."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:303
+msgid ""
+"To enable PostGIS in your database you have to activate the extension in "
+"your database (open database and run ``CREATE EXTENSION postgis;``). PostGIS"
+" enabled databases are also often named \"PostGIS layer\". Using PostGIS, "
+"vector functions such as select and identify work more accurately than they "
+"do with GDAL layers in QGIS."
+msgstr ""
+"För att aktivera PostGIS i databasen måste du aktivera tillägget där (öppna "
+"databasen och kör ``CREATE EXTENSION postgis;``). Databaser med PostGIS "
+"kallas också ofta ”PostGIS layer”. Med PostGIS fungerar vektorfunktioner som"
+" markering och identifiering mer exakt än med GDAL-lager i QGIS."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:312
 msgid "**PostGIS Layers**"
@@ -622,9 +676,9 @@ msgid ""
 "PostgreSQL manual for information on creating views."
 msgstr ""
 "Normalt identifieras ett PostGIS-lager av en post i tabellen "
-"geometry_columns. QGIS kan ladda lager som inte har någon post i tabellen "
-"geometry_columns. Detta inkluderar både tabeller och vyer. Se din "
-"PostgreSQL-manual för information om hur du skapar vyer."
+"geometry_columns. QGIS kan också läsa in lager utan en sådan post. Det "
+"gäller både tabeller och vyer. Se PostgreSQL-manualen för information om hur"
+" du skapar vyer."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:319
 msgid ""
@@ -649,7 +703,7 @@ msgstr "En PostgreSQL-databas kan också lagra QGIS-projekt."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:331
 msgid "Primary key"
-msgstr "Primär nyckel"
+msgstr "Primärnyckel"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:333
 msgid ""
@@ -663,13 +717,12 @@ msgid ""
 "indexed in PostgreSQL)."
 msgstr ""
 "QGIS kräver att PostgreSQL-lager innehåller en kolumn som kan användas som "
-"en unik nyckel för lagret. För tabeller betyder detta vanligtvis att "
-"tabellen behöver en primärnyckel eller en kolumn med en unik begränsning på "
-"den. I QGIS måste denna kolumn vara av typen int4 (ett heltal med storleken "
-"4 byte). Alternativt kan kolumnen ctid användas som primärnyckel. Om en "
-"tabell saknar dessa poster kommer kolumnen oid att användas istället. "
-"Prestanda kommer att förbättras om kolumnen är indexerad (observera att "
-"primära nycklar automatiskt indexeras i PostgreSQL)."
+"unik nyckel för lagret. För tabeller innebär det vanligtvis att tabellen "
+"behöver en primärnyckel eller en kolumn med en unikhetsbegränsning. I QGIS "
+"måste kolumnen vara av typen int4 (ett heltal på 4 byte). Alternativt kan "
+"kolumnen ctid användas som primärnyckel. Om tabellen saknar dessa alternativ"
+" används kolumnen oid i stället. Prestandan förbättras om kolumnen indexeras"
+" (primärnycklar indexeras automatiskt i PostgreSQL)."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:342
 msgid ""
@@ -708,21 +761,41 @@ msgid ""
 " for the meaning of the checkbox). It can make sense to disable this option "
 "when you use expensive views."
 msgstr ""
-"När det gäller tabellen är en kryssruta **Select at id** aktiverad som "
-"standard (se ovan för innebörden av kryssrutan). Det kan vara vettigt att "
-"inaktivera det här alternativet när du använder dyra vyer."
+"Precis som för tabeller är kryssrutan **Select at id** aktiverad som "
+"standard (se ovan). Det kan vara lämpligt att inaktivera alternativet för "
+"resurskrävande vyer."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:361
 msgid "**PostgreSQL foreign table**"
-msgstr "**PostgreSQL främmande tabell**"
+msgstr "**Extern PostgreSQL-tabell**"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:363
+msgid ""
+"PostgreSQL foreign tables are not explicitly supported by the PostgreSQL "
+"provider and will be handled like a view."
+msgstr ""
+"PostgreSQLs främmande tabeller stöds inte uttryckligen av PostgreSQL-"
+"leverantören och hanteras som vyer."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:369
 msgid "QGIS layer_style table and database backup"
 msgstr "Säkerhetskopiering av QGIS layer_style-tabell och databas"
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:371
+msgid ""
+"If you want to make a backup of your PostgreSQL database using the "
+":file:`pg_dump` and :file:`pg_restore` commands, and the default layer "
+"styles as saved by QGIS fail to restore afterwards, you need to set the XML "
+"option to :file:`DOCUMENT` before the restore command:"
+msgstr ""
+"Om du säkerhetskopierar PostgreSQL-databasen med kommandona :file:`pg_dump` "
+"och :file:`pg_restore` och de standardlagerstilar som QGIS sparat sedan inte"
+" kan återställas måste du ange XML-alternativet :file:`DOCUMENT` före "
+"återställningskommandot:"
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:376
 msgid "Make a PLAIN backup of the ``layer_style`` table"
-msgstr "Gör en PLAIN backup av tabellen ``layer_style``"
+msgstr "Gör en säkerhetskopia i klartext (PLAIN) av tabellen ``layer_style``"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:377
 msgid "Open the file within a text editor"
@@ -737,7 +810,7 @@ msgstr ""
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:379
 msgid "Save the file"
-msgstr "Spara till fil…"
+msgstr "Spara filen"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:380
 msgid "Use psql to restore the table in the new database"
@@ -745,7 +818,7 @@ msgstr "Använd psql för att återställa tabellen i den nya databasen"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:384
 msgid "Filter database side"
-msgstr "Filtrera databasens sida"
+msgstr "Filtrera på databassidan"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:386
 msgid ""
@@ -777,13 +850,22 @@ msgid ""
 "boolean, binary object, varchar, geometry, timestamp, array, hstore and "
 "json."
 msgstr ""
-"Datatyper som stöds av PostgreSQL-leverantören inkluderar: heltal, flottör, "
-"boolean, binärt objekt, varchar, geometri, tidsstämpel, array, hstore och "
+"PostgreSQL-leverantören stöder bland annat datatyperna heltal, flyttal, "
+"boolesk, binärt objekt, varchar, geometri, tidsstämpel, array, hstore och "
 "json."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:406
 msgid "Importing Data into PostgreSQL"
 msgstr "Importera data till PostgreSQL"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:408
+msgid ""
+"Data can be imported into PostgreSQL using several tools, including the "
+"Browser, DB Manager plugin and the command line tools shp2pgsql and ogr2ogr."
+msgstr ""
+"Data kan importeras till PostgreSQL med flera verktyg, bland annat "
+"webbläsarpanelen, insticksmodulen DB Manager och kommandoradsverktygen "
+"shp2pgsql och ogr2ogr."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:413
 msgid "DB Manager"
@@ -795,9 +877,9 @@ msgid ""
 " used to load data, and it includes support for schemas. See section "
 ":ref:`dbmanager` for more information."
 msgstr ""
-"QGIS levereras med ett kärntillägg som heter |dbManager| :sup:`DB Manager`. "
-"Den kan användas för att ladda data och har stöd för scheman. Se avsnitt "
-":ref:`dbmanager` för mer information."
+"QGIS levereras med en inbyggd insticksmodul som heter |dbManager| :sup:`DB "
+"Manager`. Den kan användas för att läsa in data och har stöd för scheman. Se"
+" avsnitt :ref:`dbmanager` för mer information."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:764
 msgid "dbManager"
@@ -832,9 +914,58 @@ msgstr ""
 "(SRID) på 2964. Se avsnitt :ref:`label_projections` för mer information om "
 "spatiala referenssystem och projektioner."
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:439
+msgid "**Exporting datasets from PostgreSQL**"
+msgstr "**Exportera datamängder från PostgreSQL**"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:441
+msgid ""
+"There is also a tool for exporting PostgreSQL datasets with geographic data "
+"to Shapefile format: **pgsql2shp**. It is shipped within your PostGIS "
+"distribution."
+msgstr ""
+"Det finns också ett verktyg för att exportera geografiska datamängder från "
+"PostgreSQL till Shapefile-format, **pgsql2shp**. Det ingår i PostGIS-"
+"distributionen."
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:449
 msgid "ogr2ogr"
 msgstr "ogr2ogr"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:451
+msgid ""
+"In addition to **shp2pgsql** and **DB Manager**, there is another tool for "
+"feeding geographical data in PostgreSQL: **ogr2ogr**. It is part of your "
+"GDAL installation."
+msgstr ""
+"Utöver **shp2pgsql** och **DB Manager** finns ett annat verktyg för att föra"
+" in geografiska data i PostgreSQL, nämligen **ogr2ogr**. Det ingår i din "
+"GDAL-installation."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:455
+msgid ""
+"To import a Shapefile format dataset into PostgreSQL, do the following::"
+msgstr ""
+"För att importera en datamängd i Shapefile-format till PostgreSQL gör du "
+"följande::"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:460
+msgid ""
+"This will import the Shapefile format dataset :file:`alaska.shp` into the "
+"database *postgis* using the user *postgres* with the password *topsecret* "
+"on the host server *myhost.de*."
+msgstr ""
+"Detta importerar datamängden :file:`alaska.shp` i Shapefile-format till "
+"databasen *postgis* med användaren *postgres* och lösenordet *topsecret* på "
+"värdservern *myhost.de*."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:464
+msgid ""
+"Note that GDAL must be built with PostgreSQL. You can verify this by typing "
+"(in |nix|)::"
+msgstr ""
+"Observera att GDAL måste vara byggt med stöd för PostgreSQL. Du kan "
+"kontrollera det genom att skriva följande (i |nix|)::"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:766
 msgid "nix"
@@ -846,9 +977,9 @@ msgid ""
 "default **INSERT INTO** method, you can export the following environment "
 "variable (at least available on |nix| and |osx|)::"
 msgstr ""
-"Om du föredrar att använda PostgreSQL: s **COPY** -kommando istället för "
-"standard **INSERT INTO** -metoden kan du exportera följande miljövariabel "
-"(åtminstone tillgänglig på |nix| och |osx|)::"
+"Om du föredrar PostgreSQL-kommandot **COPY** framför standardmetoden "
+"**INSERT INTO** kan du exportera följande miljövariabel (som åtminstone är "
+"tillgänglig på |nix| och |osx|)::"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:768
 msgid "osx"
@@ -869,6 +1000,22 @@ msgstr ""
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:486
 msgid "Improving Performance"
 msgstr "Förbättrad prestanda"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:488
+msgid ""
+"Retrieving features from a PostgreSQL database can be time-consuming, "
+"especially over a network. You can improve the drawing performance of "
+"PostgreSQL layers by ensuring that a spatial index exists on each layer in "
+"the database. PostGIS supports creation of a GiST (Generalized Search Tree) "
+"index to speed up spatial searching (GiST index information is taken from "
+"the PostGIS documentation available at https://postgis.net)."
+msgstr ""
+"Att hämta objekt från en PostgreSQL-databas kan ta tid, särskilt över ett "
+"nätverk. Du kan förbättra ritprestandan för PostgreSQL-lager genom att se "
+"till att varje lager i databasen har ett spatialt index. PostGIS stöder "
+"skapandet av ett GiST-index (Generalized Search Tree) för att påskynda "
+"rumsliga sökningar (informationen om GiST-index kommer från PostGIS-"
+"dokumentationen på https://postgis.net)."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:495
 msgid ""
@@ -957,9 +1104,9 @@ msgid ""
 "specific :guilabel:`Layer Options` available. These options come from GDAL "
 "which is responsible for the writing of the file:"
 msgstr ""
-"När :ref:`exporterar lager <general_saveas>` till GeoJSON finns det några "
-"specifika :guilabel:`Lageralternativ` tillgängliga. Dessa alternativ kommer "
-"från GDAL som är ansvarig för skrivningen av filen:"
+"När du :ref:`exporterar lager <general_saveas>` till GeoJSON finns särskilda"
+" :guilabel:`Lageralternativ` tillgängliga. Alternativen kommer från GDAL, "
+"som ansvarar för att skriva filen:"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:566
 msgid ""
@@ -1017,6 +1164,12 @@ msgstr ""
 " FeatureCollection med Features kan du strömma en typ (förmodligen bara "
 "Features) sekventiellt separerade med nya linjer."
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:590
+msgid ""
+"GeoJSON - Newline Delimited has some specific Layer options available too:"
+msgstr ""
+"GeoJSON – Newline Delimited har också några särskilda lageralternativ:"
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:592
 msgid ":guilabel:`COORDINATE_PRECISION` see above (same as for GeoJSON)"
 msgstr ":guilabel:`COORDINATE_PRECISION` se ovan (samma som för GeoJSON)"
@@ -1030,15 +1183,15 @@ msgid ""
 "to NO. Files are given the :file:`.json` extension if extension is not "
 "provided."
 msgstr ""
-":guilabel:`RS` om poster ska inledas med tecknet RS=0x1E. Skillnaden är hur "
-"funktionerna separeras: endast med en ny rad (LF) (Newline Delimited JSON, "
-"geojsonl) eller genom att även föregå en postseparator (RS) (ger GeoJSON "
-"Text Sequences, geojsons). Standardvärdet är NO. Filer får tillägget "
-":file:`.json` om tillägget inte anges."
+":guilabel:`RS` anger om poster ska inledas med tecknet RS=0x1E. Skillnaden "
+"är hur objekten separeras, antingen enbart med en radbrytning (LF) (Newline "
+"Delimited JSON, geojsonl) eller också med ett postavskiljartecken (RS) först"
+" i varje post (GeoJSON Text Sequences, geojsons). Standardvärdet är NO. "
+"Filer får filnamnstillägget :file:`.json` om inget tillägg anges."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:606
 msgid "SAP HANA Spatial Layers"
-msgstr "SAP HANA Spatiala lager"
+msgstr "SAP HANA Spatial-lager"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:608
 msgid ""
@@ -1058,7 +1211,7 @@ msgstr ""
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:615
 msgid "Feature Identification"
-msgstr "Identifiering av funktioner"
+msgstr "Identifiering av objekt"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:617
 msgid ""
@@ -1067,10 +1220,10 @@ msgid ""
 "uses a 64-bit signed integer to identify features, whereas the negative "
 "range is reserved for special purposes."
 msgstr ""
-"Om du vill använda alla QGIS funktioner för funktionsredigering måste QGIS "
-"kunna identifiera varje funktion i ett lager på ett otvetydigt sätt. Internt"
-" använder QGIS ett 64-bitars signerat heltal för att identifiera funktioner,"
-" medan det negativa intervallet är reserverat för speciella ändamål."
+"Om du vill använda alla QGIS möjligheter att redigera objekt måste QGIS "
+"kunna identifiera varje objekt i ett lager entydigt. Internt använder QGIS "
+"ett 64-bitars heltal med tecken för att identifiera objekt. Det negativa "
+"intervallet är reserverat för särskilda ändamål."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:622
 msgid ""
@@ -1079,11 +1232,10 @@ msgid ""
 "capabilities. If it is not possible to create such a mapping, you might "
 "still view the features, but editing might not work."
 msgstr ""
-"Därför kräver SAP HANA-leverantören en unik nyckel som kan mappas till ett "
-"positivt 64-bitars heltal för att fullt ut stödja QGIS funktioner för "
-"redigering av funktioner. Om det inte är möjligt att skapa en sådan mappning"
-" kan du fortfarande visa funktionerna, men redigeringen kanske inte "
-"fungerar."
+"SAP HANA-leverantören kräver därför en unik nyckel som kan mappas till ett "
+"positivt 64-bitars heltal för att fullt ut stödja redigering av objekt i "
+"QGIS. Om en sådan mappning inte kan skapas kan du kanske fortfarande visa "
+"objekten, men redigeringen kanske inte fungerar."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:628
 msgid "Adding tables"
@@ -1096,10 +1248,10 @@ msgid ""
 "feature editing support, you need to have a primary key to your table "
 "definition."
 msgstr ""
-"När du lägger till en tabell som ett lager använder SAP HANA-providern "
-"tabellens primärnyckel för att mappa den till ett unikt funktions-ID. För "
-"att få fullt stöd för funktionsredigering måste du därför ha en primärnyckel"
-" till din tabelldefinition."
+"När du lägger till en tabell som ett lager använder SAP HANA-leverantören "
+"tabellens primärnyckel för att mappa den till ett unikt objekt-ID. För "
+"fullständigt stöd för objektredigering behöver tabelldefinitionen därför "
+"innehålla en primärnyckel."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:634
 msgid ""
@@ -1122,8 +1274,8 @@ msgid ""
 "views are read-only and cannot be edited."
 msgstr ""
 "När du lägger till en vy som ett lager kan SAP HANA-leverantören inte "
-"automatiskt identifiera kolumner som entydigt identifierar en funktion. "
-"Dessutom är vissa vyer skrivskyddade och kan inte redigeras."
+"automatiskt identifiera de kolumner som entydigt identifierar ett objekt. "
+"Vissa vyer är dessutom skrivskyddade och kan inte redigeras."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:645
 msgid ""
@@ -1135,14 +1287,122 @@ msgid ""
 " in the :guilabel:`Feature id` column. For best performance, the "
 ":guilabel:`Feature id` value should be a single ``INTEGER`` column."
 msgstr ""
-"För att få fullt stöd för funktionsredigering måste vyn vara uppdaterbar "
-"(kontrollera kolumnen ``IS_READ_ONLY`` i systemvyn ``SYS.VIEWS`` för vyn i "
-"fråga) och du måste manuellt förse QGIS med en eller flera kolumner som "
-"identifierar en funktion. Kolumnerna kan anges genom att använda "
-":menuselection:`Layer --> Add Layer --> Add SAP HANA Spatial Layer` och "
-"sedan välja kolumnerna i kolumnen :guilabel:`Feature id`. För bästa "
-"prestanda bör värdet för :guilabel:`Feature id` vara en enda "
+"För fullständigt stöd för objektredigering måste vyn vara uppdaterbar "
+"(kontrollera kolumnen ``IS_READ_ONLY`` i systemvyn ``SYS.VIEWS`` för den "
+"aktuella vyn). Du måste också ange en eller flera kolumner som identifierar "
+"ett objekt manuellt i QGIS. Välj :menuselection:`Layer --> Add Layer --> Add"
+" SAP HANA Spatial Layer` och sedan kolumnerna i kolumnen :guilabel:`Feature "
+"id`. För bästa prestanda bör värdet för :guilabel:`Feature id` vara en enda "
 "``INTEGER``-kolumn."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:659
+msgid "Field domain"
+msgstr "Fältdomän"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:661
+msgid ""
+"Field domains are rules that define acceptable values for a field in a "
+"database table. This is applicable when working with data sources that "
+"support field domains, such as GeoPackage and ESRI File Geodatabase. Field "
+"domains can be managed from the contextual menu of a field in the "
+":guilabel:`Browser` panel. The following types are available:"
+msgstr ""
+"Fältdomäner är regler som anger vilka värden som är tillåtna i ett fält i en"
+" databastabell. De kan användas med datakällor som stöder fältdomäner, till "
+"exempel GeoPackage och ESRI File Geodatabase. Du kan hantera fältdomäner via"
+" fältets snabbmeny i panelen :guilabel:`Browser`. Följande typer finns:"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:667
+msgid ""
+":guilabel:`New Range Domain...`: creates a new domain to restrict field "
+"values to a specified numeric range."
+msgstr ""
+":guilabel:`New Range Domain...`: skapar en ny domän som begränsar "
+"fältvärdena till ett angivet numeriskt intervall."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:669
+msgid ""
+":guilabel:`New Coded Values Domain...`: creates a new domain to restrict "
+"field values to a predefined list of acceptable values."
+msgstr ""
+":guilabel:`New Coded Values Domain...`: skapar en ny domän som begränsar "
+"fältvärdena till en fördefinierad lista över tillåtna värden."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:671
+msgid ""
+":guilabel:`New Glob Domain...`: creates a new domain to restrict field "
+"values to matching a regular expression pattern."
+msgstr ""
+":guilabel:`New Glob Domain...`: skapar en ny domän som begränsar fältvärdena"
+" till dem som matchar ett reguljärt uttryck."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:674
+msgid ""
+"When creating a field domain, following options are provided in the dialog:"
+msgstr "När du skapar en fältdomän finns följande alternativ i dialogrutan:"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:676
+msgid ":guilabel:`Name`: set the name of the new field domain."
+msgstr ":guilabel:`Name`: ange den nya fältdomänens namn."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:677
+msgid ""
+":guilabel:`Description`: provide a description for the new field domain."
+msgstr ":guilabel:`Description`: ange en beskrivning av den nya fältdomänen."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:678
+msgid ""
+":guilabel:`Field type`: select the data type of the field domain (e.g., "
+"Boolean, Text, Integer, Decimal)."
+msgstr ""
+":guilabel:`Field type`: välj fältdomänens datatyp, exempelvis Boolean, Text,"
+" Integer eller Decimal."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:680
+msgid ""
+"Additional :ref:`Policies <policies>`, only available for ESRI File "
+"Geodatabase format:"
+msgstr ""
+"Ytterligare :ref:`regler <policies>`, som bara finns för formatet ESRI File "
+"Geodatabase:"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:682
+msgid ":guilabel:`Split policy`"
+msgstr ":guilabel:`Split policy`"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:683
+msgid ":guilabel:`Merge policy`"
+msgstr ":guilabel:`Merge policy`"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:685
+msgid "Under :guilabel:`Range`, you can set the following options:"
+msgstr "Under :guilabel:`Range` kan du ange följande alternativ:"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:687
+msgid ":guilabel:`Minimum`: set the minimum acceptable value for the field."
+msgstr ":guilabel:`Minimum`: ange det lägsta tillåtna värdet för fältet."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:688
+msgid ":guilabel:`Maximum`: set the maximum acceptable value for the field."
+msgstr ":guilabel:`Maximum`: ange det högsta tillåtna värdet för fältet."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:689
+msgid ""
+"Check the |checkbox| :guilabel:`Inclusive` if you want to include the "
+"boundary values in the acceptable range."
+msgstr ""
+"Markera |checkbox| :guilabel:`Inclusive` om gränsvärdena ska ingå i det "
+"tillåtna intervallet."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:691
+msgid ""
+":guilabel:`Values`: click the |symbologyAdd| :sup:`Add row` or "
+"|symbologyRemove| :sup:`Remove row` to manage the list of acceptable values "
+"for the field."
+msgstr ""
+":guilabel:`Values`: klicka på |symbologyAdd| :sup:`Add row` eller "
+"|symbologyRemove| :sup:`Remove row` för att hantera listan över tillåtna "
+"fältvärden."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:774
 msgid "symbologyAdd"
@@ -1151,6 +1411,13 @@ msgstr "symbologyAdd"
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:776
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:693
+msgid ""
+":guilabel:`Pattern`: define the :guilabel:`Glob pattern` using wildcard "
+"characters."
+msgstr ""
+":guilabel:`Pattern`: definiera :guilabel:`Glob pattern` med jokertecken."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:696
 msgid ""
@@ -1166,6 +1433,10 @@ msgstr ""
 "databasnivå, vilket innebär att de verkställs av själva databasen och gäller"
 " för olika program, inte bara QGIS."
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:772
+msgid "sourceFields"
+msgstr "sourceFields"
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:705
 msgid "Layers crossing 180° longitude"
 msgstr "Lager som korsar 180° longitud"
@@ -1179,21 +1450,56 @@ msgid ""
 " point on the far left of the map canvas (Chatham Islands) should be within "
 "the grid, to the right of the New Zealand main islands."
 msgstr ""
-"Många GIS-paket packar inte in lager med ett geografiskt referenssystem "
-"(lat/lon) som korsar 180 graders longitudlinjen. Om vi öppnar ett sådant "
-"lager i QGIS kan vi därför se två vitt skilda platser, som borde visas nära "
-"varandra. I :numref:`Figure_vector_crossing`, den lilla punkten längst till "
-"vänster på kartduken (Chatham Islands) borde vara inom rutnätet, till höger "
-"om Nya Zeelands huvudöar."
+"Många GIS-program hanterar inte omslag vid 180:e längdgraden för lager med "
+"geografiskt referenssystem (latitud/longitud). Om vi öppnar ett sådant lager"
+" i QGIS kan vi därför se två platser långt från varandra som borde visas "
+"nära varandra. I :numref:`Figure_vector_crossing` borde den lilla punkten "
+"längst till vänster på kartan (Chathamöarna) ligga inom rutnätet, till höger"
+" om Nya Zeelands huvudöar."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:720
 msgid "Map in lat/lon crossing the 180° longitude line"
 msgstr "Karta i lat/lon som korsar 180° longitudlinjen"
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:723
+msgid "Solving in PostgreSQL"
+msgstr "Lösa problem i PostgreSQL"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:725
+msgid ""
+"A work-around is to transform the longitude values using PostgreSQL and the "
+"`ST_ShiftLongitude <https://postgis.net/docs/ST_ShiftLongitude.html>`_ "
+"function. This function reads every point/vertex in every component of every"
+" feature in a geometry, and shifts its longitude coordinate from -180..0° to"
+" 180..360° and vice versa if between these ranges. This function is "
+"symmetrical so the result is a 0..360° representation of a -180..180° data "
+"and a -180..180° representation of a 0..360° data."
+msgstr ""
+"En lösning är att transformera longitudvärdena med PostgreSQL och funktionen"
+" `ST_ShiftLongitude <https://postgis.net/docs/ST_ShiftLongitude.html>`_. "
+"Funktionen läser varje punkt eller brytpunkt i varje del av varje objekt i "
+"en geometri och flyttar longitudkoordinaten från −180–0° till 180–360° och "
+"omvänt inom dessa intervall. Funktionen är symmetrisk, så resultatet blir en"
+" representation i 0–360° av data i −180–180° och en representation i "
+"−180–180° av data i 0–360°."
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:738
 msgid "Crossing 180° longitude applying the **ST_ShiftLongitude** function"
 msgstr ""
 "Övergång till 180° longitud med hjälp av funktionen **ST_ShiftLongitude**"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:741
+msgid ""
+"Import data into PostgreSQL (:ref:`vector_import_data_in_postgis`) using, "
+"for example, the DB Manager plugin."
+msgstr ""
+"Importera data till PostgreSQL (:ref:`vector_import_data_in_postgis`), "
+"exempelvis med insticksmodulen DB Manager."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:743
+msgid ""
+"Use the PostgreSQL command line interface to issue the following command:"
+msgstr "Kör följande kommando i PostgreSQL:s kommandoradsgränssnitt:"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:750
 msgid ""
@@ -1201,6 +1507,6 @@ msgid ""
 "of features that were updated. Then you'll be able to load the map and see "
 "the difference (Figure_vector_crossing_map_)."
 msgstr ""
-"Om allt gick bra bör du få en bekräftelse på antalet funktioner som "
-"uppdaterades. Sedan kan du ladda kartan och se skillnaden "
+"Om allt gick bra bör du få en bekräftelse på antalet objekt som "
+"uppdaterades. Sedan kan du läsa in kartan och se skillnaden "
 "(Figure_vector_crossing_map_)."
