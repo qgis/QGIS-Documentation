@@ -143,6 +143,38 @@ You can define how the scale bar will be displayed in its frame.
 * :guilabel:`Distance label placement` defines the position of the text relative to the scale bar segments:
   :guilabel:`Above Segment Edges`, :guilabel:`Above Segment Centers`,
   :guilabel:`Below Segment Edges` or :guilabel:`Below Segment Centers`
+
+You can define  where the text defined in :guilabel:`Label for units` is displayed.
+
+* :guilabel:`Unit label placement`.
+  The default value is :guilabel:`After last distance label`.
+  Checking several boxes displays the unit several times.
+  If no box is checked, no unit is displayed.
+  This option is disabled for the :guilabel*Numeric* style.
+
+Options are available:
+
+  * Relative to the Distance labels:
+  
+    * :guilabel:`Before First Distance label`
+    * :guilabel:`After First Distance label`
+    * :guilabel:`Before Last Distance label`
+    * :guilabel:`After Last Distance label`
+
+  * Relative to the bar:
+
+    * :guilabel:`Before Bar`
+    * :guilabel:`After Bar`
+
+  * Above or below the bar:
+
+    * :guilabel:`Above Bar`: :guilabel:`Left`, :guilabel:`Center` or :guilabel:`Right`
+    * :guilabel:`Below Bar`: :guilabel:`Left`, :guilabel:`Center` or :guilabel:`Right`
+
+  * On bar:
+
+    * :guilabel:`After first division`
+
 * :guilabel:`Primary fill` and :guilabel:`Secondary fill` of the scale bar
   drawing using :ref:`fill symbols properties <vector_fill_symbols>`
   (color, opacity, patterns, effects...) --- for *Single Box*, *Double Box*
