@@ -37,19 +37,19 @@ msgstr ""
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:5
 msgid "The Table Items"
-msgstr "Tabellobjekten"
+msgstr "Tabellobjekt"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:12
 msgid "You can use table items to decorate and explain your map:"
-msgstr "Du kan använda tabellposter för att dekorera och förklara din karta:"
+msgstr "Du kan använda tabellobjekt för att utsmycka och förklara kartan:"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:14
 msgid ""
 ":ref:`Attribute table <layout_attribute_table_item>`: automatically extracts"
 " a subset of the attributes of a layer, based on predefined rules"
 msgstr ""
-":ref:`Attribute table <layout_attribute_table_item>`: extraherar automatiskt"
-" en delmängd av attributen för ett lager, baserat på fördefinierade regler"
+":ref:`Attributtabell <layout_attribute_table_item>`: hämtar automatiskt ett "
+"urval av ett lagers attribut enligt fördefinierade regler"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:16
 msgid ""
@@ -57,13 +57,13 @@ msgid ""
 "with contents manually entered (i.e. spreadsheet style), so that you can "
 "create completely custom tables."
 msgstr ""
-":ref:`Fixed table <layout_fixed_table_item>`: gör det möjligt att skapa "
-"tabeller med innehåll som matas in manuellt (dvs. i kalkylbladsstil), så att"
-" du kan skapa helt anpassade tabeller."
+":ref:`Fast tabell <layout_fixed_table_item>`: gör det möjligt att skapa "
+"tabeller där innehållet matas in manuellt (som i ett kalkylblad), så att du "
+"kan skapa helt egna tabeller."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:23
 msgid "The attribute table item"
-msgstr "Attributtabellens objekt"
+msgstr "Attributtabellobjektet"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:25
 msgid ""
@@ -73,11 +73,11 @@ msgid ""
 "item that you can later manipulate the same way as exposed in "
 ":ref:`interact_layout_item`."
 msgstr ""
-"Alla lager i projektet kan få sina attribut visade i utskriftslayouten. "
-"Använd verktyget |addTable| :guilabel:`Add Attribute Table` efter "
-":ref:`instruktioner för skapande av objekt <create_layout_item>` för att "
-"lägga till ett nytt tabellobjekt som du senare kan manipulera på samma sätt "
-"som i :ref:`interact_layout_item`."
+"Attributen för alla lager i projektet kan visas i utskriftslayouten. Använd "
+"verktyget |addTable| :guilabel:`Add Attribute Table` enligt "
+":ref:`instruktionerna för att skapa objekt <create_layout_item>` för att "
+"lägga till ett tabellobjekt som du sedan kan hantera enligt "
+":ref:`interact_layout_item`."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:437
 msgid "addTable"
@@ -92,15 +92,15 @@ msgid ""
 "feature has the following functionalities (see "
 ":numref:`figure_layout_table`):"
 msgstr ""
-"Som standard laddar en ny attributtabell de första raderna i det första "
-"(alfabetiskt sorterade) lagret, med alla fält. Du kan dock anpassa tabellen "
-"med hjälp av panelen :guilabel:`Item Properties`. Förutom :ref:`items common"
-" properties <item_common_properties>`, har denna funktion följande "
-"funktioner (se :numref:`figure_layout_table`):"
+"Som standard visar ett nytt attributtabellobjekt de första raderna och alla "
+"fält i det första lagret i alfabetisk ordning. Du kan anpassa tabellen i "
+"panelen :guilabel:`Item Properties`. Utöver de :ref:`gemensamma "
+"objektegenskaperna <item_common_properties>` finns följande funktioner (se "
+":numref:`figure_layout_table`):"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:41
 msgid "Attribute table Item Properties Panel"
-msgstr "Attributtabell Panel för artikelegenskaper"
+msgstr "Panelen med objektegenskaper för attributtabellen"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:45
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:258
@@ -117,7 +117,7 @@ msgstr ""
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:55
 msgid "Attribute table Main properties Group"
-msgstr "Attributtabell Huvudsakliga egenskaper Grupp"
+msgstr "Gruppen med huvudsakliga egenskaper för attributtabellen"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:57
 msgid ""
@@ -174,10 +174,9 @@ msgid ""
 "a row with the attributes from the current feature of the atlas coverage "
 "layer."
 msgstr ""
-"**Aktuell atlasfunktion** (se :numref:`figure_layout_table_atlas`): du "
-"kommer inte att se något alternativ för att välja lager, och tabellobjektet "
-"kommer bara att visa en rad med attributen från den aktuella funktionen i "
-"atlasens täckningslager."
+"**Aktuellt atlasobjekt** (se :numref:`figure_layout_table_atlas`): du får "
+"inget alternativ för att välja lager och tabellobjektet visar bara en rad "
+"med attributen från det aktuella objektet i atlasens täckningslager."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:77
 msgid ""
@@ -187,11 +186,12 @@ msgid ""
 "coverage layer as parent, and the table will show the children rows of the "
 "atlas coverage layer's current feature."
 msgstr ""
-"och **Relationsbarn** (se :numref:`figure_layout_table_relation`): ett "
-"alternativ med relationsnamnen kommer att visas. Den här funktionen kan "
-"endast användas om du har definierat en :ref:`relation <vector_relations>` "
-"med ditt atlastäckningsskikt som överordnat, och tabellen kommer att visa "
-"barnraderna i atlastäckningsskiktets aktuella funktion."
+"och **Relaterade underordnade objekt** (se "
+":numref:`figure_layout_table_relation`): ett alternativ med relationernas "
+"namn visas. Funktionen kan bara användas om du har definierat en "
+":ref:`relation <vector_relations>` där atlasens täckningslager är "
+"överordnat. Tabellen visar då raderna för de underordnade objekten till det "
+"aktuella objektet i täckningslagret."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:83
 msgid ""
@@ -203,11 +203,12 @@ msgstr ""
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:92
 msgid "Attribute table Main properties for 'Current atlas feature'"
-msgstr "Attributtabell Huvudegenskaper för \"Aktuell atlasfunktion"
+msgstr "Attributtabellens huvudsakliga egenskaper för aktuellt atlasobjekt"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:100
 msgid "Attribute table Main properties for 'Relation children'"
-msgstr "Attributtabell Huvudegenskaper för 'Relation barn'"
+msgstr ""
+"Attributtabellens huvudsakliga egenskaper för relaterade underordnade objekt"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:103
 msgid ""
@@ -217,15 +218,14 @@ msgid ""
 "window shows the list of the attributes to display and the lower part helps "
 "you sort the data."
 msgstr ""
-"Knappen :guilabel:`Attributes...` startar dialogen :guilabel:`Select "
-"Attributes`, (se :numref:`figure_layout_table_select`) som kan användas för "
-"att ändra det synliga innehållet i tabellen. Den övre delen av fönstret "
-"visar listan över de attribut som ska visas och den nedre delen hjälper dig "
-"att sortera data."
+"Knappen :guilabel:`Attributes...` öppnar dialogrutan :guilabel:`Select "
+"Attributes` (se :numref:`figure_layout_table_select`), där du kan ändra "
+"tabellens synliga innehåll. Den övre delen av fönstret visar attributen som "
+"ska visas och den nedre hjälper dig att sortera data."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:113
 msgid "Attribute table Select attributes Dialog"
-msgstr "Attributtabell Välj attribut Dialog"
+msgstr "Dialogrutan för val av attribut i attributtabellen"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:115
 msgid "In the :guilabel:`Columns` section you can:"
@@ -255,9 +255,9 @@ msgid ""
 "at the bottom of the table where you can select a field to be the attribute "
 "value or create an attribute via a regular expression."
 msgstr ""
-"Lägg till ett attribut med knappen |symbologyAdd|. Detta lägger till en tom "
-"rad längst ner i tabellen där du kan välja ett fält som ska vara "
-"attributvärdet eller skapa ett attribut via ett reguljärt uttryck."
+"Lägg till ett attribut med knappen |symbologyAdd|. En tom rad läggs till "
+"längst ned i tabellen där du kan välja ett fält som attributvärde eller "
+"skapa ett attribut med ett reguljärt uttryck."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:449
 msgid "symbologyAdd"
@@ -290,10 +290,10 @@ msgid ""
 "Instead of manually removing each row, it may be quicker to clear the table "
 "and add the rows needed."
 msgstr ""
-"Rensa tabellen med hjälp av knappen :guilabel:`Clear`. Detta är användbart "
-"när du har en stor tabell men bara vill visa ett litet antal attribut. "
-"Istället för att manuellt ta bort varje rad kan det gå snabbare att rensa "
-"tabellen och lägga till de rader som behövs."
+"Rensa tabellen med knappen :guilabel:`Clear`. Det är användbart när du har "
+"en stor tabell men bara vill visa ett fåtal attribut. Det kan gå snabbare "
+"att rensa tabellen och lägga till de rader som behövs än att ta bort varje "
+"rad manuellt."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:130
 msgid ""
@@ -308,8 +308,8 @@ msgid ""
 "Cell alignment can be managed with the :guilabel:`Alignment` column which "
 "will dictate the texts position within the table cell."
 msgstr ""
-"Celljustering kan hanteras med kolumnen :guilabel:`Alignment` som bestämmer "
-"textens position i tabellcellen."
+"Du kan styra celljusteringen med kolumnen :guilabel:`Alignment`, som "
+"bestämmer textens placering i tabellcellen."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:133
 msgid ""
@@ -343,9 +343,9 @@ msgid ""
 "attribute field."
 msgstr ""
 "Markera en rad i listan och använd knapparna |arrowUp| och |arrowDown| för "
-"att ändra sorteringsprioriteten på attributnivå. Om du markerar en cell i "
-"kolumnen :guilabel:`Sorteringsordning` kan du ändra sorteringsordningen för "
-"attributfältet."
+"att ändra attributets sorteringsprioritet. Genom att markera en cell i "
+"kolumnen :guilabel:`Sort Order` kan du ändra attributfältets "
+"sorteringsordning."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:144
 msgid ""
@@ -357,7 +357,7 @@ msgstr ""
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:148
 msgid "Feature filtering"
-msgstr "Filtrering av funktioner"
+msgstr "Objektfiltrering"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:150
 msgid ""
@@ -369,7 +369,7 @@ msgstr ""
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:158
 msgid "Attribute table Feature filtering Group"
-msgstr "Attributtabell Funktionsfiltrering Grupp"
+msgstr "Gruppen för objektfiltrering i attributtabellen"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:160
 msgid "You can:"
@@ -377,7 +377,7 @@ msgstr "Det kan du:"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:162
 msgid "Define the :guilabel:`Maximum rows` to be displayed."
-msgstr "Definiera :guilabel:`Maximum rows` som ska visas."
+msgstr "Ange hur många rader som högst ska visas i :guilabel:`Maximum rows`."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:163
 msgid ""
@@ -393,9 +393,9 @@ msgid ""
 "select the corresponding :guilabel:`Linked map` whose visible features "
 "attributes will be displayed."
 msgstr ""
-"Aktivera kryssrutan :guilabel:`Visa endast synliga egenskaper inom en karta`"
-" och välj motsvarande :guilabel:`Länkad karta` vars attribut för synliga "
-"egenskaper ska visas."
+"Aktivera |checkbox| :guilabel:`Show only visible features within a map` och "
+"välj motsvarande :guilabel:`Linked map`. Attributen för de objekt som är "
+"synliga på kartan visas då."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:166
 msgid ""
@@ -404,10 +404,10 @@ msgid ""
 "activated. When activated it will show a table with only the features which "
 "intersect the current atlas feature."
 msgstr ""
-"Activate |checkbox| :guilabel:`Visa endast objekt som skär Atlasobjektet` är"
-" endast tillgänglig när |checkbox| :guilabel:`Generera en atlas` är "
-"aktiverad. När den är aktiverad visas en tabell med endast de objekt som "
-"korsar det aktuella atlasobjektet."
+"Alternativet |checkbox| :guilabel:`Show only features intersecting Atlas "
+"feature` är bara tillgängligt när |checkbox| :guilabel:`Generate an atlas` "
+"är aktiverat. Då visar tabellen bara de objekt som skär det aktuella "
+"atlasobjektet."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:169
 msgid ""
@@ -416,10 +416,10 @@ msgid ""
 "|expression| expression button. A few examples of filtering statements you "
 "can use when you have loaded the airports layer from the Sample dataset:"
 msgstr ""
-"Aktivera |checkbox| :guilabel:`Filter with` och ange ett filter genom att "
-"skriva in indataraden eller infoga ett reguljärt uttryck med hjälp av den "
-"givna |expression|-uttrycksknappen. Några exempel på filtreringssatser som "
-"du kan använda när du har laddat flygplatslagret från Sample-datasetet:"
+"Aktivera |checkbox| :guilabel:`Filter with` och ange ett filter på "
+"indataraden eller infoga ett reguljärt uttryck med uttrycksknappen "
+"|expression|. Här är några exempel på filteruttryck som du kan använda när "
+"du har läst in flygplatslagret från exempeldatauppsättningen:"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:447
 msgid "expression"
@@ -446,8 +446,8 @@ msgid ""
 "The last regular expression will include only the airports that have a "
 "letter 'i' in the attribute field 'USE'."
 msgstr ""
-"Det sista reguljära uttrycket kommer endast att inkludera de flygplatser som"
-" har bokstaven \"i\" i attributfältet \"USE\"."
+"Det sista reguljära uttrycket tar bara med de flygplatser som har bokstaven "
+"”i” i attributfältet ”USE”."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:183
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:325
@@ -459,12 +459,12 @@ msgid ""
 "The :guilabel:`Appearance` group of the attribute table provides the "
 "following functionalities (see :numref:`figure_layout_table_appearance`):"
 msgstr ""
-"Gruppen :guilabel:`Appearance` för attributet tabell ger följande funktioner"
-" (se :numref:`figure_layout_table_appearance`):"
+"Gruppen :guilabel:`Appearance` i attributtabellen har följande funktioner "
+"(se :numref:`figure_layout_table_appearance`):"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:193
 msgid "Attribute table appearance Group"
-msgstr "Attributtabellens utseende Grupp"
+msgstr "Attributtabellens utseendegrupp"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:195
 msgid ""
@@ -472,9 +472,9 @@ msgid ""
 "with empty cells. This option can also be used to provide additional empty "
 "cells when you have a result to show!"
 msgstr ""
-"Klicka på |checkbox| :guilabel:`Visa tomma rader` för att fylla "
-"attributtabellen med tomma celler. Detta alternativ kan också användas för "
-"att ge ytterligare tomma celler när du har ett resultat att visa!"
+"Markera |checkbox| :guilabel:`Show empty rows` för att fylla "
+"attributtabellen med tomma celler. Alternativet kan också användas för att "
+"lägga till tomma celler när det finns resultat att visa."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:197
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:330
@@ -482,8 +482,8 @@ msgid ""
 "With :guilabel:`Cell margins` you can define the margin around text in each "
 "cell of the table."
 msgstr ""
-"Med :guilabel:`Cellmarginaler` kan du definiera marginalen runt texten i "
-"varje cell i tabellen."
+"Med :guilabel:`Cell margins` kan du ange marginalerna runt texten i varje "
+"tabellcell."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:198
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:331
@@ -491,9 +491,8 @@ msgid ""
 "With :guilabel:`Display header` you can select from a list one of 'On first "
 "frame', 'On all frames' default option, or 'No header'."
 msgstr ""
-"Med :guilabel:`Display header` kan du från en lista välja ett av "
-"standardalternativen \"On first frame\", \"On all frames\" eller \"No "
-"header\"."
+"Med :guilabel:`Display header` kan du välja ”On first frame”, ”On all "
+"frames” (standard) eller ”No header” i en lista."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:200
 msgid ""
@@ -508,8 +507,8 @@ msgid ""
 "**Draw headers only**, will only draw the header except if you have chosen "
 "'No header' for :guilabel:`Display header`."
 msgstr ""
-"**Draw headers only**, kommer bara att rita rubriken utom om du har valt "
-"\"No header\" för :guilabel:`Display header`."
+"**Draw headers only** innebär att bara rubriken ritas, såvida du inte har "
+"valt ”No header” för :guilabel:`Display header`."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:204
 msgid ""
@@ -517,9 +516,9 @@ msgid ""
 "activate |checkbox| :guilabel:`Don't draw background if frame is empty` in "
 ":guilabel:`Frames` to completely hide the table."
 msgstr ""
-"**Hide entire table**, kommer endast att rita bakgrunden till tabellen. Du "
-"kan aktivera |checkbox| :guilabel:`Don't draw background if frame is empty` "
-"i :guilabel:`Frames` för att helt dölja tabellen."
+"**Hide entire table** innebär att bara tabellens bakgrund ritas. Aktivera "
+"|checkbox| :guilabel:`Don't draw background if frame is empty` i "
+":guilabel:`Frames` för att dölja tabellen helt."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:207
 msgid ""
@@ -527,9 +526,9 @@ msgid ""
 "columns and display a message like 'No result' that can be provided in the "
 "option :guilabel:`Message to display`"
 msgstr ""
-"**Visa inställt meddelande**, ritar rubriken och lägger till en cell som "
-"sträcker sig över alla kolumner och visar ett meddelande som \"Inget "
-"resultat\" som kan anges i alternativet :guilabel:`Meddelande att visa`"
+"**Show set message** ritar rubriken och lägger till en cell som sträcker sig"
+" över alla kolumner. Där visas ett meddelande, exempelvis ”No result”, som "
+"du anger i :guilabel:`Message to display`."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:210
 msgid ""
@@ -538,10 +537,9 @@ msgid ""
 "provided will be shown in the table in the first row, when the result is an "
 "empty table."
 msgstr ""
-"Alternativet :guilabel:`Meddelande att visa` är endast aktiverat när du har "
-"valt **Visa inställt meddelande** för :guilabel:`Tom tabell`. Det angivna "
-"meddelandet visas i tabellen på den första raden när resultatet är en tom "
-"tabell."
+"Alternativet :guilabel:`Message to display` är bara tillgängligt när du har "
+"valt **Show set message** för :guilabel:`Empty table`. Meddelandet visas på "
+"tabellens första rad när tabellen är tom."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:213
 msgid ""
@@ -559,7 +557,7 @@ msgstr ""
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:223
 msgid "Attribute table Advanced Background Dialog"
-msgstr "Attributtabell Avancerad bakgrundsdialog"
+msgstr "Dialogrutan för avancerad bakgrund i attributtabellen"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:225
 msgid ""
@@ -572,12 +570,12 @@ msgid ""
 "settings such as alternating row colors."
 msgstr ""
 "|checkbox| :guilabel:`Apply layer conditional styling colors`: den "
-":ref:`conditional table formatting <conditional_formatting>` som finns i "
-"lagret tillämpas i layoutattributtabellen (bakgrundsfärg, teckensnittsfamilj"
-" och egenskaper som fet, kursiv, strykning, understrykning, färg, ...). "
-"Regler för villkorlig formatering har företräde framför andra "
-"formateringsinställningar i layouttabellen, t.ex. åsidosätter de andra "
-"inställningar för cellbakgrundsfärg, t.ex. alternerande radfärger."
+":ref:`villkorliga tabellformateringen <conditional_formatting>` i lagret "
+"tillämpas på attributtabellen i layouten (bakgrundsfärg, teckensnitt och "
+"egenskaper som fetstil, kursiv stil, genomstrykning, understrykning och "
+"färg). Reglerna för villkorlig formatering har företräde framför andra "
+"formateringsinställningar i layouttabellen. De åsidosätter till exempel "
+"cellernas bakgrundsfärger, såsom växlande radfärger."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:233
 msgid ""
@@ -594,9 +592,9 @@ msgid ""
 "for a column is  smaller than its content's length. It can be **Wrap text** "
 "or **Truncate text**."
 msgstr ""
-"Med :guilabel:`Oversized text` definierar du beteendet när den bredd som "
-"ställts in för en kolumn är mindre än innehållets längd. Det kan vara "
-"**Viktig text** eller **Skära av text**."
+"Med :guilabel:`Oversized text` anger du vad som händer när kolumnbredden är "
+"för liten för innehållet. Du kan välja **Wrap text** eller **Truncate "
+"text**."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:239
 msgid ""
@@ -608,7 +606,7 @@ msgstr ""
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:245
 msgid "The fixed table item"
-msgstr "Den fasta tabellposten"
+msgstr "Det fasta tabellobjektet"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:247
 msgid ""
@@ -618,11 +616,10 @@ msgid ""
 "item that you can later manipulate the same way as exposed in "
 ":ref:`interact_layout_item`."
 msgstr ""
-"Ytterligare information om kartan kan infogas manuellt i en tabell genom att"
-" välja |addManualTable| :guilabel:`Add Fixed Table` och genom att följa "
-":ref:`items creation instructions <create_layout_item>` för att lägga till "
-"ett nytt tabellobjekt som du senare kan manipulera på samma sätt som "
-"beskrivs i :ref:`interact_layout_item`."
+"Du kan infoga ytterligare information om kartan manuellt i en tabell genom "
+"att välja |addManualTable| :guilabel:`Add Fixed Table` och följa "
+":ref:`instruktionerna för att skapa objekt <create_layout_item>`. Det nya "
+"tabellobjektet kan sedan hanteras enligt :ref:`interact_layout_item`."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:435
 msgid "addManualTable"
@@ -635,14 +632,14 @@ msgid ""
 "Properties` panel. Other than the :ref:`items common properties "
 "<item_common_properties>`, this feature has the following functionalities:"
 msgstr ""
-"Som standard visas en tom tabell med två minimerade kolumner och rader i "
-"kartlayouten. Du måste anpassa tabellen i panelen :guilabel:`Item "
-"Properties`. Förutom :ref:`objektens gemensamma egenskaper "
-"<item_common_properties>` har den här funktionen följande funktioner:"
+"Som standard visas en tom tabell med två minimalt stora kolumner och rader i"
+" kartlayouten. Du behöver anpassa tabellen i panelen :guilabel:`Item "
+"Properties`. Utöver de :ref:`gemensamma objektegenskaperna "
+"<item_common_properties>` finns följande funktioner:"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:265
 msgid "Fixed table Item Properties Panel with Table designer"
-msgstr "Fast panel för tabellobjektsegenskaper med tabelldesigner"
+msgstr "Panelen med objektegenskaper för en fast tabell med tabelldesignern"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:267
 msgid ""
@@ -650,10 +647,9 @@ msgid ""
 ":guilabel:`Table designer` dialog where you can build your table (double-"
 "clicking the table item will also open the editor dialog):"
 msgstr ""
-"Tryck på :guilabel:`Edit table...` under :guilabel:`Main properties` för att"
-" öppna dialogrutan :guilabel:`Table designer` där du kan bygga din tabell. "
-"Du kan också dubbelklicka på tabellobjektet för att öppna "
-"redigeringsdialogrutan:"
+"I :guilabel:`Main properties` klickar du på :guilabel:`Edit table...` för "
+"att öppna dialogrutan :guilabel:`Table designer` där du kan bygga tabellen "
+"(du kan också dubbelklicka på tabellobjektet för att öppna redigeraren):"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:271
 msgid ""
@@ -689,16 +685,16 @@ msgid ""
 ":menuselection:`File --> Import Content From Clipboard`: it overrides "
 "contents of the table."
 msgstr ""
-":menuselection:`File --> Import Content From Clipboard`: det åsidosätter "
-"innehållet i tabellen."
+":menuselection:`File --> Import Content From Clipboard`: ersätter tabellens "
+"innehåll."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:284
 msgid ""
 ":menuselection:`File --> Close editor`: it closes the :guilabel:`Table "
 "Designer` dialog."
 msgstr ""
-":menuselection:`Arkiv --> Stäng redigerare`: stänger dialogrutan "
-":guilabel:`Tabelldesigner`."
+":menuselection:`File --> Close editor`: stänger dialogrutan :guilabel:`Table"
+" Designer`."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:285
 msgid ""
@@ -710,7 +706,7 @@ msgstr ""
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:287
 msgid ":guilabel:`Select all` cells in the table"
-msgstr ":guilabel:`Välj alla` celler i tabellen"
+msgstr ":guilabel:`Select all`: markerar alla celler i tabellen"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:288
 msgid ""
@@ -731,16 +727,16 @@ msgid ""
 "The :menuselection:`Table` menu is the place where you design the structure "
 "of the table. You can:"
 msgstr ""
-"Menyn :menuselection:`Table` är den plats där du utformar bordets struktur. "
-"Du kan göra följande:"
+"I menyn :menuselection:`Table` utformar du tabellens struktur. Du kan göra "
+"följande:"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:295
 msgid ":menuselection:`Insert rows -->` above or below the selection"
-msgstr ":menuselection:`Infoga rader -->` ovanför eller under urvalet"
+msgstr ":menuselection:`Insert rows -->` ovanför eller under markeringen"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:296
 msgid ":menuselection:`Insert columns -->` before or after the selection"
-msgstr ":menuselection:`Infoga kolumner -->` före eller efter urvalet"
+msgstr ":menuselection:`Insert columns -->` före eller efter markeringen"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:297
 msgid ""
@@ -756,10 +752,10 @@ msgid ""
 "left cell (whose styling is also applied to the merged cell, unless there is"
 " a last row/column cell in the selection)."
 msgstr ""
-":guilabel:`Merge selected cells`: markera flera celler i en rektangulär form"
-" och du kan slå samman dem och sammanfoga deras innehåll till den övre "
-"vänstra cellen (vars styling också tillämpas på den sammanslagna cellen, "
-"såvida det inte finns en sista rad/kolumn-cell i markeringen)."
+":guilabel:`Merge selected cells`: markera flera celler i en rektangel för "
+"att slå samman dem och sammanfoga deras innehåll i cellen längst upp till "
+"vänster. Dess formatering tillämpas också på den sammanslagna cellen, såvida"
+" inte en cell på sista raden eller i sista kolumnen ingår i markeringen."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:301
 msgid ""
@@ -768,10 +764,10 @@ msgid ""
 " and the other cells are filled with their contents before they get merged. "
 "They are also reapplied their original styling."
 msgstr ""
-":guilabel:`Split selected cells`: välj en sammanslagen cell så kan du dela "
-"upp den i sina enskilda celler. Den aktuella texten behålls i cellen längst "
-"upp till vänster och de andra cellerna fylls med sitt innehåll innan de slås"
-" samman. De återfår också sin ursprungliga styling."
+":guilabel:`Split selected cells`: markera en sammanslagen cell för att dela "
+"upp den i de ursprungliga cellerna. Den aktuella texten behålls i cellen "
+"längst upp till vänster. Övriga celler får tillbaka sitt innehåll och sin "
+"ursprungliga formatering."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:305
 msgid ""
@@ -794,8 +790,8 @@ msgid ""
 "Either manually enter the contents of each cell, or use an |expression| "
 ":guilabel:`Expression` to automatically populate it."
 msgstr ""
-"Ange antingen innehållet i varje cell manuellt eller använd ett |expression|"
-" :guilabel:`Uttryck` för att automatiskt fylla i den."
+"Ange antingen innehållet i varje cell manuellt eller använd |expression| "
+":guilabel:`Expression` för att fylla i det automatiskt."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:312
 msgid ""
@@ -803,19 +799,19 @@ msgid ""
 "the selection and take precedence over the :ref:`global table content "
 "styling <layout_table_fonts_and_styling>`:"
 msgstr ""
-"Under gruppen :guilabel:`Formatting` anger du specifika alternativ som "
-"gäller för urvalet och som har företräde framför :ref:`global styling av "
-"tabellinnehåll <layout_table_fonts_and_styling>`:"
+"Under :guilabel:`Formatting` anger du alternativ som gäller för markeringen "
+"och har företräde framför :ref:`den globala formateringen av "
+"tabellinnehållet <layout_table_fonts_and_styling>`."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:315
 msgid "by choosing the :guilabel:`Text format`"
-msgstr "genom att välja :guilabel:`Textformat`"
+msgstr "genom att välja :guilabel:`Text format`"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:316
 msgid ""
 "by |checkbox| :guilabel:`Format as number` (several formats are available)"
 msgstr ""
-"by |checkbox| :guilabel:`Formatera som nummer` (flera format är "
+"genom att markera |checkbox| :guilabel:`Format as number` (flera format är "
 "tillgängliga)"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:317
@@ -835,23 +831,23 @@ msgid ""
 "Define the :guilabel:`Cell Size` with :guilabel:`Row height` and "
 ":guilabel:`Column width`."
 msgstr ""
-"Definiera :guilabel:`Cell Size` med :guilabel:`Row height` och "
-":guilabel:`Column width`."
+"Ange :guilabel:`Cell Size` med :guilabel:`Row height` och :guilabel:`Column "
+"width`."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:327
 msgid ""
 "The :guilabel:`Appearance` group of the fixed table provides the following "
 "functionalities:"
 msgstr ""
-"Gruppen :guilabel:`Appearance` i den fasta tabellen tillhandahåller följande"
-" funktioner:"
+"Gruppen :guilabel:`Appearance` för den fasta tabellen har följande "
+"funktioner:"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:329
 msgid ""
 "Click |checkbox| :guilabel:`Show empty rows` to fill the attribute table "
 "with empty cells."
 msgstr ""
-"Klicka på |checkbox| :guilabel:`Visa tomma rader` för att fylla "
+"Markera |checkbox| :guilabel:`Show empty rows` för att fylla "
 "attributtabellen med tomma celler."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:333
@@ -862,9 +858,9 @@ msgid ""
 "background colors for each cell."
 msgstr ""
 "Med :guilabel:`Background color` kan du ställa in tabellens bakgrundsfärg "
-"med hjälp av widgeten :ref:`color selector <color-selector>`. Alternativet "
-":guilabel:`Avancerad anpassning` hjälper dig att definiera olika "
-"bakgrundsfärger för varje cell."
+"med hjälp av widgeten :ref:`färgväljare <color-selector>`. Alternativet "
+":guilabel:`Advanced customization` låter dig ange olika bakgrundsfärger för "
+"varje cell."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:340
 msgid ""
@@ -876,7 +872,7 @@ msgstr ""
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:346
 msgid "Tables common functionalities"
-msgstr "Tabeller gemensamma funktioner"
+msgstr "Gemensamma tabellfunktioner"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:349
 msgid "Show grid"
@@ -887,12 +883,12 @@ msgid ""
 "The :guilabel:`Show grid` group of the table items provides the following "
 "functionalities (see :numref:`figure_layout_table_grid`):"
 msgstr ""
-"Gruppen :guilabel:`Visa rutnät` i tabellobjekten ger följande funktioner (se"
-" :numref:`figure_layout_table_grid`):"
+"Gruppen :guilabel:`Show grid` i tabellobjekten har följande funktioner (se "
+":numref:`figure_layout_table_grid`):"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:359
 msgid "Attribute table Show grid Group"
-msgstr "Attributtabell Visa rutnät Grupp"
+msgstr "Attributtabellens grupp för att visa rutnät"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:361
 msgid ""
@@ -901,10 +897,9 @@ msgid ""
 ":guilabel:`Draw horizontal lines` or :guilabel:`Draw vertical lines` or "
 "both."
 msgstr ""
-"Aktivera kryssrutan :guilabel:`Show grid` när du vill visa rutnätet, dvs. "
-"konturerna av tabellcellerna. Du kan också välja att antingen "
-":guilabel:`Draw horizontal lines` eller :guilabel:`Draw vertical lines` "
-"eller båda."
+"Aktivera |checkbox| :guilabel:`Show grid` för att visa rutnätet som bildar "
+"tabellcellernas konturer. Du kan välja :guilabel:`Draw horizontal lines`, "
+":guilabel:`Draw vertical lines` eller båda."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:364
 msgid ""
@@ -919,23 +914,23 @@ msgid ""
 "The :guilabel:`Color` of the grid can be set using the color selection "
 "widget."
 msgstr ""
-"Rutnätets :guilabel:`Färg` kan ställas in med hjälp av widgeten för färgval."
+"Du kan ställa in rutnätets :guilabel:`Color` med widgeten för färgval."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:370
 msgid "Fonts and text styling"
-msgstr "Typsnitt och textstyling"
+msgstr "Teckensnitt och textformatering"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:372
 msgid ""
 "The :guilabel:`Fonts and text styling` group of the table items provides the"
 " following functionalities (see :numref:`figure_layout_table_fonts`):"
 msgstr ""
-"Gruppen :guilabel:`Fonts and text styling` i tabellobjekten tillhandahåller "
-"följande funktioner (se :numref:`figure_layout_table_fonts`):"
+"Gruppen :guilabel:`Fonts and text styling` i tabellobjekten har följande "
+"funktioner (se :numref:`figure_layout_table_fonts`):"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:380
 msgid "Attribute table Fonts and text styling Group"
-msgstr "Attributtabell Typsnitt och textstyling Grupp"
+msgstr "Attributtabellens grupp för teckensnitt och textformatering"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:382
 msgid ""
@@ -947,13 +942,13 @@ msgid ""
 "section or the :guilabel:`Table Designer` dialog. Only cells with the "
 "default rendering are overwritten."
 msgstr ""
-"Du kan definiera :guilabel:`Font`-egenskaper för :guilabel:`Table heading` "
-"och :guilabel:`Table contents` med hjälp av den avancerade :ref:`text "
-"settings <text_format>`-widgeten (med buffert, skugga, färgeffekter, "
-"transparens, bakgrund, färg, ...). Observera att dessa ändringar inte "
-"påverkar de celler som har tilldelats ett anpassat teckensnitt, antingen "
-"från avsnittet :guilabel:`Appearance` eller från dialogrutan "
-":guilabel:`Table Designer`. Endast celler med standardrendering skrivs över."
+"Du kan ange :guilabel:`Font` för :guilabel:`Table heading` och "
+":guilabel:`Table contents` med den avancerade widgeten för "
+":ref:`textinställningar <text_format>` (med buffert, skugga, målaffekter, "
+"transparens, bakgrund, färg med mera). Ändringarna påverkar inte celler med "
+"ett eget teckensnitt som angetts i avsnittet :guilabel:`Appearance` eller "
+"dialogrutan :guilabel:`Table Designer`. Endast celler med "
+"standardformatering skrivs över."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:388
 msgid ""
@@ -978,12 +973,12 @@ msgid ""
 "The :guilabel:`Frames` group of the table item properties provides the "
 "following functionalities (see :numref:`figure_layout_table_frames`):"
 msgstr ""
-"Gruppen :guilabel:`Frames` i egenskaperna för tabellobjekt ger följande "
+"Gruppen :guilabel:`Frames` i tabellobjektets egenskaper har följande "
 "funktioner (se :numref:`figure_layout_table_frames`):"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:405
 msgid "Attribute table Frames Group"
-msgstr "Attributtabell Ramar Grupp"
+msgstr "Attributtabellens ramgrupp"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:407
 msgid ""
@@ -1009,20 +1004,18 @@ msgid ""
 "table will be divided up between the other frames. The last frame will be "
 "trimmed to fit the table."
 msgstr ""
-"``Extend to next page`` skapar så många ramar (och motsvarande sidor) som "
-"behövs för att visa hela urvalet i attributtabellen. Varje ram kan flyttas "
-"runt på layouten. Om du ändrar storlek på en ram kommer den resulterande "
-"tabellen att delas upp mellan de andra ramarna. Den sista ramen trimmas så "
-"att den passar tabellen."
+"``Extend to next page`` skapar så många ramar och motsvarande sidor som "
+"behövs för att visa hela urvalet i attributtabellen. Varje ram kan flyttas i"
+" layouten. Om du ändrar storlek på en ram fördelas tabellen mellan de övriga"
+" ramarna. Den sista ramen anpassas till tabellen."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:416
 msgid ""
 "``Repeat until finished`` will also create as many frames as the `Extend to "
 "next page` option, except all frames will have the same size."
 msgstr ""
-"``Upprepa tills det är klart`` skapar också lika många ramar som "
-"alternativet `Fortsätt till nästa sida`, förutom att alla ramar har samma "
-"storlek."
+"``Repeat until finished`` skapar lika många ramar som alternativet `Extend "
+"to next page`, men alla ramar får samma storlek."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:419
 msgid ""
@@ -1043,15 +1036,15 @@ msgid ""
 "all other layout items, maps, scalebars, legends etc. will not be visible in"
 " the result."
 msgstr ""
-"Aktivera |checkbox| :guilabel:`Exportera inte sidan om ramen är tom` "
-"förhindrar att sidan exporteras när tabellramen inte har något innehåll. "
-"Detta innebär att alla andra layoutobjekt, kartor, skalfält, legender etc. "
-"inte kommer att synas i resultatet."
+"När |checkbox| :guilabel:`Don't export page if frame is empty` är aktiverat "
+"exporteras sidan inte om tabellramen saknar innehåll. Då visas inte heller "
+"andra layoutobjekt, såsom kartor, skalstockar och teckenförklaringar, i "
+"resultatet."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_tables.rst:425
 msgid ""
 "Activate |checkbox| :guilabel:`Don't draw background if frame is empty` "
 "prevents the background to be drawn when the table frame has no contents."
 msgstr ""
-"Aktivera |checkbox| :guilabel:`Don't draw background if frame is empty` "
-"förhindrar att bakgrunden ritas när tabellramen inte har något innehåll."
+"När |checkbox| :guilabel:`Don't draw background if frame is empty` är "
+"aktiverat ritas ingen bakgrund om tabellramen saknar innehåll."
