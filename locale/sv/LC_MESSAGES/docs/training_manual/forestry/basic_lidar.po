@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -105,6 +106,24 @@ msgstr ""
 "mappen :file:`C:/Program Files/QGIS "
 "Valmiera/apps/qgis/python/tillägg/processing/`."
 
+#: ../../docs/training_manual/forestry/basic_lidar.rst:29
+msgid ""
+"If you have a folder named :file:`lidar`, delete it. This is valid for some "
+"installations of QGIS 2.2 and 2.4."
+msgstr ""
+"Om du har en mapp med namnet :file:`lidar` tar du bort den. Detta gäller "
+"vissa installationer av QGIS 2.2 och 2.4."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:35
+msgid ""
+"Go to the :file:`exercise_data\\\\forestry\\\\lidar\\\\` folder, there you "
+"can find the file :file:`QGIS_2_2_toolbox.zip`. Open it and extract the "
+":file:`lidar` folder to replace the one you just deleted."
+msgstr ""
+"Gå till mappen :file:`exercise_data\\\\forestry\\\\lidar\\\\`, där du hittar"
+" filen :file:`QGIS_2_2_toolbox.zip`. Öppna den och extrahera mappen "
+":file:`lidar` för att ersätta den du just tog bort."
+
 #: ../../docs/training_manual/forestry/basic_lidar.rst:38
 msgid ""
 "If you are using a different QGIS version, you can see more installation "
@@ -131,6 +150,19 @@ msgstr ""
 ":file:`C:\\\\lastools\\\\`. Sökvägen till mappen :file:`lastools` får inte "
 "innehålla mellanslag eller specialtecken."
 
+#: ../../docs/training_manual/forestry/basic_lidar.rst:47
+msgid ""
+"Read the :file:`LICENSE.txt` file inside the :file:`lastools` folder. Some "
+"of the LAStools are open source and other are closed source and require "
+"licensing for most commercial and governmental use.  For education and "
+"evaluation purposes you can use and test LAStools as much as you need to."
+msgstr ""
+"Läs filen :file:`LICENSE.txt` i mappen :file:`lastools`. Vissa av LAStools-"
+"verktygen har öppen källkod, medan andra har sluten källkod och kräver "
+"licens för de flesta kommersiella och offentliga användningsområden. För "
+"utbildning och utvärdering kan du använda och testa LAStools så mycket du "
+"behöver."
+
 #: ../../docs/training_manual/forestry/basic_lidar.rst:52
 msgid ""
 "The plugin and the actual algorithms are now installed in your computer and "
@@ -144,6 +176,14 @@ msgstr ""
 #: ../../docs/training_manual/forestry/basic_lidar.rst:55
 msgid "Open a new project in QGIS."
 msgstr "Öppna ett nytt projekt i QGIS."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:56
+msgid "Set the project's CRS to :guilabel:`ETRS89 / ETRS-TM35FIN`."
+msgstr "Ställ in projektets CRS på :guilabel:`ETRS89 / ETRS-TM35FIN`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:57
+msgid "Save the project as :file:`forest_lidar.qgs`."
+msgstr "Spara projektet som :file:`forest_lidar.qgs`."
 
 #: ../../docs/training_manual/forestry/basic_lidar.rst:59
 msgid "To setup the LAStools in QGIS:"
@@ -165,6 +205,14 @@ msgstr ""
 #: ../../docs/training_manual/forestry/basic_lidar.rst:64
 msgid "Check :guilabel:`Activate`."
 msgstr "Kontrollera :guilabel:`Activate`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:65
+msgid ""
+"For :guilabel:`LAStools folder` set :file:`c:\\\\lastools\\\\` (or the "
+"folder you extracted LAStools to)."
+msgstr ""
+"Ange :file:`c:\\\\lastools\\\\` för :guilabel:`LAStools folder` (eller "
+"mappen där du extraherade LAStools)."
 
 #: ../../docs/training_manual/forestry/basic_lidar.rst:72
 msgid ""
@@ -260,9 +308,23 @@ msgstr ""
 msgid "Close the viewer when you are ready."
 msgstr "Stäng tittaren när du är klar."
 
+#: ../../docs/training_manual/forestry/basic_lidar.rst:109
+msgid ""
+"Creating a DEM with LAStools can be done in two steps, first one to classify"
+" the point cloud into :guilabel:`ground` and :guilabel:`no ground` points "
+"and then calculating a DEM using only the :guilabel:`ground` points."
+msgstr ""
+"Du kan skapa en höjdmodell med LAStools i två steg. Först klassificerar du "
+"punktmolnet i :guilabel:`ground` och :guilabel:`no ground`, sedan beräknar "
+"du en höjdmodell med enbart punkterna i :guilabel:`ground`."
+
 #: ../../docs/training_manual/forestry/basic_lidar.rst:113
 msgid "Go back to the :guilabel:`Processing Toolbox`."
 msgstr "Gå tillbaka till :guilabel:`Processing Toolbox`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:114
+msgid "Note the :guilabel:`Search...` box, write ``lasground``."
+msgstr "Leta upp rutan :guilabel:`Search...` och skriv ``lasground``."
 
 #: ../../docs/training_manual/forestry/basic_lidar.rst:115
 msgid ""
@@ -309,11 +371,23 @@ msgstr ""
 msgid "Close the viewer again."
 msgstr "Stäng tittaren igen."
 
+#: ../../docs/training_manual/forestry/basic_lidar.rst:137
+msgid "In the :guilabel:`Processing Toolbox`, search for ``las2dem``."
+msgstr "Sök efter ``las2dem`` i :guilabel:`Processing Toolbox`."
+
 #: ../../docs/training_manual/forestry/basic_lidar.rst:138
 msgid "Open the :guilabel:`las2dem` tool and set it as shown in this image:"
 msgstr ""
 "Öppna verktyget :guilabel:`las2dem` och ställ in det som visas i den här "
 "bilden:"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:143
+msgid ""
+"The result DEM is added to your map with the generic name :guilabel:`Output "
+"raster file`."
+msgstr ""
+"Den resulterande höjdmodellen läggs till på kartan med standardnamnet "
+":guilabel:`Output raster file`."
 
 #: ../../docs/training_manual/forestry/basic_lidar.rst:145
 msgid ""
@@ -357,6 +431,11 @@ msgstr ""
 #: ../../docs/training_manual/forestry/basic_lidar.rst:158
 msgid "Leave the rest of parameters with the default settings."
 msgstr "Lämna resten av parametrarna med standardinställningarna."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:163
+msgid "Select :guilabel:`ETRS89 / ETRS-TM35FIN` as the CRS when prompted."
+msgstr ""
+"Välj :guilabel:`ETRS89 / ETRS-TM35FIN` som CRS när du blir tillfrågad."
 
 #: ../../docs/training_manual/forestry/basic_lidar.rst:165
 msgid ""
