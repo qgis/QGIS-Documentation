@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-19 21:53+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -1158,6 +1159,18 @@ msgstr "En kopia av inmatningsvektorlagret med ett spatialt index"
 msgid "**Algorithm ID**: ``native:createspatialindex``"
 msgstr "**Algoritm ID**: ``native:createspatialindex``"
 
+#: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:437
+msgid "Define projection"
+msgstr "Definiera projektion"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:438
+msgid ""
+"Sets an existing layer's projection to the provided CRS without reprojecting"
+" features."
+msgstr ""
+"Anger det angivna koordinatreferenssystemet som projektion för ett "
+"befintligt lager utan att omprojicera objekten."
+
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:440
 msgid ""
 "Contrary to the :ref:`qgisassignprojection` algorithm, it modifies the "
@@ -1199,6 +1212,10 @@ msgstr "Välj den CRS som ska tilldelas till vektorlagret"
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:487
 msgid "The input vector layer with the defined projection"
 msgstr "Ingångsvektorlagret med den definierade projektionen"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:492
+msgid "**Algorithm ID**: ``native:definecurrentprojection``"
+msgstr "**Algoritm-ID**: ``native:definecurrentprojection``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:502
 msgid "Delete duplicate geometries"
@@ -1289,6 +1306,14 @@ msgstr "**Algoritm-ID**: ``native:deleteduplicategeometries``"
 msgid "Delete duplicates by attribute"
 msgstr "Ta bort dubbletter per attribut"
 
+#: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:583
+msgid ""
+"Deletes duplicate rows by only considering the specified field(s). The first"
+" matching row will be retained, and duplicates will be discarded."
+msgstr ""
+"Tar bort duplicerade rader genom att endast beakta de angivna fälten. Den "
+"första matchande raden behålls och dubbletterna tas bort."
+
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:586
 msgid ""
 "Optionally, these duplicate records can be saved to a separate output for "
@@ -1363,6 +1388,10 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Skip Output"
 msgstr "Hoppa över utmatning"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:654
+msgid "Vector layer containing the duplicate features."
+msgstr "Vektorlager med de duplicerade objekten."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:662
 msgid "Vector layer containing the unique features."
@@ -1654,6 +1683,21 @@ msgid ""
 msgstr ""
 "Indatakällor identifieras med ``input1``, ``input2`` ... ``inputN`` och en "
 "enkel fråga kommer att se ut som ``SELECT * FROM input1``."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:897
+msgid ""
+"Beside a simple query, you can add expressions or variables within the ``SQL"
+" query`` parameter itself. This is particularly useful if this algorithm is "
+"executed within a Processing model and you want to use a model input as a "
+"parameter of the query. An example of a query will then be ``SELECT * FROM "
+"[% @table %]`` where ``@table`` is the variable that identifies the model "
+"input."
+msgstr ""
+"Utöver en enkel fråga kan du lägga till uttryck eller variabler i själva "
+"parametern ``SQL query``. Det är särskilt användbart när algoritmen körs i "
+"en bearbetningsmodell och du vill använda modellindata som parameter i "
+"frågan. Ett exempel är ``SELECT * FROM [% @table %]``, där ``@table`` är "
+"variabeln som identifierar modellens indata."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:903
 msgid "The result of the query will be added as a new layer."
@@ -2348,6 +2392,10 @@ msgstr ""
 msgid "A table with all the CRS (EPSG codes) of the matching criteria."
 msgstr ""
 "En tabell med alla CRS-koder (EPSG-koder) för de matchande kriterierna."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1359
+msgid "**Algorithm ID**: ``native:findprojection``"
+msgstr "**Algoritm-ID**: ``native:findprojection``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1369
 msgid "Flatten relationship"
@@ -3098,6 +3146,10 @@ msgid "Output vector layer with summarized attributes from the join"
 msgstr ""
 "Vektorlager för utdata med sammanfattade attribut från sammanfogningen"
 
+#: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1907
+msgid "**Algorithm ID**: ``native:joinbylocationsummary``"
+msgstr "**Algoritm-ID**: ``native:joinbylocationsummary``"
+
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1917
 msgid "Join attributes by nearest"
 msgstr "Sammanfoga attribut efter närmaste"
@@ -3243,6 +3295,19 @@ msgid ""
 "one."
 msgstr "Kombinerar flera vektorlager av **samme geometrityp** till ett enda."
 
+#: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2055
+msgid ""
+"The attribute table of the resulting layer will contain the fields from all "
+"input layers. If fields with the same name but different types are found "
+"then the exported field will be automatically converted into a string type "
+"field. Optionally, new fields storing the original layer name and source can"
+" be added."
+msgstr ""
+"Attributtabellen för det resulterande lagret innehåller fälten från alla "
+"indatalager. Om fält med samma namn har olika typer konverteras det "
+"exporterade fältet automatiskt till strängtyp. Du kan också lägga till nya "
+"fält som lagrar ursprungslagrets namn och källa."
+
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2060
 msgid ""
 "If any input layers contain Z or M values, then the output layer will also "
@@ -3292,6 +3357,22 @@ msgid ""
 msgstr ""
 "Välj CRS för utmatningslagret. Om inget anges används CRS för det första "
 "inmatningslagret."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2104
+msgid "**Add source layer information (layer name and path)**"
+msgstr "**Lägg till information om ursprungslagret (lagernamn och sökväg)**"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2106
+msgid "``Added in 3.42``"
+msgstr "``Tillagt i 3.42``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2107
+msgid "``ADD_SOURCE_FIELDS``"
+msgstr "``ADD_SOURCE_FIELDS``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2111
+msgid "Add fields storing the original layer name and path"
+msgstr "Lägg till fält som lagrar ursprungslagrets namn och sökväg"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2112
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2135
@@ -3462,6 +3543,10 @@ msgstr "Referenssystem för destinationskoordinater"
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2325
 msgid "**Convert curved geometries to straight segments**"
 msgstr "**Konvertera krökta geometrier till raka segment**"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2327
+msgid "``Added in 3.32``"
+msgstr "``Tillagt i 3.32``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2328
 msgid "``CONVERT_CURVED_GEOMETRIES``"
