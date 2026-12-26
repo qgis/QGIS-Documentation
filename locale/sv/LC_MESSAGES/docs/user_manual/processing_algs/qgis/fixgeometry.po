@@ -5,17 +5,17 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-22 20:55+0000\n"
+"POT-Creation-Date: 2026-04-19 21:53+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,298 +34,567 @@ msgstr ""
 "<translation_guidelines>`. Den här sidan är för närvarande översatt till "
 "|translation progress|."
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:27
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:174
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:302
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:457
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:566
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:713
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:863
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1020
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1168
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1345
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:4
+msgid "Fix Geometry"
+msgstr "Korrigera geometri"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:15
+msgid "Add missing vertices along borders"
+msgstr "Lägg till saknade brytpunkter längs gränser"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:16
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:167
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:297
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:444
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:561
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:704
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:859
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1015
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1166
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1336
+msgid "``Added in 3.42``"
+msgstr "``Tillagt i 3.42``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:18
+msgid ""
+"Adds the missing vertices along polygons borders, based on an error layer "
+"from the :ref:`qgischeckgeometrymissingvertex` algorithm."
+msgstr ""
+"Lägger till saknade brytpunkter längs polygonernas gränser utifrån ett "
+"fellager från algoritmen :ref:`qgischeckgeometrymissingvertex`."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:24
+msgid "Fixing missing vertices along polygon borders."
+msgstr "Korrigerar saknade brytpunkter längs polygongränser."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:28
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:176
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:305
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:461
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:571
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:719
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:870
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1028
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1177
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1355
 msgid "Parameters"
 msgstr "Parametrar"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:30
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:177
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:305
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:460
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:569
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:716
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:866
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1023
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1171
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1348
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:31
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:179
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:308
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:464
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:574
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:722
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:873
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1031
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1180
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1358
 msgid "Basic parameters"
 msgstr "Grundläggande parametrar"
-
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:37
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:104
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:125
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:184
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:233
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:254
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:312
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:379
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:400
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:467
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:516
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:576
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:634
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:655
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:723
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:790
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:811
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:873
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:945
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:966
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1030
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1096
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1117
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1178
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1264
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1285
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1355
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1444
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1465
-msgid "Label"
-msgstr "Etikett"
 
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:38
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:105
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:126
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:185
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:234
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:255
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:313
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:380
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:401
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:468
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:517
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:577
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:635
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:656
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:724
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:791
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:812
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:874
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:946
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:967
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1031
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1097
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1118
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1179
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1265
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1286
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1356
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1445
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1466
-msgid "Name"
-msgstr "Namn"
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:186
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:235
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:256
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:315
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:382
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:403
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:471
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:520
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:581
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:639
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:660
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:729
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:796
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:817
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:880
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:952
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:973
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1038
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1104
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1125
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1187
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1273
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1294
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1365
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1454
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1475
+msgid "Label"
+msgstr "Etikett"
 
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:39
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:106
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:127
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:186
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:235
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:256
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:314
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:381
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:402
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:469
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:518
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:578
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:636
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:657
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:725
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:792
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:813
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:875
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:947
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:968
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1032
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1098
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1119
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1180
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1266
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1287
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1357
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1446
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1467
-msgid "Type"
-msgstr "Typ"
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:187
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:236
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:257
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:316
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:383
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:404
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:472
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:521
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:582
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:640
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:661
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:730
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:797
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:818
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:881
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:953
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:974
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1039
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1105
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1126
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1188
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1274
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1295
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1366
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1455
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1476
+msgid "Name"
+msgstr "Namn"
 
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:40
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:107
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:128
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:187
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:236
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:257
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:315
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:382
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:403
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:470
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:519
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:579
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:637
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:658
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:726
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:793
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:814
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:876
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:948
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:969
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1033
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1099
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1120
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1181
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1267
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1288
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1358
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1447
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1468
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:188
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:237
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:258
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:317
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:384
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:405
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:473
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:522
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:583
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:641
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:662
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:731
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:798
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:819
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:882
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:954
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:975
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1040
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1106
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1127
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1189
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1275
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1296
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1367
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1456
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1477
+msgid "Type"
+msgstr "Typ"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:41
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:108
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:129
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:189
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:238
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:259
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:318
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:385
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:406
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:474
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:523
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:584
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:642
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:663
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:732
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:799
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:820
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:883
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:955
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:976
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1041
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1107
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1128
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1190
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1276
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1297
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1368
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1457
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1478
 msgid "Description"
 msgstr "Beskrivning"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:41
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:188
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:316
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:471
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:580
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:727
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:877
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1034
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1182
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1359
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:42
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:190
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:319
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:475
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:585
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:733
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:884
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1042
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1191
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1369
 msgid "**Input layer**"
 msgstr "**Inmatningslager**"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:42
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:189
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:317
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:472
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:581
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:728
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:878
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1035
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1183
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1360
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:43
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:191
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:320
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:476
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:586
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:734
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:885
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1043
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1192
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1370
 msgid "``INPUT``"
 msgstr "``INPUT``"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:43
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:74
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:148
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:582
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:604
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:680
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:879
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:887
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:915
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:990
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1066
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1141
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1184
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1234
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1309
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:44
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:75
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:149
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:587
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:609
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:685
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:886
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:894
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:922
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:997
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1074
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1149
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1193
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1243
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1318
 msgid "[vector: polygon]"
 msgstr "[vektor: polygon]"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:47
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:86
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:131
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:194
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:215
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:260
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:45
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:193
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:322
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:361
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:406
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:477
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:498
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:522
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:586
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:616
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:661
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:733
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:772
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:817
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:927
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:972
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1040
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1078
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1123
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1188
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1246
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1291
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1365
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1426
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1471
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:478
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:588
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:887
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1194
+msgid ""
+"Layer with the geometries to fix, same as input in the check algorithm."
+msgstr ""
+"Lager med geometrierna som ska korrigeras, samma som indata till "
+"kontrollalgoritmen."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:46
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:194
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:323
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:479
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:589
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:737
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1046
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1195
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1373
+msgid "**Error layer**"
+msgstr "**Fellager**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:47
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:195
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:324
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:480
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:590
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:738
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1047
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1196
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1374
+msgid "``ERRORS``"
+msgstr "``ERRORS``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:48
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:87
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:132
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:196
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:217
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:262
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:325
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:364
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:409
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:481
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:502
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:526
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:591
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:621
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:666
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:739
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:778
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:823
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:934
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:979
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1048
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1086
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1131
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1197
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1255
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1300
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1375
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1436
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1481
 msgid "[vector: point]"
 msgstr "[vektor: punkt]"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:51
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:198
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:49
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:197
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:326
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:481
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:590
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:482
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:592
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1198
+msgid ""
+"Point layer with the errors location, generated by the check algorithm."
+msgstr "Punktlager med felens lägen, som kontrollalgoritmen skapar."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:50
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:198
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:327
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:483
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:593
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:741
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:909
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1050
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1219
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1387
+msgid "**Field of original feature unique identifier**"
+msgstr "**Fält med ursprungsobjektets unika identifierare**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:51
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:199
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:328
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:484
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:594
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:742
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:910
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1051
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1220
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1388
+msgid "``UNIQUE_ID``"
+msgstr "``UNIQUE_ID``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:52
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:200
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:329
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:485
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:595
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:600
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:737
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:904
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:605
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:743
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:911
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1044
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1208
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1212
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1379
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:918
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1052
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1217
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1221
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1389
 msgid "[tablefield: any]"
 msgstr "[tabellfält: alla]"
 
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:53
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:201
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:330
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:486
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:596
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:914
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1222
+msgid ""
+"Field storing unique values for feature identification in input layer, as "
+"set in the check algorithm."
+msgstr ""
+"Fält med unika värden för att identifiera objekt i indatalagret, enligt "
+"inställningen i kontrollalgoritmen."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:55
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:332
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:746
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1055
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1224
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1392
+msgid "**Field of part index**"
+msgstr "**Fält för delindex**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:56
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:333
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:747
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1056
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1225
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1393
+msgid "``PART_IDX``"
+msgstr "``PART_IDX``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:57
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:63
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:69
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:334
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:340
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:346
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:748
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:754
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:760
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1062
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1068
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1231
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1237
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1394
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1400
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1406
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1412
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1418
+msgid "[tablefield: integer]"
+msgstr "[tablefield: integer]"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:59
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:336
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:750
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1396
+msgid "Default: ``gc_partidx``"
+msgstr "Standardvärde: ``gc_partidx``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:60
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:337
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:751
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1059
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1228
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1397
+msgid "Field storing the erroneous feature's geometry part number."
+msgstr "Fält med numret på den felaktiga objektgeometrins del."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:61
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:338
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:752
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1060
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1229
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1398
+msgid "**Field of ring index**"
+msgstr "**Fält för ringindex**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:62
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:339
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:753
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1061
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1230
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1399
+msgid "``RING_IDX``"
+msgstr "``RING_IDX``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:65
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:342
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:756
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1064
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1233
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1402
+msgid "Default: ``gc_ringidx``"
+msgstr "Standardvärde: ``gc_ringidx``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:66
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:343
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:757
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1065
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1234
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1403
+msgid "Field storing the erroneous feature's geometry ring number."
+msgstr "Fält med numret på den felaktiga objektgeometrins ring."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:67
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:344
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:758
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1066
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1235
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1404
+msgid "**Field of vertex index**"
+msgstr "**Fält för brytpunktsindex**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:68
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:345
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:759
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1067
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1236
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1405
+msgid "``VERTEX_IDX``"
+msgstr "``VERTEX_IDX``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:71
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:348
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:762
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1070
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1239
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1408
+msgid "Default: ``gc_vertidx``"
+msgstr "Standardvärde: ``gc_vertidx``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:72
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:349
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:763
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1071
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1240
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1409
+msgid "Field storing the erroneous feature's geometry vertex number."
+msgstr "Fält med numret på den felaktiga objektgeometrins brytpunkt."
+
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:73
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:147
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:202
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:276
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:348
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:422
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:485
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:538
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:603
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:679
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:759
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:834
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:914
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:989
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1065
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1140
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1233
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1308
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1413
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1489
+msgid "**Border vertices fixed layer**"
+msgstr "**Lager med korrigerade gränsbrytpunkter**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:74
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:148
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:204
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:278
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:351
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:425
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:489
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:542
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:608
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:684
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:765
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:840
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:921
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:996
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1073
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1148
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1242
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1317
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1423
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1499
 msgid "``OUTPUT``"
 msgstr "``OUTPUT``"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:76
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:88
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:205
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:217
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:351
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:363
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:488
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:500
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:606
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:618
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:762
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:774
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:917
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:929
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1068
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1080
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1236
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1248
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1416
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1428
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:77
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:89
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:207
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:219
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:354
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:366
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:492
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:504
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:611
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:623
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:768
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:780
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:924
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:936
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1076
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1088
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1245
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1257
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1426
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1438
 msgid "Default: ``[Create temporary layer]``"
 msgstr "Standard: ``[Create temporary layer]``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:78
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:208
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:355
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:493
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:612
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:769
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:925
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1077
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1246
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1427
+msgid ""
+"Specification of the output layer containing fixed features. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med korrigerade objekt. :ref:`Ett av "
+"<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Create Temporary Layer (``TEMPORARY_OUTPUT``)"
@@ -347,91 +616,283 @@ msgstr "Spara till databastabell…"
 msgid "The file encoding can also be changed here."
 msgstr "Här kan du också ändra filkodningen."
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:97
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:226
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:372
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:627
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:783
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:938
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:85
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:130
+msgid "**Report layer from fixing border vertices**"
+msgstr "**Rapportlager för korrigering av gränsbrytpunkter**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:86
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:131
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:216
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:261
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:363
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:408
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:501
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:525
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:620
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:665
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:777
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:822
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:933
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:978
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1085
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1130
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1254
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1299
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1435
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1480
+msgid "``REPORT``"
+msgstr "``REPORT``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:90
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:367
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:505
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:624
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:781
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:937
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1089
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1257
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1437
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1258
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1439
+msgid ""
+"Specification of the output layer containing the fixes location. :ref:`One "
+"of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med lägena för korrigeringarna. :ref:`Ett av "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:98
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:228
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:375
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:632
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:789
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:945
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1097
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1266
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1447
 msgid "Advanced parameters"
 msgstr "Avancerade parametrar"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:108
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:237
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:383
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:638
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:794
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:949
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1100
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1268
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1448
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:109
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:239
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:386
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:643
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:800
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:956
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1108
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1277
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1458
 msgid "**Tolerance**"
 msgstr "**Tolerans**"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:109
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:238
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:384
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:639
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:795
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:950
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1101
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1269
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1449
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:110
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:240
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:387
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:644
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:801
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:957
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1109
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1278
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1459
 msgid "``TOLERANCE``"
 msgstr "``TOLERANCE``"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:110
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:239
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:385
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:640
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:796
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:951
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1102
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1270
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1450
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:111
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:241
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:388
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:645
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:802
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:958
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1110
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1279
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1460
 msgid "[numeric: integer]"
 msgstr "[numerisk: heltal]"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:112
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:241
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:387
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:642
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:798
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:953
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1104
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1272
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1452
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:113
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:243
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:390
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:647
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:804
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:960
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1112
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1281
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1462
 msgid "Default: 8"
 msgstr "Standard: 8"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:118
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:247
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:393
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:509
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:114
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:244
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:391
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:648
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:804
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:959
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1110
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1278
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1458
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:805
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:961
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1113
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1282
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1463
+msgid ""
+"Numerical precision of geometric operations, given as an integer n, meaning "
+"that two vertices less than 10\\ :sup:`-n` apart (in map units) are "
+"considered to be merged."
+msgstr ""
+"Numerisk precision för geometriska operationer, angiven som ett heltal n. "
+"Två brytpunkter som ligger närmare varandra än 10\\ :sup:`-n` kartenheter "
+"betraktas då som sammanslagna."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:119
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:249
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:396
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:513
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:653
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:810
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:966
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1118
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1287
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1468
 msgid "Outputs"
 msgstr "Utgångar"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:153
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:282
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:428
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:544
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:686
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:840
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:995
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1146
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:133
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:263
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:410
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:527
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:667
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:824
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:980
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1132
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1301
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1482
+msgid ""
+"Output point layer representing the error locations and fix applied. The "
+"output layer contains the following fields:"
+msgstr ""
+"Utdatans punktlager som visar felens lägen och vilka korrigeringar som "
+"gjorts. Utdatalagret innehåller följande fält:"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:136
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:266
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:413
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:530
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:670
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:827
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:983
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1135
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1304
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1485
+msgid "``gc_layerid``: the ID of the input layer."
+msgstr "``gc_layerid``: indatalagrets ID."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:137
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:267
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:414
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:531
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:671
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:828
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:984
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1136
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1305
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1486
+msgid "``gc_layername``: the name of the input layer."
+msgstr "``gc_layername``: indatalagrets namn."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:138
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:268
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:532
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:985
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1306
+msgid "``gc_partidx``"
+msgstr "``gc_partidx``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:139
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:269
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:533
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:986
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1307
+msgid "``gc_ringidx``"
+msgstr "``gc_ringidx``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:140
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:270
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:534
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:987
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1139
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1308
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1489
+msgid "``gc_vertidx``"
+msgstr "``gc_vertidx``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:141
+msgid "``gc_errorx``: the x coordinate of the missing vertex."
+msgstr "``gc_errorx``: x-koordinaten för den saknade brytpunkten."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:142
+msgid "``gc_errory``: the y coordinate of the missing vertex."
+msgstr "``gc_errory``: y-koordinaten för den saknade brytpunkten."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:143
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:273
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:420
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1142
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1492
+msgid "``gc_error``"
+msgstr "``gc_error``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:144
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:274
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:421
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:538
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1496
+msgid "``report``: a text field describing the fix applied."
+msgstr "``report``: ett textfält som beskriver den utförda korrigeringen."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:145
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:275
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:422
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:539
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:682
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:837
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:993
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1145
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1314
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1495
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1497
+msgid ""
+"``error_fixed``: a boolean field indicating whether the error was fixed."
+msgstr "``error_fixed``: ett booleskt fält som anger om felet korrigerades."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:146
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that has a missing "
+"vertex."
+msgstr ""
+"Fältet ``UNIQUE_ID``: unikt ID för indataobjektet som saknar en brytpunkt."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:150
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:280
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:427
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:842
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1501
+msgid ""
+"Output layer with the geometry fix applied to the input features. The layer "
+"contains the same fields as in the input layer."
+msgstr ""
+"Utdatalager där geometrikorrigeringen har tillämpats på indataobjekten. "
+"Lagret innehåller samma fält som indatalagret."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:154
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:284
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:431
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:548
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:691
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:846
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1002
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1154
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1323
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1505
 msgid "Python code"
 msgstr "Python-kod"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:156
+msgid "**Algorithm ID**: ``native:fixgeometrymissingvertex``"
+msgstr "**Algoritm-ID**: ``native:fixgeometrymissingvertex``"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid ""
@@ -445,73 +906,993 @@ msgstr ""
 "värden. Se :ref:`processing_console` för information om hur du kör "
 "bearbetningsalgoritmer från Python-konsolen."
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:190
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:318
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:729
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1036
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1361
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:166
+msgid "Convert to strictly multipart"
+msgstr "Konvertera till strikt flerdelad"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:169
+msgid ""
+"Converts multipart geometries that consists of only one geometry into "
+"singlepart geometries, based on an error layer from the "
+":ref:`qgischeckgeometrymultipart` algorithm. Layer geometry type will not be"
+" changed and will remain multipart."
+msgstr ""
+"Konverterar flerdelade geometrier som bara består av en geometri till "
+"endelade geometrier utifrån ett fellager från algoritmen "
+":ref:`qgischeckgeometrymultipart`. Lagrets geometrityp ändras inte utan "
+"förblir flerdelad."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:173
+msgid ":ref:`qgispromotetomulti`"
+msgstr ":ref:`qgispromotetomulti`"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:192
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:321
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:735
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1044
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1371
 msgid "[vector: line, polygon]"
 msgstr "[vektor: linje, polygon]"
 
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:203
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:277
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:349
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:423
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:486
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:539
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:760
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1414
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1490
+msgid "**Strictly-multipart layer**"
+msgstr "**Strikt flerdelat lager**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:205
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:279
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:352
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:426
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:490
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:543
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:766
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1424
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1500
 msgid "[vector: same as input]"
 msgstr "[vektor: samma som indata]"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:440
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:215
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:260
+msgid "**Report layer from fixing multipart**"
+msgstr "**Rapportlager för reparation av flerdelade geometrier**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:220
+msgid ""
+"Specification of the output layer containing the centroids of the fixed "
+"geometries. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatalagret med centroiderna för de reparerade "
+"geometrierna. :ref:`Ett av <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:271
+msgid ""
+"``gc_errorx``: the x coordinate of the centroid of the multipart geometry "
+"that has only one part."
+msgstr ""
+"``gc_errorx``: x-koordinaten för centroiden i den flerdelade geometrin som "
+"bara har en del."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:272
+msgid ""
+"``gc_errory``: the y coordinate of the centroid of the multipart geometry "
+"that has only one part."
+msgstr ""
+"``gc_errory``: y-koordinaten för centroiden i den flerdelade geometrin som "
+"bara har en del."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:276
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is multipart "
+"but has only one part."
+msgstr ""
+"Fältet ``UNIQUE_ID``: unikt ID för indataobjektet som är flerdelat men bara "
+"har en del."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:286
+msgid "**Algorithm ID**: ``native:fixgeometrymultipart``"
+msgstr "**Algoritm-ID**: ``native:fixgeometrymultipart``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:296
+msgid "Delete duplicated vertices"
+msgstr "Ta bort duplicerade brytpunkter"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:299
+msgid ""
+"Deletes duplicated vertices from the input geometries, based on errors "
+"reported by the :ref:`qgischeckgeometryduplicatenodes` algorithm."
+msgstr ""
+"Tar bort duplicerade brytpunkter från indatageometrierna utifrån fel som "
+"rapporterats av algoritmen :ref:`qgischeckgeometryduplicatenodes`."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:302
+msgid ":ref:`qgisremoveduplicatevertices`"
+msgstr ":ref:`qgisremoveduplicatevertices`"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:350
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:424
+msgid "**Fixed duplicate vertices layer**"
+msgstr "**Lager med reparerade duplicerade brytpunkter**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:362
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:407
+msgid "**Report layer from fixing duplicate vertices**"
+msgstr "**Rapportlager för reparation av duplicerade brytpunkter**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:415
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part containing the "
+"duplicate vertex."
+msgstr ""
+"``gc_partidx``: index för den geometridel i objektet som innehåller den "
+"duplicerade brytpunkten."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:416
+msgid ""
+"``gc_ringidx``: the index of the feature's geometry ring containing the "
+"duplicate vertex."
+msgstr ""
+"``gc_ringidx``: index för den geometriring i objektet som innehåller den "
+"duplicerade brytpunkten."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:417
+msgid ""
+"``gc_vertidx``: the index of the duplicate vertex in the feature's geometry "
+"ring."
+msgstr ""
+"``gc_vertidx``: index för den duplicerade brytpunkten i objektets "
+"geometriring."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:418
+msgid "``gc_errorx``: the x coordinate of the duplicate vertex."
+msgstr "``gc_errorx``: den duplicerade brytpunktens x-koordinat."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:419
+msgid "``gc_errory``: the y coordinate of the duplicate vertex."
+msgstr "``gc_errory``: den duplicerade brytpunktens y-koordinat."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:423
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that has duplicate "
+"vertices."
+msgstr ""
+"Fältet ``UNIQUE_ID``: unikt ID för indataobjektet som har duplicerade "
+"brytpunkter."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:433
+msgid "**Algorithm ID**: ``native:fixgeometryduplicatenodes``"
+msgstr "**Algoritm-ID**: ``native:fixgeometryduplicatenodes``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:443
 msgid "Delete features"
 msgstr "Ta bort funktioner"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:473
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:446
+msgid ""
+"Deletes error features based on an error layer from some check geometry "
+"algorithms, such as:"
+msgstr ""
+"Tar bort felaktiga objekt utifrån ett fellager från vissa algoritmer för "
+"geometrikontroll, till exempel"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:448
+msgid ":ref:`qgischeckgeometrycontained`"
+msgstr ":ref:`qgischeckgeometrycontained`"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:449
+msgid ":ref:`qgischeckgeometrydegeneratepolygon`"
+msgstr ":ref:`qgischeckgeometrydegeneratepolygon`"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:450
+msgid ":ref:`qgischeckgeometrysegmentlength`"
+msgstr ":ref:`qgischeckgeometrysegmentlength`"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:451
+msgid ":ref:`qgischeckgeometryduplicate`"
+msgstr ":ref:`qgischeckgeometryduplicate`"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:456
+msgid ""
+"Fixing errors from the \":ref:`qgischeckgeometrycontained`\" algorithm "
+"check."
+msgstr ""
+"Reparerar fel från kontrollalgoritmen :ref:`qgischeckgeometrycontained`."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:458
+msgid ":ref:`qgisdeleteduplicategeometries`, :ref:`qgisdropgeometries`"
+msgstr ":ref:`qgisdeleteduplicategeometries`, :ref:`qgisdropgeometries`"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:477
 msgid "[vector: geometry]"
 msgstr "[vektor: geometri]"
 
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:488
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:541
+msgid "**Cleaned layer**"
+msgstr "**Rensat lager**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:500
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:524
+msgid "**Report layer from deleting features**"
+msgstr "**Rapportlager för borttagna objekt**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:535
+msgid ""
+"``gc_errorx``: the x coordinate of the centroid of the erroneous geometry."
+msgstr "``gc_errorx``: x-koordinaten för den felaktiga geometrins centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:536
+msgid ""
+"``gc_errory``: the y coordinate of the centroid of the erroneous geometry."
+msgstr "``gc_errory``: y-koordinaten för den felaktiga geometrins centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:537
+msgid "``gc_error``: the index of the feature where the error belongs."
+msgstr "``gc_error``: index för objektet som felet tillhör."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:540
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature with the error."
+msgstr "Fältet ``UNIQUE_ID``: unikt ID för indataobjektet med felet."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:544
+msgid ""
+"Output layer with features removed based on detected errors. The layer "
+"contains the same fields as in the input layer."
+msgstr ""
+"Utdatalager där objekt har tagits bort utifrån upptäckta fel. Lagret "
+"innehåller samma fält som indatalagret."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:550
+msgid "**Algorithm ID**: ``native:fixgeometrydeletefeatures``"
+msgstr "**Algoritm-ID**: ``native:fixgeometrydeletefeatures``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:560
+msgid "Delete overlaps"
+msgstr "Ta bort överlappningar"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:563
+msgid ""
+"Deletes overlapping areas based on an error layer from the "
+":ref:`qgischeckgeometryoverlap` algorithm."
+msgstr ""
+"Tar bort överlappande områden utifrån ett fellager från algoritmen "
+":ref:`qgischeckgeometryoverlap`."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:568
+msgid "Deleting overlapping areas."
+msgstr "Borttagning av överlappande områden."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:598
+msgid "**Field of overlap feature unique identifier**"
+msgstr "**Fält med överlappande objekts unika identifierare**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:599
+msgid "``OVERLAP_FEATURE_UNIQUE_IDX``"
+msgstr "``OVERLAP_FEATURE_UNIQUE_IDX``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:601
+msgid ""
+"Field storing unique values for the overlapping feature identification in "
+"input layer, as set in the check algorithm."
+msgstr ""
+"Fält som lagrar unika värden för att identifiera överlappande objekt i "
+"indatalagret, enligt inställningen i kontrollalgoritmen."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:603
+msgid "**Field of error value**"
+msgstr "**Fält med felvärde**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:604
+msgid "``ERROR_VALUE_ID``"
+msgstr "``ERROR_VALUE_ID``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:606
+msgid ""
+"Field storing the error value for each feature, as set in the check "
+"algorithm."
+msgstr ""
+"Fält som lagrar felvärdet för varje objekt, enligt inställningen i "
+"kontrollalgoritmen."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:607
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:683
+msgid "**No-overlap layer**"
+msgstr "**Lager utan överlappningar**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:619
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:664
+msgid "**Report layer from fixing overlaps**"
+msgstr "**Rapportlager för reparation av överlappningar**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:672
+msgid ""
+"``gc_errorx``: the x coordinate of the centroid of the overlapping area."
+msgstr "``gc_errorx``: x-koordinaten för det överlappande områdets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:673
+msgid ""
+"``gc_errory``: the y coordinate of the centroid of the overlapping area."
+msgstr "``gc_errory``: y-koordinaten för det överlappande områdets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:674
+msgid "``gc_error``: the area of the overlapping geometry."
+msgstr "``gc_error``: den överlappande geometrins area."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:675
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the unique ID of an overlapped input "
+"feature."
+msgstr "Fältet ``UNIQUE_ID``: unikt ID för ett indataobjekt som överlappas."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:676
+#, python-brace-format
+msgid ""
+"``gc_overlap_feature_{unique_id}``: the ``UNIQUE_ID`` field value for the "
+"other overlapping feature."
+msgstr ""
+"``gc_overlap_feature_{unique_id}``: värdet i fältet ``UNIQUE_ID`` för det "
+"andra överlappande objektet."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:677
+msgid ""
+"``report``: a text field describing the fix applied or justifying the "
+"failure. Possible values are:"
+msgstr ""
+"``report``: ett textfält som beskriver reparationen eller förklarar varför "
+"den misslyckades. Möjliga värden är"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:680
+msgid ""
+"Remove overlapping area from neighboring polygon with shortest shared edge"
+msgstr ""
+"Ta bort överlappande område från den angränsande polygonen med kortast "
+"gemensam kant"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:681
+msgid "Error is obsolete"
+msgstr "Felet är inaktuellt"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:686
+msgid ""
+"Output layer with input features edited. Overlapping areas reported as "
+"errors are removed. The layer contains the same fields as in the input "
+"layer."
+msgstr ""
+"Utdatalager med redigerade indataobjekt. Områden som rapporterats som "
+"överlappande har tagits bort. Lagret innehåller samma fält som indatalagret."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:693
+msgid "**Algorithm ID**: ``native:fixgeometryoverlap``"
+msgstr "**Algoritm-ID**: ``native:fixgeometryoverlap``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:703
+msgid "Delete small angles"
+msgstr "Ta bort små vinklar"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:706
+msgid ""
+"Deletes vertices based on an error layer from the "
+":ref:`qgischeckgeometryangle` algorithm. When deletion of a vertex results "
+"in a duplicate vertex (when a spike vertex is deleted), the duplicate vertex"
+" is deleted to keep a single vertex and preserve topology."
+msgstr ""
+"Tar bort brytpunkter utifrån ett fellager från algoritmen "
+":ref:`qgischeckgeometryangle`. Om borttagningen av en brytpunkt ger en "
+"duplicerad brytpunkt, exempelvis när en spets tas bort, tas den duplicerade "
+"brytpunkten bort så att bara en brytpunkt återstår och topologin bevaras."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:710
+msgid ""
+"This algorithm removes the vertex at the reported small angles, generating "
+"new segments that may form a new small angle."
+msgstr ""
+"Algoritmen tar bort brytpunkten vid rapporterade små vinklar och skapar nya "
+"segment som kan bilda en ny liten vinkel."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:716
+msgid "Fixing reported errors on a line feature for angles lower than 15°."
+msgstr ""
+"Reparation av rapporterade fel i ett linjeobjekt för vinklar mindre än 15°."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:736
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1045
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1372
+msgid "Layer with the geometries to fix, same as input in the check algorithm"
+msgstr ""
+"Lagret med geometrierna som ska repareras, samma som indatalagret i "
+"kontrollalgoritmen"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:740
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1049
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1376
+msgid "Point layer with the errors location, generated by the check algorithm"
+msgstr "Punktlager med felens positioner, skapat av kontrollalgoritmen"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:744
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1053
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1390
+msgid ""
+"Field storing unique values for feature identification in input layer, as "
+"set in the check algorithm"
+msgstr ""
+"Fält som lagrar unika värden för att identifiera objekt i indatalagret, "
+"enligt inställningen i kontrollalgoritmen"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:764
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:839
+msgid "**Small angle fixed layer**"
+msgstr "**Lager med reparerade små vinklar**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:776
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:821
+msgid "**Report layer from fixing small angles**"
+msgstr "**Rapportlager för reparation av små vinklar**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:829
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part containing the "
+"small angle."
+msgstr ""
+"``gc_partidx``: index för den geometridel i objektet som innehåller den "
+"lilla vinkeln."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:830
+msgid ""
+"``gc_ringidx``: the index of the feature's geometry ring containing the "
+"small angle."
+msgstr ""
+"``gc_ringidx``: index för den geometriring i objektet som innehåller den "
+"lilla vinkeln."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:831
+msgid ""
+"``gc_vertidx``: the index of the vertex with the small angle in the "
+"feature's geometry ring."
+msgstr ""
+"``gc_vertidx``: index för brytpunkten med den lilla vinkeln i objektets "
+"geometriring."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:832
+msgid "``gc_errorx``: the x coordinate of the vertex with the small angle."
+msgstr "``gc_errorx``: x-koordinaten för brytpunkten med den lilla vinkeln."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:833
+msgid "``gc_errory``: the y coordinate of the vertex with the small angle."
+msgstr "``gc_errory``: y-koordinaten för brytpunkten med den lilla vinkeln."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:834
+msgid "``gc_error``: the error angle value."
+msgstr "``gc_error``: det felaktiga vinkelvärdet."
+
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:835
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature with the small "
+"angle."
+msgstr ""
+"Fältet ``UNIQUE_ID``: unikt ID för indataobjektet med den lilla vinkeln."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:836
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1144
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1313
+msgid ""
+"``report``: a text field describing the fix applied or justifying the "
+"failure."
+msgstr ""
+"``report``: ett textfält som beskriver reparationen eller förklarar varför "
+"den misslyckades."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:841
 msgid "[same as input]"
 msgstr "[samma som inmatning]"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:882
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:848
+msgid "**Algorithm ID**: ``native:fixgeometryangle``"
+msgstr "**Algoritm-ID**: ``native:fixgeometryangle``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:858
+msgid "Fill gaps"
+msgstr "Fyll glapp"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:861
+msgid ""
+"Fills the gaps based on a gap and neighbors layer from the "
+":ref:`qgischeckgeometrygap` algorithm. Three different fixing methods are "
+"available."
+msgstr ""
+"Fyller glapp utifrån ett glapplager och ett grannlager från algoritmen "
+":ref:`qgischeckgeometrygap`. Det finns tre reparationsmetoder."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:867
+msgid ""
+"Fixing gap between polygon features using the ``Add to largest neighbouring "
+"area`` method."
+msgstr ""
+"Reparation av glapp mellan polygonobjekt med metoden ``Add to largest "
+"neighbouring area``."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:888
+msgid "**Neighbors layer**"
+msgstr "**Grannlager**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:889
 msgid "``NEIGHBORS``"
 msgstr "``NEIGHBORS``"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:883
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:890
 msgid "[vector: table]"
 msgstr "[vektor: tabell]"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:889
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1190
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1367
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:891
+msgid ""
+"Relational table with the unique ID of the gap and its neighbors in input "
+"layer, generated by the check algorithm."
+msgstr ""
+"Relationstabell med unika ID:n för glappet och dess grannar i indatalagret, "
+"skapad av kontrollalgoritmen."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:892
+msgid "**Gaps layer**"
+msgstr "**Glapplager**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:893
+msgid "``GAPS``"
+msgstr "``GAPS``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:895
+msgid ""
+"Polygon layer with the gaps geometries, generated by the check algorithm."
+msgstr "Polygonlager med glappens geometrier, skapat av kontrollalgoritmen."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:896
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1199
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1377
 msgid "**Method**"
 msgstr "**Metod**"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:890
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1191
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1368
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:897
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1200
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1378
 msgid "``METHOD``"
 msgstr "``METHOD``"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:891
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1192
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1369
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:898
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1201
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1379
 msgid "[enumeration]"
 msgstr "[uppräkning]"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:893
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1194
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:900
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1203
 msgid "Default: 0"
 msgstr "Standard: 0"
 
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:901
+msgid "Method to apply to the gap fixing. Possible values are:"
+msgstr "Metod för att reparera glapp. Möjliga värden är"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:903
+msgid ""
+"0 --- ``Add to longest shared edge``: adds the gap to the neighboring "
+"feature with the longest shared edge."
+msgstr ""
+"0 – ``Add to longest shared edge``: lägger till glappet till grannobjektet "
+"med längst gemensam kant."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:905
+msgid "1 --- ``Create new feature``: creates a new feature for each gap."
+msgstr "1 – ``Create new feature``: skapar ett nytt objekt för varje glapp."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:907
+msgid ""
+"2 --- ``Add to largest neighbouring area``: adds the gap to the neighboring "
+"feature with the largest area."
+msgstr ""
+"2 – ``Add to largest neighbouring area``: lägger till glappet till "
+"grannobjektet med störst area."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:913
+msgid "Default: gc_errorid"
+msgstr "Standardvärde: gc_errorid"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:916
+msgid "**Field of error id**"
+msgstr "**Fält med fel-ID**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:917
+msgid "``ERROR_ID_IDX``"
+msgstr "``ERROR_ID_IDX``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:919
+msgid ""
+"Field storing the error ID for each gap, as output by the check algorithm."
+msgstr ""
+"Fält som lagrar fel-ID för varje glapp enligt kontrollalgoritmens utdata."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:920
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:995
+msgid "**Gaps-filled layer**"
+msgstr "**Lager med fyllda glapp**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:932
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:977
+msgid "**Report layer from fixing gaps**"
+msgstr "**Rapportlager för ifyllda glapp**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:988
+msgid "``gc_errorx``: the x coordinate of the centroid of the gap."
+msgstr "``gc_errorx``: x-koordinaten för glappets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:989
+msgid "``gc_errory``: the y coordinate of the centroid of the gap."
+msgstr "``gc_errory``: y-koordinaten för glappets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:990
+msgid "``gc_error``: the area of the gap."
+msgstr "``gc_error``: glappets area."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:991
+msgid "``gc_errorid``: the ID of the gap."
+msgstr "``gc_errorid``: glappets ID."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:992
+msgid "``report``: a text field mentioning the method used to fix the gap."
+msgstr ""
+"``report``: ett textfält som anger metoden som användes för att fylla "
+"glappet."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:998
+msgid ""
+"Output layer of polygons without gaps. The layer contains the same fields as"
+" in the input layer."
+msgstr ""
+"Utdatalager med polygoner utan glapp. Lagret innehåller samma fält som "
+"indatalagret."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1004
+msgid "**Algorithm ID**: ``native:fixgeometrygap``"
+msgstr "**Algoritm-ID**: ``native:fixgeometrygap``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1014
+msgid "Fill holes"
+msgstr "Fyll hål"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1017
+msgid ""
+"Deletes holes in polygon geometries based on an error layer from the "
+":ref:`qgischeckgeometryhole` algorithm."
+msgstr ""
+"Tar bort hål i polygongeometrier utifrån ett fellager från algoritmen "
+":ref:`qgischeckgeometryhole`."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1023
+msgid "Deleting holes in a polygon feature."
+msgstr "Borttagning av hål i ett polygonobjekt."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1025
+msgid ":ref:`qgisdeleteholes`"
+msgstr ":ref:`qgisdeleteholes`"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1057
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1226
+msgid "[tablefield: integer] Default: ``gc_partidx``"
+msgstr "[tabellfält: heltal] Standardvärde: ``gc_partidx``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1072
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1147
+msgid "**Holes-filled layer**"
+msgstr "**Lager med fyllda hål**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1084
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1129
+msgid "**Report layer from fixing holes**"
+msgstr "**Rapportlager för ifyllda hål**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1137
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part containing the "
+"hole."
+msgstr ""
+"``gc_partidx``: index för den geometridel i objektet som innehåller hålet."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1138
+msgid ""
+"``gc_ringidx``: the index of the feature's geometry ring containing the "
+"hole."
+msgstr ""
+"``gc_ringidx``: index för den geometriring i objektet som innehåller hålet."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1140
+msgid "``gc_errorx``: the x coordinate of the centroid of the hole."
+msgstr "``gc_errorx``: x-koordinaten för hålets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1141
+msgid "``gc_errory``: the y coordinate of the centroid of the hole."
+msgstr "``gc_errory``: y-koordinaten för hålets centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1143
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that has a hole."
+msgstr "Fältet ``UNIQUE_ID``: unikt ID för indataobjektet som har ett hål."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1150
+msgid ""
+"Output layer of polygons without holes. The layer contains the same fields "
+"as in the input layer."
+msgstr ""
+"Utdatalager med polygoner utan hål. Lagret innehåller samma fält som "
+"indatalagret."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1156
+msgid "**Algorithm ID**: ``native:fixgeometryhole``"
+msgstr "**Algoritm-ID**: ``native:fixgeometryhole``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1165
+msgid "Fix small polygons"
+msgstr "Reparera små polygoner"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1168
+msgid ""
+"Merges neighboring polygons according to the chosen method, based on an "
+"error layer from the :ref:`qgischeckgeometryarea` or "
+":ref:`qgischeckgeometrysliverpolygon` algorithm."
+msgstr ""
+"Sammanfogar angränsande polygoner enligt vald metod, utifrån ett fellager "
+"från algoritmen :ref:`qgischeckgeometryarea` eller "
+":ref:`qgischeckgeometrysliverpolygon`."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1174
+msgid ""
+"Before and after fixing small polygons (method: merge with neighboring "
+"polygon with largest area)."
+msgstr ""
+"Före och efter reparation av små polygoner (metod: sammanfoga med "
+"angränsande polygon med störst area)."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1204
+msgid "Method to apply to the small polygon geometries:"
+msgstr "Metod för att behandla de små polygonernas geometrier."
+
 #: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1206
+msgid ""
+"0 --- ``Merge with neighboring polygon with longest shared edge``: merges "
+"the small polygon geometry with the neighboring polygon that has the longest"
+" shared edge."
+msgstr ""
+"0 – ``Merge with neighboring polygon with longest shared edge``: sammanfogar"
+" den lilla polygonens geometri med den angränsande polygon som har längst "
+"gemensam kant."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1208
+msgid ""
+"1 --- ``Merge with neighboring polygon with largest area``: merges the small"
+" polygon geometry with the neighboring polygon that has the largest area."
+msgstr ""
+"1 – ``Merge with neighboring polygon with largest area``: sammanfogar den "
+"lilla polygonens geometri med den angränsande polygon som har störst area."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1210
+msgid ""
+"2 --- ``Merge with neighboring polygon with identical attribute value, if "
+"any, or leave as is``: merges the small polygon geometry with a neighboring "
+"polygon that has the same attribute value, if such a polygon exists."
+msgstr ""
+"2 – ``Merge with neighboring polygon with identical attribute value, if any,"
+" or leave as is``: sammanfogar den lilla polygonens geometri med en "
+"angränsande polygon som har samma attributvärde, om en sådan finns."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1213
+msgid ""
+"**Field to consider when merging polygons with the identical attribute "
+"method**"
+msgstr ""
+"**Fält att beakta vid sammanfogning med metoden för identiska attribut**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1215
 msgid "Optional"
 msgstr "Valfritt"
 
-#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1510
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1216
+msgid "``MERGE_ATTRIBUTE``"
+msgstr "``MERGE_ATTRIBUTE``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1218
+msgid ""
+"Field in the input layer to consider when merging polygons with the "
+"identical attribute method."
+msgstr ""
+"Fält i indatalagret att beakta när polygoner sammanfogas med metoden för "
+"identiska attribut."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1241
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1316
+msgid "**Small polygons merged layer**"
+msgstr "**Lager med sammanfogade små polygoner**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1253
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1298
+msgid "**Report layer from merging small polygons**"
+msgstr "**Rapportlager för sammanfogning av små polygoner**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1309
+msgid "``gc_errorx``: the x coordinate of the centroid of the small polygon."
+msgstr "``gc_errorx``: x-koordinaten för den lilla polygonens centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1310
+msgid "``gc_errory``: the y coordinate of the centroid of the small polygon."
+msgstr "``gc_errory``: y-koordinaten för den lilla polygonens centroid."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1311
+msgid "``gc_error``: the area of the small polygon."
+msgstr "``gc_error``: den lilla polygonens area."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1312
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the input feature that is a small "
+"polygon."
+msgstr ""
+"Fältet ``UNIQUE_ID``: unikt ID för indataobjektet som är en liten polygon."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1319
+msgid ""
+"Output layer of polygons with small polygons merged according to the chosen "
+"method. The layer contains the same fields as in the input layer."
+msgstr ""
+"Utdatalager med polygoner där små polygoner har sammanfogats enligt vald "
+"metod. Lagret innehåller samma fält som indatalagret."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1325
+msgid "**Algorithm ID**: ``native:fixgeometryarea``"
+msgstr "**Algoritm-ID**: ``native:fixgeometryarea``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1335
+msgid "Split self-intersecting geometries"
+msgstr "Dela självskärande geometrier"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1338
+msgid ""
+"Splits self-intersecting geometries based on an error layer from the "
+":ref:`qgischeckgeometryselfintersection` algorithm."
+msgstr ""
+"Delar självskärande geometrier utifrån ett fellager från algoritmen "
+":ref:`qgischeckgeometryselfintersection`."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1343
+msgid ""
+"This algorithm detects invalid polygon geometries (self-intersections). To "
+"ensure these invalid features are not filtered out before processing, open "
+"|options|:sup:`Advanced options` next to the :guilabel:`Input layer` and set"
+" :guilabel:`Invalid feature filtering` to ``Do not Filter (Better "
+"Performance)``."
+msgstr ""
+"Algoritmen upptäcker ogiltiga polygongeometrier (självskärningar). För att "
+"dessa ogiltiga objekt inte ska filtreras bort före bearbetningen öppnar du "
+"|options|:sup:`Advanced options` bredvid :guilabel:`Input layer` och ställer"
+" in :guilabel:`Invalid feature filtering` på ``Do not Filter (Better "
+"Performance)``."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1520
 msgid "options"
 msgstr "options"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1351
+msgid ""
+"Fixing self-intersection using various methods: as multi-part (middle), and "
+"multiple single-part geometries (right)."
+msgstr ""
+"Reparation av självskärning med olika metoder som flerdelad geometri "
+"(mitten) och flera endelade geometrier (höger)."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1381
+msgid "Method to apply to the self-intersecting geometries:"
+msgstr "Metod för att behandla de självskärande geometrierna."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1383
+msgid ""
+"0 -- ``Split feature into a multi-part feature``: splits the self-"
+"intersecting geometry into multiple parts stored in a single multipart "
+"feature."
+msgstr ""
+"0 – ``Split feature into a multi-part feature``: delar den självskärande "
+"geometrin i flera delar som lagras i ett enda flerdelat objekt."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1385
+msgid ""
+"1 -- ``Split feature into multiple single-part features``: splits the self-"
+"intersecting geometry into multiple parts, each part stored in a separate "
+"feature."
+msgstr ""
+"1 – ``Split feature into multiple single-part features``: delar den "
+"självskärande geometrin i flera delar som lagras i separata objekt."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1410
+msgid "**Field of segment 1**"
+msgstr "**Fält för segment 1**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1411
+msgid "``SEGMENT_1``"
+msgstr "``SEGMENT_1``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1414
+msgid "Default: ``gc_segment_1``"
+msgstr "Standardvärde: ``gc_segment_1``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1415
+msgid ""
+"Field storing the number of the first segment involved in the erroneous "
+"intersection."
+msgstr ""
+"Fält som lagrar numret på det första segmentet i den felaktiga skärningen."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1416
+msgid "**Field of segment 2**"
+msgstr "**Fält för segment 2**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1417
+msgid "``SEGMENT_2``"
+msgstr "``SEGMENT_2``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1420
+msgid "Default: ``gc_segment_2``"
+msgstr "Standardvärde: ``gc_segment_2``"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1421
+msgid ""
+"Field storing the number of the second segment involved in the erroneous "
+"intersection."
+msgstr ""
+"Fält som lagrar numret på det andra segmentet i den felaktiga skärningen."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1422
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1498
+msgid "**Self-intersections fixed layer**"
+msgstr "**Lager med reparerade självskärningar**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1434
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1479
+msgid "**Report layer from fixing self-intersections**"
+msgstr "**Rapportlager för reparation av självskärningar**"
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1487
+msgid ""
+"``gc_partidx``: the index of the feature's geometry part where the self-"
+"intersection occurs."
+msgstr ""
+"``gc_partidx``: index för den geometridel i objektet där självskärningen "
+"sker."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1488
+msgid ""
+"``gc_ringidx``: the index of the feature's geometry ring where the self-"
+"intersection occurs."
+msgstr ""
+"``gc_ringidx``: index för den geometriring i objektet där självskärningen "
+"sker."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1490
+msgid "``gc_errorx``: the x coordinate of the self-intersection."
+msgstr "``gc_errorx``: självskärningens x-koordinat."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1491
+msgid "``gc_errory``: the y coordinate of the self-intersection."
+msgstr "``gc_errory``: självskärningens y-koordinat."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1493
+msgid ""
+"``gc_segment_1``: the index of the first segment involved in the "
+"intersection."
+msgstr "``gc_segment_1``: index för det första segmentet i skärningen."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1494
+msgid ""
+"``gc_segment_2``: the index of the second segment involved in the "
+"intersection."
+msgstr "``gc_segment_2``: index för det andra segmentet i skärningen."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1495
+msgid ""
+"``UNIQUE_ID`` field: the unique ID of the self-intersecting input feature."
+msgstr "Fältet ``UNIQUE_ID``: unikt ID för det självskärande indataobjektet."
+
+#: ../../docs/user_manual/processing_algs/qgis/fixgeometry.rst:1507
+msgid "**Algorithm ID**: ``native:fixgeometryselfintersection``"
+msgstr "**Algoritm-ID**: ``native:fixgeometryselfintersection``"
