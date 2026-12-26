@@ -44,9 +44,9 @@ msgid ""
 "database theory. You will not need to enter any of the example code; it's "
 "only there for illustration purposes."
 msgstr ""
-"Innan vi använder PostgreSQL, låt oss se till att vi är på plats genom att "
-"täcka allmän databasteori. Du behöver inte ange någon av exempelkoden; den "
-"är bara där för illustrationssyfte."
+"Innan vi använder PostgreSQL går vi igenom grundläggande databasteori. Du "
+"behöver inte skriva in någon av exempelkoden. Den finns bara med som "
+"illustration."
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:8
 msgid ""
@@ -72,9 +72,9 @@ msgid ""
 "databases, providing storage, access, security, backup and other facilities."
 " *- Wikipedia*"
 msgstr ""
-"Ett databashanteringssystem (DBMS) består av programvara som driver "
-"databaser och tillhandahåller lagring, åtkomst, säkerhet, backup och andra "
-"funktioner. *- Wikipedia* (på engelska)"
+"Ett databashanteringssystem (DBMS) är programvara som hanterar databaser och"
+" tillhandahåller lagring, åtkomst, säkerhet, säkerhetskopiering och andra "
+"funktioner. *- Wikipedia*"
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:23
 msgid "Tables"
@@ -89,12 +89,12 @@ msgid ""
 "by the values appearing in a particular column subset which has been "
 "identified as a candidate key. *- Wikipedia*"
 msgstr ""
-"I relationsdatabaser och flatfilsdatabaser är en tabell en uppsättning "
-"dataelement (värden) som är organiserade med hjälp av en modell med "
-"vertikala kolumner (som identifieras av sitt namn) och horisontella rader. "
-"En tabell har ett visst antal kolumner, men kan ha ett valfritt antal rader."
-" Varje rad identifieras av de värden som förekommer i en viss delmängd av "
-"kolumnen som har identifierats som en kandidatnyckel. *- Wikipedia*"
+"I relationsdatabaser och flatfilsdatabaser är en tabell en samling "
+"dataelement (värden) som är ordnade i vertikala kolumner, identifierade med "
+"sina namn, och horisontella rader. En tabell har ett bestämt antal kolumner "
+"men kan ha valfritt antal rader. Varje rad identifieras av värdena i en viss"
+" uppsättning kolumner som har identifierats som en kandidatnyckel. *- "
+"Wikipedia*"
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:40
 msgid "In SQL databases a table is also known as a **relation.**"
@@ -126,7 +126,7 @@ msgstr "En kolumn:"
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:61
 msgid "A field:"
-msgstr "Textfält"
+msgstr "Ett fält:"
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:68
 msgid "Records"
@@ -175,7 +175,7 @@ msgstr "``Date`` - för att lagra Horsts födelsedag så att ingen glömmer"
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:89
 msgid "``Boolean`` - to store simple true/false values"
-msgstr "``Boolean`` - för att lagra enkla sanna/falska värden"
+msgstr "``Boolean`` - för att lagra sanningsvärden (sant eller falskt)"
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:91
 msgid ""
@@ -183,9 +183,8 @@ msgid ""
 "there is nothing in a field, then the field content is referred to as a "
 "**'null' value**:"
 msgstr ""
-"Du kan tala om för databasen att du även kan lagra ingenting i ett fält. Om "
-"det inte finns något i ett fält kallas fältinnehållet för ett "
-"**\"null\"-värde**:"
+"Du kan tillåta att databasen lagrar ett tomt värde i ett fält. Om fältet "
+"saknar värde kallas det ett **null-värde**:"
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:101
 msgid "Result:"
@@ -243,13 +242,13 @@ msgid ""
 "columns to represent each of these properties and we would name them with "
 "SQL-compliant and possibly shortened names::"
 msgstr ""
-"När vi skapar tabellen för att representera ett adressobjekt skapar vi "
-"kolumner för att representera var och en av dessa egenskaper och vi namnger "
-"dem med SQL-kompatibla och eventuellt förkortade namn::"
+"När vi skapar tabellen för ett adressobjekt skapar vi en kolumn för var och "
+"en av dessa egenskaper och ger kolumnerna SQL-kompatibla, eventuellt "
+"förkortade namn::"
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:152
 msgid "Address Structure"
-msgstr "Adresstruktur"
+msgstr "Adressstruktur"
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:154
 msgid ""
@@ -257,9 +256,10 @@ msgid ""
 "information stored in each column is its datatype. In the next section we "
 "will analyse our conceptual address table to see how we can make it better!"
 msgstr ""
-"De egenskaper som beskriver en adress är kolumnerna. Den typ av information "
-"som lagras i varje kolumn är dess datatyp. I nästa avsnitt ska vi analysera "
-"vår konceptuella adresstabell för att se hur vi kan göra den bättre!"
+"Egenskaperna som beskriver en adress motsvarar kolumnerna. Typen av "
+"information som lagras i en kolumn är dess datatyp. I nästa avsnitt "
+"analyserar vi vår konceptuella adresstabell för att se hur den kan "
+"förbättras!"
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:159
 msgid "Database Theory"
@@ -271,9 +271,8 @@ msgid ""
 "world; taking real world concepts and representing them in the database as "
 "entities."
 msgstr ""
-"Processen att skapa en databas innebär att man skapar en modell av den "
-"verkliga världen; man tar begrepp från den verkliga världen och "
-"representerar dem i databasen som entiteter."
+"När vi skapar en databas modellerar vi den verkliga världen genom att "
+"representera dess begrepp som entiteter i databasen."
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:165
 msgid "Normalisation"
@@ -302,7 +301,7 @@ msgstr ""
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:175
 msgid "There are different kinds of normalisation 'forms'."
-msgstr "Det finns olika typer av \"formulär\" för normalisering."
+msgstr "Det finns olika normalformer."
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:177
 msgid "Let's take a look at a simple example:"
@@ -314,9 +313,10 @@ msgid ""
 "this data is duplicated, it consumes space. Worse still, if a city name "
 "changes, you have to do a lot of work to update your database."
 msgstr ""
-"Tänk dig att du har många vänner med samma gatunamn eller stad. Varje gång "
-"dessa data dupliceras tar det plats. Ännu värre är att om ett stadsnamn "
-"ändras måste du göra en massa arbete för att uppdatera din databas."
+"Tänk dig att du har många vänner som bor på gator med samma namn eller i "
+"samma stad. Varje gång uppgifterna dupliceras tar de plats. Ännu värre är "
+"att om ett stadsnamn ändras måste du lägga ner mycket arbete på att "
+"uppdatera databasen."
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:210
 msgid ""
@@ -331,7 +331,7 @@ msgid ""
 "You can read more about database normalisation `here "
 "<https://en.wikipedia.org/wiki/Database_normalization>`_"
 msgstr ""
-"Du kan läsa mer om normalisering av databaser här "
+"Du kan läsa mer om normalisering av databaser `här "
 "<https://en.wikipedia.org/wiki/Database_normalization>`_"
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:219
@@ -356,9 +356,8 @@ msgid ""
 "In the next section, you will learn about Foreign Key relationships which "
 "could be used in this example to further improve our database's structure."
 msgstr ""
-"I nästa avsnitt kommer du att lära dig mer om Foreign Key-relationer som kan"
-" användas i det här exemplet för att ytterligare förbättra databasens "
-"struktur."
+"I nästa avsnitt får du lära dig om relationer med främmande nycklar som kan "
+"användas för att ytterligare förbättra databasens struktur."
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:237
 msgid "Indexes"
@@ -380,11 +379,10 @@ msgid ""
 "information you need. The index at the back of a book helps you to jump "
 "quickly to the page with the relevant information:"
 msgstr ""
-"Föreställ dig att du läser en lärobok och letar efter förklaringen till ett "
-"begrepp - och läroboken har inget index! Du måste börja läsa på ett uppslag "
-"och sedan arbeta dig igenom hela boken tills du hittar den information du "
-"behöver. Indexet längst bak i boken hjälper dig att snabbt komma till sidan "
-"med den relevanta informationen:"
+"Tänk dig att du läser en lärobok och letar efter förklaringen till ett "
+"begrepp, men att boken saknar register! Då måste du läsa från början tills "
+"du hittar informationen du behöver. Registret längst bak i boken hjälper dig"
+" att snabbt hitta sidan med den relevanta informationen:"
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:252
 msgid "Now searches on name will be faster:"
@@ -399,8 +397,8 @@ msgid ""
 "A sequence is a unique number generator. It is normally used to create a "
 "unique identifier for a column in a table."
 msgstr ""
-"En sekvens är en generator för unika nummer. Den används normalt för att "
-"skapa en unik identifierare för en kolumn i en tabell."
+"En sekvens genererar unika tal. Den används normalt för att skapa en unik "
+"identifierare för en kolumn i en tabell."
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:276
 msgid ""
@@ -412,7 +410,7 @@ msgstr ""
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:287
 msgid "Entity Relationship Diagramming"
-msgstr "Diagrammering av entitetsrelationer"
+msgstr "Entitetsrelationsdiagram"
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:289
 msgid ""
@@ -436,7 +434,7 @@ msgstr ""
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:316
 msgid "and:"
-msgstr "och..:"
+msgstr "och:"
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:327
 msgid ""
@@ -471,9 +469,8 @@ msgid ""
 "Our `people` model still has some normalisation issues - try to see if you "
 "can normalise it further and show your thoughts by means of an ER Diagram."
 msgstr ""
-"Vår modell \"människor\" har fortfarande vissa normaliseringsproblem - "
-"försök att se om du kan normalisera den ytterligare och visa dina tankar med"
-" hjälp av ett ER-diagram."
+"Vår modell `people` har fortfarande vissa normaliseringsproblem. Försök "
+"normalisera den ytterligare och visa dina tankar med ett ER-diagram."
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:349
 msgid "Our ``people`` table currently looks like this::"
@@ -493,8 +490,8 @@ msgid ""
 "One way to further normalise the table is to split the name field into "
 "*first_name* and *last_name*::"
 msgstr ""
-"Ett sätt att ytterligare normalisera tabellen är att dela upp namnfältet i "
-"*förnamn* och *efternamn*::"
+"Ett sätt att normalisera tabellen ytterligare är att dela upp namnfältet i "
+"*first_name* och *last_name*::"
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:365
 msgid ""
@@ -537,16 +534,16 @@ msgid ""
 "A Foreign key is used to refer to a unique record on another table (using "
 "that other table's primary key)."
 msgstr ""
-"En Foreign key används för att hänvisa till en unik post i en annan tabell "
-"(med hjälp av den andra tabellens primärnyckel)."
+"En främmande nyckel används för att hänvisa till en unik post i en annan "
+"tabell med hjälp av den tabellens primärnyckel."
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:392
 msgid ""
 "In ER Diagramming, the linkage between tables is normally based on Foreign "
 "keys linking to Primary keys."
 msgstr ""
-"I ER-diagram är kopplingen mellan tabeller normalt baserad på Foreign keys "
-"som länkar till Primary keys."
+"I entitetsrelationsdiagram baseras kopplingarna mellan tabeller normalt på "
+"att främmande nycklar länkar till primärnycklar."
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:395
 msgid ""
@@ -570,11 +567,11 @@ msgid ""
 "allow you to create a rollback position that you can return to if your "
 "modifications to the database did not run as planned."
 msgstr ""
-"När man lägger till, ändrar eller tar bort data i en databas är det alltid "
-"viktigt att databasen lämnas i ett bra skick om något går fel. De flesta "
-"databaser har en funktion som kallas transaktionsstöd. Med hjälp av "
-"transaktioner kan du skapa en rollback-position som du kan återgå till om "
-"dina ändringar i databasen inte gick som planerat."
+"När du lägger till, ändrar eller tar bort data i en databas är det viktigt "
+"att databasen förblir i ett konsistent tillstånd om något går fel. De flesta"
+" databaser har stöd för transaktioner. Med transaktioner kan du skapa en "
+"återställningspunkt att återgå till om ändringarna i databasen inte går som "
+"planerat."
 
 #: ../../docs/training_manual/database_concepts/db_intro.rst:424
 msgid ""
@@ -623,5 +620,5 @@ msgid ""
 "Now that we've looked at how databases work in theory, let's create a new "
 "database to implement the theory we've covered."
 msgstr ""
-"Nu när vi har tittat på hur databaser fungerar i teorin, låt oss skapa en ny"
-" databas för att implementera den teori vi har gått igenom."
+"Nu när vi har gått igenom hur databaser fungerar i teorin ska vi skapa en ny"
+" databas och tillämpa det vi har lärt oss."
