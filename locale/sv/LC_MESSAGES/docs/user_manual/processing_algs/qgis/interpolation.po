@@ -41,15 +41,15 @@ msgstr "Interpolation"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:14
 msgid "Heatmap (kernel density estimation)"
-msgstr "Värmekarta (uppskattning av kärntäthet)"
+msgstr "Värmekarta (kärntäthetsskattning)"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:15
 msgid ""
 "Creates a density (heatmap) raster of an input point vector layer using "
 "kernel density estimation."
 msgstr ""
-"Skapar ett täthetsraster (värmekarta) av ett inmatat punktvektorlager med "
-"hjälp av kärntäthetsuppskattning."
+"Skapar ett täthetsraster (värmekarta) från ett punktvektorlager med hjälp av"
+" kärntäthetsskattning."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:18
 msgid ""
@@ -57,9 +57,9 @@ msgid ""
 "larger numbers of clustered points resulting in larger values. Heatmaps "
 "allow easy identification of *hotspots* and clustering of points."
 msgstr ""
-"Densiteten beräknas utifrån antalet punkter på en plats, där ett större "
-"antal klustrade punkter ger större värden. Värmekartor gör det enkelt att "
-"identifiera *hotspots* och klustring av punkter."
+"Tätheten beräknas utifrån antalet punkter på en plats. Ju fler punkter som "
+"ligger samlade, desto högre blir värdet. Med värmekartor är det enkelt att "
+"identifiera *områden med hög täthet* och se hur punkterna är grupperade."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:24
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:270
@@ -164,16 +164,16 @@ msgid ""
 "will be felt. Larger values result in greater smoothing, but smaller values "
 "may show finer details and variation in point density."
 msgstr ""
-"Heatmap-sökradie (eller kärnbandbredd) i kartenheter. Radien anger det "
-"avstånd runt en punkt där punktens påverkan kommer att märkas. Större värden"
-" resulterar i större utjämning, men mindre värden kan visa finare detaljer "
-"och variation i punkttäthet."
+"Värmekartans sökradie (eller kärnans bandbredd) i kartenheter. Radien anger "
+"hur långt från en punkt dess inverkan sträcker sig. Större värden ger "
+"kraftigare utjämning, medan mindre värden kan visa finare detaljer och "
+"variationer i punkttätheten."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:49
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:332
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:599
 msgid "**Output raster size**"
-msgstr "**Storlek på utmatningsraster**"
+msgstr "**Utdatarastrets storlek**"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:50
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:333
@@ -207,14 +207,13 @@ msgid ""
 "number of columns, and the cell size will be halved. The extent of the "
 "output raster will remain the same (approximately)."
 msgstr ""
-"I GUI kan storleken anges med antalet rader (``Antal rader``) / kolumner "
-"(``Antal kolumner``) **eller** pixelstorleken( ``Pixelstorlek X`` / "
-"``Pixelstorlek Y``). Om du ökar antalet rader eller kolumner minskar "
-"cellstorleken och filstorleken på utdatarastret ökar. Värdena i ``Rows``, "
-"``Columns``, ``Pixel Size X`` och ``Pixel Size Y`` uppdateras samtidigt - en"
-" fördubbling av antalet rader innebär en fördubbling av antalet kolumner och"
-" en halvering av cellstorleken. Utbredningen av utdatarastret förblir "
-"densamma (ungefär)."
+"I det grafiska gränssnittet kan storleken anges som antalet rader (``Number "
+"of rows``) och kolumner (``Number of columns``) **eller** som pixelstorleken"
+" (``Pixel Size X`` / ``Pixel Size Y``). Om du ökar antalet rader eller "
+"kolumner minskar cellstorleken och utdatarastrets filstorlek ökar. Värdena i"
+" ``Rows``, ``Columns``, ``Pixel Size X`` och ``Pixel Size Y`` uppdateras "
+"samtidigt. Om antalet rader fördubblas fördubblas antalet kolumner och "
+"cellstorleken halveras. Utdatarastrets utbredning förblir ungefär densamma."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:67
 msgid "**Radius from field**"
@@ -242,8 +241,7 @@ msgid ""
 "Sets the search radius for each feature from an attribute field in the input"
 " layer."
 msgstr ""
-"Ställer in sökradien för varje funktion från ett attributfält i "
-"inmatningslagret."
+"Anger sökradien för varje objekt utifrån ett attributfält i indatalagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:74
 msgid "**Weight from field**"
@@ -258,9 +256,8 @@ msgid ""
 "Allows input features to be weighted by an attribute field. This can be used"
 " to increase the influence certain features have on the resultant heatmap."
 msgstr ""
-"Tillåter att indatafunktioner viktas med ett attributfält. Detta kan "
-"användas för att öka det inflytande som vissa funktioner har på den "
-"resulterande värmekartan."
+"Gör det möjligt att vikta indataobjekten med ett attributfält. På så sätt "
+"kan vissa objekt få större inverkan på den resulterande värmekartan."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:82
 msgid "**Kernel shape**"
@@ -290,11 +287,10 @@ msgid ""
 "triweight results in “sharper” hotspots and Epanechnikov results in "
 "“smoother” hotspots."
 msgstr ""
-"Styr hur snabbt en punkts inflytande minskar när avståndet från punkten "
-"ökar. Olika kärnor avtar i olika takt, så en triviktskärna ger funktioner "
-"större vikt för avstånd närmare punkten än vad Epanechnikov-kärnan gör. "
-"Följaktligen resulterar triweight i \"skarpare\" hotspots och Epanechnikov i"
-" \"mjukare\" hotspots."
+"Styr hur snabbt en punkts inverkan minskar med avståndet till punkten. Olika"
+" kärnor avtar olika snabbt. En kärna av typen triweight ger objekten större "
+"vikt nära punkten än Epanechnikov-kärnan gör. Därför ger triweight "
+"”skarpare” områden med hög täthet och Epanechnikov ”mjukare” sådana områden."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:95
 msgid ""
@@ -302,17 +298,16 @@ msgid ""
 "<https://en.wikipedia.org/wiki/Kernel_(statistics)#Kernel_functions_in_common_use>`_"
 " for further information):"
 msgstr ""
-"Det finns många olika former (se Wikipediasidan "
-"<https://en.wikipedia.org/wiki/Kernel_(statistik)#Kernel_functions_in_common_use>`_"
-" för mer information):"
+"Det finns många olika kärnformer (se Wikipediasidan "
+"<https://en.wikipedia.org/wiki/Kernel_(statistics)#Kernel_functions_in_common_use>):"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:99
 msgid "0 --- Quartic"
-msgstr "0 --- Kvadratisk"
+msgstr "0 --- Kvartisk"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:100
 msgid "1 --- Triangular"
-msgstr "1 --- Triangelformad"
+msgstr "1 --- Triangulär"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:101
 msgid "2 --- Uniform"
@@ -328,7 +323,7 @@ msgstr "4 --- Epanechnikov"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:105
 msgid "**Decay ratio (Triangular kernels only)**"
-msgstr "**Sönderfallskvot (endast triangulära kärnor)**"
+msgstr "**Avklingningskvot (endast triangulära kärnor)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:108
 msgid "``DECAY``"
@@ -343,16 +338,16 @@ msgid ""
 "Can be used with Triangular kernels to further control how heat from a "
 "feature decreases with distance from the feature."
 msgstr ""
-"Kan användas med triangulära kärnor för att ytterligare kontrollera hur "
-"värmen från ett objekt minskar med avståndet från objektet."
+"Kan användas med triangulära kärnor för att ytterligare styra hur värmen "
+"från ett objekt minskar med avståndet till objektet."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:116
 msgid ""
 "A value of 0 (=minimum) indicates that the heat will be concentrated in the "
 "center of the given radius and completely extinguished at the edge."
 msgstr ""
-"Ett värde på 0 (=minimum) innebär att värmen koncentreras till mitten av den"
-" givna radien och släcks helt vid kanten."
+"Värdet 0 (= minimum) innebär att värmen koncentreras till centrum av "
+"sökområdet och avtar helt vid kanten."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:119
 msgid ""
@@ -367,20 +362,20 @@ msgid ""
 "A value of 1 means the heat is spread evenly over the whole search radius "
 "circle. (This is equivalent to the ‘Uniform’ kernel.)"
 msgstr ""
-"Ett värde på 1 innebär att värmen sprids jämnt över hela cirkeln med "
-"sökradien. (Detta motsvarar kärnan \"Uniform\")"
+"Värdet 1 innebär att värmen sprids jämnt över hela sökområdet. (Det "
+"motsvarar kärnan ”Uniform”.)"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:125
 msgid ""
 "A value greater than 1 indicates that the heat is higher towards the edge of"
 " the search radius than at the center."
 msgstr ""
-"Ett värde som är större än 1 indikerar att värmen är högre mot kanten av "
-"sökradien än i mitten."
+"Ett värde över 1 innebär att värmen är högre vid kanten av sökområdet än i "
+"mitten."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:129
 msgid "**Output value scaling**"
-msgstr "**Skalning av utmatningsvärde**"
+msgstr "**Skalning av utdatavärden**"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:130
 msgid "``OUTPUT_VALUE``"
@@ -389,8 +384,8 @@ msgstr "``OUTPUT_VALUE``"
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:134
 msgid "Allow to change the values of the output heatmap raster. One of:"
 msgstr ""
-"Gör det möjligt att ändra värdena för den utgående värmekartans raster. En "
-"av:"
+"Gör det möjligt att ändra värdena i värmekartans utdataraster. Välj ett av "
+"följande:"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:137
 msgid "0 --- Raw"
@@ -439,7 +434,7 @@ msgid ""
 "Specify the output raster layer with kernel density values. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange det utgående rasterlagret med kärndensitetsvärden. :ref:`En av "
+"Ange utdatarasterlagret med kärntäthetsskattningens värden. :ref:`One of "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
@@ -456,11 +451,11 @@ msgstr "Spara till fil…"
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:490
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:639
 msgid "Outputs"
-msgstr "Utgångar"
+msgstr "Utdata"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:167
 msgid "Raster layer with kernel density values"
-msgstr "Rasterlager med kärndensitetsvärden"
+msgstr "Rasterlager med skattade kärntäthetsvärden"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:170
 msgid "Example: Creating a Heatmap"
@@ -474,9 +469,9 @@ msgid ""
 "`http://qgistutorials.com "
 "<http://www.qgistutorials.com/en/docs/creating_heatmaps.html>`_."
 msgstr ""
-"I följande exempel använder vi vektorpunktskiktet ``airports`` från QGIS "
-"exempeldatauppsättning (se :ref:`label_sampledata`). En annan utmärkt QGIS-"
-"handledning om hur man gör värmekartor finns på `http://qgistutorials.com "
+"I följande exempel använder vi punktvektorlagret ``airports`` från QGIS "
+"exempeldata (se :ref:`label_sampledata`). En annan utmärkt QGIS-handledning "
+"om hur man skapar värmekartor finns på `http://qgistutorials.com "
 "<http://www.qgistutorials.com/en/docs/creating_heatmaps.html>`_."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:177
@@ -495,8 +490,8 @@ msgid ""
 "Open the :guilabel:`Heatmap (Kernel Density Estimation)` algorithm from the "
 "QGIS :guilabel:`Interpolation` group"
 msgstr ""
-"Öppna algoritmen :guilabel:`Heatmap (Kernel Density Estimation)` från QGIS "
-":guilabel:`Interpolation`-gruppen"
+"Öppna algoritmen :guilabel:`Heatmap (Kernel Density Estimation)` i QGIS-"
+"gruppen :guilabel:`Interpolation`."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:189
 msgid ""
@@ -527,8 +522,8 @@ msgid ""
 "Click on :guilabel:`Run` to create and load the airports heatmap (see "
 ":numref:`Figure_Heatmap_created_processing`)."
 msgstr ""
-"Klicka på :guilabel:`Run` för att skapa och ladda flygplatsens värmekarta "
-"(se :numref:`Figure_Heatmap_created_processing`)."
+"Klicka på :guilabel:`Run` för att skapa och läsa in värmekartan över "
+"flygplatserna (se :numref:`Figure_Heatmap_created_processing`)."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:204
 msgid "The Heatmap Dialog"
@@ -541,14 +536,13 @@ msgid ""
 "concentrations of airports. The heatmap can now be styled in QGIS to improve"
 " its appearance."
 msgstr ""
-"QGIS genererar värmekartan och lägger till den i kartfönstret. Som standard "
-"är värmekartan skuggad i gråskala, där ljusare områden visar högre "
-"koncentrationer av flygplatser. Värmekartan kan nu stylas i QGIS för att "
-"förbättra dess utseende."
+"QGIS skapar värmekartan och lägger till den i kartfönstret. Som standard "
+"visas den i gråskala där ljusare områden anger högre koncentrationer av "
+"flygplatser. Du kan nu ändra stilen i QGIS för att förbättra utseendet."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:216
 msgid "The heatmap after loading looks like a grey surface"
-msgstr "Värmekartan efter laddning ser ut som en grå yta"
+msgstr "Värmekartan ser ut som en grå yta när den har lästs in"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:219
 msgid ""
@@ -556,21 +550,20 @@ msgid ""
 "layer ``heatmap_airports``, open the context menu with the right mouse "
 "button and select :guilabel:`Properties`)."
 msgstr ""
-"Öppna dialogrutan för egenskaper för lagret ``heatmap_airports`` (markera "
-"lagret ``heatmap_airports``, öppna snabbmenyn med höger musknapp och välj "
-":guilabel:`Properties`)."
+"Öppna lagret ``heatmap_airports``:s egenskapsdialogruta genom att markera "
+"lagret, högerklicka för att öppna snabbmenyn och välja "
+":guilabel:`Properties`."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:222
 msgid "Select the :guilabel:`Symbology` tab."
-msgstr "Välj fliken :guilabel:`Symbologi`."
+msgstr "Välj fliken :guilabel:`Symbology`."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:223
 msgid ""
 "Change the :guilabel:`Render type` |selectString| to 'Singleband "
 "pseudocolor'."
 msgstr ""
-"Ändra :guilabel:`Render type` |selectString| till \"Singleband "
-"pseudocolor\"."
+"Ändra :guilabel:`Render type` |selectString| till ”Singleband pseudocolor”."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:225
 msgid ""
@@ -596,7 +589,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:237
 msgid "Styled heatmap of airports of Alaska"
-msgstr "Stylad värmekarta över flygplatser i Alaska"
+msgstr "Värmekarta över flygplatser i Alaska med anpassad stil"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:242
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:380
@@ -616,9 +609,9 @@ msgid ""
 "and values. See :ref:`processing_console` for details on how to run "
 "processing algorithms from the Python console."
 msgstr ""
-"*algoritm id* visas när du håller muspekaren över algoritmen i verktygslådan"
-" Processing Toolbox. I *parameter dictionary* finns parameternamn och "
-"värden. Se :ref:`processing_console` för information om hur du kör "
+"*Algoritmens ID* visas när du håller muspekaren över algoritmen i "
+"verktygslådan för bearbetning. *Parameterordboken* innehåller parameternamn "
+"och värden. Se :ref:`processing_console` för information om hur du kör "
 "bearbetningsalgoritmer från Python-konsolen."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:254
@@ -630,7 +623,7 @@ msgid ""
 "Generates an Inverse Distance Weighted (IDW) interpolation of a point vector"
 " layer."
 msgstr ""
-"Skapar en IDW-interpolation (Inverse Distance Weighted) av ett "
+"Skapar en interpolering med invers avståndsviktning (IDW) av ett "
 "punktvektorlager."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:258
@@ -639,9 +632,9 @@ msgid ""
 "one point relative to another declines with distance from the unknown point "
 "you want to create."
 msgstr ""
-"Provpunkterna viktas under interpoleringen så att påverkan från en punkt i "
-"förhållande till en annan minskar med avståndet från den okända punkt som du"
-" vill skapa."
+"Proverna viktas vid interpoleringen så att en provpunkts inverkan i "
+"förhållande till en annans minskar med avståndet till den punkt vars värde "
+"ska skattas."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:262
 msgid ""
@@ -649,22 +642,22 @@ msgid ""
 " interpolation result can decrease, if the distribution of sample data "
 "points is uneven."
 msgstr ""
-"IDW-interpolationsmetoden har också vissa nackdelar: kvaliteten på "
-"interpolationsresultatet kan minska om fördelningen av datapunkterna i "
-"urvalet är ojämn."
+"Metoden med invers avståndsviktning har också vissa nackdelar. "
+"Interpoleringens kvalitet kan försämras om provpunkterna är ojämnt "
+"fördelade."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:266
 msgid ""
 "Furthermore, maximum and minimum values in the interpolated surface can only"
 " occur at sample data points."
 msgstr ""
-"Dessutom kan maximi- och minimivärden i den interpolerade ytan endast "
-"förekomma vid datapunkter i urvalet."
+"Dessutom kan maximi- och minimivärden på den interpolerade ytan bara "
+"förekomma vid provpunkterna."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:282
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:546
 msgid "**Input layer(s)**"
-msgstr "**Inmatningslager**"
+msgstr "**Indatalager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:283
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:547
@@ -689,7 +682,7 @@ msgstr ""
 "Vektorlager och fält som ska användas för interpoleringen, kodade i en "
 "sträng (se klassen ``ParameterInterpolationData`` i "
 ":source:`InterpolationWidgets "
-"<python/tillägg/processing/algs/qgis/ui/InterpolationWidgets.py>` för mer "
+"<python/plugins/processing/algs/qgis/ui/InterpolationWidgets.py>` för mer "
 "information)."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:290
@@ -698,8 +691,8 @@ msgid ""
 "The following GUI elements are provided to compose the interpolation data "
 "string:"
 msgstr ""
-"Följande GUI-element finns för att komponera strängen med "
-"interpoleringsdata:"
+"Följande element i det grafiska gränssnittet används för att sätta samman "
+"strängen med interpoleringsdata:"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:293
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:557
@@ -727,9 +720,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:299
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:563
 msgid "For each of the added layer-field combinations, a type can be chosen:"
-msgstr ""
-"För var och en av de tillagda kombinationerna av lager och fält kan en typ "
-"väljas:"
+msgstr "För varje tillagd kombination av lager och fält kan du välja en typ:"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:302
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:566
@@ -774,8 +765,8 @@ msgid ""
 "In the string, the layer-field elements are separated by ``'::|::'``. The "
 "sub-elements of the layer-field elements are separated by ``'::~::'``."
 msgstr ""
-"I strängen separeras lagerfältselementen med ``'::|::'``. Underelementen i "
-"lagerfältselementen separeras med ``'::~::'``."
+"I strängen skiljs kombinationerna av lager och fält åt med ``'::|::'``. "
+"Deras underelement skiljs åt med ``'::~::'``."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:316
 msgid "**Distance coefficient P**"
@@ -794,13 +785,13 @@ msgid ""
 "Sets the distance coefficient for the interpolation. Minimum: 0.0, maximum: "
 "100.0."
 msgstr ""
-"Ställer in avståndskoefficienten för interpoleringen. Minsta värde: 0.0, "
-"högsta: 100.0."
+"Anger avståndskoefficienten för interpoleringen. Minimum: 0,0, maximum: "
+"100,0."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:323
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:590
 msgid "**Extent (xmin, xmax, ymin, ymax)**"
-msgstr "**Extent (xmin, xmax, ymin, ymax)**"
+msgstr "**Utbredning (xmin, xmax, ymin, ymax)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:324
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:591
@@ -810,12 +801,12 @@ msgstr "``EXTENT``"
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:325
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:592
 msgid "[extent]"
-msgstr "[omfattning]"
+msgstr "[utbredning]"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:326
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:593
 msgid "Extent of the output raster layer."
-msgstr "Utsträckningen av det utgående rasterlagret."
+msgstr "Utdatarasterlagrets utbredning."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Available methods are:"
@@ -825,15 +816,15 @@ msgstr "Tillgängliga metoder är:"
 msgid ""
 "Calculate from layer…: uses extent of a layer loaded in the current project"
 msgstr ""
-"Beräkna från lager...: använder omfattningen av ett lager som laddats i det "
-"aktuella projektet"
+"Beräkna från lager…: använder utbredningen för ett lager som har lästs in i "
+"det aktuella projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid ""
 "Calculate from layout map…: uses extent of a :ref:`layout map item "
 "<layout_map_item>` in the active project"
 msgstr ""
-"Beräkna från layoutkarta...: använder omfattningen av ett "
+"Beräkna från layoutkarta…: använder utbredningen för ett "
 ":ref:`layoutkartobjekt <layout_map_item>` i det aktiva projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
@@ -841,20 +832,20 @@ msgid ""
 "Calculate from bookmark…: uses extent of a saved :ref:`bookmark "
 "<sec_bookmarks>`"
 msgstr ""
-"Beräkna från bokmärke...: använder omfattningen av ett sparat :ref:`bokmärke"
-" <sec_bookmarks>`"
+"Beräkna från bokmärke…: använder utbredningen för ett sparat :ref:`bokmärke "
+"<sec_bookmarks>`"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "Use map canvas extent"
-msgstr "Använd kartans omfattning"
+msgstr "Använd kartbildens utbredning"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:10
 msgid ""
 "Draw on canvas: click and drag a rectangle delimiting the area to take into "
 "account"
 msgstr ""
-"Rita på duken: klicka och dra en rektangel som avgränsar det område som ska "
-"tas med i beräkningen"
+"Rita i kartbilden: klicka och dra en rektangel som avgränsar området som ska"
+" beaktas"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:11
 msgid "Enter the coordinates as ``xmin, xmax, ymin, ymax``"
@@ -865,7 +856,7 @@ msgstr "Ange koordinaterna som ``xmin, xmax, ymin, ymax``"
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:616
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:650
 msgid "**Interpolated**"
-msgstr "**Interpolerad**"
+msgstr "**Interpolerade värden**"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:355
 msgid ""
@@ -895,25 +886,25 @@ msgid ""
 " by the area of such neighbourhood. A weighting factor can be applied to the"
 " line segments."
 msgstr ""
-"Beräknar för varje rastercell täthetsmåttet för linjära objekt inom ett "
-"cirkulärt grannskap. Detta mått erhålls genom att summera alla linjesegment "
-"som skär det cirkulära grannskapet och dividera denna summa med grannskapets"
-" area. En viktningsfaktor kan tillämpas på linjesegmenten."
+"Beräknar för varje rastercell tätheten av linjeobjekt inom ett cirkulärt "
+"närområde. Måttet beräknas genom att summera längden på alla linjesegment "
+"som skär närområdet och dividera summan med dess area. Linjesegmenten kan "
+"viktas med en faktor."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:400
 msgid ""
 "This algorithm uses ellipsoid based measurements and respects the current "
 ":ref:`ellipsoid settings <measurements_ellipsoid>`."
 msgstr ""
-"Den här algoritmen använder ellipsoidbaserade mätningar och respekterar de "
-"aktuella :ref:`ellipsoidinställningarna <measurements_ellipsoid>`."
+"Algoritmen mäter på en ellipsoid och följer de aktuella "
+":ref:`ellipsoidinställningarna <measurements_ellipsoid>`."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:406
 msgid ""
 "Line density example. Input layer source: Roads Overijssel - The Netherlands"
 " (OSM)."
 msgstr ""
-"Exempel på linjetäthet. Källa för inmatningslager: Vägar Overijssel - "
+"Exempel på linjetäthet. Källa för indatalagret: vägar i Overijssel, "
 "Nederländerna (OSM)."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:414
@@ -922,7 +913,7 @@ msgstr "Grundläggande parametrar"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:425
 msgid "**Input line layer**"
-msgstr "**Inmatningslinjelager**"
+msgstr "**Indatalager med linjer**"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:427
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:629
@@ -932,7 +923,7 @@ msgstr "[vektor: linje]"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:428
 msgid "Input vector layer containing line features"
-msgstr "Vektorlager för indata som innehåller linjefunktioner"
+msgstr "Indatalager med linjeobjekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:429
 msgid "**Weight field**"
@@ -946,9 +937,7 @@ msgstr "``WEIGHT``"
 msgid ""
 "Field of the layer containing the weight factor to use during the "
 "calculation"
-msgstr ""
-"Fält för det lager som innehåller den viktfaktor som ska användas vid "
-"beräkningen"
+msgstr "Fält i lagret som innehåller viktningsfaktorn för beräkningen"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:434
 msgid "**Search Radius**"
@@ -957,11 +946,11 @@ msgstr "**Sökradie**"
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:438
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:445
 msgid "Default: 10.0"
-msgstr "Standard: 10.0"
+msgstr "Standard: 10,0"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:439
 msgid "Radius of the circular neighbourhood. Units can be specified here."
-msgstr "Radie för det cirkulära grannskapet. Enheter kan anges här."
+msgstr "Radie för det cirkulära närområdet. Här kan du ange enheter."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:441
 msgid "**Pixel size**"
@@ -972,13 +961,13 @@ msgid ""
 "Pixel size of the output raster layer in layer units. The raster has square "
 "pixels."
 msgstr ""
-"Pixelstorlek för det utgående rasterlagret i lagerenheter. Rastret har "
-"kvadratiska pixlar."
+"Utdatarasterlagrets pixelstorlek i lagerenheter. Rastret har kvadratiska "
+"pixlar."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:448
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:501
 msgid "**Line density raster**"
-msgstr "** Linjetäthet raster**"
+msgstr "**Raster med linjetäthet**"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:453
 msgid "The output as a raster layer. :ref:`One of <output_parameter_widget>`:"
@@ -1012,18 +1001,18 @@ msgid ""
 "rely on predefined profiles (see :ref:`GDAL driver options section "
 "<gdal_createoptions>`)."
 msgstr ""
-"För att lägga till ett eller flera skapandealternativ som styr det raster "
-"som ska skapas (färger, blockstorlek, filkomprimering ...). För enkelhetens "
-"skull kan du förlita dig på fördefinierade profiler (se :ref:`GDAL driver "
-"options section <gdal_createoptions>`)."
+"Lägg till ett eller flera alternativ som styr hur rastret skapas, till "
+"exempel färger, blockstorlek och filkomprimering. Du kan också använda "
+"fördefinierade profiler (se :ref:`avsnittet om GDAL-drivrutinsalternativ "
+"<gdal_createoptions>`)."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:486
 msgid ""
 "Batch Process and Model Designer: separate multiple options with a pipe "
 "character (``|``)."
 msgstr ""
-"Batch Process and Model Designer: separera flera alternativ med ett pipe-"
-"tecken (``|``)."
+"I Batch Process och Model Designer skiljer du flera alternativ åt med "
+"lodstreck (``|``)."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:504
 msgid "The output line density raster layer."
@@ -1042,7 +1031,7 @@ msgid ""
 "Generates a Triangulated Irregular Network (TIN) interpolation of a point "
 "vector layer."
 msgstr ""
-"Skapar en TIN-interpolation (Triangulated Irregular Network) av ett "
+"Skapar en TIN-interpolering (Triangulated Irregular Network) av ett "
 "punktvektorlager."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:523
@@ -1053,18 +1042,18 @@ msgid ""
 "overlapping and as compact as possible triangles. The resulting surfaces are"
 " not smooth."
 msgstr ""
-"Med TIN-metoden kan du skapa en yta som bildas av trianglar av närmaste "
-"grannpunkter. För att göra detta skapas omkretsar runt utvalda provpunkter "
-"och deras skärningspunkter ansluts till ett nätverk av icke överlappande och"
-" så kompakta trianglar som möjligt. De resulterande ytorna är inte släta."
+"Med TIN-metoden kan du skapa en yta av trianglar mellan närliggande punkter."
+" Cirklar dras genom utvalda provpunkter och deras skärningspunkter kopplas "
+"samman till ett nät av så kompakta, icke överlappande trianglar som möjligt."
+" De resulterande ytorna är inte släta."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:530
 msgid ""
 "The algorithm creates both the raster layer of the interpolated values and "
 "the vector line layer with the triangulation boundaries."
 msgstr ""
-"Algoritmen skapar både rasterlagret med de interpolerade värdena och "
-"vektorlinjeskiktet med trianguleringsgränserna."
+"Algoritmen skapar både ett rasterlager med de interpolerade värdena och ett "
+"vektorlinjelager med trianguleringens gränser."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:580
 msgid "**Interpolation method**"
@@ -1080,22 +1069,22 @@ msgstr "Standard: 0"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:585
 msgid "Set the interpolation method to be used. One of:"
-msgstr "Ställ in vilken interpoleringsmetod som ska användas. En av:"
+msgstr "Välj interpoleringsmetod:"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:587
 msgid ":guilabel:`Linear`"
-msgstr ":guilabel:`Lineär`"
+msgstr ":guilabel:`Linear`"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:588
 msgid ":guilabel:`Clough-Toucher (cubic)`"
-msgstr ":guilabel:`Clough-Toucher (kubik)`"
+msgstr ":guilabel:`Clough-Toucher (cubic)`"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:621
 msgid ""
 "The output TIN interpolation as a raster layer. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Den utgående TIN-interpolationen som ett rasterlager. :ref:`En av "
+"TIN-interpoleringen som utdatarasterlager. :ref:`One of "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:627
@@ -1116,11 +1105,11 @@ msgstr "Standard: ``[Skip output]``"
 msgid ""
 "The output TIN as a vector layer. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Utdata TIN som ett vektorlager. :ref:`En av <output_parameter_widget>`:"
+"TIN-nätet som vektorlagersutdata. :ref:`One of <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Skip Output"
-msgstr "Hoppa över utmatning"
+msgstr "Hoppa över utdata"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:4
 msgid "Create Temporary Layer (``TEMPORARY_OUTPUT``)"
@@ -1128,7 +1117,7 @@ msgstr "Skapa ett tillfälligt lager (``TEMPORARY_OUTPUT``)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid "Save to Geopackage…"
-msgstr "Spara till Geopackage…"
+msgstr "Spara till GeoPackage…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:7
 msgid "Save to Database Table…"
@@ -1140,11 +1129,11 @@ msgstr "Här kan du också ändra filkodningen."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:653
 msgid "The output TIN interpolation as a raster layer"
-msgstr "Den utgående TIN-interpolationen som ett rasterlager"
+msgstr "TIN-interpoleringen som rasterlager"
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:657
 msgid "The output TIN as a vector layer."
-msgstr "Utdata TIN som ett vektorlager."
+msgstr "TIN-nätet som vektorlager."
 
 #: ../../docs/user_manual/processing_algs/qgis/interpolation.rst:662
 msgid "**Algorithm ID**: ``qgis:tininterpolation``"
