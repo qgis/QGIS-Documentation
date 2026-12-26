@@ -264,11 +264,12 @@ You'll notice that this happens:
 
 Well, roads have now a *street* like symbology, but you see that lines are
 overlapping each others at each cross. That's not what we want at all!
+This happens because QGIS draws the features one by one, each with all its
+symbol layers. To prevent it, you can enable symbol levels: QGIS then draws
+the first level for all the features in the layer, then the next level for all
+of them, and so on.
 
-To prevent this from happening, you can sort the symbol levels and thereby
-control the order in which the different symbol layers are rendered.
-
-To change the order of the symbol layers:
+To enable symbol levels:
 
 #. Select the topmost ``Line`` layer in the symbol layers tree.
 #. Click :menuselection:`Advanced --> Symbol levels...` in the
