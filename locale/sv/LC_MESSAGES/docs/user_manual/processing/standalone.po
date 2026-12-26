@@ -36,7 +36,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing/standalone.rst:4
 msgid "Using processing from the command line"
-msgstr "Använda bearbetning från kommandoraden"
+msgstr "Använda bearbetningsverktygen från kommandoraden"
 
 #: ../../docs/user_manual/processing/standalone.rst:11
 msgid ""
@@ -44,14 +44,14 @@ msgid ""
 "to run Processing algorithms and models (built-in or provided by plugins) "
 "directly from the command line without starting QGIS Desktop itself."
 msgstr ""
-"QGIS levereras med ett verktyg som heter ``QGIS Processing Executor`` som "
-"gör att du kan köra Processing-algoritmer och modeller (inbyggda eller "
-"tillhandahållna av tillägg) direkt från kommandoraden utan att starta QGIS "
-"Desktop själv."
+"QGIS innehåller ett verktyg som heter ``QGIS Processing Executor`` och som "
+"låter dig köra bearbetningsalgoritmer och modeller direkt från kommandoraden"
+" utan att starta QGIS Desktop. Algoritmerna och modellerna kan vara inbyggda"
+" eller tillhandahållas av insticksmoduler."
 
 #: ../../docs/user_manual/processing/standalone.rst:15
 msgid "From a command line tool, run ``qgis_process`` and you should get:"
-msgstr "Från ett kommandoradsverktyg, kör ``qgis_process`` och du bör få:"
+msgstr "Kör ``qgis_process`` från kommandoraden så bör du få följande:"
 
 #: ../../docs/user_manual/processing/standalone.rst:51
 msgid ""
@@ -59,9 +59,9 @@ msgid ""
 " :file:`metadata.txt` file are recognized and can be activated or loaded by "
 "qgis_process tool."
 msgstr ""
-"Endast installerade tillägg som annonserar ``hasProcessingProvider=yes`` i "
-"sin :file:`metadata.txt`-fil känns igen och kan aktiveras eller laddas av "
-"qgis_process-verktyget."
+"Endast installerade insticksmoduler som anger ``hasProcessingProvider=yes`` "
+"i sin :file:`metadata.txt` känns igen av qgis_process och kan aktiveras "
+"eller läsas in."
 
 #: ../../docs/user_manual/processing/standalone.rst:55
 msgid ""
@@ -76,8 +76,8 @@ msgid ""
 "The command ``list`` can be used to get a list of all available providers "
 "and algorithms."
 msgstr ""
-"Kommandot ``list`` kan användas för att få en lista över alla tillgängliga "
-"leverantörer och algoritmer."
+"Kommandot ``list`` ger en lista över alla tillgängliga leverantörer och "
+"algoritmer."
 
 #: ../../docs/user_manual/processing/standalone.rst:68
 msgid ""
@@ -108,8 +108,8 @@ msgid ""
 "While running an algorithm a text-based feedback bar is shown, and the "
 "operation can be cancelled via :kbd:`CTRL+C`."
 msgstr ""
-"När en algoritm körs visas ett textbaserat feedbackfält och operationen kan "
-"avbrytas via :kbd:`CTRL+C`."
+"När en algoritm körs visas ett textbaserat statusfält och du kan avbryta "
+"körningen med :kbd:`CTRL+C`."
 
 #: ../../docs/user_manual/processing/standalone.rst:90
 msgid "The ``run`` command also supports further parameters."
@@ -137,7 +137,7 @@ msgid ""
 "``--project_path`` will load the specified project for running the "
 "algorithm."
 msgstr ""
-"``--project_path`` kommer att ladda det angivna projektet för att köra "
+"Med ``--project_path`` läser du in det angivna projektet för att köra "
 "algoritmen."
 
 #: ../../docs/user_manual/processing/standalone.rst:98
@@ -148,19 +148,18 @@ msgid ""
 "qgis_process command must follow the format (with a trailing ``-`` in place "
 "of the usual arguments list)."
 msgstr ""
-"Komplexa inmatningsparametrar, dvs. parametertyper som själva specificeras "
-"som ett objekt av typen dictionary för algoritmer, stöds av qgis_process. "
-"För att ange att parametrar kommer att anges via stdin måste kommandot "
-"qgis_process följa formatet (med en efterföljande ``-`` i stället för den "
-"vanliga argumentlistan)."
+"qgis_process stöder komplexa indataparametrar, det vill säga parametertyper "
+"som för algoritmerna själva anges som objekt av typen dictionary. Om "
+"parametrarna ska anges via stdin måste kommandot qgis_process följa formatet"
+" med ett avslutande ``-`` i stället för den vanliga argumentlistan."
 
 #: ../../docs/user_manual/processing/standalone.rst:109
 msgid ""
 "The JSON object must contain an \"inputs\" key, which is a map of the input "
 "parameter values. E.g."
 msgstr ""
-"JSON-objektet måste innehålla en \"inputs\"-nyckel, som är en karta över "
-"värdena för inparametrarna. T.ex."
+"JSON-objektet måste innehålla nyckeln ”inputs”, vars värde är en avbildning "
+"av indataparametrarnas värden. Till exempel:"
 
 #: ../../docs/user_manual/processing/standalone.rst:116
 msgid ""
