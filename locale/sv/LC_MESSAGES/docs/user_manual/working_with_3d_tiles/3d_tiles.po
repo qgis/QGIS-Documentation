@@ -53,12 +53,12 @@ msgid ""
 " standardised and interoperable solution for visualising complex "
 "geographical data."
 msgstr ""
-"3D tiles är en specifikation för streaming och rendering av storskaliga "
-"geospatiala 3D-dataset. De använder en hierarkisk struktur för att effektivt"
-" hantera och visa 3D-innehåll och optimera prestanda genom att dynamiskt "
-"ladda lämpliga detaljnivåer. Denna teknik används ofta inom stadsplanering, "
-"arkitektur, simulering, spel och virtuell verklighet och erbjuder en "
-"standardiserad och interoperabel lösning för visualisering av komplexa "
+"3D Tiles är en specifikation för strömning och rendering av storskaliga "
+"geografiska 3D-datamängder. Den använder en hierarkisk struktur för att "
+"effektivt hantera och visa 3D-innehåll och förbättrar prestandan genom att "
+"dynamiskt läsa in lämpliga detaljnivåer. Tekniken används ofta inom "
+"stadsplanering, arkitektur, simulering, spel och virtuell verklighet och ger"
+" en standardiserad och interoperabel lösning för att visualisera komplexa "
 "geografiska data."
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:28
@@ -75,11 +75,11 @@ msgstr ""
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:33
 msgid "State of 3D Tiles Support"
-msgstr "Stöd för 3D-tiles"
+msgstr "Aktuellt stöd för 3D Tiles"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:35
 msgid "Currently, QGIS supports two formats of 3D tiles:"
-msgstr "För närvarande stöder QGIS två format av 3D-rutor:"
+msgstr "För närvarande stöder QGIS två format för 3D-kakel:"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:37
 msgid ""
@@ -88,10 +88,10 @@ msgid ""
 "datasets can be provided by cloud-based platforms such as Cesium Ion or "
 "Google (*Photorealistic 3D Tiles*)."
 msgstr ""
-"`”Cesium” 3D Tiles <https://docs.ogc.org/cs/22-025r4/22-025r4.html>`_ "
+"`\"Cesium\" 3D Tiles <https://docs.ogc.org/cs/22-025r4/22-025r4.html>`_ "
 "används främst för komplexa 3D-modeller av byggnader eller hela städer. "
-"Sådana datauppsättningar kan tillhandahållas av molnbaserade plattformar som"
-" Cesium Ion eller Google (*Photorealistic 3D Tiles*)."
+"Sådana datamängder kan tillhandahållas av molnbaserade plattformar som "
+"Cesium Ion eller Google (*Photorealistic 3D Tiles*)."
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:40
 msgid ""
@@ -103,7 +103,7 @@ msgstr ""
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:42
 msgid "Supported *3D Tiles* features:"
-msgstr "Funktioner som stöds för *3D-tiles*"
+msgstr "Funktioner som stöds i *3D Tiles*"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:44
 msgid ""
@@ -146,14 +146,14 @@ msgstr "För närvarande stöds bara rutuppsättningar som använder EPSG:4978."
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:60
 msgid "3D Tiles Properties"
-msgstr "3D Tiles Egenskaper"
+msgstr "Egenskaper för 3D Tiles"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:62
 msgid ""
 "The 3D tiles :guilabel:`Layer Properties` dialog provides the following "
 "sections:"
 msgstr ""
-"Dialogrutan 3D tiles :guilabel:`Lageregenskaper` innehåller följande "
+"Dialogrutan :guilabel:`Layer Properties` för 3D-kakel innehåller följande "
 "avsnitt:"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:66
@@ -227,16 +227,16 @@ msgid ""
 "place to quickly grab summarized information and metadata on the current "
 "layer. Provided information are:"
 msgstr ""
-"Fliken :guilabel:`Information` är skrivskyddad och utgör en intressant plats"
-" för att snabbt hämta sammanfattad information och metadata om det aktuella "
-"lagret. Tillhandahållen information är:"
+"Fliken :guilabel:`Information` är skrivskyddad och visar en sammanfattning "
+"av information och metadata om det aktuella lagret. Följande information "
+"visas:"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:88
 msgid ""
 "based on the provider of the layer: name, URL, source type and path, number "
 "of zoom levels"
 msgstr ""
-"baserat på lagrets leverantör: namn, URL, källtyp och sökväg, antal "
+"beroende på lagrets dataleverantör: namn, URL, källtyp, sökväg och antal "
 "zoomnivåer"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:90
@@ -246,9 +246,9 @@ msgid ""
 "using PyQGIS, specifically through the :pyqgis:`setCustomProperty() "
 "<qgis.core.QgsMapLayer.setCustomProperty>` method."
 msgstr ""
-"anpassade egenskaper, som används för att lagra ytterligare information om "
-"lagret i det aktiva projektet. Fler egenskaper kan skapas och hanteras med "
-"hjälp av PyQGIS, särskilt genom metoden :pyqgis:`setCustomProperty() "
+"anpassade egenskaper för att lagra ytterligare information om lagret i det "
+"aktiva projektet. Du kan skapa och hantera fler egenskaper med PyQGIS, "
+"närmare bestämt med metoden :pyqgis:`setCustomProperty() "
 "<qgis.core.QgsMapLayer.setCustomProperty>`."
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:93
@@ -256,16 +256,16 @@ msgid ""
 "the Coordinate Reference System: name, units, method, accuracy, reference "
 "(i.e. whether it's static or dynamic)"
 msgstr ""
-"det koordinatsatta referenssystemet: namn, enheter, metod, noggrannhet, "
-"referens (dvs. om det är statiskt eller dynamiskt)"
+"koordinatreferenssystemet: namn, enheter, metod, noggrannhet och referens "
+"(det vill säga om systemet är statiskt eller dynamiskt)"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:95
 msgid ""
 "picked from the :ref:`filled metadata <3dtilesmetadatamenu>`: access, "
 "extents, links, contacts, history..."
 msgstr ""
-"plockad från :ref:`fyllda metadata <3dtilesmetadatamenu>`: access, extents, "
-"länkar, kontakter, historia..."
+"från lagrets :ref:`ifyllda metadata <3dtilesmetadatamenu>`: åtkomst, "
+"utbredningsområden, länkar, kontakter, historik ..."
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:101
 msgid "Source Properties"
@@ -308,7 +308,7 @@ msgstr "Egenskaper för symbologi"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:125
 msgid "3D Tile Layer Symbology"
-msgstr "symbologi för lager av 3D-kakelplattor"
+msgstr "Symbologi för 3D-kakellager"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:127
 msgid ""
@@ -320,14 +320,12 @@ msgid ""
 "This is a good option to try when dealing with a large dataset and want to "
 "get a quick overview of the data."
 msgstr ""
-"Som standard är lagret utformat med hjälp av textur, men du kan ändra det så"
-" att du ser wireframe-nätet bakom scenen genom att välja "
-":guilabel:`Wireframe` i rullgardinsmenyn. Du kan också ändra nätets "
-"fyllnings- och linjesymboler på samma sätt som för vektorpolygoner. Om du "
-"markerar |checkbox| :guilabel:`Use texture colors` kommer varje mesh-element"
-" att återges med medelvärdet för hela texturen. Det här är ett bra "
-"alternativ när man arbetar med ett stort dataset och vill få en snabb "
-"överblick över datan."
+"Som standard visas lagret med textur. Välj :guilabel:`Wireframe` i "
+"rullgardinsmenyn för att i stället visa det underliggande trådnätet. Du kan "
+"också ändra nätets fyllnings- och linjesymboler på samma sätt som för "
+"vektorpolygoner. Om du markerar |checkbox| :guilabel:`Use texture colors` "
+"återges varje nätelement med hela texturens medelvärde. Det kan ge en snabb "
+"överblick över en stor datamängd."
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:232
 msgid "checkbox"
@@ -335,15 +333,15 @@ msgstr "checkbox"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:141
 msgid "3D Tiles - textured and wireframe"
-msgstr "3D-plattor - strukturerade och trådformade"
+msgstr "3D Tiles med textur och som trådnät"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:143
 msgid ""
 "From the :guilabel:`Symbology` tab, you can also set some options that "
 "invariably act on all features of the layer:"
 msgstr ""
-"På fliken :guilabel:`Symbology` kan du också ställa in några alternativ som "
-"alltid påverkar alla funktioner i lagret:"
+"På fliken :guilabel:`Symbology` kan du också ställa in alternativ som alltid"
+" påverkar alla objekt i lagret:"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:146
 msgid ""
@@ -357,15 +355,13 @@ msgid ""
 "process. Different units can be selected to tailor the setting to your "
 "specific needs."
 msgstr ""
-":guilabel:`Maximalt fel`: Denna parameter bestämmer detaljnivån som visas i "
-"3D-modellen. I likhet med punktmoln innehåller 3D-plattor ofta mer "
-"information än vad som är nödvändigt för visuell representation. Genom att "
-"justera den här inställningen styr du balansen mellan visningstäthet och "
-"renderingshastighet. Ett större värde (t.ex. 5 mm) kan ge märkbara luckor "
-"mellan elementen, medan ett mindre värde (t.ex. 0,1 mm) kan leda till att "
-"ett alltför stort antal detaljer återges, vilket kan göra "
-"renderingsprocessen långsammare. Olika enheter kan väljas för att skräddarsy"
-" inställningen efter dina specifika behov."
+":guilabel:`Maximum error`: parametern bestämmer detaljnivån i 3D-modellen. "
+"Precis som punktmoln innehåller 3D-kakel ofta mer information än vad som "
+"behövs för visningen. Med inställningen styr du balansen mellan "
+"detaljrikedom och renderingshastighet. Ett större värde, exempelvis 5 mm, "
+"kan ge märkbara luckor mellan elementen. Ett mindre värde, exempelvis 0,1 "
+"mm, kan ge så många detaljer att renderingen blir långsammare. Du kan välja "
+"olika enheter efter behov."
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:155
 msgid ""
@@ -392,7 +388,7 @@ msgstr ""
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:167
 msgid "3D View Properties"
-msgstr "egenskaper för 3D-vy"
+msgstr "Egenskaper för 3D-vy"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:169
 msgid ""
@@ -432,7 +428,7 @@ msgstr "3D-kartvy"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:189
 msgid "Rendering Properties"
-msgstr "Rendering av egenskaper"
+msgstr "Renderingsegenskaper"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:191
 msgid ""
@@ -443,13 +439,12 @@ msgid ""
 "scale` button helps you use the current map canvas scale as boundary of the "
 "range visibility. See :ref:`label_scaledepend` for more information."
 msgstr ""
-"Under |unchecked| :guilabel:`Skalaberoende synlighet` kan du ställa in "
-"skalorna :guilabel:`Maximum (inklusive)` och :guilabel:`Minimum (exklusive)`"
-" och definiera ett skalområde där objekten ska vara synliga. Utanför detta "
-"intervall är de dolda. Knappen |mapIdentification| :sup:`Set to current "
-"canvas scale` hjälper dig att använda den aktuella kartans canvasskala som "
-"gräns för synlighetsintervallet. Se :ref:`label_scaledepend` för mer "
-"information."
+"Under |unchecked| :guilabel:`Scale dependent visibility` kan du ange "
+"skalorna :guilabel:`Maximum (inclusive)` och :guilabel:`Minimum "
+"(exclusive)`. De definierar det skalintervall där objekten visas. Utanför "
+"intervallet döljs de. Med knappen |mapIdentification| :sup:`Set to current "
+"canvas scale` kan du använda kartvyns aktuella skala som intervallgräns. Mer"
+" information finns i :ref:`label_scaledepend`."
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:238
 msgid "mapIdentification"
@@ -457,7 +452,7 @@ msgstr "mapIdentification"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:203
 msgid "Elevation Properties"
-msgstr "Elevation Egenskaper"
+msgstr "Höjdegenskaper"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:205
 msgid ""
@@ -475,9 +470,9 @@ msgid ""
 "interpreted as terrain elevation. You can apply a :guilabel:`Scale` factor "
 "and an :guilabel:`Offset`."
 msgstr ""
-":guilabel:`Elevation Surface`: hur Z-värdena för 3D-lagrets vertikaler ska "
-"tolkas som terränghöjd. Du kan använda en :guilabel:`Scale`-faktor och en "
-":guilabel:`Offset`."
+":guilabel:`Elevation Surface`: hur Z-värdena för 3D-lagrets brytpunkter ska "
+"tolkas som terränghöjd. Du kan ange en faktor med :guilabel:`Scale` och en "
+"förskjutning med :guilabel:`Offset`."
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:217
 msgid "Metadata Properties"
