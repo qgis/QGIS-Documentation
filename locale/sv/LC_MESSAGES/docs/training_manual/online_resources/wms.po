@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -73,6 +74,18 @@ msgstr ""
 msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Loading a WMS Layer"
 msgstr ":abbr:`★☆☆ (Grundläggande nivå)` Följ med: Ladda ett WMS-lager"
 
+#: ../../docs/training_manual/online_resources/wms.rst:21
+msgid ""
+"For this exercise, you can either use the basic map you made at the start of"
+" the course, or just start a new map and load some existing layers into it. "
+"For this example, we used a new map and loaded the original ``places``, "
+"``landuse`` and ``protected_areas`` layers and adjusted the symbology:"
+msgstr ""
+"I den här övningen kan du antingen använda grundkartan som du gjorde i "
+"början av kursen eller skapa en ny karta och läsa in befintliga lager. I "
+"exemplet skapade vi en ny karta, läste in originallagren ``places``, "
+"``landuse`` och ``protected_areas`` och anpassade symboliseringen:"
+
 #: ../../docs/training_manual/online_resources/wms.rst:31
 msgid ""
 "Load these layers into a new map, or use your original map with only these "
@@ -111,6 +124,19 @@ msgstr "dataSourceManager"
 #: ../../docs/training_manual/online_resources/wms.rst:274
 msgid "addWmsLayer"
 msgstr "addWmsLayer"
+
+#: ../../docs/training_manual/online_resources/wms.rst:45
+msgid ""
+"Remember how you connected to a SpatiaLite or GeoPackage database at the "
+"beginning of the course. The ``landuse``, ``buildings``, and ``roads`` "
+"layers are stored in a database. To use those layers, you first needed to "
+"connect to the database. Using a WMS is similar, with the exception that the"
+" layers are on a remote server."
+msgstr ""
+"Minns hur du anslöt till en SpatiaLite- eller GeoPackage-databas i början av"
+" kursen. Lagren ``landuse``, ``buildings`` och ``roads`` lagras i en "
+"databas. För att använda dem behövde du först ansluta till databasen. Att "
+"använda WMS fungerar på liknande sätt, men lagren finns på en fjärrserver."
 
 #: ../../docs/training_manual/online_resources/wms.rst:51
 msgid ""
@@ -164,6 +190,16 @@ msgstr ""
 msgid "These are all the layers hosted by this WMS server."
 msgstr "Det här är alla lager som finns på den här WMS-servern."
 
+#: ../../docs/training_manual/online_resources/wms.rst:79
+msgid ""
+"Click once on the ``OSM-WMS`` layer. This will display the default "
+":guilabel:`Coordinate Reference System` in use and the number of CRSes "
+"supported by the dataset:"
+msgstr ""
+"Klicka en gång på lagret ``OSM-WMS``. Då visas det förvalda "
+":guilabel:`Coordinate Reference System` och antalet koordinatreferenssystem "
+"som datamängden stöder:"
+
 #: ../../docs/training_manual/online_resources/wms.rst:86
 msgid ""
 "Since we're not using ``EPSG:4326 - WGS 84`` for our map, let's find one "
@@ -208,6 +244,15 @@ msgstr ""
 "Klicka på :guilabel:`OK`. Det koordinatreferenssystem som är kopplat till "
 "posten har ändrats."
 
+#: ../../docs/training_manual/online_resources/wms.rst:101
+msgid ""
+"Click :guilabel:`Add` to load the layer in your project using "
+":guilabel:`Layer name` (default is ``OpenStreetMap WMS - by terrestris``)."
+msgstr ""
+"Klicka på :guilabel:`Add` för att läsa in lagret i projektet med "
+":guilabel:`Layer name` (standardvärdet är ``OpenStreetMap WMS - by "
+"terrestris``)."
+
 #: ../../docs/training_manual/online_resources/wms.rst:103
 msgid ""
 "Close the :guilabel:`Data Source Manager` dialog if not done automatically"
@@ -232,6 +277,14 @@ msgstr ""
 "Zooma ut för att få en global vy av lagren. Du kommer att märka att dina "
 "lager inte är korrekt placerade (nära väster om Afrika). Detta beror på att "
 "\"on the fly\"-projektion är inaktiverad."
+
+#: ../../docs/training_manual/online_resources/wms.rst:113
+msgid ""
+"Let's enable the reprojection again, but using the same projection as the "
+"``OpenStreetMap WMS`` layer, which is :guilabel:`WGS 84 / Pseudo Mercator`."
+msgstr ""
+"Aktivera omprojektionen igen, men använd samma projektion som lagret "
+"``OpenStreetMap WMS``, nämligen :guilabel:`WGS 84 / Pseudo Mercator`."
 
 #: ../../docs/training_manual/online_resources/wms.rst:116
 msgid "Open the :menuselection:`Project --> Properties... --> CRS` tab"
@@ -340,6 +393,10 @@ msgid ""
 msgstr ""
 "Lägg till ``eAtlas`` WMS-server på denna URL: "
 "``https://maps.eatlas.org.au/maps/wms``"
+
+#: ../../docs/training_manual/online_resources/wms.rst:167
+msgid "Load a ``World: Hillshading`` layer into the map."
+msgstr "Läs in lagret ``World: Hillshading`` i kartan."
 
 #: ../../docs/training_manual/online_resources/wms.rst:168
 msgid ""
@@ -458,6 +515,14 @@ msgstr ""
 "avgifter eller har åtkomstbegränsningar och den är global. Därför uppfyller "
 "den kraven. Tänk dock på att detta bara är ett exempel. Det finns många "
 "andra WMS-servrar att välja mellan."
+
+#: ../../docs/training_manual/online_resources/wms.rst:225
+msgid ""
+"Add the ``bluemarble`` layer from the :guilabel:`MapServer Demonstration "
+"Server`. Is that a suitable dataset for our study area?"
+msgstr ""
+"Lägg till lagret ``bluemarble`` från :guilabel:`MapServer Demonstration "
+"Server`. Är det en lämplig datamängd för vårt studieområde?"
 
 #: ../../docs/training_manual/online_resources/wms.rst:231
 msgid ""
