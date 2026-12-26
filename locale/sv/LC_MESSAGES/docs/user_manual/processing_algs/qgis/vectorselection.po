@@ -36,7 +36,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:2
 msgid "Vector selection"
-msgstr "Val av vektor"
+msgstr "Urval av vektorobjekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:14
 msgid "Extract by attribute"
@@ -49,17 +49,16 @@ msgid ""
 "matching features while the second will contain all the non-matching "
 "features."
 msgstr ""
-"Skapar två vektorlager från ett inmatningslager: det ena innehåller endast "
-"matchande funktioner medan det andra innehåller alla icke-matchande "
-"funktioner."
+"Skapar två vektorlager från ett indatalager. Det ena innehåller bara "
+"matchande objekt och det andra alla objekt som inte matchar."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:18
 msgid ""
 "The criteria for adding features to the resulting layer is based on the "
 "values of an attribute from the input layer."
 msgstr ""
-"Kriterierna för att lägga till funktioner i det resulterande lagret baseras "
-"på värdena för ett attribut från inmatningslagret."
+"Vilka objekt som läggs till i det resulterande lagret avgörs av värdena för "
+"ett attribut i indatalagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:21
 msgid ":ref:`qgisselectbyattribute`"
@@ -213,7 +212,7 @@ msgstr "Beskrivning"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1074
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1152
 msgid "**Input layer**"
-msgstr "**Inmatningslager**"
+msgstr "**Indatalager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:36
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:149
@@ -247,16 +246,16 @@ msgstr "``INPUT``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:845
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:942
 msgid "[vector: any]"
-msgstr "[vektor: vilken som helst]"
+msgstr "[vektor: valfri typ]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:38
 msgid "Layer to extract features from."
-msgstr "Lager att extrahera funktioner från."
+msgstr "Lager att extrahera objekt från."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:39
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:847
 msgid "**Selection attribute**"
-msgstr "**Val av attribut**"
+msgstr "**Urvalsattribut**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:40
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:598
@@ -270,12 +269,12 @@ msgstr "``FIELD``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:774
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:849
 msgid "[tablefield: any]"
-msgstr "[tabellfält: alla]"
+msgstr "[tabellfält: valfritt]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:42
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:850
 msgid "Filtering field of the layer"
-msgstr "Lagrets filtreringsfält"
+msgstr "Fält i lagret som används för filtrering"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:43
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:851
@@ -363,12 +362,12 @@ msgstr "7 --- innehåller"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:58
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:866
 msgid "8 --- is null"
-msgstr "8 --- är noll"
+msgstr "8 --- är NULL"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:59
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:867
 msgid "9 --- is not null"
-msgstr "9 --- är inte noll"
+msgstr "9 --- är inte NULL"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:60
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:868
@@ -460,7 +459,7 @@ msgid ""
 "Specify the output vector layer for matching features. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange utdatavektorlagret för matchande funktioner. :ref:`Ett av "
+"Ange utdatavektorlagret för matchande objekt. :ref:`Ett av alternativen "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
@@ -476,7 +475,7 @@ msgstr "Spara till fil…"
 #: ../../docs/user_manual/processing_algs/algs_include.rst:5
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid "Save to Geopackage…"
-msgstr "Spara till Geopackage…"
+msgstr "Spara till GeoPackage…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 #: ../../docs/user_manual/processing_algs/algs_include.rst:7
@@ -491,7 +490,7 @@ msgstr "Här kan du också ändra filkodningen."
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:80
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:109
 msgid "**Extracted (non-matching)**"
-msgstr "**Extraherad (ej matchande)**"
+msgstr "**Extraherade (utan matchning)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:81
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:110
@@ -511,8 +510,8 @@ msgid ""
 "Specify the output vector layer for non-matching features. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange utdatavektorlagret för icke-matchande funktioner. :ref:`Ett av "
-"<output_parameter_widget>`:"
+"Ange utdatavektorlagret för objekt som inte matchar. :ref:`Ett av "
+"alternativen <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Skip Output"
@@ -532,17 +531,17 @@ msgstr "Hoppa över utmatning"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1063
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1141
 msgid "Outputs"
-msgstr "Utmatningar"
+msgstr "Utdata"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:108
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:196
 msgid "Vector layer with matching features from the input layer"
-msgstr "Vektorlager med matchande funktioner från inmatningslagret"
+msgstr "Vektorlager med matchande objekt från indatalagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:112
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:201
 msgid "Vector layer with non-matching features from the input layer"
-msgstr "Vektorlager med icke-matchande funktioner från inmatningslagret"
+msgstr "Vektorlager med objekt som inte matchar från indatalagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:115
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:205
@@ -571,14 +570,14 @@ msgid ""
 "and values. See :ref:`processing_console` for details on how to run "
 "processing algorithms from the Python console."
 msgstr ""
-"*Algoritm-id* visas när du håller muspekaren över algoritmen i verktygslådan"
-" Processing Toolbox. I *parameter dictionary* finns parameternamn och "
-"värden. Se :ref:`processing_console` för information om hur du kör "
+"*Algoritm-id* visas när du håller pekaren över algoritmen i "
+"bearbetningsverktygslådan. *Parameterordboken* innehåller parameternamnen "
+"och värdena. Se :ref:`processing_console` för information om hur du kör "
 "bearbetningsalgoritmer från Python-konsolen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:127
 msgid "Extract by expression"
-msgstr "Utdrag per uttryck"
+msgstr "Extrahera med uttryck"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:131
 msgid ""
@@ -586,9 +585,8 @@ msgid ""
 "expression. For more information about expressions see the "
 ":ref:`vector_expressions`."
 msgstr ""
-"Kriterierna för att lägga till funktioner i det resulterande lagret baseras "
-"på ett QGIS-uttryck. För mer information om uttryck, se "
-":ref:`vector_expressions`."
+"Vilka objekt som läggs till i det resulterande lagret avgörs av ett QGIS-"
+"uttryck. Mer information finns i :ref:`vector_expressions`."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:134
 msgid ":ref:`qgisselectbyexpression`"
@@ -599,7 +597,7 @@ msgstr ":ref:`qgisselectbyexpression`"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:943
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1024
 msgid "Input vector layer"
-msgstr "Ingångsvektorlager"
+msgstr "Indatavektorlager"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:152
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:944
@@ -623,12 +621,12 @@ msgstr "Uttryck för att filtrera vektorlagret"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:156
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:193
 msgid "**Matching features**"
-msgstr "**Matchande funktioner**"
+msgstr "**Matchande objekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:168
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:198
 msgid "**Non-matching**"
-msgstr "**Inte matchande**"
+msgstr "**Objekt som inte matchar**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:207
 msgid "**Algorithm ID**: ``native:extractbyexpression``"
@@ -636,15 +634,15 @@ msgstr "**Algoritm-id**: ``native:extractbyexpression``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:217
 msgid "Extract by location"
-msgstr "Utdrag per plats"
+msgstr "Extrahera efter läge"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:218
 msgid ""
 "Creates a new vector layer that only contains matching features from an "
 "input layer."
 msgstr ""
-"Skapar ett nytt vektorlager som endast innehåller matchande funktioner från "
-"ett inmatningslager."
+"Skapar ett nytt vektorlager som bara innehåller matchande objekt från ett "
+"indatalager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:220
 msgid ""
@@ -652,9 +650,8 @@ msgid ""
 "spatial relationship between each feature and the features in an additional "
 "layer."
 msgstr ""
-"Kriterierna för att lägga till funktioner i det resulterande lagret baseras "
-"på det spatiala förhållandet mellan varje funktion och funktionerna i ett "
-"ytterligare lager."
+"Vilka objekt som läggs till i det resulterande lagret avgörs av den rumsliga"
+" relationen mellan varje objekt och objekten i ett ytterligare lager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:223
 msgid ":ref:`qgisselectbylocation`, :ref:`qgisextractwithindistance`"
@@ -663,7 +660,7 @@ msgstr ":ref:`qgisselectbylocation`, :ref:`qgisextractwithindistance`"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:226
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1003
 msgid "Exploring spatial relations"
-msgstr "Utforska spatiala relationer"
+msgstr "Undersöka rumsliga relationer"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid ""
@@ -671,13 +668,13 @@ msgid ""
 "relation a feature has with another by comparing whether and how their "
 "geometries share a portion of space."
 msgstr ""
-"Geometriska predikat är booleska funktioner som används för att bestämma den"
-" spatiala relationen mellan en egenskap och en annan genom att jämföra om "
-"och hur deras geometrier delar en del av utrymmet."
+"Geometriska predikat är booleska funktioner som avgör vilken rumslig "
+"relation ett objekt har till ett annat genom att jämföra om och hur deras "
+"geometrier delar utrymme."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:10
 msgid "Looking for spatial relations between layers"
-msgstr "Letar efter spatiala relationer mellan lager"
+msgstr "Söka efter rumsliga relationer mellan lager"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:12
 msgid ""
@@ -685,12 +682,12 @@ msgid ""
 "comparing them to the orange rectangle feature. Available geometric "
 "predicates are:"
 msgstr ""
-"I figuren ovan letar vi efter de gröna cirklarna genom att spatialt jämföra "
-"dem med den orangefärgade rektangeln. Tillgängliga geometriska predikat är:"
+"I figuren ovan söker vi de gröna cirklarna genom att jämföra deras läge med "
+"det orange rektangelobjektets. Följande geometriska predikat finns:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:16
 msgid "*Intersect*"
-msgstr "*Korsningspunkt*"
+msgstr "*Skär*"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:17
 msgid ""
@@ -699,10 +696,9 @@ msgid ""
 "touch) and 0 if they don’t. In the picture above, this will return circles "
 "1, 2 and 3."
 msgstr ""
-"Testar om en geometri korsar en annan. Returnerar 1 (sant) om geometrierna "
-"korsar varandra spatialt (delar någon del av utrymmet - överlappar eller rör"
-" vid varandra) och 0 om de inte gör det. I bilden ovan kommer detta att "
-"returnera cirklarna 1, 2 och 3."
+"Testar om en geometri skär en annan. Returnerar 1 (sant) om geometrierna "
+"delar någon del av utrymmet, genom att överlappa eller vidröra varandra, och"
+" 0 annars. I bilden ovan returneras cirklarna 1, 2 och 3."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:21
 msgid "*Contain*"
@@ -716,11 +712,10 @@ msgid ""
 " for it the other way around, as it contains circle 1 completely. This is "
 "the opposite of *are within*."
 msgstr ""
-"Returnerar 1 (sant) om och endast om inga punkter i b ligger i utsidan av a,"
-" och minst en punkt i insidan av b ligger i insidan av a. I bilden "
-"returneras ingen cirkel, men rektangeln skulle göra det om man letade efter "
-"den tvärtom, eftersom den innehåller cirkel 1 helt och hållet. Detta är "
-"motsatsen till *är inom*."
+"Returnerar 1 (sant) om och endast om inga punkter i b ligger utanför a och "
+"minst en punkt i det inre av b ligger i det inre av a. I bilden returneras "
+"ingen cirkel, men om du söker åt andra hållet skulle rektangeln returneras "
+"eftersom den helt innehåller cirkel 1. Detta är motsatsen till *är inom*."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:28
 msgid "*Disjoint*"
@@ -731,8 +726,8 @@ msgid ""
 "Returns 1 (true) if the geometries do not share any portion of space (no "
 "overlap, not touching). Only circle 4 is returned."
 msgstr ""
-"Returnerar 1 (sant) om geometrierna inte delar någon del av utrymmet (ingen "
-"överlappning, ingen beröring). Endast cirkel 4 returneras."
+"Returnerar 1 (sant) om geometrierna inte delar någon del av utrymmet, alltså"
+" varken överlappar eller vidrör varandra. Bara cirkel 4 returneras."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:32
 msgid "*Equal*"
@@ -743,8 +738,8 @@ msgid ""
 "Returns 1 (true) if and only if geometries are exactly the same. No circles "
 "will be returned."
 msgstr ""
-"Returnerar 1 (true) om och endast om geometrierna är exakt likadana. Inga "
-"cirklar kommer att returneras."
+"Returnerar 1 (sant) om och endast om geometrierna är exakt likadana. Inga "
+"cirklar returneras."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:36
 msgid "*Touch*"
@@ -756,9 +751,9 @@ msgid ""
 " have at least one point in common, but their interiors do not intersect. "
 "Only circle 3 is returned."
 msgstr ""
-"Testar om en geometri berör en annan. Returnerar 1 (true) om geometrierna "
-"har minst en gemensam punkt, men deras inre delar inte korsar varandra. "
-"Endast cirkel 3 returneras."
+"Testar om en geometri vidrör en annan. Returnerar 1 (sant) om geometrierna "
+"har minst en gemensam punkt men deras inre delar inte skär varandra. Bara "
+"cirkel 3 returneras."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:41
 msgid "*Overlap*"
@@ -770,9 +765,9 @@ msgid ""
 "geometries share space, are of the same dimension, but are not completely "
 "contained by each other. Only circle 2 is returned."
 msgstr ""
-"Testar om en geometri överlappar en annan. Returnerar 1 (true) om "
-"geometrierna delar utrymme, har samma dimension, men inte är helt inneslutna"
-" av varandra. Endast cirkel 2 returneras."
+"Testar om en geometri överlappar en annan. Returnerar 1 (sant) om "
+"geometrierna delar utrymme och har samma dimension, men ingen av dem helt "
+"innesluter den andra. Bara cirkel 2 returneras."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:46
 msgid "*Are within*"
@@ -783,8 +778,8 @@ msgid ""
 "Tests whether a geometry is within another. Returns 1 (true) if geometry a "
 "is completely inside geometry b. Only circle 1 is returned."
 msgstr ""
-"Testar om en geometri är inuti en annan. Returnerar 1 (true) om geometri a "
-"är helt inuti geometri b. Endast cirkel 1 returneras."
+"Testar om en geometri ligger inom en annan. Returnerar 1 (sant) om geometri "
+"a ligger helt inom geometri b. Bara cirkel 1 returneras."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:50
 msgid "*Cross*"
@@ -799,17 +794,16 @@ msgid ""
 "polygons cross as a polygon (false). In the picture, no circles will be "
 "returned."
 msgstr ""
-"Returnerar 1 (true) om de angivna geometrierna har vissa, men inte alla, "
-"inre punkter gemensamt och den faktiska korsningen har en lägre dimension än"
-" den högsta angivna geometrin. Till exempel kommer en linje som korsar en "
-"polygon att korsas som en linje (true). Två linjer som korsar varandra "
-"kommer att korsas som en punkt (sant). Två polygoner korsar varandra som en "
-"polygon (falsk). I bilden kommer inga cirklar att returneras."
+"Returnerar 1 (sant) om geometrierna har vissa men inte alla inre punkter "
+"gemensamma och själva skärningen har lägre dimension än den högsta av "
+"geometrierna. En linje som korsar en polygon skär exempelvis som en linje "
+"(sant). Två linjer som korsar varandra skär i en punkt (sant). Två polygoner"
+" skär i en polygon (falskt). I bilden returneras inga cirklar."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:244
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:337
 msgid "**Extract features from**"
-msgstr "**Extrahera funktioner från**"
+msgstr "**Extrahera objekt från**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:246
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:269
@@ -825,7 +819,7 @@ msgstr "[vektor: geometri]"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:248
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1025
 msgid "**Where the features (geometric predicate)**"
-msgstr "**Var funktionerna (geometriskt predikat)**"
+msgstr "**Där objekten (geometriskt predikat)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:249
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1026
@@ -848,13 +842,13 @@ msgid ""
 "Type of spatial relation the input feature should have with an intersect "
 "feature so that it could be selected. One or more of:"
 msgstr ""
-"Typ av spatial relation som indatafunktionen bör ha med en intersect-"
-"funktion för att den ska kunna väljas. En eller flera av:"
+"Typ av rumslig relation som indataobjektet ska ha till ett jämförelseobjekt "
+"för att kunna väljas. En eller flera av följande:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:256
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1033
 msgid "0 --- intersect"
-msgstr "0 --- korsa"
+msgstr "0 --- skär"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:257
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1034
@@ -874,12 +868,12 @@ msgstr "3 --- lika"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:260
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1037
 msgid "4 --- touch"
-msgstr "4 --- beröring"
+msgstr "4 --- vidrör"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:261
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1038
 msgid "5 --- overlap"
-msgstr "5 --- överlappning"
+msgstr "5 --- överlappar"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:262
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1039
@@ -889,7 +883,7 @@ msgstr "6 --- är inom"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:263
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1040
 msgid "7 --- cross"
-msgstr "7 --- kors"
+msgstr "7 --- korsar"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:265
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1042
@@ -897,15 +891,15 @@ msgid ""
 "If more than one condition is chosen, at least one of them (OR operation) "
 "has to be met for a feature to be extracted."
 msgstr ""
-"Om mer än ett villkor väljs måste minst ett av dem (OR-operationen) "
-"uppfyllas för att en funktion ska kunna extraheras."
+"Om du väljer flera villkor måste minst ett av dem vara uppfyllt (OR) för att"
+" ett objekt ska extraheras."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:267
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:341
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1045
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1116
 msgid "**By comparing to the features from**"
-msgstr "**Genom att jämföra med funktionerna från**"
+msgstr "**Genom att jämföra med objekten från**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:268
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1046
@@ -915,14 +909,14 @@ msgstr "``INTERSECT``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:270
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1048
 msgid "Intersection vector layer"
-msgstr "Vektorlager för korsning"
+msgstr "Vektorlager för jämförelse"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:271
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:297
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:364
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:389
 msgid "**Extracted (location)**"
-msgstr "**Utdragna (plats)**"
+msgstr "**Extraherade (läge)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:275
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:368
@@ -937,17 +931,17 @@ msgid ""
 "spatial relationship(s) with one or more features in the comparison layer. "
 ":ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Ange utmatningsvektorlagret för de funktioner som har de valda spatiala "
-"relationerna med en eller flera funktioner i jämförelselagret. :ref:`En av "
-"<output_parameter_widget>`:"
+"Ange utdatavektorlagret för de objekt som har den eller de valda rumsliga "
+"relationerna till ett eller flera objekt i jämförelselagret. :ref:`Ett av "
+"alternativen <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:300
 msgid ""
 "Vector layer with features from the input layer that have the chosen spatial"
 " relationship(s) with one or more features in the comparison layer."
 msgstr ""
-"Vektorlager med funktioner från inmatningslagret som har det eller de valda "
-"spatiala förhållandena med en eller flera funktioner i jämförelselagret."
+"Vektorlager med objekt från indatalagret som har den eller de valda rumsliga"
+" relationerna till ett eller flera objekt i jämförelselagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:307
 msgid "**Algorithm ID**: ``native:extractbylocation``"
@@ -955,7 +949,7 @@ msgstr "**Algoritm-id**: ``native:extractbylocation``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:317
 msgid "Extract within distance"
-msgstr "Extrahera inom avstånd"
+msgstr "Extrahera inom ett avstånd"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:319
 msgid ""
@@ -963,9 +957,9 @@ msgid ""
 "input layer. Features are copied wherever they are within the specified "
 "maximum distance from the features in an additional reference layer."
 msgstr ""
-"Skapar ett nytt vektorlager som endast innehåller matchande funktioner från "
-"ett inmatningslager. Funktionerna kopieras om de ligger inom det angivna "
-"maximala avståndet från funktionerna i ett extra referenslager."
+"Skapar ett nytt vektorlager som bara innehåller matchande objekt från ett "
+"indatalager. Objekt kopieras om de ligger inom det angivna maximala "
+"avståndet från objekten i ett ytterligare referenslager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:323
 msgid ":ref:`qgisselectwithindistance`, :ref:`qgisextractbylocation`"
@@ -973,7 +967,7 @@ msgstr ":ref:`qgisselectwithindistance`, :ref:`qgisextractbylocation`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:340
 msgid "Input vector layer to copy features from"
-msgstr "Ingångsvektorlager för att kopiera funktioner från"
+msgstr "Indatavektorlager att kopiera objekt från"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:342
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1117
@@ -983,12 +977,12 @@ msgstr "``REFERENCE``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:344
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1119
 msgid "Vector layer whose features closeness is used"
-msgstr "Vektorlager vars egenskaper närhet används"
+msgstr "Vektorlager vars objekts närhet används"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:345
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1120
 msgid "**Where the features are within**"
-msgstr "**Var funktionerna finns inom**"
+msgstr "**Där objekten finns inom**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:346
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1121
@@ -1014,8 +1008,7 @@ msgid ""
 "The maximum distance around reference features to select input features "
 "within"
 msgstr ""
-"Det maximala avståndet runt referensobjekten för att välja inmatningsobjekt "
-"inom"
+"Det maximala avståndet från referensobjekten inom vilket indataobjekt väljs"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:352
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:876
@@ -1043,7 +1036,7 @@ msgstr "``METHOD``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1054
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1132
 msgid "How the selection of the algorithm should be managed. One of:"
-msgstr "Hur valet av algoritm ska hanteras. En av:"
+msgstr "Hur algoritmens urval ska hanteras. Ett av alternativen:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:360
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:884
@@ -1059,35 +1052,35 @@ msgstr "0 --- skapa nytt urval"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1058
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1136
 msgid "1 --- adding to current selection"
-msgstr "1 --- lägga till aktuellt val"
+msgstr "1 --- lägg till i aktuellt urval"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:362
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1059
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1137
 msgid "2 --- selecting within current selection"
-msgstr "2 --- välja inom aktuellt val"
+msgstr "2 --- välj inom aktuellt urval"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:363
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1060
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1138
 msgid "3 --- removing from current selection"
-msgstr "3 --- ta bort från aktuellt val"
+msgstr "3 --- ta bort från aktuellt urval"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:369
 msgid ""
 "Specify the output vector layer for the features that are within the set "
 "distance from reference features. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Ange utmatningsvektorlagret för de funktioner som ligger inom det inställda "
-"avståndet från referensfunktionerna. :ref:`En av <output_parameter_widget>`:"
+"Ange utdatavektorlagret för de objekt som ligger inom det angivna avståndet "
+"från referensobjekten. :ref:`Ett av alternativen <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:392
 msgid ""
 "Vector layer with features from the input layer matching the condition of "
 "distance from reference features"
 msgstr ""
-"Vektorlager med funktioner från inmatningslagret som matchar villkoret för "
-"avstånd från referensfunktioner"
+"Vektorlager med de objekt från indatalagret som uppfyller avståndsvillkoret "
+"i förhållande till referensobjekten"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:398
 msgid "**Algorithm ID**: ``native:extractwithindistance``"
@@ -1103,8 +1096,8 @@ msgid ""
 "to different outputs based on whether they have a point, line or polygon "
 "geometry."
 msgstr ""
-"Filtrerar funktioner efter deras geometrityp. Inkommande objekt styrs till "
-"olika utdata beroende på om de har en punkt-, linje- eller polygongeometri."
+"Filtrerar objekt efter geometrityp. Inkommande objekt styrs till olika "
+"utdata beroende på om de har punkt-, linje- eller polygongeometri."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:427
 msgid "Layer to evaluate"
@@ -1112,7 +1105,7 @@ msgstr "Lager att utvärdera"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:441
 msgid "**Point features**"
-msgstr "**Punktfunktioner**"
+msgstr "**Punktobjekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:444
 msgid "``POINTS``"
@@ -1128,7 +1121,7 @@ msgstr "Lager med punkter"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:447
 msgid "**Line features**"
-msgstr "**Linjefunktioner**"
+msgstr "**Linjeobjekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:450
 msgid "``LINES``"
@@ -1144,7 +1137,7 @@ msgstr "Lager med linjer"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:453
 msgid "**Polygon features**"
-msgstr "**Polygonfunktioner**"
+msgstr "**Polygonobjekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:456
 msgid "``POLYGONS``"
@@ -1160,7 +1153,7 @@ msgstr "Lager med polygoner"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:459
 msgid "**Features with no geometry**"
-msgstr "**Funktioner utan geometri**"
+msgstr "**Objekt utan geometri**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:462
 msgid "``NO_GEOMETRY``"
@@ -1172,7 +1165,7 @@ msgstr "[vektor: tabell]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:464
 msgid "Geometry-less vector layer"
-msgstr "Geometrilöst vektorlager"
+msgstr "Vektorlager utan geometri"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:469
 msgid "**Algorithm ID**: ``native:filterbygeometry``"
@@ -1180,7 +1173,7 @@ msgstr "**Algoritm-id**: ``native:filterbygeometry``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:479
 msgid "Random extract"
-msgstr "Slumpmässigt utdrag"
+msgstr "Extrahera slumpmässigt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:480
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:569
@@ -1188,8 +1181,8 @@ msgid ""
 "Takes a vector layer and generates a new one that contains only a subset of "
 "the features in the input layer."
 msgstr ""
-"Tar ett vektorlager och genererar ett nytt som bara innehåller en delmängd "
-"av funktionerna i inmatningslagret."
+"Skapar ett nytt vektorlager som bara innehåller en delmängd av objekten i "
+"indatalagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:483
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:665
@@ -1198,9 +1191,9 @@ msgid ""
 "The subset is defined randomly, based on feature IDs, using a percentage or "
 "count value to define the total number of features in the subset."
 msgstr ""
-"Undergruppen definieras slumpmässigt, baserat på funktions-ID:n, med hjälp "
-"av en procentsats eller ett räknevärde för att definiera det totala antalet "
-"funktioner i undergruppen."
+"Delmängden väljs slumpmässigt utifrån objektens ID:n. Antingen en "
+"procentsats eller ett antal anger hur många objekt som ska ingå i "
+"delmängden."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:488
 msgid ""
@@ -1216,7 +1209,7 @@ msgstr ":ref:`qgisrandomselection`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:507
 msgid "Source vector layer to select the features from"
-msgstr "Källvektorlager för att välja funktioner från"
+msgstr "Källvektorlager att välja objekt från"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:508
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:601
@@ -1227,28 +1220,28 @@ msgstr "**Metod**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:513
 msgid "Random selection methods. One of:"
-msgstr "Metoder för slumpmässigt urval. En av:"
+msgstr "Metod för slumpmässigt urval. Ett av alternativen:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:515
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:608
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:696
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:783
 msgid "0 --- Number of selected features"
-msgstr "0 --- Antal utvalda funktioner"
+msgstr "0 --- Antal valda objekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:516
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:609
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:697
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:784
 msgid "1 --- Percentage of selected features"
-msgstr "1 --- Procentandel av utvalda funktioner"
+msgstr "1 --- Procentandel av valda objekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:518
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:611
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:699
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:786
 msgid "**Number/percentage of selected features**"
-msgstr "**Antal/procentandel av valda funktioner**"
+msgstr "**Antal/procentandel valda objekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:519
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:612
@@ -1276,12 +1269,12 @@ msgstr "Standard: 10"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:704
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:791
 msgid "Number or percentage of features to select"
-msgstr "Antal eller procentandel av funktioner som ska väljas"
+msgstr "Antal eller procentandel objekt att välja"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:524
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:549
 msgid "**Extracted (random)**"
-msgstr "**Utdragna (slumpmässigt)**"
+msgstr "**Extraherade (slumpmässigt)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:529
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:622
@@ -1289,16 +1282,14 @@ msgid ""
 "Specify the output vector layer for the randomly selected features. "
 ":ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Ange utdatavektorlagret för de slumpmässigt valda funktionerna. :ref:`En av "
-"<output_parameter_widget>`:"
+"Ange utdatavektorlagret för de slumpmässigt valda objekten. :ref:`Ett av "
+"alternativen <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:552
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:645
 msgid ""
 "Vector layer containing randomly selected features from the input layer"
-msgstr ""
-"Vektorlager som innehåller slumpmässigt utvalda funktioner från "
-"inmatningslagret"
+msgstr "Vektorlager med slumpmässigt valda objekt från indatalagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:558
 msgid "**Algorithm ID**: ``native:randomextract``"
@@ -1306,7 +1297,7 @@ msgstr "**Algoritm-id**: ``native:randomextract``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:568
 msgid "Random extract within subsets"
-msgstr "Slumpmässigt utdrag inom delmängder"
+msgstr "Extrahera slumpmässigt inom delmängder"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:572
 msgid ""
@@ -1315,10 +1306,9 @@ msgid ""
 "percentage/count value is not applied to the whole layer, but instead to "
 "each category. Categories are defined according to a given attribute."
 msgstr ""
-"Undergruppen definieras slumpmässigt, baserat på funktionens ID, med hjälp "
-"av ett procent- eller räknevärde för att definiera det totala antalet "
-"funktioner i undergruppen. Procentvärdet/antalet tillämpas inte på hela "
-"lagret, utan på varje kategori. Kategorierna definieras utifrån ett givet "
+"Delmängden väljs slumpmässigt utifrån objektens ID:n. Ett procentvärde eller"
+" antal anger hur många objekt som ska ingå. Värdet tillämpas på varje "
+"kategori, inte på hela lagret. Kategorierna definieras utifrån ett angivet "
 "attribut."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:579
@@ -1327,7 +1317,7 @@ msgstr ":ref:`qgisrandomselectionwithinsubsets`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:596
 msgid "Vector layer to select the features from"
-msgstr "Vektorlager för att välja funktioner från"
+msgstr "Vektorlager att välja objekt från"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:597
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:772
@@ -1336,7 +1326,7 @@ msgstr "**ID-fält**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:600
 msgid "Category of the source vector layer to select the features from"
-msgstr "Kategori för källvektorlagret som funktionerna ska väljas från"
+msgstr "Kategori i källvektorlagret som objekten ska väljas från"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:606
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:694
@@ -1347,11 +1337,11 @@ msgstr "Metod för slumpmässigt urval. En av:"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:617
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:642
 msgid "**Extracted (random stratified)**"
-msgstr "**Extraherad (slumpmässigt stratifierad)**"
+msgstr "**Extraherade (slumpmässigt stratifierade)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:651
 msgid "**Algorithm ID**: ``qgis:randomextractwithinsubsets``"
-msgstr "**Algoritm-ID**: ``qgis:randomextraheringmedundergrupper``"
+msgstr "**Algoritm-id**: ``qgis:randomextractwithinsubsets``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:661
 msgid "Random selection"
@@ -1363,14 +1353,14 @@ msgid ""
 "Takes a vector layer and selects a subset of its features. No new layer is "
 "generated by this algorithm."
 msgstr ""
-"Tar ett vektorlager och väljer en delmängd av dess funktioner. Inget nytt "
-"lager genereras av denna algoritm."
+"Väljer en delmängd av objekten i ett vektorlager. Algoritmen skapar inget "
+"nytt lager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:669
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:752
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:998
 msgid "**Default menu**: :menuselection:`Vector --> Research Tools`"
-msgstr "**Standardmeny**: :menuselection:`Vektor --> Forskningsverktyg`"
+msgstr "**Standardmeny**: :menuselection:`Vector --> Research Tools`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:671
 msgid ":ref:`qgisrandomextract`"
@@ -1387,7 +1377,7 @@ msgstr "Vektorlager för urvalet"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1077
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1155
 msgid "The input layer with features selected"
-msgstr "Inmatningslagret med valda funktioner"
+msgstr "Indatalagret med markerade objekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:726
 msgid "**Algorithm ID**: ``qgis:randomselection``"
@@ -1402,20 +1392,20 @@ msgid ""
 "The percentage/count value is not applied to the whole layer, but instead to"
 " each category."
 msgstr ""
-"Värdet för procent/antal tillämpas inte på hela lagret, utan på varje "
-"kategori."
+"Procentvärdet eller antalet tillämpas på varje kategori, inte på hela "
+"lagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:747
 msgid ""
 "Categories are defined according to a given attribute, which is also "
 "specified as an input parameter for the algorithm."
 msgstr ""
-"Kategorierna definieras utifrån ett visst attribut, som också anges som en "
-"inmatningsparameter för algoritmen."
+"Kategorierna definieras utifrån ett angivet attribut som också anges som "
+"indataparameter för algoritmen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:750
 msgid "No new outputs are created."
-msgstr "Inga nya utgångar skapas."
+msgstr "Inga nya utdata skapas."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:754
 msgid ":ref:`qgisrandomextractwithinsubsets`"
@@ -1424,11 +1414,11 @@ msgstr ":ref:`qgisrandomextractwithinsubsets`"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:771
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:846
 msgid "Vector layer to select features in"
-msgstr "Vektorlager för att välja funktioner i"
+msgstr "Vektorlager att välja objekt i"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:775
 msgid "Category of the input layer to select the features from"
-msgstr "Kategori för inmatningslagret att välja funktioner från"
+msgstr "Kategori i indatalagret som objekten ska väljas från"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:813
 msgid "**Algorithm ID**: ``qgis:randomselectionwithinsubsets``"
@@ -1449,8 +1439,7 @@ msgid ""
 "The criteria for selecting features is based on the values of an attribute "
 "from the input layer."
 msgstr ""
-"Kriterierna för att välja ut funktioner baseras på värdena för ett attribut "
-"från inmatningslagret."
+"Vilka objekt som väljs avgörs av värdena för ett attribut i indatalagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:829
 msgid ":ref:`qgisextractbyattribute`"
@@ -1479,8 +1468,8 @@ msgid ""
 "The criteria for selecting features is based on a QGIS expression. For more "
 "information about expressions see the :ref:`vector_expressions`."
 msgstr ""
-"Kriterierna för att välja ut funktioner baseras på ett QGIS-uttryck. Mer "
-"information om uttryck finns i :ref:`vector_expressions`."
+"Vilka objekt som väljs avgörs av ett QGIS-uttryck. Mer information finns i "
+":ref:`vector_expressions`."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:926
 msgid ":ref:`qgisextractbyexpression`"
@@ -1488,7 +1477,7 @@ msgstr ":ref:`qgisextractbyexpression`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:947
 msgid "Expression to filter the input layer"
-msgstr "Uttryck för att filtrera inmatningslagret"
+msgstr "Uttryck för att filtrera indatalagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:981
 msgid "**Algorithm ID**: ``qgis:selectbyexpression``"
@@ -1503,8 +1492,8 @@ msgid ""
 "The criteria for selecting features is based on the spatial relationship "
 "between each feature and the features in an additional layer."
 msgstr ""
-"Kriterierna för att välja ut funktioner baseras på det spatiala förhållandet"
-" mellan varje funktion och funktionerna i ett ytterligare lager."
+"Vilka objekt som väljs avgörs av den rumsliga relationen mellan varje objekt"
+" och objekten i ett ytterligare lager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1000
 msgid ":ref:`qgisextractbylocation`, :ref:`qgisselectwithindistance`"
@@ -1513,7 +1502,7 @@ msgstr ":ref:`qgisextractbylocation`, :ref:`qgisselectwithindistance`"
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1021
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1112
 msgid "**Select features from**"
-msgstr "**Välj funktioner från**"
+msgstr "**Välj objekt från**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1082
 msgid "**Algorithm ID**: ``native:selectbylocation``"
@@ -1529,8 +1518,8 @@ msgid ""
 "are within the specified maximum distance from the features in an additional"
 " reference layer."
 msgstr ""
-"skapar en markering i ett vektorlager. Objekten väljs ut när de ligger inom "
-"det angivna maximala avståndet från objekten i ett extra referenslager."
+"Skapar ett urval i ett vektorlager. Objekt väljs om de ligger inom det "
+"angivna maximala avståndet från objekten i ett ytterligare referenslager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1098
 msgid ":ref:`qgisextractwithindistance`, :ref:`qgisselectbylocation`"
@@ -1538,13 +1527,13 @@ msgstr ":ref:`qgisextractwithindistance`, :ref:`qgisselectbylocation`"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1115
 msgid "Input vector layer to select features from"
-msgstr "Ingångsvektorlager för att välja funktioner från"
+msgstr "Indatavektorlager att välja objekt från"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1125
 msgid ""
 "The maximum distance around reference features to select input features"
 msgstr ""
-"Det maximala avståndet runt referensobjekt för att välja inmatningsobjekt"
+"Det maximala avståndet från referensobjekten inom vilket indataobjekt väljs"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorselection.rst:1160
 msgid "**Algorithm ID**: ``native:selectwithindistance``"
