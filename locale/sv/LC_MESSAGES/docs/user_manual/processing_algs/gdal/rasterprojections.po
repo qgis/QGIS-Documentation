@@ -44,7 +44,7 @@ msgstr "Tilldela projektion"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:15
 msgid "Applies a coordinate system to a raster dataset."
-msgstr "Tillämpar ett koordinatsystem på en rasterdatauppsättning."
+msgstr "Tillämpar ett koordinatsystem på en uppsättning rasterdata."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:17
 msgid ""
@@ -109,7 +109,7 @@ msgstr "Beskrivning"
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:34
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:172
 msgid "**Input layer**"
-msgstr "**Inmatningslager**"
+msgstr "**Indatalager**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:35
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:95
@@ -127,11 +127,11 @@ msgstr "[raster]"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:37
 msgid "Input raster layer"
-msgstr "Inmatat rasterlager"
+msgstr "Indatarasterlager"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:38
 msgid "**Desired CRS**"
-msgstr "**Önskad CRS**"
+msgstr "**Önskat koordinatreferenssystem**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:39
 msgid "``CRS``"
@@ -152,7 +152,7 @@ msgstr "Projektionen (CRS) för det utgående lagret"
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:111
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:315
 msgid "Outputs"
-msgstr "Utgångar"
+msgstr "Utdata"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:55
 msgid "**Layer with projection**"
@@ -176,7 +176,7 @@ msgstr "Python-kod"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:63
 msgid "**Algorithm ID**: ``gdal:assignprojection``"
-msgstr "**Algoritm ID**: ``gdal:assignprojection``"
+msgstr "**Algoritm-ID**: ``gdal:assignprojection``"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid ""
@@ -185,9 +185,9 @@ msgid ""
 "and values. See :ref:`processing_console` for details on how to run "
 "processing algorithms from the Python console."
 msgstr ""
-"*algoritm id* visas när du håller muspekaren över algoritmen i verktygslådan"
-" Processing Toolbox. I *parameter dictionary* finns parameternamn och "
-"värden. Se :ref:`processing_console` för information om hur du kör "
+"*Algoritm-ID* visas när du håller muspekaren över algoritmen i "
+"bearbetningsverktygslådan. *Parametersamlingen* anger parametrarnas namn och"
+" värden. Se :ref:`processing_console` för information om hur du kör "
 "bearbetningsalgoritmer från Python-konsolen."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:73
@@ -199,8 +199,8 @@ msgid ""
 "Extracts the projection of a raster file and writes it into a *world* file "
 "with extension :file:`.wld`."
 msgstr ""
-"Extraherar projektionen av en rasterfil och skriver in den i en *world*-fil "
-"med tillägget :file:`.wld`."
+"Extraherar projektionen från en rasterfil och skriver den till en "
+"*world*-fil med filnamnstillägget :file:`.wld`."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:77
 msgid ""
@@ -212,7 +212,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:94
 msgid "**Input file**"
-msgstr "**Inmatningsfil**"
+msgstr "**Indatafil**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:97
 msgid ""
@@ -220,10 +220,9 @@ msgid ""
 "the path to the raster file as the location of the generated :file:`.wld` "
 "file. Using a non-file raster layer will lead to an error."
 msgstr ""
-"Input raster Rasterlagret måste vara filbaserat, eftersom algoritmen "
-"använder sökvägen till rasterfilen som plats för den genererade "
-":file:`.wld`-filen. Om du använder ett rasterlager som inte är en fil kommer"
-" det att leda till ett fel."
+"Indataraster. Rasterlagret måste vara filbaserat eftersom algoritmen "
+"använder rasterfilens sökväg för att placera den skapade :file:`.wld`-filen."
+" Ett rasterlager som inte är filbaserat leder till fel."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:102
 msgid "**Create also .prj file**"
@@ -253,7 +252,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:122
 msgid "**World file**"
-msgstr "**Världsfil**"
+msgstr "**World-fil**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:123
 msgid "``WORLD_FILE``"
@@ -262,7 +261,7 @@ msgstr "``WORLD_FILE``"
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:124
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:129
 msgid "[file]"
-msgstr "&Arkiv"
+msgstr "[fil]"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:125
 msgid ""
@@ -285,12 +284,12 @@ msgid ""
 "Text file with :file:`.prj` extension that describes the CRS. Will be "
 "``None`` if :guilabel:`Create also .prj file` is False."
 msgstr ""
-"Textfil med tillägget :file:`.prj` som beskriver CRS. Kommer att vara "
-"``None`` om :guilabel:``Create also .prj file`` är False."
+"Textfil med tillägget :file:`.prj` som beskriver koordinatreferenssystemet. "
+"Värdet blir ``None`` om :guilabel:`Create also .prj file` är False."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:137
 msgid "**Algorithm ID**: ``gdal:extractprojection``"
-msgstr "**Algoritm-ID**: ``gdal:extraktprojektion``"
+msgstr "**Algoritm-ID**: ``gdal:extractprojection``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:147
 msgid "Warp (reproject)"
@@ -322,11 +321,11 @@ msgstr "``INPUT``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:175
 msgid "Input raster layer to reproject"
-msgstr "Inmatat rasterlager att återprojicera"
+msgstr "Indatarasterlager att återprojicera"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:176
 msgid "**Source CRS**"
-msgstr "**Källa CRS**"
+msgstr "**Källans koordinatreferenssystem**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:178
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:184
@@ -349,7 +348,7 @@ msgstr "Definierar CRS för det ingående rasterlagret"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:182
 msgid "**Target CRS**"
-msgstr "**Mål CRS**"
+msgstr "**Målets koordinatreferenssystem**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:185
 msgid "``TARGET_CRS``"
@@ -365,7 +364,7 @@ msgstr "CRS för det utgående lagret"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:190
 msgid "**Resampling method to use**"
-msgstr "**Metod för omprovtagning som ska användas**"
+msgstr "**Metod för omsampling**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:191
 msgid "``RESAMPLING``"
@@ -374,7 +373,7 @@ msgstr "``RESAMPLING``"
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:192
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:261
 msgid "[enumeration]"
-msgstr "[uppräkning]"
+msgstr "[uppräkningstyp]"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:194
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:263
@@ -391,31 +390,31 @@ msgstr "0 --- Närmaste granne"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:7
 msgid "1 --- Bilinear (2x2 kernel)"
-msgstr "1 --- Bilineär (2x2 kernel)"
+msgstr "1 --- Bilinjär (2 × 2-kärna)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid "2 --- Cubic (4x4 kernel)"
-msgstr "2 --- Kubisk (4x4-kärna)"
+msgstr "2 --- Kubisk (4 × 4-kärna)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "3 --- Cubic B-Spline (4x4 kernel)"
-msgstr "3 --- Kubisk B-Spline (4x4 kernel)"
+msgstr "3 --- Kubisk B-spline (4 × 4-kärna)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:10
 msgid "4 --- Lanczos (6x6 kernel)"
-msgstr "4 --- Lanczos (6x6 kärnor)"
+msgstr "4 --- Lanczos (6 × 6-kärna)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:11
 msgid "5 --- Average"
-msgstr "5 --- Genomsnitt"
+msgstr "5 --- Medelvärde"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:12
 msgid "6 --- Mode"
-msgstr "6 --- Läge"
+msgstr "6 --- Typvärde"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:13
 msgid "7 --- Maximum"
-msgstr "7 --- Maximalt"
+msgstr "7 --- Maximum"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:14
 msgid "8 --- Minimum"
@@ -435,7 +434,7 @@ msgstr "11 --- Tredje kvartilen (Q3)"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:202
 msgid "**NoData value for output bands**"
-msgstr "**Inget datavärde för utgångsband**"
+msgstr "**NoData-värde för utdataband**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:205
 msgid "``NODATA``"
@@ -444,7 +443,7 @@ msgstr "``NODATA``"
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:206
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:216
 msgid "[numeric: double]"
-msgstr "[numerisk: dubbel]"
+msgstr "[numeriskt: dubbelprecision]"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:208
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:218
@@ -504,7 +503,7 @@ msgstr "Avancerade parametrar"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:244
 msgid "**Additional creation options**"
-msgstr "**Andra alternativ för skapande**"
+msgstr "**Ytterligare skapandealternativ**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:247
 msgid "``CREATION_OPTIONS`` (for QGIS <= 3.42, this was ``OPTIONS``)"
@@ -553,7 +552,7 @@ msgstr "Definierar formatet för den utgående rasterfilen. Alternativ för:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid "0 --- Use Input Layer Data Type"
-msgstr "0 --- Använd datatyp för inmatningslager"
+msgstr "0 --- Använd indatalagrets datatyp"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "1 --- Byte        (Eight bit unsigned integer (quint8))"
@@ -561,27 +560,27 @@ msgstr "1 --- Byte (Åtta bitars osignerat heltal (quint8))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:10
 msgid "2 --- Int16       (Sixteen bit signed integer (qint16))"
-msgstr "2 --- Int16 (Sexton bitars signerat heltal (qint16))"
+msgstr "2 --- Int16 (signerat 16-bitars heltal (qint16))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:11
 msgid "3 --- UInt16      (Sixteen bit unsigned integer (quint16))"
-msgstr "3 --- UInt16 (Sexton bitars osignerat heltal (quint16))"
+msgstr "3 --- UInt16 (osignerat 16-bitars heltal (quint16))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:12
 msgid "4 --- UInt32      (Thirty two bit unsigned integer (quint32))"
-msgstr "4 --- UInt32 (Trettio tvåbitars osignerat heltal (quint32))"
+msgstr "4 --- UInt32 (osignerat 32-bitars heltal (quint32))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:13
 msgid "5 --- Int32       (Thirty two bit signed integer (qint32))"
-msgstr "5 --- Int32 (Trettio tvåbitars signerade heltal (qint32))"
+msgstr "5 --- Int32 (signerat 32-bitars heltal (qint32))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:14
 msgid "6 --- Float32     (Thirty two bit floating point (float))"
-msgstr "6 --- Float32 (trettio tvåbitars flyttal (float))"
+msgstr "6 --- Float32 (32-bitars flyttal (float))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:15
 msgid "7 --- Float64     (Sixty four bit floating point (double))"
-msgstr "7 --- Float64 (Sextiofyra bitars flyttal (dubbel))"
+msgstr "7 --- Float64 (64-bitars flyttal (double))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:16
 msgid "8 --- CInt16      (Complex Int16)"
@@ -613,7 +612,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:271
 msgid "**Georeferenced extents of output file to be created**"
-msgstr "**Georefererade extenter för utdatafilen som ska skapas**"
+msgstr "**Georefererad utbredning för utdatafilen som ska skapas**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:274
 msgid "``TARGET_EXTENT``"
@@ -621,7 +620,7 @@ msgstr "``TARGET_EXTENT``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:275
 msgid "[extent]"
-msgstr "[omfattning]"
+msgstr "[utbredning]"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:276
 msgid ""
@@ -641,15 +640,15 @@ msgstr "Tillgängliga metoder är:"
 msgid ""
 "Calculate from layer…: uses extent of a layer loaded in the current project"
 msgstr ""
-"Beräkna från lager...: använder omfattningen av ett lager som laddats i det "
-"aktuella projektet"
+"Beräkna från lager…: använder utbredningen för ett lager som har lästs in i "
+"det aktuella projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid ""
 "Calculate from layout map…: uses extent of a :ref:`layout map item "
 "<layout_map_item>` in the active project"
 msgstr ""
-"Beräkna från layoutkarta...: använder omfattningen av ett "
+"Beräkna från layoutkarta…: använder utbredningen för ett "
 ":ref:`layoutkartobjekt <layout_map_item>` i det aktiva projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
@@ -657,20 +656,20 @@ msgid ""
 "Calculate from bookmark…: uses extent of a saved :ref:`bookmark "
 "<sec_bookmarks>`"
 msgstr ""
-"Beräkna från bokmärke...: använder omfattningen av ett sparat :ref:`bokmärke"
-" <sec_bookmarks>`"
+"Beräkna från bokmärke…: använder utbredningen för ett sparat :ref:`bokmärke "
+"<sec_bookmarks>`"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "Use map canvas extent"
-msgstr "Använd kartans omfattning"
+msgstr "Använd kartdukens utbredning"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:10
 msgid ""
 "Draw on canvas: click and drag a rectangle delimiting the area to take into "
 "account"
 msgstr ""
-"Rita på duken: klicka och dra en rektangel som avgränsar det område som ska "
-"tas med i beräkningen"
+"Rita på kartduken: klicka och dra en rektangel som avgränsar området som ska"
+" beaktas"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:11
 msgid "Enter the coordinates as ``xmin, xmax, ymin, ymax``"
@@ -678,7 +677,7 @@ msgstr "Ange koordinaterna som ``xmin, xmax, ymin, ymax``"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:285
 msgid "**CRS of the target raster extent**"
-msgstr "**CRS för målrasterutbredningen**"
+msgstr "**Koordinatreferenssystem för målrastrets utbredning**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:288
 msgid "``TARGET_EXTENT_CRS``"
@@ -700,7 +699,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:297
 msgid "**Use multithreaded warping implementation**"
-msgstr "**Använda flertrådig warping-implementering**"
+msgstr "**Använd flertrådad omprojektering**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:298
 msgid "``MULTITHREADING``"
@@ -730,8 +729,8 @@ msgstr "Lägg till extra GDAL-kommandoradsalternativ."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:331
 msgid "Reprojected output raster layer"
-msgstr "Reprojicerat rasterlager för utdata"
+msgstr "Omprojicerat rasterlager som utdata"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:336
 msgid "**Algorithm ID**: ``gdal:warpreproject``"
-msgstr "**Algoritm ID**: ``gdal:warpreproject``"
+msgstr "**Algoritm-ID**: ``gdal:warpreproject``"
