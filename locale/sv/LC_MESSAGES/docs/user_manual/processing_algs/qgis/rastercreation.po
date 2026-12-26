@@ -37,19 +37,19 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:2
 msgid "Raster Creation"
-msgstr "Skapande av raster"
+msgstr "Rasterskapande"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:14
 msgid "Create constant raster layer"
-msgstr "Skapa konstant rasterlager"
+msgstr "Skapa ett rasterlager med konstant värde"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:16
 msgid ""
 "Generates raster layer for given extent and cell size filled with the "
 "specified value."
 msgstr ""
-"Skapar ett rasterlager för en given utsträckning och cellstorlek som fylls "
-"med det angivna värdet."
+"Skapar ett rasterlager med angiven utsträckning och cellstorlek och fyller "
+"det med det angivna värdet."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:19
 msgid ""
@@ -57,9 +57,8 @@ msgid ""
 "if a value has been entered that cannot be represented by the selected "
 "output raster data type."
 msgstr ""
-"Dessutom kan en datatyp för utdata specificeras. Algoritmen avbryts om ett "
-"värde har angetts som inte kan representeras av den valda rasterdatatypen "
-"för utdata."
+"Du kan också ange datatyp för utdata. Algoritmen avbryts om det angivna "
+"värdet inte kan representeras av den valda datatypen för utdatarastret."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:24
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:164
@@ -215,7 +214,7 @@ msgstr "Beskrivning"
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1021
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1161
 msgid "**Desired extent**"
-msgstr "**Önskad omfattning**"
+msgstr "**Önskad utsträckning**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:39
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:179
@@ -239,7 +238,7 @@ msgstr "``EXTENT``"
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1023
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1163
 msgid "[extent]"
-msgstr "[omfattning]"
+msgstr "[utsträckning]"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:41
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:181
@@ -254,8 +253,8 @@ msgid ""
 "Specify the spatial extent of the output raster layer. It will internally be"
 " extended to a multiple of the tile size."
 msgstr ""
-"Ange den spatiala omfattningen av det utgående rasterlagret. Det kommer "
-"internt att utökas till en multipel av kakelstorleken."
+"Ange det spatiala området för rasterlagret med utdata. Utsträckningen utökas"
+" internt till en multipel av rutstorleken."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Available methods are:"
@@ -265,15 +264,15 @@ msgstr "Tillgängliga metoder är:"
 msgid ""
 "Calculate from layer…: uses extent of a layer loaded in the current project"
 msgstr ""
-"Beräkna från lager...: använder omfattningen av ett lager som laddats i det "
-"aktuella projektet"
+"Beräkna från lager…: använder utsträckningen för ett lager som har lästs in "
+"i det aktuella projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid ""
 "Calculate from layout map…: uses extent of a :ref:`layout map item "
 "<layout_map_item>` in the active project"
 msgstr ""
-"Beräkna från layoutkarta...: använder omfattningen av ett "
+"Beräkna från layoutkarta…: använder utsträckningen för ett "
 ":ref:`layoutkartobjekt <layout_map_item>` i det aktiva projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
@@ -281,20 +280,20 @@ msgid ""
 "Calculate from bookmark…: uses extent of a saved :ref:`bookmark "
 "<sec_bookmarks>`"
 msgstr ""
-"Beräkna från bokmärke...: använder omfattningen av ett sparat :ref:`bokmärke"
-" <sec_bookmarks>`"
+"Beräkna från bokmärke…: använder utsträckningen för ett sparat "
+":ref:`bokmärke <sec_bookmarks>`"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "Use map canvas extent"
-msgstr "Använd kartans omfattning"
+msgstr "Använd kartrutans utsträckning"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:10
 msgid ""
 "Draw on canvas: click and drag a rectangle delimiting the area to take into "
 "account"
 msgstr ""
-"Rita på duken: klicka och dra en rektangel som avgränsar det område som ska "
-"tas med i beräkningen"
+"Rita i kartrutan: klicka och dra en rektangel som avgränsar området som ska "
+"beaktas"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:11
 msgid "Enter the coordinates as ``xmin, xmax, ymin, ymax``"
@@ -310,7 +309,7 @@ msgstr "Ange koordinaterna som ``xmin, xmax, ymin, ymax``"
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1031
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1171
 msgid "**Target CRS**"
-msgstr "**Mål CRS**"
+msgstr "**Målets referenssystem**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:49
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:189
@@ -346,7 +345,7 @@ msgstr "[crs]"
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1035
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1175
 msgid "Default: Project CRS"
-msgstr "Standard: Projekt CRS"
+msgstr "Standard: projektets referenssystem"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:53
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:193
@@ -358,7 +357,7 @@ msgstr "Standard: Projekt CRS"
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1036
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1176
 msgid "CRS for the output raster layer"
-msgstr "CRS för det utgående rasterlagret"
+msgstr "Referenssystem för rasterlagret med utdata"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:54
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:194
@@ -406,7 +405,7 @@ msgstr "``PIXEL_SIZE``"
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1222
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1228
 msgid "[numeric: double]"
-msgstr "[numerisk: dubbel]"
+msgstr "[numerisk: dubbelprecision]"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:58
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:64
@@ -453,7 +452,7 @@ msgstr "Konstant pixelvärde för det utgående rasterlagret."
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:66
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:133
 msgid "**Constant**"
-msgstr "**konstant**"
+msgstr "**Konstant**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:67
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:134
@@ -520,8 +519,7 @@ msgstr "Standard: ``[Spara till temporär fil]``"
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1188
 msgid ""
 "Specification of the output raster. :ref:`One of <output_parameter_widget>`:"
-msgstr ""
-"Specifikation av utmatningsrastret. :ref:`En av <output_parameter_widget>`:"
+msgstr "Anger utdatarastret. :ref:`Ett av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Save to a Temporary File"
@@ -553,7 +551,7 @@ msgstr "Avancerade parametrar"
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1066
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1206
 msgid "**Output raster data type**"
-msgstr "**Typ av rasterdata vid utmatning**"
+msgstr "**Datatyp för utdatarastret**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:90
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:224
@@ -594,7 +592,7 @@ msgstr "[uppräkning]"
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1071
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1211
 msgid "Defines the data type of the output raster file. Options:"
-msgstr "Definierar datatypen för den utgående rasterfilen. Alternativ för:"
+msgstr "Anger datatypen för rasterfilen med utdata. Alternativ:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:96
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1213
@@ -604,12 +602,12 @@ msgstr "0 --- Byte"
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:97
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1214
 msgid "1 --- Integer16"
-msgstr "1 --- heltal16"
+msgstr "1 --- Integer16"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:98
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1215
 msgid "2 --- Unsigned Integer16"
-msgstr "2 --- Osignerat heltal16"
+msgstr "2 --- Unsigned Integer16"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:99
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1216
@@ -619,7 +617,7 @@ msgstr "3 --- Integer32"
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:100
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1217
 msgid "4 --- Unsigned Integer32"
-msgstr "4 --- Obetecknad heltal32"
+msgstr "4 --- Unsigned Integer32"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:101
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1218
@@ -677,8 +675,7 @@ msgstr "``Tillagt i 3.40``"
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1090
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1237
 msgid "``CREATION_OPTIONS`` (for QGIS <= 3.42, this was ``CREATE_OPTIONS``)"
-msgstr ""
-"``CREATION_OPTIONS`` (för QGIS <= 3.42 hette detta ``CREATE_OPTIONS``)"
+msgstr "``CREATION_OPTIONS`` (för QGIS <= 3.42 var detta ``CREATE_OPTIONS``)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:109
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:254
@@ -719,10 +716,10 @@ msgid ""
 "rely on predefined profiles (see :ref:`GDAL driver options section "
 "<gdal_createoptions>`)."
 msgstr ""
-"För att lägga till ett eller flera skapandealternativ som styr det raster "
-"som ska skapas (färger, blockstorlek, filkomprimering ...). För enkelhetens "
-"skull kan du förlita dig på fördefinierade profiler (se :ref:`GDAL driver "
-"options section <gdal_createoptions>`)."
+"Lägg till ett eller flera alternativ som styr hur rastret skapas (färger, "
+"blockstorlek, filkomprimering ...). Du kan använda fördefinierade profiler "
+"för att förenkla arbetet (se :ref:`avsnittet om GDAL-drivrutinsalternativ "
+"<gdal_createoptions>`)."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:118
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:263
@@ -737,8 +734,8 @@ msgid ""
 "Batch Process and Model Designer: separate multiple options with a pipe "
 "character (``|``)."
 msgstr ""
-"Batch Process and Model Designer: separera flera alternativ med ett pipe-"
-"tecken (``|``)."
+"Batch Process och Model Designer: separera flera alternativ med ett "
+"lodstreck (``|``)."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:122
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:267
@@ -750,7 +747,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1104
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1251
 msgid "Outputs"
-msgstr "Utmatningar"
+msgstr "Utdata"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:136
 msgid ""
@@ -772,7 +769,7 @@ msgstr "Python-kod"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:142
 msgid "**Algorithm ID**: ``native:createconstantrasterlayer``"
-msgstr "**Algoritm-ID**: ``native:skapakonstantrasterlager``"
+msgstr "**Algoritm-ID**: ``native:createconstantrasterlayer``"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid ""
@@ -781,22 +778,22 @@ msgid ""
 "and values. See :ref:`processing_console` for details on how to run "
 "processing algorithms from the Python console."
 msgstr ""
-"*Algoritm-id* visas när du håller muspekaren över algoritmen i verktygslådan"
-" Processing Toolbox. I *parameter dictionary* finns parameternamn och "
-"värden. Se :ref:`processing_console` för information om hur du kör "
-"bearbetningsalgoritmer från Python-konsolen."
+"*Algoritmens ID* visas när du håller muspekaren över algoritmen i "
+"verktygslådan för bearbetning. *Parameter dictionary* innehåller "
+"parameternamn och värden. Se :ref:`processing_console` för information om "
+"hur du kör bearbetningsalgoritmer från Python-konsolen."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:152
 msgid "Create random raster layer (binomial distribution)"
-msgstr "Skapa slumpmässigt rasterlager (binomial fördelning)"
+msgstr "Skapa ett slumpmässigt rasterlager (binomialfördelning)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:154
 msgid ""
 "Generates a raster layer for given extent and cell size filled with "
 "binomially distributed random values."
 msgstr ""
-"Genererar ett rasterlager för given utsträckning och cellstorlek fyllt med "
-"binomiskt fördelade slumpmässiga värden."
+"Skapar ett rasterlager med angiven utsträckning och cellstorlek och fyller "
+"det med binomialfördelade slumpvärden."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:157
 msgid ""
@@ -807,12 +804,11 @@ msgid ""
 "integer numbers. A floating point raster will represent a cast of integer "
 "values to floating point."
 msgstr ""
-"Som standard kommer värdena att väljas med ett N på 10 och en sannolikhet på"
-" 0,5. Detta kan åsidosättas genom att använda den avancerade parametern för "
-"N och sannolikhet. Rasterdatatypen är inställd på Integer-typer (Integer16 "
-"som standard). Binomialfördelningens slumpmässiga värden definieras som "
-"positiva heltal. Ett raster med flyttal representerar en omräkning av "
-"heltalsvärden till flyttal."
+"Som standard väljs värdena med N = 10 och sannolikheten 0,5. Du kan ändra "
+"detta med de avancerade parametrarna för N och sannolikhet. Rasterdatatypen "
+"är en heltalstyp (Integer16 som standard). Slumpvärdena i "
+"binomialfördelningen är heltal från 0 till N. Ett flyttalsraster konverterar"
+" heltalsvärdena till flyttal."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:200
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:278
@@ -831,7 +827,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1183
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1262
 msgid "**Output raster**"
-msgstr "**Utgångsraster**"
+msgstr "**Raster med utdata**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:226
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:370
@@ -848,14 +844,14 @@ msgstr "Standard: 0"
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:788
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1073
 msgid "0 --- Integer16"
-msgstr "0 --- heltal16"
+msgstr "0 --- Integer16"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:231
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:650
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:789
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1074
 msgid "1 --- Unsigned Integer16"
-msgstr "1 --- Osignerat heltal16"
+msgstr "1 --- Unsigned Integer16"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:232
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:651
@@ -869,7 +865,7 @@ msgstr "2 --- Integer32"
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:791
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1076
 msgid "3 --- Unsigned Integer32"
-msgstr "3 --- Osignerat heltal32"
+msgstr "3 --- Unsigned Integer32"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:234
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:653
@@ -927,12 +923,11 @@ msgid ""
 "Raster covering the desired extent with the cell size filled with random "
 "values"
 msgstr ""
-"Raster som täcker önskad utsträckning med cellstorleken fylld med "
-"slumpmässiga värden"
+"Raster med angiven utsträckning och cellstorlek, fyllt med slumpvärden"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:287
 msgid "**Algorithm ID**: ``native:createrandombinomialrasterlayer``"
-msgstr "**Algoritm-ID**: ``native:skapareochombinomialrasterlager``"
+msgstr "**Algoritm-ID**: ``native:createrandombinomialrasterlayer``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:297
 msgid "Create random raster layer (exponential distribution)"
@@ -943,8 +938,8 @@ msgid ""
 "Generates a raster layer for given extent and cell size filled with "
 "exponentially distributed random values."
 msgstr ""
-"Genererar ett rasterlager för given utsträckning och cellstorlek fyllt med "
-"exponentiellt fördelade slumpmässiga värden."
+"Skapar ett rasterlager med angiven utsträckning och cellstorlek och fyller "
+"det med exponentiellt fördelade slumpvärden."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:302
 msgid ""
@@ -953,10 +948,9 @@ msgid ""
 "is set to Float32 by default as the exponential distribution random values "
 "are floating point numbers."
 msgstr ""
-"Som standard kommer värdena att väljas med ett lambda på 1,0. Detta kan "
-"åsidosättas genom att använda den avancerade parametern för lambda. "
-"Rasterdatatypen är inställd på Float32 som standard eftersom de slumpmässiga"
-" värdena för exponentiell distribution är flyttal."
+"Som standard väljs värdena med lambda = 1,0. Du kan ändra detta med den "
+"avancerade parametern för lambda. Rasterdatatypen är som standard Float32 "
+"eftersom slumpvärdena i exponentialfördelningen är flyttal."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:374
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:508
@@ -980,7 +974,7 @@ msgstr "``LAMBDA``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:421
 msgid "**Algorithm ID**: ``native:createrandomexponentialrasterlayer``"
-msgstr "**Algoritm-ID**: ```native:skapareochomexponentielltrasterlager``"
+msgstr "**Algoritm-ID**: ``native:createrandomexponentialrasterlayer``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:431
 msgid "Create random raster layer (gamma distribution)"
@@ -991,8 +985,8 @@ msgid ""
 "Generates a raster layer for given extent and cell size filled with gamma "
 "distributed random values."
 msgstr ""
-"Genererar ett rasterlager för given utsträckning och cellstorlek fyllt med "
-"gammafördelade slumpmässiga värden."
+"Skapar ett rasterlager med angiven utsträckning och cellstorlek och fyller "
+"det med gammafördelade slumpvärden."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:436
 msgid ""
@@ -1001,14 +995,13 @@ msgid ""
 "The raster data type is set to Float32 by default as the gamma distribution "
 "random values are floating point numbers."
 msgstr ""
-"Som standard kommer värdena att väljas med ett alfa- och betavärde på 1,0. "
-"Detta kan åsidosättas genom att använda den avancerade parametern för alfa "
-"och beta. Rasterdatatypen är inställd på Float32 som standard eftersom de "
-"slumpmässiga värdena för gammadistributionen är flyttal."
+"Som standard väljs värdena med alfa = 1,0 och beta = 1,0. Du kan ändra detta"
+" med de avancerade parametrarna för alfa och beta. Rasterdatatypen är som "
+"standard Float32 eftersom slumpvärdena i gammafördelningen är flyttal."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:510
 msgid "**Alpha**"
-msgstr "**Alpha**"
+msgstr "**Alfa**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:511
 msgid "``ALPHA``"
@@ -1032,12 +1025,12 @@ msgid ""
 "Raster covering the desired extent with the cell size filled with randomly "
 "distributed values"
 msgstr ""
-"Raster som täcker önskad utsträckning med cellstorleken fylld med "
-"slumpmässigt fördelade värden"
+"Raster med angiven utsträckning och cellstorlek, fyllt med slumpmässigt "
+"fördelade värden"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:561
 msgid "**Algorithm ID**: ``native:createrandomgammarasterlayer``"
-msgstr "**Algoritm-ID**: ```native:createrandomgammarasterlayer``"
+msgstr "**Algoritm-ID**: ``native:createrandomgammarasterlayer``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:571
 msgid "Create random raster layer (geometric distribution)"
@@ -1048,8 +1041,8 @@ msgid ""
 "Generates a raster layer for given extent and cell size filled with "
 "geometrically distributed random values."
 msgstr ""
-"Genererar ett rasterlager för given utsträckning och cellstorlek fyllt med "
-"geometriskt fördelade slumpmässiga värden."
+"Skapar ett rasterlager med angiven utsträckning och cellstorlek och fyller "
+"det med geometriskt fördelade slumpvärden."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:576
 msgid ""
@@ -1060,18 +1053,14 @@ msgid ""
 "floating point raster will represent a cast of integer values to floating "
 "point."
 msgstr ""
-"Som standard kommer värdena att väljas med en sannolikhet på 0,5. Detta kan "
-"åsidosättas genom att använda den avancerade parametern för medelvärde. "
-"Rasterdatatypen är inställd på Integer-typer (Integer16 som standard). De "
-"slumpmässiga värdena för geometrisk distribution definieras som positiva "
-"heltal. Ett raster med flyttal representerar en omräkning av heltalsvärden "
-"till flyttal."
+"Som standard väljs värdena med sannolikheten 0,5. Du kan ändra detta med den"
+" avancerade parametern för medelvärde. Rasterdatatypen är en heltalstyp "
+"(Integer16 som standard). Slumpvärdena i geometrifördelningen är positiva "
+"heltal. Ett flyttalsraster konverterar heltalsvärdena till flyttal."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:700
 msgid "**Algorithm ID**: ``native:createrandomgeometricrasterlayer``"
-msgstr ""
-"**Algoritm-ID**: ```native:skapande av ett slumpmässigt geometriskt "
-"rasterlager``"
+msgstr "**Algoritm-ID**: ``native:createrandomgeometricrasterlayer``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:710
 msgid "Create random raster layer (negative binomial distribution)"
@@ -1082,8 +1071,8 @@ msgid ""
 "Generates a raster layer for given extent and cell size filled with negative"
 " binomially distributed random values."
 msgstr ""
-"Genererar ett rasterlager för given utsträckning och cellstorlek fyllt med "
-"negativa binomialt fördelade slumpmässiga värden."
+"Skapar ett rasterlager med angiven utsträckning och cellstorlek och fyller "
+"det med negativt binomialfördelade slumpvärden."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:715
 msgid ""
@@ -1094,16 +1083,15 @@ msgid ""
 "values are defined as positive integer numbers. A floating point raster will"
 " represent a cast of integer values to floating point."
 msgstr ""
-"Som standard kommer värdena att väljas med en fördelningsparameter k på 10,0"
-" och en sannolikhet på 0,5. Detta kan åsidosättas genom att använda de "
-"avancerade parametrarna för k och sannolikhet. Rasterdatatypen är inställd "
-"på Integer-typer (Integer16 som standard). Slumpvärdena för den negativa "
-"binomialfördelningen definieras som positiva heltal. Ett raster med flyttal "
-"representerar en omvandling av heltalsvärden till flyttal."
+"Som standard väljs värdena med fördelningsparametern k = 10,0 och "
+"sannolikheten 0,5. Du kan ändra detta med de avancerade parametrarna för k "
+"och sannolikhet. Rasterdatatypen är en heltalstyp (Integer16 som standard). "
+"Slumpvärdena i den negativa binomialfördelningen är heltal. Ett "
+"flyttalsraster konverterar heltalsvärdena till flyttal."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:794
 msgid "**Distribution parameter k**"
-msgstr "**Distributionsparameter k**"
+msgstr "**Fördelningsparameter k**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:795
 msgid "``K_PARAMETER``"
@@ -1111,7 +1099,7 @@ msgstr "``K_PARAMETER``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:845
 msgid "**Algorithm ID**: ``native:createrandomnegativebinomialrasterlayer``"
-msgstr "**Algoritm-id**: ``native:createrandomnegativebinomialrasterlayer``"
+msgstr "**Algoritm-ID**: ``native:createrandomnegativebinomialrasterlayer``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:855
 msgid "Create random raster layer (normal distribution)"
@@ -1141,7 +1129,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:934
 msgid "**Mean of normal distribution**"
-msgstr "**Medelvärdet av normalfördelningen**"
+msgstr "**Normalfördelningens medelvärde**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:935
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1080
@@ -1175,8 +1163,8 @@ msgid ""
 "Generates a raster layer for given extent and cell size filled with poisson "
 "distributed random values."
 msgstr ""
-"Genererar ett rasterlager för given utsträckning och cellstorlek fyllt med "
-"poissonfördelade slumpmässiga värden."
+"Skapar ett rasterlager med angiven utsträckning och cellstorlek och fyller "
+"det med Poissonfördelade slumpvärden."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1000
 msgid ""
@@ -1186,23 +1174,22 @@ msgid ""
 "distribution random values are positive integer numbers. A floating point "
 "raster will represent a cast of integer values to floating point."
 msgstr ""
-"Som standard kommer värdena att väljas med ett medelvärde på 1,0. Detta kan "
-"åsidosättas genom att använda den avancerade parametern för medelvärde. "
-"Rasterdatatypen är inställd på Integer-typer (Integer16 som standard). "
-"Poisson-distributionens slumpmässiga värden är positiva heltal. Ett raster "
-"med flyttal representerar en omvandling av heltalsvärden till flyttal."
+"Som standard väljs värdena med medelvärdet 1,0. Du kan ändra detta med den "
+"avancerade parametern för medelvärde. Rasterdatatypen är en heltalstyp "
+"(Integer16 som standard). Slumpvärdena i Poissonfördelningen är icke-"
+"negativa heltal. Ett flyttalsraster konverterar heltalsvärdena till flyttal."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1079
 msgid "**Mean**"
-msgstr "**Måttlig**"
+msgstr "**Medelvärde**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1124
 msgid "**Algorithm ID**: ``native:createrandompoissonrasterlayer``"
-msgstr "**Algoritm-ID**: ```native:skapaandandompoissonrasterlager``"
+msgstr "**Algoritm-ID**: ``native:createrandompoissonrasterlayer``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1134
 msgid "Create random raster layer (uniform distribution)"
-msgstr "Skapa slumpmässigt rasterlager (enhetlig fördelning)"
+msgstr "Skapa ett slumpmässigt rasterlager (likformig fördelning)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1136
 msgid ""
@@ -1222,17 +1209,16 @@ msgid ""
 "bounds outside the acceptable range of the output raster type will abort the"
 " algorithm."
 msgstr ""
-"Som standard kommer värdena att ligga mellan det lägsta och högsta värdet "
-"för den angivna rastertypen för utdata. Detta kan åsidosättas genom att "
-"använda de avancerade parametrarna för nedre och övre gränsvärde. Om "
-"gränserna har samma värde eller båda är noll (standard) kommer algoritmen "
-"att skapa slumpmässiga värden inom hela värdeintervallet för den valda "
-"rasterdatatypen. Om du väljer gränser utanför det acceptabla intervallet för"
-" den utgående rastertypen avbryts algoritmen."
+"Som standard ligger värdena mellan det lägsta och högsta värdet för den "
+"angivna rastertypen med utdata. Du kan ändra detta med de avancerade "
+"parametrarna för nedre och övre gräns. Om gränserna är lika eller båda är "
+"noll (standard) skapar algoritmen slumpvärden inom hela värdeintervallet för"
+" den valda rasterdatatypen. Om du väljer gränser utanför rastertypens "
+"tillåtna intervall avbryts algoritmen."
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1220
 msgid "**Lower bound for random number range**"
-msgstr "**Nedre gräns för slumptalsområde**"
+msgstr "**Nedre gräns för slumptalsintervallet**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1221
 msgid "``LOWER_BOUND``"
@@ -1240,7 +1226,7 @@ msgstr "``LOWER_BOUND``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1226
 msgid "**Upper bound for random number range**"
-msgstr "**Övre gräns för slumptalsintervall**"
+msgstr "**Övre gräns för slumptalsintervallet**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1227
 msgid "``UPPER_BOUND``"
@@ -1248,4 +1234,4 @@ msgstr "``UPPER_BOUND``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1271
 msgid "**Algorithm ID**: ``native:createrandomuniformrasterlayer``"
-msgstr "**Algoritm-ID**: ``native:skapaettandomuniformtrasterlager``"
+msgstr "**Algoritm-ID**: ``native:createrandomuniformrasterlayer``"
