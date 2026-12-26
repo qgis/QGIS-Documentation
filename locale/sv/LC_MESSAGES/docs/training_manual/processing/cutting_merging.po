@@ -97,6 +97,22 @@ msgstr ""
 " gränserna för stadsområdet, och sedan buffrar vi det så att vi får ett "
 "rasterlager som täcker lite mer än vad som är absolut nödvändigt."
 
+#: ../../docs/training_manual/processing/cutting_merging.rst:30
+msgid ""
+"To calculate the bounding box , we can use the :guilabel:`Extract layer "
+"extent` algorithm"
+msgstr ""
+"För att beräkna begränsningsrutan kan vi använda algoritmen "
+":guilabel:`Extract layer extent`"
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:34
+msgid ""
+"To buffer it, we use the :guilabel:`Buffer` algorithm, with the following "
+"parameter values."
+msgstr ""
+"För att skapa en buffert runt den använder vi algoritmen :guilabel:`Buffer` "
+"med följande parametervärden."
+
 #: ../../docs/training_manual/processing/cutting_merging.rst:38
 msgid ""
 "Syntax changed in recent versions; set both Distance and Arc vertex to .25"
@@ -111,6 +127,28 @@ msgstr ""
 "Här är den resulterande begränsningsrutan som erhålls med hjälp av "
 "parametrarna som visas ovan"
 
+#: ../../docs/training_manual/processing/cutting_merging.rst:44
+msgid ""
+"It is a rounded box, but we can easily get the equivalent box with square "
+"angles, by running the :guilabel:`Extract layer extent` algorithm on it. We "
+"could have buffered the city limits first, and then calculate the extent "
+"rectangle, saving one step."
+msgstr ""
+"Det är en ruta med rundade hörn, men vi kan enkelt få motsvarande ruta med "
+"räta hörn genom att köra algoritmen :guilabel:`Extract layer extent` på den."
+" Vi hade kunnat skapa en buffert runt stadsgränserna först och sedan beräkna"
+" utbredningsrektangeln och på så sätt spara ett steg."
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:50
+msgid ""
+"You will notice that the rasters has a different projection from the vector."
+" We should therefore reproject them before proceeding further, using the "
+":guilabel:`Warp (reproject)` tool."
+msgstr ""
+"Du ser att rastren har en annan projektion än vektorn. Vi bör därför "
+"transformera dem till samma koordinatreferenssystem innan vi fortsätter, med"
+" verktyget :guilabel:`Warp (reproject)`."
+
 #: ../../docs/training_manual/processing/cutting_merging.rst:56
 msgid ""
 "Recent versions have a more complex interface. Make sure at least one "
@@ -118,6 +156,24 @@ msgid ""
 msgstr ""
 "De senaste versionerna har ett mer komplext gränssnitt. Se till att minst en"
 " komprimeringsmetod är vald."
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:59
+msgid ""
+"With this layer that contains the bounding box of the raster layer that we "
+"want to obtain, we can crop both of the raster layers, using the "
+":guilabel:`Clip raster by mask layer` algorithm."
+msgstr ""
+"Med det här lagret som innehåller begränsningsrutan för det raster vi vill "
+"skapa kan vi beskära båda rasterlagren med algoritmen :guilabel:`Clip raster"
+" by mask layer`."
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:64
+msgid ""
+"Once the layers have been cropped, they can be merged using the SAGA "
+":guilabel:`Mosaic raster layers` algorithm."
+msgstr ""
+"När lagren har beskurits kan de sammanfogas med SAGA-algoritmen "
+":guilabel:`Mosaic raster layers`."
 
 #: ../../docs/training_manual/processing/cutting_merging.rst:68
 msgid ""
@@ -147,6 +203,25 @@ msgstr "Därmed får vi den slutliga DEM som vi vill ha."
 msgid "Now it is time to compute the slope layer."
 msgstr "Nu är det dags att beräkna lutningslageret."
 
+#: ../../docs/training_manual/processing/cutting_merging.rst:82
+msgid ""
+"A slope layer can be computed with the :guilabel:`Slope` algorithm, but the "
+"DEM obtained in the last step is not suitable as input, since elevation "
+"values are in meters but cellsize is not expressed in meters (the layer uses"
+" a CRS with geographic coordinates). A reprojection is needed. To reproject "
+"a raster layer, the :guilabel:`Warp (reproject)` algorithm can be used "
+"again. We reproject into a CRS with meters as units (e.g. 3857), so we can "
+"then correctly calculate the slope, with either SAGA or GDAL."
+msgstr ""
+"Ett lutningslager kan beräknas med algoritmen :guilabel:`Slope`, men den "
+"höjdmodell vi fick i förra steget är inte lämplig som indata. Höjdvärdena "
+"anges i meter, men cellstorleken gör det inte eftersom lagret använder ett "
+"referenssystem med geografiska koordinater. Koordinaterna måste "
+"transformeras. För att transformera ett rasterlager kan vi åter använda "
+"algoritmen :guilabel:`Warp (reproject)`. Vi transformerar till ett "
+"koordinatreferenssystem med meter som enhet, exempelvis 3857, och kan sedan "
+"beräkna lutningen korrekt med antingen SAGA eller GDAL."
+
 #: ../../docs/training_manual/processing/cutting_merging.rst:90
 msgid "With the new DEM, slope can now be computed."
 msgstr "Med den nya DEM kan lutningen nu beräknas."
@@ -154,6 +229,29 @@ msgstr "Med den nya DEM kan lutningen nu beräknas."
 #: ../../docs/training_manual/processing/cutting_merging.rst:94
 msgid "And here is the resulting slope layer."
 msgstr "Och här är det resulterande sluttningslageret."
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:98
+msgid ""
+"The slope produced by the :guilabel:`Slope` algorithm can be expressed in "
+"degrees or radians; degrees are a more practical and common unit. In case "
+"you calculated it in radians, the :guilabel:`Metric conversions` algorithm "
+"will help us to do the conversion (but in case you didn't know that "
+"algorithm existed, you could use the raster calculator that we have already "
+"used)."
+msgstr ""
+"Lutningen som algoritmen :guilabel:`Slope` skapar kan anges i grader eller "
+"radianer. Grader är en vanligare och mer praktisk enhet. Om du beräknade den"
+" i radianer kan algoritmen :guilabel:`Metric conversions` hjälpa dig att "
+"omvandla värdena. Du kan också använda rasterkalkylatorn som vi redan har "
+"använt."
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:106
+msgid ""
+"Reprojecting the converted slope layer back with the :guilabel:`Reproject "
+"raster layer`, we get the final layer we wanted."
+msgstr ""
+"När vi transformerar tillbaka det omräknade lutningslagret med "
+":guilabel:`Reproject raster layer` får vi det slutliga lager vi ville ha."
 
 #: ../../docs/training_manual/processing/cutting_merging.rst:110
 msgid ""
