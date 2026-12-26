@@ -5,8 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -38,6 +38,24 @@ msgstr ""
 msgid "DB Manager Plugin"
 msgstr "DB Manager Plugin"
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:7
+msgid ""
+"The DB Manager Plugin is intended to be the main tool to integrate and "
+"manage spatial database formats supported by QGIS (PostgreSQL, SpatiaLite, "
+"GeoPackage, Oracle Spatial, Virtual layers) in one user interface. The "
+"|dbManager| :sup:`DB Manager` Plugin provides several features. You can drag"
+" layers from the QGIS Browser into the DB Manager, and it will import your "
+"layer into your spatial database. You can drag and drop tables between "
+"spatial databases and they will get imported."
+msgstr ""
+"Insticksmodulen DB Manager är avsedd som huvudverktyg för att integrera och "
+"hantera de rumsliga databasformat som QGIS stöder (PostgreSQL, SpatiaLite, "
+"GeoPackage, Oracle Spatial och virtuella lager) i ett gemensamt gränssnitt. "
+"|dbManager| :sup:`DB Manager` har flera funktioner. Du kan dra lager från "
+"QGIS webbläsare till DB Manager, som importerar lagret till din rumsliga "
+"databas. Du kan också dra och släppa tabeller mellan rumsliga databaser för "
+"att importera dem."
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:189
 msgid "dbManager"
 msgstr "dbManager"
@@ -45,6 +63,19 @@ msgstr "dbManager"
 #: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:22
 msgid "DB Manager dialog"
 msgstr "Dialogrutan DB Manager"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:25
+msgid ""
+"The :menuselection:`Database` menu allows you to connect to an existing "
+"database, to start the SQL window and to exit the DB Manager Plugin. Once "
+"you are connected to an existing database, the menus :menuselection:`Schema`"
+" (relevant for DBMSs, such as PostgreSQL) and :menuselection:`Table` will "
+"appear."
+msgstr ""
+"Menyn :menuselection:`Database` låter dig ansluta till en befintlig databas,"
+" öppna SQL-fönstret och avsluta DB Manager. När du har anslutit till en "
+"befintlig databas visas menyerna :menuselection:`Schema` (relevant för "
+"databashanterare som PostgreSQL) och :menuselection:`Table`."
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:32
 msgid ""
@@ -139,6 +170,22 @@ msgstr ""
 "delen när man trycker på :kbd:`Ctrl+R` eller klickar på "
 ":guilabel:`Execute`-knappen."
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:84
+msgid ""
+"QGIS also adds support for the ``REGEXP`` function in some providers. This "
+"allows users to use regular expressions in SQL filters or expressions, for "
+"example:"
+msgstr ""
+"QGIS lägger också till stöd för funktionen ``REGEXP`` hos vissa "
+"dataleverantörer. Den låter användare använda reguljära uttryck i SQL-filter"
+" eller uttryck, till exempel"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:91
+msgid ""
+"This returns all features where the ``name`` field starts with the letter A."
+msgstr ""
+"Detta returnerar alla objekt där fältet ``name`` börjar med bokstaven A."
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:93
 msgid ""
 "After executing your query, you can select specific cells in the result set."
@@ -181,6 +228,180 @@ msgstr ""
 "fönstret, istället för att välja en databas. Se :ref:`vector_virtual_layers`"
 " för instruktioner om vilken SQL-syntax som ska användas."
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:121
+msgid "Import Vector Layer"
+msgstr "Importera vektorlager"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:123
+msgid ""
+"You can import layer or file into your database. Here are the parameters you"
+" can set for the import process:"
+msgstr ""
+"Du kan importera ett lager eller en fil till databasen. Följande parametrar "
+"kan anges för importen."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:126
+msgid ""
+":guilabel:`Input`: Select the layer or file to import. Using the dropdown "
+"menu, select from the list of loaded layers in QGIS or click on the "
+":guilabel:`...` button to select a file from disk. Check the |checkbox| "
+":guilabel:`Import only selected features` to import only the selected "
+"features of the layer."
+msgstr ""
+":guilabel:`Input`: välj lagret eller filen som ska importeras. Välj i "
+"listrutan bland inlästa lager i QGIS eller tryck på knappen :guilabel:`...` "
+"för att välja en fil på disken. Markera |checkbox| :guilabel:`Import only "
+"selected features` för att bara importera lagrets markerade objekt."
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:187
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:131
+msgid ""
+":guilabel:`Output table`: Choose the :guilabel:`Schema` and provide a name "
+"for the new table."
+msgstr ""
+":guilabel:`Output table`: välj :guilabel:`Schema` och ange ett namn för den "
+"nya tabellen."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:132
+msgid ":guilabel:`Options`: Here are some options for the import process:"
+msgstr ":guilabel:`Options`: här är några alternativ för importen."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:134
+msgid ""
+"|checkbox| :guilabel:`Primary key`: Provide naming for the primary key "
+"field. By default, it is named ``id``."
+msgstr ""
+"|checkbox| :guilabel:`Primary key`: ange ett namn för primärnyckelfältet. "
+"Standardnamnet är ``id``."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:136
+msgid ""
+"|checkbox| :guilabel:`Geometry column`: Provide naming for the geometry "
+"column. By default, it is named ``geom``."
+msgstr ""
+"|checkbox| :guilabel:`Geometry column`: ange ett namn för geometrikolumnen. "
+"Standardnamnet är ``geom``."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:138
+msgid ""
+"|checkbox| :guilabel:`Source SRID`: Define the SRID for the geometry column."
+" By default, it uses the layer's CRS."
+msgstr ""
+"|checkbox| :guilabel:`Source SRID`: ange SRID för geometrikolumnen. Som "
+"standard används lagrets CRS."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:140
+msgid ""
+"|checkbox| :guilabel:`Target SRID`: Define the target SRID to reproject the "
+"geometries during the import process. By default, it uses the layer's CRS."
+msgstr ""
+"|checkbox| :guilabel:`Target SRID`: ange mål-SRID för att omprojicera "
+"geometrierna under importen. Som standard används lagrets CRS."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:142
+msgid ""
+"|checkbox| :guilabel:`Encoding`: Define the encoding of the source data. By "
+"default, it uses ``Automatic``. It is QGIS's automatic detection mode that "
+"attempts to guess the file's character encoding based on available metadata "
+"or system locale."
+msgstr ""
+"|checkbox| :guilabel:`Encoding`: ange kodningen för källdata. Som standard "
+"används ``Automatic``, QGIS läge för automatisk identifiering som försöker "
+"avgöra filens teckenkodning utifrån tillgängliga metadata eller systemets "
+"språkinställningar."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:144
+msgid ""
+"|checkbox| :guilabel:`Replace destination table (if exists)`: If a table "
+"with the same name already exists in the selected schema, it will be "
+"replaced."
+msgstr ""
+"|checkbox| :guilabel:`Replace destination table (if exists)`: om en tabell "
+"med samma namn redan finns i det valda schemat ersätts den."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:146
+msgid ""
+"|checkbox| :guilabel:`Do not promote to multi-part`: Geometries will be "
+"imported as single-part geometries."
+msgstr ""
+"|checkbox| :guilabel:`Do not promote to multi-part`: geometrierna importeras"
+" som endelade geometrier."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:147
+msgid ""
+"|checkbox| :guilabel:`Convert field names to lower case`: All field names "
+"will be converted to lower case."
+msgstr ""
+"|checkbox| :guilabel:`Convert field names to lower case`: alla fältnamn görs"
+" om till gemener."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:148
+msgid ""
+"|checkbox| :guilabel:`Create spatial index`: A spatial index will be created"
+" on the geometry column after import."
+msgstr ""
+"|checkbox| :guilabel:`Create spatial index`: ett rumsligt index skapas för "
+"geometrikolumnen efter importen."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:149
+msgid ""
+"|checkbox| :guilabel:`Comment`: Add comments to table. Only available for "
+"PostgreSQL databases."
+msgstr ""
+"|checkbox| :guilabel:`Comment`: lägg till kommentarer till tabellen. Finns "
+"bara för PostgreSQL-databaser."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:155
+msgid "Importing a vector layer into a spatial database using DB Manager"
+msgstr "Import av ett vektorlager till en rumslig databas med DB Manager"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:159
+msgid "Export to Vector File"
+msgstr "Exportera till vektorfil"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:161
+msgid ""
+"To export a table from your database to a vector file, select the desired "
+":guilabel:`Format` and :guilabel:`Save as` location. Under "
+":guilabel:`Options`, you can set the following parameters:"
+msgstr ""
+"Om du vill exportera en tabell från databasen till en vektorfil väljer du "
+"önskat :guilabel:`Format` och platsen för :guilabel:`Save as`. Under "
+":guilabel:`Options` kan du ange följande parametrar."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:165
+msgid ""
+"|checkbox| :guilabel:`Source SRID`: Define the source SRID of the geometry "
+"column. By default, it uses the layer's CRS."
+msgstr ""
+"|checkbox| :guilabel:`Source SRID`: ange geometrikolumnens käll-SRID. Som "
+"standard används lagrets CRS."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:167
+msgid ""
+"|checkbox| :guilabel:`Target SRID`: Define the target SRID to reproject the "
+"geometries during the export process. By default, it uses the layer's CRS."
+msgstr ""
+"|checkbox| :guilabel:`Target SRID`: ange mål-SRID för att omprojicera "
+"geometrierna under exporten. Som standard används lagrets CRS."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:169
+msgid ""
+"|checkbox| :guilabel:`Encoding`: Define the encoding of the output data."
+msgstr "|checkbox| :guilabel:`Encoding`: ange kodningen för utdata."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:170
+msgid ""
+"|checkbox| :guilabel:`Replace destination table (if exists)`: If a table "
+"with the same name already exists at the selected location, it will be "
+"replaced."
+msgstr ""
+"|checkbox| :guilabel:`Replace destination table (if exists)`: om en tabell "
+"med samma namn redan finns på den valda platsen ersätts den."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:177
+msgid "Exporting a table to a vector file using DB Manager"
+msgstr "Export av en tabell till en vektorfil med DB Manager"
