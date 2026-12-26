@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -234,6 +235,24 @@ msgstr ""
 "När du är nöjd med attributen klickar du på :guilabel:`OK`. QGIS lägger till"
 " det nya lagret i teckenförklaringen och du kan redigera det enligt "
 "beskrivningen i avsnitt :ref:`sec_edit_existing_layer`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:88
+msgid ""
+"By default, when creating a GeoPackage layer, QGIS generates a "
+":guilabel:`Feature id column` called ``fid`` which acts as the primary key "
+"of the layer. The name can be changed. The geometry field, if available, is "
+"named ``geometry``, and you can choose to :guilabel:`Create a spatial index`"
+" on it. These options can be found under the :guilabel:`Advanced Options` "
+"together with the :guilabel:`Layer identifier` (short human readable name of"
+" the layer) and the :guilabel:`Layer description`."
+msgstr ""
+"När ett GeoPackage-lager skapas genererar QGIS som standard en "
+":guilabel:`Feature id column` med namnet ``fid``, som fungerar som lagrets "
+"primärnyckel. Namnet kan ändras. Geometrifältet, om det finns, får namnet "
+"``geometry``, och du kan välja att använda :guilabel:`Create a spatial "
+"index` för det. Dessa alternativ finns under :guilabel:`Advanced Options` "
+"tillsammans med :guilabel:`Layer identifier` (ett kort, läsbart namn på "
+"lagret) och :guilabel:`Layer description`."
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:97
 msgid ""
@@ -482,6 +501,16 @@ msgstr ""
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:238
 msgid "Check |checkbox| :guilabel:`Initialize Mesh using`"
 msgstr "Check |checkbox| :guilabel:`Initialisera nät med hjälp av`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:239
+msgid ""
+"and select either a :guilabel:`Mesh from the current project` or "
+":guilabel:`Mesh from a file`. Information on the selected mesh file are "
+"displayed for checkup."
+msgstr ""
+"och välj antingen :guilabel:`Mesh from the current project` eller "
+":guilabel:`Mesh from a file`. Information om den valda nätfilen visas så att"
+" du kan kontrollera den."
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:243
 msgid ""
@@ -760,6 +789,16 @@ msgid ""
 msgstr ""
 ":menuselection:`Exportera --> Spara funktioner som...` eller "
 ":menuselection:`Exportera --> Save valda funktioner som...` för vektorlager."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:358
+msgid ""
+"Drag and drop the layer from the layer tree to the PostgreSQL entry in the "
+":guilabel:`Browser Panel`. Note that you must have a PostgreSQL connection "
+"in the :guilabel:`Browser Panel`."
+msgstr ""
+"Dra och släpp lagret från lagerträdet på PostgreSQL-posten i "
+":guilabel:`Browser Panel`. Observera att du måste ha en PostgreSQL-"
+"anslutning i :guilabel:`Browser Panel`."
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:363
 msgid "Common parameters"
@@ -1430,13 +1469,93 @@ msgstr ""
 "kopierats i QGIS samt objekt från ett annat program, så länge deras "
 "geometrier definieras med hjälp av välkänd text (WKT)."
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:631
+msgid "Creating SQL Query Layers"
+msgstr "Skapa SQL-frågelager"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:633
+msgid ""
+"Beside loading an entire layer in a project or creating new layers from "
+"scratch or pasted features, you can also load layers generated on the fly "
+"from other layer(s). They are the result of a more or less advanced filter "
+"using SQL language, applied to stored layers regardless of their data "
+"provider or their availability in the active project. This means that "
+"temporary layers are not compatible with this feature. Depending on the "
+"provider, one or more layers can be used to write the query. The generated "
+"layer remains dependent on the layer(s) involved in the query and is loaded "
+"with the |indicatorFilter| :sup:`Filter` icon next to it."
+msgstr ""
+"Förutom att läsa in ett helt lager i ett projekt eller skapa nya lager från "
+"grunden eller från inklistrade objekt kan du läsa in lager som genereras "
+"direkt från andra lager. De är resultat av mer eller mindre avancerade SQL-"
+"filter som tillämpas på lagrade lager oavsett dataleverantör eller om lagren"
+" finns i det aktiva projektet. Det innebär att tillfälliga lager också kan "
+"användas."
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1009
 msgid "indicatorFilter"
 msgstr "indicatorFilter"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:643
+msgid "This feature is accessible:"
+msgstr "Funktionen kan nås på följande sätt."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:645
+msgid ""
+"From the :guilabel:`Browser` panel, right-click on a supported data (plain "
+"layer, database connection, schema or table) and select `Execute SQL...` "
+"entry in the contextual menu."
+msgstr ""
+"Högerklicka i panelen :guilabel:`Browser` på en datakälla som stöds (ett "
+"vanligt lager, en databasanslutning, ett schema eller en tabell) och välj "
+"`Execute SQL...` på snabbmenyn."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:648
+msgid ""
+"From the :guilabel:`Layers` panel, select a loaded layer, right-click and "
+"select `Execute SQL...` entry in the contextual menu."
+msgstr ""
+"Markera ett inläst lager i panelen :guilabel:`Layers`, högerklicka och välj "
+"`Execute SQL...` på snabbmenyn."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:651
+msgid ""
+"This opens a window with a central text box widget where you can write SQL "
+"queries."
+msgstr ""
+"Då öppnas ett fönster med en central textruta där du kan skriva SQL-frågor."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:658
+msgid "Executing SQL queries in the Execute SQL window"
+msgstr "Köra SQL-frågor i fönstret Execute SQL"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:662
+msgid ""
+"At the top of the dialog, a toolbar provides a set of tools to create, store"
+" and manipulate your queries:"
+msgstr ""
+"Överst i dialogrutan finns ett verktygsfält med verktyg för att skapa, spara"
+" och bearbeta dina frågor."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:665
+msgid ""
+"|fileOpen| :sup:`Open Queries...`: fills the text editor widget with "
+"contents from an existing :file:`.sql` file"
+msgstr ""
+"|fileOpen| :sup:`Open Queries...`: fyller textredigeraren med innehållet "
+"från en befintlig :file:`.sql`-fil"
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1003
 msgid "fileOpen"
 msgstr "fileOpen"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:667
+msgid ""
+"|fileSave| :sup:`Save Queries...` and |fileSaveAs| :sup:`Save Queries as...`"
+" help you store the written query to a :file:`.sql` file"
+msgstr ""
+"|fileSave| :sup:`Save Queries...` och |fileSaveAs| :sup:`Save Queries as...`"
+" hjälper dig att spara den skrivna frågan i en :file:`.sql`-fil"
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1005
 msgid "fileSave"
@@ -1445,6 +1564,16 @@ msgstr "fileSave"
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1007
 msgid "fileSaveAs"
 msgstr "fileSaveAs"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:669
+msgid ""
+"Statements of the query can be adjusted using the |editCut| :sup:`Cut`, "
+"|editCopy| :sup:`Copy` and |editPaste| :sup:`Paste` buttons. Likewise, you "
+"can |undo| :sup:`Undo` or |redo| :sup:`Redo` your changes."
+msgstr ""
+"Du kan ändra frågans satser med knapparna |editCut| :sup:`Cut`, |editCopy| "
+":sup:`Copy` och |editPaste| :sup:`Paste`. Du kan också |undo| :sup:`Undo` "
+"eller |redo| :sup:`Redo` dina ändringar."
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:999
 msgid "editCut"
@@ -1466,13 +1595,297 @@ msgstr "undo"
 msgid "redo"
 msgstr "redo"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:672
+msgid ""
+"The |search| :sup:`Find & Replace` enables, at the bottom of the dialog, a "
+"widget allowing to look for a particular string in your SQL code. The search"
+" can be case sensitive, affect partial or whole word, rely on a regular "
+"expression. It is then possible to navigate through the found strings, "
+"replacing them one by one or all in a row."
+msgstr ""
+"Med |search| :sup:`Find & Replace` öppnas ett verktyg längst ned i "
+"dialogrutan där du kan söka efter en viss sträng i SQL-koden. Sökningen kan "
+"vara skiftlägeskänslig, gälla delar av ord eller hela ord eller bygga på ett"
+" reguljärt uttryck. Du kan sedan gå mellan träffarna och ersätta dem en i "
+"taget eller alla på en gång."
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1029
 msgid "search"
 msgstr "search"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:678
+msgid "Use |clearConsole| :sup:`Clear SQL Editor` to wipe the text editor."
+msgstr ""
+"Använd |clearConsole| :sup:`Clear SQL Editor` för att tömma textredigeraren."
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:993
 msgid "clearConsole"
 msgstr "clearConsole"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:679
+msgid ""
+"The |queryHistory| :sup:`History` button opens a dialog storing previously "
+"run queries. More at :ref:`sql_history`."
+msgstr ""
+"Knappen |queryHistory| :sup:`History` öppnar en dialogruta som sparar "
+"tidigare körda frågor. Mer information finns i :ref:`sql_history`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:1025
+msgid "queryHistory"
+msgstr "queryHistory"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:681
+msgid ""
+"As previously mentioned, queries can be saved as an :file:`.sql` file stored"
+" on disk. Using the |storedqueries| :sup:`Store Current Query` button, they "
+"can also be stored:"
+msgstr ""
+"Som nämnts kan frågor sparas som en :file:`.sql`-fil på disken. Med knappen "
+"|storedqueries| :sup:`Store Current Query` kan de också lagras på följande "
+"platser."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:1033
+msgid "storedqueries"
+msgstr "storedqueries"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:684
+msgid ""
+"In the active :guilabel:`User Profile`, in the associated :file:`QGIS3.ini` "
+"file, thus accessible in subsequent projects"
+msgstr ""
+"I den aktiva :guilabel:`User Profile`, i den tillhörande filen "
+":file:`QGIS3.ini`, så att frågan är tillgänglig i senare projekt"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:686
+msgid "or as part of the :guilabel:`Current Project`."
+msgstr "eller som en del av :guilabel:`Current Project`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:688
+msgid ""
+"Clicking an entry from the stored queries drop-down menu inserts that query "
+"in the expression being written. The stored entry can also be deleted, from "
+"the drop-down menu."
+msgstr ""
+"När du klickar på en post i listrutan med lagrade frågor infogas frågan i "
+"uttrycket du skriver. Du kan också ta bort den lagrade posten från "
+"listrutan."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:693
+msgid "Running and loading queries as layer"
+msgstr "Köra frågor och läsa in dem som lager"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:695
+msgid ""
+"In the central part of the :guilabel:`Execute SQL` dialog, you build your "
+"query using the SQL syntax supported by the underlying provider (e.g., OGR_,"
+" GeoPackage_, PostgreSQL_)."
+msgstr ""
+"I den centrala delen av dialogrutan :guilabel:`Execute SQL` bygger du din "
+"fråga med den SQL-syntax som den underliggande leverantören stöder, till "
+"exempel OGR_, GeoPackage_ eller PostgreSQL_."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:698
+msgid ""
+"By default, if opened from a layer entry, a sample SQL query is provided. "
+"Editing tools to select, cut, copy, paste, undo and redo are available as "
+"well from the contextual menu."
+msgstr ""
+"Som standard visas en SQL-exempelfråga om du öppnar dialogrutan från en "
+"lagerpost. På snabbmenyn finns också redigeringsverktyg för att markera, "
+"klippa ut, kopiera, klistra in, ångra och göra om."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:705
+msgid "**Finding the right SQL syntax for your dataset**"
+msgstr "**Hitta rätt SQL-syntax för dina data**"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:707
+msgid ""
+"To find the appropriate SQL dialect for your dataset, press the "
+":guilabel:`...` button next to the :guilabel:`Subset filter` option in the "
+"bottom part of the dialog."
+msgstr ""
+"För att hitta rätt SQL-dialekt för dina data trycker du på knappen "
+":guilabel:`...` bredvid alternativet :guilabel:`Subset filter` längst ned i "
+"dialogrutan."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:711
+msgid ""
+"When ready, pressing the :guilabel:`Execute` button below the text area will"
+" run the query. It is possible to highlight a portion of the SQL to only "
+"execute that portion when pressing :kbd:`Ctrl+R` or clicking the "
+":guilabel:`Execute selection` button. Use the :guilabel:`Stop` button to "
+"abort the execution."
+msgstr ""
+"När du är klar trycker du på knappen :guilabel:`Execute` under textfältet "
+"för att köra frågan. Du kan markera en del av SQL-koden och bara köra den "
+"genom att trycka på :kbd:`Ctrl+R` eller klicka på knappen :guilabel:`Execute"
+" selection`. Avbryt körningen med knappen :guilabel:`Stop`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:717
+msgid ""
+"A successful query execution will display a table at the bottom of the "
+"dialog with returned features. You can select specific cells in the result "
+"set. Use the :kbd:`Ctrl+C` shortcut to copy the selected cells to the "
+"clipboard. The copied data is available as a formatted table. This allows "
+"you to paste the data into other applications, such as spreadsheet where it "
+"will show up as a table."
+msgstr ""
+"När en fråga har körts visas en tabell längst ned i dialogrutan med de "
+"returnerade objekten. Du kan markera enskilda celler i resultatet. Använd "
+":kbd:`Ctrl+C` för att kopiera de markerade cellerna till urklipp. "
+"Uppgifterna kopieras som en formaterad tabell som du kan klistra in i andra "
+"program, till exempel ett kalkylprogram."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:725
+msgid ""
+"The returned table can be loaded in QGIS expanding the :guilabel:`Load as "
+"new layer` group and configuring parameters (their availability depends on "
+"the layer provider):"
+msgstr ""
+"Du kan läsa in den returnerade tabellen i QGIS genom att expandera gruppen "
+":guilabel:`Load as new layer` och ange parametrarna. Vilka som är "
+"tillgängliga beror på lagerleverantören:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:728
+msgid ""
+":guilabel:`Column(s) with unique values` to indicate primary key of the "
+"data,"
+msgstr ""
+":guilabel:`Column(s) with unique values` för att ange datans primärnyckel,"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:729
+msgid ""
+":guilabel:`Geometry column`: check the box to load the layer as a spatial "
+"one, and indicate the geometry field name"
+msgstr ""
+":guilabel:`Geometry column`: markera rutan för att läsa in lagret som ett "
+"rumsligt lager och ange geometrifältets namn"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:731
+msgid ""
+":guilabel:`Subset filter`: allows to filter the results using a ``WHERE`` "
+"clause. It can be written in the text box, or built using the :ref:`Query "
+"builder <vector_query_builder>` after you pressed :guilabel:`...`. Make sure"
+" to use fields that are available in the SQL layer."
+msgstr ""
+":guilabel:`Subset filter`: låter dig filtrera resultaten med en "
+"``WHERE``-sats. Du kan skriva den i textrutan eller bygga den med "
+":ref:`frågebyggaren <vector_query_builder>` när du tryckt på "
+":guilabel:`...`. Se till att använda fält som finns i SQL-lagret."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:735
+msgid ":guilabel:`Avoid selecting by feature ID`"
+msgstr ":guilabel:`Avoid selecting by feature ID`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:736
+msgid ":guilabel:`Layer name` in the project"
+msgstr ":guilabel:`Layer name` i projektet"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:738
+msgid ""
+"At any time, in the :guilabel:`Layers panel`, you can adjust the output "
+"layer by right-clicking and selecting :guilabel:`Update SQL expression...`. "
+"The :guilabel:`Update SQL` dialog opens, prefilled with the applied query "
+"that you can edit as you wish. Once ready, press :guilabel:`Update layer` "
+"and the layer will be modified in-place."
+msgstr ""
+"Du kan när som helst ändra utdatalagret genom att högerklicka i panelen "
+":guilabel:`Layers panel` och välja :guilabel:`Update SQL expression...`. "
+"Dialogrutan :guilabel:`Update SQL` öppnas med den tillämpade frågan, som du "
+"kan redigera. När du är klar trycker du på :guilabel:`Update layer` så "
+"ändras lagret direkt."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:747
+msgid "Query History"
+msgstr "Frågehistorik"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:749
+msgid ""
+"The :guilabel:`Query History` dialog displays all the previously run "
+"queries, sorted by date and data provider type. It is accessible from the "
+":menuselection:`Database -->` |queryHistory| :guilabel:`Query History…` "
+"menu, or pressing the |queryHistory| :sup:`History` button from the "
+":guilabel:`Execute SQL` dialog."
+msgstr ""
+"Dialogrutan :guilabel:`Query History` visar alla tidigare körda frågor, "
+"sorterade efter datum och typ av dataleverantör. Du öppnar den via menyn "
+":menuselection:`Database -->` |queryHistory| :guilabel:`Query History…` "
+"eller genom att trycka på knappen |queryHistory| :sup:`History` i "
+"dialogrutan :guilabel:`Execute SQL`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:759
+msgid "History of the executed SQL queries"
+msgstr "Historik över körda SQL-frågor"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:762
+msgid ""
+"At the top of the dialog, a search box can be used to filter out the "
+"queries. The search is done through every strings displayed in the query "
+"history. If the dialog is opened from within the :guilabel:`Execute SQL` "
+"dialog, the search box is preceded by the :ref:`Execute SQL toolbar "
+"<execute_sql_toolbar>`."
+msgstr ""
+"Överst i dialogrutan kan du filtrera frågorna med en sökruta. Sökningen "
+"omfattar alla strängar som visas i frågehistoriken. Om dialogrutan öppnas "
+"från :guilabel:`Execute SQL` finns :ref:`verktygsfältet för Execute SQL "
+"<execute_sql_toolbar>` före sökrutan."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:767
+msgid ""
+"Below, collapsible and sorted date entries list their related queries. Each "
+"query is identifiable by its SQL command, and when expanded, reveals:"
+msgstr ""
+"Nedan listas frågorna under sorterade datum som kan fällas ihop. Varje fråga"
+" identifieras av sitt SQL-kommando och visar följande när du expanderar den:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:770
+msgid ""
+"The :guilabel:`Connection`: the source of the data the query is based on"
+msgstr ":guilabel:`Connection`: källan till de data som frågan bygger på"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:771
+msgid "The :guilabel:`Row count`: number of returned features"
+msgstr ":guilabel:`Row count`: antalet returnerade objekt"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:772
+msgid "The :guilabel:`Execution time`"
+msgstr ":guilabel:`Execution time`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:774
+msgid ""
+"Hover over an entry and a tooltip displays the full query. Likewise, "
+"selecting an entry also displayed it in the bottom part of the dialog. You "
+"can interact with the text, copying all or part of it."
+msgstr ""
+"Håll muspekaren över en post för att visa hela frågan i ett verktygstips. Om"
+" du markerar en post visas frågan också längst ned i dialogrutan. Du kan "
+"arbeta med texten och kopiera hela eller delar av den."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:778
+msgid ""
+"Double-click the SQL command entry and the :guilabel:`Execute SQL` dialog "
+"opens, filled with the clicked query. Any query being written is "
+"overwritten. Right-click the SQL command entry and you can either:"
+msgstr ""
+"Dubbelklicka på SQL-kommandot så öppnas dialogrutan :guilabel:`Execute SQL` "
+"med den valda frågan. En fråga som du håller på att skriva skrivs över. Om "
+"du högerklickar på SQL-kommandot kan du välja mellan följande:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:782
+msgid ""
+":guilabel:`Load SQL Command…`, loads the target command into the "
+":guilabel:`Execute SQL` dialog, replacing any existing query. It is the same"
+" as double clicking the entry."
+msgstr ""
+":guilabel:`Load SQL Command…` läser in kommandot i dialogrutan "
+":guilabel:`Execute SQL` och ersätter den befintliga frågan. Det fungerar på "
+"samma sätt som att dubbelklicka på posten."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:785
+msgid ":guilabel:`Copy SQL Command` and paste it wherever you want."
+msgstr ""
+":guilabel:`Copy SQL Command` kopierar kommandot så att du kan klistra in det"
+" där du vill."
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:792
 msgid "Creating virtual layers"
