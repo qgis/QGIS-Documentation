@@ -155,7 +155,7 @@ You can define  where the text defined in :guilabel:`Label for units` is display
 Options are available:
 
   * Relative to the Distance labels:
-  
+
     * :guilabel:`Before First Distance label`
     * :guilabel:`After First Distance label`
     * :guilabel:`Before Last Distance label`
