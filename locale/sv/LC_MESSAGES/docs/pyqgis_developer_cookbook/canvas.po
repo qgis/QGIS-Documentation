@@ -36,15 +36,15 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:13
 msgid "Using the Map Canvas"
-msgstr "Använda Map Canvas"
+msgstr "Använda kartvyn"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:15
 msgid ""
 "The code snippets on this page need the following imports if you're outside "
 "the pyqgis console:"
 msgstr ""
-"Kodsnuttarna på den här sidan behöver följande import om du befinner dig "
-"utanför pyqgis-konsolen:"
+"Om du arbetar utanför pyqgis-konsolen behöver du följande importer för "
+"kodexemplen på den här sidan:"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:50
 msgid ""
@@ -125,33 +125,33 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:82
 msgid "To summarize, the map canvas architecture consists of three concepts:"
-msgstr "Sammanfattningsvis består Map Canvas-arkitekturen av tre koncept:"
+msgstr "Sammanfattningsvis består kartvyns arkitektur av tre delar:"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:84
 msgid "map canvas --- for viewing of the map"
-msgstr "kartduk --- för visning av kartan"
+msgstr "kartvy --- för att visa kartan"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:85
 msgid ""
 "map canvas items --- additional items that can be displayed on the map "
 "canvas"
-msgstr "map canvas items --- ytterligare objekt som kan visas på kartbilden"
+msgstr "objekt i kartvyn --- ytterligare objekt som kan visas i kartvyn"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:86
 msgid "map tools --- for interaction with the map canvas"
-msgstr "kartverktyg --- för interaktion med kartbilden"
+msgstr "kartverktyg --- för att interagera med kartvyn"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:91
 msgid "Embedding Map Canvas"
-msgstr "Inbäddning av Map Canvas"
+msgstr "Bädda in kartvyn"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:93
 msgid ""
 "Map canvas is a widget like any other Qt widget, so using it is as simple as"
 " creating and showing it."
 msgstr ""
-"Map canvas är en widget som alla andra Qt-widgetar, så det är lika enkelt "
-"att använda den som att skapa och visa den."
+"Kartvyn är en komponent precis som andra Qt-komponenter, så den är lika "
+"enkel att använda som att skapa och visa den."
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:101
 msgid ""
@@ -205,12 +205,12 @@ msgid ""
 "After executing these commands, the canvas should show the layer you have "
 "loaded."
 msgstr ""
-"När du har utfört dessa kommandon ska duken visa det lager som du har "
-"laddat."
+"När du har utfört dessa kommandon bör kartvyn visa lagret som du har läst "
+"in."
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:145
 msgid "Rubber Bands and Vertex Markers"
-msgstr "Gummiband och spetsmarkörer"
+msgstr "Gummiband och brytpunktsmarkörer"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:147
 msgid ""
@@ -222,14 +222,13 @@ msgid ""
 "drawing points. They both work with map coordinates, so the shape is "
 "moved/scaled automatically when the canvas is being panned or zoomed."
 msgstr ""
-"För att visa ytterligare data ovanpå kartan i canvas, använd map canvas-"
-"objekt. Det är möjligt att skapa egna klasser för canvasobjekt (beskrivs "
-"nedan), men det finns två användbara klasser för canvasobjekt för "
-"bekvämlighetens skull: :class:`QgsRubberBand <qgis.gui.QgsRubberBand>` för "
-"att rita polylinjer eller polygoner, och :class:`QgsVertexMarker "
-"<qgis.gui.QgsVertexMarker>` för att rita punkter. De arbetar båda med "
-"kartkoordinater, så formen flyttas/skalas automatiskt när duken panoreras "
-"eller zoomas."
+"Använd objekt i kartvyn för att visa ytterligare data ovanpå kartan. Det går"
+" att skapa egna klasser för sådana objekt (se nedan), men det finns två "
+"användbara klasser: :class:`QgsRubberBand <qgis.gui.QgsRubberBand>` för att "
+"rita polylinjer eller polygoner och :class:`QgsVertexMarker "
+"<qgis.gui.QgsVertexMarker>` för att rita punkter. Båda använder "
+"kartkoordinater, så formen flyttas och skalas automatiskt när kartvyn "
+"panoreras eller zoomas."
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:155
 msgid "To show a polyline:"
@@ -245,17 +244,15 @@ msgid ""
 "rings containing linear rings of the polygon: first ring is the outer "
 "border, further (optional) rings correspond to holes in the polygon."
 msgstr ""
-"Observera att points for polygon inte är en vanlig lista: i själva verket är"
-" det en lista med ringar som innehåller linjära ringar av polygonen: den "
-"första ringen är den yttre gränsen, ytterligare (valfria) ringar motsvarar "
-"hål i polygonen."
+"Observera att punktlistan för en polygon inte är en vanlig lista. Den "
+"innehåller polygonens linjära ringar. Den första ringen är yttergränsen och "
+"eventuella ytterligare ringar motsvarar hål i polygonen."
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:175
 msgid ""
 "Rubber bands allow some customization, namely to change their color and line"
 " width"
-msgstr ""
-"Gummiband tillåter viss anpassning, nämligen att ändra färg och linjebredd"
+msgstr "Du kan anpassa gummibandens färg och linjebredd"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:183
 msgid ""
@@ -264,10 +261,9 @@ msgid ""
 "completely remove the item, you have to remove it from the scene of the "
 "canvas"
 msgstr ""
-"Canvas-objekten är bundna till canvas-scenen. För att tillfälligt dölja dem "
-"(och visa dem igen) använder du kombinationerna :func:`hide` och "
-":func:`show`. För att helt ta bort objektet måste du ta bort det från "
-"canvasens scen"
+"Objekten är knutna till kartvyns scen. Använd :func:`hide` och :func:`show` "
+"för att tillfälligt dölja och sedan visa dem igen. För att ta bort ett "
+"objekt helt måste du ta bort det från kartvyns scen"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:191
 msgid ""
@@ -275,9 +271,8 @@ msgid ""
 "would just delete the reference and the object will still exist as it is "
 "owned by the canvas)"
 msgstr ""
-"(i C++ är det möjligt att bara ta bort objektet, men i Python skulle ``del "
-"r`` bara ta bort referensen och objektet kommer fortfarande att existera "
-"eftersom det ägs av canvas)"
+"(I C++ kan du helt enkelt ta bort objektet. I Python tar ``del r`` däremot "
+"bara bort referensen och objektet finns kvar eftersom det ägs av kartvyn.)"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:195
 msgid ""
@@ -309,11 +304,11 @@ msgid ""
 "the same methods as for rubber bands."
 msgstr ""
 "Använd samma metoder som för gummiband för att tillfälligt dölja "
-"vertexmarkörer och ta bort dem från duken."
+"brytpunktsmarkörer och ta bort dem från kartvyn."
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:222
 msgid "Using Map Tools with Canvas"
-msgstr "Använda kartverktyg med Canvas"
+msgstr "Använda kartverktyg i kartvyn"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:224
 msgid ""
@@ -352,7 +347,7 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:300
 msgid "Select a feature using QgsMapToolIdentifyFeature"
-msgstr "Välj en funktion med hjälp av QgsMapToolIdentifyFeature"
+msgstr "Välj ett objekt med QgsMapToolIdentifyFeature"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:302
 msgid ""
@@ -361,12 +356,12 @@ msgid ""
 "feature that will be sent to a callback function."
 msgstr ""
 "Du kan använda kartverktyget :class:`QgsMapToolIdentifyFeature "
-"<qgis.gui.QgsMapToolIdentifyFeature>` för att be användaren att välja en "
-"funktion som skickas till en återuppringningsfunktion."
+"<qgis.gui.QgsMapToolIdentifyFeature>` för att be användaren välja ett objekt"
+" som sedan skickas till en återanropsfunktion."
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:324
 msgid "Add items to map canvas contextual menu"
-msgstr "Lägg till objekt i den kontextuella menyn i kartbilden"
+msgstr "Lägg till objekt i kartvyns snabbmeny"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:326
 msgid ""
@@ -388,15 +383,15 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:349
 msgid "Writing Custom Map Tools"
-msgstr "Skriva anpassade kartverktyg"
+msgstr "Skriva egna kartverktyg"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:351
 msgid ""
 "You can write your custom tools, to implement a custom behavior to actions "
 "performed by users on the canvas."
 msgstr ""
-"Du kan skriva dina egna verktyg för att implementera ett anpassat beteende "
-"för åtgärder som utförs av användare på Canvas."
+"Du kan skriva egna kartverktyg som reagerar på användarens åtgärder i "
+"kartvyn på ett anpassat sätt."
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:354
 msgid ""
@@ -418,16 +413,16 @@ msgid ""
 "elements described before to show the selected rectangle as it is being "
 "defined."
 msgstr ""
-"Här är ett exempel på ett kartverktyg som gör det möjligt att definiera en "
-"rektangulär utsträckning genom att klicka och dra på duken. När rektangeln "
-"är definierad skrivs dess gränskoordinater ut i konsolen. Det använder de "
-"gummibandselement som beskrivs tidigare för att visa den valda rektangeln "
-"medan den definieras."
+"Här är ett exempel på ett kartverktyg som låter dig definiera en rektangulär"
+" utbredning genom att klicka och dra i kartvyn. När rektangeln har "
+"definierats skrivs dess gränskoordinater ut i konsolen. Verktyget använder "
+"gummibanden som beskrivs ovan för att visa rektangeln medan du ritar den."
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:433
 msgid "Writing Custom Map Canvas Items"
-msgstr "Skriva anpassade Map Canvas-objekt"
+msgstr "Skriva egna objekt för kartvyn"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:435
 msgid "Here is an example of a custom canvas item that draws a circle:"
-msgstr "Här är ett exempel på ett anpassat canvasobjekt som ritar en cirkel:"
+msgstr ""
+"Här är ett exempel på ett eget objekt för kartvyn som ritar en cirkel:"
