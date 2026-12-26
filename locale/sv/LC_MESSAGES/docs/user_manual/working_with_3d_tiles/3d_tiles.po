@@ -5,9 +5,9 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -73,9 +73,76 @@ msgstr ""
 "Se :ref:`3d_tiles` för instruktioner om hur du lägger till dessa datakällor "
 "i QGIS."
 
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:33
+msgid "State of 3D Tiles Support"
+msgstr "Stöd för 3D-tiles"
+
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:35
 msgid "Currently, QGIS supports two formats of 3D tiles:"
 msgstr "För närvarande stöder QGIS två format av 3D-rutor:"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:37
+msgid ""
+"`\"Cesium\" 3D Tiles <https://docs.ogc.org/cs/22-025r4/22-025r4.html>`_ are "
+"used primarily for complex 3D models of buildings or whole cities. Such "
+"datasets can be provided by cloud-based platforms such as Cesium Ion or "
+"Google (*Photorealistic 3D Tiles*)."
+msgstr ""
+"`”Cesium” 3D Tiles <https://docs.ogc.org/cs/22-025r4/22-025r4.html>`_ "
+"används främst för komplexa 3D-modeller av byggnader eller hela städer. "
+"Sådana datauppsättningar kan tillhandahållas av molnbaserade plattformar som"
+" Cesium Ion eller Google (*Photorealistic 3D Tiles*)."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:40
+msgid ""
+"`Quantized Mesh <https://github.com/CesiumGS/quantized-mesh>`_  tiles are "
+"used for terrain elevation data."
+msgstr ""
+"Rutorna i `Quantized Mesh <https://github.com/CesiumGS/quantized-mesh>`_ "
+"används för höjddata för terräng."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:42
+msgid "Supported *3D Tiles* features:"
+msgstr "Funktioner som stöds för *3D-tiles*"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:44
+msgid ""
+"QGIS currently has partial support for 3D Tiles 1.0 and partial support for "
+"3D Tiles 1.1."
+msgstr ""
+"QGIS har för närvarande delvis stöd för både 3D Tiles 1.0 och 3D Tiles 1.1."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:46
+msgid ""
+"For 3D Tiles 1.0, the tile format Batched 3D Model (``b3dm``) is supported. "
+"The tile formats Instanced 3D Model (``i3dm``), Point Cloud (``pnts``) and "
+"Composite (``cmpt``) are not supported yet."
+msgstr ""
+"För 3D Tiles 1.0 stöds rutformatet Batched 3D Model (``b3dm``). Formaten "
+"Instanced 3D Model (``i3dm``), Point Cloud (``pnts``) och Composite "
+"(``cmpt``) stöds ännu inte."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:49
+msgid ""
+"For 3D Tiles 1.1, the ``3DTILES_content_gltf`` extension is supported, so "
+"tile contents may also be encoded as glTF 2.0 (text or binary). The "
+"``EXT_mesh_gpu_instancing`` extension is not supported yet."
+msgstr ""
+"För 3D Tiles 1.1 stöds tillägget ``3DTILES_content_gltf``, så rutornas "
+"innehåll kan även kodas som glTF 2.0 i text- eller binärformat. Tillägget "
+"``EXT_mesh_gpu_instancing`` stöds ännu inte."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:52
+msgid ""
+"Currently only explicit tiling is supported. Implicit tiling is not "
+"supported yet."
+msgstr ""
+"För närvarande stöds bara explicit rutindelning. Implicit rutindelning stöds"
+" ännu inte."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:54
+msgid "Currently only tilesets using EPSG:4978 are supported."
+msgstr "För närvarande stöds bara rutuppsättningar som använder EPSG:4978."
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:60
 msgid "3D Tiles Properties"
@@ -105,9 +172,17 @@ msgstr "|system| :ref:`Källa <3dtilessourcemenu>`"
 msgid "system"
 msgstr "system"
 
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:68
+msgid "|symbology| :ref:`Symbology <3dtilessymbologymenu>` ([1]_)"
+msgstr "|symbology| :ref:`Symbologi <3dtilessymbologymenu>` ([1]_)"
+
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:248
 msgid "symbology"
 msgstr "symbology"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:69
+msgid "|3d| :ref:`3D View <3dtiles3dviewmenu>` ([1]_)"
+msgstr "|3d| :ref:`3D-vy <3dtiles3dviewmenu>` ([1]_)"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:230
 msgid "3d"
@@ -121,6 +196,10 @@ msgstr "|rendering| :ref:`Rendering <3dtilesrenderingmenu>`"
 msgid "rendering"
 msgstr "rendering"
 
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:71
+msgid "|elevationscale| :ref:`Elevation <3dtileselevationmenu>` ([1]_)"
+msgstr "|elevationscale| :ref:`Höjd <3dtileselevationmenu>` ([1]_)"
+
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:236
 msgid "elevationscale"
 msgstr "elevationscale"
@@ -132,6 +211,11 @@ msgstr "|editMetadata| :ref:`Metadata <3dtilesmetadatamenu>`"
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:234
 msgid "editMetadata"
 msgstr "editMetadata"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:76
+msgid "Also available in the :ref:`Layer styling panel <layer_styling_panel>`"
+msgstr ""
+"Finns även i :ref:`lagerstilsgranskningspanelen <layer_styling_panel>`"
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:82
 msgid "Information Properties"
@@ -283,9 +367,52 @@ msgstr ""
 "renderingsprocessen långsammare. Olika enheter kan väljas för att skräddarsy"
 " inställningen efter dina specifika behov."
 
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:155
+msgid ""
+":guilabel:`Opacity`: Adjusts the visibility of the underlying layer on the "
+"map canvas using this tool. Use slider to tailor the visibility of your "
+"scene layer according to your preferences. Alternatively, specify the exact "
+"percentage of visibility through the menu next to the slider."
+msgstr ""
+":guilabel:`Opacity`: Justerar det underliggande lagrets synlighet på "
+"kartytan. Anpassa scenlagrets synlighet med skjutreglaget eller ange den "
+"exakta synligheten i procent i menyn bredvid reglaget."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:159
+msgid ""
+":guilabel:`Blending mode`: You can achieve special rendering effects with "
+"these tools that you may previously only know from graphics programs. The "
+"pixels of your overlaying and underlying layers are mixed through the "
+"settings described in :ref:`blend-modes`."
+msgstr ""
+":guilabel:`Blending mode`: Med dessa verktyg kan du åstadkomma särskilda "
+"renderingseffekter som du kanske känner igen från grafikprogram. Pixlarna i "
+"de överliggande och underliggande lagren blandas enligt inställningarna som "
+"beskrivs i :ref:`blend-modes`."
+
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:167
 msgid "3D View Properties"
 msgstr "egenskaper för 3D-vy"
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:169
+msgid ""
+":guilabel:`Maximum screen space error`: Determines the threshold for "
+"swapping terrain tiles with more detailed ones (and vice versa) - i.e. how "
+"soon the 3D view will use higher quality tiles. Lower numbers mean more "
+"details in the scene at the expenses of increased rendering complexity."
+msgstr ""
+":guilabel:`Maximum screen space error`: Anger tröskeln för när terrängrutor "
+"byts ut mot mer detaljerade rutor och omvänt, alltså hur snart 3D-vyn "
+"använder rutor med högre kvalitet. Lägre värden ger fler detaljer i scenen "
+"men gör återgivningen mer krävande."
+
+#: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:174
+msgid ""
+"|unchecked| :guilabel:`Show bounding boxes`: Shows 3D bounding boxes of the "
+"terrain tiles (useful for troubleshooting terrain issues)."
+msgstr ""
+"|unchecked| :guilabel:`Show bounding boxes`: Visar terrängrutornas "
+"omslutande 3D-lådor, vilket är användbart vid felsökning av terrängproblem."
 
 #: ../../docs/user_manual/working_with_3d_tiles/3d_tiles.rst:252
 msgid "unchecked"
