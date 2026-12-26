@@ -75,9 +75,69 @@ msgstr ""
 msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Preparing the Map Data"
 msgstr ":abbr:`★☆☆ (Grundläggande nivå)` Följ med: Förbereda kartdata"
 
+#: ../../docs/training_manual/forestry/results_map.rst:19
+msgid ""
+"Open the QGIS project from the parameters calculations lesson, "
+":file:`forest_inventory.qgs`. Keep at least the following layers:"
+msgstr ""
+"Öppna QGIS-projektet från lektionen om parameterberäkningar, "
+":file:`forest_inventory.qgs`. Behåll åtminstone följande lager:"
+
+#: ../../docs/training_manual/forestry/results_map.rst:22
+msgid "``forest_stands_2012_results``."
+msgstr "``forest_stands_2012_results``."
+
+#: ../../docs/training_manual/forestry/results_map.rst:23
+msgid "``basic_map``."
+msgstr "``basic_map``."
+
+#: ../../docs/training_manual/forestry/results_map.rst:24
+msgid "``rautjarvi_aerial``."
+msgstr "``rautjarvi_aerial``."
+
+#: ../../docs/training_manual/forestry/results_map.rst:25
+msgid ""
+"``lakes`` (if you don't have it, add it from the "
+":file:`exercise_data\\\\forestry\\\\` folder)."
+msgstr ""
+"``lakes`` (om du saknar lagret lägger du till det från mappen "
+":file:`exercise_data\\\\forestry\\\\`)."
+
+#: ../../docs/training_manual/forestry/results_map.rst:27
+msgid ""
+"You are going to present the average volumes of your forest stands in a map."
+" If you open the :guilabel:`Attribute table` for the "
+"``forest_stands_2012_results`` layer, you can see the ``NULL`` values for "
+"the stands without information. To be able to get also those stands into "
+"your symbology you should change the ``NULL`` values to, for example, "
+"``-999``, knowing that those negative numbers mean there is no data for "
+"those polygons."
+msgstr ""
+"Du ska visa skogsbeståndens medelvolymer på en karta. Om du öppnar "
+":guilabel:`Attribute table` för lagret ``forest_stands_2012_results`` ser du"
+" värdet ``NULL`` för bestånd som saknar information. För att även få med "
+"dessa bestånd i symboliseringen bör du ersätta ``NULL`` med exempelvis "
+"``-999``, där det negativa värdet betyder att data saknas för polygonen."
+
+#: ../../docs/training_manual/forestry/results_map.rst:34
+msgid "For the ``forest_stands_2012_results`` layer:"
+msgstr "För lagret ``forest_stands_2012_results``:"
+
 #: ../../docs/training_manual/forestry/results_map.rst:36
 msgid "Open the :guilabel:`Attribute table` and enable editing."
 msgstr "Öppna :guilabel:`Attribute table` och aktivera redigering."
+
+#: ../../docs/training_manual/forestry/results_map.rst:37
+msgid "Select the polygons with ``NULL`` values."
+msgstr "Markera polygonerna med värdet ``NULL``."
+
+#: ../../docs/training_manual/forestry/results_map.rst:38
+msgid ""
+"Use the calculator to update the values of the ``MEANVol`` field to ``-999``"
+" only for the selected features."
+msgstr ""
+"Använd fältkalkylatorn för att ändra värdet i fältet ``MEANVol`` till "
+"``-999`` enbart för de markerade objekten."
 
 #: ../../docs/training_manual/forestry/results_map.rst:40
 msgid "Disable editing and save the changes."
@@ -94,6 +154,14 @@ msgstr "Gå till fliken :guilabel:`Symbologi`."
 #: ../../docs/training_manual/forestry/results_map.rst:45
 msgid "Click on :menuselection:`Style --> Load Style...`."
 msgstr "Klicka på :menuselection:`Style --> Load Style...`."
+
+#: ../../docs/training_manual/forestry/results_map.rst:46
+msgid ""
+"Select the :file:`forest_stands_2012_results.qml` from the "
+":file:`exercise_data\\\\forestry\\\\results\\\\` folder."
+msgstr ""
+"Välj :file:`forest_stands_2012_results.qml` från mappen "
+":file:`exercise_data\\\\forestry\\\\results\\\\`."
 
 #: ../../docs/training_manual/forestry/results_map.rst:47
 msgid "Click :guilabel:`OK`."
@@ -112,6 +180,19 @@ msgstr ""
 msgid "The style you loaded:"
 msgstr "Den stil du laddat:"
 
+#: ../../docs/training_manual/forestry/results_map.rst:66
+msgid ""
+"is using the :guilabel:`Hard light` mode for the :guilabel:`Layer blending "
+"mode`. Note that the different modes apply different filters combining the "
+"underlying and overlying layers, in this case the hillshade raster and your "
+"forest stands are used. You can read about these modes in the :ref:`User "
+"Guide <blend-modes>`."
+msgstr ""
+"använder läget :guilabel:`Hard light` för :guilabel:`Layer blending mode`. "
+"Observera att de olika lägena använder olika filter för att blanda "
+"underliggande och överliggande lager. Här används reliefskuggningsrastret "
+"och dina skogsbestånd. Läs mer om lägena i :ref:`User Guide <blend-modes>`."
+
 #: ../../docs/training_manual/forestry/results_map.rst:71
 msgid ""
 "Try with different modes and see the differences in your map. Then choose "
@@ -127,6 +208,18 @@ msgid ""
 msgstr ""
 ":abbr:`★☆☆ (Grundläggande nivå)` Prova själv: Använda en layoutmall för att "
 "skapa ett kartresultat"
+
+#: ../../docs/training_manual/forestry/results_map.rst:78
+msgid ""
+"Use a template prepared in advanced to present the results. The template "
+":file:`forest_map.qpt` is located in the "
+":file:`exercise_data\\\\forestry\\\\results\\\\` folder. Load it using the "
+":menuselection:`Project --> Layout Manager...` dialog."
+msgstr ""
+"Använd en färdig mall för att presentera resultaten. Mallen "
+":file:`forest_map.qpt` finns i katalogen "
+":file:`exercise_data\\\\forestry\\\\results\\\\`. Läs in den via dialogrutan"
+" :menuselection:`Project --> Layout Manager...`."
 
 #: ../../docs/training_manual/forestry/results_map.rst:85
 msgid ""
