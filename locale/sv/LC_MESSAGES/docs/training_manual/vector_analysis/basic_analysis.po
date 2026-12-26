@@ -5,9 +5,9 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -228,6 +228,14 @@ msgstr "Ladda dem, och även :file:`landuse.sqlite`."
 msgid "Zoom to the layer extent to see |majorUrbanName|, South Africa"
 msgstr "Zooma till lagrets omfattning för att se |majorUrbanName|, Sydafrika"
 
+#: ../../docs/training_manual/vector_analysis/basic_analysis.rst:91
+msgid ""
+"Before proceeding we will filter the ``roads`` layer, in order to have only "
+"some specific road types to work with."
+msgstr ""
+"Innan vi fortsätter filtrerar vi lagret ``roads`` så att vi bara har vissa "
+"vägtyper att arbeta med."
+
 #: ../../docs/training_manual/vector_analysis/basic_analysis.rst:94
 msgid ""
 "Some roads in OSM datasets are listed as ``unclassified``, ``tracks``, "
@@ -273,6 +281,16 @@ msgid ""
 msgstr ""
 "``IS NOT NULL`` kombinerat med operatorn ``AND`` utesluter vägar som saknar "
 "värde i fältet ``highway``."
+
+#: ../../docs/training_manual/vector_analysis/basic_analysis.rst:113
+msgid ""
+"Note the |indicatorFilter| icon next to the ``roads`` layer. It helps you "
+"remember that this layer has a filter activated, so some features may not be"
+" available in the project."
+msgstr ""
+"Lägg märke till ikonen |indicatorFilter| bredvid lagret ``roads``. Den "
+"påminner dig om att lagret har ett aktivt filter och att vissa objekt därför"
+" kanske inte är tillgängliga i projektet."
 
 #: ../../docs/training_manual/vector_analysis/basic_analysis.rst:486
 msgid "indicatorFilter"
@@ -321,6 +339,10 @@ msgid ""
 msgstr ""
 "I det här exemplet använder vi *WGS 84 / UTM-zon 34S* CRS, men du bör "
 "använda en UTM CRS som är mer lämplig för din region."
+
+#: ../../docs/training_manual/vector_analysis/basic_analysis.rst:143
+msgid "Right click the ``roads`` layer in the :guilabel:`Layers` panel"
+msgstr "Högerklicka på lagret ``roads`` i panelen :guilabel:`Layers`"
 
 #: ../../docs/training_manual/vector_analysis/basic_analysis.rst:145
 msgid "Click :guilabel:`Export --> Save Features As...`"
@@ -547,6 +569,18 @@ msgstr ""
 "Lägg märke till att det finns distinkta områden inom din buffert, som "
 "motsvarar varje enskild väg. För att bli av med detta problem:"
 
+#: ../../docs/training_manual/vector_analysis/basic_analysis.rst:246
+msgid ""
+"Uncheck the ``roads_buffer_50m`` layer and re-create the buffer with "
+":guilabel:`Dissolve results` enabled."
+msgstr ""
+"Avmarkera lagret ``roads_buffer_50m`` och skapa bufferten på nytt med "
+":guilabel:`Dissolve results` aktiverat."
+
+#: ../../docs/training_manual/vector_analysis/basic_analysis.rst:252
+msgid "Save the output as ``roads_buffer_50m_dissolved``"
+msgstr "Spara resultatet som ``roads_buffer_50m_dissolved``"
+
 #: ../../docs/training_manual/vector_analysis/basic_analysis.rst:253
 msgid "Click :guilabel:`Run` and close the :guilabel:`Buffer` dialog"
 msgstr "Klicka på :guilabel:`Run` och stäng dialogrutan :guilabel:`Buffer`"
@@ -599,9 +633,35 @@ msgstr "Svar"
 msgid "Your buffer dialog should look like this:"
 msgstr "Din buffertdialog bör se ut så här:"
 
+#: ../../docs/training_manual/vector_analysis/basic_analysis.rst:288
+msgid "The :guilabel:`Buffer distance` is ``1`` kilometer."
+msgstr ":guilabel:`Buffer distance` är ``1`` kilometer."
+
+#: ../../docs/training_manual/vector_analysis/basic_analysis.rst:290
+msgid ""
+"The :guilabel:`Segments to approximate` value is set to ``20``. This is "
+"optional, but it's recommended, because it makes the output buffers look "
+"smoother. Compare this:"
+msgstr ""
+"Värdet för :guilabel:`Segments to approximate` är ``20``. Det är valfritt, "
+"men rekommenderas eftersom buffertarna då får jämnare kanter. Jämför med "
+"detta:"
+
 #: ../../docs/training_manual/vector_analysis/basic_analysis.rst:297
 msgid "To this:"
 msgstr "Till det här:"
+
+#: ../../docs/training_manual/vector_analysis/basic_analysis.rst:302
+msgid ""
+"The first image shows the buffer with the :guilabel:`Segments to "
+"approximate` value set to ``5`` and the second shows the value set to "
+"``20``. In our example, the difference is subtle, but you can see that the "
+"buffer's edges are smoother with the higher value."
+msgstr ""
+"Den första bilden visar bufferten med :guilabel:`Segments to approximate` "
+"satt till ``5`` och den andra med värdet ``20``. Skillnaden är liten i vårt "
+"exempel, men du kan se att buffertens kanter blir jämnare med det högre "
+"värdet."
 
 #: ../../docs/training_manual/vector_analysis/basic_analysis.rst:308
 msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Overlapping Areas"
@@ -693,6 +753,14 @@ msgstr ""
 msgid "Click :guilabel:`Run` and close the dialog"
 msgstr "Klicka på :guilabel:`Run` och stäng dialogrutan"
 
+#: ../../docs/training_manual/vector_analysis/basic_analysis.rst:366
+msgid ""
+"You will probably find that not much seems to have changed. If so, move the "
+"``well_located_houses`` layer to the top of the layers list, then zoom in."
+msgstr ""
+"Du märker förmodligen inte så stor skillnad. Flytta då lagret "
+"``well_located_houses`` till överst i lagerlistan och zooma in."
+
 #: ../../docs/training_manual/vector_analysis/basic_analysis.rst:373
 msgid ""
 "The red buildings are those which match our criteria, while the buildings in"
@@ -724,6 +792,25 @@ msgstr ""
 "Vi har nu ett lager som visar oss alla byggnader inom 1 km från en skola och"
 " inom 50 m från en väg. Vi måste nu minska urvalet så att det bara visar "
 "byggnader som ligger inom 500 m från en restaurang."
+
+#: ../../docs/training_manual/vector_analysis/basic_analysis.rst:387
+msgid ""
+"Using the processes described above, create a new layer called "
+"``houses_restaurants_500m`` which further filters your "
+"``well_located_houses`` layer to show only those which are within 500m of a "
+"restaurant."
+msgstr ""
+"Skapa med metoderna ovan ett nytt lager med namnet "
+"``houses_restaurants_500m`` som filtrerar lagret ``well_located_houses`` "
+"ytterligare så att bara hus inom 500 m från en restaurang visas."
+
+#: ../../docs/training_manual/vector_analysis/basic_analysis.rst:395
+msgid ""
+"To create the new ``houses_restaurants_500m`` layer, we go through a two "
+"step process:"
+msgstr ""
+"För att skapa det nya lagret ``houses_restaurants_500m`` gör vi det i två "
+"steg."
 
 #: ../../docs/training_manual/vector_analysis/basic_analysis.rst:398
 msgid ""
@@ -758,6 +845,16 @@ msgid ""
 msgstr ""
 "För att se vilka byggnader som är av rätt storlek (mer än 100 kvadratmeter) "
 "måste vi beräkna deras storlek."
+
+#: ../../docs/training_manual/vector_analysis/basic_analysis.rst:424
+msgid ""
+"Select the ``houses_restaurants_500m`` layer and open the *Field Calculator*"
+" by clicking on the |calculateField| :sup:`Open Field Calculator` button in "
+"the main toolbar or in the attribute table window"
+msgstr ""
+"Markera lagret ``houses_restaurants_500m`` och öppna *Fältkalkylatorn* genom"
+" att klicka på knappen |calculateField| :sup:`Open Field Calculator` i "
+"huvudverktygsfältet eller i attributtabellens fönster"
 
 #: ../../docs/training_manual/vector_analysis/basic_analysis.rst:484
 msgid "calculateField"
