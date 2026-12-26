@@ -74,6 +74,14 @@ msgstr ""
 msgid "In the :guilabel:`Layers` panel, enable these layers:"
 msgstr "Aktivera dessa lager i panelen :guilabel:`Layers`:"
 
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:18
+msgid "``hillshade``,"
+msgstr "``hillshade``,"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:19
+msgid "``solution`` (or ``buildings_over_100``)"
+msgstr "``solution`` (eller ``buildings_over_100``)"
+
 #: ../../docs/training_manual/complete_analysis/analysis_combination.rst:21
 msgid ""
 "In addition to these layers, which should already be loaded in the map from "
@@ -92,6 +100,18 @@ msgstr ""
 "Om du saknar några lager bör du hitta dem i "
 ":file:`exercise_data/residential_development/`"
 
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:26
+msgid ""
+"Use the :guilabel:`Intersection` tool (:menuselection:`Vector --> "
+"Geoprocessing Tools`) to create a new vector layer called "
+":file:`new_solution.shp` which contains only those buildings which intersect"
+" the ``suitable_terrain`` layer."
+msgstr ""
+"Använd verktyget :guilabel:`Intersection` (:menuselection:`Vector --> "
+"Geoprocessing Tools`) för att skapa ett nytt vektorlager med namnet "
+":file:`new_solution.shp` som bara innehåller de byggnader som skär lagret "
+"``suitable_terrain``."
+
 #: ../../docs/training_manual/complete_analysis/analysis_combination.rst:30
 msgid ""
 "You should now have a layer showing certain buildings as your solution, for "
@@ -104,10 +124,38 @@ msgstr ""
 msgid ":abbr:`★★☆ (Moderate level)` Try Yourself: Inspecting the Results"
 msgstr ":abbr:`★★★☆ (Måttlig nivå)` Prova själv: Inspektera resultaten"
 
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:40
+msgid ""
+"Look at each of the buildings in your ``new_solution`` layer. Compare them "
+"with the ``suitable_terrain`` layer by changing the symbology for the "
+"``new_solution`` layer so that it has outlines only. What do you notice "
+"about some of the buildings? Are they all suitable just because they "
+"intersect with the ``suitable_terrain`` layer? Why or why not? Which ones "
+"would you deem to be unsuitable?"
+msgstr ""
+"Titta på varje byggnad i lagret ``new_solution``. Jämför dem med lagret "
+"``suitable_terrain`` genom att ändra symbologin för ``new_solution`` så att "
+"bara konturerna visas. Vad lägger du märke till hos vissa byggnader? Är alla"
+" lämpliga bara för att de skär lagret ``suitable_terrain``? Varför eller "
+"varför inte? Vilka skulle du bedöma som olämpliga?"
+
 #: ../../docs/training_manual/complete_analysis/analysis_combination.rst:47
 #: ../../docs/training_manual/complete_analysis/analysis_combination.rst:68
 msgid "Answer"
 msgstr "Svar"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:50
+msgid ""
+"You may notice that some of the buildings in your ``new_solution`` layer "
+"have been \"sliced\" by the :guilabel:`Intersection` tool. This shows that "
+"only part of the building - and therefore only part of the property - lies "
+"on suitable terrain. We can therefore sensibly eliminate those buildings "
+"from our dataset."
+msgstr ""
+"Du kanske märker att vissa byggnader i lagret ``new_solution`` har ”skivats”"
+" av verktyget :guilabel:`Intersection`. Det visar att bara en del av "
+"byggnaden, och därmed av fastigheten, ligger på lämplig mark. Vi kan därför "
+"utesluta dessa byggnader ur datamängden."
 
 #: ../../docs/training_manual/complete_analysis/analysis_combination.rst:58
 msgid ":abbr:`★★☆ (Moderate level)` Try Yourself: Refining the Analysis"
@@ -120,6 +168,18 @@ msgid ""
 msgstr ""
 "Av resultaten framgår att vissa byggnader som ingick inte var riktigt "
 "lämpliga, så vi kan nu förfina analysen."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:63
+msgid ""
+"We want to ensure that our analysis returns only those buildings which fall "
+"entirely within the ``suitable_terrain`` layer. How would you achieve this? "
+"Use one or more Vector Analysis tools and remember that our buildings are "
+"all over 100m squared in size."
+msgstr ""
+"Vi vill säkerställa att analysen bara ger de byggnader som helt ligger inom "
+"lagret ``suitable_terrain``. Hur skulle du göra det? Använd ett eller flera "
+"vektoranalysverktyg och kom ihåg att alla våra byggnader är större än 100 "
+"kvadratmeter."
 
 #: ../../docs/training_manual/complete_analysis/analysis_combination.rst:71
 msgid "At the moment, your analysis should look something like this:"
@@ -140,6 +200,18 @@ msgstr ""
 "mitten om man subtraherar 100 meter från dess storlek (från alla "
 "riktningar)."
 
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:88
+msgid ""
+"Therefore, you can run an *interior buffer* of 100 meters on your existing "
+"``suitable_terrain`` vector layer. In the output of the buffer function, "
+"whatever remains of the original layer will represent areas where there is "
+"suitable terrain for 100 meters beyond."
+msgstr ""
+"Du kan därför skapa en *inåtriktad buffert* på 100 meter för ditt befintliga"
+" vektorlager ``suitable_terrain``. Det som återstår av ursprungslagret i "
+"buffertfunktionens utdata motsvarar områden där lämplig mark sträcker sig "
+"minst 100 meter åt alla håll."
+
 #: ../../docs/training_manual/complete_analysis/analysis_combination.rst:93
 msgid "To demonstrate:"
 msgstr "För att demonstrera:"
@@ -156,6 +228,16 @@ msgstr ""
 msgid "Set it up like this:"
 msgstr "Ställ upp det så här:"
 
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:102
+msgid ""
+"Use the ``suitable_terrain`` layer with ``10`` segments and a buffer "
+"distance of ``-100``. (The distance is automatically in meters because your "
+"map is using a projected CRS.)"
+msgstr ""
+"Använd lagret ``suitable_terrain`` med ``10`` segment och ett buffertavstånd"
+" på ``-100``. Avståndet anges automatiskt i meter eftersom kartan använder "
+"ett projicerat koordinatreferenssystem."
+
 #: ../../docs/training_manual/complete_analysis/analysis_combination.rst:105
 msgid ""
 "Save the output in :file:`exercise_data/residential_development/` as "
@@ -163,6 +245,14 @@ msgid ""
 msgstr ""
 "Spara utdata i :file:`exercise_data/residential_development/` som "
 ":file:`suitable_terrain_continuous100m.shp`."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:107
+msgid ""
+"If necessary, move the new layer above your original ``suitable_terrain`` "
+"layer."
+msgstr ""
+"Flytta vid behov det nya lagret ovanför ursprungslagret "
+"``suitable_terrain``."
 
 #: ../../docs/training_manual/complete_analysis/analysis_combination.rst:110
 msgid "Your results will look like something like this:"
@@ -180,9 +270,28 @@ msgstr ""
 msgid "Set up like this:"
 msgstr "Ställ upp så här:"
 
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:122
+msgid ""
+"Select features in ``new_solution`` that intersect features in "
+"``suitable_terrain_continuous100m.shp``."
+msgstr ""
+"Välj objekten i ``new_solution`` som skär objekt i "
+"``suitable_terrain_continuous100m.shp``."
+
 #: ../../docs/training_manual/complete_analysis/analysis_combination.rst:125
 msgid "This is the result:"
 msgstr "Resultat tar färg från:"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:130
+msgid ""
+"The yellow buildings are selected. Although some of the buildings fall "
+"partly outside the new ``suitable_terrain_continuous100m`` layer, they lie "
+"well within the original ``suitable_terrain`` layer and therefore meet all "
+"of our requirements."
+msgstr ""
+"De gula byggnaderna är valda. Även om vissa byggnader delvis ligger utanför "
+"det nya lagret ``suitable_terrain_continuous100m`` ligger de väl inom "
+"ursprungslagret ``suitable_terrain`` och uppfyller därför alla våra krav."
 
 #: ../../docs/training_manual/complete_analysis/analysis_combination.rst:135
 msgid ""
