@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -36,23 +37,23 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:24
 msgid "Accessing the Table Of Contents (TOC)"
-msgstr "Tillgång till innehållsförteckningen (TOC)"
+msgstr "Åtkomst till lagerlistan (TOC)"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:26
 msgid ""
 "The code snippets on this page need the following imports if you're outside "
 "the pyqgis console:"
 msgstr ""
-"Kodsnuttarna på den här sidan behöver följande import om du befinner dig "
-"utanför pyqgis-konsolen:"
+"Kodexemplen på den här sidan kräver följande importer om du kör dem utanför "
+"PyQGIS-konsolen:"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:41
 msgid ""
 "You can use different classes to access all the loaded layers in the TOC and"
 " use them to retrieve information:"
 msgstr ""
-"Du kan använda olika klasser för att komma åt alla laddade lager i TOC och "
-"använda dem för att hämta information:"
+"Du kan använda olika klasser för att komma åt alla inlästa lager i "
+"lagerlistan (TOC) och hämta information om dem:"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:44
 msgid ":class:`QgsProject <qgis.core.QgsProject>`"
@@ -72,15 +73,15 @@ msgid ""
 "information about the TOC and all the layers loaded."
 msgstr ""
 "Du kan använda :class:`QgsProject <qgis.core.QgsProject>` för att hämta "
-"information om TOC och alla lager som laddats."
+"information om lagerlistan och alla inlästa lager."
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:53
 msgid ""
 "You have to create an ``instance`` of :class:`QgsProject "
 "<qgis.core.QgsProject>` and use its methods to get the loaded layers."
 msgstr ""
-"Du måste skapa en ``instans`` av :class:`QgsProject <qgis.core.QgsProject>` "
-"och använda dess metoder för att hämta de laddade lagren."
+"Du måste skapa en instans av :class:`QgsProject <qgis.core.QgsProject>` och "
+"använda dess metoder för att hämta de inlästa lagren."
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:56
 msgid ""
@@ -88,15 +89,15 @@ msgid ""
 "will return a dictionary of the loaded layers:"
 msgstr ""
 "Huvudmetoden är :meth:`mapLayers() <qgis.core.QgsProject.mapLayers>`. Den "
-"returnerar en ordbok med de laddade lagren:"
+"returnerar en uppslagsordbok med de inlästa lagren:"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:69
 msgid ""
 "The dictionary ``keys`` are the unique layer ids while the ``values`` are "
 "the related objects."
 msgstr ""
-"Ordbokens \"nycklar\" är de unika lager-ID:n medan \"värdena\" är de "
-"relaterade objekten."
+"Uppslagsordbokens nycklar (``keys``) är de unika lager-ID:na och dess värden"
+" (``values``) är motsvarande objekt."
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:72
 msgid ""
@@ -105,7 +106,7 @@ msgstr "Det är nu enkelt att få fram all annan information om lagren:"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:90
 msgid "You can also query the TOC using the name of the layer:"
-msgstr "Du kan också söka i TOC med hjälp av lagrets namn:"
+msgstr "Du kan också söka i lagerlistan med hjälp av lagrets namn:"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:96
 msgid ""
@@ -139,7 +140,7 @@ msgid ""
 "part-2/>`_ `Part 3 <https://www.lutraconsulting.co.uk/blogs/qgis-layer-tree-"
 "api-part-3/>`_"
 msgstr ""
-"för mer information kan du läsa dessa blogginlägg av Martin Dobias: `Del 1 "
+"Mer information finns i Martin Dobias blogginlägg `Del 1 "
 "<https://www.lutraconsulting.co.uk/blogs/qgis-layer-tree-api-part-1/>`_ `Del"
 " 2 <https://www.lutraconsulting.co.uk/blogs/qgis-layer-tree-api-part-2/>`_ "
 "`Del 3 <https://www.lutraconsulting.co.uk/blogs/qgis-layer-tree-api-"
@@ -157,15 +158,15 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:120
 msgid "``root`` is a group node and has *children*:"
-msgstr "``root`` är en gruppnod och har *barn*:"
+msgstr "``root`` är en gruppnod med *barnnoder*:"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:126
 msgid ""
 "A list of direct children is returned. Sub group children should be accessed"
 " from their own direct parent."
 msgstr ""
-"En lista över direkta barn returneras. Undergruppsbarn bör nås från sin egen"
-" direkta förälder."
+"En lista över de direkta barnnoderna returneras. Barnnoder i undergrupper "
+"ska hämtas från respektive överordnad nod."
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:129
 msgid "We can retrieve one of the children:"
@@ -201,7 +202,7 @@ msgid ""
 "<qgis.core.QgsLayerTreeGroup.addLayer>` or :meth:`insertLayer() "
 "<qgis.core.QgsLayerTreeGroup.insertLayer>` functions:"
 msgstr ""
-"**Explicit tillägg** med hjälp av funktionerna :meth:`addLayer() "
+"**Explicit tillägg** med funktionerna :meth:`addLayer() "
 "<qgis.core.QgsLayerTreeGroup.addLayer>` eller :meth:`insertLayer() "
 "<qgis.core.QgsLayerTreeGroup.insertLayer>`:"
 
@@ -210,8 +211,8 @@ msgid ""
 "**Implicit addition**: since the project's layer tree is connected to the "
 "layer registry it is enough to add a layer to the map layer registry:"
 msgstr ""
-"**Implicit tillägg**: eftersom projektets lagerträd är kopplat till "
-"lagerregistret räcker det med att lägga till ett lager i kartlagerregistret:"
+"**Implicit tillägg**. Eftersom projektets lagerträd är kopplat till "
+"lagerregistret räcker det att lägga till ett lager i kartlagerregistret:"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:192
 msgid ""
@@ -229,22 +230,22 @@ msgid ""
 "former will add a group to the end of the TOC while for the latter you can "
 "add another group within an existing one:"
 msgstr ""
-"Grupper kan läggas till med metoden :meth:`addGroup() "
-"<qgis.core.QgsLayerTreeGroup.addGroup>`. I exemplet nedan kommer den förra "
-"att lägga till en grupp i slutet av TOC medan du för den senare kan lägga "
-"till en annan grupp inom en befintlig:"
+"Du kan lägga till grupper med metoden :meth:`addGroup() "
+"<qgis.core.QgsLayerTreeGroup.addGroup>`. I exemplet nedan lägger den förra "
+"metoden till en grupp sist i lagerlistan, medan den senare låter dig lägga "
+"till en grupp i en befintlig grupp:"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:219
 msgid "To moving nodes and groups there are many useful methods."
-msgstr "För att flytta noder och grupper finns det många användbara metoder."
+msgstr "Det finns många användbara metoder för att flytta noder och grupper."
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:221
 msgid "Moving an existing node is done in three steps:"
-msgstr "Att flytta en befintlig nod görs i tre steg:"
+msgstr "Du flyttar en befintlig nod i tre steg:"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:223
 msgid "cloning the existing node"
-msgstr "kloning av den befintliga noden"
+msgstr "klona den befintliga noden"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:224
 msgid "moving the cloned node to the desired position"
@@ -252,19 +253,17 @@ msgstr "flytta den klonade noden till önskad position"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:225
 msgid "deleting the original node"
-msgstr "radera den ursprungliga noden"
+msgstr "ta bort den ursprungliga noden"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:236
 msgid ""
 "It is a little bit more *complicated* to move a layer around in the legend:"
-msgstr ""
-"Det är lite mer *komplicerat* att flytta runt ett lager i förklaringen:"
+msgstr "Det är lite mer *komplicerat* att flytta ett lager i lagerlistan:"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:253
 msgid "or moving it to an existing group:"
-msgstr "eller flytta den till en befintlig grupp:"
+msgstr "eller flytta det till en befintlig grupp:"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:273
 msgid "Some other methods that can be used to modify the groups and layers:"
-msgstr ""
-"Några andra metoder som kan användas för att modifiera grupper och lager:"
+msgstr "Några andra metoder för att ändra grupper och lager:"
