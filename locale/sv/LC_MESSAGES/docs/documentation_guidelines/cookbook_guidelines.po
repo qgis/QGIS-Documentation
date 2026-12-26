@@ -82,7 +82,7 @@ msgstr ""
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:33
 msgid "Doctest sphinx directives"
-msgstr "Doctest sfinx direktiv"
+msgstr "Sphinx-direktiv för doctest"
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:35
 msgid ""
@@ -103,8 +103,8 @@ msgid ""
 "After you wrote the example code, you should add some *assertion* that will "
 "evaluate the code and that will be run automatically."
 msgstr ""
-"När du har skrivit exempelkoden bör du lägga till någon *assertion* som "
-"utvärderar koden och som körs automatiskt."
+"När du har skrivit exempelkoden bör du lägga till en eller flera "
+"*kontroller* som utvärderar koden och körs automatiskt."
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:54
 msgid ""
@@ -113,10 +113,9 @@ msgid ""
 "syntax or the ``crs.isValid()`` returns ``False``, this code snippet will "
 "fail during testing."
 msgstr ""
-"I exemplet ovan skapar du en crs och med ``assert crs.isValid()`` **testar**"
-" du om den är giltig. Om koden har en felaktig python-syntax eller om "
-"``crs.isValid()`` returnerar ``False``, kommer detta kodavsnitt att "
-"misslyckas under testningen."
+"I exemplet ovan skapar du ett koordinatreferenssystem och **testar** med "
+"``assert crs.isValid()`` om det är giltigt. Om koden har felaktig Python-"
+"syntax eller om ``crs.isValid()`` returnerar ``False`` misslyckas testet."
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:58
 msgid ""
@@ -126,11 +125,11 @@ msgid ""
 "to a ``.. testsetup::`` directive (hidden in the HTML pages). The ``.. "
 "testsetup::`` needs to be placed before the ``.. testcode::``::"
 msgstr ""
-"För att kunna köra testerna på kodavsnitten måste du importera alla klasser "
-"och deklarera alla variabler som används i kodavsnitten. Du kan inkludera "
-"dessa i själva kodavsnittet (synligt på HTML-sidorna) eller lägga till dem i"
-" ett ``...testsetup::``-direktiv (dolt på HTML-sidorna). ``... testsetup::``"
-" måste placeras före ``... testcode::``::"
+"För att kunna köra testerna måste du importera alla klasser och deklarera "
+"alla variabler som används i kodavsnitten. Du kan göra det i själva "
+"kodavsnittet, där det syns på HTML-sidorna, eller i ett ``.. "
+"testsetup::``-direktiv som är dolt på HTML-sidorna. Placera ``.. "
+"testsetup::`` före ``.. testcode::``::"
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:73
 msgid ""
@@ -139,10 +138,10 @@ msgid ""
 " ``print()`` method, then add the expected results within a ``.. "
 "testoutput::`` directive to compare the expected output::"
 msgstr ""
-"Om kodavsnittet inte skapar objekt (och du därför inte kan använda något som"
-" ``assert object.isValid()``) kan du testa koden med hjälp av "
-"``print()``-metoden och sedan lägga till de förväntade resultaten i ett ``.."
-" testoutput::``-direktiv för att jämföra den förväntade utmatningen::"
+"Om kodavsnittet inte skapar objekt och du därför inte kan använda något som "
+"``assert object.isValid()`` kan du testa koden med ``print()``. Lägg sedan "
+"till de förväntade resultaten i ett ``.. testoutput::``-direktiv för att "
+"jämföra utdata::"
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:88
 msgid ""
@@ -196,8 +195,8 @@ msgstr ""
 msgid ""
 "The ``doctest`` will pick each group snippets and run them independently."
 msgstr ""
-"``doctest`` kommer att välja varje grupp utdrag och köra dem oberoende av "
-"varandra."
+"``doctest`` väljer kodavsnitten i varje grupp och kör grupperna oberoende av"
+" varandra."
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:124
 msgid ""
@@ -205,10 +204,9 @@ msgid ""
 "similar to <chapter>_<subchapter>, for example: crs_intro, crs_fromwkt. In "
 "case of failures, this will help identifying where the failures occur."
 msgstr ""
-"Använd gruppnamn som är logiska i förhållande till det relaterade "
-"innehållet. Använd något som liknar <chapter>_<subchapter>, till exempel: "
-"crs_intro, crs_fromwkt. I händelse av fel hjälper detta till att identifiera"
-" var felen inträffar."
+"Välj gruppnamn som passar innehållet. Använd till exempel ett namn enligt "
+"mönstret <chapter>_<subchapter>, som crs_intro eller crs_fromwkt. Då blir "
+"det lättare att hitta var ett fel uppstår."
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:129
 msgid ""
@@ -224,7 +222,7 @@ msgstr ""
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:138
 msgid "How to test snippets on your local machine"
-msgstr "Så här testar du snippets på din lokala maskin"
+msgstr "Så här testar du kodavsnitt på din egen dator"
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:140
 msgid "Instructions are valid for Linux system."
@@ -243,7 +241,7 @@ msgid ""
 "Use your system *QGIS* installation with *Sphinx* from a Python virtual "
 "environment::"
 msgstr ""
-"Använd din system *QGIS*-installation med *Sphinx* från en virtuell Python-"
+"Använd systemets *QGIS*-installation med *Sphinx* från en virtuell Python-"
 "miljö::"
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:150
@@ -269,7 +267,7 @@ msgstr "Använd den sedan för att köra målet ``doctest``::"
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:171
 msgid "Run target ``doctest`` inside the official *QGIS* docker image::"
 msgstr ""
-"Kör målet ``doctest`` inuti den officiella *QGIS* dockeravbildningen::"
+"Kör målet ``doctest`` i den officiella *QGIS*-avbildningen för Docker::"
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:175
 msgid ""
