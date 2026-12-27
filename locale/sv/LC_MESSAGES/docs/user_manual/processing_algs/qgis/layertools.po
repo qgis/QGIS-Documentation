@@ -37,7 +37,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:2
 msgid "Layer tools"
-msgstr "Verktyg för lager"
+msgstr "Lagerverktyg"
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:14
 msgid "Export layer(s) information"
@@ -48,8 +48,8 @@ msgid ""
 "Creates a polygon layer with features corresponding to the extent of "
 "selected layer(s)."
 msgstr ""
-"Skapar ett polygonlager med egenskaper som motsvarar omfattningen av det/de "
-"valda lagret/lagren."
+"Skapar ett polygonlager med geoobjekt som motsvarar de valda lagrens "
+"utbredning."
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:18
 msgid ""
@@ -57,9 +57,9 @@ msgid ""
 "filter, abstract and attribution) are attached as attributes to each "
 "feature."
 msgstr ""
-"Ytterligare skiktdetaljer (CRS, leverantörsnamn, filsökväg, lagernamn, "
-"subsetfilter, abstract och attribution) bifogas som attribut till varje "
-"funktion."
+"Ytterligare lageruppgifter (CRS, leverantörsnamn, filsökväg, lagernamn, "
+"delmängdsfilter, sammanfattning och källangivelse) läggs till som attribut "
+"för varje geoobjekt."
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:22
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:85
@@ -119,12 +119,12 @@ msgstr "[lager] [lista]"
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:36
 msgid "Input layers to get information on."
-msgstr "Inmatningslager för att få information om."
+msgstr "Indatalager som information ska hämtas från."
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:37
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:60
 msgid "**Output**"
-msgstr "**Utmatning**"
+msgstr "**Utdata**"
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:38
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:61
@@ -165,7 +165,7 @@ msgstr "Spara till fil…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:5
 msgid "Save to Geopackage…"
-msgstr "Spara till Geopackage…"
+msgstr "Spara till GeoPackage…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid "Save to Database Table…"
@@ -186,8 +186,8 @@ msgid ""
 "Polygon vector layer showing extent of input layers and associated "
 "information in attributes."
 msgstr ""
-"Polygonvektorskikt som visar utbredningen av ingående lager och tillhörande "
-"information i attribut."
+"Polygonvektorlager som visar indatalagrens utbredning och tillhörande "
+"information i attributen."
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:67
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:155
@@ -206,9 +206,9 @@ msgid ""
 "and values. See :ref:`processing_console` for details on how to run "
 "processing algorithms from the Python console."
 msgstr ""
-"*Algoritm-id* visas när du håller muspekaren över algoritmen i verktygslådan"
-" Processing Toolbox. I *parameter dictionary* finns parameternamn och "
-"värden. Se :ref:`processing_console` för information om hur du kör "
+"*Algoritm-ID:t* visas när du håller muspekaren över algoritmen i "
+"verktygslådan för bearbetning. *Parameterordboken* innehåller parameternamn "
+"och värden. Se :ref:`processing_console` för information om hur du kör "
 "bearbetningsalgoritmer från Python-konsolen."
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:79
@@ -221,9 +221,9 @@ msgid ""
 "document or optionally appends them to an existing spreadsheet as additional"
 " sheets."
 msgstr ""
-"Exporterar attributen för ett urval av vektorlager till ett "
-"kalkylbladsdokument eller lägger till dem i ett befintligt kalkylblad som "
-"ytterligare ark."
+"Exporterar attributen från ett urval av vektorlager till ett "
+"kalkylbladsdokument eller lägger vid behov till dem som nya blad i ett "
+"befintligt kalkylblad."
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:98
 msgid "[vector: any] [list]"
@@ -234,8 +234,8 @@ msgid ""
 "Input vector layers. The output spreadsheet will consist of a sheet, for "
 "each layer, that contains the attributes of this layer."
 msgstr ""
-"Vektorlager för inmatning. Utdatakalkylbladet kommer att bestå av ett ark "
-"för varje lager som innehåller attributen för detta lager."
+"Vektorlager som indata. Det resulterande kalkylbladet innehåller ett blad "
+"per lager med lagrets attribut."
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:101
 msgid "**Use field aliases as column headings**"
@@ -262,7 +262,7 @@ msgstr "Använd fältaliasen från attributtabellen för kalkylbladet."
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:107
 msgid "**Export formatted values instead of raw values**"
-msgstr "**Exportera formaterade värden istället för råa värden**"
+msgstr "**Exportera formaterade värden i stället för råvärden**"
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:108
 msgid "``FORMATTED_VALUES``"
@@ -274,11 +274,11 @@ msgid ""
 ":ref:`value map or value relation <edit_widgets>`) to the spreadsheet."
 msgstr ""
 "Om ``True`` exporteras de formaterade, läsbara värdena (t.ex. från en "
-":ref:`värdemapp eller värderelation <edit_widgets>`) till kalkylbladet."
+":ref:`värdekarta eller värderelation <edit_widgets>`) till kalkylbladet."
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:114
 msgid "**Overwrite existing spreadsheet**"
-msgstr "**Overwrite existing spreadsheet** (Skriv över befintligt kalkylblad)"
+msgstr "**Skriv över befintligt kalkylblad**"
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:115
 msgid "``OVERWRITE``"
@@ -302,7 +302,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:122
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:145
 msgid "**Destination spreadsheet**"
-msgstr "**Kalkylblad för destination**"
+msgstr "**Målkalkylblad**"
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:124
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:147
@@ -318,7 +318,7 @@ msgid ""
 "Output spreadsheet with a sheet for every layer. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Utmatningskalkylblad med ett ark för varje lager. :ref:`En av "
+"Kalkylblad med ett blad för varje lager som utdata. :ref:`Ett av "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
@@ -331,7 +331,7 @@ msgstr "Kalkylblad med ett blad för varje lager."
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:149
 msgid "**Layers within spreadsheet**"
-msgstr "**Lager inom kalkylblad**"
+msgstr "**Lager i kalkylbladet**"
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:150
 msgid "``OUTPUT_LAYERS``"
@@ -339,7 +339,7 @@ msgstr "``OUTPUT_LAYERS``"
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:151
 msgid "[list]"
-msgstr "Konfigurationens id %1 finns redan i listan"
+msgstr "[lista]"
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:152
 msgid "The list of sheets added to the spreadsheet."
@@ -358,19 +358,18 @@ msgid ""
 "Generates a vector layer with the minimum bounding box (rectangle with N-S "
 "orientation) that covers all the input features."
 msgstr ""
-"Genererar ett vektorlager med den minsta avgränsningsboxen (rektangel med "
-"N-S-orientering) som täcker alla indatafunktioner."
+"Skapar ett vektorlager med den minsta avgränsningsruta (en nord–sydligt "
+"orienterad rektangel) som täcker alla indatageoobjekt."
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:172
 msgid ""
 "The output layer contains a single bounding box for the whole input layer."
 msgstr ""
-"Utmatningslagret innehåller en enda avgränsande box för hela "
-"inmatningslagret."
+"Utdatalagret innehåller en enda avgränsningsruta för hela indatalagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:177
 msgid "In red the bounding box of the source layer"
-msgstr "I rött avgränsningsrutan för källagret"
+msgstr "Källagrets avgränsningsruta visas i rött"
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:179
 msgid "**Default menu**: :menuselection:`Vector --> Research Tools`"
@@ -390,26 +389,25 @@ msgstr "[lager]"
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:196
 msgid "Input layer"
-msgstr "Inmatningslager"
+msgstr "Indatalager"
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:197
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:221
 msgid "**Extent**"
-msgstr "**Omfattning**"
+msgstr "**Utbredning**"
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:202
 msgid ""
 "Specify the polygon vector layer for the output extent. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange polygonvektorlagret för utdataomfånget. :ref:`Ett av "
+"Ange polygonvektorlagret för utdatas utbredning. :ref:`Ett av "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:224
 msgid "Output (polygon) vector layer with the extent (minimum bounding box)"
-msgstr ""
-"Vektorlager för utdata (polygon) med utsträckning (minsta avgränsande box)"
+msgstr "Vektorlager (polygon) med utbredningen (minsta avgränsningsruta)"
 
 #: ../../docs/user_manual/processing_algs/qgis/layertools.rst:230
 msgid "**Algorithm ID**: ``native:polygonfromlayerextent``"
-msgstr "**Algoritm-ID**: ``native:polygonfromlayerextent``"
+msgstr "**Algorithm ID**: ``native:polygonfromlayerextent``"
