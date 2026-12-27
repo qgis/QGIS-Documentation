@@ -50,10 +50,10 @@ msgid ""
 "files to end user applications via OGC web services like `WMS, WFS, etc. "
 "<https://www.ogc.org/standards>`_."
 msgstr ""
-"QGIS Desktop har ett grafiskt användargränssnitt och låter dig skapa och "
-"ändra kartor. QGIS Server är ett serverprogram som tillhandahåller dina "
-"QGIS-projektfiler för slutanvändarprogram via OGC-webbtjänster som `WMS, WFS"
-" med flera <https://www.ogc.org/standards>`_."
+"QGIS Desktop har ett grafiskt gränssnitt där du kan skapa och ändra kartor. "
+"QGIS Server är en serverapplikation som tillhandahåller dina QGIS-"
+"projektfiler till klientprogram via OGC-webbtjänster som `WMS, WFS med flera"
+" <https://www.ogc.org/standards>`_."
 
 #: ../../docs/server_manual/faq.rst:19
 msgid "*What is OGC?*"
@@ -71,7 +71,7 @@ msgstr ""
 
 #: ../../docs/server_manual/faq.rst:25
 msgid "*Name some other web mapping servers?*"
-msgstr "*Namnge några andra webbkartläggningsservrar?*"
+msgstr "*Nämn några andra servrar för kartor på webben?*"
 
 #: ../../docs/server_manual/faq.rst:27
 msgid "ArcGIS server, Geoserver, Mapserver, Mapnik etc."
@@ -81,8 +81,8 @@ msgstr "ArcGIS server, Geoserver, Mapserver, Mapnik etc."
 msgid ""
 "*How to compare QGIS server to other web mapping servers? (2021/01/01)*"
 msgstr ""
-"*Hur jämför jag QGIS-servern med andra webbkartläggningsservrar? "
-"(2021/01/01)*"
+"*Hur står sig QGIS Server jämfört med andra servrar för kartor på webben? "
+"(2021-01-01)*"
 
 #: ../../docs/server_manual/faq.rst:37
 msgid "Features"
@@ -138,11 +138,11 @@ msgstr "Flera företag"
 
 #: ../../docs/server_manual/faq.rst:55
 msgid "ESRI and its vendors network"
-msgstr "ESRI och dess leverantörers nätverk"
+msgstr "Esri och dess leverantörsnätverk"
 
 #: ../../docs/server_manual/faq.rst:57
 msgid "Technology"
-msgstr "Teknologi"
+msgstr "Teknik"
 
 #: ../../docs/server_manual/faq.rst:58
 msgid "C++/python"
@@ -158,7 +158,7 @@ msgstr "C++"
 
 #: ../../docs/server_manual/faq.rst:62
 msgid "Tile cache"
-msgstr "Cache för kakelplattor"
+msgstr "Plattcache"
 
 #: ../../docs/server_manual/faq.rst:63 ../../docs/server_manual/faq.rst:65
 #: ../../docs/server_manual/faq.rst:78 ../../docs/server_manual/faq.rst:79
@@ -185,7 +185,7 @@ msgstr "Ja"
 
 #: ../../docs/server_manual/faq.rst:72
 msgid "Querying"
-msgstr "Frågeställning"
+msgstr "Frågor"
 
 #: ../../docs/server_manual/faq.rst:73
 msgid "FES (2.0) and OGC (1.0) filters"
@@ -209,23 +209,23 @@ msgstr "Serveradministration"
 
 #: ../../docs/server_manual/faq.rst:83
 msgid "yes via third parties (LizMap, QWC2, etc.)"
-msgstr "ja via tredje part (LizMap, QWC2, etc.)"
+msgstr "ja via tredje part (LizMap, QWC2 med flera)"
 
 #: ../../docs/server_manual/faq.rst:84 ../../docs/server_manual/faq.rst:85
 msgid "web + API REST"
-msgstr "webb + API REST"
+msgstr "webb + REST API"
 
 #: ../../docs/server_manual/faq.rst:87
 msgid "GIS project Layer/symbology edition"
-msgstr "GIS-projekt Lager/symbologi utgåva"
+msgstr "Redigering av lager och symbologi i GIS-projekt"
 
 #: ../../docs/server_manual/faq.rst:88 ../../docs/server_manual/faq.rst:90
 msgid "complete via dedicated GUI"
-msgstr "komplett via dedikerat grafiskt gränssnitt"
+msgstr "fullständig via särskilt grafiskt gränssnitt"
 
 #: ../../docs/server_manual/faq.rst:89
 msgid "simple via web interface"
-msgstr "enkelt via webbgränssnitt"
+msgstr "enkel via webbgränssnitt"
 
 #: ../../docs/server_manual/faq.rst:95
 msgid ""
@@ -283,7 +283,7 @@ msgstr "WMTS (Web Map Tile Service)"
 
 #: ../../docs/server_manual/faq.rst:126
 msgid "WCS (Web Coverage Service)"
-msgstr "WCS (Webbtäckningstjänst)"
+msgstr "WCS (Web Coverage Service)"
 
 #: ../../docs/server_manual/faq.rst:128 ../../docs/server_manual/faq.rst:129
 msgid "2.0.1 - 1.0.0"
@@ -307,7 +307,7 @@ msgstr "SLD (Styled Layer Descriptor)"
 
 #: ../../docs/server_manual/faq.rst:147
 msgid "*What is a tile cache?*"
-msgstr "*Vad är en kakelcache?*"
+msgstr "*Vad är en plattcache?*"
 
 #: ../../docs/server_manual/faq.rst:149
 msgid ""
@@ -315,9 +315,9 @@ msgid ""
 "data every time they are queried, this can result in unnecessary processing "
 "and increased wait times."
 msgstr ""
-"Kartor är ofta statiska. Eftersom de flesta kartläggningsklienter renderar "
-"WMS-data (Web Map Service) varje gång de efterfrågas kan detta leda till "
-"onödig bearbetning och ökade väntetider."
+"Kartor är ofta statiska. Eftersom de flesta kartklienter renderar WMS-data "
+"(Web Map Service) vid varje förfrågan kan det leda till onödig bearbetning "
+"och längre väntetider."
 
 #: ../../docs/server_manual/faq.rst:153
 msgid ""
@@ -329,14 +329,13 @@ msgid ""
 " tiles as necessary. Thus, once tiles are stored, the speed of map rendering"
 " increases by many times, creating a much improved user experience."
 msgstr ""
-"Kakelcachen optimerar denna upplevelse genom att spara (cachelagra) "
-"kartbilder, eller kakel, när de begärs, och fungerar i själva verket som en "
-"proxy mellan klienten (t.ex. OpenLayers eller Google Maps) och servern "
-"(vilken WMS-kompatibel server som helst). När nya kartor och plattor begärs "
-"fångar QGIS-servern upp dessa anrop och returnerar förrenderade plattor om "
-"de är lagrade, eller anropar QGIS-motorn för att rendera nya plattor vid "
-"behov. När plattorna lagras ökar hastigheten för kartrendering många gånger,"
-" vilket ger en mycket bättre användarupplevelse."
+"Plattcachen förbättrar prestandan genom att spara (cachelagra) kartbilder, "
+"eller plattor, när de efterfrågas. Den fungerar som en proxy mellan "
+"klienten, till exempel OpenLayers eller Google Maps, och en WMS-kompatibel "
+"server. När nya kartor och plattor efterfrågas fångar QGIS Server upp "
+"anropen och returnerar redan renderade plattor om de finns lagrade. Annars "
+"anlitas QGIS-motorn för att rendera nya plattor. När plattorna har lagrats "
+"går kartrenderingen många gånger snabbare."
 
 #: ../../docs/server_manual/faq.rst:161
 msgid "*What is PostgreSQL?*"
@@ -347,8 +346,9 @@ msgid ""
 "`PostgreSQL <https://www.postgresql.org/>`_ is a powerful, open source "
 "object-relational database companion for QGIS."
 msgstr ""
-"`PostgreSQL <https://www.postgresql.org/>`_ är en kraftfull, öppen källkod "
-"objekt-relationell databas följeslagare för QGIS."
+"`PostgreSQL <https://www.postgresql.org/>`_ är en kraftfull "
+"objektrelationell databas med öppen källkod som kan användas tillsammans med"
+" QGIS."
 
 #: ../../docs/server_manual/faq.rst:166
 msgid "*What is PostGIS?*"
@@ -360,6 +360,6 @@ msgid ""
 "PostgreSQL object-relational database. It adds support for geographic "
 "objects allowing location queries to be run in SQL."
 msgstr ""
-"`PostGIS <https://postgis.net/>`_ är en spatial databasutvidgare för "
-"PostgreSQL objektrelationsdatabas. Det lägger till stöd för geografiska "
-"objekt som gör att platsfrågor kan köras i SQL."
+"`PostGIS <https://postgis.net/>`_ är ett rumsligt databastillägg för den "
+"objektrelationella databasen PostgreSQL. Det ger stöd för geografiska objekt"
+" så att rumsliga frågor kan ställas med SQL."
