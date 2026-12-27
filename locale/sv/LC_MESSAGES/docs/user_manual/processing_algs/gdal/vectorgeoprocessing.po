@@ -31,21 +31,21 @@ msgid ""
 "<translation_guidelines>`. This page is currently translated at |translation"
 " progress|."
 msgstr ""
-"Översättning är en gemenskapsinsats :ref:`du kan gå med i "
-"<translation_guidelines>`. Den här sidan är för närvarande översatt till "
-"|translation progress|."
+"Översättning är ett gemensamt arbete som du kan delta i. Se :ref:`you can "
+"join <translation_guidelines>`. Den här sidan är till |translation progress|"
+" översatt."
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:2
 msgid "Vector geoprocessing"
-msgstr "Geoprocessning av vektorer"
+msgstr "Geobearbetning av vektorer"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:14
 msgid "Buffer vectors"
-msgstr "Buffertvektorer"
+msgstr "Buffra vektorer"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:15
 msgid "Create buffers around the features of a vector layer."
-msgstr "Skapa buffertar runt funktionerna i ett vektorlager."
+msgstr "Skapa buffertar runt objekten i ett vektorlager."
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:18
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:140
@@ -171,7 +171,7 @@ msgstr "Beskrivning"
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:582
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:710
 msgid "**Input layer**"
-msgstr "**Inmatningslager**"
+msgstr "**Indatalager**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:33
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:155
@@ -194,7 +194,7 @@ msgstr "[vektor: geometri]"
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:157
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:256
 msgid "The input vector layer"
-msgstr "Ingångsvektorlagret"
+msgstr "Indatavektorlagret"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:36
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:355
@@ -233,15 +233,14 @@ msgstr "[sträng]"
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:590
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:718
 msgid "Default: 'geometry'"
-msgstr "Standard: \"geometry"
+msgstr "Standard: 'geometry'"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:41
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:494
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:591
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:719
 msgid "The name of the input layer geometry column to use"
-msgstr ""
-"Namnet på den geometriska kolumn för inmatningslagret som ska användas"
+msgstr "Namnet på den geometrikolumn i indatalagret som ska användas"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:42
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:592
@@ -275,7 +274,7 @@ msgstr "Minimum: 0.0"
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:48
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:607
 msgid "**Dissolve by attribute**"
-msgstr "**Löses upp genom attribut**"
+msgstr "**Lös upp efter attribut**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:50
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:96
@@ -311,11 +310,11 @@ msgstr "Standard: Ej inställd"
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:55
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:614
 msgid "Field to use for dissolving"
-msgstr "Fält att använda för upplösning"
+msgstr "Fält som ska användas för upplösningen"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:56
 msgid "**Dissolve results**"
-msgstr "**Lösa upp resultaten**"
+msgstr "**Lös upp resultaten**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:57
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:616
@@ -352,8 +351,8 @@ msgid ""
 "If set, the result is dissolved. If no field is set for dissolving, all the "
 "buffers are dissolved into one feature."
 msgstr ""
-"Om den är inställd upplöses resultatet. Om inget fält anges för dissolving, "
-"löses alla buffertar upp till en funktion."
+"Om alternativet är aktiverat löses resultatet upp. Om inget fält har angetts"
+" för upplösningen slås alla buffertar samman till ett enda objekt."
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:64
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:385
@@ -362,7 +361,7 @@ msgid ""
 "**Produce one feature for each geometry in any kind of geometry collection "
 "in the source file**"
 msgstr ""
-"**Skapa en funktion för varje geometri i alla typer av geometrisamlingar i "
+"**Skapa ett objekt för varje geometri i alla typer av geometrisamlingar i "
 "källfilen**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:66
@@ -416,7 +415,8 @@ msgstr "Standard: ``[Spara till temporär fil]``"
 msgid ""
 "Specify the output buffer layer. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Ange buffertlagret för utdata. :ref:`En av <output_parameter_widget>`:"
+"Ange buffertlagret för utdata. :ref:`Ett av alternativen "
+"<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Save to a Temporary File"
@@ -444,7 +444,7 @@ msgstr "Avancerade parametrar"
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:652
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:750
 msgid "**Additional creation options**"
-msgstr "**Andra alternativ för skapande**"
+msgstr "**Ytterligare skapandealternativ**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:97
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:195
@@ -474,7 +474,7 @@ msgstr "Standard: '' (inga ytterligare alternativ)"
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:659
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:757
 msgid "Additional GDAL creation options."
-msgstr "Ytterligare alternativ för skapande av GDAL."
+msgstr "Ytterligare skapandealternativ för GDAL."
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:104
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:202
@@ -484,12 +484,12 @@ msgstr "Ytterligare alternativ för skapande av GDAL."
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:662
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:760
 msgid "Outputs"
-msgstr "Utgångar"
+msgstr "Utdata"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:118
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:676
 msgid "The output buffer layer"
-msgstr "Det utgående buffertlagret"
+msgstr "Buffertlagret i utdata"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:121
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:220
@@ -503,7 +503,7 @@ msgstr "Python-kod"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:123
 msgid "**Algorithm ID**: ``gdal:buffervectors``"
-msgstr "**Algoritm-ID**: ``gdal:buffervektorer``"
+msgstr "**Algoritm-ID**: ``gdal:buffervectors``"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid ""
@@ -512,18 +512,18 @@ msgid ""
 "and values. See :ref:`processing_console` for details on how to run "
 "processing algorithms from the Python console."
 msgstr ""
-"*algoritm id* visas när du håller muspekaren över algoritmen i verktygslådan"
-" Processing Toolbox. I *parameter dictionary* finns parameternamn och "
-"värden. Se :ref:`processing_console` för information om hur du kör "
-"bearbetningsalgoritmer från Python-konsolen."
+"*Algoritm-ID:t* visas när du håller muspekaren över algoritmen i "
+"verktygslådan för bearbetning. *Parameterordlistan* innehåller parametrarnas"
+" namn och värden. Se :ref:`processing_console` för information om hur du kör"
+" bearbetningsalgoritmer från Python-konsolen."
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:133
 msgid "Clip vector by extent"
-msgstr "Klipp ut vektor efter omfattning"
+msgstr "Klipp vektor efter utbredning"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:134
 msgid "Clips any OGR-supported vector file to a given extent."
-msgstr "Klipper en OGR-stödd vektorfil till en given omfattning."
+msgstr "Klipper en vektorfil som stöds av OGR till en angiven utbredning."
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:136
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:235
@@ -531,12 +531,12 @@ msgid ""
 "This algorithm is derived from the `GDAL ogr2ogr utility "
 "<https://gdal.org/en/latest/programs/ogr2ogr.html>`_."
 msgstr ""
-"Denna algoritm är hämtad från verktyget `GDAL ogr2ogr "
+"Algoritmen bygger på verktyget `GDAL ogr2ogr "
 "<https://gdal.org/en/latest/programs/ogr2ogr.html>`_."
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:158
 msgid "**Clip extent**"
-msgstr "**Clip utsträckning**"
+msgstr "**Utbredning för klippning**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:159
 msgid "``EXTENT``"
@@ -544,15 +544,15 @@ msgstr "``EXTENT``"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:160
 msgid "[extent]"
-msgstr "[omfattning]"
+msgstr "[utbredning]"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:161
 msgid ""
 "Defines the bounding box that should be used for the output vector file. It "
 "has to be defined in target CRS coordinates."
 msgstr ""
-"Definierar den avgränsande box som ska användas för den utgående "
-"vektorfilen. Den måste definieras i CRS-målkoordinater."
+"Anger den begränsningsruta som ska användas för vektorfilen i utdata. Den "
+"måste anges i målkoordinatreferenssystemets koordinater."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Available methods are:"
@@ -562,8 +562,8 @@ msgstr "Tillgängliga metoder är:"
 msgid ""
 "Calculate from layer…: uses extent of a layer loaded in the current project"
 msgstr ""
-"Beräkna från lager...: använder omfattningen av ett lager som laddats i det "
-"aktuella projektet"
+"Beräkna från lager…: använder utbredningen för ett lager som har lästs in i "
+"det aktuella projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid ""
@@ -583,15 +583,15 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "Use map canvas extent"
-msgstr "Använd kartans omfattning"
+msgstr "Använd kartritytans utbredning"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:10
 msgid ""
 "Draw on canvas: click and drag a rectangle delimiting the area to take into "
 "account"
 msgstr ""
-"Rita på duken: klicka och dra en rektangel som avgränsar det område som ska "
-"tas med i beräkningen"
+"Rita på kartritytan: klicka och dra en rektangel som avgränsar området som "
+"ska användas"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:11
 msgid "Enter the coordinates as ``xmin, xmax, ymin, ymax``"
@@ -600,7 +600,7 @@ msgstr "Ange koordinaterna som ``xmin, xmax, ymin, ymax``"
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:169
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:213
 msgid "**Clipped (extent)**"
-msgstr "**Klippt (omfattning)**"
+msgstr "**Klippning (utbredning)**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:171
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:215
@@ -609,17 +609,18 @@ msgstr "**Klippt (omfattning)**"
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:364
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:449
 msgid "[same as input]"
-msgstr "[samma som inmatning]"
+msgstr "[samma som indata]"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:174
 msgid ""
 "Specify the output (clipped) layer. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Ange det utgående (klippta) lagret. :ref:`Ett av <output_parameter_widget>`:"
+"Ange det klippta utdatalagret. :ref:`Ett av alternativen "
+"<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:216
 msgid "The output (clipped) layer. The default format is \"ESRI Shapefile\"."
-msgstr "Det utgående (klippta) lagret. Standardformatet är \"ESRI Shapefile\"."
+msgstr "Det klippta utdatalagret. Standardformatet är ”ESRI Shapefile”."
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:222
 msgid "**Algorithm ID**: ``gdal:clipvectorbyextent``"
@@ -627,11 +628,12 @@ msgstr "**Algoritm-ID**: ``gdal:clipvectorbyextent``"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:232
 msgid "Clip vector by mask layer"
-msgstr "Clip vektor med masklager"
+msgstr "Klipp vektor efter masklager"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:233
 msgid "Clips any OGR-supported vector layer by a mask polygon layer."
-msgstr "Klipper ett OGR-stöttat vektorlager med ett maskpolygonlager."
+msgstr ""
+"Klipper ett vektorlager som stöds av OGR med ett polygonlager som mask."
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:257
 msgid "**Mask layer**"
@@ -643,8 +645,7 @@ msgstr "``MASK``"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:260
 msgid "Layer to be used as clipping extent for the input vector layer."
-msgstr ""
-"Lager som ska användas som klippningsomfattning för inputvektorlagret."
+msgstr "Lager som ska användas som klippmask för indatavektorlagret."
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:261
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:305
@@ -654,11 +655,12 @@ msgstr "**Klippt (mask)**"
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:266
 msgid "The output (masked) layer. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Det utgående (maskerade) lagret. :ref:`Ett av <output_parameter_widget>`:"
+"Det maskklippta utdatalagret. :ref:`Ett av alternativen "
+"<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:308
 msgid "The output (masked) layer. The default format is \"ESRI Shapefile\"."
-msgstr "Det utgående (maskerade) lagret. Standardformatet är \"ESRI Shapefile\"."
+msgstr "Det maskklippta utdatalagret. Standardformatet är ”ESRI Shapefile”."
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:314
 msgid "**Algorithm ID**: ``gdal:clipvectorbypolygon``"
@@ -673,47 +675,47 @@ msgid ""
 "Dissolve (combine) geometries that have the same value for a given attribute"
 " / field. The output geometries are multipart."
 msgstr ""
-"Lös upp (kombinera) geometrier som har samma värde för ett givet "
-"attribut/fält. Utdatageometrierna är flerdelade."
+"Löser upp (kombinerar) geometrier som har samma värde för ett visst attribut"
+" eller fält. Geometrierna i utdata är flerdelade."
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:348
 msgid "The input layer to dissolve"
-msgstr "Inmatningslagret för att lösa upp"
+msgstr "Indatalagret som ska lösas upp"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:349
 msgid "**Dissolve field**"
-msgstr "**Lös upp fältet**"
+msgstr "**Fält för upplösning**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:354
 msgid "The field of the input layer to use for dissolving"
-msgstr "Fältet för inmatningslagret som ska användas för upplösning"
+msgstr "Fält i indatalagret som ska användas vid upplösningen"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:360
 msgid "The name of the input layer geometry column to use for dissolving."
 msgstr ""
-"Namnet på den geometriska kolumn i inmatningslagret som ska användas för "
-"upplösning."
+"Namnet på indatalagrets geometrikolumn som ska användas vid upplösningen."
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:362
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:447
 msgid "**Dissolved**"
-msgstr "**Upplöst**"
+msgstr "**Upplösta geometrier**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:367
 msgid "Specify the output layer. :ref:`One of <output_parameter_widget>`:"
-msgstr "Ange utdatalagret. :ref:`En av <output_parameter_widget>`:"
+msgstr ""
+"Ange utdatalagret. :ref:`Ett av alternativen <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:391
 msgid ""
 "Produce one feature for each geometry in any kind of geometry collection in "
 "the source file"
 msgstr ""
-"Ta fram en funktion för varje geometri i alla typer av geometrisamlingar i "
+"Skapa ett objekt för varje geometri i alla typer av geometrisamlingar i "
 "källfilen"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:393
 msgid "**Keep input attributes**"
-msgstr "**Behåll inmatningsattribut**"
+msgstr "**Behåll indataattribut**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:394
 msgid "``KEEP_ATTRIBUTES``"
@@ -721,11 +723,11 @@ msgstr "``KEEP_ATTRIBUTES``"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:398
 msgid "Keep all attributes from the input layer"
-msgstr "Behåll alla attribut från inmatningslagret"
+msgstr "Behåll alla attribut från indatalagret"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:399
 msgid "**Count dissolved features**"
-msgstr "**Räkna upplösta funktioner**"
+msgstr "**Räkna upplösta objekt**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:400
 msgid "``COUNT_FEATURES``"
@@ -733,7 +735,7 @@ msgstr "``COUNT_FEATURES``"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:404
 msgid "Count the dissolved features and include it in the output layer."
-msgstr "Räkna de upplösta funktionerna och inkludera dem i utdatalagret."
+msgstr "Räkna de upplösta objekten och ta med antalet i utdatalagret."
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:406
 msgid "**Compute area and perimeter of dissolved features**"
@@ -748,7 +750,7 @@ msgid ""
 "Compute the area and perimeter of dissolved features and include them in the"
 " output layer"
 msgstr ""
-"Beräkna arean och omkretsen för upplösta objekt och inkludera dem i "
+"Beräkna arean och omkretsen för de upplösta objekten och ta med dem i "
 "utdatalagret"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:413
@@ -764,12 +766,12 @@ msgid ""
 "Calculate statistics (min, max, sum and mean) for the numeric attribute "
 "specified and include them in the output layer"
 msgstr ""
-"Beräkna statistik (min, max, summa och medelvärde) för det angivna numeriska"
-" attributet och inkludera dem i utdatalagret"
+"Beräkna statistik (minimum, maximum, summa och medelvärde) för det angivna "
+"numeriska attributet och ta med den i utdatalagret"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:420
 msgid "**Numeric attribute to calculate statistics on**"
-msgstr "**Numeriskt attribut att beräkna statistik på**"
+msgstr "**Numeriskt attribut för statistikberäkning**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:423
 msgid "``STATISTICS_ATTRIBUTE``"
@@ -785,15 +787,15 @@ msgstr "Det numeriska attribut som statistiken ska beräknas på"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:450
 msgid "The output multipart geometry layer (with dissolved geometries)"
-msgstr "Geometrilager med flera delar som utdata (med upplösta geometrier)"
+msgstr "Flerdelat geometrilager i utdata (med upplösta geometrier)"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:455
 msgid "**Algorithm ID**: ``gdal:dissolve``"
-msgstr "**Algoritm ID**: ``gdal:upplösning``"
+msgstr "**Algoritm-ID**: ``gdal:dissolve``"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:465
 msgid "Offset curve"
-msgstr "Offset-kurva"
+msgstr "Förskjutningskurva"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:466
 msgid ""
@@ -825,20 +827,22 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:501
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:545
 msgid "**Offset curve**"
-msgstr "**Offset-kurva**"
+msgstr "**Förskjutningskurva**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:506
 msgid ""
 "Specify the output line layer. :ref:`One of <output_parameter_widget>`:"
-msgstr "Ange utmatningens linjelager. :ref:`En av <output_parameter_widget>`:"
+msgstr ""
+"Ange linjelagret för utdata. :ref:`Ett av alternativen "
+"<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:548
 msgid "The output offset curve layer"
-msgstr "Lagret för utmatningens offsetkurva"
+msgstr "Utdatalagret med förskjutningskurvor"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:553
 msgid "**Algorithm ID**: ``gdal:offsetcurve``"
-msgstr "**Algoritm-ID**: ``gdal:offsetkurva``"
+msgstr "**Algoritm-ID**: ``gdal:offsetcurve``"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:563
 msgid "One side buffer"
@@ -854,7 +858,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:598
 msgid "**Buffer side**"
-msgstr "**Buffert sida**"
+msgstr "**Buffertsida**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:599
 msgid "``BUFFER_SIDE``"
@@ -878,7 +882,7 @@ msgstr "0 --- Höger"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:606
 msgid "1 --- Left"
-msgstr "1 --- vänster"
+msgstr "1 --- Vänster"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:615
 msgid "**Dissolve all results**"
@@ -891,7 +895,7 @@ msgstr "**Ensidig buffert**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:681
 msgid "**Algorithm ID**: ``gdal:onesidebuffer``"
-msgstr "**Algoritm ID**: ``gdal:onesidebuffer``"
+msgstr "**Algoritm-ID**: ``gdal:onesidebuffer``"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:691
 msgid "Points along lines"
@@ -902,13 +906,12 @@ msgid ""
 "Generates a point on each line of a line vector layer at a distance from "
 "start. The distance is provided as a fraction of the line length."
 msgstr ""
-"Genererar en punkt på varje linje i ett linjevektorlager på ett avstånd från"
-" start. Avståndet anges som en bråkdel av linjens längd."
+"Skapar en punkt på varje linje i ett linjevektorlager på ett visst avstånd "
+"från linjens början. Avståndet anges som en andel av linjens längd."
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:720
 msgid "**Distance from line start represented as a fraction of line length**"
-msgstr ""
-"**Avstånd från linjestart representerat som en bråkdel av linjelängden**"
+msgstr "**Avstånd från linjens början som andel av linjens längd**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:724
 msgid "Default: 0.5"
@@ -916,7 +919,7 @@ msgstr "Standard: 0,5"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:726
 msgid "**Points along lines**"
-msgstr "**Pekar längs linjerna**"
+msgstr "**Punkter längs linjer**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:728
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:773
@@ -927,16 +930,17 @@ msgstr "[vektor: punkt]"
 msgid ""
 "Specify the output point layer. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Ange det utgående punktlagret. :ref:`En av <output_parameter_widget>`:"
+"Ange punktlagret för utdata. :ref:`Ett av alternativen "
+"<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:771
 msgid "**Points along line**"
-msgstr "**Pekar ut längs linjen**"
+msgstr "**Punkter längs linjen**"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:774
 msgid "The output point layer"
-msgstr "Det utgående punktlagret"
+msgstr "Punktlagret för utdata"
 
 #: ../../docs/user_manual/processing_algs/gdal/vectorgeoprocessing.rst:779
 msgid "**Algorithm ID**: ``gdal:pointsalonglines``"
-msgstr "**Algoritm-ID**: ``gdal:punkter längs linjer``"
+msgstr "**Algoritm-ID**: ``gdal:pointsalonglines``"
