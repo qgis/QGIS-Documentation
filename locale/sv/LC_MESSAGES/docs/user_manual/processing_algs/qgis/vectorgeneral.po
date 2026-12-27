@@ -36,7 +36,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2
 msgid "Vector general"
-msgstr "Vektor allmänt"
+msgstr "Allmänt om vektorer"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:15
 msgid "Assign projection"
@@ -52,9 +52,9 @@ msgid ""
 "input one, but assigned to a new CRS. The geometries are **not** "
 "reprojected, they are just assigned to a different CRS."
 msgstr ""
-"Det skapar ett nytt lager med exakt samma funktioner och geometrier som det "
-"ingående lagret, men tilldelat ett nytt CRS. Geometrierna är **inte** "
-"omprojicerade, de är bara tilldelade till ett annat CRS."
+"Algoritmen skapar ett nytt lager med samma objekt och geometrier som "
+"indatalagret men tilldelar det ett nytt CRS. Geometrierna **projiceras inte "
+"om** utan tilldelas bara ett annat CRS."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:22
 msgid ""
@@ -469,7 +469,7 @@ msgstr "Standard: ``EPSG:4326 - WGS84``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:51
 msgid "Select the new CRS to assign to the vector layer"
-msgstr "Välj den nya CRS som ska tilldelas till vektorlagret"
+msgstr "Välj det nya CRS som ska tilldelas vektorlagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:54
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:627
@@ -629,7 +629,8 @@ msgstr "Standard: ``[Skapa tillfälligt lager]``"
 msgid ""
 "Specify the output vector layer. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Ange det utgående vektorlagret. :ref:`En av <output_parameter_widget>`:"
+"Ange det utgående vektorlagret. :ref:`Ett av följande "
+"<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 #: ../../docs/user_manual/processing_algs/algs_include.rst:4
@@ -644,7 +645,7 @@ msgstr "Spara till fil…"
 #: ../../docs/user_manual/processing_algs/algs_include.rst:5
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid "Save to Geopackage…"
-msgstr "Spara till Geopackage…"
+msgstr "Spara till GeoPackage…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 #: ../../docs/user_manual/processing_algs/algs_include.rst:7
@@ -653,7 +654,7 @@ msgstr "Spara till databastabell…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:7
 msgid "Append to Layer…"
-msgstr "Lägg till lager…"
+msgstr "Lägg till i lager…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
@@ -741,14 +742,14 @@ msgid ""
 "and values. See :ref:`processing_console` for details on how to run "
 "processing algorithms from the Python console."
 msgstr ""
-"*Algoritm-id* visas när du håller muspekaren över algoritmen i verktygslådan"
-" Processing Toolbox. I *parameter dictionary* finns parameternamn och "
+"*Algoritm-ID* visas när du håller muspekaren över algoritmen i verktygslådan"
+" för bearbetning. *Parameter dictionary* innehåller parameternamn och "
 "värden. Se :ref:`processing_console` för information om hur du kör "
 "bearbetningsalgoritmer från Python-konsolen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:96
 msgid "Batch Nominatim geocoder"
-msgstr "Batch Nominatim geokodare"
+msgstr "Nominatim-geokodare för batchar"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:98
 msgid ""
@@ -757,18 +758,17 @@ msgid ""
 "geocoded location as well as a number of attributes associated to the "
 "geocoded location."
 msgstr ""
-"Utför batchgeokodning med hjälp av Nominatim-tjänsten mot ett strängfält i "
-"ett inmatningslager. Utmatningslagret kommer att ha en punktgeometri som "
-"återspeglar den geokodade platsen samt ett antal attribut som är associerade"
-" med den geokodade platsen."
+"Utför batchgeokodning av ett strängfält i ett indatalager med Nominatim-"
+"tjänsten. Utdatalagret får punktgeometrier för de geokodade platserna och "
+"ett antal tillhörande attribut."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:103
 msgid ""
 "|checkbox| Allows :ref:`features in-place modification "
 "<processing_inplace_edit>` of point features"
 msgstr ""
-"|checkbox| Tillåter :ref:`features in-place modification "
-"<processing_inplace_edit>` av punktfunktioner"
+"|checkbox| Tillåter :ref:`redigering av objekt på plats "
+"<processing_inplace_edit>` för punktobjekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2833
 msgid "checkbox"
@@ -802,7 +802,7 @@ msgstr "[vektor: vilken som helst]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:126
 msgid "Vector layer to geocode the features"
-msgstr "Vektorlager för att geokoda funktionerna"
+msgstr "Vektorlager vars objekt ska geokodas"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:127
 msgid "**Address field**"
@@ -839,13 +839,13 @@ msgid ""
 "Specify the output layer containing only the geocoded addresses. :ref:`One "
 "of <output_parameter_widget>`:"
 msgstr ""
-"Ange utdatalagret som endast innehåller de geokodade adresserna. :ref:`En av"
-" <output_parameter_widget>`:"
+"Ange utdatalagret som endast ska innehålla de geokodade adresserna. "
+":ref:`Ett av följande <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:158
 msgid ""
 "Vector layer with point features corresponding to the geocoded addresses"
-msgstr "Vektorlager med punktfunktioner som motsvarar de geokodade adresserna"
+msgstr "Vektorlager med punktobjekt som motsvarar de geokodade adresserna"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:163
 msgid "**Algorithm ID**: ``native:batchnominatimgeocoder``"
@@ -853,15 +853,15 @@ msgstr "**Algoritm-id**: ``native:batchnominatimgeocoder``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:173
 msgid "Convert layer to spatial bookmarks"
-msgstr "Konvertera lager till spatiala bokmärken"
+msgstr "Konvertera lager till rumsliga bokmärken"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:174
 msgid ""
 "Creates spatial bookmarks corresponding to the extent of features contained "
 "in a layer."
 msgstr ""
-"Skapar spatiala bokmärken som motsvarar omfattningen av funktioner som finns"
-" i ett lager."
+"Skapar rumsliga bokmärken som motsvarar utbredningen för objekten i ett "
+"lager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:189
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:339
@@ -886,11 +886,11 @@ msgstr "[vektor: linje, polygon]"
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:192
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:849
 msgid "The input vector layer"
-msgstr "Ingångsvektorlagret"
+msgstr "Indatavektorlagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:193
 msgid "**Bookmark destination**"
-msgstr "**Bokmärk destination**"
+msgstr "**Mål för bokmärken**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:194
 msgid "``DESTINATION``"
@@ -917,7 +917,7 @@ msgstr "Standard: 0"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:198
 msgid "Select the destination for the bookmarks. One of:"
-msgstr "Välj destination för bokmärkena. En av följande:"
+msgstr "Välj var bokmärkena ska sparas. Ett av följande alternativ:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:201
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:270
@@ -958,7 +958,7 @@ msgstr "``GROUP_EXPRESSION``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:211
 msgid ""
 "Field or expression that will provide groups for the generated bookmarks"
-msgstr "Fält eller uttryck som ger grupper för de genererade bokmärkena"
+msgstr "Fält eller uttryck som anger grupper för de skapade bokmärkena"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:226
 msgid "**Count of bookmarks added**"
@@ -991,7 +991,7 @@ msgstr "**Algoritm-ID**: ``native:layertobookmarks``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:244
 msgid "Convert spatial bookmarks to layer"
-msgstr "Konvertera spatiala bokmärken till lager"
+msgstr "Konvertera rumsliga bokmärken till lager"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:245
 msgid ""
@@ -999,10 +999,9 @@ msgid ""
 "bookmarks. The export can be filtered to only bookmarks belonging to the "
 "current project, to all user bookmarks, or a combination of both."
 msgstr ""
-"Skapar ett nytt lager som innehåller polygonfunktioner för lagrade spatiala "
-"bokmärken. Exporten kan filtreras till endast bokmärken som hör till det "
-"aktuella projektet, till alla användares bokmärken eller en kombination av "
-"båda."
+"Skapar ett nytt lager med polygonobjekt för lagrade rumsliga bokmärken. Du "
+"kan exportera enbart bokmärken för det aktuella projektet, alla "
+"användarbokmärken eller en kombination av båda."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:262
 msgid "**Bookmark source**"
@@ -1029,7 +1028,7 @@ msgstr "Välj källor för bokmärkena. En eller flera av:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:272
 msgid "**Output CRS**"
-msgstr "**Utmatning CRS**"
+msgstr "**Utdata-CRS**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:276
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2323
@@ -1056,7 +1055,7 @@ msgstr "Ange utdatalagret. :ref:`En av <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:304
 msgid "The output (bookmarks) vector layer"
-msgstr "Vektorlagret för utdata (bokmärken)"
+msgstr "Vektorlager med bokmärkena"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:309
 msgid "**Algorithm ID**: ``native:bookmarkstolayer``"
@@ -1072,9 +1071,8 @@ msgid ""
 " The support for index creation depends on both the layer's data provider "
 "and the field type."
 msgstr ""
-"Skapar ett index mot ett fält i attributtabellen för att snabba upp "
-"sökningar. Stödet för indexskapande beror både på lagrets dataleverantör och"
-" på fälttypen."
+"Skapar ett index för ett fält i attributtabellen för att påskynda sökningar."
+" Möjligheten att skapa index beror på lagrets dataleverantör och fälttyp."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:325
 msgid "No outputs are created: the index is stored on the layer itself."
@@ -1086,7 +1084,7 @@ msgstr "Välj det vektorlager som du vill skapa ett attributindex för"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:344
 msgid "**Attribute to index**"
-msgstr "**Attribut till index**"
+msgstr "**Attribut att indexera**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:346
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1480
@@ -1098,7 +1096,7 @@ msgstr "[tabellfält: alla]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:347
 msgid "Field of the vector layer"
-msgstr "Fält för vektorlagret"
+msgstr "Fält i vektorlagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:361
 msgid "**Indexed layer**"
@@ -1106,8 +1104,7 @@ msgstr "**Indexerat lager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:364
 msgid "A copy of the input vector layer with an index for the specified field"
-msgstr ""
-"En kopia av inmatningsvektorlagret med ett index för det angivna fältet"
+msgstr "En kopia av indatavektorlagret med ett index för det angivna fältet"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:370
 msgid "**Algorithm ID**: ``native:createattributeindex``"
@@ -1115,7 +1112,7 @@ msgstr "**Algoritm-ID**: ``native:createattributeindex``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:380
 msgid "Create spatial index"
-msgstr "Skapa spatialt index"
+msgstr "Skapa rumsligt index"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:381
 msgid ""
@@ -1123,9 +1120,9 @@ msgid ""
 "their spatial location. Support for spatial index creation is dependent on "
 "the layer's data provider."
 msgstr ""
-"Skapar ett index för att påskynda åtkomsten till funktionerna i ett lager "
-"baserat på deras spatiala placering. Stöd för skapande av spatiala index är "
-"beroende av lagrets dataleverantör."
+"Skapar ett index som påskyndar åtkomsten till objekten i ett lager utifrån "
+"deras rumsliga läge. Stödet för att skapa rumsliga index beror på lagrets "
+"dataleverantör."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:386
 msgid "No new output layers are created."
@@ -1145,7 +1142,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2702
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2798
 msgid "Input vector layer"
-msgstr "Ingångsvektorlager"
+msgstr "Indatavektorlager"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:419
 msgid "Indexed layer"
@@ -1153,11 +1150,11 @@ msgstr "Indexerat lager"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:422
 msgid "A copy of the input vector layer with a spatial index"
-msgstr "En kopia av inmatningsvektorlagret med ett spatialt index"
+msgstr "En kopia av indatavektorlagret med ett rumsligt index"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:427
 msgid "**Algorithm ID**: ``native:createspatialindex``"
-msgstr "**Algoritm ID**: ``native:createspatialindex``"
+msgstr "**Algoritm-ID**: ``native:createspatialindex``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:437
 msgid "Define projection"
@@ -1168,24 +1165,24 @@ msgid ""
 "Sets an existing layer's projection to the provided CRS without reprojecting"
 " features."
 msgstr ""
-"Anger det angivna koordinatreferenssystemet som projektion för ett "
-"befintligt lager utan att omprojicera objekten."
+"Anger det angivna koordinatreferenssystemet för ett befintligt lager utan "
+"att projicera om objekten."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:440
 msgid ""
 "Contrary to the :ref:`qgisassignprojection` algorithm, it modifies the "
 "current layer and will not output a new layer."
 msgstr ""
-"I motsats till algoritmen :ref:`qgisassignprojection` modifierar den det "
-"aktuella lagret och ger inte ut ett nytt lager."
+"Till skillnad från algoritmen :ref:`qgisassignprojection` ändrar den det "
+"aktuella lagret och skapar inget nytt lager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:443
 msgid ""
 "For Shapefile datasets, the ``.prj`` and ``.qpj`` files will be overwritten "
 "- or created if missing - to match the provided CRS."
 msgstr ""
-"För Shapefile-dataset kommer filerna ``.prj`` och ``.qpj`` att skrivas över "
-"- eller skapas om de saknas - för att matcha det tillhandahållna CRS."
+"För Shapefile-data skrivs filerna ``.prj`` och ``.qpj`` över, eller skapas "
+"om de saknas, så att de motsvarar angivet CRS."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:448
 msgid ""
@@ -1207,11 +1204,11 @@ msgstr "**CRS**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:470
 msgid "Select the CRS to assign to the vector layer"
-msgstr "Välj den CRS som ska tilldelas till vektorlagret"
+msgstr "Välj det CRS som ska tilldelas vektorlagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:487
 msgid "The input vector layer with the defined projection"
-msgstr "Ingångsvektorlagret med den definierade projektionen"
+msgstr "Indatavektorlagret med angiven projektion"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:492
 msgid "**Algorithm ID**: ``native:definecurrentprojection``"
@@ -1231,8 +1228,8 @@ msgid ""
 "geometries but different attributes, only one of them will be added to the "
 "result layer."
 msgstr ""
-"Attributen kontrolleras inte, så om två funktioner har identiska geometrier "
-"men olika attribut kommer endast en av dem att läggas till i resultatlagret."
+"Attributen kontrolleras inte. Om två objekt har identiska geometrier men "
+"olika attribut läggs endast ett av dem till i resultatlagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:510
 msgid "This algorithm does not require valid geometries as input."
@@ -1248,7 +1245,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:531
 msgid "The layer with duplicate geometries you want to clean"
-msgstr "Lagret med duplicerade geometrier som du vill rengöra"
+msgstr "Lagret med duplicerade geometrier som ska rensas"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:532
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:560
@@ -1261,8 +1258,8 @@ msgid ""
 "Specify the output layer containing the unique features. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange utdatalagret som innehåller de unika egenskaperna. :ref:`En av "
-"<output_parameter_widget>`:"
+"Ange utdatalagret som ska innehålla de unika objekten. :ref:`Ett av följande"
+" <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:556
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:655
@@ -1281,7 +1278,7 @@ msgstr "Antal kasserade duplicerade poster"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:563
 msgid "The output layer without any duplicated geometries"
-msgstr "Utmatningslagret utan några duplicerade geometrier"
+msgstr "Utdatalagret utan duplicerade geometrier"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:564
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:663
@@ -1311,7 +1308,7 @@ msgid ""
 "Deletes duplicate rows by only considering the specified field(s). The first"
 " matching row will be retained, and duplicates will be discarded."
 msgstr ""
-"Tar bort duplicerade rader genom att endast beakta de angivna fälten. Den "
+"Tar bort duplicerade rader genom att endast jämföra de angivna fälten. Den "
 "första matchande raden behålls och dubbletterna tas bort."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:586
@@ -1319,7 +1316,7 @@ msgid ""
 "Optionally, these duplicate records can be saved to a separate output for "
 "analysis."
 msgstr ""
-"Alternativt kan dessa duplicerade poster sparas i en separat utdata för "
+"Du kan även spara de duplicerade posterna i ett separat utdatalager för "
 "analys."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:589
@@ -1332,7 +1329,7 @@ msgstr "Det ingående lagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:607
 msgid "**Fields to match duplicates by**"
-msgstr "**Fält att matcha dubbletter med**"
+msgstr "**Fält att jämföra för dubbletter**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:608
 msgid "``FIELDS``"
@@ -1352,8 +1349,8 @@ msgid ""
 "Fields defining duplicates. Features with identical values for all these "
 "fields are considered duplicates."
 msgstr ""
-"Fält som definierar duplikat. Funktioner med identiska värden för alla dessa"
-" fält betraktas som duplikat."
+"Fält som används för att identifiera dubbletter. Objekt med identiska värden"
+" i alla dessa fält betraktas som dubbletter."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:613
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:659
@@ -1382,8 +1379,8 @@ msgid ""
 "Specify the output layer containing only the duplicates. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange utdatalagret som endast innehåller duplikaten. :ref:`En av "
-"<output_parameter_widget>`:"
+"Ange utdatalagret som endast ska innehålla dubbletterna. :ref:`Ett av "
+"följande <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Skip Output"
@@ -1391,11 +1388,11 @@ msgstr "Hoppa över utmatning"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:654
 msgid "Vector layer containing the duplicate features."
-msgstr "Vektorlager med de duplicerade objekten."
+msgstr "Vektorlager med dubblettobjekten."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:662
 msgid "Vector layer containing the unique features."
-msgstr "Vektorlager som innehåller de unika egenskaperna."
+msgstr "Vektorlager med de unika objekten."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:671
 msgid "**Algorithm ID**: ``native:removeduplicatesbyattribute``"
@@ -1411,13 +1408,13 @@ msgid ""
 "added or deleted between the two. It is designed for comparing two different"
 " versions of the same dataset."
 msgstr ""
-"Jämför två vektorlager och fastställer vilka funktioner som är oförändrade, "
-"tillagda eller borttagna mellan de två. Den är utformad för att jämföra två "
-"olika versioner av samma dataset."
+"Jämför två vektorlager och avgör vilka objekt som är oförändrade, tillagda "
+"eller borttagna. Algoritmen är avsedd för jämförelser mellan två versioner "
+"av samma dataset."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:691
 msgid "Detect dataset change example"
-msgstr "Detektera ändring av dataset exempel"
+msgstr "Exempel på identifiering av ändringar i ett dataset"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:705
 msgid "**Original layer**"
@@ -1478,19 +1475,19 @@ msgstr "Definierar kriterierna för jämförelse. Alternativ:"
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:729
 msgid "0 --- Exact Match: includes the order and vertices count of geometries"
 msgstr ""
-"0 --- Exakt matchning: inkluderar geometriernas ordning och antal toppar"
+"0 --- Exakt matchning: tar hänsyn till hörnpunkternas ordning och antal"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:731
 msgid ""
 "1 --- Tolerant Match (Topological Equality): geometries are considered equal"
 msgstr ""
-"1 --- Tolerant matchning (topologisk jämlikhet): geometrierna anses vara "
+"1 --- Tolerant matchning (topologisk likhet): geometrierna betraktas som "
 "lika"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:734
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:782
 msgid "**Unchanged features**"
-msgstr "**Oförändrade funktioner**"
+msgstr "**Oförändrade objekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:737
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:783
@@ -1511,13 +1508,13 @@ msgid ""
 "Specify the output vector layer containing the unchanged features. :ref:`One"
 " of <output_parameter_widget>`:"
 msgstr ""
-"Ange utmatningsvektorlagret som innehåller de oförändrade funktionerna. "
-":ref:`En av <output_parameter_widget>`:"
+"Ange utdatavektorlagret som ska innehålla de oförändrade objekten. :ref:`Ett"
+" av följande <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:746
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:786
 msgid "**Added features**"
-msgstr "**Tillagda funktioner**"
+msgstr "**Tillagda objekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:749
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:787
@@ -1529,13 +1526,13 @@ msgid ""
 "Specify the output vector layer containing the added features. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange utmatningsvektorlagret som innehåller de extra funktionerna. :ref:`En "
-"av <output_parameter_widget>`:"
+"Ange utdatavektorlagret som ska innehålla de tillagda objekten. :ref:`Ett av"
+" följande <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:758
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:790
 msgid "**Deleted features**"
-msgstr "**Borttagna funktioner**"
+msgstr "**Borttagna objekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:761
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:791
@@ -1547,16 +1544,16 @@ msgid ""
 "Specify the output vector layer containing the deleted features. :ref:`One "
 "of <output_parameter_widget>`:"
 msgstr ""
-"Ange det utdatavektorlager som innehåller de borttagna funktionerna. "
-":ref:`En av <output_parameter_widget>`:"
+"Ange utdatavektorlagret som ska innehålla de borttagna objekten. :ref:`Ett "
+"av följande <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:785
 msgid "Vector layer containing the unchanged features."
-msgstr "Vektorlager som innehåller de oförändrade funktionerna."
+msgstr "Vektorlager med de oförändrade objekten."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:789
 msgid "Vector layer containing the added features."
-msgstr "Vektorlager som innehåller de tillagda funktionerna."
+msgstr "Vektorlager med de tillagda objekten."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:793
 msgid "Vector layer containing the deleted features."
@@ -1564,7 +1561,7 @@ msgstr "Vektorlager som innehåller de borttagna objekten."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:794
 msgid "**Count of unchanged features**"
-msgstr "**Antal oförändrade funktioner**"
+msgstr "**Antal oförändrade objekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:795
 msgid "``UNCHANGED_COUNT``"
@@ -1572,11 +1569,11 @@ msgstr "``UNCHANGED_COUNT``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:797
 msgid "Count of unchanged features."
-msgstr "Antal oförändrade funktioner."
+msgstr "Antal oförändrade objekt."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:798
 msgid "**Count of features added in revised layer**"
-msgstr "**Antal funktioner som lagts till i det reviderade lagret**"
+msgstr "**Antal objekt som lagts till i det reviderade lagret**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:799
 msgid "``ADDED_COUNT``"
@@ -1584,11 +1581,11 @@ msgstr "``ADDED_COUNT``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:801
 msgid "Count of features added in revised layer."
-msgstr "Antal funktioner som lagts till i det reviderade lagret."
+msgstr "Antal objekt som lagts till i det reviderade lagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:802
 msgid "**Count of features deleted from original layer**"
-msgstr "**Antal funktioner som tagits bort från det ursprungliga lagret**"
+msgstr "**Antal objekt som tagits bort från originallagret**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:803
 msgid "``DELETED_COUNT``"
@@ -1596,23 +1593,23 @@ msgstr "``DELETED_COUNT``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:805
 msgid "Count of features deleted from original layer."
-msgstr "Antal funktioner som tagits bort från det ursprungliga lagret."
+msgstr "Antal objekt som tagits bort från originallagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:810
 msgid "**Algorithm ID**: ``native:detectvectorchanges``"
-msgstr "**Algoritm-ID**: ``native:upptäcka vektorförändringar``"
+msgstr "**Algoritm-ID**: ``native:detectvectorchanges``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:820
 msgid "Drop geometries"
-msgstr "Geometrier för droppar"
+msgstr "Ta bort geometrier"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:821
 msgid ""
 "Creates a simple *geometryless* copy of the input layer attribute table. It "
 "keeps the attribute table of the source layer."
 msgstr ""
-"Skapar en enkel *geometrilös* kopia av attributtabellen för "
-"inmatningslagret. Den behåller attributtabellen för källagret."
+"Skapar en enkel *geometrilös* kopia av indatalagrets attributtabell. "
+"Källagrets attributtabell bevaras."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:825
 msgid ""
@@ -1628,8 +1625,8 @@ msgid ""
 "|checkbox| Allows :ref:`features in-place modification "
 "<processing_inplace_edit>` of point, line, and polygon features"
 msgstr ""
-"|checkbox| Tillåter :ref:`features in-place modification "
-"<processing_inplace_edit>` av punkt-, linje- och polygonfeatures"
+"|checkbox| Tillåter :ref:`redigering av objekt på plats "
+"<processing_inplace_edit>` för punkt-, linje- och polygonobjekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:831
 msgid ":ref:`qgisdeleteduplicategeometries`, :ref:`qgisremovenullgeometries`"
@@ -1638,7 +1635,7 @@ msgstr ":ref:`qgisdeleteduplicategeometries`, :ref:`qgisremovenullgeometries`"
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:850
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:871
 msgid "**Dropped geometries**"
-msgstr "**Droppade geometrier**"
+msgstr "**Geometrier borttagna**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:852
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:873
@@ -1652,7 +1649,8 @@ msgid ""
 "Specify the output geometryless layer. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange det geometrilösa utdatalagret. :ref:`En av <output_parameter_widget>`:"
+"Ange det geometrilösa utdatalagret. :ref:`Ett av följande "
+"<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:874
 msgid "The output geometryless layer. A copy of the original attribute table."
@@ -1673,8 +1671,8 @@ msgid ""
 "Runs a simple or complex query based only on SELECT with ``SQL`` syntax on "
 "the source layer."
 msgstr ""
-"Kör en enkel eller komplex fråga som endast baseras på SELECT med "
-"``SQL``-syntax på källagret."
+"Kör en enkel eller komplex fråga mot källagret med enbart SELECT i "
+"``SQL``-syntax."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:894
 msgid ""
@@ -1693,15 +1691,15 @@ msgid ""
 "[% @table %]`` where ``@table`` is the variable that identifies the model "
 "input."
 msgstr ""
-"Utöver en enkel fråga kan du lägga till uttryck eller variabler i själva "
+"Utöver en enkel fråga kan du lägga in uttryck eller variabler direkt i "
 "parametern ``SQL query``. Det är särskilt användbart när algoritmen körs i "
-"en bearbetningsmodell och du vill använda modellindata som parameter i "
-"frågan. Ett exempel är ``SELECT * FROM [% @table %]``, där ``@table`` är "
-"variabeln som identifierar modellens indata."
+"en bearbetningsmodell och du vill använda modellens indata som "
+"frågeparameter. Ett exempel är ``SELECT * FROM [% @table %]``, där "
+"``@table`` är variabeln som identifierar modellens indata."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:903
 msgid "The result of the query will be added as a new layer."
-msgstr "Resultatet av sökningen läggs till som ett nytt lager."
+msgstr "Resultatet av frågan läggs till som ett nytt lager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:905
 msgid ":ref:`qgisspatialiteexecutesql`, :ref:`qgispostgisexecutesql`"
@@ -1728,9 +1726,9 @@ msgid ""
 "their **real** name or also with **input1**, **input2**, **inputN** "
 "depending on how many layers have been chosen."
 msgstr ""
-"Lista över lager att fråga. I SQL-editorn kan du referera till dessa lager "
-"med deras **verkliga** namn eller också med **input1**, **input2**, "
-"**inputN** beroende på hur många lager som har valts."
+"Lista över lager som ska frågas. I SQL-editorn kan du hänvisa till lagren "
+"med deras **riktiga** namn eller med **input1**, **input2** … **inputN**, "
+"beroende på hur många lager du har valt."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:927
 msgid "**SQL query**"
@@ -1762,11 +1760,11 @@ msgstr "[sträng]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:930
 msgid "Type the string of your SQL query, e.g. ``SELECT * FROM input1``."
-msgstr "Skriv in strängen för din SQL-fråga, t.ex. ``SELECT * FROM input1``."
+msgstr "Ange SQL-frågan som text, till exempel ``SELECT * FROM input1``."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:932
 msgid "**Unique identifier field**"
-msgstr "**fält för unik identifierare**"
+msgstr "**Fält för unik identifierare**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:935
 msgid "``INPUT_UID_FIELD``"
@@ -1778,7 +1776,7 @@ msgstr "Ange kolumnen med unikt ID"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:938
 msgid "**Geometry field**"
-msgstr "**Geometriområde**"
+msgstr "**Geometrifält**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:941
 msgid "``INPUT_GEOMETRY_FIELD``"
@@ -1801,12 +1799,12 @@ msgid ""
 "Choose the geometry of the result. By default the algorithm will autodetect "
 "it. One of:"
 msgstr ""
-"Välj geometri för resultatet. Som standard kommer algoritmen att "
-"autodetektera den. Ett av följande:"
+"Välj resultatets geometrityp. Som standard identifierar algoritmen typen "
+"automatiskt. Ett av följande alternativ:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:955
 msgid "0 --- Autodetect"
-msgstr "0 --- Automatisk detektering"
+msgstr "0 --- Identifiera automatiskt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:956
 msgid "1 --- No geometry"
@@ -1818,7 +1816,7 @@ msgstr "2 --- Punkt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:958
 msgid "3 --- LineString"
-msgstr "3 --- LinjeString"
+msgstr "3 --- Linjestring"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:959
 msgid "4 --- Polygon"
@@ -1854,7 +1852,7 @@ msgid ""
 "Specify the output layer created by the query. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange utdatalagret som skapas av frågan. :ref:`En av "
+"Ange lagret som frågan skapar. :ref:`Ett av följande "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:996
@@ -1863,7 +1861,7 @@ msgstr "Vektorlager som skapats av frågan"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1001
 msgid "**Algorithm ID**: ``qgis:executesql``"
-msgstr "**Algoritm ID**: ``qgis:executesql``"
+msgstr "**Algoritm-ID**: ``qgis:executesql``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1011
 msgid "Export layers to DXF"
@@ -1875,9 +1873,8 @@ msgid ""
 "values are used to split features in generated destination layers in DXF "
 "output."
 msgstr ""
-"Exporterar lager till DXF-fil. För varje lager kan du välja ett fält vars "
-"värden används för att dela upp funktioner i genererade destinationslager i "
-"DXF-utdata."
+"Exporterar lager till en DXF-fil. För varje lager kan du välja ett fält vars"
+" värden används för att dela upp objekten i separata mållager i DXF-filen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1016
 msgid ":ref:`create_dxf_files`"
@@ -1903,18 +1900,18 @@ msgid ""
 "<qgis.core.QgsProcessingParameterDxfLayers>` item --- done in GUI by "
 "pressing :guilabel:`Configure Layer...` button for each selected layer):"
 msgstr ""
-"Lista över inmatningsvektorlager med tillhörande alternativ (fylls i som ett"
-" :class:`QgsProcessingParameterDxfLayers "
-"<qgis.core.QgsProcessingParameterDxfLayers>`-objekt --- görs i GUI genom att"
-" trycka på :guilabel:`Configure Layer...`-knappen för varje valt lager):"
+"Lista över indatavektorlager med tillhörande alternativ (anges som ett "
+":class:`QgsProcessingParameterDxfLayers "
+"<qgis.core.QgsProcessingParameterDxfLayers>`-objekt). I gränssnittet anger "
+"du dem med knappen :guilabel:`Configure Layer...` för varje valt lager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1040
 msgid "**Layer** [string] (``layer``)"
-msgstr "**Lager** [sträng] (``lager``)"
+msgstr "**Lager** [sträng] (``layer``)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1040
 msgid "Full path of the input layer to export"
-msgstr "Fullständig sökväg till inmatningslagret som ska exporteras"
+msgstr "Fullständig sökväg till indatalagret som ska exporteras"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1043
 msgid "**Output layer attribute** [tablefield: any] (``attributeIndex``)"
@@ -1922,7 +1919,7 @@ msgstr "**Attribut för utdatalager** [tablefield: any] (``attributeIndex``)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1043
 msgid "Attribute index to split the input layer using unique values"
-msgstr "Attributindex för att dela upp inmatningslagret med unika värden"
+msgstr "Attributindex för att dela upp indatalagret efter unika värden"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1047
 msgid "**Output layer name** [string] (``overriddenLayerName``)"
@@ -1933,8 +1930,8 @@ msgid ""
 "Overridden layer name to be used in the exported DXF file (the original "
 "project layer remains untouched)"
 msgstr ""
-"Åsidosatt lagernamn som ska användas i den exporterade DXF-filen (det "
-"ursprungliga projektlagret förblir orört)"
+"Lagernamn som ska användas i den exporterade DXF-filen (det ursprungliga "
+"projektlagret förblir orört)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1049
 msgid ""
@@ -1974,11 +1971,11 @@ msgstr "0 --- Ingen symbologi"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1062
 msgid "1 --- Feature Symbology"
-msgstr "1 --- Symbologi för funktioner"
+msgstr "1 --- Objektsymbologi"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1063
 msgid "2 --- Symbol Layer Symbology"
-msgstr "2 --- Symbollager för symbologi"
+msgstr "2 --- Symbollagersymbologi"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1065
 msgid "**Symbology scale**"
@@ -2014,7 +2011,7 @@ msgstr "[karttema]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1076
 msgid "Match layer styling to the provided map theme."
-msgstr "Anpassa lagrets styling till det tillhandahållna karttemat."
+msgstr "Anpassa lagrets stil till det angivna karttemat."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1077
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2545
@@ -2029,7 +2026,7 @@ msgstr "``ENCODING``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1080
 msgid "Encoding to apply to layers."
-msgstr "Kodning för att applicera på lager."
+msgstr "Kodning som ska användas för lagren."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1084
 msgid "Choose the CRS for the output layer."
@@ -2053,8 +2050,7 @@ msgid ""
 "Limit exported features to those with geometries intersecting the provided "
 "extent."
 msgstr ""
-"Begränsa exporterade funktioner till dem med geometrier som skär den angivna"
-" utsträckningen."
+"Begränsa exporten till objekt vars geometrier skär den angivna utbredningen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1092
 msgid "**Use layer title as name**"
@@ -2129,7 +2125,7 @@ msgstr "Exporterar etiketter som MTEXT- eller TEXT-element"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1111
 msgid "**Use only selected features**"
-msgstr "**Använd endast utvalda funktioner**"
+msgstr "**Använd endast valda objekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1112
 msgid "``SELECTED_FEATURES_ONLY``"
@@ -2137,7 +2133,7 @@ msgstr "``SELECTED_FEATURES_ONLY``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1116
 msgid "Exports only the selected features."
-msgstr "Exporterar endast de valda funktionerna."
+msgstr "Exporterar endast de valda objekten."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1117
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1141
@@ -2153,23 +2149,22 @@ msgstr "[file]"
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1121
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2431
 msgid "Default: ``[Save to temporary file]``"
-msgstr "Standard: ``[Spara till temporär fil]``"
+msgstr "Standard: ``[Save to temporary file]``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1122
 msgid ""
 "Specification of the output DXF file. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Specifikation av DXF-filen för utdata. :ref:`En av "
-"<output_parameter_widget>`:"
+"Ange DXF-filen för utdata. :ref:`Ett av följande <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Save to a Temporary File"
-msgstr "Spara till en temporär fil"
+msgstr "Spara till en tillfällig fil"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1144
 msgid ":file:`.DXF` file containing the input layers"
-msgstr ":file:`.DXF`-fil som innehåller de ingående lagren"
+msgstr ":file:`.DXF`-fil som innehåller indatalagren"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1149
 msgid "**Algorithm ID**: ``native:dxfexport``"
@@ -2177,7 +2172,7 @@ msgstr "**Algoritm-ID**: ``native:dxfexport``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1159
 msgid "Extract selected features"
-msgstr "Extrahera utvalda funktioner"
+msgstr "Extrahera valda objekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1160
 msgid "Saves the selected features as a new layer."
@@ -2187,25 +2182,23 @@ msgstr "Sparar de markerade objekten som ett nytt lager."
 msgid ""
 "If the selected layer has no selected features, the newly created layer will"
 " be empty."
-msgstr ""
-"Om det valda lagret inte har några valda funktioner kommer det nyskapade "
-"lagret att vara tomt."
+msgstr "Om det valda lagret saknar markerade objekt blir det nya lagret tomt."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1180
 msgid "Layer to save the selection from"
-msgstr "Lager för att spara valet från"
+msgstr "Lager vars urval ska sparas"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1181
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1205
 msgid "**Selected features**"
-msgstr "**Utvalda egenskaper**"
+msgstr "**Valda objekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1186
 msgid ""
 "Specify the vector layer for the selected features. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange vektorlagret för de valda funktionerna. :ref:`Ett av "
+"Ange vektorlagret för de valda objekten. :ref:`Ett av följande "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1208
@@ -2213,12 +2206,11 @@ msgid ""
 "Vector layer with only the selected features, or no feature if none was "
 "selected."
 msgstr ""
-"Vektorlager med endast de valda funktionerna, eller ingen funktion om ingen "
-"har valts."
+"Vektorlager med endast de valda objekten, eller utan objekt om inget valts."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1214
 msgid "**Algorithm ID**: ``native:saveselectedfeatures``"
-msgstr "**Algoritm-ID**: ``native:spara utvalda funktioner``"
+msgstr "**Algoritm-ID**: ``native:saveselectedfeatures``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1224
 msgid "Extract Shapefile encoding"
@@ -2230,15 +2222,15 @@ msgid ""
 "the encoding specified by an optional :file:`.cpg` file and any encoding "
 "details present in the :file:`.dbf` LDID header block are considered."
 msgstr ""
-"Extraherar information om attributkodning som är inbäddad i en Shapefile. "
-"Både den kodning som anges av en valfri :file:`.cpg`-fil och eventuella "
-"kodningsdetaljer som finns i :file:`.dbf` LDID-huvudblocket beaktas."
+"Hämtar information om attributens teckenkodning från en Shapefile. Både "
+"kodningen i en eventuell :file:`.cpg`-fil och kodningsuppgifterna i "
+":file:`.dbf`-filens LDID-huvud beaktas."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1245
 msgid ""
 "ESRI Shapefile (:file:`.SHP`) Layer to extract the encoding information."
 msgstr ""
-"ESRI Shapefile (:file:`.SHP`) Layer för att extrahera kodningsinformationen."
+"ESRI Shapefile (:file:`.SHP`)-lager vars kodningsinformation ska hämtas."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1259
 msgid "**Shapefile encoding**"
@@ -2270,11 +2262,11 @@ msgstr "``LDID_ENCODING``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1270
 msgid "Encoding information specified in :file:`.dbf` LDID header block"
-msgstr "Kodningsinformation som anges i :file:`.dbf` LDID-huvudblock"
+msgstr "Kodningsinformation i LDID-huvudet i :file:`.dbf`-filen"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1275
 msgid "**Algorithm ID**: ``native:shpencodinginfo``"
-msgstr "**Algoritm-ID**: ```native:shpencodinginfo```"
+msgstr "**Algoritm-ID**: ``native:shpencodinginfo``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1285
 msgid "Find projection"
@@ -2285,8 +2277,8 @@ msgid ""
 "Creates a shortlist of candidate coordinate reference systems, for instance "
 "for a layer with an unknown projection."
 msgstr ""
-"Skapar en kortlista med kandidatkoordinatreferenssystem, t.ex. för ett lager"
-" med okänd projektion."
+"Tar fram förslag på koordinatreferenssystem, till exempel för ett lager med "
+"okänd projektion."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1289
 msgid ""
@@ -2294,9 +2286,8 @@ msgid ""
 "target area parameter. The coordinate reference system for this target area "
 "must be known to QGIS."
 msgstr ""
-"Det område som lagret förväntas täcka måste anges via parametern target "
-"area. Koordinatreferenssystemet för detta målområde måste vara känt för "
-"QGIS."
+"Ange det område som lagret förväntas täcka med parametern för målområde. "
+"QGIS måste känna till målområdets koordinatreferenssystem."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1294
 msgid ""
@@ -2304,9 +2295,9 @@ msgid ""
 "reference system and then listing any for which the bounds would be near the"
 " target area if the layer was in this projection."
 msgstr ""
-"Algoritmen fungerar genom att testa lagrets utsträckning i alla kända "
-"referenssystem och sedan lista alla för vilka gränserna skulle vara nära "
-"målområdet om lagret var i denna projektion."
+"Algoritmen testar lagrets utbredning i varje känt referenssystem och listar "
+"de system där gränserna skulle ligga nära målområdet om lagret använde "
+"projektionen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1298
 msgid ""
@@ -2340,7 +2331,7 @@ msgstr "Tillgängliga metoder är:"
 msgid ""
 "Calculate from layer…: uses extent of a layer loaded in the current project"
 msgstr ""
-"Beräkna från lager...: använder omfattningen av ett lager som laddats i det "
+"Beräkna från lager…: använder utbredningen för ett lager som lästs in i det "
 "aktuella projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
@@ -2348,7 +2339,7 @@ msgid ""
 "Calculate from layout map…: uses extent of a :ref:`layout map item "
 "<layout_map_item>` in the active project"
 msgstr ""
-"Beräkna från layoutkarta...: använder omfattningen av ett "
+"Beräkna från layoutkarta…: använder utbredningen för ett "
 ":ref:`layoutkartobjekt <layout_map_item>` i det aktiva projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
@@ -2356,12 +2347,12 @@ msgid ""
 "Calculate from bookmark…: uses extent of a saved :ref:`bookmark "
 "<sec_bookmarks>`"
 msgstr ""
-"Beräkna från bokmärke...: använder omfattningen av ett sparat :ref:`bokmärke"
-" <sec_bookmarks>`"
+"Beräkna från bokmärke…: använder utbredningen för ett sparat :ref:`bokmärke "
+"<sec_bookmarks>`"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "Use map canvas extent"
-msgstr "Använd kartans omfattning"
+msgstr "Använd kartvyns utbredning"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:10
 msgid ""
@@ -2378,20 +2369,19 @@ msgstr "Ange koordinaterna som ``xmin, xmax, ymin, ymax``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1326
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1350
 msgid "**CRS candidates**"
-msgstr "**CRS-kandidater**"
+msgstr "**Föreslagna CRS**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1331
 msgid ""
 "Specify the table (geometryless layer) for the CRS suggestions (EPSG codes)."
 " :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Ange tabellen (geometrilöst lager) för CRS-förslagen (EPSG-koder). :ref:`One"
-" of <output_parameter_widget>`:"
+"Ange tabellen (ett geometrilöst lager) för föreslagna CRS (EPSG-koder). "
+":ref:`Ett av följande <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1353
 msgid "A table with all the CRS (EPSG codes) of the matching criteria."
-msgstr ""
-"En tabell med alla CRS-koder (EPSG-koder) för de matchande kriterierna."
+msgstr "En tabell med alla CRS (EPSG-koder) som uppfyller kriterierna."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1359
 msgid "**Algorithm ID**: ``native:findprojection``"
@@ -2399,7 +2389,7 @@ msgstr "**Algoritm-ID**: ``native:findprojection``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1369
 msgid "Flatten relationship"
-msgstr "Platt relation"
+msgstr "Platta ut relation"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1371
 msgid ""
@@ -2409,11 +2399,11 @@ msgid ""
 "features. This allows to have the relation as a plain table that can be e.g."
 " exported to CSV."
 msgstr ""
-"Plattar ut ett :ref:`relationship <vector_relations>` för ett vektorlager "
-"och exporterar ett enda lager som innehåller en överordnad funktion per "
-"relaterad underordnad funktion. Denna huvudfunktion innehåller alla attribut"
-" för de relaterade funktionerna. Detta gör det möjligt att ha relationen som"
-" en vanlig tabell som t.ex. kan exporteras till CSV."
+"Plattar ut en :ref:`relation <vector_relations>` för ett vektorlager och "
+"exporterar ett enda lager med ett överordnat objekt per relaterat "
+"underordnat objekt. Varje överordnat objekt innehåller även attributen för "
+"det underordnade objektet. Relationen kan då sparas som en vanlig tabell, "
+"till exempel i CSV-format."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1378
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1456
@@ -2434,12 +2424,13 @@ msgid ""
 "Form of a region with related children (left) - A duplicate region feature "
 "for each related child, with joined attributes (right)"
 msgstr ""
-"Form av en region med relaterade barn (vänster) - En duplicerad "
-"regionfunktion för varje relaterat barn, med sammanfogade attribut (höger)"
+"Formulär för en region med relaterade underordnade objekt (vänster) – en "
+"kopia av regionobjektet för varje relaterat objekt, med sammanfogade "
+"attribut (höger)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1401
 msgid "Layer with the relationship that should be de-normalized"
-msgstr "Lager med relation som ska avnormaliseras"
+msgstr "Lager med relationen som ska avnormaliseras"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1402
 msgid "**Flattened Layer**"
@@ -2462,8 +2453,7 @@ msgid ""
 "A layer containing master features with all the attributes for the related "
 "features"
 msgstr ""
-"Ett lager som innehåller huvudfunktioner med alla attribut för de relaterade"
-" funktionerna"
+"Ett lager med överordnade objekt och attributen för de relaterade objekten"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1436
 msgid "**Algorithm ID**: ``native:flattenrelationships``"
@@ -2481,9 +2471,8 @@ msgid ""
 "extended version of the input one, with additional attributes in its "
 "attribute table."
 msgstr ""
-"Tar ett inmatat vektorlager och skapar ett nytt vektorlager som är en utökad"
-" version av det inmatade lagret, med ytterligare attribut i dess "
-"attributtabell."
+"Tar ett indatavektorlager och skapar ett nytt vektorlager med ytterligare "
+"attribut i attributtabellen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1451
 msgid ""
@@ -2491,8 +2480,8 @@ msgid ""
 "layer. An attribute is selected in each of them to define the join criteria."
 msgstr ""
 "De ytterligare attributen och deras värden hämtas från ett andra "
-"vektorlager. Ett attribut väljs i var och en av dem för att definiera "
-"anslutningskriterierna."
+"vektorlager. Ett attribut väljs i varje lager för att ange hur objekten ska "
+"matchas."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1458
 msgid ":ref:`qgisjoinbynearest`, :ref:`qgisjoinattributesbylocation`"
@@ -2505,8 +2494,8 @@ msgid ""
 "Input vector layer. The output layer will consist of the features of this "
 "layer with attributes from matching features in the second layer."
 msgstr ""
-"Ingångsvektorlager. Utmatningslagret kommer att bestå av funktionerna i "
-"detta lager med attribut från matchande funktioner i det andra lagret."
+"Indatavektorlager. Utdatalagret innehåller objekten i detta lager med "
+"attribut från matchande objekt i det andra lagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1478
 msgid "**Table field**"
@@ -2514,7 +2503,7 @@ msgstr "**Tabellfält**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1481
 msgid "Field of the source layer to use for the join"
-msgstr "Fält för det källager som ska användas för sammanfogningen"
+msgstr "Fält i källagret som ska användas vid sammanfogningen"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1482
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1953
@@ -2528,7 +2517,7 @@ msgstr "``INPUT_2``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1485
 msgid "Layer with the attribute table to join"
-msgstr "Lager med attributtabell för att ansluta"
+msgstr "Lager med attributtabellen som ska sammanfogas"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1486
 msgid "**Table field 2**"
@@ -2543,12 +2532,12 @@ msgid ""
 "Field of the second (join) layer to use for the join The type of the field "
 "must be equal to (or compatible with) the input table field type."
 msgstr ""
-"Fält i det andra (join) lagret som ska användas för join Fältets typ måste "
-"vara lika med (eller kompatibel med) indatatabellens fälttyp."
+"Fält i det andra lagret som ska användas vid sammanfogningen. Fälttypen "
+"måste vara samma som eller kompatibel med indatatabellens fälttyp."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1492
 msgid "**Layer 2 fields to copy**"
-msgstr "**Lager 2 fält att kopiera**"
+msgstr "**Fält att kopiera från lager 2**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1495
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1958
@@ -2566,7 +2555,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1499
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1674
 msgid "**Join type**"
-msgstr "**Join typ**"
+msgstr "**Sammanfogningstyp**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1500
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1675
@@ -2582,13 +2571,14 @@ msgstr "Typen av det sista sammanfogade lagret. Ett av följande:"
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1679
 msgid "0 --- Create separate feature for each matching feature (one-to-many)"
 msgstr ""
-"0 --- Skapa en separat funktion för varje matchande funktion (en-till-många)"
+"0 --- Skapa ett separat objekt för varje matchande objekt (en-till-många)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1507
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1680
 msgid "1 --- Take attributes of the first matching feature only (one-to-one)"
 msgstr ""
-"1 --- Ta endast attribut för den första matchande funktionen (en-till-en)"
+"1 --- Hämta endast attributen från det första matchande objektet (en-till-"
+"en)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1509
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1683
@@ -2606,8 +2596,7 @@ msgstr "``DISCARD_NONMATCHING``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1514
 msgid "Check if you don't want to keep the features that could not be joined"
-msgstr ""
-"Kontrollera om du inte vill behålla de funktioner som inte kunde anslutas"
+msgstr "Markera om du vill utesluta objekt som inte kunde sammanfogas."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1516
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1690
@@ -2627,8 +2616,8 @@ msgid ""
 "Add a prefix to joined fields in order to easily identify them and avoid "
 "field name collision"
 msgstr ""
-"Lägg till ett prefix för gemensamma fält för att enkelt kunna identifiera "
-"dem och undvika kollisioner mellan fältnamn"
+"Lägg till ett prefix för de sammanfogade fälten så att de är lätta att "
+"identifiera och fältnamnen inte krockar."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1523
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1574
@@ -2639,7 +2628,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1983
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2021
 msgid "**Joined layer**"
-msgstr "**Sammanlagt lager**"
+msgstr "**Sammanfogat lager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1530
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1704
@@ -2648,7 +2637,7 @@ msgid ""
 "Specify the output vector layer for the join. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange utmatningsvektorlagret för sammanfogningen. :ref:`En av "
+"Ange det utgående vektorlagret för sammanfogningen. :ref:`Ett av följande "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1537
@@ -2658,7 +2647,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1997
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2025
 msgid "**Unjoinable features from first layer**"
-msgstr "**Oöverträffade funktioner från första lagret**"
+msgstr "**Objekt från första lagret som inte kunde sammanfogas**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1540
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1571
@@ -2675,14 +2664,14 @@ msgid ""
 "Specify the output vector layer for unjoinable features from first layer. "
 ":ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Ange utdatavektorlagret för funktioner som inte kan sammanföras från det "
-"första lagret. :ref:`En av <output_parameter_widget>`:"
+"Ange utdatavektorlagret för objekt från det första lagret som inte kunde "
+"sammanfogas. :ref:`Ett av följande <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1564
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1738
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2030
 msgid "**Number of joined features from input table**"
-msgstr "**Antal sammanfogade funktioner från indatatabellen**"
+msgstr "**Antal sammanfogade objekt från indatatabellen**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1565
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1739
@@ -2692,7 +2681,7 @@ msgstr "``JOINED_COUNT``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1573
 msgid "Vector layer with the non-matched features"
-msgstr "Vektorlager med de icke-matchade funktionerna"
+msgstr "Vektorlager med objekten som inte matchade"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1579
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1751
@@ -2702,7 +2691,7 @@ msgstr "Utgående vektorlager med tillagda attribut från sammanfogningen"
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1580
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2034
 msgid "**Number of unjoinable features from input table**"
-msgstr "**Antal funktioner som inte kan sammanföras från indatatabellen**"
+msgstr "**Antal objekt från indatatabellen som inte kunde sammanfogas**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1583
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2035
@@ -2711,11 +2700,11 @@ msgstr "``UNJOINABLE_COUNT``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1590
 msgid "**Algorithm ID**: ``native:joinattributestable``"
-msgstr "**Algoritm-ID**: ```native:joinattributestable``"
+msgstr "**Algoritm-ID**: ``native:joinattributestable``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1600
 msgid "Join attributes by location"
-msgstr "Anslut attribut efter plats"
+msgstr "Sammanfoga attribut efter läge"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1605
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1771
@@ -2725,8 +2714,8 @@ msgid ""
 "layer that are added to each feature from the first layer."
 msgstr ""
 "De ytterligare attributen och deras värden hämtas från ett andra "
-"vektorlager. Ett spatialt kriterium tillämpas för att välja de värden från "
-"det andra lagret som läggs till varje egenskap från det första lagret."
+"vektorlager. Ett rumsligt villkor avgör vilka värden från det andra lagret "
+"som läggs till för varje objekt i det första."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1615
 msgid ""
@@ -2739,7 +2728,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1619
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1783
 msgid "Exploring spatial relations"
-msgstr "Utforska spatiala relationer"
+msgstr "Utforska rumsliga relationer"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid ""
@@ -2747,13 +2736,13 @@ msgid ""
 "relation a feature has with another by comparing whether and how their "
 "geometries share a portion of space."
 msgstr ""
-"Geometriska predikat är booleska funktioner som används för att bestämma den"
-" spatiala relationen mellan en egenskap och en annan genom att jämföra om "
-"och hur deras geometrier delar en del av utrymmet."
+"Geometriska predikat är booleska funktioner som avgör den rumsliga "
+"relationen mellan två objekt genom att jämföra om och hur deras geometrier "
+"har delar av rummet gemensamma."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:10
 msgid "Looking for spatial relations between layers"
-msgstr "Letar efter spatiala relationer mellan lager"
+msgstr "Sök efter rumsliga relationer mellan lager"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:12
 msgid ""
@@ -2761,12 +2750,13 @@ msgid ""
 "comparing them to the orange rectangle feature. Available geometric "
 "predicates are:"
 msgstr ""
-"I figuren ovan letar vi efter de gröna cirklarna genom att spatialt jämföra "
-"dem med den orangefärgade rektangeln. Tillgängliga geometriska predikat är:"
+"I figuren ovan söker vi efter de gröna cirklarna genom att jämföra deras "
+"läge med den orange rektangeln. Följande geometriska predikat är "
+"tillgängliga:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:19
 msgid "*Intersect*"
-msgstr "*Korsningspunkt*"
+msgstr "*Skär*"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:17
 msgid ""
@@ -2775,10 +2765,9 @@ msgid ""
 "touch) and 0 if they don’t. In the picture above, this will return circles "
 "1, 2 and 3."
 msgstr ""
-"Testar om en geometri korsar en annan. Returnerar 1 (sant) om geometrierna "
-"korsar varandra spatialt (delar någon del av utrymmet - överlappar eller rör"
-" vid varandra) och 0 om de inte gör det. I bilden ovan kommer detta att "
-"returnera cirklarna 1, 2 och 3."
+"Testar om en geometri skär en annan. Returnerar 1 (sant) om geometrierna har"
+" någon del gemensam, genom överlappning eller beröring, och 0 annars. I "
+"bilden returneras cirklarna 1, 2 och 3."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:26
 msgid "*Contain*"
@@ -2792,11 +2781,10 @@ msgid ""
 " for it the other way around, as it contains circle 1 completely. This is "
 "the opposite of *are within*."
 msgstr ""
-"Returnerar 1 (sant) om och endast om inga punkter i b ligger i utsidan av a,"
-" och minst en punkt i insidan av b ligger i insidan av a. I bilden "
-"returneras ingen cirkel, men rektangeln skulle göra det om man letade efter "
-"den tvärtom, eftersom den innehåller cirkel 1 helt och hållet. Detta är "
-"motsatsen till *är inom*."
+"Returnerar 1 (sant) om och endast om inga punkter i b ligger utanför a och "
+"minst en punkt i det inre av b ligger i det inre av a. I bilden returneras "
+"ingen cirkel. Om jämförelsen görs åt andra hållet returneras rektangeln, "
+"eftersom den innehåller hela cirkel 1. Detta är motsatsen till *är inom*."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:30
 msgid "*Disjoint*"
@@ -2812,7 +2800,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:34
 msgid "*Equal*"
-msgstr "*Equal*"
+msgstr "*Är lika*"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:33
 msgid ""
@@ -2824,7 +2812,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:39
 msgid "*Touch*"
-msgstr "*Touch*"
+msgstr "*Berör*"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:37
 msgid ""
@@ -2864,7 +2852,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:56
 msgid "*Cross*"
-msgstr "*Kors*"
+msgstr "*Korsar*"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:51
 msgid ""
@@ -2875,22 +2863,21 @@ msgid ""
 "polygons cross as a polygon (false). In the picture, no circles will be "
 "returned."
 msgstr ""
-"Returnerar 1 (true) om de angivna geometrierna har vissa, men inte alla, "
-"inre punkter gemensamt och den faktiska korsningen har en lägre dimension än"
-" den högsta angivna geometrin. Till exempel kommer en linje som korsar en "
-"polygon att korsas som en linje (true). Två linjer som korsar varandra "
-"kommer att korsas som en punkt (sant). Två polygoner korsar varandra som en "
-"polygon (falsk). I bilden kommer inga cirklar att returneras."
+"Returnerar 1 (sant) om geometrierna har vissa men inte alla inre punkter "
+"gemensamma och skärningen har lägre dimension än den högsta av geometrierna."
+" En linje som korsar en polygon skär den längs en linje (sant). Två linjer "
+"korsas i en punkt (sant). Två polygoner skär varandra i en polygon (falskt)."
+" I bilden returneras inga cirklar."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1637
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1801
 msgid "**Join to features in**"
-msgstr "**Join to features in**"
+msgstr "**Sammanfoga med objekt i**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1643
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1807
 msgid "**Where the features**"
-msgstr "**Var är funktionerna**"
+msgstr "**Där objekten**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1644
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1808
@@ -2908,13 +2895,13 @@ msgid ""
 "Type of spatial relation the source feature should have with the target "
 "feature so that they could be joined. One or more of:"
 msgstr ""
-"Typ av spatial relation som källobjektet bör ha med målobjektet för att de "
-"ska kunna sammanfogas. En eller flera av:"
+"Vilken rumslig relation källobjektet ska ha till målobjektet för att de ska "
+"sammanfogas. Ett eller flera alternativ:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1651
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1815
 msgid "0 --- intersect"
-msgstr "0 --- korsa"
+msgstr "0 --- skär"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1652
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1816
@@ -2929,12 +2916,12 @@ msgstr "2 --- lika"
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1654
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1818
 msgid "3 --- touch"
-msgstr "3 --- tryck på"
+msgstr "3 --- berör"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1655
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1819
 msgid "4 --- overlap"
-msgstr "4 --- överlappning"
+msgstr "4 --- överlappar"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1656
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1820
@@ -2944,7 +2931,7 @@ msgstr "5 --- är inom"
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1657
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1821
 msgid "6 --- cross"
-msgstr "6 --- kors"
+msgstr "6 --- korsar"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1659
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1823
@@ -2952,8 +2939,8 @@ msgid ""
 "If more than one condition is chosen, at least one of them (OR operation) "
 "has to be met for a feature to be extracted."
 msgstr ""
-"Om mer än ett villkor väljs måste minst ett av dem (OR-operationen) "
-"uppfyllas för att en funktion ska kunna extraheras."
+"Om flera villkor väljs måste minst ett av dem vara uppfyllt (ELLER) för att "
+"ett objekt ska extraheras."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1662
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1826
@@ -2971,9 +2958,9 @@ msgid ""
 "to the source layer attribute table if they satisfy the spatial "
 "relationship."
 msgstr ""
-"Det förenade lagret. Funktioner i detta vektorlager kommer att **lägga "
-"till** sina attribut i källagrets attributtabell om de uppfyller det "
-"spatiala förhållandet."
+"Lagret att sammanfoga med. Objekten i detta vektorlager **lägger till** sina"
+" attribut i källagrets attributtabell om de uppfyller den rumsliga "
+"relationen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1667
 msgid "**Fields to add (leave empty to use all fields)**"
@@ -2990,42 +2977,43 @@ msgid ""
 "Select the specific fields you want to add from the join layer. By default "
 "all the fields are added."
 msgstr ""
-"Välj de specifika fält som du vill lägga till från länklagret. Som standard "
+"Välj vilka fält från sammanfogningslagret som ska läggas till. Som standard "
 "läggs alla fält till."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1681
 msgid ""
 "2 --- Take attributes of the feature with largest overlap only (one-to-one)"
 msgstr ""
-"2 --- Ta endast attribut för funktionen med störst överlappning (en-till-en)"
+"2 --- Hämta endast attributen från objektet med störst överlappning (en-"
+"till-en)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1688
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1874
 msgid ""
 "Remove from the output the input layer's features which could not be joined"
 msgstr ""
-"Ta bort de funktioner från inmatningslagret som inte kunde kopplas samman "
-"från utdata"
+"Uteslut de objekt i indatalagret som inte kunde sammanfogas från "
+"utdatalagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1747
 msgid "Vector layer of the non-matched features"
-msgstr "Vektorlager av de icke-matchade funktionerna"
+msgstr "Vektorlager med de objekt som inte matchade"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1756
 msgid "**Algorithm ID**: ``native:joinattributesbylocation``"
-msgstr "**Algoritm-ID**: ```native:joinattributesbylocation``"
+msgstr "**Algoritm-ID**: ``native:joinattributesbylocation``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1766
 msgid "Join attributes by location (summary)"
-msgstr "Join-attribut per plats (sammanfattning)"
+msgstr "Sammanfoga attribut efter läge (sammanfattning)"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1776
 msgid ""
 "The algorithm calculates a statistical summary for the values from matching "
 "features in the second layer (e.g. maximum value, mean value, etc)."
 msgstr ""
-"Algoritmen beräknar en statistisk sammanfattning för värdena från matchande "
-"funktioner i det andra lagret (t.ex. maxvärde, medelvärde etc.)."
+"Algoritmen beräknar en statistisk sammanfattning av värdena från matchande "
+"objekt i det andra lagret, till exempel högsta värde och medelvärde."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1780
 msgid ":ref:`qgisjoinattributesbylocation`"
@@ -3037,9 +3025,9 @@ msgid ""
 "their attributes to the source layer attribute table if they satisfy the "
 "spatial relationship."
 msgstr ""
-"Det förenade lagret. Funktioner i detta vektorlager kommer att **lägga "
-"till** sammanfattningar av sina attribut till källagrets attributtabell om "
-"de uppfyller det spatiala förhållandet."
+"Lagret att sammanfoga med. Objekten i detta vektorlager **lägger till** "
+"sammanfattningar av sina attribut i källagrets attributtabell om de "
+"uppfyller den rumsliga relationen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1832
 msgid "**Fields to summarize (leave empty to use all fields)**"
@@ -3062,8 +3050,8 @@ msgid ""
 "For each input feature, statistics are calculated on joined fields of their "
 "matching features. One or more of:"
 msgstr ""
-"För varje indatafunktion beräknas statistik på sammanfogade fält i deras "
-"matchande funktioner. En eller flera av:"
+"För varje indatobjekt beräknas statistik för de sammanfogade fälten i "
+"matchande objekt. Ett eller flera alternativ:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1849
 msgid "0 --- count"
@@ -3131,15 +3119,15 @@ msgstr "15 --- fylld"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1865
 msgid "16 --- min_length"
-msgstr "16 --- min_längd"
+msgstr "16 --- minsta längd"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1866
 msgid "17 --- max_length"
-msgstr "17 --- max_längd"
+msgstr "17 --- största längd"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1867
 msgid "18 --- mean_length"
-msgstr "18 --- medelvärdeslängd"
+msgstr "18 --- medellängd"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1902
 msgid "Output vector layer with summarized attributes from the join"
@@ -3152,7 +3140,7 @@ msgstr "**Algoritm-ID**: ``native:joinbylocationsummary``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1917
 msgid "Join attributes by nearest"
-msgstr "Sammanfoga attribut efter närmaste"
+msgstr "Sammanfoga attribut efter närmaste objekt"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1918
 msgid ""
@@ -3161,26 +3149,26 @@ msgid ""
 "are taken from a second vector layer. Features are joined by finding the "
 "closest features from each layer."
 msgstr ""
-"Tar ett inmatat vektorlager och skapar ett nytt vektorlager med ytterligare "
-"fält i dess attributtabell. De ytterligare attributen och deras värden "
-"hämtas från ett andra vektorlager. Funktioner sammanfogas genom att hitta de"
-" närmaste funktionerna från varje lager."
+"Skapar ett nytt vektorlager med ytterligare fält i attributtabellen. De nya "
+"attributen och deras värden hämtas från ett andra vektorlager. "
+"Sammanfogningen görs genom att hitta de närmaste objekten i det andra lagret"
+" för varje objekt i indatalagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1924
 msgid ""
 "By default only the nearest feature is joined, but the join can also join to"
 " the k-nearest neighboring features."
 msgstr ""
-"Som standard ansluts endast den närmaste funktionen, men anslutningen kan "
-"också ansluta till de k närmaste grannfunktionerna."
+"Som standard sammanfogas endast det närmaste objektet, men du kan även "
+"sammanfoga de k närmaste objekten."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1927
 msgid ""
 "If a maximum distance is specified, only features which are closer than this"
 " distance will be matched."
 msgstr ""
-"Om ett maximalt avstånd anges kommer endast objekt som är närmare än detta "
-"avstånd att matchas."
+"Om ett maximalt avstånd anges matchas endast objekt som ligger närmare än "
+"detta avstånd."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1933
 msgid ""
@@ -3196,22 +3184,24 @@ msgstr "Det ingående lagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1956
 msgid "The join layer."
-msgstr "Det sammanfogande lagret."
+msgstr "Lagret att sammanfoga med"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1957
 msgid "**Layer 2 fields to copy (leave empty to copy all fields)**"
-msgstr "**Lager 2-fält att kopiera (lämna tomt för att kopiera alla fält)**"
+msgstr ""
+"**Fält att kopiera från lager 2 (lämna tomt för att kopiera alla fält)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1960
 msgid "Join layer fields to copy (if empty, all fields will be copied)."
 msgstr ""
-"Fält i Join-lagret som ska kopieras (om de är tomma kopieras alla fält)."
+"Fält i lagret att sammanfoga med som ska kopieras. Om listan är tom kopieras"
+" alla fält."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1967
 msgid ""
 "Remove from the output the input layer records which could not be joined"
 msgstr ""
-"Ta bort de poster i inmatningslagret som inte kunde sammanfogas från utdata"
+"Uteslut poster i indatalagret som inte kunde sammanfogas från utdatalagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:1972
 msgid "Joined field prefix"
@@ -3250,36 +3240,36 @@ msgid ""
 "Specify the vector layer containing the joined features. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange det vektorlager som innehåller de sammanfogade funktionerna. :ref:`En "
-"av <output_parameter_widget>`:"
+"Ange vektorlagret med de sammanfogade objekten. :ref:`Ett av följande "
+"<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2002
 msgid ""
 "Specify the vector layer containing the features that could not be joined. "
 ":ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Ange det vektorlager som innehåller de funktioner som inte kunde "
-"sammanfogas. :ref:`One of <output_parameter_widget>`:"
+"Ange vektorlagret med de objekt som inte kunde sammanfogas. :ref:`Ett av "
+"följande <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2024
 msgid "The output joined layer."
-msgstr "Det utgående sammanfogade lagret."
+msgstr "Det sammanfogade utdatalagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2028
 msgid ""
 "Layer containing the features from first layer that could not be joined to "
 "any features in the join layer."
 msgstr ""
-"Lager som innehåller de funktioner från det första lagret som inte kunde "
-"kopplas till några funktioner i det kopplade lagret."
+"Lager med de objekt från det första lagret som inte kunde sammanfogas med "
+"något objekt i det andra lagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2033
 msgid "Number of features from the input table that have been joined."
-msgstr "Antal funktioner från inmatningstabellen som har kopplats samman."
+msgstr "Antal objekt från indatatabellen som sammanfogats."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2037
 msgid "Number of features from the input table that could not be joined."
-msgstr "Antal funktioner från indatatabellen som inte kunde länkas."
+msgstr "Antal objekt från indatatabellen som inte kunde sammanfogas."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2042
 msgid "**Algorithm ID**: ``native:joinbynearest``"
@@ -3293,7 +3283,8 @@ msgstr "Sammanfoga vektorlager"
 msgid ""
 "Combines multiple vector layers of the **same geometry** type into a single "
 "one."
-msgstr "Kombinerar flera vektorlager av **samme geometrityp** till ett enda."
+msgstr ""
+"Kombinerar flera vektorlager med **samma geometrityp** till ett enda lager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2055
 msgid ""
@@ -3303,10 +3294,10 @@ msgid ""
 "field. Optionally, new fields storing the original layer name and source can"
 " be added."
 msgstr ""
-"Attributtabellen för det resulterande lagret innehåller fälten från alla "
-"indatalager. Om fält med samma namn har olika typer konverteras det "
-"exporterade fältet automatiskt till strängtyp. Du kan också lägga till nya "
-"fält som lagrar ursprungslagrets namn och källa."
+"Det nya lagrets attributtabell innehåller fälten från alla indatalager. Om "
+"fält har samma namn men olika typer omvandlas det exporterade fältet "
+"automatiskt till en sträng. Du kan även lägga till fält som lagrar det "
+"ursprungliga lagernamnet och källan."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2060
 msgid ""
@@ -3314,10 +3305,9 @@ msgid ""
 "contain these values. Similarly, if any of the input layers are multi-part, "
 "the output layer will also be a multi-part layer."
 msgstr ""
-"Om något av inmatningslagren innehåller Z- eller M-värden, kommer även "
-"utmatningslagret att innehålla dessa värden. På samma sätt, om något av "
-"inmatningslagren är flerdelat, kommer utmatningslagret också att vara ett "
-"flerdelat lager."
+"Om något indatalager innehåller Z- eller M-värden kommer även utdatalagret "
+"att innehålla dessa. Om något indatalager är flerdelat blir även "
+"utdatalagret flerdelat."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2065
 msgid ""
@@ -3325,10 +3315,9 @@ msgid ""
 " layer can be set. If it is not set, the CRS will be taken from the first "
 "input layer. All layers will be reprojected to match this CRS."
 msgstr ""
-"Alternativt kan det koordinatreferenssystem (CRS) som ska användas för det "
-"sammanslagna lagret ställas in. Om det inte anges kommer CRS att hämtas från"
-" det första inmatningslagret. Alla lager kommer att reprojiceras för att "
-"matcha detta CRS."
+"Du kan ange ett koordinatreferenssystem (CRS) för det sammanslagna lagret. "
+"Annars används CRS från det första indatalagret. Alla lager projiceras om "
+"till detta CRS."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2077
 msgid ":ref:`qgissplitvectorlayer`"
@@ -3348,19 +3337,19 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2096
 msgid "**Destination CRS**"
-msgstr "**Destination CRS**"
+msgstr "**Målets CRS**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2101
 msgid ""
 "Choose the CRS for the output layer. If not specified, the CRS of the first "
 "input layer is used."
 msgstr ""
-"Välj CRS för utmatningslagret. Om inget anges används CRS för det första "
-"inmatningslagret."
+"Välj CRS för utdatalagret. Om inget anges används CRS för det första "
+"indatalagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2104
 msgid "**Add source layer information (layer name and path)**"
-msgstr "**Lägg till information om ursprungslagret (lagernamn och sökväg)**"
+msgstr "**Lägg till information om källagret (lagernamn och sökväg)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2106
 msgid "``Added in 3.42``"
@@ -3372,20 +3361,18 @@ msgstr "``ADD_SOURCE_FIELDS``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2111
 msgid "Add fields storing the original layer name and path"
-msgstr "Lägg till fält som lagrar ursprungslagrets namn och sökväg"
+msgstr "Lägg till fält som lagrar det ursprungliga lagernamnet och sökvägen"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2112
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2135
 msgid "**Merged**"
-msgstr "**Sammanslagna**"
+msgstr "**Sammanslaget lager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2138
 msgid ""
 "Output vector layer containing all the features and attributes from the "
 "input layers."
-msgstr ""
-"Utgående vektorlager som innehåller alla funktioner och attribut från de "
-"ingående lagren."
+msgstr "Utgående vektorlager med alla objekt och attribut från indatalagren."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2144
 msgid "**Algorithm ID**: ``native:mergevectorlayers``"
@@ -3393,27 +3380,27 @@ msgstr "**Algoritm-ID**: ``native:mergevectorlayers``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2154
 msgid "Order by expression"
-msgstr "Ordning efter uttryck"
+msgstr "Ordna efter uttryck"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2155
 msgid ""
 "Sorts a vector layer according to an expression: changes the feature index "
 "according to an expression."
 msgstr ""
-"Sorterar ett vektorlager enligt ett uttryck: ändrar funktionsindexet enligt "
-"ett uttryck."
+"Sorterar ett vektorlager efter ett uttryck genom att ändra objektens "
+"indexordning."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2158
 msgid ""
 "Be careful, it might not work as expected with some providers, the order "
 "might not be kept every time."
 msgstr ""
-"Var försiktig, det kanske inte fungerar som förväntat med vissa "
-"leverantörer, beställningen kanske inte hålls varje gång."
+"För vissa dataleverantörer kanske sorteringen inte fungerar som väntat eller"
+" ordningen inte alltid bevaras."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2179
 msgid "Input vector layer to sort"
-msgstr "Ingångsvektorlager att sortera"
+msgstr "Indatavektorlager som ska sorteras"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2180
 msgid "**Expression**"
@@ -3438,11 +3425,12 @@ msgstr "``ASCENDING``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2189
 msgid "If checked the vector layer will be sorted from small to large values."
 msgstr ""
-"Om markerad kommer vektorlagret att sorteras från små till stora värden."
+"Om alternativet är markerat sorteras vektorlagret från små till stora "
+"värden."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2191
 msgid "**Sort nulls first**"
-msgstr "**Sortera nollor först**"
+msgstr "**Sortera NULL först**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2192
 msgid "``NULLS_FIRST``"
@@ -3450,16 +3438,16 @@ msgstr "``NULLS_FIRST``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2196
 msgid "If checked, Null values are placed first"
-msgstr "Om markerad, placeras nollvärden först"
+msgstr "Om alternativet är markerat placeras NULL-värden först"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2197
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2220
 msgid "**Ordered**"
-msgstr "**Orderad**"
+msgstr "**Sorterat lager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2223
 msgid "Output (sorted) vector layer"
-msgstr "Utgång (sorterad) vektorlager"
+msgstr "Sorterat utgående vektorlager"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2228
 msgid "**Algorithm ID**: ``native:orderbyexpression``"
@@ -3477,7 +3465,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2254
 msgid "**Input Shapefile**"
-msgstr "**Input Shapefile** (Shapefil)"
+msgstr "**Indata i Shapefile-format**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2257
 msgid ""
@@ -3492,7 +3480,7 @@ msgstr "**Reparerat lager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2275
 msgid "The input vector layer with the SHX file repaired"
-msgstr "Ingångsvektorlagret med SHX-filen reparerad"
+msgstr "Indatavektorlagret med reparerad SHX-fil"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2280
 msgid "**Algorithm ID**: ``native:repairshapefile``"
@@ -3500,15 +3488,15 @@ msgstr "**Algoritm-id**: ``native:repairshapefile``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2290
 msgid "Reproject layer"
-msgstr "Återprojicera lagret"
+msgstr "Projicera om lager"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2291
 msgid ""
 "Reprojects a vector layer in a different CRS. The reprojected layer will "
 "have the same features and attributes of the input layer."
 msgstr ""
-"Återprojicerar ett vektorlager i ett annat CRS. Det återprojicerade lagret "
-"har samma funktioner och attribut som inmatningslagret."
+"Projicerar om ett vektorlager till ett annat CRS. Det omprojicerade lagret "
+"har samma objekt och attribut som indatalagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2297
 msgid ""
@@ -3526,11 +3514,11 @@ msgstr "Grundläggande parametrar"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2318
 msgid "Input vector layer to reproject"
-msgstr "Ingångsvektorlager för att återprojicera"
+msgstr "Indatavektorlager som ska projiceras om"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2319
 msgid "**Target CRS**"
-msgstr "**Mål CRS**"
+msgstr "**Målets CRS**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2320
 msgid "``TARGET_CRS``"
@@ -3538,7 +3526,7 @@ msgstr "``TARGET_CRS``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2324
 msgid "Destination coordinate reference system"
-msgstr "Referenssystem för destinationskoordinater"
+msgstr "Målets koordinatreferenssystem"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2325
 msgid "**Convert curved geometries to straight segments**"
@@ -3557,13 +3545,13 @@ msgid ""
 "If checked, curved geometries will be converted to straight segments in the "
 "process, avoiding potential distortion issues."
 msgstr ""
-"Om detta är markerat kommer krökta geometrier att konverteras till raka "
-"segment i processen, vilket undviker potentiella distorsionsproblem."
+"Om alternativet är markerat konverteras krökta geometrier till raka segment "
+"vid omprojektionen för att undvika möjliga förvrängningar."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2334
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2381
 msgid "**Reprojected**"
-msgstr "**Omprojekterad**"
+msgstr "**Omprojicerat lager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2346
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2439
@@ -3573,7 +3561,7 @@ msgstr "Avancerade parametrar"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2357
 msgid "**Coordinate Operation**"
-msgstr "**Koordinatdrift**"
+msgstr "**Koordinatoperation**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2360
 msgid "``OPERATION``"
@@ -3586,11 +3574,10 @@ msgid ""
 "when reprojecting a particular layer and control over the exact "
 "transformation pipeline is required. Requires proj version >= 6."
 msgstr ""
-"Specifik operation som ska användas för en viss reprojiceringsuppgift, "
-"istället för att alltid tvinga fram användning av det aktuella projektets "
-"transformationsinställningar. Användbart när ett visst lager ska "
-"reprojiceras och kontroll över den exakta transformationspipelinen krävs. "
-"Kräver proj-version >= 6."
+"Anger vilken operation som ska användas vid omprojektionen i stället för att"
+" alltid använda det aktuella projektets transformationsinställningar. Det är"
+" användbart när du behöver styra exakt hur ett visst lager transformeras. "
+"Kräver PROJ version 6 eller senare."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2367
 msgid "Read more at :ref:`datum_transformation`."
@@ -3598,7 +3585,7 @@ msgstr "Läs mer på :ref:`datum_transformation`."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2384
 msgid "Output (reprojected) vector layer"
-msgstr "Utgående (reprojicerat) vektorlager"
+msgstr "Utgående omprojicerat vektorlager"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2389
 msgid "**Algorithm ID**: ``native:reprojectlayer``"
@@ -3606,11 +3593,11 @@ msgstr "**Algoritm-ID**: ``native:reprojectlayer``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2399
 msgid "Save vector features to file"
-msgstr "Spara vektorfunktioner till fil"
+msgstr "Spara vektorobjekt till fil"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2401
 msgid "Saves vector features to a specified file dataset."
-msgstr "Sparar vektorfunktioner till en angiven fildataset."
+msgstr "Sparar vektorobjekt i en angiven datafil."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2403
 msgid ""
@@ -3620,32 +3607,31 @@ msgid ""
 "`GDAL documentation <https://gdal.org/en/latest/drivers/vector/index.html>`_"
 " on the format."
 msgstr ""
-"För datasetformat som stöder lager kan en valfri parameter för lagernamn "
-"användas för att ange en anpassad sträng. Valfria GDAL-definierade "
-"alternativ för dataset och lager kan anges. Mer information om detta finns i"
-" online-dokumentationen för GDAL "
-"<https://gdal.org/en/latest/drivers/vector/index.html>`_ om formatet."
+"För datasetformat som stöder lager kan du ange ett eget lagernamn med den "
+"valfria parametern för lagernamn. Du kan också ange valfria GDAL-alternativ "
+"för dataset och lager. Mer information finns i GDAL:s `formatdokumentation "
+"<https://gdal.org/en/latest/drivers/vector/index.html>`_."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2423
 msgid "**Vector features**"
-msgstr "**Vektorfunktioner**"
+msgstr "**Vektorobjekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2426
 msgid "Input vector layer."
-msgstr "Ingångsvektorlager."
+msgstr "Indatavektorlager."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2427
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2495
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2541
 msgid "**Saved features**"
-msgstr "**Sparade funktioner**"
+msgstr "**Sparade objekt**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2432
 msgid ""
 "Specify the file to save the features to. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange den fil som funktionerna ska sparas i. :ref:`En av "
+"Ange filen som objekten ska sparas i. :ref:`Ett av följande "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2450
@@ -3704,7 +3690,7 @@ msgstr "``ACTION_ON_EXISTING_FILE``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2476
 msgid "How to manage existing features. Valid methods are:"
-msgstr "Hur man hanterar befintliga funktioner. Giltiga metoder är:"
+msgstr "Så hanteras befintliga objekt. Giltiga metoder är:"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2478
 msgid "0 --- Create or overwrite file"
@@ -3716,19 +3702,17 @@ msgstr "1 --- Skapa eller skriva över lager"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2480
 msgid "2 --- Append features to existing layer, but do not create new fields"
-msgstr ""
-"2 --- Lägg till funktioner i ett befintligt lager, men skapa inte nya fält"
+msgstr "2 --- Lägg till objekt i befintligt lager utan att skapa nya fält"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2481
 msgid ""
 "3 --- Append features to existing layer, and create new fields if needed"
 msgstr ""
-"3 --- Lägg till funktioner i befintliga lager och skapa nya fält om det "
-"behövs"
+"3 --- Lägg till objekt i befintligt lager och skapa nya fält vid behov"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2498
 msgid "Vector layer with the saved features."
-msgstr "Vektorlager med de sparade funktionerna."
+msgstr "Vektorlager med de sparade objekten."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2499
 msgid "**File name and path**"
@@ -3748,7 +3732,7 @@ msgstr "Namn på lagret, om det finns något."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2511
 msgid "**Algorithm ID**: ``native:savefeatures``"
-msgstr "**Algoritm-ID**: ``native:spara funktioner``"
+msgstr "**Algoritm-ID**: ``native:savefeatures``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2521
 msgid "Set layer encoding"
@@ -3760,9 +3744,9 @@ msgid ""
 "changes are made to the layer, rather it affects only how the layer is read "
 "during the current session."
 msgstr ""
-"Ställer in den kodning som används för att läsa ett lagers attribut. Inga "
-"permanenta ändringar görs i lagret, utan det påverkar endast hur lagret "
-"läses under den aktuella sessionen."
+"Anger kodningen som används för att läsa lagrets attribut. Lagret ändras "
+"inte permanent. Inställningen påverkar endast hur lagret läses under den "
+"aktuella sessionen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2527
 msgid ""
@@ -3771,7 +3755,7 @@ msgstr "Ändring av kodning stöds endast för vissa datakällor för vektorlage
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2544
 msgid "Vector layer to set the encoding."
-msgstr "Vektorlager för att ställa in kodningen."
+msgstr "Vektorlager vars kodning ska anges."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2548
 msgid "Text encoding to assign to the layer in the current QGIS session."
@@ -3779,19 +3763,19 @@ msgstr "Textkodning som ska tilldelas lagret i den aktuella QGIS-sessionen."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2562
 msgid "**Output layer**"
-msgstr "**Utmatningslager**"
+msgstr "**Utdatalager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2565
 msgid "Input vector layer with the set encoding."
-msgstr "Ingångsvektorlager med den inställda kodningen."
+msgstr "Indatavektorlager med angiven kodning."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2570
 msgid "**Algorithm ID**: ``native:setlayerencoding``"
-msgstr "**Algoritm-ID**: ```native:setlayerencoding``"
+msgstr "**Algoritm-ID**: ``native:setlayerencoding``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2580
 msgid "Split features by character"
-msgstr "Dela upp funktioner efter tecken"
+msgstr "Dela upp objekt efter tecken"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2581
 msgid ""
@@ -3803,16 +3787,15 @@ msgid ""
 "Optionally, the separator string can be a regular expression for added "
 "flexibility."
 msgstr ""
-"Funktioner delas upp i flera utdatafunktioner genom att dela upp ett "
-"fältvärde vid ett angivet tecken. Om ett lager t.ex. innehåller funktioner "
-"med flera kommaseparerade värden i ett enda fält kan denna algoritm användas"
-" för att dela upp dessa värden i flera utdatafunktioner. Geometrier och "
-"andra attribut förblir oförändrade i utdata. Eventuellt kan "
-"separatorsträngen vara ett reguljärt uttryck för ökad flexibilitet."
+"Delar upp objekt i flera utdataobjekt genom att dela ett fältvärde vid ett "
+"angivet tecken. Om ett fält till exempel innehåller flera kommaseparerade "
+"värden kan algoritmen fördela dem på flera objekt. Geometrier och övriga "
+"attribut förblir oförändrade. Avgränsaren kan också vara ett reguljärt "
+"uttryck."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2614
 msgid "**Split using values in the field**"
-msgstr "**Split med hjälp av värden i fältet**"
+msgstr "**Dela upp efter värden i fältet**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2617
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2706
@@ -3829,7 +3812,7 @@ msgstr "``CHAR``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2621
 msgid "Character to use for splitting"
-msgstr "Karaktär att använda för klyvning"
+msgstr "Tecken att dela vid"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2622
 msgid "**Use regular expression separator**"
@@ -3858,7 +3841,7 @@ msgstr "**Algoritm-ID**: ``native:splitfeaturesbycharacter``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2669
 msgid "Split vector layer"
-msgstr "Delat vektorlager"
+msgstr "Dela upp vektorlager"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2670
 msgid ""
@@ -3866,21 +3849,20 @@ msgid ""
 "attribute. The output folder will contain as many layers as the unique "
 "values found in the desired field."
 msgstr ""
-"Skapar en uppsättning vektorer i en utdatamapp baserat på ett "
-"inmatningslager och ett attribut. Utdatamappen kommer att innehålla lika "
-"många lager som de unika värden som finns i önskat fält."
+"Skapar vektorlager i en utdatamapp utifrån ett indatalager och ett attribut."
+" Antalet lager motsvarar antalet unika värden i det valda fältet."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2675
 msgid ""
 "The number of files generated is equal to the number of different values "
 "found for the specified attribute."
 msgstr ""
-"Antalet filer som genereras är lika med antalet olika värden som hittas för "
-"det angivna attributet."
+"Antalet skapade filer motsvarar antalet olika värden för det angivna "
+"attributet."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2678
 msgid "It is the opposite operation of *merging*."
-msgstr "Det är den motsatta funktionen till *merging*."
+msgstr "Detta är motsatsen till *sammanslagning*."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2682
 msgid ":ref:`qgismergevectorlayers`"
@@ -3903,14 +3885,15 @@ msgstr "[mapp]"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2711
 msgid "Default: ``[Save to temporary folder]``"
-msgstr "Standard: ``[Spara till tillfällig mapp]``"
+msgstr "Standard: ``[Save to temporary folder]``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2712
 msgid ""
 "Specify the directory for the output layers. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange katalogen för utdatalagren. :ref:`En av <output_parameter_widget>`:"
+"Ange katalogen för utdatalagren. :ref:`Ett av följande "
+"<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Save to a Temporary Directory"
@@ -3938,9 +3921,9 @@ msgid ""
 "output files format will be the one set in the \"Default output vector layer"
 " extension\" Processing setting."
 msgstr ""
-"Välj filnamnstillägg för utdatafilerna. Om det inte anges eller om det är "
-"ogiltigt kommer utdatafilernas format att vara det som anges i "
-"bearbetningsinställningen \"Default output vector layer extension\"."
+"Välj filnamnstillägg för utdatafilerna. Om inget anges eller om det är "
+"ogiltigt används formatet i bearbetningsinställningen \"Default output "
+"vector layer extension\"."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2758
 msgid "The directory for the output layers"
@@ -3968,19 +3951,18 @@ msgstr "**Algoritm-ID**: ``native:splitvectorlayer``"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2777
 msgid "Truncate table"
-msgstr "Avkorta tabellen"
+msgstr "Töm tabell"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2778
 msgid "Truncates a layer, by deleting all features from within the layer."
-msgstr "Trunkerar ett lager genom att ta bort alla funktioner inom lagret."
+msgstr "Tömmer ett lager genom att ta bort alla dess objekt."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2780
 msgid ""
 "This algorithm modifies the layer in place, and deleted features cannot be "
 "restored!"
 msgstr ""
-"Denna algoritm modifierar lagret på plats, och borttagna funktioner kan inte"
-" återställas!"
+"Algoritmen ändrar lagret direkt. Borttagna objekt kan inte återställas!"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2812
 msgid "**Truncated layer**"
@@ -3988,7 +3970,7 @@ msgstr "**Trunkerat lager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2815
 msgid "The input layer, all features deleted"
-msgstr "Inmatningslagret, alla funktioner raderade"
+msgstr "Indatalagret med alla objekt borttagna"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorgeneral.rst:2820
 msgid "**Algorithm ID**: ``native:truncatetable``"
