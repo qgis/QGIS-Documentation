@@ -31,9 +31,9 @@ msgid ""
 "<translation_guidelines>`. This page is currently translated at |translation"
 " progress|."
 msgstr ""
-"Översättning är en gemenskapsinsats :ref:`du kan gå med i "
-"<translation_guidelines>`. Den här sidan är för närvarande översatt till "
-"|translation progress|."
+"Översättning är ett gemensamt arbete som du kan delta i. Se :ref:`you can "
+"join <translation_guidelines>`. Den här sidan är till |translation progress|"
+" översatt."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:2
 msgid "Lesson: Actions"
@@ -54,10 +54,10 @@ msgid ""
 "additional information about an object, for example. Assigning actions can "
 "add a whole new dimension to your map!"
 msgstr ""
-"En åtgärd är något som händer när du klickar på en funktion. Det kan ge "
-"många extra funktioner till din karta, t.ex. att du kan hämta ytterligare "
-"information om ett objekt. Genom att tilldela åtgärder kan du ge din karta "
-"en helt ny dimension!"
+"En åtgärd är något som händer när du klickar på ett objekt. Den kan ge "
+"kartan många extra funktioner och till exempel låta dig hämta mer "
+"information om ett objekt. Med åtgärder kan du ge kartan en helt ny "
+"dimension!"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:12
 msgid "**The goal for this lesson:** To learn how to add custom actions."
@@ -73,10 +73,10 @@ msgid ""
 "its image. Then we will create an action that will open the image for a "
 "property when clicking on the property."
 msgstr ""
-"I den här lektionen använder du lagret ``school_property`` som du skapade "
-"tidigare. Exempeldata innehåller foton av var och en av de tre fastigheter "
-"du digitaliserade. Vi ska koppla varje fastighet till dess bild. Sedan "
-"skapar vi en åtgärd som öppnar bilden när du klickar på fastigheten."
+"I den här lektionen använder du lagret :code:``school_property`` som du "
+"skapade tidigare. Exempeldata innehåller foton av var och en av de tre "
+"fastigheter du digitaliserade. Vi ska koppla varje fastighet till dess bild "
+"och sedan skapa en åtgärd som öppnar bilden när du klickar på fastigheten."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:23
 msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Add a Field for Images"
@@ -88,8 +88,8 @@ msgid ""
 "The ``school_property`` layer has no way to associate an image with a "
 "property yet. First we will create a field for this purpose."
 msgstr ""
-"Lagret ``school_property`` har ännu inget sätt att associera en bild med en "
-"fastighet. Först ska vi skapa ett fält för detta ändamål."
+"Det finns ännu inget sätt att koppla en bild till en fastighet i lagret "
+":code:``school_property``. Först skapar vi ett fält för det ändamålet."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:28
 msgid "Open the :guilabel:`Layer Properties` dialog."
@@ -97,7 +97,7 @@ msgstr "Öppna dialogrutan :guilabel:`Lageregenskaper`."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:29
 msgid "Click on the :guilabel:`Fields` tab."
-msgstr "Klicka på fliken :guilabel:`Fields`."
+msgstr "Klicka på fliken :guilabel:`Fält`."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:30
 msgid "Toggle editing mode:"
@@ -116,12 +116,12 @@ msgid ""
 "After the field has been created, move to the :guilabel:`Attributes Form` "
 "tab and select the ``image`` field."
 msgstr ""
-"När fältet har skapats går du till fliken :guilabel:`Attributes Form` och "
-"väljer fältet ``image``."
+"När fältet har skapats går du till fliken :guilabel:`Attributformulär` och "
+"väljer fältet :code:``image``."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:47
 msgid "Set :guilabel:`Widget Type` to :guilabel:`Attachment`:"
-msgstr "Ställ in :guilabel:`Widget Type` på :guilabel:`Attachment`:"
+msgstr "Ställ in :guilabel:`Widgettyp` på :guilabel:`Bilaga`:"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:52
 msgid "Click :guilabel:`OK` in the :guilabel:`Layer Properties` dialog."
@@ -132,8 +132,8 @@ msgid ""
 "Use the |identify| :sup:`Identify Features` tool to click on one of the "
 "three features in the ``school_property`` layer."
 msgstr ""
-"Använd verktyget |identify| :sup:`Identify Features` för att klicka på ett "
-"av de tre objekten i lagret ``school_property``."
+"Använd verktyget |identify| :sup:`Identifiera objekt` för att klicka på ett "
+"av de tre objekten i lagret :code:``school_property``."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:346
 msgid "identify"
@@ -161,9 +161,9 @@ msgid ""
 ":file:`exercise_data/school_property_photos/` and are named the same as the "
 "features they should be associated with."
 msgstr ""
-"Välj sökvägen för din bild. Bilderna finns i "
+"Välj sökvägen till bilden. Bilderna finns i "
 ":file:`exercise_data/school_property_photos/` och har samma namn som de "
-"funktioner de ska associeras med."
+"objekt de ska kopplas till."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:67
 msgid "Click :guilabel:`OK`."
@@ -172,8 +172,7 @@ msgstr "Klicka på :guilabel:`OK`."
 #: ../../docs/training_manual/create_vector_data/actions.rst:68
 msgid ""
 "Associate all of the images with the correct features using this method."
-msgstr ""
-"Associera alla bilder med rätt funktioner med hjälp av den här metoden."
+msgstr "Koppla alla bilder till rätt objekt med den här metoden."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:70
 msgid "Save your edits and exit edit mode."
@@ -188,8 +187,8 @@ msgid ""
 "Open the :guilabel:`Actions` tab for the ``school_property`` layer, and "
 "click on the |symbologyAdd| :sup:`Add a new action` button."
 msgstr ""
-"Öppna fliken :guilabel:`Actions` för lagret ``school_property`` och klicka "
-"på knappen |symbologyAdd| :sup:`Add a new action`."
+"Öppna fliken :guilabel:`Åtgärder` för lagret ``school_property`` och klicka "
+"på knappen |symbologyAdd| :sup:`Lägg till en ny åtgärd`."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:348
 msgid "symbologyAdd"
@@ -200,17 +199,15 @@ msgid ""
 "In the :guilabel:`Add New Action` dialog, enter the words ``Show Image`` "
 "into the :guilabel:`Description` field:"
 msgstr ""
-"I dialogrutan :guilabel:`Add New Action` skriver du in orden ``Show Image`` "
-"i fältet :guilabel:`Description`:"
+"I dialogrutan :guilabel:`Lägg till ny åtgärd` skriver du ``Show Image`` i "
+"fältet :guilabel:`Beskrivning`:"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:88
 #: ../../docs/training_manual/create_vector_data/actions.rst:174
 msgid ""
 "What to do next varies according to your operating system, so choose the "
 "appropriate course to follow:"
-msgstr ""
-"Vad du ska göra härnäst varierar beroende på ditt operativsystem, så välj "
-"lämplig väg att följa:"
+msgstr "Nästa steg beror på vilket operativsystem du använder."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:91
 #: ../../docs/training_manual/create_vector_data/actions.rst:177
@@ -220,7 +217,7 @@ msgstr "Fönster"
 #: ../../docs/training_manual/create_vector_data/actions.rst:93
 msgid "Click on the :guilabel:`Type` dropdown and choose :guilabel:`Open`."
 msgstr ""
-"Klicka på rullgardinsmenyn :guilabel:`Type` och välj :guilabel:`Open`."
+"Klicka på rullgardinsmenyn :guilabel:`Typ` och välj :guilabel:`Öppna`."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:96
 #: ../../docs/training_manual/create_vector_data/actions.rst:183
@@ -233,9 +230,9 @@ msgid ""
 "write ``display`` to use *ImageMagick*. Remember to put a space after the "
 "command!"
 msgstr ""
-"Under :guilabel:`Action`, skriv ``eog`` för *Gnome Image Viewer*, eller "
-"skriv ``display`` för att använda *ImageMagick*. Kom ihåg att sätta ett "
-"mellanslag efter kommandot!"
+"Under :guilabel:`Åtgärd` skriver du ``eog`` för *Gnome Image Viewer* eller "
+"``display`` för att använda *ImageMagick*. Kom ihåg att sätta ett mellanslag"
+" efter kommandot!"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:103
 #: ../../docs/training_manual/create_vector_data/actions.rst:189
@@ -244,15 +241,15 @@ msgstr "macOS"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:105
 msgid "Click on the :guilabel:`Type` dropdown and choose :guilabel:`Mac`."
-msgstr "Klicka på rullgardinsmenyn :guilabel:`Type` och välj :guilabel:`Mac`."
+msgstr "Klicka på rullgardinsmenyn :guilabel:`Typ` och välj :guilabel:`Mac`."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:107
 msgid ""
 "Under :guilabel:`Action`, write ``open``. Remember to put a space after the "
 "command!"
 msgstr ""
-"Under :guilabel:`Action`, skriv ``open``. Kom ihåg att sätta ett mellanslag "
-"efter kommandot!"
+"Under :guilabel:`Åtgärd` skriver du ``open``. Kom ihåg att sätta ett "
+"mellanslag efter kommandot!"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:111
 msgid "Now you can continue writing the command."
@@ -263,8 +260,8 @@ msgid ""
 "You want to open the image, and QGIS knows where the image is. All it needs "
 "to do is to tell the :guilabel:`Action` where the image is."
 msgstr ""
-"Du vill öppna bilden, och QGIS vet var bilden finns. Allt den behöver göra "
-"är att tala om för :guilabel:`Action` var bilden finns."
+"Du vill öppna bilden och QGIS vet var den finns. Programmet behöver bara "
+"ange bildens sökväg för åtgärden :guilabel:`Åtgärd`."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:117
 msgid "Select :guilabel:`image` from the list:"
@@ -275,8 +272,8 @@ msgid ""
 "Click the :guilabel:`Insert field` button. QGIS will add the phrase ``[% "
 "\"image\" %]`` in the :guilabel:`Action Text` field."
 msgstr ""
-"Klicka på knappen :guilabel:`Insert field`. QGIS kommer att lägga till "
-"frasen ``[% \"image\" %]`` i fältet :guilabel:`Action Text`."
+"Klicka på knappen :guilabel:`Infoga fält`. QGIS lägger till ``[% \"image\" "
+"%]`` i fältet :guilabel:`Åtgärdstext`."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:125
 #: ../../docs/training_manual/create_vector_data/actions.rst:241
@@ -284,8 +281,8 @@ msgid ""
 "Click the :guilabel:`OK` button to close the :guilabel:`Add New Action` "
 "dialog"
 msgstr ""
-"Klicka på knappen :guilabel:`OK` för att stänga dialogrutan :guilabel:`Add "
-"New Action`"
+"Klicka på knappen :guilabel:`OK` för att stänga dialogrutan :guilabel:`Lägg "
+"till ny åtgärd`"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:127
 #: ../../docs/training_manual/create_vector_data/actions.rst:243
@@ -303,16 +300,16 @@ msgid ""
 "Click on the ``school_property`` layer in the :guilabel:`Layers` panel so "
 "that it is highlighted."
 msgstr ""
-"Klicka på lagret ``school_property`` i panelen :guilabel:`Layers` så att det"
-" markeras."
+"Klicka på lagret ``school_property`` i panelen :guilabel:`Lager` så att det "
+"markeras."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:134
 msgid ""
 "Find the |actionRun| :sup:`Run feature action` button (in the "
 ":guilabel:`Attributes Toolbar`)."
 msgstr ""
-"Hitta knappen |actionRun| :sup:`Run feature action` (i verktygsfältet "
-":guilabel:`Attributes Toolbar`)."
+"Hitta knappen |actionRun| :sup:`Kör objektåtgärd` i verktygsfältet "
+":guilabel:`Attributverktygsfältet`."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:344
 msgid "actionRun"
@@ -332,8 +329,7 @@ msgstr "Klicka på själva knappen för att aktivera verktyget."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:144
 msgid "Using this tool, click on any of the three school properties."
-msgstr ""
-"Med hjälp av detta verktyg klickar du på någon av de tre skolegenskaperna."
+msgstr "Klicka med verktyget på någon av de tre skolfastigheterna."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:146
 msgid "The image for that property should open."
@@ -351,11 +347,10 @@ msgid ""
 "you're using a computer right now, would probably be to Google the name of "
 "the area. So let's tell QGIS to do that automatically for us!"
 msgstr ""
-"Låt oss säga att vi tittar på kartan och vill veta mer om det område som en "
-"gård ligger i. Anta att du inte vet något om området i fråga och vill hitta "
-"allmän information om det. Din första impuls, med tanke på att du använder "
-"en dator just nu, skulle förmodligen vara att googla områdets namn. Så låt "
-"oss säga till QGIS att göra det automatiskt åt oss!"
+"Anta att vi tittar på kartan och vill veta mer om området där en gård "
+"ligger. Du kanske inte vet något om området och vill hitta allmän "
+"information. När du sitter vid datorn skulle du förmodligen först googla "
+"områdets namn. Låt oss få QGIS att göra det automatiskt!"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:157
 msgid "Open the attribute table for the ``landuse`` layer."
@@ -366,8 +361,8 @@ msgid ""
 "We will be using the ``name`` field for each of our landuse areas to search "
 "Google."
 msgstr ""
-"Vi kommer att använda fältet ``namn`` för vart och ett av våra "
-"markanvändningsområden för att söka på Google."
+"Vi använder fältet ``name`` för varje område för markanvändning när vi söker"
+" på Google."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:161
 msgid "Close the attribute table."
@@ -375,14 +370,15 @@ msgstr "Stäng attributtabellen."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:162
 msgid "Go back to :guilabel:`Actions` in :guilabel:`Layer Properties`."
-msgstr "Gå tillbaka till :guilabel:`Actions` i :guilabel:`Lageregenskaper`."
+msgstr ""
+"Gå tillbaka till fliken :guilabel:`Åtgärder` i :guilabel:`Lageregenskaper`."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:163
 msgid ""
 "Click on the :guilabel:`Create Default Actions` button to add a number of "
 "pre-defined actions."
 msgstr ""
-"Klicka på knappen :guilabel:`Create Default Actions` för att lägga till ett "
+"Klicka på knappen :guilabel:`Skapa standardåtgärder` för att lägga till ett "
 "antal fördefinierade åtgärder."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:165
@@ -408,43 +404,40 @@ msgid ""
 "Change the :guilabel:`Description` to ``Google Search``, and remove the "
 "content of the :guilabel:`Short Name` field."
 msgstr ""
-"Ändra :guilabel:`Description` till ``Google Search``, och ta bort innehållet"
-" i fältet :guilabel:`Short Name`."
+"Ändra :guilabel:`Beskrivning` till ``Google Search`` och ta bort innehållet "
+"i fältet :guilabel:`Kortnamn`."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:171
 msgid ""
 "Make sure that :guilabel:`Canvas` is among the checked :guilabel:`Action "
 "scopes`."
 msgstr ""
-"Kontrollera att :guilabel:`Canvas` finns med bland de kontrollerade "
-":guilabel:`Action scopes`."
+"Kontrollera att :guilabel:`Kartrityta` ingår bland de markerade "
+":guilabel:`Åtgärdsomfång`."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:179
 msgid ""
 "Under :guilabel:`Type`, choose :guilabel:`Open`. This will tell Windows to "
 "open an Internet address in your default browser, such as Internet Explorer."
 msgstr ""
-"Under :guilabel:`Typ` väljer du :guilabel:`Öppna`. Detta kommer att tala om "
-"för Windows att öppna en Internetadress i din standardwebbläsare, till "
-"exempel Internet Explorer."
+"Under :guilabel:`Typ` väljer du :guilabel:`Öppna`. Då öppnar Windows en "
+"internetadress i din standardwebbläsare, till exempel Internet Explorer."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:185
 msgid ""
 "Under :guilabel:`Action`, write ``xdg-open``. This will tell Ubuntu to open "
 "an Internet address in your default browser, such as Chrome or Firefox."
 msgstr ""
-"Under :guilabel:`Åtgärd`, skriv ``xdg-open``. Detta kommer att tala om för "
-"Ubuntu att öppna en Internetadress i din standardwebbläsare, t.ex. Chrome "
-"eller Firefox."
+"Under :guilabel:`Åtgärd` skriver du ``xdg-open``. Då öppnar Ubuntu en "
+"internetadress i din standardwebbläsare, till exempel Chrome eller Firefox."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:191
 msgid ""
 "Under :guilabel:`Action`, write ``open``. This will tell macOS to open an "
 "Internet address in your default browser, such as Safari."
 msgstr ""
-"Under :guilabel:`Åtgärd` skriver du ``open``. Detta kommer att tala om för "
-"macOS att öppna en Internetadress i din standardwebbläsare, till exempel "
-"Safari."
+"Under :guilabel:`Åtgärd` skriver du ``open``. Då öppnar macOS en "
+"internetadress i din standardwebbläsare, till exempel Safari."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:195
 msgid "Now you can continue writing the command"
@@ -456,9 +449,9 @@ msgid ""
 " to open next. You want it to visit Google, and to search for a phrase "
 "automatically."
 msgstr ""
-"Oavsett vilket kommando du använde ovan måste du tala om vilken "
-"Internetadress som ska öppnas härnäst. Du vill att den ska besöka Google och"
-" söka efter en fras automatiskt."
+"Oavsett vilket kommando du använde ovan behöver du nu ange vilken "
+"internetadress det ska öppna. Du vill öppna Google och automatiskt söka "
+"efter en fras."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:202
 msgid ""
@@ -470,30 +463,29 @@ msgid ""
 "is what you want to search for. Since we don't know what phrase to search "
 "for yet, we will just enter the first part (without the search phrase)."
 msgstr ""
-"Vanligtvis när du använder Google skriver du in din sökfras i Googles "
-"sökfält. Men i det här fallet vill du att din dator ska göra det åt dig. Det"
-" sätt du säger till Google att söka efter något (om du inte vill använda "
-"sökfältet direkt) är att ge din webbläsare adressen "
-"``https://www.google.com/search?q=SÖKFRAS``, där ``SÖKFRAS`` är det du vill "
-"söka efter. Eftersom vi inte vet vilken fras vi ska söka efter ännu, kommer "
-"vi bara att ange den första delen (utan sökfrasen)."
+"Vanligtvis skriver du in sökfrasen i Googles sökfält. Här vill du att datorn"
+" ska göra det åt dig. Du kan be Google söka efter något genom att ge "
+"webbläsaren adressen ``https://www.google.com/search?q=SEARCH_PHRASE``, där "
+"``SEARCH_PHRASE`` är det du vill söka efter. Eftersom vi ännu inte vet "
+"vilken fras vi ska söka efter anger vi bara den första delen, utan "
+"sökfrasen."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:213
 msgid ""
 "In the :guilabel:`Action` field, write ``https://www.google.com/search?q=``."
 " Remember to add a space after your initial command before writing this in!"
 msgstr ""
-"I fältet :guilabel:`Action` skriver du ``https://www.google.com/search?q=``."
-" Kom ihåg att lägga till ett mellanslag efter ditt första kommando innan du "
-"skriver in detta!"
+"I fältet :guilabel:`Åtgärd` skriver du ``https://www.google.com/search?q=``."
+" Kom ihåg att lägga till ett mellanslag efter det första kommandot innan du "
+"skriver in adressen!"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:218
 msgid ""
 "Now you want QGIS to tell the browser to tell Google to search for the value"
 " of ``name`` for any feature that you could click on."
 msgstr ""
-"Nu vill du att QGIS ska säga till webbläsaren att säga till Google att söka "
-"efter värdet på ``name`` för alla funktioner som du kan klicka på."
+"Nu vill du få QGIS att be webbläsaren be Google söka efter värdet i fältet "
+"``name`` för det objekt du klickar på."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:221
 msgid "Select the :guilabel:`name` field."
@@ -501,7 +493,7 @@ msgstr "Välj fältet :guilabel:`name`."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:222
 msgid "Click :guilabel:`Insert` button:"
-msgstr "Klicka på :guilabel:`Insert`-knappen:"
+msgstr "Klicka på knappen :guilabel:`Infoga`:"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:227
 msgid ""
@@ -523,16 +515,15 @@ msgid ""
 "cause your browser to visit Google, which will in turn search for \"Marloth "
 "Nature Reserve\"."
 msgstr ""
-"Om det markanvändningsområde som du klickar på till exempel heter \"Marloth "
-"Nature Reserve\", kommer QGIS att skicka webbläsaren till "
-"\"https://www.google.com/search?q=Marloth%20Nature%20Reserve\", vilket leder"
-" till att webbläsaren besöker Google, som i sin tur söker efter \"Marloth "
-"Nature Reserve\"."
+"Om markanvändningsområdet du klickar på till exempel heter ``Marloth Nature "
+"Reserve`` skickar QGIS webbläsaren till "
+"``https://www.google.com/search?q=Marloth%20Nature%20Reserve``. Webbläsaren "
+"öppnar då Google, som söker efter ”Marloth Nature Reserve”."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:239
 msgid "If you have not done so already, set everything up as explained above."
 msgstr ""
-"Om du inte redan har gjort det, ställ in allt enligt beskrivningen ovan."
+"Om du inte redan har gjort det ställer du in allt enligt beskrivningen ovan."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:246
 msgid "Now to test the new action."
@@ -545,9 +536,9 @@ msgid ""
 "button, and select the only action (``Google Search``) defined for this "
 "layer."
 msgstr ""
-"När lagret ``landuse`` är aktivt i panelen :guilabel:`Layers` klickar du på "
-"nedåtpilen till höger om knappen |actionRun| :sup:`Run feature action` och "
-"väljer den enda åtgärden som definierats för lagret, ``Google Search``."
+"Med lagret ``landuse`` aktivt i panelen :guilabel:`Lager` klickar du på "
+"nedåtpilen till höger om knappen |actionRun| :sup:`Kör objektåtgärd` och "
+"väljer den enda åtgärd som definierats för lagret, ``Google Search``."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:252
 msgid ""
@@ -555,17 +546,16 @@ msgid ""
 "open, and will start a Google search for the place that is recorded as that "
 "area's ``name`` value."
 msgstr ""
-"Klicka på ett markanvändningsområde som du kan se på kartan. Din webbläsare "
-"öppnas nu och startar en Google-sökning efter den plats som är registrerad "
-"som områdets \"namn\"-värde."
+"Klicka på något av markanvändningsområdena på kartan. Webbläsaren öppnas och"
+" söker på Google efter den plats som anges i områdets fält ``name``."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:256
 msgid ""
 "If your action doesn't work, check that everything was entered correctly; "
 "typos are common with this kind of work!"
 msgstr ""
-"Om din åtgärd inte fungerar, kontrollera att allt har matats in korrekt; "
-"skrivfel är vanliga i den här typen av arbete!"
+"Om åtgärden inte fungerar kontrollerar du att allt har angetts korrekt. "
+"Skrivfel är vanliga i sådana här sammanhang!"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:260
 msgid ""
@@ -584,14 +574,12 @@ msgid ""
 "open the browser might not work at all. This could be an insurmountable "
 "problem."
 msgstr ""
-"Ovan har du sett hur du öppnar en webbsida i en extern webbläsare. Det finns"
-" vissa brister med det här tillvägagångssättet eftersom det lägger till ett "
-"okänt beroende - kommer slutanvändaren att ha den programvara som krävs för "
-"att utföra åtgärden på sitt system? Som du har sett har de inte "
-"nödvändigtvis ens samma typ av baskommando för samma typ av åtgärd, om du "
-"inte vet vilket operativsystem de kommer att använda. Med vissa OS-versioner"
-" kanske ovanstående kommandon för att öppna webbläsaren inte fungerar alls. "
-"Detta kan vara ett oöverstigligt problem."
+"Ovan såg du hur du öppnar en webbsida i en extern webbläsare. Nackdelen är "
+"att åtgärden får ett beroende som du inte kan förutse. Har slutanvändaren "
+"den programvara som krävs? Som du har sett kan samma slags åtgärd kräva "
+"olika grundkommandon beroende på operativsystemet. På vissa versioner av "
+"operativsystemen kanske kommandona ovan inte alls öppnar webbläsaren. Det "
+"kan bli ett oöverstigligt problem."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:270
 msgid ""
@@ -599,10 +587,9 @@ msgid ""
 "library. Also, QGIS actions can be arbitrary, tokenized (i.e. using variable"
 " information based on the contents of a field attribute) Python commands!"
 msgstr ""
-"QGIS bygger dock på det otroligt kraftfulla och mångsidiga Qt-biblioteket. "
-"Dessutom kan QGIS-åtgärder vara godtyckliga, tokeniserade (dvs. använda "
-"variabelinformation baserad på innehållet i ett fältattribut) Python-"
-"kommandon!"
+"QGIS bygger dock på det kraftfulla och mångsidiga Qt-biblioteket. QGIS-"
+"åtgärder kan dessutom vara valfria Python-kommandon med variabler som hämtar"
+" information från ett attributfält!"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:274
 msgid ""
@@ -611,18 +598,16 @@ msgid ""
 "no browser on the user’s system since it uses the Qt QWebView class (which "
 "is a webkit based html widget) to display the content in a pop-up window."
 msgstr ""
-"Nu ska du få se hur man använder en python-action för att visa en webbsida. "
-"Det är samma generella idé som att öppna en webbplats i en extern "
-"webbläsare, men det kräver ingen webbläsare på användarens system eftersom "
-"den använder Qt QWebView-klassen (som är en webkit-baserad html-widget) för "
-"att visa innehållet i ett popup-fönster."
+"Nu får du se hur du visar en webbsida med en Python-åtgärd. Grundidén är "
+"densamma som när du öppnar en webbplats i en extern webbläsare, men "
+"användaren behöver ingen webbläsare. Innehållet visas i ett popupfönster med"
+" Qt-klassen QWebView, en HTML-kontroll som bygger på WebKit."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:280
 msgid ""
 "Let us use Wikipedia this time. So the URL you request will look like this:"
 msgstr ""
-"Låt oss använda Wikipedia den här gången. Så den URL du begär kommer att se "
-"ut så här:"
+"Den här gången använder vi Wikipedia. Den URL du begär ser då ut så här:"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:283
 msgid "``https://wikipedia.org/wiki/SEARCH_PHRASE``"
@@ -638,11 +623,11 @@ msgid ""
 ":guilabel:`Actions` tab."
 msgstr ""
 "Öppna dialogrutan :guilabel:`Lageregenskaper` och gå till fliken "
-":guilabel:`Actions`."
+":guilabel:`Lageregenskaper`2."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:289
 msgid "Set up a new action using the following properties for the action:"
-msgstr "Skapa en ny åtgärd med följande egenskaper för åtgärden:"
+msgstr "Skapa en ny åtgärd med följande egenskaper:"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:291
 msgid ":guilabel:`Type`: ``Python``"
@@ -654,15 +639,15 @@ msgstr ":guilabel:`Beskrivning`: ``Wikipedia``"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:293
 msgid ":guilabel:`Scope`: ``Feature``, ``Canvas``"
-msgstr ":guilabel:`Scope`: ``Funktion``, ``Canvas``"
+msgstr ":guilabel:`Omfång`: ``Feature``, ``Canvas``"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:294
 msgid ":guilabel:`Action Text`::"
-msgstr ":guilabel:`Aktionstext`::"
+msgstr ":guilabel:`Åtgärdstext`::"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:306
 msgid "There are a couple of things going on here:"
-msgstr "Det är ett par saker som händer här:"
+msgstr "Här händer ett par saker:"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:308
 msgid ""
@@ -686,16 +671,16 @@ msgid ""
 "You could also use this approach to display an image without requiring that "
 "the users have a particular image viewer on their system."
 msgstr ""
-"Du kan också använda den här metoden för att visa en bild utan att kräva att"
-" användarna har en viss bildvisare på sitt system."
+"Du kan också använda den här metoden för att visa en bild utan att "
+"användarna behöver en viss bildvisare på sina system."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:318
 msgid ""
 "Try to use the methods described above to load a Wikipedia page using the "
 "Wikipedia action you just created."
 msgstr ""
-"Försök att använda de metoder som beskrivs ovan för att ladda en Wikipedia-"
-"sida med hjälp av den Wikipedia-åtgärd som du just skapade."
+"Försök använda metoderna ovan för att läsa in en Wikipedia-sida med åtgärden"
+" Wikipedia som du just skapade."
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:322
 msgid "In Conclusion"
