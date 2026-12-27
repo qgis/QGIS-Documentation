@@ -5,9 +5,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Harrissou Sant-anna, 2026
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-06-09 17:43+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,7 +30,7 @@ msgid ""
 "<translation_guidelines>`. This page is currently translated at |translation"
 " progress|."
 msgstr ""
-"Översättning är en gemenskapsinsats :ref:`du kan gå med i "
+"Översättningen är ett gemensamt arbete som du kan :ref:`delta i "
 "<translation_guidelines>`. Den här sidan är för närvarande översatt till "
 "|translation progress|."
 
@@ -57,7 +56,7 @@ msgstr ":ref:`QGIS_SERVER_LOG_STDERR <qgis_server_log_stderr>`"
 
 #: ../../docs/server_manual/config.rst:29
 msgid "With the following variables the logging can be further customized:"
-msgstr "Med hjälp av följande variabler kan loggningen anpassas ytterligare:"
+msgstr "Med följande variabler kan du anpassa loggningen ytterligare:"
 
 #: ../../docs/server_manual/config.rst:31
 msgid ":ref:`QGIS_SERVER_LOG_LEVEL <qgis_server_log_level>`"
@@ -110,9 +109,9 @@ msgid ""
 "QGIS application ``--optionspath`` option. It is looking for settings file "
 "in ``<QGIS_OPTIONS_PATH>/QGIS/QGIS3.ini``."
 msgstr ""
-"Anger sökvägen till katalogen med inställningar. Det fungerar på samma sätt "
-"som QGIS-applikationens alternativ ``--optionspath``. Den letar efter "
-"inställningsfilen i ``<QGIS_OPTIONS_PATH>/QGIS/QGIS3.ini``."
+"Anger sökvägen till katalogen med inställningar. Fungerar på samma sätt som "
+"QGIS-programmets alternativ ``--optionspath``. Inställningsfilen söks i "
+"``<QGIS_OPTIONS_PATH>/QGIS/QGIS3.ini``."
 
 #: ../../docs/server_manual/config.rst:61
 #: ../../docs/server_manual/config.rst:67
@@ -165,8 +164,7 @@ msgid ""
 "Useful if you are using Python plugins for the server, this sets the folder "
 "that is searched for Python plugins."
 msgstr ""
-"Användbart om du använder Python-tillägg för servern, här anges den mapp som"
-" söks efter Python-tillägg."
+"Anger katalogen där QGIS söker efter Python-insticksmoduler för servern."
 
 #: ../../docs/server_manual/config.rst:76
 msgid "QGIS_PROJECT_FILE"
@@ -178,9 +176,9 @@ msgid ""
 " query string (with *MAP*), you can also set it as an environment variable "
 "(for example by using ``mod_rewrite`` Apache module)."
 msgstr ""
-"Projektfilen ``.qgs`` eller ``.qgz``, som normalt skickas som en parameter i"
-" frågesträngen (med *MAP*), du kan också ange den som en miljövariabel "
-"(t.ex. genom att använda Apache-modulen ``mod_rewrite``)."
+"Projektfilen ``.qgs`` eller ``.qgz`` skickas normalt som en parameter i "
+"frågesträngen (med *MAP*). Du kan också ange den som en miljövariabel, till "
+"exempel med Apache-modulen ``mod_rewrite``."
 
 #: ../../docs/server_manual/config.rst:75
 msgid ""
@@ -189,18 +187,22 @@ msgid ""
 " or inside a geopackage file, e.g. "
 "``geopackage:/path/to/geopackage/file.gpkg?projectName=myProjectName``."
 msgstr ""
-"Du kan också ange ett projekt som är lagrat i PostgreSQL, t.ex. "
-"``postgresql://localhost:5432?sslmode=disable&dbname=mydb&schema=myschema&project=mittprojekt``"
-" eller inuti en geopackage-fil, t.ex. "
-"``geopackage:/path/to/geopackage/file.gpkg?projectName=mittProjektNamn``."
+"Du kan också ange ett projekt i PostgreSQL, till exempel "
+"``postgresql://localhost:5432?sslmode=disable&dbname=mydb&schema=myschema&project=myproject``,"
+" eller i en GeoPackage-fil, till exempel "
+"``geopackage:/path/to/geopackage/file.gpkg?projectName=myProjectName``."
+
+#: ../../docs/server_manual/config.rst:81
+msgid "QGIS_SERVER_ALLOWED_EXTRA_SQL_TOKENS"
+msgstr "QGIS_SERVER_ALLOWED_EXTRA_SQL_TOKENS"
 
 #: ../../docs/server_manual/config.rst:82
 msgid ""
 "Comma separated list of strings that represent the allowed extra SQL tokens "
 "accepted as components of a feature filter."
 msgstr ""
-"Kommaseparerad lista med strängar som representerar de tillåtna extra SQL-"
-"tokens som accepteras som komponenter i ett feature-filter."
+"Kommaseparerad lista med extra SQL-token som tillåts som delar av ett "
+"geoobjektsfilter."
 
 #: ../../docs/server_manual/config.rst:84
 #: ../../docs/server_manual/config.rst:125
@@ -226,7 +228,16 @@ msgstr ""
 
 #: ../../docs/server_manual/config.rst:89
 msgid "depends on packaging"
-msgstr "beror på förpackning"
+msgstr "beror på paketeringen"
+
+#: ../../docs/server_manual/config.rst:90
+#: ../../docs/server_manual/config.rst:101
+msgid "OAPIF/WFS3"
+msgstr "OAPIF/WFS3"
+
+#: ../../docs/server_manual/config.rst:93
+msgid "QGIS_SERVER_APPLICATION_NAME"
+msgstr "QGIS_SERVER_APPLICATION_NAME"
 
 #: ../../docs/server_manual/config.rst:93
 msgid ""
@@ -246,7 +257,7 @@ msgstr "QGIS_SERVER_API_WFS3_MAX_LIMIT"
 
 #: ../../docs/server_manual/config.rst:99
 msgid "Maximum value for ``limit`` in a OAPIF/WFS3 features request."
-msgstr "Högsta värde för ``limit`` i en begäran om OAPIF/WFS3-funktioner."
+msgstr "Högsta värde för ``limit`` i en OAPIF/WFS3-begäran om geoobjekt."
 
 #: ../../docs/server_manual/config.rst:100
 msgid "10000"
@@ -268,13 +279,23 @@ msgstr "``cache`` i profilkatalogen"
 msgid "QGIS_SERVER_CACHE_SIZE"
 msgstr "QGIS_SERVER_CACHE_SIZE"
 
+#: ../../docs/server_manual/config.rst:109
+msgid "Sets the network cache size in bytes."
+msgstr "Anger nätverkscachens storlek i byte."
+
 #: ../../docs/server_manual/config.rst:110
 msgid "50 MB"
 msgstr "50 MB"
 
+#: ../../docs/server_manual/config.rst:113
+msgid "QGIS_SERVER_CAPABILITIES_CACHE_SIZE"
+msgstr "QGIS_SERVER_CAPABILITIES_CACHE_SIZE"
+
 #: ../../docs/server_manual/config.rst:114
 msgid "The maximum number of project capabilities to cache."
-msgstr "Det maximala antalet projektfunktioner som ska cachas."
+msgstr ""
+"Det största antalet projektbeskrivningar (capabilities) som ska lagras i "
+"cachen."
 
 #: ../../docs/server_manual/config.rst:115
 msgid "40"
@@ -289,16 +310,16 @@ msgid ""
 "This is an option at the project level to improve project read time by "
 "disabling loading of layouts."
 msgstr ""
-"Detta är ett alternativ på projektnivå för att förbättra projektets lästid "
-"genom att inaktivera laddning av layouter."
+"Det här alternativet på projektnivå förkortar inläsningstiden genom att inte"
+" läsa in layouter."
 
 #: ../../docs/server_manual/config.rst:122
 msgid ""
 "Activating this option disables the QGIS WMS GetPrint request. Set this QGIS"
 " project flag to not load layouts."
 msgstr ""
-"Om du aktiverar detta alternativ inaktiveras QGIS WMS GetPrint-begäran. "
-"Ställ in denna QGIS-projektflagga för att inte ladda layouter."
+"Om du aktiverar alternativet inaktiveras QGIS WMS GetPrint-begäran. Med "
+"denna projektflagga anger du att layouter inte ska läsas in."
 
 #: ../../docs/server_manual/config.rst:124
 #: ../../docs/server_manual/config.rst:129
@@ -309,7 +330,11 @@ msgstr ""
 #: ../../docs/server_manual/config.rst:275
 #: ../../docs/server_manual/config.rst:289
 msgid "false"
-msgstr "falskt"
+msgstr "false"
+
+#: ../../docs/server_manual/config.rst:127
+msgid "QGIS_SERVER_FORCE_READONLY_LAYERS"
+msgstr "QGIS_SERVER_FORCE_READONLY_LAYERS"
 
 #: ../../docs/server_manual/config.rst:128
 msgid "Force QGIS Server to open all layers in a read only mode"
@@ -325,9 +350,8 @@ msgid ""
 "QGIS Server is to consider the project as not available if it contains a bad"
 " layer."
 msgstr ""
-"\"Dåliga\" lager är lager som inte kan läsas in. Standardbeteendet för QGIS "
-"Server är att betrakta projektet som inte tillgängligt om det innehåller ett"
-" dåligt lager."
+"”Ogiltiga” lager är lager som inte kan läsas in. Som standard betraktar QGIS"
+" Server ett projekt som otillgängligt om det innehåller ett ogiltigt lager."
 
 #: ../../docs/server_manual/config.rst:136
 msgid ""
@@ -335,9 +359,9 @@ msgid ""
 "``true``. In this case, \"bad\" layers will just be ignored, and the project"
 " will be considered valid and available."
 msgstr ""
-"Standardbeteendet kan åsidosättas genom att ställa in denna variabel till "
-"\"1\" eller \"true\". I detta fall kommer \"dåliga\" lager att ignoreras och"
-" projektet kommer att betraktas som giltigt och tillgängligt."
+"Du kan åsidosätta standardbeteendet genom att ange ``1`` eller ``true`` för "
+"variabeln. Då ignoreras ogiltiga lager och projektet betraktas som giltigt "
+"och tillgängligt."
 
 #: ../../docs/server_manual/config.rst:142
 msgid "QGIS_SERVER_LANDING_PAGE_PREFIX"
@@ -361,8 +385,7 @@ msgstr "QGIS_SERVER_LANDING_PAGE_PROJECTS_DIRECTORIES"
 msgid ""
 "Directories used by the landing page service to find .qgs and .qgz projects"
 msgstr ""
-"Kataloger som används av landningssidestjänsten för att hitta .qgs- och "
-".qgz-projekt"
+"Kataloger där landningssidestjänsten söker efter .qgs- och .qgz-projekt"
 
 #: ../../docs/server_manual/config.rst:156
 msgid "QGIS_SERVER_LANDING_PAGE_PROJECTS_PG_CONNECTIONS"
@@ -373,8 +396,8 @@ msgid ""
 "PostgreSQL connection strings used by the landing page service to find "
 "projects"
 msgstr ""
-"PostgreSQL-anslutningssträngar som används av målsidestjänsten för att hitta"
-" projekt"
+"PostgreSQL-anslutningssträngar som landningssidestjänsten använder för att "
+"hitta projekt"
 
 #: ../../docs/server_manual/config.rst:169
 msgid "QGIS_SERVER_LOG_FILE"
@@ -386,10 +409,19 @@ msgid ""
 "writing to file. File should be created automatically, just send some "
 "requests to server. If it's not there, check permissions."
 msgstr ""
-"Ange sökväg och filnamn. Se till att servern har rätt behörighet för att "
-"skriva till filen. Filen bör skapas automatiskt, skicka bara några "
-"förfrågningar till servern. Om den inte finns där, kontrollera "
-"behörigheterna."
+"Ange sökväg och filnamn. Kontrollera att servern har behörighet att skriva "
+"till filen. Den skapas automatiskt när du skickar några förfrågningar till "
+"servern. Om filen saknas, kontrollera behörigheterna."
+
+#: ../../docs/server_manual/config.rst:168
+msgid ""
+"QGIS_SERVER_LOG_FILE is deprecated since QGIS 3.4, use "
+"QGIS_SERVER_LOG_STDERR instead. File logging support will be removed in QGIS"
+" 5.0."
+msgstr ""
+"QGIS_SERVER_LOG_FILE är föråldrad sedan QGIS 3.4. Använd "
+"QGIS_SERVER_LOG_STDERR i stället. Stödet för loggning till fil tas bort i "
+"QGIS 5.0."
 
 #: ../../docs/server_manual/config.rst:180
 msgid "QGIS_SERVER_LOG_LEVEL"
@@ -428,8 +460,8 @@ msgid ""
 "Add detailed profile information to the logs, only effective when "
 "QGIS_SERVER_LOG_LEVEL=0"
 msgstr ""
-"Lägg till detaljerad profilinformation i loggarna, gäller endast när "
-"QGIS_SERVER_LOG_LEVEL=0"
+"Lägger till detaljerad profilinformation i loggarna. Gäller bara när "
+"QGIS_SERVER_LOG_LEVEL=0."
 
 #: ../../docs/server_manual/config.rst:197
 msgid "QGIS_SERVER_LOG_STDERR"
@@ -447,13 +479,13 @@ msgstr ""
 #: ../../docs/server_manual/config.rst:219
 #: ../../docs/server_manual/config.rst:273
 msgid "``0`` or ``false`` (case insensitive)"
-msgstr "``0`` eller ``false`` (skiftlägeskänslighet saknas)"
+msgstr "``0`` eller ``false`` (skiftlägesokänsligt)"
 
 #: ../../docs/server_manual/config.rst:198
 #: ../../docs/server_manual/config.rst:220
 #: ../../docs/server_manual/config.rst:274
 msgid "``1`` or ``true`` (case insensitive)"
-msgstr "``1`` eller ``true`` (skiftlägeskänslighet saknas)"
+msgstr "``1`` eller ``true`` (skiftlägesokänsligt)"
 
 #: ../../docs/server_manual/config.rst:203
 msgid "QGIS_SERVER_MAX_THREADS"
@@ -464,8 +496,8 @@ msgid ""
 "Number of threads to use when parallel rendering is activated. If value is "
 "``-1`` it uses the number of processor cores."
 msgstr ""
-"Antal trådar som ska användas när parallell rendering är aktiverad. Om "
-"värdet är ``-1`` används antalet processorkärnor."
+"Antal trådar vid parallell återgivning. Med värdet ``-1`` används antalet "
+"processorkärnor."
 
 #: ../../docs/server_manual/config.rst:205
 #: ../../docs/server_manual/config.rst:307
@@ -482,8 +514,8 @@ msgid ""
 "Sets LOCALE to be used by QGIS server. The default value is empty (no "
 "override)."
 msgstr ""
-"Ställer in LOCALE som ska användas av QGIS-servern. Standardvärdet är tomt "
-"(ingen åsidosättning)."
+"Anger LOCALE som QGIS Server ska använda. Som standard är värdet tomt och "
+"inget åsidosätts."
 
 #: ../../docs/server_manual/config.rst:211
 msgid "Example: ``de_CH.utf8``"
@@ -498,28 +530,49 @@ msgid ""
 "Activates parallel rendering for WMS GetMap requests. It's disabled "
 "(``false``) by default. Available values are:"
 msgstr ""
-"Aktiverar parallell rendering för WMS GetMap-begäranden. Den är inaktiverad "
-"(``false``) som standard. Tillgängliga värden är:"
+"Aktiverar parallell återgivning för WMS GetMap-begäranden. Som standard är "
+"den avstängd (``false``). Tillgängliga värden är:"
+
+#: ../../docs/server_manual/config.rst:225
+msgid "QGIS_SERVER_PROJECT_CACHE_CHECK_INTERVAL"
+msgstr "QGIS_SERVER_PROJECT_CACHE_CHECK_INTERVAL"
 
 #: ../../docs/server_manual/config.rst:225
 msgid ""
 "Controls the periodic strategy interval for cache invalidation, in "
 "milliseconds. Defaults to 0 which selects the legacy File system watcher."
 msgstr ""
-"Styr det periodiska strategiintervallet för ogiltighetsförklaring av cache, "
-"i millisekunder. Standardvärdet är 0, vilket innebär att den gamla "
-"filsystemövervakaren väljs."
+"Styr intervallet i millisekunder mellan kontroller av om projektcachen "
+"behöver ogiltigförklaras. Standardvärdet 0 väljer den äldre "
+"filsystemsbevakaren."
+
+#: ../../docs/server_manual/config.rst:231
+msgid "QGIS_SERVER_PROJECT_CACHE_SIZE"
+msgstr "QGIS_SERVER_PROJECT_CACHE_SIZE"
+
+#: ../../docs/server_manual/config.rst:231
+msgid ""
+"Sets the maximum number of QGIS project files (.qgs/.qgz) to keep in server "
+"cache. This can improve performance when serving the same projects "
+"repeatedly."
+msgstr ""
+"Anger det största antalet QGIS-projektfiler (.qgs/.qgz) som behålls i "
+"serverns cache. Det kan förbättra prestandan när samma projekt används "
+"upprepade gånger."
 
 #: ../../docs/server_manual/config.rst:233
 msgid "100"
 msgstr "100"
 
+#: ../../docs/server_manual/config.rst:242
+msgid "QGIS_SERVER_PROJECT_CACHE_STRATEGY"
+msgstr "QGIS_SERVER_PROJECT_CACHE_STRATEGY"
+
 #: ../../docs/server_manual/config.rst:237
 msgid ""
 "Defines method for invalidating the project cache. Available strategies are:"
 msgstr ""
-"Definierar metod för att inaktivera projektcachen. Tillgängliga strategier "
-"är:"
+"Anger hur projektcachen ska ogiltigförklaras. Följande strategier finns:"
 
 #: ../../docs/server_manual/config.rst:239
 msgid "``filesystem``: uses the file system watcher strategy"
@@ -531,14 +584,18 @@ msgid ""
 " on project configuration. Convenient on atypical file systems, such as NFS,"
 " or when the project file is stored in a database system like PostgreSQL."
 msgstr ""
-"``periodic``: använder det senast ändrade värdet för ett projekt för att "
-"kontrollera ändringar i projektkonfigurationen. Praktiskt på atypiska "
-"filsystem, t.ex. NFS, eller när projektfilen lagras i ett databassystem som "
+"``periodic``: Kontrollerar om projektkonfigurationen har ändrats genom att "
+"läsa projektets senaste ändringstid. Det är användbart på ovanliga "
+"filsystem, till exempel NFS, eller när projektfilen lagras i en databas som "
 "PostgreSQL."
 
 #: ../../docs/server_manual/config.rst:243
 msgid "``off``: disables internal cache invalidation completely"
-msgstr "``off``: inaktiverar intern cache-invalidering helt och hållet"
+msgstr "``off``: Stänger helt av intern ogiltigförklaring av cachen"
+
+#: ../../docs/server_manual/config.rst:244
+msgid "filesystem"
+msgstr "filesystem"
 
 #: ../../docs/server_manual/config.rst:264
 msgid "QGIS_SERVER_SERVICE_URL"
@@ -574,19 +631,19 @@ msgstr "Rubriken ``X-Qgis-<service>-Service-Url``"
 
 #: ../../docs/server_manual/config.rst:258
 msgid "The ``X-Qgis-Service-Url`` header"
-msgstr "Rubriken \"X-Qgis-Service-Url"
+msgstr "Headern ``X-Qgis-Service-Url``"
 
 #: ../../docs/server_manual/config.rst:259
 msgid "Build from the ``Forwarded`` header"
-msgstr "Bygg från rubriken ``Forwarded``"
+msgstr "Bygg från headern ``Forwarded``"
 
 #: ../../docs/server_manual/config.rst:260
 msgid "Build from the ``X-Forwarded-Host`` and ``X-Forwarded-Proto`` headers"
-msgstr "Bygg från rubrikerna ``X-Forwarded-Host`` och ``X-Forwarded-Proto``"
+msgstr "Bygg från headerfälten ``X-Forwarded-Host`` och ``X-Forwarded-Proto``"
 
 #: ../../docs/server_manual/config.rst:261
 msgid "Build from the ``Host`` header and the server protocol"
-msgstr "Byggs upp från ``Host``-huvudet och serverprotokollet"
+msgstr "Bygg från headern ``Host`` och serverprotokollet"
 
 #: ../../docs/server_manual/config.rst:262
 msgid "Build from the server name and the server protocol."
@@ -597,8 +654,8 @@ msgid ""
 "In the last four cases, the resulting Service URL is based on the ``MAP`` "
 "parameter provided in the query string and on the incoming path request."
 msgstr ""
-"I de fyra sista fallen baseras den resulterande service-URL:en på parametern"
-" ``MAP`` som anges i frågesträngen och på den inkommande sökvägsbegäran."
+"I de fyra sista fallen baseras tjänstens URL på parametern ``MAP`` i "
+"frågesträngen och den inkommande begärans sökväg."
 
 #: ../../docs/server_manual/config.rst:273
 msgid "QGIS_SERVER_SHOW_GROUP_SEPARATOR"
@@ -623,10 +680,9 @@ msgid ""
 " the vector layer extents defined in the project metadata and disabling the "
 "check for PostgreSQL/PostGIS layer primary key uniqueness."
 msgstr ""
-"Detta är ett alternativ på projektnivå för att förbättra projektets lästid "
-"genom att använda vektorlagrets extenter som definieras i projektets "
-"metadata och inaktivera kontrollen för PostgreSQL / PostGIS-lagrets primära "
-"nyckelunikhet."
+"Det här alternativet på projektnivå förkortar inläsningstiden genom att "
+"använda vektorlagrens utbredningar i projektets metadata och stänga av "
+"kontrollen av att primärnycklarna för PostgreSQL/PostGIS-lager är unika."
 
 #: ../../docs/server_manual/config.rst:283
 msgid ""
@@ -635,16 +691,16 @@ msgid ""
 "project, and the PostgreSQL/PostGIS layer's primary key defined in the data "
 "source is considered as unique without a check."
 msgstr ""
-"Förtroende för lagrets metadata kan tvingas fram genom att ställa in denna "
-"variabel till \"1\" eller \"true\". Vektorskiktets utsträckning kommer då "
-"att vara den som definieras i projektet, och PostgreSQL / PostGIS-lagrets "
-"primära nyckel som definieras i datakällan betraktas som unik utan kontroll."
+"Du kan tvinga QGIS att lita på lagrets metadata genom att ange ``1`` eller "
+"``true``. Vektorlagrets utbredning hämtas då från projektet, och "
+"primärnyckeln som anges i PostgreSQL/PostGIS-lagrets datakälla betraktas som"
+" unik utan kontroll."
 
 #: ../../docs/server_manual/config.rst:288
 msgid "Do not use it if layers' extent is not fixed during the project's use."
 msgstr ""
-"Använd den inte om lagrens utsträckning inte är fastställd under projektets "
-"användning."
+"Använd inte alternativet om lagrens utbredning kan ändras medan projektet "
+"används."
 
 #: ../../docs/server_manual/config.rst:293
 msgid "QGIS_SERVER_WCS_SERVICE_URL"
@@ -675,6 +731,32 @@ msgstr "QGIS_SERVER_WFS_SERVICE_URL"
 msgid "WFS"
 msgstr "WFS"
 
+#: ../../docs/server_manual/config.rst:305
+msgid "QGIS_SERVER_WMS_MAX_HEIGHT"
+msgstr "QGIS_SERVER_WMS_MAX_HEIGHT"
+
+#: ../../docs/server_manual/config.rst:305
+msgid ""
+"Maximum height for a WMS request. The most conservative between this and the"
+" project one is used. If the value is ``-1``, it means that there is no "
+"maximum set."
+msgstr ""
+"Största höjd för en WMS-begäran. Det striktaste värdet av detta och "
+"projektets används. Värdet ``-1`` innebär att ingen gräns anges."
+
+#: ../../docs/server_manual/config.rst:311
+msgid "QGIS_SERVER_WMS_MAX_WIDTH"
+msgstr "QGIS_SERVER_WMS_MAX_WIDTH"
+
+#: ../../docs/server_manual/config.rst:311
+msgid ""
+"Maximum width for a WMS request. The most conservative between this and the "
+"project one is used. If the value is ``-1``, it means that there is no "
+"maximum set."
+msgstr ""
+"Största bredd för en WMS-begäran. Det striktaste värdet av detta och "
+"projektets används. Värdet ``-1`` innebär att ingen gräns anges."
+
 #: ../../docs/server_manual/config.rst:317
 msgid "QGIS_SERVER_WMS_SERVICE_URL"
 msgstr "QGIS_SERVER_WMS_SERVICE_URL"
@@ -696,8 +778,8 @@ msgid ""
 "The query string, normally passed by the web server. This variable can be "
 "useful while testing QGIS server binary from the command line."
 msgstr ""
-"Frågesträngen, som normalt skickas av webbservern. Den här variabeln kan "
-"vara användbar när du testar QGIS server binär från kommandoraden."
+"Frågesträngen som webbservern normalt skickar. Variabeln kan vara användbar "
+"när du testar QGIS Servers körbara fil från kommandoraden."
 
 #: ../../docs/server_manual/config.rst:332
 msgid ""
@@ -727,9 +809,9 @@ msgid ""
 "parameters thanks to environment variables. Moreover, the value currently "
 "used and the origin is also displayed."
 msgstr ""
-"När QGIS Server startas får du en sammanfattning av alla parametrar som kan "
-"konfigureras tack vare miljövariablerna. Dessutom visas det värde som "
-"används för närvarande och ursprunget."
+"När QGIS Server startar visas en sammanfattning av alla parametrar som kan "
+"konfigureras med miljövariabler. Det aktuella värdet och dess källa visas "
+"också."
 
 #: ../../docs/server_manual/config.rst:355
 msgid "For example with spawn-fcgi:"
@@ -744,15 +826,25 @@ msgid ""
 "**/qgis/max_threads** and **/qgis/parallel_rendering** and their values are "
 "**true** and **4** threads."
 msgstr ""
-"I det här fallet vet vi att värdena **QGIS_SERVER_MAX_THREADS** och "
-"**QGIS_SERVER_PARALLEL_RENDERING** läses från ini-filen som finns i "
-"katalogen **QGIS_OPTIONS_PATH** (som definieras via en miljövariabel). De "
-"motsvarande posterna i ini-filen är **/qgis/max_threads** och "
-"**/qgis/parallel_rendering** och deras värden är **true** och **4** trådar."
+"I det här fallet läses värdena för **QGIS_SERVER_MAX_THREADS** och "
+"**QGIS_SERVER_PARALLEL_RENDERING** från ini-filen i katalogen "
+"**QGIS_OPTIONS_PATH**, som anges via en miljövariabel. Motsvarande poster i "
+"ini-filen är **/qgis/max_threads** och **/qgis/parallel_rendering** med "
+"värdena **4** trådar respektive **true**."
 
 #: ../../docs/server_manual/config.rst:394
 msgid "Connection to service file"
 msgstr "Anslutning till servicefil"
+
+#: ../../docs/server_manual/config.rst:396
+msgid ""
+"In order to make apache aware of the PostgreSQL service file (see the "
+":ref:`PostgreSQL Service connection file <pg-service-file>` section) you "
+"need to make your :file:`*.conf` file look like:"
+msgstr ""
+"För att Apache ska känna till PostgreSQLs servicefil (se avsnittet "
+":ref:`PostgreSQL Service connection file <pg-service-file>`) behöver du "
+"utforma din :file:`*.conf`-fil så här:"
 
 #: ../../docs/server_manual/config.rst:412
 msgid "Add fonts to your linux server"
