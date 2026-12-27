@@ -16472,9 +16472,8 @@ msgid ""
 "must be double escaped (e.g., \"\\\\\\\\s\" to match a white space "
 "character)."
 msgstr ""
-"Utför en matchning med reguljära uttryck på ett strängvärde. Backslash-"
-"tecken måste dubbeleskapsas (t.ex. \"\\\\\\\\s\" för att matcha ett tecken "
-"med vitt utrymme)."
+"Matchar ett strängvärde mot ett reguljärt uttryck. Omvända snedstreck måste "
+"maskeras två gånger, till exempel \"\\\\s\" för att matcha ett blanktecken."
 
 #: ../../docs/user_manual/expressions/expression_help/Operators.rst:14
 msgid "string ~ regex"
@@ -16482,13 +16481,13 @@ msgstr "string ~ regex"
 
 #: ../../docs/user_manual/expressions/expression_help/Operators.rst:16
 msgid "**string** - A string value"
-msgstr "**sträng** - Ett strängvärde"
+msgstr "**string** – en sträng"
 
 #: ../../docs/user_manual/expressions/expression_help/Operators.rst:17
 msgid "**regex** - A regular expression. Slashes must be escaped, eg \\\\\\\\d."
 msgstr ""
-"**regex** - Ett reguljärt uttryck. Bindestreck måste escapas, t.ex. "
-"\\\\\\\\d."
+"**regex** – ett reguljärt uttryck. Omvända snedstreck måste maskeras, till "
+"exempel före d."
 
 #: ../../docs/user_manual/expressions/expression_help/Operators.rst:19
 msgid "``'hello' ~ 'll'`` → TRUE"
@@ -16517,9 +16516,7 @@ msgstr "Bearbetningsfunktioner"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:982
 msgid "This group contains functions that operate on processing algorithms."
-msgstr ""
-"Den här gruppen innehåller funktioner som arbetar med "
-"bearbetningsalgoritmer."
+msgstr "Gruppen innehåller funktioner för bearbetningsalgoritmer."
 
 #: ../../docs/user_manual/expressions/expression_help/Processing.rst:12
 msgid "parameter"
@@ -16527,8 +16524,7 @@ msgstr "parameter"
 
 #: ../../docs/user_manual/expressions/expression_help/Processing.rst:14
 msgid "Returns the value of a processing algorithm input parameter."
-msgstr ""
-"Returnerar värdet på en inmatningsparameter för en bearbetningsalgoritm."
+msgstr "Returnerar värdet på en indataparameter för en bearbetningsalgoritm."
 
 #: ../../docs/user_manual/expressions/expression_help/Processing.rst:20
 msgid "parameter(name)"
@@ -16536,7 +16532,7 @@ msgstr "parameter(name)"
 
 #: ../../docs/user_manual/expressions/expression_help/Processing.rst:22
 msgid "**name** - name of the corresponding input parameter"
-msgstr "**namn** - namn på motsvarande inmatningsparameter"
+msgstr "**name** – namn på motsvarande indataparameter"
 
 #: ../../docs/user_manual/expressions/expression_help/Processing.rst:24
 msgid "``parameter('BUFFER_SIZE')`` → 5.6"
@@ -16560,9 +16556,8 @@ msgid ""
 "values as values from the attribute table entry that matches the given "
 "raster value."
 msgstr ""
-"Returnerar en karta med fältnamnen som nycklar och rasterattributtabellens "
-"värden som värden från den attributtabellspost som matchar det angivna "
-"rastervärdet."
+"Returnerar en uppslagstabell med fältnamnen som nycklar och attributvärdena "
+"från den post i rasterattributtabellen som matchar det angivna rastervärdet."
 
 #: ../../docs/user_manual/expressions/expression_help/Rasters.rst:20
 msgid "raster_attributes(layer, band, value)"
@@ -16575,12 +16570,11 @@ msgstr "**layer** - namn eller id för ett rasterlager"
 
 #: ../../docs/user_manual/expressions/expression_help/Rasters.rst:23
 msgid "**band** - the band number for the associated attribute table lookup."
-msgstr ""
-"**band** - bandnumret för den associerade attributtabelluppslagningen."
+msgstr "**band** – bandnumret som attributtabellen ska hämtas för"
 
 #: ../../docs/user_manual/expressions/expression_help/Rasters.rst:24
 msgid "**value** - raster value"
-msgstr "**värde** - rastervärde"
+msgstr "**value** – rastervärde"
 
 #: ../../docs/user_manual/expressions/expression_help/Rasters.rst:26
 #, python-brace-format
@@ -16624,8 +16618,7 @@ msgid ""
 "**band** - integer representing the band number from the raster layer, "
 "starting at 1"
 msgstr ""
-"**band** - heltal som representerar bandnumret från rasterlagret, med början"
-" på 1"
+"**band** – heltal som anger bandnumret i rasterlagret, med början på 1"
 
 #: ../../docs/user_manual/expressions/expression_help/Rasters.rst:49
 msgid "min: minimum value"
@@ -16645,27 +16638,27 @@ msgstr "stdev: standardavvikelse för värden"
 
 #: ../../docs/user_manual/expressions/expression_help/Rasters.rst:53
 msgid "range: range of values (max - min)"
-msgstr "intervall: värdeintervall (max - min)"
+msgstr "range: värdeintervall (max − min)"
 
 #: ../../docs/user_manual/expressions/expression_help/Rasters.rst:54
 msgid "sum: sum of all values from raster"
-msgstr "summa: summan av alla värden från raster"
+msgstr "sum: summan av alla rastervärden"
 
 #: ../../docs/user_manual/expressions/expression_help/Rasters.rst:58
 msgid ""
 "``raster_statistic('lc',1,'avg')`` → Average value from band 1 from 'lc' "
 "raster layer"
 msgstr ""
-"``raster_statistic('lc',1,'avg')`` → Medelvärde från band 1 från "
-"rasterlagret 'lc"
+"``raster_statistic('lc',1,'avg')`` → Medelvärdet för band 1 i rasterlagret "
+"'lc'"
 
 #: ../../docs/user_manual/expressions/expression_help/Rasters.rst:59
 msgid ""
 "``raster_statistic('ac2010',3,'min')`` → Minimum value from band 3 from "
 "'ac2010' raster layer"
 msgstr ""
-"``raster_statistic('ac2010',3,'min')`` → Minsta värde från band 3 från "
-"rasterlagret \"ac2010"
+"``raster_statistic('ac2010',3,'min')`` → Minimivärdet för band 3 i "
+"rasterlagret 'ac2010'"
 
 #: ../../docs/user_manual/expressions/expression_help/Rasters.rst:67
 msgid "raster_value"
@@ -16701,13 +16694,11 @@ msgstr "``raster_value('ndvi', 2, @layer_cursor_point)`` → 25"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1010
 msgid "Record and Attributes Functions"
-msgstr "Funktioner för registrering och attribut"
+msgstr "Funktioner för poster och attribut"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1012
 msgid "This group contains functions that operate on record identifiers."
-msgstr ""
-"Denna grupp innehåller funktioner som arbetar med identifikatorer för "
-"poster."
+msgstr "Gruppen innehåller funktioner som arbetar med postidentifierare."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:12
 msgid "attribute"
@@ -16715,7 +16706,7 @@ msgstr "attribute"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:14
 msgid "Returns an attribute from a feature."
-msgstr "Returnerar ett attribut från en funktion."
+msgstr "Returnerar ett attribut från ett objekt."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:16
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:56
@@ -16724,7 +16715,7 @@ msgstr "**Variant 1**"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:18
 msgid "Returns the value of an attribute from the current feature."
-msgstr "Returnerar värdet för ett attribut från den aktuella funktionen."
+msgstr "Returnerar värdet på ett attribut för det aktuella objektet."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:24
 msgid "attribute(attribute_name)"
@@ -16733,15 +16724,15 @@ msgstr "attribute(attribute_name)"
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:26
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:42
 msgid "**attribute_name** - name of attribute to be returned"
-msgstr "**attributnamn** - namn på det attribut som ska returneras"
+msgstr "**attribute_name** – namn på attributet som ska returneras"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:28
 msgid ""
 "``attribute( 'name' )`` → value stored in 'name' attribute for the current "
 "feature"
 msgstr ""
-"``attribute( 'name' )`` → värde lagrat i attributet 'name' för den aktuella "
-"funktionen"
+"``attribute( 'name' )`` → värdet i attributet 'name' för det aktuella "
+"objektet"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:31
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:69
@@ -16750,7 +16741,7 @@ msgstr "**Variant 2**"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:33
 msgid "Allows the target feature and attribute name to be specified."
-msgstr "Gör det möjligt att ange målfunktionens och attributets namn."
+msgstr "Gör det möjligt att ange målobjektet och attributets namn."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:39
 msgid "attribute(feature, attribute_name)"
@@ -16759,15 +16750,15 @@ msgstr "attribute(feature, attribute_name)"
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:41
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:79
 msgid "**feature** - a feature"
-msgstr "**feature** - en funktion"
+msgstr "**feature** – ett objekt"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:44
 msgid ""
 "``attribute( @atlas_feature, 'name' )`` → value stored in 'name' attribute "
 "for the current atlas feature"
 msgstr ""
-"``attribut( @atlas_feature, 'name' )`` → värde lagrat i attributet 'name' "
-"för den aktuella atlasfunktionen"
+"``attribute( @atlas_feature, 'name' )`` → värdet i attributet 'name' för det"
+" aktuella atlasobjektet"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:52
 msgid "attributes"
@@ -16778,12 +16769,13 @@ msgid ""
 "Returns a map containing all attributes from a feature, with field names as "
 "map keys."
 msgstr ""
-"Returnerar en karta som innehåller alla attribut från en funktion, med "
-"fältnamn som kartnycklar."
+"Returnerar en uppslagstabell med alla attribut från ett objekt, med "
+"fältnamnen som nycklar."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:58
 msgid "Returns a map of all attributes from the current feature."
-msgstr "Returnerar en karta med alla attribut från den aktuella funktionen."
+msgstr ""
+"Returnerar en uppslagstabell med alla attribut från det aktuella objektet."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:64
 msgid "attributes()"
@@ -16795,11 +16787,11 @@ msgid ""
 "feature"
 msgstr ""
 "``attributes()['name']`` → värde lagrat i attributet 'name' för den aktuella"
-" funktionen"
+" objektet"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:71
 msgid "Allows the target feature to be specified."
-msgstr "Gör det möjligt att ange målfunktionen."
+msgstr "Gör det möjligt att ange målobjektet."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:77
 msgid "attributes(feature)"
@@ -16810,8 +16802,8 @@ msgid ""
 "``attributes( @atlas_feature )['name']`` → value stored in 'name' attribute "
 "for the current atlas feature"
 msgstr ""
-"``attributes( @atlas_feature )['name']`` → värde lagrat i attributet "
-"\"name\" för den aktuella atlasfunktionen"
+"``attributes( @atlas_feature )['name']`` → värdet i attributet 'name' för "
+"det aktuella atlasobjektet"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1022
 msgid "Further reading: :ref:`maps_functions`"
@@ -16829,10 +16821,9 @@ msgid ""
 "**WARNING: This function is deprecated. It is recommended to use the "
 "replacement @feature variable instead.**"
 msgstr ""
-"Returnerar den aktuella funktionen som utvärderas. Detta kan användas med "
-"funktionen 'attribute' för att utvärdera attributvärden från den aktuella "
-"funktionen. **VARNING: Denna funktion är föråldrad. Vi rekommenderar att du "
-"använder ersättningsvariabeln @feature i stället.**"
+"Returnerar det aktuella objekt som utvärderas. Tillsammans med funktionen "
+"'attribute' kan det användas för att utvärdera attributvärden för objektet. "
+"**VARNING: Funktionen är föråldrad. Använd variabeln @feature i stället.**"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:16
 msgid ""
@@ -16840,7 +16831,7 @@ msgid ""
 "for the current feature"
 msgstr ""
 "``attribute( $currentfeature, 'name' )`` → värde lagrat i attributet 'name' "
-"för den aktuella funktionen"
+"för den aktuella objektet"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:24
 msgid "display_expression"
@@ -16852,9 +16843,9 @@ msgid ""
 "expression is evaluated by default. Can be used with zero, one or more "
 "arguments, see below for details."
 msgstr ""
-"Returnerar visningsuttrycket för en given funktion i ett lager. Uttrycket "
-"utvärderas som standard. Kan användas med noll, ett eller flera argument, se"
-" nedan för mer information."
+"Returnerar visningsuttrycket för ett angivet objekt i ett lager. Uttrycket "
+"utvärderas som standard. Funktionen kan användas med noll, ett eller flera "
+"argument."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:10
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:28
@@ -16868,8 +16859,8 @@ msgid ""
 "If called with no parameters, the function will evaluate the display "
 "expression of the current feature in the current layer."
 msgstr ""
-"Om funktionen anropas utan parametrar utvärderar den displayuttrycket för "
-"den aktuella funktionen i det aktuella lagret."
+"Om funktionen anropas utan parametrar utvärderas visningsuttrycket för det "
+"aktuella objektet i det aktuella lagret."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:36
 msgid "display_expression()"
@@ -16880,15 +16871,15 @@ msgid ""
 "``display_expression()`` → The display expression of the current feature in "
 "the current layer."
 msgstr ""
-"``display_expression()`` → Visningsuttrycket för den aktuella funktionen i "
-"det aktuella lagret."
+"``display_expression()`` → Visningsuttrycket för den aktuella objektet i det"
+" aktuella lagret."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:23
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:41
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:79
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:159
 msgid "**One 'feature' parameter**"
-msgstr "**En parameter för \"funktion\"**"
+msgstr "**En parameter, 'feature'**"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:43
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:81
@@ -16896,8 +16887,8 @@ msgid ""
 "If called with a 'feature' parameter only, the function will evaluate the "
 "specified feature from the current layer."
 msgstr ""
-"Om funktionen endast anropas med parametern \"feature\" utvärderas den "
-"angivna egenskapen från det aktuella lagret."
+"Om endast parametern feature anges utvärderar funktionen det angivna "
+"objektet i det aktuella lagret."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:49
 msgid "display_expression(feature)"
@@ -16910,7 +16901,7 @@ msgstr "display_expression(feature)"
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:169
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:185
 msgid "**feature** - The feature which should be evaluated."
-msgstr "**feature** - Den funktion som ska utvärderas."
+msgstr "**feature** – objektet som ska utvärderas"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:53
 msgid ""
@@ -16918,13 +16909,13 @@ msgid ""
 "current atlas feature."
 msgstr ""
 "``display_expression(@atlas_feature)`` → Visningsuttrycket för den aktuella "
-"atlasfunktionen."
+"atlasobjektet."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:56
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:94
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:174
 msgid "**Layer and feature parameters**"
-msgstr "**Parametrar för lager och funktioner**"
+msgstr "**Parametrarna layer och feature**"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:58
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:96
@@ -16932,8 +16923,8 @@ msgid ""
 "If the function is called with both a layer and a feature, it will evaluate "
 "the specified feature from the specified layer."
 msgstr ""
-"Om funktionen anropas med både ett lager och en funktion, kommer den att "
-"utvärdera den angivna funktionen från det angivna lagret."
+"Om både ett lager och ett objekt anges utvärderas det angivna objektet i "
+"lagret."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:64
 msgid "display_expression(layer, feature, [evaluate:=true])"
@@ -16950,9 +16941,9 @@ msgid ""
 " will be returned as a string literal only (which could potentially be later"
 " evaluated using the 'eval' function)."
 msgstr ""
-"**evaluate** - Om uttrycket måste utvärderas. Om false returneras uttrycket "
-"endast som en strängbokstav (som eventuellt kan utvärderas senare med hjälp "
-"av funktionen \"eval\")."
+"**evaluate** – anger om uttrycket ska utvärderas. Om värdet är false "
+"returneras uttrycket som en strängliteral som vid behov kan utvärderas "
+"senare med funktionen 'eval'."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:72
 msgid ""
@@ -16960,15 +16951,15 @@ msgid ""
 "display expression of the feature with the ID 1 on the layer 'streets'."
 msgstr ""
 "``display_expression( 'streets', get_feature_by_id('streets', 1))`` → "
-"Visningsuttrycket för funktionen med ID 1 i lagret 'streets'."
+"Visningsuttrycket för objektet med ID 1 i lagret 'streets'."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:73
 msgid ""
 "``display_expression('a_layer_id', @feature, 'False')`` → The display "
 "expression of the given feature not evaluated."
 msgstr ""
-"``display_expression('a_layer_id', @feature, 'False')`` → Displayuttrycket "
-"för den angivna funktionen utvärderades inte."
+"``display_expression('a_layer_id', @feature, 'False')`` → Visningsuttrycket "
+"för den angivna objektet utvärderades inte."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:81
 msgid "feature_id"
@@ -16977,8 +16968,7 @@ msgstr "feature_id"
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:83
 msgid "Returns a feature's unique ID, or NULL if the feature is not valid."
 msgstr ""
-"Returnerar ett unikt ID för en funktion, eller NULL om funktionen inte är "
-"giltig."
+"Returnerar ett objekts unika ID, eller NULL om objektet inte är giltigt."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:89
 msgid "feature_id(feature)"
@@ -17003,7 +16993,7 @@ msgstr "get_feature"
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:8
 msgid "Returns the first feature of a layer matching a given attribute value."
 msgstr ""
-"Returnerar den första egenskapen i ett lager som matchar ett givet "
+"Returnerar det första objektet i ett lager som matchar ett angivet "
 "attributvärde."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:10
@@ -17025,11 +17015,11 @@ msgstr "**layer** - namn eller ID för lagret"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:21
 msgid "**attribute** - attribute name to use for the match"
-msgstr "**attribut** - attributnamn som ska användas för matchningen"
+msgstr "**attribute** – attributnamn som används för matchningen"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:22
 msgid "**value** - attribute value to match"
-msgstr "**värde** - attributvärde som ska matchas"
+msgstr "**value** – attributvärde att matcha"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:24
 msgid ""
@@ -17044,8 +17034,8 @@ msgid ""
 "Along with the layer ID, a map containing the columns (key) and their "
 "respective value to be used."
 msgstr ""
-"Tillsammans med lagrets ID, en karta som innehåller de kolumner (nyckel) och"
-" deras respektive värde som ska användas."
+"Utöver lagrets ID anges en uppslagstabell med kolumner som nycklar och deras"
+" respektive värden."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:35
 msgid "get_feature(layer, attribute)"
@@ -17054,7 +17044,7 @@ msgstr "get_feature(layer, attribute)"
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:38
 msgid "**attribute** - Map containing the column and value pairs to use"
 msgstr ""
-"**attribute** - Map som innehåller de kolumn- och värdepar som ska användas"
+"**attribute** – uppslagstabell med de kolumn- och värdepar som ska användas"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:40
 msgid ""
@@ -17063,8 +17053,8 @@ msgid ""
 "field and  \"4\" value in the \"lane_num\" field"
 msgstr ""
 "``get_feature('streets',map('name','main st','lane_num','4'))`` → första "
-"funktionen som hittades i lagret \"streets\" med värdet \"main st\" i fältet"
-" \"name\" och värdet \"4\" i fältet \"lane_num\""
+"objektet som hittades i lagret \"streets\" med värdet \"main st\" i fältet "
+"\"name\" och värdet \"4\" i fältet \"lane_num\""
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:48
 msgid "get_feature_by_id"
@@ -17084,14 +17074,14 @@ msgstr "**layer** - lager, lagernamn eller lager-ID"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:59
 msgid "**feature_id** - the id of the feature which should be returned"
-msgstr "**feature_id** - id för den funktion som ska returneras"
+msgstr "**feature_id** – ID för objektet som ska returneras"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:61
 msgid ""
 "``get_feature_by_id('streets', 1)`` → the feature with the id 1 on the layer"
 " \"streets\""
 msgstr ""
-"``get_feature_by_id('streets', 1)`` → funktionen med id 1 på lagret "
+"``get_feature_by_id('streets', 1)`` → objektet med id 1 på lagret "
 "\"streets\""
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1034
@@ -17111,9 +17101,8 @@ msgid ""
 "Returns the feature id of the current row. **WARNING: This function is "
 "deprecated. It is recommended to use the replacement @id variable instead.**"
 msgstr ""
-"Returnerar funktions-ID för den aktuella raden. **VARNING: Denna funktion är"
-" föråldrad. Vi rekommenderar att du använder ersättningsvariabeln @id i "
-"stället.**"
+"Returnerar objekt-ID för den aktuella raden. **VARNING: Funktionen är "
+"föråldrad. Använd variabeln @id i stället.**"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:16
 msgid "``$id`` → 42"
@@ -17136,8 +17125,7 @@ msgstr "is_attribute_valid"
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:8
 msgid "Returns TRUE if a specific feature attribute meets all constraints."
 msgstr ""
-"Returnerar TRUE om ett specifikt funktionsattribut uppfyller alla "
-"begränsningar."
+"Returnerar TRUE om ett visst attribut för ett objekt uppfyller alla krav."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:14
 msgid "is_attribute_valid(attribute, [feature], [layer], [strength])"
@@ -17145,14 +17133,13 @@ msgstr "is_attribute_valid(attribute, [feature], [layer], [strength])"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:18
 msgid "**attribute** - an attribute name"
-msgstr "**attribut** - ett attributnamn"
+msgstr "**attribute** – ett attributnamn"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:18
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:19
 msgid "**feature** - A feature. If not set, the current feature will be used."
 msgstr ""
-"**feature** - En funktion. Om den inte anges kommer den aktuella funktionen "
-"att användas."
+"**feature** – ett objekt. Om det utelämnas används det aktuella objektet."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:19
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:20
@@ -17169,17 +17156,17 @@ msgid ""
 "constraint type. If not set, the function will return FALSE if either a hard"
 " or a soft constraint fails."
 msgstr ""
-"**strength** - Ställs in på \"hard\" eller \"soft\" för att begränsa till en"
-" specifik begränsningstyp. Om den inte är inställd returnerar funktionen "
-"FALSE om antingen en hård eller en mjuk begränsning misslyckas."
+"**strength** – ange 'hard' eller 'soft' för att begränsa kontrollen till en "
+"viss typ av krav. Om värdet utelämnas returneras FALSE om något av de hårda "
+"eller mjuka kraven inte uppfylls."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:23
 msgid ""
 "``is_attribute_valid('HECTARES')`` → TRUE if the current feature's value in "
 "the \"HECTARES\" field meets all constraints."
 msgstr ""
-"``is_attribute_valid('HECTARES')`` → TRUE om den aktuella egenskapens värde "
-"i fältet \"HECTARES\" uppfyller alla begränsningar."
+"``is_attribute_valid('HECTARES')`` → TRUE om den aktuella objektets värde i "
+"fältet \"HECTARES\" uppfyller alla begränsningar."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:24
 msgid ""
@@ -17188,7 +17175,7 @@ msgid ""
 "with \"FID\"=10 in 'my_layer' fails to meet all constraints."
 msgstr ""
 "``is_attribute_valid('HOUSES',get_feature('my_layer', 'FID', 10), "
-"'my_layer')`` → FALSE om värdet i fältet \"HOUSES\" från funktionen med "
+"'my_layer')`` → FALSE om värdet i fältet \"HOUSES\" från objektet med "
 "\"FID\"=10 i 'my_layer' inte uppfyller alla begränsningar."
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1047
@@ -17202,7 +17189,7 @@ msgstr "is_feature_valid"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:8
 msgid "Returns TRUE if a feature meets all field constraints."
-msgstr "Returnerar TRUE om en funktion uppfyller alla fältbegränsningar."
+msgstr "Returnerar TRUE om ett objekt uppfyller alla fältkrav."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:14
 msgid "is_feature_valid([feature], [layer], [strength])"
@@ -17214,7 +17201,7 @@ msgid ""
 " feature meet their hard constraints."
 msgstr ""
 "``is_feature_valid(strength:='hard')`` → TRUE om alla fält från den aktuella"
-" funktionen uppfyller sina hårda begränsningar."
+" objektet uppfyller sina hårda begränsningar."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:23
 msgid ""
@@ -17223,8 +17210,8 @@ msgid ""
 "constraints."
 msgstr ""
 "``is_feature_valid(get_feature('my_layer', 'FID', 10), 'my_layer')`` → FALSE"
-" om alla fält från funktionen med \"FID\"=10 i 'my_layer' inte uppfyller "
-"alla begränsningar."
+" om alla fält från objektet med \"FID\"=10 i 'my_layer' inte uppfyller alla "
+"begränsningar."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:6
 msgid "is_selected"
@@ -17235,16 +17222,16 @@ msgid ""
 "Returns TRUE if a feature is selected. Can be used with zero, one or two "
 "arguments, see below for details."
 msgstr ""
-"Returnerar TRUE om en funktion är vald. Kan användas med noll, ett eller två"
-" argument, se nedan för mer information."
+"Returnerar TRUE om ett objekt är valt. Funktionen kan användas med noll, ett"
+" eller två argument."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:12
 msgid ""
 "If called with no parameters, the function will return TRUE if the current "
 "feature in the current layer is selected."
 msgstr ""
-"Om funktionen anropas utan parametrar returnerar den TRUE om den aktuella "
-"funktionen i det aktuella lagret är vald."
+"Utan parametrar returnerar funktionen TRUE om det aktuella objektet i det "
+"aktuella lagret är valt."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:18
 msgid "is_selected()"
@@ -17255,16 +17242,16 @@ msgid ""
 "``is_selected()`` → TRUE if the current feature in the current layer is "
 "selected."
 msgstr ""
-"``is_selected()`` → TRUE om den aktuella funktionen i det aktuella lagret är"
-" vald."
+"``is_selected()`` → TRUE om den aktuella objektet i det aktuella lagret är "
+"vald."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:25
 msgid ""
 "If called with a 'feature' parameter only, the function returns TRUE if the "
 "specified feature from the current layer is selected."
 msgstr ""
-"Om funktionen endast anropas med en \"feature\"-parameter returnerar den "
-"TRUE om den angivna funktionen från det aktuella lagret har valts."
+"Om endast parametern feature anges returnerar funktionen TRUE om det angivna"
+" objektet i det aktuella lagret är valt."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:31
 msgid "is_selected(feature)"
@@ -17273,14 +17260,14 @@ msgstr "is_selected(feature)"
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:33
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:51
 msgid "**feature** - The feature which should be checked for selection."
-msgstr "**feature** - Den funktion som ska kontrolleras för urval."
+msgstr "**feature** – objektet som ska kontrolleras för urval"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:35
 msgid ""
 "``is_selected(@atlas_feature)`` → TRUE if the current atlas feature is "
 "selected."
 msgstr ""
-"``is_selected(@atlas_feature)`` → TRUE om den aktuella atlasfunktionen är "
+"``is_selected(@atlas_feature)`` → TRUE om den aktuella atlasobjektet är "
 "vald."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:36
@@ -17290,7 +17277,7 @@ msgid ""
 "selected."
 msgstr ""
 "``is_selected(get_feature('streets', 'name', 'Main St.'))`` → TRUE om den "
-"unika funktionen med namnet \"Main St.\" i det aktiva \"streets\"-lagret är "
+"unika objektet med namnet \"Main St.\" i det aktiva \"streets\"-lagret är "
 "vald."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:37
@@ -17298,8 +17285,8 @@ msgid ""
 "``is_selected(get_feature_by_id('streets', 1))`` → TRUE if the feature with "
 "the id 1 on the active \"streets\" layer is selected."
 msgstr ""
-"``is_selected(get_feature_by_id('streets', 1))`` → TRUE om funktionen med id"
-" 1 på det aktiva lagret \"streets\" är vald."
+"``is_selected(get_feature_by_id('streets', 1))`` → TRUE om objektet med id 1"
+" på det aktiva lagret \"streets\" är vald."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:40
 msgid "**Two parameters**"
@@ -17310,8 +17297,8 @@ msgid ""
 "If the function is called with both a layer and a feature, it will return "
 "TRUE if the specified feature from the specified layer is selected."
 msgstr ""
-"Om funktionen anropas med både ett lager och en funktion returnerar den TRUE"
-" om den angivna funktionen från det angivna lagret har valts."
+"Om både ett lager och ett objekt anges returnerar funktionen TRUE om "
+"objektet är valt i lagret."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:48
 msgid "is_selected(layer, feature)"
@@ -17342,7 +17329,7 @@ msgid ""
 "feature with the id 1 on the \"streets\" layer is selected."
 msgstr ""
 "``is_selected( 'streets', get_feature_by_id('streets', 1))`` → TRUE om "
-"funktionen med id 1 på lagret \"streets\" är vald."
+"objektet med id 1 på lagret \"streets\" är vald."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:62
 msgid "maptip"
@@ -17354,17 +17341,17 @@ msgid ""
 "evaluated by default. Can be used with zero, one or more arguments, see "
 "below for details."
 msgstr ""
-"Returnerar karttipset för en given funktion i ett lager. Uttrycket "
-"utvärderas som standard. Kan användas med noll, ett eller flera argument, se"
-" nedan för detaljer."
+"Returnerar karttipset för ett angivet objekt i ett lager. Uttrycket "
+"utvärderas som standard. Funktionen kan användas med noll, ett eller flera "
+"argument."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:68
 msgid ""
 "If called with no parameters, the function will evaluate the maptip of the "
 "current feature in the current layer."
 msgstr ""
-"Om funktionen anropas utan parametrar utvärderar den karttipset för den "
-"aktuella funktionen i det aktuella lagret."
+"Utan parametrar utvärderar funktionen karttipset för det aktuella objektet i"
+" det aktuella lagret."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:74
 msgid "maptip()"
@@ -17373,7 +17360,7 @@ msgstr "maptip()"
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:76
 msgid "``maptip()`` → The maptip of the current feature in the current layer."
 msgstr ""
-"``maptip()`` → Karttipset för den aktuella funktionen i det aktuella lagret."
+"``maptip()`` → Karttipset för den aktuella objektet i det aktuella lagret."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:87
 msgid "maptip(feature)"
@@ -17382,7 +17369,7 @@ msgstr "maptip(feature)"
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:91
 msgid "``maptip(@atlas_feature)`` → The maptip of the current atlas feature."
 msgstr ""
-"``maptip(@atlas_feature)`` → Karttipset för den aktuella atlasfunktionen."
+"``maptip(@atlas_feature)`` → Karttipset för den aktuella atlasobjektet."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:102
 msgid "maptip(layer, feature, [evaluate:=true])"
@@ -17394,9 +17381,9 @@ msgid ""
 " will be returned as a string literal only (which could potentially be later"
 " evaluated using the 'eval_template' function)."
 msgstr ""
-"**evaluate** - Om uttrycket måste utvärderas. Om false returneras uttrycket "
-"endast som en strängbokstav (som eventuellt kan utvärderas senare med hjälp "
-"av funktionen \"eval_template\")."
+"**evaluate** – anger om uttrycket ska utvärderas. Om värdet är false "
+"returneras uttrycket som en strängliteral som vid behov kan utvärderas "
+"senare med funktionen 'eval_template'."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:110
 msgid ""
@@ -17404,7 +17391,7 @@ msgid ""
 "feature with the ID 1 on the layer 'streets'."
 msgstr ""
 "``maptip('streets', get_feature_by_id('streets', 1))`` → Karttipset för "
-"funktionen med ID 1 i lagret \"streets\"."
+"objektet med ID 1 i lagret \"streets\"."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:111
 msgid ""
@@ -17412,7 +17399,7 @@ msgid ""
 "feature not evaluated."
 msgstr ""
 "``maptip('a_layer_id', @feature, 'False')`` → Karttipset för den angivna "
-"funktionen utvärderades inte."
+"objektet utvärderades inte."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:119
 msgid "num_selected"
@@ -17423,8 +17410,8 @@ msgid ""
 "Returns the number of selected features on a given layer. By default works "
 "on the layer on which the expression is evaluated."
 msgstr ""
-"Returnerar antalet valda funktioner på ett visst lager. Arbetar som standard"
-" på det lager som uttrycket utvärderas på."
+"Returnerar antalet valda objekt i ett angivet lager. Som standard används "
+"det lager där uttrycket utvärderas."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:127
 msgid "num_selected([layer:=current layer])"
@@ -17461,18 +17448,18 @@ msgid ""
 " depends on the configured widget type for each attribute.  Can be used with"
 " zero, one or more arguments, see below for details."
 msgstr ""
-"Returnerar en karta med attributnamnen som nycklar och de konfigurerade "
-"representationsvärdena som värden. Representationsvärdet för attributen "
-"beror på den konfigurerade widget-typen för varje attribut.  Kan användas "
-"med noll, ett eller flera argument, se nedan för mer information."
+"Returnerar en uppslagstabell med attributnamnen som nycklar och de "
+"konfigurerade representationsvärdena som värden. Representationen beror på "
+"den widgettyp som har konfigurerats för respektive attribut. Funktionen kan "
+"användas med noll, ett eller flera argument."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:148
 msgid ""
 "If called with no parameters, the function will return the representation of"
 " the attributes of the current feature in the current layer."
 msgstr ""
-"Om funktionen anropas utan parametrar returnerar den representationen av "
-"attributen för den aktuella funktionen i det aktuella lagret."
+"Utan parametrar returnerar funktionen representationen av attributen för det"
+" aktuella objektet i det aktuella lagret."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:154
 msgid "represent_attributes()"
@@ -17484,7 +17471,7 @@ msgid ""
 "current feature."
 msgstr ""
 "``represent_attributes()`` → Representationen av attributen för den aktuella"
-" funktionen."
+" objektet."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:161
 msgid ""
@@ -17492,9 +17479,8 @@ msgid ""
 "representation of the attributes of the specified feature from the current "
 "layer."
 msgstr ""
-"Om funktionen endast anropas med en \"feature\"-parameter returnerar den "
-"representationen av attributen för den angivna funktionen från det aktuella "
-"lagret."
+"Om endast parametern feature anges returneras representationen av attributen"
+" för det angivna objektet i det aktuella lagret."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:167
 msgid "represent_attributes(feature)"
@@ -17506,7 +17492,7 @@ msgid ""
 "attributes for the specified feature from the current layer."
 msgstr ""
 "``represent_attributes(@atlas_feature)`` → Representationen av attributen "
-"för den angivna funktionen från det aktuella lagret."
+"för den angivna objektet från det aktuella lagret."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:176
 msgid ""
@@ -17514,9 +17500,8 @@ msgid ""
 " the representation of the attributes of the specified feature from the "
 "specified layer."
 msgstr ""
-"Om funktionen anropas med en \"layer\"- och en \"feature\"-parameter "
-"returnerar den representationen av attributen för den angivna funktionen "
-"från det angivna lagret."
+"Om både parametrarna layer och feature anges returneras representationen av "
+"attributen för det angivna objektet i det angivna lagret."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:182
 msgid "represent_attributes(layer, feature)"
@@ -17532,7 +17517,7 @@ msgid ""
 " of the attributes for the specified feature from the specified layer."
 msgstr ""
 "``represent_attributes('atlas_layer', @atlas_feature)`` → → Representationen"
-" av attributen för den angivna funktionen från det angivna lagret."
+" av attributen för den angivna objektet från det angivna lagret."
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1059
 msgid ""
@@ -17552,8 +17537,8 @@ msgid ""
 " the configured widget type. Often, this is useful for 'Value Map' widgets."
 msgstr ""
 "Returnerar det konfigurerade representationsvärdet för ett fältvärde. Det "
-"beror på den konfigurerade widget-typen. Detta är ofta användbart för "
-"widgetar av typen \"Value Map\"."
+"beror på den konfigurerade widgettypen och är ofta användbart för widgetar "
+"av typen 'Value Map'."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:14
 msgid "represent_value(value, [fieldName])"
@@ -17561,14 +17546,15 @@ msgstr "represent_value(value, [fieldName])"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:18
 msgid "**value** - The value which should be resolved. Most likely a field."
-msgstr "**value** - Det värde som ska lösas. Mest troligt ett fält."
+msgstr ""
+"**value** – värdet vars representation ska hämtas, vanligtvis ett fältvärde"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:19
 msgid ""
 "**fieldName** - The field name for which the widget configuration should be "
 "loaded."
 msgstr ""
-"**fieldName** - Det fältnamn för vilket widgetkonfigurationen ska laddas."
+"**fieldName** – namnet på fältet vars widgetkonfiguration ska läsas in"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:21
 msgid "``represent_value(\"field_with_value_map\")`` → Description for value"
@@ -17579,7 +17565,7 @@ msgid ""
 "``represent_value('static value', 'field_name')`` → Description for static "
 "value"
 msgstr ""
-"``represent_value('statiskt värde', 'fältnamn')`` → Beskrivning för statiskt"
+"``represent_value('static value', 'field_name')`` → Beskrivning för statiskt"
 " värde"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1065
@@ -17596,14 +17582,14 @@ msgstr "sqlite_fetch_and_increment"
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:8
 msgid "Manage autoincrementing values in sqlite databases."
-msgstr "Hantera automatiskt ökande värden i sqlite-databaser."
+msgstr "Hanterar automatiskt ökande värden i SQLite-databaser."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:10
 msgid ""
 "SQlite default values can only be applied on insert and not prefetched."
 msgstr ""
-"SQlite-standardvärden kan endast tillämpas vid infogning och inte "
-"förskjutas."
+"Standardvärden i SQLite kan endast tillämpas vid infogning och kan inte "
+"hämtas i förväg."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:13
 msgid ""
@@ -17611,9 +17597,9 @@ msgid ""
 "AUTO_INCREMENT before creating the row in the database. Sidenote: with "
 "postgres, this works via the option *evaluate default values*."
 msgstr ""
-"Detta gör det omöjligt att skaffa en inkrementerad primärnyckel via "
-"AUTO_INCREMENT innan raden skapas i databasen. Sidenote: med postgres "
-"fungerar detta via alternativet *evaluate default values*."
+"Det går därför inte att hämta en uppräknad primärnyckel via AUTO_INCREMENT "
+"innan raden skapas i databasen. I PostgreSQL fungerar detta med alternativet"
+" *evaluate default values*."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:16
 msgid ""
@@ -17621,17 +17607,17 @@ msgid ""
 "already add children for a parent, while the parents form is still open and "
 "hence the parent feature uncommitted."
 msgstr ""
-"När man lägger till nya funktioner med relationer är det väldigt trevligt "
-"att redan kunna lägga till barn för en förälder, medan förälderns formulär "
-"fortfarande är öppet och förälderns funktion därmed inte är bekräftad."
+"När nya objekt med relationer läggs till är det praktiskt att kunna lägga "
+"till underordnade objekt medan det överordnade objektets formulär "
+"fortfarande är öppet och objektet ännu inte har sparats."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:19
 msgid ""
 "To get around this limitation, this function can be used to manage sequence "
 "values in a separate table on sqlite based formats like gpkg."
 msgstr ""
-"För att komma runt denna begränsning kan denna funktion användas för att "
-"hantera sekvensvärden i en separat tabell i sqlite-baserade format som gpkg."
+"För att kringgå begränsningen kan funktionen hantera sekvensvärden i en "
+"separat tabell i SQLite-baserade format som GeoPackage."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:22
 msgid ""
@@ -17640,16 +17626,16 @@ msgid ""
 " and the incremented value returned."
 msgstr ""
 "Sekvenstabellen filtreras efter ett sekvens-ID (filter_attribute och "
-"filter_value) och det aktuella värdet för id_field ökas med 1 och det ökade "
-"värdet returneras."
+"filter_value). Det aktuella värdet i id_field ökas med 1 och det nya värdet "
+"returneras."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:25
 msgid ""
 "If additional columns require values to be specified, the default_values map"
 " can be used for this purpose."
 msgstr ""
-"Om ytterligare kolumner kräver att värden anges kan default_values-kartan "
-"användas för detta ändamål."
+"Om värden behöver anges för ytterligare kolumner kan uppslagstabellen "
+"default_values användas."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:28
 msgid "**Note**"
@@ -17660,8 +17646,8 @@ msgid ""
 "This function modifies the target sqlite table. It is intended for usage "
 "with default value configurations for attributes."
 msgstr ""
-"Denna funktion modifierar målets sqlite-tabell. Den är avsedd att användas "
-"med standardvärdeskonfigurationer för attribut."
+"Funktionen ändrar måltabellen i SQLite och är avsedd för attributens "
+"konfiguration av standardvärden."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:33
 msgid ""
@@ -17670,10 +17656,9 @@ msgid ""
 "and cached and incremented. This makes it unsafe to work on the same "
 "database from several processes in parallel."
 msgstr ""
-"När databasparametern är ett lager och lagret är i transaktionsläge hämtas "
-"värdet bara en gång under transaktionens livstid och cachelagras och "
-"inkrementeras. Detta gör det osäkert att arbeta med samma databas från flera"
-" parallella processer."
+"Om database är ett lager i transaktionsläge hämtas värdet bara en gång per "
+"transaktion. Det cachelagras och räknas upp under transaktionen. Det gör det"
+" osäkert att arbeta med samma databas från flera processer samtidigt."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:40
 msgid ""
@@ -17700,8 +17685,8 @@ msgid ""
 "**filter_attribute** - Name the field that contains a unique identifier for "
 "this sequence. Must have a UNIQUE index."
 msgstr ""
-"**filter_attribute** - Namnge det fält som innehåller en unik identifierare "
-"för denna sekvens. Måste ha ett UNIQUE-index."
+"**filter_attribute** – namn på fältet med en unik identifierare för "
+"sekvensen. Fältet måste ha ett UNIQUE-index."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:48
 msgid "**filter_value** - Name of the sequence to use."
@@ -17712,8 +17697,9 @@ msgid ""
 "**default_values** - Map with default values for additional columns on the "
 "table. The values need to be fully quoted. Functions are allowed."
 msgstr ""
-"**default_values** - Karta med standardvärden för ytterligare kolumner i "
-"tabellen. Värdena måste vara fullständigt citerade. Funktioner är tillåtna."
+"**default_values** – uppslagstabell med standardvärden för ytterligare "
+"kolumner. Värdena måste omges av fullständiga citattecken. Funktioner är "
+"tillåtna."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:51
 msgid ""
@@ -17755,8 +17741,8 @@ msgid ""
 "`QUuid::createUuid "
 "<https://doc.qt.io/archives/qt-5.15/quuid.html#createUuid>`_ method."
 msgstr ""
-"Genererar en universellt unik identifierare (UUID) för varje rad med Qt-"
-"metoden `QUuid::createUuid "
+"Skapar en globalt unik identifierare (UUID) för varje rad med Qt-metoden "
+"`QUuid::createUuid "
 "<https://doc.qt.io/archives/qt-5.15/quuid.html#createUuid>`_."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:14
@@ -17768,8 +17754,7 @@ msgid ""
 "**format** - The format, as the UUID will be formatted. 'WithBraces', "
 "'WithoutBraces' or 'Id128'."
 msgstr ""
-"**format** - Det format som UUID kommer att formateras i. \"WithBraces\", "
-"\"WithoutBraces\" eller \"Id128\"."
+"**format** – format för UUID: 'WithBraces', 'WithoutBraces' eller 'Id128'."
 
 #: ../../docs/user_manual/expressions/expression_help/Record_and_Attributes.rst:20
 #, python-brace-format
@@ -17806,11 +17791,11 @@ msgstr ""
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1093
 msgid "Sensors Functions"
-msgstr "Sensorer Funktioner"
+msgstr "Sensorfunktioner"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1095
 msgid "This group contains functions to interact with sensors."
-msgstr "Denna grupp innehåller funktioner för att interagera med sensorer."
+msgstr "Gruppen innehåller funktioner för att kommunicera med sensorer."
 
 #: ../../docs/user_manual/expressions/expression_help/Sensors.rst:12
 msgid "sensor_data"
@@ -17821,8 +17806,8 @@ msgid ""
 "Returns the last captured value (or values as a map for sensors which report"
 " multiple values) from a registered sensor."
 msgstr ""
-"Returnerar det senast insamlade värdet (eller värden som en karta för "
-"sensorer som rapporterar flera värden) från en registrerad sensor."
+"Returnerar det senast registrerade värdet från en registrerad sensor. För "
+"sensorer som rapporterar flera värden returneras de i en uppslagstabell."
 
 #: ../../docs/user_manual/expressions/expression_help/Sensors.rst:20
 msgid "sensor_data(name, [expiration])"
@@ -17830,13 +17815,13 @@ msgstr "sensor_data(name, [expiration])"
 
 #: ../../docs/user_manual/expressions/expression_help/Sensors.rst:24
 msgid "**name** - the sensor name"
-msgstr "**namn** - sensorns namn"
+msgstr "**name** – sensorns namn"
 
 #: ../../docs/user_manual/expressions/expression_help/Sensors.rst:25
 msgid "**expiration** - maximum millisecond since last captured value allowed"
 msgstr ""
-"**expiration** - högsta tillåtna millisekund sedan det senast registrerade "
-"värdet"
+"**expiration** – längsta tillåtna tid i millisekunder sedan det senaste "
+"värdet registrerades"
 
 #: ../../docs/user_manual/expressions/expression_help/Sensors.rst:27
 msgid "``sensor_data('geiger_1')`` → '2000'"
@@ -17861,9 +17846,7 @@ msgstr "ascii"
 #: ../../docs/user_manual/expressions/expression_help/String.rst:14
 msgid ""
 "Returns the unicode code associated with the first character of a string."
-msgstr ""
-"Returnerar den unicode-kod som är associerad med det första tecknet i en "
-"sträng."
+msgstr "Returnerar Unicode-koden för det första tecknet i en sträng."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:20
 msgid "ascii(string)"
@@ -17871,7 +17854,7 @@ msgstr "ascii(string)"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:22
 msgid "**string** - the string to convert to unicode code"
-msgstr "**sträng** - den sträng som ska konverteras till Unicode-kod"
+msgstr "**string** – strängen som ska omvandlas till en Unicode-kod"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:24
 msgid "``ascii('Q')`` → 81"
@@ -17883,7 +17866,7 @@ msgstr "char"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:34
 msgid "Returns the character associated with a unicode code."
-msgstr "Returnerar tecknet som är associerat med en unicode-kod."
+msgstr "Returnerar tecknet som motsvarar en Unicode-kod."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:40
 msgid "char(code)"
@@ -17891,7 +17874,7 @@ msgstr "char(code)"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:42
 msgid "**code** - a unicode code number"
-msgstr "**code** - ett unicode-kodnummer"
+msgstr "**code** – ett numeriskt Unicode-värde"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:44
 msgid "``char(81)`` → 'Q'"
@@ -17911,11 +17894,11 @@ msgstr ""
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:60
 msgid "concat(string1, string2, ...)"
-msgstr "concat(sträng1, sträng2, ...)"
+msgstr "concat(string1, string2, ...)"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:62
 msgid "**string** - a string value"
-msgstr "**sträng** - ett strängvärde"
+msgstr "**string** – ett strängvärde"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:64
 msgid "``concat('sun', 'set')`` → 'sunset'"
@@ -17942,8 +17925,8 @@ msgid ""
 "You can also concatenate strings or field values using either ``||`` or "
 "``+`` operators, with some special characteristics:"
 msgstr ""
-"Du kan också sammanfoga strängar eller fältvärden med hjälp av antingen "
-"``||`` eller ``+`` operatorer, med vissa speciella egenskaper:"
+"Du kan också sammanfoga strängar eller fältvärden med operatorerna `||` "
+"eller `+`. De har vissa särskilda egenskaper::"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1126
 msgid ""
@@ -17951,9 +17934,9 @@ msgid ""
 "(field or numeric value) operand, this can be error prone and you better use"
 " the others::"
 msgstr ""
-"Operatorn ``+`` betyder också summera uttryck, så om du har ett heltal (fält"
-" eller numeriskt värde) operand, kan detta vara felaktigt och du använder "
-"bättre de andra::"
+"Operatorn `+` används också för addition. Om en operand är ett heltal (ett "
+"fält eller ett numeriskt värde) kan resultatet därför bli oväntat. Använd då"
+" någon av de andra metoderna::"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1132
 msgid ""
@@ -17972,7 +17955,7 @@ msgid ""
 ":ref:`expression_function_Operators_concat`, "
 ":ref:`expression_function_Operators_plus`"
 msgstr ""
-"vidare läsning: :ref:`expression_function_Arrays_array_to_string`, "
+"Ytterligare läsning: :ref:`expression_function_Arrays_array_to_string`, "
 ":ref:`expression_function_Operators_concat`, "
 ":ref:`expression_function_Operators_plus`"
 
@@ -17986,7 +17969,7 @@ msgstr "Formatera en sträng med hjälp av angivna argument."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:14
 msgid "format(string, arg1, arg2, ...)"
-msgstr "format(sträng, arg1, arg2, ...)"
+msgstr "format(string, arg1, arg2, ...)"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:16
 msgid ""
@@ -17994,9 +17977,9 @@ msgid ""
 "Placeholders can be repeated. The lowest numbered placeholder is replaced by"
 " arg1, the next by arg2, etc."
 msgstr ""
-"**sträng** - En sträng med platshållarna %1, %2 osv. för argumenten. "
-"Platshållarna kan upprepas. Den lägst numrerade platshållaren ersätts av "
-"arg1, nästa av arg2, osv."
+"**string** – sträng med platshållarna %1, %2 och så vidare för argumenten. "
+"Platshållare kan upprepas. Den lägst numrerade ersätts av arg1, nästa av "
+"arg2 och så vidare."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:17
 msgid "**arg** - any type. Any number of arguments."
@@ -18004,7 +17987,7 @@ msgstr "**arg** - valfri typ. Valfritt antal argument."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:19
 msgid "``format('This %1 a %2','is', 'test')`` → 'This is a test'"
-msgstr "``format('Detta %1 är %2','är', 'test')`` → 'Detta är ett test'"
+msgstr "``format('This %1 a %2','is', 'test')`` → 'This is a test'"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:20
 msgid ""
@@ -18012,9 +17995,9 @@ msgid ""
 "string','normal')`` → 'This is a bit unexpected but 2 is lowest number in "
 "string'"
 msgstr ""
-"``format('Detta är %2','lite oväntat men 2 är det lägsta talet i "
-"strängen','normal')`` → 'Detta är lite oväntat men 2 är det lägsta talet i "
-"strängen'"
+"``format('This is %2','a bit unexpected but 2 is lowest number in "
+"string','normal')`` → 'This is a bit unexpected but 2 is lowest number in "
+"string'"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:95
 msgid "format_number"
@@ -18026,9 +18009,9 @@ msgid ""
 "default the current QGIS user locale is used. Also truncates the decimal "
 "places to the number of supplied places."
 msgstr ""
-"Returnerar ett tal formaterat med den lokala separatorn för tusentals. Som "
-"standard används den aktuella QGIS-användarens locale. Decimalerna trunkeras"
-" också till det antal decimaler som anges."
+"Returnerar ett tal formaterat med tusentalsavgränsaren för språkområdet. Som"
+" standard används den aktuella QGIS-användarens språkinställning. Antalet "
+"decimaler begränsas till det angivna antalet."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:103
 msgid ""
@@ -18046,9 +18029,7 @@ msgstr "**number** - nummer som ska formateras"
 msgid ""
 "**places** - integer representing the number of decimal places to truncate "
 "the string to."
-msgstr ""
-"**places** - heltal som representerar antalet decimaler som strängen ska "
-"trunkeras till."
+msgstr "**places** – heltal som anger antalet decimaler att behålla"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:109
 msgid ""
@@ -18057,26 +18038,26 @@ msgid ""
 "format the number into a string. By default the current QGIS user locale is "
 "used."
 msgstr ""
-"**language** - språk (gemener, två eller tre bokstäver, `ISO 639 språkkod "
-"<https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes>`_) som används för "
-"att formatera talet till en sträng. Som standard används den aktuella QGIS-"
-"användarens språk."
+"**language** – språk som används vid formateringen (gemener, två eller tre "
+"bokstäver, `ISO 639 language code "
+"<https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes>`_). Som standard "
+"används den aktuella QGIS-användarens språkinställning."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:110
 msgid ""
 "**omit_group_separators** - if set to true then group separators will not be"
 " included in the string"
 msgstr ""
-"**omit_group_separators** - om inställningen är true kommer gruppavgränsare "
-"inte att inkluderas i strängen"
+"**omit_group_separators** – ange true för att utelämna gruppavgränsare i "
+"strängen"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:111
 msgid ""
 "**trim_trailing_zeroes** - if set to true then trailing zeros following the "
 "decimal point will be trimmed from the string"
 msgstr ""
-"**trim_trailing_zeroes** - om värdet är true kommer nollor efter "
-"decimaltecknet att tas bort från strängen"
+"**trim_trailing_zeroes** – ange true för att ta bort avslutande nollor efter"
+" decimaltecknet"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:113
 msgid ""
@@ -18115,7 +18096,7 @@ msgstr ""
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:135
 msgid "``left('Hello World',5)`` → 'Hello'"
-msgstr "``vänster('Hello World',5)`` → 'Hello'"
+msgstr "``left('Hello World',5)`` → 'Hello'"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1148
 msgid "Further reading: :ref:`expression_function_String_right`"
@@ -18135,11 +18116,11 @@ msgstr "lower(string)"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:55
 msgid "**string** - the string to convert to lower case"
-msgstr "**sträng** - strängen som ska konverteras till gemener"
+msgstr "**string** – strängen som ska omvandlas till gemener"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:57
 msgid "``lower('HELLO World')`` → 'hello world'"
-msgstr "``lower('HELLO World')`` → 'hej värld'"
+msgstr "``lower('HELLO World')`` → 'hello world'"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1154
 msgid ""
@@ -18169,11 +18150,11 @@ msgstr "lpad(string, width, fill)"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:16
 msgid "**string** - string to pad"
-msgstr "**sträng** - sträng att fylla i"
+msgstr "**string** – sträng som ska fyllas ut"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:17
 msgid "**width** - length of new string"
-msgstr "**bredd** - längden på den nya strängen"
+msgstr "**width** – den nya strängens längd"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:18
 msgid "**fill** - character to pad the remaining space with"
@@ -18210,15 +18191,15 @@ msgstr "ltrim(string, [characters:=' '])"
 #: ../../docs/user_manual/expressions/expression_help/String.rst:16
 #: ../../docs/user_manual/expressions/expression_help/String.rst:18
 msgid "**string** - string to trim"
-msgstr "**sträng** - sträng som ska trimmas"
+msgstr "**string** – sträng vars början ska trimmas"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:19
 msgid "**characters** - characters to trim"
-msgstr "**tecken** - tecken som ska trimmas"
+msgstr "**characters** – tecken som ska tas bort"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:21
 msgid "``ltrim('   hello world  ')`` → 'hello world  '"
-msgstr "``ltrim(' hello world ')`` → 'hello world '"
+msgstr "``ltrim('   hello world  ')`` → 'hello world  '"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:22
 msgid "``ltrim('zzzytest', 'xyz')`` → 'test'"
@@ -18242,7 +18223,9 @@ msgstr "regexp_replace"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:8
 msgid "Returns a string with the supplied regular expression replaced."
-msgstr "Returnerar en sträng med det angivna reguljära uttrycket ersatt."
+msgstr ""
+"Returnerar en sträng där träffarna för det angivna reguljära uttrycket har "
+"ersatts."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:14
 msgid "regexp_replace(input_string, regex, replacement)"
@@ -18250,16 +18233,15 @@ msgstr "regexp_replace(input_string, regex, replacement)"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:16
 msgid "**input_string** - the string to replace matches in"
-msgstr "**input_string** - strängen som ska ersätta matchningar i"
+msgstr "**input_string** – sträng där träffarna ska ersättas"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:17
 msgid ""
 "**regex** - The regular expression to replace. Backslash characters must be "
 "double escaped (e.g., \"\\\\\\\\s\" to match a white space character)."
 msgstr ""
-"**regex** - Det reguljära uttryck som ska ersättas. Backslash-tecken måste "
-"dubbeleskapsas (t.ex. \"\\\\\\\\s\" för att matcha ett tecken med vitt "
-"utrymme)."
+"**regex** – reguljärt uttryck att söka efter. Omvända snedstreck måste "
+"maskeras två gånger, till exempel för att matcha ett blanktecken med \\\\s."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:18
 msgid ""
@@ -18267,9 +18249,8 @@ msgid ""
 "the supplied regular expression. Captured groups can be inserted into the "
 "replacement string using \\\\\\\\1, \\\\\\\\2, etc."
 msgstr ""
-"**replacement** - Den sträng som ska ersätta alla matchande förekomster av "
-"det reguljära uttryck som anges. Fångade grupper kan infogas i "
-"ersättningssträngen med hjälp av001, 002, etc."
+"**replacement** – sträng som ersätter alla träffar. Fångade grupper kan "
+"infogas med \\1, \\2 och så vidare."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:20
 msgid ""
@@ -18288,8 +18269,8 @@ msgid ""
 "``regexp_replace('my name is John','(.*) is (.*)','\\\\2 is \\\\1')`` → "
 "'John is my name'"
 msgstr ""
-"``regexp_replace('mitt namn är John','(.*) är (.*)','\\\\2 är \\\\1')`` → "
-"'John är mitt namn'"
+"``regexp_replace('my name is John','(.*) is (.*)','\\\\2 is \\\\1')`` → "
+"'John is my name'"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1180
 msgid ""
@@ -18315,7 +18296,7 @@ msgstr "regexp_substr(input_string, regex)"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:16
 msgid "**input_string** - the string to find matches in"
-msgstr "**input_string** - den sträng som ska sökas efter matchningar i"
+msgstr "**input_string** – sträng att söka i"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:17
 msgid ""
@@ -18323,9 +18304,8 @@ msgid ""
 "must be double escaped (e.g., \"\\\\\\\\s\" to match a white space "
 "character)."
 msgstr ""
-"**regex** - Det reguljära uttryck som ska matchas mot. Backslash-tecken "
-"måste dubbeleskapsas (t.ex. \"\\\\\\\\s\" för att matcha ett tecken med vitt"
-" utrymme)."
+"**regex** – reguljärt uttryck att matcha mot. Omvända snedstreck måste "
+"maskeras två gånger, till exempel för att matcha ett blanktecken med \\\\s."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:19
 msgid "``regexp_substr('abc123','(\\\\d+)')`` → '123'"
@@ -18353,11 +18333,11 @@ msgstr "repeat(string, number)"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:16
 msgid "**string** - string to repeat"
-msgstr "**string** – strängen som ska upprepas"
+msgstr "**string** – sträng som ska upprepas"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:17
 msgid "**number** - number of times to repeat string"
-msgstr "**number** – antalet gånger strängen ska upprepas"
+msgstr "**number** – antal gånger strängen ska upprepas"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:19
 msgid "``repeat('Hello', 3)`` → 'HelloHelloHello'"
@@ -18372,20 +18352,20 @@ msgid ""
 "Returns a string with the supplied string, array, or map of strings "
 "replaced."
 msgstr ""
-"Returnerar en sträng med den angivna strängen, arrayen eller kartan med "
-"strängar ersatt."
+"Returnerar en sträng där den angivna strängen, arrayen eller "
+"uppslagstabellen med strängar har ersatts."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:31
 msgid "**String & array variant**"
-msgstr "**String & array-variant**"
+msgstr "**Variant för sträng och array**"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:33
 msgid ""
 "Returns a string with the supplied string or array of strings replaced by a "
 "string or an array of strings."
 msgstr ""
-"Returnerar en sträng med den angivna strängen eller strängarray ersatt av en"
-" sträng eller en strängarray."
+"Returnerar en sträng där den angivna strängen eller arrayen med strängar har"
+" ersatts med en sträng eller en array med strängar."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:39
 msgid "replace(string, before, after)"
@@ -18403,7 +18383,7 @@ msgstr ""
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:45
 msgid "``replace('QGIS SHOULD ROCK','SHOULD','DOES')`` → 'QGIS DOES ROCK'"
-msgstr "``replace('QGIS SKA ROCKERA','SKA','DOES')`` → 'QGIS DOES ROCKERA'"
+msgstr "``replace('QGIS SHOULD ROCK','SHOULD','DOES')`` → 'QGIS DOES ROCK'"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:46
 msgid ""
@@ -18420,8 +18400,8 @@ msgid ""
 "Returns a string with the supplied map keys replaced by paired values. "
 "Longer map keys are evaluated first."
 msgstr ""
-"Returnerar en sträng med de angivna map-nycklarna ersatta av parade värden. "
-"Längre map-nycklar utvärderas först."
+"Returnerar en sträng där nycklarna i den angivna uppslagstabellen ersätts "
+"med motsvarande värden. Längre nycklar utvärderas först."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:58
 msgid "replace(string, map)"
@@ -18432,14 +18412,14 @@ msgid ""
 "``replace('APP SHOULD ROCK',map('APP','QGIS','SHOULD','DOES'))`` → 'QGIS "
 "DOES ROCK'"
 msgstr ""
-"``replace('APP SKULLE ROCKERA',map('APP','QGIS','SKULLE','GÖR'))`` → 'QGIS "
-"GÖR ROCKERA'"
+"``replace('APP SHOULD ROCK',map('APP','QGIS','SHOULD','DOES'))`` → 'QGIS "
+"DOES ROCK'"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:64
 msgid ""
 "``replace('forty two',map('for','4','two','2','forty two','42'))`` → '42'"
 msgstr ""
-"``replace('fyrtiotvå',map('för','4','två','2','fyrtiotvå','42'))`` → '42'"
+"``replace('forty two',map('for','4','two','2','forty two','42'))`` → '42'"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1194
 msgid ""
@@ -18475,7 +18455,7 @@ msgstr ""
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:58
 msgid "``right('Hello World',5)`` → 'World'"
-msgstr "``rätt('Hello World',5)`` → 'World'"
+msgstr "``right('Hello World',5)`` → 'World'"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1201
 msgid "Further reading: :ref:`expression_function_String_left`"
@@ -18501,7 +18481,7 @@ msgstr "rpad(string, width, fill)"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:20
 msgid "``rpad('Hello', 10, 'x')`` → 'Helloxxxxx'"
-msgstr "``rpad('Hello', 10, 'x')`` → 'Hellooxxxxx'"
+msgstr "``rpad('Hello', 10, 'x')`` → 'Helloxxxxx'"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:21
 msgid "``rpad('Hello', 3, 'x')`` → 'Hel'"
@@ -18529,7 +18509,7 @@ msgstr "rtrim(string, [characters:=' '])"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:21
 msgid "``rtrim('   hello world  ')`` → '   hello world'"
-msgstr "``rtrim(' hello world ')`` → ' hello world'"
+msgstr "``rtrim('   hello world  ')`` → '   hello world'"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:22
 msgid "``rtrim('testxxzx', 'xyz')`` → 'test'"
@@ -18552,8 +18532,8 @@ msgid ""
 "Return the first matching position of a substring within another string, or "
 "0 if the substring is not found."
 msgstr ""
-"Returnerar den första matchande positionen för en delsträng i en annan "
-"sträng, eller 0 om delsträngen inte hittas."
+"Returnerar positionen för den första förekomsten av en delsträng i en annan "
+"sträng, eller 0 om delsträngen saknas."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:14
 msgid "strpos(haystack, needle)"
@@ -18565,7 +18545,7 @@ msgstr "**haystack** - sträng som ska genomsökas"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:17
 msgid "**needle** - string to search for"
-msgstr "**nål** - sträng att söka efter"
+msgstr "**needle** – sträng att söka efter"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:19
 msgid "``strpos('HELLO WORLD','WORLD')`` → 7"
@@ -18589,7 +18569,7 @@ msgstr "substr(string, start, [length])"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:18
 msgid "**string** - the full input string"
-msgstr "**sträng** - den fullständiga inmatningssträngen"
+msgstr "**string** – hela indatasträngen"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:19
 msgid ""
@@ -18597,9 +18577,8 @@ msgid ""
 " if start is negative, the return string will begin at the end of the string"
 " minus the start value"
 msgstr ""
-"**start** - heltal som representerar startpositionen för att extrahera med "
-"början på 1; om start är negativ kommer retursträngen att börja i slutet av "
-"strängen minus startvärdet"
+"**start** – heltal som anger startpositionen, med början på 1. Ett negativt "
+"värde anger startpositionen räknat bakifrån från strängens slut."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:20
 msgid ""
@@ -18607,9 +18586,8 @@ msgid ""
 "negative, the return string will omit the given length of characters from "
 "the end of the string"
 msgstr ""
-"**length** - heltal som representerar längden på den sträng som ska "
-"extraheras; om length är negativ kommer retursträngen att utelämna den "
-"angivna längden tecken från slutet av strängen"
+"**length** – heltal som anger delsträngens längd. Ett negativt värde "
+"utesluter så många tecken från slutet av strängen."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:22
 msgid "``substr('HELLO WORLD',3,5)`` → 'LLO W'"
@@ -18651,9 +18629,7 @@ msgstr "title"
 msgid ""
 "Converts all words of a string to title case (all words lower case with "
 "leading capital letter)."
-msgstr ""
-"Konverterar alla ord i en sträng till title case (alla ord gemener med "
-"inledande versal)."
+msgstr "Omvandlar varje ord i en sträng till gemener med inledande versal."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:14
 msgid "title(string)"
@@ -18661,7 +18637,7 @@ msgstr "title(string)"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:16
 msgid "**string** - the string to convert to title case"
-msgstr "**sträng** - strängen som ska konverteras till titelsak"
+msgstr "**string** – sträng som ska få inledande versal i varje ord"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:18
 msgid "``title('hello WOrld')`` → 'Hello World'"
@@ -18693,7 +18669,7 @@ msgstr "trim(string)"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:18
 msgid "``trim('   hello world  ')`` → 'hello world'"
-msgstr "``trim(' hello world ')`` → 'hello world'"
+msgstr "``trim('   hello world  ')`` → 'hello world'"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1246
 msgid ""
@@ -18709,7 +18685,7 @@ msgstr "upper"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:8
 msgid "Converts a string to upper case letters."
-msgstr "Konverterar en sträng till stora bokstäver."
+msgstr "Omvandlar en sträng till versaler."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:14
 msgid "upper(string)"
@@ -18717,7 +18693,7 @@ msgstr "upper(string)"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:16
 msgid "**string** - the string to convert to upper case"
-msgstr "**sträng** - strängen som ska konverteras till versaler"
+msgstr "**string** – sträng som ska omvandlas till versaler"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:18
 msgid "``upper('hello WOrld')`` → 'HELLO WORLD'"
@@ -18738,8 +18714,8 @@ msgstr "wordwrap"
 #: ../../docs/user_manual/expressions/expression_help/String.rst:8
 msgid "Returns a string wrapped to a maximum/minimum number of characters."
 msgstr ""
-"Returnerar en sträng som är omslagen till ett maximalt/minimalt antal "
-"tecken."
+"Returnerar en sträng med radbrytningar vid ett angivet minsta eller största "
+"antal tecken."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:14
 msgid "wordwrap(string, wrap_length, [delimiter_string])"
@@ -18747,7 +18723,7 @@ msgstr "wordwrap(string, wrap_length, [delimiter_string])"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:18
 msgid "**string** - the string to be wrapped"
-msgstr "**sträng** - den sträng som ska omslutas"
+msgstr "**string** – sträng som ska radbrytas"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:19
 msgid ""
@@ -18755,16 +18731,14 @@ msgid ""
 "represents the ideal maximum number of characters to wrap; if negative, the "
 "number represents the minimum number of characters to wrap."
 msgstr ""
-"**wrap_length** - ett heltal. Om wrap_length är positivt representerar talet"
-" det ideala maximala antalet tecken som ska brytas; om det är negativt "
-"representerar talet det minsta antalet tecken som ska brytas."
+"**wrap_length** – heltal. Ett positivt värde anger önskat största antal "
+"tecken per rad. Ett negativt värde anger minsta antal tecken per rad."
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:20
 msgid ""
 "**delimiter_string** - Optional delimiter string to wrap to a new line."
 msgstr ""
-"**delimiter_string** - Valfri avgränsningssträng som ska brytas till en ny "
-"rad."
+"**delimiter_string** – valfri avgränsarsträng som ersätts med en radbrytning"
 
 #: ../../docs/user_manual/expressions/expression_help/String.rst:22
 msgid "``wordwrap('UNIVERSITY OF QGIS',13)`` → 'UNIVERSITY OF<br>QGIS'"
@@ -18855,7 +18829,8 @@ msgstr "animation_end_time"
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid ""
 "End of the animation's overall temporal time range (as a datetime value)"
-msgstr "Slut på animationens totala tidsintervall (som ett datetime-värde)"
+msgstr ""
+"Slutet av animationens hela tidsintervall (som ett datum- och tidsvärde)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "animation_interval"
@@ -18865,9 +18840,7 @@ msgstr "animation_interval"
 msgid ""
 "Duration of the animation's overall temporal time range (as an interval "
 "value)"
-msgstr ""
-"Varaktighet för animationens totala temporala tidsintervall (som ett "
-"intervallvärde)"
+msgstr "Längden på animationens hela tidsintervall (som ett intervallvärde)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "animation_start_time"
@@ -18877,7 +18850,7 @@ msgstr "animation_start_time"
 msgid ""
 "Start of the animation's overall temporal time range (as a datetime value)"
 msgstr ""
-"Början på animationens övergripande tidsintervall (som ett datetime-värde)"
+"Början av animationens hela tidsintervall (som ett datum- och tidsvärde)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "atlas_feature"
@@ -18885,7 +18858,7 @@ msgstr "atlas_feature"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The current atlas feature (as feature object)"
-msgstr "Den aktuella atlasfunktionen (som funktionsobjekt)"
+msgstr "Det aktuella atlasobjektet (som objekt)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "atlas_featureid"
@@ -18893,7 +18866,7 @@ msgstr "atlas_featureid"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The current atlas feature ID"
-msgstr "Den aktuella atlasens funktion ID"
+msgstr "Det aktuella atlasobjektets ID"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "atlas_featurenumber"
@@ -18901,7 +18874,7 @@ msgstr "atlas_featurenumber"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The current atlas feature number in the layout"
-msgstr "Den aktuella atlasens funktionsnummer i layouten"
+msgstr "Det aktuella atlasobjektets nummer i layouten"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "atlas_filename"
@@ -18917,7 +18890,7 @@ msgstr "atlas_geometry"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The current atlas feature geometry"
-msgstr "Den aktuella atlasens geometri"
+msgstr "Geometrin för det aktuella atlasobjektet"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "atlas_layerid"
@@ -18925,7 +18898,7 @@ msgstr "atlas_layerid"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The current atlas coverage layer ID"
-msgstr "Atlasens aktuella täckningsskikts ID"
+msgstr "ID för atlasens aktuella täckningslager"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "atlas_layername"
@@ -18933,7 +18906,7 @@ msgstr "atlas_layername"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The current atlas coverage layer name"
-msgstr "Det aktuella namnet på atlasens täckningslager"
+msgstr "Namnet på atlasens aktuella täckningslager"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "atlas_pagename"
@@ -18941,7 +18914,7 @@ msgstr "atlas_pagename"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The current atlas page name"
-msgstr "Den aktuella atlasens sidnamn"
+msgstr "Namnet på atlasens aktuella sida"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "atlas_totalfeatures"
@@ -18949,7 +18922,7 @@ msgstr "atlas_totalfeatures"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The total number of features in atlas"
-msgstr "Det totala antalet funktioner i atlas"
+msgstr "Totalt antal objekt i atlasen"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "band"
@@ -19012,8 +18985,7 @@ msgstr "current_feature"
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The feature currently being edited in the attribute form or table row"
 msgstr ""
-"Den funktion som för närvarande redigeras i attributformuläret eller "
-"tabellraden"
+"Objektet som för närvarande redigeras i attributformuläret eller tabellraden"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "current_geometry"
@@ -19024,7 +18996,7 @@ msgid ""
 "The geometry of the feature currently being edited in the form or the table "
 "row"
 msgstr ""
-"Geometrin för den funktion som för närvarande redigeras i formuläret eller "
+"Geometrin för objektet som för närvarande redigeras i formuläret eller "
 "tabellraden"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
@@ -19036,8 +19008,8 @@ msgid ""
 "represents the feature currently being edited in the parent form. Only "
 "usable in an embedded form context."
 msgstr ""
-"representerar den funktion som för närvarande redigeras i det överordnade "
-"formuläret. Kan endast användas i en inbäddad formulärkontext."
+"Det objekt som för närvarande redigeras i det överordnade formuläret. Kan "
+"endast användas i ett inbäddat formulär."
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "current_parent_geometry"
@@ -19048,8 +19020,8 @@ msgid ""
 "represents the geometry of the feature currently being edited in the parent "
 "form. Only usable in an embedded form context."
 msgstr ""
-"representerar geometrin för den funktion som för närvarande redigeras i det "
-"överordnade formuläret. Endast användbar i en inbäddad formulärkontext."
+"Geometrin för objektet som för närvarande redigeras i det överordnade "
+"formuläret. Kan endast användas i ett inbäddat formulär."
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "form_mode"
@@ -19073,9 +19045,8 @@ msgid ""
 "The current feature being evaluated. This can be used with the 'attribute' "
 "function to evaluate attribute values from the current feature."
 msgstr ""
-"Den aktuella funktionen som utvärderas. Detta kan användas tillsammans med "
-"funktionen \"attribute\" för att utvärdera attributvärden från den aktuella "
-"funktionen."
+"Det aktuella objekt som utvärderas. Tillsammans med funktionen 'attribute' "
+"kan det användas för att utvärdera objektets attributvärden."
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "frame_duration"
@@ -19083,8 +19054,7 @@ msgstr "frame_duration"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "Temporal duration of each animation frame (as an interval value)"
-msgstr ""
-"Tidsmässig varaktighet för varje animationsbild (som ett intervallvärde)"
+msgstr "Varaktighet för varje animationsbild (som ett intervallvärde)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "frame_number"
@@ -19100,7 +19070,7 @@ msgstr "frame_rate"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "Number of frames per second during animation playback"
-msgstr "Antal bilder per sekund under uppspelning av animationer"
+msgstr "Antal bilder per sekund under animationsuppspelning"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "fullextent_maxx"
@@ -19108,7 +19078,8 @@ msgstr "fullextent_maxx"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "Maximum x value from full canvas extent (including all layers)"
-msgstr "Maximalt x-värde från hela dukens utbredning (inklusive alla lager)"
+msgstr ""
+"Största x-värdet i kartvyns fullständiga utbredning (inklusive alla lager)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "fullextent_maxy"
@@ -19116,7 +19087,8 @@ msgstr "fullextent_maxy"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "Maximum y value from full canvas extent (including all layers)"
-msgstr "Maximalt y-värde från hela dukens utsträckning (inklusive alla lager)"
+msgstr ""
+"Största y-värdet i kartvyns fullständiga utbredning (inklusive alla lager)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "fullextent_minx"
@@ -19124,7 +19096,8 @@ msgstr "fullextent_minx"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "Minimum x value from full canvas extent (including all layers)"
-msgstr "Minsta x-värde från hela dukens utsträckning (inklusive alla lager)"
+msgstr ""
+"Minsta x-värdet i kartvyns fullständiga utbredning (inklusive alla lager)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "fullextent_miny"
@@ -19132,11 +19105,12 @@ msgstr "fullextent_miny"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "Minimum y value from full canvas extent (including all layers)"
-msgstr "Minsta y-värde från hela dukens utsträckning (inklusive alla lager)"
+msgstr ""
+"Minsta y-värdet i kartvyns fullständiga utbredning (inklusive alla lager)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The geometry of the current feature being evaluated"
-msgstr "Geometrin för den aktuella funktionen som utvärderas"
+msgstr "Geometrin för det aktuella objekt som utvärderas"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "geometry_part_count"
@@ -19144,7 +19118,7 @@ msgstr "geometry_part_count"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The number of parts in rendered feature's geometry"
-msgstr "Antalet delar i geometrin för den återgivna funktionen"
+msgstr "Antal delar i geometrin för objektet som återges"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "geometry_part_num"
@@ -19152,7 +19126,7 @@ msgstr "geometry_part_num"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The current geometry part number for feature being rendered"
-msgstr "Det aktuella geometriska partnumret för objektet som återges"
+msgstr "Numret på den geometridel som för närvarande återges"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "geometry_point_count"
@@ -19160,7 +19134,7 @@ msgstr "geometry_point_count"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The number of points in the rendered geometry's part"
-msgstr "Antalet punkter i den renderade geometrins del"
+msgstr "Antal punkter i geometridelen som återges"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "geometry_point_num"
@@ -19168,7 +19142,7 @@ msgstr "geometry_point_num"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The current point number in the rendered geometry's part"
-msgstr "Det aktuella punktnumret i den renderade geometrins del"
+msgstr "Numret på den aktuella punkten i geometridelen som återges"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "geometry_ring_num"
@@ -19179,8 +19153,8 @@ msgid ""
 "Current geometry ring number for feature being rendered (for polygon "
 "features only). The exterior ring has a value of 0."
 msgstr ""
-"Aktuellt geometriringnummer för objektet som renderas (endast för "
-"polygonobjekt). Den yttre ringen har ett värde på 0."
+"Numret på den geometriring som för närvarande återges (endast för "
+"polygonobjekt). Den yttre ringen har värdet 0."
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "grid_axis"
@@ -19206,7 +19180,7 @@ msgstr "id"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The ID of the current feature being evaluated"
-msgstr "ID för den aktuella funktionen som utvärderas"
+msgstr "ID för det aktuella objekt som utvärderas"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "item_id"
@@ -19238,8 +19212,7 @@ msgstr "layer_crs"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The Coordinate Reference System Authority ID of the current layer"
-msgstr ""
-"Det aktuella lagrets auktoritets-ID för koordinatsystemets referenssystem"
+msgstr "Auktoritets-ID för det aktuella lagrets koordinatsystem (CRS)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "layer_crs_ellipsoid"
@@ -19247,7 +19220,7 @@ msgstr "layer_crs_ellipsoid"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The ellipsoid Authority ID of the current layer CRS"
-msgstr "Det aktuella lagrets ellipsoid Authority ID CRS"
+msgstr "Auktoritets-ID för ellipsoiden i det aktuella lagrets CRS"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "layer_cursor_point"
@@ -19258,8 +19231,8 @@ msgid ""
 "Point geometry under the mouse position in map canvas (or the GetFeatureInfo"
 " position in context of QGIS Server), in active layer's CRS"
 msgstr ""
-"Punktgeometri under musens position i kartbilden (eller GetFeatureInfo-"
-"positionen i QGIS Server), i det aktiva lagrets CRS"
+"Punktgeometri vid musens position i kartvyn (eller GetFeatureInfo-positionen"
+" i QGIS Server), i det aktiva lagrets CRS"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "layer_id"
@@ -19294,8 +19267,8 @@ msgid ""
 "The Identifier for the vertical coordinate reference system of the layer "
 "(e.g., 'EPSG:5703')"
 msgstr ""
-"Identifieraren för lagrets referenssystem för vertikala koordinater (t.ex. "
-"\"EPSG:5703\")"
+"Identifieraren för lagrets vertikala koordinatreferenssystem (t.ex. "
+"'EPSG:5703')"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "layer_vertical_crs_definition"
@@ -19342,7 +19315,7 @@ msgstr "layout_dpi"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The composition resolution (DPI)"
-msgstr "Kompositionens upplösning (DPI)"
+msgstr "Layoutens upplösning (DPI)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "layout_name"
@@ -19389,9 +19362,8 @@ msgid ""
 "Array of Y coordinate of the top of each page. Allows to dynamically "
 "position items on pages in a context where page sizes may change"
 msgstr ""
-"Array av Y-koordinater för toppen av varje sida. Gör det möjligt att "
-"dynamiskt placera objekt på sidor i ett sammanhang där sidstorleken kan "
-"ändras"
+"Array med y-koordinaterna för överkanten av varje sida. Gör det möjligt att "
+"placera objekt dynamiskt på sidor vars storlek kan ändras."
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "layout_pagewidth"
@@ -19451,7 +19423,7 @@ msgstr "legend_wrap_string"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The character(s) used to wrap the legend text"
-msgstr "Det eller de tecken som används för att omsluta legendtexten"
+msgstr "Det eller de tecken som används för radbrytning i teckenförklaringen"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "map_crs"
@@ -19459,7 +19431,7 @@ msgstr "map_crs"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The Coordinate reference system of the current map"
-msgstr "Den aktuella kartans referenssystem för koordinater"
+msgstr "Den aktuella kartans koordinatreferenssystem"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "map_crs_acronym"
@@ -19467,7 +19439,7 @@ msgstr "map_crs_acronym"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The acronym of the Coordinate reference system of the current map"
-msgstr "Akronymen för den aktuella kartans koordinatreferenssystem"
+msgstr "Förkortningen för den aktuella kartans koordinatreferenssystem"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "map_crs_definition"
@@ -19477,8 +19449,7 @@ msgstr "map_crs_definition"
 msgid ""
 "The full definition of the Coordinate reference system of the current map"
 msgstr ""
-"Den fullständiga definitionen av den aktuella kartans "
-"koordinatreferenssystem"
+"Fullständig definition av den aktuella kartans koordinatreferenssystem"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "map_crs_description"
@@ -19486,7 +19457,7 @@ msgstr "map_crs_description"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The name of the Coordinate reference system of the current map"
-msgstr "Namnet på den aktuella kartans referenssystem för koordinater"
+msgstr "Namnet på den aktuella kartans koordinatreferenssystem"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "map_crs_ellipsoid"
@@ -19497,8 +19468,7 @@ msgid ""
 "The acronym of the ellipsoid of the Coordinate reference system of the "
 "current map"
 msgstr ""
-"Akronymen för ellipsoiden i den aktuella kartans referenssystem för "
-"koordinater"
+"Förkortningen för ellipsoiden i den aktuella kartans koordinatreferenssystem"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "map_crs_proj4"
@@ -19519,8 +19489,8 @@ msgid ""
 "The descriptive name of the projection method used by the Coordinate "
 "reference system of the map (e.g. 'Albers Equal Area')"
 msgstr ""
-"Det beskrivande namnet på den projektionsmetod som används av kartans "
-"koordinatreferenssystem (t.ex. \"Albers Equal Area\")"
+"Det beskrivande namnet på projektionsmetoden som kartans "
+"koordinatreferenssystem använder (t.ex. 'Albers Equal Area')"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "map_crs_wkt"
@@ -19529,8 +19499,7 @@ msgstr "map_crs_wkt"
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid ""
 "The WKT definition of the Coordinate reference system of the current map"
-msgstr ""
-"WKT-definitionen av den aktuella kartans referenssystem för koordinater"
+msgstr "WKT-definitionen av den aktuella kartans koordinatreferenssystem"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "map_end_time"
@@ -19538,7 +19507,7 @@ msgstr "map_end_time"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The end of the map's temporal time range (as a datetime value)"
-msgstr "Slutet på kartans temporala tidsintervall (som ett datetime-värde)"
+msgstr "Slutet av kartans tidsintervall (som ett datum- och tidsvärde)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "map_extent"
@@ -19554,7 +19523,7 @@ msgstr "map_extent_center"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The point feature at the center of the map"
-msgstr "Punktfunktionen i mitten av kartan"
+msgstr "Punktobjektet i kartans mitt"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "map_extent_height"
@@ -19581,8 +19550,8 @@ msgid ""
 "The ID of current map destination. This will be 'canvas' for canvas renders,"
 " and the item ID for layout map renders"
 msgstr ""
-"ID för aktuell kartdestination. Detta kommer att vara \"canvas\" för canvas-"
-"renderingar, och objekt-ID för layoutkartrenderingar"
+"ID för den aktuella kartans mål. För kartvyn är värdet 'canvas'. För kartor "
+"i layouten är det kartobjektets ID."
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "map_interval"
@@ -19590,8 +19559,7 @@ msgstr "map_interval"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The duration of the map's temporal time range (as an interval value)"
-msgstr ""
-"Varaktigheten för kartans temporala tidsintervall (som ett intervallvärde)"
+msgstr "Längden på kartans tidsintervall (som ett intervallvärde)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "map_layer_ids"
@@ -19599,7 +19567,7 @@ msgstr "map_layer_ids"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The list of map layer IDs visible in the map"
-msgstr "Listan över kartskikts-ID:n som är synliga i kartan"
+msgstr "Lista med ID:n för kartlagren som visas i kartan"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "map_layers"
@@ -19631,7 +19599,7 @@ msgstr "map_start_time"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The start of the map's temporal time range (as a datetime value)"
-msgstr "Början på kartans temporala tidsintervall (som ett datetime-värde)"
+msgstr "Början av kartans tidsintervall (som ett datum- och tidsvärde)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "map_units"
@@ -19655,7 +19623,7 @@ msgstr "map_z_range_upper"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "Upper elevation of the map's elevation range"
-msgstr "Övre höjden av kartans höjdintervall"
+msgstr "Övre gränsen för kartans höjdintervall"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "model_path"
@@ -19678,8 +19646,8 @@ msgid ""
 "Folder containing current model (or project folder if model is embedded in a"
 " project)."
 msgstr ""
-"Mapp som innehåller aktuell modell (eller projektmapp om modellen är "
-"inbäddad i ett projekt)."
+"Mappen som innehåller den aktuella modellen (eller projektmappen om modellen"
+" är inbäddad i ett projekt)."
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "model_name"
@@ -19695,7 +19663,7 @@ msgstr "model_group"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "Group for current model"
-msgstr "Grupp för nuvarande modell"
+msgstr "Gruppen för den aktuella modellen"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "notification_message"
@@ -19719,9 +19687,9 @@ msgid ""
 "attributes and geometry when filtering an :ref:`aggregate "
 "<aggregates_function>` function"
 msgstr ""
-"Hänvisar till den aktuella funktionen i det överordnade lagret, vilket ger "
-"tillgång till dess attribut och geometri vid filtrering av en "
-":ref:`aggregate <aggregates_function>`-funktion"
+"Hänvisar till det aktuella objektet i det överordnade lagret och ger "
+"tillgång till dess attribut och geometri när en :ref:`aggregate "
+"<aggregates_function>`-funktion filtreras."
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "plot_axis"
@@ -19729,7 +19697,7 @@ msgstr "plot_axis"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The associated plot axis, e.g. 'x' or 'y'."
-msgstr "Den associerade plotaxeln, t.ex. \"x\" eller \"y\"."
+msgstr "Den tillhörande diagramaxeln, till exempel 'x' eller 'y'."
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "plot_axis_value"
@@ -19737,7 +19705,7 @@ msgstr "plot_axis_value"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The current value for the plot axis."
-msgstr "Det aktuella värdet för plotaxeln."
+msgstr "Diagramaxelns aktuella värde."
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "project_abstract"
@@ -19756,8 +19724,8 @@ msgid ""
 "The area unit for the current project, used when calculating areas of "
 "geometries"
 msgstr ""
-"Arealenheten för det aktuella projektet, används vid beräkning av geometrins"
-" area"
+"Arealenheten för det aktuella projektet, som används vid beräkning av "
+"geometriernas areor"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "project_author"
@@ -19775,7 +19743,7 @@ msgstr "project_basename"
 msgid ""
 "The basename of current project's filename (without path and extension)"
 msgstr ""
-"Basnamnet på det aktuella projektets filnamn (utan sökväg och tillägg)"
+"Basnamnet på det aktuella projektets fil (utan sökväg eller filändelse)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "project_creation_date"
@@ -19794,8 +19762,7 @@ msgid ""
 "Identifier for the coordinate reference system of the project (e.g., "
 "'EPSG:4326')"
 msgstr ""
-"Identifierare för projektets referenssystem för koordinater (t.ex. "
-"\"EPSG:4326\")"
+"Identifierare för projektets koordinatreferenssystem (t.ex. 'EPSG:4326')"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "project_crs_arconym"
@@ -19803,7 +19770,7 @@ msgstr "project_crs_arconym"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The acronym of the Coordinate reference system of the project"
-msgstr "Akronymen för projektets koordinatreferenssystem"
+msgstr "Förkortningen för projektets koordinatreferenssystem"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "project_crs_definition"
@@ -19811,8 +19778,7 @@ msgstr "project_crs_definition"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The full definition of the Coordinate reference system of the project"
-msgstr ""
-"Den fullständiga definitionen av projektets referenssystem för koordinater"
+msgstr "Fullständig definition av projektets koordinatreferenssystem"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "project_crs_description"
@@ -19820,7 +19786,7 @@ msgstr "project_crs_description"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The description of the Coordinate reference system of the project"
-msgstr "Beskrivning av projektets referenssystem för koordinater"
+msgstr "Beskrivning av projektets koordinatreferenssystem"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "project_crs_ellipsoid"
@@ -19837,7 +19803,7 @@ msgstr "project_crs_proj4"
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid ""
 "The Proj4 representation of the Coordinate reference system of the project"
-msgstr "Proj4-bilden av projektets koordinatreferenssystem"
+msgstr "Proj4-representationen av projektets koordinatreferenssystem"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "project_crs_wkt"
@@ -19848,7 +19814,7 @@ msgid ""
 "The WKT (well known text) representation of the coordinate reference system "
 "of the project"
 msgstr ""
-"WKT-representationen (välkänd text) av projektets koordinatreferenssystem"
+"WKT-representationen (Well-Known Text) av projektets koordinatreferenssystem"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "project_distance_units"
@@ -19859,8 +19825,8 @@ msgid ""
 "The distance unit for the current project, used when calculating lengths of "
 "geometries and distances"
 msgstr ""
-"Avståndsenheten för det aktuella projektet, används vid beräkning av "
-"geometrilängder och avstånd"
+"Avståndsenheten för det aktuella projektet, som används vid beräkning av "
+"geometriernas längder och avstånd"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "project_ellipsoid"
@@ -19872,7 +19838,7 @@ msgid ""
 "geodetic areas or lengths of geometries"
 msgstr ""
 "Namnet på ellipsoiden för det aktuella projektet, som används vid beräkning "
-"av geodetiska områden eller geometrilängder"
+"av geodetiska areor eller geometriers längder"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "project_filename"
@@ -19896,7 +19862,7 @@ msgstr "project_home"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The home path of the current project"
-msgstr "Hemvägen för det aktuella projektet"
+msgstr "Hemsökvägen för det aktuella projektet"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "project_identifier"
@@ -19920,7 +19886,7 @@ msgstr "project_last_saved"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "Date/time when project was last saved."
-msgstr "Datum/tid när projektet senast sparades."
+msgstr "Datum och tid då projektet senast sparades."
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "project_path"
@@ -19956,8 +19922,8 @@ msgid ""
 "Identifier for the vertical Coordinate reference system of the project "
 "(e.g., 'EPSG:5703')"
 msgstr ""
-"Identifierare för projektets referenssystem för vertikala koordinater (t.ex."
-" \"EPSG:5703\")"
+"Identifierare för projektets vertikala koordinatreferenssystem (t.ex. "
+"'EPSG:5703')"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "project_vertical_crs_definition"
@@ -19968,8 +19934,7 @@ msgid ""
 "The full definition of the vertical coordinate reference system of the "
 "project"
 msgstr ""
-"Den fullständiga definitionen av projektets referenssystem för vertikala "
-"koordinater"
+"Fullständig definition av projektets vertikala koordinatreferenssystem"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "project_vertical_crs_description"
@@ -19978,7 +19943,7 @@ msgstr "project_vertical_crs_description"
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid ""
 "The description of the vertical coordinate reference system of the project"
-msgstr "Beskrivning av projektets referenssystem för vertikala koordinater"
+msgstr "Beskrivning av projektets vertikala koordinatreferenssystem"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "project_vertical_crs_wkt"
@@ -19989,7 +19954,7 @@ msgid ""
 "The WKT (well known text) representation of the vertical coordinate "
 "reference system of the project"
 msgstr ""
-"WKT (välkänd text)-representation av projektets vertikala "
+"WKT-representationen (Well-Known Text) av projektets vertikala "
 "koordinatreferenssystem"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
@@ -20032,7 +19997,7 @@ msgstr "qgis_short_version"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The current QGIS version short string"
-msgstr "Den aktuella QGIS-versionen kort sträng"
+msgstr "Den korta versionssträngen för den aktuella QGIS-versionen"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "qgis_version"
@@ -20040,7 +20005,7 @@ msgstr "qgis_version"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The current QGIS version string"
-msgstr "Den aktuella QGIS-versionens sträng"
+msgstr "Versionssträngen för den aktuella QGIS-versionen"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "qgis_version_no"
@@ -20067,8 +20032,8 @@ msgid ""
 "Gives access to snapping results while digitizing a feature (only available "
 "in add feature)"
 msgstr ""
-"Ger tillgång till fotograferingsresultat när du digitaliserar ett objekt "
-"(endast tillgängligt i Add Feature)"
+"Ger tillgång till snappningsresultat när ett objekt digitaliseras (endast "
+"när objekt läggs till)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "scale_value"
@@ -20087,8 +20052,8 @@ msgid ""
 "Selected file path from file widget selector when uploading a file with an "
 "external storage system"
 msgstr ""
-"Vald filsökväg från filwidgetväljaren vid uppladdning av en fil med ett "
-"externt lagringssystem"
+"Sökväg till den fil som valts i filwidgeten vid uppladdning till ett externt"
+" lagringssystem"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "symbol_angle"
@@ -20108,7 +20073,7 @@ msgstr "symbol_color"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "The color of the symbol used to render the feature"
-msgstr "Färgen på den symbol som används för att rendera funktionen"
+msgstr "Färgen på symbolen som används för att återge objektet"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "symbol_count"
@@ -20117,7 +20082,8 @@ msgstr "symbol_count"
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid ""
 "The number of features represented by the symbol (in the layout legend)"
-msgstr "Antalet funktioner som representeras av symbolen (i layoutlegenden)"
+msgstr ""
+"Antalet objekt som symbolen representerar (i layoutens teckenförklaring)"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "symbol_frame"
@@ -20161,7 +20127,7 @@ msgstr "symbol_layer_index"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "Current symbol layer index"
-msgstr "Aktuellt symbolskiktsindex"
+msgstr "Det aktuella symbollagrets index"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1
 msgid "symbol_marker_column"
@@ -20249,12 +20215,12 @@ msgid ""
 "Return, for each feature in the current layer, the number of overlapping "
 "airport features::"
 msgstr ""
-"Returnera, för varje funktion i det aktuella lagret, antalet överlappande "
-"flygplatsfunktioner::"
+"Returnerar antalet överlappande flygplatsobjekt för varje objekt i det "
+"aktuella lagret::"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1500
 msgid "Get the object_id of the first snapped point of a line::"
-msgstr "Hämta objekt_id för den första snäppta punkten på en linje::"
+msgstr "Hämtar object_id för den första snappade punkten på en linje::"
 
 #: ../../docs/user_manual/expressions/functions_list.rst:1516
 msgid "Recent Functions"
@@ -20268,8 +20234,8 @@ msgid ""
 "sorted from more to less recent. This makes it easy to quickly retrieve and "
 "reapply previously used expressions."
 msgstr ""
-"Denna grupp innehåller nyligen använda funktioner. Beroende på i vilket "
-"sammanhang den används (funktionsval, fältkalkylator, generisk) läggs "
-"nyligen använda uttryck till i motsvarande lista (upp till tio uttryck), "
-"sorterade från mer till mindre aktuella. Detta gör det enkelt att snabbt "
-"hämta och återanvända tidigare använda uttryck."
+"Gruppen innehåller nyligen använda funktioner. Beroende på sammanhanget "
+"(objekturval, fältkalkylator eller allmän användning) läggs nyligen använda "
+"uttryck till i motsvarande lista. Listorna innehåller upp till tio uttryck, "
+"med det senast använda först. Då kan du snabbt hämta och återanvända "
+"tidigare uttryck."
