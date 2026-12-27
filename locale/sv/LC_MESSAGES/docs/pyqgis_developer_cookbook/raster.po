@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -29,21 +30,21 @@ msgid ""
 "<translation_guidelines>`. This page is currently translated at |translation"
 " progress|."
 msgstr ""
-"Översättning är en gemenskapsinsats :ref:`du kan gå med i "
-"<translation_guidelines>`. Den här sidan är för närvarande översatt till "
-"|translation progress|."
+"Översättning är ett gemensamt arbete som du kan delta i. Se :ref:`you can "
+"join <translation_guidelines>`. Den här sidan är till |translation progress|"
+" översatt."
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:38
 msgid "Using Raster Layers"
-msgstr "Använda Raster-lager"
+msgstr "Använda rasterlager"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:40
 msgid ""
 "The code snippets on this page need the following imports if you're outside "
 "the pyqgis console:"
 msgstr ""
-"Kodsnuttarna på den här sidan behöver följande import om du befinner dig "
-"utanför pyqgis-konsolen:"
+"Kodavsnitten på den här sidan kräver följande importer om du arbetar utanför"
+" PyQGIS-konsolen:"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:68
 msgid "Layer Details"
@@ -59,13 +60,12 @@ msgid ""
 "cases, a raster layer comes with a palette and the raster values refer to "
 "the colors stored in the palette."
 msgstr ""
-"Ett rasterlager består av ett eller flera rasterband --- kallas single band "
-"och multi band rasters. Ett band representerar en matris av värden. En "
-"färgbild (t.ex. ett flygfoto) är ett raster som består av röda, blå och "
-"gröna band. Enbandsraster representerar vanligtvis antingen kontinuerliga "
-"variabler (t.ex. höjd) eller diskreta variabler (t.ex. markanvändning). I "
-"vissa fall levereras ett rasterlager med en palett och rastervärdena "
-"hänvisar till de färger som finns lagrade i paletten."
+"Ett rasterlager består av ett eller flera rasterband, så kallade enbands- "
+"och flerbandsraster. Ett band representerar en matris av värden. En färgbild"
+" (till exempel ett flygfoto) är ett raster med röda, blå och gröna band. "
+"Enbandsraster representerar vanligen kontinuerliga variabler (till exempel "
+"höjd) eller diskreta variabler (till exempel markanvändning). I vissa fall "
+"har rasterlagret en palett som anger vilka färger rastervärdena motsvarar."
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:78
 msgid ""
@@ -89,7 +89,7 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:154
 msgid "To query the current renderer:"
-msgstr "För att fråga efter den aktuella renderingen:"
+msgstr "Hämta den aktuella renderaren:"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:173
 msgid ""
@@ -98,10 +98,10 @@ msgid ""
 "<qgis.core.QgsRasterLayer>`. There are a number of renderer classes (derived"
 " from :class:`QgsRasterRenderer <qgis.core.QgsRasterRenderer>`):"
 msgstr ""
-"För att ställa in en rendering använder du metoden :meth:`setRenderer() "
-"<qgis.core.QgsRasterLayer.setRenderer>` i :class:`QgsRasterLayer "
-"<qgis.core.QgsRasterLayer>`. Det finns ett antal renderingsklasser (härledda"
-" från :class:`QgsRasterRenderer <qgis.core.QgsRasterRenderer>`):"
+"Använd metoden :meth:`setRenderer() <qgis.core.QgsRasterLayer.setRenderer>` "
+"i :class:`QgsRasterLayer <qgis.core.QgsRasterLayer>` för att ställa in en "
+"renderare. Det finns flera renderarklasser som härleder från "
+":class:`QgsRasterRenderer <qgis.core.QgsRasterRenderer>`:"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:178
 msgid ":class:`QgsHillshadeRenderer <qgis.core.QgsHillshadeRenderer>`"
@@ -154,15 +154,15 @@ msgid ""
 "using the palette. Multiband layers are typically drawn by mapping the bands"
 " to RGB colors. Another possibility is to use just one band for drawing."
 msgstr ""
-"Rasterlager med enstaka band kan ritas antingen i gråa färger (låga värden ="
-" svart, höga värden = vitt) eller med en pseudocolor-algoritm som tilldelar "
-"värdena färger. Enkelbandsraster med en palett kan också ritas med hjälp av "
-"paletten. Flerbandslager ritas vanligtvis genom att mappa banden till RGB-"
-"färger. En annan möjlighet är att bara använda ett band för ritning."
+"Enbandsraster kan ritas i gråtoner (låga värden = svart, höga värden = vitt)"
+" eller med en pseudofärgsalgoritm som tilldelar värdena färger. "
+"Enbandsraster med palett kan också ritas med palettens färger. "
+"Flerbandslager ritas vanligen genom att banden kopplas till RGB-färger. Ett "
+"annat alternativ är att bara använda ett band."
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:197
 msgid "Single Band Rasters"
-msgstr "Raster för enstaka band"
+msgstr "Enbandsraster"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:199
 msgid ""
@@ -171,11 +171,10 @@ msgid ""
 " stage we will prepare a :class:`QgsRasterShader "
 "<qgis.core.QgsRasterShader>` object and configure its shader function:"
 msgstr ""
-"Låt oss säga att vi vill rendera ett rasterlager med ett enda band med "
-"färger som sträcker sig från grönt till gult (motsvarande pixelvärden från 0"
-" till 255). I det första steget kommer vi att förbereda ett "
-":class:`QgsRasterShader <qgis.core.QgsRasterShader>`-objekt och konfigurera "
-"dess shader-funktion:"
+"Anta att vi vill rendera ett enbandsraster med färger från grönt till gult "
+"(motsvarande pixelvärden från 0 till 255). Först förbereder vi ett "
+":class:`QgsRasterShader <qgis.core.QgsRasterShader>`-objekt och konfigurerar"
+" dess skuggningsfunktion:"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:215
 msgid ""
@@ -183,39 +182,38 @@ msgid ""
 "provided as a list of pixel values with associated colors. There are three "
 "modes of interpolation:"
 msgstr ""
-"Shadern mappar färgerna enligt vad som anges i dess färgkarta. Färgkartan "
-"tillhandahålls som en lista över pixelvärden med associerade färger. Det "
-"finns tre lägen för interpolering:"
+"Skuggningsfunktionen tilldelar färger enligt färgkartan. Färgkartan anges "
+"som en lista med pixelvärden och tillhörande färger. Det finns tre "
+"interpoleringslägen:"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:219
 msgid ""
 "linear (``Interpolated``): the color is linearly interpolated from the color"
 " map entries above and below the pixel value"
 msgstr ""
-"linjär (``Interpolerad``): färgen interpoleras linjärt från färgkartans "
-"poster över och under pixelvärdet"
+"linjär (``Interpolated``): färgen interpoleras linjärt mellan färgkartans "
+"poster ovanför och nedanför pixelvärdet"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:221
 msgid ""
 "discrete (``Discrete``): the color is taken from the closest color map entry"
 " with equal or higher value"
 msgstr ""
-"diskret (``Discrete``): färgen hämtas från den närmaste färgkartposten med "
-"samma eller högre värde"
+"diskret (``Discrete``): färgen hämtas från den närmaste posten i färgkartan "
+"med ett värde som är lika med eller högre än pixelvärdet"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:223
 msgid ""
 "exact (``Exact``): the color is not interpolated, only pixels with values "
 "equal to color map entries will be drawn"
 msgstr ""
-"exakt (``Exact``): färgen interpoleras inte, endast pixlar med värden som är"
-" lika med färgkartans poster ritas"
+"exakt (``Exact``): färgen interpoleras inte. Bara pixlar vars värden "
+"motsvarar poster i färgkartan ritas"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:226
 msgid ""
 "In the second step we will associate this shader with the raster layer:"
-msgstr ""
-"I det andra steget kommer vi att associera denna shader med rasterlagret:"
+msgstr "I det andra steget kopplar vi skuggningsfunktionen till rasterlagret:"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:233
 msgid ""
@@ -234,7 +232,7 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:248
 msgid "Multi Band Rasters"
-msgstr "Multi Band Rasters"
+msgstr "Flerbandsraster"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:250
 msgid ""
@@ -243,10 +241,10 @@ msgid ""
 " you might want to override these setting. The following code interchanges "
 "red band (1) and green band (2):"
 msgstr ""
-"Som standard mappar QGIS de tre första banden till rött, grönt och blått för"
-" att skapa en färgbild (detta är ritningsstilen ``MultiBandColor``). I vissa"
-" fall kanske du vill åsidosätta dessa inställningar. Följande kod växlar "
-"mellan rött band (1) och grönt band (2):"
+"Som standard kopplar QGIS de tre första banden till rött, grönt och blått "
+"för att skapa en färgbild (ritningsstilen ``MultiBandColor``). Ibland kan du"
+" behöva åsidosätta inställningarna. Följande kod byter plats på det röda "
+"bandet (1) och det gröna (2):"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:261
 msgid ""
@@ -268,7 +266,7 @@ msgstr ""
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:278
 msgid "Query Values"
-msgstr "Fråga värden"
+msgstr "Fråga efter värden"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:280
 msgid ""
@@ -320,9 +318,9 @@ msgid ""
 "<qgis.core.QgsRasterBlock>` class. For example, to create a 2x2 raster block"
 " with one byte per pixel:"
 msgstr ""
-"Du kan skapa ett rasterlager med hjälp av klassen :class:`QgsRasterBlock "
-"<qgis.core.QgsRasterBlock>`. Så här skapar du till exempel ett 2x2 "
-"rasterblock med en byte per pixel:"
+"Du kan skapa ett rasterlager med klassen :class:`QgsRasterBlock "
+"<qgis.core.QgsRasterBlock>`. Så här skapar du till exempel ett 2 × "
+"2-rasterblock med en byte per pixel:"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:323
 msgid ""
