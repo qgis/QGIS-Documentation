@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -37,25 +37,23 @@ msgstr ""
 
 #: ../../docs/user_manual/processing/scripts.rst:6
 msgid "Writing new Processing algorithms as Python scripts"
-msgstr "Skriva nya Processing-algoritmer som Python-skript"
+msgstr "Skriva nya bearbetningsalgoritmer som Python-skript"
 
 #: ../../docs/user_manual/processing/scripts.rst:13
 msgid "There are two options for writing Processing algorithms using Python."
-msgstr ""
-"Det finns två alternativ för att skriva Processing-algoritmer med hjälp av "
-"Python."
+msgstr "Det finns två sätt att skriva bearbetningsalgoritmer med Python."
 
 #: ../../docs/user_manual/processing/scripts.rst:15
 msgid ""
 ":ref:`Extending <scripts_extend>` :class:`QgsProcessingAlgorithm "
 "<qgis.core.QgsProcessingAlgorithm>`"
 msgstr ""
-":ref:`Extending <scripts_extend>` :class:`QgsProcessingAlgorithm "
-"<qgis.core.QgsProcessingAlgorithm>``"
+":ref:`Utöka <scripts_extend>` :class:`QgsProcessingAlgorithm "
+"<qgis.core.QgsProcessingAlgorithm>`"
 
 #: ../../docs/user_manual/processing/scripts.rst:17
 msgid ":ref:`Using the @alg decorator <scripts_alg>`"
-msgstr ":ref:`Använder dekoratorn @alg <scripts_alg>`"
+msgstr ":ref:`Använda dekoratorn @alg <scripts_alg>`"
 
 #: ../../docs/user_manual/processing/scripts.rst:19
 msgid ""
@@ -87,7 +85,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing/scripts.rst:35
 msgid "Extending QgsProcessingAlgorithm"
-msgstr "Förlängning av QgsProcessingAlgorithm"
+msgstr "Utöka QgsProcessingAlgorithm"
 
 #: ../../docs/user_manual/processing/scripts.rst:37
 msgid "The following code"
@@ -99,11 +97,11 @@ msgstr "tar ett vektorlager som indata"
 
 #: ../../docs/user_manual/processing/scripts.rst:40
 msgid "counts the number of features"
-msgstr "räknar antalet funktioner"
+msgstr "räknar antalet objekt"
 
 #: ../../docs/user_manual/processing/scripts.rst:41
 msgid "does a buffer operation"
-msgstr "gör en buffertoperation"
+msgstr "buffrar objekten"
 
 #: ../../docs/user_manual/processing/scripts.rst:42
 msgid "creates a raster layer from the result of the buffer operation"
@@ -112,7 +110,7 @@ msgstr "skapar ett rasterlager från resultatet av buffertoperationen"
 #: ../../docs/user_manual/processing/scripts.rst:43
 #: ../../docs/user_manual/processing/scripts.rst:316
 msgid "returns the buffer layer, raster layer and number of features"
-msgstr "returnerar buffertlager, rasterlager och antal funktioner"
+msgstr "returnerar buffertlagret, rasterlagret och antalet objekt"
 
 #: ../../docs/user_manual/processing/scripts.rst:233
 msgid "Processing algorithm standard functions:"
@@ -127,9 +125,9 @@ msgid ""
 "Must return a new copy of your algorithm. If you change the name of the "
 "class, make sure you also update the value returned here to match!"
 msgstr ""
-"Måste returnera en ny kopia av din algoritm. Om du ändrar namnet på klassen,"
-" se till att du också uppdaterar det värde som returneras här för att "
-"matcha!"
+"Måste returnera en ny kopia av algoritmen. Om du byter namn på klassen ska "
+"du också uppdatera värdet som returneras här så att det stämmer med det nya "
+"namnet!"
 
 #: ../../docs/user_manual/processing/scripts.rst:241
 msgid "name (mandatory)"
@@ -150,8 +148,16 @@ msgid "Returns the translated algorithm name."
 msgstr "Returnerar det översatta algoritmnamnet."
 
 #: ../../docs/user_manual/processing/scripts.rst:247
+msgid "group"
+msgstr "group"
+
+#: ../../docs/user_manual/processing/scripts.rst:247
 msgid "Returns the name of the group this algorithm belongs to."
 msgstr "Returnerar namnet på den grupp som den här algoritmen tillhör."
+
+#: ../../docs/user_manual/processing/scripts.rst:250
+msgid "groupId"
+msgstr "groupId"
 
 #: ../../docs/user_manual/processing/scripts.rst:250
 msgid "Returns the unique ID of the group this algorithm belongs to."
@@ -164,7 +170,7 @@ msgstr "shortHelpString"
 
 #: ../../docs/user_manual/processing/scripts.rst:253
 msgid "Returns a localised short help string for the algorithm."
-msgstr "Returnerar en lokaliserad kort hjälpsträng för algoritmen."
+msgstr "Returnerar en kort, översatt hjälptext för algoritmen."
 
 #: ../../docs/user_manual/processing/scripts.rst:263
 msgid "initAlgorithm (mandatory)"
@@ -179,8 +185,8 @@ msgid ""
 "``INPUT`` and ``OUTPUT`` are recommended names for the main input and main "
 "output parameters, respectively."
 msgstr ""
-"``INPUT`` och ``OUTPUT`` är rekommenderade namn för huvudparametrarna för "
-"inmatning respektive utmatning."
+"``INPUT`` och ``OUTPUT`` är de rekommenderade namnen på huvudparametrarna "
+"för indata respektive utdata."
 
 #: ../../docs/user_manual/processing/scripts.rst:261
 msgid ""
@@ -188,9 +194,9 @@ msgid ""
 " to specify this relationship (could be the field / band of a layer or the "
 "distance units of a layer)."
 msgstr ""
-"Om en parameter är beroende av en annan parameter används "
-"``parentParameterName`` för att ange detta förhållande (kan vara "
-"fältet/bandet för ett lager eller avståndsenheterna för ett lager)."
+"Om en parameter beror på en annan anger du sambandet med "
+"``parentParameterName``. Det kan till exempel gälla ett fält, ett band eller"
+" avståndsenheterna för ett lager."
 
 #: ../../docs/user_manual/processing/scripts.rst:292
 msgid "processAlgorithm (mandatory)"
@@ -221,16 +227,25 @@ msgid ""
 "parameters to \"child\" algorithms, the original parameter values should be "
 "used (e.g. ``parameters['OUTPUT']``)."
 msgstr ""
-"``processing.run`` kan användas för att köra andra bearbetningsalgoritmer "
-"från en bearbetningsalgoritm. Den första parametern är namnet på algoritmen,"
-" den andra är en ordbok med parametrarna för algoritmen. "
-"``is_child_algorithm`` sätts normalt till ``True`` när en algoritm körs från"
-" en annan algoritm. ``context`` och ``feedback`` informerar algoritmen om "
-"den miljö den ska köras i och kanalen för att kommunicera med användaren "
-"(fånga upp begäran om avbrytande, rapportera framsteg, ge textuell "
-"feedback). När (föräldra)algoritmens parametrar används som parametrar för "
-"\"underordnade\" algoritmer, skall de ursprungliga parametervärdena användas"
-" (t.ex. ``parameters['OUTPUT']``)."
+"Med ``processing.run`` kan du köra andra bearbetningsalgoritmer från en "
+"bearbetningsalgoritm. Den första parametern är algoritmens namn och den "
+"andra är en ordbok med algoritmens parametrar. ``is_child_algorithm`` sätts "
+"normalt till ``True`` när du kör en algoritm inifrån en annan. ``context`` "
+"och ``feedback`` informerar algoritmen om körmiljön och hur den kommunicerar"
+" med användaren, exempelvis för att fånga upp avbrott, rapportera framsteg "
+"och ge textåterkoppling. När den överordnade algoritmens parametrar används "
+"för underordnade algoritmer ska de ursprungliga parametervärdena användas, "
+"exempelvis ``parameters['OUTPUT']``."
+
+#: ../../docs/user_manual/processing/scripts.rst:283
+msgid ""
+"It is good practice to check the feedback object for cancellation as much as"
+" is sensibly possible! Doing so allows for responsive cancellation, instead "
+"of forcing users to wait for unwanted processing to occur."
+msgstr ""
+"Kontrollera om körningen har avbrutits genom att läsa av feedback-objektet "
+"så ofta det är rimligt. Då reagerar algoritmen snabbt på en begäran om "
+"avbrott och användaren behöver inte vänta på onödig bearbetning."
 
 #: ../../docs/user_manual/processing/scripts.rst:288
 msgid ""
@@ -239,10 +254,10 @@ msgid ""
 "output layers, and the count of features processed. The dictionary keys must"
 " match the original parameter/output names."
 msgstr ""
-"Algoritmen ska returnera värden för alla utdataparametrar som den har "
-"definierat som en ordbok. I det här fallet är det buffert- och rastrerade "
-"utdatalager samt antalet bearbetade funktioner. Ordbokens nycklar måste "
-"matcha de ursprungliga parameter-/utdatanamnen."
+"Algoritmen ska returnera värdena för alla definierade utdataparametrar i en "
+"ordbok. Här gäller det lagren med buffert och rasterdata samt antalet "
+"bearbetade objekt. Ordbokens nycklar måste motsvara de ursprungliga namnen "
+"på parametrarna och utdata."
 
 #: ../../docs/user_manual/processing/scripts.rst:297
 msgid "The @alg decorator"
@@ -255,11 +270,10 @@ msgid ""
 "needed to make it a proper Processing algorithm. This simplifies the "
 "creation of algorithms and the specification of inputs and outputs."
 msgstr ""
-"Med hjälp av @alg-dekoratorn kan du skapa dina egna algoritmer genom att "
-"skriva Python-koden och lägga till några extra rader för att tillhandahålla "
-"ytterligare information som behövs för att göra den till en riktig "
-"Processing-algoritm. Detta förenklar skapandet av algoritmer och "
-"specifikationen av in- och utgångar."
+"Med dekoratorn @alg kan du skapa egna algoritmer genom att skriva Python-"
+"koden och lägga till några rader med den information som behövs för en "
+"fullständig bearbetningsalgoritm. Det förenklar både skapandet av algoritmer"
+" och definitionen av indata och utdata."
 
 #: ../../docs/user_manual/processing/scripts.rst:305
 msgid ""
@@ -268,10 +282,10 @@ msgid ""
 "provider -- it is not possible to add these algorithms to a custom provider,"
 " e.g. for use in plugins."
 msgstr ""
-"En viktig begränsning med dekoratormetoden är att algoritmer som skapas på "
-"detta sätt alltid kommer att läggas till i användarens Processing Scripts-"
-"provider - det är inte möjligt att lägga till dessa algoritmer i en anpassad"
-" provider, t.ex. för användning i tillägg."
+"En viktig begränsning med dekoratorn är att algoritmer som skapas på detta "
+"sätt alltid läggs till i användarens leverantör för bearbetningsskript. Du "
+"kan inte lägga till dem i en egen leverantör, exempelvis för användning i "
+"insticksmoduler."
 
 #: ../../docs/user_manual/processing/scripts.rst:310
 msgid "The following code uses the @alg decorator to"
@@ -283,11 +297,11 @@ msgstr "använda ett vektorlager som indata"
 
 #: ../../docs/user_manual/processing/scripts.rst:313
 msgid "count the number of features"
-msgstr "räkna antalet funktioner"
+msgstr "räkna antalet objekt"
 
 #: ../../docs/user_manual/processing/scripts.rst:314
 msgid "do a buffer operation"
-msgstr "göra en buffertoperation"
+msgstr "utföra en buffertåtgärd"
 
 #: ../../docs/user_manual/processing/scripts.rst:315
 msgid "create a raster layer from the result of the buffer operation"
@@ -336,31 +350,39 @@ msgstr ""
 #: ../../docs/user_manual/processing/scripts.rst:400
 msgid ""
 "The @alg.input decorator is used to define the inputs of the algorithm."
-msgstr "Dekoratorn @alg.input används för att definiera algoritmens ingångar."
+msgstr "Dekoratorn @alg.input anger algoritmens indata."
 
 #: ../../docs/user_manual/processing/scripts.rst:401
 msgid ""
 "The @alg.output decorator is used to define the outputs of the algorithm."
-msgstr "Dekoratorn @alg.output används för att definiera algoritmens utdata."
+msgstr "Dekoratorn @alg.output anger algoritmens utdata."
+
+#: ../../docs/user_manual/processing/scripts.rst:403
+msgid ""
+"For existing parameters and their correspondence, read "
+":ref:`processing_algs_input_output`."
+msgstr ""
+"För befintliga parametrar och deras motsvarigheter, se "
+":ref:`processing_algs_input_output`."
 
 #: ../../docs/user_manual/processing/scripts.rst:407
 msgid "Handing algorithm output"
-msgstr "Utmatning av algoritm för överlämning"
+msgstr "Hantering av algoritmens utdata"
 
 #: ../../docs/user_manual/processing/scripts.rst:409
 msgid ""
 "When you declare an output representing a layer (raster or vector), the "
 "algorithm will try to add it to QGIS once it is finished."
 msgstr ""
-"När du deklarerar en utdata som representerar ett lager (raster eller "
-"vektor) kommer algoritmen att försöka lägga till det i QGIS när den är klar."
+"När du deklarerar utdata som ett lager (raster eller vektor) försöker "
+"algoritmen lägga till lagret i QGIS när körningen är klar."
 
 #: ../../docs/user_manual/processing/scripts.rst:412
 msgid ""
 "Raster layer output: QgsProcessingParameterRasterDestination / "
 "alg.RASTER_LAYER_DEST."
 msgstr ""
-"Utmatning av rasterlager: QgsProcessingParameterRasterDestination / "
+"Rasterlager som utdata: QgsProcessingParameterRasterDestination / "
 "alg.RASTER_LAYER_DEST."
 
 #: ../../docs/user_manual/processing/scripts.rst:414
@@ -368,7 +390,7 @@ msgid ""
 "Vector layer output: QgsProcessingParameterVectorDestination / "
 "alg.VECTOR_LAYER_DEST."
 msgstr ""
-"Vektorskiktets utgång: QgsProcessingParameterVectorDestination / "
+"Vektorlager som utdata: QgsProcessingParameterVectorDestination / "
 "alg.VECTOR_LAYER_DEST."
 
 #: ../../docs/user_manual/processing/scripts.rst:417
@@ -407,11 +429,10 @@ msgid ""
 "a model."
 msgstr ""
 "Du kan returnera strängar, tal och annat genom att ange dem i "
-"resultatordlistan (som visas för \"NUMBEROFFEATURES\"), men de ska alltid "
-"uttryckligen definieras som utdata från din algoritm. Vi uppmuntrar "
-"algoritmer att ge ut så många användbara värden som möjligt, eftersom dessa "
-"kan vara värdefulla för användning i senare algoritmer när din algoritm "
-"används som en del av en modell."
+"resultatordboken, som för ”NUMBEROFFEATURES”. Definiera dem alltid "
+"uttryckligen som utdata från algoritmen. Låt gärna algoritmen returnera så "
+"många användbara värden som möjligt. De kan användas av senare algoritmer "
+"när din algoritm ingår i en modell."
 
 #: ../../docs/user_manual/processing/scripts.rst:438
 msgid "Communicating with the user"
@@ -423,10 +444,9 @@ msgid ""
 "the user about the progress.  You can use ``feedback`` "
 "(:class:`QgsProcessingFeedback <qgis.core.QgsProcessingFeedback>`) for this."
 msgstr ""
-"Om din algoritm tar lång tid att bearbeta är det en bra idé att informera "
-"användaren om framstegen.  Du kan använda ``feedback`` "
-"(:class:`QgsProcessingFeedback <qgis.core.QgsProcessingFeedback>`) för "
-"detta."
+"Om algoritmen tar lång tid att köra bör du informera användaren om "
+"förloppet. Använd då ``feedback`` (:class:`QgsProcessingFeedback "
+"<qgis.core.QgsProcessingFeedback>`)."
 
 #: ../../docs/user_manual/processing/scripts.rst:444
 msgid ""
@@ -463,12 +483,12 @@ msgid ""
 "depending on where the algorithm is being executed from (toolbox, modeler, "
 "Python console, ...)"
 msgstr ""
-"Om ditt skript har ett problem är det korrekta sättet att hantera det att "
-"skapa ett :class:`QgsProcessingException "
-"<qgis.core.QgsProcessingException>`. Du kan skicka ett meddelande som ett "
-"argument till konstruktören för undantaget. Processing tar hand om "
-"hanteringen och kommunikationen med användaren, beroende på varifrån "
-"algoritmen körs (verktygslåda, modellerare, Python-konsol, ...)"
+"Om skriptet stöter på ett problem ska du kasta ett "
+":class:`QgsProcessingException <qgis.core.QgsProcessingException>`. Du kan "
+"ange ett meddelande som argument till undantagets konstruktor. "
+"Bearbetningsramverket hanterar undantaget och kommunicerar med användaren "
+"beroende på varifrån algoritmen körs, exempelvis verktygslådan, "
+"modelldesignern eller Python-konsolen."
 
 #: ../../docs/user_manual/processing/scripts.rst:463
 msgid "Documenting your scripts"
@@ -501,10 +521,9 @@ msgid ""
 msgstr ""
 "Du kan åsidosätta metoden :meth:`flags() "
 "<qgis.core.QgsProcessingAlgorithm.flags>` i :class:`QgsProcessingAlgorithm "
-"<qgis.core.QgsProcessingAlgorithm>` för att berätta mer för QGIS om din "
-"algoritm. Du kan t.ex. tala om för QGIS att skriptet ska döljas för "
-"modelleraren, att det kan avbrytas, att det inte är trådsäkert och mycket "
-"mer."
+"<qgis.core.QgsProcessingAlgorithm>` för att ge QGIS mer information om "
+"algoritmen. Du kan exempelvis ange att skriptet ska döljas i "
+"modelldesignern, att det kan avbrytas eller att det inte är trådsäkert."
 
 #: ../../docs/user_manual/processing/scripts.rst:481
 msgid ""
@@ -515,12 +534,12 @@ msgid ""
 "QgsProcessingAlgorithm.FlagNoThreading flag from your algorithm's flags() "
 "method to force Processing to run your algorithm in the main thread instead."
 msgstr ""
-"Som standard kör Processing algoritmer i en separat tråd för att hålla QGIS "
-"responsivt medan bearbetningsuppgiften körs. Om din algoritm kraschar "
-"regelbundet använder du förmodligen API-anrop som inte är säkra att göra i "
-"en bakgrundstråd. Försök att returnera flaggan "
-"QgsProcessingAlgorithm.FlagNoThreading från din algoritms flags()-metod för "
-"att tvinga Processing att köra din algoritm i huvudtråden istället."
+"Som standard kör bearbetningsramverket algoritmer i en separat tråd för att "
+"QGIS ska fortsätta svara under körningen. Om algoritmen ofta kraschar "
+"använder du troligen API-anrop som inte är säkra att göra i en "
+"bakgrundstråd. Prova att returnera flaggan "
+"QgsProcessingAlgorithm.FlagNoThreading från algoritmens flags()-metod för "
+"att tvinga ramverket att köra algoritmen i huvudtråden."
 
 #: ../../docs/user_manual/processing/scripts.rst:490
 msgid "Best practices for writing script algorithms"
@@ -534,19 +553,18 @@ msgid ""
 "Processing elements such as the toolbox, the modeler or the batch processing"
 " interface."
 msgstr ""
-"Här är en snabb sammanfattning av idéer att tänka på när du skapar dina "
-"skriptalgoritmer och, särskilt, om du vill dela dem med andra QGIS-"
-"användare. Genom att följa dessa enkla regler säkerställs enhetlighet mellan"
-" de olika bearbetningselementen, t.ex. verktygslådan, modelleraren eller "
-"gränssnittet för batchbearbetning."
+"Här är några råd för dig som skapar skriptalgoritmer, särskilt om du vill "
+"dela dem med andra QGIS-användare. Reglerna bidrar till att algoritmerna "
+"fungerar enhetligt i verktygslådan, modelldesignern och gränssnittet för "
+"batchbearbetning."
 
 #: ../../docs/user_manual/processing/scripts.rst:498
 msgid ""
 "Do not load resulting layers. Let Processing handle your results and load "
 "your layers if needed."
 msgstr ""
-"Ladda inte resulterande lager. Låt Processing hantera dina resultat och "
-"ladda dina lager om det behövs."
+"Läs inte in de lager som skapas. Låt bearbetningsramverket hantera "
+"resultaten och läsa in lagren vid behov."
 
 #: ../../docs/user_manual/processing/scripts.rst:500
 msgid "Always declare the outputs your algorithm creates."
@@ -570,5 +588,5 @@ msgid ""
 "There are already many processing algorithms available in QGIS. You can find"
 " code on the :source:`QGIS <python/plugins/processing/algs/qgis>` repo."
 msgstr ""
-"Det finns redan många bearbetningsalgoritmer tillgängliga i QGIS. Du kan "
-"hitta kod på :source:`QGIS <python/tillägg/processing/algs/qgis>` repo."
+"Det finns redan många bearbetningsalgoritmer i QGIS. Du hittar kod i "
+":source:`QGIS <python/plugins/processing/algs/qgis>`-arkivet."
