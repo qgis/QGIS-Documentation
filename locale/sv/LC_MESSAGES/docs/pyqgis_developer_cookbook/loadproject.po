@@ -5,7 +5,6 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Harrissou Sant-anna, 2026
 # Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
@@ -30,21 +29,21 @@ msgid ""
 "<translation_guidelines>`. This page is currently translated at |translation"
 " progress|."
 msgstr ""
-"Översättning är en gemenskapsinsats :ref:`du kan gå med i "
+"Översättningen är ett gemensamt arbete som du kan :ref:`delta i "
 "<translation_guidelines>`. Den här sidan är för närvarande översatt till "
 "|translation progress|."
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:14
 msgid "Loading Projects"
-msgstr "Lastning av projekt"
+msgstr "Läsa in projekt"
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:16
 msgid ""
 "The code snippets on this page need the following imports if you're outside "
 "the pyqgis console:"
 msgstr ""
-"Kodsnuttarna på den här sidan behöver följande import om du befinner dig "
-"utanför pyqgis-konsolen:"
+"Kodavsnitten på den här sidan kräver följande importer om du arbetar utanför"
+" PyQGIS-konsolen:"
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:35
 msgid ""
@@ -52,8 +51,8 @@ msgid ""
 " when developing a standalone QGIS Python application (see: "
 ":ref:`pythonapplications`)."
 msgstr ""
-"Ibland behöver du ladda ett befintligt projekt från ett tillägg eller "
-"(oftare) när du utvecklar en fristående QGIS Python-applikation (se: "
+"Ibland behöver du läsa in ett befintligt projekt från en insticksmodul "
+"eller, oftare, när du utvecklar ett fristående QGIS-program i Python (se "
 ":ref:`pythonapplications`)."
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:42
@@ -65,12 +64,11 @@ msgid ""
 ":meth:`read() <qgis.core.QgsProject.read>` method, passing the path of the "
 "project to be loaded:"
 msgstr ""
-"För att ladda ett projekt i den aktuella QGIS-applikationen måste du skapa "
-"en instans av klassen :class:`QgsProject <qgis.core.QgsProject>`. Det här är"
-" en singletonklass, så du måste använda dess :meth:`instance() "
-"<qgis.core.QgsProject.instance>`-metod för att göra det. Du kan anropa dess "
-":meth:`read() <qgis.core.QgsProject.read>`-metod genom att skicka sökvägen "
-"till det projekt som ska laddas:"
+"För att läsa in ett projekt i det aktuella QGIS-programmet måste du skapa en"
+" instans av klassen :class:`QgsProject <qgis.core.QgsProject>`. Det är en "
+"singletonklass, så du måste använda metoden :meth:`instance() "
+"<qgis.core.QgsProject.instance>`. Anropa sedan :meth:`read() "
+"<qgis.core.QgsProject.read>` med sökvägen till projektet som ska läsas in:"
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:67
 msgid ""
@@ -103,13 +101,14 @@ msgid ""
 ":class:`QgsLayerTreeMapCanvasBridge <qgis.gui.QgsLayerTreeMapCanvasBridge>` "
 "as in the example below:"
 msgstr ""
-"Om du skriver en fristående QGIS-applikation måste du instansiera en "
+"Om du skriver ett fristående QGIS-program behöver du skapa en instans av "
 ":class:`QgsLayerTreeMapCanvasBridge <qgis.gui.QgsLayerTreeMapCanvasBridge>` "
-"för att synkronisera det laddade projektet med canvas, som i exemplet nedan:"
+"för att synkronisera det inlästa projektet med kartvyn, som i exemplet "
+"nedan:"
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:97
 msgid "Resolving bad paths"
-msgstr "Lösning av dåliga vägar"
+msgstr "Hantera ogiltiga sökvägar"
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:99
 msgid ""
@@ -118,10 +117,10 @@ msgid ""
 "The :class:`QgsPathResolver <qgis.core.QgsPathResolver>` class helps you "
 "rewrite layers path within the project."
 msgstr ""
-"Det kan hända att lager som laddats i projektet flyttas till en annan plats."
-" När projektet laddas igen är alla lagerstigar trasiga. Klassen "
+"Lager som lästs in i projektet kan flyttas till en annan plats. När "
+"projektet läses in igen fungerar då inte lagrens sökvägar. Klassen "
 ":class:`QgsPathResolver <qgis.core.QgsPathResolver>` hjälper dig att skriva "
-"om lagersökvägen inom projektet."
+"om lagrens sökvägar i projektet."
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:104
 msgid ""
@@ -130,10 +129,10 @@ msgid ""
 "custom path pre-processor function to manipulate paths and data sources "
 "prior to resolving them to file references or layer sources."
 msgstr ""
-"Dess :meth:`setPathPreprocessor() "
-"<qgis.core.QgsPathResolver.setPathPreprocessor>`-metod gör det möjligt att "
-"ställa in en anpassad sökvägsförberedande funktion för att manipulera "
-"sökvägar och datakällor innan de löses till filreferenser eller lagerkällor."
+"Med metoden :meth:`setPathPreprocessor() "
+"<qgis.core.QgsPathResolver.setPathPreprocessor>` kan du ange en egen "
+"förbehandlingsfunktion som ändrar sökvägar och datakällor innan de omvandlas"
+" till filreferenser eller lagerkällor."
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:109
 msgid ""
@@ -143,12 +142,11 @@ msgid ""
 "layer handler. If multiple preprocessors are set, they will be called in "
 "sequence based on the order in which they were originally set."
 msgstr ""
-"Processorfunktionen måste acceptera ett enda strängargument (som "
-"representerar den ursprungliga filsökvägen eller datakällan) och returnera "
-"en bearbetad version av denna sökväg. Funktionen för sökvägspreprocessor "
-"anropas **före** alla hanterare av dåliga lager. Om flera förbehandlare är "
-"inställda kommer de att anropas i sekvens baserat på den ordning i vilken de"
-" ursprungligen ställdes in."
+"Funktionen måste ta emot ett enda strängargument med den ursprungliga "
+"filsökvägen eller datakällan och returnera en bearbetad version av sökvägen."
+" Förbehandlingsfunktionen för sökvägar anropas **före** alla hanterare för "
+"ogiltiga lager. Om flera förbehandlare har angetts anropas de i den ordning "
+"de registrerades."
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:115
 msgid "Some use cases:"
@@ -156,15 +154,15 @@ msgstr "Några användningsområden:"
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:117
 msgid "replace an outdated path:"
-msgstr "ersätta en föråldrad väg:"
+msgstr "ersätta en inaktuell sökväg:"
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:126
 msgid "replace a database host address with a new one:"
-msgstr "ersätta en databas värdadress med en ny:"
+msgstr "ersätta adressen till en databasserver med en ny:"
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:135
 msgid "replace stored database credentials with new ones:"
-msgstr "ersätta lagrade databasuppgifter med nya:"
+msgstr "ersätta lagrade inloggningsuppgifter för databasen med nya:"
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:146
 msgid ""
@@ -172,9 +170,9 @@ msgid ""
 "<qgis.core.QgsPathResolver.setPathWriter>` method is available for a path "
 "writer function."
 msgstr ""
-"På samma sätt finns en :meth:`setPathWriter() "
-"<qgis.core.QgsPathResolver.setPathWriter>`-metod tillgänglig för en "
-"sökvägsritarfunktion."
+"På samma sätt finns metoden :meth:`setPathWriter() "
+"<qgis.core.QgsPathResolver.setPathWriter>` för en funktion som skriver "
+"sökvägar."
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:149
 msgid "An example to replace the path with a variable:"
@@ -188,14 +186,14 @@ msgid ""
 ":meth:`removePathWriter() <qgis.core.QgsPathResolver.removePathWriter>`."
 msgstr ""
 "Båda metoderna returnerar ett ``id`` som kan användas för att ta bort den "
-"förprocessor eller skrivare som de lade till. Se "
+"förbehandlare eller skrivfunktion de lade till. Se "
 ":meth:`removePathPreprocessor() "
 "<qgis.core.QgsPathResolver.removePathPreprocessor>` och "
 ":meth:`removePathWriter() <qgis.core.QgsPathResolver.removePathWriter>`."
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:165
 msgid "Using flags to speed up things"
-msgstr "Använda flaggor för att påskynda saker"
+msgstr "Påskynda inläsningen med flaggor"
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:167
 msgid ""
@@ -217,13 +215,13 @@ msgid ""
 "``DontResolveLayers`` flag to bypass the data validation step and prevent "
 "the bad layer dialog from appearing. The following can be done:"
 msgstr ""
-"Om vi t.ex. inte bryr oss om faktiska lager och data utan bara vill komma åt"
-" ett projekt (t.ex. för inställningar för layout eller 3D-vy) kan vi använda"
-" flaggan ``DontResolveLayers`` för att kringgå datavalideringssteget och "
-"förhindra att dialogrutan för felaktiga lager visas. Följande kan göras:"
+"Om du bara vill komma åt ett projekt, till exempel för att läsa "
+"inställningar för layout eller 3D-vy, och inte behöver själva lagren och "
+"data kan du använda flaggan ``DontResolveLayers``. Då hoppas "
+"datavalideringen över och dialogrutan för ogiltiga lager visas inte. Gör så "
+"här:"
 
 #: ../../docs/pyqgis_developer_cookbook/loadproject.rst:183
 msgid "To add more flags the python Bitwise OR operator (``|``) must be used."
 msgstr ""
-"För att lägga till fler flaggor måste pythonoperatorn Bitwise OR (``|``) "
-"användas."
+"Använd Pythons bitvisa OR-operator (``|``) för att kombinera fler flaggor."
