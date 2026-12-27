@@ -5,7 +5,6 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Harrissou Sant-anna, 2026
 # Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
@@ -30,7 +29,7 @@ msgid ""
 "<translation_guidelines>`. This page is currently translated at |translation"
 " progress|."
 msgstr ""
-"Översättning är en gemenskapsinsats :ref:`du kan gå med i "
+"Översättningen är ett gemensamt arbete som du kan :ref:`delta i "
 "<translation_guidelines>`. Den här sidan är för närvarande översatt till "
 "|translation progress|."
 
@@ -46,11 +45,10 @@ msgid ""
 "we will assume that these files are stored in :file:`/home/qgis/projects` "
 "directory. Hence, adapt the following instructions to your path."
 msgstr ""
-"De data som används för den här övningen finns i underkatalogen :file:`qgis-"
-"server-tutorial-data` i :ref:`utbildningsdata <data_downloadlink>` som du "
-"hämtade. För enkelhetens skull och för att undvika eventuella "
-"behörighetsproblem antar vi att dessa filer lagras i katalogen "
-":file:`/home/qgis/projects`. Anpassa därför följande instruktioner till din "
+"Data för övningen finns i underkatalogen :file:`qgis-server-tutorial-data` i"
+" de :ref:`utbildningsdata <data_downloadlink>` du hämtade. För enkelhets "
+"skull och för att undvika behörighetsproblem antar vi att filerna finns i "
+"katalogen :file:`/home/qgis/projects`. Anpassa instruktionerna till din "
 "sökväg."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:10
@@ -70,8 +68,8 @@ msgid ""
 "This module presents the URLs so that the audience can easily distinguish "
 "the parameters and parameters values. While the normal format is:"
 msgstr ""
-"I den här modulen presenteras webbadresserna så att publiken lätt kan skilja"
-" mellan parametrar och parametervärden. Medan det normala formatet är:"
+"I handledningen visas webbadresserna så att parametrar och parametervärden "
+"är lätta att skilja åt. Det vanliga formatet är:"
 
 #: ../../docs/training_manual/qgis_server/wms.rst:24
 msgid "this tutorial uses:"
@@ -84,10 +82,9 @@ msgid ""
 "if you encounter this issue you can either use Firefox or modify the URLs so"
 " that they're in one line format."
 msgstr ""
-"Att klistra in dem i Mozilla Firefox fungerar korrekt men andra webbläsare "
-"som Chrome kan lägga till oönskade mellanslag mellan paren "
-"``field:parameter``. Så om du stöter på det här problemet kan du antingen "
-"använda Firefox eller ändra webbadresserna så att de är i en radformat."
+"Det fungerar att klistra in dem i Mozilla Firefox, men andra webbläsare som "
+"Chrome kan lägga till oönskade mellanslag mellan paren ``field:parameter``. "
+"Använd då Firefox eller ändra webbadresserna så att de står på en enda rad."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:37
 msgid ""
@@ -118,10 +115,9 @@ msgid ""
 "information, e.g. what layers does it serve, the geographical coverage, in "
 "what format, what version of WMS etc."
 msgstr ""
-"Genom att rikta en WMS-klient till URL:en ``GetCapabilities`` får klienten "
-"som svar ett XML-dokument med metadata om Web Map Server-informationen, "
-"t.ex. vilka lager som serveras, den geografiska täckningen, i vilket format,"
-" vilken version av WMS etc."
+"När en WMS-klient öppnar URL:en ``GetCapabilities`` får den ett XML-dokument"
+" med metadata om kartservern, till exempel vilka lager den tillhandahåller, "
+"deras geografiska täckning samt format och WMS-version."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:58
 msgid ""
@@ -129,17 +125,17 @@ msgid ""
 "with the help of the above GetCapabilities url. See the :ref:`wms-services` "
 "or the  :ref:`ogc-wms-servers` section on how to do it."
 msgstr ""
-"Eftersom QGIS också är en :ref:`ogc-wms` kan du skapa en ny WMS-"
-"serveranslutning med hjälp av ovanstående GetCapabilities-url. Se avsnittet "
-":ref:`wms-services` eller :ref:`ogc-wms-servers` om hur du gör det."
+"Eftersom QGIS också är en :ref:`ogc-wms` kan du skapa en WMS-"
+"serveranslutning med GetCapabilities-adressen ovan. Se :ref:`wms-services` "
+"eller :ref:`ogc-wms-servers` för anvisningar."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:62
 msgid ""
 "By adding the ``countries`` WMS layer to your QGIS project you should get an"
 " image like the one below:"
 msgstr ""
-"Genom att lägga till WMS-lageret ``countries`` i ditt QGIS-projekt bör du få"
-" en bild som den nedan:"
+"Lägg till WMS-lagret ``countries`` i QGIS-projektet. Då bör du få en bild "
+"som den nedan:"
 
 #: ../../docs/training_manual/qgis_server/wms.rst:68
 msgid "QGIS Desktop consuming the QGIS Server countries layer WMS service"
@@ -153,11 +149,10 @@ msgid ""
 "the style you want in your request.  The ``classified_by_population`` style "
 "was chosen in the above image."
 msgstr ""
-"QGIS Server serverar lager som är definierade i projektet :file:`world.qgs`."
-" Genom att öppna projektet med QGIS kan du se att det finns flera stilar för"
-" länderlageret. QGIS Server är också medveten om detta och du kan välja den "
-"stil du vill ha i din begäran.  I bilden ovan valdes stilen "
-"``classified_by_population``."
+"QGIS Server tillhandahåller lagren som definieras i projektet "
+":file:`world.qgs`. Om du öppnar projektet i QGIS ser du att landslagret har "
+"flera stilar. Även QGIS Server känner till dem, så du kan välja stil i "
+"begäran. I bilden ovan används stilen ``classified_by_population``."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:79
 msgid "Logging"
@@ -181,16 +176,16 @@ msgid ""
 "``qgisplatform.demo`` Apache access log at "
 ":file:`qgisplatform.demo.access.log`"
 msgstr ""
-"``qgisplatform.demo`` Apache access log vid "
-":file:`qgisplatform.demo.access.log``"
+"Apache-åtkomstlogg för ``qgisplatform.demo`` i "
+":file:`qgisplatform.demo.access.log`"
 
 #: ../../docs/training_manual/qgis_server/wms.rst:86
 msgid ""
 "``qgisplatform.demo`` Apache error log at "
 ":file:`qgisplatform.demo.error.log`"
 msgstr ""
-"``qgisplatform.demo`` Apache-fellogg vid "
-":file:`qgisplatform.demo.error.log``"
+"Apache-fellogg för ``qgisplatform.demo`` i "
+":file:`qgisplatform.demo.error.log`"
 
 #: ../../docs/training_manual/qgis_server/wms.rst:88
 msgid ""
@@ -208,13 +203,12 @@ msgid ""
 "file. You can also have three terminals opened for each of the log files "
 "like so:"
 msgstr ""
-"Detta gör att det som skrivs i loggfilen kontinuerligt matas ut i "
-"terminalen. Du kan också ha tre terminaler öppna för var och en av "
-"loggfilerna på följande sätt:"
+"Då visas det som skrivs i loggfilen löpande i terminalen. Du kan också öppna"
+" tre terminaler, en för varje loggfil, så här:"
 
 #: ../../docs/training_manual/qgis_server/wms.rst:98
 msgid "Using the ``tail`` command to visualise QGIS Server logs output"
-msgstr "Använd kommandot ``tail`` för att visualisera QGIS Server-loggutdata"
+msgstr "Använd kommandot ``tail`` för att visa QGIS Servers loggutdata"
 
 #: ../../docs/training_manual/qgis_server/wms.rst:100
 msgid ""
@@ -269,7 +263,7 @@ msgstr "**Figur: enkel GetMap-begäran till QGIS Server**"
 
 #: ../../docs/training_manual/qgis_server/wms.rst:140
 msgid "Qgis Server response after a simple GetMap request"
-msgstr "Svar från Qgis Server efter en enkel GetMap-begäran"
+msgstr "Svar från QGIS Server efter en enkel GetMap-begäran"
 
 #: ../../docs/training_manual/qgis_server/wms.rst:143
 msgid ""
@@ -283,8 +277,7 @@ msgstr ""
 msgid ""
 "Based on the request above, let's replace the ``countries`` layer with "
 "another."
-msgstr ""
-"Baserat på begäran ovan, låt oss ersätta ``countries``-lagret med ett annat."
+msgstr "Byt ut lagret ``countries`` i begäran ovan mot ett annat."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:147
 msgid ""
@@ -293,10 +286,10 @@ msgid ""
 "though that the WMS clients don't have access to the QGIS project, they just"
 " look at the capabilities document contents."
 msgstr ""
-"För att se vilka andra lager som finns tillgängliga kan du öppna projektet "
-":file:`world.qgs` i QGIS och titta på dess innehåll. Tänk dock på att WMS-"
-"klienterna inte har tillgång till QGIS-projektet, de tittar bara på "
-"innehållet i capabilities-dokumentet."
+"Om du vill se vilka andra lager som finns kan du öppna projektet "
+":file:`world.qgs` i QGIS och granska innehållet. WMS-klienterna har dock "
+"inte tillgång till QGIS-projektet. De läser bara innehållet i dokumentet med"
+" tjänstens kapabiliteter."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:152
 msgid ""
@@ -312,9 +305,9 @@ msgid ""
 "``GetCapabilities`` URL or you could try yourself finding other layer names "
 "in the ``GetCapabilities`` XML response."
 msgstr ""
-"Så du kan titta på lagerlistan när du riktar QGIS Desktop till URL:en "
-"``GetCapabilities`` eller så kan du själv försöka hitta andra lagernamn i "
-"XML-svaret ``GetCapabilities``."
+"Du kan se lagerlistan genom att ansluta QGIS Desktop till "
+"``GetCapabilities``-adressen, eller leta efter andra lagernamn i XML-svaret "
+"från ``GetCapabilities``."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:159
 msgid ""
@@ -322,9 +315,8 @@ msgid ""
 "``countries_shapeburst``. You may find others but keep in mind some may not "
 "be visible at such a small scale so you could get a blank image as response."
 msgstr ""
-"Ett av de lagernamn som du kan hitta och fungerar är "
-"``countries_shapeburst``. Du kan hitta andra men kom ihåg att vissa kanske "
-"inte syns i så liten skala så att du kan få en tom bild som svar."
+"Ett lagernamn som fungerar är ``countries_shapeburst``. Du kan hitta andra, "
+"men vissa kanske inte visas i så liten skala. Då kan svaret bli en tom bild."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:163
 msgid ""
@@ -339,8 +331,8 @@ msgid ""
 ":abbr:`★★☆ (Moderate level)` Follow Along: Use Filter, Opacities and Styles "
 "parameters"
 msgstr ""
-":abbr:`★★☆ (Måttlig nivå)` Följ med: Använda filter, opacitet och stilar "
-"parametrar"
+":abbr:`★★☆ (Måttlig nivå)` Följ med: Använd parametrarna Filter, Opacities "
+"och Styles"
 
 #: ../../docs/training_manual/qgis_server/wms.rst:169
 msgid ""
@@ -348,9 +340,9 @@ msgid ""
 "parameters <services_basics>`, **FILTER** and **OPACITIES**, but also uses "
 "the standard STYLES parameter."
 msgstr ""
-"Låt oss göra en annan begäran som lägger till ytterligare ett lager, några "
-":ref:`grundläggande parametrar <services_basics>`, **FILTER** och "
-"**OPACITIES**, men som också använder standardparametern STYLES."
+"Gör en ny begäran som lägger till ett lager och några :ref:`grundläggande "
+"parametrar <services_basics>`, **FILTER** och **OPACITIES**, och som också "
+"använder standardparametern STYLES."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:195
 msgid "Response to a GetMap request with FILTER and OPACITIES parameters"
@@ -361,12 +353,12 @@ msgid ""
 "As you can see from the above image, among other things, we told QGIS Server"
 " to render only **Germany** and **Italy** from the countries layer."
 msgstr ""
-"Som du kan se på bilden ovan har vi bland annat sagt till QGIS Server att "
-"endast återge **Tyskland** och **Italien** från landlageret."
+"Som du ser på bilden ovan bad vi bland annat QGIS Server att bara återge "
+"**Tyskland** och **Italien** från lagret med länder."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:201
 msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Use Redlining"
-msgstr ":abbr:`★★☆ (Måttlig nivå)` Följ med: Använd Redlining"
+msgstr ":abbr:`★★☆ (Måttlig nivå)` Följ med: Använd kartmarkeringar"
 
 #: ../../docs/training_manual/qgis_server/wms.rst:203
 msgid ""
@@ -398,14 +390,13 @@ msgid ""
 "parameter and we used the **REDLINING** feature to overlay a rectangle with "
 "the **QGIS Tutorial** label."
 msgstr ""
-"Du kan se på bilden ovan att länderna med 171 och 65 ids markerades med gult"
-" (Rumänien och Frankrike) med hjälp av parametern **SELECTION** och vi "
-"använde funktionen **REDLINING** för att lägga över en rektangel med "
-"etiketten **QGIS Tutorial**."
+"På bilden ovan ser du att vi med **SELECTION** markerade länderna med id 171"
+" och 65 (Rumänien och Frankrike) i gult. Med **REDLINING** lade vi en "
+"rektangel med etiketten **QGIS Tutorial** ovanpå kartan."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:242
 msgid "GetPrint requests"
-msgstr "GetPrint förfrågningar"
+msgstr "GetPrint-begäranden"
 
 #: ../../docs/training_manual/qgis_server/wms.rst:244
 msgid ""
@@ -413,8 +404,7 @@ msgid ""
 "Desktop print layouts. You can learn about it in the :ref:`wms_getprint` "
 "section."
 msgstr ""
-"En mycket trevlig funktion i QGIS Server är att den använder "
-"utskriftslayouterna från QGIS Desktop. Du kan lära dig mer om det i "
+"QGIS Server kan använda utskriftslayouterna från QGIS Desktop. Läs mer i "
 "avsnittet :ref:`wms_getprint`."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:247
@@ -445,10 +435,10 @@ msgid ""
 "your projects on the Web or help you create QGIS Server requests for a "
 "better understanding about the possibilities."
 msgstr ""
-"qGIS Web Client <https://github.com/qgis/qgis-web-client>`_ eller QWC är ett"
-" webbklientprojekt som kan fungera tillsammans med QGIS Server så att du kan"
-" publicera dina projekt på webben eller hjälpa dig att skapa QGIS Server-"
-"förfrågningar för att få en bättre förståelse för möjligheterna."
+"`QGIS Web Client <https://github.com/qgis/qgis-web-client>`_ (QWC) är ett "
+"webbklientprojekt som kan användas tillsammans med QGIS Server. Du kan "
+"publicera projekt på webben eller skapa QGIS Server-begäranden för att "
+"utforska möjligheterna."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:278
 msgid "You can install it like this:"
@@ -475,11 +465,11 @@ msgid ""
 "master` we can do that with ``sudo ln -s /home/qgis/Downloads/QGIS-Web-"
 "Client-master /var/www/html/``."
 msgstr ""
-"Gör en symbolisk länk till katalogen ``/var/www/html`` eftersom det är "
-"``DocumentRoot`` som vi har ställt in i konfigurationen för den virtuella "
-"värden. Om du packade upp arkivet under :file:`/home/qgis/Downloads/QGIS-"
-"Web-Client-master` kan vi göra det med ``sudo ln -s "
-"/home/qgis/Downloads/QGIS-Web-Client-master /var/www/html/``."
+"Skapa en symbolisk länk i katalogen ``/var/www/html`` som anges som "
+"``DocumentRoot`` i konfigurationen för den virtuella värden. Om du packade "
+"upp arkivet i :file:`/home/qgis/Downloads/QGIS-Web-Client-master` kan du "
+"använda ``sudo ln -s /home/qgis/Downloads/QGIS-Web-Client-master "
+"/var/www/html/``."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:286
 msgid ""
@@ -493,11 +483,11 @@ msgstr ""
 
 #: ../../docs/training_manual/qgis_server/wms.rst:289
 msgid "Now you should be able to see the Map as in the following figure:"
-msgstr "Nu bör du kunna se kartan som i följande bild:"
+msgstr "Nu bör kartan visas som i följande bild:"
 
 #: ../../docs/training_manual/qgis_server/wms.rst:294
 msgid "QGIS Web Client consuming the world.qgs project"
-msgstr "QGIS webbklient använder projektet world.qgs"
+msgstr "QGIS Web Client visar projektet world.qgs"
 
 #: ../../docs/training_manual/qgis_server/wms.rst:296
 msgid ""
@@ -506,9 +496,8 @@ msgid ""
 "access the available help so that you can better discover the QWC "
 "possibilities."
 msgstr ""
-"Om du klickar på Print-knappen i QWC kan du interaktivt skapa "
-"``GetPrint``-förfrågningar. Du kan också klicka på ikonen ``?`` i QWC för "
-"att komma åt den tillgängliga hjälpen så att du bättre kan upptäcka QWC:s "
+"Klicka på Print i QWC för att skapa ``GetPrint``-begäranden interaktivt. "
+"Klicka på ikonen ``?`` för att öppna hjälpen och lära dig mer om QWC:s "
 "möjligheter."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:301
@@ -529,5 +518,5 @@ msgstr "Vad händer härnäst?"
 msgid ""
 "Next, you'll see how to use QGIS as a frontend for the famous GRASS GIS."
 msgstr ""
-"Därefter får du se hur du använder QGIS som en frontend för det berömda "
-"GRASS GIS."
+"I nästa avsnitt får du se hur du använder QGIS som gränssnitt till GRASS "
+"GIS."
