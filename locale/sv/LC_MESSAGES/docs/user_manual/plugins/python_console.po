@@ -5,9 +5,9 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-22 20:55+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -45,9 +45,9 @@ msgid ""
 "architecture. Plugins can be written in Python, a very famous language in "
 "the geospatial world."
 msgstr ""
-"Som du kommer att se senare i detta kapitel har QGIS utformats med en "
-"tilläggsarkitektur. Tillägg kan skrivas i Python, ett mycket känt språk i "
-"den geospatiala världen."
+"Som du kommer att se senare i kapitlet har QGIS en arkitektur för "
+"insticksmoduler. Insticksmoduler kan skrivas i Python, ett välkänt språk "
+"inom geodataområdet."
 
 #: ../../docs/user_manual/plugins/python_console.rst:18
 msgid ""
@@ -55,10 +55,26 @@ msgid ""
 "Developer-Cookbook>` for some code sample) to let the user interact with its"
 " objects (layers, feature or interface). QGIS also has a Python console."
 msgstr ""
-"QGIS har ett Python API (se :ref:`PyQGIS Developer Cookbook <PyQGIS-"
-"Developer-Cookbook>` för några kodexempel) för att låta användaren "
-"interagera med dess objekt (lager, funktion eller gränssnitt). QGIS har "
+"QGIS har ett Python-API (se :ref:`PyQGIS Developer Cookbook <PyQGIS-"
+"Developer-Cookbook>` för kodexempel) som gör att användaren kan arbeta med "
+"dess objekt, till exempel lager, objekt i lagren och gränssnittet. QGIS har "
 "också en Python-konsol."
+
+#: ../../docs/user_manual/plugins/python_console.rst:22
+msgid ""
+"The QGIS Python Console is an interactive shell for Python command "
+"executions. It also has a Python file editor that allows you to edit and "
+"save your Python scripts. Both console and editor are based on PyQScintilla2"
+" package. To open the console go to :menuselection:`Plugins --> Python "
+"Console` (:kbd:`Ctrl+Alt+P`) or click on the |pythonFile| :sup:`Python "
+"Console` icon in the :guilabel:`Plugins` toolbar."
+msgstr ""
+"QGIS Python-konsol är ett interaktivt skal för att köra Python-kommandon. "
+"Den har också en filredigerare där du kan redigera och spara Python-skript. "
+"Både konsolen och redigeraren bygger på paketet PyQScintilla2. Öppna "
+"konsolen via :menuselection:`Plugins --> Python Console` (:kbd:`Ctrl+Alt+P`)"
+" eller klicka på ikonen |pythonFile| :sup:`Python Console` i verktygsfältet "
+":guilabel:`Plugins`."
 
 #: ../../docs/user_manual/plugins/python_console.rst:284
 msgid "pythonFile"
@@ -75,10 +91,10 @@ msgid ""
 "and Qt (QtCore, QtGui, QtNetwork, QtWidgets, QtXml) as well as Python's "
 "math, os, re and sys modules are already imported and can be used directly."
 msgstr ""
-"Konsolen är en Python-tolk som gör att du kan köra Python-kommandon. Moduler"
-" från QGIS (analysis, core, gui, server, processing, 3d) och Qt (QtCore, "
-"QtGui, QtNetwork, QtWidgets, QtXml) samt Pythons moduler math, os, re och "
-"sys är redan importerade och kan användas direkt."
+"Konsolen är en Python-tolk som låter dig köra Python-kommandon. Moduler från"
+" QGIS (analysis, core, gui, server, processing, 3d) och Qt (QtCore, QtGui, "
+"QtNetwork, QtWidgets, QtXml) samt Pythons moduler math, os, re och sys är "
+"redan importerade och kan användas direkt."
 
 #: ../../docs/user_manual/plugins/python_console.rst:39
 msgid ""
@@ -126,7 +142,7 @@ msgid ""
 "|showEditorConsole| :sup:`Show Editor`: toggles :ref:`console_editor` "
 "visibility;"
 msgstr ""
-"|showEditorConsole| :sup:`Visa redigerare`: växlar synlighet för "
+"|showEditorConsole| :sup:`Show Editor`: visar eller döljer "
 ":ref:`console_editor`;"
 
 #: ../../docs/user_manual/plugins/python_console.rst:298
@@ -138,8 +154,8 @@ msgid ""
 "|options| :sup:`Options...`: opens a dialog to configure :ref:`console "
 "properties <console_options>`;"
 msgstr ""
-"|options| :sup:`Alternativ...`: öppnar en dialogruta för att konfigurera "
-":ref:`konsolegenskaper <console_options>`;"
+"|options| :sup:`Options...`: öppnar en dialogruta där du kan konfigurera "
+":ref:`console_options`;"
 
 #: ../../docs/user_manual/plugins/python_console.rst:282
 msgid "options"
@@ -150,8 +166,8 @@ msgid ""
 "|helpContents| :sup:`Help...` provides a menu to access various "
 "documentation:"
 msgstr ""
-"|helpContents| :sup:`Hjälp...` innehåller en meny för att komma åt olika "
-"dokument:"
+"|helpContents| :sup:`Help...` öppnar en meny med länkar till olika delar av "
+"dokumentationen"
 
 #: ../../docs/user_manual/plugins/python_console.rst:280
 msgid "helpContents"
@@ -173,8 +189,8 @@ msgstr ":ref:`PyQGIS Cookbook <PyQGIS-Developer-Cookbook>`"
 msgid ""
 "|dock| :sup:`Dock Code Editor` to dock or undock the panel in QGIS interface"
 msgstr ""
-"|dock| :sup:`Dock Code Editor` för att docka eller undocka panelen i QGIS-"
-"gränssnittet"
+"|dock| :sup:`Dock Code Editor` för att docka panelen i QGIS-gränssnittet "
+"eller frigöra den"
 
 #: ../../docs/user_manual/plugins/python_console.rst:266
 msgid "dock"
@@ -213,6 +229,10 @@ msgstr "QScintilla2"
 msgid "osgeo-gdal-ogr"
 msgstr "osgeo-gdal-ogr"
 
+#: ../../docs/user_manual/plugins/python_console.rst:79
+msgid "osgeo-geos"
+msgstr "osgeo-geos"
+
 #: ../../docs/user_manual/plugins/python_console.rst:81
 msgid ""
 ":kbd:`Ctrl+Alt+Space` to view the auto-completion list if enabled in the "
@@ -226,7 +246,7 @@ msgid ""
 "Execute code snippets from the input area by typing and pressing "
 ":kbd:`Enter` or :guilabel:`Run Command`;"
 msgstr ""
-"Kör kodsnuttar från inmatningsområdet genom att skriva och trycka på "
+"Kör kodavsnitt från inmatningsområdet genom att skriva dem och trycka på "
 ":kbd:`Enter` eller :guilabel:`Run Command`;"
 
 #: ../../docs/user_manual/plugins/python_console.rst:85
@@ -234,16 +254,16 @@ msgid ""
 "Execute code snippets from the output area using the :guilabel:`Enter "
 "Selected` from the contextual menu or pressing :kbd:`Ctrl+E`;"
 msgstr ""
-"Exekvera kodavsnitt från utmatningsområdet med hjälp av :guilabel:`Enter "
-"Selected` från snabbmenyn eller genom att trycka på :kbd:`Ctrl+E`;"
+"Kör kodavsnitt från utmatningsområdet med :guilabel:`Enter Selected` i "
+"snabbmenyn eller genom att trycka på :kbd:`Ctrl+E`;"
 
 #: ../../docs/user_manual/plugins/python_console.rst:87
 msgid ""
 "Browse the command history from the input area using the :kbd:`Up` and "
 ":kbd:`Down` arrow keys and execute the command you want;"
 msgstr ""
-"Bläddra igenom kommandohistoriken från inmatningsområdet med hjälp av "
-"piltangenterna :kbd:`Upp` och :kbd:`Ned` och kör det kommando du vill ha;"
+"Bläddra i kommandohistoriken från inmatningsområdet med piltangenterna "
+":kbd:`Up` och :kbd:`Down` och kör det kommando du vill;"
 
 #: ../../docs/user_manual/plugins/python_console.rst:89
 msgid ""
@@ -251,9 +271,9 @@ msgid ""
 "will execute the command. The :guilabel:`Command History` dialog can also be"
 " accessed from context menu of input area;"
 msgstr ""
-":kbd:`Ctrl+Shift+Space` för att visa kommandohistoriken: dubbelklicka på en "
-"rad för att utföra kommandot. Dialogrutan :guilabel:`Kommandohistorik` kan "
-"också nås från kontextmenyn i inmatningsområdet;"
+":kbd:`Ctrl+Shift+Space` visar kommandohistoriken. Dubbelklicka på en rad för"
+" att köra kommandot. Du kan också öppna dialogrutan :guilabel:`Command "
+"History` från snabbmenyn i inmatningsområdet;"
 
 #: ../../docs/user_manual/plugins/python_console.rst:92
 msgid ""
@@ -262,7 +282,7 @@ msgid ""
 "<user_profiles>` folder;"
 msgstr ""
 "Spara och rensa kommandohistoriken. Historiken sparas i filen "
-":file:`console_history.txt` under den aktiva mappen :ref:`användarprofil "
+":file:`console_history.txt` i mappen för den aktiva :ref:`user_profile "
 "<user_profiles>`;"
 
 #: ../../docs/user_manual/plugins/python_console.rst:96
@@ -271,7 +291,7 @@ msgstr "Skriv in följande specialkommandon:"
 
 #: ../../docs/user_manual/plugins/python_console.rst:98
 msgid "``?`` to show a help of the Python Console"
-msgstr "``?`` för att visa en hjälp av Python-konsolen"
+msgstr "``?`` för att visa hjälpen för Python-konsolen"
 
 #: ../../docs/user_manual/plugins/python_console.rst:99
 msgid ""
@@ -279,9 +299,9 @@ msgid ""
 "for a specific object documentation (in QGIS C++ API or Qt API "
 "documentation)"
 msgstr ""
-"``_api`` för att öppna :api:`QGIS C++ API <>` dokumentation eller "
-"``_api(object)`` för en specifik objektdokumentation (i QGIS C++ API eller "
-"Qt API dokumentation)"
+"``_api`` för att öppna dokumentationen för :api:`QGIS C++ API <>` eller "
+"``_api(object)`` för dokumentationen om ett visst objekt (i QGIS C++-API "
+"eller Qt-API)"
 
 #: ../../docs/user_manual/plugins/python_console.rst:102
 msgid ""
@@ -289,9 +309,9 @@ msgid ""
 "``_pyqgis(object)`` for a specific object documentation (in QGIS Python API "
 "or Qt API documentation)"
 msgstr ""
-"``_pyqgis`` för att öppna :pyqgis:`QGIS Python API <>` dokumentation eller "
-"``_pyqgis(object)`` för en specifik objektdokumentation (i QGIS Python API "
-"eller Qt API dokumentation)"
+"``_pyqgis`` för att öppna dokumentationen för :pyqgis:`QGIS Python API <>` "
+"eller ``_pyqgis(object)`` för dokumentationen om ett visst objekt (i QGIS "
+"Python-API)"
 
 #: ../../docs/user_manual/plugins/python_console.rst:105
 msgid ""
@@ -310,14 +330,13 @@ msgid ""
 " the subprocess. It is also possible to affect the result of a command to a "
 "variable with the syntax ``var = !cmd``"
 msgstr ""
-"``!`` följt av ett kommando för att köra Shell-kommandon från Python-"
-"konsolen. Konsolen startar en underprocess och vidarebefordrar dess utdata "
-"till Python Console Output. Medan subprocessen körs växlar Python Console "
-"Input till STDIN-läge och vidarebefordrar inmatade tecken till "
-"barnprocessen. Detta gör det möjligt att skicka en bekräftelse när "
-"barnprogrammet ber om det. När konsolen är i STDIN-läge kan man trycka på "
-":kbd:`Ctrl+C` för att döda underprocessen. Det är också möjligt att påverka "
-"resultatet av ett kommando till en variabel med syntaxen ``var = !cmd``"
+"``!`` följt av ett kommando kör skalkommandot från Python-konsolen. Konsolen"
+" startar en underprocess och skickar dess utdata till Python-konsolens "
+"utmatningsområde. Medan underprocessen körs växlar konsolens "
+"inmatningsområde till STDIN-läge och skickar inmatade tecken till "
+"underprocessen. Då kan du till exempel bekräfta en fråga från programmet. I "
+"STDIN-läget avslutar :kbd:`Ctrl+C` underprocessen. Du kan också tilldela ett"
+" kommandoresultat till en variabel med syntaxen ``var = !cmd``"
 
 #: ../../docs/user_manual/plugins/python_console.rst:130
 msgid "**Reuse executed commands from the output panel**"
@@ -337,41 +356,216 @@ msgstr ""
 msgid "The Code Editor"
 msgstr "Kodredigeraren"
 
+#: ../../docs/user_manual/plugins/python_console.rst:142
+msgid ""
+"Use the |showEditorConsole| :sup:`Show Editor` button in the Interactive "
+"Console to enable the editor widget. It allows editing and saving Python "
+"scripts and offers advanced functionalities to manage your code. Depending "
+"on the :ref:`enabled settings <console_options>`, it provides various "
+"capabilities for easier code writing, such as code completion, highlighting "
+"syntax and calltips for supported APIs. Automatic indentation, parenthesis "
+"insertion, code commenting and syntax checking are also available."
+msgstr ""
+"Använd knappen |showEditorConsole| :sup:`Show Editor` i den interaktiva "
+"konsolen för att visa redigeraren. Där kan du redigera och spara Python-"
+"skript samt hantera koden med mer avancerade funktioner. Beroende på de "
+":ref:`aktiverade inställningarna <console_options>` finns bland annat "
+"kodkomplettering, syntaxmarkering och anropstips för API:er som stöds. "
+"Automatisk indragning, infogning av parenteser, kommentering av kod och "
+"syntaxkontroll finns också."
+
 #: ../../docs/user_manual/plugins/python_console.rst:155
 msgid "The Python Console editor"
-msgstr "Python Console-editorn"
+msgstr "Python-konsolens redigerare"
+
+#: ../../docs/user_manual/plugins/python_console.rst:157
+msgid ""
+"The code editor area allows to simultaneously work on different scripts, "
+"each in a specific tab. Press |symbologyAdd| :sup:`New editor` to add a new "
+"tab. You can run partially or totally a script from the :guilabel:`Code "
+"Editor` and output the result in the Interactive Console output area."
+msgstr ""
+"I kodredigeraren kan du arbeta med flera skript samtidigt, vart och ett på "
+"en egen flik. Tryck på |symbologyAdd| :sup:`New editor` för att lägga till "
+"en flik. Du kan köra hela eller delar av ett skript från :guilabel:`Code "
+"Editor` och visa resultatet i den interaktiva konsolens utmatningsområde."
 
 #: ../../docs/user_manual/plugins/python_console.rst:302
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
 
+#: ../../docs/user_manual/plugins/python_console.rst:163
+msgid "Press :kbd:`Ctrl+Space` to view the auto-completion list."
+msgstr ""
+"Tryck på :kbd:`Ctrl+Space` för att visa listan med automatisk komplettering."
+
+#: ../../docs/user_manual/plugins/python_console.rst:165
+msgid ""
+"At the top of the dialog, a toolbar provides access to a few commands. "
+"Right-clicking the editor area provides some more options. All available "
+"tools are described in the following table."
+msgstr ""
+"Högst upp i dialogrutan ger ett verktygsfält tillgång till några kommandon. "
+"Högerklicka i redigeringsområdet för fler alternativ. Alla tillgängliga "
+"verktyg beskrivs i tabellen nedan."
+
+#: ../../docs/user_manual/plugins/python_console.rst:169
+msgid "Python Console Editor Tools"
+msgstr "Verktyg i Python-konsolens redigerare"
+
+#: ../../docs/user_manual/plugins/python_console.rst:174
+msgid "Tool name"
+msgstr "Verktygsnamn"
+
+#: ../../docs/user_manual/plugins/python_console.rst:174
+msgid "Function"
+msgstr "Funktion"
+
 #: ../../docs/user_manual/plugins/python_console.rst:174
 msgid "Location"
 msgstr "Plats"
+
+#: ../../docs/user_manual/plugins/python_console.rst:176
+msgid "|scriptOpen| :guilabel:`Open script…`"
+msgstr "|scriptOpen| :guilabel:`Open script…`"
+
+#: ../../docs/user_manual/plugins/python_console.rst:292
+msgid "scriptOpen"
+msgstr "scriptOpen"
+
+#: ../../docs/user_manual/plugins/python_console.rst:176
+msgid "Loads a Python file in the code editor dialog, as a new tab"
+msgstr "Läser in en Python-fil i kodredigeraren på en ny flik"
+
+#: ../../docs/user_manual/plugins/python_console.rst:178
+msgid "|showEditorConsole| :guilabel:`Open in external editor…`"
+msgstr "|showEditorConsole| :guilabel:`Open in external editor…`"
+
+#: ../../docs/user_manual/plugins/python_console.rst:178
+msgid ""
+"Opens a saved Python script in the default external program set for Python "
+"file editing"
+msgstr ""
+"Öppnar ett sparat Python-skript i det externa standardprogrammet för "
+"redigering av Python-filer"
+
+#: ../../docs/user_manual/plugins/python_console.rst:181
+msgid "|fileSave| :guilabel:`Save` (:kbd:`Ctrl+S`)"
+msgstr "|fileSave| :guilabel:`Save` (:kbd:`Ctrl+S`)"
 
 #: ../../docs/user_manual/plugins/python_console.rst:274
 msgid "fileSave"
 msgstr "fileSave"
 
+#: ../../docs/user_manual/plugins/python_console.rst:181
+msgid "Saves the current script"
+msgstr "Sparar det aktuella skriptet"
+
+#: ../../docs/user_manual/plugins/python_console.rst:183
+msgid "|fileSaveAs| :guilabel:`Save as…` (:kbd:`Ctrl+Shift+S`)"
+msgstr "|fileSaveAs| :guilabel:`Save as…` (:kbd:`Ctrl+Shift+S`)"
+
 #: ../../docs/user_manual/plugins/python_console.rst:276
 msgid "fileSaveAs"
 msgstr "fileSaveAs"
+
+#: ../../docs/user_manual/plugins/python_console.rst:183
+msgid "Saves the current script as a new file"
+msgstr "Sparar det aktuella skriptet som en ny fil"
+
+#: ../../docs/user_manual/plugins/python_console.rst:186
+msgid "|start| :guilabel:`Run script` (:kbd:`Ctrl+Shift+E`)"
+msgstr "|start| :guilabel:`Run script` (:kbd:`Ctrl+Shift+E`)"
+
+#: ../../docs/user_manual/plugins/python_console.rst:186
+msgid ""
+"Executes the whole script in the Interactive console (this creates a byte-"
+"compiled file with the extension :file:`.pyc`)"
+msgstr ""
+"Kör hela skriptet i den interaktiva konsolen. Då skapas en bytekompilerad "
+"fil med filändelsen :file:`.pyc`."
+
+#: ../../docs/user_manual/plugins/python_console.rst:186
+#: ../../docs/user_manual/plugins/python_console.rst:192
+msgid "Toolbar & Contextual menu"
+msgstr "Verktygsfält och snabbmeny"
+
+#: ../../docs/user_manual/plugins/python_console.rst:189
+msgid "|helpContents| :guilabel:`Context help` (:kbd:`F1`)"
+msgstr "|helpContents| :guilabel:`Context help` (:kbd:`F1`)"
+
+#: ../../docs/user_manual/plugins/python_console.rst:189
+msgid ""
+"Attempts to display help on the selected string (class, method, object,...) "
+"in its corresponding API documentation"
+msgstr ""
+"Försöker visa hjälp för den markerade strängen (klass, metod, objekt med "
+"mera) i dess API-dokumentation"
+
+#: ../../docs/user_manual/plugins/python_console.rst:189
+#: ../../docs/user_manual/plugins/python_console.rst:232
+msgid "Contextual menu"
+msgstr "Snabbmeny"
+
+#: ../../docs/user_manual/plugins/python_console.rst:192
+msgid "|runConsole| :guilabel:`Run selected` (:kbd:`Ctrl+E`)"
+msgstr "|runConsole| :guilabel:`Run selected` (:kbd:`Ctrl+E`)"
 
 #: ../../docs/user_manual/plugins/python_console.rst:290
 msgid "runConsole"
 msgstr "runConsole"
 
+#: ../../docs/user_manual/plugins/python_console.rst:192
+msgid "Executes in the Interactive console the lines selected in the script"
+msgstr "Kör de markerade raderna i skriptet i den interaktiva konsolen"
+
+#: ../../docs/user_manual/plugins/python_console.rst:194
+msgid "|editCut| :guilabel:`Cut` (:kbd:`Ctrl+X`)"
+msgstr "|editCut| :guilabel:`Cut` (:kbd:`Ctrl+X`)"
+
 #: ../../docs/user_manual/plugins/python_console.rst:270
 msgid "editCut"
 msgstr "editCut"
+
+#: ../../docs/user_manual/plugins/python_console.rst:194
+msgid "Cuts selected text to the clipboard"
+msgstr "Klipper ut markerad text till urklipp"
+
+#: ../../docs/user_manual/plugins/python_console.rst:196
+msgid "|editCopy| :guilabel:`Copy` (:kbd:`Ctrl+C`)"
+msgstr "|editCopy| :guilabel:`Copy` (:kbd:`Ctrl+C`)"
 
 #: ../../docs/user_manual/plugins/python_console.rst:268
 msgid "editCopy"
 msgstr "editCopy"
 
+#: ../../docs/user_manual/plugins/python_console.rst:196
+msgid "Copies selected text to the clipboard"
+msgstr "Kopierar markerad text till urklipp"
+
+#: ../../docs/user_manual/plugins/python_console.rst:198
+msgid "|editPaste| :guilabel:`Paste` (:kbd:`Ctrl+V`)"
+msgstr "|editPaste| :guilabel:`Paste` (:kbd:`Ctrl+V`)"
+
 #: ../../docs/user_manual/plugins/python_console.rst:272
 msgid "editPaste"
 msgstr "editPaste"
+
+#: ../../docs/user_manual/plugins/python_console.rst:198
+msgid "Pastes a cut or copied text"
+msgstr "Klistrar in text som klippts ut eller kopierats"
+
+#: ../../docs/user_manual/plugins/python_console.rst:200
+msgid "|searchEditorConsole| :guilabel:`Find text`"
+msgstr "|searchEditorConsole| :guilabel:`Find text`"
+
+#: ../../docs/user_manual/plugins/python_console.rst:294
+msgid "searchEditorConsole"
+msgstr "searchEditorConsole"
+
+#: ../../docs/user_manual/plugins/python_console.rst:200
+msgid "Allows to search and replace a text in the script."
+msgstr "Gör det möjligt att söka efter och ersätta text i skriptet."
 
 #: ../../docs/user_manual/plugins/python_console.rst:202
 msgid ""
@@ -402,6 +596,18 @@ msgstr ""
 msgid "searchRegex"
 msgstr "searchRegex"
 
+#: ../../docs/user_manual/plugins/python_console.rst:209
+msgid ""
+"|replace| :sup:`Replace` the matching text with the text in the replace box."
+" When using a regular expression, you can reference captured groups (e.g. "
+"via ``\\1``) in the replacement text. Use :guilabel:`Replace All` to replace"
+" all matches at once."
+msgstr ""
+"|replace| :sup:`Replace` ersätter matchande text med texten i "
+"ersättningsrutan. När du använder ett reguljärt uttryck kan du referera till"
+" fångade grupper i ersättningstexten, till exempel med ``\\1``. Använd "
+":guilabel:`Replace All` för att ersätta alla träffar på en gång."
+
 #: ../../docs/user_manual/plugins/python_console.rst:288
 msgid "replace"
 msgstr "replace"
@@ -410,10 +616,150 @@ msgstr "replace"
 msgid "Pressing :kbd:`Esc` closes the find bar."
 msgstr "Tryck på :kbd:`Esc` för att stänga sökfältet."
 
+#: ../../docs/user_manual/plugins/python_console.rst:215
+msgid "|commentEditorConsole| :guilabel:`Toggle comment` (:kbd:`Ctrl+:`)"
+msgstr "|commentEditorConsole| :guilabel:`Toggle comment` (:kbd:`Ctrl+:`)"
+
+#: ../../docs/user_manual/plugins/python_console.rst:264
+msgid "commentEditorConsole"
+msgstr "commentEditorConsole"
+
+#: ../../docs/user_manual/plugins/python_console.rst:215
+msgid ""
+"Comments out or uncomment selected lines, by adding or removing ``#`` "
+"character (potentially followed by a space) at the start of the lines. If "
+"the selection contains both comments and actual commands, adds ``#`` at the "
+"start of each non empty line. Pressing again the button reverts to the "
+"initial state."
+msgstr ""
+"Kommenterar bort eller återaktiverar markerade rader genom att lägga till "
+"eller ta bort tecknet ``#`` i början av raderna, eventuellt följt av ett "
+"blanksteg. Om markeringen innehåller både kommentarer och kod läggs ``#`` "
+"till i början av varje rad som inte är tom. När du trycker på knappen igen "
+"återställs det ursprungliga läget."
+
+#: ../../docs/user_manual/plugins/python_console.rst:221
+msgid "|formatCode| :guilabel:`Reformat code` (:kbd:`Ctrl+Alt+F`)"
+msgstr "|formatCode| :guilabel:`Reformat code` (:kbd:`Ctrl+Alt+F`)"
+
+#: ../../docs/user_manual/plugins/python_console.rst:278
+msgid "formatCode"
+msgstr "formatCode"
+
+#: ../../docs/user_manual/plugins/python_console.rst:221
+msgid ""
+"Allows to manually apply various formatting rules (sort imports, "
+"indentation, line length,…) to the code, following :ref:`user-defined "
+"settings <python_code_formatting>`. This may require installation of "
+"additional Python modules."
+msgstr ""
+"Gör det möjligt att manuellt tillämpa olika formateringsregler på koden, "
+"till exempel för sortering av importer, indrag och radlängd, enligt "
+":ref:`användarens inställningar <python_code_formatting>`. Det kan kräva att"
+" ytterligare Python-moduler installeras."
+
+#: ../../docs/user_manual/plugins/python_console.rst:226
+msgid "|classBrowserConsole| :guilabel:`Object inspector…`"
+msgstr "|classBrowserConsole| :guilabel:`Object inspector…`"
+
+#: ../../docs/user_manual/plugins/python_console.rst:258
+msgid "classBrowserConsole"
+msgstr "classBrowserConsole"
+
+#: ../../docs/user_manual/plugins/python_console.rst:226
+msgid ""
+"Shows and hides a dedicated browser with a tree structure for classes and "
+"functions available in the script. Click an item for a quick access to its "
+"definition. The tool requires an activation from the :ref:`Python settings -"
+" Run and Debug <python_debugger>`."
+msgstr ""
+"Visar eller döljer en särskild webbläsare med en trädstruktur över klasser "
+"och funktioner som är tillgängliga i skriptet. Klicka på ett objekt för att "
+"snabbt komma åt dess definition. Verktyget måste aktiveras under "
+":ref:`Python settings - Run and Debug <python_debugger>`."
+
+#: ../../docs/user_manual/plugins/python_console.rst:232
+msgid ":guilabel:`Hide editor`"
+msgstr ":guilabel:`Hide editor`"
+
+#: ../../docs/user_manual/plugins/python_console.rst:232
+msgid ""
+"Hides the Python code editor block. To make it visible again, press "
+"|showEditorConsole| :sup:`Show editor button` from the interactive console "
+"toolbar."
+msgstr ""
+"Döljer Python-kodredigeraren. För att visa den igen trycker du på "
+"|showEditorConsole| :sup:`Show editor button` i den interaktiva konsolens "
+"verktygsfält."
+
+#: ../../docs/user_manual/plugins/python_console.rst:236
+msgid "|syntaxErrorConsole| :guilabel:`Check syntax` (:kbd:`Ctrl+4`)"
+msgstr "|syntaxErrorConsole| :guilabel:`Check syntax` (:kbd:`Ctrl+4`)"
+
+#: ../../docs/user_manual/plugins/python_console.rst:304
+msgid "syntaxErrorConsole"
+msgstr "syntaxErrorConsole"
+
+#: ../../docs/user_manual/plugins/python_console.rst:236
+msgid ""
+"Browses the code and reports syntax errors, such as missing parenthesis, "
+"colons, wrong indentation,…"
+msgstr ""
+"Går igenom koden och rapporterar syntaxfel, till exempel saknade parenteser "
+"eller kolon och felaktiga indrag."
+
+#: ../../docs/user_manual/plugins/python_console.rst:239
+msgid "|undo| :guilabel:`Undo` (:kbd:`Ctrl+Z`)"
+msgstr "|undo| :guilabel:`Undo` (:kbd:`Ctrl+Z`)"
+
 #: ../../docs/user_manual/plugins/python_console.rst:306
 msgid "undo"
 msgstr "undo"
 
+#: ../../docs/user_manual/plugins/python_console.rst:239
+msgid "Undoes the latest action"
+msgstr "Ångrar den senaste åtgärden"
+
+#: ../../docs/user_manual/plugins/python_console.rst:241
+msgid "|redo| :guilabel:`Redo` (:kbd:`Ctrl+Shift+Z`)"
+msgstr "|redo| :guilabel:`Redo` (:kbd:`Ctrl+Shift+Z`)"
+
 #: ../../docs/user_manual/plugins/python_console.rst:286
 msgid "redo"
 msgstr "redo"
+
+#: ../../docs/user_manual/plugins/python_console.rst:241
+msgid "Reverts undone actions to a more recent"
+msgstr "Gör om ångrade åtgärder"
+
+#: ../../docs/user_manual/plugins/python_console.rst:243
+msgid ":guilabel:`Select all` (:kbd:`Ctrl+A`)"
+msgstr ":guilabel:`Select all` (:kbd:`Ctrl+A`)"
+
+#: ../../docs/user_manual/plugins/python_console.rst:243
+msgid "Selects the whole script"
+msgstr "Markerar hela skriptet"
+
+#: ../../docs/user_manual/plugins/python_console.rst:245
+msgid "|codepadConsole| :guilabel:`Share on GitHub`"
+msgstr "|codepadConsole| :guilabel:`Share on GitHub`"
+
+#: ../../docs/user_manual/plugins/python_console.rst:262
+msgid "codepadConsole"
+msgstr "codepadConsole"
+
+#: ../../docs/user_manual/plugins/python_console.rst:245
+msgid ""
+"Shares the script as a :guilabel:`Secret Gist` or :guilabel:`Public Gist` on"
+" GitHub, provided a :ref:`GitHub access token <github_token>`."
+msgstr ""
+"Delar skriptet som en :guilabel:`Secret Gist` eller :guilabel:`Public Gist` "
+"på GitHub om du har en :ref:`åtkomsttoken för GitHub <github_token>`."
+
+#: ../../docs/user_manual/plugins/python_console.rst:248
+msgid "|options| :guilabel:`Options…`"
+msgstr "|options| :guilabel:`Options…`"
+
+#: ../../docs/user_manual/plugins/python_console.rst:248
+msgid "Opens the :ref:`console_options` dialog."
+msgstr "Öppnar dialogrutan :ref:`console_options`."
