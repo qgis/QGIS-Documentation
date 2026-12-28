@@ -5,18 +5,18 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-06-10 07:49+0000\n"
+"POT-Creation-Date: 2026-09-29 08:02+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -41,15 +41,15 @@ msgstr "Rasteranalys"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:15
 msgid "Cell stack percent rank from value"
-msgstr "Cellstapel procent rang från värde"
+msgstr "Procentuell rang utifrån värde för cellstapel"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:17
 msgid ""
 "Calculates the cell-wise percentrank value of a stack of rasters based on a "
 "single input value and writes them to an output raster."
 msgstr ""
-"Beräknar det cellvisa procentrankvärdet för en stapel raster baserat på ett "
-"enda indatavärde och skriver dem till ett utdataraster."
+"Beräknar den procentuella rangen för varje cell i en stapel med raster "
+"utifrån ett enda indatavärde och skriver resultatet till ett utdataraster."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:20
 msgid ""
@@ -58,10 +58,10 @@ msgid ""
 "rasters. For values outside of the stack value distribution, the algorithm "
 "returns NoData because the value cannot be ranked among the cell values."
 msgstr ""
-"Vid varje cellplats rangordnas det angivna värdet bland respektive värden i "
-"stapeln med alla överlagrade och sorterade cellvärden från indatagrastren. "
-"För värden som ligger utanför stapelns värdefördelning returnerar algoritmen"
-" NoData eftersom värdet inte kan rangordnas bland cellvärdena."
+"Vid varje cellposition rangordnas det angivna värdet bland de överlagrade "
+"och sorterade cellvärdena i stapeln med indataraster. Om värdet ligger "
+"utanför stapelns värdefördelning returnerar algoritmen NoData eftersom "
+"värdet inte kan rangordnas bland cellvärdena."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:25
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:386
@@ -72,13 +72,13 @@ msgstr "Det finns två metoder för percentilberäkning:"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:206
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:388
 msgid "Inclusive linear interpolation (PERCENTRANK.INC)"
-msgstr "Inkluderande linjär interpolation (PERCENTRANK.INC)"
+msgstr "Linjär interpolation inklusive ändpunkterna (PERCENTRANK.INC)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:28
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:207
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:389
 msgid "Exclusive linear interpolation (PERCENTRANK.EXC)"
-msgstr "Exklusiv linjär interpolation (PERCENTRANK.EXC)"
+msgstr "Linjär interpolation exklusive ändpunkterna (PERCENTRANK.EXC)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:30
 msgid ""
@@ -88,9 +88,8 @@ msgid ""
 "US/text/scalc/01/04060184.html?DbPAR=CALC#bm_id3148807>`_ or Microsoft "
 "Excel."
 msgstr ""
-"De linjära interpoleringsmetoderna returnerar den unika procentuella "
-"rangordningen för olika värden. Båda interpoleringsmetoderna följer sina "
-"motsvarigheter som implementeras av `LibreOffice "
+"De linjära interpoleringsmetoderna returnerar den unika procentuella rangen "
+"för olika värden. Båda följer motsvarande metoder i `LibreOffice "
 "<https://help.libreoffice.org/latest/en-"
 "US/text/scalc/01/04060184.html?DbPAR=CALC#bm_id3148807>`_ eller Microsoft "
 "Excel."
@@ -106,16 +105,15 @@ msgid ""
 "NoData values\" parameter is not set. The output raster data type will "
 "always be ``Float32``."
 msgstr ""
-"Utdatarasterns utsträckning och upplösning definieras av en referensraster. "
-"Rasterlager i indata som inte matchar cellstorleken i referensrasterlagret "
-"kommer att omsamplas med hjälp av omsampling med närmaste granne. NoData-"
-"värden i något av inmatningslagren kommer att resultera i en NoData-"
-"cellutmatning om parametern \"Ignore NoData values\" inte är inställd. "
-"Rasterdatatypen för utdata kommer alltid att vara ``Float32``."
+"En referensraster anger utdatarastrets utbredning och upplösning. "
+"Indataraster vars cellstorlek skiljer sig från referensrastrets samplas om "
+"med metoden närmaste granne. Om parametern ”Ignore NoData values” inte är "
+"inställd blir utdatacellen NoData när någon indatacell har värdet NoData. "
+"Utdatarastrets datatyp är alltid ``Float32``."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:45
 msgid "Percent ranking Value = 1. ``NoData`` cells (grey) are ignored."
-msgstr "Procentuell ranking Värde = 1. ``NoData`` celler (grå) ignoreras."
+msgstr "Procentuell rang, värde = 1. Celler med ``NoData`` (grå) ignoreras."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:47
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:226
@@ -565,7 +563,7 @@ msgstr "Beskrivning"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2501
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2638
 msgid "**Input layers**"
-msgstr "**Inmatningslager**"
+msgstr "**Indatalager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:65
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:245
@@ -621,9 +619,8 @@ msgid ""
 "stack, the algorithm will always perform the analysis on the first band of "
 "the rasters"
 msgstr ""
-"Rasterlager som ska utvärderas. Om flerbandsraster används i "
-"datarasterstacken kommer algoritmen alltid att utföra analysen på det första"
-" bandet i rastren"
+"Rasterlager som ska utvärderas. Om stapeln innehåller flerbandsraster utför "
+"algoritmen alltid analysen på rasterlagrens första band."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:70
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:250
@@ -677,12 +674,12 @@ msgstr "Metod för percentilberäkning:"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:77
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:448
 msgid "0 --- Inclusive linear interpolation (PERCENTRANK.INC)"
-msgstr "0 --- Inkluderande linjär interpolation (PERCENTRANK.INC)"
+msgstr "0 --- Linjär interpolation inklusive ändpunkterna (PERCENTRANK.INC)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:78
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:449
 msgid "1 --- Exclusive linear interpolation (PERCENTRANK.EXC)"
-msgstr "1 --- Exklusiv linjär interpolation (PERCENTRANK.EXC)"
+msgstr "1 --- Linjär interpolation exklusive ändpunkterna (PERCENTRANK.EXC)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:79
 msgid "**Value**"
@@ -744,7 +741,7 @@ msgstr "``VALUE``"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3913
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3921
 msgid "[numeric: double]"
-msgstr "[numerisk: dubbel]"
+msgstr "[numeriskt: flyttal]"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:83
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:975
@@ -756,8 +753,8 @@ msgid ""
 "Value to rank among the respective values in the stack of all overlaid and "
 "sorted cell values from the input rasters"
 msgstr ""
-"Värde att rangordna bland de respektive värdena i stapeln av alla "
-"överlagrade och sorterade cellvärden från inmatningsrastrarna"
+"Värde som ska rangordnas bland de överlagrade och sorterade cellvärdena i "
+"stapeln med indataraster"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:27
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:35
@@ -810,8 +807,8 @@ msgid ""
 "If unchecked, any NoData cells in the input layers will result in a NoData "
 "cell in the output raster"
 msgstr ""
-"Om det inte är markerat kommer alla NoData-celler i inmatningslagren att "
-"resultera i en NoData-cell i utmatningsrastret"
+"Om alternativet inte är markerat blir utdatacellen NoData så snart någon av "
+"motsvarande indataceller har värdet NoData."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:22
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:93
@@ -823,7 +820,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2333
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3128
 msgid "**Reference layer**"
-msgstr "**Reference layer**"
+msgstr "**Referenslager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:23
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:94
@@ -921,9 +918,7 @@ msgstr "[raster]"
 msgid ""
 "The reference layer for the output layer creation (extent, CRS, pixel "
 "dimensions)"
-msgstr ""
-"Referenslagret för skapandet av utdatalagret (utsträckning, CRS, "
-"pixeldimensioner)"
+msgstr "Referenslager för utdatalagrets utbredning, CRS och pixelmått"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:34
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:42
@@ -947,7 +942,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3243
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3266
 msgid "**Output layer**"
-msgstr "**Utmatningslager**"
+msgstr "**Utdatalager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:35
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:43
@@ -1051,8 +1046,7 @@ msgstr "Standard: ``[Spara till temporär fil]``"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3611
 msgid ""
 "Specification of the output raster. :ref:`One of <output_parameter_widget>`:"
-msgstr ""
-"Specifikation av utmatningsrastret. :ref:`En av <output_parameter_widget>`:"
+msgstr "Ange utdatarastret. :ref:`One of <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 #: ../../docs/user_manual/processing_algs/algs_include.rst:4
@@ -1103,7 +1097,7 @@ msgstr "Avancerade parametrar"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3629
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3780
 msgid "**Output NoData value**"
-msgstr "**Utmatning av NoData-värde**"
+msgstr "**NoData-värde för utdata**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:59
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:122
@@ -1163,7 +1157,7 @@ msgstr "Värde som ska användas för NoData i utdatalagret"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3950
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4091
 msgid "**Creation options**"
-msgstr "**Alternativ för skapande**"
+msgstr "**Alternativ för att skapa rastret**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:66
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:67
@@ -1206,6 +1200,53 @@ msgstr "**Alternativ för skapande**"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4256
 msgid "Optional"
 msgstr "Valfritt"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:68
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:77
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:131
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:312
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:495
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:685
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:846
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1010
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1160
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1316
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1467
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1626
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1775
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1967
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2213
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2390
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3670
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3822
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3954
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4095
+msgid "``Added in 3.40``"
+msgstr "``Tillagt i 3.40``"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:69
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:78
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:132
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:313
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:496
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:686
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:847
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1011
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1161
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1317
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1468
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1627
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1776
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1968
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2214
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2391
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3671
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3823
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3955
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4096
+msgid "``CREATION_OPTIONS`` (for QGIS <= 3.42, this was ``CREATE_OPTIONS``)"
+msgstr ""
+"``CREATION_OPTIONS`` (för QGIS <= 3.42 hette detta ``CREATE_OPTIONS``)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:70
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:79
@@ -1315,10 +1356,10 @@ msgid ""
 "rely on predefined profiles (see :ref:`GDAL driver options section "
 "<gdal_createoptions>`)."
 msgstr ""
-"För att lägga till ett eller flera skapandealternativ som styr det raster "
-"som ska skapas (färger, blockstorlek, filkomprimering ...). För enkelhetens "
-"skull kan du förlita dig på fördefinierade profiler (se :ref:`GDAL driver "
-"options section <gdal_createoptions>`)."
+"Lägg till ett eller flera alternativ som styr hur rastret skapas, till "
+"exempel färger, blockstorlek och filkomprimering. Du kan också använda "
+"fördefinierade profiler (se :ref:`GDAL driver options section "
+"<gdal_createoptions>`)."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:79
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:88
@@ -1345,8 +1386,8 @@ msgid ""
 "Batch Process and Model Designer: separate multiple options with a pipe "
 "character (``|``)."
 msgstr ""
-"Batch Process and Model Designer: separera flera alternativ med ett pipe-"
-"tecken (``|``)."
+"Batch Process och Model Designer: skilj flera alternativ åt med lodstreck "
+"(``|``)."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:83
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:92
@@ -1382,7 +1423,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4352
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4450
 msgid "Outputs"
-msgstr "Utgångar"
+msgstr "Utdata"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:97
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:106
@@ -1423,7 +1464,7 @@ msgstr "Utgående rasterlager som innehåller resultatet"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2999
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3156
 msgid "**CRS authority identifier**"
-msgstr "**CRS auktoritetsidentifierare**"
+msgstr "**Identifierare för CRS-organisation**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:99
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:108
@@ -1489,7 +1530,7 @@ msgstr "Koordinatreferenssystemet för det utgående rasterlagret"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3003
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3160
 msgid "**Extent**"
-msgstr "**Omfattning**"
+msgstr "**Utbredning**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:103
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:112
@@ -1535,7 +1576,7 @@ msgstr "``EXTENT``"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3006
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3163
 msgid "The spatial extent of the output raster layer"
-msgstr "Den spatiala omfattningen av det utgående rasterlagret"
+msgstr "Utdatarasterlagrets geografiska utbredning"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:106
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:135
@@ -1856,9 +1897,9 @@ msgid ""
 "and values. See :ref:`processing_console` for details on how to run "
 "processing algorithms from the Python console."
 msgstr ""
-"*algoritm id* visas när du håller muspekaren över algoritmen i verktygslådan"
-" Processing Toolbox. I *parameter dictionary* finns parameternamn och "
-"värden. Se :ref:`processing_console` för information om hur du kör "
+"*Algoritmens ID* visas när du håller muspekaren över algoritmen i "
+"verktygslådan för bearbetning. *Parameterordboken* innehåller parameternamn "
+"och värden. Se :ref:`processing_console` för information om hur du kör "
 "bearbetningsalgoritmer från Python-konsolen."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:195
@@ -1873,11 +1914,11 @@ msgid ""
 "the specified percentile is obtained using the respective value from the "
 "stack of all overlaid and sorted cell values of the input rasters."
 msgstr ""
-"Beräknar det cellvisa percentilvärdet för en stack med raster och skriver "
-"resultatet till ett utdataraster. Percentilen som ska returneras bestäms av "
-"percentilinmatningsvärdet (varierar mellan 0 och 1). På varje cellplats "
-"erhålls den angivna percentilen med hjälp av respektive värde från stapeln "
-"med alla överlagrade och sorterade cellvärden i indatarastren."
+"Beräknar percentilen för varje cell i en stapel med raster och skriver "
+"resultaten till ett utdataraster. Indatavärdet för percentilen (mellan 0 och"
+" 1) avgör vilken percentil som returneras. Vid varje cellposition hämtas den"
+" angivna percentilen ur stapeln med de överlagrade och sorterade cellvärdena"
+" från indatarastren."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:203
 msgid "There are three methods for percentile calculation:"
@@ -1900,8 +1941,8 @@ msgid ""
 "Excel."
 msgstr ""
 "De linjära interpoleringsmetoderna returnerar de unika värdena för olika "
-"percentiler. Båda interpoleringsmetoderna följer sina motsvarigheter som "
-"implementeras av `LibreOffice <https://help.libreoffice.org/latest/en-"
+"percentiler. Båda följer motsvarande metoder i `LibreOffice "
+"<https://help.libreoffice.org/latest/en-"
 "US/text/scalc/01/04060184.html?DbPAR=CALC#bm_id3148807>`_ eller Microsoft "
 "Excel."
 
@@ -1919,11 +1960,11 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:258
 msgid "1 --- Inclusive linear interpolation (PERCENTILE.INC)"
-msgstr "1 --- Inkluderande linjär interpolation (PERCENTILE.INC)"
+msgstr "1 --- Linjär interpolation inklusive ändpunkterna (PERCENTILE.INC)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:259
 msgid "2 --- Exclusive linear interpolation (PERCENTILE.EXC)"
-msgstr "2 --- Exklusiv linjär interpolation (PERCENTILE.EXC)"
+msgstr "2 --- Linjär interpolation exklusive ändpunkterna (PERCENTILE.EXC)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:260
 msgid "**Percentile**"
@@ -1938,8 +1979,8 @@ msgid ""
 "Value to rank among the respective values in the stack of all overlaid and "
 "sorted cell values from the input rasters. Between 0 and 1."
 msgstr ""
-"Värde som ska rangordnas bland respektive värden i stapeln med alla "
-"överlagrade och sorterade cellvärden från indatarastren. Mellan 0 och 1."
+"Värde som ska rangordnas bland de överlagrade och sorterade cellvärdena i "
+"stapeln med indataraster. Värdet ska ligga mellan 0 och 1."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:366
 msgid "**Algorithm ID**: ``native:cellstackpercentile``"
@@ -1947,15 +1988,15 @@ msgstr "**Algoritm-id**: ``native:cellstackpercentile``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:376
 msgid "Cell stack percentrank from raster layer"
-msgstr "Cellstapel procentrank från rasterlager"
+msgstr "Procentuell rang för cellstapel från rasterlager"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:378
 msgid ""
 "Calculates the cell-wise percentrank value of a stack of rasters based on an"
 " input value raster and writes them to an output raster."
 msgstr ""
-"Beräknar det cellvisa procentrankvärdet för en stack med raster baserat på "
-"ett indatavärdesraster och skriver dem till ett utdataraster."
+"Beräknar den procentuella rangen för varje cell i en stapel med raster "
+"utifrån ett indatavärdesraster och skriver resultatet till ett utdataraster."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:381
 msgid ""
@@ -1965,17 +2006,17 @@ msgid ""
 "distribution, the algorithm returns NoData because the value cannot be "
 "ranked among the cell values."
 msgstr ""
-"Vid varje cellplats rangordnas det aktuella värdet i värderastret bland "
-"respektive värden i stapeln av alla överlagrade och sorterade cellvärden i "
-"indatarastren. För värden som ligger utanför stapelns värdefördelning "
-"returnerar algoritmen NoData eftersom värdet inte kan rangordnas bland "
-"cellvärdena."
+"Vid varje cellposition rangordnas det aktuella värdet i värderastret bland "
+"de överlagrade och sorterade cellvärdena i stapeln med indataraster. Om "
+"värdet ligger utanför stapelns värdefördelning returnerar algoritmen NoData "
+"eftersom värdet inte kan rangordnas bland cellvärdena."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:406
 msgid ""
 "Ranking the value raster layer cells. ``NoData`` cells (grey) are ignored."
 msgstr ""
-"Rangordnar rasterlagrets värdeceller. celler med ``NoData`` (grå) ignoreras."
+"Rangordning av cellerna i värderastret. Celler med ``NoData`` (grå) "
+"ignoreras."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:408
 msgid ""
@@ -1985,7 +2026,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:431
 msgid "**Value raster layer**"
-msgstr "**Värde rasterlager**"
+msgstr "**Värderasterlager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:20
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:432
@@ -1996,13 +2037,14 @@ msgstr "``INPUT_VALUE_RASTER``"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:434
 msgid "The layer to rank the values among the stack of all overlaid layers"
 msgstr ""
-"Det lager som ska rangordna värdena bland stapeln av alla överlagrade lager"
+"Lagret med de värden som ska rangordnas bland cellvärdena i stapeln med "
+"överlagrade lager"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:23
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:435
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:792
 msgid "**Value raster band**"
-msgstr "**Värde rasterband**"
+msgstr "**Band i värderastret**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:436
 msgid "``VALUE_RASTER_BAND``"
@@ -2018,7 +2060,7 @@ msgstr "Standard: 1"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:440
 msgid "Band of the \"value raster layer\" to compare to"
-msgstr "Band av \"value raster layer\" att jämföra med"
+msgstr "Band i värderastret vars värden ska jämföras"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:549
 msgid "**Algorithm ID**: ``native:cellstackpercentrankfromrasterlayer``"
@@ -2035,10 +2077,9 @@ msgid ""
 "the output value is defined as a function of all overlaid cell values of the"
 " input rasters."
 msgstr ""
-"Beräknar statistik per cell baserat på ingående rasterlager och för varje "
-"cell skrivs den resulterande statistiken till ett utdataraster. På varje "
-"cellplats definieras utdatavärdet som en funktion av alla överlagrade "
-"cellvärden i indatarastren."
+"Beräknar statistik per cell utifrån indatarastren och skriver resultaten "
+"till ett utdataraster. Vid varje cellposition bestäms utdatavärdet av de "
+"överlagrade cellvärdena i indatarastren."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:566
 msgid ""
@@ -2047,10 +2088,10 @@ msgid ""
 "is checked, then NoData inputs will be ignored in the statistic calculation."
 " This may result in NoData output for locations where all cells are NoData."
 msgstr ""
-"Som standard kommer en NoData-cell i NÅGOT av inmatningslagren att resultera"
-" i en NoData-cell i utdatarastret. Om alternativet :guilabel:`Ignore NoData "
-"values` är markerat ignoreras NoData-ingångar i den statistiska beräkningen."
-" Detta kan resultera i NoData-utdata för platser där alla celler är NoData."
+"Som standard blir utdatacellen NoData om någon av motsvarande indataceller "
+"har värdet NoData. Om du markerar :guilabel:`Ignore NoData values` ignoreras"
+" dessa värden vid beräkningen. Resultatet kan bli NoData där alla "
+"indataceller har värdet NoData."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:572
 msgid ""
@@ -2059,8 +2100,8 @@ msgid ""
 "will have the same extent, CRS, and pixel dimensions as this layer."
 msgstr ""
 "Parametern :guilabel:`Reference layer` anger ett befintligt rasterlager som "
-"ska användas som referens när utdatarastern skapas. Utdatarastret kommer att"
-" ha samma utsträckning, CRS och pixeldimensioner som detta lager."
+"referens när utdatarastret skapas. Utdatarastret får samma utbredning, CRS "
+"och pixelmått som referenslagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:577
 msgid ""
@@ -2072,21 +2113,20 @@ msgid ""
 "``Float32`` or ``Float64`` depending on input float type) or ``Count`` and "
 "``Variety`` (data type is always ``Int32``)."
 msgstr ""
-"**Beräkningsdetaljer:** Rasterlager i indata som inte matchar cellstorleken "
-"i referensrasterlagret kommer att omsamplas med hjälp av ``närmaste granne "
-"omsampling``. Rasterdatatypen för utdata sätts till den mest komplexa "
-"datatypen i indatasetet, utom när funktionerna ``Mean``, "
-"``Standardavvikelse`` och ``Varians`` används (datatypen är alltid "
-"``Float32`` eller ``Float64`` beroende på indatatyp) eller ``Count`` och "
-"``Variety`` (datatypen är alltid ``Int32``)."
+"**Beräkningsdetaljer:** Indataraster vars cellstorlek skiljer sig från "
+"referensrastrets samplas om med metoden ``nearest neighbor resampling``. "
+"Utdatarastret får den mest komplexa datatyp som förekommer i indata, utom "
+"för ``Mean``, ``Standard deviation`` och ``Variance`` (alltid ``Float32`` "
+"eller ``Float64`` beroende på indatas flyttalstyp) samt ``Count`` och "
+"``Variety`` (alltid ``Int32``)."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:586
 msgid ""
 "``Count``: The count statistic will always result in the number of cells "
 "without NoData values at the current cell location."
 msgstr ""
-"``Count``: Count-statistiken resulterar alltid i antalet celler utan NoData-"
-"värden på den aktuella cellpositionen."
+"``Count``: Antalet celler utan värdet NoData vid den aktuella "
+"cellpositionen."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:589
 msgid ""
@@ -2094,29 +2134,29 @@ msgid ""
 "calculated as the arithmetic mean of the two middle values of the ordered "
 "cell input values."
 msgstr ""
-"``Median``: Om antalet inmatningslager är jämnt beräknas medianen som det "
-"aritmetiska medelvärdet av de två mellersta värdena i de ordnade "
-"cellinmatningsvärdena."
+"``Median``: Om antalet indatalager är jämnt beräknas medianen som det "
+"aritmetiska medelvärdet av de två mittersta värdena i den sorterade följden "
+"av cellvärden."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:592
 msgid ""
 "``Minority/Majority``: If no unique minority or majority could be found, the"
 " result is NoData, except all input cell values are equal."
 msgstr ""
-"``Minoritet/Majoritet``: Om ingen unik minoritet eller majoritet kunde "
-"hittas, blir resultatet NoData, förutom att alla indatacellvärden är lika."
+"``Minority/Majority``: Om det inte går att hitta en entydig minoritet eller "
+"majoritet blir resultatet NoData, såvida inte alla indatacellvärden är lika."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:599
 msgid ""
 "Example with all the statistic functions. ``NoData`` cells (grey) are taken "
 "into account."
 msgstr ""
-"Exempel med alla statistiska funktioner. ``NoData``-celler (grå) tas med i "
-"beräkningen."
+"Exempel med alla statistiska funktioner. Celler med ``NoData`` (grå) tas med"
+" i beräkningen."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:619
 msgid "Input raster layers"
-msgstr "Inmatade rasterlager"
+msgstr "Indatarasterlager"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:620
 msgid "**Statistic**"
@@ -2128,7 +2168,7 @@ msgstr "``STATISTIC``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:625
 msgid "Available statistics. Options:"
-msgstr "Tillgänglig statistik. Alternativ:"
+msgstr "Tillgängliga statistikmått. Alternativ:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:627
 msgid "0 --- Sum"
@@ -2136,7 +2176,7 @@ msgstr "0 --- Summa"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:628
 msgid "1 --- Count"
-msgstr "1 --- Räkning"
+msgstr "1 --- Antal"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:629
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4427
@@ -2154,7 +2194,7 @@ msgstr "4 --- Standardavvikelse"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:632
 msgid "5 --- Variance"
-msgstr "5 --- Avvikelse"
+msgstr "5 --- Varians"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:633
 msgid "6 --- Minimum"
@@ -2162,30 +2202,30 @@ msgstr "6 --- Minimum"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:634
 msgid "7 --- Maximum"
-msgstr "7 --- Maximalt"
+msgstr "7 --- Maximum"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:635
 msgid "8 --- Minority (least common value)"
-msgstr "8 --- Minoritet (minsta gemensamma värde)"
+msgstr "8 --- Minoritet (det minst vanliga värdet)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:636
 msgid "9 --- Majority (most common value)"
-msgstr "9 --- Majoritet (vanligaste värdet)"
+msgstr "9 --- Majoritet (det vanligaste värdet)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:637
 msgid "10 --- Range (max - min)"
-msgstr "10 --- Område (max - min)"
+msgstr "10 --- Variationsbredd (max - min)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:638
 msgid "11 --- Variety (unique value count)"
-msgstr "11 --- Variety (antal unika värden)"
+msgstr "11 --- Antal unika värden"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:644
 msgid ""
 "Calculate statistics also for all cells stacks, ignoring NoData occurrence."
 msgstr ""
-"Beräkna statistik även för alla cellstaplar, utan hänsyn till NoData-"
-"frekvensen."
+"Beräkna statistik även för alla cellstaplar och bortse från förekomsten av "
+"NoData."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:646
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2157
@@ -2200,9 +2240,7 @@ msgstr "``REF_LAYER``"
 msgid ""
 "The reference layer to create the output layer from (extent, CRS, pixel "
 "dimensions)"
-msgstr ""
-"Referenslagret att skapa utdatalagret från (utsträckning, CRS, "
-"pixeldimensioner)"
+msgstr "Referenslager för utdatalagrets utbredning, CRS och pixelmått"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:68
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:676
@@ -2229,11 +2267,11 @@ msgstr "[crs]"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4061
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4121
 msgid "**Output raster**"
-msgstr "**Utgångsraster**"
+msgstr "**Utdataraster**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:739
 msgid "**Algorithm ID**: ``native:cellstatistics``"
-msgstr "**Algoritm-ID**: ``native:cellstatistik``"
+msgstr "**Algoritm-ID**: ``native:cellstatistics``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:749
 msgid "Equal to frequency"
@@ -2246,10 +2284,9 @@ msgid ""
 "output raster extent and resolution are defined by the input raster layer "
 "and is always of ``Int32`` type."
 msgstr ""
-"Utvärderar cell för cell frekvensen (antalet gånger) som värdena i en "
-"inmatningsstapel med raster är lika med värdet i ett värdelager. "
-"Utgångsrastrets utsträckning och upplösning definieras av "
-"ingångsrasterlagret och är alltid av typen ``Int32``."
+"Beräknar för varje cell hur många gånger värdena i stapeln med indataraster "
+"är lika med värdet i värderastret. Indatarastret anger utdatarastrets "
+"utbredning och upplösning. Datatypen är alltid ``Int32``."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:756
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1846
@@ -2260,9 +2297,9 @@ msgid ""
 "use other bands in the analysis. The output NoData value can be set "
 "manually."
 msgstr ""
-"Om flerbandsraster används i datarasterstacken kommer algoritmen alltid att "
-"utföra analysen på det första bandet i rastren - använd GDAL för att använda"
-" andra band i analysen. NoData-värdet för utdata kan ställas in manuellt."
+"Om stapeln innehåller flerbandsraster utför algoritmen alltid analysen på "
+"det första bandet. Använd GDAL för att analysera andra band. Du kan ange "
+"NoData-värdet för utdata manuellt."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:764
 msgid ""
@@ -2270,9 +2307,9 @@ msgid ""
 " that the corresponding cells in the list of rasters are the same as the "
 "value raster. ``NoData`` cells (grey) are taken into account."
 msgstr ""
-"För varje cell i utdatarastret representerar värdet det antal gånger som "
-"motsvarande celler i listan med raster är desamma som värderastret. "
-"``NoData``-celler (grå) tas med i beräkningen."
+"Varje cell i utdatarastret anger hur många motsvarande celler i rasterlistan"
+" som har samma värde som cellen i värderastret. Celler med ``NoData`` (grå) "
+"tas med i beräkningen."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:768
 msgid ":ref:`qgisgreaterthanfrequency`, :ref:`qgislessthanfrequency`"
@@ -2281,12 +2318,12 @@ msgstr ":ref:`qgisgreaterthanfrequency`, :ref:`qgislessthanfrequency`"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:19
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:788
 msgid "**Input value raster**"
-msgstr "**Inmatningsvärde raster**"
+msgstr "**Indataraster med värden**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:22
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:791
 msgid "The input value layer serves as reference layer for the sample layers"
-msgstr "Ingångsvärdeslagret fungerar som referenslager för provlagren"
+msgstr "Indatarastret med värden fungerar som referenslager för provlagren"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:24
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:793
@@ -2344,7 +2381,7 @@ msgstr "Välj det band du vill använda som prov"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:798
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1917
 msgid "**Input raster layers**"
-msgstr "**Rasterlager för inmatning**"
+msgstr "**Indatarasterlager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:19
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:30
@@ -2371,13 +2408,14 @@ msgid ""
 "If unchecked, any NoData cells in the value raster or the data layer stack "
 "will result in a NoData cell in the output raster"
 msgstr ""
-"Om det inte är markerat kommer alla NoData-celler i värderastret eller "
-"datalagerstapeln att resultera i en NoData-cell i utdatarastret"
+"Om alternativet inte är markerat blir utdatacellen NoData om någon "
+"motsvarande cell i värderastret eller stapeln med indataraster har värdet "
+"NoData."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:115
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:884
 msgid "**Count of cells with equal value occurrences**"
-msgstr "**Antal celler med förekomster av lika värde**"
+msgstr "**Antal celler med samma värde**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:116
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:885
@@ -2410,7 +2448,7 @@ msgstr "**Algoritm-id**: ``native:equaltofrequency``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:924
 msgid "Fuzzify raster (gaussian membership)"
-msgstr "Fuzzifiera raster (gaussiskt medlemskap)"
+msgstr "Fuzzyfiera raster (gaussisk medlemsfunktion)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:926
 msgid ""
@@ -2421,17 +2459,23 @@ msgid ""
 "membership. The gaussian membership function is defined as "
 "|gaussian_formula|, where *f1* is the spread and *f2* the midpoint."
 msgstr ""
-"Omvandlar ett inmatningsraster till ett fuzzifierat raster genom att "
-"tilldela ett medlemsvärde till varje pixel med hjälp av en gaussisk "
-"medlemsfunktion. Medlemskapsvärdena sträcker sig från 0 till 1. I det "
-"fuzzifierade rastret innebär ett värde på 0 inget medlemskap i den "
-"definierade fuzzy-uppsättningen, medan ett värde på 1 innebär fullt "
-"medlemskap. Den gaussiska medlemskapsfunktionen definieras som "
-"|gaussian_formula|, där *f1* är spridningen och *f2* mittpunkten."
+"Omvandlar ett indataraster till ett fuzzyfierat raster genom att tilldela "
+"varje pixel en medlemsgrad med en gaussisk medlemsfunktion. Medlemsgraden "
+"ligger mellan 0 och 1. I det fuzzyfierade rastret betyder 0 att pixeln inte "
+"tillhör den definierade fuzzy-mängden och 1 att den tillhör mängden helt och"
+" hållet. Den gaussiska medlemsfunktionen definieras som |gaussian_formula|, "
+"där *f1* är spridningen och *f2* mittpunkten."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4475
 msgid "gaussian_formula"
 msgstr "gaussian_formula"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:937
+msgid ""
+"Fuzzify raster (gaussian membership) example (midpoint=300, spread=0.00001)."
+msgstr ""
+"Exempel på fuzzyfiering av raster med gaussisk medlemsfunktion (mittpunkt = "
+"300, spridning = 0,00001)."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:939
 msgid ""
@@ -2455,7 +2499,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1726
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3895
 msgid "**Input Raster**"
-msgstr "**Input Raster**"
+msgstr "**Indataraster**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:963
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1113
@@ -2468,7 +2512,7 @@ msgstr "**Input Raster**"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2957
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3084
 msgid "Input raster layer"
-msgstr "Inmatat rasterlager"
+msgstr "Rasterlager för indata"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:964
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1114
@@ -2504,7 +2548,7 @@ msgstr "``BAND``"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1579
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1735
 msgid "If the raster is multiband, choose the band that you want to fuzzify."
-msgstr "Om rastret är multibandigt väljer du det band som du vill fuzzifiera."
+msgstr "Om rastret har flera band väljer du det band som ska fuzzyfieras."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:971
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1121
@@ -2529,7 +2573,7 @@ msgstr "Mittpunkt för den gaussiska funktionen"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1434
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1742
 msgid "**Function spread**"
-msgstr "**Funktionsfördelning**"
+msgstr "**Funktionens spridning**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:978
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1128
@@ -2560,7 +2604,7 @@ msgstr "Spridning av den gaussiska funktionen"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1748
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1801
 msgid "**Fuzzified raster**"
-msgstr "**Fuzzifierat raster**"
+msgstr "**Raster med medlemsgrader**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1064
 msgid "**Algorithm ID**: ``native:fuzzifyrastergaussianmembership``"
@@ -2568,7 +2612,7 @@ msgstr "**Algoritm-ID**: ``native:fuzzifyrastergaussianmembership``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1074
 msgid "Fuzzify raster (large membership)"
-msgstr "Fuzzifiera raster (stort medlemskap)"
+msgstr "Fuzzyfiera raster (medlemsfunktion för höga värden)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1076
 msgid ""
@@ -2579,17 +2623,22 @@ msgid ""
 "membership. The large membership function is defined as "
 "|fuzzy_large_formula|, where *f1* is the spread and *f2* the midpoint."
 msgstr ""
-"Omvandlar ett inmatningsraster till ett fuzzifierat raster genom att "
-"tilldela ett medlemsvärde till varje pixel med hjälp av en stor "
-"medlemsfunktion. Medlemskapsvärdena sträcker sig från 0 till 1. I det "
-"fuzzifierade rastret innebär ett värde på 0 inget medlemskap i den "
-"definierade fuzzy-uppsättningen, medan ett värde på 1 innebär fullt "
-"medlemskap. Den stora medlemsfunktionen definieras som "
+"Omvandlar ett indataraster till ett fuzzyfierat raster genom att tilldela "
+"varje pixel en medlemsgrad med en medlemsfunktion för höga värden. "
+"Medlemsgraden ligger mellan 0 och 1. I det fuzzyfierade rastret betyder 0 "
+"att pixeln inte tillhör den definierade fuzzy-mängden och 1 att den tillhör "
+"mängden helt och hållet. Medlemsfunktionen definieras som "
 "|fuzzy_large_formula|, där *f1* är spridningen och *f2* mittpunkten."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4477
 msgid "fuzzy_large_formula"
 msgstr "fuzzy_large_formula"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1087
+msgid "Fuzzify raster (large membership) example (midpoint=300, spread=10)."
+msgstr ""
+"Exempel på fuzzyfiering av raster med medlemsfunktion för höga värden "
+"(mittpunkt = 300, spridning = 10)."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1089
 msgid ""
@@ -2613,7 +2662,7 @@ msgstr "Standard: 50,0"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1126
 msgid "Midpoint of the large function"
-msgstr "Mittpunkt för den stora funktionen"
+msgstr "Mittpunkt för funktionen för höga värden"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1131
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1746
@@ -2622,15 +2671,15 @@ msgstr "Standard: 5,0"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1132
 msgid "Spread of the large function"
-msgstr "Utbredning av den stora funktionen"
+msgstr "Spridning för funktionen för höga värden"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1215
 msgid "**Algorithm ID**: ``native:fuzzifyrasterlargemembership``"
-msgstr "**Algoritm-ID**: ```native:fuzzifyrasterlargemembership``"
+msgstr "**Algoritm-ID**: ``native:fuzzifyrasterlargemembership``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1225
 msgid "Fuzzify raster (linear membership)"
-msgstr "Fuzzifiera raster (linjärt medlemskap)"
+msgstr "Fuzzyfiera raster (linjär medlemsfunktion)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1227
 msgid ""
@@ -2645,21 +2694,26 @@ msgid ""
 "membership whereas pixel values greater than the high bound are given 1 "
 "membership."
 msgstr ""
-"Omvandlar ett inmatningsraster till ett fuzzifierat raster genom att "
-"tilldela ett medlemsvärde till varje pixel med hjälp av en linjär "
-"medlemsfunktion. Medlemskapsvärdena sträcker sig från 0 till 1. I det "
-"fuzzifierade rastret innebär ett värde på 0 inget medlemskap i den "
-"definierade fuzzy-uppsättningen, medan ett värde på 1 innebär fullt "
-"medlemskap. Den linjära funktionen definieras som |fuzzy_linear_formula|, "
-"där *a* är den låga gränsen och *b* den höga gränsen. Den här ekvationen "
-"tilldelar medlemsvärden med hjälp av en linjär transformation för "
-"pixelvärden mellan de låga och höga gränserna. Pixelvärden som är mindre än "
-"den låga gränsen får 0 medlemskap medan pixelvärden som är större än den "
-"höga gränsen får 1 medlemskap."
+"Omvandlar ett indataraster till ett fuzzyfierat raster genom att tilldela "
+"varje pixel en medlemsgrad med en linjär medlemsfunktion. Medlemsgraden "
+"ligger mellan 0 och 1. I det fuzzyfierade rastret betyder 0 att pixeln inte "
+"tillhör den definierade fuzzy-mängden och 1 att den tillhör mängden helt och"
+" hållet. Den linjära funktionen definieras som |fuzzy_linear_formula|, där "
+"*a* är den nedre gränsen och *b* den övre. Ekvationen tilldelar "
+"medlemsgrader genom en linjär transformation av pixelvärden mellan "
+"gränserna. Värden under den nedre gränsen får medlemsgraden 0 och värden "
+"över den övre får medlemsgraden 1."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4479
 msgid "fuzzy_linear_formula"
 msgstr "fuzzy_linear_formula"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1243
+msgid ""
+"Fuzzify raster (linear membership) example (low bound=100, high bound=590)."
+msgstr ""
+"Exempel på fuzzyfiering av raster med linjär medlemsfunktion (nedre gräns = "
+"100, övre gräns = 590)."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1245
 msgid ""
@@ -2678,7 +2732,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1277
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1581
 msgid "**Low fuzzy membership bound**"
-msgstr "**Låg gräns för fuzzy-medlemskap**"
+msgstr "**Nedre gräns för medlemsfunktionen**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1278
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1582
@@ -2693,13 +2747,13 @@ msgstr "Standard: 0,0"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1282
 msgid "Low bound of the linear function"
-msgstr "Låg gräns för den linjära funktionen"
+msgstr "Nedre gräns för den linjära funktionen"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1283
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1587
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1593
 msgid "**High fuzzy membership bound**"
-msgstr "**Hög gräns för fuzzy-medlemskap**"
+msgstr "**Övre gräns för medlemsfunktionen**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1284
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1588
@@ -2713,15 +2767,15 @@ msgstr "Standard: 1,0"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1288
 msgid "High bound of the linear function"
-msgstr "Hög gräns för den linjära funktionen"
+msgstr "Övre gräns för den linjära funktionen"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1370
 msgid "**Algorithm ID**: ``native:fuzzifyrasterlinearmembership``"
-msgstr "**Algoritm-ID**: ```native:fuzzifyrasterlinearmembership``"
+msgstr "**Algoritm-ID**: ``native:fuzzifyrasterlinearmembership``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1380
 msgid "Fuzzify raster (near membership)"
-msgstr "Fuzzifiera raster (nära medlemskap)"
+msgstr "Fuzzyfiera raster (medlemsfunktion för närhet)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1382
 msgid ""
@@ -2732,17 +2786,23 @@ msgid ""
 "membership. The near membership function is defined as |near_formula|, where"
 " *f1* is the spread and *f2* the midpoint."
 msgstr ""
-"Omvandlar ett inmatningsraster till ett fuzzifierat raster genom att "
-"tilldela ett medlemsvärde till varje pixel med hjälp av en Near-"
-"medlemsfunktion. Medlemskapsvärdena sträcker sig från 0 till 1. I det "
-"fuzzifierade rastret innebär ett värde på 0 inget medlemskap i den "
-"definierade fuzzy-uppsättningen, medan ett värde på 1 innebär fullt "
-"medlemskap. Near-medlemsfunktionen definieras som |near_formula|, där *f1* "
-"är spridningen och *f2* mittpunkten."
+"Omvandlar ett indataraster till ett fuzzyfierat raster genom att tilldela "
+"varje pixel en medlemsgrad med en medlemsfunktion för närhet. Medlemsgraden "
+"ligger mellan 0 och 1. I det fuzzyfierade rastret betyder 0 att pixeln inte "
+"tillhör den definierade fuzzy-mängden och 1 att den tillhör mängden helt och"
+" hållet. Funktionen definieras som |near_formula|, där *f1* är spridningen "
+"och *f2* mittpunkten."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4481
 msgid "near_formula"
 msgstr "near_formula"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1393
+msgid ""
+"Fuzzify raster (near membership) example (midpoint=300, spread=0.00001)."
+msgstr ""
+"Exempel på fuzzyfiering av raster med medlemsfunktion för närhet (mittpunkt "
+"= 300, spridning = 0,00001)."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1396
 msgid ""
@@ -2760,19 +2820,19 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1433
 msgid "Midpoint of the near function"
-msgstr "Mittpunkt för den nära funktionen"
+msgstr "Mittpunkt för funktionen för närhet"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1439
 msgid "Spread of the near function"
-msgstr "Spridning av den närmaste funktionen"
+msgstr "Spridning för funktionen för närhet"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1521
 msgid "**Algorithm ID**: ``native:fuzzifyrasternearmembership``"
-msgstr "**Algoritm-ID**: ```native:fuzzifyrasternearmembership``"
+msgstr "**Algoritm-ID**: ``native:fuzzifyrasternearmembership``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1531
 msgid "Fuzzify raster (power membership)"
-msgstr "Fuzzifiera raster (kraftmedlemskap)"
+msgstr "Fuzzyfiera raster (potensfunktion för medlemskap)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1533
 msgid ""
@@ -2787,21 +2847,27 @@ msgid ""
 "are given 0 membership whereas pixel values greater than the high bound are "
 "given 1 membership."
 msgstr ""
-"Omvandlar ett inmatningsraster till ett fuzzifierat raster genom att "
-"tilldela ett medlemsvärde till varje pixel med hjälp av en Power-"
-"medlemsfunktion. Medlemskapsvärdena sträcker sig från 0 till 1. I det "
-"fuzzifierade rastret innebär ett värde på 0 inget medlemskap i den "
-"definierade fuzzy-uppsättningen, medan ett värde på 1 innebär fullt "
-"medlemskap. Power-funktionen definieras som |power_formula|, där *a* är den "
-"låga gränsen, *b* är den höga gränsen och *f1* är exponenten. Den här "
-"ekvationen tilldelar medlemsvärden med hjälp av power-transformationen för "
-"pixelvärden mellan den låga och den höga gränsen. Pixelvärden som är mindre "
-"än den låga gränsen får 0 medlemskap medan pixelvärden som är större än den "
-"höga gränsen får 1 medlemskap."
+"Omvandlar ett indataraster till ett fuzzyfierat raster genom att tilldela "
+"varje pixel en medlemsgrad med en potensfunktion. Medlemsgraden ligger "
+"mellan 0 och 1. I det fuzzyfierade rastret betyder 0 att pixeln inte tillhör"
+" den definierade fuzzy-mängden och 1 att den tillhör mängden helt och "
+"hållet. Potensfunktionen definieras som |power_formula|, där *a* är den "
+"nedre gränsen, *b* den övre och *f1* exponenten. Funktionen tilldelar "
+"medlemsgrader genom en potenstransformation för pixelvärden mellan "
+"gränserna. Värden under den nedre gränsen får medlemsgraden 0 och värden "
+"över den övre får medlemsgraden 1."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4483
 msgid "power_formula"
 msgstr "power_formula"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1549
+msgid ""
+"Fuzzify raster (power membership) example (low bound=100, high bound=590, "
+"membership exponent=2)."
+msgstr ""
+"Exempel på luddifiering av raster med potensbaserad medlemsfunktion (undre "
+"gräns=100, övre gräns=590, medlemsexponent=2)."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1551
 msgid ""
@@ -2819,11 +2885,11 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1586
 msgid "Low bound of the power function"
-msgstr "Låg gräns för effektfunktionen"
+msgstr "Nedre gräns för potensfunktionen"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1592
 msgid "High bound of the power function"
-msgstr "Hög gräns för effektfunktionen"
+msgstr "Övre gräns för potensfunktionen"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1594
 msgid "``FUZZYEXPONENT``"
@@ -2839,11 +2905,11 @@ msgstr "Exponent för potensfunktionen"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1680
 msgid "**Algorithm ID**: ``native:fuzzifyrasterpowermembership``"
-msgstr "**Algoritm-ID**: ```native:fuzzifyrasterpowermembership``"
+msgstr "**Algoritm-ID**: ``native:fuzzifyrasterpowermembership``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1690
 msgid "Fuzzify raster (small membership)"
-msgstr "Fuzzifiera raster (litet antal medlemmar)"
+msgstr "Fuzzyfiera raster (medlemsfunktion för låga värden)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1692
 msgid ""
@@ -2854,17 +2920,22 @@ msgid ""
 "membership. The small membership function is defined as |small_formula|, "
 "where *f1* is the spread and *f2* the midpoint."
 msgstr ""
-"Omvandlar ett inmatningsraster till ett fuzzifierat raster genom att "
-"tilldela ett medlemsvärde till varje pixel med hjälp av en Small-"
-"medlemsfunktion. Medlemskapsvärdena sträcker sig från 0 till 1. I det "
-"fuzzifierade rastret innebär ett värde på 0 inget medlemskap i den "
-"definierade fuzzy-uppsättningen, medan ett värde på 1 innebär fullt "
-"medlemskap. Den lilla medlemskapsfunktionen definieras som |small_formula|, "
-"där *f1* är spridningen och *f2* mittpunkten."
+"Omvandlar ett indataraster till ett fuzzyfierat raster genom att tilldela "
+"varje pixel en medlemsgrad med en medlemsfunktion för låga värden. "
+"Medlemsgraden ligger mellan 0 och 1. I det fuzzyfierade rastret betyder 0 "
+"att pixeln inte tillhör den definierade fuzzy-mängden och 1 att den tillhör "
+"mängden helt och hållet. Funktionen definieras som |small_formula|, där *f1*"
+" är spridningen och *f2* mittpunkten."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4485
 msgid "small_formula"
 msgstr "small_formula"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1703
+msgid "Fuzzify raster (small membership) example (midpoint=300, spread=10)."
+msgstr ""
+"Exempel på luddifiering av raster med medlemsfunktionen liten "
+"(mittpunkt=300, spridning=10)."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1705
 msgid ""
@@ -2882,19 +2953,19 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1741
 msgid "Midpoint of the small function"
-msgstr "Mittpunkt för den lilla funktionen"
+msgstr "Mittpunkt för funktionen för låga värden"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1747
 msgid "Spread of the small function"
-msgstr "Utbredning av den lilla funktionen"
+msgstr "Spridning för funktionen för låga värden"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1829
 msgid "**Algorithm ID**: ``native:fuzzifyrastersmallmembership``"
-msgstr "**Algoritm-ID**: ```native:fuzzifyrastersmallmembership``"
+msgstr "**Algoritm-ID**: ``native:fuzzifyrastersmallmembership``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1839
 msgid "Greater than frequency"
-msgstr "Större än frekvensen"
+msgstr "Frekvens för större värden"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1841
 msgid ""
@@ -2903,10 +2974,9 @@ msgid ""
 "output raster extent and resolution is defined by the input raster layer and"
 " is always of ``Int32`` type."
 msgstr ""
-"Utvärderar cell för cell frekvensen (antalet gånger) som värdena i en "
-"inmatningsstapel av raster är lika med värdet i ett värderaster. "
-"Utgångsrastrets utsträckning och upplösning definieras av "
-"ingångsrasterlagret och är alltid av typen ``Int32``."
+"Beräknar för varje cell hur många gånger värdena i stapeln med indataraster "
+"är lika med värdet i värderastret. Indatarastret anger utdatarastrets "
+"utbredning och upplösning. Datatypen är alltid ``Int32``."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1854
 msgid ""
@@ -2914,9 +2984,9 @@ msgid ""
 " that the corresponding cells in the list of rasters are greater than the "
 "value raster. ``NoData`` cells (grey) are taken into account."
 msgstr ""
-"För varje cell i utdatarastret representerar värdet det antal gånger som "
-"motsvarande celler i listan över raster är större än värdet raster. "
-"``NoData``-celler (grå) tas med i beräkningen."
+"Varje cell i utdatarastret anger hur många motsvarande celler i rasterlistan"
+" som har ett värde större än cellens värde i värderastret. Celler med "
+"``NoData`` (grå) tas med i beräkningen."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1858
 msgid ":ref:`qgisequaltofrequency`, :ref:`qgislessthanfrequency`"
@@ -2928,7 +2998,7 @@ msgstr "**Algoritm-id**: ``native:greaterthanfrequency``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1879
 msgid "Highest position in raster stack"
-msgstr "Högsta positionen i rasterstacken"
+msgstr "Position för högsta värdet i rasterstapeln"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1881
 msgid ""
@@ -2938,11 +3008,10 @@ msgid ""
 "relevant for the algorithm. If multiple rasters feature the highest value, "
 "the first raster will be used for the position value."
 msgstr ""
-"Utvärderar cell för cell positionen för det raster som har det högsta värdet"
-" i en stapel med raster. Positionsräkningarna börjar med 1 och sträcker sig "
-"till det totala antalet inmatningsraster. Ordningen på de ingående rastrerna"
-" är relevant för algoritmen. Om flera raster har det högsta värdet kommer "
-"det första rastret att användas för positionsvärdet."
+"För varje cell beräknas positionen för det raster som har högst värde i "
+"stapeln. Positionerna räknas från 1 till antalet indataraster. Rasterlagrens"
+" ordning spelar roll. Om flera raster har samma högsta värde används det "
+"första rastrets position."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1887
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2081
@@ -2955,13 +3024,12 @@ msgid ""
 "The output rasters extent and resolution is defined by a reference raster "
 "layer and is always of ``Int32`` type."
 msgstr ""
-"Om flerbandsraster används i datarasterstacken kommer algoritmen alltid att "
-"utföra analysen på det första bandet i rastren - använd GDAL för att använda"
-" andra band i analysen. Alla NoData-celler i rasterlagerstacken kommer att "
-"resultera i en NoData-cell i utdatarastret om inte parametern \"ignore "
-"NoData\" är markerad. NoData-värdet för utdata kan ställas in manuellt. "
-"Utdatarasterns utsträckning och upplösning definieras av ett "
-"referensrasterlager och är alltid av typen ``Int32``."
+"Om stapeln innehåller flerbandsraster utför algoritmen alltid analysen på "
+"det första bandet. Använd GDAL för att analysera andra band. Om alternativet"
+" ”ignore NoData” inte är markerat blir utdatacellen NoData när någon "
+"motsvarande indatacell har värdet NoData. Du kan ange NoData-värdet för "
+"utdata manuellt. Ett referensraster anger utdatarastrets utbredning och "
+"upplösning. Datatypen är alltid ``Int32``."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1898
 msgid ":ref:`qgislowestpositioninrasterstack`"
@@ -2978,8 +3046,8 @@ msgid ""
 "If unchecked, any NoData cells in the data layer stack will result in a "
 "NoData cell in the output raster"
 msgstr ""
-"Om det inte är markerat kommer alla NoData-celler i datalagerstapeln att "
-"resultera i en NoData-cell i utdatarastern"
+"Om alternativet inte är markerat blir utdatacellen NoData om någon "
+"motsvarande cell i stapeln med indataraster har värdet NoData."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:39
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:1938
@@ -2989,8 +3057,7 @@ msgid ""
 "Specification of the output raster containing the result. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Specifikation av utdatarastret som innehåller resultatet. :ref:`En av "
-"<output_parameter_widget>`:"
+"Ange utdatarastret med resultatet. :ref:`One of <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2023
 msgid "**Algorithm ID**: ``native:highestpositioninrasterstack``"
@@ -2998,7 +3065,7 @@ msgstr "**Algoritm-id**: ``native:highestpositioninrasterstack``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2033
 msgid "Less than frequency"
-msgstr "Mindre än frekvensen"
+msgstr "Frekvens för mindre värden"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2035
 msgid ""
@@ -3007,10 +3074,9 @@ msgid ""
 " output raster extent and resolution is defined by the input raster layer "
 "and is always of ``Int32`` type."
 msgstr ""
-"Utvärderar cell för cell frekvensen (antalet gånger) som värdena i en "
-"inmatningsstapel av raster är mindre än värdet i ett värderaster. "
-"Utgångsrastrets utsträckning och upplösning definieras av "
-"ingångsrasterlagret och är alltid av typen ``Int32``."
+"Beräknar för varje cell hur många gånger värdena i stapeln med indataraster "
+"är mindre än värdet i värderastret. Indatarastret anger utdatarastrets "
+"utbredning och upplösning. Datatypen är alltid ``Int32``."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2048
 msgid ""
@@ -3018,9 +3084,9 @@ msgid ""
 " that the corresponding cells in the list of rasters are less than the value"
 " raster. ``NoData`` cells (grey) are taken into account."
 msgstr ""
-"För varje cell i utdatarastret representerar värdet det antal gånger som "
-"motsvarande celler i listan med raster är mindre än värdet raster. "
-"``NoData``-celler (grå) tas med i beräkningen."
+"Varje cell i utdatarastret anger hur många motsvarande celler i rasterlistan"
+" som har ett värde mindre än cellens värde i värderastret. Celler med "
+"``NoData`` (grå) tas med i beräkningen."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2052
 msgid ":ref:`qgisequaltofrequency`, :ref:`qgisgreaterthanfrequency`"
@@ -3032,7 +3098,7 @@ msgstr "**Algoritm-id**: ``native:lessthanfrequency``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2073
 msgid "Lowest position in raster stack"
-msgstr "Lägsta positionen i rasterstapeln"
+msgstr "Position för lägsta värdet i rasterstapeln"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2075
 msgid ""
@@ -3042,11 +3108,10 @@ msgid ""
 "for the algorithm. If multiple rasters feature the lowest value, the first "
 "raster will be used for the position value."
 msgstr ""
-"Utvärderar cell för cell positionen för det raster som har det lägsta värdet"
-" i en stapel med raster. Positionsräkningarna börjar med 1 och sträcker sig "
-"till det totala antalet inmatningsraster. Ordningen på de ingående rastrerna"
-" är relevant för algoritmen. Om flera raster har det lägsta värdet kommer "
-"det första rastret att användas för positionsvärdet."
+"För varje cell beräknas positionen för det raster som har lägst värde i "
+"stapeln. Positionerna räknas från 1 till antalet indataraster. Rasterlagrens"
+" ordning spelar roll. Om flera raster har samma lägsta värde används det "
+"första rastrets position."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2092
 msgid ":ref:`qgishighestpositioninrasterstack`"
@@ -3058,7 +3123,7 @@ msgstr "**Algoritm-id**: ``native:lowestpositioninrasterstack``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2113
 msgid "Raster boolean AND"
-msgstr "Raster boolean AND"
+msgstr "Booleskt OCH för raster"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2114
 msgid ""
@@ -3067,10 +3132,10 @@ msgid ""
 "``1`` in the output raster. If any of the input rasters have ``0`` values "
 "for the pixel it will be set to ``0`` in the output raster."
 msgstr ""
-"Beräknar det booleska ``AND`` för en uppsättning inmatningsraster. Om alla "
-"indataraster har ett värde som inte är noll för en pixel, kommer den pixeln "
-"att sättas till ``1`` i utdatarastret. Om något av indatarastren har värden "
-"på ``0`` för pixeln kommer den att sättas till ``0`` i utdatarastret."
+"Beräknar booleskt ``AND`` för en uppsättning indataraster. Om alla "
+"indataraster har ett värde skilt från noll för en pixel får pixeln värdet "
+"``1`` i utdatarastret. Om något indataraster har värdet ``0`` för pixeln får"
+" den värdet ``0``."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2120
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2297
@@ -3079,9 +3144,9 @@ msgid ""
 " reference when creating the output raster. The output raster will have the "
 "same extent, CRS, and pixel dimensions as this layer."
 msgstr ""
-"Parametern referenslager anger ett befintligt rasterlager som ska användas "
-"som referens när utdatarastern skapas. Utdatarastern kommer att ha samma "
-"utsträckning, CRS och pixeldimensioner som detta lager."
+"Parametern referenslager anger vilket befintligt rasterlager som ska vara "
+"referens när utdatarastret skapas. Utdatarastret får samma utbredning, CRS "
+"och pixelmått som referenslagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2125
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2302
@@ -3091,10 +3156,13 @@ msgid ""
 "false` option is checked, then NoData inputs will be treated the same as a "
 "``0`` input value."
 msgstr ""
-"Som standard kommer en NoData-pixel i NÅGOT av inmatningslagren att "
-"resultera i en NoData-pixel i utdatarastret. Om alternativet "
-":guilabel:`Behandla NoData-värden som falska` är markerat, behandlas NoData-"
-"ingångar på samma sätt som ett ingångsvärde på ``0``."
+"Som standard blir utdatapixeln NoData om någon motsvarande indatabildpunkt "
+"har värdet NoData. Om du markerar :guilabel:`Treat NoData values as false` "
+"behandlas dessa värden som ``0``."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2133
+msgid "Raster boolean AND example."
+msgstr "Exempel på boolesk OCH för raster."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2135
 msgid ":ref:`qgisrasterbooleanor`"
@@ -3135,7 +3203,7 @@ msgstr "``NO_DATA``"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3654
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3806
 msgid "**Output data type**"
-msgstr "**Typ av utdata**"
+msgstr "**Datatyp för utdata**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2199
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2376
@@ -3154,70 +3222,70 @@ msgstr "Standard: 5"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2203
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2380
 msgid "Output raster data type. Options:"
-msgstr "Typ av rasterdata som matas ut. Alternativ:"
+msgstr "Utdatarastrets datatyp. Alternativ:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:7
 msgid "0 --- Byte        (Eight bit unsigned integer (quint8))"
-msgstr "0 --- Byte (Åtta bitars osignerat heltal (quint8))"
+msgstr "0 --- Byte (8-bitars heltal utan tecken (quint8))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid "1 --- Int16       (Sixteen bit signed integer (qint16))"
-msgstr "1 --- Int16 (Sexton bitars signerat heltal (qint16))"
+msgstr "1 --- Int16 (16-bitars heltal med tecken (qint16))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "2 --- UInt16      (Sixteen bit unsigned integer (quint16))"
-msgstr "2 --- UInt16 (Sexton bitars osignerat heltal (quint16))"
+msgstr "2 --- UInt16 (16-bitars heltal utan tecken (quint16))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:10
 msgid "3 --- Int32       (Thirty two bit signed integer (qint32))"
-msgstr "3 --- Int32 (Trettio tvåbitars signerade heltal (qint32))"
+msgstr "3 --- Int32 (32-bitars heltal med tecken (qint32))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:11
 msgid "4 --- UInt32      (Thirty two bit unsigned integer (quint32))"
-msgstr "4 --- UInt32 (Trettio tvåbitars osignerat heltal (quint32))"
+msgstr "4 --- UInt32 (32-bitars heltal utan tecken (quint32))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:12
 msgid "5 --- Float32     (Thirty two bit floating point (float))"
-msgstr "5 --- Float32 (trettio tvåbitars flyttal (float))"
+msgstr "5 --- Float32 (32-bitars flyttal (float))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:13
 msgid "6 --- Float64     (Sixty four bit floating point (double))"
-msgstr "6 --- Float64 (Sextiofyra bitars flyttal (dubbel))"
+msgstr "6 --- Float64 (64-bitars flyttal (double))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:14
 msgid "7 --- CInt16      (Complex Int16)"
-msgstr "7 --- CInt16 (Komplex Int16)"
+msgstr "7 --- CInt16 (komplext Int16)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:15
 msgid "8 --- CInt32      (Complex Int32)"
-msgstr "8 --- CInt32 (Komplex Int32)"
+msgstr "8 --- CInt32 (komplext Int32)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:16
 msgid "9 --- CFloat32    (Complex Float32)"
-msgstr "9 --- CFloat32 (komplex float32)"
+msgstr "9 --- CFloat32 (komplext Float32)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:17
 msgid "10 --- CFloat64   (Complex Float64)"
-msgstr "10 --- CFloat64 (komplex float64)"
+msgstr "10 --- CFloat64 (komplext Float64)"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:18
 msgid "11 --- Int8       (Eight bit signed integer (qint8))"
-msgstr "11 --- Int8 (Åtta bitars signerat heltal (qint8))"
+msgstr "11 --- Int8 (8-bitars heltal med tecken (qint8))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:20
 msgid ""
 "Available options depend on the GDAL version built with QGIS (see "
 ":menuselection:`Help --> About` menu)"
 msgstr ""
-"Tillgängliga alternativ beror på vilken GDAL-version som byggts med QGIS (se"
-" :menuselection:`Hjälp --> Om`-menyn)"
+"Vilka alternativ som finns beror på den GDAL-version som QGIS byggts med (se"
+" menyn :menuselection:`Help --> About`)."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2259
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2436
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3011
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3168
 msgid "**NoData pixel count**"
-msgstr "**NoData pixelantal**"
+msgstr "**Antal NoData-pixlar**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2260
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2437
@@ -3234,7 +3302,7 @@ msgstr "Antalet NoData-pixlar i det utgående rasterlagret"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2263
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2440
 msgid "**True pixel count**"
-msgstr "**Antal verkliga pixlar**"
+msgstr "**Antal sanna pixlar**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2264
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2441
@@ -3244,12 +3312,12 @@ msgstr "``TRUE_PIXEL_COUNT``"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2266
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2443
 msgid "The count of True pixels (value = 1) in the output raster layer"
-msgstr "Antalet True-pixlar (värde = 1) i det utgående rasterlagret"
+msgstr "Antalet sanna pixlar (värde = 1) i utdatarastret"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2267
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2444
 msgid "**False pixel count**"
-msgstr "**Felaktigt pixelantal**"
+msgstr "**Antal falska pixlar**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2268
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2445
@@ -3259,7 +3327,7 @@ msgstr "``FALSE_PIXEL_COUNT``"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2270
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2447
 msgid "The count of False pixels (value = 0) in the output raster layer"
-msgstr "Antalet falska pixlar (värde = 0) i det utgående rasterlagret"
+msgstr "Antalet falska pixlar (värde = 0) i utdatarastret"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2280
 msgid "**Algorithm ID**: ``native:rasterbooleanand``"
@@ -3267,7 +3335,23 @@ msgstr "**Algoritm-ID**: ``native:rasterbooleanand``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2290
 msgid "Raster boolean OR"
-msgstr "Raster boolean OR"
+msgstr "Booleskt ELLER för raster"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2291
+msgid ""
+"Calculates the boolean OR for a set of input rasters. If any of the input "
+"rasters have a non-zero value for a pixel, that pixel will be set to 1 in "
+"the output raster. If all the input rasters have 0 values for the pixel it "
+"will be set to 0 in the output raster."
+msgstr ""
+"Beräknar boolesk ELLER för en uppsättning indataraster. Om någon av dem har "
+"ett värde som inte är noll för en pixel sätts pixeln till 1 i utdatarastret."
+" Om alla indataraster har värdet 0 för pixeln sätts den till 0 i "
+"utdatarastret."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2310
+msgid "Raster boolean OR example."
+msgstr "Exempel på boolesk ELLER för raster."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2312
 msgid ":ref:`qgisrasterbooleanand`"
@@ -3292,9 +3376,9 @@ msgid ""
 "expression. The expression can contain numerical values, operators and "
 "references to any of the layers in the current project."
 msgstr ""
-"Det resulterande lagret får sina värden beräknade enligt ett uttryck. "
-"Uttrycket kan innehålla numeriska värden, operatorer och referenser till "
-"något av lagren i det aktuella projektet."
+"Det resulterande lagrets värden beräknas enligt ett uttryck. Uttrycket kan "
+"innehålla tal, operatorer och referenser till valfritt lager i det aktuella "
+"projektet."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2484
 msgid ""
@@ -3325,20 +3409,20 @@ msgid ""
 ":ref:`Raster-based expression <raster_expression>` that will be used to "
 "calculate the output raster layer."
 msgstr ""
-":ref:`Rasterbaserat uttryck <raster_expression>` som kommer att användas för"
-" att beräkna det utgående rasterlagret."
+":ref:`Raster-based expression <raster_expression>` som används för att "
+"beräkna utdatarasterlagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2509
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2646
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3362
 msgid "**Output extent**"
-msgstr "**Utmatning omfattning**"
+msgstr "**Utdatas utbredning**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2513
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2650
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3366
 msgid "[extent]"
-msgstr "[omfattning]"
+msgstr "[utbredning]"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2514
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2651
@@ -3348,9 +3432,8 @@ msgid ""
 "specified, the minimum extent that covers all the selected reference layers "
 "will be used."
 msgstr ""
-"Ange den spatiala omfattningen för det utgående rasterlagret. Om "
-"omfattningen inte anges kommer den minsta omfattning som täcker alla valda "
-"referenslager att användas."
+"Ange utdatarasterlagrets geografiska utbredning. Om du inte anger den "
+"används den minsta utbredning som täcker alla valda referenslager."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Available methods are:"
@@ -3360,15 +3443,15 @@ msgstr "Tillgängliga metoder är:"
 msgid ""
 "Calculate from layer…: uses extent of a layer loaded in the current project"
 msgstr ""
-"Beräkna från lager...: använder omfattningen av ett lager som laddats i det "
-"aktuella projektet"
+"Beräkna från lager…: använder utbredningen för ett lager som har lästs in i "
+"det aktuella projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid ""
 "Calculate from layout map…: uses extent of a :ref:`layout map item "
 "<layout_map_item>` in the active project"
 msgstr ""
-"Beräkna från layoutkarta...: använder omfattningen av ett "
+"Beräkna från layoutkarta…: använder utbredningen för ett "
 ":ref:`layoutkartobjekt <layout_map_item>` i det aktiva projektet"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
@@ -3376,20 +3459,20 @@ msgid ""
 "Calculate from bookmark…: uses extent of a saved :ref:`bookmark "
 "<sec_bookmarks>`"
 msgstr ""
-"Beräkna från bokmärke...: använder omfattningen av ett sparat :ref:`bokmärke"
-" <sec_bookmarks>`"
+"Beräkna från bokmärke…: använder utbredningen för ett sparat :ref:`bokmärke "
+"<sec_bookmarks>`"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
 msgid "Use map canvas extent"
-msgstr "Använd kartans omfattning"
+msgstr "Använd kartbildens utbredning"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:10
 msgid ""
 "Draw on canvas: click and drag a rectangle delimiting the area to take into "
 "account"
 msgstr ""
-"Rita på duken: klicka och dra en rektangel som avgränsar det område som ska "
-"tas med i beräkningen"
+"Rita i kartbilden: klicka och dra en rektangel som avgränsar området som ska"
+" beaktas"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:11
 msgid "Enter the coordinates as ``xmin, xmax, ymin, ymax``"
@@ -3398,7 +3481,7 @@ msgstr "Ange koordinaterna som ``xmin, xmax, ymin, ymax``"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2522
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2659
 msgid "**Output cell size (leave empty to set automatically)**"
-msgstr "**Cellstorlek för utmatning (lämna tomt för automatisk inställning)**"
+msgstr "**Utdatas cellstorlek (lämna tomt för automatisk inställning)**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2525
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2662
@@ -3413,15 +3496,15 @@ msgid ""
 " minimum cell size of the selected reference layer(s) will be used. The cell"
 " size will be the same for the X and Y axes."
 msgstr ""
-"Cellstorlek för det utgående rasterlagret. Om cellstorleken inte anges "
-"kommer den minsta cellstorleken för det/de valda referenslagren att "
-"användas. Cellstorleken kommer att vara densamma för X- och Y-axlarna."
+"Cellstorlek för rasterlagret för utdata. Om cellstorleken inte anges används"
+" den minsta cellstorleken bland de valda referenslagren. Cellstorleken är "
+"densamma längs X- och Y-axlarna."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2531
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2668
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3384
 msgid "**Output CRS**"
-msgstr "**Utmatning CRS**"
+msgstr "**Koordinatreferenssystem för utdata**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2534
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2671
@@ -3436,8 +3519,9 @@ msgid ""
 "CRS of the output raster layer. If the output CRS is not specified, the CRS "
 "of the first reference layer will be used."
 msgstr ""
-"CRS för det utgående rasterlagret. Om CRS för utdata inte anges kommer CRS "
-"för det första referenslagret att användas."
+"Koordinatreferenssystem för rasterlagret för utdata. Om inget "
+"koordinatreferenssystem anges för utdata används det för det första "
+"referenslagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2539
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2590
@@ -3445,9 +3529,13 @@ msgstr ""
 msgid "**Calculated**"
 msgstr "**Beräknad**"
 
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2565
+msgid "``CREATION_OPTIONS``"
+msgstr "``CREATION_OPTIONS``"
+
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2593
 msgid "Output raster file with the calculated values."
-msgstr "Utmatning av rasterfil med de beräknade värdena."
+msgstr "Rasterfil med de beräknade värdena."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2598
 msgid "**Algorithm ID**: ``native:rastercalc``"
@@ -3457,13 +3545,17 @@ msgstr "**Algoritm-id**: ``native:rastercalc``"
 msgid "Raster calculator (virtual)"
 msgstr "Rasterkalkylator (virtuell)"
 
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2609
+msgid "``Added in 3.34``"
+msgstr "``Tillagt i 3.34``"
+
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2611
 msgid ""
 "Performs algebraic operations using raster layers and generates in-memory "
 "result."
 msgstr ""
-"Utför algebraiska operationer med hjälp av rasterlager och genererar "
-"resultat i minnet."
+"Utför algebraiska operationer med rasterlager och skapar ett resultat i "
+"minnet."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2617
 msgid ""
@@ -3476,14 +3568,13 @@ msgid ""
 "persistent in file using the layer :menuselection:`Export --> Save as...` "
 "contextual menu."
 msgstr ""
-"Ett virtuellt rasterlager är ett rasterlager som definieras av dess URI och "
-"vars pixlar beräknas i realtid. Det är inte en ny fil på disken; det "
-"virtuella lagret är fortfarande kopplat till de raster som används i "
-"beräkningen, vilket innebär att radering eller flyttning av dessa raster "
-"skulle förstöra det. Ett :guilabel:`Layernamn` kan anges, annars används "
-"beräkningsuttrycket som sådant. Om det virtuella lagret tas bort från "
-"projektet raderas det, och det kan göras beständigt i filen med hjälp av "
-"lagrets :menuselection:`Export --> Save as...` kontextuella meny."
+"Ett virtuellt rasterlager definieras av sin URI och dess pixlar beräknas vid"
+" behov. Det är ingen ny fil på disken. Det virtuella lagret är fortfarande "
+"kopplat till de raster som används i beräkningen. Om dessa raster tas bort "
+"eller flyttas slutar lagret därför att fungera. Ett :guilabel:`Layer name` "
+"kan anges, annars används beräkningsuttrycket som namn. När det virtuella "
+"lagret tas bort från projektet raderas det. Det kan sparas som en fil via "
+"lagrets snabbmeny :menuselection:`Export --> Save as...`."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2624
 msgid ""
@@ -3493,7 +3584,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2676
 msgid "**Output layer name**"
-msgstr "**Namn på utmatningslager**"
+msgstr "**Lagernamn för utdata**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2679
 msgid "``LAYER_NAME``"
@@ -3504,12 +3595,12 @@ msgid ""
 "The name to assign to the generated layer. If not set, the text of the "
 "calculation expression is used."
 msgstr ""
-"Det namn som ska tilldelas det genererade lagret. Om det inte anges används "
-"texten i beräkningsuttrycket."
+"Namnet på lagret som skapas. Om inget namn anges används texten i "
+"beräkningsuttrycket."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2699
 msgid "Output virtual raster layer with the calculated values."
-msgstr "Utmatning av virtuellt rasterlager med de beräknade värdena."
+msgstr "Virtuellt rasterlager med de beräknade värdena."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2704
 msgid "**Algorithm ID**: ``native:virtualrastercalc``"
@@ -3525,9 +3616,9 @@ msgid ""
 "size in pixels and dimensions of pixels (in map units), number of bands, and"
 " NoData value."
 msgstr ""
-"Returnerar grundläggande egenskaper för det angivna rasterlagret, inklusive "
-"utsträckning, storlek i pixlar och pixeldimensioner (i kartenheter), antal "
-"band och NoData-värde."
+"Returnerar grundläggande egenskaper för det angivna rasterlagret, däribland "
+"utbredning, storlek i pixlar, pixelmått (i kartenheter), antal band och "
+"NoData-värde."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2720
 msgid ""
@@ -3536,10 +3627,9 @@ msgid ""
 "to allow to pass an existing raster's pixel sizes over to a GDAL raster "
 "algorithm."
 msgstr ""
-"Denna algoritm är avsedd att användas som ett sätt att extrahera dessa "
-"användbara egenskaper för att använda som ingångsvärden till andra "
-"algoritmer i en modell - t.ex. för att göra det möjligt att överföra ett "
-"befintligt rasters pixelstorlekar till en GDAL-rasteralgoritm."
+"Algoritmen används för att hämta dessa egenskaper och använda dem som "
+"indatavärden för andra algoritmer i en modell. Till exempel kan ett "
+"befintligt rasters pixelstorlekar överföras till en GDAL-rasteralgoritm."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2736
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2847
@@ -3548,7 +3638,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3315
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4397
 msgid "**Input layer**"
-msgstr "**Inmatningslager**"
+msgstr "**Indatalager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2740
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2851
@@ -3573,8 +3663,8 @@ msgid ""
 "Whether to also return properties of a specific band. If a band is "
 "specified, the noData value for the selected band is also returned."
 msgstr ""
-"Om egenskaper för ett specifikt band också ska returneras. Om ett band anges"
-" returneras även noData-värdet för det valda bandet."
+"Om egenskaper för ett visst band också ska returneras. Om ett band anges "
+"returneras även dess NoData-värde."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2762
 msgid "**Number of bands in raster**"
@@ -3590,11 +3680,11 @@ msgstr "Antalet band i rastret"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2773
 msgid "The raster layer extent in the CRS"
-msgstr "Rasterlagrets utsträckning i CRS"
+msgstr "Rasterlagrets utbredning i koordinatreferenssystemet"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2774
 msgid "**Band has a NoData value set**"
-msgstr "**Bandet har en NoData-värdeuppsättning**"
+msgstr "**Bandet har ett NoData-värde**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2775
 msgid "``HAS_NODATA_VALUE``"
@@ -3602,15 +3692,13 @@ msgstr "``HAS_NODATA_VALUE``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2776
 msgid "[Boolean]"
-msgstr "[Boolean]"
+msgstr "[Booleskt värde]"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2777
 msgid ""
 "Indicates whether the raster layer has a value set for NoData pixels in the "
 "selected band"
-msgstr ""
-"Anger om rasterlagret har ett värde inställt för NoData-pixlar i det valda "
-"bandet"
+msgstr "Anger om ett värde för NoData-pixlar har angetts för det valda bandet"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2782
 msgid "The number of columns in the raster layer"
@@ -3618,7 +3706,7 @@ msgstr "Antalet kolumner i rasterlagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2783
 msgid "**Band NoData value**"
-msgstr "**Band NoData-värde**"
+msgstr "**Bandets NoData-värde**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2784
 msgid "``NODATA_VALUE``"
@@ -3626,7 +3714,7 @@ msgstr "``NODATA_VALUE``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2786
 msgid "The value (if set) of the NoData pixels in the selected band"
-msgstr "Värdet (om det är inställt) för NoData-pixlarna i det valda bandet"
+msgstr "Värdet för NoData-pixlar i det valda bandet, om det har angetts"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2787
 msgid "**Pixel size (height) in map units**"
@@ -3638,7 +3726,7 @@ msgstr "``PIXEL_HEIGHT``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2790
 msgid "Vertical size in map units of the pixel"
-msgstr "Vertikal storlek i kartenheter för pixeln"
+msgstr "Pixelns höjd i kartenheter"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2791
 msgid "**Pixel size (width) in map units**"
@@ -3650,7 +3738,7 @@ msgstr "``PIXEL_WIDTH``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2794
 msgid "Horizontal size in map units of the pixel"
-msgstr "Pixelns horisontella storlek i kartenheter"
+msgstr "Pixelns bredd i kartenheter"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2798
 msgid "The number of rows in the raster layer"
@@ -3702,9 +3790,9 @@ msgid ""
 "layer. The output is loaded in the :menuselection:`Processing --> Results "
 "viewer` menu."
 msgstr ""
-"Beräknar grundläggande statistik från värdena i ett givet band i "
-"rasterlagret. Utdata laddas i menyn :menuselection:`Processing --> Results "
-"viewer`."
+"Beräknar grundläggande statistik från värdena i ett angivet band i "
+"rasterlagret. Resultatet visas i menyn :menuselection:`Processing --> "
+"Results viewer`."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2855
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2962
@@ -3712,14 +3800,15 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4247
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4409
 msgid "Default: The first band of the input layer"
-msgstr "Standard: Det första bandet i inmatningslagret"
+msgstr "Standard: Det första bandet i indatalagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2856
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2963
 msgid ""
 "If the raster is multiband, choose the band you want to get statistics for."
 msgstr ""
-"Om rastret är flerbandigt väljer du det band som du vill få statistik för."
+"Om rastret har flera band väljer du det band som du vill beräkna statistik "
+"för."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2858
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2893
@@ -3752,7 +3841,7 @@ msgstr "Specifikation av utdatafilen:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Skip Output"
-msgstr "Hoppa över utmatning"
+msgstr "Hoppa över utdata"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2881
 msgid "**Maximum value**"
@@ -3784,23 +3873,23 @@ msgstr "Utdatafilen innehåller följande information:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2898
 msgid "Analyzed file: path of the raster layer"
-msgstr "Analyserad fil: sökväg för rasterlagret"
+msgstr "Analyserad fil: rasterlagrets sökväg"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2899
 msgid "Minimum value: minimum value of the raster"
-msgstr "Minimivärde: rastrets minimivärde"
+msgstr "Minimivärde: rastrets minsta värde"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2900
 msgid "Maximum value: maximum value of the raster"
-msgstr "Maximalt värde: rastrets maximala värde"
+msgstr "Maximivärde: rastrets största värde"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2901
 msgid "Range: difference between the maximum and minimum values"
-msgstr "Intervall: skillnaden mellan max- och minvärdena"
+msgstr "Värdeintervall: skillnaden mellan det största och det minsta värdet"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2902
 msgid "Sum: total sum of the values"
-msgstr "Summa: total summa av värdena"
+msgstr "Summa: summan av värdena"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2903
 msgid "Mean value: mean of the values"
@@ -3815,12 +3904,12 @@ msgid ""
 "Sum of the squares: sum of the squared differences of each observation from "
 "the overall mean"
 msgstr ""
-"Kvadratsumma: summan av de kvadratiska skillnaderna för varje observation "
-"från det totala medelvärdet"
+"Kvadratsumma: summan av varje observations kvadrerade avvikelse från det "
+"gemensamma medelvärdet"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2908
 msgid "**Range**"
-msgstr "**Omfång**"
+msgstr "**Värdeintervall**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2909
 msgid "``RANGE``"
@@ -3863,17 +3952,18 @@ msgid ""
 "Returns the count and area of each unique value in a given raster layer. The"
 " calculation of the area is done in the area unit of the layer's CRS."
 msgstr ""
-"Returnerar antal och area för varje unikt värde i ett givet rasterlager. "
-"Beräkningen av arean görs i areaenheten för lagrets CRS."
+"Returnerar antalet celler och arean för varje unikt värde i ett angivet "
+"rasterlager. Arean beräknas i areaenheten för lagrets "
+"koordinatreferenssystem."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2965
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3019
 msgid "**Unique values report**"
-msgstr "**Rapport om unika värden**"
+msgstr "**Rapport över unika värden**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2967
 msgid "[file]"
-msgstr "&Arkiv"
+msgstr "[fil]"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2976
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3031
@@ -3906,7 +3996,7 @@ msgstr "Standard: ``[Skip output]``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:2981
 msgid "Specification of the table for unique values:"
-msgstr "Specifikation av tabellen för unika värden:"
+msgstr "Specifikation för tabellen med unika värden:"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 #: ../../docs/user_manual/processing_algs/algs_include.rst:4
@@ -3916,7 +4006,7 @@ msgstr "Skapa ett tillfälligt lager (``TEMPORARY_OUTPUT``)"
 #: ../../docs/user_manual/processing_algs/algs_include.rst:5
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 msgid "Save to Geopackage…"
-msgstr "Spara till Geopackage…"
+msgstr "Spara till GeoPackage…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:6
 #: ../../docs/user_manual/processing_algs/algs_include.rst:7
@@ -3935,7 +4025,7 @@ msgstr "Antalet NoData-pixlar i det utgående rasterlagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3022
 msgid "The output HTML file contains the following information:"
-msgstr "HTML-filen som skickas ut innehåller följande information:"
+msgstr "HTML-utdatafilen innehåller följande information:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3024
 msgid "Analyzed file: the path of the raster layer"
@@ -3943,7 +4033,7 @@ msgstr "Analyserad fil: sökvägen till rasterlagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3025
 msgid "Extent: xmin, ymin, xmax, ymax coordinates of the extent"
-msgstr "Utbredning: xmin, ymin, xmax, ymax koordinater för utbredningen"
+msgstr "Utbredning: utbredningens koordinater xmin, ymin, xmax och ymax"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3026
 msgid "Projection: projection of the layer"
@@ -3951,19 +4041,19 @@ msgstr "Projektion: projektion av lagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3027
 msgid "Width in pixels: number of columns and pixel width size"
-msgstr "Bredd i pixlar: antal kolumner och storlek på pixelbredd"
+msgstr "Bredd i pixlar: antal kolumner och pixelbredd"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3028
 msgid "Height in pixels: number of rows and pixel width size"
-msgstr "Höjd i pixlar: antal rader och pixelbreddstorlek"
+msgstr "Höjd i pixlar: antal rader och pixelbredd"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3029
 msgid "Total pixel count: count of all the pixels"
-msgstr "Totalt antal pixlar: antal av alla pixlar"
+msgstr "Totalt antal pixlar"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3030
 msgid "NoData pixel count: count of pixels with NoData value"
-msgstr "NoData pixel count: antal pixlar med NoData-värde"
+msgstr "Antal NoData-pixlar: antal pixlar med NoData-värde"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3034
 msgid "A table with three columns:"
@@ -3983,25 +4073,25 @@ msgid ""
 "column name depends on the area unit of the layer's CRS and the calculation "
 "is done in that unit."
 msgstr ""
-"*m2* eller *deg2* eller *ft2* eller ... : total yta av pixlar med detta "
-"värde. Kolumnnamnet beror på areaenheten i lagrets CRS och beräkningen görs "
-"i den enheten."
+"*m2* eller *deg2* eller *ft2* eller ... : total area för pixlar med detta "
+"värde. Kolumnnamnet beror på areaenheten i lagrets koordinatreferenssystem "
+"och beräkningen görs i den enheten."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3050
 msgid "**Algorithm ID**: ``native:rasterlayeruniquevaluesreport``"
-msgstr "**Algoritm-ID**: ```native:rasterlayeruniquevaluesreport``"
+msgstr "**Algoritm-ID**: ``native:rasterlayeruniquevaluesreport``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3060
 msgid "Raster layer zonal statistics"
-msgstr "Zonal statistik för rasterlager"
+msgstr "Zonstatistik för rasterlager"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3061
 msgid ""
 "Calculates statistics for a raster layer's values, categorized by zones "
 "defined in another raster layer."
 msgstr ""
-"Beräknar statistik för ett rasterlagers värden, kategoriserade efter zoner "
-"som definierats i ett annat rasterlager."
+"Beräknar statistik för ett rasterlagers värden, uppdelad efter zoner som "
+"definieras i ett annat rasterlager."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3064
 msgid ":ref:`qgiszonalstatisticsfb`"
@@ -4011,19 +4101,19 @@ msgstr ":ref:`qgiszonalstatisticsfb`"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4157
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4325
 msgid "**Input Layer**"
-msgstr "**Inmatningslager**"
+msgstr "**Indatalager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3090
 msgid ""
 "If the raster is multiband choose the band for which you want to calculate "
 "the statistics."
 msgstr ""
-"Om rastret är flerbandigt väljer du det band som du vill beräkna statistiken"
-" för."
+"Om rastret har flera band väljer du det band som du vill beräkna statistik "
+"för."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3092
 msgid "**Zones layer**"
-msgstr "**Zoner lager**"
+msgstr "**Zonlager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3093
 msgid "``ZONES``"
@@ -4034,12 +4124,12 @@ msgid ""
 "Raster layer defining zones. Zones are given by contiguous pixels having the"
 " same pixel value."
 msgstr ""
-"Rasterlager som definierar zoner. Zonerna består av sammanhängande pixlar "
-"som har samma pixelvärde."
+"Rasterlager som definierar zonerna. Varje zon består av sammanhängande "
+"pixlar med samma pixelvärde."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3098
 msgid "**Zones band number**"
-msgstr "**Zoner bandnummer**"
+msgstr "**Zonbandets nummer**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3099
 msgid "``ZONES_BAND``"
@@ -4047,7 +4137,7 @@ msgstr "``ZONES_BAND``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3103
 msgid "If the raster is multiband, choose the band that defines the zones"
-msgstr "Om rastret är flerbandigt väljer du det band som definierar zonerna"
+msgstr "Om rastret har flera band väljer du det band som definierar zonerna"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3109
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3247
@@ -4062,47 +4152,47 @@ msgstr "Standard: ``[Create temporary layer]``"
 msgid ""
 "Specification of the output report. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Specifikation av utdatarapporten. :ref:`En av <output_parameter_widget>`:"
+"Specifikation för utdatarapporten. :ref:`One of <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3135
 msgid ""
 "Raster layer used to calculate the centroids that will be used as reference "
 "when determining the zones in the output layer. One of:"
 msgstr ""
-"Rasterlager som används för att beräkna de centroider som kommer att "
-"användas som referens när zonerna i utdatalagret bestäms. Ett av följande:"
+"Rasterlager som används för att beräkna de centroider som fungerar som "
+"referens när zonerna i utdatalagret bestäms. Ett av följande:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3139
 msgid ""
 "0 --- Input layer: zones are determined by sampling the zone raster layer "
 "value at the centroid of each pixel from the source raster layer"
 msgstr ""
-"0 --- Inmatningslager: zonerna bestäms genom provtagning av "
-"zonrasterskiktets värde i centroiden för varje pixel från källrasterskiktet"
+"0 --- Indatalager: zonerna bestäms genom att värdet i zonrastret samplas vid"
+" centroiden för varje pixel i källrastret"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3141
 msgid ""
 "1 --- Zones layer: the input raster layer will be sampled at the centroid of"
 " each pixel from the zones raster layer"
 msgstr ""
-"1 --- Zonlager: det ingående rasterlagret kommer att samplas vid centroiden "
-"för varje pixel från zonrasterlagret"
+"1 --- Zonlager: indatarastret samplas vid centroiden för varje pixel i "
+"zonrastret"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3175
 msgid "The output layer contains the following information **for each zone**:"
-msgstr "Utmatningslagret innehåller följande information **för varje zon**:"
+msgstr "Utdatalagret innehåller följande information **för varje zon**:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3178
 msgid "Area: the area in square raster units in the zone;"
-msgstr "Area (yta): ytan i kvadratiska rasterenheter i zonen;"
+msgstr "Area: zonens area i kvadratiska rasterenheter;"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3179
 msgid "Sum: the total sum of the pixel values in the zone;"
-msgstr "Sum: den totala summan av pixelvärdena i zonen;"
+msgstr "Summa: summan av pixelvärdena i zonen;"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3180
 msgid "Count: the number of pixels in the zone;"
-msgstr "Count: antalet pixlar i zonen;"
+msgstr "Antal: antalet pixlar i zonen;"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3181
 msgid "Min: the minimum pixel value in the zone;"
@@ -4110,15 +4200,70 @@ msgstr "Min: det lägsta pixelvärdet i zonen;"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3182
 msgid "Max: the maximum pixel value in the zone;"
-msgstr "Max: det maximala pixelvärdet i zonen;"
+msgstr "Max: det högsta pixelvärdet i zonen;"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3183
 msgid "Mean: the mean of the pixel values in the zone;"
-msgstr "Mean: medelvärdet av pixelvärdena i zonen;"
+msgstr "Medel: medelvärdet av pixelvärdena i zonen;"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3196
 msgid "**Algorithm ID**: ``native:rasterlayerzonalstats``"
 msgstr "**Algoritm-ID**: ``native:rasterlayerzonalstats``"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3206
+msgid "Raster minimum/maximum"
+msgstr "Minimi- och maximivärden för raster"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3207
+msgid ""
+"Extracts the minimum and maximum pixel values from a specified band of a "
+"raster layer. If multiple pixels share the same minimum or maximum value, "
+"only one of them will be included in the output."
+msgstr ""
+"Hämtar de minsta och största pixelvärdena från ett angivet band i ett "
+"rasterlager. Om flera pixlar har samma minimi- eller maximivärde tas bara en"
+" av dem med i utdata."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3226
+msgid ""
+"Raster layer from which to extract the minimum and maximum pixel values."
+msgstr "Rasterlager som minsta och största pixelvärden ska hämtas från."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3232
+msgid ""
+"The band of the raster to analyze. If the raster is multiband, specify the "
+"band number (starting from 1)."
+msgstr ""
+"Rasterbandet som ska analyseras. Om rastret har flera band anger du "
+"bandnumret (från 1)."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3233
+msgid "**Extract extrema**"
+msgstr "**Extrahera extremvärden**"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3234
+msgid "``EXTRACT``"
+msgstr "``EXTRACT``"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3237
+msgid "Default: 0 (Minimum and Maximum)"
+msgstr "Standardvärde: 0 (minimum och maximum)"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3238
+msgid "Choose which extrema to extract:"
+msgstr "Välj vilka extremvärden som ska extraheras:"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3240
+msgid "0: Minimum and Maximum"
+msgstr "0: Minimum och maximum"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3241
+msgid "1: Minimum only"
+msgstr "1: Endast minimum"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3242
+msgid "2: Maximum only"
+msgstr "2: Endast maximum"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3245
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3268
@@ -4135,7 +4280,148 @@ msgstr "[vektor: punkt]"
 msgid ""
 "Specification of the output layer. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Specifikation av utdatalagret. :ref:`En av <output_parameter_widget>`:"
+"Specifikation för utdatalagret. :ref:`One of <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3269
+msgid ""
+"Vector layer with point features at the locations of the minimum and/or "
+"maximum pixel values."
+msgstr ""
+"Vektorlager med punktobjekt vid de minsta och/eller största pixelvärdenas "
+"positioner."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3274
+msgid "**Algorithm ID**: ``native:rasterminmax``"
+msgstr "**Algoritm-ID**: ``native:rasterminmax``"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3284
+msgid "Raster rank"
+msgstr "Rasterrang"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3285
+msgid "``Added in 3.44``"
+msgstr "``Tillagt i 3.44``"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3287
+msgid ""
+"Performs a cell-by-cell analysis in which output values match the rank of a "
+"sorted list of overlapping cell values from input layers. The output raster "
+"will be multi-band if multiple ranks are provided. If multiband rasters are "
+"used in the data raster stack, the algorithm will always perform the "
+"analysis on the first band of the rasters."
+msgstr ""
+"Utför en cellvis analys där utdatavärdena motsvarar angivna rangpositioner i"
+" en sorterad lista över överlappande cellvärden från indatalagren. "
+"Utdatarastret får flera band om flera rangpositioner anges. Om "
+"datarasterstacken innehåller flerskiktsraster utför algoritmen alltid "
+"analysen på rasterlagrens första band."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3296
+msgid ""
+"Raster rank result for rank 1 (minimum value). NoData cells in any input "
+"raster result in a NoData output cell."
+msgstr ""
+"Resultatets rastervärden för rang 1 (minimivärdet). NoData-celler i något "
+"indataraster ger en NoData-cell i utdata."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3298
+msgid ""
+":ref:`qgiscellstackpercentrankfromvalue`, :ref:`qgiscellstackpercentile`, "
+":ref:`qgiscellstackpercentrankfromrasterlayer`, :ref:`qgiscellstatistics`, "
+":ref:`qgisrastercalc`"
+msgstr ""
+":ref:`qgiscellstackpercentrankfromvalue`, :ref:`qgiscellstackpercentile`, "
+":ref:`qgiscellstackpercentrankfromrasterlayer`, :ref:`qgiscellstatistics`, "
+":ref:`qgisrastercalc`"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3318
+msgid "Input raster layer(s) to calculate the rank from."
+msgstr "Indatarasterlager som rangordningen ska beräknas från."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3319
+msgid "**Rank**"
+msgstr "**Rang**"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3320
+msgid "``RANKS``"
+msgstr "``RANKS``"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3321
+msgid "[numeric: integer] [list]"
+msgstr "[numeriskt: heltal] [lista]"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3323
+msgid "Default: [1]"
+msgstr "Standard: [1]"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3324
+msgid ""
+"List of ranks to calculate for each pixel in the sorted list of cells values"
+" from the input rasters. Cells whose values match the given rank(s) are kept"
+" in the output layer. The ranks are 1-based, meaning that the first rank is "
+"1. Negative values are also supported."
+msgstr ""
+"Lista över rangpositioner som ska beräknas för varje pixel i den sorterade "
+"listan över cellvärden från indatarastren. Celler vars värden motsvarar "
+"angivna rangpositioner behålls i utdatalagret. Rangordningen börjar vid 1, "
+"vilket betyder att den första positionen är 1. Negativa värden stöds också."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3329
+msgid "**NoData value handling**"
+msgstr "**Hantering av NoData-värden**"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3330
+msgid "``NODATA_HANDLING``"
+msgstr "``NODATA_HANDLING``"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3334
+msgid "Choose how to handle NoData values in the input raster:"
+msgstr "Välj hur NoData-värden i indatarastret ska hanteras:"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3336
+msgid ""
+"0 --- Exclude NoData from values lists: will not include NoData values in "
+"the list of pixel values when calculating ranks."
+msgstr ""
+"0 --- Uteslut NoData från värdelistorna: NoData-värden ingår inte i listan "
+"med pixelvärden när rangpositionerna beräknas."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3337
+msgid ""
+"1 --- Presence of NoData in a values list results in NoData output cells: "
+"the output raster will have NoData values in the corresponding locations."
+msgstr ""
+"1 --- Förekomst av NoData i en värdelista ger NoData-celler i utdata: "
+"utdatarastret får NoData-värden på motsvarande platser."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3338
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3405
+msgid "**Ranked**"
+msgstr "**Rangordnade**"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3343
+msgid ""
+"Specification of the output raster containing the rank values. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Specifikation av utdatarastret som innehåller rangvärdena. :ref:`Ett av "
+"alternativen <output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3375
+msgid "**Output cell size**"
+msgstr "**Utmatningscellstorlek**"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3378
+msgid "``CELL_SIZE``"
+msgstr "``CELL_SIZE``"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3408
+msgid "Output raster layer containing the result."
+msgstr "Utdatarasterlager som innehåller resultatet."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3413
+msgid "**Algorithm ID**: ``native:rasterrank``"
+msgstr "**Algoritm-ID**: ``native:rasterrank``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3423
 msgid "Raster surface volume"
@@ -4151,16 +4437,16 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3439
 msgid "**INPUT layer**"
-msgstr "**INPUT-lager**"
+msgstr "**Indatalager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3442
 msgid "Input raster, representing a surface"
-msgstr "Ingångsraster som representerar en yta"
+msgstr "Indataraster som representerar en yta"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3448
 msgid ""
 "If the raster is multiband, choose the band that shall define the surface."
-msgstr "Om rastret är flerbandigt väljer du det band som ska definiera ytan."
+msgstr "Om rastret har flera band väljer du det band som ska definiera ytan."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3450
 msgid "**Base level**"
@@ -4175,32 +4461,32 @@ msgid ""
 "Define a base or reference value. This base is used in the volume "
 "calculation according to the ``Method`` parameter (see below)."
 msgstr ""
-"Definiera en bas eller ett referensvärde. Denna bas används vid "
-"volymberäkningen enligt parametern ``Metod`` (se nedan)."
+"Ange en basnivå eller ett referensvärde. Basnivån används vid "
+"volymberäkningen enligt parametern ``Method`` (se nedan)."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3463
 msgid ""
 "Define the method for the volume calculation given by the difference between"
 " the raster pixel value and the ``Base level``. Options:"
 msgstr ""
-"Definiera metoden för volymberäkningen som ges av skillnaden mellan "
-"rasterpixelvärdet och ``Base level``. Alternativ för:"
+"Ange metod för att beräkna volymen utifrån skillnaden mellan rasterpixelns "
+"värde och ``Base level``. Alternativ:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3468
 msgid ""
 "0 --- Count Only Above Base Level: only pixels above the base level will add"
 " to the volume."
 msgstr ""
-"0 --- Räkna endast över basnivån: endast pixlar över basnivån kommer att "
-"läggas till volymen."
+"0 --- Räkna endast över basnivån: endast pixlar över basnivån bidrar till "
+"volymen."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3470
 msgid ""
 "1 --- Count Only Below Base Level: only pixels below the base level will add"
 " to the volume."
 msgstr ""
-"1 --- Räkna endast under basnivån: endast pixlar under basnivån kommer att "
-"läggas till volymen."
+"1 --- Räkna endast under basnivån: endast pixlar under basnivån bidrar till "
+"volymen."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3472
 msgid ""
@@ -4208,8 +4494,8 @@ msgid ""
 "add to the volume, pixels below the base level will subtract from the "
 "volume."
 msgstr ""
-"2 --- Subtrahera volymer under basnivån: pixlar över basnivån läggs till "
-"volymen, pixlar under basnivån subtraheras från volymen."
+"2 --- Dra av volymer under basnivån: pixlar över basnivån läggs till volymen"
+" och pixlar under basnivån dras av."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3475
 msgid ""
@@ -4218,8 +4504,8 @@ msgid ""
 "absolute values of the difference between the pixel value and the base "
 "level."
 msgstr ""
-"3 --- Lägg till volymer under basnivån: Lägg till volymen oavsett om pixeln "
-"ligger över eller under basnivån. Detta motsvarar summan av de absoluta "
+"3 --- Lägg till volymer under basnivån: volymen läggs till oavsett om pixeln"
+" ligger över eller under basnivån. Detta motsvarar summan av de absoluta "
 "värdena av skillnaden mellan pixelvärdet och basnivån."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3479
@@ -4232,7 +4518,7 @@ msgid ""
 "Specification of the output HTML report. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Specifikation av HTML-utdatarapporten. :ref:`En av "
+"Specifikation för HTML-rapporten med utdata. :ref:`One of "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3490
@@ -4244,7 +4530,7 @@ msgstr "**Tabell över ytvolym**"
 msgid ""
 "Specification of the output table. :ref:`One of <output_parameter_widget>`:"
 msgstr ""
-"Specifikation av utmatningstabellen. :ref:`En av <output_parameter_widget>`:"
+"Specifikation för utdatatabellen. :ref:`One of <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3513
 msgid "**Volume**"
@@ -4260,7 +4546,7 @@ msgstr "Den beräknade volymen"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3517
 msgid "**Area**"
-msgstr "**Område**"
+msgstr "**Area**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3518
 msgid "``AREA``"
@@ -4268,11 +4554,11 @@ msgstr "``AREA``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3520
 msgid "The area in square map units"
-msgstr "Området i kvadratiska kartenheter"
+msgstr "Arean i kvadratiska kartenheter"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3521
 msgid "**Pixel_count**"
-msgstr "**Pixel_antal**"
+msgstr "**Antal pixlar**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3522
 msgid "``PIXEL_COUNT``"
@@ -4285,34 +4571,39 @@ msgstr "Det totala antalet pixlar som har analyserats"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3528
 msgid ""
 "The output report (containing volume, area and pixel count) in HTML format"
-msgstr "Utdatarapport (med volym, yta och pixelantal) i HTML-format"
+msgstr "Utdatarapport (med volym, area och antal pixlar) i HTML-format"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3533
 msgid "The output table (containing volume, area and pixel count)"
-msgstr "Utmatningstabellen (som innehåller volym, yta och pixelantal)"
+msgstr "Utdatatabellen (som innehåller volym, area och antal pixlar)"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3539
 msgid "**Algorithm ID**: ``native:rastersurfacevolume``"
-msgstr "**Algoritm-ID**: ``native:rastersurfacevolym``"
+msgstr "**Algoritm-ID**: ``native:rastersurfacevolume``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3549
 msgid "Reclassify by layer"
-msgstr "Omklassificering per lager"
+msgstr "Omklassificera efter lager"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3551
 msgid ""
 "Reclassifies a raster band by assigning new class values based on the ranges"
 " specified in a vector table."
 msgstr ""
-"Omklassificerar ett rasterband genom att tilldela nya klassvärden baserat på"
-" de intervall som anges i en vektortabell."
+"Omklassificerar ett rasterband genom att tilldela nya klassvärden utifrån de"
+" intervall som anges i en vektortabell."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3558
+msgid "Reclassified raster by layer (range boundaries: min <= value < max)."
+msgstr ""
+"Omklassificerat raster efter lager (intervallgränser: min <= värde < max)."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3575
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3738
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4239
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4401
 msgid "**Raster layer**"
-msgstr "Ett rasterlager"
+msgstr "**Rasterlager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3576
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3739
@@ -4324,7 +4615,7 @@ msgstr "``INPUT_RASTER``"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3578
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3741
 msgid "Raster layer to reclassify"
-msgstr "Rasterlager att omklassificera"
+msgstr "Rasterlager som ska omklassificeras"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3580
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3743
@@ -4336,11 +4627,11 @@ msgstr "``RASTER_BAND``"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3584
 msgid "If the raster is multiband, choose the band you want to reclassify."
 msgstr ""
-"Om rastret är flerbandigt väljer du det band som du vill omklassificera."
+"Om rastret har flera band väljer du det band som du vill omklassificera."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3586
 msgid "**Layer containing class breaks**"
-msgstr "**Lager som innehåller klassresor**"
+msgstr "**Lager med klassgränser**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3587
 msgid "``INPUT_TABLE``"
@@ -4348,7 +4639,7 @@ msgstr "``INPUT_TABLE``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3588
 msgid "[vector: any]"
-msgstr "[vektor: vilken som helst]"
+msgstr "[vektor: valfri]"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3589
 msgid "Vector layer containing the values to use for classification."
@@ -4357,7 +4648,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3590
 msgid "**Minimum class value field**"
-msgstr "**Minsta fält för klassvärde**"
+msgstr "**Fält med klassens minimivärde**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3591
 msgid "``MIN_FIELD``"
@@ -4379,7 +4670,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3595
 msgid "**Maximum class value field**"
-msgstr "**Maximalt klassvärdesfält**"
+msgstr "**Fält med klassens maximivärde**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3596
 msgid "``MAX_FIELD``"
@@ -4426,7 +4717,7 @@ msgstr "Värde som ska tillämpas på NoData-värden."
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3635
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3786
 msgid "**Range boundaries**"
-msgstr "**Range-gränser**"
+msgstr "**Intervallgränser**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3636
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3787
@@ -4436,7 +4727,7 @@ msgstr "``RANGE_BOUNDARIES``"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3640
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3791
 msgid "Defines comparison rules for the classification. Options:"
-msgstr "Definierar jämförelseregler för klassificeringen. Alternativ:"
+msgstr "Anger jämförelseregler för klassificeringen. Alternativ:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3643
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3794
@@ -4461,7 +4752,7 @@ msgstr "3 --- min < värde < max"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3647
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3798
 msgid "**Use NoData when no range matches value**"
-msgstr "**Använd NoData när inget intervall matchar värdet**"
+msgstr "**Använd NoData när värdet inte ligger inom något intervall**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3648
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3799
@@ -4475,17 +4766,17 @@ msgid ""
 "False, the original value is kept."
 msgstr ""
 "Tillämpar NoData-värdet på bandvärden som inte tillhör någon klass. Om "
-"False, behålls det ursprungliga värdet."
+"värdet är False behålls det ursprungliga värdet."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3659
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3811
 msgid "Defines the format of the output raster file. Options:"
-msgstr "Definierar formatet för den utgående rasterfilen. Alternativ för:"
+msgstr "Anger formatet för rasterfilen för utdata. Alternativ:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3699
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3851
 msgid "Output raster layer with reclassified band values"
-msgstr "Utmatat rasterlager med omklassificerade bandvärden"
+msgstr "Rasterlager med omklassificerade bandvärden"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3704
 msgid "**Algorithm ID**: ``native:reclassifybylayer``"
@@ -4493,19 +4784,24 @@ msgstr "**Algoritm-ID**: ``native:reclassifybylayer``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3714
 msgid "Reclassify by table"
-msgstr "Omklassificering per tabell"
+msgstr "Omklassificera efter tabell"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3715
 msgid ""
 "Reclassifies a raster band by assigning new class values based on the ranges"
 " specified in a fixed table."
 msgstr ""
-"Omklassificerar ett rasterband genom att tilldela nya klassvärden baserat på"
-" de intervall som anges i en fast tabell."
+"Omklassificerar ett rasterband genom att tilldela nya klassvärden utifrån de"
+" intervall som anges i en fast tabell."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3721
+msgid "Reclassified raster by table (range boundaries: min <= value < max)."
+msgstr ""
+"Omklassificerat raster efter tabell (intervallgränser: min <= värde < max)."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3747
 msgid "Raster band for which you want to recalculate values."
-msgstr "Rasterband för vilket du vill räkna om värden."
+msgstr "Rasterband vars värden du vill beräkna på nytt."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3748
 msgid "**Reclassification table**"
@@ -4523,11 +4819,10 @@ msgid ""
 "minimum, ``inf`` as maximum, and ``nan`` can be used to set the output value"
 " to NoData."
 msgstr ""
-"En tabell med 3 kolumner som ska fyllas med de värden som anger gränserna "
-"för varje klass (``Minimum`` och ``Maximum``) och det nya ``Value`` som ska "
-"tilldelas de bandvärden som faller inom klassen. Värdet ``-inf`` kan "
-"användas som minimum, ``inf`` som maximum och ``nan`` kan användas för att "
-"ställa in utdatavärdet till NoData."
+"En tabell med tre kolumner för gränserna för varje klass (``Minimum`` och "
+"``Maximum``) och det nya ``Value`` som ska tilldelas bandvärden inom "
+"klassen. Använd ``-inf`` som minimum och ``inf`` som maximum. Med ``nan`` "
+"kan utdatavärdet sättas till NoData."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3761
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3931
@@ -4540,11 +4835,23 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3856
 msgid "**Algorithm ID**: ``native:reclassifybytable``"
-msgstr "**Algoritm-ID**: ```native:reclassifybytable``"
+msgstr "**Algoritm-ID**: ``native:reclassifybytable``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3866
 msgid "Rescale raster"
-msgstr "Omskalning av raster"
+msgstr "Skala om raster"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3867
+msgid ""
+"Rescales raster layer to a new value range, while preserving the shape "
+"(distribution) of the raster's histogram (pixel values). Input values are "
+"mapped using a linear interpolation from the source raster's minimum and "
+"maximum pixel values to the destination minimum and maximum pixel range."
+msgstr ""
+"Skalar om rasterlagret till ett nytt värdeintervall och bevarar formen på "
+"rastrets histogram, alltså pixelvärdenas fördelning. Indatavärdena mappas "
+"genom linjär interpolering från källrastrets minsta och största pixelvärden "
+"till målintervallets minsta och största värden."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3873
 msgid ""
@@ -4557,16 +4864,16 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3879
 msgid "Rescaling values of a raster layer from [0 - 50] to [100 - 1000]"
 msgstr ""
-"Omskalning av värden för ett rasterlager från [0 - 50] till [100 - 1000]"
+"Omskalning av värden i ett rasterlager från [0 - 50] till [100 - 1000]"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3898
 msgid "Raster layer to use for rescaling"
-msgstr "Rasterlager att använda för omskalning"
+msgstr "Rasterlager som ska skalas om"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3904
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4248
 msgid "If the raster is multiband, choose a band."
-msgstr "Om rastret är multibandigt väljer du ett band."
+msgstr "Om rastret har flera band väljer du ett band."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3905
 msgid "**New minimum value**"
@@ -4586,7 +4893,7 @@ msgstr "Lägsta pixelvärde som ska användas i det skalade lagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3911
 msgid "**New maximum value**"
-msgstr "**Nytt maximalt värde**"
+msgstr "**Nytt maximivärde**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3912
 msgid "``MAXIMUM``"
@@ -4594,11 +4901,11 @@ msgstr "``MAXIMUM``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3915
 msgid "Default value: 255.0"
-msgstr "Standardvärde: 255.0"
+msgstr "Standardvärde: 255,0"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3916
 msgid "Maximum pixel value to use in the rescaled layer"
-msgstr "Maximalt pixelvärde att använda i det omskalade lagret"
+msgstr "Högsta pixelvärde som ska användas i det omskalade lagret"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3917
 msgid "**New NoData value**"
@@ -4610,24 +4917,24 @@ msgstr "``NODATA``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3923
 msgid "Default value: Not set"
-msgstr "Standardvärde: Ej inställt"
+msgstr "Standardvärde: Inte angivet"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3924
 msgid ""
 "Value to assign to the NoData pixels. If unset, original NoData values are "
 "preserved."
 msgstr ""
-"Värde som ska tilldelas NoData-pixlarna. Om den inte är inställd bevaras de "
+"Värde som ska tilldelas NoData-pixlarna. Om inget värde anges bevaras de "
 "ursprungliga NoData-värdena."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3926
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3980
 msgid "**Rescaled**"
-msgstr "**Rescaled**"
+msgstr "**Omskalat**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3983
 msgid "Output raster layer with rescaled band values"
-msgstr "Utmatning av rasterlager med omskalade bandvärden"
+msgstr "Rasterlager med omskalade bandvärden"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3988
 msgid "**Algorithm ID**: ``native:rescaleraster``"
@@ -4635,7 +4942,7 @@ msgstr "**Algoritm-ID**: ``native:rescaleraster``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:3998
 msgid "Round raster"
-msgstr "Rund raster"
+msgstr "Avrunda raster"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4000
 msgid ""
@@ -4656,12 +4963,11 @@ msgid ""
 "layers."
 msgstr ""
 "Alternativt kan ett negativt antal decimaler användas för att avrunda värden"
-" till potenser av basen n. Till exempel, med ett basvärde n på 10 och "
-"decimaler på -1, avrundar algoritmen cellvärden till multiplar av 10, -2 "
-"avrundar till multiplar av 100, och så vidare. Man kan välja godtyckliga "
-"basvärden, men algoritmen tillämpar samma multiplikativa princip. Avrundning"
-" av cellvärden till multiplar av en bas n kan användas för att generalisera "
-"rasterlager."
+" till potenser av en bas n. Med basvärdet 10 och decimalantalet -1 avrundas "
+"cellvärden till multiplar av 10, med -2 till multiplar av 100 och så vidare."
+" Basvärdet kan väljas fritt och samma princip för multiplikation gäller. "
+"Avrundning av cellvärden till multiplar av en bas n kan användas för att "
+"generalisera rasterlager."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4010
 msgid ""
@@ -4669,9 +4975,9 @@ msgid ""
 "byte/integer rasters can only be rounded to multiples of a base n, otherwise"
 " a warning is raised and the raster gets copied as byte/integer raster."
 msgstr ""
-"Algoritmen bevarar datatypen för inmatningsrastret. Därför kan byte/integer-"
-"raster endast avrundas till multiplar av basen n, annars utfärdas en varning"
-" och rastret kopieras som byte/integer-raster."
+"Algoritmen bevarar indatarastrets datatyp. Raster av typen byte eller heltal"
+" kan därför bara avrundas till multiplar av en bas n. Annars visas en "
+"varning och rastret kopieras som byte- eller heltalsraster."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4017
 msgid "Rounding values of a raster"
@@ -4679,19 +4985,19 @@ msgstr "Avrundning av värden i ett raster"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4034
 msgid "**Input raster**"
-msgstr "**Ingångsraster**"
+msgstr "**Indataraster**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4037
 msgid "The raster to process."
-msgstr "Rastret till processen."
+msgstr "Raster som ska bearbetas."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4043
 msgid "The band of the raster"
-msgstr "Rasterns band"
+msgstr "Rastrets band"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4044
 msgid "**Rounding direction**"
-msgstr "**Rundgångsriktning**"
+msgstr "**Avrundningsriktning**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4045
 msgid "``ROUNDING_DIRECTION``"
@@ -4699,23 +5005,23 @@ msgstr "``ROUNDING_DIRECTION``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4046
 msgid "[list]"
-msgstr "Konfigurationens id %1 finns redan i listan"
+msgstr "[lista]"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4049
 msgid "How to choose the target rounded value. Options are:"
-msgstr "Hur man väljer målet avrundat värde. Alternativen är:"
+msgstr "Så väljs det avrundade värdet. Alternativ:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4051
 msgid "0 --- Round up"
-msgstr "0 --- Runda upp"
+msgstr "0 --- Avrunda uppåt"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4052
 msgid "1 --- Round to nearest"
-msgstr "1 --- Avrundat till närmaste"
+msgstr "1 --- Avrunda till närmaste"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4053
 msgid "2 --- Round down"
-msgstr "2 --- Runda ner"
+msgstr "2 --- Avrunda nedåt"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4054
 msgid "**Number of decimals places**"
@@ -4735,12 +5041,13 @@ msgid ""
 "values to a multiple of a base n"
 msgstr ""
 "Antal decimaler att avrunda till. Använd negativa värden för att avrunda "
-"cellvärden till en multipel av en bas n"
+"cellvärden till multiplar av en bas n"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4066
 msgid ""
 "Specification of the output file. :ref:`One of <output_parameter_widget>`:"
-msgstr "Specifikation av utdatafilen. :ref:`En av <output_parameter_widget>`:"
+msgstr ""
+"Specifikation för utdatafilen. :ref:`One of <output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4084
 msgid "**Base n for rounding to multiples of n**"
@@ -4764,7 +5071,7 @@ msgstr ""
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4124
 msgid "The output raster layer with values rounded for the selected band."
-msgstr "Det utgående rasterlagret med avrundade värden för det valda bandet."
+msgstr "Rasterlagret för utdata med avrundade värden för det valda bandet."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4129
 msgid "**Algorithm ID**: ``native:roundrastervalues``"
@@ -4772,32 +5079,32 @@ msgstr "**Algoritm-ID**: ``native:roundrastervalues``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4139
 msgid "Sample raster values"
-msgstr "Exempel på rastervärden"
+msgstr "Sampla rastervärden"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4140
 msgid ""
 "Extracts raster values at the point locations. If the raster layer is "
 "multiband, each band is sampled."
 msgstr ""
-"Extraherar rastervärden på punktplatserna. Om rasterlagret är flerbandigt "
-"samplas varje band."
+"Hämtar rastervärden vid punkternas positioner. Om rasterlagret har flera "
+"band samplas varje band."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4143
 msgid ""
 "The attribute table of the resulting layer will have as many new columns as "
 "the raster layer band count."
 msgstr ""
-"Attributtabellen för det resulterande lagret kommer att ha lika många nya "
-"kolumner som rasterlagrets bandantal."
+"Attributtabellen för det resulterande lagret får lika många nya kolumner som"
+" rasterlagret har band."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4160
 msgid "Point vector layer to use for sampling"
-msgstr "Punktvektorlager att använda för provtagning"
+msgstr "Punktvektorlager som används för sampling"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4161
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4329
 msgid "**Raster Layer**"
-msgstr "Ett rasterlager"
+msgstr "**Rasterlager**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4162
 msgid "``RASTERCOPY``"
@@ -4805,7 +5112,7 @@ msgstr "``RASTERCOPY``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4164
 msgid "Raster layer to sample at the given point locations."
-msgstr "Rasterlager som ska provtas vid de angivna punktlägena."
+msgstr "Rasterlager som ska samplas vid de angivna punkterna."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4165
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4253
@@ -4825,24 +5132,24 @@ msgstr "Standard: 'SAMPLE\\_'"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4170
 msgid "Prefix for the names of the added columns."
-msgstr "Prefix för namnen på de kolumner som läggs till."
+msgstr "Prefix för namnen på kolumnerna som läggs till."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4171
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4197
 msgid "**Sampled**"
-msgstr "**Samplad**"
+msgstr "**Samplat**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4178
 msgid ""
 "Specify the output layer containing the sampled values. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange utdatalagret som innehåller de samplade värdena. :ref:`En av "
+"Ange utdatalagret med de samplade värdena. :ref:`One of "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4200
 msgid "The output layer containing the sampled values."
-msgstr "Utmatningslagret som innehåller de samplade värdena."
+msgstr "Utdatalagret med de samplade värdena."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4205
 msgid "**Algorithm ID**: ``native:rastersampling``"
@@ -4857,16 +5164,16 @@ msgid ""
 "Appends fields representing counts of each unique value from a raster layer "
 "contained within polygon features."
 msgstr ""
-"Lägger till fält som representerar räkningar av varje unikt värde från ett "
-"rasterlager som ingår i polygonfunktioner."
+"Lägger till fält som anger antalet förekomster av varje unikt rastervärde "
+"inom polygonobjekten."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4219
 msgid ""
 "The output layer attribute table will have as many fields as the unique "
 "values of the raster layer that intersects the polygon(s)."
 msgstr ""
-"Attributtabellen för utdatalagret kommer att ha lika många fält som de unika"
-" värdena för det rasterlager som skär polygonen/polygonerna."
+"Attributtabellen för utdatalagret får lika många fält som det finns unika "
+"värden i rasterlagret som skär polygonerna."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4225
 msgid "Raster layer histogram example"
@@ -4875,7 +5182,7 @@ msgstr "Exempel på histogram för rasterlager"
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4242
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4404
 msgid "Input raster layer."
-msgstr "Inmatat rasterlager."
+msgstr "Indatarasterlager."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4249
 msgid "**Vector layer containing zones**"
@@ -4901,7 +5208,7 @@ msgstr "Vektorpolygonlager som definierar zonerna."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4259
 msgid "Default: 'HISTO\\_'"
-msgstr "Standard: \"HISTO\\_"
+msgstr "Standard: 'HISTO\\_'"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4260
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4416
@@ -4911,7 +5218,7 @@ msgstr "Prefix för utdatakolumnernas namn."
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4261
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4285
 msgid "**Output zones**"
-msgstr "**Utgångszoner**"
+msgstr "**Utdatans zoner**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4266
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4442
@@ -4919,16 +5226,43 @@ msgid ""
 "Specify the output vector polygon layer. :ref:`One of "
 "<output_parameter_widget>`:"
 msgstr ""
-"Ange polygonlagret för utdatavektorn. :ref:`En av "
+"Ange polygonvektorlagret för utdata. :ref:`One of "
 "<output_parameter_widget>`:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4288
 msgid "The output vector polygon layer."
-msgstr "Polygonlager för utmatningsvektor."
+msgstr "Polygonvektorlager för utdata."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4293
 msgid "**Algorithm ID**: ``native:zonalhistogram``"
 msgstr "**Algoritm-ID**: ``native:zonalhistogram``"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4302
+msgid "Zonal Minimum/Maximum Point"
+msgstr "Minimi- och maximipunkt per zon"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4303
+msgid "``Added in 3.42``"
+msgstr "``Tillagt i 3.42``"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4305
+msgid ""
+"Extracts point features corresponding to the minimum and maximum pixel "
+"values within polygon zones."
+msgstr ""
+"Hämtar punktobjekt som motsvarar de minsta och största pixelvärdena inom "
+"polygonzoner."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4307
+msgid ""
+"The output will contain one point feature for the minimum and one for the "
+"maximum raster value for every individual zonal feature from a polygon "
+"layer. The created point layer will be in the same spatial reference system "
+"as the selected raster layer."
+msgstr ""
+"Utdata innehåller ett punktobjekt för det minsta och ett för det största "
+"rastervärdet för varje enskilt zonobjekt i ett polygonlager. Det skapade "
+"punktlagret får samma spatiala referenssystem som det valda rasterlagret."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4312
 msgid ""
@@ -4938,25 +5272,54 @@ msgstr ""
 "Den här algoritmen tar bort befintliga primärnycklar eller FID-värden och "
 "återskapar dem i utdatalagren."
 
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4328
+msgid "Polygon layer defining the zones."
+msgstr "Polygonlager som definierar zonerna."
+
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4330
 msgid "``RASTER``"
 msgstr "``RASTER``"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4332
+msgid "Raster layer to extract the minimum and maximum values from."
+msgstr "Rasterlager som de minsta och största värdena ska hämtas från."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4333
+msgid "**Raster Band**"
+msgstr "**Rasterband**"
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4338
+msgid "If the raster has multiple bands, select the band to process."
+msgstr "Om rastret har flera band väljer du det band som ska bearbetas."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4339
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4362
+msgid "**Zonal extrema**"
+msgstr "**Extremvärden per zon**"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:7
 msgid "Append to Layer…"
 msgstr "Lägg till lager…"
 
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4365
+msgid "Output layer containing the minimum and maximum points for each zone."
+msgstr "Utdatalager med punkterna för minimi- och maximivärdena i varje zon."
+
+#: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4370
+msgid "**Algorithm ID**: ``native:zonalminmaxpoint``"
+msgstr "**Algoritm-ID**: ``native:zonalminmaxpoint``"
+
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4381
 msgid "Zonal statistics"
-msgstr "Zonvis statistik"
+msgstr "Zonstatistik"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4382
 msgid ""
 "Calculates statistics of a raster layer for each feature of an overlapping "
 "polygon vector layer."
 msgstr ""
-"Beräknar statistik för ett rasterlager för varje egenskap i ett överlappande"
-" polygonvektorlager."
+"Beräknar statistik för ett rasterlager för varje objekt i ett överlappande "
+"polygonvektorlager."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4400
 msgid "Vector polygon layer that contains the zones."
@@ -4968,7 +5331,7 @@ msgstr "**Rasterband**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4410
 msgid "If the raster is multiband, choose a band for the statistics."
-msgstr "Om rastret är flerbandigt väljer du ett band för statistiken."
+msgstr "Om rastret har flera band väljer du ett band för statistiken."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4415
 msgid "Default: '_'"
@@ -4992,11 +5355,11 @@ msgstr "Standard: [0,1,2]"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4422
 msgid "List of statistical operator for the output. Options:"
-msgstr "Lista över statistiska operatorer för utdata. Alternativ:"
+msgstr "Lista över statistiska mått för utdata. Alternativ:"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4425
 msgid "0 --- Count"
-msgstr "0 --- Räkna"
+msgstr "0 --- Antal"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4426
 msgid "1 --- Sum"
@@ -5004,7 +5367,7 @@ msgstr "1 --- Summa"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4429
 msgid "4 --- St. dev."
-msgstr "4 --- St. dev."
+msgstr "4 --- Standardavvikelse"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4430
 msgid "5 --- Minimum"
@@ -5012,11 +5375,11 @@ msgstr "5 --- Minimum"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4431
 msgid "6 --- Maximum"
-msgstr "6 --- Maximalt"
+msgstr "6 --- Maximum"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4432
 msgid "7 --- Range"
-msgstr "7 --- Område"
+msgstr "7 --- Värdeintervall"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4433
 msgid "8 --- Minority"
@@ -5028,20 +5391,20 @@ msgstr "9 --- Majoritet"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4435
 msgid "10 --- Variety"
-msgstr "10 --- Variationsrikedom"
+msgstr "10 --- Antal unika värden"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4436
 msgid "11 --- Variance"
-msgstr "11 --- Avvikelse"
+msgstr "11 --- Varians"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4437
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4461
 msgid "**Zonal Statistics**"
-msgstr "**Zonal statistik**"
+msgstr "**Zonstatistik**"
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4464
 msgid "The zone vector layer with added statistics."
-msgstr "Zonens vektorlager med extra statistik."
+msgstr "Zonernas vektorlager med tillagd statistik."
 
 #: ../../docs/user_manual/processing_algs/qgis/rasteranalysis.rst:4469
 msgid "**Algorithm ID**: ``native:zonalstatisticsfb``"
