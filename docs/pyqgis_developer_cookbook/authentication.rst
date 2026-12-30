@@ -439,6 +439,12 @@ The advantage of using it is that requests go through the QGIS network stack
           f"Request failed: {blockingRequest.errorMessage()}",
           "MyPlugin", level=Qgis.MessageLevel.Critical)
 
+.. testoutput:: auth
+    :hide:
+
+    Network(1): network request update failed for authentication config
+    MyPlugin(2): Request failed: network request update failed for authentication config
+
 .. _Authentication_GUIs:
 
 Authentication GUIs
