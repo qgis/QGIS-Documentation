@@ -16,9 +16,11 @@ Authentication infrastructure
   .. testcode:: auth
 
     from qgis.core import (
+      Qgis,
       QgsApplication,
       QgsRasterLayer,
       QgsAuthMethodConfig,
+      QgsBlockingNetworkRequest,
       QgsDataSourceUri,
       QgsPkiBundle,
       QgsMessageLog,
@@ -36,7 +38,12 @@ Authentication infrastructure
         QTabWidget,
     )
 
-    from qgis.PyQt.QtNetwork import QSslCertificate
+    from qgis.PyQt.QtCore import QUrl
+
+    from qgis.PyQt.QtNetwork import (
+        QNetworkRequest,
+        QSslCertificate,
+    )
 
 .. only:: html
 
@@ -407,23 +414,36 @@ Adapt plugins to use Authentication infrastructure
 ==================================================
 
 Many third party plugins are using httplib2 or other Python networking libraries to manage HTTP
-connections instead of integrating with :class:`QgsNetworkAccessManager <qgis.core.QgsNetworkAccessManager>`
-and its related Authentication Infrastructure integration.
+connections instead of using :class:`QgsBlockingNetworkRequest <qgis.core.QgsBlockingNetworkRequest>`.
+The advantage of using it is that requests go through the QGIS network stack
+(proxy, SSL, Authentication Infrastructure) and are visible in the Developer Tools panel.
 
-To facilitate this integration a helper Python function has been created
-called ``NetworkAccessManager``. Its code can be found `here
-<https://github.com/rduivenvoorde/pdokservicesplugin/blob/master/networkaccessmanager.py>`_.
+.. testcode:: auth
 
-This helper class can be used as in the following snippet:
+  authCfg = 'fm1s770'  # ID of your Authentication Configuration
+  blockingRequest = QgsBlockingNetworkRequest()
 
-.. code-block:: python
+  blockingRequest.setAuthCfg(authCfg)
+  request = QNetworkRequest(QUrl("https://example.com"))
 
-  http = NetworkAccessManager(authid="my_authCfg", exception_class=My_FailedRequestError)
-  try:
-    response, content = http.request( "my_rest_url" )
-  except My_FailedRequestError, e:
-    # Handle exception
-    pass
+  error = blockingRequest.get(request)
+
+  if error == QgsBlockingNetworkRequest.ErrorCode.NoError:
+      content = bytes(blockingRequest.reply().content()).decode("utf-8")
+      # use the content (here we create a log message)
+      QgsMessageLog.logMessage(
+          f"Request passed. Content: {content}",
+          "MyPlugin")
+  else:
+      QgsMessageLog.logMessage(
+          f"Request failed: {blockingRequest.errorMessage()}",
+          "MyPlugin", level=Qgis.MessageLevel.Critical)
+
+.. testoutput:: auth
+    :hide:
+
+    Network(1): network request update failed for authentication config
+    MyPlugin(2): Request failed: network request update failed for authentication config
 
 .. _Authentication_GUIs:
 
