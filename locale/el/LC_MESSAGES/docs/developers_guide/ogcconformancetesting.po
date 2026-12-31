@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,134 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/developers_guide/ogcconformancetesting.rst:8
+msgid "OGC Conformance Testing"
+msgstr "Έλεγχος Συμμόρφωσης OGC"
+
+#: ../../docs/developers_guide/ogcconformancetesting.rst:13
+msgid ""
+"The Open Geospatial Consortium (OGC) provides tests which can be run free of"
+" charge to make sure a server is compliant with a certain specification.  "
+"This chapter provides a quick tutorial to setup the WMS and OGC API Features"
+" tests on an Ubuntu system. A detailed documentation can be found at the "
+"`OGC website <https://www.ogc.org/press-release/compliance-testing-is-now-"
+"available-for-implementations-of-the-ogc-api-features-part-1-core-"
+"standard/>`_."
+msgstr ""
+"Ο Open Geospatial Consortium (OGC) παρέχει δοκιμές οι οποίες μπορούν να "
+"εκτελεστούν δωρεάν για να διασφαλιστεί ότι ένας διακομιστής είναι συμβατός "
+"με μια συγκεκριμένη προδιαγραφή. Αυτό το κεφάλαιο παρέχει ένα σύντομο "
+"tutorial για τη ρύθμιση των δοκιμών WMS και OGC API Features σε ένα σύστημα "
+"Ubuntu. Μια λεπτομερής τεκμηρίωση μπορεί να βρεθεί στον `ιστότοπο του OGC "
+"<https://www.ogc.org/press-release/compliance-testing-is-now-available-for-"
+"implementations-of-the-ogc-api-features-part-1-core-standard/>`_."
+
+#: ../../docs/developers_guide/ogcconformancetesting.rst:21
+msgid "pyogctest"
+msgstr "pyogctest"
+
+#: ../../docs/developers_guide/ogcconformancetesting.rst:23
+msgid ""
+"`pyogctest <https://github.com/pblottiere/pyogctest>`_ is a Python tool "
+"dedicated to run OGC tests easily. The installation may be done in a virtual"
+" environment:"
+msgstr ""
+"`pyogctest <https://github.com/pblottiere/pyogctest>`_ είναι ένα εργαλείο "
+"Python αφιερωμένο στην εύκολη εκτέλεση δοκιμών OGC. Η εγκατάσταση μπορεί να "
+"γίνει σε ένα εικονικό περιβάλλον:"
+
+#: ../../docs/developers_guide/ogcconformancetesting.rst:35
+msgid "WMS 1.3.0 test suite"
+msgstr "Σύνολο δοκιμών WMS 1.3.0"
+
+#: ../../docs/developers_guide/ogcconformancetesting.rst:37
+msgid ""
+"To run the WMS 1.3.0 test suite with success, a specific test dataset is "
+"needed.  It can be downloaded using **pyogctest**:"
+msgstr ""
+"Για να εκτελεστεί με επιτυχία το σύνολο δοκιμών WMS 1.3.0, απαιτείται ένα "
+"συγκεκριμένο σύνολο δεδομένων δοκιμής. Μπορεί να κατέβει χρησιμοποιώντας "
+"**pyogctest**:"
+
+#: ../../docs/developers_guide/ogcconformancetesting.rst:44
+msgid ""
+"After the download, a ``teamengine_wms_130.qgs`` project is available in the"
+" new ``data`` directory. This project has to be registered as the default "
+"project for QGIS Server thanks to the **QGIS_SERVER_PROJECT_FILE** "
+"environment variable. This way, we don't need to explicitly set the ``MAP`` "
+"vendor-parameter of QGIS Server."
+msgstr ""
+"Μετά τη λήψη, ένα έργο ``teamengine_wms_130.qgs`` είναι διαθέσιμο στον νέο "
+"κατάλογο ``data``. Αυτό το έργο πρέπει να καταχωριστεί ως το προεπιλεγμένο "
+"έργο για τον QGIS Server χάρη στη μεταβλητή περιβάλλοντος "
+"**QGIS_SERVER_PROJECT_FILE**. Με αυτόν τον τρόπο, δεν χρειάζεται να ορίσουμε"
+" ρητά την παράμετρο ``MAP`` vendor του QGIS Server."
+
+#: ../../docs/developers_guide/ogcconformancetesting.rst:50
+msgid ""
+"A specific configuration is also necessary to comply with metadata tests. "
+"Indeed, some metadata are available in the ``data/metadata`` directory and "
+"have to be available for the OGC testing framework thanks to an URL. The "
+"easiest option is to configure your web server to have an access through "
+"something like ``http://XXX.XXX.XXX.XXX/metadata/Autos.xml``. These metadata"
+" URLs are defined in the project and inserted in the WMS ``GetCapabilities``"
+" document. So the project needs to be updated according to your testing "
+"environment to let QGIS Server generate a valid XML document:"
+msgstr ""
+"Μια συγκεκριμένη διαμόρφωση είναι επίσης απαραίτητη για τη συμμόρφωση με τις"
+" δοκιμές μεταδεδομένων. Πράγματι, κάποια μεταδεδομένα είναι διαθέσιμα στον "
+"κατάλογο ``data/metadata`` και πρέπει να είναι διαθέσιμα για το πλαίσιο "
+"δοκιμής OGC χάρη σε ένα URL. Η πιο εύκολη επιλογή είναι να διαμορφώσετε τον "
+"web server σας ώστε να έχει πρόσβαση μέσω κάτι σαν "
+"``http://XXX.XXX.XXX.XXX/metadata/Autos.xml``. Αυτά τα URL μεταδεδομένων "
+"ορίζονται στο έργο και εισάγονται στο έγγραφο WMS ``GetCapabilities``. Έτσι,"
+" το έργο πρέπει να ενημερωθεί σύμφωνα με το περιβάλλον δοκιμής σας για να "
+"επιτρέψει στον QGIS Server να παράγει ένα έγκυρο έγγραφο XML:"
+
+#: ../../docs/developers_guide/ogcconformancetesting.rst:64
+msgid ""
+"Now that everything is properly configured, we can run the WMS 1.3.0 test "
+"suite:"
+msgstr ""
+"Τώρα που όλα έχουν διαμορφωθεί σωστά, μπορούμε να εκτελέσουμε το σύνολο "
+"dοκιμών WMS 1.3.0:"
+
+#: ../../docs/developers_guide/ogcconformancetesting.rst:85
+msgid "OGC API Features test suite"
+msgstr "Σύνολο δοκιμών OGC API Features"
+
+#: ../../docs/developers_guide/ogcconformancetesting.rst:87
+msgid ""
+"To run the OGC API Features 1.0 test suite, a test dataset is needed. "
+"Considering that the underlying QGIS project doesn't need specific "
+"configuration for this test suite, we can use the ``.qgs`` file provided in "
+"the training repository:"
+msgstr ""
+"Για να εκτελεστεί το σύνολο δοκιμών OGC API Features 1.0, απαιτείται ένα "
+"σύνολο δεδομένων δοκιμής. Λαμβάνοντας υπόψη ότι το υποκείμενο έργο QGIS δεν "
+"χρειάζεται συγκεκριμένη διαμόρφωση για αυτό το σύνολο δοκιμών, μπορούμε να "
+"χρησιμοποιήσουμε το αρχείο ``.qgs`` που παρέχεται στο αποθετήριο "
+"εκπαίδευσης:"
+
+#: ../../docs/developers_guide/ogcconformancetesting.rst:97
+msgid ""
+"After the download, a ``world.qgs`` project is available in the ``qgis-"
+"server-tutorial`` sub directory. This project has to be registered as the "
+"default project for QGIS Server thanks to the **QGIS_SERVER_PROJECT_FILE** "
+"environment variable. This way, we don't need to explicitly set the ``MAP`` "
+"vendor-parameter of QGIS Server."
+msgstr ""
+"Μετά τη λήψη, ένα έργο ``world.qgs`` είναι διαθέσιμο στον υποκατάλογο "
+"``qgis-server-tutorial``. Αυτό το έργο πρέπει να καταχωριστεί ως το "
+"προεπιλεγμένο έργο για τον QGIS Server χάρη στη μεταβλητή περιβάλλοντος "
+"**QGIS_SERVER_PROJECT_FILE**. Με αυτόν τον τρόπο, δεν χρειάζεται να ορίσουμε"
+" ρητά την παράμετρο ``MAP`` vendor του QGIS Server."
+
+#: ../../docs/developers_guide/ogcconformancetesting.rst:103
+msgid ""
+"Now that everything is properly configured, we can run the OGC API Features "
+"1.0 test suite:"
+msgstr ""
+"Τώρα που όλα έχουν διαμορφωθεί σωστά, μπορούμε να εκτελέσουμε το σύνολο "
+"dοκιμών OGC API Features 1.0:"
