@@ -47,6 +47,10 @@ Input types
      - :class:`QgsProcessingParameterProviderConnection <qgis.core.QgsProcessingParameterProviderConnection>`
      -
      - A selection from available registered connections for a particular data provider
+   * - Connection Type
+     - :class:`QgsProcessingParameterProviderConnectionType <qgis.core.QgsProcessingParameterProviderConnectionType>`
+     -
+     - List of data provider
    * - Color
      - :class:`QgsProcessingParameterColor <qgis.core.QgsProcessingParameterColor>`
      - ``alg.COLOR``
@@ -215,6 +219,10 @@ Input types
      - :class:`QgsProcessingParameterString <qgis.core.QgsProcessingParameterString>`
      - ``alg.STRING``
      - A text string
+   * - Symbol
+     - :class:`QgsProcessingParameterSymbol <qgis.core.QgsProcessingParameterSymbol>`
+     -
+     - A map symbol (marker, line, or fill)
    * - TIN Creation Layers
      - :class:`QgsProcessingParameterTinInputLayers <qgis.core.QgsProcessingParameterTinInputLayers>`
      -
