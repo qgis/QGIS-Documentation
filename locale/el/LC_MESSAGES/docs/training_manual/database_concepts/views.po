@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,111 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/database_concepts/views.rst:2
+msgid "Lesson: Views"
+msgstr "Μάθημα: Προβολές"
+
+#: ../../docs/training_manual/database_concepts/views.rst:4
+msgid ""
+"When you write a query, you need to spend a lot of time and effort "
+"formulating it. With views, you can save the definition of an SQL query in a"
+" reusable 'virtual table'."
+msgstr ""
+"Όταν γράφετε ένα ερώτημα, χρειάζεται να αφιερώσετε πολύ χρόνο και προσπάθεια"
+" για να το διατυπώσετε. Με τις προβολές, μπορείτε να αποθηκεύσετε τον ορισμό"
+" ενός ερωτήματος SQL σε έναν επαναχρησιμοποιήσιμο 'εικονικό πίνακα'."
+
+#: ../../docs/training_manual/database_concepts/views.rst:8
+msgid "**The goal for this lesson:** To save a query as a view."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Να αποθηκεύσετε ένα ερώτημα ως προβολή."
+
+#: ../../docs/training_manual/database_concepts/views.rst:11
+msgid "Creating a View"
+msgstr "Δημιουργία προβολής"
+
+#: ../../docs/training_manual/database_concepts/views.rst:13
+msgid ""
+"You can treat a view just like a table, but its data is sourced from a "
+"query. Let's make a simple view based on the above:"
+msgstr ""
+"Μπορείτε να αντιμετωπίσετε μια προβολή ακριβώς όπως έναν πίνακα, αλλά τα "
+"δεδομένα της προέρχονται από ένα ερώτημα. Ας δημιουργήσουμε μια απλή προβολή"
+" με βάση το παραπάνω:"
+
+#: ../../docs/training_manual/database_concepts/views.rst:23
+msgid ""
+"As you can see the only change is the ``create view roads_count_v as`` part "
+"at the beginning. We can now select data from that view:"
+msgstr ""
+"Όπως μπορείτε να δείτε, η μόνη αλλαγή είναι το μέρος ``create view "
+"roads_count_v as`` στην αρχή. Τώρα μπορούμε να επιλέξουμε δεδομένα από αυτή "
+"την προβολή:"
+
+#: ../../docs/training_manual/database_concepts/views.rst:30
+msgid "Result:"
+msgstr "Αποτέλεσμα:"
+
+#: ../../docs/training_manual/database_concepts/views.rst:42
+msgid "Modifying a View"
+msgstr "Τροποποίηση προβολής"
+
+#: ../../docs/training_manual/database_concepts/views.rst:44
+msgid ""
+"A view is not fixed, and it contains no 'real data'. This means you can "
+"easily change it without impacting on any data in your database:"
+msgstr ""
+"Μια προβολή δεν είναι σταθερή και δεν περιέχει 'πραγματικά' δεδομένα. Αυτό "
+"σημαίνει ότι μπορείτε εύκολα να την αλλάξετε χωρίς να επηρεάσετε κανένα "
+"δεδομένο στη βάση δεδομένων σας:"
+
+#: ../../docs/training_manual/database_concepts/views.rst:55
+msgid ""
+"(This example also shows the best practice convention of using UPPER CASE "
+"for all SQL keywords.)"
+msgstr ""
+"(Αυτό το παράδειγμα δείχνει επίσης την καλύτερη πρακτική της χρήσης "
+"ΚΕΦΑΛΑΙΩΝ ΓΡΑΜΜΑΤΩΝ για όλες τις λέξεις-κλειδιά SQL.)"
+
+#: ../../docs/training_manual/database_concepts/views.rst:58
+msgid ""
+"You will see that we have added an ``ORDER BY`` clause so that our view rows"
+" are nicely sorted:"
+msgstr ""
+"Θα δείτε ότι έχουμε προσθέσει μια ρήτρα ``ORDER BY`` ώστε οι γραμμές της "
+"προβολής μας να είναι ωραία ταξινομημένες:"
+
+#: ../../docs/training_manual/database_concepts/views.rst:73
+msgid "Dropping a View"
+msgstr "Διαγραφή προβολής"
+
+#: ../../docs/training_manual/database_concepts/views.rst:75
+msgid "If you no longer need a view, you can delete it like this:"
+msgstr ""
+"Αν δεν χρειάζεστε πλέον μια προβολή, μπορείτε να τη διαγράψετε ως εξής:"
+
+#: ../../docs/training_manual/database_concepts/views.rst:82
+msgid "In Conclusion"
+msgstr "Συμπερασματικά"
+
+#: ../../docs/training_manual/database_concepts/views.rst:84
+msgid ""
+"Using views, you can save a query and access its results as if it were a "
+"table."
+msgstr ""
+"Χρησιμοποιώντας προβολές, μπορείτε να αποθηκεύσετε ένα ερώτημα και να έχετε "
+"πρόσβαση στα αποτελέσματά του σαν να ήταν πίνακας."
+
+#: ../../docs/training_manual/database_concepts/views.rst:87
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"
+
+#: ../../docs/training_manual/database_concepts/views.rst:89
+msgid ""
+"Sometimes, when changing data, you want your changes to have effects "
+"elsewhere in the database. The next lesson will show you how to do this."
+msgstr ""
+"Μερικές φορές, όταν αλλάζετε δεδομένα, θέλετε οι αλλαγές σας να έχουν "
+"επιδράσεις αλλού στη βάση δεδομένων. Το επόμενο μάθημα θα σας δείξει πώς να "
+"το κάνετε αυτό."
