@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,93 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/processing/set_up.rst:2
+msgid "Setting-up the processing framework"
+msgstr "Ρύθμιση του πλαισίου επεξεργασίας"
+
+#: ../../docs/training_manual/processing/set_up.rst:4
+msgid ""
+"The first thing to do before using the processing framework is to configure "
+"it. There is not much to set-up, so this is an easy task."
+msgstr ""
+"Το πρώτο που πρέπει να κάνετε πριν χρησιμοποιήσετε το πλαίσιο επεξεργασίας "
+"είναι να το διαμορφώσετε. Δεν χρειάζεται πολλή ρύθμιση, οπότε είναι μια "
+"εύκολη εργασία."
+
+#: ../../docs/training_manual/processing/set_up.rst:7
+msgid ""
+"Later on we will show how to configure the external applications that are "
+"used for extending the list of available algorithms, but for now we are just"
+" going to work with the framework itself."
+msgstr ""
+"Αργότερα θα δείξουμε πώς να διαμορφώσετε τις εξωτερικές εφαρμογές που "
+"χρησιμοποιούνται για την επέκταση της λίστας των διαθέσιμων αλγορίθμων, αλλά"
+" προς το παρόν θα δουλέψουμε μόνο με το ίδιο το πλαίσιο."
+
+#: ../../docs/training_manual/processing/set_up.rst:11
+msgid ""
+"The processing framework is a core QGIS plugin, which means that it should "
+"already be installed in your system, since it is included with QGIS. In case"
+" it is active, you should see a menu called :guilabel:`Processing` in your "
+"menu bar. There you can access all the framework components."
+msgstr ""
+"Το πλαίσιο επεξεργασίας είναι ένα βασικό πρόσθετο του QGIS, που σημαίνει ότι"
+" πρέπει ήδη να είναι εγκατεστημένο στο σύστημά σας, αφού περιλαμβάνεται με "
+"το QGIS. Στην περίπτωση που είναι ενεργό, πρέπει να δείτε ένα μενού που "
+"ονομάζεται :guilabel:`Processing` στη γραμμή μενού. Εκεί μπορείτε να έχετε "
+"πρόσβαση σε όλα τα στοιχεία του πλαισίου."
+
+#: ../../docs/training_manual/processing/set_up.rst:18
+msgid ""
+"If you cannot find that menu, you have to enable the plugin by going to the "
+"plugin manager and activating it."
+msgstr ""
+"Αν δεν μπορείτε να βρείτε αυτό το μενού, πρέπει να ενεργοποιήσετε το "
+"πρόσθετο πηγαίνοντας στον διαχειριστή πρόσθετων και ενεργοποιώντας το."
+
+#: ../../docs/training_manual/processing/set_up.rst:23
+msgid ""
+"The main element that we are going to work with is the toolbox. Click on the"
+" corresponding menu entry and you will see the toolbox docked at the right "
+"side of the QGIS window."
+msgstr ""
+"Το κύριο στοιχείο με το οποίο θα δουλέψουμε είναι η εργαλειοθήκη. Κάντε κλικ"
+" στην αντίστοιχη καταχώρηση του μενού και θα δείτε την εργαλειοθήκη "
+"αγκυρωμένη στο δεξί μέρος του παραθύρου του QGIS."
+
+#: ../../docs/training_manual/processing/set_up.rst:30
+msgid ""
+"The toolbox contains a list of all the available algorithms, divided in "
+"groups called *Providers*. Providers can be (de)activated in the "
+":menuselection:`Settings --> Options --> Processing`. We will discuss that "
+"dialog later in this manual."
+msgstr ""
+"Η εργαλειοθήκη περιέχει μια λίστα με όλους τους διαθέσιμους αλγορίθμους, "
+"χωρισμένους σε ομάδες που ονομάζονται *Παρόχοι*. Οι πάροχοι μπορούν να "
+"(απ)ενεργοποιηθούν στο :menuselection:`Settings --> Options --> Processing`."
+" Θα συζητήσουμε αυτό το παράθυρο αργότερα σε αυτό το εγχειρίδιο."
+
+#: ../../docs/training_manual/processing/set_up.rst:35
+msgid ""
+"By default, only providers that do not rely on third-party applications "
+"(that is, those that only require QGIS elements to be run) are active. "
+"Algorithms requiring external applications might need additional "
+"configuration. Configuring providers is explained in a later chapter in this"
+" manual."
+msgstr ""
+"Προεπιλεγμένα, μόνο οι πάροχοι που δεν βασίζονται σε εξωτερικές εφαρμογές "
+"(δηλαδή, εκείνοι που απαιτούν μόνο στοιχεία του QGIS για να εκτελεστούν) "
+"είναι ενεργοί. Οι αλγόριθμοι που απαιτούν εξωτερικές εφαρμογές ενδέχεται να "
+"χρειάζονται επιπλέον διαμόρφωση. Η διαμόρφωση των παρόχων εξηγείται σε ένα "
+"μεταγενέστερο κεφάλαιο αυτού του εγχειριδίου."
+
+#: ../../docs/training_manual/processing/set_up.rst:40
+msgid ""
+"If you have reached this point, now you are ready to use geoalgorithms. "
+"There is no need to configure anything else by now. We can already run our "
+"first algorithm, which we will do in the next lesson."
+msgstr ""
+"Αν φτάσατε μέχρι εδώ, τώρα είστε έτοιμοι να χρησιμοποιήσετε γεωαλγόριθμους. "
+"Δεν χρειάζεται να διαμορφώσετε τίποτα άλλο προς το παρόν. Μπορούμε ήδη να "
+"εκτελέσουμε τον πρώτο μας αλγόριθμο, κάτι που θα κάνουμε στο επόμενο μάθημα."
