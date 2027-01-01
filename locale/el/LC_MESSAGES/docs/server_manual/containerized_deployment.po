@@ -7,20 +7,21 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-09-04 13:13+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -33,14 +34,442 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/server_manual/containerized_deployment.rst:3
+msgid "Containerized deployment"
+msgstr "Ανάπτυξη σε Containers"
+
+#: ../../docs/server_manual/containerized_deployment.rst:11
+msgid ""
+"There are many ways to use containerized application, from the most simple "
+"(simple Docker images) to sophisticated (Kubernetes and so on)."
+msgstr ""
+"Υπάρχουν πολλοί τρόποι να χρησιμοποιήσετε μια containerized εφαρμογή, από "
+"την πιο απλή (απλές εικόνες Docker) έως την πιο εξελιγμένη (Kubernetes και "
+"ούτω καθεξής)."
+
+#: ../../docs/server_manual/containerized_deployment.rst:30
+msgid "Simple docker images"
+msgstr "Απλές εικόνες Docker"
+
+#: ../../docs/server_manual/containerized_deployment.rst:32
+msgid ""
+"As the docker image does not exist in a public registry. you will need to "
+"build it. To do so create a directory :file:`qgis-server` and within its "
+"directory:"
+msgstr ""
+"Επειδή η εικόνα docker δεν υπάρχει σε δημόσιο μητρώο. θα χρειαστεί να την "
+"χτίσετε. Για να το κάνετε αυτό δημιουργήστε έναν φάκελο :file:`qgis-server` "
+"και μέσα στον φάκελό του:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:109
+msgid "First run"
+msgstr "Πρώτη εκτέλεση"
+
+#: ../../docs/server_manual/containerized_deployment.rst:111
+msgid ""
+"To run the server you will need a QGIS project file. You can use one of "
+"yours or pick `this sample <https://gitlab.com/Oslandia/qgis/docker-"
+"qgis/-/blob/cc1798074d4a66a472721352f3984bb318777a5a/qgis-"
+"exec/data/osm.qgs>`_."
+msgstr ""
+"Για να εκτελέσετε τον διακομιστή θα χρειαστείτε ένα αρχείο έργου QGIS. "
+"Μπορείτε να χρησιμοποιήσετε ένα από τα δικά σας ή να επιλέξετε `αυτό το "
+"δείγμα <https://gitlab.com/Oslandia/qgis/docker-"
+"qgis/-/blob/cc1798074d4a66a472721352f3984bb318777a5a/qgis-"
+"exec/data/osm.qgs>`_."
+
+#: ../../docs/server_manual/containerized_deployment.rst:114
+msgid ""
+"To do so, create a directory :file:`data` within the directory :file:`qgis-"
+"server` and copy your file in it. To comply with the following explanations,"
+" rename it to :file:`osm.qgs`."
+msgstr ""
+"Για να το κάνετε αυτό, δημιουργήστε έναν φάκελο :file:`data` μέσα στον "
+"φάκελο :file:`qgis-server` και αντιγράψτε το αρχείο σας σε αυτό. Για να "
+"συμμορφωθείτε με τις ακόλουθες επεξηγήσεις, μετονομάστε το σε "
+":file:`osm.qgs`."
+
+#: ../../docs/server_manual/containerized_deployment.rst:127
+msgid "Now, you can run the server with:"
+msgstr "Τώρα, μπορείτε να εκτελέσετε τον διακομιστή με:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:137
+msgid "Options used:"
+msgstr "Χρησιμοποιούμενες επιλογές:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:149
+msgid ""
+"To check, type ``docker ps | grep qgis-server`` and you should see a line "
+"with **qgis-server**::"
+msgstr ""
+"Για να ελέγξετε, πληκτρολογήστε ``docker ps | grep qgis-server`` και θα "
+"πρέπει να δείτε μια γραμμή με **qgis-server**::"
+
+#: ../../docs/server_manual/containerized_deployment.rst:157
+msgid "Usable sample"
+msgstr "Χρήσιμο δείγμα"
+
+#: ../../docs/server_manual/containerized_deployment.rst:159
+msgid ""
+"As the server is only accepting fastcgi connections, you need an HTTP server"
+" that handles this protocol. To do so we have to create a simple Nginx "
+"configuration file and start a Nginx image."
+msgstr ""
+"Επειδή ο διακομιστής αποδέχεται μόνο συνδέσεις fastcgi, χρειάζεστε έναν HTTP"
+" server που να χειρίζεται αυτό το πρωτόκολλο. Για να το κάνετε αυτό πρέπει "
+"να δημιουργήσουμε ένα απλό αρχείο διαμόρφωσης Nginx και να ξεκινήσουμε μια "
+"εικόνα Nginx."
+
+#: ../../docs/server_manual/containerized_deployment.rst:164
+msgid ""
+"Create a file :file:`nginx.conf` in the current directory with this content:"
+msgstr ""
+"Δημιουργήστε ένα αρχείο :file:`nginx.conf` στον τρέχοντα φάκελο με αυτό το "
+"περιεχόμενο:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:185
+msgid "And type this command:"
+msgstr "Και πληκτρολογήστε αυτή την εντολή:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:193
+msgid ""
+"To check capabilities availability, type in a browser "
+"http://localhost:8080/qgis-"
+"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+msgstr ""
+"Για να ελέγξετε τη διαθεσιμότητα δυνατοτήτων, πληκτρολογήστε σε ένα "
+"πρόγραμμα περιήγησης http://localhost:8080/qgis-"
+"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+
+#: ../../docs/server_manual/containerized_deployment.rst:197
+#: ../../docs/server_manual/containerized_deployment.rst:293
+#: ../../docs/server_manual/containerized_deployment.rst:540
+msgid "Cleanup"
+msgstr "Καθαρισμός"
+
+#: ../../docs/server_manual/containerized_deployment.rst:199
+msgid "To cleanup the running images, type:"
+msgstr "Για να καθαρίσετε τις εκτελούμενες εικόνες, πληκτρολογήστε:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:208
+msgid "Docker stacks"
+msgstr "Docker stacks"
+
+#: ../../docs/server_manual/containerized_deployment.rst:210
+msgid ""
+"The previous method is scriptable, but not easily packageable nor "
+"standardized or easily manageable."
+msgstr ""
+"Η προηγούμενη μέθοδος είναι scriptable, αλλά δεν είναι εύκολα packageable "
+"ούτε standardized ούτε εύκολα διαχειρίσιμη."
+
+#: ../../docs/server_manual/containerized_deployment.rst:213
+msgid ""
+"To work with a docker image set you could use a docker stack managed by an "
+"orchestrator. In a stack, the images are working in the same private "
+"network, and you can start / stop the whole stack or deploy the stack to "
+"other workers. There are many orchestrators, for example Swarm, Kubernetes "
+"and Mesos."
+msgstr ""
+"Για να εργαστείτε με ένα σύνολο εικόνων docker θα μπορούσατε να "
+"χρησιμοποιήσετε ένα docker stack που διαχειρίζεται από έναν orchestrator. Σε"
+" ένα stack, οι εικόνες λειτουργούν στο ίδιο ιδιωτικό δίκτυο, και μπορείτε να"
+" ξεκινήσετε/σταματήσετε ολόκληρο το stack ή να αναπτύξετε το stack σε άλλους"
+" workers. Υπάρχουν πολλοί orchestrators, για παράδειγμα Swarm, Kubernetes "
+"και Mesos."
+
+#: ../../docs/server_manual/containerized_deployment.rst:220
+msgid ""
+"In the following, we will present simple configurations for testing "
+"purposes. They are not suitable for production."
+msgstr ""
+"Στο ακόλουθο, θα παρουσιάσουμε απλές διαμορφώσεις για σκοπούς δοκιμής. Δεν "
+"είναι κατάλληλες για παραγωγή."
+
 #: ../../docs/server_manual/containerized_deployment.rst:225
 msgid "Swarm/docker-compose"
 msgstr "Swarm/docker-compose"
+
+#: ../../docs/server_manual/containerized_deployment.rst:227
+msgid ""
+"Docker now has its own orchestrator: Swarm (compatible with docker-compose "
+"files). You have to `enable it <https://docs.docker.com/engine/swarm/swarm-"
+"mode/>`_ (the Mac version will also work with Linux)."
+msgstr ""
+"Το Docker τώρα έχει τον δικό του orchestrator: Swarm (συμβατό με αρχεία "
+"docker-compose). Πρέπει να `το ενεργοποιήσετε "
+"<https://docs.docker.com/engine/swarm/swarm-mode/>`_ (η έκδοση Mac θα "
+"λειτουργήσει επίσης με Linux)."
+
+#: ../../docs/server_manual/containerized_deployment.rst:235
+msgid "Stack description"
+msgstr "Περιγραφή Stack"
+
+#: ../../docs/server_manual/containerized_deployment.rst:237
+msgid ""
+"Now that you have Swarm working, create the service file (see `Deploy to "
+"Swarm <https://docs.docker.com/engine/swarm/stack-deploy/>`_) :file:`qgis-"
+"stack.yaml`:"
+msgstr ""
+"Τώρα που έχετε το Swarm να λειτουργεί, δημιουργήστε το αρχείο υπηρεσίας "
+"(δείτε `Deploy to Swarm <https://docs.docker.com/engine/swarm/stack-"
+"deploy/>`_) :file:`qgis-stack.yaml`:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:267
+msgid "To deploy (or update) the stack, type:"
+msgstr "Για να αναπτύξετε (ή να ενημερώσετε) το stack, πληκτρολογήστε:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:273
+msgid ""
+"Check the stack deployment status until you obtain **1/1** in the "
+"**replicas** column:"
+msgstr ""
+"Ελέγξτε την κατάσταση ανάπτυξης του stack μέχρι να πάρετε **1/1** στη στήλη "
+"**replicas**:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:280
+msgid "Something like:"
+msgstr "Κάτι σαν:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:289
+msgid ""
+"To check WMS capabilities, type in a web browser http://localhost:8080/qgis-"
+"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+msgstr ""
+"Για να ελέγξετε τις δυνατότητες WMS, πληκτρολογήστε σε ένα πρόγραμμα "
+"περιήγησης web http://localhost:8080/qgis-"
+"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+
+#: ../../docs/server_manual/containerized_deployment.rst:295
+msgid "To cleanup, type:"
+msgstr "Για να καθαρίσετε, πληκτρολογήστε:"
 
 #: ../../docs/server_manual/containerized_deployment.rst:302
 msgid "Kubernetes"
 msgstr "Kubernetes"
 
+#: ../../docs/server_manual/containerized_deployment.rst:305
+msgid "Installation"
+msgstr "Εγκατάσταση"
+
+#: ../../docs/server_manual/containerized_deployment.rst:307
+msgid ""
+"If you have a **Docker Desktop** installation, using Kubernetes (aka k8s) is"
+" pretty straight forward: `enable k8s <https://docs.docker.com/desktop/use-"
+"desktop/kubernetes/>`_."
+msgstr ""
+"Αν έχετε μια εγκατάσταση **Docker Desktop**, χρησιμοποιώντας το Kubernetes "
+"(aka k8s) είναι αρκετά straightforward: `ενεργοποιήστε k8s "
+"<https://docs.docker.com/desktop/use-desktop/kubernetes/>`_."
+
+#: ../../docs/server_manual/containerized_deployment.rst:311
+msgid ""
+"If not, follow the `minikube tutorial "
+"<https://kubernetes.io/docs/tutorials/hello-minikube/>`_ or `microk8s for "
+"Ubuntu <https://canonical.com/microk8s/docs/getting-started>`_."
+msgstr ""
+"Αν όχι, ακολουθήστε το `tutorial minikube "
+"<https://kubernetes.io/docs/tutorials/hello-minikube/>`_ ή το `microk8s για "
+"Ubuntu <https://canonical.com/microk8s/docs/getting-started>`_."
+
+#: ../../docs/server_manual/containerized_deployment.rst:316
+msgid ""
+"As Kubernetes installation can be really complex, we will only focus on "
+"aspects used by this demo. For further / deeper information, check the "
+"`official documentation <https://kubernetes.io/docs/home/>`_."
+msgstr ""
+"Επειδή η εγκατάσταση Kubernetes μπορεί να είναι πραγματικά σύνθετη, θα "
+"εστιάσουμε μόνο στις πτυχές που χρησιμοποιούνται από αυτό το demo. Για "
+"περαιτέρω / βαθύτερες πληροφορίες, ελέγξτε την `επίσημη τεκμηρίωση "
+"<https://kubernetes.io/docs/home/>`_."
+
 #: ../../docs/server_manual/containerized_deployment.rst:322
 msgid "microk8s"
 msgstr "microk8s"
+
+#: ../../docs/server_manual/containerized_deployment.rst:324
+msgid ""
+"microk8s needs extra steps: you have to enable the registry and tag the "
+"qgis-server image in order to have Kubernetes to find the created images."
+msgstr ""
+"Το microk8s χρειάζεται επιπλέον βήματα: πρέπει να ενεργοποιήσετε το registry"
+" και να ετικετάρετε την εικόνα qgis-server ώστε να έχει το Kubernetes να "
+"βρει τις δημιουργημένες εικόνες."
+
+#: ../../docs/server_manual/containerized_deployment.rst:328
+msgid "First, enable the registry:"
+msgstr "Πρώτα, ενεργοποιήστε το registry:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:334
+msgid "Then, tag and push the image to your newly created registry:"
+msgstr ""
+"Στη συνέχεια, ετικετάρετε και στείλτε την εικόνα στο newly created registry:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:340
+msgid ""
+"Finally, add or complete the :file:`/etc/docker/daemon.json` to have your "
+"registry **127.0.0.1:32000** listed in the **insecure-registries** field:"
+msgstr ""
+"Τέλος, προσθέστε ή συμπληρώστε το :file:`/etc/docker/daemon.json` για να "
+"έχετε το registry **127.0.0.1:32000** καταχωρημένο στο πεδίο **insecure-"
+"registries**:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:353
+msgid "Creating manifests"
+msgstr "Δημιουργία manifests"
+
+#: ../../docs/server_manual/containerized_deployment.rst:355
+msgid ""
+"Kubernetes describes the objects to deploy in yaml manifests. There are many"
+" different kinds, but we will only use deployments (handle pods, i.e. docker"
+" images) and services to expose the deployments to internal or external "
+"purposes."
+msgstr ""
+"Το Kubernetes περιγράφει τα αντικείμενα για ανάπτυξη σε yaml manifests. "
+"Υπάρχουν πολλοί διαφορετικοί τύποι, αλλά θα χρησιμοποιήσουμε μόνο "
+"deployments (διαχειρίζονται pods, i.e. docker images) και services για να "
+"εκθέσουν τα deployments σε εσωτερικούς ή εξωτερικούς σκοπούς."
+
+#: ../../docs/server_manual/containerized_deployment.rst:363
+msgid "Create a file :file:`deployments.yaml` with this content:"
+msgstr ""
+"Δημιουργήστε ένα αρχείο :file:`deployments.yaml` με αυτό το περιεχόμενο:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:461
+msgid "Create a file :file:`services.yaml` with this content:"
+msgstr "Δημιουργήστε ένα αρχείο :file:`services.yaml` με αυτό το περιεχόμενο:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:493
+msgid "Deploying manifests"
+msgstr "Ανάπτυξη manifests"
+
+#: ../../docs/server_manual/containerized_deployment.rst:495
+msgid ""
+"To deploy the images and services in Kubernetes, one can use the dashboard "
+"(click on the **+** on the upper right) or the command line."
+msgstr ""
+"Για να αναπτύξετε τις εικόνες και τις υπηρεσίες στο Kubernetes, κάποιος "
+"μπορεί να χρησιμοποιήσει το dashboard (κάντε κλικ στο **+** στην επάνω "
+"δεξιά) ή τη γραμμή εντολών."
+
+#: ../../docs/server_manual/containerized_deployment.rst:499
+msgid ""
+"When using the command line with microk8s you will have to prefix each "
+"command with `microk8s`."
+msgstr ""
+"Όταν χρησιμοποιείτε τη γραμμή εντολών με microk8s θα πρέπει να προθέσετε "
+"κάθε εντολή με `microk8s`."
+
+#: ../../docs/server_manual/containerized_deployment.rst:502
+msgid "To deploy or update your manifests:"
+msgstr "Για να αναπτύξετε ή να ενημερώσετε τα manifests σας:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:508
+msgid "To check what is currently deployed:"
+msgstr "Για να ελέγξετε τι είναι τρέχοντα αναπτυγμένο:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:514
+msgid "You should obtain something like::"
+msgstr "Θα πρέπει να πάρετε κάτι σαν::"
+
+#: ../../docs/server_manual/containerized_deployment.rst:530
+msgid "To read nginx/qgis logs, type:"
+msgstr "Για να διαβάσετε τα logs nginx/qgis, πληκτρολογήστε:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:536
+msgid ""
+"To check WMS capabilities, type in a web browser "
+"http://localhost:30080/qgis-"
+"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+msgstr ""
+"Για να ελέγξετε τις δυνατότητες WMS, πληκτρολογήστε σε ένα πρόγραμμα "
+"περιήγησης web http://localhost:30080/qgis-"
+"server/?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities"
+
+#: ../../docs/server_manual/containerized_deployment.rst:542
+msgid "To clean up, type:"
+msgstr "Για να καθαρίσετε, πληκτρολογήστε:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:549
+msgid "Cloud deployment"
+msgstr "Ανάπτυξη στο Cloud"
+
+#: ../../docs/server_manual/containerized_deployment.rst:551
+msgid ""
+"Managing your own cluster of servers to handle the deployment of "
+"containerized applications, is a complex job. You have to handle multiple "
+"issues, such as hardware, bandwidth and security at different levels."
+msgstr ""
+"Η διαχείριση του δικού σας cluster διακομιστών για να χειριστεί την ανάπτυξη"
+" containerized εφαρμογών είναι μια σύνθετη δουλειά. Πρέπει να χειριστείτε "
+"πολλά ζητήματα, όπως hardware, bandwidth και ασφάλεια σε διαφορετικά "
+"επίπεδα."
+
+#: ../../docs/server_manual/containerized_deployment.rst:556
+msgid ""
+"Cloud deployment solutions can be a good alternative when you do not want to"
+" focus on infrastructure management."
+msgstr ""
+"Οι λύσεις ανάπτυξης στο cloud μπορούν να είναι μια καλή εναλλακτική όταν δεν"
+" θέλετε να εστιάσετε στη διαχείριση υποδομής."
+
+#: ../../docs/server_manual/containerized_deployment.rst:559
+msgid ""
+"A cloud deployment may use proprietary mechanisms, but they are also "
+"compatible with the stages explained previously (:ref:`docker images "
+"<simple-docker-images>` and :ref:`stack management <docker-stacks>`)."
+msgstr ""
+"Μια ανάπτυξη στο cloud μπορεί να χρησιμοποιήσει ιδιόκτητα μηχανισμούς, αλλά "
+"είναι επίσης συμβατή με τα στάδια που εξηγήθηκαν προηγουμένως (:ref:`docker "
+"images <simple-docker-images>` και :ref:`stack management <docker-stacks>`)."
+
+#: ../../docs/server_manual/containerized_deployment.rst:565
+msgid "AWS usecase"
+msgstr "AWS usecase"
+
+#: ../../docs/server_manual/containerized_deployment.rst:567
+msgid ""
+"With Amazon AWS, through `ECS (Elastic Container Service) "
+"<https://console.aws.amazon.com/ecs/home>`_ functionalities, you can use "
+"docker-compose or Kubernetes compatible wrappers to manage your stack. You "
+"will have to create an `image registry "
+"<https://console.aws.amazon.com/ecr/home>`_ for your custom images to be "
+"accessible."
+msgstr ""
+"Με το Amazon AWS, μέσω των `λειτουργιών ECS (Elastic Container Service) "
+"<https://console.aws.amazon.com/ecs/home>`_, μπορείτε να χρησιμοποιήσετε "
+"docker-compose ή Kubernetes compatible wrappers για να διαχειριστείτε το "
+"stack σας. Θα χρειαστεί να δημιουργήσετε ένα `image registry "
+"<https://console.aws.amazon.com/ecr/home>`_ για τις dικές σας προσαρμοσμένες"
+" εικόνες να είναι προσβάσιμες."
+
+#: ../../docs/server_manual/containerized_deployment.rst:575
+msgid ""
+"To use docker-compose alike functionalities, you need to install the **ecs-"
+"cli** client and have `proper permissions / roles "
+"<https://docs.aws.amazon.com/AmazonECS/latest/developerguide/task_execution_IAM_role.html>`_."
+" Then, with the help of the `ecs-cli compose <https://github.com/aws/amazon-"
+"ecs-cli>`_ commands, you can reuse the :ref:`stack description <docker-"
+"compose-file>`."
+msgstr ""
+"Για να χρησιμοποιήσετε λειτουργίες alike docker-compose, χρειάζεται να "
+"εγκαταστήσετε τον πελάτη **ecs-cli** και να έχετε `σωστές άδειες / ρόλους "
+"<https://docs.aws.amazon.com/AmazonECS/latest/developerguide/task_execution_IAM_role.html>`_."
+" Στη συνέχεια, με τη βοήθεια των εντολών `ecs-cli compose "
+"<https://github.com/aws/amazon-ecs-cli>`_, μπορείτε να επαναχρησιμοποιήσετε "
+"την :ref:`περιγραφή stack <docker-compose-file>`."
+
+#: ../../docs/server_manual/containerized_deployment.rst:581
+msgid ""
+"To use Kubernetes, you can use the AWS web console or the command line tool "
+"`eksctl <https://docs.aws.amazon.com/eks/latest/userguide/getting-"
+"started.html>`_ and have the proper permissions / roles. Then with a well "
+"configured kubectl environment, you can reuse the :ref:`Kubernetes manifests"
+" <k8s-manifests>`."
+msgstr ""
+"Για να χρησιμοποιήσετε Kubernetes, μπορείτε να χρησιμοποιήσετε την AWS web "
+"console ή το εργαλείο γραμμής εντολών `eksctl "
+"<https://docs.aws.amazon.com/eks/latest/userguide/getting-started.html>`_ "
+"και να έχετε τις σωστές άδειες / ρόλους. Στη συνέχεια με ένα καλά "
+"διαμορφωμένο περιβάλλον kubectl, μπορείτε να επαναχρησιμοποιήσετε τα "
+":ref:`Kubernetes manifests <k8s-manifests>`."

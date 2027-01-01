@@ -1,0 +1,435 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2002-now, QGIS project
+# This file is distributed under the same license as the QGIS Documentation
+# package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+# 
+# Translators:
+# Harrissou Sant-anna, 2026
+# Transifex Bot <>, 2026
+# mic pai, 2026
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: QGIS Documentation 3.44\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"PO-Revision-Date: 2026-03-13 09:54+0000\n"
+"Last-Translator: mic pai, 2026\n"
+"Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.17.0\n"
+"Language: el\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../../<rst_prolog>:5
+msgid ""
+"Translation is a community effort :ref:`you can join "
+"<translation_guidelines>`. This page is currently translated at |translation"
+" progress|."
+msgstr ""
+"Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
+"ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:5
+msgid "Topology"
+msgstr "Τοπολογία"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:8
+msgid "|gentleLogo|"
+msgstr "|gentleLogo|"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:233
+msgid "gentleLogo"
+msgstr "gentleLogo"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:8
+msgid "Objectives:"
+msgstr "Στόχοι:"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:10
+msgid "Keywords:"
+msgstr "Λέξεις-κλειδιά:"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:14
+msgid "Overview"
+msgstr "Επισκόπηση"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:16
+msgid ""
+"**Topology** expresses the spatial relationships between connecting or "
+"adjacent vector features (points, polylines and polygons) in a GIS. "
+"Topological or topology-based data are useful for detecting and correcting "
+"digitising errors (e.g. two lines in a roads vector layer that do not meet "
+"perfectly at an intersection). Topology is necessary for carrying out some "
+"types of spatial analysis, such as network analysis."
+msgstr ""
+"**Τοπολογία** εκφράζει τις χωρικές σχέσεις μεταξύ συνδεόμενων ή γειτονικών "
+"διανυσματικών χαρακτηριστικών (σημεία, πολυγραμμές και πολύγωνα) σε ένα GIS."
+" Τοπολογικά ή βασισμένα στην τοπολογία δεδομένα είναι χρήσιμα για την "
+"ανίχνευση και διόρθωση σφαλμάτων ψηφιοποίησης (π.χ. δύο γραμμές σε ένα "
+"διανυσματικό επίπεδο δρόμων που δεν συναντιούνται τέλεια σε μια "
+"διασταύρωση). Η τοπολογία είναι απαραίτητη για την εκτέλεση ορισμένων τύπων "
+"χωρικής ανάλυσης, όπως η ανάλυση δικτύου."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:23
+msgid ""
+"Imagine you travel to London. On a sightseeing tour you plan to visit St. "
+"Paul's Cathedral first and in the afternoon Covent Garden Market for some "
+"souvenirs. Looking at the Underground map of London (see "
+":numref:`figure_topology_london`) you have to find connecting trains to get "
+"from Covent Garden to St. Paul's. This requires topological information "
+"(data) about where it is possible to change trains. Looking at a map of the "
+"underground, the topological relationships are illustrated by circles that "
+"show connectivity."
+msgstr ""
+"Φανταστείτε ότι ταξιδεύετε στο Λονδίνο. Σε μια εκδρομή για αξιοθέατα "
+"σχεδιάζετε να επισκεφτείτε πρώτα τον Καθεδρικό του Αγίου Παύλου και το "
+"απόγευμα την Αγορά του Covent Garden για κάποια αναμνηστικά. Κοιτάζοντας τον"
+" χάρτη του Μετρό του Λονδίνου (δείτε :numref:`figure_topology_london`) "
+"πρέπει να βρείτε συνδέσεις τρένων για να πάτε από το Covent Garden στο St. "
+"Paul's. Αυτό απαιτεί τοπολογικές πληροφορίες (δεδομένα) σχετικά με το πού "
+"είναι δυνατό να αλλάξετε τρένο. Κοιτάζοντας έναν χάρτη του μετρό, οι "
+"τοπολογικές σχέσεις απεικονίζονται με κύκλους που δείχνουν τη συνδεσιμότητα."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:37
+msgid "Topology of London Underground Network."
+msgstr "Τοπολογία του Δικτύου Μετρό του Λονδίνου."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:40
+msgid "Topology errors"
+msgstr "Σφάλματα τοπολογίας"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:42
+msgid ""
+"There are different types of topological errors and they can be grouped "
+"according to whether the vector feature types are polygons or polylines. "
+"Topological errors with **polygon** features can include unclosed polygons, "
+"gaps between polygon borders or overlapping polygon borders. A common "
+"topological error with **polyline** features is that they do not meet "
+"perfectly at a point (node). This type of error is called an **undershoot** "
+"if a gap exists between the lines, and an **overshoot** if a line ends "
+"beyond the line it should connect to (see :numref:`figure_topology_errors`)."
+msgstr ""
+"Υπάρχουν διαφορετικοί τύποι τοπολογικών σφαλμάτων και μπορούν να "
+"ομαδοποιηθούν ανάλογα με το αν οι τύποι διανυσματικών χαρακτηριστικών είναι "
+"πολύγωνα ή πολυγραμμές. Τοπολογικά σφάλματα με χαρακτηριστικά **πολυγώνου** "
+"μπορεί να περιλαμβάνουν μη κλειστά πολύγωνα, κενά μεταξύ των συνόρων "
+"πολυγώνων ή επικάλυψη συνόρων πολυγώνων. Ένα κοινό τοπολογικό σφάλμα με "
+"χαρακτηριστικά **πολυγραμμής** είναι ότι δεν συναντιούνται τέλεια σε ένα "
+"σημείο (κόμβο). Αυτός ο τύπος σφάλματος ονομάζεται **undershoot** (ανεπαρκής"
+" σύνδεση) αν υπάρχει κενό μεταξύ των γραμμών, και **overshoot** (υπερβολική "
+"σύνδεση) αν μια γραμμή τελειώνει πέρα από τη γραμμή με την οποία θα έπρεπε "
+"να συνδεθεί (δείτε :numref:`figure_topology_errors`)."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:57
+msgid ""
+"Undershoots (1) occur when digitised vector lines that should connect to "
+"each other don’t quite touch. Overshoots (2) happen if a line ends beyond "
+"the line it should connect to. Slivers (3) occur when the vertices of two "
+"polygons do not match up on their borders."
+msgstr ""
+"Τα undershoots (1) εμφανίζονται όταν ψηφιοποιημένες διανυσματικές γραμμές "
+"που θα έπρεπε να συνδέονται μεταξύ τους δεν αγγίζουν ακριβώς. Τα overshoots "
+"(2) συμβαίνουν αν μια γραμμή τελειώνει πέρα από τη γραμμή με την οποία θα "
+"έπρεπε να συνδεθεί. Οι slivers (3) εμφανίζονται όταν οι κορυφές δύο "
+"πολυγώνων δεν ταιριάζουν στα σύνορά τους."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:62
+msgid ""
+"The result of overshoot and undershoot errors are so-called 'dangling nodes'"
+" at the end of the lines. Dangling nodes are acceptable in special cases, "
+"for example if they are attached to dead-end streets."
+msgstr ""
+"Το αποτέλεσμα των σφαλμάτων overshoot και undershoot είναι τα λεγόμενα "
+"'dangling nodes' (κρεμασμένοι κόμβοι) στο τέλος των γραμμών. Οι κρεμασμένοι "
+"κόμβοι είναι αποδεκτοί σε ειδικές περιπτώσεις, για παράδειγμα αν είναι "
+"συνδεδεμένοι με δρόμους χωρίς έξοδο."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:66
+msgid ""
+"Topological errors break the relationship between features. These errors "
+"need to be fixed in order to be able to analyse vector data with procedures "
+"like network analysis (e.g. finding the best route across a road network) or"
+" measurement (e.g. finding out the length of a river). In addition to "
+"topology being useful for network analysis and measurement, there are other "
+"reasons why it is important and useful to create or have vector data with "
+"correct topology. Just imagine you digitise a municipal boundaries map for "
+"your province and the polygons overlap or show slivers. If such errors were "
+"present, you would be able to use the measurement tools, but the results you"
+" get will be incorrect. You will not know the correct area for any "
+"municipality and you will not be able to define exactly, where the borders "
+"between the municipalities are."
+msgstr ""
+"Τα τοπολογικά σφάλματα σπάνε τη σχέση μεταξύ των χαρακτηριστικών. Αυτά τα "
+"σφάλματα πρέπει να διορθωθούν προκειμένου να είναι δυνατή η ανάλυση "
+"διανυσματικών δεδομένων με διαδικασίες όπως η ανάλυση δικτύου (π.χ. εύρεση "
+"της καλύτερης διαδρομής σε ένα οδικό δίκτυο) ή η μέτρηση (π.χ. εύρεση του "
+"μήκους ενός ποταμού). Επιπλέον του ότι η τοπολογία είναι χρήσιμη για την "
+"ανάλυση δικτύου και τη μέτρηση, υπάρχουν και άλλοι λόγοι για τους οποίους "
+"είναι σημαντικό και χρήσιμο να δημιουργήσετε ή να έχετε διανυσματικά "
+"δεδομένα με σωστή τοπολογία. Απλώς φανταστείτε ότι ψηφιοποιείτε έναν χάρτη "
+"διοικητικών ορίων για την επαρχία σας και τα πολύγωνα επικαλύπτονται ή "
+"εμφανίζουν slivers. Αν υπήρχαν τέτοια σφάλματα, θα μπορούσατε να "
+"χρησιμοποιήσετε τα εργαλεία μέτρησης, αλλά τα αποτελέσματα που θα παίρνατε "
+"θα ήταν λανθασμένα. Δεν θα γνωρίζατε το σωστό εμβαδόν για κανέναν δήμο και "
+"δεν θα μπορούσατε να καθορίσετε ακριβώς πού είναι τα σύνορα μεταξύ των "
+"δήμων."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:78
+msgid ""
+"It is not only important for your own analysis to create and have "
+"topologically correct data, but also for people who you pass data on to. "
+"They will be expecting your data and analysis results to be correct!"
+msgstr ""
+"Δεν είναι μόνο σημαντικό για τη δική σας ανάλυση να δημιουργήσετε και να "
+"έχετε δεδομένα με σωστή τοπολογία, αλλά και για τους ανθρώπους στους οποίους"
+" προωθείτε δεδομένα. Θα περιμένουν τα δεδομένα και τα αποτελέσματα ανάλυσής "
+"σας να είναι σωστά!"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:83
+msgid "Topology rules"
+msgstr "Κανόνες τοπολογίας"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:85
+msgid ""
+"Fortunately, many common errors that can occur when digitising vector "
+"features can be prevented by topology rules that are implemented in many GIS"
+" applications."
+msgstr ""
+"Ευτυχώς, πολλά κοινά σφάλματα που μπορούν να παρουσιαστούν κατά την "
+"ψηφιοποίηση διανυσματικών χαρακτηριστικών μπορούν να προληφθούν με κανόνες "
+"τοπολογίας που υλοποιούνται σε πολλές εφαρμογές GIS."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:88
+msgid ""
+"Except for some special GIS data formats, topology is usually not enforced "
+"by default. Many common GIS, like QGIS, define topology as relationship "
+"rules and let the user choose the rules, if any, to be implemented in a "
+"vector layer."
+msgstr ""
+"Εκτός από ορισμένες ειδικές μορφές δεδομένων GIS, η τοπολογία συνήθως δεν "
+"επιβάλλεται από προεπιλογή. Πολλά κοινά GIS, όπως το QGIS, ορίζουν την "
+"τοπολογία ως κανόνες σχέσεων και αφήνουν τον χρήστη να επιλέξει τους "
+"κανόνες, αν υπάρχουν, που θα υλοποιηθούν σε ένα διανυσματικό επίπεδο."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:92
+msgid ""
+"The following list shows some examples of where topology rules can be "
+"defined for real world features in a vector map:"
+msgstr ""
+"Η ακόλουθη λίστα δείχνει μερικά παραδείγματα από το πού μπορούν να οριστούν "
+"κανόνες τοπολογίας για χαρακτηριστικά του πραγματικού κόσμου σε έναν "
+"διανυσματικό χάρτη:"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:102
+msgid "Topological tools"
+msgstr "Τοπολογικά εργαλεία"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:104
+msgid ""
+"Many GIS applications provide tools for topological editing. For example in "
+"QGIS you can **enable topological editing** to improve editing and "
+"maintaining common boundaries in polygon layers. A GIS such as QGIS "
+"'detects' a shared boundary in a polygon map so you only have to move the "
+"edge vertex of one polygon boundary and QGIS will ensure the updating of the"
+" other polygon boundaries as shown in :numref:`figure_topological_tools` "
+"(1)."
+msgstr ""
+"Πολλές εφαρμογές GIS παρέχουν εργαλεία για τοπολογική επεξεργασία. Για "
+"παράδειγμα στο QGIS μπορείτε να **ενεργοποιήσετε την τοπολογική "
+"επεξεργασία** για να βελτιώσετε την επεξεργασία και τη διατήρηση κοινών "
+"συνόρων σε επίπεδα πολυγώνων. Ένα GIS όπως το QGIS 'ανιχνεύει' ένα κοινό "
+"σύνορο σε έναν χάρτη πολυγώνων ώστε να χρειάζεται να μετακινήσετε μόνο την "
+"κορυφή του συνόρου ενός πολυγώνου και το QGIS θα εξασφαλίσει την ενημέρωση "
+"των άλλων συνόρων πολυγώνων όπως φαίνεται στο "
+":numref:`figure_topological_tools` (1)."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:123
+msgid ""
+"(1) Topological editing to detect shared boundaries, when moving vertices. "
+"When moving a vertex, all features that share that vertex are updated. (2) "
+"To avoid polygon overlaps, when a new polygon is digitised (shown in red) it"
+" is clipped to avoid overlapping neighbouring areas."
+msgstr ""
+"(1) Τοπολογική επεξεργασία για ανίχνευση κοινών συνόρων, κατά τη μετακίνηση "
+"κορυφών. Όταν μετακινείται μια κορυφή, όλα τα χαρακτηριστικά που μοιράζονται"
+" αυτή την κορυφή ενημερώνονται. (2) Για να αποφευχθούν επικαλύψεις "
+"πολυγώνων, όταν ψηφιοποιείται ένα νέο πολύγωνο (που εμφανίζεται με κόκκινο) "
+"κόβεται για να αποφευχθεί η επικάλυψη γειτονικών περιοχών."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:129
+msgid "Snapping distance"
+msgstr "Απόσταση προσκόλλησης"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:131
+msgid ""
+"Snapping distance is the distance a GIS uses to search for the closest "
+"vertex and / or segment you are trying to connect when you digitise. A "
+"**segment** is a straight line formed between two vertices in a polygon or "
+"polyline geometry. If you aren't within the snapping distance, a GIS such as"
+" QGIS will leave the vertex where you release the mouse button, instead of "
+"snapping it to an existing vertex and / or segment (see "
+":numref:`figure_snapping_distance`)."
+msgstr ""
+"Η απόσταση προσκόλλησης είναι η απόσταση που χρησιμοποιεί ένα GIS για να "
+"αναζητήσει την πλησιέστερη κορυφή και / ή τμήμα που προσπαθείτε να συνδέσετε"
+" όταν ψηφιοποιείτε. Ένα **τμήμα** είναι μια ευθεία γραμμή που σχηματίζεται "
+"μεταξύ δύο κορυφών σε μια γεωμετρία πολυγώνου ή πολυγραμμής. Αν δεν "
+"βρίσκεστε εντός της απόστασης προσκόλλησης, ένα GIS όπως το QGIS θα αφήσει "
+"την κορυφή εκεί που αφήσατε το κουμπί του ποντικιού, αντί να την "
+"προσκολλήσει σε μια υπάρχουσα κορυφή και / ή τμήμα (δείτε "
+":numref:`figure_snapping_distance`)."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:144
+msgid ""
+"The snapping distance (black circle) is defined in map units (e.g. decimal "
+"degrees) for snapping to either vertices or segments."
+msgstr ""
+"Η απόσταση προσκόλλησης (μαύρος κύκλος) ορίζεται σε μονάδες χάρτη (π.χ. "
+"δεκαδικοί βαθμοί) για προσκόλληση είτε σε κορυφές είτε σε τμήματα."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:148
+msgid "Search Radius"
+msgstr "Ακτίνα αναζήτησης"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:150
+msgid ""
+"Search radius is the distance a GIS uses to search for the closest vertex "
+"you are trying to move when you click on the map. If you aren't within the "
+"search radius, the GIS won't find and select any vertex of a feature for "
+"editing. In principle, it is quite similar to the snapping distance "
+"functionality."
+msgstr ""
+"Η ακτίνα αναζήτησης είναι η απόσταση που χρησιμοποιεί ένα GIS για να "
+"αναζητήσει την πλησιέστερη κορυφή που προσπαθείτε να μετακινήσετε όταν "
+"κάνετε κλικ στον χάρτη. Αν δεν βρίσκεστε εντός της ακτίνας αναζήτησης, το "
+"GIS δεν θα βρει και δεν θα επιλέξει καμία κορυφή χαρακτηριστικού για "
+"επεξεργασία. Στην ουσία, είναι αρκετά παρόμοια με τη λειτουργικότητα της "
+"απόστασης προσκόλλησης."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:155
+msgid ""
+"Snapping distance and search radius are both set in map units so you may "
+"need to experiment to get the distance value set right. If you specify a "
+"value that is too big, the GIS may snap to a wrong vertex, especially if you"
+" are dealing with a large number of vertices close together. If you specify "
+"the search radius too small the GIS application won't find any feature or "
+"vertex to move or edit."
+msgstr ""
+"Η απόσταση προσκόλλησης και η ακτίνα αναζήτησης ορίζονται και οι δύο σε "
+"μονάδες χάρτη ώστε ίσως χρειαστεί να πειραματιστείτε για να ορίσετε σωστά "
+"την τιμή απόστασης. Αν ορίσετε μια τιμή που είναι πολύ μεγάλη, το GIS μπορεί"
+" να προσκολληθεί σε λάθος κορυφή, ειδικά αν ασχολείστε με μεγάλο αριθμό "
+"κορυφών κοντά η μια στην άλλη. Αν ορίσετε την ακτίνα αναζήτησης πολύ μικρή, "
+"η εφαρμογή GIS δεν θα βρει κανένα χαρακτηριστικό ή κορυφή για μετακίνηση ή "
+"επεξεργασία."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:162
+msgid "Common problems / things to be aware of"
+msgstr "Κοινά προβλήματα / πράγματα που πρέπει να προσέξετε"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:164
+msgid ""
+"Mainly designed for simplicity and for fast rendering but not for data "
+"analysis that requires topology (such as finding routes across a network), "
+"many GIS applications are able to show topological and simple feature data "
+"together and some can also create, edit and analyse both."
+msgstr ""
+"Κυρίως σχεδιασμένα για απλότητα και για γρήγορη απεικόνιση αλλά όχι για "
+"ανάλυση δεδομένων που απαιτεί τοπολογία (όπως εύρεση διαδρομών σε ένα "
+"δίκτυο), πολλές εφαρμογές GIS είναι σε θέση να εμφανίζουν τοπολογικά και "
+"απλά δεδομένα χαρακτηριστικών μαζί και μερικά μπορούν επίσης να δημιουργούν,"
+" να επεξεργάζονται και να αναλύουν και τα δύο."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:170
+msgid "What have we learned?"
+msgstr "Τι μάθαμε;"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:172
+msgid "Let's wrap up what we covered in this worksheet:"
+msgstr "Ας συνοψίσουμε όσα καλύψαμε σε αυτό το φύλλο εργασίας:"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:184
+msgid "Now you try!"
+msgstr "Τώρα δοκιμάστε!"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:186
+msgid "Here are some ideas for you to try with your learners:"
+msgstr ""
+"Εδώ είναι μερικές ιδέες για να δοκιμάσετε με τους εκπαιδευόμενούς σας:"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:196
+msgid "Something to think about"
+msgstr "Κάτι για σκέψη"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:198
+msgid ""
+"If you don't have a computer available, you can use a map of a bus or "
+"railway network and discuss the spatial relationships and topology with your"
+" learners."
+msgstr ""
+"Αν δεν έχετε διαθέσιμο υπολογιστή, μπορείτε να χρησιμοποιήσετε έναν χάρτη "
+"ενός δικτύου λεωφορείων ή σιδηροδρόμων και να συζητήσετε τις χωρικές σχέσεις"
+" και την τοπολογία με τους εκπαιδευόμενούς σας."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:202
+msgid "Further reading"
+msgstr "Περαιτέρω ανάγνωση"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:204
+msgid "**Books**:"
+msgstr "**Βιβλία**:"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:206
+msgid ""
+"Chang, Kang-Tsung (2006). Introduction to Geographic Information Systems. "
+"3rd Edition. McGraw Hill. ISBN: 0070658986"
+msgstr ""
+"Chang, Kang-Tsung (2006). Introduction to Geographic Information Systems. "
+"3rd Edition. McGraw Hill. ISBN: 0070658986"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:208
+msgid ""
+"DeMers, Michael N. (2005). Fundamentals of Geographic Information Systems. "
+"3rd Edition. Wiley. ISBN: 9814126195"
+msgstr ""
+"DeMers, Michael N. (2005). Fundamentals of Geographic Information Systems. "
+"3rd Edition. Wiley. ISBN: 9814126195"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:211
+msgid "**Websites**:"
+msgstr "**Ιστότοποι**:"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:213
+msgid "http://www.innovativegis.com/basis/"
+msgstr "http://www.innovativegis.com/basis/"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:214
+msgid "https://en.wikipedia.org/wiki/Geospatial_topology"
+msgstr "https://en.wikipedia.org/wiki/Geospatial_topology"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:216
+msgid ""
+"The QGIS User Guide also has more detailed information on topological "
+"editing provided in QGIS."
+msgstr ""
+"Ο Οδηγός Χρήστη του QGIS περιέχει επίσης πιο λεπτομερείς πληροφορίες για την"
+" τοπολογική επεξεργασία που παρέχεται στο QGIS."
+
+#: ../../docs/gentle_gis_introduction/topology.rst:220
+msgid "What's next?"
+msgstr "Τι ακολουθεί;"
+
+#: ../../docs/gentle_gis_introduction/topology.rst:222
+msgid ""
+"In the section that follows we will take a closer look at **Coordinate "
+"Reference Systems** to understand how we relate data from our spherical "
+"earth onto flat maps!"
+msgstr ""
+"Στην επόμενη ενότητα θα ρίξουμε μια πιο προσεκτική ματιά στα **Συστήματα "
+"Αναφοράς Συντεταγμένων** για να κατανοήσουμε πώς συσχετίζουμε δεδομένα από "
+"τη σφαιρική γη μας σε επίπεδους χάρτες!"

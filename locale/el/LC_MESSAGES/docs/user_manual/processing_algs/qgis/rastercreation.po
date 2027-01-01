@@ -7,20 +7,21 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-19 21:53+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -33,99 +34,173 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:2
+msgid "Raster Creation"
+msgstr "Δημιουργία ψηφιδωτού"
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:14
+msgid "Create constant raster layer"
+msgstr "Δημιουργία σταθερού επιπέδου ψηφιδωτού"
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:16
+msgid ""
+"Generates raster layer for given extent and cell size filled with the "
+"specified value."
+msgstr ""
+"Δημιουργεί ψηφιδωτό επίπεδο για δοσμένη έκταση και μέγεθος κελιού γεμάτο με "
+"τη συγκεκριμένη τιμή."
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:19
+msgid ""
+"Additionally an output data type can be specified. The algorithm will abort "
+"if a value has been entered that cannot be represented by the selected "
+"output raster data type."
+msgstr ""
+"Επιπλέον μπορεί να προσδιοριστεί ένας τύπος δεδομένων εξόδου. Ο αλγόριθμος "
+"θα διακοπεί αν έχει εισαχθεί μια τιμή που δεν μπορεί να αναπαρασταθεί από "
+"τον επιλεγμένο τύπο δεδομένων ψηφιδωτού εξόδου."
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:27
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:167
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:311
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:445
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:586
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:725
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:869
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1010
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1150
+msgid "Basic parameters"
+msgstr "Βασικές παράμετροι"
+
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:34
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:85
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:127
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:172
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:217
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:270
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:314
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:359
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:402
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:446
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:491
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:540
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:585
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:630
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:677
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:722
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:767
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:820
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:864
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:909
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:958
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1003
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1048
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1095
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1141
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1186
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1240
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:129
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:174
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:219
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:274
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:318
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:363
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:408
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:452
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:497
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:548
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:593
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:638
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:687
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:732
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:777
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:832
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:876
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:921
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:972
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1017
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1062
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1111
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1157
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1202
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1258
 msgid "Label"
-msgstr "Label"
+msgstr "Ετικέτα"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:35
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:86
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:128
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:173
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:218
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:271
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:315
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:360
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:403
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:447
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:492
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:541
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:586
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:631
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:678
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:723
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:768
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:821
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:865
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:910
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:959
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1004
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1049
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1096
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1142
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1187
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1241
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:130
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:175
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:220
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:275
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:319
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:364
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:409
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:453
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:498
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:549
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:594
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:639
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:688
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:733
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:778
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:833
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:877
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:922
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:973
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1018
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1063
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1112
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1158
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1203
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1259
 msgid "Name"
 msgstr "Όνομα"
 
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:36
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:87
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:131
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:176
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:221
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:276
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:320
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:365
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:410
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:454
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:499
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:550
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:595
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:640
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:689
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:734
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:779
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:834
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:878
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:923
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:974
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1019
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1064
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1113
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1159
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1204
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1260
+msgid "Type"
+msgstr ""
+"Προαιρετικό - ``IDENTIFIER`` - [string] - Ένα μοναδικό αναγνωριστικό για το "
+"επίπεδο"
+
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:39
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:177
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:319
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:451
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:590
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:727
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:869
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1008
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1146
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:179
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:323
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:457
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:598
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:737
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:881
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1022
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1162
 msgid "``EXTENT``"
 msgstr "``EXTENT``"
 
+#: ../../docs/user_manual/processing_algs/algs_include.rst:3
+msgid "Available methods are:"
+msgstr "Οι διαθέσιμες μέθοδοι είναι:"
+
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:49
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:187
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:329
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:461
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:600
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:737
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:879
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1018
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1156
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:189
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:333
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:467
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:608
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:747
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:891
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1032
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1172
 msgid "``TARGET_CRS``"
 msgstr "``TARGET_CRS``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:55
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:193
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:335
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:467
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:606
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:743
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:885
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1024
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1162
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:195
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:339
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:473
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:614
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:753
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:897
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1038
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1178
 msgid "``PIXEL_SIZE``"
 msgstr "``PIXEL_SIZE``"
 
@@ -134,77 +209,208 @@ msgid "``NUMBER``"
 msgstr "``NUMBER``"
 
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:67
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:132
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:199
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:275
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:341
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:407
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:473
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:545
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:612
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:682
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:749
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:825
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:891
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:963
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1030
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1100
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1168
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1245
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:134
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:201
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:279
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:345
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:413
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:479
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:553
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:620
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:692
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:759
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:837
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:903
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:977
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1044
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1116
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1184
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1263
 msgid "``OUTPUT``"
 msgstr "``OUTPUT``"
 
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:90
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:222
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:364
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:496
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:635
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:772
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:78
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:212
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:356
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:490
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:631
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:770
 #: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:914
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1053
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1191
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1055
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1195
+msgid "Advanced parameters"
+msgstr "Προχωρημένες παράμετροι"
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:90
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:224
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:368
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:502
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:643
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:782
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:926
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1067
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1207
 msgid "``OUTPUT_TYPE``"
 msgstr "``OUTPUT_TYPE``"
 
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:235
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:118
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:263
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:397
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:537
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:676
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:821
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:961
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1100
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1247
+msgid ""
+"Batch Process and Model Designer: separate multiple options with a pipe "
+"character (``|``)."
+msgstr ""
+"Ομαδική Επεξεργασία και Σχεδιαστής μοντέλων: διαχωρίστε πολλαπλές επιλογές "
+"με τον χαρακτήρα pipe (``|``)."
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:122
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:267
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:401
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:541
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:680
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:825
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:965
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1104
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1251
+msgid "Outputs"
+msgstr "Έξοδοι"
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:142
+msgid "**Algorithm ID**: ``native:createconstantrasterlayer``"
+msgstr "Κώδικας Python ..........."
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:8
+msgid ""
+"The *algorithm id* is displayed when you hover over the algorithm in the "
+"Processing Toolbox. The *parameter dictionary* provides the parameter NAMEs "
+"and values. See :ref:`processing_console` for details on how to run "
+"processing algorithms from the Python console."
+msgstr ""
+"Το *αναγνωριστικό αλγορίθμου* εμφανίζεται όταν τοποθετήσετε το ποντίκι πάνω "
+"από τον αλγόριθμο στην Εργαλειοθήκη Επεξεργασίας. Η *λεξικό παραμέτρων* "
+"παρέχει τα ΟΝΟΜΑΤΑ και τις τιμές των παραμέτρων. Δείτε "
+":ref:`processing_console` για λεπτομέρειες σχετικά με το πώς να εκτελέσετε "
+"αλγόριθμους επεξεργασίας από την Python κονσόλα."
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:152
+msgid "Create random raster layer (binomial distribution)"
+msgstr "**Αναγνωριστικό Αλγορίθμου**: ``native:createconstantrasterlayer``"
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:154
+msgid ""
+"Generates a raster layer for given extent and cell size filled with "
+"binomially distributed random values."
+msgstr "Δημιουργία τυχαίου επιπέδου ψηφιδωτού (κατανομή binomial)"
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:157
+msgid ""
+"By default, the values will be chosen given an N of 10 and a probability of "
+"0.5. This can be overridden by using the advanced parameter for N and "
+"probability. The raster data type is set to Integer types (Integer16 by "
+"default). The binomial distribution random values are defined as positive "
+"integer numbers. A floating point raster will represent a cast of integer "
+"values to floating point."
+msgstr ""
+"Δημιουργεί ένα ψηφιδωτό επίπεδο για δοσμένη έκταση και μέγεθος κελιού γεμάτο"
+" με binomially distributed τυχαίες τιμές."
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:237
 msgid "``N``"
 msgstr "``N``"
 
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:241
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:648
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:791
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:243
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:656
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:801
 msgid "``PROBABILITY``"
 msgstr "``PROBABILITY``"
 
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:373
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:299
+msgid ""
+"Generates a raster layer for given extent and cell size filled with "
+"exponentially distributed random values."
+msgstr ""
+"- ``OUTPUT`` - [raster] - Ψηφιδωτό που καλύπτει την επιθυμητή έκταση με το "
+"cell μέγεθος γεμάτο με τυχαίες τιμές"
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:377
 msgid "``LAMBDA``"
 msgstr "``LAMBDA``"
 
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:505
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:511
 msgid "``ALPHA``"
 msgstr "``ALPHA``"
 
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:511
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:517
 msgid "``BETA``"
 msgstr "``BETA``"
 
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:785
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:561
+msgid "**Algorithm ID**: ``native:createrandomgammarasterlayer``"
+msgstr ""
+"- ``CREATION_OPTIONS`` (για QGIS <= 3.42, αυτό ήταν ``CREATE_OPTIONS``) - "
+"[string]"
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:573
+msgid ""
+"Generates a raster layer for given extent and cell size filled with "
+"geometrically distributed random values."
+msgstr ""
+"Batch Process και Model Designer: διαχωρίστε πολλές επιλογές με χαρακτήρα "
+"pipe (``|``)."
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:712
+msgid ""
+"Generates a raster layer for given extent and cell size filled with negative"
+" binomially distributed random values."
+msgstr ""
+"- ``CREATION_OPTIONS`` (για QGIS <= 3.42, αυτό ήταν ``CREATE_OPTIONS``) - "
+"[string]"
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:715
+msgid ""
+"By default, the values will be chosen given a distribution parameter k of "
+"10.0 and a probability of 0.5. This can be overridden by using the advanced "
+"parameters for k and probability. The raster data type is set to Integer "
+"types (Integer16 by default). The negative binomial distribution random "
+"values are defined as positive integer numbers. A floating point raster will"
+" represent a cast of integer values to floating point."
+msgstr ""
+"Προεπιλογή: '' - Για προσθήκη μιας ή περισσότερων επιλογών δημιουργίας που "
+"ελέγχουν το ψηφιδωτό προς δημιουργία (χρώματα, μέγεθος μπλοκ, αρχείο "
+"συμπίεσης...). Για ευκολία, μπορείτε να βασιστείτε σε προκαθορισμένα προφίλ "
+"(δείτε"
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:795
 msgid "``K_PARAMETER``"
 msgstr "``K_PARAMETER``"
 
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:923
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1066
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:935
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1080
 msgid "``MEAN``"
 msgstr "``MEAN``"
 
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:929
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:941
 msgid "``STDDEV``"
 msgstr "``STDDEV``"
 
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1205
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:985
+msgid "**Algorithm ID**: ``native:createrandomnormalrasterlayer``"
+msgstr "Mean κανονικής κατανομής"
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1134
+msgid "Create random raster layer (uniform distribution)"
+msgstr "Τύπος δεδομένων ψηφιδωτού εξόδου"
+
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1221
 msgid "``LOWER_BOUND``"
 msgstr "``LOWER_BOUND``"
 
-#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1211
+#: ../../docs/user_manual/processing_algs/qgis/rastercreation.rst:1227
 msgid "``UPPER_BOUND``"
 msgstr "``UPPER_BOUND``"

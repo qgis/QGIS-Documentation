@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,6 +33,106 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:2
+msgid "Lesson: Spatial Statistics"
+msgstr "Μάθημα: Χωρική Στατιστική"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:7
+msgid ""
+"Spatial statistics allows you to analyze and understand what is going on in "
+"a given vector dataset. QGIS includes many useful tools for statistical "
+"analysis."
+msgstr ""
+"Η χωρική στατιστική σας επιτρέπει να αναλύσετε και να κατανοήσετε τι "
+"συμβαίνει σε ένα δεδομένο διανυσματικό σύνολο δεδομένων. Το QGIS "
+"περιλαμβάνει πολλά χρήσιμα εργαλεία για στατιστική ανάλυση."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:11
+msgid ""
+"**The goal for this lesson:** To know how to use QGIS' spatial statistics "
+"tools within the :guilabel:`Processing Toolbox`."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Να μάθετε πώς να χρησιμοποιήσετε τα "
+"εργαλεία χωρικής στατιστικής του QGIS μέσα στην :guilabel:`Processing "
+"Toolbox`."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:15
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Create a Test Dataset"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Δημιουργία δοκιμαστικού συνόλου δεδομένων"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:17
+msgid "We will create a random set of points, to get a dataset to work with."
+msgstr ""
+"Θα δημιουργήσουμε ένα τυχαίο σύνολο σημείων, για να έχουμε ένα σύνολο "
+"δεδομένων για δουλειά."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:19
+msgid ""
+"To do so, you will need a polygon dataset to define the area you want to "
+"create the points in."
+msgstr ""
+"Για να το κάνετε αυτό, θα χρειαστείτε ένα σύνολο δεδομένων πολυγώνων για να "
+"ορίσετε την περιοχή όπου θέλετε να δημιουργήσετε τα σημεία."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:22
+msgid "We will use the area covered by streets."
+msgstr "Θα χρησιμοποιήσουμε την περιοχή που καλύπτουν οι δρόμοι."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:43
+msgid ""
+"As you know, if you don't specify the output, *Processing* creates temporary"
+" layers. It is up to you to save the layers immediately or at a later stage."
+msgstr ""
+"Όπως ξέρετε, αν δεν προσδιορίσετε το αποτέλεσμα, *Processing* δημιουργεί "
+"προσωρινά επίπεδα. Εναπόκειται σε εσάς να αποθηκεύσετε τα επίπεδα αμέσως ή "
+"σε μεταγενέστερο στάδιο."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:64
+msgid ""
+"If needed, move the generated random point to the top of the legend to see "
+"them better:"
+msgstr ""
+"Δειγματοληψία δεδομένων "
+"......................................................................"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:73
+msgid ""
+"To create a sample dataset from the raster, you'll need to use the "
+":menuselection:`Raster Analysis --> Sample raster values` algorithm. This "
+"tool samples the raster at the locations of the points and adds the raster "
+"values in new field(s) depending on the number of bands in the raster."
+msgstr ""
+"#. Ανοίξτε το παράθυρο του αλγορίθμου :guilabel:`Sample raster values` #. "
+"Επιλέξτε το ``Random_points`` ως το επίπεδο που περιέχει τα σημεία "
+"δειγματοληψίας και το ψηφιδωτό SRTM ως τη ζώνη από την οποία θα πάρετε "
+"τιμές. Το προεπιλεγμένο όνομα του νέου πεδίου είναι ``rvalue_N``, όπου ``N``"
+" είναι ο αριθμός της ζώνης του ψηφιδωτού. Μπορείτε να αλλάξετε το όνομα του "
+"προθέματος αν θέλετε."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:98
+msgid ""
+"The sample points are classified using the ``rvalue_1`` field such that red "
+"points are at a higher altitude."
+msgstr ""
+"Θα χρησιμοποιήσετε αυτό το δειγματοληπτικό επίπεδο για το υπόλοιπο των "
+"στατιστικών ασκήσεων."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:101
+msgid ""
+"You will be using this sample layer for the rest of the statistical "
+"exercises."
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Παρακολουθήστε: Βασικές στατιστικές"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:105
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Basic Statistics"
+msgstr "Τώρα πάρτε τις βασικές στατιστικές για αυτό το επίπεδο."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:107
+msgid "Now get the basic statistics for this layer."
+msgstr ""
+"#. Κάντε κλικ στο εικονίδιο |sum| :sup:`Εμφάνιση στατιστικής περίληψης` στη"
+
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:395
 msgid "sum"
 msgstr "sum"
@@ -40,9 +141,91 @@ msgstr "sum"
 msgid "editCopy"
 msgstr "editCopy"
 
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:128
+msgid "Many different statistics are available:"
+msgstr "Πλήθος Ο αριθμός των δειγμάτων/τιμών."
+
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:133
 msgid "Sum"
 msgstr "Sum"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:158
+msgid "Range"
+msgstr "Εύρος"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:172
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Compute statistics on distances "
+"between points"
+msgstr ""
+"#. Δημιουργήστε ένα νέο προσωρινό επίπεδο σημείων. #. Μπείτε σε λειτουργία "
+"επεξεργασίας και ψηφιοποιήστε τρία σημεία κάπου ανάμεσα στα άλλα σημεία."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:206
+msgid ""
+"With these parameters, the *Distance Matrix* tool calculates distance "
+"statistics for each point of the input layer with respect to their two "
+"nearest points in the target layer. The fields of the output layer contain "
+"the mean, standard deviation, minimum and maximum for the calculated "
+"distances."
+msgstr ""
+"Για περαιτέρω δοκιμές, ίσως θελήσετε να τροποποιήσετε την επιλογή "
+":guilabel:`Output matrix type` ή τον αριθμό των σημείων στόχου."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:212
+msgid ""
+"For further testing, you may want to modify the :guilabel:`Output matrix "
+"type` option or the number of target points."
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Παρακολουθήστε: Ανάλυση κοντινότερου γείτονα"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:216
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Nearest Neighbor Analysis (within "
+"layer)"
+msgstr "Για να κάνετε ανάλυση κοντινότερου γείτονα ενός επιπέδου σημείων:"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:236
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Mean Coordinates"
+msgstr "Για να πάρετε τις μέσες συντεταγμένες ενός συνόλου δεδομένων:"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:245
+msgid ""
+"Let us compare this to the central coordinate of the polygon that was used "
+"to create the random sample."
+msgstr ""
+"#. Ξεκινήστε το :menuselection:`Vector geometry --> Centroids` #. Στο "
+"παράθυρο που εμφανίζεται, επιλέξτε το ``Bounding geometry`` ως επίπεδο "
+"εισόδου."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:252
+msgid ""
+"As you can see, the mean coordinates (pink point) and the center of the "
+"study area (in green) don't necessarily coincide."
+msgstr ""
+"Το κεντροειδές είναι το βαρυκέντρο του επιπέδου (το βαρυκέντρο ενός "
+"τετραγώνου είναι το κέντρο του τετραγώνου), ενώ οι μέσες συντεταγμένες "
+"αντιπροσωπεύουν τον μέσο όρο όλων των συντεταγμένων των κόμβων."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:255
+msgid ""
+"The centroid is the barycenter of the layer (the barycenter of a square is "
+"the center of the square) while the mean coordinates represent the average "
+"of all node coordinates."
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Παρακολουθήστε: Ιστογράμματα εικόνας"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:265
+msgid ""
+"The histogram of a dataset shows the distribution of its values. The "
+"simplest way to demonstrate this in QGIS is via the image histogram, "
+"available in the :guilabel:`Layer Properties` dialog of any image layer "
+"(raster dataset)."
+msgstr ""
+"#. Στο πάνελ :guilabel:`Layers` σας, κάντε δεξί κλικ στο επίπεδο "
+"``srtm_41_19`` #. Επιλέξτε :menuselection:`Properties` #. Επιλέξτε την "
+"καρτέλα :guilabel:`Histogram`. Ίσως χρειαστεί να κάντε κλικ στο κουμπί "
+":guilabel:`Compute Histogram` για να δημιουργήσετε το γράφημα. Θα δείτε ένα "
+"γράφημα που δείχνει την κατανομή συχνότητας για τις τιμές του ψηφιδωτού."
 
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:391
 msgid "fileSave"
@@ -51,3 +234,73 @@ msgstr "fileSave"
 #: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:393
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:307
+msgid ""
+"Keep in mind that a histogram shows you the distribution of values, and not "
+"all values are necessarily visible on the graph."
+msgstr ""
+"Ας πούμε ότι έχετε μια συλλογή δειγματοληπτικών σημείων από τα οποία θα "
+"θέλατε να εξάγετε δεδομένα. Για παράδειγμα, μπορεί να έχετε πρόσβαση στο "
+"``Sampled points`` σύνολο δεδομένων που δημιουργήσαμε νωρίτερα και θα θέλατε"
+" μια ιδέα για το τι φαίνεται το έδαφος."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:312
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Spatial Interpolation"
+msgstr "#. Για να ξεκινήσετε, εκκινήστε το"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:314
+msgid ""
+"Let's say you have a collection of sample points from which you would like "
+"to extrapolate data. For example, you might have access to the ``Sampled "
+"points`` dataset we created earlier, and would like to have some idea of "
+"what the terrain looks like."
+msgstr ""
+"εργαλείο στην :guilabel:`Processing Toolbox`. #. Για :guilabel:`Point layer`"
+" επιλέξτε ``Sampled points`` #. Ορίστε το :guilabel:`Weighting power` σε "
+"``5.0`` #. Στις :guilabel:`Advanced parameters`, ορίστε"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:330
+msgid ""
+"Here is a comparison of the original dataset (left) to the one constructed "
+"from our sample points (right). Yours may look different due to the random "
+"nature of the location of the sample points."
+msgstr ":abbr:`★★☆ (Μέσο επίπεδο)` Δοκιμάστε: Διαφορετικές μέθοδοι παρεμβολής"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:338
+msgid ""
+"As you can see, 100 sample points aren't really enough to get a detailed "
+"impression of the terrain. It gives a very general idea, but it can be "
+"misleading as well."
+msgstr ""
+"#. Χρησιμοποιήστε τις διαδικασίες που δείχθηκαν παραπάνω για να "
+"δημιουργήσετε ένα σύνολο 10 000 τυχαίων σημείων"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:343
+msgid ""
+":abbr:`★★☆ (Moderate level)` Try Yourself: Different interpolation methods"
+msgstr "επεξεργασίας μπορεί να πάρει πολύ χρόνο."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:363
+msgid ""
+"This is a better representation of the terrain, due to the greater density "
+"of sample points. Remember, larger samples give better results."
+msgstr ""
+"Το QGIS διαθέτει αρκετά εργαλεία για την ανάλυση των χωρικών στατιστικών "
+"ιδιοτήτων των συνόλων δεδομένων."
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:369
+msgid "In Conclusion"
+msgstr "Τι ακολουθεί;"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:371
+msgid ""
+"QGIS has a number of tools for analyzing the spatial statistical properties "
+"of datasets."
+msgstr ""
+"Τώρα που καλύψαμε τη διανυσματική ανάλυση, γιατί να μην δούμε τι μπορεί να "
+"γίνει με ψηφιδωτά; Αυτό θα κάνουμε στην επόμενη ενότητα!"
+
+#: ../../docs/training_manual/vector_analysis/spatial_statistics.rst:376
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"

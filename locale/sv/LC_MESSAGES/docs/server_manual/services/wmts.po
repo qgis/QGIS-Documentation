@@ -5,9 +5,9 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,9 +31,9 @@ msgid ""
 "<translation_guidelines>`. This page is currently translated at |translation"
 " progress|."
 msgstr ""
-"Översättning är en gemenskapsinsats :ref:`du kan gå med i "
-"<translation_guidelines>`. Den här sidan är för närvarande översatt till "
-"|translation progress|."
+"Översättningen är ett gemensamt arbete som du :ref:`kan delta i "
+"<translation_guidelines>`. Den här sidan är till |translation progress| "
+"översatt."
 
 #: ../../docs/server_manual/services/wmts.rst:2
 msgid "Web Map Tile Service (WMTS)"
@@ -46,15 +46,15 @@ msgid ""
 "typical WMTS request defined the QGIS project to use, some WMS parameters "
 "like layers to render, as well as tile parameters."
 msgstr ""
-"WMTS-standarden **1.0.0** som implementerats i QGIS Server tillhandahåller "
-"ett HTTP-gränssnitt för att begära kaklade kartbilder som genererats från "
-"ett QGIS-projekt. En typisk WMTS-begäran definierar det QGIS-projekt som ska"
-" användas, vissa WMS-parametrar som lager som ska renderas, samt "
-"kakelparametrar."
+"WMTS-standarden **1.0.0**, som är implementerad i QGIS Server, "
+"tillhandahåller ett HTTP-gränssnitt för att begära rutindelade kartbilder "
+"från ett QGIS-projekt. En typisk WMTS-begäran anger vilket QGIS-projekt som "
+"ska användas, vissa WMS-parametrar som vilka lager som ska återges samt "
+"parametrar för rutorna."
 
 #: ../../docs/server_manual/services/wmts.rst:9
 msgid "Specifications document of the service:"
-msgstr "Dokument med specifikationer för tjänsten:"
+msgstr "Tjänstens specifikation:"
 
 #: ../../docs/server_manual/services/wmts.rst:11
 msgid "`WMTS 1.0.0 <https://portal.ogc.org/files/?artifact_id=35326>`_"
@@ -62,27 +62,39 @@ msgstr "`WMTS 1.0.0 <https://portal.ogc.org/files/?artifact_id=35326>`_"
 
 #: ../../docs/server_manual/services/wmts.rst:13
 msgid "Standard requests provided by QGIS Server:"
-msgstr "Standardförfrågningar som tillhandahålls av QGIS Server:"
+msgstr "Standardbegäranden som QGIS Server tillhandahåller:"
 
 #: ../../docs/server_manual/services/wmts.rst:1
 msgid "Request"
-msgstr "Förfrågan"
+msgstr "Begäran"
 
 #: ../../docs/server_manual/services/wmts.rst:1
 msgid "Description"
 msgstr "Beskrivning"
 
 #: ../../docs/server_manual/services/wmts.rst:1
+msgid ":ref:`GetCapabilities <wmts_getcapabilities>`"
+msgstr ":ref:`GetCapabilities <wmts_getcapabilities>`"
+
+#: ../../docs/server_manual/services/wmts.rst:1
 msgid "Returns XML metadata with information about the server"
 msgstr "Returnerar XML-metadata med information om servern"
 
 #: ../../docs/server_manual/services/wmts.rst:1
+msgid ":ref:`GetTile <wmts_gettile>`"
+msgstr ":ref:`GetTile <wmts_gettile>`"
+
+#: ../../docs/server_manual/services/wmts.rst:1
 msgid "Returns a tile"
-msgstr "Returnerar en kakelplatta"
+msgstr "Returnerar en kartruta"
+
+#: ../../docs/server_manual/services/wmts.rst:1
+msgid ":ref:`GetFeatureInfo <wmts_getfeatureinfo>`"
+msgstr ":ref:`GetFeatureInfo <wmts_getfeatureinfo>`"
 
 #: ../../docs/server_manual/services/wmts.rst:1
 msgid "Retrieves data (geometry and values) for a pixel location"
-msgstr "Hämtar data (geometri och värden) för en pixelplats"
+msgstr "Hämtar data (geometri och värden) för en pixelposition"
 
 #: ../../docs/server_manual/services/wmts.rst:27
 msgid "GetCapabilities"
@@ -165,28 +177,48 @@ msgid "Name of the request (**GetTile**)"
 msgstr "Namn på begäran (**GetTile**)"
 
 #: ../../docs/server_manual/services/wmts.rst:1
+msgid ":ref:`LAYER <wms_layers>`"
+msgstr ":ref:`LAYER <wms_layers>`"
+
+#: ../../docs/server_manual/services/wmts.rst:1
 msgid "Layer identifier"
 msgstr "Identifierare för lager"
 
 #: ../../docs/server_manual/services/wmts.rst:1
+msgid ":ref:`FORMAT <wmts_gettile_format>`"
+msgstr ":ref:`FORMAT <wmts_gettile_format>`"
+
+#: ../../docs/server_manual/services/wmts.rst:1
 msgid "Output format of the tile"
-msgstr "Utmatningsformat för plattan"
+msgstr "Kartrutans utdataformat"
 
 #: ../../docs/server_manual/services/wmts.rst:1
 msgid "Name of the pyramid"
 msgstr "Pyramidens namn"
 
 #: ../../docs/server_manual/services/wmts.rst:1
+msgid ":ref:`TILEMATRIX <wmts_gettile_tilematrix>`"
+msgstr ":ref:`TILEMATRIX <wmts_gettile_tilematrix>`"
+
+#: ../../docs/server_manual/services/wmts.rst:1
 msgid "Meshing"
-msgstr "Meshning"
+msgstr "Rutmatris"
+
+#: ../../docs/server_manual/services/wmts.rst:1
+msgid ":ref:`TILEROW <wmts_gettile_tilerow>`"
+msgstr ":ref:`TILEROW <wmts_gettile_tilerow>`"
 
 #: ../../docs/server_manual/services/wmts.rst:1
 msgid "Row coordinate in the mesh"
-msgstr "Radkoordinat i maskan"
+msgstr "Radkoordinat i rutmatrisen"
+
+#: ../../docs/server_manual/services/wmts.rst:1
+msgid ":ref:`TILECOL <wmts_gettile_tilecol>`"
+msgstr ":ref:`TILECOL <wmts_gettile_tilecol>`"
 
 #: ../../docs/server_manual/services/wmts.rst:1
 msgid "Column coordinate in the mesh"
-msgstr "Koordinat för kolumn i nätet"
+msgstr "Kolumnkoordinat i rutmatrisen"
 
 #: ../../docs/server_manual/services/wmts.rst:112
 msgid "FORMAT"
@@ -197,8 +229,8 @@ msgid ""
 "This parameter may be used to specify the format of tile image. Available "
 "values are:"
 msgstr ""
-"Denna parameter kan användas för att ange formatet för kakelbilden. "
-"Tillgängliga värden är:"
+"Parametern kan användas för att ange kartrutans bildformat. Tillgängliga "
+"värden är:"
 
 #: ../../docs/server_manual/services/wmts.rst:117
 msgid "``jpg``"
@@ -221,8 +253,8 @@ msgid ""
 "If the ``FORMAT`` parameter is different from one of these values, then the "
 "default format PNG is used instead."
 msgstr ""
-"Om parametern ``FORMAT`` skiljer sig från något av dessa värden används "
-"standardformatet PNG istället."
+"Om parametern ``FORMAT`` inte motsvarar något av dessa värden används "
+"standardformatet PNG i stället."
 
 #: ../../docs/server_manual/services/wmts.rst:129
 msgid "TILEMATRIXSET"
@@ -233,8 +265,8 @@ msgid ""
 "This parameter defines the CRS to use when computing the underlying pyramid."
 " Format: ``EPSG:XXXX``."
 msgstr ""
-"Denna parameter definierar det CRS som ska användas vid beräkningen av den "
-"underliggande pyramiden. Format: ``EPSG:XXXX``: ``EPSG:XXXX``."
+"Parametern anger vilket koordinatreferenssystem som ska användas när den "
+"underliggande pyramiden beräknas. Format: ``EPSG:XXXX``."
 
 #: ../../docs/server_manual/services/wmts.rst:138
 msgid "TILEMATRIX"
@@ -243,8 +275,8 @@ msgstr "TILEMATRIX"
 #: ../../docs/server_manual/services/wmts.rst:140
 msgid "This parameter allows to define the matrix to use for the output tile."
 msgstr ""
-"Med denna parameter kan du definiera den array som ska användas för "
-"utmatningsplattan."
+"Med parametern anger du vilken matris som ska användas för den utmatade "
+"kartrutan."
 
 #: ../../docs/server_manual/services/wmts.rst:146
 msgid "TILEROW"
@@ -255,8 +287,8 @@ msgid ""
 "This parameter allows to select the row of the tile to get within the "
 "matrix."
 msgstr ""
-"Med den här parametern kan du välja vilken rad av plattan som ska ingå i "
-"matrisen."
+"Med parametern väljer du vilken rad i matrisen som kartrutan ska hämtas "
+"från."
 
 #: ../../docs/server_manual/services/wmts.rst:155
 msgid "TILECOL"
@@ -267,8 +299,8 @@ msgid ""
 "This parameter allows to select the column of the tile to get within the "
 "matrix."
 msgstr ""
-"Med denna parameter kan du välja vilken kolumn i plattan som ska hämtas i "
-"matrisen."
+"Med parametern väljer du vilken kolumn i matrisen som kartrutan ska hämtas "
+"från."
 
 #: ../../docs/server_manual/services/wmts.rst:165
 msgid "GetFeatureInfo"
@@ -287,16 +319,28 @@ msgid "Name of the request (**GetFeatureInfo**)"
 msgstr "Namn på begäran (**GetFeatureInfo**)"
 
 #: ../../docs/server_manual/services/wmts.rst:1
+msgid ":ref:`INFOFORMAT <wmts_getfeatureinfo_infoformat>`"
+msgstr ":ref:`INFOFORMAT <wmts_getfeatureinfo_infoformat>`"
+
+#: ../../docs/server_manual/services/wmts.rst:1
 msgid "No"
 msgstr "Nej"
 
 #: ../../docs/server_manual/services/wmts.rst:1
 msgid "Output format"
-msgstr "Utdata format"
+msgstr "Utdataformat"
+
+#: ../../docs/server_manual/services/wmts.rst:1
+msgid ":ref:`I <wmts_getfeatureinfo_i>`"
+msgstr ":ref:`I <wmts_getfeatureinfo_i>`"
 
 #: ../../docs/server_manual/services/wmts.rst:1
 msgid "X coordinate of a pixel"
 msgstr "X-koordinat för en pixel"
+
+#: ../../docs/server_manual/services/wmts.rst:1
+msgid ":ref:`J <wmts_getfeatureinfo_j>`"
+msgstr ":ref:`J <wmts_getfeatureinfo_j>`"
 
 #: ../../docs/server_manual/services/wmts.rst:1
 msgid "Y coordinate of a pixel"
@@ -343,8 +387,8 @@ msgid ""
 "This parameter allows to define the X coordinate of the pixel for which we "
 "want to retrieve underlying information."
 msgstr ""
-"Denna parameter gör det möjligt att definiera X-koordinaten för den pixel "
-"för vilken vi vill hämta underliggande information."
+"Parametern anger X-koordinaten för den pixel vars underliggande information "
+"du vill hämta."
 
 #: ../../docs/server_manual/services/wmts.rst:239
 msgid "J"
@@ -355,5 +399,5 @@ msgid ""
 "This parameter allows to define the Y coordinate of the pixel for which we "
 "want to retrieve underlying information."
 msgstr ""
-"Denna parameter gör det möjligt att definiera Y-koordinaten för den pixel "
-"för vilken vi vill hämta underliggande information."
+"Parametern anger Y-koordinaten för den pixel vars underliggande information "
+"du vill hämta."

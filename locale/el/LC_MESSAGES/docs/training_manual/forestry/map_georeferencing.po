@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,9 +33,112 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:2
+msgid "Lesson: Georeferencing a Map"
+msgstr "Μάθημα: Γεωαναφορά Χάρτη"
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:4
+msgid ""
+"A common forestry task would be the update of the information for a forestry"
+" area. It is possible that the previous information for that area dates "
+"several years back and was collected analogically (that is, in paper) or "
+"perhaps it was digitized but all you have left is the paper version of that "
+"inventory data."
+msgstr ""
+"Μια κοινή δασολογική εργασία θα ήταν η ενημέρωση των πληροφοριών για μια "
+"δασολογική περιοχή. Είναι πιθανό οι προηγούμενες πληροφορίες για αυτή την "
+"περιοχή να χρονολογούνται αρκετά χρόνια πίσω και να συλλέχθηκαν αναλογικά "
+"(δηλαδή, σε χαρτί) ή ίσως ψηφιοποιήθηκαν αλλά το μόνο που έμεινε είναι η "
+"έκδοση χαρτιού αυτών των δεδομένων απογραφής."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:9
+msgid ""
+"Most likely you would like to use that information in your GIS to, for "
+"example, compare later with later inventories. This means that you will need"
+" to digitize the information at hand using your GIS software. But before you"
+" can start the digitizing, there is an important first step to be done, "
+"scanning and georeferencing your paper map."
+msgstr ""
+"Τις περισσότερες φορές θα θέλατε να χρησιμοποιήσετε αυτές τις πληροφορίες "
+"στο GIS σας για, για παράδειγμα, να τις συγκρίνετε αργότερα με "
+"μεταγενέστερες απογραφές. Αυτό σημαίνει ότι θα χρειαστείτε να ψηφιοποιήσετε "
+"τις πληροφορίες που έχετε χρησιμοποιώντας το λογισμικό GIS σας. Αλλά πριν "
+"μπορέσετε να ξεκινήσετε την ψηφιοποίηση, υπάρχει ένα σημαντικό πρώτο βήμα "
+"που πρέπει να γίνει, σάρωση και γεωαναφορά του χάρτη σας σε χαρτί."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:15
+msgid ""
+"**The goal for this lesson:** To learn to use the Georeferencer tool in "
+"QGIS."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Να μάθετε να χρησιμοποιείτε το εργαλείο "
+"Georeferencer στο QGIS."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:18
+msgid ":abbr:`★☆☆ (Basic level)` Scan the map"
+msgstr ":abbr:`★☆☆ (Basic level)` Σάρωση του χάρτη"
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:20
+msgid ""
+"The first task you will have to do is to scan your map. If your map is too "
+"big, then you can scan it in different parts but keep in mind that you will "
+"have to repeat preprocessing and georeferencing tasks for each part. So if "
+"possible, scan the map in as few parts as possible."
+msgstr ""
+"Η πρώτη εργασία που θα χρειαστεί να κάνετε είναι να σαρώσετε τον χάρτη σας. "
+"Αν ο χάρτης σας είναι πολύ μεγάλος, τότε μπορείτε να τον σαρώσετε σε "
+"dιαφορετικά μέρη αλλά να έχετε κατά νου ότι θα χρειαστεί να επαναλάβετε τις "
+"εργασίες προεπεξεργασίας και γεωαναφοράς για κάθε μέρος. Οπότε αν είναι "
+"dυνατό, σαρώστε τον χάρτη σε όσο το δυνατόν λίγα μέρη."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:25
+msgid ""
+"If you are going to use a different map that the one provided with this "
+"manual, use your own scanner to scan the map as an image file, a resolution "
+"of 300 DPI will do. If your map has colors, scan the image in color so that "
+"you can later use those colors to separate information from your map into "
+"different  layers (for ex., forest stands, contour lines, roads...)."
+msgstr ""
+"Αν πρόκειται να χρησιμοποιήσετε έναν διαφορετικό χάρτη από αυτόν που "
+"παρέχεται με αυτό το εγχειρίδιο, χρησιμοποιήστε τον δικό σας σαρωτή για να "
+"σαρώσετε τον χάρτη ως αρχείο εικόνας, μια ανάλυση 300 DPI θα είναι αρκετή. "
+"Αν ο χάρτης σας έχει χρώματα, σαρώστε την εικόνα έγχρωμα ώστε να μπορείτε "
+"αργότερα να χρησιμοποιήσετε αυτά τα χρώματα για να διαχωρίσετε πληροφορίες "
+"από τον χάρτη σας σε διαφορετικά επίπεδα (π.χ., δασικές συστάδες, ισοϋψείς "
+"καμπύλες, δρόμοι...)."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:31
+msgid ""
+"For this exercise you will use a previously scanned map, you can find it as "
+":file:`rautjarvi_map.tif` in the data folder :file:`exercise_data/forestry`"
+msgstr ""
+"Για αυτή την άσκηση θα χρησιμοποιήσετε έναν προηγουμένως σαρωμένο χάρτη, "
+"μπορείτε να τον βρείτε ως :file:`rautjarvi_map.tif` στον φάκελο δεδομένων "
+":file:`exercise_data/forestry`"
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:35
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Georeferencing the scanned map"
+msgstr ":abbr:`★☆☆ (Basic level)` Ακολουθήστε: Γεωαναφορά του σαρωμένου χάρτη"
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:46
+msgid ""
+"You will use the georeferencing tool from QGIS named "
+":guilabel:`Georeferencer`. To georeference the map:"
+msgstr ""
+"Θα χρησιμοποιήσετε το εργαλείο γεωαναφοράς από το QGIS με όνομα "
+":guilabel:`Georeferencer`. Για να γεωαναφέρετε τον χάρτη:"
+
 #: ../../docs/training_manual/forestry/map_georeferencing.rst:172
 msgid "georefRun"
 msgstr "georefRun"
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:59
+msgid ""
+"Next you should define the transformation settings for georeferencing the "
+"map:"
+msgstr ""
+"Στη συνέχεια θα πρέπει να ορίσετε τις ρυθμίσεις μετασχηματισμού για τη "
+"γεωαναφορά του χάρτη:"
 
 #: ../../docs/training_manual/forestry/map_georeferencing.rst:174
 msgid "setProjection"
@@ -43,3 +147,87 @@ msgstr "setProjection"
 #: ../../docs/training_manual/forestry/map_georeferencing.rst:170
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:78
+msgid ""
+"The map contains several cross-hairs marking the coordinates in the map, we "
+"will use those to georeference this image. You can use the zooming and "
+"panning tools as you usually do in QGIS to inspect the image in the "
+"Georeferencer's window."
+msgstr ""
+"Ο χάρτης περιέχει αρκετούς σταυροειδείς δείκτες που σημειώνουν τις "
+"συντεταγμένες στον χάρτη, θα χρησιμοποιήσουμε αυτούς για να γεωαναφέρουμε "
+"αυτή την εικόνα. Μπορείτε να χρησιμοποιήσετε τα εργαλεία ζουμ και "
+"μετακίνησης όπως συνήθως κάνετε στο QGIS για να ελέγξετε την εικόνα στο "
+"παράθυρο του Georeferencer."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:98
+msgid "The first coordinate for the georeferencing is now ready."
+msgstr "Η πρώτη συντεταγμένη για τη γεωαναφορά είναι τώρα έτοιμη."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:113
+msgid ""
+"With already three digitized ground control points you will be able to see "
+"the georeferencing error as a red line coming out of the points. The error "
+"in pixels can be seen also in the :guilabel:`GCP table` in the "
+":guilabel:`dX[pixels]` and :guilabel:`dY[pixels]` columns. The error in "
+"pixels should not be higher than 10 pixels. If it is, you should review the "
+"points you have digitized and the coordinates you have entered to find what "
+"the problem is. You can use the image above as a guide."
+msgstr ""
+"Με ήδη τρία ψηφιοποιημένα σημεία ελέγχου εδάφους θα μπορείτε να δείτε το "
+"σφάλμα γεωαναφοράς ως μια κόκκινη γραμμή που βγαίνει από τα σημεία. Το "
+"σφάλμα σε pixels μπορεί επίσης να δειχθεί στον :guilabel:`GCP table` στις "
+"στήλες :guilabel:`dX[pixels]` και :guilabel:`dY[pixels]`. Το σφάλμα σε "
+"pixels δεν πρέπει να είναι υψηλότερο από 10 pixels. Αν είναι, θα πρέπει να "
+"επανεξετάσετε τα σημεία που έχετε ψηφιοποιήσει και τις συντεταγμένες που "
+"έχετε εισάγει για να βρείτε τι είναι το πρόβλημα. Μπορείτε να "
+"χρησιμοποιήσετε την παραπάνω εικόνα ως οδηγό."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:121
+msgid ""
+"Once you are happy with your control points, you can save them for later "
+"use:"
+msgstr ""
+"Μόλις είστε ευχαριστημένοι με τα σημεία ελέγχου σας, μπορείτε να τα "
+"αποθηκεύσετε για μελλοντική χρήση:"
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:127
+msgid "Finally, georeference your map:"
+msgstr "Τέλος, γεωαναφέρετε τον χάρτη σας:"
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:133
+msgid ""
+"Now you can see the map in QGIS project as a georeferenced raster. Note that"
+" the raster seems to be slightly rotated, but that is simply because the "
+"data is in ``KKJ / Finland zone 2`` and your project is in ``ETRS89 / "
+"TM35FIN(E,N)``."
+msgstr ""
+"Τώρα μπορείτε να δείτε τον χάρτη στο έργο QGIS ως ψηφιδωτό γεωαναφερμένο. "
+"Σημειώστε ότι το ψηφιδωτό φαίνεται να είναι ελαφρώς περιστραμμένο, αλλά αυτό"
+" είναι απλά επειδή τα δεδομένα είναι στο ``KKJ / Finland zone 2`` και το "
+"έργο σας είναι στο ``ETRS89 / TM35FIN(E,N)``."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:152
+msgid "In Conclusion"
+msgstr "Συμπέρασμα"
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:154
+msgid ""
+"You have now georeferenced a paper map, making it possible to use it as a "
+"map layer in QGIS."
+msgstr ""
+"Έχετε τώρα γεωαναφέρει έναν χάρτη σε χαρτί, καθιστώντας δυνατή τη χρήση του "
+"ως επίπεδο χάρτη στο QGIS."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:158
+msgid "What's Next?"
+msgstr "Τι Ακολουθεί;"
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:160
+msgid ""
+"In the next lesson, you will digitize the forest stands in your map as "
+"polygons and add the inventory data to them."
+msgstr ""
+"Στο επόμενο μάθημα, θα ψηφιοποιήσετε τις δασικές συστάδες στον χάρτη σας ως "
+"πολύγωνα και θα προσθέσετε τα δεδομένα απογραφής σε αυτά."

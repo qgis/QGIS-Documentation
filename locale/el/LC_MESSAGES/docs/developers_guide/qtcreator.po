@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,6 +33,216 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/developers_guide/qtcreator.rst:4
+msgid "Getting up and running with QtCreator and QGIS"
+msgstr "Ξεκινώντας με το QtCreator και το QGIS"
+
+#: ../../docs/developers_guide/qtcreator.rst:10
+msgid ""
+"QtCreator is an IDE from the makers of the `Qt library "
+"<https://www.qt.io>`_. With QtCreator you can build any C++ project, but "
+"it's really optimised for people working on Qt based applications (including"
+" mobile apps)."
+msgstr ""
+"Το QtCreator είναι ένα IDE από τους δημιουργούς της `βιβλιοθήκης Qt "
+"<https://www.qt.io>`_. Με το QtCreator μπορείτε να δημιουργήσετε οποιοδήποτε"
+" έργο C++, αλλά είναι πραγματικά βελτιστοποιημένο για ανθρώπους που "
+"εργάζονται σε εφαρμογές βασισμένες στο Qt (συμπεριλαμβανομένων των εφαρμογών"
+" για κινητά)."
+
+#: ../../docs/developers_guide/qtcreator.rst:16
+msgid "Installing QtCreator"
+msgstr "Εγκατάσταση του QtCreator"
+
+#: ../../docs/developers_guide/qtcreator.rst:18
+msgid ""
+"Qt Creator is available on all major platforms and can be downloaded from "
+"https://www.qt.io/development/download (Go the open source route). The "
+"installation procedure depends on your platform."
+msgstr ""
+"Το Qt Creator είναι διαθέσιμο σε όλες τις κύριες πλατφόρμες και μπορεί να "
+"ληφθεί από https://www.qt.io/development/download (Επιλέξτε την ανοιχτή "
+"έκδοση). Η διαδικασία εγκατάστασης εξαρτάται από την πλατφόρμα σας."
+
+#: ../../docs/developers_guide/qtcreator.rst:22
+msgid ""
+"If you are running a Unix-like platform, you can use the command line, eg on"
+" Debian:"
+msgstr ""
+"Αν χρησιμοποιείτε μια πλατφόρμα τύπου Unix, μπορείτε να χρησιμοποιήσετε τη "
+"γραμμή εντολών, π.χ. σε Debian:"
+
+#: ../../docs/developers_guide/qtcreator.rst:29
+msgid "After installing you should find it in your menu."
+msgstr "Μετά την εγκατάσταση, θα το βρείτε στο μενού σας."
+
+#: ../../docs/developers_guide/qtcreator.rst:33
+msgid "Setting up your project"
+msgstr "Ρύθμιση του έργου σας"
+
+#: ../../docs/developers_guide/qtcreator.rst:35
+msgid ""
+"We assume you have already got a local QGIS clone containing the source "
+"code, and have installed all needed build dependencies etc. There are "
+"detailed instructions for :ref:`git access <git_access>` and "
+":source:`dependency requirements <INSTALL.md>`."
+msgstr ""
+"Υποθέτουμε ότι έχετε ήδη ένα τοπικό αντίγραφο (clone) του QGIS που περιέχει "
+"τον πηγαίο κώδικα, και έχετε εγκαταστήσει όλες τις απαραίτητες εξαρτήσεις "
+"δόμησης κ.λπ. Υπάρχουν αναλυτικές οδηγίες για :ref:`πρόσβαση git "
+"<git_access>` και :source:`απαιτήσεις εξαρτήσεων <INSTALL.md>`."
+
+#: ../../docs/developers_guide/qtcreator.rst:40
+msgid ""
+"On our system we have checked out the code into ``$HOME/dev/cpp/QGIS`` and "
+"the rest of the article is written assuming that. You should update these "
+"paths as appropriate for your local system."
+msgstr ""
+"Στο σύστημά μας, έχουμε κάνει checkout τον κώδικα στο ``$HOME/dev/cpp/QGIS``"
+" και το υπόλοιπο άρθρο είναι γραμμένο υποθέτοντας αυτό. Θα πρέπει να "
+"ενημερώσετε αυτές τις dιαδρομές ανάλογα με το τοπικό σας σύστημα."
+
+#: ../../docs/developers_guide/qtcreator.rst:44
+msgid ""
+"After launching QtCreator do :menuselection:`File --> Open File or Project`"
+msgstr ""
+"Μετά την εκκίνηση του QtCreator, κάντε :menuselection:`Αρχείο --> Άνοιγμα "
+"Αρχείου ή Έργου`"
+
+#: ../../docs/developers_guide/qtcreator.rst:46
+msgid ""
+"Then use the resulting file selection dialog to browse to and open this "
+"file:"
+msgstr ""
+"Στη συνέχεια, στο παράθυρο διαλόγου επιλογής αρχείου που θα εμφανιστεί, "
+"περιηγηθείτε και ανοίξτε αυτό το αρχείο:"
+
+#: ../../docs/developers_guide/qtcreator.rst:54
+msgid ""
+"QtCreator will parse the project and you will be prompted for a build "
+"location and options in the :guilabel:`Configure Project` dialog."
+msgstr ""
+"Το QtCreator θα αναλύσει το έργο και θα σας ζητηθεί να δώσετε μια τοποθεσία "
+"δόμησης και επιλογές στο παράθυρο διαλόγου :guilabel:`Διαμόρφωση Έργου`."
+
+#: ../../docs/developers_guide/qtcreator.rst:57
+msgid ""
+"Since we want QGIS to have debugging capabilities we will only enable the "
+"debug entry and fill it with our build location:"
+msgstr ""
+"Επειδή θέλουμε το QGIS να έχει δυνατότητες αποσφαλμάτωσης, θα "
+"ενεργοποιήσουμε μόνο την καταχώρηση debug και θα τη συμπληρώσουμε με την "
+"τοποθεσία δόμησής μας:"
+
 #: ../../docs/developers_guide/qtcreator.rst:231
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/developers_guide/qtcreator.rst:76
+msgid ""
+"That's the basics of it. Press the :guilabel:`Configure Project` button and "
+"QtCreator will start scanning the source tree for autocompletion support and"
+" do some other housekeeping stuff in the background."
+msgstr ""
+"Αυτά είναι τα βασικά. Πατήστε το κουμπί :guilabel:`Διαμόρφωση Έργου` και το "
+"QtCreator θα ξεκινήσει να σαρώνει το δέντρο πηγαίου κώδικα για υποστήριξη "
+"αυτόματης συμπλήρωσης και θα κάνει άλλες εργασίες παρασκηνιακά."
+
+#: ../../docs/developers_guide/qtcreator.rst:83
+msgid "We want to tweak a few things before we start to build."
+msgstr "Θέλουμε να ρυθμίσουμε μερικά πράγματα πριν ξεκινήσουμε τη δόμηση."
+
+#: ../../docs/developers_guide/qtcreator.rst:87
+msgid "Setting up your build environment"
+msgstr "Ρύθμιση του περιβάλλοντος δόμησης"
+
+#: ../../docs/developers_guide/qtcreator.rst:89
+msgid ""
+"Click on the :guilabel:`Projects` icon on the left of the QtCreator window."
+msgstr ""
+"Κάντε κλικ στο εικονίδιο :guilabel:`Έργα` στην αριστερή πλευρά του παραθύρου"
+" του QtCreator."
+
+#: ../../docs/developers_guide/qtcreator.rst:93
+msgid ""
+"Select the :guilabel:`Build` settings tab (normally active by default)."
+msgstr ""
+"Επιλέξτε την καρτέλα ρυθμίσεων :guilabel:`Δόμηση` (συνήθως ενεργή εξ "
+"προεπιλογής)."
+
+#: ../../docs/developers_guide/qtcreator.rst:97
+msgid ""
+"The dialog shows the ``Debug`` build configuration and allows you to edit "
+"settings under the :guilabel:`CMake` section. While the default "
+"configuration should be enough for a first pass, depending on your needs, "
+"you may want to enable more features such as:"
+msgstr ""
+"Το παράθυρο διαλόγου δείχνει τη διαμόρφωση δόμησης ``Debug`` και σας "
+"επιτρέπει να επεξεργαστείτε ρυθμίσεις στην ενότητα :guilabel:`CMake`. Η "
+"προεπιλεγμένη διαμόρφωση θα πρέπει να είναι αρκετή για μια πρώτη προσπάθεια,"
+" αλλά ανάλογα με τις ανάγκες σας, μπορεί να θέλετε να ενεργοποιήσετε "
+"περισσότερες δυνατότητες όπως:"
+
+#: ../../docs/developers_guide/qtcreator.rst:105
+msgid "Press :guilabel:`Apply Configuration Changes`."
+msgstr "Πατήστε :guilabel:`Εφαρμογή Αλλαγών Διαμόρφωσης`."
+
+#: ../../docs/developers_guide/qtcreator.rst:107
+msgid ""
+"You are now ready to build. Press the |build| :sup:`Build` button at the "
+"left bottom of the dialog (or :kbd:`Ctrl+B`) to launch the project build! Qt"
+" Creator will begin compiling and this may take some time the first time, "
+"depending on your device."
+msgstr ""
+"Είστε τώρα έτοιμοι να κάνετε δόμηση. Πατήστε το κουμπί |build| :sup:`Δόμηση`"
+" στην κάτω αριστερή γωνία του παραθύρου διαλόγου (ή :kbd:`Ctrl+B`) για να "
+"ξεκινήσετε τη δόμηση του έργου! Η Qt Creator θα ξεκινήσει τη μεταγλώττιση "
+"και αυτό μπορεί να πάρει κάποιο χρόνο την πρώτη φορά, ανάλογα με τη συσκευή "
+"σας."
+
+#: ../../docs/developers_guide/qtcreator.rst:112
+msgid ""
+"At the end of the compilation, you can run QGIS by pressing the |runInstall|"
+" :sup:`Run` button."
+msgstr ""
+"Στο τέλος της μεταγλώττισης, μπορείτε να εκτελέσετε το QGIS πατώντας το "
+"κουμπί |runInstall| :sup:`Εκτέλεση`."
+
+#: ../../docs/developers_guide/qtcreator.rst:115
+msgid ""
+"The compilation of QGIS also generates binaries in the build directory. "
+"Hence you can execute QGIS from the command line using:"
+msgstr ""
+"Η μεταγλώττιση του QGIS δημιουργεί επίσης δυαδικά αρχεία στον κατάλογο "
+"δόμησης. Επομένως, μπορείτε να εκτελέσετε το QGIS από τη γραμμή εντολών "
+"χρησιμοποιώντας:"
+
+#: ../../docs/developers_guide/qtcreator.rst:123
+msgid ""
+"Sometimes you may want to install QGIS as an executable, outside the build "
+"directory."
+msgstr ""
+"Μερικές φορές μπορεί να θέλετε να εγκαταστήσετε το QGIS ως εκτελέσιμο, εκτός"
+" του καταλόγου δόμησης."
+
+#: ../../docs/developers_guide/qtcreator.rst:209
+msgid "Running and debugging"
+msgstr "Εκτέλεση και αποσφαλμάτωση"
+
+#: ../../docs/developers_guide/qtcreator.rst:211
+msgid ""
+"Now you are ready to run and debug QGIS. To set a break point, simply open a"
+" source file and click in the left column."
+msgstr ""
+"Τώρα είστε έτοιμοι να εκτελέσετε και να αποσφαλματώσετε το QGIS. Για να "
+"ορίσετε ένα σημείο διακοπής, απλώς ανοίξτε ένα αρχείο πηγαίου κώδικα και "
+"κάντε κλικ στην αριστερή στήλη."
+
+#: ../../docs/developers_guide/qtcreator.rst:216
+msgid ""
+"Now launch QGIS under the debugger by clicking the |runDebug| :sup:`Start "
+"Debugging` in the bottom left of the window."
+msgstr ""
+"Τώρα εκκινήστε το QGIS κάτω από τον αποσφαλματωτή κάνοντας κλικ στο "
+"|runDebug| :sup:`Έναρξη Αποσφαλμάτωσης` στην κάτω αριστερή γωνία του "
+"παραθύρου."

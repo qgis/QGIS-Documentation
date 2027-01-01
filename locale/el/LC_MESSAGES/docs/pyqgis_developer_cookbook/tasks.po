@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,6 +33,89 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:15
+msgid "Tasks - doing heavy work in the background"
+msgstr "Εργασίες - βαριά εργασία στο παρασκήνιο"
+
 #: ../../docs/pyqgis_developer_cookbook/tasks.rst:39
 msgid "Introduction"
 msgstr "Εισαγωγή"
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:111
+msgid ""
+"It is a common pattern to call :meth:`setProject() "
+"<qgis.core.QgsProcessingContext.setProject>` shortly after calling "
+"``QgsProcessingContext``. This allows the task as well as its callback "
+"function to use most of the project-wide settings. This is especially "
+"valuable when working with spatial layers in the callback function."
+msgstr ""
+"Επιπλέον, φροντίστε πάντα ώστε το :class:`context "
+"<qgis.core.QgsProcessingContext>` και το :class:`feedback "
+"<qgis.core.QgsProcessingFeedback>` να ζουν για τουλάχιστον όσο και οι "
+"εργασίες που τα χρησιμοποιούν. Το QGIS θα καταρρεύσει αν, με την ολοκλήρωση "
+"μιας εργασία, το *QgsTaskManager* αδυνατεί να προσπελάσει το *context* και "
+"το *feedback* με τα οποία προγραμματίστηκε η εργασία."
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:116
+msgid ""
+"Dependencies between tasks can be described using the :meth:`addSubTask() "
+"<qgis.core.QgsTask.addSubTask>` function of :class:`QgsTask "
+"<qgis.core.QgsTask>`. When a dependency is stated, the task manager will "
+"automatically determine how these dependencies will be executed. Wherever "
+"possible dependencies will be executed in parallel in order to satisfy them "
+"as quickly as possible. If a task on which another task depends is canceled,"
+" the dependent task will also be canceled. Circular dependencies can make "
+"deadlocks possible, so be careful."
+msgstr ""
+"Είναι σύνηθες μοτίβο να καλείται το :meth:`setProject() "
+"<qgis.core.QgsProcessingContext.setProject>` λίγο μετά την κλήση του "
+"``QgsProcessingContext``. Αυτό επιτρέπει στην εργασία καθώς και στη "
+"συνάρτηση callback της να χρησιμοποιούν τις περισσότερες ρυθμίσεις σε όλο το"
+" έργο. Αυτό είναι ιδιαίτερα χρήσιμο κατά την εργασία με χωρικά επίπεδα στη "
+"συνάρτηση callback."
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:126
+msgid ""
+"If a task depends on a layer being available, this can be stated using the "
+":meth:`setDependentLayers() <qgis.core.QgsTask.setDependentLayers>` function"
+" of :class:`QgsTask <qgis.core.QgsTask>`. If a layer on which a task depends"
+" is not available, the task will be canceled."
+msgstr ""
+"Οι εξαρτήσεις μεταξύ εργασιών μπορούν να περιγραφούν χρησιμοποιώντας τη "
+"συνάρτηση :meth:`addSubTask() <qgis.core.QgsTask.addSubTask>` του "
+":class:`QgsTask <qgis.core.QgsTask>`. Όταν δηλώνεται μια εξάρτηση, ο "
+"διαχειριστής εργασιών θα καθορίσει αυτόματα πώς θα εκτελεστούν αυτές οι "
+"εξαρτήσεις. Όπου είναι δυνατό, οι εξαρτήσεις θα εκτελούνται παράλληλα ώστε "
+"να ικανοποιούνται όσο πιο γρήγορα γίνεται. Αν μια εργασία στην οποία "
+"βασίζεται μια άλλη εργασία ακυρωθεί, θα ακυρωθεί και η εξαρτώμενη εργασία. "
+"Κυκλικές εξαρτήσεις μπορούν να κάνουν πιθανά τα deadlocks, οπότε προσέξτε."
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:132
+msgid ""
+"Once the task has been created it can be scheduled for running using the "
+":meth:`addTask() <qgis.core.QgsTaskManager.addTask>` function of the task "
+"manager. Adding a task to the manager automatically transfers ownership of "
+"that task to the manager, and the manager will cleanup and delete tasks "
+"after they have executed. The scheduling of the tasks is influenced by the "
+"task priority, which is set in :meth:`addTask() "
+"<qgis.core.QgsTaskManager.addTask>`."
+msgstr ""
+"Αν μια εργασία εξαρτάται από τη διαθεσιμότητα ενός επιπέδου, αυτό μπορεί να "
+"dηλωθεί χρησιμοποιώντας τη συνάρτηση :meth:`setDependentLayers() "
+"<qgis.core.QgsTask.setDependentLayers>` του :class:`QgsTask "
+"<qgis.core.QgsTask>`. Αν ένα επίπεδο στο οποίο βασίζεται μια εργασία δεν "
+"είναι διαθέσιμο, η εργασία θα ακυρωθεί."
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:145
+msgid "Examples"
+msgstr "Παραδείγματα"
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:301
+msgid ""
+"Create a task from a function (``doSomething`` in this example). The first "
+"parameter of the function will hold the :class:`QgsTask <qgis.core.QgsTask>`"
+" for the function. An important (named) parameter is ``on_finished``, that "
+"specifies a function that will be called when the task has completed. The "
+"``doSomething`` function in this example has an additional named parameter "
+"``wait_time``."
+msgstr "Εργασία από συνάρτηση ....................."

@@ -7,20 +7,21 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -32,6 +33,25 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/server_manual/services/wms.rst:4
+msgid ""
+"The **1.1.1** and **1.3.0** WMS standards implemented in QGIS Server provide"
+" a HTTP interface to request map or legend images generated from a QGIS "
+"project. A typical WMS request defines the QGIS project to use, the layers "
+"to render as well as the image format to generate. Basic support is also "
+"available for **Styled Layer Descriptor (SLD)**."
+msgstr ""
+"Τα πρότυπα **1.1.1** και **1.3.0** WMS που υλοποιούνται στην QGIS Server "
+"παρέχουν μια HTTP διεπαφή για αίτηση χαρτών ή εικόνων υπομνήματος που "
+"παράγονται από ένα έργο QGIS. Ένα τυπικό αίτημα WMS ορίζει το έργο QGIS προς"
+" χρήση, τα επίπεδα προς απόδοση καθώς και τη μορφή εικόνας προς δημιουργία. "
+"Βασική υποστήριξη είναι επίσης διαθέσιμη για **Styled Layer Descriptor "
+"(SLD)**."
+
+#: ../../docs/server_manual/services/wms.rst:10
+msgid "Specifications:"
+msgstr "Προδιαγραφές:"
 
 #: ../../docs/server_manual/services/wms.rst:12
 msgid ""
@@ -54,6 +74,10 @@ msgid ""
 msgstr ""
 "`SLD 1.1.0 WMS profile "
 "<https://portal.ogc.org/files/?artifact_id=22364&format=pdf>`_"
+
+#: ../../docs/server_manual/services/wms.rst:16
+msgid "Standard requests provided by QGIS Server:"
+msgstr "Τυπικά αιτήματα που παρέχονται από την QGIS Server:"
 
 #: ../../docs/server_manual/services/wms.rst:1
 msgid ":ref:`GetCapabilities <wms_getcapabilities>`"
@@ -79,6 +103,10 @@ msgstr ":ref:`GetStyle(s) <wms_getstyle>`"
 msgid ":ref:`DescribeLayer <wms_describelayer>`"
 msgstr ":ref:`DescribeLayer <wms_describelayer>`"
 
+#: ../../docs/server_manual/services/wms.rst:30
+msgid "Vendor requests provided by QGIS Server:"
+msgstr "Vendor αιτήματα που παρέχονται από την QGIS Server:"
+
 #: ../../docs/server_manual/services/wms.rst:1
 msgid ":ref:`GetPrint <wms_getprint>`"
 msgstr ":ref:`GetPrint <wms_getprint>`"
@@ -95,6 +123,14 @@ msgstr ":ref:`GetSchemaExtension <wms_getschemaextension>`"
 msgid "GetCapabilities"
 msgstr "GetCapabilities"
 
+#: ../../docs/server_manual/services/wms.rst:46
+msgid ""
+"Standard parameters for the **GetCapabilities** request according to the OGC"
+" WMS 1.1.1 and 1.3.0 specifications:"
+msgstr ""
+"Τυπικές παράμετροι για το αίτημα **GetCapabilities** σύμφωνα με τις "
+"προδιαγραφές OGC WMS 1.1.1 και 1.3.0:"
+
 #: ../../docs/server_manual/services/wms.rst:1
 msgid ":ref:`SERVICE <services_basics_service>`"
 msgstr ":ref:`SERVICE <services_basics_service>`"
@@ -107,13 +143,61 @@ msgstr ":ref:`REQUEST <services_basics_request>`"
 msgid ":ref:`VERSION <wms_version>`"
 msgstr ":ref:`VERSION <wms_version>`"
 
+#: ../../docs/server_manual/services/wms.rst:57
+msgid ""
+"The **GetCapabilities** request supports as well the following vendor "
+"parameters:"
+msgstr ""
+"Το αίτημα **GetCapabilities** υποστηρίζει επίσης τις ακόλουθες vendor "
+"παραμέτρους:"
+
 #: ../../docs/server_manual/services/wms.rst:1
 msgid ":ref:`MAP <services_basics_map>`"
 msgstr ":ref:`MAP <services_basics_map>`"
 
+#: ../../docs/server_manual/services/wms.rst:66
+#: ../../docs/server_manual/services/wms.rst:129
+#: ../../docs/server_manual/services/wms.rst:338
+#: ../../docs/server_manual/services/wms.rst:435
+#: ../../docs/server_manual/services/wms.rst:478
+#: ../../docs/server_manual/services/wms.rst:643
+#: ../../docs/server_manual/services/wms.rst:881
+#: ../../docs/server_manual/services/wms.rst:1028
+#: ../../docs/server_manual/services/wms.rst:1053
+#: ../../docs/server_manual/services/wms.rst:1082
+#: ../../docs/server_manual/services/wms.rst:1110
+#: ../../docs/server_manual/services/wms.rst:1137
+#: ../../docs/server_manual/services/wms.rst:1164
+#: ../../docs/server_manual/services/wms.rst:1191
+#: ../../docs/server_manual/services/wms.rst:1218
+#: ../../docs/server_manual/services/wms.rst:1245
+#: ../../docs/server_manual/services/wms.rst:1304
+#: ../../docs/server_manual/services/wms.rst:1330
+#: ../../docs/server_manual/services/wms.rst:1360
+#: ../../docs/server_manual/services/wms.rst:1388
+#: ../../docs/server_manual/services/wms.rst:1434
+#: ../../docs/server_manual/services/wms.rst:1460
+#: ../../docs/server_manual/services/wms.rst:1490
+#: ../../docs/server_manual/services/wms.rst:1518
+#: ../../docs/server_manual/services/wms.rst:1642
+#: ../../docs/server_manual/services/wms.rst:1678
+#: ../../docs/server_manual/services/wms.rst:1764
+#: ../../docs/server_manual/services/wms.rst:1855
+#: ../../docs/server_manual/services/wms.rst:1989
+msgid "URL example:"
+msgstr "Παράδειγμα URL:"
+
 #: ../../docs/server_manual/services/wms.rst:79
 msgid "GetMap"
 msgstr "GetMap"
+
+#: ../../docs/server_manual/services/wms.rst:81
+msgid ""
+"Standard parameters for the **GetMap** request according to the OGC WMS "
+"1.1.1 and 1.3.0 specifications:"
+msgstr ""
+"Τυπικές παράμετροι για το αίτημα **GetMap** σύμφωνα με τις προδιαγραφές OGC "
+"WMS 1.1.1 και 1.3.0:"
 
 #: ../../docs/server_manual/services/wms.rst:1
 msgid ":ref:`LAYERS <wms_layers>`"
@@ -155,6 +239,16 @@ msgstr "SLD"
 msgid "SLD_BODY"
 msgstr "SLD_BODY"
 
+#: ../../docs/server_manual/services/wms.rst:104
+msgid ""
+"In addition to the standard ones, QGIS Server supports :ref:`redlining "
+"<wms_redlining>`, :ref:`external WMS layers <wms_external>` as well as the "
+"following extra parameters:"
+msgstr ""
+"Εκτός από τις τυπικές, η QGIS Server υποστηρίζει :ref:`redlining "
+"<wms_redlining>`, :ref:`εξωτερικά WMS επίπεδα <wms_external>` καθώς και τις "
+"ακόλουθες επιπλέον παραμέτρους:"
+
 #: ../../docs/server_manual/services/wms.rst:1
 msgid ":ref:`BGCOLOR <wms_bgcolor>`"
 msgstr ":ref:`BGCOLOR <wms_bgcolor>`"
@@ -195,6 +289,14 @@ msgstr ":ref:`TILED <wms_tiled>`"
 msgid "VERSION"
 msgstr "VERSION"
 
+#: ../../docs/server_manual/services/wms.rst:155
+msgid ""
+"This parameter allows to specify the version of the service to use. "
+"Available values for the ``VERSION`` parameter are:"
+msgstr ""
+"Αυτή η παράμετρος επιτρέπει τον ορισμό της έκδοσης της υπηρεσίας προς χρήση."
+" Οι διαθέσιμες τιμές για την παράμετρο ``VERSION`` είναι:"
+
 #: ../../docs/server_manual/services/wms.rst:158
 msgid "``1.1.1``"
 msgstr "``1.1.1``"
@@ -202,6 +304,14 @@ msgstr "``1.1.1``"
 #: ../../docs/server_manual/services/wms.rst:159
 msgid "``1.3.0``"
 msgstr "``1.3.0``"
+
+#: ../../docs/server_manual/services/wms.rst:161
+msgid ""
+"According to the version number, slight differences have to be expected as "
+"explained later for the next parameters:"
+msgstr ""
+"Ανάλογα με τον αριθμό έκδοσης, πρέπει να αναμένονται ελαφρές διαφορές όπως "
+"εξηγείται παρακάτω για τις επόμενες παραμέτρους:"
 
 #: ../../docs/server_manual/services/wms.rst:164
 msgid "``CRS`` / ``SRS``"
@@ -215,6 +325,20 @@ msgstr "``BBOX``"
 msgid "LAYERS"
 msgstr "LAYERS"
 
+#: ../../docs/server_manual/services/wms.rst:173
+msgid ""
+"This parameter allows to specify the layers to display on the map. Names "
+"have to be separated by a comma."
+msgstr ""
+"Αυτή η παράμετρος επιτρέπει τον ορισμό των επιπέδων προς εμφάνιση στον "
+"χάρτη. Τα ονόματα πρέπει να διαχωρίζονται με κόμμα."
+
+#: ../../docs/server_manual/services/wms.rst:176
+msgid "In addition, QGIS Server introduced some options to select layers by:"
+msgstr ""
+"Επιπλέον, η QGIS Server εισήγαγε ορισμένες επιλογές για επιλογή επιπέδων με "
+"βάση:"
+
 #: ../../docs/server_manual/services/wms.rst:195
 msgid "STYLES"
 msgstr "STYLES"
@@ -223,10 +347,52 @@ msgstr "STYLES"
 msgid "SRS / CRS"
 msgstr "SRS / CRS"
 
+#: ../../docs/server_manual/services/wms.rst:215
+msgid ""
+"Note that if both ``CRS`` and ``SRS`` parameters are indicated in the "
+"request, then it's the current version indicated in ``VERSION`` parameter "
+"which is decisive."
+msgstr ""
+"Για την WMS **1.3.0**, η παράμετρος ``CRS`` είναι προτιμότερη αλλά το "
+"``SRS`` υποστηρίζεται επίσης."
+
+#: ../../docs/server_manual/services/wms.rst:231
+msgid ""
+"In the next case, the ``SRS`` parameter is kept instead of ``CRS`` because "
+"of the ``VERSION`` parameter:"
+msgstr ""
+"Στην επόμενη περίπτωση, η παράμετρος ``SRS`` διατηρείται ανεξάρτητα από την "
+"παράμετρο ``VERSION`` επειδή το ``CRS`` δεν δηλώνεται:"
+
+#: ../../docs/server_manual/services/wms.rst:244
+msgid ""
+"In the next case, the ``CRS`` parameter is kept instead of ``SRS`` because "
+"of the ``VERSION`` parameter:"
+msgstr ""
+"Στην επόμενη περίπτωση, η παράμετρος ``SRS`` διατηρείται αντί του ``CRS`` "
+"εξαιτίας της παραμέτρου ``VERSION``:"
+
 #: ../../docs/server_manual/services/wms.rst:261
 #: ../../docs/server_manual/services/wms.rst:874
 msgid "BBOX"
 msgstr "BBOX"
+
+#: ../../docs/server_manual/services/wms.rst:263
+msgid ""
+"This parameter allows to specify the map extent with units according to the "
+"current CRS. Coordinates have to be separated by a comma."
+msgstr ""
+"Η παράμετρος ``SRSNAME`` μπορεί να προσδιορίσει το CRS της έκτασης. Αν δεν "
+"προσδιοριστεί, χρησιμοποιείται το CRS του επιπέδου."
+
+#: ../../docs/server_manual/services/wms.rst:286
+msgid ""
+"But in case of WMS **1.3.0**, the axis ordering defined in the EPSG database"
+" is north/east so ``a`` is the latitude and ``b`` the longitude:"
+msgstr ""
+"Για παράδειγμα στην περίπτωση του ``EPSG:4326`` και της WMS **1.1.1**, το "
+"``a`` είναι το γεωγραφικό μήκος (ανατολή) και το ``b`` το γεωγραφικό πλάτος "
+"(βορράς), οδηγώντας σε ένα αίτημα όπως το:"
 
 #: ../../docs/server_manual/services/wms.rst:303
 #: ../../docs/server_manual/services/wms.rst:901
@@ -320,6 +486,10 @@ msgstr "``FALSE``"
 msgid "BGCOLOR"
 msgstr "BGCOLOR"
 
+#: ../../docs/server_manual/services/wms.rst:391
+msgid "URL example with the hexadecimal notation:"
+msgstr "Παράδειγμα URL με την literal notation:"
+
 #: ../../docs/server_manual/services/wms.rst:406
 msgid "DPI"
 msgstr "DPI"
@@ -327,6 +497,16 @@ msgstr "DPI"
 #: ../../docs/server_manual/services/wms.rst:414
 msgid "IMAGE_QUALITY"
 msgstr "IMAGE_QUALITY"
+
+#: ../../docs/server_manual/services/wms.rst:419
+msgid ""
+"You can change the default per QGIS project in the :menuselection:`OWS "
+"Server --> WMS capabilities` menu of the :menuselection:`Project --> "
+"Properties...` dialog. If you want to override it in a ``GetMap`` request "
+"you can do it using the ``IMAGE_QUALITY`` parameter."
+msgstr ""
+"Αυτή η παράμετρος χρησιμοποιείται μόνο για εικόνες JPEG. Από προεπιλογή, η "
+"συμπίεση JPEG είναι ``-1``."
 
 #: ../../docs/server_manual/services/wms.rst:429
 msgid "OPACITIES"
@@ -336,9 +516,44 @@ msgstr "OPACITIES"
 msgid "FILTER"
 msgstr "FILTER"
 
+#: ../../docs/server_manual/services/wms.rst:506
+msgid ""
+"It is possible to make attribute searches via GetFeatureInfo and omit the "
+"X/Y parameter if a FILTER is there. QGIS Server then returns info about the "
+"matching features and generates a combined bounding box in the XML output."
+msgstr ""
+"Σε αυτό το παράδειγμα, το ίδιο φίλτρο ``\"name\" = 'France'`` εφαρμόζεται "
+"στα επίπεδα ``countries`` και ``countries_shapeburst``, ενώ το φίλτρο "
+"``\"name\" = 'Paris'`` εφαρμόζεται μόνο στο ``places``."
+
 #: ../../docs/server_manual/services/wms.rst:515
 msgid "SELECTION"
 msgstr "SELECTION"
+
+#: ../../docs/server_manual/services/wms.rst:531
+msgid ""
+"The following image presents the response from a GetMap request using the "
+"``SELECTION`` option e.g. "
+"``http://myserver.com/...&SELECTION=countries:171,65``."
+msgstr ""
+"Η παράμετρος ``SELECTION`` μπορεί να επισημάνει χαρακτηριστικά από ένα ή "
+"περισσότερα επίπεδα. Τα διανυσματικά χαρακτηριστικά μπορούν να επιλεγούν "
+"περνώντας λίστες διαχωρισμένες με κόμματα με feature ids."
+
+#: ../../docs/server_manual/services/wms.rst:535
+msgid ""
+"As those features id's correspond in the source dataset to **France** and "
+"**Romania** they're highlighted in yellow."
+msgstr ""
+"Η ακόλουθη εικόνα παρουσιάζει την απόκριση από ένα αίτημα GetMap που "
+"χρησιμοποιεί την επιλογή ``SELECTION`` π.χ. "
+"``http://myserver.com/...&SELECTION=countries:171,65``."
+
+#: ../../docs/server_manual/services/wms.rst:543
+msgid "Server response to a GetMap request with SELECTION parameter"
+msgstr ""
+"Επειδή τα id αυτών των χαρακτηριστικών αντιστοιχούν στο source dataset στα "
+"**France** και **Romania**, επισημαίνονται με κίτρινο."
 
 #: ../../docs/server_manual/services/wms.rst:548
 #: ../../docs/server_manual/services/wms.rst:1833
@@ -348,6 +563,40 @@ msgstr "FORMAT_OPTIONS"
 #: ../../docs/server_manual/services/wms.rst:571
 msgid "TILED"
 msgstr "TILED"
+
+#: ../../docs/server_manual/services/wms.rst:573
+msgid ""
+"For performance reasons, QGIS Server can be used in tiled mode. In this "
+"mode, the client requests several small fixed size tiles, and assembles them"
+" to form the whole map. Doing this, symbols at or near the boundary between "
+"two tiles may appeared cut, because they are only present in one of the "
+"tile."
+msgstr ""
+"Για λόγους απόδοσης, η QGIS Server μπορεί να χρησιμοποιηθεί σε tiled mode. "
+"Σε αυτή τη λειτουργία, ο client ζητά αρκετά μικρά tiles σταθερού μεγέθους "
+"και τα συναρμολογεί για να σχηματίσουν τον συνολικό χάρτη. Κάνοντας αυτό, "
+"σύμβολα στο ή κοντά στο όριο μεταξύ δύο tiles μπορεί να φαίνονται κομμένα, "
+"επειδή υπάρχουν μόνο σε ένα από τα tiles."
+
+#: ../../docs/server_manual/services/wms.rst:579
+msgid ""
+"Set the ``TILED`` parameter to ``TRUE`` to tell QGIS Server to work in "
+"*tiled* mode, and to apply the *Tile buffer* configured in the QGIS project "
+"(see :ref:`Creatingwmsfromproject`)."
+msgstr ""
+"Ορίστε την παράμετρο ``TILED`` σε ``TRUE`` για να πείτε στην QGIS Server να "
+"λειτουργήσει σε *tiled* mode και να εφαρμόσει το *Tile buffer* που έχει "
+"διαμορφωθεί στο έργο QGIS (δείτε :ref:`Creatingwmsfromproject`)."
+
+#: ../../docs/server_manual/services/wms.rst:583
+msgid ""
+"When ``TILED`` is ``TRUE`` and when a non-zero Tile buffer is configured in "
+"the QGIS project, features outside the tile extent are drawn to avoid cut "
+"symbols at tile boundaries."
+msgstr ""
+"Όταν το ``TILED`` είναι ``TRUE`` και όταν έχει διαμορφωθεί μη-μηδενικό Tile "
+"buffer στο έργο QGIS, τα χαρακτηριστικά εκτός του extent του tile "
+"σχεδιάζονται για να αποφευχθούν κομμένα σύμβολα στα όρια των tiles."
 
 #: ../../docs/server_manual/services/wms.rst:593
 msgid "GetFeatureInfo"
@@ -384,6 +633,14 @@ msgstr ":ref:`Y <wms_y>`"
 #: ../../docs/server_manual/services/wms.rst:1
 msgid "WMS_PRECISION"
 msgstr "WMS_PRECISION"
+
+#: ../../docs/server_manual/services/wms.rst:624
+msgid ""
+"In addition to the standard ones, QGIS Server supports the following extra "
+"parameters:"
+msgstr ""
+"Εκτός από τις τυπικές, το QGIS Server υποστηρίζει τις ακόλουθες επιπλέον "
+"παραμέτρους:"
 
 #: ../../docs/server_manual/services/wms.rst:1
 msgid ":ref:`FI_POINT_TOLERANCE <wms_fipointtolerance>`"
@@ -442,57 +699,143 @@ msgstr "``application/json``"
 msgid "QUERY_LAYERS"
 msgstr "QUERY_LAYERS"
 
+#: ../../docs/server_manual/services/wms.rst:686
+msgid "In addition, QGIS Server introduces options to select layers by:"
+msgstr ""
+"Αυτή η παράμετρος ορίζει τα επίπεδα προς εμφάνιση στον χάρτη. Τα ονόματα "
+"διαχωρίζονται με κόμμα."
+
 #: ../../docs/server_manual/services/wms.rst:697
 msgid "FEATURE_COUNT"
 msgstr "FEATURE_COUNT"
+
+#: ../../docs/server_manual/services/wms.rst:706
+msgid "By default, only 1 feature per layer is returned."
+msgstr "Από προεπιλογή, επιστρέφεται μόνο 1 χαρακτηριστικό ανά επίπεδο."
 
 #: ../../docs/server_manual/services/wms.rst:711
 msgid "I"
 msgstr "I"
 
+#: ../../docs/server_manual/services/wms.rst:713
+msgid ""
+"This parameter, defined in WMS 1.3.0, allows you to specify the pixel column"
+" of the query point."
+msgstr ""
+"Αυτή η παράμετρος, που ορίζεται στην WMS 1.3.0, σας επιτρέπει να ορίσετε τη "
+"στήλη pixel του σημείου query."
+
 #: ../../docs/server_manual/services/wms.rst:719
 msgid "X"
 msgstr "X"
+
+#: ../../docs/server_manual/services/wms.rst:721
+msgid "Same parameter as ``I``, but defined in WMS 1.1.1."
+msgstr "Ίδια παράμετρος με το ``I``, αλλά ορίζεται στην WMS 1.1.1."
 
 #: ../../docs/server_manual/services/wms.rst:726
 msgid "J"
 msgstr "J"
 
+#: ../../docs/server_manual/services/wms.rst:728
+msgid ""
+"This parameter, defined in WMS 1.3.0, allows you to specify the pixel row of"
+" the query point."
+msgstr ""
+"Αυτή η παράμετρος, που ορίζεται στην WMS 1.3.0, σας επιτρέπει να ορίσετε τη "
+"γραμμή pixel του σημείου query."
+
 #: ../../docs/server_manual/services/wms.rst:734
 msgid "Y"
 msgstr "Y"
+
+#: ../../docs/server_manual/services/wms.rst:736
+msgid "Same parameter as ``J``, but defined in WMS 1.1.1."
+msgstr "Ίδια παράμετρος με το ``J``, αλλά ορίζεται στην WMS 1.1.1."
 
 #: ../../docs/server_manual/services/wms.rst:741
 msgid "FI_POINT_TOLERANCE"
 msgstr "FI_POINT_TOLERANCE"
 
+#: ../../docs/server_manual/services/wms.rst:743
+msgid "This parameter specifies the tolerance in pixels for point layers."
+msgstr "Αυτή η παράμετρος ορίζει την ανοχή σε pixels για point layers."
+
 #: ../../docs/server_manual/services/wms.rst:748
 msgid "FI_LINE_TOLERANCE"
 msgstr "FI_LINE_TOLERANCE"
+
+#: ../../docs/server_manual/services/wms.rst:750
+msgid "This parameter specifies the tolerance in pixels for line layers."
+msgstr "Αυτή η παράμετρος ορίζει την ανοχή σε pixels για line layers."
 
 #: ../../docs/server_manual/services/wms.rst:755
 msgid "FI_POLYGON_TOLERANCE"
 msgstr "FI_POLYGON_TOLERANCE"
 
+#: ../../docs/server_manual/services/wms.rst:757
+msgid "This parameter specifies the tolerance in pixels for polygon layers."
+msgstr "Αυτή η παράμετρος ορίζει την ανοχή σε pixels για polygon layers."
+
 #: ../../docs/server_manual/services/wms.rst:762
 msgid "FILTER_GEOM"
 msgstr "FILTER_GEOM"
+
+#: ../../docs/server_manual/services/wms.rst:764
+msgid ""
+"This parameter specifies a WKT geometry with which features have to "
+"intersect."
+msgstr ""
+"Αυτή η παράμετρος ορίζει μια WKT γεωμετρία με την οποία τα χαρακτηριστικά "
+"πρέπει να τέμνονται."
 
 #: ../../docs/server_manual/services/wms.rst:770
 msgid "WITH_DISPLAY_NAME"
 msgstr "WITH_DISPLAY_NAME"
 
+#: ../../docs/server_manual/services/wms.rst:772
+msgid ""
+"This parameter specifies whether to add feature display name to the output."
+msgstr ""
+"Αυτή η παράμετρος ορίζει αν θα προστεθεί το display name του χαρακτηριστικού"
+" στην έξοδο."
+
 #: ../../docs/server_manual/services/wms.rst:782
 msgid "WITH_MAPTIP"
 msgstr "WITH_MAPTIP"
+
+#: ../../docs/server_manual/services/wms.rst:784
+msgid "This parameter specifies whether to add map tips to the output."
+msgstr "Αυτή η παράμετρος ορίζει αν θα προστεθούν map tips στην έξοδο."
 
 #: ../../docs/server_manual/services/wms.rst:797
 msgid "WITH_GEOMETRY"
 msgstr "WITH_GEOMETRY"
 
+#: ../../docs/server_manual/services/wms.rst:799
+msgid ""
+"This parameter specifies whether to add geometries to the output. To use "
+"this feature you must first enable the :guilabel:`Add geometry to feature "
+"response` option in the QGIS project. See :ref:`Configure your project "
+"<Creatingwmsfromproject>`."
+msgstr ""
+"Αυτή η παράμετρος ορίζει αν θα προστεθούν γεωμετρίες στην έξοδο. Για να "
+"χρησιμοποιήσετε αυτό το χαρακτηριστικό πρέπει πρώτα να ενεργοποιήσετε την "
+"επιλογή :guilabel:`Προσθήκη γεωμετρίας στην απόκριση χαρακτηριστικού` στο "
+"έργο QGIS. Δείτε το :ref:`Διαμόρφωση του project σας "
+"<Creatingwmsfromproject>`."
+
 #: ../../docs/server_manual/services/wms.rst:813
 msgid "GetLegendGraphic"
 msgstr "GetLegendGraphic"
+
+#: ../../docs/server_manual/services/wms.rst:815
+msgid ""
+"Standard parameters for the **GetLegendGraphic** request according to the "
+"OGC WMS 1.1.1 and 1.3.0 specifications:"
+msgstr ""
+"Τυπικές παράμετροι για το αίτημα **GetLegendGraphic** σύμφωνα με τις "
+"προδιαγραφές OGC WMS 1.1.1 και 1.3.0:"
 
 #: ../../docs/server_manual/services/wms.rst:1
 msgid ":ref:`BBOX <wms_getlegendgraphic_bbox>`"
@@ -509,6 +852,16 @@ msgstr ":ref:`HEIGHT <wms_getlegendgraphic_height>`"
 #: ../../docs/server_manual/services/wms.rst:1
 msgid ":ref:`FORMAT <wms_getlegendgraphic_format>`"
 msgstr ":ref:`FORMAT <wms_getlegendgraphic_format>`"
+
+#: ../../docs/server_manual/services/wms.rst:835
+msgid ""
+"In addition to the standard ones, QGIS Server supports extra parameters to "
+"change the size of the legend elements or the font properties for layer "
+"titles and item labels:"
+msgstr ""
+"Εκτός από τις τυπικές, η QGIS Server υποστηρίζει επιπλέον παραμέτρους για "
+"την αλλαγή του μεγέθους των στοιχείων του υπομνήματος ή των ιδιοτήτων "
+"γραμματοσειράς για τους τίτλους layers και τις ετικέτες items:"
 
 #: ../../docs/server_manual/services/wms.rst:1
 msgid ":ref:`SRCWIDTH <wms_getlegendgraphic_srcwidth>`"
@@ -610,6 +963,67 @@ msgstr ":ref:`SHOWRULEDETAILS <wms_getlegendgraphic_showruledetails>`"
 msgid ":ref:`ADDLAYERGROUPS <wms_getlegendgraphic_addlayergroups>`"
 msgstr ":ref:`ADDLAYERGROUPS <wms_getlegendgraphic_addlayergroups>`"
 
+#: ../../docs/server_manual/services/wms.rst:876
+msgid ""
+"This parameter can be used to specify the geographical area for which the "
+"legend should be built (its format is described :ref:`here <wms_bbox>`) but "
+"cannot be combined with the ``RULE`` parameter. The ``SRS``/``CRS`` "
+"parameter becomes mandatory when using the ``BBOX`` parameter."
+msgstr ""
+"Αυτή η παράμετρος μπορεί να χρησιμοποιηθεί για τον ορισμό της γεωγραφικής "
+"περιοχής για την οποία πρέπει να δομηθεί το υπόμνημα (η μορφή του "
+"περιγράφεται :ref:`εδώ <wms_bbox>`) αλλά δεν μπορεί να συνδυαστεί με την "
+"παράμετρο ``RULE``. Η παράμετρος ``SRS``/``CRS`` καθίσταται υποχρεωτική όταν"
+" χρησιμοποιείται η παράμετρος ``BBOX``."
+
+#: ../../docs/server_manual/services/wms.rst:894
+msgid ""
+"When the ``BBOX`` parameter is defined, the legend is referred to as a "
+"*content based legend*."
+msgstr ""
+"Όταν ορίζεται η παράμετρος ``BBOX``, το υπόμνημα αναφέρεται ως *content "
+"based legend*."
+
+#: ../../docs/server_manual/services/wms.rst:903
+msgid ""
+"This parameter is not used by default but becomes mandatory when the "
+"``RULE`` parameter is set. In this case it allows to specify the width in "
+"pixels of the output image."
+msgstr ""
+"Αυτή η παράμετρος δεν χρησιμοποιείται από προεπιλογή αλλά καθίσταται "
+"υποχρεωτική όταν ορίζεται η παράμετρος ``RULE``. Στην περίπτωση αυτή "
+"επιτρέπει τον ορισμό του πλάτους σε pixels της εικόνας εξόδου."
+
+#: ../../docs/server_manual/services/wms.rst:923
+msgid ""
+"This parameter is not used by default but becomes mandatory when the "
+"``RULE`` parameter is set. In this case it allows to specify the height in "
+"pixels of the output image."
+msgstr ""
+"Αυτή η παράμετρος δεν χρησιμοποιείται από προεπιλογή αλλά καθίσταται "
+"υποχρεωτική όταν ορίζεται η παράμετρος ``RULE``. Στην περίπτωση αυτή "
+"επιτρέπει τον ορισμό του ύψους σε pixels της εικόνας εξόδου."
+
+#: ../../docs/server_manual/services/wms.rst:943
+msgid ""
+"This parameter may be used to specify the format of legend image. Available "
+"values are:"
+msgstr ""
+"Αυτή η παράμετρος μπορεί να χρησιμοποιηθεί για τον ορισμό της μορφής της "
+"εικόνας υπομνήματος. Οι διαθέσιμες τιμές είναι:"
+
+#: ../../docs/server_manual/services/wms.rst:950
+msgid ""
+"For JSON, symbols are encoded with Base64 and most other options related to "
+"layout or fonts are not taken into account because the legend must be built "
+"on the client side. The ``RULE`` parameter cannot be combined with this "
+"format."
+msgstr ""
+"Για το JSON, τα σύμβολα κωδικοποιούνται με Base64 και οι περισσότερες άλλες "
+"επιλογές που σχετίζονται με layout ή γραμματοσειρές δεν λαμβάνονται υπόψη "
+"επειδή το υπόμνημα πρέπει να δομηθεί στην πλευρά του client. Η παράμετρος "
+"``RULE`` δεν μπορεί να συνδυαστεί με αυτή τη μορφή."
+
 #: ../../docs/server_manual/services/wms.rst:983
 msgid "SRCWIDTH"
 msgstr "SRCWIDTH"
@@ -629,6 +1043,15 @@ msgstr "RULE"
 #: ../../docs/server_manual/services/wms.rst:1044
 msgid "RULELABEL"
 msgstr "RULELABEL"
+
+#: ../../docs/server_manual/services/wms.rst:1046
+msgid ""
+"This parameter allows to control the item label rendering. Available values "
+"are (not case sensitive):"
+msgstr ""
+"- ``TRUE``: εμφάνιση ετικέτας item - ``FALSE``: απόκρυψη ετικέτας item - "
+"``AUTO``: απόκρυψη ετικέτας item για layers με :guilabel:`Single symbol` "
+"απόδοση"
 
 #: ../../docs/server_manual/services/wms.rst:1077
 msgid "BOXSPACE"
@@ -661,6 +1084,10 @@ msgstr "SYMBOLHEIGHT"
 #: ../../docs/server_manual/services/wms.rst:1267
 msgid "LAYERTITLE"
 msgstr "LAYERTITLE"
+
+#: ../../docs/server_manual/services/wms.rst:1269
+msgid "This parameter specifies whether to render layer title."
+msgstr "Οι διαθέσιμες τιμές είναι (δεν διακρίνει κεφαλαία/μικρά):"
 
 #: ../../docs/server_manual/services/wms.rst:1280
 msgid "LAYERFONTFAMILY"
@@ -710,6 +1137,19 @@ msgstr "SHOWRULEDETAILS"
 msgid "ADDLAYERGROUPS"
 msgstr "ADDLAYERGROUPS"
 
+#: ../../docs/server_manual/services/wms.rst:1579
+msgid ""
+"This parameter specifies if the JSON output will also display the names of "
+"the layers groups (and subgroups) in the legend entry. Possible values are:"
+msgstr ""
+"- ``TRUE``: εμφάνιση των ετικετών των groups - ``FALSE`` (προεπιλογή): "
+"απόκρυψη των ετικετών των groups"
+
+#: ../../docs/server_manual/services/wms.rst:1589
+msgid "Legend without (left) and with (right) layer groups labels display"
+msgstr ""
+"Η αντίστοιχη έξοδος JSON που εμφανίζει το όνομα των groups θα μοιάζει με:"
+
 #: ../../docs/server_manual/services/wms.rst:1621
 msgid "GetStyle(s)"
 msgstr "GetStyle(s)"
@@ -729,6 +1169,17 @@ msgstr "SLD_VERSION"
 #: ../../docs/server_manual/services/wms.rst:1723
 msgid "GetPrint"
 msgstr "GetPrint"
+
+#: ../../docs/server_manual/services/wms.rst:1725
+msgid ""
+"QGIS Server has the capability to create print layout output in pdf or pixel"
+" format. Print layout windows in the published project are used as "
+"templates. In the **GetPrint** request, the client has the possibility to "
+"specify parameters of the contained layout maps and labels."
+msgstr ""
+"Το αίτημα **GetPrint** υποστηρίζει :ref:`redlining <wms_redlining>`, "
+":ref:`εξωτερικά WMS επίπεδα <wms_external>` καθώς και τις ακόλουθες "
+"παραμέτρους:"
 
 #: ../../docs/server_manual/services/wms.rst:1
 msgid ":ref:`TEMPLATE <wms_template>`"
@@ -798,6 +1249,17 @@ msgstr "``pdf``"
 msgid "ATLAS_PK"
 msgstr "ATLAS_PK"
 
+#: ../../docs/server_manual/services/wms.rst:1875
+msgid ""
+"This parameter allows activation of Atlas rendering by indicating which "
+"features we want to print. In order to retrieve an atlas with all features, "
+"the ``*`` symbol may be used (according to the maximum number of features "
+"allowed in the project configuration)."
+msgstr ""
+"Όταν το ``FORMAT`` είναι ``pdf``, επιστρέφεται ένα ενιαίο έγγραφο PDF που "
+"συνδυάζει τις σελίδες των χαρακτηριστικών. Για όλες τις άλλες μορφές, "
+"επιστρέφεται μία σελίδα."
+
 #: ../../docs/server_manual/services/wms.rst:1888
 msgid "mapX:EXTENT"
 msgstr "mapX:EXTENT"
@@ -830,6 +1292,41 @@ msgstr "mapX:STYLES"
 msgid "GetProjectSettings"
 msgstr "GetProjectSettings"
 
+#: ../../docs/server_manual/services/wms.rst:1949
+msgid ""
+"This request type works similar to :ref:`GetCapabilities "
+"<wms_getcapabilities>`, but it is more specific to QGIS Server and allows a "
+"client to read additional information which are not available in the "
+":ref:`GetCapabilities <wms_getcapabilities>` output:"
+msgstr ""
+"* αρχική ορατότητα των layers * πληροφορίες για τα διανυσματικά attributes "
+"και τους τύπους επεξεργασίας τους * πληροφορίες για τη σειρά των layers και "
+"τη σειρά σχεδίασης * λίστα των layers που δημοσιεύονται σε WFS * εμφανίζει "
+"αν μια ομάδα στο layer tree είναι :ref:`αμοιβαία αποκλειστική "
+"<group_layers_interact>`"
+
 #: ../../docs/server_manual/services/wms.rst:1974
 msgid "GetSchemaExtension"
 msgstr "GetSchemaExtension"
+
+#: ../../docs/server_manual/services/wms.rst:2014
+msgid ""
+"QGIS Server allows including layers from external WMS servers in WMS "
+":ref:`GetMap <wms_getmap>` and WMS :ref:`GetPrint <wms_getprint>` requests. "
+"This is especially useful if a web client uses an external background layer "
+"in the web map. For performance reasons, such layers should be directly "
+"requested by the web client (not cascaded via QGIS server). For printing "
+"however, these layers should be cascaded via QGIS server in order to appear "
+"in the printed map."
+msgstr ""
+"Εξωτερικά layers μπορούν να προστεθούν στην παράμετρο LAYERS ως "
+"EXTERNAL_WMS:<layername>. Οι παράμετροι για τα εξωτερικά WMS layers (π.χ. "
+"url, format, dpiMode, crs, layers, styles) μπορούν αργότερα να δοθούν ως "
+"service parameters <layername>:<parameter>. Σε ένα αίτημα :ref:`GetMap "
+"<wms_getmap>`, αυτό μπορεί να μοιάζει με:"
+
+#: ../../docs/server_manual/services/wms.rst:2111
+msgid ""
+"Here is the image outputted by the above request in which a polygon and a "
+"label are drawn on top of the normal map:"
+msgstr "Απόκριση server σε αίτημα GetMap με παραμέτρους redlining"

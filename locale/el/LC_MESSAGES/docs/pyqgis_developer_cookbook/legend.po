@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +34,10 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:24
+msgid "Accessing the Table Of Contents (TOC)"
+msgstr "Πρόσβαση στον Πίνακα Περιεχομένων (TOC)"
+
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:44
 msgid ":class:`QgsProject <qgis.core.QgsProject>`"
 msgstr ":class:`QgsProject <qgis.core.QgsProject>`"
@@ -41,6 +46,41 @@ msgstr ":class:`QgsProject <qgis.core.QgsProject>`"
 msgid ":class:`QgsLayerTreeGroup <qgis.core.QgsLayerTreeGroup>`"
 msgstr ":class:`QgsLayerTreeGroup <qgis.core.QgsLayerTreeGroup>`"
 
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:53
+msgid ""
+"You have to create an ``instance`` of :class:`QgsProject "
+"<qgis.core.QgsProject>` and use its methods to get the loaded layers."
+msgstr ""
+"Μπορείτε να χρησιμοποιήσετε το :class:`QgsProject <qgis.core.QgsProject>` "
+"για να ανακτήσετε πληροφορίες για τον TOC και όλα τα φορτωμένα επίπεδα."
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:56
+msgid ""
+"The main method is :meth:`mapLayers() <qgis.core.QgsProject.mapLayers>`. It "
+"will return a dictionary of the loaded layers:"
+msgstr ""
+"Πρέπει να δημιουργήσετε ένα ``instance`` του :class:`QgsProject "
+"<qgis.core.QgsProject>` και να χρησιμοποιήσετε τις μεθόδους του για να "
+"πάρετε τα φορτωμένα επίπεδα."
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:72
+msgid ""
+"It is now straightforward to obtain any other information about the layers:"
+msgstr ""
+"Τα ``keys`` του λεξικού είναι τα μοναδικά id των επιπέδων, ενώ τα ``values``"
+" είναι τα σχετικά αντικείμενα."
+
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:101
 msgid "QgsLayerTreeGroup class"
 msgstr "QgsLayerTreeGroup class"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:155
+msgid ""
+":class:`QgsLayerTreeGroup <qgis.core.QgsLayerTreeGroup>` has many other "
+"useful methods that can be used to obtain more information about the TOC:"
+msgstr "root.findGroup('Group Name')"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:221
+msgid "Moving an existing node is done in three steps:"
+msgstr ""
+"Για την μετακίνηση κόμβων και ομάδων υπάρχουν πολλές χρήσιμες μέθοδοι."

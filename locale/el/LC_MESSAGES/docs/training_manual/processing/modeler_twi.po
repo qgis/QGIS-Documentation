@@ -6,20 +6,21 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -31,3 +32,136 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:4
+msgid "Starting with the model designer"
+msgstr "Ξεκινώντας με τον σχεδιαστή μοντέλων"
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:9
+msgid ""
+"A normal session with the processing tools includes more than running a "
+"single algorithm. Usually several of them are run to obtain a result, and "
+"the outputs of some of those algorithms are used as input for some of the "
+"other ones."
+msgstr ""
+"ισχυρό στοιχείο που μπορούμε να χρησιμοποιήσουμε για να ορίσουμε μια ροή "
+"εργασιών και να εκτελέσουμε μια αλυσίδα αλγορίθμων."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:13
+msgid ""
+"Using the model designer, that workflow can be put into a model, which will "
+"run all the necessary algorithms in a single run, thus simplifying the whole"
+" process and automating it."
+msgstr ""
+"Μια κανονική συνεδρία με τα εργαλεία επεξεργασίας περιλαμβάνει περισσότερα "
+"από την εκτέλεση ενός μόνο αλγορίθμου. Συνήθως εκτελούνται αρκετοί για να "
+"ληφθεί ένα αποτέλεσμα και τα αποτελέσματα ορισμένων από αυτούς τους "
+"αλγορίθμους χρησιμοποιούνται ως είσοδος για ορισμένους από τους άλλους."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:17
+msgid ""
+"To start this lesson, we are going to calculate a parameter named "
+"Topographic Wetness Index. The algorithm that computes it is called "
+":guilabel:`Topographic wetness index (twi)`."
+msgstr ""
+"Χρησιμοποιώντας τον σχεδιαστή μοντέλων, αυτή η ροή εργασιών μπορεί να "
+"ενσωματωθεί σε ένα μοντέλο, το οποίο θα εκτελέσει όλους τους απαιτούμενους "
+"αλγορίθμους σε μία μόνο εκτέλεση, απλοποιώντας έτσι ολόκληρη τη διαδικασία "
+"και αυματοποιώντας την."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:22
+msgid ""
+"As you can see, there are two mandatory inputs: :guilabel:`Slope` and "
+":guilabel:`Catchment Area`. There is also an optional input, but we will not"
+" be using it, so we can ignore it."
+msgstr ""
+"Για να ξεκινήσουμε αυτό το μάθημα, πρόκειται να υπολογίσουμε μια παράμετρο "
+"που ονομάζεται Topographic Wetness Index. Ο αλγόριθμος που την υπολογίζει "
+"ονομάζεται :guilabel:`Topographic wetness index (twi)`."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:25
+msgid ""
+"The data for this lesson contains just a DEM, so we do not have any of the "
+"required inputs. However, we know how to calculate both of them from that "
+"DEM, since we have already seen the algorithms to compute slope and "
+"catchment area. So we can first compute those layers and then use them for "
+"the TWI algorithm."
+msgstr ""
+"Όπως μπορείτε να δείτε, υπάρχουν δύο υποχρεωτικές είσοδοι: :guilabel:`Slope`"
+" και :guilabel:`Catchment Area`. Υπάρχει επίσης μια προαιρετική είσοδος, "
+"αλλά δεν θα την χρησιμοποιήσουμε, οπότε μπορούμε να την αγνοήσουμε."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:38
+msgid ""
+"And this is how you have to set the parameters dialog of the TWI algorithm."
+msgstr ""
+"Ακολουθούν τα παράθυρα παραμέτρων που πρέπει να χρησιμοποιήσετε για τον "
+"υπολογισμό των 2 ενδιάμεσων επιπέδων."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:42
+msgid ""
+"This is the result that you will obtain (the default singleband pseudocolor "
+"inverted palette has been used for rendering). You can use the "
+":file:`twi.qml` style provided."
+msgstr ""
+"Και αυτός είναι ο τρόπος που πρέπει να ρυθμίσετε το παράθυρο παραμέτρων του "
+"αλγορίθμου TWI."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:47
+msgid ""
+"What we will try to do now is to create an algorithm that calculates the TWI"
+" from a DEM in just one single step. That will save us work in case we later"
+" have to compute a TWI layer from another DEM, since we will need just one "
+"single step to do it instead of the three above. All the processes that we "
+"need are found in the  toolbox, so what we have to do is to define the "
+"workflow to wrap them. This is where the model designer comes in."
+msgstr ""
+"Αυτό είναι το αποτέλεσμα που θα πάρετε (χρησιμοποιήθηκε η προεπιλεγμένη "
+"ανεστραμμένη παλέτα ψευδοχρώματος singleband για την απεικόνιση). Μπορείτε "
+"να χρησιμοποιήσετε το παρεχόμενο στυλ :file:`twi.qml`."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:89
+msgid ""
+"This dialog is very similar to the one that you can find when running the "
+"algorithm from the toolbox, but the element that you can use as parameter "
+"values are not taken from the current QGIS project, but from the model "
+"itself. That means that, in this case, we will not have all the raster "
+"layers of our project available for the :guilabel:`Elevation` field, but "
+"just the ones defined in our model. Since we have added just one single "
+"raster input named ``DEM``, that will be the only raster layer that we will "
+"see in the list corresponding to the :guilabel:`Elevation` parameter."
+msgstr ""
+"#. Τώρα ας μεταβούμε στην καρτέλα :guilabel:`Algorithms`. #. Ο πρώτος "
+"αλγόριθμος που πρέπει να εκτελέσουμε είναι ο"
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:93
+msgid ""
+"When layers are not a final result, you should just leave the corresponding "
+"field. Otherwise, you have to enter a name that will be used to identify the"
+" layer in the parameters dialog that will be shown when you run the model "
+"later."
+msgstr ""
+"Αυτό το παράθυρο είναι πολύ παρόμοιο με αυτό που θα βρείτε όταν εκτελείτε "
+"τον αλγόριθμο από την εργαλειοθήκη, αλλά τα στοιχεία που μπορείτε να "
+"χρησιμοποιήσετε ως τιμές παραμέτρων δεν προέρχονται από το τρέχον έργο QGIS,"
+" αλλά από το ίδιο το μοντέλο. Αυτό σημαίνει ότι, στην περίπτωση αυτή, δεν θα"
+" έχουμε διαθέσιμα όλα τα ψηφιδωτά επίπεδα του έργου μας για το πεδίο"
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:111
+msgid ""
+"In this case, we will not be using the DEM as input, but instead, we will "
+"use the slope and catchment area layers that are calculated by the "
+"algorithms that we previously added. As you add new algorithms, the outputs "
+"they produce become available for other algorithms, and using them you link "
+"the algorithms, creating the workflow."
+msgstr ""
+"#. Ο δεύτερος αλγόριθμος που πρέπει να προσθέσουμε στο μοντέλο μας είναι ο "
+"αλγόριθμος λεκάνης απορροής. Θα χρησιμοποιήσουμε τον αλγόριθμο που "
+"ονομάζεται :guilabel:`Catchment area (Parallel)`. Θα χρησιμοποιήσουμε ξανά "
+"το επίπεδο DEM ως είσοδο και κανένα από τα αποτελέσματα που παράγει δεν "
+"είναι τελικό, οπότε ακολουθεί πώς πρέπει να συμπληρώσετε το αντίστοιχο "
+"παράθυρο."
+
+#: ../../docs/training_manual/processing/modeler_twi.rst:115
+msgid "Now our model is finished and it should look like this."
+msgstr "#. Το τελευταίο βήμα είναι να προσθέσετε τον αλγόριθμο"

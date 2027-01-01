@@ -7,20 +7,21 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -33,6 +34,395 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
-#: ../../docs/user_manual/processing/scripts.rst:252
+#: ../../docs/user_manual/processing/scripts.rst:6
+msgid "Writing new Processing algorithms as Python scripts"
+msgstr "Γραφή νέων αλγορίθμων Επεξεργασίας ως Python σεναρίων"
+
+#: ../../docs/user_manual/processing/scripts.rst:13
+msgid "There are two options for writing Processing algorithms using Python."
+msgstr ""
+"Υπάρχουν δύο επιλογές για τη συγγραφή αλγορίθμων Επεξεργασίας "
+"χρησιμοποιώντας Python."
+
+#: ../../docs/user_manual/processing/scripts.rst:19
+msgid ""
+"Within QGIS, you can use :guilabel:`Create new script` in the "
+":guilabel:`Scripts` menu at the top of the :guilabel:`Processing Toolbox` to"
+" open the :guilabel:`Processing Script Editor` where you can write your "
+"code. To simplify the task, you can start with a script template by using "
+":guilabel:`Create new script from template` from the same menu. This opens a"
+" template that extends :class:`QgsProcessingAlgorithm "
+"<qgis.core.QgsProcessingAlgorithm>`."
+msgstr ""
+"Μέσα στο QGIS, μπορείτε να χρησιμοποιήσετε το :guilabel:`Δημιουργία νέου "
+"σεναρίου` στο μενού :guilabel:`Σενάρια` στην κορυφή της "
+":guilabel:`Εργαλειοθήκη Επεξεργασίας` για να ανοίξετε το παράθυρο "
+":guilabel:`Επεξεργαστής σεναρίων Επεξεργασίας` όπου μπορείτε να γράψετε τον "
+"κώδικά σας. Για να απλοποιήσετε την εργασία, μπορείτε να ξεκινήσετε με ένα "
+"πρότυπο σεναρίου χρησιμοποιώντας το :guilabel:`Δημιουργία νέου σεναρίου από "
+"πρότυπο` από το ίδιο μενού. Αυτό ανοίγει ένα πρότυπο που επεκτείνει την "
+"κλάση :class:`QgsProcessingAlgorithm <qgis.core.QgsProcessingAlgorithm>`."
+
+#: ../../docs/user_manual/processing/scripts.rst:28
+msgid ""
+"If you save the script in the :file:`scripts` folder (the default location) "
+"with a :file:`.py` extension, the algorithm will become available in the "
+":guilabel:`Processing Toolbox`."
+msgstr ""
+"Αν αποθηκεύσετε το σενάριο στον φάκελο :file:`scripts` (την προεπιλεγμένη "
+"θέση) με επέκταση :file:`.py`, ο αλγόριθμος θα γίνει διαθέσιμος στην "
+":guilabel:`Εργαλειοθήκη Επεξεργασίας`."
+
+#: ../../docs/user_manual/processing/scripts.rst:35
+msgid "Extending QgsProcessingAlgorithm"
+msgstr "Επέκταση του QgsProcessingAlgorithm"
+
+#: ../../docs/user_manual/processing/scripts.rst:37
+msgid "The following code"
+msgstr "Ο ακόλουθος κώδικας"
+
+#: ../../docs/user_manual/processing/scripts.rst:233
+msgid "Processing algorithm standard functions:"
+msgstr "Τυπικές συναρτήσεις αλγορίθμου Επεξεργασίας:"
+
+#: ../../docs/user_manual/processing/scripts.rst:253
 msgid "shortHelpString"
 msgstr "shortHelpString"
+
+#: ../../docs/user_manual/processing/scripts.rst:261
+msgid ""
+"If a parameter depends on another parameter, ``parentParameterName`` is used"
+" to specify this relationship (could be the field / band of a layer or the "
+"distance units of a layer)."
+msgstr ""
+"Αν μια παράμετρος εξαρτάται από μια άλλη, ``parentParameterName`` "
+"χρησιμοποιείται για να ορίσει αυτή τη σχέση (μπορεί να είναι το πεδίο / η "
+"ζώνη ενός επιπέδου ή οι μονάδες απόστασης ενός επιπέδου)."
+
+#: ../../docs/user_manual/processing/scripts.rst:268
+msgid ""
+"Parameters are retrieved using special purpose functions, for instance "
+"``parameterAsSource`` and ``parameterAsDouble``."
+msgstr ""
+"Οι παράμετροι ανακτώνται με συναρτήσεις ειδικού σκοπού, για παράδειγμα "
+"``parameterAsSource`` και ``parameterAsDouble``."
+
+#: ../../docs/user_manual/processing/scripts.rst:271
+msgid ""
+"``processing.run`` can be used to run other processing algorithms from a "
+"processing algorithm. The first parameter is the name of the algorithm, the "
+"second is a dictionary of the parameters to the algorithm. "
+"``is_child_algorithm`` is normally set to ``True`` when running an algorithm"
+" from within another algorithm. ``context`` and ``feedback`` inform the "
+"algorithm about the environment to run in and the channel for communicating "
+"with the user (catching cancel request, reporting progress, providing "
+"textual feedback). When using the (parent) algorithm's parameters as "
+"parameters to \"child\" algorithms, the original parameter values should be "
+"used (e.g. ``parameters['OUTPUT']``)."
+msgstr ""
+"``processing.run`` μπορεί να χρησιμοποιηθεί για την εκτέλεση άλλων "
+"αλγορίθμων Επεξεργασίας από έναν αλγόριθμο Επεξεργασίας. Η πρώτη παράμετρος "
+"είναι το όνομα του αλγορίθμου, η δεύτερη είναι ένα λεξικό με τις παραμέτρους"
+" του αλγορίθμου. ``is_child_algorithm`` ορίζεται συνήθως ως ``True`` κατά "
+"την εκτέλεση ενός αλγορίθμου από μέσα σε άλλον αλγόριθμο. ``context`` και "
+"``feedback`` ενημερώνουν τον αλγόριθμο για το περιβάλλον εκτέλεσης και το "
+"κανάλι επικοινωνίας με τον χρήστη (παραλαβή αιτήματος ακύρωσης, αναφορά "
+"προόδου, παροχή κειμενικής ανατροφοδότησης). Όταν χρησιμοποιείτε τις "
+"παραμέτρους του (γονικού) αλγορίθμου ως παραμέτρους για \"παιδικούς\" "
+"αλγορίθμους, πρέπει να χρησιμοποιούνται οι αρχικές τιμές των παραμέτρων "
+"(π.χ. ``parameters['OUTPUT']``)."
+
+#: ../../docs/user_manual/processing/scripts.rst:283
+msgid ""
+"It is good practice to check the feedback object for cancellation as much as"
+" is sensibly possible! Doing so allows for responsive cancellation, instead "
+"of forcing users to wait for unwanted processing to occur."
+msgstr ""
+"Είναι καλή πρακτική να ελέγχετε το αντικείμενο feedback για ακύρωση όσο "
+"είναι λογικά εφικτό! Έτσι επιτυγχάνεται άμεση ακύρωση, αντί να αναγκάζονται "
+"οι χρήστες να περιμένουν την εκτέλεση ανεπιθύμητης επεξεργασίας να "
+"πραγματοποιηθεί."
+
+#: ../../docs/user_manual/processing/scripts.rst:288
+msgid ""
+"The algorithm should return values for all the output parameters it has "
+"defined as a dictionary. In this case, that's the buffer and rasterized "
+"output layers, and the count of features processed. The dictionary keys must"
+" match the original parameter/output names."
+msgstr ""
+"Ο αλγόριθμος πρέπει να επιστρέφει τις τιμές όλων των παραμέτρων εξόδου που "
+"έχει ορίσει σε ένα λεξικό. Σε αυτή την περίπτωση, πρόκειται για τα επίπεδα "
+"εξόδου ζώνης επιρροής και ψηφιδωτοποίησης, και το πλήθος των επεξεργασμένων "
+"χαρακτηριστικών. Τα κλειδιά του λεξικού πρέπει να αντιστοιχούν στα αρχικά "
+"ονόματα παραμέτρων/εξόδων."
+
+#: ../../docs/user_manual/processing/scripts.rst:297
+msgid "The @alg decorator"
+msgstr "Ο decorator @alg"
+
+#: ../../docs/user_manual/processing/scripts.rst:299
+msgid ""
+"Using the @alg decorator, you can create your own algorithms by writing the "
+"Python code and adding a few extra lines to supply additional information "
+"needed to make it a proper Processing algorithm. This simplifies the "
+"creation of algorithms and the specification of inputs and outputs."
+msgstr ""
+"Χρησιμοποιώντας τον decorator @alg, μπορείτε να δημιουργήσετε τους δικούς "
+"σας αλγορίθμους γράφοντας Python κώδικα και προσθέτοντας μερικές επιπλέον "
+"γραμμές για να παρέχετε επιπλέον πληροφορίες που απαιτούνται για να γίνει "
+"ένας σωστός αλγόριθμος Επεξεργασίας. Αυτό απλοποιεί τη δημιουργία αλγορίθμων"
+" και τον ορισμό των εισόδων και εξόδων."
+
+#: ../../docs/user_manual/processing/scripts.rst:305
+msgid ""
+"One important limitation with the decorator approach is that algorithms "
+"created in this way will always be added to a user's Processing Scripts "
+"provider -- it is not possible to add these algorithms to a custom provider,"
+" e.g. for use in plugins."
+msgstr ""
+"Ένας σημαντικός περιορισμός της προσέγγισης με decorator είναι ότι οι "
+"αλγόριθμοι που δημιουργούνται με αυτόν τον τρόπο προστίθενται πάντα στο "
+"provider Processing Scripts του χρήστη -- δεν είναι δυνατό να προστεθούν "
+"αυτοί οι αλγόριθμοι σε έναν προσαρμοσμένο provider, π.χ. για χρήση σε "
+"πρόσθετα."
+
+#: ../../docs/user_manual/processing/scripts.rst:310
+msgid "The following code uses the @alg decorator to"
+msgstr "Ο ακόλουθος κώδικας χρησιμοποιεί τον decorator @alg για"
+
+#: ../../docs/user_manual/processing/scripts.rst:383
+msgid ""
+"As you can see, it involves two algorithms ('native:buffer' and "
+"'qgis:rasterize'). The last one ('qgis:rasterize') creates a raster layer "
+"from the buffer layer that was generated by the first one ('native:buffer')."
+msgstr ""
+"Όπως βλέπετε, περιλαμβάνει δύο αλγόριθμους ('native:buffer' και "
+"'qgis:rasterize'). Ο τελευταίος ('qgis:rasterize') δημιουργεί ένα ψηφιδωτό "
+"επίπεδο από το επίπεδο ζώνης επιρροής που παρήγαγε ο πρώτος "
+"('native:buffer')."
+
+#: ../../docs/user_manual/processing/scripts.rst:388
+msgid ""
+"The part of the code where this processing takes place is not difficult to "
+"understand if you have read the previous chapter. The first lines, however, "
+"need some additional explanation. They provide the information that is "
+"needed to turn your code into an algorithm that can be run from any of the "
+"GUI components, like the toolbox or the model designer."
+msgstr ""
+"Το τμήμα του κώδικα όπου πραγματοποιείται αυτή η επεξεργασία δεν είναι "
+"δύσκολο να κατανοηθεί αν έχετε διαβάσει το προηγούμενο κεφάλαιο. Οι πρώτες "
+"γραμμές, ωστόσο, χρειάζονται επιπλέον εξήγηση. Παρέχουν τις πληροφορίες που "
+"απαιτούνται για να μετατραπεί ο κώδικάς σας σε έναν αλγόριθμο που μπορεί να "
+"εκτελεστεί από οποιοδήποτε στοιχείο του γραφικού περιβάλλοντος, όπως την "
+"εργαλειοθήκη ή τον σχεδιαστή μοντέλων."
+
+#: ../../docs/user_manual/processing/scripts.rst:395
+msgid ""
+"These lines are all calls to the ``@alg`` decorator functions that help "
+"simplify the coding of the algorithm."
+msgstr ""
+"Αυτές οι γραμμές είναι όλες κλήσεις των συναρτήσεων του decorator ``@alg`` "
+"που βοηθούν στην απλοποίηση της κωδικοποίησης του αλγορίθμου."
+
+#: ../../docs/user_manual/processing/scripts.rst:403
+msgid ""
+"For existing parameters and their correspondence, read "
+":ref:`processing_algs_input_output`."
+msgstr ""
+"Για τις υπάρχουσες παραμέτρους και την αντιστοιχία τους, διαβάστε το "
+":ref:`processing_algs_input_output`."
+
+#: ../../docs/user_manual/processing/scripts.rst:407
+msgid "Handing algorithm output"
+msgstr "Διαχείριση της εξόδου του αλγορίθμου"
+
+#: ../../docs/user_manual/processing/scripts.rst:409
+msgid ""
+"When you declare an output representing a layer (raster or vector), the "
+"algorithm will try to add it to QGIS once it is finished."
+msgstr ""
+"Όταν δηλώνετε μια έξοδο που αντιπροσωπεύει ένα επίπεδο (ψηφιδωτό ή "
+"διανυσματικό), ο αλγόριθμος θα προσπαθήσει να το προσθέσει στο QGIS μόλις "
+"ολοκληρωθεί."
+
+#: ../../docs/user_manual/processing/scripts.rst:417
+msgid ""
+"So even if the ``processing.run()`` method does not add the layers it "
+"creates to the user's current project, the two output layers (buffer and "
+"raster buffer) will be loaded, since they are saved to the destinations "
+"entered by the user (or to temporary destinations if the user does not "
+"specify destinations)."
+msgstr ""
+"Έτσι, ακόμη κι αν η μέθοδος ``processing.run()`` δεν προσθέτει τα επίπεδα "
+"που δημιουργεί στο τρέχον έργο του χρήστη, τα δύο επίπεδα εξόδου (ζώνη "
+"επιρροής και ψηφιδωτό επίπεδο ζώνης επιρροής) θα φορτωθούν, καθώς "
+"αποθηκεύονται στους προορισμούς που εισάγει ο χρήστης (ή σε προσωρινούς "
+"προορισμούς αν ο χρήστης δεν ορίσει προορισμούς)."
+
+#: ../../docs/user_manual/processing/scripts.rst:423
+msgid ""
+"If a layer is created as output of an algorithm, it should be declared as "
+"such. Otherwise, you will not be able to properly use the algorithm in the "
+"modeler, since what is declared will not match what the algorithm really "
+"creates."
+msgstr ""
+"Αν ένα επίπεδο δημιουργείται ως έξοδος ενός αλγορίθμου, πρέπει να δηλώνεται "
+"ως τέτοιο. Αλλιώς, δεν θα μπορείτε να χρησιμοποιήσετε σωστά τον αλγόριθμο "
+"στον σχεδιαστή μοντέλων, καθώς αυτό που δηλώνεται δεν θα αντιστοιχεί σε αυτό"
+" που ο αλγόριθμος δημιουργεί πραγματικά."
+
+#: ../../docs/user_manual/processing/scripts.rst:429
+msgid ""
+"You can return strings, numbers and more by specifying them in the result "
+"dictionary (as demonstrated for \"NUMBEROFFEATURES\"), but they should "
+"always be explicitly defined as outputs from your algorithm. We encourage "
+"algorithms to output as many useful values as possible, since these can be "
+"valuable for use in later algorithms when your algorithm is used as part of "
+"a model."
+msgstr ""
+"Μπορείτε να επιστρέψετε αλφαριθμητικά, αριθμούς και άλλα στοιχεία "
+"καθορίζοντάς τα στο λεξικό αποτελέσματος (όπως στο \"NUMBEROFFEATURES\"), "
+"αλλά πρέπει πάντα να ορίζονται ρητά ως έξοδοι του αλγορίθμου σας. Συνιστούμε"
+" οι αλγόριθμοι να επιστρέφουν όσο το δυνατόν περισσότερες χρήσιμες τιμές, "
+"καθώς αυτές μπορεί να είναι πολύτιμες για χρήση σε μεταγενέστερους "
+"αλγορίθμους όταν ο αλγόριθμός σας χρησιμοποιείται ως μέρος ενός μοντέλου."
+
+#: ../../docs/user_manual/processing/scripts.rst:438
+msgid "Communicating with the user"
+msgstr "Επικοινωνία με τον χρήστη"
+
+#: ../../docs/user_manual/processing/scripts.rst:440
+msgid ""
+"If your algorithm takes a long time to process, it is a good idea to inform "
+"the user about the progress.  You can use ``feedback`` "
+"(:class:`QgsProcessingFeedback <qgis.core.QgsProcessingFeedback>`) for this."
+msgstr ""
+"Αν ο αλγόριθμός σας χρειάζεται πολύ χρόνο για επεξεργασία, είναι καλή ιδέα "
+"να ενημερώνετε τον χρήστη για την πρόοδο.  Μπορείτε να χρησιμοποιήσετε το "
+"``feedback`` (:class:`QgsProcessingFeedback "
+"<qgis.core.QgsProcessingFeedback>`) για αυτό."
+
+#: ../../docs/user_manual/processing/scripts.rst:444
+msgid ""
+"The progress text and progressbar can be updated using two methods: "
+":meth:`setProgressText(text) "
+"<qgis.core.QgsProcessingFeedback.setProgressText>` and "
+":meth:`setProgress(percent) <qgis.core.QgsFeedback.setProgress>`."
+msgstr ""
+"Το κείμενο προόδου και η γραμμή προόδου μπορούν να ενημερωθούν "
+"χρησιμοποιώντας δύο μεθόδους: :meth:`setProgressText(text) "
+"<qgis.core.QgsProcessingFeedback.setProgressText>` και "
+":meth:`setProgress(percent) <qgis.core.QgsFeedback.setProgress>`."
+
+#: ../../docs/user_manual/processing/scripts.rst:448
+msgid ""
+"You can provide more information by using :meth:`pushCommandInfo(text) "
+"<qgis.core.QgsProcessingFeedback.pushCommandInfo>`, "
+":meth:`pushDebugInfo(text) <qgis.core.QgsProcessingFeedback.pushDebugInfo>`,"
+" :meth:`pushInfo(text) <qgis.core.QgsProcessingFeedback.pushInfo>` and "
+":meth:`reportError(text) <qgis.core.QgsProcessingFeedback.reportError>`."
+msgstr ""
+"Μπορείτε να παρέχετε περισσότερες πληροφορίες χρησιμοποιώντας "
+":meth:`pushCommandInfo(text) "
+"<qgis.core.QgsProcessingFeedback.pushCommandInfo>`, "
+":meth:`pushDebugInfo(text) <qgis.core.QgsProcessingFeedback.pushDebugInfo>`,"
+" :meth:`pushInfo(text) <qgis.core.QgsProcessingFeedback.pushInfo>` και "
+":meth:`reportError(text) <qgis.core.QgsProcessingFeedback.reportError>`."
+
+#: ../../docs/user_manual/processing/scripts.rst:454
+msgid ""
+"If your script has a problem, the correct way of handling it is to raise a "
+":class:`QgsProcessingException <qgis.core.QgsProcessingException>`. You can "
+"pass a message as an argument to the constructor of the exception. "
+"Processing will take care of handling it and communicating with the user, "
+"depending on where the algorithm is being executed from (toolbox, modeler, "
+"Python console, ...)"
+msgstr ""
+"Αν το σενάριό σας έχει ένα πρόβλημα, ο σωστός τρόπος αντιμετώπισής του είναι"
+" να προκαλέσετε μια :class:`QgsProcessingException "
+"<qgis.core.QgsProcessingException>`. Μπορείτε να περάσετε ένα μήνυμα ως "
+"όρισμα στον κατασκευαστή της εξαίρεσης. Η Επεξεργασία θα αναλάβει τη "
+"διαχείρισή της και την επικοινωνία με τον χρήστη, ανάλογα με το από πού "
+"εκτελείται ο αλγόριθμος (εργαλειοθήκη, σχεδιαστής μοντέλων, κονσόλα Python, "
+"...)"
+
+#: ../../docs/user_manual/processing/scripts.rst:463
+msgid "Documenting your scripts"
+msgstr "Τεκμηρίωση των σεναρίων σας"
+
+#: ../../docs/user_manual/processing/scripts.rst:465
+msgid ""
+"You can document your scripts by overloading the :meth:`helpString() "
+"<qgis.core.QgsProcessingAlgorithm.helpString>` and :meth:`helpUrl() "
+"<qgis.core.QgsProcessingAlgorithm.helpUrl>` methods of "
+":class:`QgsProcessingAlgorithm <qgis.core.QgsProcessingAlgorithm>`."
+msgstr ""
+"Μπορείτε να τεκμηριώσετε τα σενάριά σας υπερφορτώνοντας τις "
+":meth:`helpString() <qgis.core.QgsProcessingAlgorithm.helpString>` και "
+":meth:`helpUrl() <qgis.core.QgsProcessingAlgorithm.helpUrl>` μεθόδους της "
+":class:`QgsProcessingAlgorithm <qgis.core.QgsProcessingAlgorithm>`."
+
+#: ../../docs/user_manual/processing/scripts.rst:471
+msgid "Flags"
+msgstr "Σημαίες"
+
+#: ../../docs/user_manual/processing/scripts.rst:473
+msgid ""
+"You can override the :meth:`flags() "
+"<qgis.core.QgsProcessingAlgorithm.flags>` method of "
+":class:`QgsProcessingAlgorithm <qgis.core.QgsProcessingAlgorithm>` to tell "
+"QGIS more about your algorithm. You can for instance tell QGIS that the "
+"script shall be hidden from the modeler, that it can be canceled, that it is"
+" not thread safe, and more."
+msgstr ""
+"Μπορείτε να παρακάμψετε τη :meth:`flags() "
+"<qgis.core.QgsProcessingAlgorithm.flags>` μέθοδο της "
+":class:`QgsProcessingAlgorithm <qgis.core.QgsProcessingAlgorithm>` για να "
+"δώσετε περισσότερες πληροφορίες στο QGIS για τον αλγόριθμό σας. Μπορείτε, "
+"για παράδειγμα, να πείτε στο QGIS ότι το σενάριο θα πρέπει να είναι κρυφό "
+"από τον σχεδιαστή μοντέλων, ότι μπορεί να ακυρωθεί, ότι δεν είναι ασφαλές "
+"για νήματα, και άλλα."
+
+#: ../../docs/user_manual/processing/scripts.rst:481
+msgid ""
+"By default, Processing runs algorithms in a separate thread in order to keep"
+" QGIS responsive while the processing task runs. If your algorithm is "
+"regularly crashing, you are probably using API calls which are not safe to "
+"do in a background thread. Try returning the "
+"QgsProcessingAlgorithm.FlagNoThreading flag from your algorithm's flags() "
+"method to force Processing to run your algorithm in the main thread instead."
+msgstr ""
+"Από προεπιλογή, η Επεξεργασία εκτελεί τους αλγορίθμους σε ξεχωριστό νήμα "
+"προκειμένου να διατηρεί το QGIS ανταποκρινόμενο ενώ εκτελείται η εργασία "
+"επεξεργασίας. Αν ο αλγόριθμός σας καταρρέει τακτικά, πιθανώς χρησιμοποιείτε "
+"κλήσεις API που δεν είναι ασφαλείς σε ένα νήμα παρασκηνίου. Δοκιμάστε να "
+"επιστρέφετε τη σημαία QgsProcessingAlgorithm.FlagNoThreading από τη μέθοδο "
+"flags() του αλγορίθμου σας για να αναγκάσετε την Επεξεργασία να εκτελέσει "
+"τον αλγόριθμό σας στο κύριο νήμα αντί για αυτό."
+
+#: ../../docs/user_manual/processing/scripts.rst:490
+msgid "Best practices for writing script algorithms"
+msgstr "Βέλτιστες πρακτικές για τη συγγραφή αλγορίθμων σεναρίων"
+
+#: ../../docs/user_manual/processing/scripts.rst:492
+msgid ""
+"Here's a quick summary of ideas to consider when creating your script "
+"algorithms and, especially, if you want to share them with other QGIS users."
+" Following these simple rules will ensure consistency across the different "
+"Processing elements such as the toolbox, the modeler or the batch processing"
+" interface."
+msgstr ""
+"Ακολουθεί μια γρήγορη σύνοψη ιδεών που πρέπει να λάβετε υπόψη κατά τη "
+"δημιουργία αλγορίθμων σεναρίων και, ειδικά, αν θέλετε να τους μοιραστείτε με"
+" άλλους χρήστες του QGIS. Η τήρηση αυτών των απλών κανόνων θα διασφαλίσει τη"
+" συνέπεια μεταξύ των διαφορετικών στοιχείων της Επεξεργασίας, όπως η "
+"εργαλειοθήκη, ο σχεδιαστής μοντέλων ή το περιβάλλον ομαδικής επεξεργασίας."
+
+#: ../../docs/user_manual/processing/scripts.rst:507
+msgid ""
+"There are already many processing algorithms available in QGIS. You can find"
+" code on the :source:`QGIS <python/plugins/processing/algs/qgis>` repo."
+msgstr ""
+"Υπάρχουν ήδη πολλοί αλγόριθμοι Επεξεργασίας διαθέσιμοι στο QGIS. Μπορείτε να"
+" βρείτε κώδικα στο αποθετήριο :source:`QGIS "
+"<python/plugins/processing/algs/qgis>`."

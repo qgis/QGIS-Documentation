@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,66 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/processing/hydro.rst:4
+msgid "Hydrological analysis"
+msgstr "Υδρολογική ανάλυση"
+
+#: ../../docs/training_manual/processing/hydro.rst:12
+msgid ""
+"Objectives: Starting with a DEM, we are going to extract a channel network, "
+"delineate watersheds and calculate some statistics."
+msgstr ""
+"Στόχοι: Ξεκινώντας από ένα DEM, πρόκειται να εξάγουμε ένα δίκτυο καναλιών, "
+"οριοθετήσουμε λεκάνες απορροής και να υπολογίσουμε κάποια στατιστικά."
+
+#: ../../docs/training_manual/processing/hydro.rst:28
+msgid ""
+"Some algorithms calculate many layers, but the :guilabel:`Catchment Area` "
+"layer is the only one we will be using. You can get rid of the other ones if"
+" you want."
+msgstr "Ορισμένοι αλγόριθμοι υπολογίζουν πολλά επίπεδα, αλλά το επίπεδο"
+
+#: ../../docs/training_manual/processing/hydro.rst:31
+msgid "The rendering of the layer is not very informative."
+msgstr "να απαλλαγείτε από τα άλλα αν θέλετε."
+
+#: ../../docs/training_manual/processing/hydro.rst:53
+msgid ""
+"If you increase the :guilabel:`Initiation threshold` value, you will get a "
+"more sparse channel network. If you decrease it, you will get a denser one. "
+"With the proposed value, this is what you get."
+msgstr ""
+"* :guilabel:`Initiation grid`: χρησιμοποιήστε το επίπεδο λεκάνης απορροής "
+"και όχι αυτό του λογαρίθμου. * :guilabel:`Initiation threshold`: "
+"``10.000.000`` * :guilabel:`Initiation type`: *Μεγαλύτερο από*"
+
+#: ../../docs/training_manual/processing/hydro.rst:59
+msgid ""
+"The image above shows just the resulting vector layer and the DEM, but there"
+" should be also a raster layer with the same channel network. That raster "
+"will be, in fact, the layer we will be using."
+msgstr ""
+"Αν αυξήσετε την τιμή :guilabel:`Initiation threshold`, θα λάβετε ένα πιο "
+"αραιό δίκτυο καναλιών. Αν την μειώσετε, θα λάβετε ένα πιο πυκνό. Με την "
+"προτεινόμενη τιμή, αυτό είναι που λαμβάνετε."
+
+#: ../../docs/training_manual/processing/hydro.rst:82
+msgid ""
+"Now, let's try to compute statistics about the elevation values in one of "
+"the subbasins. The idea is to have a layer that just represents the "
+"elevation within that subbasin and then pass it to the module that "
+"calculates those statistics."
+msgstr ""
+"#. Αυτό είναι ένα αποτέλεσμα ψηφιδωτού. Μπορείτε να το διανυσοποιήσετε "
+"χρησιμοποιώντας τον αλγόριθμο :guilabel:`Vectorising grid classes`."
+
+#: ../../docs/training_manual/processing/hydro.rst:99
+msgid ""
+"The element selected in the input field is, of course, the DEM we want to "
+"clip."
+msgstr "#. Καλέστε τον αλγόριθμο περικοπής με τις ακόλουθες παραμέτρους:"
+
+#: ../../docs/training_manual/processing/hydro.rst:109
+msgid "The resulting statistics are the following ones."
+msgstr "#. Αυτό το επίπεδο είναι έτοιμο για χρήση στον αλγόριθμο"

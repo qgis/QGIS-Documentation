@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,6 +33,47 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:4
+msgid "Introducing GNSS/GPS Data"
+msgstr "Εισαγωγή στα δεδομένα GNSS/GPS"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:14
+msgid "What is GPS?"
+msgstr "Τι είναι το GPS;"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:16
+msgid ""
+"GPS, the **Global Positioning System**, is a satellite-based system that "
+"allows anyone with a GPS receiver to find their exact position anywhere in "
+"the world. GPS is used as an aid in navigation, for example in airplanes, in"
+" boats and by hikers. The GPS receiver uses the signals from the satellites "
+"to calculate its latitude, longitude and (sometimes) elevation. Most "
+"receivers also have the capability to store:"
+msgstr ""
+"Το GPS, το **Global Positioning System** (Παγκόσμιο Σύστημα Εντοπισμού "
+"Θέσης), είναι ένα δορυφορικό σύστημα που επιτρέπει σε οποιονδήποτε με δέκτη "
+"GPS να βρει την ακριβή του θέση οπουδήποτε στον κόσμο. Το GPS "
+"χρησιμοποιείται ως βοήθημα στην πλοήγηση, για παράδειγμα σε αεροπλάνα, σε "
+"βάρκες και από πεζοπόρους. Ο δέκτης GPS χρησιμοποιεί τα σήματα από τους "
+"δορυφόρους για να υπολογίσει το γεωγραφικό του πλάτος, μήκος και (μερικές "
+"φορές) υψόμετρο. Οι περισσότεροι δέκτες έχουν επίσης την δυνατότητα "
+"αποθήκευσης:"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:27
+msgid ""
+"Waypoints, routes and tracks are the three basic feature types in GPS data. "
+"QGIS displays waypoints in point layers, while routes and tracks are "
+"displayed in linestring layers."
+msgstr ""
+"Σημεία αναφοράς, διαδρομές και ίχνη είναι οι τρεις βασικοί τύποι "
+"χαρακτηριστικών στα δεδομένα GPS. Το QGIS εμφανίζει τα σημεία αναφοράς σε "
+"επίπεδα σημείων (point layers), ενώ οι διαδρομές και τα ίχνη εμφανίζονται σε"
+" επίπεδα γραμμών (linestring layers)."
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:36
+msgid "Transferring or loading GPS data"
+msgstr "διατηρούμε τον όρο GPS."
+
 #: ../../docs/user_manual/working_with_gps/plugins_gps.rst:136
 msgid "dataSourceManager"
 msgstr "dataSourceManager"
@@ -39,6 +81,10 @@ msgstr "dataSourceManager"
 #: ../../docs/user_manual/working_with_gps/plugins_gps.rst:134
 msgid "addGpsLayer"
 msgstr "addGpsLayer"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:63
+msgid "Loading GPS Data dialog"
+msgstr "Περισσότερα για χειρισμό GPS δεδομένων στο :ref:`working_gps`."
 
 #: ../../docs/user_manual/working_with_gps/plugins_gps.rst:140
 msgid "options"
@@ -55,3 +101,51 @@ msgstr "symbologyAdd"
 #: ../../docs/user_manual/working_with_gps/plugins_gps.rst:144
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:106
+#, python-format
+msgid ""
+"While the commands are usually GPSBabel commands, you can also use any other"
+" command line program that can create a GPX file. QGIS will replace the "
+"keywords ``%type``, ``%in``, and ``%out`` when it runs the command."
+msgstr ""
+"* :guilabel:`Waypoint download` (λήψη σημείου αναφοράς) από τη συσκευή * "
+":guilabel:`Waypoint upload` (μεταφόρτωση σημείου αναφοράς) προς τη συσκευή *"
+" :guilabel:`Route download` (λήψη διαδρομής) από τη συσκευή * "
+":guilabel:`Route upload` (μεταφόρτωση διαδρομής) προς τη συσκευή * "
+":guilabel:`Track download` (λήψη ίχνους) από τη συσκευή * :guilabel:`Track "
+"upload` (μεταφόρτωση ίχνους) προς τη συσκευή"
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:109
+#, python-format
+msgid ""
+"As an example, if you create a device type with the download command "
+"``gpsbabel %type -i garmin -o gpx %in %out`` and then use it to download "
+"waypoints from port ``/dev/ttyS0`` to the file :file:`output.gpx`, QGIS will"
+" replace the keywords and run the command ``gpsbabel -w -i garmin -o gpx "
+"/dev/ttyS0 output.gpx``."
+msgstr ""
+"Ενώ οι εντολές είναι συνήθως εντολές GPSBabel, μπορείτε επίσης να "
+"χρησιμοποιήσετε οποιοδήποτε άλλο πρόγραμμα γραμμής εντολών που μπορεί να "
+"δημιουργήσει ένα αρχείο GPX. Το QGIS θα αντικαταστήσει τις λέξεις-κλειδιά "
+"``%type``, ``%in``, και ``%out`` όταν εκτελεί την εντολή."
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:117
+msgid ""
+"Once you have created a new device type, it will appear in the device lists "
+"for the GPS download and upload algorithms."
+msgstr ""
+"Διαβάστε το εγχειρίδιο GPSBabel για τις επιλογές γραμμής εντολών που μπορεί "
+"να είναι συγκεκριμένες για την περίπτωση χρήσης σας."
+
+#: ../../docs/user_manual/working_with_gps/plugins_gps.rst:121
+msgid ""
+"GPS units allow you to store data in different coordinate systems. When "
+"downloading a GPX file (from your GPS unit or a web site) and then loading "
+"it in QGIS, be sure that the data stored in the GPX file uses WGS 84 "
+"(latitude/longitude). QGIS expects this, and it is the official GPX "
+"specification. See `GPX 1.1 Schema Documentation "
+"<https://www.topografix.com/GPX/1/1/>`_."
+msgstr ""
+"Μόλις δημιουργήσετε έναν νέο τύπο συσκευής, θα εμφανιστεί στις λίστες "
+"συσκευών για τους αλγορίθμους λήψης και μεταφόρτωσης GPS."

@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-22 20:55+0000\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,229 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/developers_guide/processingtesting.rst:5
+msgid "Processing Algorithms Testing"
+msgstr "Δοκιμή Αλγορίθμων Επεξεργασίας"
+
+#: ../../docs/developers_guide/processingtesting.rst:11
+msgid "Algorithm tests"
+msgstr "Δοκιμές αλγορίθμων"
+
+#: ../../docs/developers_guide/processingtesting.rst:16
+msgid ""
+"QGIS provides several algorithms under the Processing framework. You can "
+"extend this list with algorithms of your own and, like any new feature, "
+"adding tests is required."
+msgstr ""
+"Το QGIS παρέχει αρκετούς αλγορίθμους στο πλαίσιο Επεξεργασίας. Μπορείτε να "
+"επεκτείνετε αυτή τη λίστα με αλγορίθμους δικής σας δημιουργίας και, όπως με "
+"οποιοδήποτε νέο χαρακτηριστικό, η προσθήκη δοκιμών είναι απαραίτητη."
+
+#: ../../docs/developers_guide/processingtesting.rst:20
+msgid ""
+"To test algorithms you can add entries into "
+":file:`testdata/qgis_algorithm_tests.yaml` or "
+":file:`testdata/gdal_algorithm_tests.yaml` as appropriate."
+msgstr ""
+"Για να δοκιμάσετε αλγορίθμους, μπορείτε να προσθέσετε εγγραφές στα αρχεία "
+":file:`testdata/qgis_algorithm_tests.yaml` ή "
+":file:`testdata/gdal_algorithm_tests.yaml`, ανάλογα με την περίπτωση."
+
+#: ../../docs/developers_guide/processingtesting.rst:23
+msgid "This file is structured with `yaml syntax <https://yaml.org/>`_."
+msgstr "Το αρχείο αυτό δομείται με `σύνταξη yaml <https://yaml.org/>`_."
+
+#: ../../docs/developers_guide/processingtesting.rst:25
+msgid ""
+"A basic test appears under the top level key ``tests`` and looks like this:"
+msgstr ""
+"Μια βασική δοκιμή εμφανίζεται κάτω από το κλειδί ανώτατου επιπέδου ``tests``"
+" και μοιάζει με αυτό:"
+
+#: ../../docs/developers_guide/processingtesting.rst:42
+msgid "How To"
+msgstr "Οδηγίες"
+
+#: ../../docs/developers_guide/processingtesting.rst:44
+msgid "To add a new test please follow these steps:"
+msgstr "Για να προσθέσετε μια νέα δοκιμή, ακολουθήστε τα παρακάτω βήματα:"
+
+#: ../../docs/developers_guide/processingtesting.rst:60
+msgid ""
+"The first string from the command goes to the key ``algorithm``, the "
+"subsequent ones to ``params`` and the last one(s) to ``results``."
+msgstr ""
+"Η πρώτη συμβολοσειρά από την εντολή πηγαίνει στο κλειδί ``algorithm``, οι "
+"επόμενες στο ``params`` και η/οι τελευταία(ες) στα ``results``."
+
+#: ../../docs/developers_guide/processingtesting.rst:63
+msgid "The above translates to"
+msgstr "Το παραπάνω μεταφράζεται σε"
+
+#: ../../docs/developers_guide/processingtesting.rst:79
+msgid ""
+"It is also possible to create tests for Processing scripts. Scripts should "
+"be placed in the :file:`scripts` subdirectory in the test data directory "
+":file:`python/plugins/processing/tests/testdata/`. The script file name "
+"should match the script algorithm name."
+msgstr ""
+"Είναι επίσης δυνατό να δημιουργήσετε δοκιμές για σενάρια Processing. Τα "
+"σενάρια πρέπει να τοποθετούνται στον υποφάκελο :file:`scripts` στον κατάλογο"
+" δεδομένων δοκιμής :file:`python/plugins/processing/tests/testdata/`. Το "
+"όνομα του αρχείου του σεναρίου πρέπει να αντιστοιχεί στο όνομα του "
+"αλγορίθμου του σεναρίου."
+
+#: ../../docs/developers_guide/processingtesting.rst:85
+msgid "Parameters and results"
+msgstr "Παράμετροι και αποτελέσματα"
+
+#: ../../docs/developers_guide/processingtesting.rst:90
+msgid "Parameters and results are specified as lists or dictionaries:"
+msgstr "Οι παράμετροι και τα αποτελέσματα καθορίζονται ως λίστες ή λεξικά:"
+
+#: ../../docs/developers_guide/processingtesting.rst:99
+msgid "or"
+msgstr "ή"
+
+#: ../../docs/developers_guide/processingtesting.rst:111
+msgid ""
+"You will often need to specify layers as parameters. To specify a layer you "
+"will need to specify:"
+msgstr ""
+"Συχνά θα χρειαστεί να καθορίσετε επίπεδα ως παραμέτρους. Για να καθορίσετε "
+"ένα επίπεδο πρέπει να καθορίσετε:"
+
+#: ../../docs/developers_guide/processingtesting.rst:117
+msgid "This is what it looks like in action:"
+msgstr "Έτσι φαίνεται στην πράξη:"
+
+#: ../../docs/developers_guide/processingtesting.rst:133
+msgid ""
+"If you need an external file for the algorithm test, you need to specify the"
+" 'file' type and the (relative) path to the file in its 'name':"
+msgstr ""
+"Αν χρειάζεστε ένα εξωτερικό αρχείο για τη δοκιμή αλγορίθμου, πρέπει να "
+"καθορίσετε τον τύπο 'file' και τη (σχετική) διαδρομή προς το αρχείο στο "
+"'name':"
+
+#: ../../docs/developers_guide/processingtesting.rst:150
+msgid "Results are specified very similarly."
+msgstr "Τα αποτελέσματα καθορίζονται με πολύ παρόμοιο τρόπο."
+
+#: ../../docs/developers_guide/processingtesting.rst:153
+msgid "Basic vector files"
+msgstr "Βασικά διανυσματικά αρχεία"
+
+#: ../../docs/developers_guide/processingtesting.rst:155
+msgid "It couldn't be more trivial"
+msgstr "Δεν θα μπορούσε να είναι πιο απλό"
+
+#: ../../docs/developers_guide/processingtesting.rst:164
+msgid "Add the expected GML and XSD files in the folder."
+msgstr "Προσθέστε τα αναμενόμενα αρχεία GML και XSD στον φάκελο."
+
+#: ../../docs/developers_guide/processingtesting.rst:167
+msgid "Vector with tolerance"
+msgstr "Διάνυσμα με ανοχή"
+
+#: ../../docs/developers_guide/processingtesting.rst:169
+msgid ""
+"Sometimes different platforms create slightly different results which are "
+"still acceptable. In this case (but only then) you may also use additional "
+"properties to define how a layer is compared."
+msgstr ""
+"Μερικές φορές διαφορετικές πλατφόρμες δημιουργούν ελαφρώς διαφορετικά "
+"αποτελέσματα που είναι ακόμα αποδεκτά. Στην περίπτωση αυτή (και μόνο τότε) "
+"μπορείτε επίσης να χρησιμοποιήσετε επιπλέον ιδιότητες για να ορίσετε πώς "
+"συγκρίνεται ένα επίπεδο."
+
+#: ../../docs/developers_guide/processingtesting.rst:173
+msgid ""
+"To deal with a certain tolerance for output values you can specify a "
+"``compare`` property for an output. The compare property can contain sub-"
+"properties for ``fields``. This contains information about how precisely a "
+"certain field is compared (``precision``) or a field can even entirely be "
+"ignored (``skip``). There is a special field name ``__all__`` which will "
+"apply a certain tolerance to all fields. There is another property "
+"``geometry`` which also accepts a ``precision`` which is applied to each "
+"vertex."
+msgstr ""
+"Για να χειριστείτε μια ορισμένη ανοχή στις τιμές εξόδου, μπορείτε να "
+"καθορίσετε μια ιδιότητα ``compare`` για ένα αποτέλεσμα. Η ιδιότητα compare "
+"μπορεί να περιέχει υπο-ιδιότητες για ``fields``. Αυτή περιέχει πληροφορίες "
+"για το πόσο ακριβώς συγκρίνεται ένα συγκεκριμένο πεδίο (``precision``) ή ένα"
+" πεδίο μπορεί ακόμη και να αγνοηθεί εντελώς (``skip``). Υπάρχει ένα ειδικό "
+"όνομα πεδίου ``__all__`` που θα εφαρμόσει μια ορισμένη ανοχή σε όλα τα "
+"πεδία. Υπάρχει μια άλλη ιδιότητα ``geometry`` που δέχεται επίσης ένα "
+"``precision`` το οποίο εφαρμόζεται σε κάθε κορυφή."
+
+#: ../../docs/developers_guide/processingtesting.rst:196
+msgid "Raster files"
+msgstr "Ψηφιδωτά αρχεία"
+
+#: ../../docs/developers_guide/processingtesting.rst:198
+msgid ""
+"Raster files are compared with a hash checksum. This is calculated when you "
+"create a test from the processing history."
+msgstr ""
+"Τα ψηφιδωτά αρχεία συγκρίνονται με ένα άθροισμα ελέγχου hash. Αυτό "
+"υπολογίζεται όταν δημιουργείτε μια δοκιμή από το ιστορικό επεξεργασίας."
+
+#: ../../docs/developers_guide/processingtesting.rst:208
+msgid "Files"
+msgstr "Αρχεία"
+
+#: ../../docs/developers_guide/processingtesting.rst:210
+msgid ""
+"You can compare the content of an output file to an expected result "
+"reference file"
+msgstr ""
+"Μπορείτε να συγκρίνετε το περιεχόμενο ενός αρχείου εξόδου με ένα αρχείο "
+"αναφοράς αναμενόμενου αποτελέσματος"
+
+#: ../../docs/developers_guide/processingtesting.rst:219
+msgid ""
+"Or you can use one or more regular expressions that will be `matched "
+"<https://docs.python.org/3/library/re.html#re.search>`_ against the file "
+"content"
+msgstr ""
+"Ή μπορείτε να χρησιμοποιήσετε μία ή περισσότερες κανονικές εκφράσεις που θα "
+"`ταιριάζουν <https://docs.python.org/3/library/re.html#re.search>`_ με το "
+"περιεχόμενο του αρχείου"
+
+#: ../../docs/developers_guide/processingtesting.rst:233
+msgid "Directories"
+msgstr "Κατάλογοι"
+
+#: ../../docs/developers_guide/processingtesting.rst:235
+msgid ""
+"You can compare the content of an output directory with an expected result "
+"reference directory"
+msgstr ""
+"Μπορείτε να συγκρίνετε το περιεχόμενο ενός καταλόγου εξόδου με έναν κατάλογο"
+" αναφοράς αναμενόμενου αποτελέσματος"
+
+#: ../../docs/developers_guide/processingtesting.rst:245
+msgid "Algorithm Context"
+msgstr "Πλαίσιο αλγορίθμου"
+
+#: ../../docs/developers_guide/processingtesting.rst:247
+msgid ""
+"There are a few more definitions that can modify the context of the "
+"algorithm - these can be specified at the top level of test:"
+msgstr ""
+"Υπάρχουν μερικοί ακόμη ορισμοί που μπορούν να τροποποιήσουν το πλαίσιο του "
+"αλγορίθμου - αυτοί μπορούν να καθοριστούν στο ανώτατο επίπεδο της δοκιμής:"
+
+#: ../../docs/developers_guide/processingtesting.rst:258
+msgid "Running tests locally"
+msgstr "Εκτέλεση δοκιμών τοπικά"
+
+#: ../../docs/developers_guide/processingtesting.rst:264
+msgid ""
+"or one of the following values listed in the :source:`CMakelists.txt "
+"<python/plugins/processing/tests/CMakeLists.txt>`"
+msgstr ""
+"ή μία από τις ακόλουθες τιμές που αναφέρονται στο :source:`CMakelists.txt "
+"<python/plugins/processing/tests/CMakeLists.txt>`"

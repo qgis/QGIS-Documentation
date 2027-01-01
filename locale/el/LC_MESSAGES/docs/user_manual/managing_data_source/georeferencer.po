@@ -7,20 +7,21 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-05-13 19:58+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -33,9 +34,39 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:6
+msgid "Georeferencer"
+msgstr "Georeferencer"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:13
+msgid ""
+"The |georefRun| Georeferencer is a tool for aligning unreferenced raster or "
+"vector layers to known coordinate systems using Ground Control Points "
+"(GCPs). It supports exporting transformed rasters (GeoTIFF) and vectors "
+"(shapefiles, geopackages, etc.) or writing accompanying world files (for "
+"raster only). The basic approach to georeferencing a layer is to locate "
+"points on it for which you can accurately determine coordinates."
+msgstr ""
+"Ο |georefRun| Georeferencer είναι ένα εργαλείο για την ευθυγράμμιση μη "
+"αναφερόμενων ψηφιδωτών ή διανυσματικών επιπέδων σε γνωστά συστήματα "
+"συντεταγμένων χρησιμοποιώντας Σημεία Ελέγχου Εδάφους (GCPs). Υποστηρίζει την"
+" εξαγωγή μετασχηματισμένων ψηφιδωτών (GeoTIFF) και διανυσμάτων (shapefiles, "
+"geopackages, etc.) ή την εγγραφή συνοδευτικών world files (μόνο για "
+"ψηφιδωτά). Η βασική προσέγγιση της γεωαναφοράς ενός επιπέδου είναι ο "
+"εντοπισμός σημείων πάνω σε αυτό για τα οποία μπορείτε να προσδιορίσετε με "
+"ακρίβεια τις συντεταγμένες."
+
 #: ../../docs/user_manual/managing_data_source/georeferencer.rst:389
 msgid "georefRun"
 msgstr "georefRun"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:20
+msgid "**Features**"
+msgstr "**Δυνατότητες**"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:30
+msgid "Purpose"
+msgstr "- Υπάρχουσα διαμόρφωση - Αντικατάσταση"
 
 #: ../../docs/user_manual/managing_data_source/georeferencer.rst:32
 msgid "|addRasterLayer|"
@@ -177,6 +208,63 @@ msgstr "fullHistogramStretch"
 msgid "|localHistogramStretch|"
 msgstr "|localHistogramStretch|"
 
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:59
+msgid "Georeferencing raster layer"
+msgstr "Γεωαναφορά ψηφιδωτού επιπέδου"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:61
+msgid ""
+"As X and Y coordinates (DMS (dd mm ss.ss), DD (dd.dd) or projected "
+"coordinates (mmmm.mm)), which correspond with the selected point on the "
+"image, two alternative procedures can be used:"
+msgstr ""
+"Ως συντεταγμένες X και Y (DMS (dd mm ss.ss), DD (dd.dd) ή προβεβλημένες "
+"συντεταγμένες (mmmm.mm)), οι οποίες αντιστοιχούν στο επιλεγμένο σημείο στην "
+"εικόνα, μπορούν να χρησιμοποιηθούν δύο εναλλακτικές διαδικασίες:"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:73
+msgid ""
+"The usual procedure for georeferencing an image involves selecting multiple "
+"points on the raster, specifying their coordinates, and choosing a relevant "
+"transformation type. Based on the input parameters and data, the "
+"Georeferencer will compute the world file parameters. The more coordinates "
+"you provide, the better the result will be."
+msgstr ""
+"Η συνηθισμένη διαδικασία γεωαναφοράς μιας εικόνας περιλαμβάνει την επιλογή "
+"πολλαπλών σημείων στο ψηφιδωτό, τον καθορισμό των συντεταγμένων τους και την"
+" επιλογή ενός σχετικού τύπου μετασχηματισμού. Με βάση τις παραμέτρους και τα"
+" δεδομένα εισόδου, ο Georeferencer θα υπολογίσει τις παραμέτρους του world "
+"file. Όσο περισσότερες συντεταγμένες παρέχετε, τόσο καλύτερο θα είναι το "
+"αποτέλεσμα."
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:79
+msgid ""
+"The first step is to start QGIS and click on :menuselection:`Layer -->` "
+"|georefRun| :menuselection:`Georeferencer`, which appears in the QGIS menu "
+"bar. The Georeferencer dialog appears as shown in "
+":numref:`figure_georeferencer_dialog`."
+msgstr ""
+"Το πρώτο βήμα είναι να ξεκινήσετε το QGIS και να κάνετε κλικ στο "
+":menuselection:`Layer -->` |georefRun| :menuselection:`Georeferencer`, το "
+"οποίο εμφανίζεται στη γραμμή μενού του QGIS. Το παράθυρο διαλόγου του "
+"Georeferencer εμφανίζεται όπως στο :numref:`figure_georeferencer_dialog`."
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:83
+msgid ""
+"For this example, we are using a topo sheet of South Dakota from SDGS. It "
+"can later be visualized together with the data from the GRASS "
+":file:`spearfish60` location. You can download the topo sheet here: "
+"https://grass.osgeo.org/sampledata/spearfish_toposheet.tar.gz."
+msgstr ""
+"Για αυτό το παράδειγμα, χρησιμοποιούμε ένα τοπογραφικό φύλλο της Νότιας "
+"Ντακότα από την SDGS. Μπορεί αργότερα να απεικονιστεί μαζί με τα δεδομένα "
+"από τη θέση GRASS :file:`spearfish60`. Μπορείτε να κατεβάσετε το τοπογραφικό"
+" φύλλο εδώ: https://grass.osgeo.org/sampledata/spearfish_toposheet.tar.gz."
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:93
+msgid "Georeferencer Dialog"
+msgstr "Παράθυρο διαλόγου Georeferencer"
+
 #: ../../docs/user_manual/managing_data_source/georeferencer.rst:403
 msgid "pencil"
 msgstr "pencil"
@@ -184,3 +272,245 @@ msgstr "pencil"
 #: ../../docs/user_manual/managing_data_source/georeferencer.rst:381
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:133
+msgid ""
+"To avoid constant switching between |pan| :sup:`Pan`, |addGCPPoint| "
+":sup:`Add GCP point` and |moveGCPPoint| :sup:`Move GCP point` buttons, you "
+"may use the keyboard arrow keys for moving and the mouse wheel for scaling "
+"the georeferenced map conveniently."
+msgstr ""
+"Για να αποφύγετε τη συνεχή εναλλαγή μεταξύ των κουμπιών |pan| "
+":sup:`Μετακίνηση`, |addGCPPoint| :sup:`Προσθήκη σημείου GCP` και "
+"|moveGCPPoint| :sup:`Μετακίνηση σημείου GCP`, μπορείτε να χρησιμοποιήσετε τα"
+" πλήκτρα βέλους του πληκτρολογίου για μετακίνηση και τον τροχό του ποντικιού"
+" για κλιμάκωση του γεωαναφερόμενου χάρτη με βολικό τρόπο."
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:148
+msgid "Add points to the raster image"
+msgstr "Προσθήκη σημείων στην εικόνα ψηφιδωτού"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:150
+msgid ""
+"The points that are added to the map will be stored in a separate text file "
+"(:file:`[filename].points`) usually together with the raster image. This "
+"allows us to reopen the Georeferencer at a later date and add new points or "
+"delete existing ones to optimize the result. The points file contains values"
+" of the form: ``mapX, mapY, pixelX, pixelY``. You can use the "
+"|loadGCPpoints| :sup:`Load GCP points` and |saveGCPPointsAs| :sup:`Save GCP "
+"points as` buttons to manage the files."
+msgstr ""
+"Τα σημεία που προστίθενται στον χάρτη θα αποθηκευτούν σε ένα ξεχωριστό "
+"αρχείο κειμένου (:file:`[filename].points`) συνήθως μαζί με την εικόνα του "
+"ψηφιδωτού. Αυτό μας επιτρέπει να ξανανοίξουμε τον Georeferencer σε "
+"μεταγενέστερη ημερομηνία και να προσθέσουμε νέα σημεία ή να διαγράψουμε "
+"υπάρχοντα για να βελτιστοποιήσουμε το αποτέλεσμα. Το αρχείο σημείων περιέχει"
+" τιμές της μορφής: ``mapX, mapY, pixelX, pixelY``. Μπορείτε να "
+"χρησιμοποιήσετε τα κουμπιά |loadGCPpoints| :sup:`Φόρτωση σημείων GCP` και "
+"|saveGCPPointsAs| :sup:`Αποθήκευση σημείων GCP ως` για να διαχειριστείτε τα "
+"αρχεία."
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:163
+msgid ""
+"After you have added your GCPs to the raster image, you need to define the "
+"transformation settings for the georeferencing process."
+msgstr ""
+"Αφού προσθέσετε τα GCPs στην εικόνα του ψηφιδωτού, πρέπει να καθορίσετε τις "
+"ρυθμίσεις μετασχηματισμού για τη διαδικασία γεωαναφοράς."
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:171
+msgid "Defining the georeferencer transformation settings"
+msgstr "Καθορισμός ρυθμίσεων μετασχηματισμού του georeferencer"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:175
+msgid "Available Transformation algorithms"
+msgstr "Διαθέσιμοι αλγόριθμοι μετασχηματισμού"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:177
+msgid ""
+"A number of transformation algorithms are available, dependent on the type "
+"and quality of input data, the nature and amount of geometric distortion "
+"that you are willing to introduce to the final result, and the number of "
+"ground control points (GCPs)."
+msgstr ""
+"Ένας αριθμός αλγορίθμων μετασχηματισμού είναι διαθέσιμος, ανάλογα με τον "
+"τύπο και την ποιότητα των δεδομένων εισόδου, τη φύση και το μέγεθος της "
+"γεωμετρικής παραμόρφωσης που είστε διατεθειμένοι να εισαγάγετε στο τελικό "
+"αποτέλεσμα, και τον αριθμό των σημείων ελέγχου εδάφους (GCPs)."
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:181
+msgid ""
+"Currently, the following :guilabel:`Transformation types` are available:"
+msgstr ""
+"Προς το παρόν, οι ακόλουθοι :guilabel:`Transformation types` είναι "
+"διαθέσιμοι:"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:212
+msgid ""
+"In all of the algorithms except TPS, if more than the minimum GCPs are "
+"specified, parameters will be fitted so that the overall residual error is "
+"minimized. This is helpful to minimize the impact of registration errors, "
+"i.e. slight imprecisions in pointer clicks or typed coordinates, or other "
+"small local image deformations. Absent other GCPs to compensate, such errors"
+" or deformations could translate into significant distortions, especially "
+"near the edges of the georeferenced image.  However, if more than the "
+"minimum GCPs are specified, they will match only approximately in the "
+"output. In contrast, TPS will precisely match all specified GCPs, but may "
+"introduce significant deformations between nearby GCPs with registration "
+"errors."
+msgstr ""
+"Σε όλους τους αλγόριθμους εκτός του TPS, αν καθοριστούν περισσότερα GCPs από"
+" το ελάχιστο, οι παράμετροι θα προσαρμοστούν ώστε να ελαχιστοποιηθεί το "
+"συνολικό σφάλμα υπολοίπου. Αυτό βοηθά στην ελαχιστοποίηση του αντίκτυπου των"
+" σφαλμάτων εγγραφής, δηλαδή ελαφρών ανακριβειών στα κλικ του δείκτη ή στις "
+"πληκτρολογημένες συντεταγμένες, ή σε άλλες μικρές τοπικές παραμορφώσεις της "
+"εικόνας. Χωρίς άλλα GCPs για αντιστάθμιση, τέτοια σφάλματα ή παραμορφώσεις "
+"θα μπορούσαν να οδηγήσουν σε σημαντικές παραμορφώσεις, ιδιαίτερα κοντά στις "
+"άκρες της γεωαναφερόμενης εικόνας.  Ωστόσο, αν καθοριστούν περισσότερα GCPs "
+"από το ελάχιστο, θα ταιριάζουν μόνο κατά προσέγγιση στο αποτέλεσμα. "
+"Αντίθετα, το TPS θα ταιριάξει ακριβώς όλα τα καθορισμένα GCPs, αλλά μπορεί "
+"να εισαγάγει σημαντικές παραμορφώσεις μεταξύ κοντινών GCPs με σφάλματα "
+"εγγραφής."
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:219
+msgid "Define the Resampling method"
+msgstr "Καθορισμός μεθόδου επαναδειγματοληψίας"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:221
+msgid ""
+"The type of resampling you choose will likely depend on your input data and "
+"the ultimate objective of the exercise. If you don't want to change "
+"statistics of the raster (other than as implied by nonuniform geometric "
+"scaling if using other than the Linear, Helmert, or Polynomial 1 "
+"transformations), you might want to choose 'Nearest neighbour'. In contrast,"
+" 'cubic resampling', for instance, will usually generate a visually smoother"
+" result."
+msgstr ""
+"Ο τύπος επαναδειγματοληψίας που θα επιλέξετε θα εξαρτάται πιθανώς από τα "
+"δεδομένα εισόδου και τον τελικό στόχο της άσκησης. Αν δεν θέλετε να αλλάξετε"
+" τις στατιστικές του ψηφιδωτού (εκτός όπως υπονοείται από τη μη ομοιόμορφη "
+"γεωμετρική κλιμάκωση αν χρησιμοποιήσετε άλλους από τους μετασχηματισμούς "
+"Linear, Helmert ή Polynomial 1), μπορεί να θέλετε να επιλέξετε 'Nearest "
+"neighbour'. Αντίθετα, η 'cubic resampling', για παράδειγμα, συνήθως θα "
+"παράγει ένα οπτικά πιο ομαλό αποτέλεσμα."
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:227
+msgid "It is possible to choose between five different resampling methods:"
+msgstr ""
+"Μπορείτε να επιλέξετε μεταξύ πέντε διαφορετικών μεθόδων επαναδειγματοληψίας:"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:236
+msgid "Define the Raster creation options"
+msgstr "Καθορισμός επιλογών δημιουργίας ψηφιδωτού"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:238
+msgid ""
+"When exporting a raster, |checkbox| :guilabel:`Raster creation options` "
+"allows you to define additional options that control how the output file is "
+"structured and compressed. See more at :ref:`Raster driver options "
+"<gdal_createoptions>`."
+msgstr ""
+"Κατά την εξαγωγή ενός ψηφιδωτού, το |checkbox| :guilabel:`Raster creation "
+"options` σας επιτρέπει να καθορίσετε πρόσθετες επιλογές που ελέγχουν πώς "
+"δομείται και συμπιέζεται το αρχείο εξόδου. Δείτε περισσότερα στο "
+":ref:`επιλογές προγράμματος οδήγησης GDAL <gdal_createoptions>`."
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:245
+msgid "Define the transformation settings"
+msgstr "Καθορισμός ρυθμίσεων μετασχηματισμού"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:247
+msgid ""
+"There are several options that need to be defined for the georeferenced "
+"output raster."
+msgstr ""
+"Υπάρχουν αρκετές επιλογές που πρέπει να καθοριστούν για το γεωαναφερόμενο "
+"ψηφιδωτό εξόδου."
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:280
+msgid ""
+"After all GCPs have been collected and all transformation settings are "
+"defined, just press the |start| :sup:`Start georeferencing` button to create"
+" the new georeferenced raster."
+msgstr ""
+"Αφού συλλεχθούν όλα τα GCPs και καθοριστούν όλες οι ρυθμίσεις "
+"μετασχηματισμού, απλά πατήστε το κουμπί |start| :sup:`Έναρξη γεωαναφοράς` "
+"για να δημιουργήσετε το νέο γεωαναφερόμενο ψηφιδωτό."
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:286
+msgid "Georeferencing vector layer"
+msgstr "Γεωαναφορά διανυσματικού επιπέδου"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:288
+msgid ""
+"Georeferencing vector layers works similarly to raster georeferencing, but "
+"instead of matching image pixels, you match vector geometries (points, "
+"lines, or polygons) to known spatial references."
+msgstr ""
+"Η γεωαναφορά διανυσματικών επιπέδων λειτουργεί παρόμοια με τη γεωαναφορά "
+"ψηφιδωτών, αλλά αντί για την αντιστοίχιση pixel εικόνας, αντιστοιχίζετε "
+"γεωμετρίες διανυσμάτων (σημεία, γραμμές ή πολύγωνα) σε γνωστές χωρικές "
+"αναφορές."
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:291
+msgid ""
+"The standard procedure starts the same as for raster georeferencing: open "
+"QGIS and add a layer to the map canvas to use as a reference. This can be a "
+"georeferenced raster or vector layer, or a WMS layer."
+msgstr ""
+"Η τυπική διαδικασία ξεκινά με τον ίδιο τρόπο όπως για τη γεωαναφορά "
+"ψηφιδωτών: ανοίξτε το QGIS και προσθέστε ένα επίπεδο στον καμβά χάρτη για να"
+" χρησιμοποιηθεί ως αναφορά. Αυτό μπορεί να είναι ένα γεωαναφερόμενο ψηφιδωτό"
+" ή διανυσματικό επίπεδο, ή ένα επίπεδο WMS."
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:295
+msgid ""
+"Open the Georeferencer dialog from :menuselection:`Layer -->` |georefRun| "
+":menuselection:`Georeferencer`."
+msgstr ""
+"Ανοίξτε το παράθυρο διαλόγου του Georeferencer από :menuselection:`Layer "
+"-->` |georefRun| :menuselection:`Georeferencer`."
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:297
+msgid ""
+"Start georeferencing by following these steps (in this example, we use an "
+"unreferenced ``alaska.shp``):"
+msgstr ""
+"Ξεκινήστε τη γεωαναφορά ακολουθώντας αυτά τα βήματα (σε αυτό το παράδειγμα, "
+"χρησιμοποιούμε ένα μη αναφερόμενο ``alaska.shp``):"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:304
+msgid "Vector Georeferencer Dialog"
+msgstr "Παράθυρο διαλόγου Georeferencer διανυσματικών επιπέδων"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:339
+msgid "Show and adapt layer properties"
+msgstr "Προβολή και προσαρμογή ιδιοτήτων επιπέδου"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:341
+msgid ""
+"Clicking on the :guilabel:`Source properties` option in the "
+":guilabel:`Settings` menu opens the :ref:`Raster Layer properties "
+"<raster_properties_dialog>` or :ref:`Vector Layer properties "
+"<vector_properties_dialog>` depending on the type of layer you are "
+"georeferencing."
+msgstr ""
+"Κάνοντας κλικ στην επιλογή :guilabel:`Source properties` στο μενού "
+":guilabel:`Settings` ανοίγουν οι :ref:`ιδιότητες ψηφιδωτού επιπέδου "
+"<raster_properties_dialog>` ή :ref:`ιδιότητες διανυσματικού επιπέδου "
+"<vector_properties_dialog>` ανάλογα με τον τύπο του επιπέδου που "
+"γεωαναφέρετε."
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:349
+msgid "Configure the georeferencer"
+msgstr "Διαμόρφωση του georeferencer"
+
+#: ../../docs/user_manual/managing_data_source/georeferencer.rst:351
+msgid ""
+"You can customize the behavior of the georeferencer in "
+":menuselection:`Settings --> Configure Georeferencer` (or use keyboard "
+"shortcut :kbd:`Ctrl+P`)."
+msgstr ""
+"Μπορείτε να προσαρμόσετε τη συμπεριφορά του georeferencer στο "
+":menuselection:`Settings --> Configure Georeferencer` (ή χρησιμοποιώντας τη "
+"συντόμευση πληκτρολογίου :kbd:`Ctrl+P`)."

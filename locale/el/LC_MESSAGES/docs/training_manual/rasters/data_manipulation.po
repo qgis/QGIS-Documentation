@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +34,56 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/training_manual/rasters/data_manipulation.rst:2
+msgid "Lesson: Working with Raster Data"
+msgstr "Μάθημα: Εργασία με Ψηφιδωτά Δεδομένα"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:4
+msgid ""
+"Raster data is quite different from vector data. Vector data has discrete "
+"features with geometries constructed out of vertices, and perhaps connected "
+"with lines and/or areas. Raster data, however, is like any image. Although "
+"it may portray various properties of objects in the real world, these "
+"objects don't exist as separate objects. Rather, they are represented using "
+"pixels with different values."
+msgstr ""
+"Τα ψηφιδωτά δεδομένα διαφέρουν αρκετά από τα διανυσματικά δεδομένα. Τα "
+"διανυσματικά δεδομένα έχουν διακριτά χαρακτηριστικά με γεωμετρίες που "
+"κατασκευάζονται από κορυφές, και ίσως συνδέονται με γραμμές και/ή περιοχές. "
+"Τα ψηφιδωτά δεδομένα, ωστόσο, είναι σαν οποιαδήποτε εικόνα. Αν και μπορεί να"
+" απεικονίζουν διάφορες ιδιότητες αντικειμένων στον πραγματικό κόσμο, αυτά τα"
+" αντικείμενα δεν υπάρχουν ως ξεχωριστά αντικείμενα. Αντίθετα, "
+"αντιπροσωπεύονται χρησιμοποιώντας εικονοστοιχεία (pixels) με διαφορετικές "
+"τιμές."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:12
+msgid ""
+"During this module you are going to use raster data to supplement your "
+"existing GIS analysis."
+msgstr ""
+"Κατά τη διάρκεια αυτής της ενότητας, πρόκειται να χρησιμοποιήσετε ψηφιδωτά "
+"δεδομένα για να συμπληρώσετε την υπάρχουσα ανάλυση GIS."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:15
+msgid ""
+"**The goal for this lesson:** To learn how to work with raster data in QGIS."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Να μάθετε πώς να εργάζεστε με ψηφιδωτά "
+"δεδομένα στο QGIS."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:19
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Loading Raster Data"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Φόρτωση Ψηφιδωτών Δεδομένων"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:21
+msgid ""
+"Raster data can be loaded with the same methods we used for vector data. "
+"However we suggest to use the :guilabel:`Browser` Panel."
+msgstr ""
+"Τα ψηφιδωτά δεδομένα μπορούν να φορτωθούν με τις ίδιες μεθόδους που "
+"χρησιμοποιήσαμε για τα διανυσματικά δεδομένα. Ωστόσο, προτείνουμε να "
+"χρησιμοποιήσετε το πάνελ :guilabel:`Browser`."
+
 #: ../../docs/training_manual/rasters/data_manipulation.rst:29
 msgid ":file:`3320C_2010_314_RGB_LATLNG.tif`"
 msgstr ":file:`3320C_2010_314_RGB_LATLNG.tif`"
@@ -48,3 +99,86 @@ msgstr ":file:`3420B_2010_328_RGB_LATLNG.tif`"
 #: ../../docs/training_manual/rasters/data_manipulation.rst:32
 msgid ":file:`3420C_2010_327_RGB_LATLNG.tif`"
 msgstr ":file:`3420C_2010_327_RGB_LATLNG.tif`"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:34
+msgid "You should see the following map:"
+msgstr "Θα πρέπει να δείτε τον ακόλουθο χάρτη:"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:39
+msgid "There we have it - four aerial images covering our study area."
+msgstr ""
+"Και εκεί τα έχουμε - τέσσερις αεροφωτογραφίες που καλύπτουν την περιοχή "
+"μελέτης μας."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:44
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Create a Virtual Raster"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Δημιουργία Εικονικού Ψηφιδωτού"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:46
+msgid ""
+"Now as you can see from this, your solution layer lies across all four "
+"images. What this means is that you are going to have to work with four "
+"rasters all the time. That's not ideal. It would be better to have one file "
+"to work with."
+msgstr ""
+"Τώρα, όπως μπορείτε να δείτε από αυτό, το επίπεδο λύσης σας εκτείνεται σε "
+"και τις τέσσερις εικόνες. Αυτό σημαίνει ότι θα πρέπει να εργάζεστε με "
+"τέσσερα ψηφιδωτά ανά πάσα στιγμή. Αυτό δεν είναι ιδανικό. Θα ήταν καλύτερα "
+"να έχετε ένα αρχείο για εργασία."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:52
+msgid ""
+"Luckily, QGIS allows you to do exactly this, and without needing to actually"
+" create a new raster file. You can create a **Virtual Raster**. This is also"
+" often called a *Catalog*, which explains its function. It's not really a "
+"new raster. Rather, it is a way to organize your existing rasters into one "
+"catalog: one file for easy access."
+msgstr ""
+"Ευτυχώς, το QGIS σας επιτρέπει να κάνετε ακριβώς αυτό, και χωρίς να "
+"χρειάζεται να δημιουργήσετε στην πραγματικότητα ένα νέο αρχείο ψηφιδωτού. "
+"Μπορείτε να δημιουργήσετε ένα **Εικονικό Ψηφιδωτό** (Virtual Raster). Αυτό "
+"ονομάζεται επίσης συχνά *Catalog* (κατάλογος), που εξηγεί τη λειτουργία του."
+" Δεν είναι στην πραγματικότητα ένα νέο ψηφιδωτό. Αντίθετα, είναι ένας τρόπος"
+" να οργανώσετε τα υπάρχοντα ψηφιδωτά σας σε έναν κατάλογο: ένα αρχείο για "
+"εύκολη πρόσβαση."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:60
+msgid ""
+"To make a catalog we will use the :menuselection:`Processing --> Toolbox`."
+msgstr ""
+"Για να δημιουργήσουμε έναν κατάλογο θα χρησιμοποιήσουμε το "
+":menuselection:`Processing --> Toolbox`."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:93
+msgid ""
+"You can now remove the original four rasters from the :guilabel:`Layers` "
+"Panel and leave only the output virtual catalog raster."
+msgstr ":abbr:`★★★ (Προχωρημένο επίπεδο)` Μετασχηματισμός Ψηφιδωτών Δεδομένων"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:115
+msgid ""
+"You can also reproject virtual rasters (catalogs), enable multithreaded "
+"processing, and more."
+msgstr ""
+"Συγχώνευση ψηφιδωτών "
+"......................................................................"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:124
+msgid ""
+"If you need to create a new raster layer and save it to disk you can use the"
+" merge algorithm."
+msgstr ""
+"ανάλυσή τους, το νέο αρχείο ψηφιδωτού που δημιουργείται μπορεί να είναι "
+"πραγματικά μεγάλο. Εξετάστε αντί αυτού να δημιουργήσετε έναν κατάλογο "
+"ψηφιδωτών όπως περιγράφεται στην ενότητα"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:147
+msgid "In Conclusion"
+msgstr ""
+"Το QGIS διευκολύνει την ενσωμάτωση ψηφιδωτών δεδομένων στα υπάρχοντα έργα "
+"σας."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:152
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"

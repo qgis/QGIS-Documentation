@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -37,9 +38,105 @@ msgstr ""
 msgid "QGIS Plugins"
 msgstr "Πρόσθετα QGIS"
 
+#: ../../docs/user_manual/plugins/plugins.rst:14
+msgid ""
+"QGIS has been designed with a plugin architecture. This allows many new "
+"features and functions to be easily added to the application. Some of the "
+"features in QGIS are actually implemented as plugins."
+msgstr ""
+"Το QGIS έχει σχεδιαστεί με αρχιτεκτονική πρόσθετων. Αυτό επιτρέπει την "
+"εύκολη προσθήκη πολλών νέων λειτουργιών και δυνατοτήτων στην εφαρμογή. "
+"Μερικές από τις λειτουργίες του QGIS υλοποιούνται στην πραγματικότητα ως "
+"πρόσθετα."
+
+#: ../../docs/user_manual/plugins/plugins.rst:21
+msgid "Core and External plugins"
+msgstr "Βασικά και εξωτερικά πρόσθετα"
+
+#: ../../docs/user_manual/plugins/plugins.rst:23
+msgid ""
+"QGIS plugins are implemented either as **Core Plugins** or **External "
+"Plugins**."
+msgstr ""
+"Τα πρόσθετα του QGIS υλοποιούνται είτε ως **Βασικά Πρόσθετα** είτε ως "
+"**Εξωτερικά Πρόσθετα**."
+
+#: ../../docs/user_manual/plugins/plugins.rst:25
+msgid ""
+":ref:`Core Plugins <core_plugins>` are maintained by the QGIS Development "
+"Team and are automatically part of every QGIS distribution. They are written"
+" in one of two languages: **C++** or **Python**."
+msgstr ""
+":ref:`Βασικά Πρόσθετα <core_plugins>` συντηρούνται από την Ομάδα Ανάπτυξης "
+"του QGIS και αποτελούν αυτόματα μέρος κάθε διανομής του QGIS. Γράφονται σε "
+"μία από δύο γλώσσες: **C++** ή **Python**."
+
+#: ../../docs/user_manual/plugins/plugins.rst:29
+msgid ""
+"Most of External Plugins are currently written in Python. They are stored "
+"either in the 'Official' QGIS Repository at "
+"https://plugins.qgis.org/plugins/ or in external repositories and are "
+"maintained by the individual authors. Detailed documentation about the "
+"usage, minimum QGIS version, home page, authors, and other important "
+"information are provided for the plugins in the Official repository. For "
+"other external repositories, documentation might be available with the "
+"external plugins themselves. External plugins documentation is not included "
+"in this manual."
+msgstr ""
+"Τα περισσότερα Εξωτερικά Πρόσθετα γράφονται προς το παρόν σε Python. "
+"Αποθηκεύονται είτε στο 'Επίσημο' Αποθετήριο του QGIS στη διεύθυνση "
+"https://plugins.qgis.org/plugins/ είτε σε εξωτερικά αποθετήρια και "
+"συντηρούνται από τους μεμονωμένους συγγραφείς. Λεπτομερής τεκμηρίωση σχετικά"
+" με τη χρήση, την ελάχιστη έκδοση QGIS, την ιστοσελίδα, τους συγγραφείς και "
+"άλλες σημαντικές πληροφορίες παρέχεται για τα πρόσθετα στο Επίσημο "
+"αποθετήριο. Για άλλα εξωτερικά αποθετήρια, η τεκμηρίωση μπορεί να είναι "
+"διαθέσιμη μαζί με τα ίδια τα εξωτερικά πρόσθετα. Η τεκμηρίωση των εξωτερικών"
+" πρόσθετων δεν περιλαμβάνεται σε αυτό το εγχειρίδιο."
+
+#: ../../docs/user_manual/plugins/plugins.rst:38
+msgid ""
+"To install or activate a plugin, go to :menuselection:`Plugins` menu and "
+"select |showPluginManager| :menuselection:`Manage and install plugins...`. "
+"Installed external python plugins are placed under the "
+":file:`python/plugins` folder of the active :ref:`user profile "
+"<user_profiles>` path."
+msgstr ""
+"Για να εγκαταστήσετε ή να ενεργοποιήσετε ένα πρόσθετο, πηγαίνετε στο μενού "
+":menuselection:`Πρόσθετα` και επιλέξτε |showPluginManager| "
+":menuselection:`Διαχείριση και εγκατάσταση πρόσθετων...`. Τα εγκατεστημένα "
+"εξωτερικά python πρόσθετα τοποθετούνται στον φάκελο :file:`python/plugins` "
+"της ενεργής :ref:`προφίλ χρήστη <user_profiles>` διαδρομής."
+
 #: ../../docs/user_manual/plugins/plugins.rst:224
 msgid "showPluginManager"
 msgstr "showPluginManager"
+
+#: ../../docs/user_manual/plugins/plugins.rst:43
+msgid ""
+"Paths to Custom C++ plugins libraries can also be added under "
+":menuselection:`Settings --> Options --> System`."
+msgstr ""
+"Διαδρομές προς βιβλιοθήκες προσαρμοσμένων πρόσθετων C++ μπορούν επίσης να "
+"προστεθούν στο :menuselection:`Ρυθμίσεις --> Επιλογές --> Σύστημα`."
+
+#: ../../docs/user_manual/plugins/plugins.rst:53
+msgid "The Plugins Dialog"
+msgstr "Το παράθυρο διαλόγου Πρόσθετων"
+
+#: ../../docs/user_manual/plugins/plugins.rst:58
+msgid "The Settings tab"
+msgstr "Η καρτέλα Ρυθμίσεις"
+
+#: ../../docs/user_manual/plugins/plugins.rst:60
+msgid ""
+"At the bottom of the left panel, the |transformSettings| "
+":guilabel:`Settings` tab is the main place you can configure which plugins "
+"can be displayed in your application. You can use the following options:"
+msgstr ""
+"Στο κάτω μέρος του αριστερού πάνελ, η |transformSettings| "
+":guilabel:`Ρυθμίσεις` καρτέλα είναι το κύριο σημείο όπου μπορείτε να "
+"διαμορφώσετε ποια πρόσθετα μπορούν να εμφανίζονται στην εφαρμογή σας. "
+"Μπορείτε να χρησιμοποιήσετε τις παρακάτω επιλογές:"
 
 #: ../../docs/user_manual/plugins/plugins.rst:232
 msgid "transformSettings"
@@ -49,9 +146,54 @@ msgstr "transformSettings"
 msgid "checkbox"
 msgstr "checkbox"
 
+#: ../../docs/user_manual/plugins/plugins.rst:77
+msgid ""
+"By default, in the :guilabel:`Plugin Repositories` section, QGIS provides "
+"you with its official plugin repository with the URL "
+"``https://plugins.qgis.org/plugins/plugins.xml?qgis=version`` (where "
+"``<version>`` represents the exact QGIS version you are running). To add "
+"external author repositories, click |symbologyAdd| :guilabel:`Add...` and "
+"fill in the :guilabel:`Repository Details` form with a name and the URL. The"
+" URL can be of ``http://`` or ``file://`` protocol type."
+msgstr ""
+"Εξ ορισμού, στην ενότητα :guilabel:`Αποθετήρια Πρόσθετων`, το QGIS σας "
+"παρέχει το επίσημο αποθετήριο πρόσθετων με το URL "
+"``https://plugins.qgis.org/plugins/plugins.xml?qgis=version`` (όπου "
+"``<version>`` αντιπροσωπεύει την ακριβή έκδοση QGIS που εκτελείτε). Για να "
+"προσθέσετε αποθετήρια εξωτερικών συγγραφέων, κάντε κλικ στο |symbologyAdd| "
+":guilabel:`Προσθήκη...` και συμπληρώστε τη φόρμα :guilabel:`Λεπτομέρειες "
+"Αποθετηρίου` με ένα όνομα και το URL. Το URL μπορεί να είναι πρωτόκολου "
+"``http://`` ή ``file://``."
+
 #: ../../docs/user_manual/plugins/plugins.rst:226
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
+
+#: ../../docs/user_manual/plugins/plugins.rst:85
+msgid ""
+"The default QGIS repository is an open repository and you don't need any "
+"authentication to access it. You can however deploy your own plugin "
+"repository and require an authentication (basic authentication, PKI). You "
+"can get more information on QGIS authentication support in "
+":ref:`authentication` chapter."
+msgstr ""
+"Το προεπιλεγμένο αποθετήριο του QGIS είναι ένα ανοιχτό αποθετήριο και δεν "
+"χρειάζεστε καμία ταυτοποίηση για να έχετε πρόσβαση. Μπορείτε ωστόσο να "
+"αναπτύξετε το δικό σας αποθετήριο πρόσθετων και να απαιτήσετε ταυτοποίηση "
+"(βασική ταυτοποίηση, PKI). Μπορείτε να βρείτε περισσότερες πληροφορίες για "
+"την υποστήριξη ταυτοποίησης του QGIS στο κεφάλαιο :ref:`authentication`."
+
+#: ../../docs/user_manual/plugins/plugins.rst:90
+msgid ""
+"If you do not want one or more of the added repositories, they can be "
+"disabled from the Settings tab via the |symbologyEdit| :guilabel:`Edit...` "
+"button, or completely removed with the |symbologyRemove| :guilabel:`Delete` "
+"button."
+msgstr ""
+"Αν δεν θέλετε ένα ή περισσότερα από τα προστεθέντα αποθετήρια, μπορούν να "
+"απενεργοποιηθούν από την καρτέλα Ρυθμίσεων μέσω του κουμπιού |symbologyEdit|"
+" :guilabel:`Επεξεργασία...`, ή να αφαιρεθούν εντελώς με το κουμπί "
+"|symbologyRemove| :guilabel:`Διαγραφή`."
 
 #: ../../docs/user_manual/plugins/plugins.rst:228
 msgid "symbologyEdit"
@@ -60,6 +202,25 @@ msgstr "symbologyEdit"
 #: ../../docs/user_manual/plugins/plugins.rst:230
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
+
+#: ../../docs/user_manual/plugins/plugins.rst:99
+msgid "The |transformSettings| :guilabel:`Settings` tab"
+msgstr "Η |transformSettings| :guilabel:`Ρυθμίσεις` καρτέλα"
+
+#: ../../docs/user_manual/plugins/plugins.rst:102
+msgid "Browsing the plugins"
+msgstr "Περιήγηση στα πρόσθετα"
+
+#: ../../docs/user_manual/plugins/plugins.rst:107
+msgid ""
+"The upper tabs in the :guilabel:`Plugins` dialog provide you with lists of "
+"plugins based on their install, creation or update status. Depending on the "
+"plugins settings, available tabs can be:"
+msgstr ""
+"Οι επάνω καρτέλες στο :guilabel:`Πρόσθετα` παράθυρο διαλόγου σας παρέχουν "
+"λίστες πρόσθετων με βάση την κατάσταση εγκατάστασης, δημιουργίας ή "
+"ενημέρωσής τους. Ανάλογα με τις ρυθμίσεις των πρόσθετων, οι διαθέσιμες "
+"καρτέλες μπορεί να είναι:"
 
 #: ../../docs/user_manual/plugins/plugins.rst:222
 msgid "pluginInstalled"
@@ -81,6 +242,80 @@ msgstr "plugin-upgrade"
 msgid "pluginIncompatible"
 msgstr "pluginIncompatible"
 
+#: ../../docs/user_manual/plugins/plugins.rst:125
+msgid ""
+"At the top of the tabs, a :guilabel:`Search` function helps you find any "
+"plugin using metadata information (author, name, description, tag,...)."
+msgstr ""
+"Στην κορυφή των καρτελών, μια :guilabel:`Αναζήτηση` λειτουργία σας βοηθά να "
+"βρείτε οποιοδήποτε πρόσθετο χρησιμοποιώντας πληροφορίες μεταδεδομένων "
+"(συγγραφέας, όνομα, περιγραφή, ετικέτα,...)."
+
+#: ../../docs/user_manual/plugins/plugins.rst:133
+msgid "Searching a plugin from the |showPluginManager| :guilabel:`All` tab"
+msgstr ""
+"Αναζήτηση πρόσθετου από την καρτέλα |showPluginManager| :guilabel:`Όλα`"
+
+#: ../../docs/user_manual/plugins/plugins.rst:138
+msgid ""
+"Select a plugin and you will have some metadata displayed in the right "
+"panel:"
+msgstr ""
+"Επιλέξτε ένα πρόσθετο και θα εμφανιστούν πληροφορίες μεταδεδομένων στο δεξί "
+"πάνελ:"
+
+#: ../../docs/user_manual/plugins/plugins.rst:150
+msgid ""
+"The :guilabel:`Plugin Manager` dialog allows you to interact with the latest"
+" version of the plugins. When enabled, the experimental version can be shown"
+" only if it is more recent than the latest stable version. Depending on the "
+"active tab, whether the selected plugin is installed, you will be given some"
+" of the following options:"
+msgstr ""
+"Το παράθυρο διαλόγου :guilabel:`Διαχειριστής Πρόσθετων` σας επιτρέπει να "
+"αλληλεπιδράτε με την πιο πρόσφατη έκδοση των πρόσθετων. Όταν είναι "
+"ενεργοποιημένο, η πειραματική έκδοση μπορεί να εμφανιστεί μόνο αν είναι πιο "
+"πρόσφατη από την πιο πρόσφατη σταθερή έκδοση. Ανάλογα με την ενεργή καρτέλα "
+"και το αν το επιλεγμένο πρόσθετο είναι εγκατεστημένο, θα σας δοθούν μερικές "
+"από τις παρακάτω επιλογές:"
+
+#: ../../docs/user_manual/plugins/plugins.rst:176
+msgid ""
+"An installed plugin displays a |checkbox| checkbox on its left. Uncheck it "
+"to temporarily deactivate the plugin."
+msgstr ""
+"Ένα εγκατεστημένο πρόσθετο εμφανίζει ένα |checkbox| πλαίσιο επιλογής στα "
+"αριστερά του. Αποεπιλέξτε το για να απενεργοποιήσετε προσωρινά το πρόσθετο."
+
+#: ../../docs/user_manual/plugins/plugins.rst:179
+msgid ""
+"Right-click on a plugin in the list and you will be able to sort the plugins"
+" list by various metadata. The new order applies to all the tabs. Sort "
+"options are:"
+msgstr ""
+"Κάνοντας δεξί κλικ σε ένα πρόσθετο στη λίστα και θα μπορείτε να ταξινομήσετε"
+" τη λίστα των πρόσθετων με βάση διάφορα μεταδεδομένα. Η νέα σειρά ισχύει για"
+" όλες τις καρτέλες. Οι επιλογές ταξινόμησης είναι:"
+
+#: ../../docs/user_manual/plugins/plugins.rst:191
+msgid "The Install from ZIP tab"
+msgstr "Η καρτέλα Εγκατάσταση από ZIP"
+
+#: ../../docs/user_manual/plugins/plugins.rst:193
+msgid ""
+"The |installPluginFromZip| :guilabel:`Install from ZIP` tab provides a file "
+"selector widget to import plugins in a zipped format, e.g. plugins "
+"downloaded directly from their repository. Encrypted files are supported."
+msgstr ""
+"Η |installPluginFromZip| :guilabel:`Εγκατάσταση από ZIP` καρτέλα παρέχει ένα"
+" widget επιλογής αρχείου για να εισαγάγετε πρόσθετα σε συμπιεσμένη μορφή, "
+"π.χ. πρόσθετα που κατεβάστηκαν απευθείας από το αποθετήριό τους. "
+"Υποστηρίζονται κρυπτογραφημένα αρχεία."
+
 #: ../../docs/user_manual/plugins/plugins.rst:212
 msgid "installPluginFromZip"
 msgstr "installPluginFromZip"
+
+#: ../../docs/user_manual/plugins/plugins.rst:202
+msgid "The |installPluginFromZip| :guilabel:`Install from zip` tab"
+msgstr "Η |installPluginFromZip| :guilabel:`Εγκατάσταση από zip` καρτέλα"

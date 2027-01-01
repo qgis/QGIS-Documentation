@@ -5,9 +5,9 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -37,7 +37,7 @@ msgstr ""
 
 #: ../../docs/server_manual/services/wcs.rst:2
 msgid "Web Coverage Service (WCS)"
-msgstr "Webbtäckningstjänst (WCS)"
+msgstr "Webbtjänst för täckningsdata (WCS)"
 
 #: ../../docs/server_manual/services/wcs.rst:4
 msgid ""
@@ -55,11 +55,11 @@ msgstr "Specifikationer:"
 
 #: ../../docs/server_manual/services/wcs.rst:13
 msgid "Standard requests provided by QGIS Server:"
-msgstr "Standardförfrågningar som tillhandahålls av QGIS Server:"
+msgstr "Standardbegäranden som QGIS Server tillhandahåller:"
 
 #: ../../docs/server_manual/services/wcs.rst:1
 msgid "Request"
-msgstr "Förfrågan"
+msgstr "Begäran"
 
 #: ../../docs/server_manual/services/wcs.rst:1
 msgid "Description"
@@ -79,7 +79,7 @@ msgstr ":ref:`DescribeCoverage <wcs_describecoverage>`"
 
 #: ../../docs/server_manual/services/wcs.rst:1
 msgid "Retrieves XML document about additional information about coverages"
-msgstr "Hämtar XML-dokument med ytterligare information om försäkringar"
+msgstr "Hämtar ett XML-dokument med ytterligare information om täckningsdata"
 
 #: ../../docs/server_manual/services/wcs.rst:1
 msgid ":ref:`GetCoverage <wcs_getcoverage>`"
@@ -199,10 +199,10 @@ msgid ""
 "parameters for the **DescribeCoverage** request according to the OGC WCS "
 "1.1.1 specifications:"
 msgstr ""
-"Denna begäran gör det möjligt att hämta ytterligare information om "
-"täckningar, t.ex. formatet för den underliggande datakällan, antalet band, "
-"... Standardparametrar för begäran **DescribeCoverage** enligt OGC WCS "
-"1.1.1-specifikationerna:"
+"Med den här begäran kan du hämta ytterligare information om täckningsdata, "
+"till exempel formatet för den underliggande datakällan och antalet band. "
+"Standardparametrarna för begäran **DescribeCoverage** enligt OGC:s "
+"specifikationer för WCS 1.1.1 är"
 
 #: ../../docs/server_manual/services/wcs.rst:1
 msgid "Name of the request (**DescribeCoverage**)"
@@ -238,9 +238,8 @@ msgid ""
 "This parameter, defined in WCS ``1.0.0``, allows to specify the layers to "
 "query for additional information. Names have to be separated by a comma."
 msgstr ""
-"Denna parameter, som definieras i WCS ``1.0.0``, gör det möjligt att ange "
-"vilka lager som ska tillfrågas om ytterligare information. Namnen måste "
-"separeras med ett kommatecken."
+"Med den här parametern, som definieras i WCS ``1.0.0``, anger du vilka lager"
+" du vill hämta ytterligare information om. Avgränsa namnen med kommatecken."
 
 #: ../../docs/server_manual/services/wcs.rst:171
 msgid ""
@@ -249,10 +248,10 @@ msgid ""
 ":menuselection:`Properties --> Metadata` in layer menu. If the short name is"
 " defined, then it's used by default instead of the layer's name:"
 msgstr ""
-"Dessutom har QGIS Server infört ett alternativ för att välja lager efter "
-"dess kortnamn. Kortnamnet för ett lager kan konfigureras genom "
-":menuselection:`Properties --> Metadata` i lagermenyn. Om kortnamnet är "
-"definierat används det som standard i stället för lagrets namn:"
+"QGIS Server har också stöd för att välja lager med deras kortnamn. Du kan "
+"ange ett lagers kortnamn via :menuselection:`Properties --> Metadata` på "
+"lagrets meny. Om ett kortnamn har angetts används det som standard i stället"
+" för lagrets namn:"
 
 #: ../../docs/server_manual/services/wcs.rst:186
 msgid "``COVERAGE`` is mandatory if ``IDENTIFIER`` is not set."
@@ -269,10 +268,9 @@ msgid ""
 " ``VERSION`` parameter so ``IDENTIFIER`` and ``COVERAGE`` have the same "
 "effect."
 msgstr ""
-"Denna parameter ersätter parametern :ref:`COVERAGE "
-"<wcs_describecoverage_coverage>` i WCS ``1.1.1``. Men QGIS Server filtrerar "
-"inte enligt parametern ``VERSION`` så ``IDENTIFIER`` och ``COVERAGE`` har "
-"samma effekt."
+"Den här parametern ersätter :ref:`COVERAGE <wcs_describecoverage_coverage>` "
+"i WCS ``1.1.1``. QGIS Server filtrerar dock inte efter parametern "
+"``VERSION``, så ``IDENTIFIER`` och ``COVERAGE`` har samma effekt."
 
 #: ../../docs/server_manual/services/wcs.rst:200
 msgid ""
@@ -280,9 +278,8 @@ msgid ""
 "``IDENTIFIER`` and ``COVERAGE`` parameters are defined, ``COVERAGE`` is "
 "always used in priority."
 msgstr ""
-"``IDENTIFIER`` är obligatorisk om ``COVERAGE`` inte har angetts. Om både "
-"parametrarna ``IDENTIFIER`` och ``COVERAGE`` är definierade, används alltid "
-"``COVERAGE`` i första hand."
+"``IDENTIFIER`` är obligatorisk om ``COVERAGE`` inte har angetts. Om båda "
+"parametrarna anges används alltid ``COVERAGE``."
 
 #: ../../docs/server_manual/services/wcs.rst:208
 msgid "GetCoverage"
@@ -294,9 +291,9 @@ msgid ""
 "constraints like the extent or the CRS. Standard parameters for the "
 "**DescribeCoverage** request according to the OGC WCS 1.1.1 specifications:"
 msgstr ""
-"Denna begäran gör det möjligt att hämta täckningen enligt specifika "
-"begränsningar, t.ex. omfattning eller CRS. Standardparametrar för "
-"**DescribeCoverage**-begäran enligt OGC WCS 1.1.1-specifikationerna:"
+"Med den här begäran hämtar du täckningsdata utifrån begränsningar som "
+"utbredning eller CRS. Standardparametrarna för begäran **DescribeCoverage** "
+"enligt OGC:s specifikationer för WCS 1.1.1 är"
 
 #: ../../docs/server_manual/services/wcs.rst:1
 msgid "Name of the request (**GetCoverage**)"
@@ -340,7 +337,7 @@ msgstr ":ref:`RESPONSE_CRS <wcs_getcoverage_responsecrs>`"
 
 #: ../../docs/server_manual/services/wcs.rst:1
 msgid "Coordinate reference system of the response"
-msgstr "Koordinat referenssystem för svaret"
+msgstr "Koordinatreferenssystem för svaret"
 
 #: ../../docs/server_manual/services/wcs.rst:242
 msgid "BBOX"
@@ -352,9 +349,9 @@ msgid ""
 "CRS. Coordinates have to be separated by a comma. The ``BBOX`` parameter is "
 "formed like ``minx,miny,maxx,maxy``."
 msgstr ""
-"Denna parameter gör det möjligt att ange kartans utbredning i enheterna för "
-"det aktuella CRS-systemet. Koordinaterna måste separeras med ett "
-"kommatecken. Parametern ``BBOX`` är utformad som ``minx,miny,maxx,maxy``."
+"Med den här parametern anger du kartans utbredning i det aktuella CRS:ets "
+"enheter. Avgränsa koordinaterna med kommatecken. Parametern ``BBOX`` skrivs "
+"som ``minx,miny,maxx,maxy``."
 
 #: ../../docs/server_manual/services/wcs.rst:263
 msgid "CRS"
@@ -365,8 +362,8 @@ msgid ""
 "This parameter allows to indicate the  Spatial Reference System of the "
 "``BBOX`` parameter and has to be formed like ``EPSG:XXXX``."
 msgstr ""
-"Denna parameter gör det möjligt att ange det spatiala referenssystemet för "
-"parametern ``BBOX`` och måste utformas som ``EPSG:XXXX``."
+"Med den här parametern anger du koordinatreferenssystemet för ``BBOX``. Det "
+"ska skrivas som ``EPSG:XXXX``."
 
 #: ../../docs/server_manual/services/wcs.rst:272
 msgid "RESPONSE_CRS"
@@ -378,9 +375,9 @@ msgid ""
 "System and has to be formed like ``EPSG:XXXX``. The CRS of the corresponding"
 " coverage layer is used by default."
 msgstr ""
-"Denna parameter gör det möjligt att ange det spatiala referenssystemet för "
-"utdata och måste utformas som ``EPSG:XXXX``. CRS för motsvarande "
-"täckningslager används som standard."
+"Med den här parametern anger du koordinatreferenssystemet för svaret. Det "
+"ska skrivas som ``EPSG:XXXX``. Som standard används CRS för motsvarande "
+"täckningslager."
 
 #: ../../docs/server_manual/services/wcs.rst:282
 msgid "WIDTH"
@@ -411,5 +408,5 @@ msgid ""
 "From left to right: ``WIDTH=20&HEIGHT=20``, ``WIDTH=50&HEIGHT=50``, "
 "``WIDTH=100&HEIGHT=100``"
 msgstr ""
-"Från vänster till höger: ``VIDD=20&HÖJD=20``, ``VIDD=50&HÖJD=50``, "
-"``VIDD=100&HÖJD=100``"
+"Från vänster till höger: ``WIDTH=20&HEIGHT=20``, ``WIDTH=50&HEIGHT=50``, "
+"``WIDTH=100&HEIGHT=100``"

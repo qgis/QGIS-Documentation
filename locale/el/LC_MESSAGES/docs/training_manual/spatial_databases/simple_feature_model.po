@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,6 +33,223 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:2
+msgid "Lesson: Simple Feature Model"
+msgstr "Μάθημα: Απλό Μοντέλο Χαρακτηριστικών"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:4
+msgid ""
+"How can we store and represent geographic features in a database? In this "
+"lesson we'll cover one approach, the Simple Feature Model as defined by the "
+"OGC."
+msgstr ""
+"Πώς μπορούμε να αποθηκεύσουμε και να αναπαραστήσουμε γεωγραφικά "
+"χαρακτηριστικά σε μια βάση δεδομένων; Σε αυτό το μάθημα θα καλύψουμε μια "
+"προσέγγιση, το Απλό Μοντέλο Χαρακτηριστικών όπως ορίζεται από τον OGC."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:8
+msgid ""
+"**The goal for this lesson:** To learn what the SFS Model is and how to use "
+"it."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Να μάθετε τι είναι το μοντέλο SFS και πώς "
+"να το χρησιμοποιήσετε."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:11
+msgid "What is OGC"
+msgstr "Τι είναι το OGC"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:13
+msgid ""
+"The Open Geospatial Consortium (OGC), an international voluntary consensus "
+"standards organization, originated in 1994. In the OGC, more than 370+ "
+"commercial, governmental, nonprofit and research organizations worldwide "
+"collaborate in an open consensus process encouraging development and "
+"implementation of standards for geospatial content and services, GIS data "
+"processing and data sharing. *- Wikipedia*"
+msgstr ""
+"Το Open Geospatial Consortium (OGC), ένας διεθνής εθελοντικός οργανισμός "
+"τυποποίησης συναίνεσης, δημιουργήθηκε το 1994. Στο OGC, περισσότεροι από "
+"370+ εμπορικοί, κυβερνητικοί, μη κερδοσκοπικοί και ερευνητικοί οργανισμοί "
+"παγκοσμίως συνεργάζονται σε μια ανοιχτή διαδικασία συναίνεσης που ενθαρρύνει"
+" την ανάπτυξη και υλοποίηση προτύπων για γεωχωρικό περιεχόμενο και "
+"υπηρεσίες, επεξεργασία δεδομένων GIS και κοινή χρήση δεδομένων. *- "
+"Wikipedia*"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:21
+msgid "What is the SFS Model"
+msgstr "Τι είναι το Μοντέλο SFS"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:23
+msgid ""
+"The Simple Feature for SQL (SFS) Model is a *non-topological* way to store "
+"geospatial data in a database and defines functions for accessing, "
+"operating, and constructing these data."
+msgstr ""
+"Το Μοντέλο Simple Feature for SQL (SFS) είναι ένας *μη τοπολογικός* τρόπος "
+"αποθήκευσης γεωχωρικών δεδομένων σε μια βάση δεδομένων και ορίζει "
+"συναρτήσεις για την πρόσβαση, λειτουργία, και κατασκευή αυτών των δεδομένων."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:30
+msgid ""
+"The model defines geospatial data from Point, Linestring, and Polygon types "
+"(and aggregations of them to Multi objects)."
+msgstr ""
+"Το μοντέλο ορίζει γεωχωρικά δεδομένα από τύπους Point, Linestring και "
+"Polygon (και συγκεντρώσεις αυτών σε αντικείμενα Multi)."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:33
+msgid ""
+"For further information, have a look at the `OGC Simple Feature for SQL "
+"<https://www.ogc.org/standards/sfs>`_ standard."
+msgstr ""
+"Για περαιτέρω πληροφορίες, ρίξτε μια ματιά στο πρότυπο `OGC Simple Feature "
+"for SQL <https://www.ogc.org/standards/sfs>`_."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:37
+msgid "Add a geometry field to table"
+msgstr "Προσθήκη πεδίου γεωμετρίας σε πίνακα"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:39
+msgid "Let's add a point field to our people table:"
+msgstr "Ας προσθέσουμε ένα πεδίο σημείου στον πίνακα people μας:"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:47
+msgid "Add a constraint based on geometry type"
+msgstr "Προσθήκη περιορισμού με βάση τον τύπο γεωμετρίας"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:49
+msgid ""
+"You will notice that the geometry field type does not implicitly specify "
+"what *type* of geometry for the field - for that we need a constraint:"
+msgstr ""
+"Θα παρατηρήσετε ότι ο τύπος του πεδίου γεωμετρίας δεν προσδιορίζει αυτόματα "
+"τι *τύπος* γεωμετρίας για το πεδίο - για αυτό χρειαζόμαστε έναν περιορισμό:"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:59
+msgid ""
+"This adds a constraint to the table so that it will only accept a point "
+"geometry or a null value."
+msgstr ""
+"Αυτό προσθέτει έναν περιορισμό στον πίνακα ώστε να αποδέχεται μόνο γεωμετρία"
+" σημείου ή μια null τιμή."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:63
+msgid ":abbr:`★★★ (Advanced level)` Try Yourself:"
+msgstr ":abbr:`★★★ (Προχωρημένο επίπεδο)` Δοκιμάστε μόνοι σας:"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:65
+msgid ""
+"Create a new table called cities and give it some appropriate columns, "
+"including a geometry field for storing polygons (the city boundaries). Make "
+"sure it has a constraint enforcing geometries to be polygons."
+msgstr ""
+"Δημιουργήστε έναν νέο πίνακα που ονομάζεται cities και δώστε του κάποια "
+"κατάλληλα πεδία, συμπεριλαμβανομένου ενός πεδίου γεωμετρίας για αποθήκευση "
+"πολυγώνων (τα σύνορα της πόλης). Βεβαιωθείτε ότι έχει έναν περιορισμό που "
+"επιβάλλει οι γεωμετρίες να είναι πολύγωνα."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:84
+msgid "Populate geometry_columns table"
+msgstr "Συμπλήρωση πίνακα geometry_columns"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:86
+msgid ""
+"At this point you should also add an entry into the ``geometry_columns`` "
+"table:"
+msgstr ""
+"Σε αυτό το σημείο πρέπει επίσης να προσθέσετε μια εγγραφή στον πίνακα "
+"``geometry_columns``:"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:93
+msgid ""
+"Why? ``geometry_columns`` is used by certain applications to be aware of "
+"which tables in the database contain geometry data."
+msgstr ""
+"Γιατί; Το ``geometry_columns`` χρησιμοποιείται από ορισμένες εφαρμογές για "
+"να γνωρίζουν ποιοι πίνακες στη βάση δεδομένων περιέχουν γεωμετρικά δεδομένα."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:98
+msgid ""
+"If the above ``INSERT`` statement causes an error, run this query first:"
+msgstr ""
+"Αν η παραπάνω εντολή ``INSERT`` προκαλέσει σφάλμα, εκτελέστε πρώτα αυτό το "
+"ερώτημα:"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:109
+msgid ""
+"The value ``2`` refers to the number of dimensions; in this case, two: **X**"
+" and **Y**."
+msgstr ""
+"Η τιμή ``2`` αναφέρεται στον αριθμό των διαστάσεων· σε αυτή την περίπτωση, "
+"δύο: **X** και **Y**."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:112
+msgid ""
+"The value ``4326`` refers to the projection we are using; in this case, WGS "
+"84, which is referred to by the number 4326 (refer to the earlier discussion"
+" about the EPSG)."
+msgstr ""
+"Η τιμή ``4326`` αναφέρεται στην προβολή που χρησιμοποιούμε· σε αυτή την "
+"περίπτωση, WGS 84, η οποία αναφέρεται από τον αριθμό 4326 (δείτε την "
+"προηγούμενη συζήτηση σχετικά με τον EPSG)."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:117
+msgid ":abbr:`★☆☆ (Basic level)` Try Yourself:"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Δοκιμάστε μόνοι σας:"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:119
+msgid ""
+"Add an appropriate ``geometry_columns`` entry for your new cities layer"
+msgstr ""
+"Προσθέστε μια κατάλληλη εγγραφή ``geometry_columns`` για το νέο σας επίπεδο "
+"cities"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:132
+msgid "Add geometry record to table using SQL"
+msgstr "Προσθήκη εγγραφής γεωμετρίας στον πίνακα χρησιμοποιώντας SQL"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:134
+msgid "Now that our tables are geo-enabled, we can store geometries in them:"
+msgstr ""
+"Τώρα που οι πίνακές μας είναι geo-enabled, μπορούμε να αποθηκεύσουμε "
+"γεωμετρίες σε αυτά:"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:151
+msgid ""
+"If at this point you were using a graphical interface, for example, "
+"specifying the projection for each point would be automatic. In other words,"
+" you usually won't need to worry about using the correct projection for "
+"every point you want to add if you've already specified it for that data-"
+"set, as we did earlier."
+msgstr ""
+"Αν σε αυτό το σημείο χρησιμοποιούσατε μια γραφική διεπαφή, για παράδειγμα, ο"
+" προσδιορισμός της προβολής για κάθε σημείο θα ήταν αυτόματος. Με άλλα "
+"λόγια, συνήθως δεν θα χρειαστεί να ανησυχείτε για τη χρήση της σωστής "
+"προβολής για κάθε σημείο που θέλετε να προσθέσετε αν το έχετε ήδη "
+"προσδιορίσει για αυτό το σύνολο δεδομένων, όπως εμείς κάναμε νωρίτερα."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:157
+msgid ""
+"Now is probably a good time to open QGIS and try to view your ``people`` "
+"table. Also, we should try editing / adding / deleting records and then "
+"performing select queries in the database to see how the data has changed."
+msgstr ""
+"Τώρα είναι πιθανώς μια καλή στιγμή να ανοίξετε το QGIS και να προσπαθήσετε "
+"να δείτε τον πίνακα ``people`` σας. Επίσης, πρέπει να προσπαθήσουμε να "
+"επεξεργαστούμε / προσθέσουμε / διαγράψουμε εγγραφές και στη συνέχεια να "
+"εκτελέσουμε ερωτήματα επιλογής στη βάση δεδομένων για να δούμε πώς έχουν "
+"αλλάξει τα δεδομένα."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:161
+msgid ""
+"To load a PostgreSQL layer in QGIS, use the :menuselection:`Layer --> Add "
+"PostgreSQL Layers` menu option or toolbar button:"
+msgstr ""
+"Για να φορτώσετε ένα επίπεδο PostgreSQL στο QGIS, χρησιμοποιήστε την επιλογή"
+" μενού :menuselection:`Layer --> Add PostgreSQL Layers` ή το κουμπί γραμμής "
+"εργαλείων:"
+
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:164
 msgid "|addPostgisLayer|"
 msgstr "|addPostgisLayer|"
@@ -39,3 +257,84 @@ msgstr "|addPostgisLayer|"
 #: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:243
 msgid "addPostgisLayer"
 msgstr "addPostgisLayer"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:166
+msgid "This will open the dialog:"
+msgstr "Αυτό θα ανοίξει τον διάλογο:"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:171
+msgid "Click on the :guilabel:`New` button to open this dialog:"
+msgstr ""
+"Κάντε κλικ στο κουμπί :guilabel:`New` για να ανοίξετε αυτόν τον διάλογο:"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:176
+msgid "Then define a new connection, e.g.::"
+msgstr "Στη συνέχεια ορίστε μια νέα σύνδεση, π.χ.::"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:186
+msgid ""
+"To see whether QGIS has found the ``address`` database and that your "
+"username and password are correct, click :guilabel:`Test Connect`. If it "
+"works, check the boxes next to :guilabel:`Save Username` and :guilabel:`Save"
+" Password`. Then click :guilabel:`OK` to create this connection."
+msgstr ""
+"Για να δείτε αν το QGIS έχει βρει τη βάση δεδομένων ``address`` και ότι το "
+"όνομα χρήστη και ο κωδικός πρόσβασης σας είναι σωστοί, κάντε κλικ στο "
+":guilabel:`Test Connect`. Αν λειτουργεί, ελέγξτε τα πλαίσια δίπλα στο "
+":guilabel:`Save Username` και στο :guilabel:`Save Password`. Στη συνέχεια "
+"κάντε κλικ στο :guilabel:`OK` για να δημιουργήσετε αυτή τη σύνδεση."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:191
+msgid ""
+"Back in the :guilabel:`Add PostgreSQL Layers` dialog, click "
+":guilabel:`Connect` and add layers to your project as usual."
+msgstr ""
+"Πίσω στο διάλογο :guilabel:`Add PostgreSQL Layers`, κάντε κλικ στο "
+":guilabel:`Connect` και προσθέστε επίπεδα στο έργο σας όπως συνήθως."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:195
+msgid ":abbr:`★★☆ (Moderate level)` Try Yourself:"
+msgstr ":abbr:`★★☆ (Μέσο επίπεδο)` Δοκιμάστε:"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:197
+msgid ""
+"Formulate a query that shows a person's name, street name and position (from"
+" the geom column) as plain text."
+msgstr ""
+"Διαμορφώστε ένα ερώτημα που εμφανίζει το όνομα ενός ατόμου, το όνομα της "
+"οδού και τη θέση (από τη στήλη geom) ως απλό κείμενο."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:211
+msgid "Result::"
+msgstr "Αποτέλεσμα::"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:222
+msgid ""
+"As you can see, our constraint allows nulls to be added into the database."
+msgstr ""
+"Όπως μπορείτε να δείτε, ο περιορισμός μας επιτρέπει να προστεθούν nulls στη "
+"βάση δεδομένων."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:226
+msgid "In Conclusion"
+msgstr "Συμπερασματικά"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:228
+msgid ""
+"You have seen how to add spatial objects to your database and view them in "
+"GIS software."
+msgstr ""
+"Είδατε πώς να προσθέσετε χωρικά αντικείμενα στη βάση δεδομένων σας και να τα"
+" δείτε σε λογισμικό GIS."
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:232
+msgid "What's Next?"
+msgstr "Τι Ακολουθεί;"
+
+#: ../../docs/training_manual/spatial_databases/simple_feature_model.rst:234
+msgid ""
+"Next you'll see how to import data into, and export data from, your "
+"database."
+msgstr ""
+"Στο επόμενο θα δείτε πώς να εισάγετε δεδομένα στη, και να εξάγετε δεδομένα "
+"από, τη βάση δεδομένων σας."

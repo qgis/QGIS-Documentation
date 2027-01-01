@@ -6,20 +6,22 @@
 # 
 # Translators:
 # Prodromos Nikolaidis, 2026
+# Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Prodromos Nikolaidis, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -31,3 +33,346 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:18
+msgid "Network analysis library"
+msgstr "Βιβλιοθήκη ανάλυσης δικτύου"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:34
+msgid "The network analysis library can be used to:"
+msgstr "Η βιβλιοθήκη ανάλυσης δικτύου μπορεί να χρησιμοποιηθεί για:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:39
+msgid "Briefly, a typical use case can be described as:"
+msgstr "Συνοπτικά, μια τυπική περίπτωση χρήσης περιγράφεται ως εξής:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:46
+msgid "Building a graph"
+msgstr "Δημιουργία γραφήματος"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:48
+msgid ""
+"The first thing you need to do --- is to prepare input data, that is to "
+"convert a vector layer into a graph. All further actions will use this "
+"graph, not the layer."
+msgstr ""
+"Το πρώτο πράγμα που πρέπει να κάνετε --- είναι να προετοιμάσετε τα δεδομένα "
+"εισόδου, δηλαδή να μετατρέψετε ένα διανυσματικό επίπεδο σε γράφημα. Όλες οι "
+"επόμενες ενέργειες θα χρησιμοποιήσουν αυτό το γράφημα, όχι το επίπεδο."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:52
+msgid ""
+"As a source we can use any polyline vector layer. Nodes of the polylines "
+"become graph vertices, and segments of the polylines are graph edges. If "
+"several nodes have the same coordinates then they are the same graph vertex."
+" So two lines that have a common node become connected to each other."
+msgstr ""
+"Ως πηγή μπορούμε να χρησιμοποιήσουμε οποιοδήποτε διανυσματικό επίπεδο "
+"πολυγραμμών. Οι κόμβοι των πολυγραμμών γίνονται κορυφές του γραφήματος, και "
+"τα τμήματα των πολυγραμμών είναι ακμές του γραφήματος. Αν αρκετοί κόμβοι "
+"έχουν τις ίδιες συντεταγμένες, τότε είναι η ίδια κορυφή του γραφήματος. "
+"Έτσι, δύο γραμμές που έχουν έναν κοινό κόμβο συνδέονται μεταξύ τους."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:57
+msgid ""
+"Additionally, during graph creation it is possible to \"fix\" (\"tie\") to "
+"the input vector layer any number of additional points. For each additional "
+"point a match will be found --- the closest graph vertex or closest graph "
+"edge. In the latter case the edge will be split and a new vertex added."
+msgstr ""
+"Επιπλέον, κατά τη δημιουργία του γραφήματος είναι δυνατό να \"στερεώσετε\" "
+"(\"συνδέσετε\") στο διανυσματικό επίπεδο εισόδου οποιονδήποτε αριθμό "
+"επιπλέον σημείων. Για κάθε επιπλέον σημείο θα βρεθεί αντιστοίχιση --- η "
+"πλησιέστερη κορυφή γραφήματος ή η πλησιέστερη ακμή γραφήματος. Στην "
+"τελευταία περίπτωση, η ακμή θα χωριστεί και θα προστεθεί μια νέα κορυφή."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:62
+msgid ""
+"Vector layer attributes and length of an edge can be used as the properties "
+"of an edge."
+msgstr ""
+"Τα χαρακτηριστικά του διανυσματικού επιπέδου και το μήκος μιας ακμής μπορούν"
+" να χρησιμοποιηθούν ως ιδιότητες μιας ακμής."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:65
+msgid ""
+"Converting from a vector layer to the graph is done using the `Builder "
+"<https://en.wikipedia.org/wiki/Builder_pattern>`_ programming pattern. A "
+"graph is constructed using a so-called Director. There is only one Director "
+"for now: :class:`QgsVectorLayerDirector "
+"<qgis.analysis.QgsVectorLayerDirector>`. The director sets the basic "
+"settings that will be used to construct a graph from a line vector layer, "
+"used by the builder to create the graph. Currently, as in the case with the "
+"director, only one builder exists: :class:`QgsGraphBuilder "
+"<qgis.analysis.QgsGraphBuilder>`, that creates :class:`QgsGraph "
+"<qgis.analysis.QgsGraph>` objects. You may want to implement your own "
+"builders that will build a graph compatible with such libraries as `BGL "
+"<https://www.boost.org/doc/libs/1_48_0/libs/graph/doc/index.html>`_ or "
+"`NetworkX <https://networkx.org/>`_."
+msgstr ""
+"Η μετατροπή από ένα διανυσματικό επίπεδο στο γράφημα γίνεται χρησιμοποιώντας"
+" το προγραμματιστικό μοτίβο `Builder "
+"<https://en.wikipedia.org/wiki/Builder_pattern>`_. Ένα γράφημα "
+"κατασκευάζεται χρησιμοποιώντας τον λεγόμενο Director. Προς το παρόν υπάρχει "
+"μόνο ένας Director: :class:`QgsVectorLayerDirector "
+"<qgis.analysis.QgsVectorLayerDirector>`. Ο director ορίζει τις βασικές "
+"ρυθμίσεις που θα χρησιμοποιηθούν για την κατασκευή ενός γραφήματος από ένα "
+"διανυσματικό επίπεδο γραμμών, που χρησιμοποιείται από τον builder για τη "
+"δημιουργία του γραφήματος. Προς το παρόν, όπως και με τον director, υπάρχει "
+"μόνο ένα builder: :class:`QgsGraphBuilder <qgis.analysis.QgsGraphBuilder>`, "
+"που δημιουργεί αντικείμενα :class:`QgsGraph <qgis.analysis.QgsGraph>`. "
+"Μπορεί να θέλετε να υλοποιήσετε δικά σας builders που θα κατασκευάζουν ένα "
+"γράφημα συμβατό με βιβλιοθήκες όπως `BGL "
+"<https://www.boost.org/doc/libs/1_48_0/libs/graph/doc/index.html>`_ ή "
+"`NetworkX <https://networkx.org/>`_."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:79
+msgid ""
+"To calculate edge properties the programming pattern `strategy "
+"<https://en.wikipedia.org/wiki/Strategy_pattern>`_ is used. For now only "
+":class:`QgsNetworkDistanceStrategy "
+"<qgis.analysis.QgsNetworkDistanceStrategy>` strategy (that takes into "
+"account the length of the route) and :class:`QgsNetworkSpeedStrategy "
+"<qgis.analysis.QgsNetworkSpeedStrategy>` (that also considers the speed) are"
+" available. You can implement your own strategy that will use all necessary "
+"parameters."
+msgstr ""
+"Για τον υπολογισμό των ιδιοτήτων των ακμών χρησιμοποιείται το "
+"προγραμματιστικό μοτίβο `strategy "
+"<https://en.wikipedia.org/wiki/Strategy_pattern>`_. Προς το παρόν είναι "
+"διαθέσιμες μόνο οι στρατηγικές :class:`QgsNetworkDistanceStrategy "
+"<qgis.analysis.QgsNetworkDistanceStrategy>` (που λαμβάνει υπόψη το μήκος της"
+" διαδρομής) και :class:`QgsNetworkSpeedStrategy "
+"<qgis.analysis.QgsNetworkSpeedStrategy>` (που λαμβάνει επίσης υπόψη την "
+"ταχύτητα). Μπορείτε να υλοποιήσετε τη δική σας στρατηγική που θα "
+"χρησιμοποιεί όλες τις απαραίτητες παραμέτρους."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:87
+msgid "It's time to dive into the process."
+msgstr "Ήρθε η ώρα να εμβαθύνουμε στη διαδικασία."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:116
+msgid ""
+"To construct a director, we should pass a vector layer that will be used as "
+"the source for the graph structure and information about allowed movement on"
+" each road segment (one-way or bidirectional movement, direct or reverse "
+"direction). The call looks like this (find more details on the parameters at"
+" :class:`qgis.analysis.QgsVectorLayerDirector`):"
+msgstr ""
+"Για να κατασκευάσετε έναν director, πρέπει να περάσετε ένα διανυσματικό "
+"επίπεδο που θα χρησιμοποιηθεί ως πηγή για τη δομή του γραφήματος και "
+"πληροφορίες σχετικά με την επιτρεπόμενη κίνηση σε κάθε τμήμα δρόμου "
+"(μονόδρομη ή αμφίδρομη κίνηση, άμεση ή αντίστροφη κατεύθυνση). Η κλήση "
+"μοιάζει με αυτή (βρείτε περισσότερες λεπτομέρειες για τις παραμέτρους στο "
+":class:`qgis.analysis.QgsVectorLayerDirector`):"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:192
+msgid "Graph analysis"
+msgstr "Ανάλυση γραφήματος"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:194
+msgid ""
+"Networks analysis is used to find answers to two questions: which vertices "
+"are connected and how to find a shortest path. To solve these problems the "
+"network analysis library provides Dijkstra's algorithm."
+msgstr ""
+"Η ανάλυση δικτύων χρησιμοποιείται για να βρεθούν απαντήσεις σε δύο "
+"ερωτήματα: ποιες κορυφές είναι συνδεδεμένες και πώς να βρεθεί μια "
+"συντομότερη διαδρομή. Για να λυθούν αυτά τα προβλήματα, η βιβλιοθήκη "
+"ανάλυσης δικτύου παρέχει τον αλγόριθμο του Dijkstra."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:198
+msgid ""
+"Dijkstra's algorithm finds the shortest route from one of the vertices of "
+"the graph to all the others and the values of the optimization parameters. "
+"The results can be represented as a shortest path tree."
+msgstr ""
+"Ο αλγόριθμος του Dijkstra βρίσκει τη συντομότερη διαδρομή από μία από τις "
+"κορυφές του γραφήματος προς όλες τις άλλες και τις τιμές των παραμέτρων "
+"βελτιστοποίησης. Τα αποτελέσματα μπορούν να αναπαρασταθούν ως ένα δέντρο "
+"συντομότερης διαδρομής."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:202
+msgid ""
+"The shortest path tree is a directed weighted graph (or more precisely a "
+"tree) with the following properties:"
+msgstr ""
+"Το δέντρο συντομότερης διαδρομής είναι ένα κατευθυνόμενο σταθμισμένο γράφημα"
+" (ή, πιο συγκεκριμένα, ένα δέντρο) με τις ακόλουθες ιδιότητες:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:210
+msgid ""
+"To get the shortest path tree use the methods :meth:`shortestTree() "
+"<qgis.analysis.QgsGraphAnalyzer.shortestTree>` and :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>` of the :class:`QgsGraphAnalyzer "
+"<qgis.analysis.QgsGraphAnalyzer>` class. It is recommended to use the "
+":meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>` method because "
+"it works faster and uses memory more efficiently."
+msgstr ""
+"Για να πάρετε το δέντρο συντομότερης διαδρομής, χρησιμοποιήστε τις μεθόδους "
+":meth:`shortestTree() <qgis.analysis.QgsGraphAnalyzer.shortestTree>` και "
+":meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>` της κλάσης "
+":class:`QgsGraphAnalyzer <qgis.analysis.QgsGraphAnalyzer>`. Συνιστάται να "
+"χρησιμοποιήσετε τη μέθοδο :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>` επειδή λειτουργεί πιο γρήγορα και"
+" χρησιμοποιεί τη μνήμη πιο αποδοτικά."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:217
+msgid ""
+"The :meth:`shortestTree() <qgis.analysis.QgsGraphAnalyzer.shortestTree>` "
+"method is useful when you want to walk around the shortest path tree. It "
+"always creates a new graph object (:class:`QgsGraph "
+"<qgis.analysis.QgsGraph>`) and accepts three variables:"
+msgstr ""
+"Η μέθοδος :meth:`shortestTree() "
+"<qgis.analysis.QgsGraphAnalyzer.shortestTree>` είναι χρήσιμη όταν θέλετε να "
+"περιηγηθείτε στο δέντρο συντομότερης διαδρομής. Δημιουργεί πάντα ένα νέο "
+"αντικείμενο γραφήματος (:class:`QgsGraph <qgis.analysis.QgsGraph>`) και "
+"δέχεται τρεις μεταβλητές:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:230
+msgid ""
+"The :meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>` method has "
+"the same arguments, but returns a tuple of arrays:"
+msgstr ""
+"Η μέθοδος :meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>` έχει "
+"τα ίδια ορίσματα, αλλά επιστρέφει ένα tuple από πίνακες:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:242
+msgid ""
+"Here is some very simple code to display the shortest path tree using the "
+"graph created with the :meth:`shortestTree() "
+"<qgis.analysis.QgsGraphAnalyzer.shortestTree>` or the :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>` method (select linestring layer "
+"in :guilabel:`Layers` panel and replace coordinates with your own)."
+msgstr ""
+"Παρακάτω υπάρχει πολύ απλός κώδικας για να εμφανίσετε το δέντρο συντομότερης"
+" διαδρομής χρησιμοποιώντας το γράφημα που δημιουργήθηκε με τη μέθοδο "
+":meth:`shortestTree() <qgis.analysis.QgsGraphAnalyzer.shortestTree>` ή τη "
+"μέθοδο :meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>` "
+"(επιλέξτε ένα διανυσματικό επίπεδο linestring στο πάνελ :guilabel:`Layers` "
+"και αντικαταστήστε τις συντεταγμένες με τις δικές σας)."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:252
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:371
+msgid "shortestTree()"
+msgstr "shortestTree()"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:290
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:432
+msgid "dijkstra()"
+msgstr "dijkstra()"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:339
+msgid "Finding shortest paths"
+msgstr "Εύρεση συντομότερων διαδρομών"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:341
+msgid ""
+"To find the optimal path between two points the following approach is used. "
+"Both points (start A and end B) are \"tied\" to the graph when it is built. "
+"Then using the :meth:`shortestTree() "
+"<qgis.analysis.QgsGraphAnalyzer.shortestTree>` or :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>` method we build the shortest path"
+" tree with root in the start point A. In the same tree we also find the end "
+"point B and start to walk through the tree from point B to point A. The "
+"whole algorithm can be written as:"
+msgstr ""
+"Για να βρεθεί η βέλτιστη διαδρομή μεταξύ δύο σημείων χρησιμοποιείται η "
+"ακόλουθη προσέγγιση. Και τα δύο σημεία (αρχή A και τέλος B) \"συνδέονται\" "
+"με το γράφημα όταν αυτό κατασκευάζεται. Στη συνέχεια, χρησιμοποιώντας τη "
+"μέθοδο :meth:`shortestTree() <qgis.analysis.QgsGraphAnalyzer.shortestTree>` "
+"ή :meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>` "
+"κατασκευάζουμε το δέντρο συντομότερης διαδρομής με ρίζα στο αρχικό σημείο A."
+" Στο ίδιο δέντρο βρίσκουμε επίσης το σημείο τέλους B και αρχίζουμε να "
+"περπατάμε στο δέντρο από το σημείο B προς το σημείο A. Ολόκληρος ο "
+"αλγόριθμος μπορεί να γραφτεί ως εξής:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:360
+msgid ""
+"At this point we have the path, in the form of the inverted list of vertices"
+" (vertices are listed in reversed order from end point to start point) that "
+"will be visited during traveling by this path."
+msgstr ""
+"Σε αυτό το σημείο έχουμε τη διαδρομή, με τη μορφή της ανεστραμμένης λίστας "
+"κορυφών (οι κορυφές αναφέρονται με ανεστραμμένη σειρά από το σημείο τέλους "
+"προς το αρχικό σημείο) που θα επισκεφθούν κατά το ταξίδι με αυτή τη "
+"διαδρομή."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:364
+msgid ""
+"Here is the sample code for QGIS Python Console (you may need to load and "
+"select a linestring layer in TOC and replace coordinates in the code with "
+"yours) that uses the :meth:`shortestTree() "
+"<qgis.analysis.QgsGraphAnalyzer.shortestTree>` or :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>` method:"
+msgstr ""
+"Παρακάτω είναι ένα παράδειγμα κώδικα για την Python Console του QGIS (ίσως "
+"χρειαστεί να φορτώσετε και να επιλέξετε ένα διανυσματικό επίπεδο linestring "
+"στην TOC και να αντικαταστήσετε τις συντεταγμένες στον κώδικα με τις δικές "
+"σας) που χρησιμοποιεί τη μέθοδο :meth:`shortestTree() "
+"<qgis.analysis.QgsGraphAnalyzer.shortestTree>` ή :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>`:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:490
+msgid "Areas of availability"
+msgstr "Περιοχές προσβασιμότητας"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:492
+msgid ""
+"The area of availability for vertex A is the subset of graph vertices that "
+"are accessible from vertex A and the cost of the paths from A to these "
+"vertices are not greater that some value."
+msgstr ""
+"Η περιοχή προσβασιμότητας για την κορυφή A είναι το υποσύνολο των κορυφών "
+"του γραφήματος που είναι προσβάσιμες από την κορυφή A και το κόστος των "
+"διαδρομών από A προς αυτές τις κορυφές δεν είναι μεγαλύτερο από κάποια τιμή."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:496
+msgid ""
+"More clearly this can be shown with the following example: \"There is a fire"
+" station. Which parts of city can a fire truck reach in 5 minutes? 10 "
+"minutes? 15 minutes?\". Answers to these questions are fire station's areas "
+"of availability."
+msgstr ""
+"Πιο ξεκάθαρα, αυτό μπορεί να φανεί με το ακόλουθο παράδειγμα: \"Υπάρχει ένας"
+" πυροσβεστικός σταθμός. Ποια μέρη της πόλης μπορεί να φτάσει ένα "
+"πυροσβεστικό όχημα σε 5 λεπτά; 10 λεπτά; 15 λεπτά;\". Οι απαντήσεις σε αυτές"
+" τις ερωτήσεις είναι οι περιοχές προσβασιμότητας του πυροσβεστικού σταθμού."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:500
+msgid ""
+"To find the areas of availability we can use the :meth:`dijkstra() "
+"<qgis.analysis.QgsGraphAnalyzer.dijkstra>` method of the "
+":class:`QgsGraphAnalyzer <qgis.analysis.QgsGraphAnalyzer>` class. It is "
+"enough to compare the elements of the cost array with a predefined value. If"
+" cost[i] is less than or equal to a predefined value, then vertex i is "
+"inside the area of availability, otherwise it is outside."
+msgstr ""
+"Για να βρούμε τις περιοχές προσβασιμότητας μπορούμε να χρησιμοποιήσουμε τη "
+"μέθοδο :meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>` της "
+"κλάσης :class:`QgsGraphAnalyzer <qgis.analysis.QgsGraphAnalyzer>`. Είναι "
+"αρκετό να συγκρίνουμε τα στοιχεία του πίνακα κόστους με μια προκαθορισμένη "
+"τιμή. Αν το cost[i] είναι μικρότερο ή ίσο με μια προκαθορισμένη τιμή, τότε η"
+" κορυφή i είναι μέσα στην περιοχή προσβασιμότητας, διαφορετικά είναι εκτός."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:507
+msgid ""
+"A more difficult problem is to get the borders of the area of availability. "
+"The bottom border is the set of vertices that are still accessible, and the "
+"top border is the set of vertices that are not accessible. In fact this is "
+"simple: it is the availability border based on the edges of the shortest "
+"path tree for which the source vertex of the edge is accessible and the "
+"target vertex of the edge is not."
+msgstr ""
+"Ένα πιο δύσκολο πρόβλημα είναι να πάρουμε τα σύνορα της περιοχής "
+"προσβασιμότητας. Το κάτω σύνορο είναι το σύνολο των κορυφών που είναι ακόμα "
+"προσβάσιμες, και το πάνω σύνορο είναι το σύνολο των κορυφών που δεν είναι "
+"προσβάσιμες. Στην πραγματικότητα αυτό είναι απλό: είναι το σύνορο "
+"προσβασιμότητας που βασίζεται στις ακμές του δέντρου συντομότερης διαδρομής "
+"για τις οποίες η αρχική κορυφή της ακμής είναι προσβάσιμη και η τελική "
+"κορυφή της ακμής δεν είναι."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:515
+msgid "Here is an example:"
+msgstr "Παρακάτω είναι ένα παράδειγμα:"

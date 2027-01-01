@@ -7,6 +7,7 @@
 # Translators:
 # Prodromos Nikolaidis, 2026
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +34,35 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:2
+msgid "Raster extraction"
+msgstr "Εξαγωγή ψηφιδωτών"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:14
+msgid "Clip raster by extent"
+msgstr "Αποκοπή με έκταση"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:15
+msgid "Clips any GDAL-supported raster file to a given extent."
+msgstr ""
+"Αποκόπτει οποιοδήποτε αρχείο ψηφιδωτού που υποστηρίζεται από το GDAL σε μια "
+"δοθείσα έκταση."
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:17
+msgid ""
+"This algorithm is derived from the `GDAL translate utility "
+"<https://gdal.org/en/latest/programs/gdal_translate.html>`_."
+msgstr ""
+"Ο αλγόριθμος αυτός προέρχεται από το `βοηθητικό πρόγραμμα GDAL translate "
+"<https://gdal.org/en/latest/programs/gdal_translate.html>`_."
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:26
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:170
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:370
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:511
+msgid "Basic parameters"
+msgstr "Βασικές παράμετροι"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:33
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:87
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:136
@@ -46,7 +76,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:587
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:631
 msgid "Label"
-msgstr "Label"
+msgstr "Ετικέτα"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:34
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:88
@@ -63,6 +93,23 @@ msgstr "Label"
 msgid "Name"
 msgstr "Όνομα"
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:35
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:89
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:138
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:179
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:288
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:337
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:379
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:436
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:480
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:520
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:589
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:633
+msgid "Type"
+msgstr ""
+"Προαιρετικό - ``IDENTIFIER`` - [string] - Ένα μοναδικό αναγνωριστικό για το "
+"επίπεδο"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:38
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:182
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:382
@@ -73,6 +120,10 @@ msgstr "``INPUT``"
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:42
 msgid "``EXTENT``"
 msgstr "``EXTENT``"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:3
+msgid "Available methods are:"
+msgstr "Οι διαθέσιμες μέθοδοι είναι:"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:53
 msgid "``OVERCRS``"
@@ -96,10 +147,39 @@ msgstr "``NODATA``"
 msgid "``OUTPUT``"
 msgstr "``OUTPUT``"
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:80
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:279
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:427
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:580
+msgid "Advanced parameters"
+msgstr "Προχωρημένες παράμετροι"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:104
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:303
+msgid ""
+"Batch Process and Model Designer: separate multiple options with a pipe "
+"character (``|``)."
+msgstr ""
+"Ομαδική Επεξεργασία και Σχεδιαστής μοντέλων: διαχωρίστε πολλαπλές επιλογές "
+"με τον χαρακτήρα pipe (``|``)."
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:107
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:306
 msgid "``DATA_TYPE``"
 msgstr "``DATA_TYPE``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:113
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:312
+msgid "Options:"
+msgstr "Επιλογές:"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:22
+msgid ""
+"Available options depend on the GDAL version built with QGIS (see "
+":menuselection:`Help --> About` menu)"
+msgstr ""
+"Οι διαθέσιμες επιλογές εξαρτώνται από την έκδοση GDAL που είναι χτισμένη με "
+"το QGIS (δείτε το μενού :menuselection:`Help --> About`)"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:122
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:321
@@ -107,6 +187,48 @@ msgstr "``DATA_TYPE``"
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:616
 msgid "``EXTRA``"
 msgstr "``EXTRA``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:129
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:328
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:471
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:624
+msgid "Outputs"
+msgstr "Έξοδοι"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:148
+msgid "**Algorithm ID**: ``gdal:cliprasterbyextent``"
+msgstr "**Αναγνωριστικό αλγορίθμου**: ``gdal:cliprasterbyextent``"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:8
+msgid ""
+"The *algorithm id* is displayed when you hover over the algorithm in the "
+"Processing Toolbox. The *parameter dictionary* provides the parameter NAMEs "
+"and values. See :ref:`processing_console` for details on how to run "
+"processing algorithms from the Python console."
+msgstr ""
+"Το *αναγνωριστικό αλγορίθμου* εμφανίζεται όταν τοποθετήσετε το ποντίκι πάνω "
+"από τον αλγόριθμο στην Εργαλειοθήκη Επεξεργασίας. Η *λεξικό παραμέτρων* "
+"παρέχει τα ΟΝΟΜΑΤΑ και τις τιμές των παραμέτρων. Δείτε "
+":ref:`processing_console` για λεπτομέρειες σχετικά με το πώς να εκτελέσετε "
+"αλγόριθμους επεξεργασίας από την Python κονσόλα."
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:158
+msgid "Clip raster by mask layer"
+msgstr "Αποκοπή με επίπεδο μάσκας"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:159
+msgid "Clips any GDAL-supported raster by a vector mask layer."
+msgstr ""
+"Αποκόπτει οποιοδήποτε ψηφιδωτό που υποστηρίζεται από το GDAL με ένα "
+"διανυσματικό επίπεδο μάσκας."
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:161
+msgid ""
+"This algorithm is derived from the `GDAL warp utility "
+"<https://gdal.org/en/latest/programs/gdalwarp.html>`_."
+msgstr ""
+"Ο αλγόριθμος αυτός προέρχεται από το `βοηθητικό πρόγραμμα GDAL warp "
+"<https://gdal.org/en/latest/programs/gdalwarp.html>`_."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:186
 msgid "``MASK``"
@@ -152,6 +274,20 @@ msgstr "``Y_RESOLUTION``"
 msgid "``MULTITHREADING``"
 msgstr "``MULTITHREADING``"
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:347
+msgid "**Algorithm ID**: ``gdal:cliprasterbymasklayer``"
+msgstr "**Αναγνωριστικό αλγορίθμου**: ``gdal:cliprasterbymasklayer``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:357
+msgid "Contour"
+msgstr "Ισοϋψής"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:359
+msgid "Extracts contour lines from any GDAL-supported elevation raster."
+msgstr ""
+"Εξάγει ισοϋψείς καμπύλες από οποιοδήποτε ψηφιδωτό υψομέτρου που "
+"υποστηρίζεται από το GDAL."
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:386
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:527
 msgid "``BAND``"
@@ -181,6 +317,14 @@ msgstr "``CREATE_3D``"
 msgid "``IGNORE_NODATA``"
 msgstr "``IGNORE_NODATA``"
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:490
+msgid "**Algorithm ID**: ``gdal:contour``"
+msgstr "Python κώδικας ..........."
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:500
+msgid "Contour Polygons"
+msgstr "**Αναγνωριστικό αλγορίθμου**: ``gdal:contour``"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:550
 msgid "``FIELD_NAME_MIN``"
 msgstr "``FIELD_NAME_MIN``"
@@ -188,3 +332,9 @@ msgstr "``FIELD_NAME_MIN``"
 #: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:560
 msgid "``FIELD_NAME_MAX``"
 msgstr "``FIELD_NAME_MAX``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterextraction.rst:643
+msgid "**Algorithm ID**: ``gdal:contour_polygon``"
+msgstr ""
+"- ``OUTPUT`` - [vector: polygon] - Διανυσματικό επίπεδο εξόδου με πολύγωνα "
+"ισοϋψών"

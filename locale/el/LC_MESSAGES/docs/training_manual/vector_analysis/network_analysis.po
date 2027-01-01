@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,6 +33,49 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:2
+msgid "Lesson: Network Analysis"
+msgstr "Μάθημα: Ανάλυση Δικτύου"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:4
+msgid ""
+"Calculating the shortest distance between two points is a common GIS task. "
+"Tools for this can be found in the :guilabel:`Processing Toolbox`."
+msgstr ""
+"Ο υπολογισμός της συντομότερης απόστασης μεταξύ δύο σημείων είναι μια κοινή "
+"εργασία GIS. Εργαλεία για αυτό μπορούν να βρεθούν στην :guilabel:`Processing"
+" Toolbox`."
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:8
+msgid ""
+"**The goal for this lesson:** learn to use :guilabel:`Network analysis` "
+"algorithms."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** μάθετε να χρησιμοποιείτε αλγόριθμους "
+":guilabel:`Network analysis`."
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:12
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: The Tools and the Data"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Τα Εργαλεία και τα Δεδομένα"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:14
+msgid ""
+"You can find all the network analysis algorithms in the "
+":menuselection:`Processing --> Network Analysis` menu. You can see that "
+"there are many tools available:"
+msgstr ""
+"Μπορείτε να βρείτε όλους τους αλγόριθμους ανάλυσης δικτύου στο μενού "
+":menuselection:`Processing --> Network Analysis`. Μπορείτε να δείτε ότι "
+"υπάρχουν πολλά εργαλεία διαθέσιμα:"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:22
+msgid ""
+"Open the project :file:`exercise_data/network_analysis/network.qgz`. It "
+"contains two layers:"
+msgstr ""
+"Ανοίξτε το έργο :file:`exercise_data/network_analysis/network.qgz`. Περιέχει"
+" δύο επίπεδα:"
+
 #: ../../docs/training_manual/vector_analysis/network_analysis.rst:25
 msgid "``network_points``"
 msgstr "``network_points``"
@@ -40,6 +84,248 @@ msgstr "``network_points``"
 msgid "``network_lines``"
 msgstr "``network_lines``"
 
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:28
+msgid ""
+"The ``network_lines`` layer has already a style that helps to understand the"
+" road network."
+msgstr ""
+"Το επίπεδο ``network_lines`` έχει ήδη ένα στυλ που βοηθά να κατανοήσετε το "
+"οδικό δίκτυο."
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:35
+msgid ""
+"The shortest path tools provide ways to calculate either the shortest or the"
+" fastest path between two points of a network, given:"
+msgstr ""
+"Τα εργαλεία συντομότερης διαδρομής παρέχουν τρόπους υπολογισμού της "
+"συντομότερης ή της ταχύτερης διαδρομής μεταξύ δύο σημείων ενός δικτύου, με "
+"τα εξής:"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:44
+msgid "Let's start."
+msgstr "Ας ξεκινήσουμε."
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:47
+msgid ":abbr:`★☆☆ (Basic level)` Calculate the shortest path (point to point)"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Υπολογίστε τη συντομότερη διαδρομή (σημείο προς"
+" σημείο)"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:48
+msgid ""
+"The :menuselection:`Network analysis --> Shortest path (point to point)` "
+"allows you to calculate the shortest distance between two manually selected "
+"points on the map."
+msgstr ""
+"Το :menuselection:`Network analysis --> Shortest path (point to point)` σας "
+"επιτρέπει να υπολογίσετε την συντομότερη απόσταση μεταξύ δύο σημείων που "
+"επιλέγετε χειροκίνητα στον χάρτη."
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:53
+msgid ""
+"In this example we will calculate the **shortest** (not fastest) path "
+"between two points."
+msgstr ""
+"Σε αυτό το παράδειγμα θα υπολογίσουμε τη **συντομότερη** (όχι την ταχύτερη) "
+"διαδρομή μεταξύ δύο σημείων."
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:62
+msgid "Use these two points as starting and ending points for the analysis:"
+msgstr ""
+"Χρησιμοποιήστε αυτά τα δύο σημεία ως αρχικά και τελικά σημεία για την "
+"ανάλυση:"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:94
+msgid ""
+"We chose ``Shortest`` as :guilabel:`Path type to calculate`, so the **cost**"
+" represent the **distance**, in layer units, between the two locations."
+msgstr ""
+"Επιλέξαμε ``Shortest`` ως :guilabel:`Path type to calculate`, οπότε το "
+"**cost** αντιπροσωπεύει την **απόσταση**, σε μονάδες επιπέδου, μεταξύ των "
+"δύο τοποθεσιών."
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:98
+msgid ""
+"In our case, the *shortest* distance between the chosen points is around "
+"``1000`` meters:"
+msgstr ""
+"Στην περίπτωσή μας, η *συντομότερη* απόσταση μεταξύ των επιλεγμένων σημείων "
+"είναι περίπου ``1000`` μέτρα:"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:105
+msgid ""
+"Now that you know how to use the tool, feel free to test other locations."
+msgstr ""
+"Τώρα που ξέρετε πώς να χρησιμοποιήσετε το εργαλείο, μη διστάσετε να "
+"δοκιμάσετε άλλες τοποθεσίες."
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:111
+msgid ":abbr:`★★☆ (Moderate level)` Try Yourself: Fastest path"
+msgstr ":abbr:`★★☆ (Μέσο επίπεδο)` Δοκιμάστε μόνοι σας: Ταχύτερη διαδρομή"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:113
+msgid ""
+"With the same data of the previous exercise, try to calculate the fastest "
+"path between the two points."
+msgstr ""
+"Με τα ίδια δεδομένα της προηγούμενης άσκησης, προσπαθήστε να υπολογίσετε την"
+" ταχύτερη διαδρομή μεταξύ των δύο σημείων."
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:116
+msgid "How much time do you need to go from the start to the end point?"
+msgstr ""
+"Πόσος χρόνος σας χρειάζεται για να πάτε από το αρχικό στο τελικό σημείο;"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:136
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Advanced options"
+msgstr ":abbr:`★★☆ (Μέσο επίπεδο)` Ακολουθήστε: Προχωρημένες επιλογές"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:138
+msgid ""
+"Let us explore some more options of the Network Analysis tools. In the "
+":ref:`previous exercise <network_fastest_path>` we calculated the "
+"**fastest** route between two points. As you can imagine, the time depends "
+"on the travel **speed**."
+msgstr ""
+"Ας εξερευνήσουμε μερικές ακόμη επιλογές των εργαλείων Network Analysis. Στην"
+" :ref:`προηγούμενη άσκηση <network_fastest_path>` υπολογίσαμε τη "
+"**ταχύτερη** διαδρομή μεταξύ δύο σημείων. Όπως μπορείτε να φανταστείτε, ο "
+"χρόνος εξαρτάται από την **ταχύτητα** ταξιδιού."
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:143
+msgid ""
+"We will use the same layers and starting and ending points of the previous "
+"exercises."
+msgstr ""
+"Θα χρησιμοποιήσουμε τα ίδια επίπεδα και τα αρχικά και τελικά σημεία των "
+"προηγούμενων ασκήσεων."
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:162
+msgid ""
+"The *cost* field contains the value according to the speed parameter you "
+"have chosen. We can convert the *cost* field from hours with fractions to "
+"the more readable *minutes* values."
+msgstr ""
+"Το πεδίο *cost* περιέχει την τιμή σύμφωνα με την παράμετρο ταχύτητας που "
+"επιλέξατε. Μπορούμε να μετατρέψουμε το πεδίο *cost* από ώρες με κλάσματα "
+"στις πιο ευανάγνωστες τιμές *λεπτών*."
+
 #: ../../docs/training_manual/vector_analysis/network_analysis.rst:286
 msgid "calculateField"
 msgstr "calculateField"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:174
+msgid ""
+"That's it! Now you know how many minutes it will take to get from one point "
+"to the other one if the whole network speed is at ``4 km/h``."
+msgstr ""
+"Και αυτό ήταν! Τώρα ξέρετε πόσα λεπτά θα χρειαστούν για να πάτε από το ένα "
+"σημείο στο άλλο αν η ταχύτητα ολόκληρου του δικτύου είναι ``4 km/h``."
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:180
+msgid ":abbr:`★★★ (Advanced level)` Shortest path with speed limit"
+msgstr ""
+":abbr:`★★★ (Προχωρημένο επίπεδο)` Συντομότερη διαδρομή με όριο ταχύτητας"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:181
+msgid ""
+"The Network analysis toolbox has other interesting options. Looking at the "
+"following map:"
+msgstr ""
+"Η εργαλειοθήκη Network analysis έχει άλλες ενδιαφέρουσες επιλογές. "
+"Κοιτάζοντας τον ακόλουθο χάρτη:"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:188
+msgid ""
+"we would like to know the **fastest** route considering the **speed limits**"
+" of each road (the labels represent the speed limits in km/h). The shortest "
+"path without considering speed limits would of course be the purple path. "
+"But in that road the speed limit is 20 km/h, while in the green road you can"
+" go at 100 km/h!"
+msgstr ""
+"θα θέλαμε να γνωρίζουμε τη **ταχύτερη** διαδρομή λαμβάνοντας υπόψη τα **όρια"
+" ταχύτητας** κάθε δρόμου (οι ετικέτες αντιπροσωπεύουν τα όρια ταχύτητας σε "
+"km/h). Η συντομότερη διαδρομή χωρίς να ληφθούν υπόψη τα όρια ταχύτητας θα "
+"ήταν φυσικά η μωβ διαδρομή. Αλλά σε αυτόν τον δρόμο το όριο ταχύτητας είναι "
+"20 km/h, ενώ στον πράσινο δρόμο μπορείτε να πάτε με 100 km/h!"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:195
+msgid ""
+"As we did in the first exercise, we will use the :menuselection:`Network "
+"analysis --> Shortest path (point to point)` and we will manually choose the"
+" start and end points."
+msgstr ""
+"Όπως κάναμε στην πρώτη άσκηση, θα χρησιμοποιήσουμε το "
+":menuselection:`Network analysis --> Shortest path (point to point)` και θα "
+"επιλέξουμε χειροκίνητα τα αρχικά και τελικά σημεία."
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:223
+msgid ""
+"As you can see the fastest route does not correspond to the shortest one."
+msgstr ""
+"Όπως μπορείτε να δείτε, η ταχύτερη διαδρομή δεν αντιστοιχεί στη συντομότερη."
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:227
+msgid ":abbr:`★★☆ (Moderate level)` Service area (from layer)"
+msgstr ":abbr:`★★☆ (Μέσο επίπεδο)` Περιοχή υπηρεσίας (από επίπεδο)"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:228
+msgid ""
+"The :menuselection:`Network Analysis --> Service area (from layer)` "
+"algorithm can answer the question: given a point layer, what are all the "
+"reachable areas given a distance or a time value?"
+msgstr ""
+"Ο αλγόριθμος :menuselection:`Network Analysis --> Service area (from layer)`"
+" μπορεί να απαντήσει στο ερώτημα: δεδομένου ενός επιπέδου σημείων, ποιες "
+"είναι όλες οι προσβάσιμες περιοχές δοθείσας απόστασης ή τιμής χρόνου;"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:237
+msgid ""
+"Given a distance of ``250`` meters we want to know how far we can go on the "
+"network from each point of the ``network_points`` layer."
+msgstr ""
+"Δεδομένης απόστασης ``250`` μέτρων, θέλουμε να μάθουμε πόσο μακριά μπορούμε "
+"να πάμε στο δίκτυο από κάθε σημείο του επιπέδου ``network_points``."
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:256
+msgid ""
+"The output layer represents the maximum path you can reach from the point "
+"features given a distance of 250 meters:"
+msgstr ""
+"Το εξερχόμενο επίπεδο αντιπροσωπεύει τη μέγιστη διαδρομή που μπορείτε να "
+"φτάσετε από τα χαρακτηριστικά σημείων δοθείσας απόστασης 250 μέτρων:"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:263
+msgid "Cool isn't it?"
+msgstr "Τέλειο, δεν είναι;"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:266
+msgid "In Conclusion"
+msgstr "Συμπερασματικά"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:268
+msgid ""
+"Now you know how to use :guilabel:`Network analysis` algorithm to solve "
+"shortest and fastest path problems."
+msgstr ""
+"Τώρα ξέρετε πώς να χρησιμοποιείτε τον αλγόριθμο :guilabel:`Network analysis`"
+" για να λύνετε προβλήματα συντομότερης και ταχύτερης διαδρομής."
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:271
+msgid ""
+"We are now ready to perform some spatial statistic on vector layer data. "
+"Let's go!"
+msgstr ""
+"Είμαστε τώρα έτοιμοι να εκτελέσουμε κάποια χωρική στατιστική σε δεδομένα "
+"διανυσματικών επιπέδων. Ας πάμε!"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:275
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"
+
+#: ../../docs/training_manual/vector_analysis/network_analysis.rst:277
+msgid ""
+"Next you'll see how to run spatial statistics algorithms on vector datasets."
+msgstr ""
+"Στη συνέχεια θα δείτε πώς να εκτελείτε αλγόριθμους χωρικής στατιστικής σε "
+"vector datasets."

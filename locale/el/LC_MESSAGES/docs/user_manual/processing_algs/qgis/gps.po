@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +34,23 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:4
+msgid "GPS"
+msgstr "GPS"
+
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:15
+msgid "Convert GPS data"
+msgstr "Μετατροπή δεδομένων GPS"
+
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:17
+msgid ""
+"Uses the `GPSBabel tool <https://www.gpsbabel.org/index.html>`_ to convert a"
+" GPS data file from a range of formats to the GPX standard format."
+msgstr ""
+"Χρησιμοποιεί το `εργαλείο GPSBabel <https://www.gpsbabel.org/index.html>`_ "
+"για μετατροπή ενός αρχείου δεδομένων GPS από ένα εύρος μορφών στο τυπικό "
+"μορφότυπο GPX."
+
 #: ../../docs/user_manual/processing_algs/qgis/gps.rst:28
 #: ../../docs/user_manual/processing_algs/qgis/gps.rst:71
 #: ../../docs/user_manual/processing_algs/qgis/gps.rst:106
@@ -41,7 +59,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/gps.rst:226
 #: ../../docs/user_manual/processing_algs/qgis/gps.rst:261
 msgid "Label"
-msgstr "Label"
+msgstr "Ετικέτα"
 
 #: ../../docs/user_manual/processing_algs/qgis/gps.rst:29
 #: ../../docs/user_manual/processing_algs/qgis/gps.rst:72
@@ -52,6 +70,18 @@ msgstr "Label"
 #: ../../docs/user_manual/processing_algs/qgis/gps.rst:262
 msgid "Name"
 msgstr "Όνομα"
+
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:30
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:73
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:108
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:147
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:182
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:228
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:263
+msgid "Type"
+msgstr ""
+"Προαιρετικό - ``IDENTIFIER`` - [string] - Ένα μοναδικό αναγνωριστικό για το "
+"επίπεδο"
 
 #: ../../docs/user_manual/processing_algs/qgis/gps.rst:33
 #: ../../docs/user_manual/processing_algs/qgis/gps.rst:111
@@ -70,7 +100,87 @@ msgstr "``FORMAT``"
 msgid "``OUTPUT``"
 msgstr "``OUTPUT``"
 
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:64
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:138
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:219
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:293
+msgid "Outputs"
+msgstr "Έξοδοι"
+
 #: ../../docs/user_manual/processing_algs/qgis/gps.rst:76
 #: ../../docs/user_manual/processing_algs/qgis/gps.rst:231
 msgid "``OUTPUT_LAYER``"
 msgstr "``OUTPUT_LAYER``"
+
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:83
+msgid "**Algorithm ID**: ``native:convertgpsdata``"
+msgstr "**ID αλγορίθμου**: ``native:convertgpsdata``"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:8
+msgid ""
+"The *algorithm id* is displayed when you hover over the algorithm in the "
+"Processing Toolbox. The *parameter dictionary* provides the parameter NAMEs "
+"and values. See :ref:`processing_console` for details on how to run "
+"processing algorithms from the Python console."
+msgstr ""
+"Το *αναγνωριστικό αλγορίθμου* εμφανίζεται όταν τοποθετήσετε το ποντίκι πάνω "
+"από τον αλγόριθμο στην Εργαλειοθήκη Επεξεργασίας. Η *λεξικό παραμέτρων* "
+"παρέχει τα ΟΝΟΜΑΤΑ και τις τιμές των παραμέτρων. Δείτε "
+":ref:`processing_console` για λεπτομέρειες σχετικά με το πώς να εκτελέσετε "
+"αλγόριθμους επεξεργασίας από την Python κονσόλα."
+
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:93
+msgid "Convert GPX feature type"
+msgstr "Μετατροπή τύπου χαρακτηριστικού GPX"
+
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:95
+msgid ""
+"Uses the `GPSBabel tool <https://www.gpsbabel.org/index.html>`_ to convert "
+"GPX features from one type to another (e.g. converting all waypoint features"
+" to a route)."
+msgstr ""
+"Χρησιμοποιεί το `εργαλείο GPSBabel <https://www.gpsbabel.org/index.html>`_ "
+"για μετατροπή χαρακτηριστικών GPX από τύπο σε τύπο (π.χ. όλα τα ενδιάμεσα "
+"σημεία σε μια διαδρομή)."
+
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:157
+msgid "**Algorithm ID**: ``native:convertgpxfeaturetype``"
+msgstr "**ID αλγορίθμου**: ``native:convertgpxfeaturetype``"
+
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:167
+msgid "Download GPS data from device"
+msgstr "Λήψη δεδομένων GPS από συσκευή"
+
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:169
+msgid ""
+"Uses the `GPSBabel tool <https://www.gpsbabel.org/index.html>`_ to download "
+"data from a GPS device into the GPX standard format."
+msgstr ""
+"Χρησιμοποιεί το `εργαλείο GPSBabel <https://www.gpsbabel.org/index.html>`_ "
+"για λήψη δεδομένων από μια συσκευή GPS στο τυπικό μορφότυπο GPX."
+
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:238
+msgid "**Algorithm ID**: ``native:downloadgpsdata``"
+msgstr "**ID αλγορίθμου**: ``native:downloadgpsdata``"
+
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:248
+msgid "Upload GPS data to device"
+msgstr "Μεταφόρτωση δεδομένων GPS σε συσκευή"
+
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:250
+msgid ""
+"Uses the `GPSBabel tool <https://www.gpsbabel.org/index.html>`_ to upload "
+"data to a GPS device from the GPX standard format."
+msgstr ""
+"Χρησιμοποιεί το `εργαλείο GPSBabel <https://www.gpsbabel.org/index.html>`_ "
+"για μεταφόρτωση δεδομένων σε μια συσκευή GPS από το τυπικό μορφότυπο GPX."
+
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:295
+msgid "No output is provided. If successful, data are loaded to the device."
+msgstr ""
+"Δεν παρέχεται έξοδος. Αν η εκτέλεση επιτύχει, τα δεδομένα φορτώνονται στη "
+"συσκευή."
+
+#: ../../docs/user_manual/processing_algs/qgis/gps.rst:300
+msgid "**Algorithm ID**: ``native:uploadgpsdata``"
+msgstr "**ID αλγορίθμου**: ``native:uploadgpsdata``"

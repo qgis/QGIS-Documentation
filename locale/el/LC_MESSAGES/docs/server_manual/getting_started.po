@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,26 +34,314 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/server_manual/getting_started.rst:3
+msgid "Getting Started"
+msgstr "Πρώτα βήματα"
+
+#: ../../docs/server_manual/getting_started.rst:12
+msgid "Installation on Debian-based systems"
+msgstr "Εγκατάσταση σε συστήματα Debian"
+
+#: ../../docs/server_manual/getting_started.rst:16
+msgid ""
+"We will give a short and simple installation how-to for a minimal working "
+"configuration on Debian based systems (including Ubuntu and derivatives). "
+"However, many other distributions and OSs provide packages for QGIS Server."
+msgstr ""
+"Θα δώσουμε έναν σύντομο και απλό οδηγό εγκατάστασης για μια ελάχιστη "
+"λειτουργική διαμόρφωση σε συστήματα βασισμένα στο Debian "
+"(συμπεριλαμβανομένων των Ubuntu και παραγώγων της). Ωστόσο, πολλές άλλες "
+"διανομές και λειτουργικά συστήματα παρέχουν πακέτα για το QGIS Server."
+
+#: ../../docs/server_manual/getting_started.rst:24
+msgid ""
+"Requirements and steps to add official QGIS repositories to install QGIS "
+"Server on a Debian based system are provided in `QGIS installers page "
+"<https://qgis.org/resources/installation-guide/#linux>`_. You may want to "
+"install at least the latest Long Term Release."
+msgstr ""
+"Οι απαιτήσεις και τα βήματα για την προσθήκη των επίσημων αποθετηρίων QGIS "
+"για την εγκατάσταση του QGIS Server σε σύστημα βασισμένο στο Debian "
+"παρέχονται στη `σελίδα εγκατάστασης QGIS "
+"<https://qgis.org/resources/installation-guide/#linux>`_. Μπορεί να θελήσετε"
+" να εγκαταστήσετε τουλάχιστον την τελευταία Long Term Release."
+
+#: ../../docs/server_manual/getting_started.rst:28
+msgid ""
+"Once the target version repository is configured and QGIS Server installed, "
+"you can test the installation with:"
+msgstr ""
+"Μόλις διαμορφωθεί το αποθετήριο της στοχευόμενης έκδοσης και εγκατασταθεί το"
+" QGIS Server, μπορείτε να δοκιμάσετε την εγκατάσταση με:"
+
+#: ../../docs/server_manual/getting_started.rst:35
+msgid "If you get the following output, the server is correctly installed."
+msgstr ""
+"Αν λάβετε την παρακάτω έξοδο, ο διακομιστής είναι σωστά εγκατεστημένος."
+
+#: ../../docs/server_manual/getting_started.rst:80
+msgid ""
+"Let's add a sample project. You can use your own, or one from `Training demo"
+" data <https://github.com/qgis/QGIS-Training-Data/>`_:"
+msgstr ""
+"Ας προσθέσουμε ένα δείγμα έργου. Μπορείτε να χρησιμοποιήσετε το δικό σας ή "
+"ένα από `Δεδομένα επίδειξης εκπαίδευσης <https://github.com/qgis/QGIS-"
+"Training-Data/>`_:"
+
+#: ../../docs/server_manual/getting_started.rst:92
+msgid ""
+"Of course, you can use your favorite GIS software to open this file and take"
+" a look at the configuration and available layers."
+msgstr ""
+"Φυσικά, μπορείτε να χρησιμοποιήσετε το αγαπημένο σας λογισμικό ΣΓΠ για να "
+"ανοίξετε αυτό το αρχείο και να ρίξετε μια ματιά στη διαμόρφωση και στα "
+"διαθέσιμα επίπεδα."
+
+#: ../../docs/server_manual/getting_started.rst:95
+msgid ""
+"To properly deploy QGIS server you need a HTTP server. Recommended choices "
+"are `Apache <https://httpd.apache.org/docs/>`_ or `NGINX "
+"<https://nginx.org/en/docs/>`__."
+msgstr ""
+"Για να αναπτύξετε σωστά τον QGIS Server χρειάζεστε έναν διακομιστή HTTP. Οι "
+"συνιστώμενες επιλογές είναι `Apache <https://httpd.apache.org/docs/>`_ ή "
+"`NGINX <https://nginx.org/en/docs/>`__."
+
+#: ../../docs/server_manual/getting_started.rst:268
+msgid ""
+"The **include fastcgi_params;** used in the previous configuration is "
+"important, as it adds the parameters from :file:`/etc/nginx/fastcgi_params`:"
+msgstr ""
+"Επιπλέον, μπορείτε να χρησιμοποιήσετε κάποιες :ref:`qgis-server-envvar` για "
+"να διαμορφώσετε τον QGIS Server. Στο αρχείο διαμόρφωσης NGINX, "
+":file:`/etc/nginx/nginx.conf`, πρέπει να χρησιμοποιήσετε την οδηγία "
+"``fastcgi_param`` για να ορίσετε αυτές τις μεταβλητές όπως φαίνεται "
+"παρακάτω:"
+
 #: ../../docs/server_manual/getting_started.rst:327
 msgid "spawn-fcgi"
 msgstr "spawn-fcgi"
+
+#: ../../docs/server_manual/getting_started.rst:329
+msgid ""
+"If you want to use `spawn-fcgi <https://redmine.lighttpd.net/projects/spawn-"
+"fcgi/wiki>`_:"
+msgstr "#. Το πρώτο βήμα είναι η εγκατάσταση του πακέτου:"
+
+#: ../../docs/server_manual/getting_started.rst:367
+msgid ""
+"When using spawn-fcgi, you may directly define environment variables before "
+"running the server. For example: ``export QGIS_SERVER_LOG_STDERR=1``"
+msgstr ""
+"Φυσικά, μπορείτε να προσθέσετε ένα init script για να ξεκινά ο QGIS Server "
+"κατά την εκκίνηση ή όποτε θέλετε. Για παράδειγμα με **systemd**:"
+
+#: ../../docs/server_manual/getting_started.rst:371
+msgid ""
+"Of course, you can add an init script to start QGIS Server at boot time or "
+"whenever you want. For example with **systemd**:"
+msgstr ""
+"#. Επεξεργαστείτε το αρχείο :file:`/etc/systemd/system/qgis-server.service` "
+"με αυτό το περιεχόμενο:"
 
 #: ../../docs/server_manual/getting_started.rst:408
 msgid "fcgiwrap"
 msgstr "fcgiwrap"
 
+#: ../../docs/server_manual/getting_started.rst:410
+msgid ""
+"Using `fcgiwrap <https://www.f5.com/products/nginx>`_ is much easier to "
+"setup than **spawn-fcgi** but it's much slower."
+msgstr "#. Πρώτα πρέπει να εγκαταστήσετε το αντίστοιχο πακέτο:"
+
 #: ../../docs/server_manual/getting_started.rst:442
 msgid "Systemd"
 msgstr "Systemd"
+
+#: ../../docs/server_manual/getting_started.rst:444
+msgid ""
+"QGIS Server needs a running X Server to be fully usable, in particular for "
+"printing. In the case you already have a running X Server, you can use "
+"systemd services."
+msgstr ""
+"Αυτή η μέθοδος, για την ανάπτυξη του QGIS Server, βασίζεται σε δύο units του"
+" Systemd προς διαμόρφωση: ένα `Socket unit "
+"<https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html>`_"
+" και ένα `Service unit "
+"<https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html>`_."
+
+#: ../../docs/server_manual/getting_started.rst:447
+msgid ""
+"This method, to deploy QGIS Server, relies on two Systemd units to "
+"configure: a `Socket unit "
+"<https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html>`_"
+" and a `Service unit "
+"<https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html>`_."
+msgstr ""
+"#. Η **QGIS Server Socket unit** ορίζει και δημιουργεί ένα socket συστήματος"
+" αρχείων, που χρησιμοποιείται από το NGINX για εκκίνηση και επικοινωνία με "
+"τον QGIS Server. Η Socket unit πρέπει να διαμορφωθεί με ``Accept=false``, "
+"που σημαίνει ότι οι κλήσεις της κλήσης συστήματος ``accept()`` ανατίθενται "
+"στη διαδικασία που δημιουργείται από τη Service unit. Βρίσκεται στο "
+":file:`/etc/systemd/system/qgis-server@.socket`, που στην πραγματικότητα "
+"είναι ένα πρότυπο:"
 
 #: ../../docs/server_manual/getting_started.rst:552
 msgid "Xvfb"
 msgstr "Xvfb"
 
+#: ../../docs/server_manual/getting_started.rst:553
+msgid ""
+"QGIS Server needs a running X Server to be fully usable, in particular for "
+"printing. On servers it is usually recommended not to install it, so you may"
+" use ``xvfb`` to have a virtual X environment."
+msgstr ""
+"Αν εκτελείτε τον Διακομιστή σε γραφικό/Χ11 περιβάλλον, τότε δεν χρειάζεται "
+"να εγκαταστήσετε το xvfb. Περισσότερες πληροφορίες στο "
+"https://www.itopen.it/qgis-server-setup-notes/."
+
+#: ../../docs/server_manual/getting_started.rst:662
+msgid "Purpose"
+msgstr "- Υπάρχουσα διαμόρφωση - Αντικατάσταση"
+
+#: ../../docs/server_manual/getting_started.rst:747
+msgid ""
+"A :file:`XML` file with the capabilities should be returned. Your server is "
+"ready to use."
+msgstr ""
+"ως http://qgis.demo/qgisserver? (που είναι το είδος συντακτικού που "
+"χρησιμοποιείται περισσότερο σε αυτό το αρχείο)."
+
+#: ../../docs/server_manual/getting_started.rst:757
+msgid "Serve a project"
+msgstr ""
+"Τώρα που ο QGIS Server είναι εγκατεστημένος και εκτελείται, απλώς πρέπει να "
+"τον χρησιμοποιήσουμε."
+
+#: ../../docs/server_manual/getting_started.rst:761
+msgid ""
+"Obviously, we need a QGIS project to work on. Of course, you can fully "
+"customize your project by defining contact information, precise some "
+"restrictions on CRS or even exclude some layers. Everything you need to know"
+" about that is described later in :ref:`Creatingwmsfromproject`."
+msgstr ""
+"Αλλά για την ώρα, πρόκειται να χρησιμοποιήσουμε ένα απλό έργο που είναι ήδη "
+"διαμορφωμένο και έχει κατέβει προηγουμένως στο "
+":file:`/home/qgis/projects/world.qgs`, όπως περιγράφηκε παραπάνω."
+
+#: ../../docs/server_manual/getting_started.rst:766
+msgid ""
+"But for now, we are going to use a simple project already configured and "
+"previously downloaded in :file:`/home/qgis/projects/world.qgs`, as described"
+" above."
+msgstr ""
+"Ανοίγοντας το έργο και ρίχνοντας μια γρήγορη ματιά στα επίπεδα, ξέρουμε ότι "
+"4 επίπεδα είναι διαθέσιμα αυτή τη στιγμή:"
+
+#: ../../docs/server_manual/getting_started.rst:777
+msgid ""
+"You don't have to understand the full request for now but you may retrieve a"
+" map with some of the previous layers thanks to QGIS Server by doing "
+"something like this in your web browser to retrieve the *countries* layer:"
+msgstr ""
+"* Αν ακολουθήσατε τις παραπάνω οδηγίες για την εγκατάσταση διακομιστή HTTP "
+"Apache:"
+
+#: ../../docs/server_manual/getting_started.rst:799
+msgid "If you obtain the next image, then QGIS Server is running correctly:"
+msgstr "Απόκριση διακομιστή σε ένα βασικό αίτημα GetMap"
+
+#: ../../docs/server_manual/getting_started.rst:809
+msgid "For example with spawn-fcgi:"
+msgstr "Διαμόρφωση έργου"
+
 #: ../../docs/server_manual/getting_started.rst:1110
 msgid "checkbox"
 msgstr "checkbox"
 
+#: ../../docs/server_manual/getting_started.rst:844
+msgid "WMS capabilities"
+msgstr "Ορισμοί στην καρτέλα WMS"
+
 #: ../../docs/server_manual/getting_started.rst:1112
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
+
+#: ../../docs/server_manual/getting_started.rst:896
+msgid ""
+"By default, layer names are used to expose layers through WMS. If multiple "
+"layers have the same name, they will be merged to a single WMS layer and "
+"cannot be requested individually. You need to take care of these layers "
+"being compatible with each other. Using the :guilabel:`Use layer ids as "
+"name` option ensures that multiple layers with the same name can be "
+"requested as individual layers."
+msgstr ""
+"* Αν επιλέξετε |checkbox| :guilabel:`Use only maptip for HTML GetFeatureInfo"
+" (empty response when maptip template is missing)`, ο QGIS Server θα "
+"επιστρέψει μόνο το περιεχόμενο HTML maptip ως απόκριση σε αιτήματα "
+"GetFeatureInfo. Αυτό επιτρέπει τη χρήση HTML maptips χωρίς να απαιτείται από"
+" τον πελάτη να περάσει μια παράμετρο συγκεκριμένου προμηθευτή (π.χ. "
+"``WITH_MAPTIP=HTML_FI_ONLY_MAPTIP``). Είναι χρήσιμο για πελάτες που δεν "
+"υποστηρίζουν τον ορισμό επιπλέον παραμέτρων URL."
+
+#: ../../docs/server_manual/getting_started.rst:985
+msgid "Definitions in the WMTS tab"
+msgstr "Δυνατότητες WFS/OAPIF"
+
+#: ../../docs/server_manual/getting_started.rst:1005
+msgid "WCS capabilities"
+msgstr ""
+"Στην καρτέλα :guilabel:`WCS`, μπορείτε να επιλέξετε τα επίπεδα που θέλετε να"
+" δημοσιεύσετε ως WCS."
+
+#: ../../docs/server_manual/getting_started.rst:1007
+msgid ""
+"In the :guilabel:`WCS` tab, you can select the layers that you want to "
+"publish as WCS."
+msgstr ""
+"Αν εισαγάγετε ένα URL στο :guilabel:`Advertised URL` πεδίο της ενότητας "
+":guilabel:`WCS capabilities`, ο QGIS Server θα διαφημίσει αυτό το "
+"συγκεκριμένο URL στην απόκριση WCS GetCapabilities."
+
+#: ../../docs/server_manual/getting_started.rst:1018
+msgid "Definitions in the WCS tab"
+msgstr "Λεπτή ρύθμιση του OWS"
+
+#: ../../docs/server_manual/getting_started.rst:1024
+msgid ""
+"Apart from configuring metadata individually for each layer, in QGIS you can"
+" fine tune your group of WMS layers. This is useful if you want the group to"
+" appear as a single entity in the WMS GetCapabilities, instead of exposing "
+"only its child layers. By setting metadata at the group level, you can "
+"provide a clearer description of related layers and improve the usability of"
+" your service. To configure metadata for a group of layers:"
+msgstr ""
+"#. Στο πάνελ :guilabel:`Layers`, κάντε δεξί κλικ στην επιθυμητή ομάδα "
+"επιπέδων και επιλέξτε :guilabel:`Set Group WMS Data`. #. Στον διάλογο που "
+"ανοίγει, συμπληρώστε τις πληροφορίες:"
+
+#: ../../docs/server_manual/getting_started.rst:1075
+msgid ""
+"QGIS Desktop is the map designer where QGIS Server is the map server. The "
+"maps or QGIS projects will be served by the QGIS Server to provide OGC "
+"standards. These QGIS projects can either be files or entries in a database "
+"(by using :menuselection:`Project --> Save to --> PostgreSQL` in QGIS "
+"Desktop)."
+msgstr ""
+"Επιπλέον, πρέπει να καθιερωθεί μια αποκλειστική ροή εργασιών ενημέρωσης για "
+"την ανανέωση ενός έργου που χρησιμοποιείται από έναν QGIS Server (δηλ. "
+"αντιγραφή αρχείων έργου στη θέση του διακομιστή και επανεκκίνηση του QGIS "
+"Server). Για την ώρα, αυτοματοποιημένες διαδικασίες (όπως η επαναφόρτωση "
+"διακομιστή μέσω υπηρεσίας ουράς μηνυμάτων) δεν έχουν υλοποιηθεί ακόμη."
+
+#: ../../docs/server_manual/getting_started.rst:1097
+msgid ""
+"`QWC2 <https://github.com/qgis/qwc2>`_ is a responsive web application "
+"dedicated to QGIS Server. It helps you to build a highly customized map "
+"viewer with layer selection, feature info, etc.. Also many plugins are "
+"available like authentication or print service, the full list is available "
+"in this `repository <https://github.com/qwc-services>`_."
+msgstr ""
+"Αυτό θα ενημερώνεται αυτόματα από το σενάριο find_set_subst.py. Αν χρειαστεί"
+" να δημιουργήσετε μια νέα υποκατάσταση χειροκίνητα, παρακαλούμε προσθέστε "
+"την και στο αρχείο substitutions.txt στον φάκελο πηγαίου κώδικα."

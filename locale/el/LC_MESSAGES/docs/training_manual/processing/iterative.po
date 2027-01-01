@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,169 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/processing/iterative.rst:2
+msgid "Iterative execution of algorithms"
+msgstr "Επαναληπτική εκτέλεση αλγορίθμων"
+
+#: ../../docs/training_manual/processing/iterative.rst:6
+msgid ""
+"We already know the model designer, which is one way of automating "
+"processing tasks. However, in some situations, the modeler might not be what"
+" we need to automate a given task. Let's see one of those situations and how"
+" to easily solve it using a different functionality: the iterative execution"
+" of algorithms."
+msgstr ""
+"Ήδη γνωρίζουμε τον σχεδιαστή μοντέλων, που είναι ένας τρόπος αυτοματοποίησης"
+" εργασιών επεξεργασίας. Ωστόσο, σε ορισμένες περιπτώσεις, αυτός μπορεί να "
+"μην είναι αυτό που χρειαζόμαστε για να αυτοματοποιήσουμε μια συγκεκριμένη "
+"εργασία. Ας δούμε μία από αυτές τις περιπτώσεις και πώς να την επιλύσουμε "
+"εύκολα χρησιμοποιώντας μια διαφορετική λειτουργικότητα: την επαναληπτική "
+"εκτέλεση αλγορίθμων."
+
+#: ../../docs/training_manual/processing/iterative.rst:8
+msgid "Open the data corresponding to this chapter. It should look like this."
+msgstr ""
+"Ανοίξτε τα δεδομένα που αντιστοιχούν σε αυτό το κεφάλαιο. Θα πρέπει να "
+"μοιάζει με αυτό."
+
+#: ../../docs/training_manual/processing/iterative.rst:12
+msgid ""
+"You will recognize our well-known DEM from previous chapters and a set of "
+"watersheds extracted from it. Imagine that you need to cut the DEM into "
+"several smaller layers, each of them containing just the elevation data "
+"corresponding to a single watershed. That will be useful if you later want "
+"to calculate some parameters related to each watershed, such as its mean "
+"elevation or it hypsographic curve."
+msgstr ""
+"Θα αναγνωρίσετε το γνωστό μας DEM από τα προηγούμενα κεφάλαια και ένα σύνολο"
+" λεκανών απορροής που εξήχθη από αυτό. Φανταστείτε ότι πρέπει να κόψετε το "
+"DEM σε αρκετά μικρότερα επίπεδα, το καθένα από τα οποία περιέχει μόνο τα "
+"δεδομένα υψομέτρου που αντιστοιχούν σε μία λεκάνη απορροής. Αυτό θα είναι "
+"χρήσιμο αν αργότερα θέλετε να υπολογίσετε ορισμένες παραμέτρους που "
+"σχετίζονται με κάθε λεκάνη απορροής, όπως το μέσο υψόμετρο ή η υψογραφική "
+"της καμπύλη."
+
+#: ../../docs/training_manual/processing/iterative.rst:14
+msgid ""
+"This can be a lengthy and tedious task, especially if the number of "
+"watersheds is large. However, it is a task that can be easily automated, as "
+"we will see."
+msgstr ""
+"Μπορεί να είναι μια χρονοβόρα και κουραστική εργασία, ιδιαίτερα αν ο αριθμός"
+" των λεκανών απορροής είναι μεγάλος. Ωστόσο, πρόκειται για μια εργασία που "
+"μπορεί να αυτοματοποιηθεί εύκολα, όπως θα δούμε."
+
+#: ../../docs/training_manual/processing/iterative.rst:16
+msgid ""
+"The algorithm to use for clipping a raster layer with a polygon layer is "
+"called :guilabel:`Clip raster with polygons`, and has the following "
+"parameters dialog."
+msgstr ""
+"Ο αλγόριθμος που πρέπει να χρησιμοποιήσετε για να κόψετε ένα ψηφιδωτό "
+"επίπεδο με ένα επίπεδο πολυγώνων ονομάζεται :guilabel:`Clip raster with "
+"polygons` και έχει τον ακόλουθο διάλογο παραμέτρων."
+
+#: ../../docs/training_manual/processing/iterative.rst:20
+msgid ""
+"You can run it using the watersheds layer and the DEM as input, and you will"
+" get the following result."
+msgstr ""
+"Μπορείτε να τον εκτελέσετε χρησιμοποιώντας το επίπεδο λεκανών απορροής και "
+"το DEM ως είσοδο, και θα πάρετε το ακόλουθο αποτέλεσμα."
+
+#: ../../docs/training_manual/processing/iterative.rst:24
+msgid ""
+"As you can see, the area covered by all the watershed polygons is used."
+msgstr ""
+"Όπως μπορείτε να δείτε, χρησιμοποιείται η περιοχή που καλύπτουν όλα τα "
+"πολύγωνα των λεκανών απορροής."
+
+#: ../../docs/training_manual/processing/iterative.rst:26
+msgid ""
+"You can have the DEM clipped with just a single watershed by selecting the "
+"desired watershed and then running the algorithm as we did before."
+msgstr ""
+"Μπορείτε να κόψετε το DEM με μόλις μία λεκάνη απορροής επιλέγοντας την "
+"επιθυμητή λεκάνη και στη συνέχεια εκτελώντας τον αλγόριθμο όπως κάναμε πριν."
+
+#: ../../docs/training_manual/processing/iterative.rst:30
+msgid ""
+"Since only selected features are used, only the selected polygon will be "
+"used to crop the raster layer."
+msgstr ""
+"Επειδή χρησιμοποιούνται μόνο τα επιλεγμένα χαρακτηριστικά, μόνο το "
+"επιλεγμένο πολύγωνο θα χρησιμοποιηθεί για να κοπεί το ψηφιδωτό επίπεδο."
+
+#: ../../docs/training_manual/processing/iterative.rst:34
+msgid ""
+"Doing this for all the watersheds will produce the result we are looking "
+"for, but it doesn't look like a very practical way of doing it. Instead, "
+"let's see how to automate that *select and crop* routine."
+msgstr ""
+"Αν το κάνετε αυτό για όλες τις λεκάνες απορροής, θα πάρετε το αποτέλεσμα που"
+" αναζητάτε, αλλά δεν φαίνεται να είναι ένας πολύ πρακτικός τρόπος. Αντί "
+"αυτού, ας δούμε πώς να αυτοματοποιήσουμε αυτή τη ρουτίνα *επιλέξτε και "
+"κόψτε*."
+
+#: ../../docs/training_manual/processing/iterative.rst:36
+msgid ""
+"First of all, remove the previous selection, so all polygons will be used "
+"again. Now open the :guilabel:`Clip raster with polygon` algorithm and "
+"select the same inputs as before, but this time click on the button that you"
+" will find in the right-hand side of the vector layer input where you have "
+"selected the watersheds layer."
+msgstr ""
+"Πρώτα από όλα, αφαιρέστε την προηγούμενη επιλογή, ώστε να χρησιμοποιηθούν "
+"ξανά όλα τα πολύγωνα. Τώρα ανοίξτε τον αλγόριθμο :guilabel:`Clip raster with"
+" polygon` και επιλέξτε τις ίδιες εισόδους όπως πριν, αλλά αυτή τη φορά κάντε"
+" κλικ στο κουμπί που θα βρείτε στη δεξιά πλευρά της εισόδου του "
+"διανυσματικού επιπέδου, εκεί όπου έχετε επιλέξει το επίπεδο λεκανών "
+"απορροής."
+
+#: ../../docs/training_manual/processing/iterative.rst:40
+msgid ""
+"This button will cause the selected input layer to be split into as many "
+"layer as feature are found in it, each of them containing a single polygon. "
+"With that, the algorithm will be called repeatedly, one for each one of "
+"those single-polygon layers. The result, instead of just one raster layer in"
+" the case of this algorithm, will be a set of raster layers, each one of "
+"them corresponding to one of the executions of the algorithm."
+msgstr ""
+"Αυτό το κουμπί θα διαχωρίσει το επιλεγμένο εισερχόμενο επίπεδο σε τόσα "
+"επίπεδα όσα χαρακτηριστικά βρίσκονται σε αυτό, το καθένα από τα οποία "
+"περιέχει ένα μόνο πολύγωνο. Με αυτό τον τρόπο, ο αλγόριθμος θα κληθεί "
+"επανειλημμένα, ένας για καθένα από αυτά τα επίπεδα με ένα πολύγωνο. Το "
+"αποτέλεσμα, αντί για ένα μόνο ψηφιδωτό επίπεδο στην περίπτωση αυτού του "
+"αλγορίθμου, θα είναι ένα σύνολο ψηφιδωτών επιπέδων, το καθένα από τα οποία "
+"αντιστοιχεί σε μία από τις εκτελέσεις του αλγορίθμου."
+
+#: ../../docs/training_manual/processing/iterative.rst:42
+msgid ""
+"Here's the result that you will get if you run the clipping algorithm as "
+"explained."
+msgstr ""
+"Ακολουθεί το αποτέλεσμα που θα πάρετε αν εκτελέσετε τον αλγόριθμο κοπής όπως"
+" εξηγήθηκε."
+
+#: ../../docs/training_manual/processing/iterative.rst:46
+msgid ""
+"For each layer, the black and white color palette, (or whatever palette you "
+"are using), is adjusted differently, from its minimum to its maximum values."
+" That's the reason why you can see the different pieces and the colors do "
+"not seem to match in the border between layers. Values, however, do match."
+msgstr ""
+"Για κάθε επίπεδο, η μαυρόασπρη παλέτα χρωμάτων (ή όποια παλέτα "
+"χρησιμοποιείτε) προσαρμόζεται διαφορετικά, από τις ελάχιστες έως τις "
+"μέγιστες τιμές. Αυτός είναι ο λόγος που βλέπετε τα διαφορετικά κομμάτια και "
+"τα χρώματα δεν φαίνεται να ταιριάζουν στο όριο μεταξύ των επιπέδων. Οι "
+"τιμές, ωστόσο, ταιριάζουν."
+
+#: ../../docs/training_manual/processing/iterative.rst:48
+msgid ""
+"If you enter an output filename, resulting files will be named using that "
+"filename and a number corresponding to each iteration as suffix."
+msgstr ""
+"Αν εισαγάγετε ένα όνομα αρχείου εξόδου, τα αρχεία που θα προκύψουν θα "
+"ονομαστούν χρησιμοποιώντας αυτό το όνομα αρχείου και έναν αριθμό που "
+"αντιστοιχεί σε κάθε επανάληψη ως επίθεμα."

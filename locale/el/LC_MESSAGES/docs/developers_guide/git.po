@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +34,159 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/developers_guide/git.rst:5
+msgid "Development Process"
+msgstr "Διαδικασία Ανάπτυξης"
+
+#: ../../docs/developers_guide/git.rst:10
+msgid ""
+"As common in open source projects, contributions of code and documentation "
+"to the project are highly appreciated. The QGIS community is very "
+"supportive. This section describes the procedure for developing and merging "
+"your contributions in the QGIS project."
+msgstr ""
+"Όπως είναι κοινό στα έργα ανοικτού κώδικα, οι συνεισφορές κώδικα και "
+"τεκμηρίωσης στο έργο εκτιμώνται ιδιαίτερα. Η κοινότητα QGIS είναι πολύ "
+"υποστηρικτική. Αυτή η ενότητα περιγράφει τη διαδικασία για την ανάπτυξη και "
+"συγχώνευση των συνεισφορών σας στο έργο QGIS."
+
+#: ../../docs/developers_guide/git.rst:16
+msgid "A git based project"
+msgstr "Ένα έργο βασισμένο στο git"
+
+#: ../../docs/developers_guide/git.rst:18
+msgid ""
+"The complexity of the QGIS source code has increased considerably during the"
+" last years. Therefore it is hard to anticipate the side effects that the "
+"addition of a feature will have. In the past, the QGIS project had very long"
+" release cycles because it was a lot of work to reestablish the stability of"
+" the software system after new features were added. To overcome these "
+"problems, QGIS switched to a development model using the `git <https://git-"
+"scm.com>`_ version control system: new features are coded in the contributor"
+" branches first and merged to the QGIS master (the main branch) when they "
+"are finished and stable."
+msgstr ""
+"Η πολυπλοκότητα του πηγαίου κώδικα QGIS έχει αυξηθεί σημαντικά τα τελευταία "
+"χρόνια. Για αυτό είναι δύσκολο να προβλεφθούν οι παρενέργειες που θα έχει η "
+"προσθήκη ενός χαρακτηριστικού. Στο παρελθόν, το έργο QGIS είχε πολύ μεγάλους"
+" κύκλους έκδοσης επειδή ήταν πολλή δουλειά να επαναφερθεί η σταθερότητα του "
+"συστήματος λογισμικού μετά την προσθήκη νέων χαρακτηριστικών. Για να "
+"ξεπεραστούν αυτά τα προβλήματα, το QGIS πέρασε σε ένα μοντέλο ανάπτυξης "
+"χρησιμοποιώντας το σύστημα ελέγχου εκδόσεων `git <https://git-scm.com>`_: τα"
+" νέα χαρακτηριστικά κωδικοποιούνται πρώτα στους κλάδους των συνεισφερόντων "
+"και συγχωνεύονται στον κύριο κλάδο QGIS (master) όταν είναι έτοιμα και "
+"σταθερά."
+
+#: ../../docs/developers_guide/git.rst:27
+msgid "QGIS source code is hosted at https://github.com/qgis/QGIS."
+msgstr "Ο πηγαίος κώδικας QGIS φιλοξενείται στο https://github.com/qgis/QGIS."
+
+#: ../../docs/developers_guide/git.rst:31
+msgid "Roles"
+msgstr "Ρόλοι"
+
+#: ../../docs/developers_guide/git.rst:33
+msgid ""
+"There exist various roles on GitHub. When having an account on GitHub you "
+"are already allowed to contribute by forking the repository and have the "
+"role 'contributor'. Core developers are 'collaborators' and can merge "
+"branches into the upstream and official repository."
+msgstr ""
+"Υπάρχουν διάφοροι ρόλοι στο GitHub. Όταν έχετε λογαριασμό στο GitHub ήδη "
+"επιτρέπεται να συνεισφέρετε κάνοντας fork το αποθετήριο και έχετε τον ρόλο "
+"'συνεισφέρων'. Οι κύριοι προγραμματιστές είναι 'συνεργάτες' και μπορούν να "
+"συγχωνεύουν κλάδους στο upstream και στο επίσημο αποθετήριο."
+
+#: ../../docs/developers_guide/git.rst:40
+msgid "Environment"
+msgstr "Περιβάλλον"
+
+#: ../../docs/developers_guide/git.rst:42
+msgid ""
+"To get started using and contributing to the QGIS repository, you need to:"
+msgstr ""
+"Για να ξεκινήσετε να χρησιμοποιείτε και να συνεισφέρετε στο αποθετήριο QGIS,"
+" χρειάζεστε να:"
+
+#: ../../docs/developers_guide/git.rst:55
+msgid "Installing git"
+msgstr "Εγκατάσταση git"
+
+#: ../../docs/developers_guide/git.rst:57
+msgid ""
+"The git project provides recent versions of the software for most platforms."
+" Follow the instructions at https://git-scm.com/downloads to get and install"
+" the copy corresponding to your OS and architecture. There, it's also "
+"possible to install a git GUI client to browse and manage your repositories "
+"(most of the time, it will install git if not yet available)."
+msgstr ""
+"Το έργο git παρέχει πρόσφατες εκδόσεις του λογισμικού για τις περισσότερες "
+"πλατφόρμες. Ακολουθήστε τις οδηγίες στο https://git-scm.com/downloads για να"
+" κατεβάσετε και εγκαταστήσετε το αντίγραφο που αντιστοιχεί στο OS και την "
+"αρχιτεκτονική σας. Εκεί είναι επίσης δυνατό να εγκαταστήσετε έναν git GUI "
+"client για να περιηγηθείτε και να διαχειριστείτε τα αποθετήρια σας (τις "
+"περισσότερες φορές, θα εγκαταστήσει το git αν δεν είναι ήδη διαθέσιμο)."
+
+#: ../../docs/developers_guide/git.rst:64
+msgid "Development in branches"
+msgstr "Ανάπτυξη σε κλάδους"
+
+#: ../../docs/developers_guide/git.rst:67
+msgid "Contributions to development"
+msgstr "Συνεισφορές στην ανάπτυξη"
+
+#: ../../docs/developers_guide/git.rst:69
+msgid ""
+"Once signed up on GitHub and having forked the repository, you can engage as"
+" a contributor."
+msgstr ""
+"Μόλις εγγραφείτε στο GitHub και έχετε κάνει fork το αποθετήριο, μπορείτε να "
+"συνεισφέρετε ως συνεισφέρων."
+
+#: ../../docs/developers_guide/git.rst:77
+msgid ""
+"You can contribute by initiating a pull request. To do that follow these "
+"generic steps:"
+msgstr ""
+"Μπορείτε να συνεισφέρετε ξεκινώντας ένα pull request. Για να το κάνετε αυτό "
+"ακολουθήστε αυτά τα γενικά βήματα:"
+
+#: ../../docs/developers_guide/git.rst:100
+msgid "Accessing the Repository"
+msgstr "Πρόσβαση στο Αποθετήριο"
+
+#: ../../docs/developers_guide/git.rst:102
+msgid ""
+"To be able to interact from your local disk with both your remote fork and "
+"the QGIS upstream repositories, you need to:"
+msgstr ""
+"Για να μπορέσετε να αλληλεπιδράσετε από τον τοπικό σας δίσκο με και τα δύο "
+"απομακρυσμένο fork σας και τα αποθετήρια upstream QGIS, χρειάζεστε να:"
+
+#: ../../docs/developers_guide/git.rst:138
+msgid ""
+"See the :source:`INSTALL <INSTALL.md>` file in the source tree for specific "
+"instructions on building development versions."
+msgstr ""
+"Δείτε το αρχείο :source:`INSTALL <INSTALL.md>` στο δέντρο πηγής για "
+"συγκεκριμένες οδηγίες σχετικά με το κτίσιμο εκδόσεων ανάπτυξης."
+
+#: ../../docs/developers_guide/git.rst:142
+msgid "Procedure"
+msgstr "Διαδικασία"
+
+#: ../../docs/developers_guide/git.rst:167
+msgid ""
+"Proper formatting, spell check, and code quality control are managed from a "
+"pre-commit git hook."
+msgstr ""
+"Η σωστή μορφοποίηση, έλεγχος ορθογραφίας και έλεγχος ποιότητας κώδικα "
+"διαχειρίζονται από ένα pre-commit git hook."
+
+#: ../../docs/developers_guide/git.rst:169
+msgid "This can be automated by running:"
+msgstr "Αυτό μπορεί να αυτοματοποιηθεί εκτελώντας:"
+
 #: ../../docs/developers_guide/git.rst:231
 msgid "https://git-scm.com/book/en/v2"
 msgstr "https://git-scm.com/book/en/v2"
@@ -44,3 +198,94 @@ msgstr "https://gitready.com"
 #: ../../docs/developers_guide/git.rst:233
 msgid "https://support.github.com/"
 msgstr "https://support.github.com/"
+
+#: ../../docs/developers_guide/git.rst:251
+msgid ""
+"In general it is easier for developers if you submit GitHub pull requests. "
+"We do not describe Pull Requests here, but rather refer you to the `GitHub "
+"pull request documentation <https://docs.github.com/en/pull-"
+"requests/collaborating-with-pull-requests/proposing-changes-to-your-work-"
+"with-pull-requests/about-pull-requests>`_."
+msgstr ""
+"Υπάρχουν μερικές οδηγίες που θα σας βοηθήσουν να πάρετε τις επιδιορθώσεις "
+"και τα pull requests σας εύκολα στο QGIS, και να μας βοηθήσουν να "
+"χειριστούμε εύκολα τις επιδιορθώσεις που μας στέλνονται."
+
+#: ../../docs/developers_guide/git.rst:255
+msgid ""
+"If you make a pull request we ask that you please merge master to your PR "
+"branch regularly so that your PR is always mergeable to the upstream master "
+"branch."
+msgstr ""
+"Γενικά είναι πιο εύκολο για τους προγραμματιστές αν υποβάλετε GitHub pull "
+"requests. Δεν περιγράφουμε τα Pull Requests εδώ, αλλά μάλλον σας "
+"παραπέμπουμε στο `GitHub pull request documentation "
+"<https://docs.github.com/en/pull-requests/collaborating-with-pull-"
+"requests/proposing-changes-to-your-work-with-pull-requests/about-pull-"
+"requests>`_."
+
+#: ../../docs/developers_guide/git.rst:259
+msgid ""
+"Pull requests will cause various checks of the Continuous Integration (CI) "
+"system to run: building for different environments and running tests, "
+"running code linters, spell checkers, etc. Make sure to look at the results "
+"of those checks and try to address issues they raise. Of course, you can ask"
+" a question in the pull request if you need help from other developers to "
+"understand and/or resolve an issue."
+msgstr ""
+"Αν κάνετε ένα pull request σας ζητάμε παρακαλούμε να συγχωνεύετε το master "
+"στον κλάδο PR σας τακτικά ώστε το PR σας να είναι πάντα συγχωνεύσιμο στον "
+"κλάδο upstream master."
+
+#: ../../docs/developers_guide/git.rst:270
+msgid ""
+"In general when you submit a PR you should take the responsibility to follow"
+" it through to completion - respond to queries posted by other developers, "
+"seek out a 'champion' for your feature and give them a gentle reminder "
+"occasionally if you see that your PR is not being acted on. Please bear in "
+"mind that the QGIS project is driven by volunteer effort and people may not "
+"be able to attend to your PR instantaneously. We do scan the incoming pull "
+"requests but sometimes we miss things. Don't be offended or alarmed. Try to "
+"identify a developer to help you and contact them asking them if they can "
+"look at your patch. If you feel the PR is not receiving the attention it "
+"deserves your options to accelerate it should be (in order of priority):"
+msgstr ""
+"Αν είστε προγραμματιστής και θέλετε να αξιολογήσετε την ουρά pull request, "
+"υπάρχει ένα πολύ ωραίο `εργαλείο που σας επιτρέπει να το κάνετε αυτό από τη "
+"γραμμή εντολών <https://changelog.com/posts/git-pulls-command-line-tool-for-"
+"github-pull-requests>`_"
+
+#: ../../docs/developers_guide/git.rst:313
+msgid ""
+"Moreover, you can add special tags to your commit messages to provide more "
+"information to documenters. The commit message is then added to the "
+"generated issue report:"
+msgstr ""
+"Υπάρχει μια ειδική ετικέτα (``Needs Documentation``) που μπορεί να ανατεθεί "
+"από αναθεωρητές στο pull request σας για να δημιουργήσει αυτόματα αναφορές "
+"issues στο αποθετήριο QGIS-Documentation μόλις συγχωνευτεί το pull request "
+"σας. Θυμηθείτε να αναφέρετε αν το χαρακτηριστικό σας αξίζει μια τέτοια "
+"ετικέτα."
+
+#: ../../docs/developers_guide/git.rst:321
+msgid ""
+"Please devs use these labels (case insensitive) so doc writers have issues "
+"to work on and have an overview of things to do. BUT please also take time "
+"to add some text: either in the commit OR in the docs itself."
+msgstr ""
+"* ``[needs-docs]`` για να καθοδηγήσετε τους συγγραφείς τεκμηρίωσης να "
+"προσθέσουν κάποια επιπλέον τεκμηρίωση μετά από μια διόρθωση ή προσθήκη σε "
+"μια ήδη υπάρχουσα λειτουργικότητα. * ``[feature]`` σε περίπτωση νέας "
+"λειτουργικότητας. Η συμπλήρωση μιας καλής περιγραφής στο PR σας θα είναι μια"
+" καλή αρχή."
+
+#: ../../docs/developers_guide/git.rst:359
+msgid ""
+"Always check that everything compiles before making any commits / pull "
+"requests. Try to be aware of possible breakages your commits may cause for "
+"people building on other platforms and with older / newer versions of "
+"libraries."
+msgstr ""
+"πρόσβαση εγγραφής σε νέους προγραμματιστές επειδή είναι trivial να μοιραστεί"
+" κώδικας εντός github κάνοντας fork το QGIS και μετά εκδίδοντας pull "
+"requests."

@@ -7,20 +7,21 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-19 21:53+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -33,9 +34,313 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
-#: ../../docs/documentation_guidelines/writing.rst:852
+#: ../../docs/documentation_guidelines/writing.rst:5
+msgid "Writing Guidelines"
+msgstr "Οδηγίες Συγγραφής"
+
+#: ../../docs/documentation_guidelines/writing.rst:12
+msgid ""
+"In general, when creating reST documentation for the QGIS project, please "
+"follow the `Python documentation style guidelines "
+"<https://devguide.python.org/documenting/>`_. For convenience, we provide a "
+"set of general rules we rely on for writing QGIS documentation below."
+msgstr ""
+"Γενικά, κατά τη δημιουργία τεκμηρίωσης reST για το έργο QGIS, ακολουθήστε "
+"τις `οδηγίες ύφους τεκμηρίωσης Python "
+"<https://devguide.python.org/documenting/>`_. Για ευκολία, παρέχουμε "
+"παρακάτω ένα σύνολο γενικών κανόνων που χρησιμοποιούμε για τη συγγραφή της "
+"τεκμηρίωσης QGIS."
+
+#: ../../docs/documentation_guidelines/writing.rst:19
+msgid "Writing Documentation"
+msgstr "Γραφή Τεκμηρίωσης"
+
+#: ../../docs/documentation_guidelines/writing.rst:22
+msgid "Headlines"
+msgstr "Επικεφαλίδες"
+
+#: ../../docs/documentation_guidelines/writing.rst:24
+msgid "To each webpage of the documentation corresponds a ``.rst`` file."
+msgstr "Κάθε σελίδα της τεκμηρίωσης αντιστοιχεί σε ένα αρχείο ``.rst``."
+
+#: ../../docs/documentation_guidelines/writing.rst:26
+msgid ""
+"Sections used to structure the text are identified through their title which"
+" is underlined (and overlined for the first level). Same level titles must "
+"use same character for underline adornment. Precede section titles with a "
+"blank line. In QGIS Documentation, you should use following styles for "
+"chapter, section, subsection and minisec."
+msgstr ""
+"Οι ενότητες που χρησιμοποιούνται για τη δομή του κειμένου αναγνωρίζονται από"
+" τον τίτλο τους, ο οποίος υπογραμμίζεται (και υπεργραμμίζεται για το πρώτο "
+"επίπεδο). Οι τίτλοι του ίδιου επιπέδου πρέπει να χρησιμοποιούν τον ίδιο "
+"χαρακτήρα για την υπογράμμιση. Βάλτε μια κενή γραμμή πριν από τους τίτλους "
+"των ενοτήτων. Στην Τεκμηρίωση QGIS, πρέπει να χρησιμοποιείτε τα ακόλουθα "
+"στυλ για κεφάλαιο, ενότητα, υποενότητα και μίνι ενότητα."
+
+#: ../../docs/documentation_guidelines/writing.rst:52
+msgid "Lists"
+msgstr "Λίστες"
+
+#: ../../docs/documentation_guidelines/writing.rst:54
+msgid ""
+"Lists are useful for structuring the text.  Here are some simple rules "
+"common to all lists:"
+msgstr ""
+"Οι λίστες είναι χρήσιμες για τη δομή του κειμένου. Ακολουθούν μερικοί απλοί "
+"κανόνες που ισχύουν για όλες τις λίστες:"
+
+#: ../../docs/documentation_guidelines/writing.rst:66
+msgid "Indentation"
+msgstr "Εσοχές"
+
+#: ../../docs/documentation_guidelines/writing.rst:68
+msgid ""
+"Indentation in reStructuredText should be aligned with the list or markup "
+"*marker*. It is also possible to create block quotes with indentation. See "
+"the `Specification "
+"<https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#indentation>`__"
+msgstr ""
+"Η εσοχή στην reStructuredText πρέπει να ευθυγραμμίζεται με το *σύμβολο* της "
+"λίστας ή της σημειογραφίας. Είναι επίσης δυνατό να δημιουργήσετε παραθέματα "
+"με εσοχή. Δείτε την `Προδιαγραφή "
+"<https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#indentation>`__"
+
+#: ../../docs/documentation_guidelines/writing.rst:92
+msgid "Inline Tags"
+msgstr "Ετικέτες επισήμανσης"
+
+#: ../../docs/documentation_guidelines/writing.rst:94
+msgid "You can use tags to emphasize items."
+msgstr "Μπορείτε να χρησιμοποιήσετε ετικέτες για την επισήμανση στοιχείων."
+
+#: ../../docs/documentation_guidelines/writing.rst:149
+msgid ""
+"When referring to layers, databases, tables or columns, format as inline "
+"code:"
+msgstr ""
+"Όταν αναφέρεστε σε επίπεδα, βάσεις δεδομένων, πίνακες ή στήλες, "
+"χρησιμοποιήστε ενσωματωμένο κώδικα:"
+
+#: ../../docs/documentation_guidelines/writing.rst:162
+msgid "Labels/references"
+msgstr "Ετικέτες/αναφορές"
+
+#: ../../docs/documentation_guidelines/writing.rst:164
+msgid ""
+"Anchors inside the text can be used to create hyperlinks to sections or "
+"pages."
+msgstr ""
+"Οι άγκυρες μέσα στο κείμενο μπορούν να χρησιμοποιηθούν για τη δημιουργία "
+"υπερσυνδέσμων προς ενότητες ή σελίδες."
+
+#: ../../docs/documentation_guidelines/writing.rst:167
+msgid ""
+"The example below creates the anchor of a section (e.g., Label/reference "
+"title)"
+msgstr ""
+"Το παρακάτω παράδειγμα δημιουργεί την άγκυρα μιας ενότητας (π.χ., τίτλος "
+"Ετικέτας/αναφοράς)"
+
+#: ../../docs/documentation_guidelines/writing.rst:176
+msgid "To call the reference in the **same page**, use"
+msgstr "Για να καλέσετε την αναφορά στην **ίδια σελίδα**, χρησιμοποιήστε"
+
+#: ../../docs/documentation_guidelines/writing.rst:182
+msgid "which will return:"
+msgstr "ο οποίος θα επιστρέψει:"
+
+#: ../../docs/documentation_guidelines/writing.rst:184
+msgid "see my_anchor_ for more information."
+msgstr "δείτε my_anchor_ για περισσότερες πληροφορίες."
+
+#: ../../docs/documentation_guidelines/writing.rst:186
+msgid ""
+"Notice that it will jump to the line/thing following the 'anchor'. You do "
+"not need to use apostrophes, but you do need to have empty lines after the "
+"anchor."
+msgstr ""
+"Σημειώστε ότι θα μεταβεί στη γραμμή/στο στοιχείο που ακολουθεί την 'άγκυρα'."
+" Δεν χρειάζεται να χρησιμοποιήσετε αποστροφές, αλλά πρέπει να έχετε κενές "
+"γραμμές μετά την άγκυρα."
+
+#: ../../docs/documentation_guidelines/writing.rst:190
+msgid ""
+"Another way to jump to the same place **from anywhere in the documentation**"
+" is to use the ``:ref:`` role."
+msgstr ""
+"Ένας άλλος τρόπος για να μεταβείτε στο ίδιο σημείο **από οπουδήποτε στην "
+"τεκμηρίωση** είναι να χρησιμοποιήσετε τον ρόλο ``:ref:``."
+
+#: ../../docs/documentation_guidelines/writing.rst:197
+msgid ""
+"which will create a link with the caption instead (in this case the title of"
+" this section!):"
+msgstr ""
+"ο οποίος θα δημιουργήσει σύνδεσμο με τη λεζάντα αντί για αυτό (στη "
+"συγκεκριμένη περίπτωση, τον τίτλο αυτής της ενότητας!):"
+
+#: ../../docs/documentation_guidelines/writing.rst:200
+msgid "see :ref:`my_anchor` for more information."
+msgstr "δείτε :ref:`my_anchor` για περισσότερες πληροφορίες."
+
+#: ../../docs/documentation_guidelines/writing.rst:202
+msgid ""
+"So, reference 1 (my_anchor_) and reference 2 (:ref:`my_anchor`). Because the"
+" reference often displays a full caption, it is not really necessary to use "
+"the word *section*. Note that you can also use a custom caption to describe "
+"the reference:"
+msgstr ""
+"Λοιπόν, η αναφορά 1 (my_anchor_) και η αναφορά 2 (:ref:`my_anchor`). Επειδή "
+"η αναφορά συχνά εμφανίζει ολόκληρη τη λεζάντα, δεν είναι πραγματικά "
+"απαραίτητο να χρησιμοποιήσετε τη λέξη *ενότητα*. Σημειώστε ότι μπορείτε "
+"επίσης να χρησιμοποιήσετε μια προσαρμοσμένη λεζάντα για να περιγράψετε την "
+"αναφορά:"
+
+#: ../../docs/documentation_guidelines/writing.rst:211
+msgid "which returns:"
+msgstr "ο οποίος επιστρέφει:"
+
+#: ../../docs/documentation_guidelines/writing.rst:213
+msgid "see :ref:`Label and reference <my_anchor>` for more information."
+msgstr ""
+"δείτε :ref:`Ετικέτα και αναφορά <my_anchor>` για περισσότερες πληροφορίες."
+
+#: ../../docs/documentation_guidelines/writing.rst:219
+msgid "Figures and Images"
+msgstr "Σχήματα και εικόνες"
+
+#: ../../docs/documentation_guidelines/writing.rst:225
+msgid "To insert an image, use"
+msgstr "Για να εισαγάγετε μια εικόνα, χρησιμοποιήστε"
+
+#: ../../docs/documentation_guidelines/writing.rst:232
+msgid "which returns"
+msgstr "το αποτέλεσμα είναι:"
+
+#: ../../docs/documentation_guidelines/writing.rst:240
+msgid ""
+"You can add an image inside a text paragraph (e.g., as a tool icon). To do "
+"so, you first need to create an alias (also named substitution), which is a "
+"reference name used to display the icon. To ensure consistency across the "
+"documents and help in the use of the icons, we maintain a list in the "
+":file:`substitutions.txt` file at the root of this repository. Find more "
+"details in the :ref:`substitutions` chapter."
+msgstr ""
+"Μπορείτε να προσθέσετε μια εικόνα μέσα σε μια παράγραφο κειμένου (π.χ., ως "
+"εικονίδιο εργαλείου). Για να το κάνετε αυτό, πρώτα πρέπει να δημιουργήσετε "
+"ένα ψευδώνυμο (που ονομάζεται επίσης υποκατάσταση), το οποίο είναι ένα όνομα"
+" αναφοράς που χρησιμοποιείται για την εμφάνιση του εικονιδίου. Για να "
+"διασφαλίσετε συνέπεια μεταξύ των εγγράφων και να βοηθήσετε στη χρήση των "
+"εικονιδίων, διατηρούμε μια λίστα στο αρχείο :file:`substitutions.txt` στη "
+"ρίζα αυτού του αποθετηρίου. Βρείτε περισσότερες λεπτομέρειες στο κεφάλαιο "
+":ref:`substitutions`."
+
+#: ../../docs/documentation_guidelines/writing.rst:247
+msgid "Using an icon substitution is usually achieved through these steps:"
+msgstr ""
+"Η χρήση μιας υποκατάστασης εικονιδίου επιτυγχάνεται συνήθως με τα ακόλουθα "
+"βήματα:"
+
+#: ../../docs/documentation_guidelines/writing.rst:268
+msgid "This is how the example will be displayed:"
+msgstr "Με αυτόν τον τρόπο θα εμφανιστεί το παράδειγμα:"
+
+#: ../../docs/documentation_guidelines/writing.rst:270
+msgid "My paragraph begins here with |logo|."
+msgstr "Η παράγραφός μου ξεκινά εδώ με |logo|."
+
+#: ../../docs/documentation_guidelines/writing.rst:867
 msgid "logo"
 msgstr "logo"
+
+#: ../../docs/documentation_guidelines/writing.rst:286
+msgid "The result looks like this:"
+msgstr "Το αποτέλεσμα μοιάζει με αυτό:"
+
+#: ../../docs/documentation_guidelines/writing.rst:294
+msgid "A caption: A logo I like"
+msgstr "Λεζάντα: Ένα λογότυπο που μου αρέσει"
+
+#: ../../docs/documentation_guidelines/writing.rst:296
+msgid ""
+"To avoid conflicts with other references, always begin figure anchors with "
+"``_figure_`` and use terms that easily connect to the figure caption. While "
+"only the centered alignment is mandatory for the image, feel free to use any"
+" other options for figures (such as ``width``, ``height``, ``scale``...) if "
+"needed."
+msgstr ""
+"Για να αποφύγετε συγκρούσεις με άλλες αναφορές, πάντα ξεκινήστε τις άγκυρες "
+"των σχημάτων με ``_figure_`` και χρησιμοποιήστε όρους που συνδέονται εύκολα "
+"με τη λεζάντα του σχήματος. Ενώ μόνο η κεντραρισμένη ευθυγράμμιση είναι "
+"υποχρεωτική για την εικόνα, μπορείτε ελεύθερα να χρησιμοποιήσετε "
+"οποιεσδήποτε άλλες επιλογές για σχήματα (όπως ``width``, ``height``, "
+"``scale``...) αν χρειαστεί."
+
+#: ../../docs/documentation_guidelines/writing.rst:302
+msgid ""
+"The scripts will insert an automatically generated number before the caption"
+" of the figure in the generated HTML and PDF versions of the documentation."
+msgstr ""
+"Τα σενάρια θα εισαγάγουν αυτόματα έναν αριθμό πριν από τη λεζάντα του "
+"σχήματος στις δημιουργημένες εκδόσεις HTML και PDF της τεκμηρίωσης."
+
+#: ../../docs/documentation_guidelines/writing.rst:305
+msgid ""
+"To use a caption (*see My caption*) just insert indented text after a blank "
+"line in the figure block."
+msgstr ""
+"Για να χρησιμοποιήσετε μια λεζάντα (*δείτε τη δική μου λεζάντα*), απλώς "
+"εισαγάγετε στοιχιωμένο κείμενο μετά από μια κενή γραμμή στο μπλοκ της "
+"εικόνας."
+
+#: ../../docs/documentation_guidelines/writing.rst:308
+msgid "A figure can be referenced using the reference label like this:"
+msgstr ""
+"Μπορείτε να αναφερθείτε σε ένα σχήμα χρησιμοποιώντας την ετικέτα αναφοράς ως"
+" εξής:"
+
+#: ../../docs/documentation_guidelines/writing.rst:314
+#: ../../docs/documentation_guidelines/writing.rst:331
+msgid "renders like this:"
+msgstr "αποδίδεται ως εξής:"
+
+#: ../../docs/documentation_guidelines/writing.rst:316
+msgid "see :numref:`figure_logo`"
+msgstr "δείτε :numref:`figure_logo`"
+
+#: ../../docs/documentation_guidelines/writing.rst:318
+msgid "This is the preferred way of referencing figures."
+msgstr "Αυτός είναι ο προτιμώμενος τρόπος αναφοράς σε σχήματα."
+
+#: ../../docs/documentation_guidelines/writing.rst:322
+msgid "For ``:numref:`` to work, the figure **must have a caption**."
+msgstr ""
+"Για να λειτουργήσει το ``:numref:``, το σχήμα **πρέπει να έχει λεζάντα**."
+
+#: ../../docs/documentation_guidelines/writing.rst:324
+msgid ""
+"It is possible to use ``:ref:`` instead of ``:numref:`` for reference, but "
+"this returns the full caption of the image."
+msgstr ""
+"Είναι δυνατό να χρησιμοποιήσετε το ``:ref:`` αντί για ``:numref:`` για "
+"αναφορά, αλλά αυτό επιστρέφει ολόκληρη τη λεζάντα της εικόνας."
+
+#: ../../docs/documentation_guidelines/writing.rst:333
+msgid "see :ref:`figure_logo`"
+msgstr "δείτε :ref:`figure_logo`"
+
+#: ../../docs/documentation_guidelines/writing.rst:337
+msgid "Tables"
+msgstr "Πίνακες"
+
+#: ../../docs/documentation_guidelines/writing.rst:339
+msgid "You can make a simple table like this:"
+msgstr "Μπορείτε να δημιουργήσετε έναν απλό πίνακα ως εξής:"
+
+#: ../../docs/documentation_guidelines/writing.rst:350
+msgid "It will render like this:"
+msgstr "Θα αποδίδεται ως εξής:"
 
 #: ../../docs/documentation_guidelines/writing.rst:353
 msgid "x"
@@ -57,6 +362,57 @@ msgstr "3"
 msgid "5"
 msgstr "5"
 
+#: ../../docs/documentation_guidelines/writing.rst:359
+msgid ""
+"Tables should have a caption. You can use an explicit reST `\"table\" "
+"directive "
+"<https://docutils.sourceforge.io/docs/ref/rst/directives.html#table>`_ to "
+"add a caption to `simple tables "
+"<https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#simple-"
+"tables>`_ or `grid tables "
+"<https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#grid-"
+"tables>`_. Add the caption on the same line as the directive and indent the "
+"table at least one space."
+msgstr ""
+"Οι πίνακες πρέπει να έχουν λεζάντα. Μπορείτε να χρησιμοποιήσετε μια ρητή "
+"reST `εντολή \"table\" "
+"<https://docutils.sourceforge.io/docs/ref/rst/directives.html#table>`_ για "
+"να προσθέσετε λεζάντα σε `απλούς πίνακες "
+"<https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#simple-"
+"tables>`_ ή `πίνακες πλέγματος "
+"<https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#grid-"
+"tables>`_. Προσθέστε τη λεζάντα στην ίδια γραμμή με την εντολή και στοιχίστε"
+" τον πίνακα τουλάχιστον κατά ένα διάστημα."
+
+#: ../../docs/documentation_guidelines/writing.rst:365
+msgid ""
+"You can also add a `hyperlink target "
+"<https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#hyperlink-"
+"targets>`_ before a table in order to reference it elsewhere.  To avoid "
+"conflicts with other references, always begin hyperlink targets with "
+"``_table_`` and use terms relevant to the table caption."
+msgstr ""
+"Μπορείτε επίσης να προσθέσετε έναν `υπερσύνδεσμο-στόχο "
+"<https://docutils.sourceforge.io/docs/ref/rst/restructuredtext.html#hyperlink-"
+"targets>`_ πριν από έναν πίνακα, για να τον αναφέρετε αλλού. Για να "
+"αποφύγετε συγκρούσεις με άλλες αναφορές, πάντα ξεκινήστε τους "
+"υπερσυνδέσμους-στόχους με ``_table_`` και χρησιμοποιήστε όρους σχετικούς με "
+"τη λεζάντα του πίνακα."
+
+#: ../../docs/documentation_guidelines/writing.rst:370
+msgid ""
+"Here is an example of a more complicated grid table with a caption and a "
+"hyperlink target:"
+msgstr ""
+"Ακολουθεί ένα παράδειγμα ενός πιο σύνθετου πίνακα πλέγματος με λεζάντα και "
+"υπερσύνδεσμο-στόχο:"
+
+#: ../../docs/documentation_guidelines/writing.rst:387
+#: ../../docs/documentation_guidelines/writing.rst:428
+#: ../../docs/documentation_guidelines/writing.rst:454
+msgid "The result:"
+msgstr "Το αποτέλεσμα:"
+
 #: ../../docs/documentation_guidelines/writing.rst:394
 msgid "Windows"
 msgstr "Windows"
@@ -69,7 +425,7 @@ msgstr "macOS"
 msgid "|win|"
 msgstr "|win|"
 
-#: ../../docs/documentation_guidelines/writing.rst:872
+#: ../../docs/documentation_guidelines/writing.rst:887
 msgid "win"
 msgstr "win"
 
@@ -77,187 +433,435 @@ msgstr "win"
 msgid "|osx|"
 msgstr "|osx|"
 
-#: ../../docs/documentation_guidelines/writing.rst:856
+#: ../../docs/documentation_guidelines/writing.rst:871
 msgid "osx"
 msgstr "osx"
 
-#: ../../docs/documentation_guidelines/writing.rst:854
+#: ../../docs/documentation_guidelines/writing.rst:869
 msgid "nix"
 msgstr "nix"
 
+#: ../../docs/documentation_guidelines/writing.rst:401
+msgid ""
+"You may find it easier to use `list tables "
+"<https://docutils.sourceforge.io/docs/ref/rst/directives.html#list-"
+"table-1>`_ or `CSV tables "
+"<https://docutils.sourceforge.io/docs/ref/rst/directives.html#csv-table-1>`_"
+" to make complex tables. Add the caption after the ``list-table`` or ``csv-"
+"table`` directive."
+msgstr ""
+"Ίσως σας είναι πιο εύκολο να χρησιμοποιήσετε `πίνακες λίστας "
+"<https://docutils.sourceforge.io/docs/ref/rst/directives.html#list-"
+"table-1>`_ ή `πίνακες CSV "
+"<https://docutils.sourceforge.io/docs/ref/rst/directives.html#csv-table-1>`_"
+" για να δημιουργήσετε σύνθετους πίνακες. Προσθέστε τη λεζάντα μετά την "
+"εντολή ``list-table`` ή ``csv-table``."
+
+#: ../../docs/documentation_guidelines/writing.rst:406
+msgid ""
+"Here is an example of a list table with a caption and a hyperlink target:"
+msgstr ""
+"Ακολουθεί ένα παράδειγμα πίνακα λίστας με λεζάντα και υπερσύνδεσμο-στόχο:"
+
+#: ../../docs/documentation_guidelines/writing.rst:436
+msgid "What"
+msgstr "Τι"
+
+#: ../../docs/documentation_guidelines/writing.rst:437
+msgid "Purpose"
+msgstr "- Υπάρχουσα διαμόρφωση - Αντικατάσταση"
+
+#: ../../docs/documentation_guidelines/writing.rst:445
+msgid "Point"
+msgstr "Σημείο"
+
+#: ../../docs/documentation_guidelines/writing.rst:448
+msgid "Use ``:numref:`` roles to reference tables like this:"
+msgstr ""
+"Χρησιμοποιήστε ρόλους ``:numref:`` για να αναφερθείτε στους πίνακες ως εξής:"
+
+#: ../../docs/documentation_guidelines/writing.rst:456
+msgid "see :numref:`table-grid-caption` or :numref:`table-list-caption`"
+msgstr "δείτε :numref:`table-grid-caption` ή :numref:`table-list-caption`"
+
+#: ../../docs/documentation_guidelines/writing.rst:460
+msgid ""
+"You must add a caption to your table in order to create a cross reference "
+"with the ``:numref:`` role."
+msgstr ""
+"Πρέπει να προσθέσετε μια λεζάντα στον πίνακά σας για να δημιουργήσετε μια "
+"διασταυρούμενη αναφορά με τον ρόλο ``:numref:``."
+
 #: ../../docs/documentation_guidelines/writing.rst:464
 msgid "Index"
-msgstr "Index"
+msgstr "Ευρετήριο"
 
-#: ../../docs/documentation_guidelines/writing.rst:690
+#: ../../docs/documentation_guidelines/writing.rst:466
+msgid ""
+"An index is a handy way to help the reader find information in a document. "
+"QGIS documentation provides some essential indices. There are a few rules "
+"that help us provide a set of indices that are really useful (coherent, "
+"consistent and really connected to each other):"
+msgstr ""
+"Το ευρετήριο είναι ένας χρήσιμος τρόπος για να βοηθήσετε τον αναγνώστη να "
+"βρει πληροφορίες σε ένα έγγραφο. Η τεκμηρίωση QGIS παρέχει μερικά βασικά "
+"ευρετήρια. Υπάρχουν μερικοί κανόνες που μας βοηθούν να παρέχουμε ένα σύνολο "
+"ευρετηρίων που είναι πραγματικά χρήσιμα (συνεπή, ομοιόμορφα και πραγματικά "
+"συνδεδεμένα μεταξύ τους):"
+
+#: ../../docs/documentation_guidelines/writing.rst:482
+msgid ""
+"Several index tags exist in reST. You can use the inline ``:index:`` tag "
+"within normal text:"
+msgstr ""
+"Υπάρχουν διάφορες ετικέτες ευρετηρίου στην reST. Μπορείτε να χρησιμοποιήσετε"
+" την ενσωματωμένη ετικέτα ``:index:`` μέσα στο κανονικό κείμενο:"
+
+#: ../../docs/documentation_guidelines/writing.rst:489
+msgid ""
+"Or you can use the ``.. index::`` block-level markup which links to the "
+"beginning of the next paragraph. Because of the rules mentioned above, it is"
+" recommended to use the block-level tag:"
+msgstr ""
+"Ή μπορείτε να χρησιμοποιήσετε τη σημειογραφία επιπέδου μπλοκ ``.. index::``,"
+" η οποία συνδέει με την αρχή της επόμενης παραγράφου. Λόγω των κανόνων που "
+"αναφέρθηκαν παραπάνω, συνιστάται να χρησιμοποιήσετε την ετικέτα επιπέδου "
+"μπλοκ:"
+
+#: ../../docs/documentation_guidelines/writing.rst:497
+msgid ""
+"It is also recommended to use index parameters such as ``single``, ``pair`` "
+"and ``see``, in order to build a more structured and interconnected index "
+"table. See `Index generating <https://www.sphinx-"
+"doc.org/en/master/usage/restructuredtext/directives.html#index-generating-"
+"markup>`_ for more information on index creation."
+msgstr ""
+"Συνιστάται επίσης να χρησιμοποιήσετε παραμέτρους ευρετηρίου όπως ``single``,"
+" ``pair`` και ``see``, προκειμένου να δημιουργήσετε έναν πιο δομημένο και "
+"διασυνδεδεμένο πίνακα ευρετηρίου. Δείτε την `Δημιουργία ευρετηρίου "
+"<https://www.sphinx-"
+"doc.org/en/master/usage/restructuredtext/directives.html#index-generating-"
+"markup>`_ για περισσότερες πληροφορίες σχετικά με τη δημιουργία ευρετηρίου."
+
+#: ../../docs/documentation_guidelines/writing.rst:504
+msgid "Special Comments"
+msgstr "Ειδικά Σχόλια"
+
+#: ../../docs/documentation_guidelines/writing.rst:506
+msgid ""
+"Sometimes, you may want to emphasize some points of the description, either "
+"to warn, remind or give some hints to the user. In QGIS Documentation, we "
+"use reST special directives such as ``.. warning::``, ``.. seealso::``, ``.."
+" note::`` and ``.. tip::``. These directives generate frames that highlight "
+"your comments. See `Paragraph Level markup <https://www.sphinx-"
+"doc.org/en/master/usage/restructuredtext/directives.html#paragraph-level-"
+"markup>`_ for more information. A clear and appropriate title is required "
+"for both warnings and tips."
+msgstr ""
+"Μερικές φορές, μπορεί να θέλετε να επιστήσετε την προσοχή σε ορισμένα σημεία"
+" της περιγραφής, είτε για να προειδοποιήσετε, να υπενθυμίσετε ή να δώσετε "
+"κάποιες υποδείξεις στον χρήστη. Στην Τεκμηρίωση QGIS, χρησιμοποιούμε ειδικές"
+" εντολές reST όπως ``.. warning::``, ``.. seealso::``, ``.. note::`` και "
+"``.. tip::``. Αυτές οι εντολές δημιουργούν πλαίσια που επισημαίνουν τα "
+"σχόλιά σας. Δείτε τη `Σήμανση επιπέδου παραγράφου <https://www.sphinx-"
+"doc.org/en/master/usage/restructuredtext/directives.html#paragraph-level-"
+"markup>`_ για περισσότερες πληροφορίες. Απαιτείται σαφής και κατάλληλος "
+"τίτλος τόσο για τις προειδοποιήσεις όσο και για τις υποδείξεις."
+
+#: ../../docs/documentation_guidelines/writing.rst:524
+msgid "Code Snippets"
+msgstr "Αποσπάσματα Κώδικα"
+
+#: ../../docs/documentation_guidelines/writing.rst:535
+msgid ""
+"Text in special comments will be translated, but text in code-block frames "
+"will not be translated. So keep comments in code blocks as short as possible"
+" and avoid comments unrelated to code."
+msgstr ""
+"Το κείμενο στα ειδικά σχόλια θα μεταφραστεί, αλλά το κείμενο στα πλαίσια "
+"μπλοκ κώδικα δεν θα μεταφραστεί. Επομένως, διατηρήστε τα σχόλια στα μπλοκ "
+"κώδικα όσο το δυνατόν συντομότερα και αποφύγετε σχόλια άσχετα με τον κώδικα."
+
+#: ../../docs/documentation_guidelines/writing.rst:541
+msgid "Footnotes"
+msgstr "Υποσημειώσεις"
+
+#: ../../docs/documentation_guidelines/writing.rst:544
+msgid "This is for creating a footnote (showing as example [1]_)"
+msgstr ""
+"Αυτό χρησιμοποιείται για τη δημιουργία μιας υποσημείωσης (εμφανίζεται ως "
+"παράδειγμα [1]_)"
+
+#: ../../docs/documentation_guidelines/writing.rst:550
+msgid "Which will point to:"
+msgstr "Προς το οποίο θα παραπέμπει:"
+
+#: ../../docs/documentation_guidelines/writing.rst:557
+msgid "Managing Screenshots"
+msgstr "Διαχείριση στιγμιοτύπων"
+
+#: ../../docs/documentation_guidelines/writing.rst:560
+msgid "Add new Screenshots"
+msgstr "Προσθήκη νέων στιγμιοτύπων"
+
+#: ../../docs/documentation_guidelines/writing.rst:562
+msgid ""
+"Here are some hints to create new, nice looking screenshots. The images "
+"should be placed in an image (:file:`img/`) folder that is located in the "
+"same folder as the referencing :file:`.rst` file."
+msgstr ""
+"Ακολουθούν μερικές συμβουλές για τη δημιουργία νέων, όμορφα διαμορφωμένων "
+"στιγμιοτύπων. Οι εικόνες πρέπει να τοποθετούνται σε έναν φάκελο εικόνων "
+"(:file:`img/`) που βρίσκεται στον ίδιο φάκελο με το αναφερόμενο αρχείο "
+":file:`.rst`."
+
+#: ../../docs/documentation_guidelines/writing.rst:586
+msgid "You can also use ImageMagick convert command to do a batch of images:"
+msgstr ""
+"Μπορείτε επίσης να χρησιμοποιήσετε την εντολή ImageMagick convert για μαζική"
+" επεξεργασία εικόνων:"
+
+#: ../../docs/documentation_guidelines/writing.rst:605
+msgid "Translated Screenshots"
+msgstr ""
+"αφαιρέσετε τη λειτουργία του καθολικού μενού και να δημιουργήσετε μικρότερα "
+"παράθυρα εφαρμογών με μενού:"
+
+#: ../../docs/documentation_guidelines/writing.rst:610
+msgid ""
+"Translated images should be placed in a :file:`img/<your_language>/` folder."
+" Use the same filename as the 'original' English screenshot."
+msgstr ""
+"Ακολουθούν μερικές πρόσθετες συμβουλές για όσους θέλουν να δημιουργήσουν "
+"στιγμιότυπα για έναν μεταφρασμένο οδηγό χρήστη:"
+
+#: ../../docs/documentation_guidelines/writing.rst:617
+msgid ""
+"If you want to write documentation for Processing algorithms, consider these"
+" guidelines:"
+msgstr "Τεκμηρίωση αλγορίθμων Επεξεργασίας"
+
+#: ../../docs/documentation_guidelines/writing.rst:705
 msgid "|pointLayer|"
 msgstr "|pointLayer|"
 
-#: ../../docs/documentation_guidelines/writing.rst:858
+#: ../../docs/documentation_guidelines/writing.rst:873
 msgid "pointLayer"
 msgstr "pointLayer"
 
-#: ../../docs/documentation_guidelines/writing.rst:691
+#: ../../docs/documentation_guidelines/writing.rst:706
 msgid "|lineLayer|"
 msgstr "|lineLayer|"
 
-#: ../../docs/documentation_guidelines/writing.rst:850
+#: ../../docs/documentation_guidelines/writing.rst:865
 msgid "lineLayer"
 msgstr "lineLayer"
 
-#: ../../docs/documentation_guidelines/writing.rst:692
+#: ../../docs/documentation_guidelines/writing.rst:707
 msgid "|polygonLayer|"
 msgstr "|polygonLayer|"
 
-#: ../../docs/documentation_guidelines/writing.rst:860
+#: ../../docs/documentation_guidelines/writing.rst:875
 msgid "polygonLayer"
 msgstr "polygonLayer"
 
-#: ../../docs/documentation_guidelines/writing.rst:694
+#: ../../docs/documentation_guidelines/writing.rst:709
 msgid "|tableLayer|"
 msgstr "|tableLayer|"
 
-#: ../../docs/documentation_guidelines/writing.rst:870
+#: ../../docs/documentation_guidelines/writing.rst:885
 msgid "tableLayer"
 msgstr "tableLayer"
 
-#: ../../docs/documentation_guidelines/writing.rst:696
+#: ../../docs/documentation_guidelines/writing.rst:711
 msgid "|fieldFloat|"
 msgstr "|fieldFloat|"
 
-#: ../../docs/documentation_guidelines/writing.rst:845
+#: ../../docs/documentation_guidelines/writing.rst:860
 msgid "fieldFloat"
 msgstr "fieldFloat"
 
-#: ../../docs/documentation_guidelines/writing.rst:697
+#: ../../docs/documentation_guidelines/writing.rst:712
 msgid "|fieldText|"
 msgstr "|fieldText|"
 
-#: ../../docs/documentation_guidelines/writing.rst:847
+#: ../../docs/documentation_guidelines/writing.rst:862
 msgid "fieldText"
 msgstr "fieldText"
 
-#: ../../docs/documentation_guidelines/writing.rst:699
+#: ../../docs/documentation_guidelines/writing.rst:714
 msgid "``raster``"
 msgstr "``raster``"
 
-#: ../../docs/documentation_guidelines/writing.rst:699
+#: ../../docs/documentation_guidelines/writing.rst:714
 msgid "|rasterLayer|"
 msgstr "|rasterLayer|"
 
-#: ../../docs/documentation_guidelines/writing.rst:862
+#: ../../docs/documentation_guidelines/writing.rst:877
 msgid "rasterLayer"
 msgstr "rasterLayer"
 
-#: ../../docs/documentation_guidelines/writing.rst:701
+#: ../../docs/documentation_guidelines/writing.rst:715
+msgid "Raster band"
+msgstr "Ζώνη ψηφιδωτού"
+
+#: ../../docs/documentation_guidelines/writing.rst:716
 msgid "``html``"
 msgstr "``html``"
 
-#: ../../docs/documentation_guidelines/writing.rst:702
+#: ../../docs/documentation_guidelines/writing.rst:717
+msgid "Expression"
+msgstr "Έκφραση"
+
+#: ../../docs/documentation_guidelines/writing.rst:717
 msgid "|expression|"
 msgstr "|expression|"
 
-#: ../../docs/documentation_guidelines/writing.rst:843
+#: ../../docs/documentation_guidelines/writing.rst:858
 msgid "expression"
 msgstr "expression"
 
-#: ../../docs/documentation_guidelines/writing.rst:706
+#: ../../docs/documentation_guidelines/writing.rst:720
+msgid "Extent"
+msgstr "Έκταση"
+
+#: ../../docs/documentation_guidelines/writing.rst:721
+msgid "CRS"
+msgstr "CRS"
+
+#: ../../docs/documentation_guidelines/writing.rst:721
 msgid "``crs``"
 msgstr "``crs``"
 
-#: ../../docs/documentation_guidelines/writing.rst:706
+#: ../../docs/documentation_guidelines/writing.rst:721
 msgid "|setProjection|"
 msgstr "|setProjection|"
 
-#: ../../docs/documentation_guidelines/writing.rst:868
+#: ../../docs/documentation_guidelines/writing.rst:883
 msgid "setProjection"
 msgstr "setProjection"
 
-#: ../../docs/documentation_guidelines/writing.rst:707
+#: ../../docs/documentation_guidelines/writing.rst:722
 msgid "|selectString|"
 msgstr "|selectString|"
 
-#: ../../docs/documentation_guidelines/writing.rst:866
+#: ../../docs/documentation_guidelines/writing.rst:881
 msgid "selectString"
 msgstr "selectString"
 
-#: ../../docs/documentation_guidelines/writing.rst:709
-#: ../../docs/documentation_guidelines/writing.rst:710
+#: ../../docs/documentation_guidelines/writing.rst:724
+#: ../../docs/documentation_guidelines/writing.rst:725
 msgid "|selectNumber|"
 msgstr "|selectNumber|"
 
-#: ../../docs/documentation_guidelines/writing.rst:864
+#: ../../docs/documentation_guidelines/writing.rst:879
 msgid "selectNumber"
 msgstr "selectNumber"
 
-#: ../../docs/documentation_guidelines/writing.rst:711
+#: ../../docs/documentation_guidelines/writing.rst:726
+msgid "String"
+msgstr "Συμβολοσειρά"
+
+#: ../../docs/documentation_guidelines/writing.rst:726
 msgid "``string``"
 msgstr "``string``"
 
-#: ../../docs/documentation_guidelines/writing.rst:711
+#: ../../docs/documentation_guidelines/writing.rst:726
 msgid "|inputText|"
 msgstr "|inputText|"
 
-#: ../../docs/documentation_guidelines/writing.rst:849
+#: ../../docs/documentation_guidelines/writing.rst:864
 msgid "inputText"
 msgstr "inputText"
 
-#: ../../docs/documentation_guidelines/writing.rst:712
+#: ../../docs/documentation_guidelines/writing.rst:727
+msgid "Boolean"
+msgstr "Λογική τιμή"
+
+#: ../../docs/documentation_guidelines/writing.rst:727
 msgid "``boolean``"
 msgstr "``boolean``"
 
-#: ../../docs/documentation_guidelines/writing.rst:712
+#: ../../docs/documentation_guidelines/writing.rst:727
 msgid "|checkbox|"
 msgstr "|checkbox|"
 
-#: ../../docs/documentation_guidelines/writing.rst:841
+#: ../../docs/documentation_guidelines/writing.rst:856
 msgid "checkbox"
 msgstr "checkbox"
 
-#: ../../docs/documentation_guidelines/writing.rst:715
+#: ../../docs/documentation_guidelines/writing.rst:729
+msgid "File"
+msgstr "Αρχείο"
+
+#: ../../docs/documentation_guidelines/writing.rst:730
+msgid "Matrix"
+msgstr "Μήτρα"
+
+#: ../../docs/documentation_guidelines/writing.rst:730
 msgid "``matrix``"
 msgstr "``matrix``"
 
-#: ../../docs/documentation_guidelines/writing.rst:717
+#: ../../docs/documentation_guidelines/writing.rst:731
+msgid "Layer"
+msgstr "Επίπεδο"
+
+#: ../../docs/documentation_guidelines/writing.rst:732
 msgid "``same as input``"
 msgstr "``same as input``"
 
-#: ../../docs/documentation_guidelines/writing.rst:718
+#: ../../docs/documentation_guidelines/writing.rst:733
 msgid "Definition"
 msgstr "Definition"
 
-#: ../../docs/documentation_guidelines/writing.rst:718
+#: ../../docs/documentation_guidelines/writing.rst:733
 msgid "``definition``"
 msgstr "``definition``"
 
-#: ../../docs/documentation_guidelines/writing.rst:720
+#: ../../docs/documentation_guidelines/writing.rst:735
+msgid "Range"
+msgstr "Εύρος"
+
+#: ../../docs/documentation_guidelines/writing.rst:735
 msgid "``range``"
 msgstr "``range``"
 
-#: ../../docs/documentation_guidelines/writing.rst:721
+#: ../../docs/documentation_guidelines/writing.rst:736
 msgid "AuthConfig"
 msgstr "AuthConfig"
 
-#: ../../docs/documentation_guidelines/writing.rst:721
+#: ../../docs/documentation_guidelines/writing.rst:736
 msgid "``authconfig``"
 msgstr "``authconfig``"
 
-#: ../../docs/documentation_guidelines/writing.rst:722
+#: ../../docs/documentation_guidelines/writing.rst:737
+msgid "Mesh"
+msgstr "Πλέγμα"
+
+#: ../../docs/documentation_guidelines/writing.rst:737
 msgid "``mesh``"
 msgstr "``mesh``"
 
-#: ../../docs/documentation_guidelines/writing.rst:723
+#: ../../docs/documentation_guidelines/writing.rst:738
 msgid "``layout``"
 msgstr "``layout``"
 
-#: ../../docs/documentation_guidelines/writing.rst:724
+#: ../../docs/documentation_guidelines/writing.rst:739
 msgid "``layoutitem``"
 msgstr "``layoutitem``"
 
-#: ../../docs/documentation_guidelines/writing.rst:725
+#: ../../docs/documentation_guidelines/writing.rst:740
+msgid "Color"
+msgstr "Χρώμα"
+
+#: ../../docs/documentation_guidelines/writing.rst:740
 msgid "``color``"
 msgstr "``color``"
 
-#: ../../docs/documentation_guidelines/writing.rst:726
+#: ../../docs/documentation_guidelines/writing.rst:741
+msgid "Scale"
+msgstr "Κλίμακα"
+
+#: ../../docs/documentation_guidelines/writing.rst:741
 msgid "``scale``"
 msgstr "``scale``"

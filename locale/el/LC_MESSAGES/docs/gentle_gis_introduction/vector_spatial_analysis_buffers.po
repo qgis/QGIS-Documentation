@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,6 +33,10 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:4
+msgid "Vector Spatial Analysis (Buffers)"
+msgstr "Χωρική Ανάλυση Διανυσματικών Δεδομένων (Ζώνες Επιρροής)"
 
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:7
 msgid "|gentleLogo|"
@@ -53,6 +58,139 @@ msgstr "Λέξεις-κλειδιά:"
 msgid "Overview"
 msgstr "Επισκόπηση"
 
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:15
+msgid ""
+"**Spatial analysis** uses spatial information to extract new and additional "
+"meaning from GIS data. Usually spatial analysis is carried out using a GIS "
+"Application. GIS Applications normally have spatial analysis tools for "
+"feature statistics (e.g. how many vertices make up this polyline?) or "
+"geoprocessing such as feature buffering. The types of spatial analysis that "
+"are used vary according to subject areas. People working in water management"
+" and research (hydrology) will most likely be interested in analysing "
+"terrain and modelling water as it moves across it. In wildlife management "
+"users are interested in analytical functions that deal with wildlife point "
+"locations and their relationship to the environment. In this topic we will "
+"discuss buffering as an example of a useful spatial analysis that can be "
+"carried out with vector data."
+msgstr ""
+"**Χωρική ανάλυση** χρησιμοποιεί χωρικές πληροφορίες για να εξαγάγει νέο και "
+"επιπλέον νόημα από τα δεδομένα GIS. Συνήθως, η χωρική ανάλυση "
+"πραγματοποιείται με τη χρήση μιας εφαρμογής GIS. Οι εφαρμογές GIS διαθέτουν "
+"συνήθως εργαλεία χωρικής ανάλυσης για στατιστικά χαρακτηριστικών (π.χ. πόσες"
+" κορυφές απαρτίζουν αυτή την πολυγραμμή;) ή γεωεπεξεργασία, όπως η "
+"δημιουργία ζωνών επιρροής γύρω από χαρακτηριστικά. Οι τύποι χωρικής ανάλυσης"
+" που χρησιμοποιούνται ποικίλλουν ανάλογα με τον θεματικό τομέα. Όσοι "
+"εργάζονται στη διαχείριση και την έρευνα υδάτων (υδρολογία) πιθανότατα "
+"ενδιαφέρονται για την ανάλυση του εδάφους και τη μοντελοποίηση του νερού "
+"καθώς κινείται πάνω σε αυτό. Στη διαχείριση της άγριας ζωής, οι χρήστες "
+"ενδιαφέρονται για αναλυτικές λειτουργίες που αφορούν τις θέσεις σημείων "
+"άγριας ζωής και τη σχέση τους με το περιβάλλον. Σε αυτό το κεφάλαιο θα "
+"εξετάσουμε τη δημιουργία ζωνών επιρροής ως παράδειγμα χρήσιμης χωρικής "
+"ανάλυσης που μπορεί να πραγματοποιηθεί με διανυσματικά δεδομένα."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:28
+msgid "Buffering in detail"
+msgstr "Λεπτομέρειες για τις ζώνες επιρροής"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:30
+msgid ""
+"**Buffering** usually creates two areas: one area that is **within** a "
+"specified distance to selected real world features and the other area that "
+"is **beyond**. The area that is within the specified distance is called the "
+"**buffer zone**."
+msgstr ""
+"**Η δημιουργία ζωνών επιρροής** συνήθως δημιουργεί δύο περιοχές: μία περιοχή"
+" που βρίσκεται **εντός** μιας καθορισμένης απόστασης από επιλεγμένα "
+"χαρακτηριστικά του πραγματικού κόσμου και μία περιοχή που βρίσκεται "
+"**εκτός**. Η περιοχή που βρίσκεται εντός της καθορισμένης απόστασης "
+"ονομάζεται **ζώνη επιρροής**."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:34
+msgid ""
+"A **buffer zone** is any area that serves the purpose of keeping real world "
+"features distant from one another. Buffer zones are often set up to protect "
+"the environment, protect residential and commercial zones from industrial "
+"accidents or natural disasters, or to prevent violence. Common types of "
+"buffer zones may be greenbelts between residential and commercial areas, "
+"border zones between countries (see :numref:`figure_buffer_zone`), noise "
+"protection zones around airports, or pollution protection zones along "
+"rivers."
+msgstr ""
+"Μια **ζώνη επιρροής** είναι οποιαδήποτε περιοχή που εξυπηρετεί τον σκοπό της"
+" διατήρησης χαρακτηριστικών του πραγματικού κόσμου σε απόσταση το ένα από το"
+" άλλο. Οι ζώνες επιρροής δημιουργούνται συχνά για την προστασία του "
+"περιβάλλοντος, την προστασία κατοικημένων και εμπορικών ζωνών από "
+"βιομηχανικά ατυχήματα ή φυσικές καταστροφές, ή για την πρόληψη της βίας. "
+"Συνήθεις τύποι ζωνών επιρροής μπορεί να είναι οι πράσινες ζώνες ανάμεσα σε "
+"κατοικημένες και εμπορικές περιοχές, οι συνοριακές ζώνες μεταξύ χωρών (δείτε"
+" :numref:`figure_buffer_zone`), οι ζώνες προστασίας από τον θόρυβο γύρω από "
+"αεροδρόμια ή οι ζώνες προστασίας από τη ρύπανση κατά μήκος ποταμών."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:48
+msgid ""
+"The border between the United States of America and Mexico is separated by a"
+" buffer zone. (Photo taken by SGT Jim Greenhill 2006)."
+msgstr ""
+"Τα σύνορα μεταξύ των Ηνωμένων Πολιτειών της Αμερικής και του Μεξικού "
+"διαχωρίζονται από μια ζώνη επιρροής. (Φωτογραφία: SGT Jim Greenhill 2006)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:51
+msgid ""
+"In a GIS Application, **buffer zones are** always represented as **vector "
+"polygons** enclosing other polygon, line or point features (see "
+":numref:`figure_point_buffer`, :numref:`figure_line_buffer`, "
+":numref:`figure_polygon_buffer`)."
+msgstr ""
+"Σε μια εφαρμογή GIS, **οι ζώνες επιρροής** παριστάνονται πάντα ως "
+"**διανυσματικά πολύγωνα** που περικλείουν άλλα χαρακτηριστικά πολυγώνου, "
+"γραμμής ή σημείου (δείτε :numref:`figure_point_buffer`, "
+":numref:`figure_line_buffer`, :numref:`figure_polygon_buffer`)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:61
+msgid "A buffer zone around vector points."
+msgstr "Ζώνη επιρροής γύρω από διανυσματικά σημεία."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:69
+msgid "A buffer zone around vector polylines."
+msgstr "Ζώνη επιρροής γύρω από διανυσματικές πολυγραμμές."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:77
+msgid "A buffer zone around vector polygons."
+msgstr "Ζώνη επιρροής γύρω από διανυσματικά πολύγωνα."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:80
+msgid "Variations in buffering"
+msgstr "Παραλλαγές στη δημιουργία ζωνών επιρροής"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:82
+msgid ""
+"There are several variations in buffering. The **buffer distance** or buffer"
+" size **can vary** according to numerical values provided in the vector "
+"layer attribute table for each feature. The numerical values have to be "
+"defined in map units according to the Coordinate Reference System (CRS) used"
+" with the data. For example, the width of a buffer zone along the banks of a"
+" river can vary depending on the intensity of the adjacent land use. For "
+"intensive cultivation the buffer distance may be bigger than for organic "
+"farming (see Figure :numref:`figure_variable_buffer` and "
+":numref:`table_buffer_attributes`)."
+msgstr ""
+"Υπάρχουν αρκετές παραλλαγές στη δημιουργία ζωνών επιρροής. Η **απόσταση "
+"ζώνης επιρροής** ή το μέγεθος της ζώνης **μπορεί να μεταβάλλεται** ανάλογα "
+"με τις αριθμητικές τιμές που παρέχονται στον πίνακα χαρακτηριστικών του "
+"διανυσματικού επιπέδου για κάθε χαρακτηριστικό. Οι αριθμητικές τιμές πρέπει "
+"να ορίζονται σε μονάδες χάρτη σύμφωνα με το Σύστημα Συντεταγμένων Αναφοράς "
+"(CRS) που χρησιμοποιείται με τα δεδομένα. Για παράδειγμα, το πλάτος μιας "
+"ζώνης επιρροής κατά μήκος των όχδων ενός ποταμού μπορεί να μεταβάλλεται "
+"ανάλογα με την ένταση της χρήσης γης στην παρακείμενη περιοχή. Για την "
+"εντατική καλλιέργεια η απόσταση της ζώνης μπορεί να είναι μεγαλύτερη από "
+"ό,τι για τη βιολογική καλλιέργεια (δείτε το σχήμα "
+":numref:`figure_variable_buffer` και τον :numref:`table_buffer_attributes`)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:97
+msgid "Buffering rivers with different buffer distances."
+msgstr ""
+"Δημιουργία ζωνών επιρροής σε ποταμούς με διαφορετικές αποστάσεις ζώνης."
+
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:108
 msgid "Komati"
 msgstr "Komati"
@@ -60,6 +198,218 @@ msgstr "Komati"
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:110
 msgid "Oranje"
 msgstr "Oranje"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:115
+msgid ""
+"Buffers around polyline features, such as rivers or roads, do not have to be"
+" on both sides of the lines. They can be on either the left side or the "
+"right side of the line feature. In these cases the left or right side is "
+"determined by the direction from the starting point to the end point of the "
+"line during digitising."
+msgstr ""
+"Οι ζώνες επιρροής γύρω από χαρακτηριστικά πολυγραμμών, όπως ποταμούς ή "
+"δρόμους, δεν χρειάζεται να βρίσκονται και στις δύο πλευρές των γραμμών. "
+"Μπορούν να βρίσκονται είτε στην αριστερή είτε στη δεξιά πλευρά του "
+"χαρακτηριστικού της γραμμής. Σε αυτές τις περιπτώσεις, η αριστερή ή δεξιά "
+"πλευρά καθορίζεται από την κατεύθυνση από το αρχικό προς το τελικό σημείο "
+"της γραμμής κατά την ψηφιοποίηση."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:121
+msgid "Multiple buffer zones"
+msgstr "Πολλαπλές ζώνες επιρροής"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:123
+msgid ""
+"A feature can also have more than one buffer zone. A nuclear power plant may"
+" be buffered with distances of 10, 15, 25 and 30 km, thus forming multiple "
+"rings around the plant as part of an evacuation plan (see "
+":numref:`figure_multiple_buffers`)."
+msgstr ""
+"Ένα χαρακτηριστικό μπορεί επίσης να έχει περισσότερες από μία ζώνη επιρροής."
+" Ένας πυρηνικός σταθμός παραγωγής ενέργειας μπορεί να περιβληθεί με ζώνες "
+"επιρροής αποστάσεων 10, 15, 25 και 30 km, σχηματίζοντας έτσι πολλαπλούς "
+"δακτυλίους γύρω από τον σταθμό στο πλαίσιο ενός σχεδίου εκκένωσης (δείτε "
+":numref:`figure_multiple_buffers`)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:133
+msgid "Buffering a point feature with distances of 10, 15, 25 and 30 km."
+msgstr ""
+"Δημιουργία ζώνης επιρροής γύρω από ένα χαρακτηριστικό σημείου με αποστάσεις "
+"10, 15, 25 και 30 km."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:136
+msgid "Buffering with intact or dissolved boundaries"
+msgstr "Δημιουργία ζωνών με άθικτα ή διαλυμένα περίγραμματα"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:138
+msgid ""
+"Buffer zones often have dissolved boundaries so that there are no "
+"overlapping areas between the buffer zones. In some cases though, it may "
+"also be useful for boundaries of buffer zones to remain intact, so that each"
+" buffer zone is a separate polygon and you can identify the overlapping "
+"areas (see Figure :numref:`figure_buffer_dissolve`)."
+msgstr ""
+"Οι ζώνες επιρροής έχουν συχνά διαλυμένα περίγραμματα, ώστε να μην υπάρχουν "
+"επικαλυπτόμενες περιοχές μεταξύ των ζωνών επιρροής. Σε ορισμένες "
+"περιπτώσεις, ωστόσο, μπορεί επίσης να είναι χρήσιμο τα περίγραμματα των "
+"ζωνών επιρροής να παραμείνουν άθικτα, ώστε κάθε ζώνη επιρροής να είναι ένα "
+"ξεχωριστό πολύγωνο και να μπορείτε να εντοπίζετε τις επικαλυπτόμενες "
+"περιοχές (δείτε το σχήμα :numref:`figure_buffer_dissolve`)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:150
+msgid ""
+"Buffer zones with dissolved (left) and with intact boundaries (right) "
+"showing overlapping areas."
+msgstr ""
+"Ζώνες επιρροής με διαλυμένο (αριστερά) και άθικτο περίγραμμα (δεξιά) που "
+"εμφανίζουν επικαλυπτόμενες περιοχές."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:154
+msgid "Buffering outward and inward"
+msgstr "Δημιουργία ζωνών προς τα έξω και προς τα μέσα"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:156
+msgid ""
+"Buffer zones around polygon features are usually extended outward from a "
+"polygon boundary but it is also possible to create a buffer zone inward from"
+" a polygon boundary. Say, for example, the Department of Tourism wants to "
+"plan a new road around Robben Island and environmental laws require that the"
+" road is at least 200 meters inward from the coastline. They could use an "
+"inward buffer to find the 200 m line inland and then plan their road not to "
+"go beyond that line."
+msgstr ""
+"Οι ζώνες επιρροής γύρω από χαρακτηριστικά πολυγώνων επεκτείνονται συνήθως "
+"προς τα έξω από το περίγραμμα ενός πολυγώνου, αλλά είναι επίσης δυνατό να "
+"δημιουργηθεί μια ζώνη επιρροής προς τα μέσα από το περίγραμμα ενός "
+"πολυγώνου. Για παράδειγμα, ας πούμε ότι το Υπουργείο Τουρισμού θέλει να "
+"σχεδιάσει έναν νέο δρόμο γύρω από το Νησί Ρόμπεν και η περιβαλλοντική "
+"νομοθεσία απαιτεί ο δρόμος να απέχει τουλάχιστον 200 μέτρα προς τα μέσα από "
+"την ακτογραμμή. Θα μπορούσαν να χρησιμοποιήσουν μια εσωτερική ζώνη επιρροής "
+"για να βρουν τη γραμμή των 200 m στην ενδοχώρα και στη συνέχεια να "
+"σχεδιάσουν τον δρόμο τους να μην υπερβαίνει αυτή τη γραμμή."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:164
+msgid "Common problems / things to be aware of"
+msgstr "Συνήθη προβλήματα / σημεία προσοχής"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:166
+msgid ""
+"Most GIS Applications offer buffer creation as an analysis tool, but the "
+"options for creating buffers can vary. For example, not all GIS Applications"
+" allow you to buffer on either the left side or the right side of a line "
+"feature, to dissolve the boundaries of buffer zones or to buffer inward from"
+" a polygon boundary."
+msgstr ""
+"Οι περισσότερες εφαρμογές GIS προσφέρουν τη δημιουργία ζωνών επιρροής ως "
+"εργαλείο ανάλυσης, αλλά οι επιλογές για τη δημιουργία ζωνών μπορεί να "
+"ποικίλλουν. Για παράδειγμα, δεν επιτρέπουν όλες οι εφαρμογές GIS τη "
+"δημιουργία ζώνης είτε στην αριστερή είτε στη δεξιά πλευρά ενός "
+"χαρακτηριστικού γραμμής, τη διάλυση των περιγραμμάτων των ζωνών επιρροής ή "
+"τη δημιουργία ζώνης προς τα μέσα από το περίγραμμα ενός πολυγώνου."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:171
+msgid ""
+"A buffer distance always has to be defined as a whole number (integer) or a "
+"decimal number (floating point value). This value is defined in map units "
+"(meters, feet, decimal degrees) according to the Coordinate Reference System"
+" (CRS) of the vector layer."
+msgstr ""
+"Μια απόσταση ζώνης επιρροής πρέπει πάντα να ορίζεται ως ακέραιος αριθμός "
+"(integer) ή ως δεκαδικός αριθμός (τιμή κινητής υποδιαστολής). Η τιμή αυτή "
+"ορίζεται σε μονάδες χάρτη (μέτρα, πόδια, δεκαδικές μοίρες) σύμφωνα με το "
+"Σύστημα Συντεταγμένων Αναφοράς (CRS) του διανυσματικού επιπέδου."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:177
+msgid "More spatial analysis tools"
+msgstr "Πρόσθετα εργαλεία χωρικής ανάλυσης"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:179
+msgid ""
+"Buffering is an important and often used spatial analysis tool but there are"
+" many others that can be used in a GIS and explored by the user."
+msgstr ""
+"Η δημιουργία ζωνών επιρροής είναι ένα σημαντικό και συχνά χρησιμοποιούμενο "
+"εργαλείο χωρικής ανάλυσης, αλλά υπάρχουν πολλά άλλα που μπορούν να "
+"χρησιμοποιηθούν σε ένα GIS και να εξερευνηθούν από τον χρήστη."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:182
+msgid ""
+"**Spatial overlay** is a process that allows you to identify the "
+"relationships between two polygon features that share all or part of the "
+"same area. The output vector layer is a combination of the input features "
+"information (see :numref:`figure_overlay_operations`)."
+msgstr ""
+"**Η χωρική επικάλυψη** είναι μια διαδικασία που σας επιτρέπει να εντοπίσετε "
+"τις σχέσεις μεταξύ δύο χαρακτηριστικών πολυγώνου που μοιράζονται ολόκληρη ή "
+"μέρος της ίδιας περιοχής. Το διανυσματικό επίπεδο αποτελεσμάτων είναι ένας "
+"συνδυασμός των πληροφοριών των εισερχόμενων χαρακτηριστικών (δείτε "
+":numref:`figure_overlay_operations`)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:193
+msgid ""
+"Spatial overlay with two input vector layers (a_input = rectangle, b_input ="
+" circle). The resulting vector layer is displayed in green."
+msgstr ""
+"Χωρική επικάλυψη με δύο εισερχόμενα διανυσματικά επίπεδα (a_input = "
+"ορθογώνιο, b_input = κύκλος). Το προκύπτον διανυσματικό επίπεδο εμφανίζεται "
+"με πράσινο χρώμα."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:196
+msgid "Typical spatial overlay examples are:"
+msgstr "Τυπικά παραδείγματα χωρικής επικάλυψης είναι:"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:207
+msgid "What have we learned?"
+msgstr "Τι έχουμε μάθει;"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:209
+msgid "Let's wrap up what we covered in this worksheet:"
+msgstr "Ας συνοψίσουμε όσα καλύψαμε σε αυτό το φύλλο εργασίας:"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:223
+msgid "Now you try!"
+msgstr "Τώρα δοκιμάστε!"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:225
+msgid "Here are some ideas for you to try with your learners:"
+msgstr ""
+"Ακολουθούν μερικές ιδέες για να δοκιμάσετε με τους εκπαιδευόμενούς σας:"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:248
+msgid ""
+"Buffer zone (green) around a roads map (brown). You can see which houses "
+"fall within the buffer zone, so now you could contact the owner and talk to "
+"him about the situation."
+msgstr ""
+"Ζώνη επιρροής (πράσινη) γύρω από τον χάρτη των δρόμων (καφέ). Μπορείτε να "
+"δείτε ποια σπίτια εμπίπτουν εντός της ζώνης επιρροής, οπότε τώρα θα "
+"μπορούσατε να επικοινωνήσετε με τον ιδιοκτήτη και να συζητήσετε μαζί του την"
+" κατάσταση."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:253
+msgid "Something to think about"
+msgstr "Κάτι για προβληματισμό"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:255
+msgid ""
+"If you don't have a computer available, you can use a toposheet and a "
+"compass to create buffer zones around buildings. Make small pencil marks at "
+"an equal distance all along your feature using the compass, then connect the"
+" marks using a ruler!"
+msgstr ""
+"Αν δεν έχετε διαθέσιμο έναν υπολογιστή, μπορείτε να χρησιμοποιήσετε ένα "
+"τοπογραφικό φύλλο και έναν διαβήτη για να δημιουργήσετε ζώνες επιρροής γύρω "
+"από κτίρια. Κάντε μικρά σημάδια μολυβιού σε ίση απόσταση κατά μήκος του "
+"χαρακτηριστικού σας χρησιμοποιώντας τον διαβήτη και στη συνέχεια ενώστε τα "
+"σημάδια με έναν κανόνα!"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:260
+msgid "Further reading"
+msgstr "Περαιτέρω μελέτη"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:262
+msgid "**Books**:"
+msgstr "**Βιβλία**:"
 
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:264
 msgid ""
@@ -84,3 +434,24 @@ msgid ""
 msgstr ""
 "DeMers, Michael N. (2005). Fundamentals of Geographic Information Systems. "
 "3rd Edition. Wiley. ISBN: 9814126195"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:272
+msgid ""
+"The QGIS User Guide also has more detailed information on analysing vector "
+"data in QGIS."
+msgstr ""
+"Ο οδηγός χρήσης της QGIS περιέχει επίσης πιο αναλυτικές πληροφορίες για την "
+"ανάλυση διανυσματικών δεδομένων στην QGIS."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:276
+msgid "What's next?"
+msgstr "Τι ακολουθεί;"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:278
+msgid ""
+"In the section that follows we will take a closer look at **interpolation** "
+"as an example of spatial analysis you can do with raster data."
+msgstr ""
+"Στην ενότητα που ακολουθεί θα εξετάσουμε πιο αναλυτικά την **παρεμβολή** ως "
+"παράδειγμα χωρικής ανάλυσης που μπορείτε να πραγματοποιήσετε με ψηφιδωτά "
+"δεδομένα."

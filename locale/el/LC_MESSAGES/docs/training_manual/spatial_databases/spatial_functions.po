@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Prodromos Nikolaidis, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Prodromos Nikolaidis, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,302 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:2
+msgid "Lesson: PostGIS Setup"
+msgstr "Μάθημα: Ρύθμιση PostGIS"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:4
+msgid ""
+"Setting up PostGIS functions will allow you to access spatial functions from"
+" within PostgreSQL."
+msgstr ""
+"Η ρύθμιση των συναρτήσεων PostGIS θα σας επιτρέψει να έχετε πρόσβαση στις "
+"χωρικές συναρτήσεις από μέσα στο PostgreSQL."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:7
+msgid ""
+"**The goal for this lesson:** To install spatial functions and briefly demo "
+"their effects."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Να εγκαταστήσετε τις χωρικές συναρτήσεις "
+"και να επιδείξετε σύντομα τα αποτελέσματά τους."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:17
+msgid "Installing under Ubuntu"
+msgstr "Εγκατάσταση σε Ubuntu"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:19
+msgid "Postgis is easily installed from apt."
+msgstr "Το PostGIS εγκαθίσταται εύκολα από το apt."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:26
+msgid "Really, it's that easy..."
+msgstr "Πράγματι, είναι τόσο εύκολο..."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:32
+msgid ""
+"To install a specific version (eg, PostgreSQL version 13 and PostGIS 3), you"
+" can use the following commands."
+msgstr ""
+"Για να εγκαταστήσετε μια συγκεκριμένη έκδοση (π.χ. PostgreSQL έκδοση 13 και "
+"PostGIS 3), μπορείτε να χρησιμοποιήσετε τις παρακάτω εντολές."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:46
+msgid "Installing under Windows"
+msgstr "Εγκατάσταση σε Windows"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:48
+msgid ""
+"Installing on Windows can be done from binary packages using a normal "
+"Windows installation dialogs."
+msgstr ""
+"Η εγκατάσταση στα Windows μπορεί να γίνει από δυαδικά πακέτα χρησιμοποιώντας"
+" τα κανονικά παράθυρα εγκατάστασης των Windows."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:50
+msgid ""
+"First Visit `the download page <https://www.postgresql.org/download/>`_. "
+"Then follow `this guide "
+"<https://www.bostongis.com/PrinterFriendly.aspx?content_name=postgis_tut01>`_."
+msgstr ""
+"Πρώτα, επισκεφθείτε `τη σελίδα λήψης "
+"<https://www.postgresql.org/download/>`_. Στη συνέχεια, ακολουθήστε `αυτόν "
+"τον οδηγό "
+"<https://www.bostongis.com/PrinterFriendly.aspx?content_name=postgis_tut01>`_."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:53
+msgid ""
+"More information about installing on Windows can be found on the `PostGIS "
+"website <https://postgis.net/documentation/getting_started/>`_."
+msgstr ""
+"Περισσότερες πληροφορίες για την εγκατάσταση στα Windows μπορείτε να βρείτε "
+"στην `ιστοσελίδα PostGIS "
+"<https://postgis.net/documentation/getting_started/>`_."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:57
+msgid "Installing on Other Platforms"
+msgstr "Εγκατάσταση σε άλλες πλατφόρμες"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:59
+msgid ""
+"The `PostGIS website download "
+"<https://postgis.net/documentation/getting_started/>`_ has information about"
+" installing on other platforms including macOS and on other Linux "
+"distributions"
+msgstr ""
+"Η `λήψη από την ιστοσελίδα PostGIS "
+"<https://postgis.net/documentation/getting_started/>`_ περιέχει πληροφορίες "
+"για την εγκατάσταση σε άλλες πλατφόρμες, συμπεριλαμβανομένου του macOS και "
+"σε άλλες διανομές Linux"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:64
+msgid "Configuring Databases to use PostGIS"
+msgstr "Διαμόρφωση βάσεων δεδομένων για χρήση PostGIS"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:66
+msgid ""
+"Once PostGIS is installed, you will need to configure your database to use "
+"the extensions. If you have installed PostGIS version > 2.0, this is as "
+"simple as issuing the following command with psql using the address database"
+" from our previous exercise."
+msgstr ""
+"Μόλις εγκατασταθεί το PostGIS, θα χρειαστεί να διαμορφώσετε τη βάση "
+"δεδομένων σας για να χρησιμοποιήσει τις επεκτάσεις. Αν έχετε εγκαταστήσει "
+"την έκδοση PostGIS > 2.0, αυτό είναι τόσο απλό όσο η έκδοση της παρακάτω "
+"εντολής με psql, χρησιμοποιώντας τη βάση δεδομένων address από την "
+"προηγούμενη άσκησή μας."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:80
+msgid "Looking at the installed PostGIS functions"
+msgstr "Προβολή των εγκατεστημένων συναρτήσεων PostGIS"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:82
+msgid ""
+"PostGIS can be thought of as a collection of in-database functions that "
+"extend the core capabilities of PostgreSQL so that it can deal with spatial "
+"data. By 'deal with', we mean store, retrieve, query and manipulate. In "
+"order to do this, a number of functions are installed into the database."
+msgstr ""
+"Το PostGIS μπορεί να θεωρηθεί ως μια συλλογή συναρτήσεων εντός της βάσης "
+"δεδομένων που επεκτείνουν τις βασικές δυνατότητες του PostgreSQL, ώστε να "
+"μπορεί να διαχειριστεί χωρικά δεδομένα. Με τον όρο \"διαχείριση\", εννοούμε "
+"αποθήκευση, ανάκτηση, ερωτήματα και τροποποίηση. Για να το κάνει αυτό, "
+"εγκαθίστανται στη βάση δεδομένων αρκετές συναρτήσεις."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:87
+msgid ""
+"Our PostgreSQL ``address`` database is now geospatially enabled, thanks to "
+"PostGIS. We are going to delve a lot deeper into this in the coming "
+"sections, but let's give you a quick little taster. Let's say we want to "
+"create a point from text. First we use the psql command to find functions "
+"relating to point. If you are not already connected to the ``address`` "
+"database, do so now. Then run:"
+msgstr ""
+"Η βάση δεδομένων PostgreSQL ``address`` μας είναι τώρα ενεργοποιημένη "
+"γεωχωρικά, χάρη στο PostGIS. Θα εμβαθύνουμε πολύ περισσότερο σε αυτό στις "
+"επόμενες ενότητες, αλλά ας σας δώσουμε μια γρήγορη γεύση. Ας πούμε ότι "
+"θέλουμε να δημιουργήσουμε ένα σημείο από κείμενο. Πρώτα χρησιμοποιούμε την "
+"εντολή psql για να βρούμε συναρτήσεις που σχετίζονται με το σημείο. Αν δεν "
+"έχετε ήδη συνδεθεί στη βάση δεδομένων ``address``, συνδεθείτε τώρα. Στη "
+"συνέχεια, εκτελέστε:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:97
+msgid ""
+"This is the command we're looking for: ``st_pointfromtext``.  To page "
+"through the list, use the down arrow, then press :kbd:`Q` to quit back to "
+"the psql shell."
+msgstr ""
+"Αυτή είναι η εντολή που ψάχνουμε: ``st_pointfromtext``.  Για να πλοηγηθείτε "
+"στη λίστα, χρησιμοποιήστε το βέλος προς τα κάτω και μετά πατήστε :kbd:`Q` "
+"για να επιστρέψετε στο κέλυφος psql."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:100
+msgid "Try running this command:"
+msgstr "Δοκιμάστε να εκτελέσετε αυτή την εντολή:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:106
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:140
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:207
+msgid "Result:"
+msgstr "Αποτέλεσμα:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:115
+msgid "Three things to note:"
+msgstr "Τρία πράγματα που πρέπει να σημειωθούν:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:123
+msgid ""
+"The resulting row is in the OGC format called 'Well Known Binary' (WKB). We "
+"will look at this format in detail in the next section."
+msgstr ""
+"Η προκύπτουσα γραμμή είναι στη μορφή OGC που ονομάζεται 'Well Known Binary' "
+"(WKB). Θα δούμε αυτή τη μορφή αναλυτικά στην επόμενη ενότητα."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:126
+msgid ""
+"To get the results back as text, we can do a quick scan through the function"
+" list for something that returns text:"
+msgstr ""
+"Για να πάρουμε τα αποτελέσματα πίσω ως κείμενο, μπορούμε να κάνουμε μια "
+"γρήγορη σάρωση στη λίστα των συναρτήσεων για κάτι που επιστρέφει κείμενο:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:133
+msgid ""
+"The query we're looking for now is ``st_astext``. Let's combine it with the "
+"previous query:"
+msgstr ""
+"Το ερώτημα που ψάχνουμε τώρα είναι το ``st_astext``. Ας το συνδυάσουμε με το"
+" προηγούμενο ερώτημα:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:149
+msgid ""
+"Here, we entered the string ``POINT(1,1)``, turned it into a point using "
+"``st_pointfromtext()``, and turned it back into a human-readable form with "
+"``st_astext()``, which gave us back our original string."
+msgstr ""
+"Εδώ, εισαγάγαμε τη συμβολοσειρά ``POINT(1,1)``, την μετατρέψαμε σε σημείο "
+"χρησιμοποιώντας ``st_pointfromtext()``, και την μετατρέψαμε ξανά σε "
+"ανθρώπινα αναγνώσιμη μορφή με ``st_astext()``, που μας έδωσε πίσω την αρχική"
+" συμβολοσειρά."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:154
+msgid ""
+"One last example before we really get into the detail of using PostGIS:"
+msgstr ""
+"Ένα τελευταίο παράδειγμα πριν εμβαθύνουμε πραγματικά στη χρήση του PostGIS:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:160
+msgid ""
+"What did that do? It created a buffer of 1 degree around our point, and "
+"returned the result as text."
+msgstr ""
+"Τι έκανε αυτό; Δημιούργησε μία ζώνη επιρροής 1 βαθμού γύρω από το σημείο μας"
+" και επέστρεψε το αποτέλεσμα ως κείμενο."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:164
+msgid "Spatial Reference Systems"
+msgstr "Χωρικά συστήματα αναφοράς"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:166
+msgid ""
+"In addition to the PostGIS functions, the extension contains a collection of"
+" spatial reference system (SRS) definitions as defined by the European "
+"Petroleum Survey Group (EPSG). These are used during operations such as "
+"coordinate reference system (CRS) conversions."
+msgstr ""
+"Εκτός από τις συναρτήσεις PostGIS, η επέκταση περιέχει μια συλλογή ορισμών "
+"συστημάτων χωρικής αναφοράς (SRS) όπως ορίζονται από την European Petroleum "
+"Survey Group (EPSG). Αυτοί χρησιμοποιούνται κατά τις λειτουργίες μετατροπής "
+"συστημάτων αναφοράς συντεταγμένων (CRS)."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:171
+msgid ""
+"We can inspect these SRS definitions in our database as they are stored in "
+"normal database tables."
+msgstr ""
+"Μπορούμε να εξετάσουμε αυτούς τους ορισμούς SRS στη βάση δεδομένων μας, αφού"
+" αποθηκεύονται σε κανονικούς πίνακες βάσης δεδομένων."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:174
+msgid ""
+"First, let's look at the schema of the table by entering the following "
+"command in the psql prompt:"
+msgstr ""
+"Πρώτα, ας δούμε το σχήμα του πίνακα εισάγοντας την παρακάτω εντολή στην "
+"προτροπή psql:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:181
+msgid "The result should be this:"
+msgstr "Το αποτέλεσμα πρέπει να είναι αυτό:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:196
+msgid ""
+"You can use standard SQL queries (as we have learned from our introductory "
+"sections), to view and manipulate this table - though its not a good idea to"
+" update or delete any records unless you know what you are doing."
+msgstr ""
+"Μπορείτε να χρησιμοποιήσετε τυπικά ερωτήματα SQL (όπως μάθαμε στις "
+"εισαγωγικές ενότητες) για να προβάλετε και να τροποποιήσετε αυτόν τον πίνακα"
+" - αν και δεν είναι καλή ιδέα να ενημερώνετε ή να διαγράφετε εγγραφές αν δεν"
+" ξέρετε τι κάνετε."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:200
+msgid ""
+"One SRID you may be interested in is EPSG:4326 - the geographic / lat lon "
+"reference system using the WGS 84 ellipsoid. Let's take a look at it:"
+msgstr ""
+"Ένα SRID που μπορεί να σας ενδιαφέρει είναι το EPSG:4326 - το γεωγραφικό "
+"σύστημα αναφοράς γεωγραφικού πλάτους/μήκους με ελλειψοειδές WGS 84. Ας το "
+"dούμε:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:221
+msgid ""
+"The ``srtext`` is the projection definition in well known text (you may "
+"recognise this from .prj files in your shapefile collection)."
+msgstr ""
+"Το ``srtext`` είναι ο ορισμός της προβολής σε well known text (μπορεί να το "
+"αναγνωρίσετε από τα αρχεία .prj στη συλλογή shapefiles σας)."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:225
+msgid "In Conclusion"
+msgstr "Επίλογος"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:227
+msgid ""
+"You now have PostGIS functions installed in your copy of PostgreSQL. With "
+"this you'll be able to make use of PostGIS' extensive spatial functions."
+msgstr ""
+"Τώρα έχετε εγκατεστημένες τις συναρτήσεις PostGIS στο αντίγραφό σας του "
+"PostgreSQL. Με αυτό θα μπορέσετε να αξιοποιήσετε τις εκτεταμένες χωρικές "
+"συναρτήσεις του PostGIS."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:231
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:233
+msgid "Next you'll learn how spatial features are represented in a database."
+msgstr ""
+"Στη συνέχεια θα μάθετε πώς αντιπροσωπεύονται τα χωρικά χαρακτηριστικά σε μια"
+" βάση δεδομένων."

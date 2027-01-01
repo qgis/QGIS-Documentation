@@ -7,20 +7,21 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -33,9 +34,68 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:5
+msgid "Creating Layers"
+msgstr "Δημιουργία Επιπέδων"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:13
+msgid "Layers can be created in many ways, including:"
+msgstr ""
+"Τα επίπεδα μπορούν να δημιουργηθούν με πολλούς τρόπους, συμπεριλαμβανομένων:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:21
+msgid "QGIS also provides tools to import/export from/to different formats."
+msgstr ""
+"Το QGIS παρέχει επίσης εργαλεία για εισαγωγή/εξαγωγή από/προς διαφορετικές "
+"μορφές."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:29
+msgid "Creating new vector layers"
+msgstr "Δημιουργία νέων διανυσματικών επιπέδων"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:31
+msgid ""
+"QGIS allows you to create new layers in different formats. It provides tools"
+" for creating GeoPackage, Shapefile, SpatiaLite, GPX format and Temporary "
+"Scratch layers (aka memory layers). Creation of a :ref:`new GRASS layer "
+"<creating_new_grass_vectors>` is supported within the GRASS plugin."
+msgstr ""
+"Το QGIS σας επιτρέπει να δημιουργήσετε νέα επίπεδα σε διαφορετικές μορφές. "
+"Παρέχει εργαλεία για δημιουργία επιπέδων μορφής GeoPackage, Shapefile, "
+"SpatiaLite, GPX και Προσωρινών Επιπέδων Πρόχειρης Χρήσης (aka επίπεδα "
+"μνήμης). Η δημιουργία ενός :ref:`νέου GRASS επιπέδου "
+"<creating_new_grass_vectors>` υποστηρίζεται εντός του πρόσθετου GRASS."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:42
+msgid "Creating a new GeoPackage layer"
+msgstr "Δημιουργία νέου επιπέδου GeoPackage"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:44
+msgid ""
+"To create a new GeoPackage layer, press the |newGeoPackageLayer| "
+":menuselection:`New GeoPackage Layer...` button in the :menuselection:`Layer"
+" --> Create Layer -->` menu or from the :guilabel:`Data Source Manager` "
+"toolbar. You can also create a new GeoPackage layer through the "
+":guilabel:`Browser Panel` by selecting the :guilabel:`Create Database and "
+"Layer...`. The :guilabel:`New GeoPackage Layer` dialog will be displayed as "
+"shown in :numref:`figure_create_geopackage`."
+msgstr ""
+"Για να δημιουργήσετε ένα νέο επίπεδο GeoPackage, πατήστε το κουμπί "
+"|newGeoPackageLayer| :menuselection:`New GeoPackage Layer...` στο μενού "
+":menuselection:`Layer --> Create Layer -->` ή από τη γραμμή εργαλείων "
+":guilabel:`Data Source Manager`. Μπορείτε επίσης να δημιουργήσετε ένα νέο "
+"επίπεδο GeoPackage μέσω του :guilabel:`Browser Panel` επιλέγοντας το "
+":guilabel:`Create Database and Layer...`. Το παράθυρο διαλόγου "
+":guilabel:`New GeoPackage Layer` θα εμφανιστεί όπως φαίνεται στο "
+":numref:`figure_create_geopackage`."
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1015
 msgid "newGeoPackageLayer"
 msgstr "newGeoPackageLayer"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:58
+msgid "Creating a New GeoPackage layer dialog"
+msgstr "Παράθυρο διαλόγου Δημιουργίας Νέου Επιπέδου GeoPackage"
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1031
 msgid "setProjection"
@@ -53,21 +113,130 @@ msgstr "arrowUp"
 msgid "arrowDown"
 msgstr "arrowDown"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:88
+msgid ""
+"By default, when creating a GeoPackage layer, QGIS generates a "
+":guilabel:`Feature id column` called ``fid`` which acts as the primary key "
+"of the layer. The name can be changed. The geometry field, if available, is "
+"named ``geometry``, and you can choose to :guilabel:`Create a spatial index`"
+" on it. These options can be found under the :guilabel:`Advanced Options` "
+"together with the :guilabel:`Layer identifier` (short human readable name of"
+" the layer) and the :guilabel:`Layer description`."
+msgstr ""
+"Από προεπιλογή, κατά τη δημιουργία ενός επιπέδου GeoPackage, το QGIS "
+"δημιουργεί μια στήλη :guilabel:`Feature id column` με όνομα ``fid`` που "
+"λειτουργεί ως το πρωτεύον κλειδί του επιπέδου. Το όνομα μπορεί να αλλάξει. "
+"Το πεδίο γεωμετρίας, αν είναι διαθέσιμο, ονομάζεται ``geometry``, και "
+"μπορείτε να επιλέξετε να δημιουργήσετε ένα :guilabel:`Create a spatial "
+"index` σε αυτό. Αυτές οι επιλογές μπορούν να βρεθούν υπό τις "
+":guilabel:`Advanced Options` μαζί με το :guilabel:`Layer identifier` "
+"(σύντομο ανθρώπινα αναγνώσιμο όνομα του επιπέδου) και την :guilabel:`Layer "
+"description`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:105
+msgid "Creating a new Shapefile layer"
+msgstr "Δημιουργία νέου επιπέδου Shapefile"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:107
+msgid ""
+"To create a new ESRI Shapefile format layer, press the |newVectorLayer| "
+":menuselection:`New Shapefile Layer...` button in the :menuselection:`Layer "
+"--> Create Layer -->` menu or from the :guilabel:`Data Source Manager` "
+"toolbar. The :guilabel:`New Shapefile Layer` dialog will be displayed as "
+"shown in :numref:`figure_create_shapefile`."
+msgstr ""
+"Για να δημιουργήσετε ένα νέο επίπεδο μορφής ESRI Shapefile, πατήστε το "
+"κουμπί |newVectorLayer| :menuselection:`New Shapefile Layer...` στο μενού "
+":menuselection:`Layer --> Create Layer -->` ή από τη γραμμή εργαλείων "
+":guilabel:`Data Source Manager`. Το παράθυρο διαλόγου :guilabel:`New "
+"Shapefile Layer` θα εμφανιστεί όπως φαίνεται στο "
+":numref:`figure_create_shapefile`."
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1023
 msgid "newVectorLayer"
 msgstr "newVectorLayer"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:129
+msgid "Creating a new Shapefile layer dialog"
+msgstr "Παράθυρο διαλόγου Δημιουργίας Νέου Επιπέδου Shapefile"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:147
+msgid "By default, a first integer ``id`` column is added but can be removed."
+msgstr ""
+"Από προεπιλογή, προστίθεται μια πρώτη ακέραια στήλη ``id`` αλλά μπορεί να "
+"αφαιρεθεί."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:154
+msgid "Creating a new SpatiaLite layer"
+msgstr "Δημιουργία νέου επιπέδου SpatiaLite"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:156
+msgid ""
+"To create a new SpatiaLite layer, press the |newSpatiaLiteLayer| "
+":menuselection:`New SpatiaLite Layer...` button in the :menuselection:`Layer"
+" --> Create Layer -->` menu or from the :guilabel:`Data Source Manager` "
+"toolbar. The :guilabel:`New SpatiaLite Layer` dialog will be displayed as "
+"shown in :numref:`Figure_create_spatialite`."
+msgstr ""
+"Για να δημιουργήσετε ένα νέο επίπεδο SpatiaLite, πατήστε το κουμπί "
+"|newSpatiaLiteLayer| :menuselection:`New SpatiaLite Layer...` στο μενού "
+":menuselection:`Layer --> Create Layer -->` ή από τη γραμμή εργαλείων "
+":guilabel:`Data Source Manager`. Το παράθυρο διαλόγου :guilabel:`New "
+"SpatiaLite Layer` θα εμφανιστεί όπως φαίνεται στο "
+":numref:`Figure_create_spatialite`."
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1021
 msgid "newSpatiaLiteLayer"
 msgstr "newSpatiaLiteLayer"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:167
+msgid "Creating a New SpatiaLite layer dialog"
+msgstr "Παράθυρο διαλόγου Δημιουργίας Νέου Επιπέδου SpatiaLite"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:194
+msgid ""
+"If desired, you can select |checkbox| :guilabel:`Create an autoincrementing "
+"primary key` under the :guilabel:`Advanced Options` section. You can also "
+"rename the :guilabel:`Geometry column` (``geometry`` by default)."
+msgstr ""
+"Αν επιθυμείτε, μπορείτε να επιλέξετε |checkbox| :guilabel:`Create an "
+"autoincrementing primary key` υπό την ενότητα :guilabel:`Advanced Options`. "
+"Μπορείτε επίσης να μετονομάσετε την :guilabel:`Geometry column` "
+"(``geometry`` από προεπιλογή)."
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:991
 msgid "checkbox"
 msgstr "checkbox"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:206
+msgid "Creating a new Mesh layer"
+msgstr "Δημιουργία νέου επιπέδου Mesh"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:208
+msgid ""
+"To create a new Mesh layer, press the |newMeshLayer| :menuselection:`New "
+"Mesh Layer...` button in the :menuselection:`Layer --> Create Layer -->` "
+"menu or from the :guilabel:`Data Source Manager` toolbar. The :guilabel:`New"
+" Mesh Layer` dialog will be displayed as shown in "
+":numref:`figure_create_mesh`."
+msgstr ""
+"Για να δημιουργήσετε ένα νέο επίπεδο Mesh, πατήστε το κουμπί |newMeshLayer| "
+":menuselection:`New Mesh Layer...` στο μενού :menuselection:`Layer --> "
+"Create Layer -->` ή από τη γραμμή εργαλείων :guilabel:`Data Source Manager`."
+" Το παράθυρο διαλόγου :guilabel:`New Mesh Layer` θα εμφανιστεί όπως φαίνεται"
+" στο :numref:`figure_create_mesh`."
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1019
 msgid "newMeshLayer"
 msgstr "newMeshLayer"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:220
+msgid "Creating a New Mesh layer dialog"
+msgstr "Παράθυρο διαλόγου Δημιουργίας Νέου Επιπέδου Mesh"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:253
+msgid "To create a new GPX file:"
+msgstr "Δημιουργία νέου επιπέδου GPX"
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1017
 msgid "newGpx"
@@ -77,17 +246,86 @@ msgstr "newGpx"
 msgid "createMemory"
 msgstr "createMemory"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:331
+msgid ""
+"To avoid data loss when closing a project with temporary scratch layers, you"
+" can save these layers to any vector format supported by QGIS:"
+msgstr ""
+"Παράθυρο διαλόγου Δημιουργίας νέου Προσωρινού Επιπέδου Πρόχειρης Χρήσης"
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1011
 msgid "indicatorMemory"
 msgstr "indicatorMemory"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:365
+msgid ""
+"The :guilabel:`Save Layer as...` dialog shows several parameters to change "
+"the behavior when saving the layer. Among the common parameters for raster "
+"and vector are:"
+msgstr ""
+"* :menuselection:`Export --> Save As...` για ψηφιδωτά επίπεδα και επίπεδα "
+"σύννεφων σημείων * :menuselection:`Export --> Save Features As...` ή"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:403
+msgid "Saving as a new raster layer"
+msgstr "Παράμετροι-specific για ψηφιδωτά"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:474
+msgid ""
+"Overriding layer geometry type makes it possible to do things like save a "
+"geometryless table (e.g. :file:`.csv` file) into a shapefile WITH any type "
+"of geometry (point, line, polygon), so that geometries can then be manually "
+"added to rows with the |addPart| :sup:`Add Part` tool."
+msgstr ""
+"* στο δημιουργούμενο επίπεδο, αν η έξοδος είναι μορφής GeoPackage * ως "
+"αρχείο :file:`.qmd` μαζί με το επίπεδο εξόδου, για άλλες μορφές. Να "
+"σημειωθεί ότι μορφές βασισμένες σε αρχεία που υποστηρίζουν πάνω από ένα "
+"σύνολο δεδομένων (π.χ. SpatiaLite, DXF,...) μπορεί να έχουν ακούσια "
+"συμπεριφορά. * :guilabel:`Symbology export`: μπορεί να χρησιμοποιηθεί κυρίως"
+" για εξαγωγή DXF και για όλες τις μορφές αρχείων που διαχειρίζονται στυλ "
+"χαρακτηριστικών OGR (δείτε σημείωση παρακάτω) ως μορφές αρχείων DXF, KML, "
+"tab:"
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:983
 msgid "addPart"
 msgstr "addPart"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:506
+msgid ""
+"For formats like ESRI Shapefile, MapInfo .tab, feature append is also "
+"available."
+msgstr ""
+"γραμμή, πολύγωνο), ώστε οι γεωμετρίες να μπορούν στη συνέχεια να προστεθούν "
+"χειροκίνητα στις γραμμές με το εργαλείο |addPart| :sup:`Add Part`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:509
+msgid "Point Cloud specific parameters"
+msgstr "* :guilabel:`Datasource Options`, :guilabel:`Layer Options` ή"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:527
+msgid "Saving a point cloud layer as a new layer"
+msgstr "Αποθήκευση ως νέο διανυσματικό επίπεδο"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:547
+msgid "In the :guilabel:`DXF Export` dialog:"
+msgstr "Παράμετροι-specific για σύννεφα σημείων"
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1035
 msgid "unchecked"
 msgstr "unchecked"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:592
+msgid "The precedence for defining the output layer name is as follows:"
+msgstr "Παράθυρο διαλόγου Εξαγωγής Έργου σε DXF"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:619
+msgid ""
+"A new layer, filled with selected features and their attributes is created "
+"(and added to map canvas)."
+msgstr ""
+"* Να υπερκαλύψετε το όνομα του επιπέδου εξόδου χωρίς να αλλάξετε το αρχικό "
+"επίπεδο έργου. Για αυτό, κάντε κλικ στο όνομα :guilabel:`Layer` στο παράθυρο"
+" διαλόγου και γράψτε το όνομα εξόδου για χρήση."
 
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:1009
 msgid "indicatorFilter"
@@ -133,6 +371,199 @@ msgstr "search"
 msgid "clearConsole"
 msgstr "clearConsole"
 
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:695
+msgid ""
+"In the central part of the :guilabel:`Execute SQL` dialog, you build your "
+"query using the SQL syntax supported by the underlying provider (e.g., OGR_,"
+" GeoPackage_, PostgreSQL_)."
+msgstr ""
+"* Προαιρετικά, εφαρμόστε ένα χωρικό φίλτρο με :ref:`Filter by Extent "
+"<extent_selector>`. Αυτό περιορίζει την εισαγωγή στα χαρακτηριστικά εντός "
+"μιας καθορισμένης περιοχής οριοθέτησης."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:698
+msgid ""
+"By default, if opened from a layer entry, a sample SQL query is provided. "
+"Editing tools to select, cut, copy, paste, undo and redo are available as "
+"well from the contextual menu."
+msgstr ""
+"* Προαιρετικά, εφαρμόστε ένα φίλτρο χαρακτηριστικών με :ref:`Feature filter "
+"<expression_builder>`. Αυτό σας επιτρέπει να χρησιμοποιήσετε μια έκφραση για"
+" να επιλέξετε ποια χαρακτηριστικά εισάγονται."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:717
+msgid ""
+"A successful query execution will display a table at the bottom of the "
+"dialog with returned features. You can select specific cells in the result "
+"set. Use the :kbd:`Ctrl+C` shortcut to copy the selected cells to the "
+"clipboard. The copied data is available as a formatted table. This allows "
+"you to paste the data into other applications, such as spreadsheet where it "
+"will show up as a table."
+msgstr ""
+"* Από το πάνελ :guilabel:`Browser`, δεξί κλικ σε ένα υποστηριζόμενο δεδομένο"
+" (απλό επίπεδο, σύνδεση βάσης δεδομένων, σχήμα ή πίνακα) και επιλογή της "
+"καταχώρησης `Execute SQL...` στο μενού περιβάλλοντος. * Από το πάνελ "
+":guilabel:`Layers`, επιλέξτε ένα φορτωμένο επίπεδο, δεξί κλικ και επιλογή "
+"της καταχώρησης `Execute SQL...` στο μενού περιβάλλοντος."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:725
+msgid ""
+"The returned table can be loaded in QGIS expanding the :guilabel:`Load as "
+"new layer` group and configuring parameters (their availability depends on "
+"the layer provider):"
+msgstr ""
+"Αυτό ανοίγει ένα παράθυρο με ένα κεντρικό widget κουτιού κειμένου όπου "
+"μπορείτε να γράψετε ερωτήματα SQL."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:749
+msgid ""
+"The :guilabel:`Query History` dialog displays all the previously run "
+"queries, sorted by date and data provider type. It is accessible from the "
+":menuselection:`Database -->` |queryHistory| :guilabel:`Query History…` "
+"menu, or pressing the |queryHistory| :sup:`History` button from the "
+":guilabel:`Execute SQL` dialog."
+msgstr ""
+"τις αλλαγές σας. * Το |search| :sup:`Find & Replace` ενεργοποιεί, στο κάτω "
+"μέρος του παραθύρου διαλόγου, ένα widget που επιτρέπει να ψάξετε για μια "
+"συγκεκριμένη συμβολοσειρά στον κώδικα SQL σας. Η αναζήτηση μπορεί να είναι "
+"με διάκριση κεφαλαίων, να επηρεάσει μερική ή ολόκληρη λέξη, να βασίζεται σε "
+"κανονική έκφραση. Στη συνέχεια είναι δυνατό να πλοηγηθείτε μέσω των "
+"βρεθέντων συμβολοσειρών, αντικαθιστώντας τις ένα-ένα ή όλες σε μια σειρά. * "
+"Χρήση |clearConsole| :sup:`Clear SQL Editor` για σβήσιμο του επεξεργαστή "
+"κειμένου. * Το κουμπί |queryHistory| :sup:`History` ανοίγει ένα παράθυρο "
+"διαλόγου που αποθηκεύει προηγουμένως εκτελεσθέντα ερωτήματα. Περισσότερα στο"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:778
+msgid ""
+"Double-click the SQL command entry and the :guilabel:`Execute SQL` dialog "
+"opens, filled with the clicked query. Any query being written is "
+"overwritten. Right-click the SQL command entry and you can either:"
+msgstr ""
+"Στο κεντρικό μέρος του παραθύρου διαλόγου :guilabel:`Execute SQL`, χτίζετε "
+"το ερώτημά σας χρησιμοποιώντας τη σύνταξη SQL που υποστηρίζεται από τον "
+"υποκείμενο πάροχο (π.χ., OGR_, GeoPackage_, PostgreSQL_)."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:794
+msgid ""
+"A virtual layer is a special kind of vector layer. It allows you to define a"
+" layer as the result of an SQL query involving any number of other vector "
+"layers that QGIS is able to open. Virtual layers do not carry data by "
+"themselves and can be seen as views."
+msgstr ""
+"Για να βρείτε την κατάλληλη SQL διάλεκτο για το σύνολο δεδομένων σας, "
+"πατήστε το κουμπί :guilabel:`...` δίπλα στην επιλογή :guilabel:`Subset "
+"filter` στο κάτω μέρος του παραθύρου διαλόγου."
+
 #: ../../docs/user_manual/managing_data_source/create_layers.rst:985
 msgid "addVirtualLayer"
 msgstr "addVirtualLayer"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:808
+msgid ""
+"The dialog allows you to specify a :guilabel:`Layer name` and an SQL "
+":guilabel:`Query`. The query can use the name (or id) of loaded vector "
+"layers as tables, as well as their field names as columns."
+msgstr ""
+"Ο επιστραφείς πίνακας μπορεί να φορτωθεί στο QGIS επεκτείνοντας την ομάδα "
+":guilabel:`Load as new layer` και διαμορφώνοντας παραμέτρους (η "
+"διαθεσιμότητά τους εξαρτάται από τον πάροχο του επιπέδου):"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:828
+msgid "Create virtual layers dialog"
+msgstr "Ιστορικό Ερωτημάτων"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:846
+msgid "Embedding layers for use in queries"
+msgstr "Ιστορικό των εκτελεσθέντων ερωτημάτων SQL"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:848
+msgid ""
+"Besides the vector layers available in the map canvas, the user can add "
+"layers to the :guilabel:`Embedded layers` list, which can be used in queries"
+" without the need to have them showing in the map canvas or Layers panel."
+msgstr ""
+"Στην κορυφή του παραθύρου διαλόγου, ένα κουτί αναζήτησης μπορεί να "
+"χρησιμοποιηθεί για να φιλτράρει τα ερωτήματα. Η αναζήτηση γίνεται μέσω όλων "
+"των συμβολοσειρών που εμφανίζονται στο ιστορικό ερωτημάτων. Αν το παράθυρο "
+"διαλόγου ανοίξει από μέσα στο παράθυρο διαλόγου :guilabel:`Execute SQL`, το "
+"κουτί αναζήτησης προηγείται από το :ref:`Execute SQL toolbar "
+"<execute_sql_toolbar>`."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:856
+msgid ""
+"The :guilabel:`Import` button allows adding layers in the map canvas into "
+"the Embedded layers list. Those layers can then be removed from the Layers "
+"panel without breaking existent queries."
+msgstr ""
+"* Τη :guilabel:`Connection`: την πηγή των δεδομένων στα οποία βασίζεται το "
+"ερώτημα * Το :guilabel:`Row count`: αριθμός επιστραφέντων χαρακτηριστικών * "
+"Τον :guilabel:`Execution time`"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:880
+msgid "To refer the geometry column of a layer, use the name ``geometry``."
+msgstr ""
+"Για να δημιουργήσετε ένα εικονικό επίπεδο, ανοίξτε το παράθυρο διαλόγου "
+"δημιουργίας εικονικού επιπέδου με:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:882
+msgid ""
+"Contrary to a pure SQL query, all the fields of a virtual layer query must "
+"be named. Don't forget to use the ``as`` keyword to name your columns if "
+"they are the result of a computation or a function call."
+msgstr ""
+"* επιλέγοντας την καταχώρηση |addVirtualLayer| :guilabel:`Add/Edit Virtual "
+"Layer` στο μενού :menuselection:`Layer --> Add Layer -->`· * ενεργοποιώντας "
+"την καρτέλα |addVirtualLayer| :guilabel:`Add Virtual Layer` στο παράθυρο "
+"διαλόγου :guilabel:`Data Source Manager`·"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:889
+msgid ""
+"With default parameters, the virtual layer engine will try its best to "
+"detect the type of the different columns of the query, including the type of"
+" the geometry column if one is present."
+msgstr ""
+"Για παράδειγμα, αν έχετε ένα επίπεδο που ονομάζεται ``airports``, μπορείτε "
+"να δημιουργήσετε ένα νέο εικονικό επίπεδο που ονομάζεται ``public_airports``"
+" με ένα ερώτημα SQL όπως:"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:893
+msgid ""
+"This is done by introspecting the query when possible or by fetching the "
+"first row of the query (LIMIT 1) as a last resort. Fetching the first row of"
+" the result just to create the layer may be undesirable for performance "
+"reasons."
+msgstr ""
+"Το ερώτημα SQL θα εκτελεστεί, ανεξάρτητα από τον υποκείμενο πάροχο του "
+"επιπέδου ``airports``, ακόμη και αν αυτός ο πάροχος δεν υποστηρίζει άμεσα "
+"ερωτήματα SQL."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:898
+msgid "The creation dialog parameters:"
+msgstr "Παράθυρο διαλόγου Δημιουργίας Εικονικών Επιπέδων"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:918
+msgid "Special comments"
+msgstr "Υποστηριζόμενη γλώσσα ερωτημάτων"
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:920
+msgid ""
+"The virtual layer engine tries to determine the type of each column of the "
+"query. If it fails, the first row of the query is fetched to determine "
+"column types."
+msgstr ""
+"Η υποκείμενη μηχανή χρησιμοποιεί SQLite και SpatiaLite για τη λειτουργία "
+"της."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:924
+msgid ""
+"The type of a particular column can be specified directly in the query by "
+"using some special comments."
+msgstr ""
+"Αυτό σημαίνει ότι μπορείτε να χρησιμοποιήσετε όλη την SQL που κατανοεί η "
+"τοπική εγκατάσταση της SQLite."
+
+#: ../../docs/user_manual/managing_data_source/create_layers.rst:931
+msgid "For instance:"
+msgstr ""
+":ref:`Συναρτήσεις εκφράσεων QGIS <functions_list>` μπορούν επίσης να "
+"χρησιμοποιηθούν σε ένα ερώτημα εικονικού επιπέδου."

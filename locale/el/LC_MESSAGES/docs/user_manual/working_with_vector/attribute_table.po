@@ -7,15 +7,16 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-31 16:35+0000\n"
+"POT-Creation-Date: 2026-05-13 19:45+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,19 +34,139 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:863
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:6
+msgid "Working with the Attribute Table"
+msgstr "Εργασία με τον Πίνακα Ιδιοτήτων"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:8
+msgid ""
+"The attribute table displays information on features of a selected layer. "
+"Each row in the table represents a feature (with or without geometry), and "
+"each column contains a particular piece of information about the feature. "
+"Features in the table can be searched, selected, moved or even edited."
+msgstr ""
+"Ο πίνακας ιδιοτήτων εμφανίζει πληροφορίες για τα χαρακτηριστικά ενός "
+"επιλεγμένου επιπέδου. Κάθε γραμμή στον πίνακα αντιπροσωπεύει ένα "
+"χαρακτηριστικό (με ή χωρίς γεωμετρία), και κάθε στήλη περιέχει ένα "
+"συγκεκριμένο κομμάτι πληροφοριών για το χαρακτηριστικό. Τα χαρακτηριστικά "
+"στον πίνακα μπορούν να αναζητηθούν, να επιλεγούν, να μετακινηθούν ή ακόμη "
+"και να επεξεργαστούν."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:22
+msgid "Foreword: Spatial and non-spatial tables"
+msgstr "Πρόλογος: Χωρικοί και μη χωρικοί πίνακες"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:24
+msgid ""
+"QGIS allows you to load spatial and non-spatial layers. This currently "
+"includes tables supported by GDAL and delimited text, as well as the "
+"PostgreSQL, MS SQL Server, SpatiaLite and Oracle providers. All loaded "
+"layers are listed in the :guilabel:`Layers` panel. Whether a layer is "
+"spatially enabled or not determines whether you can interact with it on the "
+"map."
+msgstr ""
+"Το QGIS σας επιτρέπει να φορτώσετε χωρικά και μη χωρικά επίπεδα. Αυτό "
+"περιλαμβάνει επί του παρόντος πίνακες που υποστηρίζονται από τον GDAL και "
+"αρχεία κειμένου με οριοθέτες, καθώς και τους παρόχους PostgreSQL, MS SQL "
+"Server, SpatiaLite και Oracle. Όλα τα φορτωμένα επίπεδα απαριθμούνται στο "
+"πάνελ :guilabel:`Επίπεδα`. Το αν ένα επίπεδο είναι χωρικά ενεργοποιημένο ή "
+"όχι καθορίζει αν μπορείτε να αλληλεπιδράσετε μαζί του στον χάρτη."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:30
+msgid ""
+"Non-spatial tables can be browsed and edited using the attribute table view."
+" Furthermore, they can be used for field lookups. For example, you can use "
+"columns of a non-spatial table to define attribute values, or a range of "
+"values that are allowed, to be added to a specific vector layer during "
+"digitizing. Have a closer look at the edit widget in section "
+":ref:`vector_attributes_menu` to find out more."
+msgstr ""
+"Οι μη χωρικοί πίνακες μπορούν να περιηγηθούν και να επεξεργαστούν "
+"χρησιμοποιώντας την προβολή πίνακα ιδιοτήτων. Επιπλέον, μπορούν να "
+"χρησιμοποιηθούν για αναζητήσεις πεδίων. Για παράδειγμα, μπορείτε να "
+"χρησιμοποιήσετε στήλες ενός μη χωρικού πίνακα για να ορίσετε τιμές "
+"ιδιοτήτων, ή ένα εύρος τιμών που επιτρέπεται, που θα προστεθούν σε ένα "
+"συγκεκριμένο διανυσματικό επίπεδο κατά την ψηφιοποίηση. Ρίξτε μια πιο "
+"προσεκτική ματιά στο widget επεξεργασίας στην ενότητα "
+":ref:`vector_attributes_menu` για να μάθετε περισσότερα."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:40
+msgid "Introducing the attribute table interface"
+msgstr "Εισαγωγή στο περιβάλλον του πίνακα ιδιοτήτων"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:42
+msgid ""
+"To open the attribute table for a vector layer, activate the layer by "
+"clicking on it in the :ref:`label_legend`. Then, from the main "
+":menuselection:`Layer` menu, choose |openTable| :menuselection:`Open "
+"Attribute Table`. It is also possible to right-click on the layer and choose"
+" |openTable| :menuselection:`Open Attribute Table` from the drop-down menu, "
+"or to click on the |openTable| :guilabel:`Open Attribute Table` button in "
+"the Attributes toolbar. If you prefer shortcuts, :kbd:`F6` will open the "
+"attribute table. :kbd:`Shift+F6` will open the attribute table filtered to "
+"selected features and :kbd:`Ctrl+F6` will open the attribute table filtered "
+"to visible features."
+msgstr ""
+"Για να ανοίξετε τον πίνακα ιδιοτήτων για ένα διανυσματικό επίπεδο, "
+"ενεργοποιήστε το επίπεδο κάνοντας κλικ πάνω του στο :ref:`label_legend`. Στη"
+" συνέχεια, από το κύριο μενού :menuselection:`Επίπεδο`, επιλέξτε |openTable|"
+" :menuselection:`Άνοιγμα Πίνακα Ιδιοτήτων`. Είναι επίσης δυνατό να κάνετε "
+"δεξί κλικ στο επίπεδο και να επιλέξετε |openTable| :menuselection:`Άνοιγμα "
+"Πίνακα Ιδιοτήτων` από το αναπτυσσόμενο μενού, ή να κάνετε κλικ στο κουμπί "
+"|openTable| :guilabel:`Άνοιγμα Πίνακα Ιδιοτήτων` στη γραμμή εργαλείων "
+"Attributes. Αν προτιμάτε συντομεύσεις, το :kbd:`F6` θα ανοίξει τον πίνακα "
+"ιδιοτήτων. :kbd:`Shift+F6` θα ανοίξει τον πίνακα ιδιοτήτων φιλτραρισμένο στα"
+" επιλεγμένα χαρακτηριστικά και :kbd:`Ctrl+F6` θα ανοίξει τον πίνακα "
+"ιδιοτήτων φιλτραρισμένο στα ορατά χαρακτηριστικά."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:865
 msgid "openTable"
 msgstr "openTable"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:53
+msgid ""
+"This will open a new window that displays the feature attributes for the "
+"layer (figure_attributes_table_). According to the setting in "
+":menuselection:`Settings --> Options --> Data sources` menu, the attribute "
+"table will open in a docked window or a regular window. The total number of "
+"features in the layer and the number of currently selected/filtered features"
+" are shown in the attribute table title, as well as if the layer is "
+"spatially limited."
+msgstr ""
+"Αυτό θα ανοίξει ένα νέο παράθυρο που εμφανίζει τις ιδιότητες των "
+"χαρακτηριστικών για το επίπεδο (figure_attributes_table_). Σύμφωνα με τη "
+"ρύθμιση στο μενού :menuselection:`Ρυθμίσεις --> Επιλογές --> Πηγές "
+"δεδομένων`, ο πίνακας ιδιοτήτων θα ανοίξει σε ένα συνδεδεμένο παράθυρο ή σε "
+"ένα κανονικό παράθυρο. Ο συνολικός αριθμός χαρακτηριστικών στο επίπεδο και ο"
+" αριθμός των επί του παρόντος επιλεγμένων/φιλτραρισμένων χαρακτηριστικών "
+"εμφανίζονται στον τίτλο του πίνακα ιδιοτήτων, καθώς και αν το επίπεδο είναι "
+"χωρικά περιορισμένο."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:66
+msgid "Attribute Table for regions layer"
+msgstr "Πίνακας Ιδιοτήτων για το επίπεδο regions"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:68
+msgid ""
+"The buttons at the top of the attribute table window provide the following "
+"functionality:"
+msgstr ""
+"Τα κουμπιά στο πάνω μέρος του παραθύρου του πίνακα ιδιοτήτων παρέχουν τη "
+"παρακάτω λειτουργικότητα:"
 
 #: ../../docs/user_manual/working_with_vector/attribute_table.rst:1
 msgid "Label"
 msgstr "Label"
 
 #: ../../docs/user_manual/working_with_vector/attribute_table.rst:1
+msgid "Purpose"
+msgstr "- Υπάρχουσα διαμόρφωση - Αντικατάσταση"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:1
 msgid "|toggleEditing|"
 msgstr "|toggleEditing|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:893
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:895
 msgid "toggleEditing"
 msgstr "toggleEditing"
 
@@ -53,7 +174,7 @@ msgstr "toggleEditing"
 msgid "|multiEdit|"
 msgstr "|multiEdit|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:851
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:853
 msgid "multiEdit"
 msgstr "multiEdit"
 
@@ -61,7 +182,7 @@ msgstr "multiEdit"
 msgid "|saveEdits|"
 msgstr "|saveEdits|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:883
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:885
 msgid "saveEdits"
 msgstr "saveEdits"
 
@@ -69,15 +190,15 @@ msgstr "saveEdits"
 msgid "|refresh|"
 msgstr "|refresh|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:881
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:883
 msgid "refresh"
 msgstr "refresh"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:861
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:863
 msgid "newTableRow"
 msgstr "newTableRow"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:837
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:839
 msgid "formSelect"
 msgstr "formSelect"
 
@@ -85,7 +206,7 @@ msgstr "formSelect"
 msgid "|deleteSelectedFeatures|"
 msgstr "|deleteSelectedFeatures|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:819
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:821
 msgid "deleteSelectedFeatures"
 msgstr "deleteSelectedFeatures"
 
@@ -93,7 +214,7 @@ msgstr "deleteSelectedFeatures"
 msgid "|editCut|"
 msgstr "|editCut|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:825
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:827
 msgid "editCut"
 msgstr "editCut"
 
@@ -101,7 +222,7 @@ msgstr "editCut"
 msgid "|copySelected|"
 msgstr "|copySelected|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:815
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:817
 msgid "copySelected"
 msgstr "copySelected"
 
@@ -109,7 +230,7 @@ msgstr "copySelected"
 msgid "|editPaste|"
 msgstr "|editPaste|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:827
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:829
 msgid "editPaste"
 msgstr "editPaste"
 
@@ -117,7 +238,7 @@ msgstr "editPaste"
 msgid "|expressionSelect|"
 msgstr "|expressionSelect|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:833
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:835
 msgid "expressionSelect"
 msgstr "expressionSelect"
 
@@ -125,7 +246,7 @@ msgstr "expressionSelect"
 msgid "|selectAll|"
 msgstr "|selectAll|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:885
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:887
 msgid "selectAll"
 msgstr "selectAll"
 
@@ -133,7 +254,7 @@ msgstr "selectAll"
 msgid "|invertSelection|"
 msgstr "|invertSelection|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:849
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:851
 msgid "invertSelection"
 msgstr "invertSelection"
 
@@ -141,7 +262,7 @@ msgstr "invertSelection"
 msgid "|deselectActiveLayer|"
 msgstr "|deselectActiveLayer|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:821
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:823
 msgid "deselectActiveLayer"
 msgstr "deselectActiveLayer"
 
@@ -149,7 +270,7 @@ msgstr "deselectActiveLayer"
 msgid "|filterMap|"
 msgstr "|filterMap|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:835
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:837
 msgid "filterMap"
 msgstr "filterMap"
 
@@ -157,7 +278,7 @@ msgstr "filterMap"
 msgid "|selectedToTop|"
 msgstr "|selectedToTop|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:887
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:889
 msgid "selectedToTop"
 msgstr "selectedToTop"
 
@@ -165,7 +286,7 @@ msgstr "selectedToTop"
 msgid "|panToSelected|"
 msgstr "|panToSelected|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:875
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:877
 msgid "panToSelected"
 msgstr "panToSelected"
 
@@ -173,7 +294,7 @@ msgstr "panToSelected"
 msgid "|zoomToSelected|"
 msgstr "|zoomToSelected|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:899
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:901
 msgid "zoomToSelected"
 msgstr "zoomToSelected"
 
@@ -181,7 +302,7 @@ msgstr "zoomToSelected"
 msgid "|newAttribute|"
 msgstr "|newAttribute|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:859
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:861
 msgid "newAttribute"
 msgstr "newAttribute"
 
@@ -189,7 +310,7 @@ msgstr "newAttribute"
 msgid "|deleteAttribute|"
 msgstr "|deleteAttribute|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:817
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:819
 msgid "deleteAttribute"
 msgstr "deleteAttribute"
 
@@ -197,7 +318,7 @@ msgstr "deleteAttribute"
 msgid "|editTable|"
 msgstr "|editTable|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:829
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:831
 msgid "editTable"
 msgstr "editTable"
 
@@ -205,7 +326,7 @@ msgstr "editTable"
 msgid "|calculateField|"
 msgstr "|calculateField|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:809
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:811
 msgid "calculateField"
 msgstr "calculateField"
 
@@ -213,7 +334,7 @@ msgstr "calculateField"
 msgid "|conditionalFormatting|"
 msgstr "|conditionalFormatting|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:813
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:815
 msgid "conditionalFormatting"
 msgstr "conditionalFormatting"
 
@@ -221,7 +342,7 @@ msgstr "conditionalFormatting"
 msgid "|dock|"
 msgstr "|dock|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:823
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:825
 msgid "dock"
 msgstr "dock"
 
@@ -229,7 +350,7 @@ msgstr "dock"
 msgid "|actionRun|"
 msgstr "|actionRun|"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:807
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:809
 msgid "actionRun"
 msgstr "actionRun"
 
@@ -237,86 +358,853 @@ msgstr "actionRun"
 msgid "Actions"
 msgstr "Actions"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:839
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:110
+msgid ""
+"Below these buttons is the Quick Field Calculation bar (enabled only in "
+":ref:`edit mode <sec_edit_existing_layer>`), which allows to quickly apply "
+"calculations to all or part of the features in the layer. This bar uses the "
+"same :ref:`expressions <vector_expressions>` as the |calculateField| "
+":sup:`Field Calculator` (see :ref:`calculate_fields_values`)."
+msgstr ""
+"Κάτω από αυτά τα κουμπιά βρίσκεται η Γρήγορη Γραμμή Υπολογισμού Πεδίου "
+"(ενεργοποιημένη μόνο σε :ref:`λειτουργία επεξεργασίας "
+"<sec_edit_existing_layer>`), η οποία επιτρέπει να εφαρμοστούν γρήγορα "
+"υπολογισμοί σε όλα ή μέρος των χαρακτηριστικών στο επίπεδο. Αυτή η γραμμή "
+"χρησιμοποιεί τις ίδιες :ref:`εκφράσεις <vector_expressions>` με την "
+"|calculateField| :sup:`Αριθμομηχανή Πεδίου` (δείτε "
+":ref:`calculate_fields_values`)."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:120
+msgid "Table view vs Form view"
+msgstr "Προβολή Πίνακα vs Προβολή Φόρμας"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:122
+msgid ""
+"QGIS provides two view modes to easily manipulate data in the attribute "
+"table:"
+msgstr ""
+"Το QGIS παρέχει δύο λειτουργίες προβολής για να χειριστείτε εύκολα τα "
+"δεδομένα στον πίνακα ιδιοτήτων:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:841
 msgid "formView"
 msgstr "formView"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:845
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:145
+msgid ""
+"You can browse through the feature identifiers with the arrows on the bottom"
+" of the first panel. The features attributes update in the second panel as "
+"you go. It's also possible to identify or move to the active feature in the "
+"map canvas with pushing down any of the button at the bottom:"
+msgstr ""
+"Μπορείτε να περιηγηθείτε στα ταυτοποιητικά χαρακτηριστικών με τα βέλη στο "
+"κάτω μέρος του πρώτου πάνελ. Οι ιδιότητες των χαρακτηριστικών ενημερώνονται "
+"στο δεύτερο πάνελ καθώς προχωράτε. Είναι επίσης δυνατό να ταυτοποιήσετε ή να"
+" μετακινηθείτε στο ενεργό χαρακτηριστικό στον καμβά χάρτη πατώντας "
+"οποιοδήποτε από τα κουμπιά στο κάτω μέρος:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:847
 msgid "highlightFeature"
 msgstr "highlightFeature"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:873
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:875
 msgid "panTo"
 msgstr "panTo"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:897
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:899
 msgid "zoomTo"
 msgstr "zoomTo"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:811
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:155
+msgid ""
+"You can switch from one mode to the other by clicking the corresponding icon"
+" at the bottom right of the dialog."
+msgstr ""
+"Μπορείτε να εναλλάσσεστε από τη μία λειτουργία στην άλλη κάνοντας κλικ στο "
+"αντίστοιχο εικονίδιο στο κάτω δεξιά μέρος του διαλόγου."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:158
+msgid ""
+"You can also specify the :guilabel:`Default view` mode at the opening of the"
+" attribute table in :menuselection:`Settings --> Options --> Data Sources` "
+"menu. It can be 'Remember last view', 'Table view' or 'Form view'."
+msgstr ""
+"Μπορείτε επίσης να καθορίσετε τη λειτουργία :guilabel:`Προεπιλεγμένη "
+"προβολή` στο άνοιγμα του πίνακα ιδιοτήτων στο μενού "
+":menuselection:`Ρυθμίσεις --> Επιλογές --> Πηγές Δεδομένων`. Μπορεί να είναι"
+" 'Να θυμάται την τελευταία προβολή', 'Προβολή Πίνακα' ή 'Προβολή Φόρμας'."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:167
+msgid "Attribute table in table view (top) vs form view (bottom)"
+msgstr "Πίνακας ιδιοτήτων σε προβολή πίνακα (πάνω) vs προβολή φόρμας (κάτω)"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:175
+msgid "Configuring the columns"
+msgstr "Διαμόρφωση των στηλών"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:177
+msgid ""
+"Right-click in a column header when in table view to have access to tools "
+"that help you control:"
+msgstr ""
+"Κάντε δεξί κλικ σε μια κεφαλίδα στήλης όταν βρίσκεστε σε προβολή πίνακα για "
+"να έχετε πρόσβαση σε εργαλεία που βοηθούν να ελέγξετε:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:189
+msgid ""
+"Columns width can be set through a right-click on the column header and "
+"select either:"
+msgstr ""
+"Το πλάτος των στηλών μπορεί να οριστεί μέσω δεξιού κλικ στην κεφαλίδα της "
+"στήλης και επιλέγοντας είτε:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:198
+msgid ""
+"A column size can also be changed by dragging the boundary on the right of "
+"its heading. The new size of the column is maintained for the layer, and "
+"restored at the next opening of the attribute table."
+msgstr ""
+"Το μέγεθος μιας στήλης μπορεί επίσης να αλλάξει σύροντας το όριο στα δεξιά "
+"της κεφαλής της. Το νέο μέγεθος της στήλης διατηρείται για το επίπεδο, και "
+"επαναφέρεται στο επόμενο άνοιγμα του πίνακα ιδιοτήτων."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:202
+msgid ""
+"In the :ref:`Data Source Settings <datasources_options>`, you can choose to "
+"|checkbox| :guilabel:`Autosize all columns by default when opening attribute"
+" table`, which will make \"Autosize All Columns\" the default view every "
+"time attribute tables are opened in QGIS."
+msgstr ""
+"Στις :ref:`Ρυθμίσεις Πηγής Δεδομένων <datasources_options>`, μπορείτε να "
+"επιλέξετε να |checkbox| :guilabel:`Αυτόματη προσαρμογή όλων των στηλών από "
+"προεπιλογή κατά το άνοιγμα πίνακα ιδιοτήτων`, το οποίο θα κάνει \"Αυτόματη "
+"προσαρμογή όλων των στηλών\" την προεπιλεγμένη προβολή κάθε φορά που οι "
+"πίνακες ιδιοτήτων ανοίγουν στο QGIS."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:813
 msgid "checkbox"
 msgstr "checkbox"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:889
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:211
+msgid ""
+"By right-clicking in a column header, you can choose to :guilabel:`Hide "
+"column` from the attribute table (in \"table view\" mode). For more advanced"
+" controls, press the |editTable| :sup:`Organize columns...` button from the "
+"dialog toolbar or choose :guilabel:`Organize columns...` in a column header "
+"contextual menu."
+msgstr ""
+"Κάνοντας δεξί κλικ σε μια κεφαλίδα στήλης, μπορείτε να επιλέξετε να "
+":guilabel:`Απόκρυψη στήλης` από τον πίνακα ιδιοτήτων (στη λειτουργία "
+"\"προβολή πίνακα\"). Για πιο προχωρημένους ελέγχους, πατήστε το κουμπί "
+"|editTable| :sup:`Οργάνωση στηλών...` από τη γραμμή εργαλείων του διαλόγου ή"
+" επιλέξτε :guilabel:`Οργάνωση στηλών...` σε ένα συμφραζόμενο μενού κεφαλίδας"
+" στήλης."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:217
+msgid "In the new dialog, you can:"
+msgstr "Στον νέο διάλογο, μπορείτε:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:891
 msgid "sort"
 msgstr "sort"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:879
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:253
+msgid ""
+"Note that sorting the rows only affects the table rendering and does not "
+"alter the features order in the layer datasource."
+msgstr ""
+"Σημειώστε ότι η ταξινόμηση των γραμμών επηρεάζει μόνο την απόδοση του πίνακα"
+" και δεν αλλάζει τη σειρά των χαρακτηριστικών στην πηγή δεδομένων του "
+"επιπέδου."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:270
+msgid "Formatting of table cells using conditions"
+msgstr "Μορφοποίηση κελιών πίνακα χρησιμοποιώντας συνθήκες"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:272
+msgid ""
+"Conditional formatting settings can be used to highlight in the attribute "
+"table features you may want to put a particular focus on, using custom "
+"conditions on feature's:"
+msgstr ""
+"Οι ρυθμίσεις μορφοποίησης υπό όρους μπορούν να χρησιμοποιηθούν για να "
+"επισημάνουν στον πίνακα ιδιοτήτων χαρακτηριστικά στα οποία μπορεί να θέλετε "
+"να δώσετε ιδιαίτερη έμφαση, χρησιμοποιώντας προσαρμοσμένες συνθήκες επί του:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:281
+msgid ""
+"You can enable the conditional formatting panel clicking on "
+"|conditionalFormatting| :sup:`Conditional formatting` button at the top "
+"right of the attributes window in table view (not triggered in form view)."
+msgstr ""
+"Μπορείτε να ενεργοποιήσετε το πάνελ μορφοποίησης υπό όρους κάνοντας κλικ στο"
+" κουμπί |conditionalFormatting| :sup:`Μορφοποίηση υπό όρους` στο πάνω δεξιά "
+"μέρος του παραθύρου ιδιοτήτων σε προβολή πίνακα (δεν ενεργοποιείται σε "
+"προβολή φόρμας)."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:285
+msgid ""
+"The new panel allows user to add new rules to format rendering of "
+"|radioButtonOn|:guilabel:`Field` or |radioButtonOff|:guilabel:`Full row`. "
+"Adding new rule opens a form to define:"
+msgstr ""
+"Το νέο πάνελ επιτρέπει στον χρήστη να προσθέσει νέους κανόνες για να "
+"μορφοποιήσει την απόδοση του |radioButtonOn|:guilabel:`Πεδίου` ή "
+"|radioButtonOff|:guilabel:`Ολόκληρης γραμμής`. Η προσθήκη νέου κανόνα "
+"ανοίγει μια φόρμα για να ορίσετε:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:881
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:877
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:879
 msgid "radioButtonOff"
 msgstr "radioButtonOff"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:869
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:304
+msgid "Conditional Formatting of an attribute table"
+msgstr "Μορφοποίηση υπό όρους ενός πίνακα ιδιοτήτων"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:311
+msgid "Interacting with features in an attribute table"
+msgstr "Αλληλεπίδραση με χαρακτηριστικά σε έναν πίνακα ιδιοτήτων"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:314
+msgid "Selecting features"
+msgstr "Επιλογή χαρακτηριστικών"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:316
+msgid ""
+"In table view, each row in the attribute table displays the attributes of a "
+"unique feature in the layer. Selecting a row selects the feature and "
+"likewise, selecting a feature in the map canvas (in case of geometry enabled"
+" layer) selects the row in the attribute table. If the set of features "
+"selected in the map canvas (or attribute table) is changed, then the "
+"selection is also updated in the attribute table (or map canvas) "
+"accordingly."
+msgstr ""
+"Στην προβολή πίνακα, κάθε γραμμή στον πίνακα ιδιοτήτων εμφανίζει τις "
+"ιδιότητες ενός μοναδικού χαρακτηριστικού στο επίπεδο. Η επιλογή μιας γραμμής"
+" επιλέγει το χαρακτηριστικό και ομοίως, η επιλογή ενός χαρακτηριστικού στον "
+"καμβά χάρτη (σε περίπτωση επιπέδου με γεωμετρία) επιλέγει τη γραμμή στον "
+"πίνακα ιδιοτήτων. Αν το σύνολο των χαρακτηριστικών που επιλέγονται στον "
+"καμβά χάρτη (ή τον πίνακα ιδιοτήτων) αλλάξει, τότε η επιλογή ενημερώνεται "
+"επίσης αντίστοιχα στον πίνακα ιδιοτήτων (ή τον καμβά χάρτη)."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:323
+msgid ""
+"Rows can be selected by clicking on the row number on the left side of the "
+"row. **Multiple rows** can be marked by holding the :kbd:`Ctrl` key. A "
+"**continuous selection** can be made by holding the :kbd:`Shift` key and "
+"clicking on several row headers on the left side of the rows. All rows "
+"between the current cursor position and the clicked row are selected. Moving"
+" the cursor position in the attribute table, by clicking a cell in the "
+"table, does not change the row selection. Changing the selection in the main"
+" canvas does not move the cursor position in the attribute table."
+msgstr ""
+"Οι γραμμές μπορούν να επιλεγούν κάνοντας κλικ στον αριθμό της γραμμής στην "
+"αριστερή πλευρά της γραμμής. **Πολλαπλές γραμμές** μπορούν να σημαδευτούν "
+"κρατώντας πατημένο το πλήκτρο :kbd:`Ctrl`. Μια **συνεχής επιλογή** μπορεί να"
+" γίνει κρατώντας πατημένο το πλήκτρο :kbd:`Shift` και κάνοντας κλικ σε "
+"αρκετές κεφαλίδες γραμμών στην αριστερή πλευρά των γραμμών. Όλες οι γραμμές "
+"μεταξύ της τρέχουσας θέσης του δρομέα και της επιλεγμένης γραμμής "
+"επιλέγονται. Η μετακίνηση της θέσης του δρομέα στον πίνακα ιδιοτήτων, "
+"κάνοντας κλικ σε ένα κελί στον πίνακα, δεν αλλάζει την επιλογή γραμμής. Η "
+"αλλαγή της επιλογής στον κύριο καμβά δεν μετακινεί τη θέση του δρομέα στον "
+"πίνακα ιδιοτήτων."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:332
+msgid ""
+"In form view of the attribute table, features are by default identified in "
+"the left panel by the value of their displayed field (see :ref:`maptips`). "
+"This identifier can be replaced using the drop-down list at the top of the "
+"panel, either by selecting an existing field or using a custom expression. "
+"You can also choose to sort the list of features from the drop-down menu."
+msgstr ""
+"Στην προβολή φόρμας του πίνακα ιδιοτήτων, τα χαρακτηριστικά ταυτοποιούνται "
+"από προεπιλογή στον αριστερό πάνελ από την τιμή του εμφανιζόμενου πεδίου "
+"τους (δείτε :ref:`maptips`). Αυτό το ταυτοποιητικό μπορεί να αντικατασταθεί "
+"χρησιμοποιώντας τη λίστα επιλογής στο πάνω μέρος του πάνελ, either "
+"επιλέγοντας ένα υπάρχον πεδίο είτε χρησιμοποιώντας μια προσαρμοσμένη "
+"έκφραση. Μπορείτε επίσης να επιλέξετε να ταξινομήσετε τη λίστα των "
+"χαρακτηριστικών από το αναπτυσσόμενο μενού."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:338
+msgid ""
+"Click a value in the left panel to display the feature's attributes in the "
+"right one. To select a feature, you need to click inside the square symbol "
+"at the left of the identifier. By default, the symbol turns into yellow. "
+"Like in the table view, you can perform multiple feature selection using the"
+" keyboard combinations previously exposed."
+msgstr ""
+"Κάντε κλικ σε μια τιμή στο αριστερό πάνελ για να εμφανίσετε τις ιδιότητες "
+"του χαρακτηριστικού στο δεξί. Για να επιλέξετε ένα χαρακτηριστικό, θα "
+"χρειαστεί να κάνετε κλικ μέσα στο τετράγωνο σύμβολο στο αριστερά του "
+"ταυτοποιητικού. Από προεπιλογή, το σύμβολο γίνεται κίτρινο. Όπως στην "
+"προβολή πίνακα, μπορείτε να εκτελέσετε πολλαπλή επιλογή χαρακτηριστικών "
+"χρησιμοποιώντας τους συνδυασμούς πληκτρολογίου που εκτέθηκαν προηγουμένως."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:347
+msgid ""
+"Beyond selecting features with the mouse, you can perform automatic "
+"selection based on feature's attribute using tools available in the "
+"attribute table toolbar, such as (see section :ref:`automatic_selection` and"
+" subsequent for more information and use case):"
+msgstr ""
+"Πέρα από την επιλογή χαρακτηριστικών με το ποντίκι, μπορείτε να εκτελέσετε "
+"αυτόματη επιλογή με βάση την ιδιότητα του χαρακτηριστικού χρησιμοποιώντας "
+"εργαλεία που είναι διαθέσιμα στον πίνακα ιδιοτήτων γραμμή εργαλείων, όπως "
+"(δείτε την ενότητα :ref:`automatic_selection` και τις επόμενες για "
+"περισσότερες πληροφορίες και περίπτωση χρήσης):"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:358
+msgid ""
+"It is also possible to :ref:`select features using forms "
+"<filter_select_form>`."
+msgstr ""
+"Είναι επίσης δυνατό να :ref:`επιλέξετε χαρακτηριστικά χρησιμοποιώντας φόρμες"
+" <filter_select_form>`."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:364
+msgid "Filtering features"
+msgstr "Φιλτράρισμα χαρακτηριστικών"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:366
+msgid ""
+"Once you have selected features in the attribute table, you may want to "
+"display only these records in the table. This can be easily done using the "
+":guilabel:`Show Selected Features` item from the drop-down list at the "
+"bottom left of the attribute table dialog. This list offers the following "
+"filters:"
+msgstr ""
+"Μόλις επιλέξετε χαρακτηριστικά στον πίνακα ιδιοτήτων, μπορεί να θέλετε να "
+"εμφανίσετε μόνο αυτές τις εγγραφές στον πίνακα. Αυτό μπορεί να γίνει εύκολα "
+"χρησιμοποιώντας το στοιχείο :guilabel:`Εμφάνιση Επιλεγμένων Χαρακτηριστικών`"
+" από τη λίστα επιλογής στο κάτω αριστερά μέρος του διαλόγου του πίνακα "
+"ιδιοτήτων. Αυτή η λίστα προσφέρει τα ακόλουθα φίλτρα:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:871
 msgid "openTableSelected"
 msgstr "openTableSelected"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:871
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:873
 msgid "openTableVisible"
 msgstr "openTableVisible"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:867
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:869
 msgid "openTableInvalid"
 msgstr "openTableInvalid"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:865
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:867
 msgid "openTableEdited"
 msgstr "openTableEdited"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:841
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:843
 msgid "handleStoreFilterExpressionChecked"
 msgstr "handleStoreFilterExpressionChecked"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:843
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:398
+msgid ""
+"It is also possible to :ref:`filter features using forms "
+"<filter_select_form>`."
+msgstr ""
+"Είναι επίσης δυνατό να :ref:`φιλτράρετε χαρακτηριστικά χρησιμοποιώντας "
+"φόρμες <filter_select_form>`."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:410
+msgid ""
+"When for performance reasons, features shown in attribute table are "
+"spatially limited to the canvas extent at its opening (see :ref:`Data Source"
+" Options <tip_table_filtering>` for a how-to), selecting :guilabel:`Show "
+"Features Visible on Map` on a new canvas extent updates the spatial "
+"restriction."
+msgstr ""
+"Όταν για λόγους απόδοσης, τα χαρακτηριστικά που εμφανίζονται στον πίνακα "
+"ιδιοτήτων είναι spatially περιορισμένα στην έκταση του καμβά κατά το άνοιγμά"
+" του (δείτε :ref:`Επιλογές Πηγής Δεδομένων <tip_table_filtering>` για ένα "
+"how-to), η επιλογή :guilabel:`Εμφάνιση Χαρακτηριστικών Ορατών στον Χάρτη` σε"
+" μια νέα έκταση καμβά ενημερώνει τον χωρικό περιορισμό."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:419
+msgid "Storing filter expressions"
+msgstr "Αποθήκευση εκφράσεων φίλτρου"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:421
+msgid ""
+"Expressions you use for attribute table filtering can be saved for further "
+"calls. When using :guilabel:`Field Filter` or :guilabel:`Advanced Filter "
+"(expression)` entries, the expression used is displayed in a text widget in "
+"the bottom of the attribute table dialog. Press the "
+"|handleStoreFilterExpressionUnchecked| :sup:`Save expression with text as "
+"name` next to the box to save the expression in the project. Pressing the "
+"drop-down menu next to the button allows to save the expression with a "
+"custom name (:guilabel:`Save expression as...`). Once a saved expression is "
+"displayed, the |handleStoreFilterExpressionChecked| button is triggered and "
+"its drop-down menu allows you to :guilabel:`Edit the expression` and name if"
+" any, or :guilabel:`Delete stored expression`."
+msgstr ""
+"Οι εκφράσεις που χρησιμοποιείτε για το φιλτράρισμα του πίνακα ιδιοτήτων "
+"μπορούν να αποθηκευτούν για μελλοντικές κλήσεις. Όταν χρησιμοποιείτε τις "
+"καταχωρήσεις :guilabel:`Φίλτρο Πεδίου` ή :guilabel:`Προχωρημένο Φίλτρο "
+"(έκφραση)`, η χρησιμοποιούμενη έκφραση εμφανίζεται σε ένα κείμενο widget στο"
+" κάτω μέρος του διαλόγου του πίνακα ιδιοτήτων. Πατήστε το "
+"|handleStoreFilterExpressionUnchecked| :sup:`Αποθήκευση έκφρασης με το "
+"κείμενο ως όνομα` δίπλα στο κουτί για να αποθηκεύσετε την έκφραση στο έργο. "
+"Πατώντας το αναπτυσσόμενο μενού δίπλα στο κουμπί επιτρέπει να αποθηκεύσετε "
+"την έκφραση με ένα προσαρμοσμένο όνομα (:guilabel:`Αποθήκευση έκφρασης "
+"ως...`). Μόλις εμφανιστεί μια αποθηκευμένη έκφραση, το κουμπί "
+"|handleStoreFilterExpressionChecked| ενεργοποιείται και το αναπτυσσόμενο "
+"μενού του σας επιτρέπει να :guilabel:`Επεξεργασία της έκφρασης` και όνομα αν"
+" υπάρχει, ή :guilabel:`Διαγραφή αποθηκευμένης έκφρασης`."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:845
 msgid "handleStoreFilterExpressionUnchecked"
 msgstr "handleStoreFilterExpressionUnchecked"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:891
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:432
+msgid ""
+"Saved filter expressions are saved in the project and available through the "
+":guilabel:`Stored filter expressions` menu of the attribute table. They are "
+"different from the :ref:`user expressions <user_expressions_functions>`, "
+"shared by all projects of the active user profile."
+msgstr ""
+"Οι αποθηκευμένες εκφράσεις φίλτρου αποθηκεύονται στο έργο και είναι "
+"διαθέσιμες μέσω του μενού :guilabel:`Αποθηκευμένες εκφράσεις φίλτρου` του "
+"πίνακα ιδιοτήτων. Είναι διαφορετικές από τις :ref:`χρήστη εκφράσεις "
+"<user_expressions_functions>`, κοινόχρηστες από όλα τα έργα του ενεργού "
+"προφίλ χρήστη."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:440
+msgid "Filtering and selecting features using forms"
+msgstr "Φιλτράρισμα και επιλογή χαρακτηριστικών χρησιμοποιώντας φόρμες"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:442
+msgid ""
+"Clicking the |filterMap| :sup:`Filter/Select features using form` or "
+"pressing :kbd:`Ctrl+F` will make the attribute table dialog switch to form "
+"view and replace each widget with its search variant."
+msgstr ""
+"Κάνοντας κλικ στο |filterMap| :sup:`Φιλτράρισμα/Επιλογή χαρακτηριστικών "
+"χρησιμοποιώντας φόρμα` ή πατώντας :kbd:`Ctrl+F` θα κάνει το διάλογο του "
+"πίνακα ιδιοτήτων να αλλάξει σε προβολή φόρμας και να αντικαταστήσει κάθε "
+"widget με την παραλλαγή αναζήτησής του."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:446
+msgid ""
+"From this point onwards, this tool functionality is similar to the one "
+"described in :ref:`select_by_value`, where you can find descriptions of all "
+"operators and selecting modes."
+msgstr ""
+"Από αυτό το σημείο και μετά, η λειτουργικότητα αυτού του εργαλείου είναι "
+"παρόμοια με αυτή που περιγράφεται στο :ref:`select_by_value`, όπου μπορείτε "
+"να βρείτε περιγραφές όλων των τελεστών και των λειτουργιών επιλογής."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:455
+msgid "Attribute table filtered by the filter form"
+msgstr "Πίνακας ιδιοτήτων φιλτραρισμένος από τη φόρμα φίλτρου"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:457
+msgid ""
+"When selecting / filtering features from the attribute table, there is a "
+":guilabel:`Filter features` button that allows defining and refining "
+"filters. Its use triggers the :guilabel:`Advanced filter (Expression)` "
+"option and displays the corresponding filter expression in an editable text "
+"widget at the bottom of the form."
+msgstr ""
+"Όταν επιλέγετε / φιλτράρετε χαρακτηριστικά από τον πίνακα ιδιοτήτων, υπάρχει"
+" ένα κουμπί :guilabel:`Φιλτράρισμα χαρακτηριστικών` που επιτρέπει τον ορισμό"
+" και τη βελτίωση φίλτρων. Η χρήση του ενεργοποιεί το :guilabel:`Προχωρημένο "
+"φίλτρο (Έκφραση)` και εμφανίζει την αντίστοιχη έκφραση φίλτρου σε ένα "
+"επεξεργάσιμο κείμενο widget στο κάτω μέρος της φόρμας."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:462
+msgid ""
+"If there are already filtered features, you can refine the filter using the "
+"drop-down list next to the :guilabel:`Filter features` button. The options "
+"are:"
+msgstr ""
+"Αν υπάρχουν ήδη φιλτραρισμένα χαρακτηριστικά, μπορείτε να βελτιώσετε το "
+"φίλτρο χρησιμοποιώντας τη λίστα επιλογής δίπλα στο κουμπί "
+":guilabel:`Φιλτράρισμα χαρακτηριστικών`. Οι επιλογές είναι:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:468
+msgid ""
+"To clear the filter, either select the :guilabel:`Show all features` option "
+"from the bottom left pull-down menu, or clear the expression and click "
+":guilabel:`Apply` or press :kbd:`Enter`."
+msgstr ""
+"Για να εκκαθαρίσετε το φίλτρο, είτε επιλέξτε την επιλογή :guilabel:`Εμφάνιση"
+" όλων των χαρακτηριστικών` από το αναπτυσσόμενο μενού κάτω αριστερά, είτε "
+"εκκαθαρίστε την έκφραση και κάντε κλικ στο :guilabel:`Εφαρμογή` ή πατήστε "
+":kbd:`Enter`."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:473
+msgid "More actions on features"
+msgstr "Περισσότερες ενέργειες στα χαρακτηριστικά"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:475
+msgid ""
+"Users have several possibilities to manipulate feature in an attribute "
+"table. Right-click in a cell and you can:"
+msgstr ""
+"Οι χρήστες έχουν αρκετές δυνατότητες να χειριστούν χαρακτηριστικά σε έναν "
+"πίνακα ιδιοτήτων. Κάντε δεξί κλικ σε ένα κελί και μπορείτε:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:493
+msgid "Copy cell content button"
+msgstr "Κουμπί αντιγραφής περιεχομένου κελιού"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:497
+msgid ""
+"If you want to use attribute data in external programs (such as Excel, "
+"LibreOffice, or a custom web application), select one or more row(s) and use"
+" the |copySelected| :sup:`Copy selected rows to clipboard` button or press "
+":kbd:`Ctrl+C`. Moreover, in :menuselection:`Settings --> Options --> Data "
+"Sources` menu you can define the format to paste to with the :guilabel:`Copy"
+" features as` option. More details at :ref:`datasources_options`."
+msgstr ""
+"Αν θέλετε να χρησιμοποιήσετε δεδομένα ιδιοτήτων σε εξωτερικά προγράμματα "
+"(όπως Excel, LibreOffice, ή μια προσαρμοσμένη web εφαρμογή), επιλέξτε μία ή "
+"περισσότερες γραμμή(ές) και χρησιμοποιήστε το κουμπί |copySelected| "
+":sup:`Αντιγραφή επιλεγμένων γραμμών στο πρόχειρο` ή πατήστε :kbd:`Ctrl+C`. "
+"Επιπλέον, στο μενού :menuselection:`Ρυθμίσεις --> Επιλογές --> Πηγές "
+"Δεδομένων` μπορείτε να ορίσετε τη μορφή επικόλλησης με την επιλογή "
+":guilabel:`Αντιγραφή χαρακτηριστικών ως`. Περισσότερες λεπτομέρειες στο "
+":ref:`datasources_options`."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:510
+msgid "Editing attribute values"
+msgstr "Επεξεργασία τιμών ιδιοτήτων"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:512
+msgid ""
+"In order to modify data in an attribute table, you should first toggle the "
+"layer into edit. Press the |toggleEditing| :sup:`Toggle Editing` button. "
+"Depending on the layer geometry type and the clipboard state, a few more "
+"tools are enabled in the attribute table top toolbar."
+msgstr ""
+"Προκειμένου να τροποποιήσετε δεδομένα σε έναν πίνακα ιδιοτήτων, θα χρειαστεί"
+" πρώτα να εναλλάξετε το επίπεδο σε επεξεργασία. Πατήστε το κουμπί "
+"|toggleEditing| :sup:`Εναλλαγή Επεξεργασίας`. Ανάλογα με τον τύπο γεωμετρίας"
+" του επιπέδου και την κατάσταση του προχείρου, μερικά ακόμα εργαλεία "
+"ενεργοποιούνται στη πάνω γραμμή εργαλείων του πίνακα ιδιοτήτων."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:517
+msgid "Editing attribute values can then be done by:"
+msgstr "Η επεξεργασία τιμών ιδιοτήτων μπορεί στη συνέχεια να γίνει με:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:529
+msgid ""
+"Putting the layer into edit mode will also allow you to |editPaste| "
+":sup:`Paste features from clipboard` (:kbd:`Ctrl+V`) |editCut| :sup:`Cut "
+"selected rows to clipboard` (:kbd:`Ctrl+X`) or |deleteSelectedFeatures| "
+":sup:`Delete selected features`. More details at :ref:`clipboard_feature`."
+msgstr ""
+"Η θέση του επιπέδου σε λειτουργία επεξεργασίας θα σας επιτρέψει επίσης να "
+"|editPaste| :sup:`Επικόλληση χαρακτηριστικών από το πρόχειρο` "
+"(:kbd:`Ctrl+V`) |editCut| :sup:`Αποκοπή επιλεγμένων γραμμών στο πρόχειρο` "
+"(:kbd:`Ctrl+X`) ή |deleteSelectedFeatures| :sup:`Διαγραφή επιλεγμένων "
+"χαρακτηριστικών`. Περισσότερες λεπτομέρειες στο :ref:`clipboard_feature`."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:538
+msgid "Using the Field Calculator"
+msgstr "Χρήση της Αριθμομηχανής Πεδίων"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:540
+msgid ""
+"The |calculateField| :sup:`Field Calculator` button in the attribute table "
+"allows you to perform calculations on the basis of existing attribute values"
+" or defined functions, for instance, to calculate length or area of geometry"
+" features. The results can be used to update an existing field, or written "
+"to a new field (that can be a :ref:`virtual <virtual_field>` one)."
+msgstr ""
+"Το κουμπί |calculateField| :sup:`Αριθμομηχανή Πεδίων` στον πίνακα ιδιοτήτων "
+"σας επιτρέπει να εκτελέσετε υπολογισμούς με βάση υπάρχουσες τιμές ιδιοτήτων "
+"ή καθορισμένες συναρτήσεις, για παράδειγμα, για να υπολογίσετε το μήκος ή "
+"την έκταση των γεωμετρικών χαρακτηριστικών. Τα αποτελέσματα μπορούν να "
+"χρησιμοποιηθούν για να ενημερώσουν ένα υπάρχον πεδίο, ή να γραφτούν σε ένα "
+"νέο πεδίο (που μπορεί να είναι ένα :ref:`εικονικό <virtual_field>`)."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:552
+msgid ""
+"Based on the :ref:`Expression Builder <expression_builder>` dialog, the "
+"field calculator dialog offers a complete interface to define an expression "
+"and apply it to an existing or a newly created field. To use the field "
+"calculator dialog, you must select whether you want to:"
+msgstr ""
+"Με βάση τον διάλογο :ref:`Expression Builder <expression_builder>`, ο "
+"διάλογος της αριθμομηχανής πεδίων προσφέρει ένα πλήρες περιβάλλον για να "
+"ορίσετε μια έκφραση και να την εφαρμόσετε σε ένα υπάρχον ή σε ένα "
+"νεοδημιουργημένο πεδίο. Για να χρησιμοποιήσετε τον διάλογο αριθμομηχανής "
+"πεδίων, θα χρειαστεί να επιλέξετε αν θέλετε να:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:565
+msgid "Field Calculator"
+msgstr "Αριθμομηχανή Πεδίων"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:567
+msgid ""
+"If you choose to add a new field, you need to enter a field name, a field "
+"type (integer, real, date or string) and if needed, the total field length "
+"and the field precision. For example, if you choose a field length of 10 and"
+" a field precision of 3, it means you have 7 digits before the dot, and 3 "
+"digits for the decimal part."
+msgstr ""
+"Αν επιλέξετε να προσθέσετε ένα νέο πεδίο, θα χρειαστεί να εισαγάγετε ένα "
+"όνομα πεδίου, έναν τύπο πεδίου (ακέραιος, πραγματικός, ημερομηνία ή string) "
+"και αν χρειάζεται, το συνολικό μήκος πεδίου και την ακρίβεια πεδίου. Για "
+"παράδειγμα, αν επιλέξετε μήκος πεδίου 10 και ακρίβεια πεδίου 3, αυτό "
+"σημαίνει ότι έχετε 7 ψηφία πριν από την τελεία, και 3 ψηφία για το δεκαδικό "
+"μέρος."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:573
+msgid ""
+"A short example illustrates how field calculator works when using the "
+":guilabel:`Expression` tab. We want to calculate the length in km of the "
+"``railroads`` layer from the QGIS sample dataset:"
+msgstr ""
+"Ένα σύντομο παράδειγμα δείχνει πώς λειτουργεί η αριθμομηχανή πεδίων όταν "
+"χρησιμοποιείται η καρτέλα :guilabel:`Έκφραση`. Θέλουμε να υπολογίσουμε το "
+"μήκος σε km του ``railroads`` επιπέδου από το δείγμα δεδομένων QGIS:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:597
+msgid "Creating a Virtual Field"
+msgstr "Δημιουργία ενός Εικονικού Πεδίου"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:599
+msgid ""
+"A virtual field is a field based on an expression calculated on the fly, "
+"meaning that its value is automatically updated as soon as an underlying "
+"parameter changes. The expression applies to all the features in the layer "
+"and is set once; you no longer need to recalculate the field each time "
+"underlying values change. For example, you may want to use a virtual field "
+"if you need area to be evaluated as you digitize features or to "
+"automatically calculate a duration between dates that may change (e.g., "
+"using ``now()`` function)."
+msgstr ""
+"Ένα εικονικό πεδίο είναι ένα πεδίο που βασίζεται σε μια έκφραση που "
+"υπολογίζεται εν κινήσει, που σημαίνει ότι η τιμή του ενημερώνεται αυτόματα "
+"μόλις αλλάξει μια υποκείμενη παράμετρος. Η έκφραση εφαρμόζεται σε όλα τα "
+"χαρακτηριστικά στο επίπεδο και ορίζεται μία φορά; δεν χρειάζεται πλέον να "
+"επανυπολογίζετε το πεδίο κάθε φορά που αλλάζουν οι υποκείμενες τιμές. Για "
+"παράδειγμα, μπορεί να θέλετε να χρησιμοποιήσετε ένα εικονικό πεδίο αν "
+"χρειάζεστε η έκταση να αξιολογείται καθώς ψηφιοποιείτε χαρακτηριστικά ή για "
+"να υπολογίσετε αυτόματα μια διάρκεια μεταξύ ημερομηνιών που μπορεί να "
+"αλλάξουν (π.χ., χρησιμοποιώντας τη συνάρτηση ``now()``)."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:607
+msgid ""
+"Creating a virtual field is done through the |calculateField| "
+":guilabel:`Field calculator` dialog and follows the :ref:`same procedure "
+"<vector_field_calculator>` as for regular fields. Simply remember to check "
+"the |checkbox| :guilabel:`Create virtual field` option and use a field type "
+"compatible with the data your expression would generate."
+msgstr ""
+"Η δημιουργία ενός εικονικού πεδίου γίνεται μέσω του διαλόγου "
+"|calculateField| :guilabel:`Αριθμομηχανή πεδίων` και ακολουθεί την "
+":ref:`ίδια διαδικασία <vector_field_calculator>` όπως για τα κανονικά πεδία."
+" Απλώς θυμηθείτε να επιλέξετε την επιλογή |checkbox| :guilabel:`Δημιουργία "
+"εικονικού πεδίου` και να χρησιμοποιήσετε έναν τύπο πεδίου συμβατό με τα "
+"δεδομένα που η έκφρασή σας θα δημιουργούσε."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:612
+msgid ""
+"Editing a virtual field is done through the |sourceFields| "
+":guilabel:`Fields` tab of the layer properties dialog (see "
+":ref:`vector_fields_menu`). The expression defining the field is exposed in "
+"the :guilabel:`Comment` column, and pressing the |expression| button next to"
+" it opens an expression editor window for update."
+msgstr ""
+"Η επεξεργασία ενός εικονικού πεδίου γίνεται μέσω της καρτέλας |sourceFields|"
+" :guilabel:`Πεδία` του διαλόγου ιδιοτήτων του επιπέδου (δείτε "
+":ref:`vector_fields_menu`). Η έκφραση που ορίζει το πεδίο εκτίθεται στην "
+"στήλη :guilabel:`Σχόλιο`, και πατώντας το κουμπί |expression| δίπλα της "
+"ανοίγει ένα παράθυρο επεξεργαστή εκφράσεων για ενημέρωση."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:893
 msgid "sourceFields"
 msgstr "sourceFields"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:831
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:833
 msgid "expression"
 msgstr "expression"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:855
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:628
+msgid "Using the Quick Field Calculation Bar"
+msgstr "Χρήση της Γρήγορης Γραμμής Υπολογισμού Πεδίου"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:630
+msgid ""
+"While Field calculator is always available, the quick field calculation bar "
+"on top of the attribute table is only visible if the layer is in edit mode. "
+"Thanks to the expression engine, it offers a quicker access to edit an "
+"already existing field:"
+msgstr ""
+"Ενώ η Αριθμομηχανή Πεδίων είναι πάντα διαθέσιμη, η γρήγορη γραμμή "
+"υπολογισμού πεδίου πάνω από τον πίνακα ιδιοτήτων είναι ορατή μόνο αν το "
+"επίπεδο είναι σε λειτουργία επεξεργασίας. Χάρη στη μηχανή εκφράσεων, "
+"προσφέρει ταχύτερη πρόσβαση για να επεξεργαστείτε ένα ήδη υπάρχον πεδίο:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:646
+msgid "Quick Field Calculation Bar"
+msgstr "Γρήγορη Γραμμή Υπολογισμού Πεδίου"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:653
+msgid "Editing multiple fields"
+msgstr "Επεξεργασία πολλαπλών πεδίων"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:655
+msgid ""
+"Unlike the previous tools, multi edit mode allows multiple attributes of "
+"different features to be edited simultaneously. When the layer is toggled to"
+" edit, multi edit capabilities are accessible:"
+msgstr ""
+"Σε αντίθεση με τα προηγούμενα εργαλεία, η λειτουργία πολλαπλής επεξεργασίας "
+"επιτρέπει την ταυτόχρονη επεξεργασία πολλαπλών ιδιοτήτων διαφορετικών "
+"χαρακτηριστικών. Όταν το επίπεδο εναλλάσσεται σε επεξεργασία, οι δυνατότητες"
+" πολλαπλής επεξεργασίας είναι προσβάσιμες:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:666
+msgid ""
+"Unlike the tool from the attribute table, hitting the :menuselection:`Edit "
+"--> Modify Attributes of Selected Features` option provides you with a modal"
+" dialog to fill attributes changes. Hence, features selection is required "
+"before execution."
+msgstr ""
+"ΣΕ αντίθεση με το εργαλείο από τον πίνακα ιδιοτήτων, πατώντας την επιλογή "
+":menuselection:`Επεξεργασία --> Τροποποίηση Ιδιοτήτων Επιλεγμένων "
+"Χαρακτηριστικών` σας παρέχει έναν modal διάλογο για να συμπληρώσετε αλλαγές "
+"ιδιοτήτων. Συνεπώς, η επιλογή χαρακτηριστικών απαιτείται πριν την εκτέλεση."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:671
+msgid "In order to edit multiple fields in a row:"
+msgstr "Προκειμένου να επεξεργαστείτε πολλαπλά πεδία σε μια γραμμή:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:857
 msgid "multiEditMixedValues"
 msgstr "multiEditMixedValues"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:857
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:859
 msgid "multiEditSameValues"
 msgstr "multiEditSameValues"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:853
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:855
 msgid "multiEditChangedValues"
 msgstr "multiEditChangedValues"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:895
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:690
+msgid ""
+"Clicking any of these widgets allows you to either set the current value for"
+" the field or reset to original value, meaning that you can roll back "
+"changes on a field-by-field basis."
+msgstr ""
+"Κάνοντας κλικ σε οποιοδήποτε από αυτά τα widgets σας επιτρέπει να είτε "
+"ορίσετε την τρέχουσα τιμή για το πεδίο είτε να επαναφέρετε την αρχική τιμή, "
+"που σημαίνει ότι μπορείτε να κάνετε rollback των αλλαγών σε βάση πεδίο-"
+"πεδίο."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:699
+msgid "Editing fields of multiple features"
+msgstr "Επεξεργασία πεδίων πολλαπλών χαρακτηριστικών"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:705
+msgid ""
+"Changes will apply to **all selected features**. If no feature is selected, "
+"the whole table is updated with your changes. Modifications are made as a "
+"single edit command. So pressing |undo| :sup:`Undo` will rollback the "
+"attribute changes for all selected features at once."
+msgstr ""
+"Οι αλλαγές θα εφαρμοστούν σε **όλα τα επιλεγμένα χαρακτηριστικά**. Αν δεν "
+"έχει επιλεγεί κανένα χαρακτηριστικό, ολόκληρος ο πίνακας ενημερώνεται με τις"
+" αλλαγές σας. Οι τροποποιήσεις γίνονται ως μια ενιαία εντολή επεξεργασίας. "
+"Έτσι, πατώντας το |undo| :sup:`Αναίρεση` θα γίνει rollback των αλλαγών "
+"ιδιοτήτων για όλα τα επιλεγμένα χαρακτηριστικά ταυτόχρονα."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:897
 msgid "undo"
 msgstr "undo"
 
-#: ../../docs/user_manual/working_with_vector/attribute_table.rst:847
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:712
+msgid ""
+"Multi edit mode is only available for auto generated and drag and drop forms"
+" (see :ref:`customize_form`); it is not supported by custom ui forms."
+msgstr ""
+"Η λειτουργία πολλαπλής επεξεργασίας είναι διαθέσιμη μόνο για αυτόματα "
+"δημιουργημένες και drag and drop φόρμες (δείτε :ref:`customize_form`); δεν "
+"υποστηρίζεται από προσαρμοσμένες ui φόρμες."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:719
+msgid "Exploring features attributes through the Identify Tool"
+msgstr "Εξερεύνηση ιδιοτήτων χαρακτηριστικών μέσω του Εργαλείου Ταυτοποίησης"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:721
+msgid ""
+"The |identify| :ref:`Identify features <identify>` tool can be used to "
+"display all attributes of a feature in the map canvas. It is a quick way to "
+"view and verify all data without having to search for it in the attribute "
+"table."
+msgstr ""
+"Το εργαλείο |identify| :ref:`Identify features <identify>` μπορεί να "
+"χρησιμοποιηθεί για να εμφανίσει όλους τους ιδιότητες ενός χαρακτηριστικού "
+"στον καμβά χάρτη. Είναι ένας γρήγορος τρόπος για να προβληθούν και να "
+"επαληθευτούν όλα τα δεδομένα χωρίς να χρειαστεί να τα αναζητήσετε στον "
+"πίνακα ιδιοτήτων."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:849
 msgid "identify"
 msgstr "identify"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:725
+msgid ""
+"To use the :guilabel:`Identify features` tool for vector layers, follow "
+"these steps:"
+msgstr ""
+"Για να χρησιμοποιήσετε το εργαλείο :guilabel:`Ταυτοποίηση χαρακτηριστικών` "
+"για διανυσματικά επίπεδα, ακολουθήστε αυτά τα βήματα:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:736
+msgid "Identify Results dialog"
+msgstr "Διάλογος Αποτελεσμάτων Ταυτοποίησης"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:738
+msgid ""
+"The :guilabel:`Identify results` panel will display different features "
+"information in a tree view. There are two columns in the panel: "
+":guilabel:`Feature` and :guilabel:`Value`. The first item is the name of the"
+" layer and its children are its identified feature(s). Each feature is "
+"identified by the :ref:`display name <maptips>` field along with its value. "
+"Other information about the feature follows:"
+msgstr ""
+"Το πάνελ :guilabel:`Αποτελέσματα ταυτοποίησης` θα εμφανίσει διαφορετικές "
+"πληροφορίες χαρακτηριστικών σε μια προβολή δέντρου. Υπάρχουν δύο στήλες στο "
+"πάνελ: :guilabel:`Χαρακτηριστικό` και :guilabel:`Τιμή`. Το πρώτο στοιχείο "
+"είναι το όνομα του επιπέδου και τα παιδιά του είναι τα ταυτοποιημένο(α) "
+"χαρακτηριστικό(α) του. Κάθε χαρακτηριστικό ταυτοποιείται από το πεδίο "
+":ref:`εμφανιζόμενου ονόματος <maptips>` μαζί με την τιμή του. Ακολουθούν "
+"άλλες πληροφορίες για το χαρακτηριστικό:"
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:792
+msgid ""
+"You can expand related features to explore connected records through "
+"multiple levels, including many-to-many (n:m) and polymorphic relations. "
+"Only nodes you explicitly expand are loaded, preventing excessive nesting."
+msgstr ""
+"Μπορείτε να αναπτύξετε σχετικά χαρακτηριστικά για να εξερευνήσετε "
+"συνδεδεμένες εγγραφές μέσω πολλαπλών επιπέδων, συμπεριλαμβανομένων σχέσεων "
+"πολλών προς πολλά (n:m) και πολυμορφικών σχέσεων. Μόνο οι κόμβοι που "
+"αναπτύσσετε ρητά φορτώνονται, αποτρέποντας την υπερβολική φωλιά."
+
+#: ../../docs/user_manual/working_with_vector/attribute_table.rst:796
+msgid ""
+"To focus on a specific related record, right-click it and choose "
+":guilabel:`Identify Feature`. This re-centers the identify results on the "
+"selected feature, starting a new identification tree from it and effectively"
+" limiting the visible nesting depth. Features already shown in ancestor "
+"nodes are automatically omitted to avoid duplicates or circular relations."
+msgstr ""
+"Για να εστιάσετε σε μια συγκεκριμένη σχετικά εγγραφή, κάντε δεξί κλικ και "
+"επιλέξτε :guilabel:`Ταυτοποίηση Χαρακτηριστικού`. Αυτό επανακεντράρει τα "
+"αποτελέσματα ταυτοποίησης στο επιλεγμένο χαρακτηριστικό, ξεκινώντας ένα νέο "
+"δέντρο ταυτοποίησης από αυτό και περιορίζοντας αποτελεσματικά το ορατό βάθος"
+" φωλιάς. Τα χαρακτηριστικά που εμφανίζονται ήδη σε πρόγονους κόμβους "
+"παραλείπονται αυτόματα για να αποφευχθούν διπλοτυπίες ή κυκλικές σχέσεις."

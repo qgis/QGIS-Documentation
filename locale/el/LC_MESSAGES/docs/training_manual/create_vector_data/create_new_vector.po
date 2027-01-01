@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,6 +33,122 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:2
+msgid "Lesson: Creating a New Vector Dataset"
+msgstr "Μάθημα: Δημιουργία νέου διανυσματικού συνόλου δεδομένων"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:4
+msgid ""
+"The data that you use has to come from somewhere. For most common "
+"applications, the data exists already; but the more particular and "
+"specialized the project, the less likely it is that the data will already be"
+" available. In such cases, you'll need to create your own new data."
+msgstr ""
+"Τα δεδομένα που χρησιμοποιείτε πρέπει να προέρχονται από κάπου. Για τις "
+"περισσότερες κοινές εφαρμογές, τα δεδομένα ήδη υπάρχουν· αλλά όσο πιο ειδικό"
+" και εξειδικευμένο είναι το έργο, τόσο λιγότερο πιθανό είναι τα δεδομένα να "
+"είναι ήδη διαθέσιμα. Σε τέτοιες περιπτώσεις, θα χρειαστεί να δημιουργήσετε "
+"τα δικά σας νέα δεδομένα."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:9
+msgid "**The goal for this lesson:** To create a new vector dataset."
+msgstr ""
+"**Ο στόχος αυτού του μαθήματος:** Να δημιουργήσετε ένα νέο διανυσματικό "
+"σύνολο δεδομένων."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:12
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: The Layer Creation Dialog"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Ο διάλογος δημιουργίας επιπέδου"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:14
+msgid ""
+"Before you can add new vector data, you need a vector dataset to add it to. "
+"In our case, you'll begin by creating new data entirely, rather than editing"
+" an existing dataset. Therefore, you'll need to define your own new dataset "
+"first."
+msgstr ""
+"Πριν προσθέσετε νέα διανυσματικά δεδομένα, χρειάζεστε ένα διανυσματικό "
+"σύνολο δεδομένων για να τα προσθέσετε. Στην περίπτωσή μας, θα ξεκινήσετε "
+"δημιουργώντας εντελώς νέα δεδομένα, παρά επεξεργαζόμενοι ένα υπάρχον σύνολο "
+"δεδομένων. Επομένως, πρώτα θα χρειαστεί να ορίσετε το δικό σας νέο σύνολο "
+"δεδομένων."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:32
+msgid ""
+"It's important to decide which kind of dataset you want at this stage. Each "
+"different vector layer type is \"built differently\" in the background, so "
+"once you've created the layer, you can't change its type."
+msgstr ""
+"Είναι σημαντικό να αποφασίσετε ποιος τύπος συνόλου δεδομένων θέλετε σε αυτό "
+"το στάδιο. Κάθε διαφορετικός τύπος διανυσματικού επιπέδου \"δομείται "
+"διαφορετικά\" στο παρασκήνιο, οπότε μόλις δημιουργήσετε το επίπεδο, δεν "
+"μπορείτε να αλλάξετε τον τύπο του."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:36
+msgid ""
+"For the next exercise, we're going to create new features which describe "
+"areas. For such features, you'll need to create a polygon dataset."
+msgstr ""
+"Για την επόμενη άσκηση, πρόκειται να δημιουργήσουμε νέα χαρακτηριστικά που "
+"περιγράφουν περιοχές. Για τέτοια χαρακτηριστικά, θα χρειαστεί να "
+"δημιουργήσετε ένα σύνολο δεδομένων πολυγώνων."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:44
+msgid ""
+"This has no impact on the rest of the dialog, but it will cause the correct "
+"type of geometry to be used when the vector dataset is created."
+msgstr ""
+"Αυτό δεν έχει επίπτωση στο υπόλοιπο του διαλόγου, αλλά θα προκαλέσει τη "
+"χρήση του σωστού τύπου γεωμετρίας όταν δημιουργείται το διανυσματικό σύνολο "
+"δεδομένων."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:47
+msgid ""
+"The next field allows you to specify the Coordinate Reference System, or "
+"CRS. CRS is a method of associating numerical coordinates with a position on"
+" the surface of the Earth. See the User Manual on :ref:`Working with "
+"Projections <label_projections>` to learn more."
+msgstr ""
+"Το επόμενο πεδίο σας επιτρέπει να προσδιορίσετε το Σύστημα Αναφοράς "
+"Συντεταγμένων, ή CRS. Το CRS είναι μια μέθοδος αντιστοίχισης αριθμητικών "
+"συντεταγμένων με μια θέση στην επιφάνεια της Γης. Δείτε το Εγχειρίδιο Χρήστη"
+" στην ενότητα :ref:`Εργασία με τις προβολές <label_projections>` για να "
+"μάθετε περισσότερα."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:53
+msgid ""
+"For this example we will use the default CRS associated with this project, "
+"which is WGS84."
+msgstr ""
+"Για αυτό το παράδειγμα θα χρησιμοποιήσουμε το προεπιλεγμένο CRS που "
+"συνδέεται με αυτό το έργο, που είναι το WGS84."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:79
+msgid "The new layer should appear in your :guilabel:`Layers` panel."
+msgstr "#. Ελέγξτε ότι ο διάλογός σας τώρα μοιάζει με αυτό:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:84
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Data Sources"
+msgstr "#. Κάντε κλικ στο :guilabel:`OK`"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:86
+msgid ""
+"When you create new data, it obviously has to be about objects that really "
+"exist on the ground. Therefore, you'll need to get your information from "
+"somewhere."
+msgstr ""
+"Το νέο επίπεδο πρέπει να εμφανίζεται στο παράθυρο :guilabel:`Επίπεδα` σας."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:97
+msgid ""
+"For our example, you'll be using the digitizing approach. Sample raster "
+"datasets are provided, so you'll need to import them as necessary."
+msgstr ""
+"Όταν δημιουργείτε νέα δεδομένα, προφανώς πρέπει να αφορούν αντικείμενα που "
+"πραγματικά υπάρχουν στο έδαφος. Επομένως, θα χρειαστεί να αντλήσετε τις "
+"πληροφορίες σας από κάπου."
+
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:381
 msgid "dataSourceManager"
 msgstr "dataSourceManager"
@@ -44,9 +161,51 @@ msgstr "raster"
 msgid "zoomIn"
 msgstr "zoomIn"
 
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:132
+msgid ""
+"Before starting to digitize, let's move the ``school_property`` layer above "
+"the aerial image."
+msgstr ""
+"#. Κάντε κλικ στο κουμπί |zoomIn| :sup:`Μεγέθυνση` και μεγεθύνετε στην "
+"περιοχή που επισημαίνεται με μπλε παρακάτω:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:139
+msgid ""
+"In order to begin digitizing, you'll need to enter **edit mode**. GIS "
+"software commonly requires this to prevent you from accidentally editing or "
+"deleting important data. Edit mode is switched on or off individually for "
+"each layer."
+msgstr ""
+"Πριν ξεκινήσετε την ψηφιοποίηση, ας μετακινήσουμε το επίπεδο "
+"``school_property`` πάνω από την αεροφωτογραφία."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:143
+msgid "To enter edit mode for the ``school_property`` layer:"
+msgstr ""
+"#. Επιλέξτε το επίπεδο ``school_property`` στο παράθυρο :guilabel:`Επίπεδα` "
+"και σύρετέ το στην κορυφή."
+
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:388
 msgid "toggleEditing"
 msgstr "toggleEditing"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:148
+msgid ""
+"If you can't find this button, check that the :guilabel:`Digitizing` toolbar"
+" is enabled. There should be a check mark next to the :menuselection:`View "
+"--> Toolbars --> Digitizing` menu entry."
+msgstr ""
+"Για να εισέλθετε σε κατάσταση επεξεργασίας για το επίπεδο "
+"``school_property``:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:152
+msgid ""
+"As soon as you are in edit mode, you'll see that some digitizing tools have "
+"become active:"
+msgstr ""
+"#. Κάντε κλικ στο επίπεδο ``school_property`` στο παράθυρο "
+":guilabel:`Επίπεδα` για να το επιλέξετε. #. Κάντε κλικ στο κουμπί "
+"|toggleEditing| :sup:`Ενεργοποίηση επεξεργασίας`."
 
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:379
 msgid "capturePolygon"
@@ -56,14 +215,148 @@ msgstr "capturePolygon"
 msgid "vertexToolActiveLayer"
 msgstr "vertexToolActiveLayer"
 
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:158
+msgid ""
+"Other relevant buttons are still inactive, but will become active when we "
+"start interacting with our new data."
+msgstr ""
+"Μόλις μπείτε σε κατάσταση επεξεργασίας, θα δείτε ότι ορισμένα εργαλεία "
+"ψηφιοποίησης έχουν γίνει ενεργά:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:161
+msgid ""
+"Notice that the layer ``school_property`` in the :guilabel:`Layers` panel "
+"now has the pencil icon, indicating that it is in edit mode."
+msgstr ""
+"- |capturePolygon| :sup:`Καταγραφή πολυγώνου` - |vertexToolActiveLayer| "
+":sup:`Εργαλείο κορυφών`"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:167
+msgid ""
+"You'll notice that your mouse cursor has become a crosshair. This allows you"
+" to more accurately place the points you'll be digitizing. Remember that "
+"even when you're using the digitizing tool, you can zoom in and out on your "
+"map by rolling the mouse wheel, and you can pan around by holding down the "
+"mouse wheel and dragging around in the map."
+msgstr ""
+"Προσέξτε ότι το επίπεδο ``school_property`` στο παράθυρο :guilabel:`Επίπεδα`"
+" τώρα έχει το εικονίδιο με το μολύβι, που υποδεικνύει ότι βρίσκεται σε "
+"κατάσταση επεξεργασίας."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:173
+msgid "The first feature you'll be digitizing is the |schoolAreaType1|:"
+msgstr ""
+"#. Κάντε κλικ στο κουμπί |capturePolygon| :sup:`Καταγραφή πολυγώνου` για να "
+"ξεκινήσετε την ψηφιοποίηση των σχολικών μας τεμαχίων."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:203
+msgid ""
+"In the table you will see the feature you just added. While in edit mode you"
+" can update the attributes data by double click on the cell you want to "
+"update."
+msgstr ""
+"#. Κάντε κλικ στο :guilabel:`OK` και μόλις δημιουργήσατε ένα νέο "
+"χαρακτηριστικό!"
+
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:385
 msgid "saveEdits"
 msgstr "saveEdits"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:213
+msgid ""
+"Remember, if you've made a mistake while digitizing a feature, you can "
+"always edit it after you're done creating it. If you've made a mistake, "
+"continue digitizing until you're done creating the feature as above. Then:"
+msgstr ""
+"Στον πίνακα θα δείτε το χαρακτηριστικό που μόλις προσθέσατε. Όταν βρίσκεστε "
+"σε κατάσταση επεξεργασίας, μπορείτε να ενημερώσετε τα δεδομένα των "
+"χαρακτηριστικών κάνοντας διπλό κλικ στο κελί που θέλετε να ενημερώσετε."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:227
+msgid ""
+"The same procedure can be used to move a line segment, but you will need to "
+"hover over the midpoint of the line segment."
+msgstr ""
+"Θυμηθείτε, αν κάνατε λάθος ενώ ψηφιοποιούσατε ένα χαρακτηριστικό, μπορείτε "
+"πάντα να το επεξεργαστείτε αφού το δημιουργήσετε. Αν κάνατε λάθος, συνεχίστε"
+" την ψηφιοποίηση έως ότου ολοκληρώσετε τη δημιουργία του χαρακτηριστικού "
+"όπως παραπάνω. Στη συνέχεια:"
 
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:390
 msgid "undo"
 msgstr "undo"
 
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:238
+msgid ":abbr:`★☆☆ (Basic level)` Try Yourself: Digitizing Polygons"
+msgstr ""
+"Αν θέλετε να αναιρέσετε μια αλλαγή, μπορείτε να πατήσετε το κουμπί |undo|"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:240
+msgid ""
+"Digitize the school itself and the upper field. Use this image to assist "
+"you:"
+msgstr ""
+"#. Θυμηθείτε να αποθηκεύσετε τις αλλαγές σας κάνοντας κλικ στο κουμπί "
+"|saveEdits|"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:245
+msgid "Remember that each new feature needs to have a unique ``id`` value!"
+msgstr ""
+"#. Όταν ολοκληρώσετε την επεξεργασία, κάντε κλικ στο κουμπί |toggleEditing|"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:256
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Using Vertex Editor Table"
+msgstr ""
+"Θυμηθείτε ότι κάθε νέο χαρακτηριστικό πρέπει να έχει μια μοναδική τιμή "
+"``id``!"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:258
+msgid ""
+"Another way to edit a feature is to manually enter the actual coordinate "
+"values for each vertex using the :guilabel:`Vertex Editor` table."
+msgstr ""
+"θυμηθείτε να αποθηκεύσετε τις αλλαγές σας και μετά να βγείτε από την "
+"κατάσταση επεξεργασίας."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:306
+msgid ":abbr:`★☆☆ (Basic level)` Try Yourself: Digitizing Lines"
+msgstr "γραμμές, οι οποίες περιέχουν τις συντεταγμένες των κορυφών."
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:307
+msgid ""
+"We are going to digitize two routes which are not already marked on the "
+"roads layer; one is a path, the other is a track. Our path runs along the "
+"southern edge of the suburb of Railton, starting and ending at marked roads:"
+msgstr ""
+"#. Για να ενημερώσετε μια συντεταγμένη, κάντε διπλό αριστερό κλικ στο κελί "
+"του πίνακα που θέλετε να επεξεργαστείτε και εισαγάγετε την ενημερωμένη τιμή."
+" Σε αυτό το παράδειγμα, η συντεταγμένη x της γραμμής ``4`` ενημερώνεται από "
+"``20.4450`` σε ``20.4444``."
+
 #: ../../docs/training_manual/create_vector_data/create_new_vector.rst:377
 msgid "captureLine"
 msgstr "captureLine"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:343
+msgid ""
+"The symbology doesn't matter, but the results should look more or less like "
+"this:"
+msgstr "Ο χωμάτινος δρόμος μας είναι λίγο πιο νότια:"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:351
+msgid "In Conclusion"
+msgstr "Συμπερασματικά"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:363
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"
+
+#: ../../docs/training_manual/create_vector_data/create_new_vector.rst:365
+msgid ""
+"Features in a GIS layer aren't just pictures, but objects in space. For "
+"example, adjacent polygons know where they are in relation to one another. "
+"This is called **topology**. In the next lesson you'll see an example of why"
+" this can be useful."
+msgstr ""
+"Το να ξέρετε πώς να ψηφιοποιείτε είναι σημαντικό γιατί είναι μια πολύ κοινή "
+"dραστηριότητα στα προγράμματα GIS."

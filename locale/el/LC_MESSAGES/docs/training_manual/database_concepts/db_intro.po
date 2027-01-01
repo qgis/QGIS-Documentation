@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,582 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:2
+msgid "Lesson: Introduction to Databases"
+msgstr "Μάθημα: Εισαγωγή στις Βάσεις Δεδομένων"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:4
+msgid ""
+"Before using PostgreSQL, let's make sure of our ground by covering general "
+"database theory. You will not need to enter any of the example code; it's "
+"only there for illustration purposes."
+msgstr ""
+"Πριν χρησιμοποιήσετε το PostgreSQL, ας βεβαιωθούμε για το έδαφός μας "
+"καλύπτοντας τη γενική θεωρία βάσεων δεδομένων. Δεν θα χρειαστεί να εισάγετε "
+"κανέναν από τους δειγματικούς κώδικα· είναι μόνο εκεί για σκοπούς "
+"απεικόνισης."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:8
+msgid ""
+"**The goal for this lesson:** To understand fundamental database concepts."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Να κατανοήσετε βασικές έννοιες βάσεων "
+"dεδομένων."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:11
+msgid "What is a Database?"
+msgstr "Τι είναι μια Βάση Δεδομένων;"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:13
+msgid ""
+"A database consists of an organized collection of data for one or more uses,"
+" typically in digital form. *- Wikipedia*"
+msgstr ""
+"Μια βάση δεδομένων αποτελείται από μια οργανωμένη συλλογή δεδομένων για μία "
+"ή περισσότερες χρήσεις, τυπικά σε ψηφιακή μορφή. *- Wikipedia*"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:18
+msgid ""
+"A database management system (DBMS) consists of software that operates "
+"databases, providing storage, access, security, backup and other facilities."
+" *- Wikipedia*"
+msgstr ""
+"Ένα σύστημα διαχείρισης βάσεων δεδομένων (DBMS) αποτελείται από λογισμικό "
+"που λειτουργεί βάσεις δεδομένων, παρέχοντας αποθήκευση, πρόσβαση, ασφάλεια, "
+"αντίγραφα ασφαλείας και άλλες διευκολύνσεις. *- Wikipedia*"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:23
+msgid "Tables"
+msgstr "Πίνακες"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:25
+msgid ""
+"In relational databases and flat file databases, a table is a set of data "
+"elements (values) that is organized using a model of vertical columns (which"
+" are identified by their name) and horizontal rows. A table has a specified "
+"number of columns, but can have any number of rows. Each row is identified "
+"by the values appearing in a particular column subset which has been "
+"identified as a candidate key. *- Wikipedia*"
+msgstr ""
+"Σε σχεσιακές βάσεις δεδομένων και βάσεις δεδομένων επίπεδων αρχείων, ένας "
+"πίνακας είναι ένα σύνολο στοιχείων δεδομένων (τιμές) που είναι οργανωμένο "
+"χρησιμοποιώντας ένα μοντέλο κάθετων στηλών (οι οποίες προσδιορίζονται από το"
+" όνομά τους) και οριζόντιων γραμμών. Ένας πίνακας έχει έναν συγκεκριμένο "
+"αριθμό στηλών, αλλά μπορεί να έχει οποιοδήποτε αριθμό γραμμών. Κάθε γραμμή "
+"προσδιορίζεται από τις τιμές που εμφανίζονται σε ένα συγκεκριμένο υποσύνολο "
+"στηλών το οποίο έχει προσδιοριστεί ως υποψήφιο κλειδί. *- Wikipedia*"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:40
+msgid "In SQL databases a table is also known as a **relation.**"
+msgstr ""
+"Σε βάσεις δεδομένων SQL ένας πίνακας είναι επίσης γνωστός ως **σχέση.**"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:43
+msgid "Columns / Fields"
+msgstr "Στήλες / Πεδία"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:45
+msgid ""
+"A column is a set of data values of a particular simple type, one for each "
+"row of the table. The columns provide the structure according to which the "
+"rows are composed. The term field is often used interchangeably with column,"
+" although many consider it more correct to use field (or field value) to "
+"refer specifically to the single item that exists at the intersection "
+"between one row and one column. *- Wikipedia*"
+msgstr ""
+"Μια στήλη είναι ένα σύνολο τιμών δεδομένων ενός συγκεκριμένου απλού τύπου, "
+"μία για κάθε γραμμή του πίνακα. Οι στήλες παρέχουν τη δομή σύμφωνα με την "
+"οποία συντίθενται οι γραμμές. Ο όρος πεδίο χρησιμοποιείται συχνά εναλλακτικά"
+" με στήλη, αν και πολλοί θεωρούν πιο σωστό να χρησιμοποιήσετε πεδίο (ή τιμή "
+"πεδίου) για να αναφερθείτε συγκεκριμένα στο μεμονωμένο στοιχείο που υπάρχει "
+"στο σημείο τομής μεταξύ μιας γραμμής και μιας στήλης. *- Wikipedia*"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:52
+msgid "A column:"
+msgstr "Μια στήλη:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:61
+msgid "A field:"
+msgstr "Ένα πεδίο:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:68
+msgid "Records"
+msgstr "Εγγραφές"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:70
+msgid ""
+"A record is the information stored in a table row. Each record will have a "
+"field for each of the columns in the table."
+msgstr ""
+"Μια εγγραφή είναι οι πληροφορίες που αποθηκεύονται σε μια γραμμή πίνακα. "
+"Κάθε εγγραφή θα έχει ένα πεδίο για καθεμία από τις στήλες στον πίνακα."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:78
+msgid "Datatypes"
+msgstr "Τύποι Δεδομένων"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:80
+msgid ""
+"Datatypes restrict the kind of information that can be stored in a column. "
+"*- Tim and Horst*"
+msgstr ""
+"Οι τύποι δεδομένων περιορίζουν το είδος των πληροφοριών που μπορεί να "
+"αποθηκευτεί σε μια στήλη. *- Tim and Horst*"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:83
+msgid "There are many kinds of datatypes. Let's focus on the most common:"
+msgstr "Υπάρχουν πολλοί τύποι δεδομένων. Ας εστιάσουμε στους πιο κοινούς:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:91
+msgid ""
+"You can tell the database to allow you to also store nothing in a field. If "
+"there is nothing in a field, then the field content is referred to as a "
+"**'null' value**:"
+msgstr ""
+"Μπορείτε να πείτε στη βάση δεδομένων να σας επιτρέψει να αποθηκεύσετε επίσης"
+" τίποτα σε ένα πεδίο. Αν δεν υπάρχει τίποτα σε ένα πεδίο, τότε το "
+"περιεχόμενο πεδίου αναφέρεται ως μια τιμή **'null':**"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:101
+msgid "Result:"
+msgstr "Αποτέλεσμα:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:112
+msgid ""
+"There are many more datatypes you can use - `check the PostgreSQL manual! "
+"<https://www.postgresql.org/docs/current/datatype.html>`_"
+msgstr ""
+"Υπάρχουν πολλοί περισσότεροι τύποι δεδομένων που μπορείτε να χρησιμοποιήσετε"
+" - `ελέγξτε το εγχειρίδιο PostgreSQL! "
+"<https://www.postgresql.org/docs/current/datatype.html>`_"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:116
+msgid "Modelling an Address Database"
+msgstr "Μοντελοποίηση μιας Βάσης Δεδομένων Διεύθυνσης"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:118
+msgid ""
+"Let's use a simple case study to see how a database is constructed. We want "
+"to create an address database."
+msgstr ""
+"Ας χρησιμοποιήσουμε μια απλή μελέτη περίπτωσης για να δούμε πώς "
+"κατασκευάζεται μια βάση δεδομένων. Θέλουμε να δημιουργήσουμε μια βάση "
+"δεδομένων διευθύνσεων."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:122
+#: ../../docs/training_manual/database_concepts/db_intro.rst:209
+msgid ":abbr:`★☆☆ (Basic level)` Try Yourself:"
+msgstr ":abbr:`★☆☆ (Basic level)` Δοκιμάστε Μόνοι Σας:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:124
+msgid ""
+"Write down the properties which make up a simple address and which we would "
+"want to store in our database."
+msgstr ""
+"Γράψτε κάτω τις ιδιότητες που αποτελούν μια απλή διεύθυνση και τις οποίες θα"
+" θέλαμε να αποθηκεύσουμε στη βάση δεδομένων μας."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:130
+msgid ""
+"For our theoretical address table, we might want to store the following "
+"properties::"
+msgstr ""
+"Για τον θεωρητικό μας πίνακα διεύθυνσης, μπορεί να θέλουμε να αποθηκεύσουμε "
+"τις ακόλουθες ιδιότητες::"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:140
+msgid ""
+"When creating the table to represent an address object, we would create "
+"columns to represent each of these properties and we would name them with "
+"SQL-compliant and possibly shortened names::"
+msgstr ""
+"Όταν δημιουργούμε τον πίνακα για να αναπαραστήσουμε ένα αντικείμενο "
+"διεύθυνσης, θα δημιουργούσαμε στήλες για να αναπαραστήσουμε καθεμία από "
+"αυτές τις ιδιότητες και θα τις ονομάζαμε με SQL-συμβατά και ίσως "
+"συντομευμένα ονόματα::"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:154
+msgid ""
+"The properties that describe an address are the columns. The type of "
+"information stored in each column is its datatype. In the next section we "
+"will analyse our conceptual address table to see how we can make it better!"
+msgstr ""
+"Οι ιδιότητες που περιγράφουν μια διεύθυνση είναι οι στήλες. Ο τύπος "
+"πληροφοριών που αποθηκεύεται σε κάθε στήλη είναι ο τύπος δεδομένων της. Στην"
+" επόμενη ενότητα θα αναλύσουμε τον εννοιολογικό μας πίνακα διεύθυνσης για να"
+" δούμε πώς μπορούμε να τον βελτιώσουμε!"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:159
+msgid "Database Theory"
+msgstr "Θεωρία Βάσεων Δεδομένων"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:161
+msgid ""
+"The process of creating a database involves creating a model of the real "
+"world; taking real world concepts and representing them in the database as "
+"entities."
+msgstr ""
+"Η διαδικασία δημιουργίας μιας βάσης δεδομένων περιλαμβάνει τη δημιουργία "
+"ενός μοντέλου του πραγματικού κόσμου· παίρνοντας έννοιες του πραγματικού "
+"κόσμου και αναπαριστώντας τις στη βάση δεδομένων ως οντότητες."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:165
+msgid "Normalisation"
+msgstr "Κανονικοποίηση"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:167
+msgid ""
+"One of the main ideas in a database is to avoid data duplication / "
+"redundancy. The process of removing redundancy from a database is called "
+"Normalisation."
+msgstr ""
+"Μία από τις κύριες ιδέες σε μια βάση δεδομένων είναι να αποφευχθεί η dιπλή "
+"καταχώριση δεδομένων / πλεονασμός. Η διαδικασία αφαίρεσης του πλεονασμού από"
+" μια βάση δεδομένων ονομάζεται Κανονικοποίηση."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:170
+msgid ""
+"Normalization is a systematic way of ensuring that a database structure is "
+"suitable for general-purpose querying and free of certain undesirable "
+"characteristics - insertion, update, and deletion anomalies - that could "
+"lead to a loss of data integrity. *- Wikipedia*"
+msgstr ""
+"Η κανονικοποίηση είναι ένας συστηματικός τρόπος διασφάλισης ότι η δομή μιας "
+"βάσης δεδομένων είναι κατάλληλη για γενικής χρήσης ερωτήματα και απαλλαγμένη"
+" από ορισμένα ανεπιθύμητα χαρακτηριστικά - ανωμαλίες εισαγωγής, ενημέρωσης "
+"και διαγραφής - που θα μπορούσαν να οδηγήσουν σε απώλεια ακεραιότητας "
+"δεδομένων. *- Wikipedia*"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:175
+msgid "There are different kinds of normalisation 'forms'."
+msgstr "Υπάρχουν διαφορετικά είδη κανονικοποίησης 'μορφών'."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:177
+msgid "Let's take a look at a simple example:"
+msgstr "Ας ρίξουμε μια ματιά σε ένα απλό παράδειγμα:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:204
+msgid ""
+"Imagine you have many friends with the same street name or city. Every time "
+"this data is duplicated, it consumes space. Worse still, if a city name "
+"changes, you have to do a lot of work to update your database."
+msgstr ""
+"Φανταστείτε ότι έχετε πολλούς φίλους με το ίδιο όνομα οδού ή πόλη. Κάθε φορά"
+" που αυτά τα δεδομένα διπλασιάζονται, καταναλώνουν χώρο. Ακόμη χειρότερα, αν"
+" ένα όνομα πόλης αλλάζει, πρέπει να κάνετε πολλή δουλειά για να ενημερώσετε "
+"τη βάση δεδομένων σας."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:210
+msgid ""
+"Redesign the theoretical ``people`` table above to reduce duplication and to"
+" normalise the data structure."
+msgstr ""
+"Ανασχεδιάστε τον θεωρητικό πίνακα ``people`` παραπάνω για να μειώσετε την "
+"dιπλή καταχώριση και να κανονικοποιήσετε τη δομή δεδομένων."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:213
+msgid ""
+"You can read more about database normalisation `here "
+"<https://en.wikipedia.org/wiki/Database_normalization>`_"
+msgstr ""
+"Μπορείτε να διαβάσετε περισσότερα για την κανονικοποίηση βάσεων δεδομένων "
+"`εδώ <https://en.wikipedia.org/wiki/Database_normalization>`_"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:219
+msgid ""
+"The major problem with the ``people`` table is that there is a single "
+"address field which contains a person's entire address. Thinking about our "
+"theoretical ``address`` table earlier in this lesson, we know that an "
+"address is made up of many different properties. By storing all these "
+"properties in one field, we make it much harder to update and query our "
+"data. We therefore need to split the address field into the various "
+"properties. This would give us a table which has the following structure::"
+msgstr ""
+"Το κύριο πρόβλημα με τον πίνακα ``people`` είναι ότι υπάρχει ένα ενιαίο "
+"πεδίο διεύθυνσης το οποίο περιέχει ολόκληρη τη διεύθυνση ενός ατόμου. "
+"Σκεφτόμενοι τον θεωρητικό μας πίνακα ``address`` νωρίτερα σε αυτό το μάθημα,"
+" ξέρουμε ότι μια διεύθυνση αποτελείται από πολλές διαφορετικές ιδιότητες. "
+"Αποθηκεύοντας όλες αυτές τις ιδιότητες σε ένα πεδίο, κάνουμε πολύ πιο "
+"δύσκολο να ενημερώσουμε και να κάνουμε ερωτήματα στα δεδομένα μας. Για αυτό "
+"χρειαζόμαστε να χωρίσουμε το πεδίο διεύθυνσης στις διάφορες ιδιότητες. Αυτό "
+"θα μας έδινε έναν πίνακα που έχει την ακόλουθη δομή::"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:233
+msgid ""
+"In the next section, you will learn about Foreign Key relationships which "
+"could be used in this example to further improve our database's structure."
+msgstr ""
+"Στην επόμενη ενότητα, θα μάθετε για τις σχέσεις Foreign Key οι οποίες θα "
+"μπορούσαν να χρησιμοποιηθούν σε αυτό το παράδειγμα για να βελτιώσουν "
+"περαιτέρω τη δομή της βάσης δεδομένων μας."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:237
+msgid "Indexes"
+msgstr "Δείκτες"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:239
+msgid ""
+"A database index is a data structure that improves the speed of data "
+"retrieval operations on a database table. *- Wikipedia*"
+msgstr ""
+"Ένας δείκτης βάσης δεδομένων είναι μια δομή δεδομένων που βελτιώνει την "
+"ταχύτητα των λειτουργιών ανάκτησης δεδομένων σε έναν πίνακα βάσης dεδομένων."
+" *- Wikipedia*"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:242
+msgid ""
+"Imagine you are reading a textbook and looking for the explanation of a "
+"concept - and the textbook has no index! You will have to start reading at "
+"one cover and work your way through the entire book until you find the "
+"information you need. The index at the back of a book helps you to jump "
+"quickly to the page with the relevant information:"
+msgstr ""
+"Φανταστείτε ότι διαβάζετε ένα εγχειρίδιο και ψάχνετε για την εξήγηση μιας "
+"έννοιας - και το εγχειρίδιο δεν έχει δείκτη! Θα χρειαστεί να ξεκινήσετε να "
+"διαβάζετε από ένα κάλυμμα και να δουλέψετε τον δρόμο σας μέσω του ολόκληρου "
+"βιβλίου μέχρι να βρείτε τις πληροφορίες που χρειάζεστε. Ο dείκτης στο πίσω "
+"μέρος ενός βιβλίου σας βοηθά να μεταπηδήσετε γρήγορα στη σελίδα με τις "
+"σχετικές πληροφορίες:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:252
+msgid "Now searches on name will be faster:"
+msgstr "Τώρα οι αναζητήσεις στο όνομα θα είναι πιο γρήγορες:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:271
+msgid "Sequences"
+msgstr "Ακολουθίες"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:273
+msgid ""
+"A sequence is a unique number generator. It is normally used to create a "
+"unique identifier for a column in a table."
+msgstr ""
+"Μια ακολουθία είναι μια γεννήτρια μοναδικών αριθμών. Χρησιμοποιείται "
+"κανονικά για να δημιουργήσει ένα μοναδικό αναγνωριστικό για μια στήλη σε "
+"έναν πίνακα."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:276
+msgid ""
+"In this example, id is a sequence - the number is incremented each time a "
+"record is added to the table:"
+msgstr ""
+"Σε αυτό το παράδειγμα, το id είναι μια ακολουθία - ο αριθμός αυξάνεται κάθε "
+"φορά που μια εγγραφή προστίθεται στον πίνακα:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:287
+msgid "Entity Relationship Diagramming"
+msgstr "Σχεδίαση Διαγράμματος Οντοτήτων-Σχέσεων"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:289
+msgid ""
+"In a normalised database, you typically have many relations (tables). The "
+"entity-relationship diagram (ER Diagram) is used to design the logical "
+"dependencies between the relations. Consider our non-normalised ``people`` "
+"table from earlier in the lesson:"
+msgstr ""
+"Σε μια κανονικοποιημένη βάση δεδομένων, συνήθως έχετε πολλές σχέσεις "
+"(πίνακες). Το διάγραμμα οντοτήτων-σχέσεων (ER Diagram) χρησιμοποιείται για "
+"να σχεδιάσει τις λογικές εξαρτήσεις μεταξύ των σχέσεων. Σκεφτείτε τον μη "
+"κανονικοποιημένο πίνακα ``people`` μας από νωρίτερα στο μάθημα:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:304
+msgid ""
+"With a little work we can split it into two tables, removing the need to "
+"repeat the street name for individuals who live in the same street:"
+msgstr ""
+"Με λίγη δουλειά μπορούμε να το χωρίσουμε σε δύο πίνακες, αφαιρώντας την "
+"ανάγκη επανάληψης του ονόματος οδού για άτομα που ζουν στην ίδια οδό:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:316
+msgid "and:"
+msgstr "και:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:327
+msgid ""
+"We can then link the two tables using the 'keys' ``streets.id`` and "
+"``people.streets_id``."
+msgstr ""
+"Μπορούμε τότε να συνδέσουμε τους δύο πίνακες χρησιμοποιώντας τα 'κλειδιά' "
+"``streets.id`` και ``people.streets_id``."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:330
+msgid ""
+"If we draw an ER Diagram for these two tables it would look something like "
+"this:"
+msgstr ""
+"Αν σχεδιάσουμε ένα ER Diagram για αυτούς τους δύο πίνακες θα μοιάζει κάπως "
+"με αυτό:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:336
+msgid ""
+"The ER Diagram helps us to express 'one to many' relationships. In this case"
+" the arrow symbol show that one street can have many people living on it."
+msgstr ""
+"Το ER Diagram μας βοηθά να εκφράσουμε σχέσεις 'ένα προς πολλά'. Σε αυτή την "
+"περίπτωση το σύμβολο βέλους δείχνει ότι μια οδός μπορεί να έχει πολλά άτομα "
+"που ζουν σε αυτή."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:340
+msgid ":abbr:`★★☆ (Moderate level)` Try Yourself:"
+msgstr ":abbr:`★★☆ (Μέσο επίπεδο)` Δοκιμάστε:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:342
+msgid ""
+"Our `people` model still has some normalisation issues - try to see if you "
+"can normalise it further and show your thoughts by means of an ER Diagram."
+msgstr ""
+"Το μοντέλο `people` μας έχει ακόμα κάποια ζητήματα κανονικοποίησης - "
+"προσπαθήστε να δείτε αν μπορείτε να το κανονικοποιήσετε περαιτέρω και να "
+"δείξετε τις σκέψεις σας μέσω ενός ER Diagram."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:349
+msgid "Our ``people`` table currently looks like this::"
+msgstr "Ο πίνακας ``people`` μας αυτή τη στιγμή μοιάζει με αυτό::"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:355
+msgid ""
+"The :guilabel:`street_id` column represents a 'one to many' relationship "
+"between the people object and the related street object, which is in the "
+"``streets`` table."
+msgstr ""
+"Η στήλη :guilabel:`street_id` αναπαριστά μια σχέση 'ένα προς πολλά' μεταξύ "
+"του αντικειμένου people και του σχετικού αντικειμένου οδού, το οποίο είναι "
+"στον πίνακα ``streets``."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:358
+msgid ""
+"One way to further normalise the table is to split the name field into "
+"*first_name* and *last_name*::"
+msgstr ""
+"Ένας τρόπος να κανονικοποιήσουμε περαιτέρω τον πίνακα είναι να χωρίσουμε το "
+"πεδίο name σε *first_name* και *last_name*::"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:365
+msgid ""
+"We can also create separate tables for the town or city name and country, "
+"linking them to our ``people`` table via 'one to many' relationships::"
+msgstr ""
+"Μπορούμε επίσης να δημιουργήσουμε ξεχωριστούς πίνακες για το όνομα πόλης ή "
+"χωριού και χώρα, συνδέοντάς τους με τον πίνακα ``people`` μας μέσω σχέσεων "
+"'ένα προς πολλά'::"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:373
+msgid "An ER Diagram to represent this would look like this:"
+msgstr "Ένα ER Diagram για να αναπαραστήσει αυτό θα μοιάζει με αυτό:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:379
+msgid "Constraints, Primary Keys and Foreign Keys"
+msgstr "Περιορισμοί, Πρωτεύοντα Κλειδιά και Ξένα Κλειδιά"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:381
+msgid ""
+"A database constraint is used to ensure that data in a relation matches the "
+"modeller's view of how that data should be stored. For example a constraint "
+"on your postal code could ensure that the number falls between ``1000`` and "
+"``9999``."
+msgstr ""
+"Ένας περιορισμός βάσης δεδομένων χρησιμοποιείται για να διασφαλίσει ότι τα "
+"δεδομένα σε μια σχέση ταιριάζουν με την άποψη του μοντελοποιητή για το πώς "
+"αυτά τα δεδομένα πρέπει να αποθηκευτούν. Για παράδειγμα ένας περιορισμός "
+"στον ταχυδρομικό σας κώδικα θα μπορούσε να διασφαλίσει ότι ο αριθμός πέφτει "
+"μεταξύ ``1000`` και ``9999``."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:386
+msgid ""
+"A Primary key is one or more field values that make a record unique. Usually"
+" the primary key is called id and is a sequence."
+msgstr ""
+"Ένα Πρωτεύον κλειδί είναι μία ή περισσότερες τιμές πεδίων που κάνουν μια "
+"εγγραφή μοναδική. Συνήθως το πρωτεύον κλειδί ονομάζεται id και είναι μια "
+"ακολουθία."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:389
+msgid ""
+"A Foreign key is used to refer to a unique record on another table (using "
+"that other table's primary key)."
+msgstr ""
+"Ένα Ξένο κλειδί χρησιμοποιείται για να αναφερθεί σε μια μοναδική εγγραφή σε "
+"έναν άλλο πίνακα (χρησιμοποιώντας το πρωτεύον κλειδί αυτού του άλλου "
+"πίνακα)."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:392
+msgid ""
+"In ER Diagramming, the linkage between tables is normally based on Foreign "
+"keys linking to Primary keys."
+msgstr ""
+"Στη Σχεδίαση ER Diagram, η σύνδεση μεταξύ πινάκων βασίζεται κανονικά σε Ξένα"
+" κλειδιά που συνδέουν με Πρωτεύοντα κλειδιά."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:395
+msgid ""
+"If we look at our people example, the table definition shows that the street"
+" column is a foreign key that references the primary key on the streets "
+"table:"
+msgstr ""
+"Αν ρίξουμε μια ματιά στο παράδειγμα people μας, ο ορισμός πίνακα δείχνει ότι"
+" η στήλη οδού είναι ένα ξένο κλειδί που αναφέρεται στο πρωτεύον κλειδί στον "
+"πίνακα streets:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:416
+msgid "Transactions"
+msgstr "Συναλλαγές"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:418
+msgid ""
+"When adding, changing, or deleting data in a database, it is always "
+"important that the database is left in a good state if something goes wrong."
+" Most databases provide a feature called transaction support. Transactions "
+"allow you to create a rollback position that you can return to if your "
+"modifications to the database did not run as planned."
+msgstr ""
+"Όταν προσθέτετε, αλλάζετε ή διαγράφετε δεδομένα σε μια βάση δεδομένων, είναι"
+" πάντα σημαντικό ότι η βάση δεδομένων αφήνεται σε μια καλή κατάσταση αν κάτι"
+" πάει στραβά. Τα περισσότερα συστήματα βάσεων δεδομένων παρέχουν μια "
+"λειτουργία που ονομάζεται υποστήριξη συναλλαγών. Οι συναλλαγές σας "
+"επιτρέπουν να δημιουργήσετε μια θέση rollback στην οποία μπορείτε να "
+"επιστρέψετε αν οι τροποποιήσεις σας στη βάση δεδομένων δεν εκτελέστηκαν όπως"
+" σχεδιάστηκε."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:424
+msgid ""
+"Take a scenario where you have an accounting system. You need to transfer "
+"funds from one account and add them to another. The sequence of steps would "
+"go like this:"
+msgstr ""
+"Πάρτε ένα σενάριο όπου έχετε ένα σύστημα λογιστικής. Χρειάζεστε να "
+"μεταφέρετε κεφάλαια από έναν λογαριασμό και να τα προσθέσετε σε έναν άλλο. Η"
+" ακολουθία βημάτων θα πήγαινε ως εξής:"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:431
+msgid ""
+"If something goes wrong during the process (e.g. power failure), the "
+"transaction will be rolled back."
+msgstr ""
+"Αν κάτι πάει στραβά κατά τη διαδικασία (π.χ. διακοπή ρεύματος), η συναλλαγή "
+"θα επαναφερθεί."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:435
+msgid "In Conclusion"
+msgstr "Συμπέρασμα"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:437
+msgid ""
+"Databases allow you to manage data in a structured way using simple code "
+"structures."
+msgstr ""
+"Οι βάσεις δεδομένων σας επιτρέπουν να διαχειρίζεστε δεδομένα με δομημένο "
+"τρόπο χρησιμοποιώντας απλές δομές κώδικα."
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:441
+msgid "What's Next?"
+msgstr "Τι Ακολουθεί;"
+
+#: ../../docs/training_manual/database_concepts/db_intro.rst:443
+msgid ""
+"Now that we've looked at how databases work in theory, let's create a new "
+"database to implement the theory we've covered."
+msgstr ""
+"Τώρα που έχουμε δει πώς λειτουργούν οι βάσεις δεδομένων θεωρητικά, ας "
+"δημιουργήσουμε μια νέα βάση δεδομένων για να υλοποιήσουμε τη θεωρία που "
+"καλύψαμε."

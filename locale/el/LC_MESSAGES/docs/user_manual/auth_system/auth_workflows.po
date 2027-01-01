@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +34,135 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:4
+msgid "User Authentication Workflows"
+msgstr "Ροές εργασίας πιστοποίησης χρήστη"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:16
+msgid "Generic user workflow"
+msgstr "Γενική ροή εργασίας χρήστη"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:19
+msgid "HTTP(S) authentication"
+msgstr "Πιστοποίηση HTTP(S)"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:21
+msgid ""
+"One of the most common resource connections is via HTTP(S), e.g. web mapping"
+" servers, and authentication method plugins often work for these types of "
+"connections. Method plugins have access to the HTTP request object and can "
+"manipulate both the request as well as its headers. This allows for many "
+"forms of internet-based authentication. When connecting via HTTP(S) using "
+"the standard username/password authentication method will attempt HTTP BASIC"
+" authentication upon connection."
+msgstr ""
+"Μία από τις πιο κοινές συνδέσεις πόρων γίνεται μέσω HTTP(S), π.χ. "
+"διακομιστές χαρτογράφησης ιστού, και τα πρόσθετα μεθόδων πιστοποίησης συχνά "
+"λειτουργούν για αυτού του είδους τις συνδέσεις. Τα πρόσθετα μεθόδων έχουν "
+"πρόσβαση στο αντικείμενο αιτήματος HTTP και μπορούν να χειριστούν τόσο το "
+"αίτημα όσο και τις κεφαλίδες του. Αυτό επιτρέπει πολλές μορφές πιστοποίησης "
+"βασισμένης στο διαδίκτυο. Όταν συνδέεστε μέσω HTTP(S) χρησιμοποιώντας την "
+"τυπική μέθοδο πιστοποίησης όνομα χρήστη/κωδικός, θα επιχειρηθεί πιστοποίηση "
+"HTTP BASIC κατά τη σύνδεση."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:34
+msgid "Configuring a WMS connection for HTTP BASIC"
+msgstr "Διαμόρφωση σύνδεσης WMS για HTTP BASIC"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:37
+msgid "Database authentication"
+msgstr "Πιστοποίηση βάσης δεδομένων"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:39
+msgid ""
+"Connections to database resources are generally stored as ``key=value`` "
+"pairs, which will expose usernames and (optionally) passwords, if *not* "
+"using an authentication configuration. When configuring with the auth "
+"system, the ``key=value`` will be an abstracted representation of the "
+"credentials, e.g. ``authfg=81t21b9``."
+msgstr ""
+"Οι συνδέσεις σε πόρους βάσης δεδομένων συνήθως αποθηκεύονται ως ζεύγη "
+"``key=value``, τα οποία θα εκθέσουν ονόματα χρηστών και (προαιρετικά) "
+"κωδικούς, αν *δεν* χρησιμοποιείται διαμόρφωση πιστοποίησης. Όταν "
+"διαμορφώνετε με το σύστημα πιστοποίησης, το ``key=value`` θα είναι μια "
+"αφηρημένη αναπαράσταση των διαπιστευτηρίων, π.χ. ``authfg=81t21b9``."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:50
+msgid "Configuring a Postgres SSL-with-PKI connection"
+msgstr "Διαμόρφωση σύνδεσης Postgres SSL-with-PKI"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:53
+msgid "PKI authentication"
+msgstr "Πιστοποίηση PKI"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:55
+msgid ""
+"When configuring PKI components within the authentication system, you have "
+"the option of importing components into the database or referencing "
+"component files stored on your filesystem. The latter may be useful if such "
+"components change frequently, or where the components will be replaced by a "
+"system administrator. In either instance you will need to store any "
+"passphrase needed to access private keys within the database."
+msgstr ""
+"Όταν διαμορφώνετε στοιχεία PKI εντός του συστήματος πιστοποίησης, έχετε την "
+"επιλογή να εισαγάγετε στοιχεία στη βάση δεδομένων ή να αναφερθείτε σε αρχεία"
+" στοιχείων που είναι αποθηκευμένα στο σύστημα αρχείων σας. Το τελευταίο "
+"μπορεί να είναι χρήσιμο αν τέτοια στοιχεία αλλάζουν συχνά, ή αν τα στοιχεία "
+"θα αντικαθίστανται από διαχειριστή συστήματος. Σε κάθε περίπτωση θα "
+"χρειαστεί να αποθηκεύσετε τυχόν φράση κωδικού που απαιτείται για την "
+"πρόσβαση στα ιδιωτικά κλειδιά εντός της βάσης δεδομένων."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:67
+msgid "PKI configuration workflow"
+msgstr "Ροή εργασίας διαμόρφωσης PKI"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:69
+msgid ""
+"All PKI components can be managed in separate editors within the "
+"**Certificate Manager**, which can be accessed in the "
+":guilabel:`Authentication` tab in QGIS `Options` dialog "
+"(:menuselection:`Settings --> Options`) by clicking the :guilabel:`Manage "
+"Certificates` button."
+msgstr ""
+"Όλα τα στοιχεία PKI μπορούν να διαχειριστούν σε ξεχωριστούς επεξεργαστές "
+"εντός της **Διαχείρισης πιστοποιητικών**, η οποία μπορεί να προσπελαστεί από"
+" την καρτέλα :guilabel:`Πιστοποίηση` στο διάλογο `Options` του QGIS "
+"(:menuselection:`Settings --> Options`) κάνοντας κλικ στο κουμπί "
+":guilabel:`Διαχείριση πιστοποιητικών`."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:79
+msgid "Opening the Certificate Manager"
+msgstr "Άνοιγμα της Διαχείρισης πιστοποιητικών"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:81
+msgid ""
+"In the :guilabel:`Certificate Manager`, there are editors for "
+"**Identities**, **Servers** and **Authorities**. Each of these are contained"
+" in their own tabs, and are described below in the order they are "
+"encountered in the workflow chart above. The tab order is relative to "
+"frequently accessed editors once you are accustomed to the workflow."
+msgstr ""
+"Στη :guilabel:`Διαχείριση πιστοποιητικών`, υπάρχουν επεξεργαστές για "
+"**Ταυτότητες**, **Διακομιστές** και **Αρχές**. Κάθε ένα από αυτά περιέχεται "
+"στις δικές του καρτέλες και περιγράφεται παρακάτω με τη σειρά που "
+"συναντώνται στο διάγραμμα ροής εργασίας παραπάνω. Η σειρά των καρτελών είναι"
+" σχετική με τους συχνά προσπελαύνομους επεξεργαστές μόλις εξοικειωθείτε με "
+"τη ροή εργασίας."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:103
+msgid ""
+"As referenced in the workflow chart above, the first step is to import or "
+"reference a file of CAs. This step is optional, and may be unnecessary if "
+"your PKI trust chain originates from root CAs already installed in your "
+"operating system (OS), such as a certificate from a commercial certificate "
+"vendor. If your authenticating root CA is not in the OS's trusted root CAs, "
+"it will need to be imported or have its file system path referenced. "
+"(Contact your system administrator if unsure.)"
+msgstr ""
+"Μπορείτε να διαχειριστείτε τις διαθέσιμες Αρχές Πιστοποίησης (CAs) από την "
+"καρτέλα **Αρχές** στη **Διαχείριση πιστοποιητικών** από την καρτέλα "
+"**Πιστοποίηση** του διαλόγου **Επιλογές** του QGIS."
+
 #: ../../docs/user_manual/auth_system/auth_workflows.rst:398
 msgid "metadata"
 msgstr "metadata"
@@ -49,6 +179,174 @@ msgstr "fileSave"
 msgid "transformSettings"
 msgstr "transformSettings"
 
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:147
+msgid ""
+"You can import CAs or save a file system path from a file that contains "
+"multiple CAs, or import individual CAs. The standard PEM format for files "
+"that contain multiple CA chain certifications has the root cert at the "
+"bottom of the file and all subsequently signed child certificates above, "
+"towards the beginning of the file."
+msgstr ""
+"Η αλλαγή της προεπιλεγμένης πολιτικής εμπιστοσύνης μπορεί να προκαλέσει "
+"προβλήματα με ασφαλείς συνδέσεις."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:153
+msgid ""
+"The CA certificate import dialog will find all CA certificates within the "
+"file, regardless of order, and also offers the option to import certificates"
+" that are considered invalid (in case you want to override their trust "
+"policy). You can override the trust policy upon import, or do so later "
+"within the **Authorities** editor."
+msgstr ""
+"Μπορείτε να εισαγάγετε CAs ή να αποθηκεύσετε μια διαδρομή συστήματος αρχείων"
+" από ένα αρχείο που περιέχει πολλαπλές CAs, ή να εισαγάγετε μεμονωμένες CAs."
+" Η τυπική μορφή PEM για αρχεία που περιέχουν πολλαπλές πιστοποιήσεις "
+"αλυσίδας CA έχει το root πιστοποιητικό στο κάτω μέρος του αρχείου και όλα τα"
+" έπειτα υπογεγραμμένα παιδικά πιστοποιητικά από πάνω, προς την αρχή του "
+"αρχείου."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:182
+msgid ""
+"Once you have any Certificate Authorities (CAs) imported you can optionally "
+"import any identity bundles into the authentication database. If you do not "
+"wish to store the identities, you can reference their component file system "
+"paths within an individual authentication configuration."
+msgstr ""
+"Μπορείτε να διαχειριστείτε τα διαθέσιμα πακέτα ταυτότητας πελάτη από την "
+"καρτέλα :guilabel:`Ταυτότητες` στη :guilabel:`Διαχείριση πιστοποιητικών` από"
+" την καρτέλα **Πιστοποίηση** του διαλόγου **Επιλογές** του QGIS. Μια "
+"ταυτότητα είναι αυτό που σας πιστοποιεί έναντι μιας υπηρεσίας με δυνατότητα "
+"PKI και συνήθως αποτελείται από ένα πιστοποιητικό πελάτη και ιδιωτικό "
+"κλειδί, είτε ως ξεχωριστά αρχεία είτε συνδυασμένα σε ένα ενιαίο αρχείο "
+"\"bundled\". Το πακέτο ή το ιδιωτικό κλειδί είναι συχνά προστατευμένο με "
+"φράση κωδικού."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:199
+msgid ""
+"Upon import the bundle's certificate and private key will be stored in the "
+"database, with the key's storage encrypted using the QGIS master password. "
+"Subsequent usage of the stored bundle from the database will only require "
+"input of the master password."
+msgstr ""
+"Κατά την εισαγωγή ενός πακέτου ταυτότητας, μπορεί να είναι προστατευμένο ή "
+"μη προστατευμένο με φράση κωδικού και μπορεί να περιέχει πιστοποιητικά CA "
+"που σχηματίζουν μια αλυσίδα εμπιστοσύνης. Οι πιστοποιήσεις αλυσίδας "
+"εμπιστοσύνης δεν θα εισαχθούν εδώ· μπορούν να προστεθούν ξεχωριστά στην "
+"καρτέλα :guilabel:`Αρχές`."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:204
+msgid ""
+"Personal identity bundles consisting of PEM/DER (.pem/.der) and PKCS#12 "
+"(.p12/.pfx) components are supported. If a key or bundle is passphrase-"
+"protected, the password will be required to validate the component prior to "
+"import. Likewise, if the client certificate in the bundle is invalid (for "
+"example, its effective date has not yet started or has elapsed) the bundle "
+"can not be imported."
+msgstr ""
+"Κατά την εισαγωγή, το πιστοποιητικό και το ιδιωτικό κλειδί του πακέτου θα "
+"αποθηκευτούν στη βάση δεδομένων, με την αποθήκευση του κλειδιού να "
+"κρυπτογραφείται χρησιμοποιώντας τον κύριο κωδικό του QGIS. Η μεταγενέστερη "
+"χρήση του αποθηκευμένου πακέτου από τη βάση δεδομένων θα απαιτεί μόνο "
+"εισαγωγή του κύριου κωδικού."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:220
+msgid "Handling bad layers"
+msgstr "Εισαγωγή ταυτοτήτων PEM/DER και PKCS#12"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:248
+msgid "Changing authentication config ID"
+msgstr "Επεξεργασία ID διαμόρφωσης πιστοποίησης κακού επιπέδου"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:296
+msgid ""
+"To pass the master password to Server, write it to the first line of file at"
+" a path on the file system readable by the Server processes user and defined"
+" using the ``QGIS_AUTH_PASSWORD_FILE`` environment variable. Ensure to limit"
+" the file as only readable by the Server's process user and to not store the"
+" file within web-accessible directories."
+msgstr ""
+"Για να περάσετε τον κύριο κωδικό στον Server, γράψτε τον στην πρώτη γραμμή "
+"του αρχείου σε μια διαδρομή του συστήματος αρχείων αναγνώσιμη από τον χρήστη"
+" των διαδικασιών του Server και ορισμένη χρησιμοποιώντας τη μεταβλητή "
+"περιβάλλοντος"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:308
+msgid "SSL server exceptions"
+msgstr ""
+"Η μεταβλητή ``QGIS_AUTH_PASSWORD_FILE`` θα αφαιρεθεί από το περιβάλλον του "
+"Server αμέσως μετά την πρόσβαση."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:315
+msgid "SSL server exception"
+msgstr "Εξαιρέσεις διακομιστή SSL"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:320
+msgid ""
+"Sometimes, when connecting to an SSL server, there are errors with the SSL "
+"\"handshake\" or the server's certificate. You can ignore those errors or "
+"create an SSL server configuration as an exception. This is similar to how "
+"web browsers allow you to override SSL errors, but with more granular "
+"control."
+msgstr ""
+"Μπορείτε να διαχειριστείτε τις διαμορφώσεις και εξαιρέσεις διακομιστή SSL "
+"από την καρτέλα **Διακομιστές** στην ενότητα **Πιστοποίηση** του διαλόγου "
+"**Επιλογές** του QGIS."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:326
+msgid ""
+"You should not create an SSL server configuration unless you have complete "
+"knowledge of the entire SSL setup between the server and client. Instead, "
+"report the issue to the server administrator."
+msgstr ""
+"Μερικές φορές, κατά τη σύνδεση σε διακομιστή SSL, υπάρχουν σφάλματα με το "
+"SSL \"handshake\" ή το πιστοποιητικό του διακομιστή. Μπορείτε να αγνοήσετε "
+"αυτά τα σφάλματα ή να δημιουργήσετε μια διαμόρφωση διακομιστή SSL ως "
+"εξαίρεση. Αυτό είναι παρόμοιο με το πώς τα προγράμματα περιήγησης στο web "
+"σας επιτρέπουν να υπερισχύσετε σφάλματα SSL, αλλά με πιο λεπτομερή έλεγχο."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:331
+msgid ""
+"Some PKI setups use a completely different CA trust chain to validate client"
+" identities than the chain used to validate the SSL server certificate. In "
+"such circumstances, any configuration created for the connecting server will"
+" not necessarily fix an issue with the validation of your client identity, "
+"and only your client identity's issuer or server administrator can fix the "
+"issue."
+msgstr ""
+"Δεν πρέπει να δημιουργήσετε διαμόρφωση διακομιστή SSL εκτός αν έχετε πλήρη "
+"γνώση ολόκληρης της διαμόρφωσης SSL μεταξύ διακομιστή και πελάτη. Αντί για "
+"αυτό, αναφέρετε το ζήτημα στον διαχειριστή του διακομιστή."
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:337
+msgid ""
+"You can pre-configure an SSL server configuration by clicking the "
+"|symbologyAdd| button. Alternatively, you can add a configuration when an "
+"SSL error occurs during a connection and you are presented with an **SSL "
+"Error** dialog (where the error can be ignored temporarily or saved to the "
+"database and ignored):"
+msgstr ""
+"Ορισμένες διαμορφώσεις PKI χρησιμοποιούν εντελώς διαφορετική αλυσίδα "
+"εμπιστοσύνης CA για την επικύρωση ταυτοτήτων πελάτη από την αλυσίδα που "
+"χρησιμοποιείται για την επικύρωση του πιστοποιητικού διακομιστή SSL. Σε "
+"τέτοιες περιστάσεις, οποιαδήποτε διαμόρφωση δημιουργηθεί για τον συνδεόμενο "
+"διακομιστή δεν θα διορθώσει απαραίτητα ένα ζήτημα με την επικύρωση της "
+"ταυτότητας πελάτη σας, και μόνο ο εκδότης της ταυτότητας πελάτη σας ή ο "
+"διαχειριστής του διακομιστή μπορεί να διορθώσει το ζήτημα."
+
 #: ../../docs/user_manual/auth_system/auth_workflows.rst:402
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:354
+msgid "Adding configuration during SSL error"
+msgstr "Χειροκίνητη προσθήκη διαμόρφωσης"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:356
+msgid ""
+"Once an SSL configuration is saved to the database, it can be edited or "
+"deleted."
+msgstr "Προσθήκη διαμόρφωσης κατά τη διάρκεια σφάλματος SSL"
+
+#: ../../docs/user_manual/auth_system/auth_workflows.rst:370
+msgid "Editing an existing SSL configuration"
+msgstr "Υπάρχουσα διαμόρφωση SSL"

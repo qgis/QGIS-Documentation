@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,6 +33,116 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:5
+msgid "IDE settings for writing and debugging plugins"
+msgstr "Ρυθμίσεις IDE για τη συγγραφή και την αποσφαλμάτωση πρόσθετων"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:13
+msgid ""
+"Although each programmer has his preferred IDE/Text editor, here are some "
+"recommendations for setting up popular IDE's for writing and debugging QGIS "
+"Python plugins."
+msgstr ""
+"Αν και κάθε προγραμματιστής έχει το αγαπημένο του IDE/Text editor, εδώ "
+"υπάρχουν μερικές συστάσεις για τη διαμόρφωση δημοφιλών IDE για τη συγγραφή "
+"και την αποσφαλμάτωση πρόσθετων Python της QGIS."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:18
+msgid "Useful plugins for writing Python plugins"
+msgstr "Χρήσιμα πρόσθετα για τη συγγραφή πρόσθετων Python"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:20
+msgid ""
+"Some plugins are convenient when writing Python plugins. From "
+":menuselection:`Plugins --> Manage and Install plugins…`, install:"
+msgstr ""
+"Ορισμένα πρόσθετα είναι βολικά κατά τη συγγραφή πρόσθετων Python. Από "
+":menuselection:`Πρόσθετα --> Διαχείριση και εγκατάσταση πρόσθετων…`, "
+"εγκαταστήστε:"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:31
+msgid "A note on configuring your IDE on Linux and Windows"
+msgstr "Μια σημείωση για τη διαμόρφωση του IDE σας σε Linux και Windows"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:33
+msgid ""
+"**On Linux**, all that usually needs to be done is to add the QGIS library "
+"locations to the user's ``PYTHONPATH`` environment variable. Under most "
+"distributions, this can be done by editing :file:`~/.bashrc` or "
+":file:`~/.bash-profile` with the following line (tested on OpenSUSE "
+"Tumbleweed):"
+msgstr ""
+"**Στο Linux**, αυτό που συνήθως χρειάζεται να γίνει είναι να προστεθούν οι "
+"τοποθεσίες των βιβλιοθηκών της QGIS στη μεταβλητή περιβάλλοντος "
+"``PYTHONPATH`` του χρήστη. Σε τις περισσότερες διανομές, αυτό μπορεί να "
+"γίνει με επεξεργασία του :file:`~/.bashrc` ή του :file:`~/.bash-profile` με "
+"την ακόλουθη γραμμή (δοκιμασμένο σε OpenSUSE Tumbleweed):"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:42
+msgid ""
+"Save the file and implement the environment settings by using the following "
+"shell command:"
+msgstr ""
+"Αποθηκεύστε το αρχείο και εφαρμόστε τις ρυθμίσεις περιβάλλοντος "
+"χρησιμοποιώντας την ακόλουθη εντολή shell:"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:49
+msgid ""
+"**On Windows**, you need to make sure that you have the same environment "
+"settings and use the same libraries and interpreter as QGIS. The fastest way"
+" to do this is to modify the startup batch file of QGIS."
+msgstr ""
+"**Στα Windows**, πρέπει να βεβαιωθείτε ότι έχετε τις ίδιες ρυθμίσεις "
+"περιβάλλοντος και χρησιμοποιείτε τις ίδιες βιβλιοθήκες και interpreter με "
+"την QGIS. Ο γρηγορότερος τρόπος να το κάνετε αυτό είναι να τροποποιήσετε το "
+"batch file εκκίνησης της QGIS."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:53
+msgid ""
+"If you used the OSGeo4W Installer, you can find this under the ``bin`` "
+"folder of your OSGeo4W install. Look for something like "
+":file:`C:\\\\OSGeo4W\\\\bin\\\\qgis-unstable.bat`."
+msgstr ""
+"Αν χρησιμοποιήσατε τον OSGeo4W Installer, μπορείτε να το βρείτε στον φάκελο "
+"``bin`` της εγκατάστασης OSGeo4W. Αναζητήστε κάτι σαν "
+":file:`C:\\\\OSGeo4W\\\\bin\\\\qgis-unstable.bat`."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:58
+msgid "Debugging using Pyscripter IDE (Windows)"
+msgstr "Αποσφαλμάτωση με το Pyscripter IDE (Windows)"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:60
+msgid ""
+"For using `Pyscripter IDE <https://github.com/lmbelo/pyscripter>`_, here's "
+"what you have to do:"
+msgstr ""
+"Για να χρησιμοποιήσετε το `Pyscripter IDE "
+"<https://github.com/lmbelo/pyscripter>`_, πρέπει να κάνετε τα εξής:"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:84
+msgid ""
+"More popular than Pyscripter, Eclipse is a common choice among developers. "
+"In the following section, we will be explaining how to configure it for "
+"developing and testing plugins."
+msgstr ""
+"Πιο δημοφιλής από το Pyscripter, η Eclipse είναι μια κοινή επιλογή μεταξύ "
+"των προγραμματιστών. Στην επόμενη ενότητα θα εξηγήσουμε πώς να τη "
+"διαμορφώσετε για την ανάπτυξη και το testing πρόσθετων."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:89
+msgid "Debugging using Eclipse and PyDev"
+msgstr "Αποσφαλμάτωση με Eclipse και PyDev"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:92
+msgid "Installation"
+msgstr "Εγκατάσταση"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:94
+msgid "To use Eclipse, make sure you have installed the following"
+msgstr ""
+"Για να χρησιμοποιήσετε την Eclipse, βεβαιωθείτε ότι έχετε εγκαταστήσει τα "
+"ακόλουθα"
+
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:96
 msgid "`Eclipse <https://www.eclipse.org>`_"
 msgstr "`Eclipse <https://www.eclipse.org>`_"
@@ -39,3 +150,113 @@ msgstr "`Eclipse <https://www.eclipse.org>`_"
 #: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:337
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:104
+msgid ""
+"To prepare your environment for using Eclipse in Windows, you should also "
+"create a batch file and use it to start Eclipse:"
+msgstr ""
+"Για να προετοιμάσετε το περιβάλλον σας για χρήση της Eclipse στα Windows, "
+"πρέπει επίσης να δημιουργήσετε ένα batch file και να το χρησιμοποιήσετε για "
+"να εκκινήσετε την Eclipse:"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:142
+msgid "Configuring the debugger"
+msgstr "Για να λειτουργήσει ο debugger:"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:184
+msgid ""
+"You have now an interactive console which lets you test any commands from "
+"within the current context. You can manipulate variables or make API calls "
+"or whatever you like."
+msgstr ""
+"επιστρέφει στον Debug Server. Για να σταματήσετε αυτή τη συμπεριφορά, "
+"μπορείτε να κάντε κλικ στο κουμπί *Pin Console* όταν είστε στη σελίδα Debug "
+"Server και θα πρέπει να θυμάται αυτή την απόφαση τουλάχιστον για την "
+"τρέχουσα debug session."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:196
+msgid ""
+"A very handy feature is to have Eclipse actually know about the QGIS API. "
+"This enables it to check your code for typos. But not only this, it also "
+"enables Eclipse to help you with autocompletion from the imports to API "
+"calls."
+msgstr ""
+"Για να το κάνετε αυτό, η Eclipse αναλύει (parses) τα αρχεία βιβλιοθηκών της "
+"QGIS και παίρνει όλες τις πληροφορίες από εκεί. Το μόνο που έχετε να κάνετε "
+"είναι να πείτε στην Eclipse πού να βρει τις βιβλιοθήκες."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:200
+msgid ""
+"To do this, Eclipse parses the QGIS library files and gets all the "
+"information out there. The only thing you have to do is to tell Eclipse "
+"where to find the libraries."
+msgstr ""
+"#. Κάντε κλικ στο :menuselection:`Παράθυρο --> Προτιμήσεις --> PyDev --> "
+"Interpreter --> Python`."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:242
+msgid "Debugging with PyCharm on Ubuntu with a compiled QGIS"
+msgstr "Αποσφαλμάτωση με PyCharm στο Ubuntu με μεταγλωττισμένη QGIS"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:246
+msgid ""
+"PyCharm is an IDE for Python developed by JetBrains. There is a free version"
+" called Community Edition and a paid one called Professional. You can "
+"download PyCharm on the website: https://www.jetbrains.com/pycharm/download"
+msgstr ""
+"Η PyCharm είναι ένα IDE για Python που αναπτύχθηκε από τη JetBrains. Υπάρχει"
+" μια δωρεάν έκδοση που ονομάζεται Community Edition και μια επί πληρωμή που "
+"ονομάζεται Professional. Μπορείτε να κατεβάσετε την PyCharm από τον "
+"ιστότοπο: https://www.jetbrains.com/pycharm/download"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:250
+msgid ""
+"We are assuming that you have compiled QGIS on Ubuntu with the given build "
+"directory :file:`~/dev/qgis/build/master`. It's not compulsory to have a "
+"self compiled QGIS, but only this has been tested. Paths must be adapted."
+msgstr ""
+"Υποθέτουμε ότι έχετε μεταγλωττίσει την QGIS στο Ubuntu με τον δοθέντα φάκελο"
+" build :file:`~/dev/qgis/build/master`. Δεν είναι υποχρεωτικό να έχετε αυτο-"
+"μεταγλωττισμένη QGIS, αλλά μόνο αυτό έχει δοκιμαστεί. Οι διαδρομές πρέπει να"
+" προσαρμοστούν."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:281
+msgid ""
+"PyCharm will be aware of the QGIS API and also of the PyQt API if you use Qt"
+" provided by QGIS like ``from qgis.PyQt.QtCore import QDir``. The "
+"autocompletion should work and PyCharm can inspect your code."
+msgstr ""
+"Η autocompletion θα πρέπει να λειτουργεί και η PyCharm μπορεί να επιθεωρήσει"
+" τον κώδικά σας."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:285
+msgid ""
+"In the professional version of PyCharm, remote debugging is working well. "
+"For the Community edition, remote debugging is not available. You can only "
+"have access to a local debugger, meaning that the code must run *inside* "
+"PyCharm (as script or unittest), not in QGIS itself. For Python code running"
+" *in* QGIS, you might use the *First Aid* plugin mentioned above."
+msgstr ""
+"Στην επαγγελματική έκδοση της PyCharm, το remote debugging λειτουργεί καλά. "
+"Στην έκδοση Community, το remote debugging δεν είναι διαθέσιμο. Μπορείτε να "
+"έχετε πρόσβαση μόνο σε έναν τοπικό debugger, που σημαίνει ότι ο κώδικας "
+"πρέπει να εκτελείται *μέσα* στην PyCharm (ως script ή unittest), όχι στην "
+"ίδια την QGIS. Για Python κώδικα που εκτελείται *στην* QGIS, μπορείτε να "
+"χρησιμοποιήσετε το πρόσθετο *First Aid* που αναφέρθηκε παραπάνω."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:292
+msgid "Debugging using PDB"
+msgstr "Αποσφαλμάτωση με PDB"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:294
+msgid ""
+"If you do not use an IDE such as Eclipse or PyCharm, you can debug using "
+"PDB, following these steps."
+msgstr ""
+"Αν δεν χρησιμοποιείτε ένα IDE όπως η Eclipse ή η PyCharm, μπορείτε να κάνετε"
+" debug χρησιμοποιώντας PDB, ακολουθώντας αυτά τα βήματα."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/ide_debugging.rst:311
+msgid "On Linux do:"
+msgstr "Στο Linux κάντε:"

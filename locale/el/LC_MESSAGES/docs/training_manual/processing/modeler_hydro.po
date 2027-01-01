@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,82 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/processing/modeler_hydro.rst:2
+msgid "More complex models"
+msgstr "Πιο πολύπλοκα μοντέλα"
+
+#: ../../docs/training_manual/processing/modeler_hydro.rst:8
+msgid ""
+"This lesson does not contain instructions about how to create your model. "
+"You already know the necessary steps (we saw them in a :ref:`previous lesson"
+" <tm_start_modeler>`) and you have already seen the basic ideas about the "
+"modeler, so you should try it yourself. Spend a few minutes trying to create"
+" your model, and don't worry about making mistakes. Remember: first add the "
+"inputs and then add the algorithms that use them to create the workflow."
+msgstr ""
+"Το πρώτο μοντέλο που δημιουργήσαμε στο προηγούμενο κεφάλαιο ήταν πολύ απλό, "
+"με μόλις μία είσοδο και τρεις αλγόριθμους. Μπορούν να δημιουργηθούν πιο "
+"πολύπλοκα μοντέλα, με διαφορετικούς τύπους εισόδων και με περισσότερα "
+"βήματα. Για αυτό το κεφάλαιο θα εργαστούμε με ένα μοντέλο που δημιουργεί ένα"
+" διανυσματικό επίπεδο με λεκάνες απορροής, βάσει ενός DEM και μιας τιμής "
+"κατωφλίου. Αυτό θα είναι πολύ χρήσιμο για τον υπολογισμό αρκετών "
+"διανυσματικών επιπέδων που αντιστοιχούν σε διαφορετικά κατώφλια, χωρίς να "
+"χρειάζεται να επαναλαμβάνουμε κάθε μεμονωμένο βήμα κάθε φορά."
+
+#: ../../docs/training_manual/processing/modeler_hydro.rst:14
+msgid ""
+"This model contains all the steps needed to complete the calculation, but it"
+" just has one input: the DEM. That means that the threshold for channel "
+"definition uses a fixed value, which makes the model not as useful as it "
+"could be. That is not a problem, since we can edit the model, and that is "
+"exactly what we will do."
+msgstr ""
+"Αυτό το μάθημα δεν περιέχει οδηγίες για το πώς να δημιουργήσετε το μοντέλο "
+"σας. Ξέρετε ήδη τα απαραίτητα βήματα (τα είδαμε σε ένα :ref:`προηγούμενο "
+"μάθημα <tm_start_modeler>`) και έχετε ήδη δει τις βασικές ιδέες για τον "
+"μοντελοποιητή, οπότε θα πρέπει να το δοκιμάσετε μόνοι σας. Αφιερώστε μερικά "
+"λεπτά προσπαθώντας να δημιουργήσετε το μοντέλο σας, και μην ανησυχείτε για "
+"τα λάθη. Να θυμάστε: πρώτα προσθέστε τις εισόδους και στη συνέχεια προσθέστε"
+" τους αλγόριθμους που τις χρησιμοποιούν για να δημιουργήσουν τη ροή "
+"εργασίας."
+
+#: ../../docs/training_manual/processing/modeler_hydro.rst:29
+msgid ""
+"The input that we have just added is not used, so the model hasn't actually "
+"changed. We have to link that input to the algorithm that uses it, in this "
+"case the :guilabel:`Channel network` one. To edit an algorithm that already "
+"exists in the modeler, just click on the pen icon on the corresponding box "
+"in the canvas."
+msgstr ""
+"* :guilabel:`Parameter name`: ``Κατώφλι για τον ορισμό καναλιού`` * "
+":guilabel:`Default value`: ``1,000,000``"
+
+#: ../../docs/training_manual/processing/modeler_hydro.rst:40
+msgid ""
+"The input that we added is there and we can select it. Whenever an algorithm"
+" in a model requires a numerical value, you can hardcode it and directly "
+"type it, or you can use any of the available inputs and values (remember "
+"that some algorithms generate single numerical values. We will see more "
+"about this soon). In the case of a string parameter, you will also see "
+"string inputs and you will be able to select one of them or type the desired"
+" fixed value."
+msgstr ""
+"υπάρχει ήδη στον μοντελοποιητή, απλώς κάντε κλικ στο εικονίδιο με το στυλό "
+"στο αντίστοιχο κουτί στον καμβά."
+
+#: ../../docs/training_manual/processing/modeler_hydro.rst:49
+msgid ""
+"Below you have a sample of the result obtained for different values. You can"
+" compare with the result for the default value, which is the one we obtained"
+" in the :ref:`hydrological analysis lesson <tm_hydro_analysis>`."
+msgstr ""
+"επίσης η προεπιλεγμένη τιμή του αλγόριθμου, αλλά θα μπορούσε να μπει "
+"οποιαδήποτε άλλη τιμή εκεί). Ωστόσο, μπορεί να παρατηρήσετε ότι η παράμετρος"
+" δεν εισάγεται σε ένα κοινό πλαίσιο κειμένου, αλλά σε ένα αναδυόμενο μενού. "
+"#. Ανοίξτε το μενού της παραμέτρου κατωφλίου και θα δείτε κάτι σαν αυτό."
+
+#: ../../docs/training_manual/processing/modeler_hydro.rst:57
+msgid "Threshold = 1,0000,000"
+msgstr ""
+"#. Επιλέξτε την είσοδο ``Κατώφλι για τον ορισμό καναλιού`` στην παράμετρο"

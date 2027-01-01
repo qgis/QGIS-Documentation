@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -37,9 +38,75 @@ msgstr ""
 msgid "QGIS Coding Standards"
 msgstr "Πρότυπα κωδικοποίησης για το QGIS "
 
+#: ../../docs/developers_guide/codingstandards.rst:10
+msgid ""
+"QGIS coding standards are described in the policy document available at `QEP"
+" #314 <https://github.com/qgis/QGIS-Enhancement-"
+"Proposals/blob/master/qep-314-coding-style.md>`_. All developers are "
+"required to follow those policies. Please note that QEP #314 is a live "
+"document, and that these policies may change over time."
+msgstr ""
+"Τα πρότυπα κώδικα της QGIS περιγράφονται στο έγγραφο πολιτικής που είναι "
+"διαθέσιμο στο `QEP #314 <https://github.com/qgis/QGIS-Enhancement-"
+"Proposals/blob/master/qep-314-coding-style.md>`_. Όλοι οι προγραμματιστές "
+"υποχρεούνται να ακολουθούν αυτές τις πολιτικές. Σημειώστε ότι το QEP #314 "
+"είναι ένα ζωντανό έγγραφο και ότι αυτές οι πολιτικές μπορεί να αλλάξουν με "
+"την πάροδο του χρόνου."
+
 #: ../../docs/developers_guide/codingstandards.rst:15
 msgid "Classes"
 msgstr "Κλάσεις"
+
+#: ../../docs/developers_guide/codingstandards.rst:19
+msgid "Accessor Functions"
+msgstr "Συναρτήσεις προσπέλασης"
+
+#: ../../docs/developers_guide/codingstandards.rst:21
+msgid ""
+"Ensure that accessors are correctly marked with ``const``. Where "
+"appropriate, this may require that cached value type member variables are "
+"marked with ``mutable``."
+msgstr ""
+"Βεβαιωθείτε ότι οι συναρτήσεις προσπέλασης έχουν χαρακτηριστεί σωστά με "
+"``const``. Όπου αρμόζει, αυτό μπορεί να απαιτεί τα cached value τύπου "
+"μεταβλητά μέλη να χαρακτηριστούν με ``mutable``."
+
+#: ../../docs/developers_guide/codingstandards.rst:27
+msgid "Function Arguments"
+msgstr "Ορίσματα συναρτήσεων"
+
+#: ../../docs/developers_guide/codingstandards.rst:29
+msgid ""
+"Pay careful attention to when arguments should be passed by reference. "
+"Unless argument objects are small and trivially copied (such as QPoint "
+"objects), they should be passed by const reference. For consistency with the"
+" Qt API, even implicitly shared objects are passed by const reference (e.g. "
+"``setTitle( const QString& title )`` instead of ``setTitle( QString title "
+")``."
+msgstr ""
+"Δώστε προσεκτική προσοχή στο πότε τα ορίσματα πρέπει να περνιούνται με "
+"αναφορά. Εκτός αν τα αντικείμενα ορισμάτων είναι μικρά και τετριμμένα στην "
+"αντιγραφή (trivially copied, όπως τα αντικείμενα QPoint), πρέπει να "
+"περνιούνται με const αναφορά. Για συνέπεια με το Qt API, ακόμη και τα "
+"implicitly shared αντικείμενα περνιούνται με const αναφορά (π.χ. ``setTitle("
+" const QString& title )`` αντί για ``setTitle( QString title )``."
+
+#: ../../docs/developers_guide/codingstandards.rst:38
+msgid "Function Return Values"
+msgstr "Τιμές επιστροφής συναρτήσεων"
+
+#: ../../docs/developers_guide/codingstandards.rst:40
+msgid ""
+"Return small and trivially copied objects as values. Larger objects should "
+"be returned by const reference. The one exception to this is implicitly "
+"shared objects, which are always returned by value. Return ``QObject`` or "
+"subclassed objects as pointers."
+msgstr ""
+"Επιστρέψτε μικρά και τετριμμένα στην αντιγραφή αντικείμενα ως τιμές. "
+"Μεγαλύτερα αντικείμενα πρέπει να επιστρέφονται με const αναφορά. Η μία "
+"εξαίρεση σε αυτό είναι τα implicitly shared αντικείμενα, τα οποία "
+"επιστρέφονται πάντα ως τιμές. Επιστρέψτε ``QObject`` ή υποκλαδωμένα "
+"αντικείμενα ως δείκτες."
 
 #: ../../docs/developers_guide/codingstandards.rst:45
 msgid "``int maximumValue() const``"
@@ -49,9 +116,63 @@ msgstr "``int maximumValue() const``"
 msgid "``const LayerSet& layers() const``"
 msgstr "``const LayerSet& layers() const``"
 
+#: ../../docs/developers_guide/codingstandards.rst:55
+msgid "API Documentation"
+msgstr "Τεκμηρίωση API"
+
+#: ../../docs/developers_guide/codingstandards.rst:57
+msgid ""
+"It is required to write API documentation for every class, method, enum and "
+"other code that is available in the public API."
+msgstr ""
+"Είναι υποχρεωτική η συγγραφή τεκμηρίωσης API για κάθε κλάση, μέθοδο, enum "
+"και άλλο κώδικα που είναι διαθέσιμος στο δημόσιο API."
+
+#: ../../docs/developers_guide/codingstandards.rst:60
+msgid ""
+"QGIS uses `Doxygen <https://www.doxygen.nl/index.html>`_ for documentation. "
+"Write descriptive and meaningful comments that give a reader information "
+"about what to expect, what happens in edge cases and give hints about other "
+"interfaces he could be looking for, best practices and code samples."
+msgstr ""
+"Η QGIS χρησιμοποιεί `Doxygen <https://www.doxygen.nl/index.html>`_ για την "
+"τεκμηρίωση. Γράψτε περιγραφικά και ουσιαστικά σχόλια που να δίνουν στον "
+"αναγνώστη πληροφορίες για το τι να περιμένει, τι συμβαίνει σε edge cases και"
+" υποδείξεις για άλλες διεπαφές που μπορεί να αναζητά, best practices και "
+"παραδείγματα κώδικα."
+
+#: ../../docs/developers_guide/codingstandards.rst:67
+msgid "Members Variables"
+msgstr "Μεταβλητές μελών"
+
+#: ../../docs/developers_guide/codingstandards.rst:69
+msgid ""
+"Member variables should normally be in the ``private`` section and made "
+"available via getters and setters. One exception to this is for data "
+"containers like for error reporting. In such cases do not prefix the member "
+"with an ``m``."
+msgstr ""
+"Οι μεταβλητές μελών πρέπει κανονικά να βρίσκονται στην ενότητα ``private`` "
+"και να είναι διαθέσιμες μέσω getters και setters. Μία εξαίρεση σε αυτό είναι"
+" για data containers όπως για την αναφορά σφαλμάτων. Σε τέτοιες περιπτώσεις "
+"μην προσθέτετε πρόθημα (prefix) ``m`` στο μέλος."
+
 #: ../../docs/developers_guide/codingstandards.rst:75
 msgid "Qt Designer"
 msgstr "Qt Designer"
+
+#: ../../docs/developers_guide/codingstandards.rst:78
+msgid "Generated Classes"
+msgstr "Δημιουργημένες κλάσεις"
+
+#: ../../docs/developers_guide/codingstandards.rst:80
+msgid ""
+"QGIS classes that are generated from Qt Designer (ui) files should have a "
+"Base suffix. This identifies the class as a generated base class."
+msgstr ""
+"Οι κλάσεις της QGIS που δημιουργούνται από αρχεία Qt Designer (ui) πρέπει να"
+" έχουν κατάληξη (suffix) Base. Αυτό ταυτοποιεί την κλάση ως δημιουργημένη "
+"βασική κλάση."
 
 #: ../../docs/developers_guide/codingstandards.rst:83
 msgid "Examples:"
@@ -64,6 +185,142 @@ msgstr "``QgsPluginManagerBase``"
 #: ../../docs/developers_guide/codingstandards.rst:86
 msgid "``QgsUserOptionsBase``"
 msgstr "``QgsUserOptionsBase``"
+
+#: ../../docs/developers_guide/codingstandards.rst:90
+msgid "Dialogs"
+msgstr "Διάλογοι"
+
+#: ../../docs/developers_guide/codingstandards.rst:92
+msgid ""
+"All dialogs should implement tooltip help for all toolbar icons and other "
+"relevant widgets. Tooltips add greatly to feature discoverability for both "
+"new and experienced users."
+msgstr ""
+"Όλοι οι διάλογοι πρέπει να υλοποιούν βοήθεια tooltip για όλα τα εικονίδια "
+"της γραμμής εργαλείων και άλλα σχετικά widgets. Τα tooltips συμβάλλουν "
+"σημαντικά στην ανακαλυψιμότητα των δυνατοτήτων τόσο για νέους όσο και για "
+"έμπειρους χρήστες."
+
+#: ../../docs/developers_guide/codingstandards.rst:96
+msgid ""
+"Ensure that the tab order for widgets is updated whenever the layout of a "
+"dialog changes."
+msgstr ""
+"Βεβαιωθείτε ότι η σειρά tab των widgets ενημερώνεται κάθε φορά που αλλάζει η"
+" διάταξη ενός διαλόγου."
+
+#: ../../docs/developers_guide/codingstandards.rst:101
+msgid "C++ Files"
+msgstr "Αρχεία C++"
+
+#: ../../docs/developers_guide/codingstandards.rst:104
+msgid "Standard Header and License"
+msgstr "Τυπική κεφαλίδα και άδεια"
+
+#: ../../docs/developers_guide/codingstandards.rst:106
+msgid ""
+"Each source file should contain a header section patterned after the "
+"following example:"
+msgstr ""
+"Κάθε αρχείο πηγαίου κώδικα πρέπει να περιέχει μια ενότητα κεφαλίδας κατ' "
+"αντιστοιχία του ακόλουθου παραδείγματος:"
+
+#: ../../docs/developers_guide/codingstandards.rst:133
+msgid "Editing"
+msgstr "Επεξεργασία"
+
+#: ../../docs/developers_guide/codingstandards.rst:135
+msgid ""
+"Any text editor/IDE can be used to edit QGIS code, providing the following "
+"requirements are met."
+msgstr ""
+"Μπορεί να χρησιμοποιηθεί οποιοσδήποτε text editor/IDE για την επεξεργασία "
+"κώδικα QGIS, με την προϋπόθεση ότι πληρούνται οι ακόλουθες απαιτήσεις."
+
+#: ../../docs/developers_guide/codingstandards.rst:139
+msgid "Tabs"
+msgstr "Tab"
+
+#: ../../docs/developers_guide/codingstandards.rst:141
+msgid ""
+"Set your editor to emulate tabs with spaces. Tab spacing should be set to 2 "
+"spaces."
+msgstr ""
+"Ρυθμίστε τον επεξεργαστή σας ώστε να προσομοιώνει tabs με κενά διαστήματα. Η"
+" στοίχιση tab πρέπει να οριστεί σε 2 κενά."
+
+#: ../../docs/developers_guide/codingstandards.rst:147
+msgid "Indentation"
+msgstr "Στοίχιση"
+
+#: ../../docs/developers_guide/codingstandards.rst:149
+msgid ""
+"Source code should be indented to improve readability. There is a "
+":source:`prepare_commit.sh <scripts/prepare_commit.sh>` file that looks up "
+"the changed files and reindents them using astyle. This should be run before"
+" committing. You can also use :source:`astyle.sh <scripts/astyle.sh>` to "
+"indent individual files."
+msgstr ""
+"Ο πηγαίος κώδικας πρέπει να στοιβίζεται για να βελτιωθεί η αναγνωσιμότητα. "
+"Υπάρχει ένα αρχείο :source:`prepare_commit.sh <scripts/prepare_commit.sh>` "
+"που αναζητά τα αλλαγμένα αρχεία και τα ξαναστοιβίζει χρησιμοποιώντας το "
+"astyle. Αυτό πρέπει να εκτελείται πριν το commit. Μπορείτε επίσης να "
+"χρησιμοποιήσετε το :source:`astyle.sh <scripts/astyle.sh>` για να στοιβίσετε"
+" μεμονωμένα αρχεία."
+
+#: ../../docs/developers_guide/codingstandards.rst:155
+msgid ""
+"As newer versions of astyle indent differently than the version used to do a"
+" complete reindentation of the source, the script uses an old astyle "
+"version, that we include in our repository (enable ``WITH_ASTYLE`` in cmake "
+"to include it in the build)."
+msgstr ""
+"Εφόσον οι νεότερες εκδόσεις του astyle στοιβίζουν διαφορετικά από την έκδοση"
+" που χρησιμοποιήθηκε για μια πλήρη ξαναστοίχιση του πηγαίου κώδικα, το "
+"σενάριο χρησιμοποιεί μια παλιά έκδοση του astyle, την οποία περιλαμβάνουμε "
+"στο αποθετήριό μας (ενεργοποιήστε το ``WITH_ASTYLE`` στο cmake για να το "
+"συμπεριλάβετε στο build)."
+
+#: ../../docs/developers_guide/codingstandards.rst:162
+msgid "API Compatibility"
+msgstr "Συμβατότητα API"
+
+#: ../../docs/developers_guide/codingstandards.rst:164
+msgid "There is :api:`API documentation <>` for C++."
+msgstr "Υπάρχει :api:`τεκμηρίωση API <>` για C++."
+
+#: ../../docs/developers_guide/codingstandards.rst:166
+msgid ""
+"We try to keep the API stable and backwards compatible. Cleanups to the API "
+"should be done in a manner similar to the Qt source code e.g."
+msgstr ""
+"Προσπαθούμε να διατηρήσουμε το API σταθερό και backwards compatible. "
+"Καθαρισμοί (cleanups) στο API πρέπει να γίνονται με τρόπο παρόμοιο με τον "
+"πηγαίο κώδικα του Qt, π.χ."
+
+#: ../../docs/developers_guide/codingstandards.rst:206
+msgid "SIP Bindings"
+msgstr "Δεσμεύσεις SIP"
+
+#: ../../docs/developers_guide/codingstandards.rst:208
+msgid ""
+"Some of the SIP files are automatically generated using a dedicated script."
+msgstr ""
+"Κάποια από τα αρχεία SIP δημιουργούνται αυτόματα χρησιμοποιώντας ένα "
+"εξειδικευμένο σενάριο."
+
+#: ../../docs/developers_guide/codingstandards.rst:212
+msgid "Header pre-processing"
+msgstr "Προεπεξεργασία κεφαλίδας"
+
+#: ../../docs/developers_guide/codingstandards.rst:215
+msgid ""
+"All the information to properly build the SIP file must be found in the C++ "
+"header file. Some macros are available for such definition:"
+msgstr ""
+"Όλες οι πληροφορίες για τη σωστή δημιουργία του αρχείου SIP πρέπει να "
+"βρίσκονται στο αρχείο κεφαλίδας C++. Διατίθενται ορισμένα macros για τέτοιου"
+" είδους ορισμό:"
 
 #: ../../docs/developers_guide/codingstandards.rst:224
 msgid "``SIP_FACTORY``: ``/Factory/``"
@@ -97,6 +354,92 @@ msgstr "``SIP_TRANSFERTHIS``: ``/TransferThis/``"
 msgid "``SIP_TRANSFERBACK``: ``/TransferBack/``"
 msgstr "``SIP_TRANSFERBACK``: ``/TransferBack/``"
 
+#: ../../docs/developers_guide/codingstandards.rst:242
+msgid ""
+"A demo file, :source:`sipifyheader.h "
+"<tests/code_layout/sipify/sipifyheader.h>`, is also available."
+msgstr ""
+"Επίσης είναι διαθέσιμο και ένα demo αρχείο :source:`sipifyheader.h "
+"<tests/code_layout/sipify/sipifyheader.h>`."
+
+#: ../../docs/developers_guide/codingstandards.rst:246
+msgid "Generating the SIP file"
+msgstr "Δημιουργία του αρχείου SIP"
+
+#: ../../docs/developers_guide/codingstandards.rst:248
+msgid "The SIP file can be generated using a dedicated script. For instance:"
+msgstr ""
+"Το αρχείο SIP μπορεί να δημιουργηθεί χρησιμοποιώντας ένα εξειδικευμένο "
+"σενάριο. Για παράδειγμα:"
+
+#: ../../docs/developers_guide/codingstandards.rst:254
+msgid ""
+"To automatically generate the SIP file of a newly added C++ file "
+":source:`sip_include.sh <scripts/sip_include.sh>` needs to be executed."
+msgstr ""
+"Για την αυτόματη δημιουργία του αρχείου SIP ενός νέο προστεθέντος αρχείου "
+"C++ πρέπει να εκτελεστεί το :source:`sip_include.sh "
+"<scripts/sip_include.sh>`."
+
+#: ../../docs/developers_guide/codingstandards.rst:257
+msgid ""
+"As soon as a SIP file is added to one of the source file "
+"(:source:`core_auto.sip <python/core/core_auto.sip>`, :source:`gui_auto.sip "
+"<python/gui/gui_auto.sip>` or :source:`analysis_auto.sip "
+"<python/analysis/analysis_auto.sip>`), it will be considered as generated "
+"automatically. A test will ensure that this file is up to date with its "
+"corresponding header."
+msgstr ""
+"Μόλις ένα αρχείο SIP προστεθεί σε ένα από τα αρχεία πηγαίου κώδικα "
+"(:source:`core_auto.sip <python/core/core_auto.sip>`, :source:`gui_auto.sip "
+"<python/gui/gui_auto.sip>` ή :source:`analysis_auto.sip "
+"<python/analysis/analysis_auto.sip>`), θα θεωρηθεί ότι δημιουργήθηκε "
+"αυτόματα. Ένα test θα διασφαλίσει ότι αυτό το αρχείο είναι ενημερωμένο με "
+"την αντίστοιχη κεφαλίδα του."
+
+#: ../../docs/developers_guide/codingstandards.rst:264
+msgid ""
+"To force recreation of SIP files, :source:`sipify_all.sh "
+"<scripts/sipify_all.sh>` shall be executed."
+msgstr ""
+"Για να εξαναγκαστεί η επαναδημιουργία των αρχείων SIP, πρέπει να εκτελεστεί "
+"το :source:`sipify_all.sh <scripts/sipify_all.sh>`."
+
+#: ../../docs/developers_guide/codingstandards.rst:268
+msgid "Improving sipify script"
+msgstr "Βελτίωση του σεναρίου sipify"
+
+#: ../../docs/developers_guide/codingstandards.rst:270
+msgid ""
+"If some improvements are required for sipify script, please add the missing "
+"bits to the demo file :source:`sipifyheader.h "
+"<tests/code_layout/sipify/sipifyheader.h>` and create the expected header "
+":file:`sipifyheader.expected.sip` file. This will also be automatically "
+"tested as a unit test of the script itself."
+msgstr ""
+"Αν απαιτούνται βελτιώσεις για το σενάριο sipify, προσθέστε τα ελλιπή "
+"κομμάτια στο demo αρχείο :source:`sipifyheader.h "
+"<tests/code_layout/sipify/sipifyheader.h>` και δημιουργήστε το αναμενόμενο "
+"αρχείο κεφαλίδας :file:`sipifyheader.expected.sip`. Αυτό θα ελεγχθεί επίσης "
+"αυτόματα ως unit test του ίδιου του σεναρίου."
+
+#: ../../docs/developers_guide/codingstandards.rst:277
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+#: ../../docs/developers_guide/codingstandards.rst:279
+msgid ""
+"QGIS code base offers a mechanism to declare, register and use settings."
+msgstr ""
+"Η code base της QGIS προσφέρει έναν μηχανισμό για δήλωση, καταχώριση και "
+"χρήση ρυθμίσεων."
+
+#: ../../docs/developers_guide/codingstandards.rst:321
+msgid "Consider:"
+msgstr ""
+"Είναι πολύ εύκολο να χάσετε μέρος της ροής ελέγχου. Αντί αυτού "
+"χρησιμοποιήστε"
+
 #: ../../docs/developers_guide/codingstandards.rst:345
 msgid ""
 "`Effective Modern C++ <https://www.oreilly.com/library/view/effective-"
@@ -128,6 +471,14 @@ msgid ""
 msgstr ""
 "`Design Patterns <https://www.amazon.com/Design-Patterns-Elements-Reusable-"
 "Object-Oriented/dp/0201633612>`_, GoF"
+
+#: ../../docs/developers_guide/codingstandards.rst:357
+msgid ""
+"Contributors of new functions are encouraged to let people know about their "
+"contribution by:"
+msgstr ""
+"* προσθέτοντας μια σημείωση στο changelog για την πρώτη έκδοση όπου "
+"ενσωματώθηκε ο κώδικας, του τύπου::"
 
 #: ../../docs/developers_guide/codingstandards.rst:370
 msgid ":source:`doc/CONTRIBUTORS`"

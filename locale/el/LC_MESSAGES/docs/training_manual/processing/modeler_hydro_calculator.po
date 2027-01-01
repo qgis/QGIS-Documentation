@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,140 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/processing/modeler_hydro_calculator.rst:2
+msgid "Numeric calculations in the modeler"
+msgstr "Αριθμητικοί υπολογισμοί στον σχεδιαστή μοντέλων"
+
+#: ../../docs/training_manual/processing/modeler_hydro_calculator.rst:8
+msgid ""
+"For this lesson, we are going to modify the hydrological model that we "
+"created in the last chapter (open it in the modeler before starting), so we "
+"can automate the calculation of a valid threshold value and we do not have "
+"to ask the user to enter it. Since that value refers to the variable in the "
+"threshold raster layer, we will extract it from that layer, based on some "
+"simple statistical analysis."
+msgstr ""
+"Σε αυτό το μάθημα πρόκειται να τροποποιήσουμε το υδρολογικό μοντέλο που "
+"δημιουργήσαμε στο τελευταίο κεφάλαιο (ανοίξτε το στον σχεδιαστή μοντέλων "
+"πριν ξεκινήσετε), ώστε να μπορούμε να αυτοματοποιήσουμε τον υπολογισμό μιας "
+"έγκυρης τιμής κατωφλίου και να μην χρειάζεται να ζητάμε από τον χρήστη να "
+"την εισαγάγει. Επειδή αυτή η τιμή αναφέρεται στη μεταβλητή του ψηφιδωτού "
+"επιπέδου κατωφλίου, θα την εξαγάγουμε από αυτό το επίπεδο, βασιζόμενοι σε "
+"μια απλή στατιστική ανάλυση."
+
+#: ../../docs/training_manual/processing/modeler_hydro_calculator.rst:10
+msgid ""
+"Starting with the aforementioned model, let's do the following "
+"modifications:"
+msgstr ""
+"Ξεκινώντας από το προαναφερθέν μοντέλο, ας κάνουμε τις ακόλουθες "
+"τροποποιήσεις:"
+
+#: ../../docs/training_manual/processing/modeler_hydro_calculator.rst:12
+msgid ""
+"First, calculate statistics of the flow accumulation layer using the "
+":guilabel:`Raster layer statistics` algorithm."
+msgstr ""
+"Πρώτα, υπολογίστε στατιστικά του επιπέδου συσσώρευσης ροής χρησιμοποιώντας "
+"τον αλγόριθμο :guilabel:`Raster layer statistics`."
+
+#: ../../docs/training_manual/processing/modeler_hydro_calculator.rst:16
+msgid ""
+"This will generate a set of statistical values that will now be available "
+"for all numeric fields in other algorithms."
+msgstr ""
+"Αυτό θα δημιουργήσει ένα σύνολο στατιστικών τιμών που τώρα θα είναι "
+"διαθέσιμες για όλα τα αριθμητικά πεδία σε άλλους αλγορίθμους."
+
+#: ../../docs/training_manual/processing/modeler_hydro_calculator.rst:18
+msgid ""
+"If you edit the :guilabel:`Channel network` algorithm, as we did in the last"
+" lesson, you will see now that you have other options apart from the numeric"
+" input that you added."
+msgstr ""
+"Αν επεξεργαστείτε τον αλγόριθμο :guilabel:`Channel network`, όπως κάναμε στο"
+" τελευταίο μάθημα, τώρα θα δείτε ότι έχετε άλλες επιλογές εκτός από την "
+"αριθμητική είσοδο που προσθέσατε."
+
+#: ../../docs/training_manual/processing/modeler_hydro_calculator.rst:22
+msgid ""
+"However, none of this values is suitable for being used as a valid "
+"threshold, since they will result in channel networks that will not be very "
+"realistic. We can, instead, derive some new parameter based on them, to get "
+"a better result. For instance, we can use the mean plus 2 times the standard"
+" deviation."
+msgstr ""
+"Ωστόσο, καμία από αυτές τις τιμές δεν είναι κατάλληλη για χρήση ως έγκυρο "
+"κατώφλι, αφού θα οδηγήσουν σε δίκτυα καναλιών που δεν θα είναι πολύ "
+"ρεαλιστικά. Μπορούμε, αντί αυτού, να παράγουμε μια νέα παράμετρο βασισμένη "
+"σε αυτές, για να πάρουμε καλύτερο αποτέλεσμα. Για παράδειγμα, μπορούμε να "
+"χρησιμοποιήσουμε τον μέσο όρο συν 2 φορές την τυπική απόκλιση."
+
+#: ../../docs/training_manual/processing/modeler_hydro_calculator.rst:24
+msgid ""
+"To add that arithmetical operation, we can use the calculator that you will "
+"find in the *Geoalgorithms/modeler/modeler-tools* group. This group contains"
+" algorithms that are not very useful outside of the modeler, but that "
+"provide some useful functionality when creating a model."
+msgstr ""
+"Για να προσθέσετε αυτή την αριθμητική πράξη, μπορείτε να χρησιμοποιήσετε τον"
+" αλγόριθμο υπολογιστή που θα βρείτε στην ομάδα "
+"*Geoalgorithms/modeler/modeler-tools*. Αυτή η ομάδα περιέχει αλγόριθμους που"
+" δεν είναι πολύ χρήσιμοι εκτός του σχεδιαστή μοντέλων, αλλά παρέχουν κάποια "
+"χρήσιμη λειτουργικότητα όταν δημιουργείτε ένα μοντέλο."
+
+#: ../../docs/training_manual/processing/modeler_hydro_calculator.rst:26
+msgid "The parameters dialog of the calculator algorithm looks like this:"
+msgstr "Ο διάλογος παραμέτρων του αλγορίθμου υπολογιστή μοιάζει με αυτό:"
+
+#: ../../docs/training_manual/processing/modeler_hydro_calculator.rst:30
+msgid ""
+"As you can see, the dialog is different to the other ones we have seen, but "
+"you have in there the same variables that were available in the "
+"``Threshold`` field in the :guilabel:`Channel network` algorithm. Enter the "
+"above formula and click on :guilabel:`OK` to add the algorithm."
+msgstr ""
+"Όπως μπορείτε να δείτε, ο διάλογος είναι διαφορετικός από τους άλλους που "
+"έχουμε δει, αλλά σε αυτόν έχετε τις ίδιες μεταβλητές που ήταν διαθέσιμες στο"
+" πεδίο ``Threshold`` στον αλγόριθμο :guilabel:`Channel network`. Εισαγάγετε "
+"την παραπάνω έκφραση και κάντε κλικ στο :guilabel:`OK` για να προσθέσετε τον"
+" αλγόριθμο."
+
+#: ../../docs/training_manual/processing/modeler_hydro_calculator.rst:34
+msgid ""
+"If you expand the outputs entry, as shown above, you will see that the model"
+" is connected to two of the values, namely the mean and the standard "
+"deviation, which are the ones that we have used in the formula."
+msgstr ""
+"Αν αναπτύξετε την καταχώριση εξόδων, όπως φαίνεται παραπάνω, θα δείτε ότι το"
+" μοντέλο είναι συνδεδεμένο με δύο από τις τιμές, συγκεκριμένα τον μέσο όρο "
+"και την τυπική απόκλιση, που είναι αυτές που χρησιμοποιήσαμε στην έκφραση."
+
+#: ../../docs/training_manual/processing/modeler_hydro_calculator.rst:36
+msgid ""
+"Adding this new algorithm will add a new numeric value. If you go again to "
+"the :guilabel:`Channel network` algorithm, you can now select that value in "
+"the ``Threshold`` parameter."
+msgstr ""
+"Η προσθήκη αυτού του νέου αλγορίθμου θα προσθέσει μια νέα αριθμητική τιμή. "
+"Αν μεταβείτε ξανά στον αλγόριθμο :guilabel:`Channel network`, τώρα μπορείτε "
+"να επιλέξετε αυτή την τιμή στην παράμετρο ``Threshold``."
+
+#: ../../docs/training_manual/processing/modeler_hydro_calculator.rst:40
+msgid "Click on :guilabel:`OK` and your model should look like this."
+msgstr ""
+"Κάντε κλικ στο :guilabel:`OK` και το μοντέλο σας θα πρέπει να μοιάζει με "
+"αυτό."
+
+#: ../../docs/training_manual/processing/modeler_hydro_calculator.rst:44
+msgid ""
+"We are not using the numeric input that we added to the model, so it can be "
+"removed. Right-click on it and select :guilabel:`Remove`"
+msgstr ""
+"Δεν χρησιμοποιούμε την αριθμητική είσοδο που προσθέσαμε στο μοντέλο, οπότε "
+"μπορεί να αφαιρεθεί. Κάντε δεξί κλικ σε αυτή και επιλέξτε :guilabel:`Remove`"
+
+#: ../../docs/training_manual/processing/modeler_hydro_calculator.rst:48
+msgid "Our new model is now finished."
+msgstr "Το νέο μας μοντέλο είναι τώρα έτοιμο."

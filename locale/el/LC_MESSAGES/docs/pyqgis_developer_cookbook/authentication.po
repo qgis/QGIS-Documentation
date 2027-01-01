@@ -7,20 +7,21 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-05-13 19:45+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -33,9 +34,50 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:13
+msgid "Authentication infrastructure"
+msgstr "Υποδομή ταυτοποίησης"
+
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:50
 msgid "Introduction"
 msgstr "Εισαγωγή"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:52
+msgid ""
+"User reference of the Authentication infrastructure can be read in the  User"
+" Manual in the :ref:`authentication_overview` paragraph."
+msgstr ""
+"Η αναφορά χρήστη για την υποδομή ταυτοποίησης μπορεί να διαβαστεί στο "
+"Εγχειρίδιο Χρήστη στην παράγραφο :ref:`authentication_overview`."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:55
+msgid ""
+"This chapter describes the best practices to use the Authentication system "
+"from a developer perspective."
+msgstr ""
+"Αυτό το κεφάλαιο περιγράφει τις βέλτιστες πρακτικές χρήσης του συστήματος "
+"ταυτοποίησης από την οπτική ενός προγραμματιστή."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:58
+msgid ""
+"The authentication system is widely used in QGIS Desktop by data providers "
+"whenever credentials are required to access a particular resource, for "
+"example when a layer establishes a connection to a Postgres database."
+msgstr ""
+"Το σύστημα ταυτοποίησης χρησιμοποιείται ευρέως στο QGIS Desktop από παρόχους"
+" δεδομένων κάθε φορά που απαιτούνται διαπιστευτήρια για πρόσβαση σε "
+"συγκεκριμένο πόρο, για παράδειγμα όταν ένα επίπεδο δημιουργεί σύνδεση με μια"
+" βάση δεδομένων Postgres."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:62
+msgid ""
+"There are also a few widgets in the QGIS gui library that plugin developers "
+"can use to easily integrate the authentication infrastructure into their "
+"code:"
+msgstr ""
+"Υπάρχουν επίσης μερικά widgets στη βιβλιοθήκη GUI του QGIS που οι "
+"προγραμματιστές πρόσθετων μπορούν να χρησιμοποιήσουν για να ενσωματώσουν "
+"εύκολα την υποδομή ταυτοποίησης στον κώδικά τους:"
 
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:65
 msgid ":class:`QgsAuthConfigEditor <qgis.gui.QgsAuthConfigEditor>`"
@@ -48,3 +90,390 @@ msgstr ":class:`QgsAuthConfigSelect <qgis.gui.QgsAuthConfigSelect>`"
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:67
 msgid ":class:`QgsAuthSettingsWidget <qgis.gui.QgsAuthSettingsWidget>`"
 msgstr ":class:`QgsAuthSettingsWidget <qgis.gui.QgsAuthSettingsWidget>`"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:69
+msgid ""
+"A good code reference can be read from the authentication infrastructure "
+":source:`tests code <tests/src/python/test_qgsauthsystem.py>`."
+msgstr ""
+"Μια καλή αναφορά κώδικα μπορεί να βρεθεί στην υποδομή ταυτοποίησης "
+":source:`κώδικα δοκιμών <tests/src/python/test_qgsauthsystem.py>`."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:74
+msgid ""
+"Due to the security constraints that were taken into account during the "
+"authentication infrastructure design, only a selected subset of the internal"
+" methods are exposed to Python."
+msgstr ""
+"Λόγω των περιορισμών ασφαλείας που λήφθηκαν υπόψη κατά τον σχεδιασμό της "
+"υποδομής ταυτοποίησης, μόνο ένα επιλεγμένο υποσύνολο των εσωτερικών μεθόδων "
+"είναι διαθέσιμο στην Python."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:81
+msgid "Glossary"
+msgstr "Γλωσσάριο"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:83
+msgid ""
+"Here are some definition of the most common objects treated in this chapter."
+msgstr ""
+"Παρακάτω δίνονται μερικοί ορισμοί των πιο συνηθισμένων αντικειμένων που "
+"αντιμετωπίζονται σε αυτό το κεφάλαιο."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:98
+msgid "Authentication Configuration"
+msgstr "Διαμόρφωση ελέγχου ταυτότητας"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:102
+msgid "Authentication Config"
+msgstr "Authentication Config"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:116
+msgid "QgsAuthManager the entry point"
+msgstr "QgsAuthManager: σημείο εισόδου"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:118
+msgid ""
+"The :class:`QgsAuthManager <qgis.core.QgsAuthManager>` singleton is the "
+"entry point to use the credentials stored in the QGIS encrypted "
+":term:`Authentication DB`, i.e. the :file:`qgis-auth.db` file under the "
+"active :ref:`user profile <user_profiles>` folder."
+msgstr ""
+"Το :class:`QgsAuthManager <qgis.core.QgsAuthManager>` singleton είναι το "
+"σημείο εισόδου για τη χρήση των διαπιστευτηρίων που είναι αποθηκευμένα στην "
+"κρυπτογραφημένη :term:`Authentication DB` του QGIS, δηλαδή το αρχείο "
+":file:`qgis-auth.db` στον φάκελο του ενεργού :ref:`προφίλ χρήστη "
+"<user_profiles>`."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:123
+msgid ""
+"This class takes care of the user interaction: by asking to set a master "
+"password or by transparently using it to access encrypted stored "
+"information."
+msgstr ""
+"Αυτή η κλάση φροντίζει για την αλληλεπίδραση με τον χρήστη: με το να ζητά "
+"τον ορισμό ενός κύριου κωδικού πρόσβασης ή χρησιμοποιώντας τον διαφανώς για "
+"πρόσβαση σε κρυπτογραφημένες αποθηκευμένες πληροφορίες."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:129
+msgid "Init the manager and set the master password"
+msgstr "Αρχικοποίηση του διαχειριστή και ορισμός του κύριου κωδικού πρόσβασης"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:131
+msgid ""
+"The following snippet gives an example to set master password to open the "
+"access to the authentication settings. Code comments are important to "
+"understand the snippet."
+msgstr ""
+"Το παρακάτω απόσπασμα δίνει ένα παράδειγμα ορισμού του κύριου κωδικού "
+"πρόσβασης για να ανοίξει η πρόσβαση στις ρυθμίσεις ταυτοποίησης. Τα σχόλια "
+"του κώδικα είναι σημαντικά για την κατανόηση του αποσπάσματος."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:166
+msgid "Populate authdb with a new Authentication Configuration entry"
+msgstr ""
+"Συμπλήρωση της authdb με μια νέα καταχώριση Authentication Configuration"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:168
+msgid ""
+"Any stored credential is a :term:`Authentication Configuration` instance of "
+"the :class:`QgsAuthMethodConfig <qgis.core.QgsAuthMethodConfig>` class "
+"accessed using a unique string like the following one::"
+msgstr ""
+"Κάθε αποθηκευμένο διαπιστευτήριο είναι ένα αντικείμενο του "
+":term:`Authentication Configuration` της κλάσης :class:`QgsAuthMethodConfig "
+"<qgis.core.QgsAuthMethodConfig>` που αποκτάται με ένα μοναδικό string όπως "
+"το παρακάτω::"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:174
+msgid ""
+"that string is generated automatically when creating an entry using the QGIS"
+" API or GUI, but it might be useful to manually set it to a known value in "
+"case the configuration must be shared (with different credentials) between "
+"multiple users within an organization."
+msgstr ""
+"Αυτό το string δημιουργείται αυτόματα κατά τη δημιουργία μιας καταχώρισης "
+"χρησιμοποιώντας το QGIS API ή το GUI, αλλά μπορεί να είναι χρήσιμο να "
+"οριστεί χειροκίνητα σε μια γνωστή τιμή αν η διαμόρφωση πρέπει να "
+"κοινοποιηθεί (με διαφορετικά διαπιστευτήρια) μεταξύ πολλαπλών χρηστών εντός "
+"ενός οργανισμού."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:179
+msgid ""
+":class:`QgsAuthMethodConfig <qgis.core.QgsAuthMethodConfig>` is the base "
+"class for any :term:`Authentication Method`. Any Authentication Method sets "
+"a configuration hash map where authentication information will be stored. "
+"Hereafter a useful snippet to store PKI-path credentials for a hypothetical "
+"alice user:"
+msgstr ""
+":class:`QgsAuthMethodConfig <qgis.core.QgsAuthMethodConfig>` είναι η βασική "
+"κλάση για οποιαδήποτε :term:`Authentication Method`. Κάθε Authentication "
+"Method ορίζει έναν hash map διαμόρφωσης όπου θα αποθηκευτούν πληροφορίες "
+"ταυτοποίησης. Παρακάτω ένα χρήσιμο απόσπασμα για την αποθήκευση "
+"διαπιστευτηρίων PKI-path για έναν υποθετικό χρήστη alice:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:209
+msgid ""
+":term:`Authentication Method` libraries are loaded dynamically during "
+"authentication manager init. Available authentication methods are:"
+msgstr ""
+"Οι βιβλιοθήκες :term:`Authentication Method` φορτώνονται δυναμικά κατά την "
+"αρχικοποίηση του διαχειριστή ταυτοποίησης. Οι διαθέσιμες μέθοδοι "
+"ταυτοποίησης είναι:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:217
+msgid "Method"
+msgstr "Μέθοδος"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:272
+msgid ""
+"A convenience class to pack PKI bundles composed on SslCert, SslKey and CA "
+"chain is the :class:`QgsPkiBundle <qgis.core.QgsPkiBundle>` class. Hereafter"
+" a snippet to get password protected:"
+msgstr ""
+"Μια βολική κλάση για τη συσκευασία δεσμίδων PKI που αποτελούνται από "
+"SslCert, SslKey και αλυσίδα CA είναι η κλάση :class:`QgsPkiBundle "
+"<qgis.core.QgsPkiBundle>`. Παρακάτω ένα απόσπασμα για να αποκτήσετε "
+"προστασία με κωδικό πρόσβασης:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:288
+msgid ""
+"Refer to :class:`QgsPkiBundle <qgis.core.QgsPkiBundle>` class documentation "
+"to extract cert/key/CAs from the bundle."
+msgstr ""
+"Ανατρέξτε στην τεκμηρίωση της κλάσης :class:`QgsPkiBundle "
+"<qgis.core.QgsPkiBundle>` για την εξαγωγή cert/key/CAs από τη δεσμίδα."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:294
+msgid "Remove an entry from authdb"
+msgstr "Αφαίρεση μιας καταχώρισης από την authdb"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:295
+msgid ""
+"We can remove an entry from :term:`Authentication Database` using it's "
+"``authcfg`` identifier with the following snippet:"
+msgstr ""
+"Μπορούμε να αφαιρέσουμε μια καταχώριση από το :term:`Authentication "
+"Database` χρησιμοποιώντας το αναγνωριστικό ``authcfg`` με το παρακάτω "
+"απόσπασμα:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:306
+msgid "Leave authcfg expansion to QgsAuthManager"
+msgstr "Αφήστε την επέκταση του authcfg στον QgsAuthManager"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:308
+msgid ""
+"The best way to use an :term:`Authentication Config` stored in the "
+":term:`Authentication DB` is referring it with the unique identifier "
+"``authcfg``. Expanding, means convert it from an identifier to a complete "
+"set of credentials. The best practice to use stored :term:`Authentication "
+"Config`\\s, is to leave it managed automatically by the Authentication "
+"manager. The common use of a stored configuration is to connect to an "
+"authentication enabled service like a WMS or WFS or to a DB connection."
+msgstr ""
+"Ο καλύτερος τρόπος χρήσης ενός :term:`Authentication Config` που είναι "
+"αποθηκευμένο στο :term:`Authentication DB` είναι να το αναφέρετε με το "
+"μοναδικό αναγνωριστικό ``authcfg``. Η επέκταση σημαίνει τη μετατροπή του από"
+" αναγνωριστικό σε ένα πλήρες σύνολο διαπιστευτηρίων. Η βέλτιστη πρακτική για"
+" τη χρήση αποθηκευμένων :term:`Authentication Config`\\s είναι να αφήσετε τη"
+" διαχείρισή του αυτόματα στον διαχειριστή ταυτοποίησης. Η συνηθισμένη χρήση "
+"μιας αποθηκευμένης διαμόρφωσης είναι η σύνδεση με μια υπηρεσία με "
+"ενεργοποιημένη ταυτοποίηση, όπως WMS ή WFS, ή με μια σύνδεση DB."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:319
+msgid ""
+"Take into account that not all QGIS data providers are integrated with the "
+"Authentication infrastructure. Each authentication method, derived from the "
+"base class :class:`QgsAuthMethod <qgis.core.QgsAuthMethod>` and support a "
+"different set of Providers. For example the :meth:`certIdentity() "
+"<qgis.core.QgsAuthManager.certIdentity>` method supports the following list "
+"of providers:"
+msgstr ""
+"Να έχετε υπόψη ότι δεν έχουν ενσωματωθεί όλοι οι πάροχοι δεδομένων του QGIS "
+"με την υποδομή ταυτοποίησης. Κάθε μέθοδος ταυτοποίησης, που προέρχεται από "
+"την βασική κλάση :class:`QgsAuthMethod <qgis.core.QgsAuthMethod>` και "
+"υποστηρίζει ένα διαφορετικό σύνολο παρόχων. Για παράδειγμα, η μέθοδος "
+":meth:`certIdentity() <qgis.core.QgsAuthManager.certIdentity>` υποστηρίζει "
+"την παρακάτω λίστα παρόχων:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:331
+msgid "Sample output:"
+msgstr "Δείγμα εξόδου:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:337
+msgid ""
+"For example, to access a WMS service using stored credentials identified "
+"with ``authcfg = 'fm1s770'``, we just have to use the ``authcfg`` in the "
+"data source URL like in the following snippet:"
+msgstr ""
+"Για παράδειγμα, για να αποκτήσετε πρόσβαση σε μια υπηρεσία WMS "
+"χρησιμοποιώντας αποθηκευμένα διαπιστευτήρια που προσδιορίζονται με ``authcfg"
+" = 'fm1s770'``, απλά πρέπει να χρησιμοποιήσετε το ``authcfg`` στο URL της "
+"πηγής δεδομένων, όπως στο παρακάτω απόσπασμα:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:362
+msgid ""
+"In the upper case, the ``wms`` provider will take care to expand ``authcfg``"
+" URI parameter with credential just before setting the HTTP connection."
+msgstr ""
+"Στην παραπάνω περίπτωση, ο πάροχος ``wms`` θα φροντίσει για την επέκταση της"
+" παραμέτρου URI ``authcfg`` με τα διαπιστευτήρια ακριβώς πριν από τη "
+"δημιουργία της HTTP σύνδεσης."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:367
+msgid ""
+"The developer would have to leave ``authcfg`` expansion to the "
+":class:`QgsAuthManager <qgis.core.QgsAuthManager>`, in this way he will be "
+"sure that expansion is not done too early."
+msgstr ""
+"Ο προγραμματιστής θα πρέπει να αφήσει την επέκταση του ``authcfg`` στον "
+":class:`QgsAuthManager <qgis.core.QgsAuthManager>`, με αυτόν τον τρόπο θα "
+"είναι βέβαιος ότι η επέκταση δεν θα γίνει πολύ νωρίς."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:370
+msgid ""
+"Usually an URI string, built using the :class:`QgsDataSourceURI "
+"<qgis.core.QgsDataSourceUri>` class, is used to set a data source in the "
+"following way:"
+msgstr ""
+"Συνήθως ένα string URI, που δημιουργείται χρησιμοποιώντας την κλάση "
+":class:`QgsDataSourceURI <qgis.core.QgsDataSourceUri>`, χρησιμοποιείται για "
+"να οριστεί μια πηγή δεδομένων με τον ακόλουθο τρόπο:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:388
+msgid ""
+"The ``False`` parameter is important to avoid URI complete expansion of the "
+"``authcfg`` id present in the URI."
+msgstr ""
+"Η παράμετρος ``False`` είναι σημαντική για να αποφευχθεί η πλήρης επέκταση "
+"του URI του αναγνωριστικού ``authcfg`` που υπάρχει στο URI."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:396
+msgid ""
+"Other example can be read directly in the QGIS tests upstream as in "
+":source:`test_authmanager_pki_ows "
+"<tests/src/python/test_authmanager_pki_ows.py>` or "
+":source:`test_authmanager_pki_postgres "
+"<tests/src/python/test_authmanager_pki_postgres.py>`."
+msgstr ""
+"Άλλα παραδείγματα μπορούν να διαβαστούν απευθείας στα tests upstream του "
+"QGIS, όπως στα :source:`test_authmanager_pki_ows "
+"<tests/src/python/test_authmanager_pki_ows.py>` ή "
+":source:`test_authmanager_pki_postgres "
+"<tests/src/python/test_authmanager_pki_postgres.py>`."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:404
+msgid "Adapt plugins to use Authentication infrastructure"
+msgstr "Προσαρμογή πρόσθετων για χρήση υποδομής ταυτοποίησης"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:406
+msgid ""
+"Many third party plugins are using httplib2 or other Python networking "
+"libraries to manage HTTP connections instead of integrating with "
+":class:`QgsNetworkAccessManager <qgis.core.QgsNetworkAccessManager>` and its"
+" related Authentication Infrastructure integration."
+msgstr ""
+"Πολλά πρόσθετα τρίτων χρησιμοποιούν το httplib2 ή άλλες βιβλιοθήκες δικτύου "
+"Python για τη διαχείριση HTTP συνδέσεων, αντί να ενσωματώνονται με το "
+":class:`QgsNetworkAccessManager <qgis.core.QgsNetworkAccessManager>` και την"
+" σχετική ενσωμάτωση της υποδομής ταυτοποίησης."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:410
+msgid ""
+"To facilitate this integration a helper Python function has been created "
+"called ``NetworkAccessManager``. Its code can be found `here "
+"<https://github.com/rduivenvoorde/pdokservicesplugin/blob/master/networkaccessmanager.py>`_."
+msgstr ""
+"Για να διευκολυνθεί αυτή η ενσωμάτωση, δημιουργήθηκε μια βοηθητική συνάρτηση"
+" Python με όνομα ``NetworkAccessManager``. Ο κώδικάς της μπορεί να βρεθεί "
+"`εδώ "
+"<https://github.com/rduivenvoorde/pdokservicesplugin/blob/master/networkaccessmanager.py>`_."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:414
+msgid "This helper class can be used as in the following snippet:"
+msgstr ""
+"Αυτή η βοηθητική κλάση μπορεί να χρησιμοποιηθεί όπως στο παρακάτω απόσπασμα:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:428
+msgid "Authentication GUIs"
+msgstr "Γραφικά περιβάλλοντα ταυτοποίησης"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:430
+msgid ""
+"In this paragraph are listed the available GUIs useful to integrate "
+"authentication infrastructure in custom interfaces."
+msgstr ""
+"Σε αυτή την παράγραφο παρατίθενται τα διαθέσιμα γραφικά περιβάλλοντα που "
+"είναι χρήσιμα για την ενσωμάτωση της υποδομής ταυτοποίησης σε προσαρμοσμένες"
+" διεπαφές."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:436
+msgid "GUI to select credentials"
+msgstr "GUI για επιλογή διαπιστευτηρίων"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:438
+msgid ""
+"If it's necessary to select a :term:`Authentication Configuration` from the "
+"set stored in the :term:`Authentication DB` it is available in the GUI class"
+" :class:`QgsAuthConfigSelect <qgis.gui.QgsAuthConfigSelect>`."
+msgstr ""
+"Αν είναι αναγκαίο να επιλέξετε ένα :term:`Authentication Configuration` από "
+"το σύνολο που είναι αποθηκευμένο στο :term:`Authentication DB`, είναι "
+"διαθέσιμο στην κλάση GUI :class:`QgsAuthConfigSelect "
+"<qgis.gui.QgsAuthConfigSelect>`."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:445
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:476
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:500
+msgid "and can be used as in the following snippet:"
+msgstr "και μπορεί να χρησιμοποιηθεί όπως στο παρακάτω απόσπασμα:"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:458
+msgid ""
+"The above example is taken from the QGIS source :source:`code "
+"<src/providers/postgres/qgspgnewconnection.cpp#L42>`. The second parameter "
+"of the GUI constructor refers to data provider type. The parameter is used "
+"to restrict the compatible :term:`Authentication Method`\\s with the "
+"specified provider."
+msgstr ""
+"Το παραπάνω παράδειγμα προέρχεται από τον πηγαίο κώδικα του QGIS "
+":source:`κώδικα <src/providers/postgres/qgspgnewconnection.cpp#L42>`. Η "
+"δεύτερη παράμετρος της συνάρτησης δημιουργίας του GUI αναφέρεται στον τύπο "
+"παρόχου δεδομένων. Η παράμετρος χρησιμοποιείται για τον περιορισμό των "
+"συμβατών :term:`Authentication Method`\\s με τον συγκεκριμένο πάροχο."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:467
+msgid "Authentication Editor GUI"
+msgstr "Γραφικό περιβάλλον επεξεργασίας ταυτοποίησης"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:469
+msgid ""
+"The complete GUI used to manage credentials, authorities and to access to "
+"Authentication utilities is managed by the :class:`QgsAuthEditorWidgets "
+"<qgis.gui.QgsAuthEditorWidgets>` class."
+msgstr ""
+"Το πλήρες γραφικό περιβάλλον που χρησιμοποιείται για τη διαχείριση "
+"διαπιστευτηρίων, αρχών και για την πρόσβαση στα εργαλεία ταυτοποίησης "
+"διαχειρίζεται από την κλάση :class:`QgsAuthEditorWidgets "
+"<qgis.gui.QgsAuthEditorWidgets>`."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:486
+msgid ""
+"An integrated example can be found in the related :source:`test "
+"<tests/src/python/test_qgsauthsystem.py#L80>`."
+msgstr ""
+"Ένα ενσωματωμένο παράδειγμα μπορεί να βρεθεί στην σχετική :source:`δοκιμή "
+"<tests/src/python/test_qgsauthsystem.py#L80>`."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:492
+msgid "Authorities Editor GUI"
+msgstr "Γραφικό περιβάλλον επεξεργασίας αρχών"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:494
+msgid ""
+"A GUI used to manage only authorities is managed by the "
+":class:`QgsAuthAuthoritiesEditor <qgis.gui.QgsAuthAuthoritiesEditor>` class."
+msgstr ""
+"Ένα γραφικό περιβάλλον που χρησιμοποιείται μόνο για τη διαχείριση αρχών "
+"διαχειρίζεται από την κλάση :class:`QgsAuthAuthoritiesEditor "
+"<qgis.gui.QgsAuthAuthoritiesEditor>`."

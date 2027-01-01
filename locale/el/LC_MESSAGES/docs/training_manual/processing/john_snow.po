@@ -6,20 +6,21 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -31,3 +32,169 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/processing/john_snow.rst:2
+msgid "First analysis example"
+msgstr "Πρώτο παράδειγμα ανάλυσης"
+
+#: ../../docs/training_manual/processing/john_snow.rst:8
+msgid ""
+"Now that everything is configured and we can use external algorithms, we "
+"have a very powerful tool to perform spatial analysis. It is time to work "
+"out a larger exercise with some real world data."
+msgstr ""
+"Τώρα που όλα είναι ρυθμισμένα και μπορούμε να χρησιμοποιήσουμε εξωτερικούς "
+"αλγορίθμους, έχουμε ένα πολύ ισχυρό εργαλείο για την εκτέλεση χωρικής "
+"ανάλυσης. Ήρθε η ώρα να δουλέψουμε μια μεγαλύτερη άσκηση με πραγματικά "
+"δεδομένα."
+
+#: ../../docs/training_manual/processing/john_snow.rst:12
+msgid ""
+"We will be using the well-known dataset that John Snow used in 1854, in his "
+"groundbreaking work "
+"(https://en.wikipedia.org/wiki/John_Snow_%28physician%29), and we will get "
+"some interesting results. The analysis of this dataset is pretty obvious and"
+" there is no need for sophisticated GIS techniques to end up with good "
+"results and conclusions, but it is a good way of showing how these spatial "
+"problems can be analyzed and solved by using different processing tools."
+msgstr ""
+"Θα χρησιμοποιήσουμε το γνωστό σύνολο δεδομένων που χρησιμοποίησε ο John Snow"
+" το 1854, στο πρωτοποριακό του έργο "
+"(https://en.wikipedia.org/wiki/John_Snow_%28physician%29), και θα πάρουμε "
+"κάποια ενδιαφέροντα αποτελέσματα. Η ανάλυση αυτού του συνόλου δεδομένων "
+"είναι αρκετά προφανής και δεν χρειάζονται εξελιγμένες τεχνικές GIS για να "
+"καταλήξουμε σε καλά αποτελέσματα και συμπεράσματα, αλλά είναι ένας καλός "
+"τρόπος για να δείξουμε πώς αυτά τα χωρικά προβλήματα μπορούν να αναλυθούν "
+"και να επιλυθούν χρησιμοποιώντας διαφορετικά εργαλεία επεξεργασίας."
+
+#: ../../docs/training_manual/processing/john_snow.rst:19
+msgid ""
+"The dataset contains shapefiles with cholera deaths and pump locations, and "
+"an OSM rendered map in TIFF format. Open the corresponding QGIS project for "
+"this lesson."
+msgstr ""
+"Το σύνολο δεδομένων περιέχει shapefiles με θανάτους από χολέρα και "
+"τοποθεσίες αντλιών, καθώς και έναν χάρτη OSM σε μορφή TIFF. Ανοίξτε το "
+"αντίστοιχο έργο QGIS για αυτό το μάθημα."
+
+#: ../../docs/training_manual/processing/john_snow.rst:24
+msgid ""
+"The first thing to do is to calculate the Voronoi diagram (a.k.a. Thiessen "
+"polygons) of the pumps layer, to get the influence zone of each pump. The "
+":guilabel:`Voronoi polygons` algorithm can be used for that."
+msgstr ""
+"Το πρώτο που πρέπει να κάνουμε είναι να υπολογίσουμε το διάγραμμα Voronoi "
+"(γνωστό και ως πολύγωνα Thiessen) του επιπέδου αντλιών, για να πάρουμε τη "
+"ζώνη επιρροής της κάθε αντλίας. Μπορεί να χρησιμοποιηθεί ο αλγόριθμος "
+":guilabel:`Voronoi polygons` για αυτό."
+
+#: ../../docs/training_manual/processing/john_snow.rst:31
+msgid "Pretty easy, but it will already give us interesting information."
+msgstr "Πολύ εύκολο, αλλά ήδη θα μας δώσει ενδιαφέρουσες πληροφορίες."
+
+#: ../../docs/training_manual/processing/john_snow.rst:35
+msgid "Clearly, most cases are within one of the polygons"
+msgstr ""
+"Προφανώς, οι περισσότερες περιπτώσεις βρίσκονται μέσα σε ένα από τα πολύγωνα"
+
+#: ../../docs/training_manual/processing/john_snow.rst:37
+msgid ""
+"To get a more quantitative result, we can count the number of deaths in each"
+" polygon. Since each point represents a building where deaths occurred, and "
+"the number of deaths is stored in an attribute, we cannot just count the "
+"points. We need a weighted count, so we will use the :guilabel:`Count points"
+" in polygon` tool."
+msgstr ""
+"Για ένα πιο ποσοτικό αποτέλεσμα, μπορούμε να μετρήσουμε τον αριθμό των "
+"θανάτων σε κάθε πολύγωνο. Επειδή κάθε σημείο αντιπροσωπεύει ένα κτίριο όπου "
+"σημειώθηκαν θάνατοι και ο αριθμός των θανάτων αποθηκεύεται σε ένα "
+"χαρακτηριστικό, δεν μπορούμε απλώς να μετρήσουμε τα σημεία. Χρειαζόμαστε μια"
+" σταθμισμένη μέτρηση, οπότε θα χρησιμοποιήσουμε το εργαλείο :guilabel:`Count"
+" points in polygon`."
+
+#: ../../docs/training_manual/processing/john_snow.rst:44
+msgid ""
+"The new field will be called ``DEATHS``, and we use the ``COUNT`` field as "
+"weighting field. The resulting table clearly reflects that the number of "
+"deaths in the polygon corresponding to the first pump is much larger than "
+"the other ones."
+msgstr ""
+"Το νέο πεδίο θα ονομάζεται ``DEATHS``, και χρησιμοποιούμε το πεδίο ``COUNT``"
+" ως πεδίο στάθμισης. Ο προκύπτων πίνακας αντικατοπτρίζει σαφώς ότι ο αριθμός"
+" των θανάτων στο πολύγωνο που αντιστοιχεί στην πρώτη αντλία είναι πολύ "
+"μεγαλύτερος από τους άλλους."
+
+#: ../../docs/training_manual/processing/john_snow.rst:50
+msgid ""
+"Another good way of visualizing the dependence of each point in the "
+"``Cholera_deaths`` layer with a point in the ``Pumps`` layer is to draw a "
+"line to the closest one. This can be done with the :guilabel:`Distance to "
+"nearest hub` tool, and using the configuration shown next."
+msgstr ""
+"Ένας ακόμη καλός τρόπος οπτικοποίησης της εξάρτησης κάθε σημείου του "
+"επιπέδου ``Cholera_deaths`` με ένα σημείο του επιπέδου ``Pumps`` είναι να "
+"σχεδιάσουμε μια γραμμή στο πιο κοντινό. Αυτό μπορεί να γίνει με το εργαλείο "
+":guilabel:`Distance to nearest hub`, και χρησιμοποιώντας τη διαμόρφωση που "
+"φαίνεται παρακάτω."
+
+#: ../../docs/training_manual/processing/john_snow.rst:56
+msgid "The result looks like this:"
+msgstr "Το αποτέλεσμα φαίνεται έτσι:"
+
+#: ../../docs/training_manual/processing/john_snow.rst:60
+msgid ""
+"Although the number of lines is larger in the case of the central pump, do "
+"not forget that this does not represent the number of deaths, but the number"
+" of locations where cholera cases were found. It is a representative "
+"parameter, but it is not considering that some locations might have more "
+"cases than other."
+msgstr ""
+"Αν και ο αριθμός των γραμμών είναι μεγαλύτερος στην περίπτωση της κεντρικής "
+"αντλίας, μην ξεχνάτε ότι αυτό δεν αντιπροσωπεύει τον αριθμό των θανάτων, "
+"αλλά τον αριθμό των τοποθεσιών όπου βρέθηκαν κρούσματα χολέρας. Είναι μια "
+"αντιπροσωπευτική παράμετρος, αλλά δεν λαμβάνει υπόψη ότι ορισμένες "
+"τοποθεσίες μπορεί να έχουν περισσότερα κρούσματα από άλλες."
+
+#: ../../docs/training_manual/processing/john_snow.rst:65
+msgid ""
+"A density layer will also give us a very clear view of what is happening. We"
+" can create it with the :guilabel:`Heatmap (Kernel density estimation)` "
+"algorithm. Using the ``Cholera_deaths`` layer, its ``COUNT`` field as weight"
+" field, with a radius of 100, the extent and cell size of the streets raster"
+" layer, we get something like this."
+msgstr ""
+"Ένα επίπεδο πυκνότητας θα μας δώσει επίσης μια πολύ καθαρή εικόνα του τι "
+"συμβαίνει. Μπορούμε να το δημιουργήσουμε με τον αλγόριθμο :guilabel:`Heatmap"
+" (Kernel density estimation)`. Χρησιμοποιώντας το επίπεδο "
+"``Cholera_deaths``, το πεδίο ``COUNT`` του ως πεδίο βάρους, με ακτίνα 100, "
+"την έκταση και το μέγεθος κυψέλης του ψηφιδωτού επιπέδου των δρόμων, "
+"παίρνουμε κάτι σαν αυτό."
+
+#: ../../docs/training_manual/processing/john_snow.rst:72
+msgid ""
+"Remember that, to get the output extent, you do not have to type it. Click "
+"on the button on the right-hand side and select :guilabel:`Use layer/canvas "
+"extent`."
+msgstr ""
+"Θυμηθείτε ότι, για να πάρετε την έκταση αποτελέσματος, δεν χρειάζεται να την"
+" πληκτρολογήσετε. Κάντε κλικ στο κουμπί στα δεξιά και επιλέξτε "
+":guilabel:`Use layer/canvas extent`."
+
+#: ../../docs/training_manual/processing/john_snow.rst:77
+msgid ""
+"Select the streets raster layer and its extent will be automatically added "
+"to the text field. You must do the same with the cellsize, selecting the "
+"cellsize of that layer as well."
+msgstr ""
+"Επιλέξτε το ψηφιδωτό επίπεδο των δρόμων και η έκτασή του θα προστεθεί "
+"αυτόματα στο πλαίσιο κειμένου. Πρέπει να κάνετε το ίδιο και με το μέγεθος "
+"κυψέλης, επιλέγοντας και το μέγεθος κυψέλης αυτού του επιπέδου."
+
+#: ../../docs/training_manual/processing/john_snow.rst:80
+msgid ""
+"Combining with the pumps layer, we see that there is one pump clearly in the"
+" hotspot where the maximum density of death cases is found."
+msgstr ""
+"Συνδυάζοντας με το επίπεδο των αντλιών, βλέπουμε ότι υπάρχει μία αντλία "
+"εμφανώς στο hotspot, όπου εντοπίζεται η μέγιστη πυκνότητα κρουσμάτων "
+"θανάτου."

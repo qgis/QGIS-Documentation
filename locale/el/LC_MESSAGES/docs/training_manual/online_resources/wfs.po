@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,6 +33,34 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/training_manual/online_resources/wfs.rst:2
+msgid "Lesson: Web Feature Services"
+msgstr "Μάθημα: Web Feature Services"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:4
+msgid ""
+"A Web Feature Service (WFS) provides its users with GIS data in formats that"
+" can be loaded directly in QGIS. Unlike a WMS, which provides you only with "
+"a map which you can't edit, a WFS gives you access to the features "
+"themselves."
+msgstr ""
+"Μια υπηρεσία Web Feature Service (WFS) παρέχει στους χρήστες της δεδομένα "
+"GIS σε μορφές που μπορούν να φορτωθούν απευθείας στο QGIS. Σε αντίθεση με "
+"μια WMS, που σας παρέχει μόνο έναν χάρτη τον οποίο δεν μπορείτε να "
+"επεξεργαστείτε, μια WFS σας δίνει πρόσβαση στα ίδια τα χαρακτηριστικά."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:8
+msgid ""
+"**The goal for this lesson:** To use a WFS and understand how it differs "
+"from a WMS."
+msgstr ""
+"**Ο στόχος αυτού του μαθήματος:** Να χρησιμοποιήσετε μια WFS και να "
+"κατανοήσετε πώς διαφέρει από μια WMS."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:12
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Loading a WFS Layer"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Φόρτωση επιπέδου WFS"
+
 #: ../../docs/training_manual/online_resources/wfs.rst:172
 msgid "dataSourceManager"
 msgstr "dataSourceManager"
@@ -40,6 +69,121 @@ msgstr "dataSourceManager"
 msgid "wfs"
 msgstr "wfs"
 
+#: ../../docs/training_manual/online_resources/wfs.rst:46
+msgid ""
+"It may take a while to load the layers. When they are loaded, they will "
+"appear in the map, showing the outlines of Antarctica and a few points over."
+msgstr ""
+"Η φόρτωση των επιπέδων μπορεί να πάρει λίγο χρόνο. Όταν φορτωθούν, θα "
+"εμφανιστούν στον χάρτη, δείχνοντας τα περιγράμματα της Ανταρκτικής και "
+"μερικά σημεία από πάνω."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:52
+msgid "How is this different from having a WMS layer?"
+msgstr "Με τι διαφέρει αυτό από την ύπαρξη ενός επιπέδου WMS;"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:62
+msgid ""
+"Since the points have attributes, we are able to label them, as well as "
+"change their symbology. Here's an example:"
+msgstr ""
+"Επειδή τα σημεία έχουν χαρακτηριστικά, μπορούμε να τα επισημάνουμε με "
+"ετικέτες, καθώς και να αλλάξουμε τη συμβολογία τους. Ακολουθεί ένα "
+"παράδειγμα:"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:72
+msgid ""
+"A Web Feature Service returns the layer itself, not just a map rendered from"
+" it. This gives you direct access to the data, meaning that you can change "
+"its symbology and run analysis functions on it. However, this is at the cost"
+" of much more data being transmitted. This will be especially obvious if the"
+" layers you're loading have complicated shapes, a lot of attributes, or many"
+" features; or even if you're just loading a lot of layers. WFS layers "
+"typically take a very long time to load because of this."
+msgstr ""
+"Μια υπηρεσία Web Feature Service επιστρέφει το ίδιο το επίπεδο, και όχι μόνο"
+" έναν χάρτη που αποδίδεται από αυτό. Αυτό σας δίνει άμεση πρόσβαση στα "
+"δεδομένα, πράγμα που σημαίνει ότι μπορείτε να αλλάξετε τη συμβολογία τους "
+"και να εκτελέσετε λειτουργίες ανάλυσης σε αυτά. Ωστόσο, αυτό έχει ως κόστος "
+"τη μεταφορά πολύ περισσότερων δεδομένων. Αυτό θα γίνει ιδιαίτερα εμφανές εάν"
+" τα επίπεδα που φορτώνετε έχουν περίπλοκα σχήματα, πολλά πεδία "
+"χαρακτηριστικών ή πολλά χαρακτηριστικά· ή ακόμη και αν φορτώνετε πολλά "
+"επίπεδα. Τα επίπεδα WFS συνήθως χρειάζονται πολύ χρόνο για να φορτωθούν για "
+"αυτόν τον λόγο."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:81
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Querying a WFS Layer"
+msgstr ":abbr:`★★☆ (Μέτριο επίπεδο)` Ακολουθήστε: Ερώτημα επιπέδου WFS"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:83
+msgid ""
+"Although it is of possible to query a WFS layer after having loaded it, it's"
+" often more efficient to query it before you load it. That way, you're only "
+"requesting the features you want, meaning that you use far less bandwidth."
+msgstr ""
+"Αν και είναι δυνατό να κάνετε ερώτημα σε ένα επίπεδο WFS αφού το έχετε "
+"φορτώσει, συχνά είναι πιο αποδοτικό να κάνετε το ερώτημα πριν το φορτώσετε. "
+"Με αυτόν τον τρόπο, ζητάτε μόνο τα χαρακτηριστικά που θέλετε, πράγμα που "
+"σημαίνει ότι χρησιμοποιείτε πολύ λιγότερο εύρος ζώνης δικτύου."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:87
+msgid ""
+"For example, on the WFS server we're currently using, there is a layer "
+"called ``countries (excluding Antarctica)``. Let's say that we want to know "
+"where South Africa is relative to the ``south_poles_wfs`` layer (and perhaps"
+" also the ``antarctica_country_border`` layer) that's already been loaded."
+msgstr ""
+"Για παράδειγμα, στον διακομιστή WFS που χρησιμοποιούμε αυτή τη στιγμή, "
+"υπάρχει ένα επίπεδο με όνομα ``countries (excluding Antarctica)``. Ας πούμε "
+"ότι θέλουμε να μάθουμε πού βρίσκεται η Νότια Αφρική σε σχέση με το επίπεδο "
+"``south_poles_wfs`` (και ίσως και το επίπεδο ``antarctica_country_border``) "
+"που έχει ήδη φορτωθεί."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:93
+msgid ""
+"There are two ways to do this. You can load the whole ``countries ...`` "
+"layer, and then build a query as usual once it's loaded. However, "
+"transmitting the data for all the countries in the world and then only using"
+" the data for South Africa seems a bit wasteful of bandwidth. Depending on "
+"your connection, this dataset can take several minutes to load."
+msgstr ""
+"Υπάρχουν δύο τρόποι για να το κάνετε αυτό. Μπορείτε να φορτώσετε ολόκληρο το"
+" επίπεδο ``countries ...`` και στη συνέχεια να δημιουργήσετε ένα ερώτημα "
+"όπως συνήθως μόλις φορτωθεί. Ωστόσο, η μεταφορά των δεδομένων για όλες τις "
+"χώρες του κόσμου και η χρήση μόνο των δεδομένων για τη Νότια Αφρική φαίνεται"
+" λίγο σπάταλη ως προς το εύρος ζώνης. Ανάλογα με τη σύνδεσή σας, αυτό το "
+"σύνολο δεδομένων μπορεί να χρειαστεί μερικά λεπτά για φόρτωση."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:99
+msgid ""
+"The alternative is to build the query as a filter before even loading the "
+"layer from the server."
+msgstr ""
+"Η εναλλακτική είναι να δημιουργήσετε το ερώτημα ως φίλτρο πριν καν φορτώσετε"
+" το επίπεδο από τον διακομιστή."
+
 #: ../../docs/training_manual/online_resources/wfs.rst:174
 msgid "indicatorFilter"
 msgstr "indicatorFilter"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:142
+msgid ""
+"It is rare to find a WFS hosting features you need, if your needs are very "
+"specific. The reason why Web Feature Services are relatively rare is because"
+" of the large amounts of data that must be transmitted to describe a whole "
+"feature. It is therefore not very cost-effective to host a WFS rather than a"
+" WMS, which sends only images."
+msgstr ""
+"Ο πιο συνηθισμένος τύπος WFS που θα συναντήσετε, επομένως, θα είναι "
+"πιθανότατα σε ένα τοπικό δίκτυο ή ακόμη και στον δικό σας υπολογιστή, παρά "
+"στο Διαδίκτυο."
+
+#: ../../docs/training_manual/online_resources/wfs.rst:152
+msgid "In Conclusion"
+msgstr "Συμπερασματικά"
+
+#: ../../docs/training_manual/online_resources/wfs.rst:161
+msgid "What's Next?"
+msgstr ""
+"Στη συνέχεια, θα δείτε πώς μπορείτε να χρησιμοποιήσετε το QGIS Server για να"
+" παρέχετε υπηρεσίες OGC."

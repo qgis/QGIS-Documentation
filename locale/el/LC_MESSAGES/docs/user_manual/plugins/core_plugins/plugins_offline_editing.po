@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,9 +33,62 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_offline_editing.rst:5
+msgid "Offline Editing Plugin"
+msgstr "Πρόσθετο εκτός σύνδεσης επεξεργασίας"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_offline_editing.rst:7
+msgid ""
+"For data collection, it is a common situation to work with a laptop or a "
+"cell phone offline in the field. Upon returning to the network, the changes "
+"need to be synchronized with the master datasource (e.g., a PostgreSQL "
+"database). If several persons are working simultaneously on the same "
+"datasets, it is difficult to merge the edits by hand, even if people don’t "
+"change the same features."
+msgstr ""
+"Για τη συλλογή δεδομένων, είναι μια κοινή κατάσταση να εργάζεστε με ένα "
+"laptop ή ένα cell phone εκτός σύνδεσης στο πεδίο. Κατά την επιστροφή στο "
+"δίκτυο, οι αλλαγές πρέπει να συγχρονιστούν με την κύρια πηγή δεδομένων "
+"(π.χ., μια βάση δεδομένων PostgreSQL). Αν αρκετά άτομα εργάζονται ταυτόχρονα"
+" στα ίδια datasets, είναι δύσκολο να συγχωνεύσετε τις επεξεργασίες με το "
+"χέρι, ακόμη και αν οι άνθρωποι δεν αλλάζουν τα ίδια χαρακτηριστικά."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_offline_editing.rst:13
+msgid ""
+"The |offlineEditingCopy| :sup:`Offline Editing` Plugin automates the "
+"synchronisation by copying the content of the datasource to a SpatiaLite or "
+"GeoPackage database and storing the offline edits to dedicated tables. After"
+" being connected to the network again, it is possible to apply the offline "
+"edits to the master dataset."
+msgstr ""
+"Το πρόσθετο |offlineEditingCopy| :sup:`Επεξεργασία εκτός σύνδεσης` "
+"αυτοματοποιεί τον συγχρονισμό αντιγράφοντας το περιεχόμενο της πηγής "
+"δεδομένων σε μια βάση δεδομένων SpatiaLite ή GeoPackage και αποθηκεύοντας "
+"τις εκτός σύνδεσης επεξεργασίες σε αφιερωμένους πίνακες. Αφού συνδεθείτε "
+"ξανά στο δίκτυο, είναι δυνατό να εφαρμόσετε τις εκτός σύνδεσης επεξεργασίες "
+"στο κύριο dataset."
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_offline_editing.rst:77
 msgid "offlineEditingCopy"
 msgstr "offlineEditingCopy"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_offline_editing.rst:19
+msgid "To use the plugin:"
+msgstr "Για να χρησιμοποιήσετε το πρόσθετο:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_offline_editing.rst:35
+#, python-brace-format
+msgid ""
+"Since target database formats do not have native list support, the offline "
+"editing plugin transforms {string, number} list fields into string fields "
+"where values are separated by commas. This allows reading and edit of the "
+"contents of those fields when offline."
+msgstr ""
+"Επειδή οι μορφές στοχευόμενης βάσης δεδομένων δεν έχουν native υποστήριξη "
+"λίστας, το πρόσθετο εκτός σύνδεσης επεξεργασίας μετατρέπει τα πεδία λίστας "
+"{string, number} σε πεδία string όπου οι τιμές διαχωρίζονται με κόμματα. "
+"Αυτό επιτρέπει την ανάγνωση και επεξεργασία του περιεχομένου αυτών των "
+"πεδίων όταν είστε εκτός σύνδεσης."
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_offline_editing.rst:73
 msgid "checkbox"
@@ -47,3 +101,7 @@ msgstr "offlineEditingSync"
 #: ../../docs/user_manual/plugins/core_plugins/plugins_offline_editing.rst:75
 msgid "indicatorOffline"
 msgstr "indicatorOffline"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_offline_editing.rst:64
+msgid "Create an offline project"
+msgstr "|offlineEditingSync| :guilabel:`Συγχρονισμός`."

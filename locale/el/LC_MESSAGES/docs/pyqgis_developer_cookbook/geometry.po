@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,268 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:25
+msgid "Geometry Handling"
+msgstr "Γεωμετρία"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:51
+msgid ""
+"Points, linestrings and polygons that represent a spatial feature are "
+"commonly referred to as geometries. In QGIS they are represented with the "
+":class:`QgsGeometry <qgis.core.QgsGeometry>` class."
+msgstr ""
+"Τα σημεία, οι γραμμές και τα πολύγωνα που αντιπροσωπεύουν ένα χωρικό "
+"χαρακτηριστικό αναφέρονται συνήθως ως γεωμετρίες. Στο QGIS απεικονίζονται με"
+" την κλάση :class:`QgsGeometry <qgis.core.QgsGeometry>`."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:55
+msgid ""
+"Sometimes one geometry is actually a collection of simple (single-part) "
+"geometries. Such a geometry is called a multi-part geometry. If it contains "
+"just one type of simple geometry, we call it multi-point, multi-linestring "
+"or multi-polygon. For example, a country consisting of multiple islands can "
+"be represented as a multi-polygon."
+msgstr ""
+"Μερικές φορές μια γεωμετρία είναι στην πραγματικότητα μια συλλογή απλών "
+"(single-part) γεωμετριών. Μια τέτοια γεωμετρία ονομάζεται γεωμετρία "
+"πολλαπλών μερών. Αν περιέχει μόνο έναν τύπο απλής γεωμετρίας, την ονομάζουμε"
+" multi-point, multi-linestring ή multi-polygon. Για παράδειγμα, μια χώρα που"
+" αποτελείται από πολλά νησιά μπορεί να απεικονιστεί ως multi-polygon."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:61
+msgid ""
+"The coordinates of geometries can be in any coordinate reference system "
+"(CRS). When fetching features from a layer, associated geometries will have "
+"coordinates in CRS of the layer."
+msgstr ""
+"Οι συντεταγμένες των γεωμετριών μπορούν να είναι σε οποιοδήποτε σύστημα "
+"αναφοράς συντεταγμένων (CRS). Όταν ανακτάτε χαρακτηριστικά από ένα επίπεδο, "
+"οι συσχετισμένες γεωμετρίες θα έχουν συντεταγμένες στο CRS του επιπέδου."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:65
+msgid ""
+"Description and specifications of all possible geometries construction and "
+"relationships are available in the `OGC Simple Feature Access Standards "
+"<https://www.ogc.org/standards/sfa/>`_ for advanced details."
+msgstr ""
+"Περιγραφή και προδιαγραφές όλων των δυνατών κατασκευών γεωμετριών και των "
+"σχέσεών τους είναι διαθέσιμες στα `OGC Simple Feature Access Standards "
+"<https://www.ogc.org/standards/sfa/>`_ για λεπτομερή στοιχεία."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:72
+msgid "Geometry Construction"
+msgstr "Κατασκευή γεωμετρίας"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:74
+msgid "PyQGIS provides several options for creating a geometry:"
+msgstr "Το PyQGIS παρέχει αρκετές επιλογές για τη δημιουργία μιας γεωμετρίας:"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:95
+msgid ""
+"Coordinates are given using :class:`QgsPoint <qgis.core.QgsPoint>` class or "
+":class:`QgsPointXY <qgis.core.QgsPointXY>` class. The difference between "
+"these classes is that :class:`QgsPoint <qgis.core.QgsPoint>` supports M and "
+"Z dimensions."
+msgstr ""
+"Οι συντεταγμένες δίνονται χρησιμοποιώντας την κλάση :class:`QgsPoint "
+"<qgis.core.QgsPoint>` ή την κλάση :class:`QgsPointXY "
+"<qgis.core.QgsPointXY>`. Η διαφορά μεταξύ αυτών των κλάσεων είναι ότι η "
+":class:`QgsPoint <qgis.core.QgsPoint>` υποστηρίζει τις διαστάσεις M και Z."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:99
+msgid "A Polyline (Linestring) is represented by a list of points."
+msgstr "Μια Πολυγραμμή (Linestring) απεικονίζεται με μια λίστα σημείων."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:101
+msgid ""
+"A Polygon is represented by a list of linear rings (i.e. closed "
+"linestrings). The first ring is the outer ring (boundary), optional "
+"subsequent rings are holes in the polygon. Note that unlike some programs, "
+"QGIS will close the ring for you so there is no need to duplicate the first "
+"point as the last."
+msgstr ""
+"Ένα Πολύγωνο απεικονίζεται με μια λίστα γραμμικών δακτυλίων (δηλ. κλειστών "
+"linestrings). Ο πρώτος δακτύλιος είναι ο εξωτερικός δακτύλιος (όριο)· οι "
+"προαιρετικοί επόμενοι δακτύλιοι είναι τρύπες στο πολύγωνο. Σημειώστε ότι, σε"
+" αντίθεση με ορισμένα προγράμματα, το QGIS θα κλείσει τον δακτύλιο για εσάς,"
+" ώστε δεν χρειάζεται να διπλασιάσετε το πρώτο σημείο ως το τελευταίο."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:107
+msgid ""
+"Multi-part geometries go one level further: multi-point is a list of points,"
+" multi-linestring is a list of linestrings and multi-polygon is a list of "
+"polygons."
+msgstr ""
+"Οι γεωμετρίες πολλαπλών μερών πάνε ένα επίπεδο παραπέρα: το multi-point "
+"είναι μια λίστα σημείων, το multi-linestring είναι μια λίστα linestrings και"
+" το multi-polygon είναι μια λίστα πολυγώνων."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:142
+msgid "Access to Geometry"
+msgstr "Πρόσβαση"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:144
+msgid ""
+"First, you should find out the geometry type. The :meth:`wkbType() "
+"<qgis.core.QgsGeometry.wkbType>` method is the one to use. It returns a "
+"value from the :class:`QgsWkbTypes.Type <qgis.core.QgsWkbTypes>` "
+"enumeration."
+msgstr ""
+"Πρώτα, πρέπει να μάθετε τον τύπο της γεωμετρίας. Η μέθοδος :meth:`wkbType() "
+"<qgis.core.QgsGeometry.wkbType>` είναι αυτή που πρέπει να χρησιμοποιήσετε. "
+"Επιστρέφει μια τιμή από την απαρίθμηση :class:`QgsWkbTypes.Type "
+"<qgis.core.QgsWkbTypes>`."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:164
+msgid ""
+"As an alternative, one can use the :meth:`type() "
+"<qgis.core.QgsGeometry.type>` method which returns a value from the "
+":meth:`QgsWkbTypes.GeometryType <qgis.core.QgsWkbTypes.geometryType>` "
+"enumeration."
+msgstr ""
+"Εναλλακτικά, μπορεί κανείς να χρησιμοποιήσει τη μέθοδο :meth:`type() "
+"<qgis.core.QgsGeometry.type>` που επιστρέφει μια τιμή από την απαρίθμηση "
+":meth:`QgsWkbTypes.GeometryType <qgis.core.QgsWkbTypes.geometryType>`."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:178
+msgid ""
+"You can use the :meth:`displayString() "
+"<qgis.core.QgsWkbTypes.displayString>` function to get a human readable "
+"geometry type."
+msgstr ""
+"Μπορείτε να χρησιμοποιήσετε τη συνάρτηση :meth:`displayString() "
+"<qgis.core.QgsWkbTypes.displayString>` για να πάρετε έναν αναγνώσιμο από τον"
+" άνθρωπο τύπο γεωμετρίας."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:197
+msgid ""
+"There is also a helper function :meth:`isMultipart() "
+"<qgis.core.QgsGeometry.isMultipart>` to find out whether a geometry is "
+"multipart or not."
+msgstr ""
+"Υπάρχει επίσης μια βοηθητική συνάρτηση :meth:`isMultipart() "
+"<qgis.core.QgsGeometry.isMultipart>` για να μάθετε αν μια γεωμετρία είναι "
+"multipart ή όχι."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:200
+msgid ""
+"To extract information from a geometry there are accessor functions for "
+"every vector type. Here's an example on how to use these accessors:"
+msgstr ""
+"Για την εξαγωγή πληροφοριών από μια γεωμετρία υπάρχουν συναρτήσεις accessor "
+"για κάθε διανυσματικό τύπο. Εδώ είναι ένα παράδειγμα για το πώς να "
+"χρησιμοποιήσετε αυτούς τους accessor:"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:224
+msgid ""
+"For multipart geometries there are similar accessor functions: "
+":meth:`asMultiPoint() <qgis.core.QgsGeometry.asMultiPoint>`, "
+":meth:`asMultiPolyline() <qgis.core.QgsGeometry.asMultiPolyline>` and "
+":meth:`asMultiPolygon() <qgis.core.QgsGeometry.asMultiPolygon>`."
+msgstr ""
+"Για γεωμετρίες πολλαπλών μερών υπάρχουν παρόμοιες συναρτήσεις accessor: "
+":meth:`asMultiPoint() <qgis.core.QgsGeometry.asMultiPoint>`, "
+":meth:`asMultiPolyline() <qgis.core.QgsGeometry.asMultiPolyline>` και "
+":meth:`asMultiPolygon() <qgis.core.QgsGeometry.asMultiPolygon>`."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:230
+msgid ""
+"It is possible to iterate over all the parts of a geometry, regardless of "
+"the geometry's type. E.g."
+msgstr ""
+"Είναι δυνατό να κάνετε επανάληψη σε όλα τα μέρη μιας γεωμετρίας, ανεξάρτητα "
+"από τον τύπο της γεωμετρίας. Π.χ."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:265
+msgid ""
+"It's also possible to modify each part of the geometry using "
+":meth:`QgsGeometry.parts() <qgis.core.QgsGeometry.parts>` method."
+msgstr ""
+"Είναι επίσης δυνατό να τροποποιήσετε κάθε μέρος της γεωμετρίας "
+"χρησιμοποιώντας τη μέθοδο :meth:`QgsGeometry.parts() "
+"<qgis.core.QgsGeometry.parts>`."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:287
+msgid "Geometry Predicates and Operations"
+msgstr "Κατηγορήματα και πράξεις"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:289
+msgid ""
+"QGIS uses GEOS library for advanced geometry operations such as geometry "
+"predicates (:meth:`contains() <qgis.core.QgsGeometry.contains>`, "
+":meth:`intersects() <qgis.core.QgsGeometry.intersects>`, …) and set "
+"operations (:meth:`combine() <qgis.core.QgsGeometry.combine>`, "
+":meth:`difference() <qgis.core.QgsGeometry.difference>`, …). It can also "
+"compute geometric properties of geometries, such as area (in the case of "
+"polygons) or lengths (for polygons and lines)."
+msgstr ""
+"Το QGIS χρησιμοποιεί τη βιβλιοθήκη GEOS για προηγμένες γεωμετρικές "
+"λειτουργίες, όπως κατηγορήματα γεωμετρίας (:meth:`contains() "
+"<qgis.core.QgsGeometry.contains>`, :meth:`intersects() "
+"<qgis.core.QgsGeometry.intersects>`, …) και λειτουργίες συνόλων "
+"(:meth:`combine() <qgis.core.QgsGeometry.combine>`, :meth:`difference() "
+"<qgis.core.QgsGeometry.difference>`, …). Μπορεί επίσης να υπολογίσει "
+"γεωμετρικές ιδιότητες των γεωμετριών, όπως εμβαδόν (στην περίπτωση των "
+"πολυγώνων) ή μήκη (για πολύγωνα και γραμμές)."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:295
+msgid ""
+"Let's see an example that combines iterating over the features in a given "
+"layer and performing some geometric computations based on their geometries. "
+"The below code will compute and print the area and perimeter of each country"
+" in the ``countries`` layer within our tutorial QGIS project."
+msgstr ""
+"Ας δούμε ένα παράδειγμα που συνδυάζει την επανάληψη στα χαρακτηριστικά ενός "
+"δοσμένου επιπέδου και την εκτέλεση γεωμετρικών υπολογισμών με βάση τις "
+"γεωμετρίες τους. Ο παρακάτω κώδικας θα υπολογίσει και θα τυπώσει το εμβαδόν "
+"και την περίμετρο κάθε χώρας στο επίπεδο ``countries`` στο εκπαιδευτικό μας "
+"έργο QGIS."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:300
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:339
+msgid ""
+"The following code assumes ``layer`` is a :class:`QgsVectorLayer "
+"<qgis.core.QgsVectorLayer>` object that has Polygon feature type."
+msgstr ""
+"Ο παρακάτω κώδικας υποθέτει ότι το ``layer`` είναι ένα αντικείμενο "
+":class:`QgsVectorLayer <qgis.core.QgsVectorLayer>` που έχει τύπο "
+"χαρακτηριστικού Polygon."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:330
+msgid ""
+"Now you have calculated and printed the areas and perimeters of the "
+"geometries. You may however quickly notice that the values are strange. That"
+" is because areas and perimeters don't take CRS into account when computed "
+"using the :meth:`area() <qgis.core.QgsGeometry.area>` and :meth:`length() "
+"<qgis.core.QgsGeometry.length>` methods from the :class:`QgsGeometry "
+"<qgis.core.QgsGeometry>` class. For a more powerful area and distance "
+"calculation, the :class:`QgsDistanceArea <qgis.core.QgsDistanceArea>` class "
+"can be used, which can perform ellipsoid based calculations:"
+msgstr ""
+"Τώρα έχετε υπολογίσει και τυπώσει τα εμβαδά και τις περιμέτρους των "
+"γεωμετριών. Ωστόσο, μπορεί γρήγορα να παρατηρήσετε ότι οι τιμές είναι "
+"παράξενες. Αυτό συμβαίνει επειδή τα εμβαδά και οι περίμετροι δεν λαμβάνουν "
+"υπόψιν το CRS όταν υπολογίζονται χρησιμοποιώντας τις μεθόδους :meth:`area() "
+"<qgis.core.QgsGeometry.area>` και :meth:`length() "
+"<qgis.core.QgsGeometry.length>` από την κλάση :class:`QgsGeometry "
+"<qgis.core.QgsGeometry>`. Για πιο ισχυρό υπολογισμό εμβαδού και απόστασης, "
+"μπορεί να χρησιμοποιηθεί η κλάση :class:`QgsDistanceArea "
+"<qgis.core.QgsDistanceArea>`, η οποία μπορεί να εκτελέσει υπολογισμούς "
+"βασισμένους σε ελλειψοειδές:"
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:375
+msgid "Alternatively, you may want to know the distance between two points."
+msgstr ""
+"Εναλλακτικά, μπορεί να θέλετε να μάθετε την απόσταση μεταξύ δύο σημείων."
+
+#: ../../docs/pyqgis_developer_cookbook/geometry.rst:395
+msgid ""
+"You can find many example of algorithms that are included in QGIS and use "
+"these methods to analyze and transform vector data. Here are some links to "
+"the code of a few of them."
+msgstr ""
+"Μπορείτε να βρείτε πολλά παραδείγματα αλγορίθμων που περιλαμβάνονται στο "
+"QGIS και χρησιμοποιούν αυτές τις μεθόδους για να αναλύουν και να "
+"μετασχηματίζουν διανυσματικά δεδομένα. Εδώ είναι μερικοί σύνδεσμοι προς τον "
+"κώδικα μερικών από αυτούς."

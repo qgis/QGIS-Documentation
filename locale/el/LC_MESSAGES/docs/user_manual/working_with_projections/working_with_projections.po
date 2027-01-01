@@ -6,20 +6,21 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -32,54 +33,564 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
-#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:437
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:14
+msgid ""
+"A Coordinate Reference System, or CRS, is a method of associating numerical "
+"coordinates with a position on the surface of the Earth. QGIS has support "
+"for approximately 7,000 standard CRSs, each with different use cases, pros "
+"and cons! Choosing an appropriate reference system for your QGIS projects "
+"and data can be a complex task, but fortunately QGIS helps guide you through"
+" this choice, and makes working with different CRSs as transparent and "
+"accurate as possible."
+msgstr ""
+"Ένα Σύστημα Συντεταγμένων Αναφοράς, ή CRS, είναι μια μέθοδος συσχέτισης "
+"αριθμητικών συντεταγμένων με μια θέση στην επιφάνεια της Γης. Το QGIS έχει "
+"υποστήριξη για περίπου 7.000 τυπικά CRSs, κάθε ένα με different use cases, "
+"πλεονεκτήματα και μειονεκτήματα! Η επιλογή ενός καταλλήλου συστήματος "
+"αναφοράς για τα έργα QGIS και τα δεδομένα σας μπορεί να είναι ένα πολύπλοκο "
+"καθήκον, αλλά euτυχώς το QGIS σας βοηθά να καθοδηγηθείτε σε αυτή την επιλογή"
+" και κάνει την εργασία με διαφορετικά CRSs όσο το δυνατόν πιο διαφανή και "
+"ακριβή."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:25
+msgid "Overview of Projection Support"
+msgstr "Επισκόπηση Υποστήριξης Προβολών"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:27
+msgid ""
+"QGIS has support for approximately 7,000 known CRSs. These standard CRSs are"
+" based on those defined by the European Petroleum Search Group (EPSG) and "
+"the Institut Geographique National de France (IGNF), and are made available "
+"in QGIS through the underlying \"Proj\" projection library. Commonly, these "
+"standard projections are identified through use of an authority:code "
+"combination, where the authority is an organisation name such as \"EPSG\" or"
+" \"IGNF\", and the code is a unique number associated with a specific CRS. "
+"For instance, the common WGS 84 latitude/longitude CRS is known by the "
+"identifier ``EPSG:4326``, and the web mapping standard CRS is ``EPSG:3857``."
+msgstr ""
+"Το QGIS έχει υποστήριξη για περίπου 7.000 γνωστά CRSs. Αυτά τα τυπικά CRSs "
+"βασίζονται σε αυτά που ορίζονται από την European Petroleum Search Group "
+"(EPSG) και το Institut Geographique National de France (IGNF), και γίνονται "
+"διαθέσιμα στο QGIS μέσω της υποκείμενης βιβλιοθήκης προβολής \"Proj\". "
+"Συνήθως, αυτές οι τυπικές προβολές προσδιορίζονται μέσω χρήσης ενός "
+"συνδυασμού authority:code, όπου η authority είναι ένα όνομα οργανισμού όπως "
+"\"EPSG\" ή \"IGNF\", και ο κωδικός είναι ένας μοναδικός αριθμός που "
+"σχετίζεται με ένα συγκεκριμένο CRS. Για παράδειγμα, το κοινό CRS γεωγραφικού"
+" πλάτους/μήκους WGS 84 είναι γνωστό με το αναγνωριστικό ``EPSG:4326``, και "
+"το τυπικό CRS web mapping είναι ``EPSG:3857``."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:37
+msgid ""
+"Custom, user-created CRSs are stored in a user CRS database. See section "
+":ref:`sec_custom_projections` for information on managing your custom "
+"coordinate reference systems."
+msgstr ""
+"Προσαρμοσμένα, δημιουργημένα από τον χρήστη CRSs αποθηκεύονται σε μια βάση "
+"δεδομένων χρήστη CRS. Δείτε την ενότητα :ref:`sec_custom_projections` για "
+"πληροφορίες σχετικά με τη διαχείριση των προσαρμοσμένων συστημάτων "
+"συντεταγμένων αναφοράς σας."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:45
+msgid "Layer Coordinate Reference Systems"
+msgstr "Συστήματα Συντεταγμένων Αναφοράς Επιπέδου"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:47
+msgid ""
+"In order to correctly project data into a specific target CRS, either your "
+"data must contain information about its coordinate reference system or you "
+"will need to manually assign the correct CRS to the layer. For PostgreSQL "
+"layers, QGIS uses the spatial reference identifier that was specified when "
+"that PostgreSQL layer was created. For data supported by GDAL, QGIS relies "
+"on the presence of a recognized means of specifying the CRS. For instance, "
+"for the Shapefile format this is a file containing an ESRI Well-Known Text "
+"(WKT) representation of the layer's CRS. This projection file has the same "
+"base name as the :file:`.shp` file and a :file:`.prj` extension. For "
+"example, :file:`alaska.shp` would have a corresponding projection file named"
+" :file:`alaska.prj`."
+msgstr ""
+"Προκειμένου να προβληθούν σωστά τα δεδομένα σε ένα συγκεκριμένο target CRS, "
+"είτε τα δεδομένα πρέπει να περιέχουν πληροφορίες για το σύστημά "
+"συντεταγμένων αναφοράς τους είτε θα χρειαστεί να αναθέσετε χειροκίνητα το "
+"σωστό CRS στο επίπεδο. Για επίπεδα PostgreSQL, το QGIS χρησιμοποιεί το "
+"spatial reference identifier που προσδιορίστηκε όταν δημιουργήθηκε αυτό το "
+"επίπεδο PostgreSQL. Για δεδομένα που υποστηρίζονται από GDAL, το QGIS "
+"βασίζεται στην παρουσία ενός αναγνωρισμένου μέσου προσδιορισμού του CRS. Για"
+" παράδειγμα, για τη μορφή Shapefile αυτό είναι ένα αρχείο που περιέχει μια "
+"ESRI Well-Known Text (WKT) αναπαράσταση του CRS του επιπέδου. Αυτό το αρχείο"
+" προβολής έχει το ίδιο base name με το αρχείο :file:`.shp` και μια επέκταση "
+":file:`.prj`. Για παράδειγμα, το :file:`alaska.shp` θα είχε ένα αντίστοιχο "
+"αρχείο προβολής με όνομα :file:`alaska.prj`."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:59
+msgid ""
+"Whenever a layer is loaded into QGIS, QGIS attempts to automatically "
+"determine the correct CRS for that layer. In some cases this is not "
+"possible, e.g. when a layer has been provided without retaining this "
+"information. You can configure QGIS behavior whenever it cannot "
+"automatically determine the correct CRS for a layer:"
+msgstr ""
+"Κάθε φορά που ένα επίπεδο φορτώνεται στο QGIS, το QGIS προσπαθεί να "
+"προσδιορίσει αυτόματα το σωστό CRS για αυτό το επίπεδο. Σε ορισμένες "
+"περιπτώσεις αυτό δεν είναι δυνατό, π.χ. όταν ένα επίπεδο έχει παρέχεται "
+"χωρίς διατήρηση αυτών των πληροφοριών. Μπορείτε να διαμορφώσετε τη "
+"συμπεριφορά του QGIS κάθε φορά που δεν μπορεί να προσδιορίσει αυτόματα το "
+"σωστό CRS για ένα επίπεδο:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:438
 msgid "options"
 msgstr "options"
 
-#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:441
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:72
+msgid "The CRS tab in the QGIS Options Dialog"
+msgstr "Η καρτέλα CRS στο Διάλογο Επιλογών QGIS"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:442
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
 
-#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:435
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:436
 msgid "indicatorNoCRS"
 msgstr "indicatorNoCRS"
 
-#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:439
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:440
 msgid "radioButtonOff"
 msgstr "radioButtonOff"
 
-#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:451
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:98
+msgid ""
+"To assign the same CRS to multiple layers that have no crs or have a wrong "
+"one in one operation:"
+msgstr ""
+"Για να αναθέσετε το ίδιο CRS σε πολλαπλά επίπεδα που δεν έχουν crs ή έχουν "
+"ένα λάθος σε μία λειτουργία:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:108
+msgid ""
+"Note that changing the CRS in this setting does not alter the underlying "
+"data source in any way, rather it just changes how QGIS interprets the raw "
+"coordinates from the layer in the current QGIS project."
+msgstr ""
+"Σημειώστε ότι η αλλαγή του CRS σε αυτή τη ρύθμιση δεν αλλοιώνει την "
+"υποκείμενη πηγή δεδομένων με κανέναν τρόπο, αντίθετα απλώς αλλάζει πώς το "
+"QGIS ερμηνεύει τις raw συντεταγμένες από το επίπεδο στο τρέχον έργο QGIS."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:118
+msgid "Project Coordinate Reference Systems"
+msgstr "Συστήματα Συντεταγμένων Αναφοράς Έργου"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:120
+msgid ""
+"Every project in QGIS also has an associated Coordinate Reference System. "
+"The project CRS determines how data is projected from its underlying raw "
+"coordinates to the flat map rendered within your QGIS map canvas."
+msgstr ""
+"Κάθε έργο στο QGIS έχει επίσης ένα συσχετιζόμενο Σύστημα Συντεταγμένων "
+"Αναφοράς. Το project CRS καθορίζει πώς τα δεδομένα προβάλλονται από τις "
+"υποκείμενες raw συντεταγμένες τους στον επίπεδο χάρτη που αποδίδεται εντός "
+"του καμβά χάρτη QGIS."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:124
+msgid ""
+"QGIS supports \"on the fly\" CRS transformation for both raster and vector "
+"data. This means that regardless of the underlying CRS of particular map "
+"layers in your project, they will always be automatically transformed into "
+"the common CRS defined for your project. Behind the scenes, QGIS "
+"transparently reprojects all layers contained within your project into the "
+"project's CRS, so that they will all be rendered in the correct position "
+"with respect to each other!"
+msgstr ""
+"Το QGIS υποστηρίζει \"on the fly\" μετασχηματισμό CRS και για ψηφιδωτά και "
+"για διανυσματικά δεδομένα. Αυτό σημαίνει ότι ανεξάρτητα από το υποκείμενο "
+"CRS συγκεκριμένων χαρτογραφικών επιπέδων στο έργο σας, θα μετασχηματιστούν "
+"πάντα αυτόματα στο κοινό CRS που ορίστηκε για το έργο σας. Πίσω από τις "
+"σκηνές, το QGIS αναπροβάλλει διαφανώς όλα τα επίπεδα που περιέχονται στο "
+"έργο σας στο CRS του έργου, ώστε να αποδίδονται όλα στη σωστή θέση με σε "
+"σχέση με το ένα το άλλο!"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:132
+msgid ""
+"It is important to make an appropriate choice of CRS for your QGIS projects."
+" Choosing an inappropriate CRS can cause your maps to look distorted, and "
+"poorly reflect the real-world relative sizes and positions of features. "
+"Usually, while working in smaller geographic areas, there will be a number "
+"of standard CRSs used within a particular country or administrative area. "
+"It's important to research which CRSs are appropriate or standard choices "
+"for the area you are mapping, and ensure that your QGIS project follows "
+"these standards."
+msgstr ""
+"Είναι σημαντικό να γίνει μια κατάλληλη επιλογή CRS για τα έργα QGIS σας. Η "
+"επιλογή ενός ακατάλληλου CRS μπορεί να προκαλέσει τα χάρτες σας να φαίνονται"
+" παραμορφωμένοι, και να αντικατοπτρίζουν κακώς τα πραγματικά σχετικές μεγέθη"
+" και θέσεις των χαρακτηριστικών. Συνήθως, ενώ εργάζεστε σε μικρότερες "
+"γεωγραφικές περιοχές, θα υπάρξει ένας αριθμός τυπικών CRSs που "
+"χρησιμοποιούνται εντός μιας συγκεκριμένης χώρας ή διοικητικής περιοχής. "
+"Είναι σημαντικό να ερευνήσετε ποια CRSs είναι κατάλληλες ή τυπικές επιλογές "
+"για την περιοχή που χαρτογραφείτε, και βεβαιωθείτε ότι το έργο QGIS σας "
+"ακολουθεί αυτά τα πρότυπα."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:141
+msgid ""
+"By default, QGIS starts each new project using a global default projection. "
+"This default CRS is ``EPSG:4326`` (also known as \"WGS 84\"), and it is a "
+"global latitude/longitude based reference system. This default CRS can be "
+"changed via the :guilabel:`CRS for New Projects` setting in the "
+":guilabel:`CRS` tab under :menuselection:`Settings -->` |options| "
+":menuselection:`Options...` (see :numref:`figure_projection_options`). There"
+" is an option to automatically set the project's CRS to match the CRS of the"
+" first layer loaded into a new project, or alternatively you can select a "
+"different default CRS to use for all newly created projects. This choice "
+"will be saved for use in subsequent QGIS sessions."
+msgstr ""
+"Προεπιλεγμένα, το QGIS ξεκινά κάθε νέο έργο χρησιμοποιώντας μια global "
+"προεπιλεγμένη προβολή. Αυτό το προεπιλεγμένο CRS είναι ``EPSG:4326`` (επίσης"
+" γνωστό ως \"WGS 84\"), και είναι ένα global σύστημα αναφοράς βασισμένο σε "
+"γεωγραφικό πλάτος/μήκος. Αυτό το προεπιλεγμένο CRS μπορεί να αλλάξει μέσω "
+"της ρύθμισης :guilabel:`CRS για Νέα Έργα` στην καρτέλα :guilabel:`CRS` κάτω "
+"από :menuselection:`Ρυθμίσεις -->` |options| :menuselection:`Options...` "
+"(δείτε :numref:`figure_projection_options`). Υπάρχει μια επιλογή αυτόματου "
+"ορισμού του CRS του έργου να ταιριάζει με το CRS του πρώτου επιπέδου που "
+"φορτώνεται σε ένα νέο έργο, ή εναλλακτικά μπορείτε να επιλέξετε ένα "
+"διαφορετικό προεπιλεγμένο CRS προς χρήση για όλα τα newly created projects. "
+"Αυτή η επιλογή θα αποθηκευτεί για χρήση σε επόμενες συνεδρίες QGIS."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:152
+msgid ""
+"The project CRS can also be set through the :guilabel:`CRS` tab of the "
+":menuselection:`Project --> Properties...` dialog. It will also be shown in "
+"the lower-right of the QGIS status bar."
+msgstr ""
+"Το project CRS μπορεί επίσης να οριστεί μέσω της καρτέλας :guilabel:`CRS` "
+"του :menuselection:`Έργο --> Ιδιότητες...` διαλόγου. Θα εμφανιστεί επίσης "
+"στην κάτω δεξιά της γραμμής κατάστασης QGIS."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:161
+msgid "Project Properties Dialog"
+msgstr "Διάλογος Ιδιοτήτων Έργου"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:163
+msgid "Available options are:"
+msgstr "Διαθέσιμες επιλογές είναι:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:452
 msgid "unchecked"
 msgstr "unchecked"
 
-#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:431
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:187
+msgid ""
+"If you change your project's CRS and want the units (for distance and area) "
+"to match the units defined by the CRS, make sure you have selected "
+":guilabel:`Map units` in the relevant settings, in the :guilabel:`General` "
+"tab of the :menuselection:`Project --> Properties…` dialog."
+msgstr ""
+"Αν αλλάξετε το CRS του έργου σας και θέλετε οι μονάδες (για απόσταση και "
+"επιφάνεια) να ταιριάζουν με τις μονάδες που ορίζονται από το CRS, "
+"βεβαιωθείτε ότι έχετε επιλέξει :guilabel:`Map units` στις σχετικές "
+"ρυθμίσεις, στην καρτέλα :guilabel:`Γενικά` του :menuselection:`Έργο --> "
+"Ιδιότητες…` διαλόγου."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:194
+msgid "You can assign a CRS to the project using a layer CRS:"
+msgstr "Μπορείτε να αναθέσετε ένα CRS στο έργο χρησιμοποιώντας ένα layer CRS:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:200
+msgid ""
+"The project's CRS is redefined using the layer's CRS. Map canvas extent, "
+"coordinates display are updated accordingly and all the layers in the "
+"project are on-the-fly translated to the new project CRS."
+msgstr ""
+"Το CRS του έργου αναορίζεται χρησιμοποιώντας το CRS του επιπέδου. Η έκταση, "
+"η προβολή συντεταγμένων ενημερώνονται αναλόγως και όλα τα επίπεδα στο έργο "
+"είναι on-the-fly μεταφρασμένα στο νέο project CRS."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:216
+msgid "CRS Selector"
+msgstr "CRS Selector"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:218
+msgid ""
+"This dialog helps you assign a Coordinate Reference System to a project or a"
+" layer, provided a set of projection databases. Items in the dialog are:"
+msgstr ""
+"Αυτός ο διάλογος σας βοηθά να αναθέσετε ένα Σύστημα Συντεταγμένων Αναφοράς "
+"σε ένα έργο ή ένα επίπεδο, παρεχόμενου ενός συνόλου projection databases. Τα"
+" στοιχεία στο διάλογο είναι:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:235
+msgid ""
+"If you want to remove a recently used CRS from the list that can be done in "
+"several ways:"
+msgstr ""
+"Αν θέλετε να αφαιρέσετε ένα πρόσφατα χρησιμοποιημένο CRS από τη λίστα που "
+"μπορεί να γίνει με πολλές τρόπους:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:432
 msgid "clearItem"
 msgstr "clearItem"
 
-#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:429
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:430
 msgid "clearConsole"
 msgstr "clearConsole"
 
-#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:433
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:247
+msgid ""
+"The CRS selector also shows a rough preview of the geographic area for which"
+" a selected CRS is valid for use. Many CRSs are designed only for use in "
+"small geographic areas, and you should not use these outside of the area "
+"they were designed for. The preview map shades an approximate area of use "
+"whenever a CRS is selected from the list. In addition, this preview map also"
+" shows an indicator of the current main canvas map extent."
+msgstr ""
+"Ο CRS selector εμφανίζει επίσης μια rough προεπισκόπηση της γεωγραφικής "
+"περιοχής για την οποία ένα επιλεγμένο CRS είναι έγκυρο για χρήση. Πολλά CRSs"
+" είναι σχεδιασμένα μόνο για χρήση σε μικρές γεωγραφικές περιοχές, και δεν "
+"πρέπει να τα χρησιμοποιείτε έξω της περιοχής για την οποία σχεδιάστηκαν. Ο "
+"χάρτης προεπισκόπησης σκιάζει μια approximate περιοχή χρήσης κάθε φορά που "
+"ένα CRS επιλέγεται από τη λίστα. Επιπλέον, αυτός ο χάρτης προεπισκόπησης "
+"εμφανίζει επίσης έναν δείκτη της τρέχουσας main canvas map έκτασης."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:260
+msgid "Custom Coordinate Reference System"
+msgstr "Προσαρμοσμένο Σύστημα Συντεταγμένων Αναφοράς"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:262
+msgid ""
+"If QGIS does not provide the coordinate reference system you need, you can "
+"define a custom CRS. To define a CRS, select |customProjection| "
+":guilabel:`Custom CRS...` from the :menuselection:`Settings` menu. Custom "
+"CRSs are stored in your QGIS user database. In addition to your custom CRSs,"
+" this database also contains your spatial bookmarks and other custom data."
+msgstr ""
+"Αν το QGIS δεν παρέχει το σύστημα συντεταγμένων αναφοράς που χρειάζεστε, "
+"μπορείτε να ορίσετε ένα προσαρμοσμένο CRS. Για να ορίσετε ένα CRS, επιλέξτε "
+"|customProjection| :guilabel:`Προσαρμοσμένο CRS...` από το "
+":menuselection:`Ρυθμίσεις` μενού. Προσαρμοσμένα CRSs αποθηκεύονται στη βάση "
+"δεδομένων χρήστη QGIS σας. Εκτός από τα προσαρμοσμένα CRSs σας, αυτή η βάση "
+"δεδομένων επίσης περιέχει τα spatial bookmarks και άλλα προσαρμοσμένα "
+"δεδομένα."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:434
 msgid "customProjection"
 msgstr "customProjection"
 
-#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:445
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:268
+msgid ""
+"Defining a custom CRS in QGIS requires a good understanding of the PROJ "
+"projection library. To begin, refer to \"Cartographic Projection Procedures "
+"for the UNIX Environment - A User's Manual\" by Gerald I. Evenden, U.S. "
+"Geological Survey Open-File Report 90-284, 1990 (available at "
+"https://pubs.usgs.gov/of/1990/of90-284/ofr90-284.pdf)."
+msgstr ""
+"Ορισμός ενός προσαρμοσμένου CRS στο QGIS απαιτεί καλή κατανόηση της "
+"βιβλιοθήκης προβολής PROJ. Για να ξεκινήσετε, ανατρέξτε στο \"Cartographic "
+"Projection Procedures for the UNIX Environment - A User's Manual\" από τον "
+"Gerald I. Evenden, U.S. Geological Survey Open-File Report 90-284, 1990 "
+"(διαθέσιμο στο https://pubs.usgs.gov/of/1990/of90-284/ofr90-284.pdf)."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:274
+msgid ""
+"This manual describes the use of ``proj`` and related command line "
+"utilities. The cartographic parameters used with ``proj`` are described in "
+"the user manual and are the same as those used by QGIS."
+msgstr ""
+"Αυτό το εγχειρίδιο περιγράφει τη χρήση του ``proj`` και σχετικών command "
+"line βοηθητικών προγραμμάτων. Οι χαρτογραφικές παράμετροι που "
+"χρησιμοποιούνται με το ``proj`` περιγράφονται στο user manual και είναι οι "
+"ίδιες με αυτές που χρησιμοποιεί το QGIS."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:278
+msgid ""
+"The :guilabel:`Custom Coordinate Reference System Definition` dialog "
+"requires only two parameters to define a user CRS:"
+msgstr ""
+"Ο διάλογος :guilabel:`Custom Coordinate Reference System Definition` απαιτεί"
+" μόνο δύο παραμέτρους για να ορίσει έναν χρήστη CRS:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:284
+msgid "To create a new CRS:"
+msgstr "Για να δημιουργήσετε ένα νέο CRS:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:446
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
 
-#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:427
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:293
+msgid ""
+"Although both ``Proj String`` and ``WKT`` formats are supported, it's highly"
+" recommended to store projection definitions in the WKT format. Therefore, "
+"if the available definition is in the proj format, select that format, enter"
+" the parameters and then switch to WKT format. QGIS will convert the "
+"definition to the WKT format that you can later save."
+msgstr ""
+"Αν και και οι δύο μορφές ``Proj String`` και ``WKT`` υποστηρίζονται, είναι "
+"highly recommended να αποθηκεύονται οι ορισμοί προβολής στη μορφή WKT. "
+"Επομένως, αν ο διαθέσιμος ορισμός είναι στη μορφή proj, επιλέξτε αυτή τη "
+"μορφή, εισάγετε τις παραμέτρους και μετά μεταβείτε στη μορφή WKT. Το QGIS θα"
+" μετατρέψει τον ορισμό στη μορφή WKT που μπορείτε αργότερα να αποθηκεύσετε."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:307
+msgid "Custom CRS Dialog"
+msgstr "Διάλογος Προσαρμοσμένου CRS"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:310
+msgid ""
+"You can test your CRS parameters to see if they give sane results. To do "
+"this, enter known WGS 84 latitude and longitude values in :guilabel:`North` "
+"and :guilabel:`East` fields, respectively. Click on :guilabel:`Calculate`, "
+"and compare the results with the known values in your coordinate reference "
+"system."
+msgstr ""
+"Μπορείτε να δοκιμάσετε τις παραμέτρους CRS σας για να δείτε αν δίνουν sane "
+"αποτελέσματα. Για να το κάνετε αυτό, εισάγετε γνωστές τιμές γεωγραφικού "
+"πλάτους και μήκους WGS 84 στα πεδία :guilabel:`Βορρά` και "
+":guilabel:`Ανατολή` αντίστοιχα. Κάντε κλικ στο :guilabel:`Υπολογισμός`, και "
+"συγκρίνετε τα αποτελέσματα με τις γνωστές τιμές στο σύστημα συντεταγμένων "
+"αναφοράς σας."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:316
+msgid "Integrate an NTv2-transformation in QGIS"
+msgstr "Ενσωμάτωση μιας μετατροπής NTv2 στο QGIS"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:318
+msgid ""
+"To integrate an NTv2 transformation file in QGIS you need one more step:"
+msgstr ""
+"Για να ενσωματώσετε ένα αρχείο μετατροπής NTv2 στο QGIS χρειάζεστε ένα ακόμη"
+" βήμα:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:331
+msgid "Setting an NTv2 transformation"
+msgstr "Ορισμός μιας μετατροπής NTv2"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:340
+msgid ""
+"In QGIS, 'on-the-fly' CRS transformation is enabled by default, meaning that"
+" whenever you use layers with different coordinate systems QGIS "
+"transparently reprojects them to the project CRS. For some CRS, there are a "
+"number of possible transforms available to reproject to the project's CRS!"
+msgstr ""
+"Στο QGIS, ο 'on-the-fly' μετασχηματισμός CRS είναι ενεργοποιημένος "
+"προεπιλεγμένα, που σημαίνει ότι όποτε χρησιμοποιείτε επίπεδα με διαφορετικά "
+"συστήματα συντεταγμένων το QGIS διαφανώς αναπροβάλλει τα στο project CRS. "
+"Για ορισμένα CRS, υπάρχουν ένας αριθμός δυνατόν μετασχηματισμών διαθέσιμων "
+"για αναπροβολή στο CRS του έργου!"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:345
+msgid ""
+"By default, QGIS will attempt to use the most accurate transformation "
+"available. However, in some cases this may not be possible, e.g. whenever "
+"additional support files are required to use a transformation. Whenever a "
+"more accurate transformation is available, but is not currently usable, QGIS"
+" will show an informative warning message advising you of the more accurate "
+"transformation and how to enable it on your system. Usually, this requires "
+"download of an external package of transformation support files, and "
+"extracting these to the :file:`proj` folder under your QGIS :ref:`user "
+"profile <user_profiles>` folder."
+msgstr ""
+"Προεπιλεγμένα, το QGIS θα προσπαθήσει να χρησιμοποιήσει τον πιο ακριβή "
+"μετασχηματισμό που είναι διαθέσιμος. Ωστόσο, σε ορισμένες περιπτώσεις αυτό "
+"μπορεί να μην είναι δυνατό, π.χ. κάθε φορά που απαιτούνται επιπλέον "
+"υποστηρικτικά αρχεία για χρήση ενός μετασχηματισμού. Όποτε ένας πιο ακριβής "
+"μετασχηματισμός είναι διαθέσιμος, αλλά δεν είναι επί του παρόντος usable, το"
+" QGIS θα εμφανίσει ένα informative προειδοποιητικό μήνυμα που σας "
+"συμβουλεύει για τον πιο ακριβή μετασχηματισμό και πώς να τον ενεργοποιήσετε "
+"στο σύστημα σας. Συνήθως, αυτό απαιτεί λήψη ενός εξωτερικού πακέτου "
+"υποστηρικτικών αρχείων μετασχηματισμού, και εξαγωγή αυτών στον φάκελο "
+":file:`proj` κάτω από το :ref:`προφίλ χρήστη <user_profiles>` φάκελο."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:355
+msgid ""
+"If desired, QGIS can also prompt you whenever multiple possible "
+"transformations can be made between two CRSs, and allow you to make an "
+"informed selection of which is the most appropriate transformation to use "
+"for your data."
+msgstr ""
+"Αν επιθυμείτε, το QGIS μπορεί επίσης να σας ζητήσει κάθε φορά που πολλαπλοί "
+"δυνατοί μετασχηματισμοί μπορούν να γίνουν μεταξύ δύο CRSs, και να σας "
+"επιτρέψει να κάνετε μια informed επιλογή ποιο είναι το πιο κατάλληλο "
+"μετασχηματισμός προς χρήση για τα δεδομένα σας."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:359
+msgid ""
+"This customization is done in the :menuselection:`Settings -->` |options| "
+":menuselection:`Options --> Transformations` tab menu under the "
+":guilabel:`Default datum transformations` group:"
+msgstr ""
+"Αυτή η προσαρμογή γίνεται στο μενού καρτέλας :menuselection:`Ρυθμίσεις -->` "
+"|options| :menuselection:`Options --> Transformations` κάτω από την ομάδα "
+":guilabel:`Προεπιλεγμένοι μετασχηματισμοί datum`:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:428
 msgid "checkbox"
 msgstr "checkbox"
 
-#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:443
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:373
+msgid ""
+"Use the |symbologyAdd| button to open the :guilabel:`Select Datum "
+"Transformations` dialog. Then:"
+msgstr ""
+"Χρησιμοποιήστε το κουμπί |symbologyAdd| για άνοιγμα του διαλόγου "
+":guilabel:`Επιλέξτε Μετασχηματισμούς Datum`. Μετά:"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:444
 msgid "setProjection"
 msgstr "setProjection"
 
-#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:447
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:389
+msgid "Selecting a preferred default datum transformation"
+msgstr "Επιλέγοντας μια προτιμώμενη προεπιλεγμένη μετασχηματισμό datum"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:391
+msgid ""
+"In some cases a transformation may not be available for use on your system. "
+"In this case, the transformation will still be shown (greyed) in this list "
+"but can not be picked until you install the required package of "
+"transformation support. Usually, a button is provided to download and "
+"install the corresponding grid, which is then stored under the :file:`proj` "
+"folder in the active :ref:`user profile <user_profiles>` directory."
+msgstr ""
+"Σε ορισμένες περιπτώσεις ένας μετασχηματισμός μπορεί να μην είναι διαθέσιμος"
+" για χρήση στο σύστημα σας. Στην περίπτωση αυτή, ο μετασχηματισμός θα "
+"εξακολουθήσει να εμφανίζεται (greyed) σε αυτή τη λίστα αλλά δεν μπορεί να "
+"επιλεγεί μέχρι να εγκαταστήσετε το απαιτούμενο πακέτο υποστήριξης "
+"μετασχηματισμού. Συνήθως, παρέχεται ένα κουμπί για λήψη και εγκατάσταση του "
+"corresponding grid, το οποίο αποθηκεύεται μετά κάτω από το :file:`proj` "
+"φάκελο στον ενεργό :ref:`προφίλ χρήστη <user_profiles>` κατάλογο."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:408
+msgid ""
+"From now, QGIS automatically uses the selected datum transformations for "
+"further transformation between these two CRSs until you remove it "
+"(|symbologyRemove|) from the list or change the entry (|toggleEditing|) in "
+"the list."
+msgstr ""
+"Από τώρα, το QGIS χρησιμοποιεί αυτόματα τους επιλεγμένους μετασχηματισμούς "
+"datum για περαιτέρω μετασχηματισμό μεταξύ αυτών των δύο CRSs μέχρι να το "
+"αφαιρέσετε (|symbologyRemove|) από τη λίστα ή αλλάξετε την εγγραφή "
+"(|toggleEditing|) στη λίστα."
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:448
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
 
-#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:449
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:450
 msgid "toggleEditing"
 msgstr "toggleEditing"
+
+#: ../../docs/user_manual/working_with_projections/working_with_projections.rst:413
+msgid ""
+"Datum transformations set in the :menuselection:`Settings -->` |options| "
+":menuselection:`Options --> Transformations` tab will be inherited by all "
+"new QGIS projects created on the system. Additionally, a particular project "
+"may have its own specific set of transformations specified via the "
+":guilabel:`CRS` tab of the :guilabel:`Project properties` dialog "
+"(:menuselection:`Project --> Properties...`). These settings apply to the "
+"current project only."
+msgstr ""
+"Μετασχηματισμοί datum που ορίζονται στο μενού καρτέλας "
+":menuselection:`Ρυθμίσεις -->` |options| :menuselection:`Options --> "
+"Transformations` θα κληρονομηθούν από όλα τα νέα έργα QGIS που "
+"δημιουργούνται στο σύστημα. Επιπλέον, ένα particular έργο μπορεί να έχει το "
+"δικό του συγκεκριμένο σύνολο μετασχηματισμών που προσδιορίζονται μέσω της "
+"καρτέλας :guilabel:`CRS` του διαλόγου :guilabel:`Ιδιότητες έργου` "
+"(:menuselection:`Έργο --> Ιδιότητες...`). Αυτές οι ρυθμίσεις ισχύουν για το "
+"τρέχον έργο μόνο."

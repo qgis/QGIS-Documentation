@@ -7,20 +7,21 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-06-09 17:43+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -33,9 +34,30 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/server_manual/config.rst:8
+msgid "Advanced configuration"
+msgstr "Προχωρημένη διαμόρφωση"
+
+#: ../../docs/server_manual/config.rst:22
+msgid "Logging"
+msgstr "Καταγραφή"
+
+#: ../../docs/server_manual/config.rst:24
+msgid ""
+"To log requests sent to the server, you have to set the following "
+"environment variable:"
+msgstr ""
+"Για να καταγράψετε (log) τα αιτήματα που στέλνονται στον server, πρέπει να "
+"ορίσετε την ακόλουθη μεταβλητή περιβάλλοντος:"
+
 #: ../../docs/server_manual/config.rst:27
 msgid ":ref:`QGIS_SERVER_LOG_STDERR <qgis_server_log_stderr>`"
 msgstr ":ref:`QGIS_SERVER_LOG_STDERR <qgis_server_log_stderr>`"
+
+#: ../../docs/server_manual/config.rst:29
+msgid "With the following variables the logging can be further customized:"
+msgstr ""
+"Με τις ακόλουθες μεταβλητές η καταγραφή μπορεί να προσαρμοστεί περαιτέρω:"
 
 #: ../../docs/server_manual/config.rst:31
 msgid ":ref:`QGIS_SERVER_LOG_LEVEL <qgis_server_log_level>`"
@@ -45,7 +67,37 @@ msgstr ":ref:`QGIS_SERVER_LOG_LEVEL <qgis_server_log_level>`"
 msgid ":ref:`QGIS_SERVER_LOG_PROFILE <qgis_server_log_profile>`"
 msgstr ":ref:`QGIS_SERVER_LOG_PROFILE <qgis_server_log_profile>`"
 
-#: ../../docs/server_manual/config.rst:57
+#: ../../docs/server_manual/config.rst:38
+msgid "Environment variables"
+msgstr "Μεταβλητές περιβάλλοντος"
+
+#: ../../docs/server_manual/config.rst:40
+msgid ""
+"You can configure some aspects of QGIS Server by setting **environment "
+"variables**."
+msgstr ""
+"Μπορείτε να διαμορφώσετε ορισμένες πτυχές της QGIS Server ορίζοντας "
+"**μεταβλητές περιβάλλοντος**."
+
+#: ../../docs/server_manual/config.rst:43
+msgid ""
+"According to the HTTP server and how you run QGIS Server, there are several "
+"ways to define these variables. This is fully described in "
+":ref:`httpserver`."
+msgstr ""
+"Ανάλογα με τον HTTP server και τον τρόπο που εκτελείτε την QGIS Server, "
+"υπάρχουν αρκετοί τρόποι να ορίσετε αυτές τις μεταβλητές. Αυτό περιγράφεται "
+"πλήρως στο :ref:`httpserver`."
+
+#: ../../docs/server_manual/config.rst:53
+msgid "Name & Description"
+msgstr "Όνομα & Περιγραφή"
+
+#: ../../docs/server_manual/config.rst:55
+msgid "Services"
+msgstr "Υπηρεσίες"
+
+#: ../../docs/server_manual/config.rst:59
 msgid "QGIS_OPTIONS_PATH"
 msgstr "QGIS_OPTIONS_PATH"
 
@@ -64,13 +116,28 @@ msgstr "QGIS_OPTIONS_PATH"
 msgid "''"
 msgstr "''"
 
-#: ../../docs/server_manual/config.rst:64
+#: ../../docs/server_manual/config.rst:65
 msgid "QGIS_PLUGINPATH"
 msgstr "QGIS_PLUGINPATH"
 
-#: ../../docs/server_manual/config.rst:70
+#: ../../docs/server_manual/config.rst:76
 msgid "QGIS_PROJECT_FILE"
 msgstr "QGIS_PROJECT_FILE"
+
+#: ../../docs/server_manual/config.rst:71
+msgid ""
+"The ``.qgs`` or ``.qgz`` project file, normally passed as a parameter in the"
+" query string (with *MAP*), you can also set it as an environment variable "
+"(for example by using ``mod_rewrite`` Apache module)."
+msgstr ""
+"Το αρχείο έργου ``.qgs`` ή ``.qgz``, που κανονικά περνιέται ως παράμετρος "
+"στο query string (με *MAP*)· μπορείτε επίσης να το ορίσετε ως μεταβλητή "
+"περιβάλλοντος (για παράδειγμα χρησιμοποιώντας το Apache module "
+"``mod_rewrite``)."
+
+#: ../../docs/server_manual/config.rst:81
+msgid "QGIS_SERVER_ALLOWED_EXTRA_SQL_TOKENS"
+msgstr "QGIS_SERVER_ALLOWED_EXTRA_SQL_TOKENS"
 
 #: ../../docs/server_manual/config.rst:84
 #: ../../docs/server_manual/config.rst:125
@@ -82,9 +149,13 @@ msgstr "QGIS_PROJECT_FILE"
 msgid "WMS"
 msgstr "WMS"
 
-#: ../../docs/server_manual/config.rst:86
+#: ../../docs/server_manual/config.rst:87
 msgid "QGIS_SERVER_API_RESOURCES_DIRECTORY"
 msgstr "QGIS_SERVER_API_RESOURCES_DIRECTORY"
+
+#: ../../docs/server_manual/config.rst:93
+msgid "QGIS_SERVER_APPLICATION_NAME"
+msgstr "QGIS_SERVER_APPLICATION_NAME"
 
 #: ../../docs/server_manual/config.rst:98
 msgid "QGIS_SERVER_API_WFS3_MAX_LIMIT"
@@ -98,13 +169,39 @@ msgstr "QGIS_SERVER_CACHE_DIRECTORY"
 msgid "QGIS_SERVER_CACHE_SIZE"
 msgstr "QGIS_SERVER_CACHE_SIZE"
 
-#: ../../docs/server_manual/config.rst:118
+#: ../../docs/server_manual/config.rst:113
+msgid "QGIS_SERVER_CAPABILITIES_CACHE_SIZE"
+msgstr "QGIS_SERVER_CAPABILITIES_CACHE_SIZE"
+
+#: ../../docs/server_manual/config.rst:122
 msgid "QGIS_SERVER_DISABLE_GETPRINT"
 msgstr "QGIS_SERVER_DISABLE_GETPRINT"
 
-#: ../../docs/server_manual/config.rst:132
+#: ../../docs/server_manual/config.rst:119
+msgid ""
+"This is an option at the project level to improve project read time by "
+"disabling loading of layouts."
+msgstr ""
+"Αυτή είναι μια επιλογή σε επίπεδο project για τη βελτίωση του χρόνου "
+"ανάγνωσης του project απενεργοποιώντας τη φόρτωση των layouts."
+
+#: ../../docs/server_manual/config.rst:127
+msgid "QGIS_SERVER_FORCE_READONLY_LAYERS"
+msgstr "QGIS_SERVER_FORCE_READONLY_LAYERS"
+
+#: ../../docs/server_manual/config.rst:137
 msgid "QGIS_SERVER_IGNORE_BAD_LAYERS"
 msgstr "QGIS_SERVER_IGNORE_BAD_LAYERS"
+
+#: ../../docs/server_manual/config.rst:133
+msgid ""
+"\"Bad\" layers are layers that cannot be loaded. The default behavior of "
+"QGIS Server is to consider the project as not available if it contains a bad"
+" layer."
+msgstr ""
+"\"Bad\" επίπεδα είναι τα επίπεδα που δεν μπορούν να φορτωθούν. Η "
+"προεπιλεγμένη συμπεριφορά της QGIS Server είναι να θεωρεί το project ως μη "
+"διαθέσιμο αν περιέχει ένα bad επίπεδο."
 
 #: ../../docs/server_manual/config.rst:142
 msgid "QGIS_SERVER_LANDING_PAGE_PREFIX"
@@ -124,11 +221,11 @@ msgstr "QGIS_SERVER_LANDING_PAGE_PROJECTS_DIRECTORIES"
 msgid "QGIS_SERVER_LANDING_PAGE_PROJECTS_PG_CONNECTIONS"
 msgstr "QGIS_SERVER_LANDING_PAGE_PROJECTS_PG_CONNECTIONS"
 
-#: ../../docs/server_manual/config.rst:163
+#: ../../docs/server_manual/config.rst:169
 msgid "QGIS_SERVER_LOG_FILE"
 msgstr "QGIS_SERVER_LOG_FILE"
 
-#: ../../docs/server_manual/config.rst:176
+#: ../../docs/server_manual/config.rst:180
 msgid "QGIS_SERVER_LOG_LEVEL"
 msgstr "QGIS_SERVER_LOG_LEVEL"
 
@@ -136,35 +233,108 @@ msgstr "QGIS_SERVER_LOG_LEVEL"
 msgid "QGIS_SERVER_LOG_PROFILE"
 msgstr "QGIS_SERVER_LOG_PROFILE"
 
-#: ../../docs/server_manual/config.rst:194
+#: ../../docs/server_manual/config.rst:197
 msgid "QGIS_SERVER_LOG_STDERR"
 msgstr "QGIS_SERVER_LOG_STDERR"
 
-#: ../../docs/server_manual/config.rst:202
+#: ../../docs/server_manual/config.rst:203
 msgid "QGIS_SERVER_MAX_THREADS"
 msgstr "QGIS_SERVER_MAX_THREADS"
 
-#: ../../docs/server_manual/config.rst:208
+#: ../../docs/server_manual/config.rst:210
 msgid "QGIS_SERVER_OVERRIDE_SYSTEM_LOCALE"
 msgstr "QGIS_SERVER_OVERRIDE_SYSTEM_LOCALE"
 
-#: ../../docs/server_manual/config.rst:215
+#: ../../docs/server_manual/config.rst:209
+msgid ""
+"Sets LOCALE to be used by QGIS server. The default value is empty (no "
+"override)."
+msgstr ""
+"Ορίζει το LOCALE που θα χρησιμοποιηθεί από τον QGIS server. Η προεπιλεγμένη "
+"τιμή είναι κενή (καμία override)."
+
+#: ../../docs/server_manual/config.rst:219
 msgid "QGIS_SERVER_PARALLEL_RENDERING"
 msgstr "QGIS_SERVER_PARALLEL_RENDERING"
 
-#: ../../docs/server_manual/config.rst:249
+#: ../../docs/server_manual/config.rst:216
+msgid ""
+"Activates parallel rendering for WMS GetMap requests. It's disabled "
+"(``false``) by default. Available values are:"
+msgstr ""
+"Ενεργοποιεί την parallel απόδοση για αιτήματα WMS GetMap. Απενεργοποιημένο "
+"(``false``) από προεπιλογή. Οι διαθέσιμες τιμές είναι:"
+
+#: ../../docs/server_manual/config.rst:225
+msgid "QGIS_SERVER_PROJECT_CACHE_CHECK_INTERVAL"
+msgstr "QGIS_SERVER_PROJECT_CACHE_CHECK_INTERVAL"
+
+#: ../../docs/server_manual/config.rst:231
+msgid "QGIS_SERVER_PROJECT_CACHE_SIZE"
+msgstr "QGIS_SERVER_PROJECT_CACHE_SIZE"
+
+#: ../../docs/server_manual/config.rst:242
+msgid "QGIS_SERVER_PROJECT_CACHE_STRATEGY"
+msgstr "QGIS_SERVER_PROJECT_CACHE_STRATEGY"
+
+#: ../../docs/server_manual/config.rst:237
+msgid ""
+"Defines method for invalidating the project cache. Available strategies are:"
+msgstr ""
+"Ορίζει τη μέθοδο ακύρωσης (invalidation) της cache του project. Οι "
+"διαθέσιμες στρατηγικές είναι:"
+
+#: ../../docs/server_manual/config.rst:264
 msgid "QGIS_SERVER_SERVICE_URL"
 msgstr "QGIS_SERVER_SERVICE_URL"
 
-#: ../../docs/server_manual/config.rst:269
+#: ../../docs/server_manual/config.rst:252
+msgid "The service URL is defined from (in order of precedence):"
+msgstr "Το service URL ορίζεται από (με σειρά προτεραιότητας):"
+
+#: ../../docs/server_manual/config.rst:273
 msgid "QGIS_SERVER_SHOW_GROUP_SEPARATOR"
 msgstr "QGIS_SERVER_SHOW_GROUP_SEPARATOR"
 
-#: ../../docs/server_manual/config.rst:278
+#: ../../docs/server_manual/config.rst:270
+msgid ""
+"Defines whether a group separator (e.g. thousand separator) should be used "
+"for numeric values (e.g. in GetFeatureInfo responses). The default value is "
+"``0``."
+msgstr ""
+"Ορίζει αν πρέπει να χρησιμοποιηθεί group separator (π.χ. thousand separator)"
+" για αριθμητικές τιμές (π.χ. στις αποκρίσεις GetFeatureInfo). Η "
+"προεπιλεγμένη τιμή είναι ``0``."
+
+#: ../../docs/server_manual/config.rst:287
 msgid "QGIS_SERVER_TRUST_LAYER_METADATA"
 msgstr "QGIS_SERVER_TRUST_LAYER_METADATA"
 
-#: ../../docs/server_manual/config.rst:292
+#: ../../docs/server_manual/config.rst:279
+msgid ""
+"This is an option at the project level to improve project read time by using"
+" the vector layer extents defined in the project metadata and disabling the "
+"check for PostgreSQL/PostGIS layer primary key uniqueness."
+msgstr ""
+"Αυτή είναι μια επιλογή σε επίπεδο project για τη βελτίωση του χρόνου "
+"ανάγνωσης του project χρησιμοποιώντας τα extents του διανυσματικού επιπέδου "
+"που ορίζονται στα metadata του project και απενεργοποιώντας τον έλεγχο "
+"μοναδικότητας του primary key του επιπέδου PostgreSQL/PostGIS."
+
+#: ../../docs/server_manual/config.rst:283
+msgid ""
+"Trusting layer metadata can be forced by setting this variable to ``1`` or "
+"``true``. The vector layer's extent will then be the one defined in the "
+"project, and the PostgreSQL/PostGIS layer's primary key defined in the data "
+"source is considered as unique without a check."
+msgstr ""
+"Η εμπιστοσύνη (trusting) στα layer metadata μπορεί να επιβληθεί ορίζοντας "
+"αυτή τη μεταβλητή σε ``1`` ή ``true``. Το extent του διανυσματικού επιπέδου "
+"θα είναι τότε αυτό που ορίζεται στο project, και το primary key του επιπέδου"
+" PostgreSQL/PostGIS που ορίζεται στην data source θεωρείται μοναδικό χωρίς "
+"έλεγχο."
+
+#: ../../docs/server_manual/config.rst:293
 msgid "QGIS_SERVER_WCS_SERVICE_URL"
 msgstr "QGIS_SERVER_WCS_SERVICE_URL"
 
@@ -172,7 +342,7 @@ msgstr "QGIS_SERVER_WCS_SERVICE_URL"
 msgid "WCS"
 msgstr "WCS"
 
-#: ../../docs/server_manual/config.rst:298
+#: ../../docs/server_manual/config.rst:299
 msgid "QGIS_SERVER_WFS_SERVICE_URL"
 msgstr "QGIS_SERVER_WFS_SERVICE_URL"
 
@@ -180,11 +350,19 @@ msgstr "QGIS_SERVER_WFS_SERVICE_URL"
 msgid "WFS"
 msgstr "WFS"
 
-#: ../../docs/server_manual/config.rst:316
+#: ../../docs/server_manual/config.rst:305
+msgid "QGIS_SERVER_WMS_MAX_HEIGHT"
+msgstr "QGIS_SERVER_WMS_MAX_HEIGHT"
+
+#: ../../docs/server_manual/config.rst:311
+msgid "QGIS_SERVER_WMS_MAX_WIDTH"
+msgstr "QGIS_SERVER_WMS_MAX_WIDTH"
+
+#: ../../docs/server_manual/config.rst:317
 msgid "QGIS_SERVER_WMS_SERVICE_URL"
 msgstr "QGIS_SERVER_WMS_SERVICE_URL"
 
-#: ../../docs/server_manual/config.rst:322
+#: ../../docs/server_manual/config.rst:323
 msgid "QGIS_SERVER_WMTS_SERVICE_URL"
 msgstr "QGIS_SERVER_WMTS_SERVICE_URL"
 
@@ -192,6 +370,110 @@ msgstr "QGIS_SERVER_WMTS_SERVICE_URL"
 msgid "WMTS"
 msgstr "WMTS"
 
-#: ../../docs/server_manual/config.rst:328
+#: ../../docs/server_manual/config.rst:342
 msgid "QUERY_STRING"
 msgstr "QUERY_STRING"
+
+#: ../../docs/server_manual/config.rst:329
+msgid ""
+"The query string, normally passed by the web server. This variable can be "
+"useful while testing QGIS server binary from the command line."
+msgstr ""
+"Το query string, που κανονικά περνιέται από τον web server. Αυτή η μεταβλητή"
+" μπορεί να είναι χρήσιμη κατά το testing του QGIS server binary από τη "
+"γραμμή εντολών."
+
+#: ../../docs/server_manual/config.rst:332
+msgid ""
+"For example for testing a GetCapabilities request on the command line to a "
+"project that also requires a PostgreSQL connection defined in a "
+"pg_service.conf file:"
+msgstr ""
+"Για παράδειγμα, για testing ενός αιτήματος GetCapabilities από τη γραμμή "
+"εντολών προς ένα project που απαιτεί επίσης σύνδεση PostgreSQL ορισμένη σε "
+"ένα αρχείο pg_service.conf:"
+
+#: ../../docs/server_manual/config.rst:349
+msgid "Settings summary"
+msgstr "Σύνοψη ρυθμίσεων"
+
+#: ../../docs/server_manual/config.rst:351
+msgid ""
+"When QGIS Server is starting, you have a summary of all configurable "
+"parameters thanks to environment variables. Moreover, the value currently "
+"used and the origin is also displayed."
+msgstr ""
+"Όταν εκκινεί η QGIS Server, έχετε μια σύνοψη όλων των διαμορφώσιμων "
+"παραμέτρων χάρη στις μεταβλητές περιβάλλοντος. Επιπλέον, εμφανίζονται και η "
+"τρέχουσα χρησιμοποιούμενη τιμή και η προέλευσή της."
+
+#: ../../docs/server_manual/config.rst:355
+msgid "For example with spawn-fcgi:"
+msgstr "Για παράδειγμα με το spawn-fcgi:"
+
+#: ../../docs/server_manual/config.rst:386
+msgid ""
+"In this particular case, we know that **QGIS_SERVER_MAX_THREADS** and "
+"**QGIS_SERVER_PARALLEL_RENDERING** values are read from the ini file found "
+"in **QGIS_OPTIONS_PATH** directory (which is defined through an environment "
+"variable). The corresponding entries in the ini file are "
+"**/qgis/max_threads** and **/qgis/parallel_rendering** and their values are "
+"**true** and **4** threads."
+msgstr ""
+"Σε αυτή την συγκεκριμένη περίπτωση, γνωρίζουμε ότι οι τιμές "
+"**QGIS_SERVER_MAX_THREADS** και **QGIS_SERVER_PARALLEL_RENDERING** "
+"διαβάζονται από το αρχείο ini που βρίσκεται στον κατάλογο "
+"**QGIS_OPTIONS_PATH** (ο οποίος ορίζεται μέσω μιας μεταβλητής "
+"περιβάλλοντος). Οι αντίστοιχες εγγραφές στο αρχείο ini είναι "
+"**/qgis/max_threads** και **/qgis/parallel_rendering** και οι τιμές τους "
+"είναι **true** και **4** threads."
+
+#: ../../docs/server_manual/config.rst:394
+msgid "Connection to service file"
+msgstr "Σύνδεση σε αρχείο υπηρεσίας"
+
+#: ../../docs/server_manual/config.rst:396
+msgid ""
+"In order to make apache aware of the PostgreSQL service file (see the "
+":ref:`PostgreSQL Service connection file <pg-service-file>` section) you "
+"need to make your :file:`*.conf` file look like:"
+msgstr ""
+"Για να ενημερώσετε την apache για το αρχείο υπηρεσίας PostgreSQL (δείτε την "
+"ενότητα :ref:`αρχείο σύνδεσης υπηρεσίας PostgreSQL <pg-service-file>`) "
+"πρέπει να κάνετε το αρχείο :file:`*.conf` σας να μοιάζει με το ακόλουθο:"
+
+#: ../../docs/server_manual/config.rst:412
+msgid "Add fonts to your linux server"
+msgstr "Προσθήκη γραμματοσειρών στον linux server σας"
+
+#: ../../docs/server_manual/config.rst:414
+msgid ""
+"Keep in mind that you may use QGIS projects that point to fonts that may not"
+" exist by default on other machines. This means that if you share the "
+"project, it may look different on other machines (if the fonts don't exist "
+"on the target machine)."
+msgstr ""
+"Να έχετε υπόψη ότι μπορεί να χρησιμοποιήσετε έργα QGIS που δείχνουν σε "
+"γραμματοσειρές που μπορεί να μην υπάρχουν από προεπιλογή σε άλλα μηχανήματα."
+" Αυτό σημαίνει ότι αν μοιραστείτε το project, μπορεί να φαίνεται διαφορετικό"
+" σε άλλα μηχανήματα (αν οι γραμματοσειρές δεν υπάρχουν στο μηχάνημα "
+"προορισμού)."
+
+#: ../../docs/server_manual/config.rst:418
+msgid ""
+"In order to ensure this does not happen you just need to install the missing"
+" fonts on the target machine. Doing this on desktop systems is usually "
+"trivial (double clicking the fonts)."
+msgstr ""
+"Για να διασφαλίσετε ότι αυτό δεν θα συμβεί, απλά χρειάζεται να εγκαταστήσετε"
+" τις ελλιπείς γραμματοσειρές στο μηχάνημα προορισμού. Η διαδικασία αυτή στα "
+"desktop συστήματα είναι συνήθως trivial (double clicking στις "
+"γραμματοσειρές)."
+
+#: ../../docs/server_manual/config.rst:421
+msgid ""
+"For linux, if you don't have a desktop environment installed (or you prefer "
+"the command line) you need to:"
+msgstr ""
+"Για το linux, αν δεν έχετε εγκατεστημένο desktop environment (ή προτιμάτε τη"
+" γραμμή εντολών) χρειάζεται να:"

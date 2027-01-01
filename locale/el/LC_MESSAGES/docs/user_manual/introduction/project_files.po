@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,6 +33,33 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/introduction/project_files.rst:9
+msgid "Working with Project Files"
+msgstr "Εργασία με Αρχεία Έργων"
+
+#: ../../docs/user_manual/introduction/project_files.rst:21
+msgid "Introducing QGIS projects"
+msgstr "Εισαγωγή στα έργα QGIS"
+
+#: ../../docs/user_manual/introduction/project_files.rst:22
+msgid ""
+"The state of your QGIS session is called a project. QGIS works on one "
+"project at a time. A setting can be project-specific or an application-wide "
+"default for new projects (see section :ref:`gui_options`). QGIS can save the"
+" state of your workspace into a :ref:`QGIS project file <qgisprojectfile>` "
+"using the menu options :menuselection:`Project -->` |fileSave| "
+":menuselection:`Save` or :menuselection:`Project -->` |fileSaveAs| "
+":menuselection:`Save As...`."
+msgstr ""
+"Η κατάσταση της συνεδρίας σας στο QGIS ονομάζεται έργο. Το QGIS εργάζεται σε"
+" ένα έργο κάθε φορά. Μια ρύθμιση μπορεί να είναι συγκεκριμένη για το έργο ή "
+"μια προεπιλογή σε όλη την εφαρμογή για νέα έργα (δείτε την ενότητα "
+":ref:`gui_options`). Το QGIS μπορεί να αποθηκεύσει την κατάσταση του χώρου "
+"εργασίας σας σε ένα :ref:`αρχείο έργου QGIS <qgisprojectfile>` "
+"χρησιμοποιώντας τις επιλογές μενού :menuselection:`Project -->` |fileSave| "
+":menuselection:`Save` ή :menuselection:`Project -->` |fileSaveAs| "
+":menuselection:`Save As...`."
+
 #: ../../docs/user_manual/introduction/project_files.rst:239
 msgid "fileSave"
 msgstr "fileSave"
@@ -44,13 +72,167 @@ msgstr "fileSaveAs"
 msgid "checkbox"
 msgstr "checkbox"
 
+#: ../../docs/user_manual/introduction/project_files.rst:40
+msgid ""
+"You can load existing projects through :menuselection:`Project -->` "
+"|fileOpen| :menuselection:`Open...`, :menuselection:`Project --> New from "
+"template` or :menuselection:`Project --> Open Recent -->`."
+msgstr ""
+"Μπορείτε να φορτώσετε υπάρχοντα έργα μέσω του :menuselection:`Project -->` "
+"|fileOpen| :menuselection:`Open...`, :menuselection:`Project --> New from "
+"template` ή :menuselection:`Project --> Open Recent -->`."
+
 #: ../../docs/user_manual/introduction/project_files.rst:237
 msgid "fileOpen"
 msgstr "fileOpen"
 
+#: ../../docs/user_manual/introduction/project_files.rst:43
+msgid ""
+"From the :guilabel:`Browser panel` you can :guilabel:`Open Project`, "
+":guilabel:`Extract Symbols...` – opens the style manager to export symbols "
+"to XML, add them to the default style, or export as PNG/SVG. You can also "
+"access the :guilabel:`File Properties...` dialog. The project file can be "
+"expanded to see its layers. The context menu of a layer offers the same "
+"actions as elsewhere in the browser."
+msgstr ""
+"Από το πάνελ :guilabel:`Browser panel` μπορείτε να :guilabel:`Open Project`,"
+" :guilabel:`Extract Symbols...` – ανοίγει τον διαχειριστή στυλ για εξαγωγή "
+"συμβόλων σε XML, προσθήκη τους στο προεπιλεγμένο στυλ ή εξαγωγή ως PNG/SVG. "
+"Μπορείτε επίσης να έχετε πρόσβαση στο παράθυρο διαλόγου :guilabel:`File "
+"Properties...`. Το αρχείο έργου μπορεί να αναπτυχθεί για να δείτε τα επίπεδά"
+" του. Το μενού περιβάλλοντος ενός επιπέδου προσφέρει τις ίδιες ενέργειες "
+"όπως αλλού στο πρόγραμμα περιήγησης."
+
+#: ../../docs/user_manual/introduction/project_files.rst:49
+msgid ""
+"At startup, a list of :guilabel:`Project Templates` and :guilabel:`Recent "
+"Projects` are displayed, including screenshots, names and file paths (for up"
+" to ten projects). The :guilabel:`Recent Projects` list is handy to access "
+"recently used projects. Double-click an entry to open the project or project"
+" template. Right-click an entry to :guilabel:`Pin to List`, :guilabel:`Open "
+"Directory...` or :guilabel:`Remove from List`. If you see your project on "
+"the :guilabel:`Recent Projects` list but can't find it in your file manager "
+"use the :guilabel:`Open Directory...` option to help you locate projects "
+"that may be missing, moved or renamed. You can also go to :guilabel:`Clear "
+"List` if you want to remove all projects from the :guilabel:`Recent "
+"Projects` list. If you have pinned projects, the :guilabel:`Clear List` "
+"action will be followed by message box asking whether the pinned projects "
+"should also be removed. You can also add a layer to create a new project "
+"automatically. The lists will then disappear, giving way to the map canvas."
+msgstr ""
+"Κατά την εκκίνηση, μια λίστα από :guilabel:`Project Templates` και "
+":guilabel:`Recent Projects` εμφανίζονται, συμπεριλαμβανομένων στιγμιότυπων "
+"οθόνης, ονομάτων και διαδρομών αρχείων (για έως δέκα έργα). Η λίστα "
+":guilabel:`Recent Projects` είναι χρήσιμη για την πρόσβαση σε πρόσφατα "
+"χρησιμοποιημένα έργα. Κάντε διπλό κλικ σε μια εγγραφή για να ανοίξετε το "
+"έργο ή το πρότυπο έργου. Κάντε δεξί κλικ σε μια εγγραφή για να "
+":guilabel:`Pin to List`, :guilabel:`Open Directory...` ή :guilabel:`Remove "
+"from List`. Αν δείτε το έργο σας στη λίστα :guilabel:`Recent Projects` αλλά "
+"δεν μπορείτε να το βρείτε στον διαχειριστή αρχείων σας, χρησιμοποιήστε την "
+"επιλογή :guilabel:`Open Directory...` για να σας βοηθήσει να εντοπίσετε έργα"
+" που μπορεί να λείπουν, να έχουν μετακινηθεί ή μετονομαστεί. Μπορείτε επίσης"
+" να πάτε στο :guilabel:`Clear List` αν θέλετε να αφαιρέσετε όλα τα έργα από "
+"τη λίστα :guilabel:`Recent Projects`. Αν έχετε καρφιτσωμένα έργα, η ενέργεια"
+" :guilabel:`Clear List` θα ακολουθηθεί από ένα πλαίσιο μηνύματος που θα ρωτά"
+" αν τα καρφιτσωμένα έργα θα πρέπει επίσης να αφαιρεθούν. Μπορείτε επίσης να "
+"προσθέσετε ένα επίπεδο για να δημιουργήσετε αυτόματα ένα νέο έργο. Οι λίστες"
+" θα εξαφανιστούν τότε, δίνοντας τη θέση τους στον καμβά χάρτη."
+
+#: ../../docs/user_manual/introduction/project_files.rst:66
+msgid ""
+"If you want to clear your session and start fresh, go to "
+":menuselection:`Project -->` |fileNew| :menuselection:`New`. This will "
+"prompt you to save the existing project if changes have been made since it "
+"was opened or last saved."
+msgstr ""
+"Αν θέλετε να καθαρίσετε τη συνεδρία σας και να ξεκινήσετε από την αρχή, "
+"πηγαίνετε στο :menuselection:`Project -->` |fileNew| :menuselection:`New`. "
+"Αυτό θα σας ζητήσει να αποθηκεύσετε το υπάρχον έργο αν έχουν γίνει αλλαγές "
+"από τότε που ανοίχτηκε ή αποθηκεύτηκε τελευταία."
+
 #: ../../docs/user_manual/introduction/project_files.rst:235
 msgid "fileNew"
 msgstr "fileNew"
+
+#: ../../docs/user_manual/introduction/project_files.rst:71
+msgid ""
+"When you open a fresh project, the title bar will show ``Untitled Project`` "
+"until you save it."
+msgstr ""
+"Όταν ανοίγετε ένα νέο έργο, η γραμμή τίτλου θα δείχνει ``Untitled Project`` "
+"μέχρι να το αποθηκεύσετε."
+
+#: ../../docs/user_manual/introduction/project_files.rst:79
+msgid "Starting a new project in QGIS"
+msgstr "Άνοιγμα ενός νέου έργου στο QGIS"
+
+#: ../../docs/user_manual/introduction/project_files.rst:81
+msgid "The information saved in a project file includes:"
+msgstr "Οι πληροφορίες που αποθηκεύονται σε ένα αρχείο έργου περιλαμβάνουν:"
+
+#: ../../docs/user_manual/introduction/project_files.rst:86
+msgid "Layer notes"
+msgstr "Σημειώσεις επιπέδου"
+
+#: ../../docs/user_manual/introduction/project_files.rst:93
+msgid "Digitizing settings"
+msgstr "**Εργαλείο Μέτρησης**"
+
+#: ../../docs/user_manual/introduction/project_files.rst:101
+msgid ""
+"The project file is saved in XML format (see :ref:`qgisprojectfile`). This "
+"means that it is possible to edit the file outside of QGIS if you know what "
+"you are doing. The project file format has been updated several times. "
+"Project files from older QGIS versions may not work properly any more."
+msgstr ""
+"Το αρχείο έργου αποθηκεύεται σε μορφή XML (δείτε :ref:`qgisprojectfile`). "
+"Αυτό σημαίνει ότι είναι δυνατό να επεξεργαστείτε το αρχείο εκτός του QGIS αν"
+" ξέρετε τι κάνετε. Η μορφή του αρχείου έργου έχει ενημερωθεί αρκετές φορές. "
+"Τα αρχεία έργου από παλαιότερες εκδόσεις του QGIS μπορεί να μην λειτουργούν "
+"πλέον σωστά."
+
+#: ../../docs/user_manual/introduction/project_files.rst:119
+msgid ""
+"The extension for QGIS projects is ``.qgs`` but when saving from QGIS, the "
+"default is to save using a compressed format with the ``.qgz`` extension. "
+"The ``.qgs`` file is embedded in the ``.qgz`` file (a zip archive), together"
+" with its associated SQLite database (``.qgd``) for :ref:`auxiliary data "
+"<vector_auxiliary_storage>`. You can get to these files by unzipping the "
+"``.qgz`` file."
+msgstr ""
+"Ο μηχανισμός :ref:`vector_auxiliary_storage` κάνει ένα συμπιεσμένο έργο "
+"ιδιαίτερα χρήσιμο, αφού ενσωματώνει βοηθητικά δεδομένα."
+
+#: ../../docs/user_manual/introduction/project_files.rst:129
+msgid ""
+"The :ref:`vector_auxiliary_storage` mechanism makes a zipped project "
+"particularly useful, since it embeds auxiliary data."
+msgstr ""
+"Τα έργα μπορούν επίσης να αποθηκευτούν και να φορτωθούν από μια βάση "
+"δεδομένων PostgreSQL, GeoPackage ή Oracle χρησιμοποιώντας τα ακόλουθα "
+"στοιχεία μενού :guilabel:`Project`:"
+
+#: ../../docs/user_manual/introduction/project_files.rst:156
+msgid ""
+"When opening a project, QGIS may fail to reach some data sources due to "
+"unavailable service/database, or to a renamed or moved file. QGIS then opens"
+" the :guilabel:`Handle Unavailable Layers` dialog, referencing the unfound "
+"layers. You can:"
+msgstr ""
+"* Κάντε διπλό κλικ στο πεδίο :guilabel:`Datasource`, προσαρμόστε τη διαδρομή"
+" του κάθε επιπέδου και κάντε κλικ στο :guilabel:`Apply changes`; * Επιλέξτε "
+"μια γραμμή, πατήστε :guilabel:`Browse` για να υποδείξετε τη σωστή τοποθεσία "
+"και κάντε κλικ στο :guilabel:`Apply changes`; * Πατήστε :guilabel:`Auto-"
+"Find` για να περιηγηθείτε στους φακέλους και να προσπαθήσετε να διορθώσετε "
+"αυτόματα όλες ή τις επιλεγμένες σπασμένη(-ές) διαδρομή(-ές). Να έχετε υπόψη "
+"ότι η περιήγηση μπορεί να πάρει κάποιο χρόνο. Στη συνέχεια κάντε κλικ στο "
+":guilabel:`Apply changes`. * Αγνοήστε το μήνυμα και ανοίξτε το έργο σας με "
+"τη(ς) σπασμένη(-ές) διαδρομή(-ές) κάνοντας κλικ στο :guilabel:`Keep "
+"Unavailable Layers`. Το επίπεδο σας θα εμφανιστεί τότε στο πάνελ "
+":guilabel:`Layers`, αλλά χωρίς κανένα δεδομένο μέχρι να διορθώσετε τη "
+"διαδρομή χρησιμοποιώντας το εικονίδιο |indicatorBadLayer| :sup:`Μη διαθέσιμο"
+" επίπεδο!` δίπλα του στο πάνελ :guilabel:`Layers`, ή :guilabel:`Repair Data "
+"Source...` στο μενού περιβάλλοντος του επιπέδου."
 
 #: ../../docs/user_manual/introduction/project_files.rst:243
 msgid "indicatorBadLayer"
@@ -59,6 +241,28 @@ msgstr "indicatorBadLayer"
 #: ../../docs/user_manual/introduction/project_files.rst:233
 msgid "deleteSelected"
 msgstr "deleteSelected"
+
+#: ../../docs/user_manual/introduction/project_files.rst:181
+msgid ""
+"Launching QGIS from command line using the :ref:`skipbadlayers` option can "
+"help you skip the :guilabel:`Handle Unavailable Layers` dialog at startup."
+msgstr ""
+"Υπάρχουν αρκετοί τρόποι να παράγετε έξοδο από τη συνεδρία σας στο QGIS. "
+"Έχουμε ήδη συζητήσει την αποθήκευση ως αρχείο έργου στην "
+":ref:`sec_projects`. Άλλοι τρόποι παραγωγής αρχείων εξόδου είναι:"
+
+#: ../../docs/user_manual/introduction/project_files.rst:187
+msgid "Generating output"
+msgstr "* Δημιουργία εικόνων:"
+
+#: ../../docs/user_manual/introduction/project_files.rst:192
+msgid ""
+"There are several ways to generate output from your QGIS session. We have "
+"already discussed saving as a project file in :ref:`sec_projects`. Other "
+"ways to produce output files are:"
+msgstr ""
+"Δείτε την :ref:`exportingmapcanvas` για περισσότερες λεπτομέρειες. * Εξαγωγή"
+" σε αρχεία PDF:"
 
 #: ../../docs/user_manual/introduction/project_files.rst:247
 msgid "saveMapAsImage"

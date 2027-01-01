@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +34,51 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:2
+msgid "Lesson: Feature Topology"
+msgstr "Μάθημα: Τοπολογία χαρακτηριστικών"
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:4
+msgid ""
+"Topology is a useful aspect of vector data layers, because it minimizes "
+"errors such as overlap or gaps."
+msgstr ""
+"Η τοπολογία είναι μια χρήσιμη πτυχή των διανυσματικών επιπέδων δεδομένων, "
+"επειδή ελαχιστοποιεί σφάλματα όπως επικαλύψεις ή κενά."
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:7
+msgid ""
+"For example: if two features share a border, and you edit the border using "
+"topology, then you won't need to edit first one feature, then another, and "
+"carefully line up the borders so that they match. Instead, you can edit "
+"their shared border and both features will change at the same time."
+msgstr ""
+"Για παράδειγμα: αν δύο χαρακτηριστικά μοιράζονται ένα σύνορο, και "
+"επεξεργαστείτε το σύνορο χρησιμοποιώντας την τοπολογία, δεν θα χρειαστεί να "
+"επεξεργαστείτε πρώτα το ένα χαρακτηριστικό, μετά το άλλο, και προσεκτικά να "
+"ευθυγραμμίσετε τα σύνορα ώστε να ταιριάζουν. Αντί για αυτό, μπορείτε να "
+"επεξεργαστείτε το κοινό τους σύνορο και και τα δύο χαρακτηριστικά θα "
+"αλλάξουν ταυτόχρονα."
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:12
+msgid "**The goal for this lesson:** To understand topology using examples."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Να κατανοήσετε την τοπολογία "
+"χρησιμοποιώντας παραδείγματα."
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:15
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Snapping"
+msgstr ":abbr:`★★☆ (Μέσο επίπεδο)` Ακολουθήστε: Προσκόλληση"
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:17
+msgid ""
+"Snapping makes topological editing easier. This will allow your mouse cursor"
+" to snap to other objects while you digitize. To set snapping options:"
+msgstr ""
+"Η προσκόλληση διευκολύνει την τοπολογική επεξεργασία. Αυτό θα επιτρέψει στο "
+"δείκτη του ποντικιού σας να προσκολλάται σε άλλα αντικείμενα ενώ "
+"ψηφιοποιείτε. Για να ορίσετε τις επιλογές προσκόλλησης:"
+
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:370
 msgid "snapping"
 msgstr "snapping"
@@ -40,6 +86,14 @@ msgstr "snapping"
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:374
 msgid "toggleEditing"
 msgstr "toggleEditing"
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:53
+msgid ""
+"If you are careful while digitizing, and allow the cursor to snap to the "
+"vertices of adjoining areas, you'll notice that there won't be any gaps "
+"between your new area and the existing adjacent areas."
+msgstr ""
+":abbr:`★★☆ (Μέσο επίπεδο)` Ακολουθήστε: Διόρθωση τοπολογικών χαρακτηριστικών"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:376
 msgid "undo"
@@ -49,17 +103,69 @@ msgstr "undo"
 msgid "redo"
 msgstr "redo"
 
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:65
+msgid ""
+"Topology features can sometimes need to be updated. In our study area, an "
+"area has been turned into forest, so the ``landuse`` layer need an update. "
+"We will therefore expand and join some forest features in this area:"
+msgstr ""
+"#. Μπείτε σε λειτουργία επεξεργασίας (αν δεν είναι ήδη ενεργή) #. Επιλέξτε "
+"το εργαλείο |vertexToolActiveLayer| :sup:`Εργαλείο κορυφής`. #. Επιλέξτε μια"
+" δασική περιοχή, επιλέξτε μια κορυφή και μετακινήστε την σε μια γειτονική "
+"κορυφή ώστε τα δύο δασικά χαρακτηριστικά να συναντιούνται:"
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:74
+msgid ""
+"Instead of creating new polygons to join the forest areas, we are going to "
+"use the *Vertex Tool* to edit and join existing polygons."
+msgstr "#. Κάντε κλικ στις άλλες κορυφές και προσκολλήστε τις στη θέση τους."
+
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:378
 msgid "vertexToolActiveLayer"
 msgstr "vertexToolActiveLayer"
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:87
+msgid "The topologically correct border looks like this:"
+msgstr "Μπορείτε επίσης να χρησιμοποιήσετε το εργαλείο |capturePolygon|"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:351
 msgid "capturePolygon"
 msgstr "capturePolygon"
 
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:100
+msgid ""
+"If you are using our example data, you should have a forest area looking "
+"something like this:"
+msgstr ""
+"Μην ανησυχείτε αν έχετε ενώσει περισσότερες, λιγότερες ή διαφορετικές "
+"δασικές περιοχές."
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:106
+msgid ""
+"Don't worry if you have joined more, less or different areas of forest."
+msgstr ""
+":abbr:`★★☆ (Μέσο επίπεδο)` Ακολουθήστε: Εργαλείο: Απλοποίηση χαρακτηριστικού"
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:110
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Tool: Simplify Feature"
+msgstr ""
+"Συνεχίζοντας στο ίδιο επίπεδο, θα δοκιμάσουμε το εργαλείο |simplify| "
+":sup:`Απλοποίηση χαρακτηριστικού`:"
+
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:368
 msgid "simplify"
 msgstr "simplify"
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:128
+msgid "This allows you to reduce the number of vertices."
+msgstr "#. Κάντε κλικ στο :guilabel:`OK`"
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:139
+msgid ""
+"Before you go on, set the polygon back to its original state by undoing the "
+"last change."
+msgstr ""
+":abbr:`★★☆ (Μέσο επίπεδο)` Δοκιμάστε μόνοι σας: Εργαλείο: Προσθήκη δακτυλίου"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:349
 msgid "addRing"
@@ -68,6 +174,10 @@ msgstr "addRing"
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:355
 msgid "deleteRing"
 msgstr "deleteRing"
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:182
+msgid ":abbr:`★★☆ (Moderate level)` Try Yourself: Tool: Add Part"
+msgstr "#. Πρώτα επιλέξτε το |largeLandUseArea|:"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:347
 msgid "addPart"
@@ -81,13 +191,56 @@ msgstr "selectRectangle"
 msgid "deletePart"
 msgstr "deletePart"
 
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:216
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Tool: Reshape Features"
+msgstr "#. Επιλέξτε το πολύγωνο χρησιμοποιώντας το εργαλείο |selectRectangle|"
+
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:364
 msgid "reshape"
 msgstr "reshape"
 
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:221
+msgid "Extending:"
+msgstr "Αυτό θα δώσει ένα αποτέλεσμα παρόμοιο με:"
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:238
+msgid "Cut away a part:"
+msgstr "Το αποτέλεσμα του παραπάνω:"
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:250
+msgid "The result of the above:"
+msgstr ""
+"Θα χρησιμοποιήσουμε το εργαλείο για να διαιρέσουμε μια γωνία από ένα "
+"πολύγωνο."
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:257
+msgid ":abbr:`★★☆ (Moderate level)` Try Yourself: Tool: Split Features"
+msgstr ""
+"#. Πρώτα, επιλέξτε το επίπεδο ``landuse`` και ενεργοποιήστε ξανά την "
+"προσκόλληση για αυτό."
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:259
+msgid ""
+"The |splitFeatures| :sup:`Split Features` tool is similar to the |reshape| "
+":sup:`Reshape Features` tool, except that it does not delete either of the "
+"two parts. Instead, it keeps them both."
+msgstr ""
+"#. Επιλέξτε το εργαλείο |splitFeatures| :sup:`Διαίρεση χαρακτηριστικών` και "
+"κάντε κλικ σε μια κορυφή για να ξεκινήσετε να σχεδιάζετε μια γραμμή."
+
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:372
 msgid "splitFeatures"
 msgstr "splitFeatures"
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:264
+msgid "We will use the tool to split a corner from a polygon."
+msgstr "#. Σχεδιάστε τη γραμμή ορίου."
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:295
+msgid ""
+"Now we will re-join the feature you just split out to the remaining part of "
+"the polygon:"
+msgstr "Αν χρησιμοποιείτε διαφορετικό σύνολο δεδομένων, είναι πολύ πιθανό το"
 
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:360
 msgid "mergeFeatures"
@@ -96,3 +249,11 @@ msgstr "mergeFeatures"
 #: ../../docs/training_manual/create_vector_data/topo_editing.rst:358
 msgid "mergeFeatureAttributes"
 msgstr "mergeFeatureAttributes"
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:325
+msgid "In Conclusion"
+msgstr "Συμπερασματικά"
+
+#: ../../docs/training_manual/create_vector_data/topo_editing.rst:333
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"

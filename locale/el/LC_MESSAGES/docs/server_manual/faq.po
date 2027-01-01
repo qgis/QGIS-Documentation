@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,9 +34,56 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/server_manual/faq.rst:3
+msgid "Frequently Asked Question"
+msgstr "Συχνές ερωτήσεις"
+
+#: ../../docs/server_manual/faq.rst:15
+msgid ""
+"QGIS Desktop has a graphical user interface and allows you to create and "
+"modify maps. QGIS Server is a server application serving your QGIS project "
+"files to end user applications via OGC web services like `WMS, WFS, etc. "
+"<https://www.ogc.org/standards>`_."
+msgstr ""
+"Το QGIS Desktop διαθέτει γραφικό περιβάλλον χρήστη και σας επιτρέπει να "
+"δημιουργείτε και να τροποποιείτε χάρτες. Ο QGIS Server είναι μια εφαρμογή "
+"διακομιστή που παρέχει τα αρχεία έργου QGIS σας σε εφαρμογές τελικού χρήστη "
+"μέσω υπηρεσιών web OGC, όπως `WMS, WFS, κ.λπ. "
+"<https://www.ogc.org/standards>`_."
+
+#: ../../docs/server_manual/faq.rst:21
+msgid ""
+"The `OGC (Open Geospatial Consortium) <https://www.ogc.org/>`_ is an "
+"international not for profit organization committed to making quality open "
+"standards for the global geospatial community."
+msgstr ""
+"Ο `OGC (Open Geospatial Consortium) <https://www.ogc.org/>`_ είναι ένας "
+"διεθνής οργανισμός μη κερδοσκοπικού χαρακτήρα που δεσμεύεται να δημιουργεί "
+"ποιοτικά ανοιχτά πρότυπα για την παγκόσμια γεωχωρική κοινότητα."
+
 #: ../../docs/server_manual/faq.rst:27
 msgid "ArcGIS server, Geoserver, Mapserver, Mapnik etc."
 msgstr "ArcGIS server, Geoserver, Mapserver, Mapnik etc."
+
+#: ../../docs/server_manual/faq.rst:37
+msgid "Features"
+msgstr "Χαρακτηριστικά"
+
+#: ../../docs/server_manual/faq.rst:42
+msgid "Since"
+msgstr "Από"
+
+#: ../../docs/server_manual/faq.rst:47
+msgid "Licence"
+msgstr "Άδεια"
+
+#: ../../docs/server_manual/faq.rst:52
+msgid "Commercial support"
+msgstr "Εμπορική υποστήριξη"
+
+#: ../../docs/server_manual/faq.rst:57
+msgid "Technology"
+msgstr "Τεχνολογία"
 
 #: ../../docs/server_manual/faq.rst:58
 msgid "C++/python"
@@ -49,6 +97,81 @@ msgstr "Java"
 msgid "C++"
 msgstr "C++"
 
+#: ../../docs/server_manual/faq.rst:62
+msgid "Tile cache"
+msgstr "Κρυφή μνήμη πλακιδίων"
+
 #: ../../docs/server_manual/faq.rst:67
 msgid "3D"
 msgstr "3D"
+
+#: ../../docs/server_manual/faq.rst:72
+msgid "Querying"
+msgstr "Ερωτήματα"
+
+#: ../../docs/server_manual/faq.rst:77
+msgid "Report generation"
+msgstr "Δημιουργία αναφορών"
+
+#: ../../docs/server_manual/faq.rst:82
+msgid "Server administration"
+msgstr "Διαχείριση διακομιστή"
+
+#: ../../docs/server_manual/faq.rst:87
+msgid "GIS project Layer/symbology edition"
+msgstr "Επεξεργασία επιπέδου/συμβολογίας έργου GIS"
+
+#: ../../docs/server_manual/faq.rst:101
+msgid "OGC standards"
+msgstr "Πρότυπα OGC"
+
+#: ../../docs/server_manual/faq.rst:149
+msgid ""
+"Maps are often static. As most mapping clients render WMS (Web Map Service) "
+"data every time they are queried, this can result in unnecessary processing "
+"and increased wait times."
+msgstr ""
+"Οι χάρτες είναι συχνά στατικοί. Καθώς οι περισσότεροι πελάτες χαρτογράφησης "
+"αποδίδουν δεδομένα WMS (Web Map Service) κάθε φορά που ερωτώνται, αυτό "
+"μπορεί να έχει ως αποτέλεσμα περιττή επεξεργασία και αυξημένους χρόνους "
+"αναμονής."
+
+#: ../../docs/server_manual/faq.rst:153
+msgid ""
+"The tile cache optimizes this experience by saving (caching) map images, or "
+"tiles, as they are requested, in effect acting as a proxy between client "
+"(such as OpenLayers or Google Maps) and server (any WMS-compliant server). "
+"As new maps and tiles are requested, QGIS server intercepts these calls and "
+"returns pre-rendered tiles if stored, or calls the QGIS engine to render new"
+" tiles as necessary. Thus, once tiles are stored, the speed of map rendering"
+" increases by many times, creating a much improved user experience."
+msgstr ""
+"Η κρυφή μνήμη πλακιδίων βελτιστοποιεί αυτή την εμπειρία αποθηκεύοντας "
+"(caching) εικόνες χάρτη, ή πλακίδια, καθώς ζητούνται, λειτουργώντας "
+"ουσιαστικά ως proxy μεταξύ πελάτη (όπως OpenLayers ή Google Maps) και "
+"διακομιστή (οποιοδήποτε διακομιστή συμβατό με WMS). Καθώς ζητούνται νέοι "
+"χάρτες και πλακίδια, ο QGIS server αναχαιτίζει αυτές τις κλήσεις και "
+"επιστρέφει προ-αποδοσμένα πλακίδια αν είναι αποθηκευμένα, ή καλεί την μηχανή"
+" QGIS για να αποδώσει νέα πλακίδια όταν χρειάζεται. Έτσι, μόλις αποθηκευτούν"
+" τα πλακίδια, η ταχύτητα απόδοσης του χάρτη αυξάνεται πολλές φορές, "
+"δημιουργώντας μια πολύ βελτιωμένη εμπειρία χρήστη."
+
+#: ../../docs/server_manual/faq.rst:163
+msgid ""
+"`PostgreSQL <https://www.postgresql.org/>`_ is a powerful, open source "
+"object-relational database companion for QGIS."
+msgstr ""
+"`PostgreSQL <https://www.postgresql.org/>`_ είναι μια ισχυρή, ανοιχτού "
+"κώδικα συμπληρωματική βάση δεδομένων αντικειμενο-σχεσιακού τύπου για το "
+"QGIS."
+
+#: ../../docs/server_manual/faq.rst:168
+msgid ""
+"`PostGIS <https://postgis.net/>`_ is a spatial database extender for "
+"PostgreSQL object-relational database. It adds support for geographic "
+"objects allowing location queries to be run in SQL."
+msgstr ""
+"`PostGIS <https://postgis.net/>`_ είναι ένα επέκτασης βάσης δεδομένων "
+"χωρικού τύπου για την βάση δεδομένων αντικειμενο-σχεσιακού τύπου PostgreSQL."
+" Προσθέτει υποστήριξη για γεωγραφικά αντικείμενα, επιτρέποντας την εκτέλεση "
+"ερωτημάτων τοποθεσίας σε SQL."

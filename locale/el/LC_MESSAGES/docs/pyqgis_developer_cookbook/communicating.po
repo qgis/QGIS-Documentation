@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,9 +33,209 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:13
+msgid "Communicating with the user"
+msgstr "Επικοινωνία με τον χρήστη"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:41
+msgid ""
+"This section shows some methods and elements that should be used to "
+"communicate with the user, in order to keep consistency in the User "
+"Interface."
+msgstr ""
+"Αυτή η ενότητα δείχνει μερικές μεθόδους και στοιχεία που πρέπει να "
+"χρησιμοποιούνται για να επικοινωνείτε με τον χρήστη, προκειμένου να "
+"διατηρείται η συνέπεια στο Γραφικό Περιβάλλον Χρήστη."
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:45
+msgid "Showing messages. The QgsMessageBar class"
+msgstr "Εμφάνιση μηνυμάτων. Η κλάση QgsMessageBar"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:47
+msgid ""
+"Using message boxes can be a bad idea from a user experience point of view. "
+"For showing a small info line or a warning/error messages, the QGIS message "
+"bar is usually a better option."
+msgstr ""
+"Η χρήση πλαισίων μηνυμάτων μπορεί να είναι κακή ιδέα από την άποψη της "
+"εμπειρίας χρήστη. Για την εμφάνιση μιας μικρής γραμμής πληροφοριών ή "
+"μηνυμάτων προειδοποίησης/σφάλματος, η γραμμή μηνυμάτων του QGIS είναι "
+"συνήθως μια καλύτερη επιλογή."
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:51
+msgid ""
+"Using the reference to the QGIS interface object, you can show a message in "
+"the message bar with the following code"
+msgstr ""
+"Χρησιμοποιώντας την αναφορά στο αντικείμενο διεπαφής του QGIS, μπορείτε να "
+"εμφανίσετε ένα μήνυμα στη γραμμή μηνυμάτων με τον ακόλουθο κώδικα"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:68
+msgid "QGIS Message bar"
+msgstr "Γραμμή μηνυμάτων QGIS"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:70
+msgid "You can set a duration to show it for a limited time"
+msgstr ""
+"Μπορείτε να ορίσετε μια διάρκεια για να εμφανίζεται για περιορισμένο χρόνο"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:84
+msgid "QGIS Message bar with timer"
+msgstr "Γραμμή μηνυμάτων QGIS με χρονομετρητή"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:86
+msgid ""
+"The examples above show an error bar, but the ``level`` parameter can be "
+"used to creating warning messages or info messages, using the "
+":class:`Qgis.MessageLevel <qgis.core.Qgis.MessageLevel>` enumeration. You "
+"can use up to 4 different levels:"
+msgstr ""
+"Τα παραπάνω παραδείγματα δείχνουν μια γραμμή σφαλμάτων, αλλά η παράμετρος "
+"``level`` μπορεί να χρησιμοποιηθεί για τη δημιουργία μηνυμάτων "
+"προειδοποίησης ή πληροφοριών, χρησιμοποιώντας την απαρίθμηση "
+":class:`Qgis.MessageLevel <qgis.core.Qgis.MessageLevel>`. Μπορείτε να "
+"χρησιμοποιήσετε έως 4 διαφορετικά επίπεδα:"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:99
+msgid "QGIS Message bar (info)"
+msgstr "Γραμμή μηνυμάτων QGIS (πληροφορίες)"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:101
+msgid ""
+"Widgets can be added to the message bar, like for instance a button to show "
+"more info"
+msgstr ""
+"Στη γραμμή μηνυμάτων μπορούν να προστεθούν στοιχεία (widgets), για "
+"παράδειγμα ένα κουμπί για εμφάνιση περισσότερων πληροφοριών"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:124
+msgid "QGIS Message bar with a button"
+msgstr "Γραμμή μηνυμάτων QGIS με ένα κουμπί"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:126
+msgid ""
+"You can even use a message bar in your own dialog so you don't have to show "
+"a message box, or if it doesn't make sense to show it in the main QGIS "
+"window"
+msgstr ""
+"Μπορείτε ακόμη και να χρησιμοποιήσετε μια γραμμή μηνυμάτων στο δικό σας "
+"διάλογο ώστε να μην χρειάζεται να εμφανίσετε πλαίσιο μηνύματος, ή αν δεν "
+"έχει νόημα να εμφανιστεί στο κύριο παράθυρο του QGIS"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:152
+msgid "QGIS Message bar in custom dialog"
+msgstr "Γραμμή μηνυμάτων QGIS σε προσαρμοσμένο διάλογο"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:156
+msgid "Showing progress"
+msgstr "Εμφάνιση προόδου"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:158
+msgid ""
+"Progress bars can also be put in the QGIS message bar, since, as we have "
+"seen, it accepts widgets. Here is an example that you can try in the "
+"console."
+msgstr ""
+"Οι γραμμές προόδου μπορούν επίσης να τοποθετηθούν στη γραμμή μηνυμάτων του "
+"QGIS, αφού, όπως είδαμε, δέχεται στοιχεία (widgets). Εδώ είναι ένα "
+"παράδειγμα που μπορείτε να δοκιμάσετε στην κονσόλα."
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:184
+msgid ""
+"Also, you can use the built-in status bar to report progress, as in the next"
+" example:"
+msgstr ""
+"Επίσης, μπορείτε να χρησιμοποιήσετε την ενσωματωμένη γραμμή κατάστασης για "
+"να αναφέρετε την πρόοδο, όπως στο επόμενο παράδειγμα:"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:212
+msgid "Logging"
+msgstr "Καταγραφή"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:214
+msgid ""
+"There are three different types of logging available in QGIS to log and save"
+" all the information about the execution of your code. Each has its specific"
+" output location. Please consider to use the correct way of logging for your"
+" purpose:"
+msgstr ""
+"Υπάρχουν τρεις διαφορετικοί τύποι καταγραφής διαθέσιμοι στο QGIS για να "
+"καταγράψετε και να αποθηκεύσετε όλες τις πληροφορίες σχετικά με την εκτέλεση"
+" του κώδικά σας. Ο καθένας έχει τη συγκεκριμένη τοποθεσία εξόδου του. "
+"Εξετάστε το ενδεχόμενο να χρησιμοποιήσετε τον σωστό τρόπο καταγραφής για τον"
+" σκοπό σας:"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:228
+msgid ""
+"Examples for the different logging types are shown in the following sections"
+" below."
+msgstr ""
+"Παραδείγματα για τους διαφορετικούς τύπους καταγραφής φαίνονται στις "
+"ακόλουθες ενότητες παρακάτω."
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:232
+msgid ""
+"Use of the Python ``print`` statement is unsafe to do in any code which may "
+"be multithreaded and **extremely slows down the algorithm**. This includes "
+"**expression functions**, **renderers**, **symbol layers** and **Processing "
+"algorithms** (amongst others). In these cases you should always use the "
+"python **logging** module or thread safe classes (:class:`QgsLogger "
+"<qgis.core.QgsLogger>` or :class:`QgsMessageLog <qgis.core.QgsMessageLog>`) "
+"instead."
+msgstr ""
+"Η χρήση της δήλωσης ``print`` της Python είναι ανασφαλής σε οποιονδήποτε "
+"κώδικα μπορεί να είναι πολυνηματικός και **επιβραδύνει εξαιρετικά τον "
+"αλγόριθμο**. Αυτό περιλαμβάνει **συναρτήσεις εκφράσεων**, **αποδότες**, "
+"**στρώσεις συμβόλων** και **αλγόριθμους επεξεργασίας (Processing)** (μεταξύ "
+"άλλων). Σε αυτές τις περιπτώσεις θα πρέπει πάντα να χρησιμοποιείτε την "
+"ενότητα **logging** της Python ή κλάσεις ασφαλείς για νήματα "
+"(:class:`QgsLogger <qgis.core.QgsLogger>` ή"
+
 #: ../../docs/pyqgis_developer_cookbook/communicating.rst:241
 msgid "QgsMessageLog"
 msgstr "QgsMessageLog"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:258
+msgid ""
+"You can see the output of the :class:`QgsMessageLog "
+"<qgis.core.QgsMessageLog>` in the :ref:`log_message_panel`"
+msgstr ""
+"Μπορείτε να δείτε την έξοδο του :class:`QgsMessageLog "
+"<qgis.core.QgsMessageLog>` στο :ref:`log_message_panel`"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:262
+msgid "The python built in logging module"
+msgstr "Η ενότητα logging της Python"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:273
+msgid ""
+"The basicConfig method configures the basic setup of the logging. In the "
+"above code the filename, logging level and the format are defined. The "
+"filename refers to where to write the logfile to, the logging level defines "
+"what levels to output and the format defines the format in which each "
+"message is output."
+msgstr ""
+"Η μέθοδος basicConfig διαμορφώνει την βασική ρύθμιση της καταγραφής. Στον "
+"παραπάνω κώδικα ορίζονται το όνομα αρχείου, το επίπεδο καταγραφής και η "
+"μορφή. Το όνομα αρχείου αναφέρεται στο πού θα γραφτεί το αρχείο καταγραφής, "
+"το επίπεδο καταγραφής ορίζει τι επίπεδα θα εξάγονται και η μορφή ορίζει τη "
+"μορφή με την οποία εξάγεται κάθε μήνυμα."
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:283
+msgid ""
+"If you want to erase the log file every time you execute your script you can"
+" do something like:"
+msgstr ""
+"Αν θέλετε να διαγράψετε το αρχείο καταγραφής κάθε φορά που εκτελείτε το "
+"σενάριό σας, μπορείτε να κάνετε κάτι σαν αυτό:"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:291
+msgid ""
+"Further resources on how to use the python logging facility are available "
+"at:"
+msgstr ""
+"Περαιτέρω πόροι για το πώς να χρησιμοποιήσετε τη δυνατότητα καταγραφής της "
+"Python είναι διαθέσιμοι στο:"
 
 #: ../../docs/pyqgis_developer_cookbook/communicating.rst:293
 msgid "https://docs.python.org/3/library/logging.html"
@@ -47,3 +248,12 @@ msgstr "https://docs.python.org/3/howto/logging.html"
 #: ../../docs/pyqgis_developer_cookbook/communicating.rst:295
 msgid "https://docs.python.org/3/howto/logging-cookbook.html"
 msgstr "https://docs.python.org/3/howto/logging-cookbook.html"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:299
+msgid ""
+"Please note that without logging to a file by setting a filename the logging"
+" may be multithreaded which heavily slows down the output."
+msgstr ""
+"Σημειώστε ότι χωρίς καταγραφή σε αρχείο ορίζοντας ένα όνομα αρχείου, η "
+"καταγραφή μπορεί να γίνει πολυνηματική, κάτι που επιβραδύνει σημαντικά την "
+"έξοδο."

@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,113 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:2
+msgid "Clipping and merging raster layers"
+msgstr "Περικοπή και συγχώνευση ψηφιδωτών επιπέδων"
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:7
+msgid ""
+"For this lesson, we are going to calculate a slope layer for an area "
+"surrounding a city area, which is given in a vector layer with a single "
+"polygon. The base DEM is divided in two raster layers that, together, cover "
+"an area much larger than that around the city that we want to work with. If "
+"you open the project corresponding to this lesson, you will see something "
+"like this."
+msgstr ""
+"Για αυτό το μάθημα, πρόκειται να υπολογίσουμε ένα επίπεδο κλίσης για μια "
+"περιοχή που περιβάλλει μια αστική περιοχή, η οποία δίνεται σε ένα "
+"διανυσματικό επίπεδο με ένα μόνο πολύγωνο. Το βασικό DEM χωρίζεται σε δύο "
+"ψηφιδωτά επίπεδα που, μαζί, καλύπτουν μια περιοχή πολύ μεγαλύτερη από αυτήν "
+"γύρω από την πόλη με την οποία θέλουμε να δουλέψουμε. Αν ανοίξετε το έργο "
+"που αντιστοιχεί σε αυτό το μάθημα, θα δείτε κάτι σαν κι αυτό."
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:16
+msgid "These layers have two problems:"
+msgstr "Αυτά τα επίπεδα έχουν δύο προβλήματα:"
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:23
+msgid "Both of them are easily solvable with the appropriate geoalgorithms."
+msgstr "Και τα δύο λύνονται εύκολα με τους κατάλληλους γεωαλγορίθμους."
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:25
+msgid ""
+"First, we create a rectangle defining the area that we want. To do it, we "
+"create a layer containing the bounding box of the layer with the limits of "
+"the city area, and then we buffer it, so as to have a raster layer that "
+"covers a bit more that the strictly necessary."
+msgstr ""
+"Πρώτα, δημιουργούμε ένα ορθογώνιο που ορίζει την περιοχή που θέλουμε. Για να"
+" το κάνουμε αυτό, δημιουργούμε ένα επίπεδο που περιέχει το περίγραμμα του "
+"επιπέδου με τα όρια της αστικής περιοχής, και στη συνέχεια του δημιουργούμε "
+"ζώνη επιρροής (buffer), ώστε να έχουμε ένα ψηφιδωτό επίπεδο που καλύπτει "
+"λίγο περισσότερο από το απολύτως απαραίτητο."
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:30
+msgid ""
+"To calculate the bounding box , we can use the :guilabel:`Extract layer "
+"extent` algorithm"
+msgstr ""
+"Για να υπολογίσουμε το περίγραμμα, μπορούμε να χρησιμοποιήσουμε τον "
+"αλγόριθμο :guilabel:`Extract layer extent`"
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:34
+msgid ""
+"To buffer it, we use the :guilabel:`Buffer` algorithm, with the following "
+"parameter values."
+msgstr ""
+"Για να του δημιουργήσουμε ζώνη επιρροής, χρησιμοποιούμε τον αλγόριθμο "
+":guilabel:`Buffer`, με τις ακόλουθες τιμές παραμέτρων."
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:40
+msgid ""
+"Here is the resulting bounding box obtained using the parameters shown above"
+msgstr "Distance όσο και το Arc vertex σε .25"
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:44
+msgid ""
+"It is a rounded box, but we can easily get the equivalent box with square "
+"angles, by running the :guilabel:`Extract layer extent` algorithm on it. We "
+"could have buffered the city limits first, and then calculate the extent "
+"rectangle, saving one step."
+msgstr ""
+"Εδώ είναι το περίγραμμα που προέκυψε χρησιμοποιώντας τις παραμέτρους που "
+"φαίνονται παραπάνω"
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:50
+msgid ""
+"You will notice that the rasters has a different projection from the vector."
+" We should therefore reproject them before proceeding further, using the "
+":guilabel:`Warp (reproject)` tool."
+msgstr ""
+"Είναι ένα στρογγυλεμένο ορθογώνιο, αλλά μπορούμε εύκολα να πάρουμε το "
+"ισοδύναμο ορθογώνιο με ορθές γωνίες, εκτελώντας τον αλγόριθμο "
+":guilabel:`Extract layer extent` πάνω του. Θα μπορούσαμε να είχαμε "
+"δημιουργήσει πρώτα ζώνη επιρροής στα όρια της πόλης και μετά να υπολογίσουμε"
+" το ορθογώνιο extent, εξοικονομώντας ένα βήμα."
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:64
+msgid ""
+"Once the layers have been cropped, they can be merged using the SAGA "
+":guilabel:`Mosaic raster layers` algorithm."
+msgstr ""
+"Με αυτό το επίπεδο που περιέχει το περίγραμμα του ψηφιδωτού επιπέδου που "
+"θέλουμε να αποκτήσουμε, μπορούμε να περικόψουμε και τα δύο ψηφιδωτά επίπεδα,"
+" χρησιμοποιώντας τον αλγόριθμο :guilabel:`Clip raster by mask layer`."
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:80
+msgid "Now it is time to compute the slope layer."
+msgstr "Με αυτό, παίρνουμε το τελικό DEM που θέλουμε."
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:94
+msgid "And here is the resulting slope layer."
+msgstr "Με το νέο DEM, η κλίση μπορεί τώρα να υπολογιστεί."
+
+#: ../../docs/training_manual/processing/cutting_merging.rst:110
+msgid ""
+"The reprojection processes might have caused the final layer to contain data"
+" outside the bounding box that we calculated in one of the first steps. This"
+" can be solved by clipping it again, as we did to obtain the base DEM."
+msgstr ""
+"Επαναπροβάλλοντας το μετατραπέν επίπεδο κλίσης πίσω με το "
+":guilabel:`Reproject raster layer`, παίρνουμε το τελικό επίπεδο που θέλαμε."

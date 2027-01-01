@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,6 +33,114 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/processing/history.rst:4
+msgid "The history manager"
+msgstr "Ο history manager"
+
+#: ../../docs/user_manual/processing/history.rst:12
+msgid "The processing history"
+msgstr "Το processing history"
+
+#: ../../docs/user_manual/processing/history.rst:14
+msgid ""
+"Every time you execute an algorithm, information about the process is stored"
+" in the history manager. The date and time of the execution are saved, along"
+" with the parameters used, making it is easy to track and control all the "
+"work that has been developed using the Processing framework, and to "
+"reproduce it."
+msgstr ""
+"Κάθε φορά που εκτελείτε έναν αλγόριθμο, πληροφορίες σχετικά με τη διαδικασία"
+" αποθηκεύονται στο history manager. Η ημερομηνία και η ώρα της εκτέλεσης "
+"αποθηκεύονται, μαζί με τις παραμέτρους που χρησιμοποιήθηκαν, καθιστώντας "
+"εύκολο να track και να ελέγξετε όλη την εργασία που έχει αναπτυχθεί "
+"χρησιμοποιώντας το Processing framework, και να την αναπαράγετε."
+
 #: ../../docs/user_manual/processing/history.rst:26
 msgid "History"
 msgstr "Ιστορικό"
+
+#: ../../docs/user_manual/processing/history.rst:28
+msgid ""
+"Process information is kept as a command-line expression, even if the "
+"algorithm was launched from the toolbox. This makes it useful for those "
+"learning how to use the command-line interface, since they can call an "
+"algorithm using the toolbox and then check the history manager to see how it"
+" could be called from the command line."
+msgstr ""
+"Οι πληροφορίες διαδικασίας διατηρούνται ως μια command-line έκφραση, ακόμη "
+"και αν ο αλγόριθμος εκκινήθηκε από την toolbox. Αυτό το καθιστά χρήσιμο για "
+"όσους μαθαίνουν πώς να χρησιμοποιούν τη command-line διεπαφή, δεδομένου ότι "
+"μπορούν να καλέσουν έναν αλγόριθμο χρησιμοποιώντας την toolbox και μετά να "
+"ελέγξουν το history manager για να δουν πώς θα μπορούσε να κληθεί από τη "
+"command line."
+
+#: ../../docs/user_manual/processing/history.rst:35
+msgid "Right-click on a row and you should be able to:"
+msgstr "Right-click σε μια γραμμή και θα πρέπει να μπορείτε να:"
+
+#: ../../docs/user_manual/processing/history.rst:54
+msgid ""
+"Apart from browsing the entries in the registry, you can also re-execute "
+"processes by simply double-clicking on the entry. The algorithm dialog then "
+"opens with parameters already set, and you can change any of them to fit "
+"your needs and re-run the algorithm."
+msgstr ""
+"Πέρα από την περιήγηση στις entries στο registry, μπορείτε επίσης να "
+"επανεκτελέσετε διαδικασίες απλώς κάνοντας διπλό κλικ στην entry. Ο algorithm"
+" διάλογος ανοίγει τότε με τις παραμέτρους ήδη ορισμένες, και μπορείτε να "
+"αλλάξετε οποιεσδήποτε από αυτές για να ταιριάζουν στις ανάγκες σας και να "
+"επανεκτελέσετε τον αλγόριθμο."
+
+#: ../../docs/user_manual/processing/history.rst:59
+msgid ""
+"The :guilabel:`History` dialog also provides a convenient way to contribute "
+"to the consolidation of the testing infrastructure of QGIS Processing "
+"algorithms and scripts."
+msgstr ""
+"Ο :guilabel:`History` διάλογος παρέχει επίσης έναν βολικό τρόπο για να "
+"συμβάλετε στην konsolidation της testing υποδομής των QGIS Processing "
+"αλγορίθμων και scripts."
+
+#: ../../docs/user_manual/processing/history.rst:65
+msgid "The processing log"
+msgstr "Το processing log"
+
+#: ../../docs/user_manual/processing/history.rst:67
+msgid ""
+"The history dialog only contains the execution calls, but not the "
+"information produced by the algorithm when executed. That information is "
+"written to the QGIS log (:menuselection:`View --> Panels --> Log Messages "
+"Panel`)."
+msgstr ""
+"Ο history διάλογος περιέχει μόνο τις execution κλήσεις, αλλά όχι τις "
+"πληροφορίες που παράγονται from τον αλγόριθμο όταν εκτελείται. Αυτές οι "
+"πληροφορίες γράφονται στο QGIS log (:menuselection:`View --> Panels --> Log "
+"Messages Panel`)."
+
+#: ../../docs/user_manual/processing/history.rst:72
+msgid ""
+"Third-party algorithms are usually executed by using their command-line "
+"interfaces, which communicate with the user via the console. Although that "
+"console is not shown, usually a full dump of it is written to the log each "
+"time you run one of those algorithms. To avoid cluttering the log with that "
+"information, you can disable it for each provider in the settings dialog."
+msgstr ""
+"Third-party αλγόριθμοι εκτελούνται συνήθως χρησιμοποιώντας τις command-line "
+"διεπαφές τους, οι οποίες επικοινωνούν με τον χρήστη μέσω της κονσόλας. "
+"Παρόλο που αυτή η κονσόλα δεν εμφανίζεται, συνήθως ένα full dump αυτής "
+"γράφεται στο log κάθε φορά που τρέχετε έναν από αυτούς τους αλγορίθμους. Για"
+" να αποφύγετε το cluttering του log με αυτές τις πληροφορίες, μπορείτε να το"
+" απενεργοποιήσετε για κάθε provider στο settings διάλογο."
+
+#: ../../docs/user_manual/processing/history.rst:80
+msgid ""
+"Some algorithms, even if they can produce a result with the given input "
+"data, output comments or additional information to log when they detect "
+"potential problems with the data, in order to warn you. Make sure you check "
+"those messages in the log if you get unexpected results."
+msgstr ""
+"Ορισμένοι αλγόριθμοι, ακόμη και αν μπορούν να παράγουν ένα αποτέλεσμα με τα "
+"δοθέντα input δεδομένα, output comments ή πρόσθετες πληροφορίες στο log όταν"
+" ανιχνεύουν πιθανά προβλήματα με τα δεδομένα, προκειμένου να σας "
+"προειδοποιήσουν. Βεβαιωθείτε ότι ελέγχετε αυτά τα μηνύματα στο log αν πάρετε"
+" απρόβλεπτα αποτελέσματα."

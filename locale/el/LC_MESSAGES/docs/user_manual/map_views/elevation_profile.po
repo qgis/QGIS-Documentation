@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,94 +33,323 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/map_views/elevation_profile.rst:6
+msgid "Elevation Profile View"
+msgstr "Προβολή Προφίλ Υψομέτρου"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:14
+msgid ""
+"The :guilabel:`Elevation Profile` panel is a plotting tool for side view, "
+"for visualizing elevation data along a line. It supports vector, raster, "
+"mesh and point cloud layers. Data can be of 2D or 3D type."
+msgstr ""
+"Το πάνελ :guilabel:`Προφίλ Υψομέτρου` είναι ένα εργαλείο γραφικής "
+"απεικόνισης για πλάγια προβολή, για την οπτικοποίηση δεδομένων υψομέτρου "
+"κατά μήκος μιας γραμμής. Υποστηρίζει διανυσματικά, ψηφιδωτά, mesh και layers"
+" νεφών σημείων. Τα δεδομένα μπορεί να είναι τύπου 2D ή 3D."
+
 #: ../../docs/user_manual/map_views/elevation_profile.rst:352
 msgid "newElevationProfile"
 msgstr "newElevationProfile"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:26
+msgid "Elevation Profile dialog embedded below main map canvas"
+msgstr ""
+"Παράθυρο διαλόγου Προφίλ Υψομέτρου ενσωματωμένο κάτω από τον κύριο καμβά "
+"χάρτη"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:28
+msgid ""
+"Figure shows a coastline with a town behind a sea-dike. A larger tolerance "
+"applied to the elevation profile line returns more point cloud features."
+msgstr ""
+"Η εικόνα δείχνει μια ακτογραμμή με μια πόλη πίσω από ένα θαλάσσιο ανάχωμα. "
+"Μια μεγαλύτερη ανοχή που εφαρμόζεται στη γραμμή προφίλ υψομέτρου επιστρέφει "
+"περισσότερα χαρακτηριστικά νεφών σημείων."
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:33
+msgid "The interface"
+msgstr "Η διεπαφή"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:35
+msgid ""
+"At the top of the :guilabel:`Elevation Profile` panel, a toolbar provides "
+"you with the following tools:"
+msgstr ""
+"Στην κορυφή του πάνελ :guilabel:`Προφίλ Υψομέτρου`, μια γραμμή εργαλείων σας"
+" παρέχει τα ακόλουθα εργαλεία:"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:42
+msgid "Tool"
+msgstr "Εργαλείο"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:45
+msgid "|addLayer| :sup:`Add Layers`"
+msgstr "|addLayer| :sup:`Προσθήκη επιπέδων`"
 
 #: ../../docs/user_manual/map_views/elevation_profile.rst:326
 msgid "addLayer"
 msgstr "addLayer"
 
+#: ../../docs/user_manual/map_views/elevation_profile.rst:48
+msgid "|layerTree| :sup:`Show Layer Tree`"
+msgstr "|layerTree| :sup:`Εμφάνιση δέντρου επιπέδων`"
+
 #: ../../docs/user_manual/map_views/elevation_profile.rst:348
 msgid "layerTree"
 msgstr "layerTree"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:51
+msgid "|captureLine| :sup:`Capture Curve`"
+msgstr "|captureLine| :sup:`Καταγραφή καμπύλης`"
 
 #: ../../docs/user_manual/map_views/elevation_profile.rst:334
 msgid "captureLine"
 msgstr "captureLine"
 
+#: ../../docs/user_manual/map_views/elevation_profile.rst:54
+msgid "|captureCurveFromFeature| :sup:`Capture Curve From Feature`"
+msgstr ""
+"|captureCurveFromFeature| :sup:`Καταγραφή καμπύλης από χαρακτηριστικό`"
+
 #: ../../docs/user_manual/map_views/elevation_profile.rst:332
 msgid "captureCurveFromFeature"
 msgstr "captureCurveFromFeature"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:57
+msgid "|arrowLeft| :sup:`Nudge Left`"
+msgstr "|arrowLeft| :sup:`Μετακίνηση αριστερά`"
 
 #: ../../docs/user_manual/map_views/elevation_profile.rst:328
 msgid "arrowLeft"
 msgstr "arrowLeft"
 
+#: ../../docs/user_manual/map_views/elevation_profile.rst:61
+msgid "|arrowRight| :sup:`Nudge Right`"
+msgstr "|arrowRight| :sup:`Μετακίνηση δεξιά`"
+
 #: ../../docs/user_manual/map_views/elevation_profile.rst:330
 msgid "arrowRight"
 msgstr "arrowRight"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:65
+msgid "|clearConsole| :sup:`Clear`"
+msgstr "|clearConsole| :sup:`Εκκαθάριση`"
 
 #: ../../docs/user_manual/map_views/elevation_profile.rst:338
 msgid "clearConsole"
 msgstr "clearConsole"
 
+#: ../../docs/user_manual/map_views/elevation_profile.rst:68
+msgid "|identify| :sup:`Identify Features`"
+msgstr "|identify| :sup:`Εντοπισμός χαρακτηριστικών`"
+
 #: ../../docs/user_manual/map_views/elevation_profile.rst:346
 msgid "identify"
 msgstr "identify"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:72
+msgid "|pan| :sup:`Pan`"
+msgstr "|pan| :sup:`Μετακίνηση`"
 
 #: ../../docs/user_manual/map_views/elevation_profile.rst:356
 msgid "pan"
 msgstr "pan"
 
+#: ../../docs/user_manual/map_views/elevation_profile.rst:75
+msgid "|zoomInXAxis| :sup:`Zoom X Axis`"
+msgstr "|zoomInXAxis| :sup:`Μεγέθυνση άξονα X`"
+
 #: ../../docs/user_manual/map_views/elevation_profile.rst:370
 msgid "zoomInXAxis"
 msgstr "zoomInXAxis"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:78
+msgid "|zoomIn| :sup:`zoom`"
+msgstr "|zoomIn| :sup:`Μεγέθυνση`"
 
 #: ../../docs/user_manual/map_views/elevation_profile.rst:368
 msgid "zoomIn"
 msgstr "zoomIn"
 
+#: ../../docs/user_manual/map_views/elevation_profile.rst:82
+msgid "|zoomFullExtent| :sup:`Zoom Full`"
+msgstr "|zoomFullExtent| :sup:`Πλήρης μεγέθυνση`"
+
 #: ../../docs/user_manual/map_views/elevation_profile.rst:366
 msgid "zoomFullExtent"
 msgstr "zoomFullExtent"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:85
+msgid "|snapping| :sup:`Enable Snapping`"
+msgstr "|snapping| :sup:`Ενεργοποίηση snap`"
 
 #: ../../docs/user_manual/map_views/elevation_profile.rst:362
 msgid "snapping"
 msgstr "snapping"
 
+#: ../../docs/user_manual/map_views/elevation_profile.rst:89
+msgid "|measure| :sup:`Measure Distances`"
+msgstr "|measure| :sup:`Μέτρηση αποστάσεων`"
+
 #: ../../docs/user_manual/map_views/elevation_profile.rst:350
 msgid "measure"
 msgstr "measure"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:92
+msgid "|saveAsPDF| :sup:`Export As PDF`"
+msgstr "|saveAsPDF| :sup:`Εξαγωγή ως PDF`"
 
 #: ../../docs/user_manual/map_views/elevation_profile.rst:358
 msgid "saveAsPDF"
 msgstr "saveAsPDF"
 
+#: ../../docs/user_manual/map_views/elevation_profile.rst:95
+msgid "|saveMapAsImage| :sup:`Export As Image`"
+msgstr "|saveMapAsImage| :sup:`Εξαγωγή ως εικόνα`"
+
 #: ../../docs/user_manual/map_views/elevation_profile.rst:360
 msgid "saveMapAsImage"
 msgstr "saveMapAsImage"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:98
+msgid "|fileSaveAs| :sup:`Export Results`"
+msgstr "|fileSaveAs| :sup:`Εξαγωγή αποτελεσμάτων`"
 
 #: ../../docs/user_manual/map_views/elevation_profile.rst:344
 msgid "fileSaveAs"
 msgstr "fileSaveAs"
 
+#: ../../docs/user_manual/map_views/elevation_profile.rst:104
+msgid "|options| :sup:`Options` :menuselection:`-->`"
+msgstr "|options| :sup:`Επιλογές` :menuselection:`-->`"
+
 #: ../../docs/user_manual/map_views/elevation_profile.rst:354
 msgid "options"
 msgstr "options"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:107
+msgid ""
+":menuselection:`-->` |unchecked| :menuselection:`Lock distance/elevation "
+"scales`"
+msgstr ""
+":menuselection:`-->` |unchecked| :menuselection:`Κλείδωμα κλιμάκων "
+"απόστασης/υψομέτρου`"
 
 #: ../../docs/user_manual/map_views/elevation_profile.rst:364
 msgid "unchecked"
 msgstr "unchecked"
 
+#: ../../docs/user_manual/map_views/elevation_profile.rst:114
+msgid ":menuselection:`--> Tolerance`"
+msgstr ":menuselection:`--> Ανοχή`"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:122
+msgid ":menuselection:`--> Rename Profile...`"
+msgstr ":menuselection:`--> Μετονομασία προφίλ...`"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:125
+msgid "|dock| :sup:`Dock Elevation Profile View`"
+msgstr "|dock| :sup:`Dock προβολής προφίλ υψομέτρου`"
+
 #: ../../docs/user_manual/map_views/elevation_profile.rst:340
 msgid "dock"
 msgstr "dock"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:143
+msgid ""
+"On the right of the layer tree, the plot canvas is the main place you can "
+"preview the elevation profile of the enabled layers. It is based on a "
+"graduated grid in which the horizontal axis displays the length of the "
+"profile line and the vertical axis displays the Z elevation of the observed "
+"features. It also allows a set of interactions such as zooming, panning, "
+"measuring, identifying features, ... using the tools at the top."
+msgstr ""
+"Στα δεξιά του δέντρου επιπέδων, ο καμβάς γραφήματος είναι το κύριο μέρος "
+"όπου μπορείτε να προεπισκοπήσετε το προφίλ υψομέτρου των ενεργοποιημένων "
+"επιπέδων. Βασίζεται σε ένα βαθμωτό πλέγμα στο οποίο ο οριζόντιος άξονας "
+"εμφανίζει το μήκος της γραμμής προφίλ και ο κατακόρυφος άξονας εμφανίζει το "
+"υψόμετρο Z των παρατηρούμενων χαρακτηριστικών. Επιτρέπει επίσης ένα σύνολο "
+"αλληλεπιδράσεων όπως μεγέθυνση, μετακίνηση, μέτρηση, εντοπισμός "
+"χαρακτηριστικών, ... χρησιμοποιώντας τα εργαλεία στην κορυφή."
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:152
+msgid "Creating an elevation profile"
+msgstr "Δημιουργία προφίλ υψομέτρου"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:199
+msgid ""
+"The profile view starts rendering terrain or features of active layers "
+"crossing the given profile curve, as soon as they have elevation properties "
+"configured."
+msgstr ""
+"#. Εναλλαγή ορατότητας των επιπέδων που σας ενδιαφέρουν. Αυτά είναι τα μόνα "
+"που αποδίδονται στην προβολή προφίλ και τα επιλεγμένα επίπεδα μπορεί να "
+"διαφέρουν από αυτά του κύριου πάνελ"
 
 #: ../../docs/user_manual/map_views/elevation_profile.rst:336
 msgid "checkbox"
 msgstr "checkbox"
 
+#: ../../docs/user_manual/map_views/elevation_profile.rst:212
+msgid ""
+"Geometry extrusion can be set in the |elevationscale| :guilabel:`Elevation` "
+"properties of a layer, and rendered in the profile view. When tolerance is "
+"enabled, it is however not trivial to render extruded polygons, thus, for "
+"now, polygon extrusion is ignored."
+msgstr ""
+"* :ref:`Ιδιότητες ψηφιδωτού υψομέτρου <raster_elevation>` * :ref:`Ιδιότητες "
+"διανυσματικού υψομέτρου <vectorelevationmenu>` * :ref:`Ιδιότητες υψομέτρου "
+"νεφών σημείων <point_clouds_elevation>` * :ref:`Ιδιότητες υψομέτρου "
+"πλέγματος <meshelevation>`"
+
 #: ../../docs/user_manual/map_views/elevation_profile.rst:342
 msgid "elevationscale"
 msgstr "elevationscale"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:219
+msgid "Interacting with the profile Views"
+msgstr "#. Στο αναπτυσσόμενο μενού |options| :sup:`Επιλογές`, μπορείτε:"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:221
+msgid ""
+"When an elevation profile line is created, the plot canvas zooms to its full"
+" extent. On the X-axis you can see the length of the profile and, on the "
+"Y-axis the height range between minimum and maximum height captured, both in"
+" map units."
+msgstr ""
+"* ορίστε την τιμή :guilabel:`Ανοχή`. Αυτή η τιμή χρησιμοποιείται για να "
+"δημιουργήσει μια επίπεδη ζώνη επιρροής γύρω από τη γραμμή προφίλ υψομέτρου, "
+"ορατή στον κύριο καμβά χάρτη. Οποιοδήποτε ορατό χαρακτηριστικό (σημείο, "
+"γραμμή, πολύγωνο, κ.λπ.) που επικαλύπτει αυτή τη ζώνη θα καταγραφεί στον "
+"καμβά γραφήματος."
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:251
+msgid ""
+"It is also possible to interact with the elements displayed in the plot "
+"canvas:"
+msgstr ""
+"* η κατακόρυφη γραμμή δείχνει τις πληροφορίες ύψους * η οριζόντια γραμμή "
+"δείχνει την απόσταση από την αρχή της γραμμής προφίλ υψομέτρου"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:268
+msgid ""
+"For more details, give a look to `QGIS elevation profile/cross section tool "
+"-- a deep dive! <https://www.youtube.com/watch?v=AknJjNPystU>`_, a "
+"presentation done by Nyall Dawson."
+msgstr ""
+"Όπως και για τον κύριο καμβά χάρτη, το QGIS παρέχει μέσα για πλοήγηση στον "
+"καμβά γραφήματος:"
+
+#: ../../docs/user_manual/map_views/elevation_profile.rst:280
+msgid ""
+"The top toolbar of the :guilabel:`Elevation profile` dialog provides a "
+"variety of tools to export an elevation profile, allowing you to reuse the "
+"plots in another software:"
+msgstr ""
+"για να μικρύνετε. Σε συνδυασμό με το πλήκτρο :kbd:`Ctrl` μπορείτε να "
+"μεγεθύνετε ή να μικρύνετε πιο ομαλά. * Το |zoomFullExtent| :sup:`Πλήρης "
+"μεγέθυνση` είναι το προεπιλεγμένο επίπεδο μεγέθυνσης που χρησιμοποιείται "
+"στην αρχή και δείχνει το πλήρες εύρος της γραμμής προφίλ, με όλα τα "
+"επιστρεφόμενα χαρακτηριστικά. Χρησιμοποιήστε το για να επαναφέρετε το "
+"επίπεδο μεγέθυνσης."

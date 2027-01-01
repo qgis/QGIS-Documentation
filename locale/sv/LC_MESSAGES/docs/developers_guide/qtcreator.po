@@ -54,6 +54,16 @@ msgstr ""
 msgid "Installing QtCreator"
 msgstr "Installera QtCreator"
 
+#: ../../docs/developers_guide/qtcreator.rst:18
+msgid ""
+"Qt Creator is available on all major platforms and can be downloaded from "
+"https://www.qt.io/development/download (Go the open source route). The "
+"installation procedure depends on your platform."
+msgstr ""
+"Qt Creator finns för alla större plattformar och kan hämtas från "
+"https://www.qt.io/development/download (välj alternativet med öppen "
+"källkod). Installationsförfarandet beror på plattformen."
+
 #: ../../docs/developers_guide/qtcreator.rst:22
 msgid ""
 "If you are running a Unix-like platform, you can use the command line, eg on"
@@ -68,7 +78,7 @@ msgstr "Efter installationen bör du hitta den i din meny."
 
 #: ../../docs/developers_guide/qtcreator.rst:33
 msgid "Setting up your project"
-msgstr "Starta upp ditt projekt"
+msgstr "Konfigurera ditt projekt"
 
 #: ../../docs/developers_guide/qtcreator.rst:35
 msgid ""
@@ -112,8 +122,8 @@ msgid ""
 "QtCreator will parse the project and you will be prompted for a build "
 "location and options in the :guilabel:`Configure Project` dialog."
 msgstr ""
-"QtCreator kommer att analysera projektet och du kommer att uppmanas att ange"
-" en byggplats och alternativ i dialogrutan :guilabel:`Konfigurera projekt`."
+"Qt Creator analyserar projektet och ber dig ange byggplats och alternativ i "
+"dialogrutan :guilabel:`Configure Project`."
 
 #: ../../docs/developers_guide/qtcreator.rst:57
 msgid ""
@@ -152,8 +162,8 @@ msgid ""
 "It's probably a good idea to create separate build directories for different"
 " branches if you can afford the disk space."
 msgstr ""
-"Det är förmodligen en bra idé att skapa separata byggkataloger för olika "
-"grenar om du har råd med diskutrymmet."
+"Om du har tillräckligt med diskutrymme är det lämpligt att skapa separata "
+"byggkataloger för olika grenar."
 
 #: ../../docs/developers_guide/qtcreator.rst:76
 msgid ""
@@ -161,9 +171,9 @@ msgid ""
 "QtCreator will start scanning the source tree for autocompletion support and"
 " do some other housekeeping stuff in the background."
 msgstr ""
-"Det är grunderna i det hela. Tryck på :guilabel:`Konfigurera "
-"projekt`-knappen så kommer QtCreator att börja skanna källträdet för stöd "
-"för autokomplettering och göra några andra hushållsarbeten i bakgrunden."
+"Det är grunderna. Tryck på :guilabel:`Configure Project` så börjar Qt "
+"Creator läsa igenom källkodsträdet för att ge stöd för automatisk "
+"komplettering och utföra annat underhållsarbete i bakgrunden."
 
 #: ../../docs/developers_guide/qtcreator.rst:83
 msgid "We want to tweak a few things before we start to build."
@@ -193,9 +203,9 @@ msgid ""
 "you may want to enable more features such as:"
 msgstr ""
 "Dialogrutan visar byggkonfigurationen ``Debug`` och låter dig redigera "
-"inställningar under avsnittet :guilabel:`CMake`. Standardkonfigurationen bör"
-" vara tillräcklig för ett första pass, men beroende på dina behov kanske du "
-"vill aktivera fler funktioner som t.ex:"
+"inställningarna under :guilabel:`CMake`. Standardkonfigurationen bör räcka "
+"för en första körning, men beroende på dina behov kan du vilja aktivera fler"
+" funktioner, till exempel:"
 
 #: ../../docs/developers_guide/qtcreator.rst:102
 msgid "**WITH_3D = ON** for 3D rendering"
@@ -205,7 +215,7 @@ msgstr "**WITH_3D = ON** för 3D-rendering"
 msgid ""
 "**WITH_CUSTOM_WIDGETS = ON** to add QGIS custom widgets for interface design"
 msgstr ""
-"**WITH_CUSTOM_WIDGETS = ON** för att lägga till QGIS anpassade widgetar för "
+"**WITH_CUSTOM_WIDGETS = ON** för att lägga till QGIS egna komponenter för "
 "gränssnittsdesign"
 
 #: ../../docs/developers_guide/qtcreator.rst:105
@@ -219,34 +229,33 @@ msgid ""
 " Creator will begin compiling and this may take some time the first time, "
 "depending on your device."
 msgstr ""
-"Du är nu redo att bygga. Tryck på knappen |build| :sup:`Bygg` längst ner "
-"till vänster i dialogrutan (eller :kbd:`Ctrl+B`) för att starta "
-"projektbygget! Qt Creator kommer att börja kompilera och det kan ta lite tid"
-" första gången, beroende på din enhet."
+"Nu kan du bygga projektet. Tryck på |build| :sup:`Build` längst ned till "
+"vänster i dialogrutan (eller :kbd:`Ctrl+B`) för att starta bygget. Qt "
+"Creator börjar kompilera, vilket kan ta en stund första gången beroende på "
+"datorn."
 
 #: ../../docs/developers_guide/qtcreator.rst:112
 msgid ""
 "At the end of the compilation, you can run QGIS by pressing the |runInstall|"
 " :sup:`Run` button."
 msgstr ""
-"I slutet av kompileringsprocessen kan du köra QGIS genom att trycka på "
-"knappen |runInstall| :sup:`Kör`."
+"När kompileringen är klar kan du köra QGIS genom att trycka på |runInstall| "
+":sup:`Run`."
 
 #: ../../docs/developers_guide/qtcreator.rst:115
 msgid ""
 "The compilation of QGIS also generates binaries in the build directory. "
 "Hence you can execute QGIS from the command line using:"
 msgstr ""
-"Kompileringen av QGIS genererar även binärfiler i build-katalogen. Därför "
-"kan du köra QGIS från kommandoraden med hjälp av:"
+"När QGIS kompileras skapas också binärfiler i byggkatalogen. Du kan därför "
+"köra QGIS från kommandoraden med:"
 
 #: ../../docs/developers_guide/qtcreator.rst:123
 msgid ""
 "Sometimes you may want to install QGIS as an executable, outside the build "
 "directory."
 msgstr ""
-"Ibland kanske du vill installera QGIS som en körbar fil, utanför "
-"byggkatalogen."
+"Ibland vill du installera QGIS som en körbar fil utanför byggkatalogen."
 
 #: ../../docs/developers_guide/qtcreator.rst:126
 #, python-brace-format
@@ -275,8 +284,8 @@ msgid ""
 "When the build is complete, you'll find the :file:`qgis` executable in the "
 ":file:`${HOME}/apps/bin` folder."
 msgstr ""
-"När installationen är klar hittar du den körbara filen :file:`qgis` i mappen"
-" :file:`${HOME}/apps/bin`."
+"När bygget är klart hittar du den körbara filen :file:`qgis` i mappen "
+":file:`${HOME}/apps/bin`."
 
 #: ../../docs/developers_guide/qtcreator.rst:209
 msgid "Running and debugging"
@@ -295,5 +304,5 @@ msgid ""
 "Now launch QGIS under the debugger by clicking the |runDebug| :sup:`Start "
 "Debugging` in the bottom left of the window."
 msgstr ""
-"Starta nu QGIS under felsökaren genom att klicka på |runDebug| :sup:`Starta "
-"felsökning` längst ner till vänster i fönstret."
+"Starta nu QGIS i felsökaren genom att klicka på |runDebug| :sup:`Start "
+"Debugging` längst ned till vänster i fönstret."

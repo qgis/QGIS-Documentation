@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,100 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:12
+msgid "Projections Support"
+msgstr "Υποστήριξη Προβολών"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:33
+msgid "Coordinate reference systems"
+msgstr "Συστήματα αναφοράς συντεταγμένων"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:35
+msgid ""
+"Coordinate reference systems (CRS) are encapsulated by the "
+":class:`QgsCoordinateReferenceSystem "
+"<qgis.core.QgsCoordinateReferenceSystem>` class. Instances of this class can"
+" be created in several different ways:"
+msgstr ""
+"Τα συστήματα αναφοράς συντεταγμένων (CRS) περικλείονται από την "
+":class:`QgsCoordinateReferenceSystem "
+"<qgis.core.QgsCoordinateReferenceSystem>` κλάση. Στιγμιότυπα αυτής της "
+"κλάσης μπορούν να δημιουργηθούν με πολλούς διαφορετικούς τρόπους:"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:51
+msgid "QGIS supports different CRS identifiers with the following formats:"
+msgstr ""
+"Το QGIS υποστηρίζει διαφορετικά αναγνωριστικά CRS με τις ακόλουθες μορφές:"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:59
+msgid "If no prefix is specified, WKT definition is assumed."
+msgstr "Αν δεν καθοριστεί πρόθεμα, θεωρείται ότι χρησιμοποιείται ορισμός WKT."
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:89
+msgid ""
+"It's wise to check whether creation (i.e. lookup in the database) of the CRS"
+" has been successful: :meth:`isValid() "
+"<qgis.core.QgsCoordinateReferenceSystem.isValid>` must return :const:`True`."
+msgstr ""
+"Είναι συνετό να ελέγξετε αν η δημιουργία (δηλ. η αναζήτηση στη βάση "
+"δεδομένων) του CRS έχει επιτύχει: :meth:`isValid() "
+"<qgis.core.QgsCoordinateReferenceSystem.isValid>` πρέπει να επιστρέφει "
+":const:`True`."
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:93
+msgid ""
+"Note that for initialization of spatial reference systems QGIS needs to look"
+" up appropriate values in its internal database :file:`srs.db`. Thus in case"
+" you create an independent application you need to set paths correctly with "
+":meth:`QgsApplication.setPrefixPath() "
+"<qgis.core.QgsApplication.setPrefixPath>`, otherwise it will fail to find "
+"the database. If you are running the commands from the QGIS Python console "
+"or developing a plugin you do not care: everything is already set up for "
+"you."
+msgstr ""
+"Σημειώστε ότι για την αρχικοποίηση των συστημάτων χωρικής αναφοράς, το QGIS "
+"χρειάζεται να αναζητήσει κατάλληλες τιμές στην εσωτερική του βάση δεδομένων "
+":file:`srs.db`. Έτσι, στην περίπτωση που δημιουργείτε μια ανεξάρτητη "
+"εφαρμογή, πρέπει να ορίσετε σωστά τις διαδρομές με "
+":meth:`QgsApplication.setPrefixPath() "
+"<qgis.core.QgsApplication.setPrefixPath>`, αλλιώς θα αποτύχει να βρει τη "
+"βάση δεδομένων. Αν εκτελείτε τις εντολές από την κονσόλα Python του QGIS ή "
+"αναπτύσσετε ένα πρόσθετο, δεν χρειάζεται να ανησυχείτε: όλα είναι ήδη "
+"ρυθμισμένα για εσάς."
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:101
+msgid "Accessing spatial reference system information:"
+msgstr "Πρόσβαση σε πληροφορίες συστήματος χωρικής αναφοράς:"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:118
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:160
+msgid "Output:"
+msgstr "Έξοδος:"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:134
+msgid "CRS Transformation"
+msgstr "Μετασχηματισμός CRS"
+
+#: ../../docs/pyqgis_developer_cookbook/crs.rst:136
+msgid ""
+"You can do transformation between different spatial reference systems by "
+"using the :class:`QgsCoordinateTransform <qgis.core.QgsCoordinateTransform>`"
+" class. The easiest way to use it is to create a source and destination CRS "
+"and construct a :class:`QgsCoordinateTransform "
+"<qgis.core.QgsCoordinateTransform>` instance with them and the current "
+"project. Then just repeatedly call :meth:`transform() "
+"<qgis.core.QgsCoordinateTransform.transform>` function to do the "
+"transformation. By default it does forward transformation, but it is capable"
+" to do also inverse transformation."
+msgstr ""
+"Μπορείτε να κάνετε μετασχηματισμό μεταξύ διαφορετικών συστημάτων χωρικής "
+"αναφοράς χρησιμοποιώντας την κλάση :class:`QgsCoordinateTransform "
+"<qgis.core.QgsCoordinateTransform>`. Ο ευκολότερος τρόπος χρήσης της είναι "
+"να δημιουργήσετε ένα CRS πηγής και προορισμού και να κατασκευάσετε ένα "
+"στιγμιότυπο :class:`QgsCoordinateTransform "
+"<qgis.core.QgsCoordinateTransform>` με αυτά και το τρέχον έργο. Στη "
+"συνέχεια, απλά καλέστε επαναλαμβανόμενα τη συνάρτηση :meth:`transform() "
+"<qgis.core.QgsCoordinateTransform.transform>` για να κάνετε τον "
+"μετασχηματισμό. Από προεπιλογή κάνει προς τα εμπρός μετασχηματισμό, αλλά "
+"είναι ικανή να κάνει και αντίστροφο μετασχηματισμό."

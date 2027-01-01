@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -53,7 +53,7 @@ msgstr "Mål:"
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:9
 msgid "Understanding of interpolation as part of spatial analysis"
-msgstr "Förståelse för interpolering som en del av spatial analys"
+msgstr "Förståelse för interpolation som en del av rumslig analys"
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:11
 msgid "Keywords:"
@@ -64,7 +64,7 @@ msgid ""
 "Point data, interpolation method, Inverse Distance Weighted, Triangulated "
 "Irregular Network"
 msgstr ""
-"Punktdata, interpoleringsmetod, omvänt avståndsviktat, triangulerat "
+"Punktdata, interpolationsmetod, invers distansviktning, triangulerat "
 "oregelbundet nätverk"
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:15
@@ -85,22 +85,19 @@ msgid ""
 "environment. Each user will have different things they are interested in "
 "depending on the kind of work they do."
 msgstr ""
-"**Spatial analysis** är processen att manipulera spatial information för att"
-" extrahera ny information och mening från originaldata. Vanligtvis utförs "
-"spatial analys med hjälp av ett geografiskt informationssystem (GIS). Ett "
-"GIS tillhandahåller vanligtvis verktyg för spatial analys för att beräkna "
-"statistik över funktioner och utföra geobearbetningsaktiviteter som "
-"datainterpolering. Inom hydrologi kommer användarna sannolikt att betona "
-"vikten av terränganalys och hydrologisk modellering (modellering av vattnets"
-" rörelse över och i jorden). När det gäller viltförvaltning är användarna "
-"intresserade av analytiska funktioner som behandlar platser där vilda djur "
-"befinner sig och deras förhållande till omgivningen. Varje användare kommer "
-"att ha olika saker som de är intresserade av beroende på vilken typ av "
-"arbete de utför."
+"**Rumslig analys** innebär att bearbeta rumslig information för att få fram "
+"ny information och nya insikter ur ursprungliga data. Rumslig analys utförs "
+"vanligtvis med ett geografiskt informationssystem (GIS). Ett GIS erbjuder "
+"vanligen verktyg för att beräkna statistik för objekt och utföra "
+"geobearbetning, till exempel datainterpolation. Inom hydrologin betonas ofta"
+" terränganalys och hydrologisk modellering (modellering av vattnets rörelser"
+" på och i marken). Inom viltförvaltning är man intresserad av "
+"analysfunktioner som rör djurens positioner och deras förhållande till "
+"miljön. Vilka verktyg som är intressanta beror på arbetsuppgifterna."
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:29
 msgid "Spatial interpolation in detail"
-msgstr "Spatial interpolation i detalj"
+msgstr "Rumslig interpolation i detalj"
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:31
 msgid ""
@@ -174,7 +171,7 @@ msgstr ""
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:67
 msgid "Inverse Distance Weighted (IDW)"
-msgstr "Invers distansviktad (IDW)"
+msgstr "Invers distansviktning (IDW)"
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:69
 msgid ""
@@ -183,10 +180,9 @@ msgid ""
 "declines with distance from the unknown point you want to create (see "
 ":numref:`figure_idw_interpolation`)."
 msgstr ""
-"I IDW-interpolationsmetoden viktas provpunkterna under interpoleringen så "
-"att påverkan från en punkt i förhållande till en annan minskar med avståndet"
-" från den okända punkt som du vill skapa (se "
-":numref:`figure_idw_interpolation`)."
+"I interpolationsmetoden IDW viktas provpunkterna så att en punkts relativa "
+"inflytande minskar med avståndet till den okända punkt vars värde ska "
+"uppskattas (se :numref:`figure_idw_interpolation`)."
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:80
 msgid ""
@@ -247,8 +243,8 @@ msgid ""
 "IDW interpolation result from irregularly collected elevation sample points "
 "(shown as black crosses)."
 msgstr ""
-"IDW-interpolationsresultat från oregelbundet insamlade höjdprovpunkter "
-"(visas som svarta kors)."
+"Resultat av IDW-interpolation från oregelbundet insamlade höjdprover (svarta"
+" kors)."
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:112
 msgid "Triangulated Irregular Network (TIN)"
@@ -299,8 +295,8 @@ msgid ""
 "Delaunay TIN interpolation result from irregularly collected rainfall sample"
 " points (blue circles)"
 msgstr ""
-"Delaunay TIN-interpolationsresultat från oregelbundet insamlade "
-"regnprovpunkter (blå cirklar)"
+"Resultat av Delaunay-triangulering med TIN-interpolation från oregelbundet "
+"insamlade nederbördsprover (blå cirklar)"
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:146
 msgid "Common problems / things to be aware of"
@@ -330,9 +326,8 @@ msgid ""
 " in the area, as this may provide hints on which interpolation method to "
 "use."
 msgstr ""
-"Utvärdera exempeldata. Gör detta för att få en uppfattning om hur data är "
-"fördelade i området, eftersom detta kan ge ledtrådar om vilken "
-"interpoleringsmetod som ska användas."
+"Utvärdera provdata. Det ger en bild av hur data är fördelade i området och "
+"kan ge ledtrådar om vilken interpolationsmetod du bör använda."
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:157
 msgid ""
@@ -340,9 +335,9 @@ msgid ""
 " and the study objectives. When you are in doubt, try several methods, if "
 "available."
 msgstr ""
-"Använd den interpoleringsmetod som är bäst lämpad för både urvalsdata och "
-"undersökningsmål. Om du är osäker ska du prova flera metoder, om sådana "
-"finns tillgängliga."
+"Använd den interpolationsmetod som passar bäst för både provdata och "
+"studiens syfte. Om du är osäker kan du prova flera metoder, om sådana finns "
+"tillgängliga."
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:160
 msgid ""
@@ -360,7 +355,7 @@ msgstr ""
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:166
 msgid "Other interpolation methods"
-msgstr "Andra interpoleringsmetoder"
+msgstr "Andra interpolationsmetoder"
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:168
 msgid ""
@@ -410,8 +405,8 @@ msgid ""
 "influence of one point on another declines with distance from the new point "
 "being estimated."
 msgstr ""
-"**IDW-interpolation** ger vikter till provpunkter, så att en punkts påverkan"
-" på en annan minskar med avståndet från den nya punkt som beräknas."
+"**IDW-interpolation** viktar provpunkterna så att en punkts inflytande på "
+"det uppskattade värdet minskar med avståndet till den nya punkten."
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:186
 msgid ""
@@ -438,11 +433,11 @@ msgid ""
 " with your learners that shows which areas are likely to receive the highest"
 " rainfall."
 msgstr ""
-"Jordbruksdepartementet planerar att odla upp ny mark i ditt område, men "
-"förutom markens beskaffenhet vill de veta om nederbörden är tillräcklig för "
-"en bra skörd. All information de har tillgänglig kommer från några "
-"väderstationer runt om i området. Skapa en interpolerad yta med dina elever "
-"som visar vilka områden som sannolikt kommer att få den högsta nederbörden."
+"Jordbruksdepartementet planerar att odla upp ny mark i ditt område. Utöver "
+"jordmånen vill de veta om nederbörden räcker för en god skörd. Alla "
+"uppgifter de har kommer från några väderstationer runt området. Skapa "
+"tillsammans med eleverna en interpolerad yta som visar vilka områden som "
+"sannolikt får mest nederbörd."
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:199
 msgid ""
@@ -455,10 +450,9 @@ msgid ""
 msgstr ""
 "Turistbyrån vill publicera information om väderförhållandena i januari och "
 "februari. De har uppgifter om temperatur, nederbörd och vindstyrka och ber "
-"dig att interpolera deras uppgifter för att uppskatta platser där turisterna"
-" förmodligen kommer att ha optimala väderförhållanden med milda "
-"temperaturer, ingen nederbörd och liten vindstyrka. Kan du identifiera de "
-"områden i din region som uppfyller dessa kriterier?"
+"dig interpolera dem för att uppskatta var turister kan få milt väder med "
+"lite vind och utan regn. Kan du identifiera de områden i din region som "
+"uppfyller kriterierna?"
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:207
 msgid "Something to think about"
@@ -473,11 +467,11 @@ msgid ""
 "estimate, that the rainfall at half the distance between weather station A "
 "and B is 70 mm."
 msgstr ""
-"Om du inte har tillgång till en dator kan du använda ett toposblad och en "
-"linjal för att uppskatta höjdvärden mellan höjdkurvor eller nederbördsvärden"
-" mellan fiktiva väderstationer. Om det t.ex. regnar 50 mm per månad vid "
-"väderstation A och 90 mm vid väderstation B, kan du uppskatta att det regnar"
-" 70 mm på halva avståndet mellan väderstation A och B."
+"Om du inte har tillgång till en dator kan du använda en topografisk karta "
+"och en linjal för att uppskatta höjdvärden mellan höjdkurvor eller "
+"nederbördsvärden mellan fiktiva väderstationer. Om nederbörden vid station A"
+" är 50 mm per månad och vid station B 90 mm kan du till exempel uppskatta "
+"nederbörden mitt emellan stationerna till 70 mm."
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:216
 msgid "Further reading"
@@ -522,8 +516,8 @@ msgid ""
 "The QGIS User Guide also has more detailed information on interpolation "
 "tools provided in QGIS."
 msgstr ""
-"QGIS User Guide innehåller också mer detaljerad information om de "
-"interpolationsverktyg som finns i QGIS."
+"QGIS User Guide innehåller också mer detaljerad information om QGIS "
+"interpolationsverktyg."
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:237
 msgid "What's next?"

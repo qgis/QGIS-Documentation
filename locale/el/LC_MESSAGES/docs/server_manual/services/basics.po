@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +34,25 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/server_manual/services/basics.rst:4
+msgid "Basics"
+msgstr "Βασικά"
+
+#: ../../docs/server_manual/services/basics.rst:6
+msgid ""
+"This section describes concepts and parameters mutually shared by services. "
+"Some of these are standard and defined in OGC specifications while others "
+"are very specific to QGIS Server."
+msgstr ""
+"Αυτή η ενότητα περιγράφει έννοιες και παραμέτρους που κοινοποιούνται "
+"αμοιβαία από τις υπηρεσίες. Κάποιες από αυτές είναι πρότυπες και ορίζονται "
+"στις προδιαγραφές OGC ενώ κάποιες άλλες είναι πολύ συγκεκριμένες για τον "
+"QGIS Server."
+
+#: ../../docs/server_manual/services/basics.rst:10
+msgid "Standard concepts:"
+msgstr "Πρότυπες έννοιες:"
+
 #: ../../docs/server_manual/services/basics.rst:1
 msgid ":ref:`SERVICE <services_basics_service>`"
 msgstr ":ref:`SERVICE <services_basics_service>`"
@@ -40,6 +60,10 @@ msgstr ":ref:`SERVICE <services_basics_service>`"
 #: ../../docs/server_manual/services/basics.rst:1
 msgid ":ref:`REQUEST <services_basics_request>`"
 msgstr ":ref:`REQUEST <services_basics_request>`"
+
+#: ../../docs/server_manual/services/basics.rst:20
+msgid "Vendor concepts:"
+msgstr "Έννοιες vendor:"
 
 #: ../../docs/server_manual/services/basics.rst:1
 msgid ":ref:`MAP <services_basics_map>`"
@@ -49,10 +73,128 @@ msgstr ":ref:`MAP <services_basics_map>`"
 msgid ":ref:`FILE_NAME <services_basics_file_name>`"
 msgstr ":ref:`FILE_NAME <services_basics_file_name>`"
 
+#: ../../docs/server_manual/services/basics.rst:34
+msgid "SERVICE"
+msgstr "SERVICE"
+
+#: ../../docs/server_manual/services/basics.rst:36
+msgid ""
+"This standard parameter allows to specify the name of the service to use for"
+" a specific :ref:`request <services_basics_request>` and has to be formed "
+"like ``SERVICE=NAME``."
+msgstr ""
+"Αυτή η πρότυπη παράμετρος επιτρέπει τον προσδιορισμό του ονόματος της "
+"υπηρεσίας που θα χρησιμοποιηθεί για ένα συγκεκριμένο :ref:`αίτημα "
+"<services_basics_request>` και πρέπει να διαμορφωθεί ως ``SERVICE=NAME``."
+
+#: ../../docs/server_manual/services/basics.rst:40
+msgid "URL example for the **WMS** service:"
+msgstr "Παράδειγμα URL για την υπηρεσία **WMS**:"
+
+#: ../../docs/server_manual/services/basics.rst:50
+#: ../../docs/server_manual/services/basics.rst:73
+#: ../../docs/server_manual/services/basics.rst:120
+msgid ""
+"Not available for REST based services like :ref:`WFS3 (OGC API Features) "
+"<ogc_api_features>`."
+msgstr ""
+"Δεν είναι διαθέσιμο για υπηρεσίες βασισμένες σε REST όπως :ref:`WFS3 (OGC "
+"API Features) <ogc_api_features>`."
+
+#: ../../docs/server_manual/services/basics.rst:57
+msgid "REQUEST"
+msgstr "REQUEST"
+
+#: ../../docs/server_manual/services/basics.rst:59
+msgid ""
+"This standard parameter allows to specify the name of the request to execute"
+" for a specific :ref:`service <services_basics_service>` and has to be "
+"formed like ``REQUEST=RequestName``."
+msgstr ""
+"Αυτή η πρότυπη παράμετρος επιτρέπει τον προσδιορισμό του ονόματος του "
+"αιτήματος που θα εκτελεστεί για μια συγκεκριμένη :ref:`υπηρεσία "
+"<services_basics_service>` και πρέπει να διαμορφωθεί ως "
+"``REQUEST=RequestName``."
+
+#: ../../docs/server_manual/services/basics.rst:63
+msgid "URL example for the **GetCapabilities** request:"
+msgstr "Παράδειγμα URL για το αίτημα **GetCapabilities**:"
+
 #: ../../docs/server_manual/services/basics.rst:80
 msgid "MAP"
 msgstr "MAP"
 
+#: ../../docs/server_manual/services/basics.rst:82
+msgid ""
+"This vendor parameter allows to define the QGIS project file to use. It may "
+"be an absolute path or a path relative to the location of the server "
+"executable :file:`qgis_mapserv.fcgi`. ``MAP`` is mandatory by default "
+"because a request needs a QGIS project to actually work. However, the "
+"**QGIS_PROJECT_FILE** environment variable may be used to define a default "
+"QGIS project. In this specific case, ``MAP`` is no longer a required "
+"parameter. For further information you may refer to the "
+":ref:`server_env_variables` chapter."
+msgstr ""
+"Αυτή η παράμετρος vendor επιτρέπει τον ορισμό του αρχείου έργου QGIS που θα "
+"χρησιμοποιηθεί. Μπορεί να είναι μια απόλυτη διαδρομή ή μια διαδρομή σχετική "
+"με τη θέση του εκτελέσιμου του διακομιστή :file:`qgis_mapserv.fcgi`. Το "
+"``MAP`` είναι υποχρεωτικό από προεπιλογή γιατί ένα αίτημα χρειάζεται ένα "
+"έργο QGIS για να λειτουργήσει πραγματικά. Ωστόσο, η μεταβλητή περιβάλλοντος "
+"**QGIS_PROJECT_FILE** μπορεί να χρησιμοποιηθεί για να οριστεί ένα "
+"προεπιλεγμένο έργο QGIS. Σε αυτή την συγκεκριμένη περίπτωση, το ``MAP`` δεν "
+"είναι πλέον μια υποχρεωτική παράμετρος. Για περαιτέρω πληροφορίες μπορείτε "
+"να ανατρέξετε στο κεφάλαιο :ref:`server_env_variables`."
+
+#: ../../docs/server_manual/services/basics.rst:90
+msgid "URL example:"
+msgstr "Παράδειγμα URL:"
+
 #: ../../docs/server_manual/services/basics.rst:102
 msgid "FILE_NAME"
 msgstr "FILE_NAME"
+
+#: ../../docs/server_manual/services/basics.rst:104
+msgid ""
+"If this vendor parameter is set, the server response will be sent to the "
+"client as a file attachment with the specified file name."
+msgstr ""
+"Αν αυτή η παράμετρος vendor οριστεί, η απόκριση του διακομιστή θα σταλεί "
+"στον πελάτη ως συνημμένο αρχείο με το καθορισμένο όνομα αρχείου."
+
+#: ../../docs/server_manual/services/basics.rst:107
+msgid "URL example to save an XML **GetCapabilities** document:"
+msgstr "Παράδειγμα URL για αποθήκευση ενός εγγράφου XML **GetCapabilities**:"
+
+#: ../../docs/server_manual/services/basics.rst:127
+msgid "Short name"
+msgstr "Συντομευμένο όνομα"
+
+#: ../../docs/server_manual/services/basics.rst:129
+msgid ""
+"A number of elements have both a **short name** and a **title**. The short "
+"name is a text string used for machine-to-machine communication while the "
+"title is for the benefit of humans. For example, a dataset might have the "
+"descriptive title *“Maximum Atmospheric Temperature”* and be requested using"
+" the abbreviated short name *“ATMAX”*. You can set title, short name and "
+"abstract for:"
+msgstr ""
+"Αρκετά στοιχεία έχουν τόσο ένα **συντομευμένο όνομα** όσο και έναν "
+"**τίτλο**. Το συντομευμένο όνομα είναι μια συμβολοσειρά κειμένου που "
+"χρησιμοποιείται για επικοινωνία machine-to-machine ενώ ο τίτλος είναι για το"
+" όφελος των ανθρώπων. Για παράδειγμα, ένα σύνολο δεδομένων μπορεί να έχει "
+"τον περιγραφικό τίτλο *“Maximum Atmospheric Temperature”* και να ζητηθεί "
+"χρησιμοποιώντας το συντομευμένο όνομα *“ATMAX”*. Μπορείτε να ορίσετε τίτλο, "
+"συντομευμένο όνομα και περίληψη για:"
+
+#: ../../docs/server_manual/services/basics.rst:151
+msgid "Set group WMS data dialog"
+msgstr "Διάλογος ορισμού δεδομένων WMS ομάδας"
+
+#: ../../docs/server_manual/services/basics.rst:154
+msgid ""
+"Thus, the short name may be used to identify these items when interacting "
+"with QGIS Server. For example with the standard ``LAYERS`` parameter:"
+msgstr ""
+"Έτσι, το συντομευμένο όνομα μπορεί να χρησιμοποιηθεί για να προσδιορίσει "
+"αυτά τα στοιχεία κατά την αλληλεπίδραση με τον QGIS Server. Για παράδειγμα "
+"με την πρότυπη παράμετρο ``LAYERS``:"

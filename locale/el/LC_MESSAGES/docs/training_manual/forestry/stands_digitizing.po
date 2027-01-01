@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +34,159 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:2
+msgid "Lesson: Digitizing Forest Stands"
+msgstr "Μάθημα: Ψηφιοποίηση δασικών συστάδων"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:4
+msgid ""
+"Unless you are going to use your georeferenced map as a simple background "
+"image, the next natural step is to digitize elements from it. You have "
+"already done so in the exercises about creating vector data in "
+":doc:`../create_vector_data/create_new_vector`, when you digitized the "
+"school fields. In this lesson, you are going to digitize the forest stands' "
+"borders that appear in the map as green lines but instead of doing it using "
+"an aerial image, you will use your georeferenced map."
+msgstr ""
+"Αν δεν πρόκειται να χρησιμοποιήσετε τον γεωαναφερμένο χάρτη σας ως απλή "
+"εικόνα φόντου, το επόμενο φυσικό βήμα είναι να ψηφιοποιήσετε στοιχεία από "
+"αυτόν. Έχετε ήδη κάνει κάτι τέτοιο στις ασκήσεις δημιουργίας διανυσματικών "
+"δεδομένων στο :doc:`../create_vector_data/create_new_vector`, όταν "
+"ψηφιοποιήσατε τα σχολικά οικόπεδα. Σε αυτό το μάθημα πρόκειται να "
+"ψηφιοποιήσετε τα όρια των δασικών συστάδων που εμφανίζονται στον χάρτη ως "
+"πράσινες γραμμές, αλλά αντί να το κάνετε χρησιμοποιώντας μια αεροφωτογραφία,"
+" θα χρησιμοποιήσετε τον γεωαναφερμένο χάρτη σας."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:11
+msgid ""
+"**The goal for this lesson:** Learn a technique to help the digitizing task,"
+" digitizing forest stands and finally adding the inventory data to them."
+msgstr ""
+"**Ο στόχος αυτού του μαθήματος:** Μάθετε μια τεχνική που βοηθά στην "
+"ψηφιοποίηση, ψηφιοποιώντας δασικές συστάδες και προσθέτοντας τελικά τα "
+"δεδομένα απογραφής σε αυτές."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:15
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Extracting the Forest Stands Borders"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Εξαγωγή των ορίων των δασικών "
+"συστάδων"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:17
+msgid ""
+"Open your :file:`map_digitizing.qgs` project in QGIS, that you saved from "
+"the previous lesson."
+msgstr ""
+"Ανοίξτε το έργο :file:`map_digitizing.qgs` στο QGIS, που αποθηκεύσατε στο "
+"προηγούμενο μάθημα."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:20
+msgid ""
+"Once you have scanned and georeferenced your map you could start to digitize"
+" directly by looking at the image as a guide. That would most likely be the "
+"way to go if the image you are going to digitize from is, for example, an "
+"aerial photograph."
+msgstr ""
+"Αφού έχετε σαρώσει τον χάρτη σας και του έχετε κάνει γεωαναφορά, μπορείτε να"
+" ξεκινήσετε την ψηφιοποίηση απευθείας βλέποντας την εικόνα ως οδηγό. Αυτό θα"
+" ήταν πιθανότατα ο τρόπος που θα ακολουθούσατε αν η εικόνα από την οποία "
+"πρόκειται να ψηφιοποιήσετε είναι, για παράδειγμα, μια αεροφωτογραφία."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:25
+msgid ""
+"If what you are using to digitize is a good map, as it is in our case, it is"
+" likely that the information is clearly displayed as lines with different "
+"colors for each type of element. Those colors can be relatively easy "
+"extracted as individual images using an image processing software like `GIMP"
+" <https://www.gimp.org/>`_. Such separate images can be used to assist the "
+"digitizing, as you will see below."
+msgstr ""
+"Αν αυτό που χρησιμοποιείτε για την ψηφιοποίηση είναι ένας καλός χάρτης, όπως"
+" συμβαίνει στην προκειμένη περίπτωση, είναι πιθανό οι πληροφορίες να "
+"εμφανίζονται καθαρά ως γραμμές με διαφορετικά χρώματα για κάθε τύπο "
+"στοιχείου. Αυτά τα χρώματα μπορούν σχετικά εύκολα να εξαχθούν ως μεμονωμένες"
+" εικόνες χρησιμοποιώντας λογισμικό επεξεργασίας εικόνας όπως το `GIMP "
+"<https://www.gimp.org/>`_. Τέτοιες ξεχωριστές εικόνες μπορούν να "
+"χρησιμοποιηθούν για να βοηθήσουν την ψηφιοποίηση, όπως θα δείτε παρακάτω."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:31
+msgid ""
+"The first step will be to use GIMP to obtain an image that contains only the"
+" forest stands, that is, all those greenish lines that you could see in the "
+"original scanned map:"
+msgstr ""
+"Το πρώτο βήμα θα είναι να χρησιμοποιήσετε το GIMP για να αποκτήσετε μια "
+"εικόνα που περιέχει μόνο τις δασικές συστάδες, δηλαδή όλες αυτές τις "
+"πρασινωπές γραμμές που μπορούσατε να δείτε στον αρχικό σαρωμένο χάρτη:"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:86
+msgid ""
+"You could do the same process with other elements in the image, for example "
+"extracting the black lines that represent roads or the brown ones that "
+"represent the terrain' contour lines. But for us, the forest stands is "
+"enough."
+msgstr ""
+"Μπορείτε να κάνετε την ίδια διαδικασία με άλλα στοιχεία της εικόνας, για "
+"παράδειγμα εξάγοντας τις μαύρες γραμμές που παριστάνουν δρόμους ή τις καφέ "
+"που παριστάνουν τις ισοϋψείς καμπύλες του εδάφους. Αλλά για εμάς αρκούν οι "
+"δασικές συστάδες."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:91
+msgid ""
+":abbr:`★☆☆ (Basic level)` Try Yourself: Georeference the Green Pixels Image"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Δοκιμάστε μόνοι σας: Γεωαναφορά της εικόνας με "
+"τα πράσινα pixel"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:93
+msgid ""
+"As you did in the previous lesson, you need to georeference this new image "
+"to be able to use it with the rest of your data."
+msgstr ""
+"Όπως κάνατε στο προηγούμενο μάθημα, πρέπει να κάνετε γεωαναφορά σε αυτή τη "
+"νέα εικόνα για να μπορείτε να τη χρησιμοποιήσετε μαζί με τα υπόλοιπα "
+"δεδομένα σας."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:96
+msgid ""
+"Note that you don't need to digitize the ground control points anymore "
+"because this image is basically the same image as the original map image, as"
+" far as the Georeferencer tool is concerned. Here are some things you should"
+" remember:"
+msgstr ""
+"Προσέξτε ότι δεν χρειάζεται πλέον να ψηφιοποιήσετε τα σημεία ελέγχου "
+"εδάφους, επειδή αυτή η εικόνα είναι ουσιαστικά η ίδια εικόνα με την αρχική "
+"εικόνα του χάρτη, όσον αφορά το εργαλείο Georeferencer. Ακολουθούν μερικά "
+"πράγματα που πρέπει να θυμάστε:"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:107
+msgid "Check that the new raster is fitting nicely with the original map."
+msgstr "Ελέγξτε ότι το νέο ψηφιδωτό ταιριάζει καλά με τον αρχικό χάρτη."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:111
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Creating Supporting Points for "
+"Digitizing"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Δημιουργία υποστηρικτικών σημείων "
+"για ψηφιοποίηση"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:113
+msgid ""
+"Having in mind the digitizing tools in QGIS, you might already be thinking "
+"that it would be helpful to snap to those green pixels while digitizing. "
+"That is precisely what you are going to do next create points from those "
+"pixels to use them later to help you follow the forest stands' borders when "
+"digitizing, by using the snapping tools available in QGIS."
+msgstr ""
+"Έχοντας κατά νου τα εργαλεία ψηφιοποίησης στο QGIS, ίσως ήδη σκέφτεστε ότι "
+"θα ήταν χρήσιμο να χρησιμοποιήσετε τη συγκόλληση σε αυτά τα πράσινα pixel "
+"κατά την ψηφιοποίηση. Ακριβώς αυτό πρόκειται να κάνετε τώρα: θα "
+"δημιουργήσετε σημεία από αυτά τα pixel για να τα χρησιμοποιήσετε αργότερα "
+"ώστε να ακολουθείτε τα όρια των δασικών συστάδων κατά την ψηφιοποίηση, "
+"χρησιμοποιώντας τα εργαλεία συγκόλλησης που είναι διαθέσιμα στο QGIS."
+
 #: ../../docs/training_manual/forestry/stands_digitizing.rst:422
 msgid "polygonLayer"
 msgstr "polygonLayer"
@@ -44,6 +198,45 @@ msgstr "checkbox"
 #: ../../docs/training_manual/forestry/stands_digitizing.rst:420
 msgid "pointLayer"
 msgstr "pointLayer"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:156
+msgid ""
+"It is not necessary to differentiate points from each other, you just need "
+"them to be there for the snapping tools to use them. You can use those "
+"points now to follow the original lines much easily than without them."
+msgstr ""
+"Δεν είναι απαραίτητο να διακρίνετε τα σημεία μεταξύ τους· απλώς χρειάζεστε "
+"να υπάρχουν για να τα χρησιμοποιούν τα εργαλεία συγκόλλησης. Μπορείτε τώρα "
+"να χρησιμοποιήσετε αυτά τα σημεία για να ακολουθείτε πολύ πιο εύκολα τις "
+"αρχικές γραμμές από ό,τι χωρίς αυτά."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:161
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Digitize the Forest Stands"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Ψηφιοποίηση των δασικών συστάδων"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:163
+msgid ""
+"Now you are ready to start with the actual digitizing work. You would start "
+"by creating a vector file of :guilabel:`polygon type`, but for this "
+"exercise, there is a shapefile with part of the area of interest already "
+"digitized. You will just finish digitizing the half of the forest stands "
+"that are left between the main roads (wide pink lines) and the lake:"
+msgstr ""
+"Τώρα είστε έτοιμοι να ξεκινήσετε την πραγματική εργασία ψηφιοποίησης. Θα "
+"ξεκινούσατε δημιουργώντας ένα διανυσματικό αρχείο του :guilabel:`polygon "
+"type`, αλλά για αυτή την άσκηση υπάρχει ένα shapefile με μέρος της περιοχής "
+"ενδιαφέροντος ήδη ψηφιοποιημένο. Απλώς θα ολοκληρώσετε την ψηφιοποίηση του "
+"μισού των δασικών συστάδων που απομένουν μεταξύ των κύριων δρόμων (φαρδιές "
+"ροζ γραμμές) και της λίμνης:"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:183
+msgid ""
+"Now, if you remember past modules, we have to set up and activate the "
+"snapping options:"
+msgstr ""
+"Τώρα, αν θυμάστε από τα προηγούμενα μαθήματα, πρέπει να διαμορφώσουμε και να"
+" ενεργοποιήσουμε τις επιλογές συγκόλλησης:"
 
 #: ../../docs/training_manual/forestry/stands_digitizing.rst:424
 msgid "snapping"
@@ -57,6 +250,28 @@ msgstr "topologicalEditing"
 msgid "avoidIntersectionsLayers"
 msgstr "avoidIntersectionsLayers"
 
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:200
+msgid ""
+"With these snapping settings, whenever you are digitizing and get close "
+"enough to one of the points in the centroids layer or any vertex of your "
+"digitized polygons, a pink square will appear on the point that will be "
+"snapped to."
+msgstr ""
+"Με αυτές τις ρυθμίσεις συγκόλλησης, όποτε ψηφιοποιείτε και πλησιάζετε αρκετά"
+" ένα από τα σημεία του επιπέδου των κέντρων ή οποιαδήποτε κορυφή των "
+"ψηφιοποιημένων πολυγώνων σας, θα εμφανιστεί ένα ροζ τετράγωνο στο σημείο που"
+" θα γίνει συγκόλληση."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:207
+msgid "A few important things to note before you start digitizing:"
+msgstr ""
+"Μερικά σημαντικά πράγματα που πρέπει να προσέξετε πριν ξεκινήσετε την "
+"ψηφιοποίηση:"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:219
+msgid "Now you can start digitizing:"
+msgstr "Τώρα μπορείτε να ξεκινήσετε την ψηφιοποίηση:"
+
 #: ../../docs/training_manual/forestry/stands_digitizing.rst:428
 msgid "toggleEditing"
 msgstr "toggleEditing"
@@ -64,6 +279,124 @@ msgstr "toggleEditing"
 #: ../../docs/training_manual/forestry/stands_digitizing.rst:414
 msgid "capturePolygon"
 msgstr "capturePolygon"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:233
+msgid "When you are done:"
+msgstr "Όταν ολοκληρώσετε:"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:239
+msgid ""
+"If a form did not appear when you finished digitizing the polygon, go to "
+":menuselection:`Settings --> Options --> Digitizing` and make sure that the "
+":guilabel:`Suppress attribute form pop-up after feature creation` is not "
+"checked."
+msgstr ""
+"Αν δεν εμφανίστηκε φόρμα όταν ολοκληρώσατε την ψηφιοποίηση του πολυγώνου, "
+"μεταβείτε στο :menuselection:`Settings --> Options --> Digitizing` και "
+"βεβαιωθείτε ότι το :guilabel:`Suppress attribute form pop-up after feature "
+"creation` δεν είναι επιλεγμένο."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:243
+msgid "Your digitized polygon will look like this:"
+msgstr "Το ψηφιοποιημένο πολύγωνό σας θα μοιάζει με αυτό:"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:250
+msgid ""
+"Now for the second polygon, pick up the stand number 358. Make sure that "
+"|checkbox| :guilabel:`Avoid Overlap` is checked for the ``forest_stands`` "
+"layer (as shown above). This option ensures polygons do not overlap. So, if "
+"you digitize over an existing polygon, the new polygon will be trimmed to "
+"meet the border of the existing polygons. You can use this option to "
+"automatically obtain a common border."
+msgstr ""
+"Για το δεύτερο πολύγωνο, επιλέξτε τη συστάδα με αριθμό 358. Βεβαιωθείτε ότι "
+"|checkbox| :guilabel:`Avoid Overlap` είναι επιλεγμένο για το επίπεδο "
+"``forest_stands`` (όπως φαίνεται παραπάνω). Αυτή η επιλογή διασφαλίζει ότι "
+"τα πολύγωνα δεν επικαλύπτονται. Έτσι, αν ψηφιοποιήσετε πάνω από ένα υπάρχον "
+"πολύγωνο, το νέο πολύγωνο θα κοπεί ώστε να συναντήσει το όριο των υπαρχόντων"
+" πολυγώνων. Μπορείτε να χρησιμοποιήσετε αυτή την επιλογή για να αποκτήσετε "
+"αυτόματα ένα κοινό όριο."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:271
+msgid ""
+"The part of the polygon that was overlapping the existing polygon has been "
+"automatically trimmed and you are left with a common border - as you "
+"intended it to be."
+msgstr ""
+"Το τμήμα του πολυγώνου που επικαλυπτόταν το υπάρχον πολύγωνο έχει κοπεί "
+"αυτόματα και σας απομένει ένα κοινό όριο - όπως ακριβώς το επιθυμούσατε."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:277
+msgid ""
+":abbr:`★☆☆ (Basic level)` Try Yourself: Finish Digitizing the Forest Stands"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Δοκιμάστε μόνοι σας: Ολοκληρώστε την "
+"ψηφιοποίηση των δασικών συστάδων"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:279
+msgid ""
+"Now you have two forest stands ready. And a good idea on how to proceed. "
+"Continue digitizing on your own until you have digitized all the forest "
+"stands that are limited by the main road and the lake."
+msgstr ""
+"Τώρα έχετε έτοιμες δύο δασικές συστάδες και μια καλή ιδέα για το πώς να "
+"προχωρήσετε. Συνεχίστε την ψηφιοποίηση μόνοι σας μέχρι να ψηφιοποιήσετε όλες"
+" τις δασικές συστάδες που οριοθετούνται από τον κύριο δρόμο και τη λίμνη."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:283
+msgid ""
+"It might look like a lot of work, but you will soon get used to digitizing "
+"the forest stands. It should take you about 15 minutes."
+msgstr ""
+"Μπορεί να φαίνεται πολλή δουλειά, αλλά σύντομα θα συνηθίσετε την ψηφιοποίηση"
+" των δασικών συστάδων. Θα σας πάρει περίπου 15 λεπτά."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:286
+msgid ""
+"During the digitizing you might need to edit or delete nodes, split or merge"
+" polygons. You learned about the necessary tools in "
+":doc:`../create_vector_data/topo_editing`, now is probably a good moment to "
+"go read about them again."
+msgstr ""
+"Κατά την ψηφιοποίηση μπορεί να χρειαστεί να επεξεργαστείτε ή να διαγράψετε "
+"κόμβους, να χωρίσετε ή να συγχωνεύσετε πολύγωνα. Μάθατε για τα απαραίτητα "
+"εργαλεία στο :doc:`../create_vector_data/topo_editing`, τώρα είναι πιθανώς "
+"μια καλή στιγμή να τα διαβάσετε ξανά."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:290
+msgid ""
+"Remember that having :guilabel:`Enable topological editing` activated, "
+"allows you to move nodes common to two polygons so that the common border is"
+" edited at the same time for both polygons."
+msgstr ""
+"Να θυμάστε ότι, με ενεργοποιημένο το :guilabel:`Enable topological editing`,"
+" μπορείτε να μετακινήσετε κόμβους κοινούς σε δύο πολύγωνα, ώστε το κοινό "
+"όριο να επεξεργάζεται ταυτόχρονα και για τα δύο πολύγωνα."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:294
+msgid "Your result will look like this:"
+msgstr "Το αποτέλεσμα θα μοιάζει με αυτό:"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:302
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Joining the Forest Stand Data"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Σύνδεση των δεδομένων των δασικών "
+"συστάδων"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:304
+msgid ""
+"It is possible that the forest inventory data you have for you map is also "
+"written in paper. In that case, you would have to first write that data to a"
+" text file or a spreadsheet. For this exercise, the information from the "
+"inventory for 1994 (the same inventory as the map) is ready as a comma "
+"separated text (csv) file."
+msgstr ""
+"Είναι δυνατό τα δεδομένα απογραφής δασών που έχετε για τον χάρτη σας να "
+"είναι επίσης γραμμένα σε χαρτί. Στην περίπτωση αυτή, θα έπρεπε πρώτα να "
+"καταχωρίσετε αυτά τα δεδομένα σε ένα αρχείο κειμένου ή σε ένα υπολογιστικό "
+"φύλλο. Για αυτή την άσκηση, οι πληροφορίες της απογραφής για το 1994 (η ίδια"
+" απογραφή με τον χάρτη) είναι έτοιμες ως αρχείο κειμένου διαχωρισμένο με "
+"κόμμα (csv)."
 
 #: ../../docs/training_manual/forestry/stands_digitizing.rst:410
 msgid "addDelimitedTextLayer"
@@ -73,6 +406,111 @@ msgstr "addDelimitedTextLayer"
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
 
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:340
+msgid ""
+"The data from the text file should be now linked to your vector file. To see"
+" what has happened, select the ``forest_stands`` layer and use |openTable| "
+":sup:`Open Attribute Table`. You can see that all the attributes from the "
+"inventory data file are now linked to your digitized vector layer."
+msgstr ""
+"Τα δεδομένα από το αρχείο κειμένου θα πρέπει τώρα να είναι συνδεδεμένα με το"
+" διανυσματικό σας αρχείο. Για να δείτε τι έχει συμβεί, επιλέξτε το επίπεδο "
+"``forest_stands`` και χρησιμοποιήστε το |openTable| :sup:`Open Attribute "
+"Table`. Μπορείτε να δείτε ότι όλα τα χαρακτηριστικά από το αρχείο δεδομένων "
+"απογραφής είναι τώρα συνδεδεμένα με το ψηφιοποιημένο διανυσματικό σας "
+"επίπεδο."
+
 #: ../../docs/training_manual/forestry/stands_digitizing.rst:418
 msgid "openTable"
 msgstr "openTable"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:345
+msgid ""
+"You will see that the field names are prefixed with ``rautjarvi_1994_``. To "
+"change this:"
+msgstr ""
+"Θα δείτε ότι τα ονόματα των πεδίων έχουν πρόθεμα ``rautjarvi_1994_``. Για να"
+" το αλλάξετε:"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:357
+msgid ""
+"The data from the :file:`.csv` file is just linked to your vector file. To "
+"make this link permanent, so that the data is actually recorded to the "
+"vector file you need to save the ``forest_stands`` layer as a new vector "
+"file. To do this:"
+msgstr ""
+"Τα δεδομένα από το αρχείο :file:`.csv` είναι απλώς συνδεδεμένα με το "
+"διανυσματικό σας αρχείο. Για να κάνετε αυτή τη σύνδεση μόνιμη, ώστε τα "
+"δεδομένα να καταχωρούνται πραγματικά στο διανυσματικό αρχείο, πρέπει να "
+"αποθηκεύσετε το επίπεδο ``forest_stands`` ως νέο διανυσματικό αρχείο. Για να"
+" το κάνετε αυτό:"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:374
+msgid ":abbr:`★☆☆ (Basic level)` Try Yourself: Adding Area and Perimeter"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Δοκιμάστε μόνοι σας: Προσθήκη εμβαδού και "
+"περιμέτρου"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:376
+msgid ""
+"To finish gathering the information related to these forest stands, you "
+"might calculate the area and the perimeter of the stands. You calculated "
+"areas for polygons in :doc:`../complete_analysis/analysis_exercise`. Go back"
+" to that lesson if you need to and calculate the areas for the forest "
+"stands. Name the new attribute ``Area`` and make sure that the values "
+"calculated are in hectares. You could also do the same for the perimeter."
+msgstr ""
+"Για να ολοκληρώσετε τη συλλογή των πληροφοριών που σχετίζονται με αυτές τις "
+"δασικές συστάδες, ίσως χρειαστεί να υπολογίσετε το εμβαδόν και την περίμετρο"
+" των συστάδων. Υπολογίσατε εμβαδά για πολύγωνα στο "
+":doc:`../complete_analysis/analysis_exercise`. Επιστρέψτε σε αυτό το μάθημα "
+"αν χρειαστεί και υπολογίστε τα εμβαδά των δασικών συστάδων. Δώστε στο νέο "
+"χαρακτηριστικό το όνομα ``Area`` και βεβαιωθείτε ότι οι υπολογισμένες τιμές "
+"είναι σε εκτάρια. Μπορείτε επίσης να κάνετε το ίδιο για την περίμετρο."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:383
+msgid ""
+"Now your ``forest_stands_1994`` layer is ready and packed with all the "
+"available information."
+msgstr ""
+"Τώρα το επίπεδο ``forest_stands_1994`` είναι έτοιμο και γεμάτο με όλες τις "
+"διαθέσιμες πληροφορίες."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:386
+msgid ""
+"Save your project to keep the current map layers in case you need to come "
+"back later to it."
+msgstr ""
+"Αποθηκεύστε το έργο σας για να διατηρήσετε τα τρέχοντα επίπεδα του χάρτη σε "
+"περίπτωση που χρειαστεί να επιστρέψετε σε αυτό αργότερα."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:390
+msgid "In Conclusion"
+msgstr "Συμπεράσματα"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:392
+msgid ""
+"It has taken a few clicks of the mouse but you now have your old inventory "
+"data in digital format and ready for use in QGIS."
+msgstr ""
+"Χρειάστηκαν λίγα κλικ του ποντικιού αλλά τώρα έχετε τα παλιά δεδομένα "
+"απογραφής σας σε ψηφιακή μορφή και έτοιμα για χρήση στο QGIS."
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:396
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"
+
+#: ../../docs/training_manual/forestry/stands_digitizing.rst:398
+msgid ""
+"You could start doing different analysis with your brand new dataset, but "
+"you might be more interested in performing analysis in a dataset more up to "
+"date. The topic of the next lesson will be the creation of forest stands "
+"using current aerial photos and the addition of some relevant information to"
+" your dataset."
+msgstr ""
+"Μπορείτε να ξεκινήσετε να κάνετε διαφορετικές αναλύσεις με το εντελώς νέο "
+"σύνολο δεδομένων σας, αλλά ίσως σας ενδιαφέρει περισσότερο να κάνετε "
+"αναλύσεις σε ένα πιο ενημερωμένο σύνολο δεδομένων. Το θέμα του επόμενου "
+"μαθήματος θα είναι η δημιουργία δασικών συστάδων χρησιμοποιώντας πρόσφατες "
+"αεροφωτογραφίες και η προσθήκη ορισμένων σχετικών πληροφοριών στο σύνολο "
+"δεδομένων σας."

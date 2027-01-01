@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,6 +32,71 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:38
+msgid "Using Raster Layers"
+msgstr "Χρήση ψηφιδωτών επιπέδων"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:68
+msgid "Layer Details"
+msgstr "Λεπτομέρειες επιπέδου"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:70
+msgid ""
+"A raster layer consists of one or more raster bands --- referred to as "
+"single band and multi band rasters. One band represents a matrix of values. "
+"A color image (e.g. aerial photo) is a raster consisting of red, blue and "
+"green bands. Single band rasters typically represent either continuous "
+"variables (e.g. elevation) or discrete variables (e.g. land use). In some "
+"cases, a raster layer comes with a palette and the raster values refer to "
+"the colors stored in the palette."
+msgstr ""
+"Ένα ψηφιδωτό επίπεδο αποτελείται από μία ή περισσότερες ζώνες ψηφιδωτού --- "
+"που ονομάζονται ψηφιδωτά μονής και πολλαπλών ζωνών. Μία ζώνη αντιπροσωπεύει "
+"έναν πίνακα τιμών. Μια έγχρωμη εικόνα (π.χ. αεροφωτογραφία) είναι ένα "
+"ψηφιδωτό που αποτελείται από ζώνες κόκκινου, μπλε και πράσινου. Τα ψηφιδωτά "
+"μονής ζώνης αντιπροσωπεύουν συνήθως είτε συνεχείς μεταβλητές (π.χ. υψόμετρο)"
+" είτε διακριτές μεταβλητές (π.χ. χρήση γης). Σε ορισμένες περιπτώσεις, ένα "
+"ψηφιδωτό επίπεδο συνοδεύεται από μια παλέτα και οι τιμές του ψηφιδωτού "
+"αναφέρονται στα χρώματα που είναι αποθηκευμένα στην παλέτα."
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:78
+msgid ""
+"The following code assumes ``rlayer`` is a :class:`QgsRasterLayer "
+"<qgis.core.QgsRasterLayer>` object."
+msgstr ""
+"Ο παρακάτω κώδικας υποθέτει ότι το ``rlayer`` είναι ένα αντικείμενο "
+":class:`QgsRasterLayer <qgis.core.QgsRasterLayer>`."
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:149
+msgid "Renderer"
+msgstr "Αποδότης"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:151
+msgid ""
+"When a raster layer is loaded, it gets a default renderer based on its type."
+" It can be altered either in the layer properties or programmatically."
+msgstr ""
+"Όταν ένα ψηφιδωτό επίπεδο φορτώνεται, παίρνει έναν προεπιλεγμένο αποδότη "
+"βάσει του τύπου του. Μπορεί να τροποποιηθεί είτε στις ιδιότητες του επιπέδου"
+" είτε προγραμματιστικά."
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:154
+msgid "To query the current renderer:"
+msgstr "Για να ερωτήσετε τον τρέχοντα αποδότη:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:173
+msgid ""
+"To set a renderer, use the :meth:`setRenderer() "
+"<qgis.core.QgsRasterLayer.setRenderer>` method of :class:`QgsRasterLayer "
+"<qgis.core.QgsRasterLayer>`. There are a number of renderer classes (derived"
+" from :class:`QgsRasterRenderer <qgis.core.QgsRasterRenderer>`):"
+msgstr ""
+"Για να ορίσετε έναν αποδότη, χρησιμοποιήστε τη μέθοδο :meth:`setRenderer() "
+"<qgis.core.QgsRasterLayer.setRenderer>` του :class:`QgsRasterLayer "
+"<qgis.core.QgsRasterLayer>`. Υπάρχουν αρκετές κλάσεις αποδότη (που "
+"προέρχονται από την :class:`QgsRasterRenderer "
+"<qgis.core.QgsRasterRenderer>`):"
 
 #: ../../docs/pyqgis_developer_cookbook/raster.rst:178
 msgid ":class:`QgsHillshadeRenderer <qgis.core.QgsHillshadeRenderer>`"
@@ -74,3 +140,174 @@ msgid ""
 msgstr ""
 ":class:`QgsSingleBandPseudoColorRenderer "
 "<qgis.core.QgsSingleBandPseudoColorRenderer>`"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:186
+msgid ""
+"Single band raster layers can be drawn either in gray colors (low values = "
+"black, high values = white) or with a pseudocolor algorithm that assigns "
+"colors to the values. Single band rasters with a palette can also be drawn "
+"using the palette. Multiband layers are typically drawn by mapping the bands"
+" to RGB colors. Another possibility is to use just one band for drawing."
+msgstr ""
+"Τα ψηφιδωτά επίπεδα μονής ζώνης μπορούν να απεικονιστούν είτε σε γκρι "
+"αποχρώσεις (χαμηλές τιμές = μαύρο, υψηλές τιμές = άσπρο) είτε με έναν "
+"αλγόριθμο ψευδοχρώματος που αντιστοιχίζει χρώματα στις τιμές. Τα ψηφιδωτά "
+"μονής ζώνης με παλέτα μπορούν επίσης να απεικονιστούν χρησιμοποιώντας την "
+"παλέτα. Τα επίπεδα πολλαπλών ζωνών απεικονίζονται συνήθως με αντιστοίχιση "
+"των ζωνών στα χρώματα RGB. Μια άλλη δυνατότητα είναι να χρησιμοποιηθεί μόνο "
+"μία ζώνη για την απεικόνιση."
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:197
+msgid "Single Band Rasters"
+msgstr "Ψηφιδωτά μονής ζώνης"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:199
+msgid ""
+"Let's say we want a render single band raster layer with colors ranging from"
+" green to yellow (corresponding to pixel values from 0 to 255). In the first"
+" stage we will prepare a :class:`QgsRasterShader "
+"<qgis.core.QgsRasterShader>` object and configure its shader function:"
+msgstr ""
+"Ας πούμε ότι θέλουμε να απεικονίσουμε ένα ψηφιδωτό επίπεδο μονής ζώνης με "
+"χρώματα που κυμαίνονται από πράσινο έως κίτρινο (αντίστοιχα με τιμές pixel "
+"από 0 έως 255). Στο πρώτο στάδιο θα προετοιμάσουμε ένα αντικείμενο "
+":class:`QgsRasterShader <qgis.core.QgsRasterShader>` και θα διαμορφώσουμε τη"
+" συνάρτηση shader του:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:215
+msgid ""
+"The shader maps the colors as specified by its color map. The color map is "
+"provided as a list of pixel values with associated colors. There are three "
+"modes of interpolation:"
+msgstr ""
+"Ο shader αντιστοιχίζει τα χρώματα όπως ορίζονται από τον χρωματικό του "
+"πίνακα. Ο χρωματικός πίνακας δίνεται ως μια λίστα τιμών pixel με "
+"συσχετισμένα χρώματα. Υπάρχουν τρεις τρόποι παρεμβολής:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:226
+msgid ""
+"In the second step we will associate this shader with the raster layer:"
+msgstr ""
+"Στο δεύτερο βήμα θα συσχετίσουμε αυτόν τον shader με το ψηφιδωτό επίπεδο:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:233
+msgid ""
+"The number ``1`` in the code above is the band number (raster bands are "
+"indexed from one)."
+msgstr ""
+"Ο αριθμός ``1`` στον παραπάνω κώδικα είναι ο αριθμός της ζώνης (οι ζώνες του"
+" ψηφιδωτού αριθμούνται από το ένα)."
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:236
+msgid ""
+"Finally we have to use the :meth:`triggerRepaint() "
+"<qgis.core.QgsMapLayer.triggerRepaint>` method to see the results:"
+msgstr ""
+"Τέλος, πρέπει να χρησιμοποιήσουμε τη μέθοδο :meth:`triggerRepaint() "
+"<qgis.core.QgsMapLayer.triggerRepaint>` για να δούμε τα αποτελέσματα:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:248
+msgid "Multi Band Rasters"
+msgstr "Ψηφιδωτά πολλαπλών ζωνών"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:250
+msgid ""
+"By default, QGIS maps the first three bands to red, green and blue to create"
+" a color image (this is the ``MultiBandColor`` drawing style). In some cases"
+" you might want to override these setting. The following code interchanges "
+"red band (1) and green band (2):"
+msgstr ""
+"Προεπιλεγμένα, το QGIS αντιστοιχεί τις πρώτες τρεις ζώνες στο κόκκινο, το "
+"πράσινο και το μπλε για να δημιουργήσει μια έγχρωμη εικόνα (αυτός είναι το "
+"στυλ απεικόνισης ``MultiBandColor``). Σε ορισμένες περιπτώσεις μπορεί να "
+"θέλετε να παρακάμψετε αυτές τις ρυθμίσεις. Ο παρακάτω κώδικας αλλάζει τη "
+"ζώνη κόκκινου (1) με τη ζώνη πράσινου (2):"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:261
+msgid ""
+"In case only one band is necessary for visualization of the raster, single "
+"band drawing can be chosen, either gray levels or pseudocolor."
+msgstr ""
+"Στην περίπτωση που χρειάζεται μόνο μία ζώνη για την απεικόνιση του "
+"ψηφιδωτού, μπορεί να επιλεγεί η απεικόνιση μονής ζώνης, είτε σε κλίμακες του"
+" γκρι είτε σε ψευδοχρώμα."
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:264
+msgid ""
+"We have to use :meth:`triggerRepaint() "
+"<qgis.core.QgsMapLayer.triggerRepaint>` to update the map and see the "
+"result:"
+msgstr ""
+"Πρέπει να χρησιμοποιήσουμε το :meth:`triggerRepaint() "
+"<qgis.core.QgsMapLayer.triggerRepaint>` για να ενημερώσουμε τον χάρτη και να"
+" δούμε το αποτέλεσμα:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:278
+msgid "Query Values"
+msgstr "Ερώτηση τιμών"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:280
+msgid ""
+"Raster values can be queried using the :meth:`sample() "
+"<qgis.core.QgsRasterDataProvider.sample>` method of the "
+":class:`QgsRasterDataProvider <qgis.core.QgsRasterDataProvider>` class. You "
+"have to specify a :class:`QgsPointXY <qgis.core.QgsPointXY>` and the band "
+"number of the raster layer you want to query. The method returns a tuple "
+"with the value and :const:`True` or :const:`False` depending on the results:"
+msgstr ""
+"Οι τιμές του ψηφιδωτού μπορούν να ερωτηθούν χρησιμοποιώντας τη μέθοδο "
+":meth:`sample() <qgis.core.QgsRasterDataProvider.sample>` της κλάσης "
+":class:`QgsRasterDataProvider <qgis.core.QgsRasterDataProvider>`. Πρέπει να "
+"προσδιορίσετε ένα :class:`QgsPointXY <qgis.core.QgsPointXY>` και τον αριθμό "
+"της ζώνης του ψηφιδωτού επιπέδου που θέλετε να ερωτήσετε. Η μέθοδος "
+"επιστρέφει μια πλειάδα με την τιμή και το :const:`True` ή :const:`False` "
+"ανάλογα με τα αποτελέσματα:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:291
+msgid ""
+"Another method to query raster values is using the :meth:`identify() "
+"<qgis.core.QgsRasterDataProvider.identify>` method that returns a "
+":class:`QgsRasterIdentifyResult <qgis.core.QgsRasterIdentifyResult>` object."
+msgstr ""
+"Μια άλλη μέθοδος για την ερώτηση τιμών ψηφιδωτού είναι η μέθοδος "
+":meth:`identify() <qgis.core.QgsRasterDataProvider.identify>` που επιστρέφει"
+" ένα αντικείμενο :class:`QgsRasterIdentifyResult "
+"<qgis.core.QgsRasterIdentifyResult>`."
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:306
+#, python-brace-format
+msgid ""
+"In this case, the :meth:`results() "
+"<qgis.core.QgsRasterIdentifyResult.results>` method returns a dictionary, "
+"with band indices as keys, and band values as values. For instance, "
+"something like ``{1: 323.0}``"
+msgstr ""
+"Σε αυτή την περίπτωση, η μέθοδος :meth:`results() "
+"<qgis.core.QgsRasterIdentifyResult.results>` επιστρέφει ένα λεξικό, με τους "
+"δείκτες των ζωνών ως κλειδιά και τις τιμές των ζωνών ως τιμές. Για "
+"παράδειγμα, κάτι σαν ``{1: 323.0}``"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:313
+msgid "Editing raster data"
+msgstr "Επεξεργασία δεδομένων ψηφιδωτού"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:315
+msgid ""
+"You can create a raster layer using the :class:`QgsRasterBlock "
+"<qgis.core.QgsRasterBlock>` class. For example, to create a 2x2 raster block"
+" with one byte per pixel:"
+msgstr ""
+"Μπορείτε να δημιουργήσετε ένα ψηφιδωτό επίπεδο χρησιμοποιώντας την κλάση "
+":class:`QgsRasterBlock <qgis.core.QgsRasterBlock>`. Για παράδειγμα, για να "
+"δημιουργήσετε ένα μπλοκ ψηφιδωτού 2x2 με ένα byte ανά pixel:"
+
+#: ../../docs/pyqgis_developer_cookbook/raster.rst:323
+msgid ""
+"Raster pixels can be overwritten thanks to the :meth:`writeBlock() "
+"<qgis.core.QgsRasterDataProvider.writeBlock>` method. To overwrite existing "
+"raster data at position 0,0 by the 2x2 block:"
+msgstr ""
+"Τα pixel του ψηφιδωτού μπορούν να γραφτούν εκ νέου χάρη στη μέθοδο "
+":meth:`writeBlock() <qgis.core.QgsRasterDataProvider.writeBlock>`. Για να "
+"γραφτούν εκ νέου τα υπάρχοντα δεδομένα ψηφιδωτού στη θέση 0,0 με το μπλοκ "
+"2x2:"

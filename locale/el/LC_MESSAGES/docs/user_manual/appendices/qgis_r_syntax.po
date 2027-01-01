@@ -7,20 +7,21 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -33,32 +34,281 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
-#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:24
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:7
+msgid "Appendix D: QGIS R script syntax"
+msgstr "Παράρτημα D: Σύνταξη σεναρίου R QGIS"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:9
+msgid ""
+"Contributed by Matteo Ghetta - funded by `Scuola Superiore Sant'Anna "
+"<https://www.santannapisa.it/en/node/70078>`_"
+msgstr ""
+"Συνεισφορά του Matteo Ghetta - χρηματοδοτήθηκε από το `Scuola Superiore "
+"Sant'Anna <https://www.santannapisa.it/en/node/70078>`_"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:12
+msgid ""
+"Writing R scripts in Processing is a bit tricky because of the special "
+"syntax."
+msgstr ""
+"Η γραφή σεναρίων R στην Επεξεργασία είναι λίγο περίπλοκη λόγω της ειδικής "
+"σύνταξης."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:14
+msgid ""
+"A Processing R script starts with defining its **Inputs** and **Outputs**, "
+"each preceded with double hash characters (``##``)."
+msgstr ""
+"Ένα σενάριο R της Επεξεργασίας ξεκινά με τον ορισμό των **Εισόδων** και "
+"**Εξόδων**, το καθένα με διπλούς χαρακτήρες hash (``##``) πριν από αυτό."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:17
+msgid ""
+"Before the inputs, the group to place the algorithm in can be specified. If "
+"the group already exists, the algorithm will be added to it, if not, the "
+"group will be created. In the example below, the name of the group is *My "
+"group*:"
+msgstr ""
+"Πριν από τις εισόδους, μπορεί να προσδιοριστεί η ομάδα στην οποία θα "
+"τοποθετηθεί ο αλγόριθμος. Αν η ομάδα υπάρχει ήδη, ο αλγόριθμος θα προστεθεί "
+"σε αυτήν, αν όχι, η ομάδα θα δημιουργηθεί. Στο παρακάτω παράδειγμα, το όνομα"
+" της ομάδας είναι *My group*:"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:22
 msgid "``##My Group=group``"
 msgstr "``##My Group=group``"
 
-#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:88
-#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:135
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:26
+msgid "Inputs"
+msgstr "Είσοδοι"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:28
+msgid ""
+"All input data and parameters have to be specified. There are several types "
+"of inputs:"
+msgstr ""
+"Όλα τα δεδομένα εισόδου και οι παράμετροι πρέπει να προσδιοριστούν. Υπάρχουν"
+" διάφοροι τύποι εισόδων:"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:45
+msgid "Outputs"
+msgstr "Έξοδοι"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:47
+msgid ""
+"As for the inputs, each output has to be defined at the beginning of the "
+"script:"
+msgstr ""
+"Όπως και για τις εισόδους, κάθε έξοδος πρέπει να οριστεί στην αρχή του "
+"σεναρίου:"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:62
+msgid "Syntax Summary for QGIS R scripts"
+msgstr "Σύνοψη σύνταξης για σενάρια R QGIS"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:67
+msgid "A number of input and output parameter types are offered."
+msgstr "Προσφέρονται αριθμός τύπων παραμέτρων εισόδου και εξόδου."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:70
+msgid "Input parameter types"
+msgstr "Τύποι παραμέτρων εισόδου"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:85
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:132
 msgid "table"
 msgstr "πίνακας"
 
-#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:92
-#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:133
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:89
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:130
 msgid "raster"
 msgstr "raster"
 
-#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:104
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:101
 msgid "crs"
 msgstr "crs"
 
-#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:104
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:101
 msgid "C = crs"
 msgstr "C = crs"
 
-#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:110
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:107
 msgid "F = file"
 msgstr "F = file"
 
-#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:112
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:109
 msgid "folder"
 msgstr "folder"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:112
+msgid "A parameter can be **OPTIONAL**, meaning that it can be ignored."
+msgstr ""
+"Μια παράμετρος μπορεί να είναι **ΠΡΟΑΙΡΕΤΙΚΗ**, σημαίνει ότι μπορεί να "
+"αγνοηθεί."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:114
+msgid ""
+"In order to set an input as optional, you add the string ``optional`` "
+"**before** the input, e.g::"
+msgstr ""
+"Για να ορίσετε μια είσοδο ως προαιρετική, προσθέτετε τη συμβολοσειρά "
+"``optional`` **πριν** από την είσοδο, π.χ.::"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:123
+msgid "Output parameter types"
+msgstr "Τύποι παραμέτρων εξόδου"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:144
+msgid "Script body"
+msgstr "Σώμα σεναρίου"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:146
+msgid ""
+"The script body follows R syntax and the **Log** panel can help you if there"
+" is something wrong with your script."
+msgstr ""
+"Το σώμα του σεναρίου ακολουθεί τη σύνταξη R και το πάνελ **Log** μπορεί να "
+"σας βοηθήσει αν κάτι δεν πάει καλά με το σενάριό σας."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:149
+msgid ""
+"**Remember** that you have to load all additional libraries in the script::"
+msgstr ""
+"**Θυμηθείτε** ότι πρέπει να φορτώσετε όλες τις επιπλέον βιβλιοθήκες στο "
+"σενάριο::"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:158
+msgid "Examples"
+msgstr "Παραδείγματα"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:161
+msgid "Example with vector output"
+msgstr "Παράδειγμα με διανυσματική έξοδο"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:163
+msgid ""
+"Let's take an algorithm from the online collection that creates random "
+"points from the extent of an input layer::"
+msgstr ""
+"Ας πάρουμε έναν αλγόριθμο από την online συλλογή που δημιουργεί τυχαία "
+"σημεία από το εύρος ενός διανυσματικού επιπέδου εισόδου::"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:176
+msgid "Explanation (per line in the script):"
+msgstr "Επεξήγηση (ανά γραμμή στο σενάριο):"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:192
+msgid ""
+"That's it! Just run the algorithm with a vector layer you have in the QGIS "
+"Legend, choose the number of random point. The resulting layer will be added"
+" to your map."
+msgstr ""
+"Αυτό ήταν! Απλά εκτελέστε τον αλγόριθμο με ένα διανυσματικό επίπεδο που "
+"έχετε στην Λεζάντα του QGIS, επιλέξτε τον αριθμό των τυχαίων σημείων. Το "
+"προκύπτον επίπεδο θα προστεθεί στο χάρτη σας."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:198
+msgid "Example with raster output"
+msgstr "Παράδειγμα με ψηφιδωτή έξοδο"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:200
+msgid ""
+"The following script will perform basic ordinary kriging to create a raster "
+"map of interpolated values from a specified field of the input point vector "
+"layer by using the ``autoKrige`` function of the ``automap`` R package. It "
+"will first calculate the kriging model and then create a raster. The raster "
+"is created with the ``raster`` function of the raster R package::"
+msgstr ""
+"Το παρακάτω σενάριο θα εκτελέσει βασικό ordinary kriging για να δημιουργήσει"
+" έναν ψηφιδωτό χάρτη παρεμβαλλόμενων τιμών από ένα καθορισμένο πεδίο του "
+"διανυσματικού επιπέδου σημείων εισόδου χρησιμοποιώντας τη συνάρτηση "
+"``autoKrige`` του πακέτου R ``automap``. Θα υπολογίσει πρώτα το μοντέλο "
+"kriging και στη συνέχεια θα δημιουργήσει ένα ψηφιδωτό. Το ψηφιδωτό "
+"δημιουργείται με τη συνάρτηση ``raster`` του πακέτου R raster::"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:224
+msgid ""
+"By using ``##load_vector_using_rgdal``, the input vector layer will be made "
+"available as a ``SpatialDataFrame`` objects, so we avoid having to translate"
+" it from an ``sf`` object."
+msgstr ""
+"Χρησιμοποιώντας ``##load_vector_using_rgdal``, το διανυσματικό επίπεδο "
+"εισόδου θα καταστεί διαθέσιμο ως αντικείμενα ``SpatialDataFrame``, ώστε να "
+"αποφύγουμε την ανάγκη μετατροπής του από ένα αντικείμενο ``sf``."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:229
+msgid "Example with table output"
+msgstr "Παράδειγμα με έξοδο πίνακα"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:231
+msgid ""
+"Let's edit the ``Summary Statistics`` algorithm so that the output is a "
+"table file (csv)."
+msgstr ""
+"Ας επεξεργαστούμε τον αλγόριθμο ``Summary Statistics`` ώστε η έξοδος να "
+"είναι ένα αρχείο πίνακα (csv)."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:234
+msgid "The script body is the following::"
+msgstr "Το σώμα του σεναρίου είναι το παρακάτω::"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:255
+msgid ""
+"The third line specifies the **Vector Field** in input and the fourth line "
+"tells the algorithm that the output should be a table."
+msgstr ""
+"Η τρίτη γραμμή προσδιορίζει το **Διανυσματικό Πεδίο** εισόδου και η τέταρτη "
+"γραμμή λέει στον αλγόριθμο ότι η έξοδος πρέπει να είναι πίνακας."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:258
+msgid ""
+"The last line will take the ``Stat`` object created in the script and "
+"convert it into a ``csv`` table."
+msgstr ""
+"Η τελευταία γραμμή θα πάρει το αντικείμενο ``Stat`` που δημιουργήθηκε στο "
+"σενάριο και θα το μετατρέψει σε πίνακα ``csv``."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:262
+msgid "Example with console output"
+msgstr "Παράδειγμα με έξοδο κονσόλας"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:264
+msgid ""
+"We can use the previous example and instead of creating a table, print the "
+"result in the **Result Viewer**::"
+msgstr ""
+"Μπορούμε να χρησιμοποιήσουμε το προηγούμενο παράδειγμα και αντί να "
+"δημιουργήσουμε πίνακα, να εκτυπώσουμε το αποτέλεσμα στην **Προβολή "
+"αποτελεσμάτων**::"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:284
+msgid "The script is exactly the same as the one above except for two edits:"
+msgstr ""
+"Το σενάριο είναι ακριβώς το ίδιο με το παραπάνω εκτός από δύο αλλαγές:"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:292
+msgid "Example with plot"
+msgstr "Παράδειγμα με γράφημα"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:293
+msgid ""
+"To create plots, you have to use the ``##output_plots_to_html`` parameter as"
+" in the following script::"
+msgstr ""
+"Για να δημιουργήσετε γραφήματα, πρέπει να χρησιμοποιήσετε την παράμετρο "
+"``##output_plots_to_html`` όπως στο παρακάτω σενάριο::"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:304
+msgid ""
+"The script uses a field (``Field``) of a vector layer (``Layer``) as input, "
+"and creates a *QQ Plot* (to test the normality of the distribution)."
+msgstr ""
+"Το σενάριο χρησιμοποιεί ένα πεδίο (``Field``) ενός διανυσματικού επιπέδου "
+"(``Layer``) ως είσοδο και δημιουργεί ένα *QQ Plot* (για να δοκιμάσει την "
+"κανονικότητα της κατανομής)."
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:308
+msgid "The plot is automatically added to the Processing *Result Viewer*."
+msgstr ""
+"Το γράφημα προστίθεται αυτόματα στην *Προβολή αποτελεσμάτων* της "
+"Επεξεργασίας."

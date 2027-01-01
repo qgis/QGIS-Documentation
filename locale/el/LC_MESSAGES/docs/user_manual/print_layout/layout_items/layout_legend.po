@@ -6,20 +6,21 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -32,13 +33,77 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:5
+msgid "The Legend Item"
+msgstr "Το στοιχείο υπομνήματος"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:13
+msgid ""
+"The :guilabel:`Legend` item is a box or a table that explains the meanings "
+"of the symbols used on the map. A legend is then bound to a map item. You "
+"can add a legend item with the |addLegend| :guilabel:`Add Legend` tool "
+"following :ref:`items creation instructions <create_layout_item>` and "
+"manipulate it the same way as exposed in :ref:`interact_layout_item`."
+msgstr ""
+"Το στοιχείο :guilabel:`Legend` είναι ένα κουτί ή ένας πίνακας που εξηγεί τις"
+" σημασίες των συμβόλων που χρησιμοποιούνται στον χάρτη. Στη συνέχεια, ένα "
+"υπόμνημα συνδέεται με ένα στοιχείο χάρτη. Μπορείτε να προσθέσετε ένα "
+"στοιχείο υπομνήματος με το εργαλείο |addLegend| :guilabel:`Add Legend` "
+"ακολουθώντας :ref:`οδηγίες δημιουργίας στοιχείων <create_layout_item>` και "
+"να το χειριστείτε με τον ίδιο τρόπο όπως στο :ref:`interact_layout_item`."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:357
 msgid "addLegend"
 msgstr "addLegend"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:19
+msgid ""
+"By default, the legend item displays all available layers and can be refined"
+" using its :guilabel:`Item Properties` panel. Other than the :ref:`items "
+"common properties <item_common_properties>`, this feature has the following "
+"functionalities (see :numref:`figure_layout_legend`):"
+msgstr ""
+"Προεπιλεγμένα, το στοιχείο υπομνήματος εμφανίζει όλα τα διαθέσιμα επίπεδα "
+"και μπορεί να βελτιωθεί χρησιμοποιώντας το πάνελ :guilabel:`Item "
+"Properties`. Εκτός από τις :ref:`κοινές ιδιότητες <item_common_properties>`,"
+" αυτή η δυνατότητα έχει τις ακόλουθες δυνατότητες (δείτε "
+":numref:`figure_layout_legend`):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:32
+msgid "Legend Item Properties Panel"
+msgstr "Πάνελ ιδιοτήτων στοιχείου υπομνήματος"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:35
+msgid "Main properties"
+msgstr "Κύριες ιδιότητες"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:37
+msgid ""
+"The :guilabel:`Main properties` group of the legend :guilabel:`Item "
+"Properties` panel provides the following functionalities (see "
+":numref:`figure_layout_legend_ppt`):"
+msgstr ""
+"Η ομάδα :guilabel:`Main properties` του πάνελ :guilabel:`Item Properties` "
+"του υπομνήματος παρέχει τις ακόλουθες δυνατότητες (δείτε "
+":numref:`figure_layout_legend_ppt`):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:45
+msgid "Legend Main properties group"
+msgstr "Ομάδα κύριων ιδιοτήτων υπομνήματος"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:47
+msgid "In Main properties you can:"
+msgstr "Στις Κύριες ιδιότητες μπορείτε να:"
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:363
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:91
+msgid "**Examples**:"
+msgstr ""
+"* Έλεγχος του πλάτους του υπομνήματος με βάση τον προσανατολισμό της σελίδας"
+" διάταξης"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:367
 msgid "expandTree"
@@ -84,6 +149,86 @@ msgstr "sum"
 msgid "expressionFilter"
 msgstr "expressionFilter"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:178
+msgid ""
+"|expression| allows you to add :ref:`expressions <vector_expressions>` to "
+"each symbol label of a given layer. New variables (``@symbol_label``, "
+"``@symbol_id`` and ``@symbol_count``) help you interact with the legend "
+"entry."
+msgstr ""
+"#. Επιλέξτε την εγγραφή του επιπέδου στο δέντρο του υπομνήματος #. Πατήστε "
+"το κουμπί |expression|, ανοίγοντας τον :guilabel:`Expression String Builder`"
+" διάλογο #. Εισαγάγετε την ακόλουθη έκφραση (*υποθέτοντας ότι οι ετικέτες "
+"συμβόλων δεν έχουν επεξεργαστεί*)::"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:224
+msgid ""
+"The Legend Item Property also allows you to control the column splitting "
+"behaviour by forcing the column split to occur after a specific item or all "
+"symbols of a layer. Automatic splitting of a layer and its child can also be"
+" allowed or blocked on a layer-basis in this widget."
+msgstr ""
+"Για στοιχεία με σύμβολο, η ιδιότητα στοιχείου υπομνήματος σάς επιτρέπει να "
+"ορίσετε το μέγιστο ύψος και πλάτος που μπορεί να καταλάβει ένα σύμβολο."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:233
+msgid ""
+"For vector symbols, you can specify a custom shape for the symbol. The "
+"shapes are usually defined by an expression to represent the geometry in a "
+"simple plane, but those symbols can also be saved in the style manager and "
+"imported later. The default symbol for each geometry type can also be "
+"controlled via the style manager."
+msgstr ""
+"Μπορεί επίσης να οριστεί ένα προσαρμοσμένο σύμβολο για τα σύμβολα "
+"διανυσματικών. Αυτό μπορεί να είναι χρήσιμο για να προσαρμόσετε την απόδοση "
+"ενός συγκεκριμένου συμβόλου, να το ενισχύσετε στο υπόμνημα ή να έχετε ένα "
+"σύμβολο ανεξάρτητο από την πραγματική προεπισκόπηση του συμβόλου του. Αυτό "
+"το προσαρμοσμένο σύμβολο θα παρακάμψει το σύμβολο του υπομνήματος, αλλά θα "
+"λάβει υπόψη το καθορισμένο σύμβολο :guilabel:`Patch`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:238
+msgid ":guilabel:`Custom Symbol`"
+msgstr "Γραμματοσειρές και μορφοποίηση κειμένου"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:240
+msgid ""
+"A custom symbol can also be specified for vector symbols. This can be useful"
+" to tweak the render of a specific symbol, to enhance it in the legend or "
+"have a symbol independent from its true symbol preview. This custom symbol "
+"will override the legend symbol, but will take into account the symbol "
+":guilabel:`Patch` specified."
+msgstr ""
+"Η ομάδα :guilabel:`Fonts and text formatting` του πάνελ :guilabel:`Item "
+"Properties` του υπομνήματος παρέχει τις ακόλουθες δυνατότητες:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:246
+msgid "Fonts and text formatting"
+msgstr "Ιδιότητες γραμματοσειρών υπομνήματος"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:256
+msgid "Legend Fonts properties"
+msgstr "Στήλες"
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:373
 msgid "selectNumber"
 msgstr "selectNumber"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:330
+msgid ""
+":guilabel:`WMS LegendGraphic` is used to be able to adjust the "
+":guilabel:`Legend width` and the :guilabel:`Legend height` of the WMS legend"
+" raster image."
+msgstr ""
+"Η ενότητα :guilabel:`Spacing` σάς επιτρέπει να προσαρμόσετε τα κενά εντός "
+"του υπομνήματος. Τα κενά μπορούν να βοηθήσουν πολύ να δηλωθεί η ομαδοποίηση "
+"των στοιχείων στο υπόμνημα και η σχέση τους."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_legend.rst:342
+msgid ""
+"The :guilabel:`Spacing` section allows you to customize the spacing within "
+"the legend. Spacing can greatly help denote the groupement of items in the "
+"legend and their relation."
+msgstr ""
+"Θα ενημερώνεται αυτόματα από το σενάριο find_set_subst.py. Αν χρειαστεί να "
+"δημιουργήσετε μια νέα αντικατάσταση χειροκίνητα, προσθέστε την επίσης στο "
+"αρχείο substitutions.txt στον φάκελο πηγής."

@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,13 +34,78 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:4
+msgid "The Marker, Picture and North Arrow Items"
+msgstr "Τα στοιχεία δείκτη, εικόνας και βέλους βορρά"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:11
+msgid ""
+"Along with the map or legend items in the print layout, you may want to "
+"decorate your realization with images or annotations. QGIS provides "
+"different tools to achieve this:"
+msgstr ""
+"Εκτός από τα στοιχεία χάρτη ή υπομνήματος στη διάταξη εκτύπωσης, μπορεί να "
+"θέλετε να διακοσμήσετε τη δημιουργία σας με εικόνες ή σημειώσεις. Το QGIS "
+"παρέχει διαφορετικά εργαλεία για να το πετύχετε:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:26
+msgid "The Picture Item"
+msgstr "Το στοιχείο εικόνας"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:28
+msgid ""
+"You can add a picture by dragging it from your file manager onto the canvas,"
+" pasting it directly into the layout by using :kbd:`Ctrl+V` or "
+":menuselection:`Edit --> Paste` and by using the |addImage| :sup:`Add "
+"Picture`, following :ref:`items creation instructions <create_layout_item>`."
+" Then you can manipulate it, as explained in :ref:`interact_layout_item`."
+msgstr ""
+"Μπορείτε να προσθέσετε μια εικόνα σύροντας την από τη διαχείριση αρχείων "
+"στον καμβά, επικολλώντας την απευθείας στη διάταξη χρησιμοποιώντας "
+":kbd:`Ctrl+V` ή :menuselection:`Επεξεργασία --> Επικόλληση` και "
+"χρησιμοποιώντας το |addImage| :sup:`Προσθήκη εικόνας`, ακολουθώντας τις "
+":ref:`οδηγίες δημιουργίας στοιχείων <create_layout_item>`. Στη συνέχεια "
+"μπορείτε να την διαχειριστείτε, όπως εξηγείται στο "
+":ref:`interact_layout_item`."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:220
 msgid "addImage"
 msgstr "addImage"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:37
+msgid ""
+"When using |addImage| :sup:`Add Picture`, the picture item will be a blank "
+"frame that you can customize using its :guilabel:`Item Properties` panel. "
+"Other than the :ref:`items common properties <item_common_properties>`, this"
+" feature has the following functionalities:"
+msgstr ""
+"Όταν χρησιμοποιείτε το |addImage| :sup:`Προσθήκη εικόνας`, το στοιχείο "
+"εικόνας θα είναι ένα κενό πλαίσιο που μπορείτε να προσαρμόσετε "
+"χρησιμοποιώντας το πάνελ :guilabel:`Ιδιότητες στοιχείου`. Εκτός από τις "
+":ref:`κοινές ιδιότητες στοιχείων <item_common_properties>`, αυτή η "
+"λειτουργία έχει τις παρακάτω δυνατότητες:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:44
+msgid "Main properties"
+msgstr "Κύριες ιδιότητες"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:53
+msgid "The picture item supports two types of images:"
+msgstr "Το στοιχείο εικόνας υποστηρίζει δύο τύπους εικόνων:"
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:226
 msgid "dataDefine"
 msgstr "dataDefine"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:78
+msgid ""
+"If you add an :file:`.SVG` file that does not enable these properties, you "
+"may need to add the following tags to the file in order to add support e.g. "
+"for transparency:"
+msgstr ""
+"Αν προσθέσετε ένα :file:`.SVG` αρχείο που δεν ενεργοποιεί αυτές τις "
+"ιδιότητες, ενδέχεται να χρειαστεί να προσθέσετε τα παρακάτω tags στο αρχείο "
+"για να υποστηριχθεί π.χ. η διαφάνεια:"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:82
 msgid "`fill-opacity=\"param(fill-opacity)\"`"
@@ -49,13 +115,112 @@ msgstr "`fill-opacity=\"param(fill-opacity)\"`"
 msgid "`stroke-opacity=\"param(outline-opacity)\"`"
 msgstr "`stroke-opacity=\"param(outline-opacity)\"`"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:85
+msgid "More details at :ref:`svg_symbol`."
+msgstr "Περισσότερες λεπτομέρειες στο :ref:`svg_symbol`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:99
+msgid "Layout pictures size and placement properties"
+msgstr "Ιδιότητες μεγέθους και θέσης εικόνων διάταξης"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:101
+msgid ""
+"With the :guilabel:`Resize mode` option, you can set how the image is "
+"displayed when the frame is resized:"
+msgstr ""
+"Με την επιλογή :guilabel:`Λειτουργία αλλαγής μεγέθους`, μπορείτε να ορίσετε "
+"πώς προβάλεται η εικόνα όταν αλλάζει το μέγεθος του πλαισίου:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:117
+msgid ""
+"Depending on the selected :guilabel:`Resize mode`, the :guilabel:`Placement`"
+" and :guilabel:`Image rotation` options may be disabled. "
+":guilabel:`Placement` lets you select the position of the image inside its "
+"frame (top/middle/bottom and left/center/right)."
+msgstr ""
+"Ανάλογα με την επιλεγμένη :guilabel:`Λειτουργία αλλαγής μεγέθους`, οι "
+"επιλογές :guilabel:`Θέση` και :guilabel:`Περιστροφή εικόνας` ενδέχεται να "
+"είναι απενεργοποιημένες. Η :guilabel:`Θέση` σας επιτρέπει να επιλέξετε τη "
+"θέση της εικόνας μέσα στο πλαίσιο της (πάνω/μεσαία/κάτω και "
+"αριστερά/κέντρο/δεξιά)."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:128
+msgid ""
+"Images can be rotated with the :guilabel:`Image rotation` field. Activating "
+"the |checkbox| :guilabel:`Sync with map` checkbox synchronizes the rotation "
+"of the image with the rotation applied to the selected map item. This is a "
+"convenient feature to make any picture behave as a north arrow. The "
+":guilabel:`North alignment` can be:"
+msgstr ""
+"Οι εικόνες μπορούν να περιστραφούν με το πεδίο :guilabel:`Περιστροφή "
+"εικόνας`. Ενεργοποιώντας το πλαίσιο ελέγχου |checkbox| "
+":guilabel:`Συγχρονισμός με χάρτη` συγχρονίζεται η περιστροφή της εικόνας με "
+"την περιστροφή που εφαρμόζεται στο επιλεγμένο στοιχείο χάρτη. Αυτή είναι μια"
+" βολική λειτουργία για να συμπεριφέρεται οποιαδήποτε εικόνα ως βέλος βορρά. "
+"Η :guilabel:`Ευθυγράμμιση βορρά` μπορεί να είναι:"
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:224
 msgid "checkbox"
 msgstr "checkbox"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:139
+msgid ""
+"You can also apply a declination :guilabel:`Offset` to the picture rotation."
+msgstr ""
+"Μπορείτε επίσης να εφαρμόσετε μια απόκλιση :guilabel:`Μετατόπιση` στην "
+"περιστροφή της εικόνας."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:146
+msgid "Layout pictures image rotation properties"
+msgstr "Ιδιότητες περιστροφής εικόνων διάταξης"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:153
+msgid "The North Arrow Item"
+msgstr "Το στοιχείο βέλους βορρά"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:155
+msgid ""
+"You can add a north arrow with the |northArrow| :sup:`Add North Arrow` "
+"button, following :ref:`items creation instructions <create_layout_item>` "
+"and manipulate it the same way as exposed in :ref:`interact_layout_item`."
+msgstr ""
+"Μπορείτε να προσθέσετε ένα βέλος βορρά με το κουμπί |northArrow| "
+":sup:`Προσθήκη βέλους βορρά`, ακολουθώντας τις :ref:`οδηγίες δημιουργίας "
+"στοιχείων <create_layout_item>` και χειριζόμενοι το με τον ίδιο τρόπο όπως "
+"περιγράφεται στο :ref:`interact_layout_item`."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:228
 msgid "northArrow"
 msgstr "northArrow"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:160
+msgid ""
+"Since north arrows are images, the :guilabel:`North Arrow` item has the same"
+" properties as the :ref:`picture item <layout_picture_item>`. The main "
+"differences are:"
+msgstr ""
+"Επειδή τα βέλη βορρά είναι εικόνες, το στοιχείο :guilabel:`Βέλος βορρά` έχει"
+" τις ίδιες ιδιότητες με το :ref:`στοιχείο εικόνας <layout_picture_item>`. Οι"
+" κύριες διαφορές είναι:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:173
+msgid ""
+"Many of the north arrows do not have an 'N' added in the north arrow. This "
+"is done on purpose, since there are languages that do not use an 'N' for "
+"North."
+msgstr "Διαθέσιμα βέλη βορρά για επιλογή στην παρεχόμενη βιβλιοθήκη SVG"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:190
+msgid ""
+"To add a marker item, select the |addMarker| :sup:`Add Marker` button, and "
+"click on the page. A default point marker symbol is added. Then you can "
+"manipulate it, as explained in :ref:`interact_layout_item`. But note that "
+"unlike most of the other items, you resize the item given that its size is "
+"controlled by the embedded symbols properties."
+msgstr ""
+"Το στοιχείο δείκτη μπορεί να προσαρμοστεί από το πάνελ :guilabel:`Ιδιότητες "
+"στοιχείου`. Εκτός από τις :ref:`κοινές ιδιότητες στοιχείων "
+"<item_common_properties>`, μπορείτε επίσης να:"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:222
 msgid "addMarker"

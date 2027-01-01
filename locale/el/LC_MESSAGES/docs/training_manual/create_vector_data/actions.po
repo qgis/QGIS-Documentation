@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,9 +34,80 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/training_manual/create_vector_data/actions.rst:2
+msgid "Lesson: Actions"
+msgstr "Μάθημα: Ενέργειες"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:4
+msgid ""
+"Now that you have seen a default action in the previous lesson, it is time "
+"to define your own actions."
+msgstr ""
+"Τώρα που είδατε μια προεπιλεγμένη ενέργεια στο προηγούμενο μάθημα, ήρθε η "
+"ώρα να ορίσετε τις δικές σας ενέργειες."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:7
+msgid ""
+"An action is something that happens when you click on a feature. It can add "
+"a lot of extra functionality to your map, allowing you to retrieve "
+"additional information about an object, for example. Assigning actions can "
+"add a whole new dimension to your map!"
+msgstr ""
+"Μια ενέργεια είναι κάτι που συμβαίνει όταν κάνετε κλικ σε ένα "
+"χαρακτηριστικό. Μπορεί να προσθέσει πολλή επιπλέον λειτουργικότητα στον "
+"χάρτη σας, επιτρέποντάς σας για παράδειγμα να ανακτήσετε επιπλέον "
+"πληροφορίες για ένα αντικείμενο. Η ανάθεση ενεργειών μπορεί να προσθέσει μια"
+" εντελώς νέα διάσταση στον χάρτη σας!"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:12
+msgid "**The goal for this lesson:** To learn how to add custom actions."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Να μάθετε πώς να προσθέτετε προσαρμοσμένες "
+"ενέργειες."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:14
+msgid ""
+"In this lesson you will use the ``school_property`` layer you created "
+"previously. The sample data include photos of each of the three properties "
+"you digitized. What we are going to do is to associate each property with "
+"its image. Then we will create an action that will open the image for a "
+"property when clicking on the property."
+msgstr ""
+"Σε αυτό το μάθημα θα χρησιμοποιήσετε το επίπεδο ``school_property`` που "
+"δημιουργήσατε προηγουμένως. Τα δείγμα δεδομένων περιλαμβάνουν φωτογραφίες "
+"από καθεμία από τις τρεις ιδιοκτησίες που ψηφιοποιήσατε. Αυτό που πρόκειται "
+"να κάνουμε είναι να συσχετίσουμε κάθε ιδιοκτησία με την εικόνα της. Στη "
+"συνέχεια θα δημιουργήσουμε μια ενέργεια που θα ανοίγει την εικόνα μιας "
+"ιδιοκτησίας όταν κάνετε κλικ στην ιδιοκτησία."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:23
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Add a Field for Images"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Προσθήκη πεδίου για εικόνες"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:25
+msgid ""
+"The ``school_property`` layer has no way to associate an image with a "
+"property yet. First we will create a field for this purpose."
+msgstr ""
+"Το επίπεδο ``school_property`` δεν έχει ακόμη τρόπο να συσχετίσει μια εικόνα"
+" με μια ιδιοκτησία. Πρώτα θα δημιουργήσουμε ένα πεδίο για αυτόν τον σκοπό."
+
 #: ../../docs/training_manual/create_vector_data/actions.rst:346
 msgid "identify"
 msgstr "identify"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:56
+msgid ""
+"Since you are still in edit mode, the dialog should be active and look like "
+"this:"
+msgstr ""
+"#. Χρησιμοποιήστε το εργαλείο |identify| :sup:`Εντοπισμός χαρακτηριστικών` "
+"για να κάνετε κλικ σε ένα από τα τρία χαρακτηριστικά στο επίπεδο "
+"``school_property``."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:74
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Creating an Action"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Δημιουργία ενέργειας"
 
 #: ../../docs/training_manual/create_vector_data/actions.rst:348
 msgid "symbologyAdd"
@@ -46,10 +118,97 @@ msgstr "symbologyAdd"
 msgid "Ubuntu Linux"
 msgstr "Ubuntu Linux"
 
+#: ../../docs/training_manual/create_vector_data/actions.rst:98
+msgid ""
+"Under :guilabel:`Action`, write ``eog`` for the *Gnome Image Viewer*, or "
+"write ``display`` to use *ImageMagick*. Remember to put a space after the "
+"command!"
+msgstr ""
+"Κάτω από :guilabel:`Ενέργεια`, γράψτε ``eog`` για το *Gnome Image Viewer*, ή"
+" γράψτε ``display`` για να χρησιμοποιήσετε το *ImageMagick*. Θυμηθείτε να "
+"βάλετε ένα κενό μετά την εντολή!"
+
 #: ../../docs/training_manual/create_vector_data/actions.rst:344
 msgid "actionRun"
 msgstr "actionRun"
 
+#: ../../docs/training_manual/create_vector_data/actions.rst:146
+msgid "The image for that property should open."
+msgstr "#. Ανοίξτε τον πίνακα χαρακτηριστικών για το επίπεδο ``landuse``."
+
 #: ../../docs/training_manual/create_vector_data/actions.rst:350
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:179
+msgid ""
+"Under :guilabel:`Type`, choose :guilabel:`Open`. This will tell Windows to "
+"open an Internet address in your default browser, such as Internet Explorer."
+msgstr ""
+"Κάτω από :guilabel:`Ενέργεια`, γράψτε ``open``. Αυτό θα πει στο macOS να "
+"ανοίξει μια διεύθυνση Internet στο προεπιλεγμένο πρόγραμμα περιήγησής σας, "
+"όπως το Safari."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:197
+msgid ""
+"Whichever command you used above, you need to tell it which Internet address"
+" to open next. You want it to visit Google, and to search for a phrase "
+"automatically."
+msgstr ""
+"Τώρα θέλετε το QGIS να πει στο πρόγραμμα περιήγησης να πει στο Google να "
+"αναζητήσει την τιμή του ``name`` για οποιοδήποτε χαρακτηριστικό μπορούσατε "
+"να κάνετε κλικ."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:233
+msgid ""
+"So if, for example, the landuse area you click on is named ``Marloth Nature "
+"Reserve``, QGIS is going to send the browser to "
+"``https://www.google.com/search?q=Marloth%20Nature%20Reserve``, which will "
+"cause your browser to visit Google, which will in turn search for \"Marloth "
+"Nature Reserve\"."
+msgstr ""
+"#. Με το επίπεδο ``landuse`` ενεργό στο πάνελ :guilabel:`Στρώσεις`, κάντε "
+"κλικ στο κάτω βέλος στα δεξιά του κουμπιού |actionRun|"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:260
+msgid ""
+":abbr:`★★★ (Advanced level)` Follow Along: Open a Webpage Directly in QGIS"
+msgstr ""
+"Ας χρησιμοποιήσουμε αυτή τη φορά τη Wikipedia. Έτσι, το URL που ζητάτε θα "
+"μοιάζει με αυτό:"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:274
+msgid ""
+"Now you will see how to use a python action to show a web page. It is the "
+"same general idea as opening a site in an external browser, but it requires "
+"no browser on the user’s system since it uses the Qt QWebView class (which "
+"is a webkit based html widget) to display the content in a pop-up window."
+msgstr ""
+"#. Ανοίξτε το παράθυρο διαλόγου :guilabel:`Ιδιότητες επιπέδου` και μεταβείτε"
+" στην καρτέλα :guilabel:`Ενέργειες`. #. Ρυθμίστε μια νέα ενέργεια "
+"χρησιμοποιώντας τις ακόλουθες ιδιότητες για την ενέργεια:"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:280
+msgid ""
+"Let us use Wikipedia this time. So the URL you request will look like this:"
+msgstr ""
+"* :guilabel:`Τύπος`: ``Python`` * :guilabel:`Περιγραφή`: ``Wikipedia`` * "
+":guilabel:`Πεδίο εφαρμογής`: ``Feature``, ``Canvas`` * :guilabel:`Κείμενο "
+"ενέργειας`::"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:314
+msgid ""
+"You could also use this approach to display an image without requiring that "
+"the users have a particular image viewer on their system."
+msgstr ""
+"Τώρα που κάνατε όλα τα είδη δημιουργίας διανυσματικών δεδομένων, θα μάθετε "
+"πώς να αναλύετε τα δεδομένα για να λύσετε προβλήματα. Αυτό είναι το θέμα της"
+" επόμενης ενότητας."
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:322
+msgid "In Conclusion"
+msgstr "Συμπερασματικά"
+
+#: ../../docs/training_manual/create_vector_data/actions.rst:331
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"

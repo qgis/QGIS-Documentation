@@ -7,20 +7,21 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-09-30 15:13+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -33,58 +34,455 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
-#: ../../docs/user_manual/print_layout/create_output.rst:643
+#: ../../docs/user_manual/print_layout/create_output.rst:8
+msgid "Creating an Output"
+msgstr "Δημιουργία Εξόδου"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:15
+msgid ""
+":numref:`figure_layout_output` shows an example print layout including all "
+"the types of layout items described in the previous section."
+msgstr ""
+":numref:`figure_layout_output` δείχνει ένα παράδειγμα διάταξης εκτύπωσης που"
+" περιλαμβάνει όλους τους τύπους στοιχείων διάταξης που περιγράφονται στην "
+"προηγούμενη ενότητα."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:25
+msgid ""
+"Print Layout with map view, legend, image, scale bar, coordinates, text and "
+"HTML frame added"
+msgstr ""
+"Διάταξη εκτύπωσης με προβολή χάρτη, υπόμνημα, εικόνα, γραμμική κλίμακα, "
+"συντεταγμένες, κείμενο και πλαίσιο HTML προστεθέντα"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:30
+msgid ""
+"From the :menuselection:`Layout` menu or toolbar, you can output the print "
+"layout to different file formats, and it is possible to modify the "
+"resolution (print quality) and paper size:"
+msgstr ""
+"Από το μενού ή τη γραμμή εργαλείων :menuselection:`Διάταξη`, μπορείτε να "
+"εξάγετε τη διάταξη εκτύπωσης σε διαφορετικές μορφές αρχείων, και είναι "
+"dυνατό να τροποποιήσετε την ανάλυση (ποιότητα εκτύπωσης) και το μέγεθος "
+"χαρτιού:"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:671
 msgid "filePrint"
 msgstr "filePrint"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:651
+#: ../../docs/user_manual/print_layout/create_output.rst:679
 msgid "saveMapAsImage"
 msgstr "saveMapAsImage"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:649
+#: ../../docs/user_manual/print_layout/create_output.rst:677
 msgid "saveAsSVG"
 msgstr "saveAsSVG"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:647
+#: ../../docs/user_manual/print_layout/create_output.rst:675
 msgid "saveAsPDF"
 msgstr "saveAsPDF"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:655
+#: ../../docs/user_manual/print_layout/create_output.rst:46
+msgid "Export settings"
+msgstr "Ρυθμίσεις εξαγωγής"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:60
+msgid ""
+"Moreover, a number of predefined checks are automatically applied to the "
+"layout. Currently these checks include testing that scalebars are correctly "
+"linked to map items, and that map overview items are also correctly linked "
+"to a map. If the checks fail, you are shown a nice warning advising you of "
+"the issue."
+msgstr ""
+"ή :guilabel:`Αποθήκευση world file` * :guilabel:`Εξαίρεση σελίδας από τις "
+"εξαγωγές` στο :ref:`ιδιοτήτων στοιχείου σελίδας <page_properties>` πάνελ * "
+":guilabel:`Εξαίρεση στοιχείου από τις εξαγωγές` στο :ref:`ιδιοτήτων "
+"στοιχείου <layout_Rendering_Mode>` πάνελ"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:71
+msgid ""
+"Anti-aliasing blends the edge of a symbol with the background to make it "
+"appear smooth. Studies have shown that those anti-aliasing artifacts can be "
+"exploited to recover the individual locations represented by the symbols to "
+"within meter precision, even on small-scale maps such as one covering a "
+"whole country (`Du et al., ACM CCS 2026 "
+"<https://arxiv.org/abs/2609.07623>`_). Be careful when publishing a map of "
+"individual-level sensitive locations, such as patient residences or crime "
+"incidents."
+msgstr ""
+"Επιπλέον, μια σειρά από προκαθορισμένοι έλεγχοι εφαρμόζονται αυτόματα στη "
+"διάταξη. Προς το παρόν, αυτοί οι έλεγχοι περιλαμβάνουν τον έλεγχο ότι οι "
+"γραμμικές κλίμακες είναι σωστά συνδεδεμένες με στοιχεία χάρτη, και ότι τα "
+"στοιχεία επισκόπησης χάρτη είναι επίσης σωστά συνδεδεμένα με έναν χάρτη. Αν "
+"οι έλεγχοι αποτύχουν, σας εμφανίζεται μια χρήσιμη προειδοποίηση που σας "
+"ενημερώνει για το ζήτημα."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:99
+msgid "To export a layout as an image:"
+msgstr "γράφει τις ακριβείς συντεταγμένες στον εξαγόμενο χάρτη."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:683
 msgid "unchecked"
 msgstr "unchecked"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:639
+#: ../../docs/user_manual/print_layout/create_output.rst:667
 msgid "checkbox"
 msgstr "checkbox"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:653
+#: ../../docs/user_manual/print_layout/create_output.rst:145
+msgid ""
+"The :guilabel:`Crop to content` dialog also lets you add margins around the "
+"cropped bounds."
+msgstr ""
+"* Αν θέλετε να εξαγάγετε τη διάταξή σας ως **γεωαναφορισμένη εικόνα** (π.χ.,"
+" για κοινή χρήση με άλλα έργα), επιλέξτε την επιλογή |unchecked|"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:156
+msgid "Image Export Options"
+msgstr "Για έξοδο πολλαπλών σελίδων, μόνο η σελίδα που περιέχει τον"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:159
+msgid ""
+"**Use image formats that support transparency when items extend beyond the "
+"paper extent**"
+msgstr "ότι η επιλογή :guilabel:`Δημιουργία world file` είναι επιλεγμένη)."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:162
+msgid ""
+"Layout items may be placed outside the paper extent. When exporting with the"
+" :guilabel:`Crop to content` option, the resulting image may therefore "
+"extend beyond the paper extent. Since the background outside of the paper "
+"extent will be transparent, for image  formats that do not support "
+"transparency (e.g. ``BMP`` and ``JPG``) the transparent background  will be "
+"rendered as full black, \"corrupting\" the image. Use transparency-"
+"compatible formats (e.g. ``TIFF`` and ``PNG``) in such cases."
+msgstr ""
+"* Με την επιλογή |checkbox| :guilabel:`Περικοπή στο περιεχόμενο`, η έξοδος "
+"εικόνας που παράγει η διάταξη θα περιλαμβάνει την ελάχιστη περιοχή που "
+"περικλείει όλα τα στοιχεία (χάρτης, υπόμνημα, γραμμική κλίμακα, σχήματα, "
+"ετικέτα, εικόνα...) κάθε σελίδας της σύνθεσης:"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:224
+msgid "SVG Export Options"
+msgstr "υποκείμενη βιβλιοθήκη Qt, η εξαγόμενη εικόνα μπορεί να περιλαμβάνει"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:236
+msgid "Export as PDF"
+msgstr "Εξαγωγή ως SVG"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:238
+msgid "To export a layout as PDF:"
+msgstr "Για να εξαγάγετε μια διάταξη ως SVG:"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:255
+msgid ""
+"When you set a layer-wide opacity (or opacity for any vector symbology) to "
+"less than 100%, it forces a rasterized rendering of those objects during PDF"
+" exports. Depending on the size of the layer, this may considerably increase"
+" the PDF file size."
+msgstr ""
+"* |unchecked| :guilabel:`Απενεργοποίηση εξαγωγών ψηφιδωτών επιπέδων σε "
+"πλακίδια`: Κατά την εξαγωγή αρχείων, το QGIS χρησιμοποιεί ενσωματωμένη "
+"απόδοση ψηφιδωτού επιπέδου σε πλακίδια που εξοικονομεί μνήμη. Πολλές φορές, "
+"αυτό μπορεί να προκαλέσει ορατές \"ραφές\" στα ψηφιδωτά των παραγόμενων "
+"αρχείων. Η επιλογή αυτού του πλαισίου θα το διόρθωνε, με το κόστος "
+"υψηλότερης χρήσης μνήμης κατά τις εξαγωγές. * Με την επιλογή |checkbox| "
+":guilabel:`Άνοιγμα αρχείου μετά την εξαγωγή`, το εξαγόμενο αρχείο θα ανοίξει"
+" αυτόματα στο προεπιλεγμένο πρόγραμμα προβολής SVG."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:295
+msgid "PDF Export Options"
+msgstr "Εξαγωγή ως PDF"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:312
+msgid ""
+"When exporting maps or layouts to vector formats such as PDF or SVG, line "
+"pattern fills are rendered using a line-by-line vector-based approach "
+"instead of rasterized tiles. This change results in smaller and higher-"
+"quality output files, with individual pattern lines remaining fully editable"
+" in external vector graphics software."
+msgstr ""
+"* |checkbox| :guilabel:`Προσθήκη πληροφοριών γεωαναφοράς`: διαθέσιμο μόνο αν"
+" ο :ref:`χάρτης αναφοράς <reference_map>`, από τον οποίο αντλούνται οι "
+"πληροφορίες, είναι στην πρώτη σελίδα. * |checkbox| :guilabel:`Εξαγωγή "
+"μεταδεδομένων RDF` του εγγράφου, όπως ο τίτλος, ο συγγραφέας, η ημερομηνία, "
+"η περιγραφή... * Ορίστε την :guilabel:`Εξαγωγή κειμένου`: ελέγχει αν οι "
+"ετικέτες κειμένου εξάγονται πάντα ή προτιμότερα ως :ref:`κείμενο ή "
+"περιγράμματα αντικειμένων <render_labels_text>`. * Ελέγξτε τη "
+":guilabel:`Συμπίεση εικόνας` του PDF χρησιμοποιώντας:"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:360
+msgid "Atlas Panel"
+msgstr "Δημιουργία Atlas"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:681
 msgid "selectString"
 msgstr "selectString"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:641
+#: ../../docs/user_manual/print_layout/create_output.rst:399
+msgid "Control map by atlas"
+msgstr "Πάνελ Atlas"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:401
+msgid ""
+"The most common usage of atlas is with the map item, zooming to the current "
+"atlas feature, as iteration goes over the coverage layer. This behavior is "
+"set in the :guilabel:`Controlled by atlas` group properties of the map item."
+" See :ref:`controlled_atlas` for different settings you can apply on the map"
+" item."
+msgstr ""
+"* |checkbox| :guilabel:`Δημιουργία atlas` ενεργοποιεί ή απενεργοποιεί τη "
+"δημιουργία atlas. * :guilabel:`Διαμόρφωση`"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:411
+msgid ""
+"In order to adapt labels to the feature the atlas iterates over, you can "
+"include expressions. Make sure that you place the expression part (including"
+" functions, fields or variables) between ``[%`` and ``%]`` (see "
+":ref:`layout_label_item` for more details)."
+msgstr ""
+"Αν αυτή η επιλογή είναι κενή, το QGIS θα χρησιμοποιήσει ένα εσωτερικό ID, "
+"σύμφωνα με το φίλτρο και/ή τη σειρά ταξινόμησης που εφαρμόζεται στο επίπεδο."
+" * Ένα προαιρετικό |checkbox| :guilabel:`Φιλτράρισμα με` περιοχή κειμένου "
+"που σάς επιτρέπει να καθορίσετε μια έκφραση για το φιλτράρισμα "
+"χαρακτηριστικών από το επίπεδο κάλυψης. Αν η έκφραση δεν είναι κενή, μόνο τα"
+" χαρακτηριστικά που αξιολογούνται σε ``True`` θα επεξεργαστούν. * Ένα "
+"προαιρετικό |checkbox| :guilabel:`Ταξινόμηση κατά` που σάς επιτρέπει να "
+"ταξινομήσετε τα χαρακτηριστικά του επιπέδου κάλυψης (και την έξοδο), "
+"χρησιμοποιώντας ένα πεδίο του επιπέδου κάλυψης ή μια έκφραση. Η σειρά "
+"ταξινόμησης (είτε αύξουσα είτε φθίνουσα) ορίζεται από το κουμπί δύο "
+"καταστάσεων *Κατεύθυνση ταξινόμησης* που εμφανίζει ένα επάνω ή κάτω βέλος."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:416
+msgid ""
+"For example, for a city layer with fields ``CITY_NAME`` and ``ZIPCODE``, you"
+" could insert this:"
+msgstr "* :guilabel:`Έξοδος` - εδώ μπορεί να διαμορφωθεί η έξοδος του atlas:"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:431
+#, python-format
+msgid ""
+"The information ``[% concat( upper(CITY_NAME), ',', ZIPCODE, ' is ',  "
+"format_number($area/1000000, 2) ) %]`` is an expression used inside the "
+"label. Both expressions would result in the following type of label in the "
+"generated atlas::"
+msgstr ""
+"* Μια αναπτυσσόμενη λίστα :guilabel:`Μορφή εξαγωγής εικόνας` για να "
+"επιλέξετε τη μορφή εξόδου κατά τη χρήση του κουμπιού |saveMapAsImage|"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:669
 msgid "dataDefine"
 msgstr "dataDefine"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:645
+#: ../../docs/user_manual/print_layout/create_output.rst:450
+msgid ""
+"For the following examples the :file:`Regions` layer of the QGIS sample "
+"dataset is used and selected as :guilabel:`Coverage layer` for the atlas "
+"generation. We assume that it is a single page layout containing a map item "
+"and a label item."
+msgstr ""
+"Προκειμένου να προσαρμόσετε τις ετικέτες στο χαρακτηριστικό στο οποίο "
+"επαναλαμβάνει το atlas, μπορείτε να συμπεριλάβετε εκφράσεις. Βεβαιωθείτε ότι"
+" τοποθετείτε το μέρος της έκφρασης (συμπεριλαμβανομένων συναρτήσεων, πεδίων "
+"ή μεταβλητών) μεταξύ ``[%`` και ``%]`` (δείτε το :ref:`layout_label_item` "
+"για περισσότερες λεπτομέρειες)."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:474
+msgid ""
+"Now if you :ref:`preview the atlas <atlas_preview>`, the paper orients "
+"itself automatically, but item placements may not be ideal. For each Region "
+"you need to reposition the location of the layout items as well. For the map"
+" item you can use the |dataDefine| button of its :guilabel:`Width` property "
+"to set it dynamic using the following expression:"
+msgstr ""
+"Οι πληροφορίες ``[% concat( upper(CITY_NAME), ',', ZIPCODE, ' is ',  "
+"format_number($area/1000000, 2) ) %]`` είναι μια έκφραση που χρησιμοποιείται"
+" μέσα στην ετικέτα. Και οι δύο εκφράσεις θα είχαν ως αποτέλεσμα τον ακόλουθο"
+" τύπο ετικέτας στο παραγόμενο atlas::"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:495
+msgid ""
+"Let's add a title above the map in the center of the page. Select the label "
+"item and set the horizontal alignment to |radioButtonOn| :guilabel:`Center`."
+" Next move the label to the right position, choose the middle button for the"
+" :guilabel:`Reference point`, and provide the following expression for field"
+" :guilabel:`X`:"
+msgstr ""
+"Υπάρχουν αρκετά σημεία όπου μπορείτε να χρησιμοποιήσετε ένα κουμπί "
+"|dataDefine| :sup:`Παράκαμψη βάσει δεδομένων` για να παρακάμψετε την "
+"επιλεγμένη ρύθμιση. Αυτό είναι ιδιαίτερα χρήσιμο με τη δημιουργία atlas. "
+"Δείτε το :ref:`data_defined` για περισσότερες λεπτομέρειες για αυτό το "
+"widget."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:673
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:629
+#: ../../docs/user_manual/print_layout/create_output.rst:505
+msgid ""
+"For all other layout items you can set the position in a similar way so they"
+" are correctly positioned both for portrait and landscape. You can also do "
+"more tweaks such as customizing the title with feature attributes (see "
+":ref:`atlas_labels` example), changing images, resizing the number of legend"
+" columns number according to page orientation, ..."
+msgstr ""
+"Για τα ακόλουθα παραδείγματα χρησιμοποιείται το επίπεδο :file:`Regions` του "
+"δείγματος δεδομένων του QGIS και επιλέγεται ως :guilabel:`Επίπεδο κάλυψης` "
+"για τη δημιουργία atlas. Υποθέτουμε ότι πρόκειται για διάταξη μιας σελίδας "
+"που περιέχει ένα στοιχείο χάρτη και ένα στοιχείο ετικέτας."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:512
+msgid ""
+"The information provided here is an update of the excellent blog (in English"
+" and Portuguese) on the Data Defined Override options "
+"Multiple_format_map_series_using_QGIS_2.6_ ."
+msgstr ""
+"Όταν το ύψος (βορράς-νότος) της έκτασης μιας περιοχής είναι μεγαλύτερο από "
+"το πλάτος της (ανατολή-δύση), θα πρέπει να χρησιμοποιήσετε προσανατολισμό "
+"*Portrait* (Κατακόρυφος) αντί για *Landscape* (Οριζόντιος) για να "
+"βελτιστοποιήσετε τη χρήση του χαρτιού. Με ένα κουμπί |dataDefine| "
+":sup:`Παράκαμψη βάσει δεδομένων` μπορείτε να ορίσετε δυναμικά τον "
+"προσανατολισμό του χαρτιού."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:516
+msgid ""
+"Another example for using data-defined override buttons is the usage of a "
+"dynamic picture. For the following examples we use a geopackage layer "
+"containing a BLOB field called ``logo`` with the field type binary (see "
+":ref:`vector_create_geopackage`). For every feature there is defined a "
+"different picture so that the atlas can iterate over as described in "
+":ref:`atlas_preview`. All you need to do is add a picture in the print "
+"layout and go to its :guilabel:`Item properties` in the atlas context. There"
+" you can find a data-defined override button in the :guilabel:`Image source`"
+" section of the :guilabel:`Main Properties`."
+msgstr ""
+"Κάντε δεξί κλικ στη σελίδα και επιλέξτε :guilabel:`Ιδιότητες σελίδας` για να"
+" ανοίξετε το πάνελ. Θέλουμε να ορίσουμε τον προσανατολισμό δυναμικά, "
+"χρησιμοποιώντας μια έκφραση που εξαρτάται από τη γεωμετρία της περιοχής, "
+"οπότε πατήστε το κουμπί |dataDefine| του πεδίου :guilabel:`Προσανατολισμός`,"
+" επιλέξτε :guilabel:`Επεξεργασία...` για να ανοίξετε το παράθυρο διαλόγου "
+":guilabel:`Δημιουργός συμβολοσειράς έκφρασης` και εισαγάγετε την ακόλουθη "
+"έκφραση:"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:531
+msgid ""
+"In the following window choose :guilabel:`Edit` so that the "
+":guilabel:`Expression String Builder` opens. From the :guilabel:`Fields and "
+"values` section you can find the BLOB field that was defined in the "
+"geopackage layer. Double-click the field name :file:`logo` and click "
+":guilabel:`OK`."
+msgstr ""
+"Τώρα, αν κάνετε :ref:`προεπισκόπηση του atlas <atlas_preview>`, το χαρτί "
+"προσανατολίζεται αυτόματα, αλλά η τοποθέτηση των στοιχείων μπορεί να μην "
+"είναι ιδανική. Για κάθε Region χρειάζεται να επανατοποθετήσετε τη θέση των "
+"στοιχείων διάταξης. Για το στοιχείο χάρτη μπορείτε να χρησιμοποιήσετε το "
+"κουμπί |dataDefine| της ιδιότητας :guilabel:`Πλάτος` για να το ορίσετε "
+"δυναμικά χρησιμοποιώντας την ακόλουθη έκφραση:"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:540
+msgid ""
+"The atlas iterates over the entries in the BLOB field provided that you "
+"choose the geopackage layer as :guilabel:`Coverage layer` (further "
+"instructions you can find in :ref:`atlas_preview`)."
+msgstr ""
+"Ομοίως, χρησιμοποιήστε το κουμπί |dataDefine| της ιδιότητας :guilabel:`Ύψος`"
+" για να δώσετε την ακόλουθη έκφραση για τον περιορισμό του μεγέθους του "
+"στοιχείου χάρτη:"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:657
 msgid "atlas"
 msgstr "atlas"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:631
+#: ../../docs/user_manual/print_layout/create_output.rst:659
 msgid "atlasFirst"
 msgstr "atlasFirst"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:637
+#: ../../docs/user_manual/print_layout/create_output.rst:665
 msgid "atlasPrev"
 msgstr "atlasPrev"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:635
+#: ../../docs/user_manual/print_layout/create_output.rst:663
 msgid "atlasNext"
 msgstr "atlasNext"
 
-#: ../../docs/user_manual/print_layout/create_output.rst:633
+#: ../../docs/user_manual/print_layout/create_output.rst:661
 msgid "atlasLast"
 msgstr "atlasLast"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:568
+msgid ""
+"You can also use the combo box to select and preview a specific feature. The"
+" combo box shows atlas feature names according to the expression set in the "
+"atlas :guilabel:`Page name` option."
+msgstr ""
+"Στο ακόλουθο παράθυρο επιλέξτε :guilabel:`Επεξεργασία` ώστε να ανοίξει ο "
+":guilabel:`Δημιουργός Συμβολοσειράς Έκφρασης`. Από την ενότητα "
+":guilabel:`Πεδία και τιμές` μπορείτε να βρείτε το πεδίο BLOB που ορίστηκε "
+"στο επίπεδο geopackage. Κάντε διπλό κλικ στο όνομα πεδίου :file:`logo` και "
+"κάντε κλικ στο :guilabel:`OK`."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:572
+msgid ""
+"As for simple compositions, an atlas can be generated in different ways (see"
+" :ref:`create-output` for more information - just use tools from the "
+":menuselection:`Atlas` menu or toolbar instead of the "
+":menuselection:`Layout` menu."
+msgstr ""
+"Το atlas επαναλαμβάνει τις εγγραφές στο πεδίο BLOB με την προϋπόθεση ότι θα "
+"επιλέξετε το επίπεδο geopackage ως :guilabel:`Επίπεδο κάλυψης` (περαιτέρω "
+"οδηγίες μπορείτε να βρείτε στο :ref:`atlas_preview`)."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:596
+msgid ""
+"If you want to print or export the composition of only one feature of the "
+"atlas, simply start the preview, select the desired feature in the drop-down"
+" list and click on :menuselection:`Layout --> Print` (or "
+":menuselection:`Export...` to any supported file format)."
+msgstr ""
+"Μόλις διαμορφωθούν οι ρυθμίσεις του atlas και συνδεθούν τα στοιχεία dιάταξης"
+" (χάρτης, πίνακας, εικόνα...) με αυτό, μπορείτε να δημιουργήσετε μια "
+"προεπισκόπηση όλων των σελίδων επιλέγοντας :menuselection:`Atlas --> "
+"Προεπισκόπηση Atlas` ή κάνοντας κλικ στο εικονίδιο |atlas| "
+":sup:`Προεπισκόπηση Atlas`. Στη συνέχεια μπορείτε να χρησιμοποιήσετε τα βέλη"
+" για να περιηγηθείτε σε όλα τα χαρακτηριστικά:"
+
+#: ../../docs/user_manual/print_layout/create_output.rst:609
+msgid ""
+"For users with HTML and Javascript knowledge it is possible to operate on "
+"GeoJSON objects and use project defined relations from the QGIS project. The"
+" difference between this approach and using expressions directly inserted "
+"into the HTML is that it gives you a full, unstructured GeoJSON feature to "
+"work with. This means that you can use existing Javascript libraries and "
+"functions that operate on GeoJSON feature representations."
+msgstr ""
+"Μπορείτε επίσης να χρησιμοποιήσετε το combo box για να επιλέξετε και να "
+"προεπισκοπήσετε ένα συγκεκριμένο χαρακτηριστικό. Το combo box εμφανίζει τα "
+"ονόματα των χαρακτηριστικών atlas σύμφωνα με την έκφραση που ορίστηκε στην "
+"επιλογή :guilabel:`Όνομα σελίδας` του atlas."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:617
+msgid ""
+"The following code includes all related child features from the defined "
+"relation. Using the JavaScript ``setFeature`` function it allows you to make"
+" flexible HTML which represents relations in whatever format you like "
+"(lists, tables, etc). In the code sample, we create a dynamic bullet list of"
+" the related child features."
+msgstr ""
+"Όπως και με τις απλές συνθέσεις, ένα atlas μπορεί να παραχθεί με "
+"dιαφορετικούς τρόπους (δείτε το :ref:`create-output` για περισσότερες "
+"πληροφορίες - απλώς χρησιμοποιήστε τα εργαλεία από το μενού ή τη γραμμή "
+"εργαλείων :menuselection:`Atlas` αντί για το μενού :menuselection:`Διάταξη`."
+
+#: ../../docs/user_manual/print_layout/create_output.rst:646
+msgid ""
+"During atlas creation there will be an iteration over the coverage layer "
+"containing the parent features. On each page, you will see a bullet list of "
+"the related child features following the parent's identifier."
+msgstr ""
+"Αυτό σημαίνει ότι μπορείτε να εκτυπώσετε απευθείας τις συνθέσεις σας με "
+":menuselection:`Atlas --> Εκτύπωση Atlas`. Μπορείτε επίσης να δημιουργήσετε "
+"ένα PDF χρησιμοποιώντας :menuselection:`Atlas --> Εξαγωγή Atlas ως PDF...`: "
+"Θα σας ζητηθεί ένας φάκελος για την αποθήκευση όλων των παραγόμενων αρχείων "
+"PDF, εκτός αν έχει επιλεγεί το |checkbox| :guilabel:`Εξαγωγή σε ένα αρχείο "
+"όταν είναι δυνατό`. Στην περίπτωση αυτή, θα σας ζητηθεί να δώσετε ένα όνομα "
+"αρχείου."

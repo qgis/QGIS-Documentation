@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-22 20:55+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,9 +33,57 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/processing/toolbox.rst:4
+msgid "The Toolbox"
+msgstr "Η Εργαλειοθήκη"
+
+#: ../../docs/user_manual/processing/toolbox.rst:11
+msgid ""
+"The :guilabel:`Processing Toolbox` is the main element of the processing "
+"GUI, and the one that you are more likely to use in your daily work. It "
+"shows the list of all available **algorithms** grouped in different blocks "
+"called *Providers*, and custom **models** and **scripts** you can add to "
+"extend the set of tools. Hence the toolbox is the access point to run them, "
+"whether as a single process or as a batch process involving several "
+"executions of the same algorithm on different sets of inputs."
+msgstr ""
+"Η :guilabel:`Processing Toolbox` είναι το κύριο στοιχείο του γραφικού "
+"περιβάλλοντος επεξεργασίας, και αυτό που είναι πιο πιθανό να χρησιμοποιήσετε"
+" στην καθημερινή σας εργασία. Εμφανίζει τη λίστα όλων των διαθέσιμων "
+"**αλγορίθμων** ομαδοποιημένων σε διαφορετικά μπλοκ που ονομάζονται "
+"*Πάροχοι*, και προσαρμοσμένα **μοντέλα** και **σενάρια** που μπορείτε να "
+"προσθέσετε για να επεκτείνετε το σύνολο των εργαλείων. Έτσι, η εργαλειοθήκη "
+"είναι το σημείο πρόσβασης για να τα εκτελέσετε, είτε ως μία μεμονωμένη "
+"διεργασία είτε ως batch διεργασία που περιλαμβάνει πολλές εκτελέσεις του "
+"ίδιου αλγόριθμου σε διαφορετικά σύνολα εισόδων."
+
 #: ../../docs/user_manual/processing/toolbox.rst:24
 msgid "Processing Toolbox"
 msgstr "Εργαλειοθήκη Επεξεργασίας"
+
+#: ../../docs/user_manual/processing/toolbox.rst:27
+msgid ""
+"Providers can be (de)activated in the :ref:`Processing settings dialog "
+"<processing.options>`. By default, only providers that do not rely on third-"
+"party applications (that is, those that only require QGIS elements to be "
+"run) are active. Algorithms requiring external applications might need "
+"additional configuration. Configuring providers is explained in a "
+":ref:`later chapter <processing.results>` in this manual."
+msgstr ""
+"Οι πάροχοι μπορούν να (απ)ενεργοποιηθούν στο :ref:`Διάλογο ρυθμίσεων "
+"Επεξεργασίας <processing.options>`. Προεπιλεγμένα, είναι ενεργοί μόνο οι "
+"πάροχοι που δεν βασίζονται σε εξωτερικές εφαρμογές (δηλ., αυτοί που απαιτούν"
+" μόνο στοιχεία του QGIS για να εκτελεστούν). Αλγόριθμοι που απαιτούν "
+"εξωτερικές εφαρμογές μπορεί να χρειάζονται επιπλέον διαμόρφωση. Η διαμόρφωση"
+" των παρόχων εξηγείται σε ένα :ref:`μεταγενέστερο κεφάλαιο "
+"<processing.results>` του παρόντος εγχειριδίου."
+
+#: ../../docs/user_manual/processing/toolbox.rst:34
+msgid ""
+"In the upper part of the toolbox dialog, you will find a set of tools to:"
+msgstr ""
+"Στο πάνω μέρος του διαλόγου της εργαλειοθήκης, θα βρείτε ένα σύνολο "
+"εργαλείων για να:"
 
 #: ../../docs/user_manual/processing/toolbox.rst:528
 msgid "processingModel"
@@ -60,25 +109,289 @@ msgstr "processSelected"
 msgid "options"
 msgstr "options"
 
+#: ../../docs/user_manual/processing/toolbox.rst:49
+msgid ""
+"Below this toolbar is a |search| :guilabel:`Search...` box to help you "
+"easily find the tools you need. You can enter any word or phrase on the text"
+" box. Notice that, as you type, the number of algorithms, models or scripts "
+"in the toolbox is reduced to just those that contain the text you have "
+"entered in their names or keywords."
+msgstr ""
+"Κάτω από αυτή τη γραμμή εργαλείων υπάρχει ένα πλαίσιο |search| "
+":guilabel:`Search...` για να βρείτε εύκολα τα εργαλεία που χρειάζεστε. "
+"Μπορείτε να εισαγάγετε οποιαδήποτε λέξη ή φράση στο πλαίσιο κειμένου. Να "
+"σημειωθεί ότι, καθώς πληκτρολογείτε, ο αριθμός των αλγορίθμων, μοντέλων ή "
+"σεναρίων στην εργαλειοθήκη μειώνεται σε εκείνους που περιέχουν το κείμενο "
+"που έχετε εισαγάγει στα ονόματα ή τις λέξεις-κλειδιά τους."
+
 #: ../../docs/user_manual/processing/toolbox.rst:534
 msgid "search"
 msgstr "search"
+
+#: ../../docs/user_manual/processing/toolbox.rst:55
+msgid ""
+"The top of the algorithm list shows the most |processingHistory| "
+":sup:`Recently Used` tools and the |favorites| :sup:`Favorites` tools, "
+"making it convenient to reexecute them. The |processingHistory| "
+":sup:`Recently Used` list is there by default, showing the algorithms you "
+"have recently executed. The |favorites| :sup:`Favorites` list is created "
+"when you manually add an algorithm to it."
+msgstr ""
+"Στην κορυφή της λίστας αλγορίθμων εμφανίζονται τα πιο πρόσφατα "
+"|processingHistory| :sup:`Recently Used` εργαλεία και τα |favorites| "
+":sup:`Favorites` εργαλεία, καθιστώντας βολική την εκ νέου εκτέλεσή τους. Η "
+"λίστα |processingHistory| :sup:`Recently Used` είναι εκεί προεπιλεγμένα, "
+"εμφανίζοντας τους αλγόριθμους που έχετε εκτελέσει πρόσφατα. Η λίστα "
+"|favorites| :sup:`Favorites` δημιουργείται όταν προσθέτετε χειροκίνητα έναν "
+"αλγόριθμο σε αυτήν."
 
 #: ../../docs/user_manual/processing/toolbox.rst:514
 msgid "favorites"
 msgstr "favorites"
 
+#: ../../docs/user_manual/processing/toolbox.rst:59
+msgid ""
+"You can right-click on any algorithm in the toolbox and choose from the "
+"contextual menu to:"
+msgstr ""
+"Μπορείτε να κάνετε δεξί κλικ σε οποιονδήποτε αλγόριθμο στην εργαλειοθήκη και"
+" να επιλέξετε από το συμφραζόμενο μενού για να:"
+
+#: ../../docs/user_manual/processing/toolbox.rst:67
+msgid ""
+"Unlike the Recently Used list, the Favorites list remains static and is not "
+"affected by which algorithms were executed."
+msgstr ""
+"Σε αντίθεση με τη λίστα Recently Used, η λίστα Favorites παραμένει στατική "
+"και δεν επηρεάζεται από το ποιοι αλγόριθμοι εκτελέθηκαν."
+
+#: ../../docs/user_manual/processing/toolbox.rst:74
+msgid "Processing Toolbox showing search results"
+msgstr "Εργαλειοθήκη Επεξεργασίας που εμφανίζει αποτελέσματα αναζήτησης"
+
+#: ../../docs/user_manual/processing/toolbox.rst:77
+msgid "To execute a tool, just double-click on its name in the toolbox."
+msgstr ""
+"Για να εκτελέσετε ένα εργαλείο, απλώς κάντε διπλό κλικ στο όνομά του στην "
+"εργαλειοθήκη."
+
+#: ../../docs/user_manual/processing/toolbox.rst:82
+msgid "The algorithm dialog"
+msgstr "Ο διάλογος του αλγόριθμου"
+
+#: ../../docs/user_manual/processing/toolbox.rst:84
+msgid ""
+"Once you double-click on the name of the algorithm that you want to execute,"
+" a dialog similar to that in the :numref:`figure_parameters_dialog` below is"
+" shown (in this case, the dialog corresponds to the ``Centroids`` "
+"algorithm). Dialog title will include the group name from which the "
+"algorithm originates."
+msgstr ""
+"Μόλις κάνετε διπλό κλικ στο όνομα του αλγόριθμου που θέλετε να εκτελέσετε, "
+"θα εμφανιστεί ένας διάλογος παρόμοιος με αυτόν του "
+":numref:`figure_parameters_dialog` παρακάτω (στην περίπτωση αυτή, ο διάλογος"
+" αντιστοιχεί στον αλγόριθμο ``Centroids``). Ο τίτλος του διαλόγου θα "
+"περιλαμβάνει την ομάδα από την οποία προέρχεται ο αλγόριθμος."
+
+#: ../../docs/user_manual/processing/toolbox.rst:94
+msgid "Algorithm Dialog - Parameters"
+msgstr "Διάλογος Αλγόριθμου - Παράμετροι"
+
+#: ../../docs/user_manual/processing/toolbox.rst:96
+msgid ""
+"The dialog shows two tabs (:guilabel:`Parameters` and :guilabel:`Log`) on "
+"the left part, the algorithm description on the right, and a set of buttons "
+"at the bottom."
+msgstr ""
+"Ο διάλογος εμφανίζει δύο καρτέλες (:guilabel:`Parameters` και "
+":guilabel:`Log`) στο αριστερό μέρος, την περιγραφή του αλγόριθμου στα δεξιά,"
+" και ένα σύνολο κουμπιών στο κάτω μέρος."
+
+#: ../../docs/user_manual/processing/toolbox.rst:104
+msgid ""
+"The :guilabel:`Parameters` tab is used to set the input values that the "
+"algorithm needs to be executed. It shows a list of input values and "
+"configuration parameters to be set. It of course has a different content, "
+"depending on the requirements of the algorithm to be executed, and is "
+"created automatically based on those requirements."
+msgstr ""
+"Η καρτέλα :guilabel:`Parameters` χρησιμοποιείται για τον ορισμό των τιμών "
+"εισόδου που χρειάζεται ο αλγόριθμος για να εκτελεστεί. Εμφανίζει μια λίστα "
+"τιμών εισόδου και παραμέτρων διαμόρφωσης προς ορισμό. Φυσικά έχει "
+"διαφορετικό περιεχόμενο, ανάλογα με τις απαιτήσεις του αλγόριθμου προς "
+"εκτέλεση, και δημιουργείται αυτόματα με βάση αυτές τις απαιτήσεις."
+
+#: ../../docs/user_manual/processing/toolbox.rst:111
+msgid ""
+"Algorithm dialogs open with some parameters prefilled with values from QGIS "
+"installation. It is however possible to set :ref:`your own default values "
+"<deploying_organization>` for specific algorithm parameters so that they are"
+" used at algorithm startup."
+msgstr ""
+"Οι διάλογοι αλγορίθμων ανοίγουν με ορισμένες παραμέτρους προ-συμπληρωμένες "
+"με τιμές από την εγκατάσταση QGIS. Ωστόσο, είναι δυνατό να ορίσετε :ref:`τις"
+" δικές σας προεπιλεγμένες τιμές <deploying_organization>` για συγκεκριμένες "
+"παραμέτρους αλγόριθμου ώστε να χρησιμοποιούνται κατά την εκκίνηση του "
+"αλγόριθμου."
+
+#: ../../docs/user_manual/processing/toolbox.rst:115
+msgid ""
+"Although the number and type of parameters depend on the characteristics of "
+"the algorithm, the structure is similar for all of them. The parameters "
+"found in the table can be of one of the following types."
+msgstr ""
+"Αν και ο αριθμός και ο τύπος των παραμέτρων εξαρτώνται από τα χαρακτηριστικά"
+" του αλγόριθμου, η δομή είναι παρόμοια για όλους. Οι παράμετροι που "
+"βρίσκονται στον πίνακα μπορούν να είναι ενός από τους ακόλουθους τύπους."
+
+#: ../../docs/user_manual/processing/toolbox.rst:136
+msgid "Vector input widget"
+msgstr "Widget εισόδου διανυσματικού επιπέδου"
+
+#: ../../docs/user_manual/processing/toolbox.rst:140
+msgid ""
+"Besides selecting from the drop-down menu or browsing sources, you can also "
+"drag and drop a layer from the :guilabel:`Layers` or :guilabel:`Browser` "
+"panel, or from the Operating System file explorer directly into the "
+"combobox."
+msgstr ""
+"Εκτός από την επιλογή από το αναδιπλούμενο μενού ή την περιήγηση σε πηγές, "
+"μπορείτε επίσης να σύρετε και να αποθέσετε ένα επίπεδο από το πάνελ "
+":guilabel:`Layers` ή :guilabel:`Browser`, ή από τον file explorer του "
+"λειτουργικού συστήματος απευθείας στο combobox."
+
+#: ../../docs/user_manual/processing/toolbox.rst:145
+msgid ""
+"By default, the layer widget shows the CRS of the layer along with its name."
+" If you do not want to see this additional information, you can disable this"
+" functionality in the Processing Settings dialog, unchecking the "
+":menuselection:`General --> Show layer CRS definition in selection boxes` "
+"option."
+msgstr ""
+"Προεπιλεγμένα, το widget του επιπέδου εμφανίζει το CRS του επιπέδου μαζί με "
+"το όνομά του. Αν δεν θέλετε να βλέπετε αυτές τις επιπλέον πληροφορίες, "
+"μπορείτε να απενεργοποιήσετε αυτή τη λειτουργικότητα στον διάλογο Processing"
+" Settings, αποεπιλέγοντας την επιλογή :menuselection:`General --> Show layer"
+" CRS definition in selection boxes`."
+
+#: ../../docs/user_manual/processing/toolbox.rst:150
+msgid "The vector input widget also has following features:"
+msgstr ""
+"Το widget εισόδου διανυσματικού επιπέδου έχει επίσης τις ακόλουθες "
+"λειτουργίες:"
+
 #: ../../docs/user_manual/processing/toolbox.rst:518
 msgid "iterate"
 msgstr "iterate"
+
+#: ../../docs/user_manual/processing/toolbox.rst:175
+msgid "Advanced options for vector input widget"
+msgstr "Προχωρημένες επιλογές για το widget εισόδου διανυσματικού επιπέδου"
+
+#: ../../docs/user_manual/processing/toolbox.rst:190
+msgid "Raster input widget"
+msgstr "Widget εισόδου ψηφιδωτού επιπέδου"
 
 #: ../../docs/user_manual/processing/toolbox.rst:508
 msgid "dataDefine"
 msgstr "dataDefine"
 
+#: ../../docs/user_manual/processing/toolbox.rst:207
+msgid "Expression based input"
+msgstr "Είσοδος βασισμένη σε έκφραση"
+
+#: ../../docs/user_manual/processing/toolbox.rst:219
+msgid ""
+"You can also drag a layer from the Layers panel and drop it onto the CRS "
+"widget. The widget will automatically set its CRS to match the dropped "
+"layer's."
+msgstr ""
+"Μπορείτε επίσης να σύρετε ένα επίπεδο από το πάνελ Layers και να το "
+"αποθέσετε στο widget CRS. Το widget θα ορίσει αυτόματα το CRS του ώστε να "
+"ταιριάζει με αυτό του επιπέδου που αποτέθηκε."
+
 #: ../../docs/user_manual/processing/toolbox.rst:520
 msgid "mapIdentification"
 msgstr "mapIdentification"
+
+#: ../../docs/user_manual/processing/toolbox.rst:245
+msgid "Extent selector"
+msgstr "Επιλογέας έκτασης"
+
+#: ../../docs/user_manual/processing/toolbox.rst:258
+msgid "Multiple Selection"
+msgstr "Πολλαπλή Επιλογή"
+
+#: ../../docs/user_manual/processing/toolbox.rst:263
+msgid ""
+"Click on the button on the right side to see the table and edit its values."
+msgstr ""
+"Κάντε κλικ στο κουμπί στη δεξιά πλευρά για να δείτε τον πίνακα και να "
+"επεξεργαστείτε τις τιμές του."
+
+#: ../../docs/user_manual/processing/toolbox.rst:270
+msgid "Fixed Table"
+msgstr "Σταθερός Πίνακας"
+
+#: ../../docs/user_manual/processing/toolbox.rst:272
+msgid ""
+"Depending on the algorithm, the number of rows can be modified or not by "
+"using the buttons on the right side of the window."
+msgstr ""
+"Ανάλογα με τον αλγόριθμο, ο αριθμός των γραμμών μπορεί να τροποποιηθεί ή όχι"
+" χρησιμοποιώντας τα κουμπιά στη δεξιά πλευρά του παραθύρου."
+
+#: ../../docs/user_manual/processing/toolbox.rst:287
+msgid ""
+"Along with the :guilabel:`Parameters` tab, there is another tab named "
+":guilabel:`Log` (see :numref:`figure_alg_dialog_log` below). Information "
+"provided by the algorithm during its execution is written in this tab, "
+"allowing you to track the execution as well as being aware and having more "
+"details about the algorithm as it runs. You can directly click on the names "
+"of output files, folders, or HTML files listed in the log. Doing so will "
+"open the folder containing the generated file and automatically select it. "
+"Information on algorithm execution is also output in the "
+":menuselection:`View --> Panels --> Log Messages Panel`."
+msgstr ""
+"Μαζί με την καρτέλα :guilabel:`Parameters`, υπάρχει μια άλλη καρτέλα που "
+"ονομάζεται :guilabel:`Log` (δείτε :numref:`figure_alg_dialog_log` παρακάτω)."
+" Οι πληροφορίες που παρέχει ο αλγόριθμος κατά την εκτέλεσή του γράφονται σε "
+"αυτή την καρτέλα, επιτρέποντάς σας να παρακολουθήσετε την εκτέλεση καθώς και"
+" να είστε ενήμεροι και να έχετε περισσότερες λεπτομέρειες για τον αλγόριθμο "
+"καθώς εκτελείται. Μπορείτε να κάνετε απευθείας κλικ στα ονόματα των αρχείων "
+"εξόδου, φακέλων ή αρχείων HTML που απαριθμούνται στο log. Κάνοντας το αυτό "
+"θα ανοίξει ο φάκελος που περιέχει το δημιουργημένο αρχείο και θα επιλεγεί "
+"αυτόματα. Οι πληροφορίες για την εκτέλεση του αλγόριθμου αποδίδονται επίσης "
+"στο :menuselection:`View --> Panels --> Log Messages Panel`."
+
+#: ../../docs/user_manual/processing/toolbox.rst:297
+msgid ""
+"Notice that not all algorithms write information to the :guilabel:`Log` tab,"
+" and many of them might run silently without producing any output other than"
+" the final files. Check the :guilabel:`Log Messages Panel` in that case."
+msgstr ""
+"Να σημειωθεί ότι δεν γράφουν όλοι οι αλγόριθμοι πληροφορίες στην καρτέλα "
+":guilabel:`Log`, και πολλοί από αυτούς μπορεί να εκτελούνται σιωπηλά χωρίς "
+"να παράγουν οποιαδήποτε έξοδο εκτός από τα τελικά αρχεία. Ελέγξτε το "
+":guilabel:`Log Messages Panel` σε αυτή την περίπτωση."
+
+#: ../../docs/user_manual/processing/toolbox.rst:307
+msgid "Algorithm Dialog - Log"
+msgstr "Διάλογος Αλγόριθμου - Log"
+
+#: ../../docs/user_manual/processing/toolbox.rst:309
+msgid ""
+"At the bottom of the :guilabel:`Log` tab you will find buttons to |fileSave|"
+" :guilabel:`Save Log to File`, |editCopy| :guilabel:`Copy Log to Clipboard` "
+"and |clearConsole| :guilabel:`Clear Log`. These are particularly handy when "
+"you have checked the :guilabel:`Keep dialog open after running algorithm` in"
+" the :guilabel:`General` part of the Processing options."
+msgstr ""
+"Στο κάτω μέρος της καρτέλας :guilabel:`Log` θα βρείτε κουμπιά για |fileSave|"
+" :guilabel:`Save Log to File`, |editCopy| :guilabel:`Copy Log to Clipboard` "
+"και |clearConsole| :guilabel:`Clear Log`. Αυτά είναι ιδιαίτερα χρήσιμα όταν "
+"έχετε επιλέξει το :guilabel:`Keep dialog open after running algorithm` στο "
+"μέρος :guilabel:`General` των επιλογών Processing."
 
 #: ../../docs/user_manual/processing/toolbox.rst:516
 msgid "fileSave"
@@ -92,6 +405,41 @@ msgstr "editCopy"
 msgid "clearConsole"
 msgstr "clearConsole"
 
+#: ../../docs/user_manual/processing/toolbox.rst:319
+msgid ""
+"On the right hand side of the dialog you will find a short description of "
+"the algorithm, which will help you understand its purpose and its basic "
+"ideas. If such a description is not available, the description panel will "
+"not be shown."
+msgstr ""
+"Στη δεξιά πλευρά του διαλόγου θα βρείτε μια σύντομη περιγραφή του "
+"αλγόριθμου, που θα σας βοηθήσει να κατανοήσετε τον σκοπό του και τις βασικές"
+" του ιδέες. Αν μια τέτοια περιγραφή δεν είναι διαθέσιμη, το πάνελ περιγραφής"
+" δεν θα εμφανιστεί."
+
+#: ../../docs/user_manual/processing/toolbox.rst:323
+msgid ""
+"For a more detailed help file, which might include description of every "
+"parameter it uses, or examples, you will find a :guilabel:`Help` button at "
+"the bottom of the dialog bringing you to the :ref:`Processing algorithms "
+"documentation <processing_algs>` or to the provider documentation (for some "
+"third-party providers)."
+msgstr ""
+"Για ένα πιο λεπτομερές αρχείο βοήθειας, που μπορεί να περιλαμβάνει περιγραφή"
+" κάθε παραμέτρου που χρησιμοποιεί, ή παραδείγματα, θα βρείτε ένα κουμπί "
+":guilabel:`Help` στο κάτω μέρος του διαλόγου που σας οδηγεί στην "
+":ref:`τεκμηρίωση αλγορίθμων Επεξεργασίας <processing_algs>` ή στην "
+"τεκμηρίωση του παρόχου (για ορισμένων παρόχων τρίτων)."
+
+#: ../../docs/user_manual/processing/toolbox.rst:329
+msgid ""
+"The :menuselection:`Advanced -->` menu provides functions to reuse the "
+"configuration defined in the dialog without running the algorithm:"
+msgstr ""
+"Το μενού :menuselection:`Advanced -->` παρέχει λειτουργίες για "
+"επαναχρησιμοποίηση της διαμόρφωσης που ορίστηκε στον διάλογο χωρίς να "
+"εκτελεστεί ο αλγόριθμος:"
+
 #: ../../docs/user_manual/processing/toolbox.rst:536
 msgid "settings"
 msgstr "settings"
@@ -103,6 +451,201 @@ msgstr "terminal"
 #: ../../docs/user_manual/processing/toolbox.rst:512
 msgid "editPaste"
 msgstr "editPaste"
+
+#: ../../docs/user_manual/processing/toolbox.rst:348
+msgid ""
+"The :guilabel:`Run as Batch Process...` button triggers the :ref:`batch "
+"processing mode <processing_batch>` allowing to configure and run multiple "
+"instances of the algorithm with a variety of parameters. A :guilabel:`Run as"
+" Single Process...` button helps you switch back from the batch mode."
+msgstr ""
+"Το κουμπί :guilabel:`Run as Batch Process...` ενεργοποιεί τη :ref:`batch "
+"επεξεργασία λειτουργία <processing_batch>` που επιτρέπει τη διαμόρφωση και "
+"εκτέλεση πολλαπλών στιγμιοτύπων του αλγόριθμου με μια ποικιλία παραμέτρων. "
+"Ένα κουμπί :guilabel:`Run as Single Process...` σας βοηθά να επιστρέψετε από"
+" τη λειτουργία batch."
+
+#: ../../docs/user_manual/processing/toolbox.rst:353
+msgid ""
+"When an algorithm execution finishes (either successfully or not), a new "
+"button :guilabel:`Change Parameters` is shown as long as the :guilabel:`Log`"
+" tab is active."
+msgstr ""
+"Όταν ολοκληρωθεί η εκτέλεση ενός αλγόριθμου (είτε επιτυχώς είτε όχι), ένα "
+"νέο κουμπί :guilabel:`Change Parameters` εμφανίζεται όσο η καρτέλα "
+":guilabel:`Log` είναι ενεργή."
+
+#: ../../docs/user_manual/processing/toolbox.rst:361
+msgid ""
+"Triggered from within the :guilabel:`Advanced` drop-down menu at the bottom "
+"of an algorithm dialog, the |settings| :guilabel:`Algorithm Settings...` "
+"shows a panel allowing users to control general processing settings which "
+"apply to that algorithm execution only. It is intended to be a place where a"
+" user can override their :ref:`global processing settings "
+"<processing_general_settings>` on an ad-hoc basis without having to change "
+"their usual default settings."
+msgstr ""
+"Ενεργοποιούμενο από το αναδιπλούμενο μενού :guilabel:`Advanced` στο κάτω "
+"μέρος ενός διαλόγου αλγόριθμου, το |settings| :guilabel:`Algorithm "
+"Settings...` εμφανίζει ένα πάνελ που επιτρέπει στους χρήστες να ελέγχουν τις"
+" γενικές ρυθμίσεις επεξεργασίας που ισχύουν μόνο για την εκτέλεση του "
+"αλγόριθμου. Προορίζεται να είναι ένα μέρος όπου ο χρήστης μπορεί να "
+"παρακάμψει τις :ref:`παγκόσμιες ρυθμίσεις επεξεργασίας "
+"<processing_general_settings>` με ad-hoc τρόπο χωρίς να χρειάζεται να "
+"αλλάξει τις συνήθεις προεπιλεγμένες ρυθμίσεις του."
+
+#: ../../docs/user_manual/processing/toolbox.rst:367
+msgid "Settings that can be overridden are:"
+msgstr "Οι ρυθμίσεις που μπορούν να παρακαμφθούν είναι:"
+
+#: ../../docs/user_manual/processing/toolbox.rst:379
+msgid ""
+"Processing algorithm execution are always performed in the input layer "
+"coordinate reference system (CRS). Due to QGIS's on-the-fly reprojecting "
+"capabilities, although two layers might seem to overlap and match, that "
+"might not be true if their original coordinates are used without "
+"reprojecting them onto a common coordinate system. Whenever you use more "
+"than one layer as input to a :ref:`QGIS native algorithm <qgis_algorithms>`,"
+" whether vector or raster, the layers will all be reprojected to match the "
+"coordinate reference system of the first input layer."
+msgstr ""
+"Η εκτέλεση αλγορίθμων επεξεργασίας πραγματοποιείται πάντα στο σύστημα "
+"αναφοράς συντεταγμένων του εισερχόμενου επιπέδου (CRS). Λόγω των δυνατοτήτων"
+" επαναπροβολής on-the-fly του QGIS, αν και δύο επίπεδα μπορεί να φαίνονται "
+"ότι επικαλύπτονται και ταιριάζουν, αυτό μπορεί να μην ισχύει αν "
+"χρησιμοποιηθούν οι αρχικές τους συντεταγμένες χωρίς επαναπροβολή τους σε ένα"
+" κοινό σύστημα συντεταγμένων. Όποτε χρησιμοποιείτε περισσότερα από ένα "
+"επίπεδα ως είσοδο σε ένα :ref:`εγγενή αλγόριθμο QGIS <qgis_algorithms>`, "
+"είτε διανυσματικό είτε ψηφιδωτό, όλα τα επίπεδα θα επαναπροβληθούν ώστε να "
+"ταιριάζουν με το σύστημα αναφοράς συντεταγμένων του πρώτου εισερχόμενου "
+"επιπέδου."
+
+#: ../../docs/user_manual/processing/toolbox.rst:388
+msgid ""
+"This is however less true for most of the external applications whose "
+"algorithms are exposed through the processing framework as they assume that "
+"all of the layers are already in a common coordinate system and ready to be "
+"analyzed."
+msgstr ""
+"Αυτό είναι ωστόσο λιγότερο αληθές για τις περισσότερες εξωτερικές εφαρμογές "
+"των οποίων οι αλγόριθμοι εκτίθενται μέσω του πλαισίου επεξεργασίας, καθώς "
+"υποθέτουν ότι όλα τα επίπεδα είναι ήδη σε ένα κοινό σύστημα συντεταγμένων "
+"και έτοιμα προς ανάλυση."
+
+#: ../../docs/user_manual/processing/toolbox.rst:392
+msgid ""
+"By default, the parameters dialog will show a description of the CRS of each"
+" layer along with its name, making it easy to select layers that share the "
+"same CRS to be used as input layers. If you do not want to see this "
+"additional information, you can disable this functionality in the Processing"
+" settings dialog, unchecking the :guilabel:`Show layer CRS definition in "
+"selection boxes` option."
+msgstr ""
+"Προεπιλεγμένα, ο διάλογος παραμέτρων θα εμφανίσει μια περιγραφή του CRS του "
+"κάθε επιπέδου μαζί με το όνομά του, καθιστώντας εύκολη την επιλογή επιπέδων "
+"που μοιράζονται το ίδιο CRS για να χρησιμοποιηθούν ως εισερχόμενα επίπεδα. "
+"Αν δεν θέλετε να βλέπετε αυτές τις επιπλέον πληροφορίες, μπορείτε να "
+"απενεργοποιήσετε αυτή τη λειτουργικότητα στον διάλογο Processing settings, "
+"αποεπιλέγοντας την επιλογή :guilabel:`Show layer CRS definition in selection"
+" boxes`."
+
+#: ../../docs/user_manual/processing/toolbox.rst:398
+msgid ""
+"If you try to execute an algorithm using as input two or more layers with "
+"unmatching CRSs, a warning dialog will be shown. This occurs thanks to the "
+":guilabel:`Warn before executing if layer CRS's do not match` option."
+msgstr ""
+"Αν προσπαθήσετε να εκτελέσετε έναν αλγόριθμο χρησιμοποιώντας ως είσοδο δύο ή"
+" περισσότερα επίπεδα με μη ταιριαστά CRS, θα εμφανιστεί ένας διάλογος "
+"προειδοποίησης. Αυτό συμβαίνει χάρη στην επιλογή :guilabel:`Warn before "
+"executing if layer CRS's do not match`."
+
+#: ../../docs/user_manual/processing/toolbox.rst:402
+msgid ""
+"You still can execute the algorithm, but be aware that in most cases that "
+"will produce wrong results, such as empty layers due to input layers not "
+"overlapping."
+msgstr ""
+"Μπορείτε ακόμα να εκτελέσετε τον αλγόριθμο, αλλά να έχετε υπόψη ότι στις "
+"περισσότερες περιπτώσεις αυτό θα παράγει λανθασμένα αποτελέσματα, όπως άδεια"
+" επίπεδα λόγω μη επικαλυπτόμενων εισερχόμενων επιπέδων."
+
+#: ../../docs/user_manual/processing/toolbox.rst:415
+msgid "Data objects generated by algorithms"
+msgstr "Παραγόμενα αντικείμενα δεδομένων"
+
+#: ../../docs/user_manual/processing/toolbox.rst:417
+msgid ""
+"Data objects generated by an algorithm can be of different types. They can "
+"be a layer (vector with or without geometry, raster, mesh, point cloud, "
+"...), stored as a plain file on disk or in a database, text-based files such"
+" as :file:`qml` style file or graphics :file:`.html` file, a folder, ..."
+msgstr ""
+"Τα αντικείμενα δεδομένων που δημιουργούνται από έναν αλγόριθμο μπορεί να "
+"είναι διαφορετικών τύπων. Μπορεί να είναι ένα επίπεδο (διανυσματικό με ή "
+"χωρίς γεωμετρία, ψηφιδωτό, πλέγμα, νέφος σημείων, ...), αποθηκευμένο ως απλό"
+" αρχείο στο δίσκο ή σε μια βάση δεδομένων, αρχεία κειμένου όπως αρχείο στυλ "
+":file:`qml` ή γραφικό αρχείο :file:`.html`, ένας φάκελος, ..."
+
+#: ../../docs/user_manual/processing/toolbox.rst:422
+msgid ""
+"The parameters dialog will contain a widget corresponding to the needed "
+"output, where you can type the output channel to use for saving it. An "
+"output channel contains the information needed to save the resulting object "
+"somewhere. In the most usual case, you will save it to a file, but in the "
+"case of vector layers, and when they are generated by native algorithms "
+"(algorithms not using external applications) you can also save to a "
+"PostgreSQL, GeoPackage or SpatiaLite database, or a memory layer."
+msgstr ""
+"Ο διάλογος παραμέτρων θα περιέχει ένα widget που αντιστοιχεί στην απαραίτητη"
+" έξοδο, όπου μπορείτε να πληκτρολογήσετε το κανάλι εξόδου που θα "
+"χρησιμοποιήσετε για την αποθήκευσή της. Ένα κανάλι εξόδου περιέχει τις "
+"πληροφορίες που απαιτούνται για να αποθηκεύσετε το προκύπτον αντικείμενο "
+"κάπου. Στην πιο συνηθισμένη περίπτωση, θα το αποθηκεύσετε σε ένα αρχείο, "
+"αλλά στην περίπτωση των διανυσματικών επιπέδων, και όταν δημιουργούνται από "
+"εγγενείς αλγόριθμους (αλγόριθμοι που δεν χρησιμοποιούν εξωτερικές εφαρμογές)"
+" μπορείτε επίσης να αποθηκεύσετε σε μια βάση PostgreSQL, GeoPackage ή "
+"SpatiaLite, ή σε ένα επίπεδο μνήμης."
+
+#: ../../docs/user_manual/processing/toolbox.rst:429
+msgid ""
+"The **output** parameter for setting the result of the algorithm execution "
+"provides a text box for filling the path to the output result, and a drop-"
+"down :menuselection:`...` button for additional options (the availability "
+"depends on the algorithm you run):"
+msgstr ""
+"Η παράμετρος **output** για τον ορισμό του αποτελέσματος της εκτέλεσης του "
+"αλγόριθμου παρέχει ένα πλαίσιο κειμένου για τη συμπλήρωση της διαδρομής προς"
+" το αποτέλεσμα εξόδου, και ένα αναδιπλούμενο κουμπί :menuselection:`...` για"
+" επιπλέον επιλογές (η διαθεσιμότητα εξαρτάται από τον αλγόριθμο που "
+"εκτελείτε):"
+
+#: ../../docs/user_manual/processing/toolbox.rst:482
+msgid ""
+"When running an algorithm that uses a vector layer in iterative mode, the "
+"entered file path is used as the base path for all generated files, which "
+"are named using the base name and appending a number representing the index "
+"of the iteration. The file extension (and format) is used for all such "
+"generated files."
+msgstr ""
+"Οι αλγόριθμοι επίσης δημιουργούν γραφικά και κείμενο ως αρχεία HTML. Αυτά τα"
+" αποτελέσματα εμφανίζονται στο τέλος της εκτέλεσης του αλγόριθμου στον "
+"διάλογο :guilabel:`Results Viewer`. Αυτός ο διάλογος θα διατηρήσει τα "
+"αποτελέσματα που παράγονται από οποιονδήποτε αλγόριθμο κατά την τρέχουσα "
+"συνεδρία, και μπορεί να εμφανιστεί οποιαδήποτε στιγμή επιλέγοντας "
+":menuselection:`Processing --> Results Viewer` από το κύριο μενού του QGIS."
+
+#: ../../docs/user_manual/processing/toolbox.rst:487
+msgid ""
+"Algorithms also generate graphics and text as HTML files. These results are "
+"shown at the end of the algorithm execution in the :guilabel:`Results "
+"Viewer` dialog. This dialog will keep the results produced by any algorithm "
+"during the current session, and can be shown at any time by selecting "
+":menuselection:`Processing --> Results Viewer` from the QGIS main menu."
+msgstr ""
+"Για τις εξόδους βάσει επιπέδου, είναι δυνατό να |checkbox| :guilabel:`Open "
+"output file after running algorithm` απευθείας στο QGIS, ως μια νέα εγγραφή "
+"στο πάνελ :guilabel:`Layers`. Προεπιλεγμένα, τα αρχεία ανοίγουν."
 
 #: ../../docs/user_manual/processing/toolbox.rst:504
 msgid "checkbox"

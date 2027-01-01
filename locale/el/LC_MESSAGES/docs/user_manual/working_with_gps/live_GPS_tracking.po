@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +34,38 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:12
+msgid ""
+"QGIS can help you do field mapping with a GPS receiver. Such a live tracking"
+" operation is done using the :ref:`GPS Toolbar <gps_toolbar>`. Some "
+":ref:`device configuration <gps_options>` may be needed before connecting "
+"QGIS and the GPS receiver."
+msgstr ""
+"Το QGIS μπορεί να σας βοηθήσει να κάνετε χαρτογράφηση πεδίου με έναν δέκτη "
+"GPS. Μια τέτοια λειτουργία live tracking γίνεται χρησιμοποιώντας τη "
+":ref:`Γραμμή Εργαλείων GPS <gps_toolbar>`. Μερικές :ref:`διαμορφώσεις "
+"συσκευής <gps_options>` μπορεί να χρειαστούν πριν συνδέσετε το QGIS και τον "
+"δέκτη GPS."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:21
+msgid "GPS toolbar"
+msgstr "Γραμμή Εργαλείων GPS"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:23
+msgid ""
+"The :guilabel:`GPS Toolbar` provides the main tools to control a live "
+"tracking session. It can be activated from :menuselection:`View --> Toolbars"
+" --> GPS`. It follows the state of the project, GPS, and current GPS track, "
+"and enables actions only when they make sense. Once a device is detected by "
+"QGIS, you will be able to interact with it:"
+msgstr ""
+"Η :guilabel:`Γραμμή Εργαλείων GPS` παρέχει τα κύρια εργαλεία για έλεγχο μιας"
+" συνεδρίας live tracking. Μπορεί να ενεργοποιηθεί από "
+":menuselection:`Προβολή --> Γραμμές Εργαλείων --> GPS`. Ακολουθεί την "
+"κατάσταση του έργου, του GPS, και του τρέχοντος GPS track, και ενεργοποιεί "
+"ενέργειες μόνο όταν έχουν νόημα. Μόλις μια συσκευή ανιχνευτεί από το QGIS, "
+"θα μπορείτε να αλληλεπιδράσετε μαζί της:"
+
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:335
 msgid "gpsConnect"
 msgstr "gpsConnect"
@@ -48,6 +81,14 @@ msgstr "recenter"
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:337
 msgid "gpsDestinationLayer"
 msgstr "gpsDestinationLayer"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:44
+msgid ""
+"The GPS destination layer is made automatically editable when a feature is "
+"being created, and the user is notified accordingly."
+msgstr ""
+"Το επίπεδο προορισμού GPS γίνεται αυτόματα επεξεργάσιμο όταν δημιουργείται "
+"ένα χαρακτηριστικό, και ο χρήστης ενημερώνεται ανάλογα."
 
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:327
 msgid "addTrackPoint"
@@ -89,6 +130,249 @@ msgstr "radioButtonOff"
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
 
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:101
+msgid ""
+"All incoming GPS messages will be logged to the ``gps_points`` layer, along "
+"with speed, bearing, altitude and accuracy information from the GPS."
+msgstr ""
+"Όλα τα εισερχόμενα μηνύματα GPS θα καταγραφούν στο επίπεδο ``gps_points``, "
+"μαζί με πληροφορίες ταχύτητας, bearing, υψομέτρου και ακρίβειας από το GPS."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:104
+msgid ""
+"When the GPS is disconnected (or QGIS closed), the entire recorded GPS track"
+" will be added to the ``gps_tracks`` table (along with some calculated "
+"information like track length, start and end times)."
+msgstr ""
+"Όταν το GPS αποσυνδέεται (ή το QGIS κλείνει), ολόκληρο το καταγεγραμμένο GPS"
+" track θα προστεθεί στον πίνακα ``gps_tracks`` (μαζί με κάποιες "
+"υπολογισμένες πληροφορίες όπως μήκος track, ώρες έναρξης και λήξης)."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:116
+msgid ""
+"When a GPS device is connected and the user moves the cursor over the map "
+"canvas, a live status bar message displays the distance and bearing from the"
+" cursor to the GPS position. Project distance and bearing settings are "
+"respected in this display. On a touch screen device, use a tap-and-hold "
+"event to trigger the live status bar message."
+msgstr ""
+"Όταν μια συσκευή GPS είναι συνδεδεμένη και ο χρήστης μετακινεί τον κέρσορα "
+"πάνω στον καμβά χάρτη, ένα μήνυμα live status bar εμφανίζει την απόσταση και"
+" το bearing από τον κέρσορα στη θέση GPS. Οι ρυθμίσεις απόστασης και bearing"
+" έργου γίνονται σεβαστές σε αυτή την προβολή. Σε μια συσκευή αφής, "
+"χρησιμοποιήστε ένα event tap-and-hold για να ενεργοποιήσετε το μήνυμα live "
+"status bar."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:125
+msgid "GPS Information Panel"
+msgstr "Πάνελ Πληροφοριών GPS"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:127
+msgid ""
+"For full monitoring of a live GPS tracking in QGIS, you may need to enable "
+"the :guilabel:`GPS Information Panel` (:menuselection:`View --> Panels -->` "
+"or press :kbd:`Ctrl+0`)."
+msgstr ""
+"Για πλήρη παρακολούθηση ενός live GPS tracking στο QGIS, μπορεί να χρειαστεί"
+" να ενεργοποιήσετε το :guilabel:`Πάνελ Πληροφοριών GPS` "
+"(:menuselection:`Προβολή --> Πάνελ -->` ή πατήστε :kbd:`Ctrl+0`)."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:131
+msgid ""
+"In the top right corner of the :guilabel:`GPS Information Panel`, you press "
+":guilabel:`Connect` to initiate connection between QGIS and a plugged-in GPS"
+" receiver, or :guilabel:`Disconnect` them."
+msgstr ""
+"Στην επάνω δεξιά γωνία του :guilabel:`Πάνελ Πληροφοριών GPS`, πατάτε "
+":guilabel:`Σύνδεση` για έναρξη σύνδεσης μεταξύ QGIS και ενός συνδεδεμένου "
+"δέκτη GPS, ή :guilabel:`Αποσύνδεση`."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:135
+msgid "In the top left of the panel, following buttons are accessible:"
+msgstr "Στην επάνω αριστερά του πάνελ, τα ακόλουθα κουμπιά είναι προσβάσιμα:"
+
 #: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:341
 msgid "gpsTrackBarChart"
 msgstr "gpsTrackBarChart"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:146
+msgid ""
+"In the |metadata| :sup:`Position` tab, if the GPS is receiving signals from "
+"satellites, you will see your position in latitude, longitude and altitude "
+"together with additional attributes."
+msgstr ""
+"Στην καρτέλα |metadata| :sup:`Θέση`, αν το GPS λαμβάνει σήματα από "
+"δορυφόρους, θα δείτε τη θέση σας σε γεωγραφικό πλάτος, μήκος και υψόμετρο "
+"μαζί με επιπλέον ιδιότητες."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:155
+msgid "GPS tracking position and additional attributes"
+msgstr "Θέση και επιπλέον ιδιότητες GPS tracking"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:188
+msgid ""
+"With |gpsTrackBarChart| :sup:`Signal` tab, you can see the signal strength "
+"of the satellites you are receiving signals from."
+msgstr ""
+"Με την καρτέλα |gpsTrackBarChart| :sup:`Σήμα`, μπορείτε να δείτε την ισχύς "
+"σήματος των δορυφόρων από τους οποίους λαμβάνετε σήματα."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:196
+msgid "GPS tracking signal strength"
+msgstr "Ισχύς σήματος GPS tracking"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:200
+msgid "Connect to a Bluetooth GPS for live tracking"
+msgstr "Σύνδεση με Bluetooth GPS για live tracking"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:202
+msgid ""
+"With QGIS you can connect a Bluetooth GPS for field data collection. To "
+"perform this task you need a GPS Bluetooth device and a Bluetooth receiver "
+"on your computer."
+msgstr ""
+"Με το QGIS μπορείτε να συνδέσετε ένα Bluetooth GPS για συλλογή δεδομένων "
+"πεδίου. Για να εκτελέσετε αυτή την εργασία χρειάζεστε μια συσκευή GPS "
+"Bluetooth και έναν δέκτη Bluetooth στον υπολογιστή σας."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:206
+msgid ""
+"At first you must let your GPS device be recognized and paired to the "
+"computer. Turn on the GPS, go to the Bluetooth icon on your notification "
+"area and search for a New Device."
+msgstr ""
+"Πρώτα πρέπει να αφήσετε τη συσκευή GPS να αναγνωριστεί και να συνδεθεί με "
+"τον υπολογιστή. Ενεργοποιήστε το GPS, πηγαίνετε στο εικονίδιο Bluetooth στην"
+" περιοχή ειδοποιήσεων και αναζητήστε μια Νέα Συσκευή."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:210
+msgid ""
+"On the right side of the Device selection mask make sure that all devices "
+"are selected so your GPS unit will probably appear among those available. In"
+" the next step a serial connection service should be available, select it "
+"and click on :guilabel:`Configure` button."
+msgstr ""
+"Στη δεξιά πλευρά της μάσκας επιλογής Συσκευών βεβαιωθείτε ότι όλες οι "
+"συσκευές είναι επιλεγμένες ώστε η μονάδα GPS σας πιθανότατα θα εμφανιστεί "
+"μεταξύ αυτών που είναι διαθέσιμες. Στο επόμενο βήμα μια υπηρεσία serial "
+"connection θα πρέπει να είναι διαθέσιμη, επιλέξτε την και κάντε κλικ στο "
+"κουμπί :guilabel:`Διαμόρφωση`."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:215
+msgid ""
+"Remember the number of the COM port assigned to the GPS connection as "
+"resulting by the Bluetooth properties."
+msgstr ""
+"Θυμηθείτε τον αριθμό της θύρας COM που ανατέθηκε στη σύνδεση GPS όπως "
+"προκύπτει από τις ιδιότητες Bluetooth."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:218
+msgid ""
+"After the GPS has been recognized, make the pairing for the connection. "
+"Usually the authorization code is ``0000``."
+msgstr ""
+"Αφού το GPS έχει αναγνωριστεί, κάντε το pairing για τη σύνδεση. Συνήθως ο "
+"κωδικός εξουσιοδότησης είναι ``0000``."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:221
+msgid ""
+"Now open :guilabel:`GPS information` panel and switch to |options| GPS "
+"options screen. Select the COM port assigned to the GPS connection and click"
+" the :guilabel:`Connect`. After a while a cursor indicating your position "
+"should appear."
+msgstr ""
+"Τώρα ανοίξτε το πάνελ :guilabel:`Πληροφορίες GPS` και μεταβείτε στην οθόνη "
+"|options| GPS options. Επιλέξτε τη θύρα COM που ανατέθηκε στη σύνδεση GPS "
+"και κάντε κλικ στο :guilabel:`Σύνδεση`. Μετά από λίγο ένας κέρσορας που "
+"υποδεικνύει τη θέση σας θα πρέπει να εμφανιστεί."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:226
+msgid ""
+"If QGIS can't receive GPS data, then you should restart your GPS device, "
+"wait 5-10 seconds then try to connect again. Usually this solution work. If "
+"you receive again a connection error make sure you don't have another "
+"Bluetooth receiver near you, paired with the same GPS unit."
+msgstr ""
+"Αν το QGIS δεν μπορεί να λάβει δεδομένα GPS, τότε θα πρέπει να "
+"επανεκκινήσετε τη συσκευή GPS σας, περιμένετε 5-10 δευτερόλεπτα και μετά "
+"προσπαθήστε να συνδεθείτε ξανά. Συνήθως αυτή η λύση δουλεύει. Αν λαμβάνετε "
+"ξανά σφάλμα σύνδεσης βεβαιωθείτε ότι δεν έχετε άλλο δέκτη Bluetooth κοντά "
+"σας, paired με την ίδια μονάδα GPS."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:232
+msgid "Examples of GPS devices connection in QGIS"
+msgstr "Παραδείγματα σύνδεσης συσκευών GPS στο QGIS"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:238
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:288
+msgid "MS Windows"
+msgstr "MS Windows"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:240
+msgid ""
+"Easiest way to make it work is to use a middleware (freeware, not open) "
+"called `GPSGate <https://gpsgate.com/gpsgate-splitter>`_."
+msgstr ""
+"Ο ευκολότερος τρόπος να το κάνετε να δουλέψει είναι να χρησιμοποιήσετε ένα "
+"middleware (freeware, not open) που ονομάζεται `GPSGate "
+"<https://gpsgate.com/gpsgate-splitter>`_."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:243
+msgid ""
+"Launch the program, make it scan for GPS devices (works for both USB and BT "
+"ones) and then in QGIS:"
+msgstr ""
+"Εκκινήστε το πρόγραμμα, αφήστε το να σαρώσει για συσκευές GPS (δουλεύει για "
+"USB και BT) και μετά στο QGIS:"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:253
+msgid ""
+"As for Windows the easiest way is to use a server in the middle, in this "
+"case GPSD, so"
+msgstr ""
+"Όπως και στα Windows ο ευκολότερος τρόπος είναι να χρησιμοποιήσετε έναν "
+"server στη μέση, στην περίπτωση αυτή GPSD, οπότε"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:282
+msgid "Using GPSD (under Linux) or GPSGate (under Windows) is effortless."
+msgstr "Χρήση GPSD (υπό Linux) ή GPSGate (υπό Windows) είναι effortless."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:290
+msgid ""
+"The live tracking works for both USB and BT modes, by using GPSGate or even "
+"without it, just use the |radioButtonOn| :guilabel:`Autodetect` mode, or "
+"point the tool to the right port."
+msgstr ""
+"Το live tracking δουλεύει και για τις δύο λειτουργίες USB και BT, "
+"χρησιμοποιώντας GPSGate ή ακόμη και χωρίς αυτό, απλώς χρησιμοποιήστε τη "
+"λειτουργία |radioButtonOn| :guilabel:`Autodetect`, ή δείξτε το εργαλείο στη "
+"σωστή θύρα."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:298
+msgid "**For USB**"
+msgstr "**Για USB**"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:300
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:311
+msgid "The live tracking works both with GPSD"
+msgstr "Το live tracking δουλεύει και με GPSD"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:306
+msgid ""
+"or without it, by connecting the QGIS live tracking tool directly to the "
+"device (for example ``/dev/ttyACM3``)."
+msgstr ""
+"ή χωρίς αυτό, συνδέοντας το εργαλείο QGIS live tracking απευθείας στη "
+"συσκευή (για παράδειγμα ``/dev/ttyACM3``)."
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:309
+msgid "**For Bluetooth**"
+msgstr "**Για Bluetooth**"
+
+#: ../../docs/user_manual/working_with_gps/live_GPS_tracking.rst:317
+msgid ""
+"or without it, by connecting the QGIS live tracking tool directly to the "
+"device (for example ``/dev/rfcomm0``)."
+msgstr ""
+"ή χωρίς αυτό, συνδέοντας το εργαλείο QGIS live tracking απευθείας στη "
+"συσκευή (για παράδειγμα ``/dev/rfcomm0``)."

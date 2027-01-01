@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,176 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:2
+msgid "Lesson: Combining the Analyses"
+msgstr "Μάθημα: Συνδυασμός των Αναλύσεων"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:4
+msgid ""
+"Using the vectorized results of the raster analysis will allow you to select"
+" only those buildings on suitable terrain."
+msgstr ""
+"Η χρήση των διανυσματικοποιημένων αποτελεσμάτων της ανάλυσης raster θα σάς "
+"επιτρέψει να επιλέξετε μόνο εκείνα τα κτίρια σε κατάλληλο έδαφος."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:7
+msgid ""
+"**The goal for this lesson:** To use the vectorized terrain results to "
+"select suitable plots."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Να χρησιμοποιήσετε τα διανυσματικοποιημένα "
+"αποτελέσματα εδάφους για να επιλέξετε κατάλληλα οικόπεδα."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:11
+msgid ":abbr:`★★☆ (Moderate level)` Try Yourself:"
+msgstr ":abbr:`★★☆ (Μέσο επίπεδο)` Δοκιμάστε:"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:30
+msgid ""
+"You should now have a layer showing certain buildings as your solution, for "
+"example:"
+msgstr ""
+"Θα πρέπει τώρα να έχετε ένα επίπεδο που δείχνει ορισμένα κτίρια ως τη λύση "
+"σας, για παράδειγμα:"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:38
+msgid ":abbr:`★★☆ (Moderate level)` Try Yourself: Inspecting the Results"
+msgstr ":abbr:`★★☆ (Μέσο επίπεδο)` Δοκιμάστε: Εξέταση των Αποτελεσμάτων"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:40
+msgid ""
+"Look at each of the buildings in your ``new_solution`` layer. Compare them "
+"with the ``suitable_terrain`` layer by changing the symbology for the "
+"``new_solution`` layer so that it has outlines only. What do you notice "
+"about some of the buildings? Are they all suitable just because they "
+"intersect with the ``suitable_terrain`` layer? Why or why not? Which ones "
+"would you deem to be unsuitable?"
+msgstr ""
+"Κοιτάξτε κάθε ένα από τα κτίρια στο επίπεδο ``new_solution`` σας. Συγκρίνετέ"
+" τα με το επίπεδο ``suitable_terrain`` αλλάζοντας τη συμβολογία για το "
+"επίπεδο ``new_solution`` ώστε να έχει μόνο περιγράμματα. Τι παρατηρείτε για "
+"ορισμένα από τα κτίρια; Είναι όλα κατάλληλα απλώς και μόνο επειδή τέμνουν το"
+" επίπεδο ``suitable_terrain``; Γιατί ή γιατί όχι; Ποια θα κρίνατε ότι είναι "
+"ακατάλληλα;"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:50
+msgid ""
+"You may notice that some of the buildings in your ``new_solution`` layer "
+"have been \"sliced\" by the :guilabel:`Intersection` tool. This shows that "
+"only part of the building - and therefore only part of the property - lies "
+"on suitable terrain. We can therefore sensibly eliminate those buildings "
+"from our dataset."
+msgstr ""
+"Μπορεί να παρατηρήσετε ότι ορισμένα από τα κτίρια στο επίπεδο "
+"``new_solution`` σας έχουν \"κοπεί\" από το εργαλείο "
+":guilabel:`Intersection`. Αυτό δείχνει ότι μόνο ένα μέρος του κτιρίου - και "
+"επομένως μόνο ένα μέρος της ιδιοκτησίας - βρίσκεται σε κατάλληλο έδαφος. "
+"Επομένως μπορούμε λογικά να εξαλείψουμε εκείνα τα κτίρια από το dataset μας."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:58
+msgid ":abbr:`★★☆ (Moderate level)` Try Yourself: Refining the Analysis"
+msgstr ":abbr:`★★☆ (Μέσο επίπεδο)` Δοκιμάστε: Βελτίωση της Ανάλυσης"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:60
+msgid ""
+"You can see from the results that some buildings which were included were "
+"not really suitable, so we can now refine the analysis."
+msgstr ""
+"Μπορείτε να δείτε από τα αποτελέσματα ότι ορισμένα κτίρια που "
+"περιλαμβάνονταν δεν ήταν πραγματικά κατάλληλα, επομένως μπορούμε τώρα να "
+"βελτιώσουμε την ανάλυση."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:63
+msgid ""
+"We want to ensure that our analysis returns only those buildings which fall "
+"entirely within the ``suitable_terrain`` layer. How would you achieve this? "
+"Use one or more Vector Analysis tools and remember that our buildings are "
+"all over 100m squared in size."
+msgstr ""
+"Θέλουμε να διασφαλίσουμε ότι η ανάλυσή μας επιστρέφει μόνο εκείνα τα κτίρια "
+"που πέφτουν εντελώς εντός του επιπέδου ``suitable_terrain``. Πώς θα το "
+"πετύχετε αυτό; Χρησιμοποιήστε ένα ή περισσότερα εργαλεία Ανάλυσης "
+"Διανυσμάτων και θυμηθείτε ότι όλα τα κτίρια μας είναι πάνω από 100m² σε "
+"μέγεθος."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:71
+msgid "At the moment, your analysis should look something like this:"
+msgstr "Την παρούσα στιγμή, η ανάλυσή σας θα πρέπει να μοιάζει κάπως με αυτό:"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:76
+msgid "Consider a circular area, continuous for 100 meters in all directions."
+msgstr ""
+"Εξετάστε μια κυκλική περιοχή, συνεχή για 100 μέτρα προς όλες τις "
+"κατευθύνσεις."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:81
+msgid ""
+"If it is greater than 100 meters in radius, then subtracting 100 meters from"
+" its size (from all directions) will result in a part of it being left in "
+"the middle."
+msgstr ""
+"Αν είναι μεγαλύτερο από 100 μέτρα σε ακτίνα, τότε η αφαίρεση 100 μέτρων από "
+"το μέγεθός του (από όλες τις κατευθύνσεις) θα έχει ως αποτέλεσμα ένα μέρος "
+"του να μείνει στη μέση."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:88
+msgid ""
+"Therefore, you can run an *interior buffer* of 100 meters on your existing "
+"``suitable_terrain`` vector layer. In the output of the buffer function, "
+"whatever remains of the original layer will represent areas where there is "
+"suitable terrain for 100 meters beyond."
+msgstr ""
+"Επομένως, μπορείτε να εκτελέσετε μια *εσωτερική ζώνη επιρροής* 100 μέτρων "
+"στο υπάρχον διανυσματικό επίπεδο ``suitable_terrain``. Στην έξοδο της "
+"συνάρτησης ζώνης επιρροής, οτιδήποτε απομείνει από το αρχικό επίπεδο θα "
+"αντιπροσωπεύει περιοχές όπου υπάρχει κατάλληλο έδαφος για 100 μέτρα "
+"παραπέρα."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:93
+msgid "To demonstrate:"
+msgstr "Για επίδειξη:"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:110
+msgid "Your results will look like something like this:"
+msgstr "Τα αποτελέσματά σας θα μοιάζουν με κάτι σαν αυτό:"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:125
+msgid "This is the result:"
+msgstr "Αυτό είναι το αποτέλεσμα:"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:130
+msgid ""
+"The yellow buildings are selected. Although some of the buildings fall "
+"partly outside the new ``suitable_terrain_continuous100m`` layer, they lie "
+"well within the original ``suitable_terrain`` layer and therefore meet all "
+"of our requirements."
+msgstr ""
+"Τα κίτρινα κτίρια είναι επιλεγμένα. Αν και ορισμένα από τα κτίρια πέφτουν εν"
+" μέρει έξω από το νέο επίπεδο ``suitable_terrain_continuous100m``, "
+"βρίσκονται καλά εντός του αρχικού επιπέδου ``suitable_terrain`` και επομένως"
+" ικανοποιούν όλες τις απαιτήσεις μας."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:139
+msgid "In Conclusion"
+msgstr "Συμπερασματικά"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:141
+msgid ""
+"You have now answered the original research question, and can offer an "
+"opinion (with reasons, backed by analysis) for a recommendation regarding "
+"which property to develop."
+msgstr ""
+"Έχετε τώρα απαντήσει στην αρχική ερευνητική ερώτηση και μπορείτε να "
+"προσφέρετε μια γνώμη (με αιτιολογήσεις, βασισμένες στην ανάλυση) για μια "
+"σύσταση σχετικά με το ποια ιδιοκτησία να αναπτύξετε."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:146
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:148
+msgid "Next you will present these results as part of your second assignment."
+msgstr ""
+"Στη συνέχεια θα παρουσιάσετε αυτά τα αποτελέσματα ως μέρος της δεύτερης "
+"εργασίας σας."

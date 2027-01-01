@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,9 +34,197 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/training_manual/rasters/changing_symbology.rst:2
+msgid "Lesson: Changing Raster Symbology"
+msgstr "Μάθημα: Αλλαγή συμβολογίας ψηφιδωτού"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:4
+msgid ""
+"Not all raster data are aerial photos. There are many other forms of raster "
+"data, and in many of those cases, it is essential to symbolize the them so "
+"that they becomes properly visible and useful."
+msgstr ""
+"Δεν είναι όλα τα ψηφιδωτά δεδομένα αεροφωτογραφίες. Υπάρχουν πολλές άλλες "
+"μορφές ψηφιδωτών δεδομένων και, σε πολλές από αυτές τις περιπτώσεις, είναι "
+"απαραίτητο να τα συμβολογίσετε ώστε να γίνονται σωστά ορατά και χρήσιμα."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:9
+msgid ""
+"**The goal for this lesson:** To change the symbology for a raster layer."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Να αλλάξετε τη συμβολογία ενός ψηφιδωτού "
+"επιπέδου."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:13
+msgid ":abbr:`★☆☆ (Basic level)` Try Yourself:"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Δοκιμάστε μόνοι σας:"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:20
+msgid ""
+"This dataset is a *Digital Elevation Model (DEM)*. It is a map of the "
+"elevation (altitude) of the terrain, allowing us to see where the mountains "
+"and valleys are, for example."
+msgstr ""
+"#. Κάντε ζουμ στο εύρος αυτού του επιπέδου κάνοντας δεξί κλικ σε αυτό στο"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:24
+msgid ""
+"While each pixel of the dataset of the previous section contained color "
+"information, in a *DEM*, each pixel contains elevation values."
+msgstr ""
+"Αυτό το σύνολο δεδομένων είναι ένα *Μοντέλο Ψηφιακού Υψομέτρου (DEM)*. Είναι"
+" ένας χάρτης του υψομέτρου του εδάφους, που μας επιτρέπει να δούμε, για "
+"παράδειγμα, πού βρίσκονται τα βουνά και οι κοιλάδες."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:27
+msgid ""
+"Once the DEM is loaded, you will notice that it is a grayscale "
+"representation:"
+msgstr ""
+"Ενώ κάθε pixel του συνόλου δεδομένων της προηγούμενης ενότητας περιείχε "
+"πληροφορίες χρώματος, σε ένα *DEM*, κάθε pixel περιέχει τιμές υψομέτρου."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:33
+msgid ""
+"QGIS has automatically applied a stretch to the pixel values of the image "
+"for visualization purposes, and we will learn more about how this works as "
+"we continue."
+msgstr ""
+"Μόλις φορτωθεί το DEM, θα παρατηρήσετε ότι είναι μια αναπαράσταση σε κλίμακα"
+" του γκρι:"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:40
+msgid "You have two different options to change the raster symbology:"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Αλλαγή συμβολογίας επιπέδου "
+"ψηφιδωτού"
+
 #: ../../docs/training_manual/rasters/changing_symbology.rst:201
 msgid "symbology"
 msgstr "symbology"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:52
+msgid "Choose the method you prefer to work with."
+msgstr "Επιλέξτε τη μέθοδο που προτιμάτε για να εργαστείτε."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:55
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Singleband gray"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Μία ζώνη κλίμακας του γκρι"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:57
+msgid ""
+"When you load a raster file, if it is not a photo image like the ones of the"
+" previous section, the default style is set to a grayscale gradient."
+msgstr ""
+"Όταν φορτώνετε ένα αρχείο ψηφιδωτού, αν δεν είναι εικόνα φωτογραφίας όπως "
+"αυτές της προηγούμενης ενότητας, το προεπιλεγμένο στυλ ορίζεται σε βαθμίδα "
+"κλίμακας του γκρι."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:61
+msgid "Let's explore some of the features of this renderer."
+msgstr "Ας εξερευνήσουμε μερικές από τις λειτουργίες αυτού του renderer."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:66
+msgid ""
+"The default :guilabel:`Color gradient` is set to ``Black to white``, meaning"
+" that low pixel values are black and while high values are white. Try to "
+"invert this setting to ``White to black`` and see the results."
+msgstr ""
+"Η προεπιλεγμένη :guilabel:`Βαθμίδα χρώματος` είναι ορισμένη σε ``Black to "
+"white``, που σημαίνει ότι οι χαμηλές τιμές pixel είναι μαύρες και οι υψηλές "
+"άσπρες. Δοκιμάστε να αντιστρέψετε αυτή τη ρύθμιση σε ``White to black`` και "
+"δείτε τα αποτελέσματα."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:71
+msgid ""
+"Very important is the :guilabel:`Contrast enhancement` parameter: by default"
+" it is set to ``Stretch to MinMax`` meaning that the pixel values are "
+"stretched to the minimum and maximum values."
+msgstr ""
+"Πολύ σημαντική είναι η παράμετρος :guilabel:`Βελτίωση αντίθεσης`: από "
+"προεπιλογή είναι ορισμένη σε ``Stretch to MinMax``, που σημαίνει ότι οι "
+"τιμές pixel διατείνονται στο ελάχιστο και το μέγιστο."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:75
+msgid ""
+"Look at the difference with the enhancement (left) and without (right):"
+msgstr "Δείτε τη διαφορά με τη βελτίωση (αριστερά) και χωρίς (δεξιά):"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:80
+msgid ""
+"But what are the minimum and maximum values that should be used for the "
+"stretch? The ones that are currently under :guilabel:`Min / Max Value "
+"Settings`. There are many ways to calculate the minimum and maximum values "
+"and use them for the stretch:"
+msgstr ""
+"Αλλά ποιες είναι οι ελάχιστες και μέγιστες τιμές που πρέπει να "
+"χρησιμοποιηθούν για τη διαστολή; Αυτές που είναι αυτή τη στιγμή κάτω από το "
+":guilabel:`Ρυθμίσεις τιμών Min / Max`. Υπάρχουν πολλοί τρόποι να υπολογίσετε"
+" τις ελάχιστες και μέγιστες τιμές και να τις χρησιμοποιήσετε για τη "
+"διαστολή:"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:99
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Singleband pseudocolor"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Μία ζώνη ψευδοχρώματος"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:101
+msgid ""
+"Grayscales are not always great styles for raster layers. Let's try to make "
+"the DEM more colorful."
+msgstr ""
+"Οι κλίμακες του γκρι δεν είναι πάντα εξαιρετικά στυλ για επίπεδα ψηφιδωτού. "
+"Ας προσπαθήσουμε να κάνουμε το DEM πιο πολύχρωμο."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:116
+msgid "You'll see the raster looking like this:"
+msgstr "Θα δείτε το ψηφιδωτό να μοιάζει με αυτό:"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:121
+msgid ""
+"This is an interesting way of looking at the DEM. You will now see that the "
+"values of the raster are again properly displayed, going from blue for the "
+"lower areas to red for the higher ones."
+msgstr ""
+"Αυτός είναι ένας ενδιαφέρων τρόπος να δείτε το DEM. Τώρα θα δείτε ότι οι "
+"τιμές του ψηφιδωτού εμφανίζονται και πάλι σωστά, από το μπλε για τις χαμηλές"
+" περιοχές έως το κόκκινο για τις υψηλότερες."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:128
+msgid "Follow Along: Changing the transparency"
+msgstr "Ακολουθήστε: Αλλαγή της διαφάνειας"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:130
+msgid ""
+"Sometimes changing the transparency of the whole raster layer can help you "
+"to see other layers covered by the raster itself and better understand the "
+"study area."
+msgstr ""
+"Μερικές φορές η αλλαγή της διαφάνειας ολόκληρου του επιπέδου ψηφιδωτού "
+"μπορεί να σας βοηθήσει να δείτε άλλα επίπεδα που καλύπτονται από το ίδιο το "
+"ψηφιδωτό και να κατανοήσετε καλύτερα την περιοχή μελέτης."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:134
+msgid ""
+"To change the transparency of the whole raster switch to the "
+":guilabel:`Transparency` tab and use the slider of the :guilabel:`Global "
+"Opacity` to lower the opacity:"
+msgstr ""
+"Για να αλλάξετε τη διαφάνεια ολόκληρου του ψηφιδωτού, μεταβείτε στην καρτέλα"
+" :guilabel:`Διαφάνεια` και χρησιμοποιήστε το ρυθμιστικό του "
+":guilabel:`Συνολική αδιαφάνεια` για να μειώσετε την αδιαφάνεια:"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:141
+msgid ""
+"More interesting is changing the transparency for some pixel values. For "
+"example in the raster we used you can see a homogeneous color at the "
+"corners. To set these pixels as transparent, go to :guilabel:`Custom "
+"Transparency Options` in the :guilabel:`Transparency` tab."
+msgstr ""
+"Πιο ενδιαφέρουσα είναι η αλλαγή της διαφάνειας για συγκεκριμένες τιμές "
+"pixel. Για παράδειγμα, στο ψηφιδωτό που χρησιμοποιήσαμε μπορείτε να δείτε "
+"ένα ομοιογενές χρώμα στις γωνίες. Για να ορίσετε αυτά τα pixel ως διαφανή, "
+"πηγαίνετε στις :guilabel:`Προσαρμοσμένες επιλογές διαφάνειας` στην καρτέλα "
+":guilabel:`Διαφάνεια`."
 
 #: ../../docs/training_manual/rasters/changing_symbology.rst:203
 msgid "symbologyAdd"
@@ -44,3 +233,46 @@ msgstr "symbologyAdd"
 #: ../../docs/training_manual/rasters/changing_symbology.rst:199
 msgid "contextHelp"
 msgstr "contextHelp"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:166
+msgid "See? The corners are now 100% transparent."
+msgstr "Δείτε; Οι γωνίες είναι τώρα 100% διαφανείς."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:170
+msgid "In Conclusion"
+msgstr "Συμπερασματικά"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:172
+msgid ""
+"These are some the basic functions to get you started with raster symbology."
+" QGIS also gives you many other options, such as symbolizing a layer using "
+"paletted/unique values, representing different bands with different colors "
+"in a multispectral image, or making an automatic hillshade effect (useful "
+"only with DEM raster files)."
+msgstr ""
+"Αυτές είναι μερικές από τις βασικές λειτουργίες για να ξεκινήσετε με τη "
+"συμβολογία ψηφιδωτού. Το QGIS σας δίνει επίσης πολλές άλλες επιλογές, όπως "
+"τη συμβολογία ενός επιπέδου χρησιμοποιώντας τιμές παλέτας/μοναδικές τιμές, "
+"την αναπαράσταση διαφορετικών ζωνών με διαφορετικά χρώματα σε μια "
+"πολυφασματική εικόνα, ή τη δημιουργία αυτόματου εφέ σκίασης (χρήσιμο μόνο με"
+" αρχεία ψηφιδωτού DEM)."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:180
+msgid "Reference"
+msgstr "Αναφορές"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:182
+msgid "The SRTM dataset was obtained from `CGIAR CSI`_ website."
+msgstr "Το σύνολο δεδομένων SRTM προήλθε από την ιστοσελίδα `CGIAR CSI`_."
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:187
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"
+
+#: ../../docs/training_manual/rasters/changing_symbology.rst:189
+msgid ""
+"Now that we can see our data displayed properly, let's investigate how we "
+"can analyze it further."
+msgstr ""
+"Τώρα που μπορούμε να δούμε τα δεδομένα μας να εμφανίζονται σωστά, ας "
+"διερευνήσουμε πώς μπορούμε να τα αναλύσουμε περαιτέρω."

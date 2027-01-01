@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,290 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:2
+msgid "Lesson: Calculating the Forest Parameters"
+msgstr "Μάθημα: Υπολογισμός των Παραμέτρων του Δάσους"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:4
+msgid ""
+"Estimating the parameters of the forest is the goal of the forest inventory."
+" Continuing the example from previous lesson, you will use the inventory "
+"information gathered in the field to calculate the forest parameters, for "
+"the whole forest first, and then for the stands you digitized before."
+msgstr ""
+"Η εκτίμηση των παραμέτρων του δάσους είναι ο στόχος της απογραφής δάσους. "
+"Συνεχίζοντας το παράδειγμα από το προηγούμενο μάθημα, θα χρησιμοποιήσετε τις"
+" πληροφορίες απογραφής που συλλέχθηκαν στο πεδίο για να υπολογίσετε τις "
+"παραμέτρους του δάσους, πρώτα για ολόκληρο το δάσος και μετά για τις "
+"συστάσεις που ψηφιοποιήσατε πριν."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:9
+msgid ""
+"**The goal for this lesson:** Calculate forest parameters at general and "
+"stand level."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Υπολογίστε παραμέτρους δάσους σε γενικό και"
+" επίπεδο σύστασης."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:12
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Adding the Inventory Results"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Προσθήκη των Αποτελεσμάτων "
+"Απογραφής"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:14
+msgid ""
+"The field teams visited the forest and with the help of the information you "
+"provided, gathered information about the forest at every sample plot."
+msgstr ""
+"Οι ομάδες πεδίου επισκέφθηκαν το δάσος και με τη βοήθεια των πληροφοριών που"
+" παρείχατε, συγκέντρωσαν πληροφορίες για το δάσος σε κάθε δειγματοληπτική "
+"επιφάνεια."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:17
+msgid ""
+"Most often the information will be collected into paper forms in the field, "
+"then typed to a spreadsheet. The sample plots information has been condensed"
+" into a :file:`.csv` file that can be easily open in QGIS."
+msgstr ""
+"Συχνότερα οι πληροφορίες θα συλλεχθούν σε έντυπες φόρμες στο πεδίο, μετά θα "
+"πληκτρολογηθούν σε ένα spreadsheet. Οι πληροφορίες των δειγματοληπτικών "
+"επιφανειών έχουν συμπυκνωθεί σε ένα αρχείο :file:`.csv` που μπορεί εύκολα να"
+" ανοίξει στο QGIS."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:21
+msgid ""
+"Continue with the QGIS project from the lesson about designing the "
+"inventory, you probably named it :file:`forest_inventory.qgs`."
+msgstr ""
+"Συνεχίστε με το QGIS project από το μάθημα για το σχεδιασμό της απογραφής, "
+"πιθανότατα το ονομάσατε :file:`forest_inventory.qgs`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:24
+msgid "First, add the sample plots measurements to your QGIS project:"
+msgstr ""
+"Πρώτα, προσθέστε τις μετρήσεις των δειγματοληπτικών επιφανειών στο QGIS "
+"project σας:"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:35
+msgid ""
+"You can read the type of data that is contained in the sample plots "
+"measurements in the text file :file:`legend_2012_inventorydata.txt` located "
+"in the :file:`exercise_data/forestry/results/` folder."
+msgstr ""
+"Μπορείτε να διαβάσετε τον τύπο των δεδομένων που περιέχονται στις μετρήσεις "
+"των δειγματοληπτικών επιφανειών στο αρχείο κειμένου "
+":file:`legend_2012_inventorydata.txt` που βρίσκεται στον φάκελο "
+":file:`exercise_data/forestry/results/`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:39
+msgid ""
+"The :file:`systematic_inventory_results` layer you just added is actually "
+"just a virtual representation of the text information in the :file:`.csv` "
+"file. Before you continue, convert the inventory results to a real spatial "
+"dataset:"
+msgstr ""
+"Το επίπεδο :file:`systematic_inventory_results` που μόλις προσθέσατε είναι "
+"στην πραγματικότητα απλώς μια εικονική αναπαράσταση των πληροφοριών κειμένου"
+" στο αρχείο :file:`.csv`. Πριν συνεχίσετε, μετατρέψτε τα αποτελέσματα της "
+"απογραφής σε ένα πραγματικό χωρικό dataset:"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:50
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Whole Forest Parameters Estimation"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Εκτίμηση Παραμέτρων Ολόκληρου του "
+"Δάσους"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:52
+msgid ""
+"You can calculate the averages for this whole forest area from the inventory"
+" results for the some interesting parameters, like the volume and the number"
+" of stems per hectare. Since the systematic sample plots represent equal "
+"areas, you can directly calculate the averages of the volumes and number of "
+"stems per hectare from the :file:`sample_plots_results` layer."
+msgstr ""
+"Μπορείτε να υπολογίσετε τους μέσους όρους για αυτή την ολόκληρη έκταση "
+"δάσους από τα αποτελέσματα της απογραφής για κάποια ενδιαφέροντα "
+"παραμέτρους, όπως ο όγκος και ο αριθμός των κορμών ανά εκτάριο. Επειδή οι "
+"συστηματικές δειγματοληπτικές επιφάνειες αντιπροσωπεύουν ίσες εκτάσεις, "
+"μπορείτε να υπολογίσετε απευθείας τους μέσους όρους των όγκων και του "
+"αριθμού των κορμών ανά εκτάριο από το επίπεδο :file:`sample_plots_results`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:58
+msgid ""
+"You can calculate the average of a field in a vector layer using the "
+":guilabel:`Basic statistics` tool:"
+msgstr ""
+"Μπορείτε να υπολογίσετε τον μέσο όρο ενός πεδίου σε ένα διανυσματικό επίπεδο"
+" χρησιμοποιώντας το εργαλείο :guilabel:`Basic statistics`:"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:66
+msgid "The average volume in the forest is ``135.2 m3/ha``."
+msgstr "Ο μέσος όγκος στο δάσος είναι ``135.2 m3/ha``."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:68
+msgid ""
+"You can calculate the average for the number of stems in the same way, "
+"``2745 stems/ha``."
+msgstr ""
+"Μπορείτε να υπολογίσετε τον μέσο όρο για τον αριθμό των κορμών με τον ίδιο "
+"τρόπο, ``2745 stems/ha``."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:74
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Estimating Stand Parameters"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Εκτίμηση Παραμέτρων Συστάσεων"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:76
+msgid ""
+"You can make use of those same systematic sample plots to calculate "
+"estimates for the different forest stands you digitized previously. Some of "
+"the forest stands did not get any sample plot and for those you will not get"
+" information. You could have planned some extra sample plots when you "
+"planned the systematic inventory, so that the field teams would have "
+"measured a few extra sample plots for this purpose. Or you could send a "
+"field team later to get estimates of the missing forest stands to complete "
+"the stand inventory. Nevertheless, you will get information for a good "
+"number of stands just using the planned plots."
+msgstr ""
+"Μπορείτε να κάνετε χρήση αυτών των ίδιων συστηματικών δειγματοληπτικών "
+"επιφανειών για να υπολογίσετε εκτιμήσεις για τις διαφορετικές δασικές "
+"συστάσεις που ψηφιοποιήσατε προηγουμένως. Ορισμένες από τις δασικές "
+"συστάσεις δεν πήραν καμία δειγματοληπτική επιφάνεια και για αυτές δεν θα "
+"πάρετε πληροφορίες. Θα μπορούσατε να είχατε σχεδιάσει μερικές επιπλέον "
+"δειγματοληπτικές επιφάνειες όταν σχεδιάζατε τη συστηματική απογραφή, ώστε οι"
+" ομάδες πεδίου να είχαν μετρήσει μερικές επιπλέον δειγματοληπτικές "
+"επιφάνειες για αυτό τον σκοπό. Ή θα μπορούσατε να στείλετε μια ομάδα πεδίου "
+"αργότερα για να πάρετε εκτιμήσεις των λειπουσών δασικών συστάσεων για να "
+"ολοκληρώσετε την απογραφή των συστάσεων. Παρ' όλα αυτά, θα πάρετε "
+"πληροφορίες για ένα καλό αριθμό συστάσεων χρησιμοποιώντας απλώς τις "
+"προγραμματισμένες επιφάνειες."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:85
+msgid ""
+"What you need is to get the averages of the sample plots that are falling "
+"within each of the forest stands. When you want to combine information based"
+" on their relative locations, you perform a spatial join:"
+msgstr ""
+"Αυτό που χρειάζεστε είναι να πάρετε τους μέσους όρους των δειγματοληπτικών "
+"επιφανειών που πέφτουν εντός κάθε μιας από τις δασικές συστάσεις. Όταν "
+"θέλετε να συνδυάσετε πληροφορίες με βάση τις σχετικές τους τοποθεσίες, "
+"εκτελείτε μια χωρική ένωση:"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:114
+msgid ""
+"Let's calculate now the same averages for the whole forest as you did "
+"before, only this time you will use the averages you got for the stands as "
+"the bases for the calculation. Remember that in the previous situation, each"
+" sample plot represented a theoretical stand of ``80x80 m``. Now you have to"
+" consider the area of each of the stands individually instead. That way, "
+"again, the average values of the parameters that are in, for example, m3/ha "
+"for the volumes are converted to total volumes for the stands."
+msgstr ""
+"Ας υπολογίσουμε τώρα τους ίδιους μέσους όρους για ολόκληρο το δάσος όπως "
+"κάνατε πριν, μόνο αυτή τη φορά θα χρησιμοποιήσετε τους μέσους όρους που "
+"πήρατε για τις συστάσεις ως τις βάσεις για τον υπολογισμό. Θυμηθείτε ότι "
+"στην προηγούμενη κατάσταση, κάθε δειγματοληπτική επιφάνεια αντιπροσώπευε μια"
+" θεωρητική σύσταση ``80x80 m``. Τώρα πρέπει να εξετάσετε την έκταση κάθε "
+"μιας από τις συστάσεις ξεχωριστά. Με αυτό τον τρόπο, πάλι, οι μέσες τιμές "
+"των παραμέτρων που είναι σε, για παράδειγμα, m3/ha για τους όγκους "
+"μετατρέπονται σε συνολικούς όγκους για τις συστάσεις."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:122
+msgid ""
+"You need to first calculate the areas for the stands and then calculate "
+"total volumes and stem numbers for each of them:"
+msgstr ""
+"Χρειάζεται πρώτα να υπολογίσετε τις εκτάσεις για τις συστάσεις και μετά να "
+"υπολογίσετε συνολικούς όγκους και αριθμούς κορμών για καθεμία από αυτές:"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:134
+msgid ""
+"Now calculate a field with the total volumes and number of stems estimated "
+"for every stand:"
+msgstr ""
+"Τώρα υπολογίστε ένα πεδίο με τους συνολικούς όγκους και τον αριθμό κορμών "
+"που εκτιμώνται για κάθε σύσταση:"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:143
+msgid ""
+"In the previous situation, the areas represented by every sample plot were "
+"the same, so it was enough to calculate the average of the sample plots. Now"
+" to calculate the estimates, you need to divide the sum of the stands "
+"volumes or number of stems by the sum of the areas of the stands containing "
+"information."
+msgstr ""
+"Στην προηγούμενη κατάσταση, οι εκτάσεις που αντιπροσώπευε κάθε "
+"δειγματοληπτική επιφάνεια ήταν οι ίδιες, έτσι ήταν αρκετό να υπολογίσετε τον"
+" μέσο όρο των δειγματοληπτικών επιφανειών. Τώρα για να υπολογίσετε τις "
+"εκτιμήσεις, πρέπει να διαιρέσετε το άθροισμα των όγκων των συστάσεων ή του "
+"αριθμού κορμών με το άθροισμα των εκτάσεων των συστάσεων που περιέχουν "
+"πληροφορίες."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:159
+msgid ""
+"As you can see, the total sum of the stands' areas is ``66.04 ha``. Note "
+"that the area of the missing forest stands is only about ``7 ha``."
+msgstr ""
+"Όπως μπορείτε να δείτε, το συνολικό άθροισμα των εκτάσεων των συστάσεων "
+"είναι ``66.04 ha``. Σημειώστε ότι η έκταση των λειπουσών δασικών συστάσεων "
+"είναι μόνο περίπου ``7 ha``."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:162
+msgid ""
+"In the same way, you can calculate that the total volume for these stands is"
+" ``8908 m3/ha`` and the total number of stems is ``179594 stems``."
+msgstr ""
+"Με τον ίδιο τρόπο, μπορείτε να υπολογίσετε ότι ο συνολικός όγκος για αυτές "
+"τις συστάσεις είναι ``8908 m3/ha`` και ο συνολικός αριθμός κορμών είναι "
+"``179594 stems``."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:165
+msgid ""
+"Using the information from the forest stands, instead of directly using that"
+" from the sample plots, gives the following average estimates:"
+msgstr ""
+"Χρησιμοποιώντας τις πληροφορίες από τις δασικές συστάσεις, αντί να "
+"χρησιμοποιήσετε απευθείας αυτές από τις δειγματοληπτικές επιφάνειες, δίνει "
+"τις ακόλουθες μέσες εκτιμήσεις:"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:171
+msgid "Save your QGIS project, :file:`forest_inventory.qgs`."
+msgstr "Αποθηκεύστε το QGIS project σας, :file:`forest_inventory.qgs`."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:174
+msgid "In Conclusion"
+msgstr "Συμπερασματικά"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:176
+msgid ""
+"You managed to calculate forest estimates for the whole forest using the "
+"information from your systematic sample plots, first without considering the"
+" forest characteristics and also using the interpretation of the aerial "
+"image into forest stands. And you also got some valuable information about "
+"the particular stands, which could be used to plan the management of the "
+"forest in the coming years."
+msgstr ""
+"Καταφέρατε να υπολογίσετε εκτιμήσεις δάσους για ολόκληρο το δάσος "
+"χρησιμοποιώντας τις πληροφορίες από τις συστηματικές δειγματοληπτικές σας "
+"επιφάνειες, πρώτα χωρίς να εξετάσετε τα χαρακτηριστικά του δάσους και επίσης"
+" χρησιμοποιώντας την ερμηνεία της αεροφωτογραφίας σε δασικές συστάσεις. Και "
+"επίσης πήρατε κάποια πολύτιμη πληροφορία για τις συγκεκριμένες συστάσεις, η "
+"οποία θα μπορούσε να χρησιμοποιηθεί για να σχεδιάσετε τη διαχείριση του "
+"δάσους τα επόμενα χρόνια."
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:183
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"
+
+#: ../../docs/training_manual/forestry/parameters_calculation.rst:185
+msgid ""
+"In the following lesson, you will first create a hillshade background from a"
+" LiDAR dataset which you will use to prepare a map presentation with the "
+"forest results you just calculated."
+msgstr ""
+"Στο επόμενο μάθημα, πρώτα θα δημιουργήσετε ένα hillshade υπόβαθρο από ένα "
+"dataset LiDAR το οποίο θα χρησιμοποιήσετε για να προετοιμάσετε μια "
+"παρουσίαση χάρτη με τα αποτελέσματα δάσους που μόλις υπολογίσατε."

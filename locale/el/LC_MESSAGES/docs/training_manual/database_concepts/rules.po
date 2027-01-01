@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,90 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/database_concepts/rules.rst:2
+msgid "Lesson: Rules"
+msgstr "Μάθημα: Κανόνες"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:4
+msgid ""
+"Rules allow the \"query tree\" of an incoming query to be rewritten. One "
+"common usage is to implement views, including updatable view. *- Wikipedia*"
+msgstr ""
+"Οι κανόνες επιτρέπουν την αναδιατύπωση του \"query tree\" μιας εισερχόμενης "
+"ερώτησης. Μια κοινή χρήση είναι η υλοποίηση προβολών, περιλαμβανομένης μιας "
+"ενημερώσιμης προβολής. *- Wikipedia*"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:7
+msgid ""
+"**The goal for this lesson:** To learn how to create new rules for the "
+"database."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Να μάθετε πώς να δημιουργήσετε νέους "
+"κανόνες για τη βάση δεδομένων."
+
+#: ../../docs/training_manual/database_concepts/rules.rst:11
+msgid "Creating a logging rule"
+msgstr "Κανόνας καταγραφής"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:13
+msgid ""
+"Say you want to log every change of ``phone_no`` in your ``people`` table in"
+" to a ``people_log`` table. So you set up a new table:"
+msgstr ""
+"Υποθέστε ότι θέλετε να καταγράφετε κάθε αλλαγή του ``phone_no`` στον πίνακα "
+"``people`` σας σε έναν πίνακα ``people_log``. Επομένως, δημιουργείτε έναν "
+"νέο πίνακα:"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:20
+msgid ""
+"In the next step, create a rule that logs every change of a ``phone_no`` in "
+"the ``people`` table into the ``people_log`` table:"
+msgstr ""
+"Στο επόμενο βήμα, δημιουργήστε έναν κανόνα που καταγράφει κάθε αλλαγή ενός "
+"``phone_no`` στον πίνακα ``people`` στον πίνακα ``people_log``:"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:29
+msgid "To test that the rule works, let's modify a phone number:"
+msgstr ""
+"Για να δοκιμάσετε ότι ο κανόνας λειτουργεί, ας τροποποιήσουμε έναν αριθμό "
+"τηλεφώνου:"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:35
+msgid "Check that the ``people`` table was updated correctly:"
+msgstr "Ελέγξτε ότι ο πίνακας ``people`` ενημερώθηκε σωστά:"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:46
+msgid ""
+"Now, thanks to the rule we created, the ``people_log`` table will look like "
+"this:"
+msgstr ""
+"Τώρα, χάρη στον κανόνα που δημιουργήσαμε, ο πίνακας ``people_log`` θα "
+"μοιάζει με αυτό:"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:62
+msgid "In Conclusion"
+msgstr "Συμπέρασμα"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:64
+msgid ""
+"Rules allow you to automatically add or change data in your database to "
+"reflect changes in other parts of the database."
+msgstr ""
+"Οι κανόνες σας επιτρέπουν να προσθέτετε ή να αλλάζετε αυτόματα δεδομένα στη "
+"βάση δεδομένων σας για να αντικατοπτρίζουν αλλαγές σε άλλα μέρη της βάσης "
+"δεδομένων."
+
+#: ../../docs/training_manual/database_concepts/rules.rst:68
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"
+
+#: ../../docs/training_manual/database_concepts/rules.rst:70
+msgid ""
+"The next module will introduce you to Spatial Database using PostgreSQL with"
+" PostGIS extension, which takes these database concepts and applies them to "
+"GIS data."
+msgstr ""
+"Η επόμενη ενότητα θα σας εισαγάγει στη Χωρική Βάση Δεδομένων χρησιμοποιώντας"
+" PostgreSQL με την επέκταση PostGIS, που λαμβάνει αυτές τις έννοιες βάσεων "
+"δεδομένων και τις εφαρμόζει σε δεδομένα GIS."

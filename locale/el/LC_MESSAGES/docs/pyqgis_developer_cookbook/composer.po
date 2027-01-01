@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,6 +33,34 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:14
+msgid "Map Rendering and Printing"
+msgstr "Απόδοση Χάρτη και Εκτύπωση"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:154
+msgid ""
+"The previous code creates a \"temporary\" layout that is not visible in the "
+"GUI. It can be handy to e.g. quickly add some items and export without "
+"modifying the project itself nor expose these changes to the user. If you "
+"want the layout to be saved/restored along with the project and available in"
+" the layout manager, then add:"
+msgstr ""
+"Αυτό αρχικοποιεί τη διάταξη με μερικές προεπιλεγμένες ρυθμίσεις, "
+"συγκεκριμένα προσθέτοντας μια κενή σελίδα A4 στη διάταξη. Μπορείτε να "
+"δημιουργήσετε διατάξεις χωρίς να καλέσετε τη μέθοδο "
+":meth:`initializeDefaults() <qgis.core.QgsLayout.initializeDefaults>`, αλλά "
+"θα χρειαστεί να φροντίσετε να προσθέσετε μόνοι σας σελίδες στη διάταξη."
+
 #: ../../docs/pyqgis_developer_cookbook/composer.rst:192
 msgid "legend"
 msgstr "legend"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:259
+msgid ""
+"Once the composition is ready (the layout items have been created and added "
+"to the composition), we can proceed to produce a raster and/or vector "
+"output."
+msgstr ""
+"Εκτός από τη δημιουργία στοιχείων διάταξης με το χέρι, το QGIS υποστηρίζει "
+"πρότυπα διάταξης τα οποία είναι ουσιαστικά συνθέσεις με όλα τα στοιχεία τους"
+" αποθηκευμένα σε ένα αρχείο .qpt (με συντακτικό XML)."

@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,436 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:2
+msgid "Lesson: Serving WMS"
+msgstr "Μάθημα: Παροχή WMS"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:4
+msgid ""
+"The data used for this exercise are available in the :file:`qgis-server-"
+"tutorial-data` subdirectory of the :ref:`training data <data_downloadlink>` "
+"you downloaded. For convenience and to avoid possible permissions problems, "
+"we will assume that these files are stored in :file:`/home/qgis/projects` "
+"directory. Hence, adapt the following instructions to your path."
+msgstr ""
+"Τα δεδομένα που χρησιμοποιούνται για αυτή την άσκηση είναι διαθέσιμα στον "
+"υποκατάλογο :file:`qgis-server-tutorial-data` των :ref:`δεδομένων "
+"εκπαίδευσης <data_downloadlink>` που κατεβάσατε. Για ευκολία και για να "
+"αποφύγετε πιθανά προβλήματα δικαιωμάτων, θα υποθέσουμε ότι αυτά τα αρχεία "
+"είναι αποθηκευμένα στον κατάλογο :file:`/home/qgis/projects`. Οπότε, "
+"προσαρμόστε τις παρακάτω οδηγίες στη διαδρομή σας."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:10
+msgid ""
+"The demo data contains a QGIS project named :file:`world.qgs` that is "
+"already prepared to be served with QGIS Server. If you want to use your own "
+"project or you want to learn how a project is prepared see the "
+":ref:`Creatingwmsfromproject` section."
+msgstr ""
+"Τα demo δεδομένα περιέχουν ένα έργο QGIS με όνομα :file:`world.qgs` που "
+"είναι ήδη έτοιμο να σερβιριστεί με τον QGIS Server. Αν θέλετε να "
+"χρησιμοποιήσετε το δικό σας έργο ή θέλετε να μάθετε πώς προετοιμάζεται ένα "
+"έργο, δείτε την ενότητα :ref:`Creatingwmsfromproject`."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:17
+msgid ""
+"This module presents the URLs so that the audience can easily distinguish "
+"the parameters and parameters values. While the normal format is:"
+msgstr ""
+"Αυτό το κεφάλαιο παρουσιάζει τα URLs ώστε το κοινό να διακρίνει εύκολα τις "
+"παραμέτρους και τις τιμές των παραμέτρων. Ενώ η κανονική μορφή είναι:"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:24
+msgid "this tutorial uses:"
+msgstr "αυτό το tutorial χρησιμοποιεί:"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:32
+msgid ""
+"Pasting them into Mozilla Firefox works properly but other web browsers like"
+" Chrome may add unwanted spaces between the ``field:parameter`` pairs. So, "
+"if you encounter this issue you can either use Firefox or modify the URLs so"
+" that they're in one line format."
+msgstr ""
+"Η επικόλλησή τους στο Mozilla Firefox λειτουργεί σωστά, αλλά άλλα "
+"προγράμματα περιήγησης στο web όπως το Chrome μπορεί να προσθέσουν "
+"ανεπιθύμητα κενά μεταξύ των ζευγών ``field:parameter``. Οπότε, αν "
+"αντιμετωπίσετε αυτό το πρόβλημα, μπορείτε είτε να χρησιμοποιήσετε το Firefox"
+" είτε να τροποποιήσετε τα URLs ώστε να είναι σε μορφή μιας γραμμής."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:37
+msgid ""
+"Let's make a WMS GetCapabilities request in the web browser or with curl:"
+msgstr ""
+"Ας κάνουμε ένα αίτημα WMS GetCapabilities στο πρόγραμμα περιήγησης στο web ή"
+" με curl:"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:47
+msgid ""
+"In the Apache config from the previous lesson the ``QGIS_PROJECT_FILE`` "
+"variable sets the default project to :file:`/home/qgis/projects/world.qgs`. "
+"However, in the above request we made use of the **map** parameter to be "
+"explicit and to show it can be used to point at any project. If you delete "
+"the **map** parameter from the above request QGIS Server will output the "
+"same response."
+msgstr ""
+"Στη διαμόρφωση Apache από το προηγούμενο μάθημα, η μεταβλητή "
+"``QGIS_PROJECT_FILE`` ορίζει το προεπιλεγμένο έργο ως "
+":file:`/home/qgis/projects/world.qgs`. Ωστόσο, στο παραπάνω αίτημα "
+"χρησιμοποιήσαμε την παράμετρο **map** για να είμαστε ρητοί και να δείξουμε "
+"ότι μπορεί να χρησιμοποιηθεί για να δείχνει σε οποιοδήποτε έργο. Αν "
+"διαγράψετε την παράμετρο **map** από το παραπάνω αίτημα, ο QGIS Server θα "
+"δώσει την ίδια απάντηση."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:53
+msgid ""
+"By pointing any WMS client to the ``GetCapabilities`` URL, the client gets "
+"in response an XML document with metadata of the Web Map Server’s "
+"information, e.g. what layers does it serve, the geographical coverage, in "
+"what format, what version of WMS etc."
+msgstr ""
+"Με το να δείχνει οποιοσδήποτε πελάτης WMS στο URL ``GetCapabilities``, ο "
+"πελάτης λαβαίνει ως απάντηση ένα έγγραφο XML με μεταδεδομένα των πληροφοριών"
+" του Web Map Server, π.χ. ποια επίπεδα σερβίρει, ποια γεωγραφική κάλυψη, σε "
+"ποια μορφή, ποια έκδοση WMS κ.λπ."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:58
+msgid ""
+"As QGIS is also a :ref:`ogc-wms` you can create a new WMS server connection "
+"with the help of the above GetCapabilities url. See the :ref:`wms-services` "
+"or the  :ref:`ogc-wms-servers` section on how to do it."
+msgstr ""
+"Επειδή το QGIS είναι επίσης ένα :ref:`ogc-wms`, μπορείτε να δημιουργήσετε "
+"μια νέα σύνδεση διακομιστή WMS με τη βοήθεια του παραπάνω URL "
+"GetCapabilities. Δείτε τις ενότητες :ref:`wms-services` ή :ref:`ogc-wms-"
+"servers` για το πώς να το κάνετε."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:62
+msgid ""
+"By adding the ``countries`` WMS layer to your QGIS project you should get an"
+" image like the one below:"
+msgstr ""
+"Προσθέτοντας το επίπεδο WMS ``countries`` στο έργο QGIS σας, πρέπει να "
+"πάρετε μια εικόνα σαν την παρακάτω:"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:68
+msgid "QGIS Desktop consuming the QGIS Server countries layer WMS service"
+msgstr ""
+"Το QGIS Desktop καταναλώνει την υπηρεσία WMS του επιπέδου countries του QGIS"
+" Server"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:72
+msgid ""
+"QGIS Server serves layers that are defined in the :file:`world.qgs` project."
+" By opening the project with QGIS you can see there are multiple styles for "
+"the countries layer. QGIS Server is also aware of this and you can choose "
+"the style you want in your request.  The ``classified_by_population`` style "
+"was chosen in the above image."
+msgstr ""
+"Ο QGIS Server σερβίρει επίπεδα που ορίζονται στο έργο :file:`world.qgs`. "
+"Ανοίγοντας το έργο με το QGIS μπορείτε να δείτε ότι υπάρχουν πολλαπλά στυλ "
+"για το επίπεδο countries. Ο QGIS Server είναι επίσης ενήμερος για αυτό και "
+"μπορείτε να επιλέξετε το στυλ που θέλετε στο αίτημά σας.  Το στυλ "
+"``classified_by_population`` επιλέχθηκε στην παραπάνω εικόνα."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:79
+msgid "Logging"
+msgstr "Καταγραφές"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:81
+msgid ""
+"When you're setting up a server, the logs are always important as they show "
+"you what's going on. We have setup in the :file:`*.conf` file the following "
+"logs:"
+msgstr ""
+"Όταν στήνετε έναν διακομιστή, οι καταγραφές είναι πάντα σημαντικές αφού σας "
+"δείχνουν τι συμβαίνει. Έχουμε ρυθμίσει στο αρχείο :file:`*.conf` τις "
+"παρακάτω καταγραφές:"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:88
+msgid ""
+"The log files are simply text files so you can use a text editor to check "
+"them out. You can also use the ``tail`` command in a terminal: ``sudo tail "
+"-f /logs/qgisserver.log``."
+msgstr ""
+"Τα αρχεία καταγραφής είναι απλά αρχεία κειμένου, οπότε μπορείτε να "
+"χρησιμοποιήσετε έναν επεξεργαστή κειμένου για να τα δείτε. Μπορείτε επίσης "
+"να χρησιμοποιήσετε την εντολή ``tail`` σε ένα τερματικό: ``sudo tail -f "
+"/logs/qgisserver.log``."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:92
+msgid ""
+"This will continuously output in the terminal what's written in that log "
+"file. You can also have three terminals opened for each of the log files "
+"like so:"
+msgstr ""
+"Αυτό θα εμφανίζει συνεχώς στο τερματικό ό,τι γράφεται σε αυτό το αρχείο "
+"καταγραφής. Μπορείτε επίσης να έχετε τρία τερματικά ανοιχτά, ένα για κάθε "
+"αρχείο καταγραφής, ως εξής:"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:98
+msgid "Using the ``tail`` command to visualise QGIS Server logs output"
+msgstr ""
+"Χρήση της εντολής ``tail`` για οπτικοποίηση της εξόδου των καταγραφών του "
+"QGIS Server"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:100
+msgid ""
+"When you use QGIS Desktop to consume the QGIS Server WMS services you will "
+"see all the requests QGIS sends to the Server in the access log, the errors "
+"of QGIS Server in the QGIS Server log etc."
+msgstr ""
+"Όταν χρησιμοποιείτε το QGIS Desktop για να καταναλώσετε τις υπηρεσίες WMS "
+"του QGIS Server, θα δείτε όλες τις αιτήσεις που στέλνει το QGIS στον Server "
+"στο αρχείο πρόσβασης, τα σφάλματα του QGIS Server στο αρχείο καταγραφής του "
+"QGIS Server κ.λπ."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:112
+msgid "GetMap requests"
+msgstr "Αιτήματα GetMap"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:114
+msgid ""
+"In order to display the ``countries`` layer, QGIS Desktop, like any other "
+"WMS client, is using ``GetMap`` requests."
+msgstr ""
+"Για να εμφανίσετε το επίπεδο ``countries``, το QGIS Desktop, όπως κάθε άλλος"
+" πελάτης WMS, χρησιμοποιεί αιτήματα ``GetMap``."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:117
+msgid "A simple request looks like:"
+msgstr "Ένα απλό αίτημα μοιάζει με το εξής:"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:133
+#: ../../docs/training_manual/qgis_server/wms.rst:190
+msgid "The above request should output the following image:"
+msgstr "Το παραπάνω αίτημα πρέπει να δώσει την παρακάτω εικόνα:"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:135
+msgid "**Figure: simple GetMap request to QGIS Server**"
+msgstr "**Σχήμα: απλό αίτημα GetMap προς τον QGIS Server**"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:140
+msgid "Qgis Server response after a simple GetMap request"
+msgstr "Απάντηση του QGIS Server μετά από ένα απλό αίτημα GetMap"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:143
+msgid ""
+":abbr:`★★☆ (Moderate level)` Try Yourself: Change the Image and Layers "
+"parameters"
+msgstr ""
+":abbr:`★★☆ (Μέσο επίπεδο)` Δοκιμάστε: Αλλαγή παραμέτρων εικόνας και επιπέδων"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:145
+msgid ""
+"Based on the request above, let's replace the ``countries`` layer with "
+"another."
+msgstr ""
+"Με βάση το παραπάνω αίτημα, ας αντικαταστήσουμε το επίπεδο ``countries`` με "
+"ένα άλλο."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:147
+msgid ""
+"In order to see what other layers are available you could open up the "
+":file:`world.qgs` project in QGIS and look at its contents. Keep in mind "
+"though that the WMS clients don't have access to the QGIS project, they just"
+" look at the capabilities document contents."
+msgstr ""
+"Για να δείτε ποια άλλα επίπεδα είναι διαθέσιμα, μπορείτε να ανοίξετε το έργο"
+" :file:`world.qgs` στο QGIS και να δείτε τα περιεχόμενά του. Λάβετε όμως "
+"υπόψη ότι οι πελάτες WMS δεν έχουν πρόσβαση στο έργο QGIS, απλώς βλέπουν τα "
+"περιεχόμενα του εγγράφου capabilities."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:152
+msgid ""
+"Also, there's a configuration option so that some of the layers existing in "
+"the QGIS project are ignored by QGIS when serving the WMS service."
+msgstr ""
+"Επίσης, υπάρχει μια επιλογή διαμόρφωσης ώστε ορισμένα από τα επίπεδα που "
+"υπάρχουν στο έργο QGIS να αγνοούνται από το QGIS κατά την παροχή της "
+"υπηρεσίας WMS."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:155
+msgid ""
+"So, you could look at the layer list when you point QGIS Desktop to the "
+"``GetCapabilities`` URL or you could try yourself finding other layer names "
+"in the ``GetCapabilities`` XML response."
+msgstr ""
+"Οπότε, μπορείτε να δείτε τη λίστα επιπέδων όταν δείχνετε το QGIS Desktop στο"
+" URL ``GetCapabilities`` ή μπορείτε να δοκιμάσετε μόνοι σας να βρείτε άλλα "
+"ονόματα επιπέδων στην απάντηση XML ``GetCapabilities``."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:159
+msgid ""
+"One of the layer names that you could find and works is "
+"``countries_shapeburst``. You may find others but keep in mind some may not "
+"be visible at such a small scale so you could get a blank image as response."
+msgstr ""
+"Ένα από τα ονόματα επιπέδων που μπορείτε να βρείτε και λειτουργεί είναι το "
+"``countries_shapeburst``. Μπορεί να βρείτε και άλλα, αλλά λάβετε υπόψη ότι "
+"ορισμένα μπορεί να μην είναι ορατά σε τόσο μικρή κλίμακα, οπότε μπορεί να "
+"πάρετε μια κενή εικόνα ως απάντηση."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:163
+msgid ""
+"You can also play around with others parameters from above, like changing "
+"the returned image type to ``image/png``."
+msgstr ""
+"Μπορείτε επίσης να πειραματιστείτε με άλλες παραμέτρους από τις παραπάνω, "
+"όπως την αλλαγή του τύπου της επιστρεφόμενης εικόνας σε ``image/png``."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:167
+msgid ""
+":abbr:`★★☆ (Moderate level)` Follow Along: Use Filter, Opacities and Styles "
+"parameters"
+msgstr ""
+":abbr:`★★☆ (Μέσο επίπεδο)` Παρακολουθήστε: Χρήση παραμέτρων FILTER, "
+"OPACITIES και STYLES"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:169
+msgid ""
+"Let's do another request that adds another layer, some :ref:`basic "
+"parameters <services_basics>`, **FILTER** and **OPACITIES**, but also uses "
+"the standard STYLES parameter."
+msgstr ""
+"Ας κάνουμε ένα ακόμη αίτημα που προσθέτει ένα ακόμη επίπεδο, κάποια "
+":ref:`βασικές παραμέτρους <services_basics>`, **FILTER** και **OPACITIES**, "
+"αλλά χρησιμοποιεί και την τυπική παράμετρο STYLES."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:195
+msgid "Response to a GetMap request with FILTER and OPACITIES parameters"
+msgstr "Απάντηση σε αίτημα GetMap με παραμέτρους FILTER και OPACITIES"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:197
+msgid ""
+"As you can see from the above image, among other things, we told QGIS Server"
+" to render only **Germany** and **Italy** from the countries layer."
+msgstr ""
+"Όπως μπορείτε να δείτε από την παραπάνω εικόνα, μεταξύ άλλων, είπαμε στον "
+"QGIS Server να απεικονίσει μόνο την **Γερμανία** και την **Ιταλία** από το "
+"επίπεδο countries."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:201
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Use Redlining"
+msgstr ":abbr:`★★☆ (Μέσο επίπεδο)` Παρακολουθήστε: Χρήση του Redlining"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:203
+msgid ""
+"Let's do another GetMap request that makes use of the :ref:`redlining "
+"<wms_redlining>` feature and of the **SELECTION** parameter detailed in the "
+":ref:`Basics <services_basics>` section:"
+msgstr ""
+"Ας κάνουμε ένα ακόμη αίτημα GetMap που χρησιμοποιεί τη δυνατότητα "
+":ref:`redlining <wms_redlining>` και την παράμετρο **SELECTION** που "
+"αναλύεται στην ενότητα :ref:`Βασικά <services_basics>`:"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:229
+msgid ""
+"Pasting the above request in your web browser should output the following "
+"image:"
+msgstr ""
+"Η επικόλληση του παραπάνω αιτήματος στο πρόγραμμα περιήγησης στο web σας "
+"πρέπει να δώσει την παρακάτω εικόνα:"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:234
+msgid ""
+"Response to a request with the REDLINING feature and SELECTION parameter"
+msgstr ""
+"Απάντηση σε αίτημα με τη δυνατότητα REDLINING και την παράμετρο SELECTION"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:236
+msgid ""
+"You can see from the above image that the countries with the 171 and 65 ids "
+"were highlighted in yellow (Romania and France) by using the **SELECTION** "
+"parameter and we used the **REDLINING** feature to overlay a rectangle with "
+"the **QGIS Tutorial** label."
+msgstr ""
+"Μπορείτε να δείτε από την παραπάνω εικόνα ότι οι χώρες με τα ids 171 και 65 "
+"επισημάνθηκαν με κίτρινο χρώμα (Ρουμανία και Γαλλία) χρησιμοποιώντας την "
+"παράμετρο **SELECTION** και χρησιμοποιήσαμε τη δυνατότητα **REDLINING** για "
+"να επικαλύψουμε ένα ορθογώνιο με την ετικέτα **QGIS Tutorial**."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:242
+msgid "GetPrint requests"
+msgstr "Αιτήματα GetPrint"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:244
+msgid ""
+"One very nice feature of QGIS Server is that it makes use of the QGIS "
+"Desktop print layouts. You can learn about it in the :ref:`wms_getprint` "
+"section."
+msgstr ""
+"Ένα πολύ ωραίο χαρακτηριστικό του QGIS Server είναι ότι χρησιμοποιεί τις "
+"διατάξεις εκτύπωσης του QGIS Desktop. Μπορείτε να μάθετε περισσότερα για "
+"αυτό στην ενότητα :ref:`wms_getprint`."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:247
+msgid ""
+"If you open the :file:`world.qgs` project with QGIS Desktop you will find a "
+"print layout named ``Population distribution``. A simplified ``GetPrint`` "
+"request that exemplifies this amazing feature is:"
+msgstr ""
+"Αν ανοίξετε το έργο :file:`world.qgs` με το QGIS Desktop, θα βρείτε μια "
+"διάταξη εκτύπωσης με όνομα ``Population distribution``. Ακολουθεί ένα "
+"απλοποιημένο αίτημα ``GetPrint`` που αποτελεί παράδειγμα αυτού του θαυμάσιου"
+" χαρακτηριστικού:"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:269
+msgid "Shows the pdf resulted from the above GetPrint request"
+msgstr "Εμφανίζει το pdf που προέκυψε από το παραπάνω αίτημα GetPrint"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:271
+msgid ""
+"Naturally, it's hard to write your ``GetMap``, ``GetPrint`` etc. requests."
+msgstr ""
+"Φυσικά, είναι δύσκολο να γράψετε τα δικά σας αιτήματα ``GetMap``, "
+"``GetPrint`` κ.λπ."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:273
+msgid ""
+"`QGIS Web Client <https://github.com/qgis/qgis-web-client>`_ or QWC is a Web"
+" client project that can work alongside QGIS Server so that you can publish "
+"your projects on the Web or help you create QGIS Server requests for a "
+"better understanding about the possibilities."
+msgstr ""
+"`QGIS Web Client <https://github.com/qgis/qgis-web-client>`_ ή QWC είναι ένα"
+" έργο πελάτη Web που μπορεί να λειτουργήσει παράλληλα με τον QGIS Server, "
+"ώστε να μπορείτε να δημοσιεύσετε τα έργα σας στο Web ή να σας βοηθήσει να "
+"δημιουργήσετε αιτήματα QGIS Server για καλύτερη κατανόηση των δυνατοτήτων."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:278
+msgid "You can install it like this:"
+msgstr "Μπορείτε να το εγκαταστήσετε ως εξής:"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:289
+msgid "Now you should be able to see the Map as in the following figure:"
+msgstr "Τώρα πρέπει να μπορείτε να δείτε τον χάρτη όπως στο παρακάτω σχήμα:"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:294
+msgid "QGIS Web Client consuming the world.qgs project"
+msgstr "Το QGIS Web Client καταναλώνει το έργο world.qgs"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:296
+msgid ""
+"If you click the Print button in QWC you can interactively create "
+"``GetPrint`` requests. You can also click the ``?`` icon in the QWC to "
+"access the available help so that you can better discover the QWC "
+"possibilities."
+msgstr ""
+"Αν κάντε κλικ στο κουμπί Print στο QWC, μπορείτε να δημιουργήσετε "
+"διαδραστικά αιτήματα ``GetPrint``. Μπορείτε επίσης να κάνετε κλικ στο "
+"εικονίδιο ``?`` στο QWC για να έχετε πρόσβαση στη διαθέσιμη βοήθεια, ώστε να"
+" ανακαλύψετε καλύτερα τις δυνατότητες του QWC."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:301
+msgid "In Conclusion"
+msgstr "Επίλογος"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:303
+msgid "You learned how use QGIS Server to provide WMS Services."
+msgstr ""
+"Μάθατε πώς να χρησιμοποιήσετε τον QGIS Server για να παρέχετε υπηρεσίες WMS."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:306
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"

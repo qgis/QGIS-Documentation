@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +34,26 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/server_manual/services/wfs.rst:2
+msgid "Web Feature Service (WFS)"
+msgstr "Υπηρεσία Web Feature (WFS)"
+
+#: ../../docs/server_manual/services/wfs.rst:4
+msgid ""
+"The **1.0.0** and **1.1.0** WFS standards implemented in QGIS Server provide"
+" a HTTP interface to query geographic features from a QGIS project. A "
+"typical WFS request defines the QGIS project to use and the layer to query."
+msgstr ""
+"Τα πρότυπα **1.0.0** και **1.1.0** WFS που υλοποιούνται στο QGIS Server "
+"παρέχουν μια διεπαφή HTTP για να ερωτηθούν γεωγραφικά χαρακτηριστικά από ένα"
+" έργο QGIS. Ένα τυπικό αίτημα WFS ορίζει το έργο QGIS που θα χρησιμοποιηθεί "
+"και το επίπεδο που θα ερωτηθεί."
+
+#: ../../docs/server_manual/services/wfs.rst:10
+msgid ""
+"Specifications document according to the version number of the service:"
+msgstr "Έγγραφο προδιαγραφών σύμφωνα με τον αριθμό έκδοσης της υπηρεσίας:"
+
 #: ../../docs/server_manual/services/wfs.rst:12
 msgid "`WFS 1.0.0 <https://portal.ogc.org/files/?artifact_id=7176>`_"
 msgstr "`WFS 1.0.0 <https://portal.ogc.org/files/?artifact_id=7176>`_"
@@ -40,6 +61,10 @@ msgstr "`WFS 1.0.0 <https://portal.ogc.org/files/?artifact_id=7176>`_"
 #: ../../docs/server_manual/services/wfs.rst:13
 msgid "`WFS 1.1.0 <https://portal.ogc.org/files/?artifact_id=8339>`_"
 msgstr "`WFS 1.1.0 <https://portal.ogc.org/files/?artifact_id=8339>`_"
+
+#: ../../docs/server_manual/services/wfs.rst:15
+msgid "Standard requests provided by QGIS Server:"
+msgstr "Τυπικά αιτήματα που παρέχονται από τον QGIS Server:"
 
 #: ../../docs/server_manual/services/wfs.rst:1
 msgid ":ref:`GetCapabilities <wfs_getcapabilities>`"
@@ -61,6 +86,14 @@ msgstr ":ref:`Transaction <wfs_transaction>`"
 msgid "GetCapabilities"
 msgstr "GetCapabilities"
 
+#: ../../docs/server_manual/services/wfs.rst:32
+msgid ""
+"Standard parameters for the **GetCapabilities** request according to the OGC"
+" WFS 1.0.0 and 1.1.0 specifications:"
+msgstr ""
+"Τυπικές παράμετροι για το αίτημα **GetCapabilities** σύμφωνα με τις "
+"προδιαγραφές OGC WFS 1.0.0 και 1.1.0:"
+
 #: ../../docs/server_manual/services/wfs.rst:1
 msgid ":ref:`SERVICE <services_basics_service>`"
 msgstr ":ref:`SERVICE <services_basics_service>`"
@@ -73,6 +106,17 @@ msgstr ":ref:`REQUEST <services_basics_request>`"
 msgid ":ref:`VERSION <wfs_version>`"
 msgstr ":ref:`VERSION <wfs_version>`"
 
+#: ../../docs/server_manual/services/wfs.rst:43
+#: ../../docs/server_manual/services/wfs.rst:105
+#: ../../docs/server_manual/services/wfs.rst:585
+#: ../../docs/server_manual/services/wfs.rst:654
+msgid ""
+"In addition to the standard ones, QGIS Server supports the following extra "
+"parameters:"
+msgstr ""
+"Εκτός από τις τυπικές, το QGIS Server υποστηρίζει τις ακόλουθες επιπλέον "
+"παραμέτρους:"
+
 #: ../../docs/server_manual/services/wfs.rst:1
 msgid ":ref:`MAP <services_basics_map>`"
 msgstr ":ref:`MAP <services_basics_map>`"
@@ -80,6 +124,14 @@ msgstr ":ref:`MAP <services_basics_map>`"
 #: ../../docs/server_manual/services/wfs.rst:57
 msgid "VERSION"
 msgstr "VERSION"
+
+#: ../../docs/server_manual/services/wfs.rst:59
+msgid ""
+"This parameter allows to specify the version of the service to use. "
+"Available values for the ``VERSION`` parameter are:"
+msgstr ""
+"Αυτή η παράμετρος επιτρέπει τον προσδιορισμό της έκδοσης της υπηρεσίας που "
+"θα χρησιμοποιηθεί. Διαθέσιμες τιμές για την παράμετρο ``VERSION`` είναι:"
 
 #: ../../docs/server_manual/services/wfs.rst:62
 msgid "``1.0.0``"
@@ -89,9 +141,42 @@ msgstr "``1.0.0``"
 msgid "``1.1.0``"
 msgstr "``1.1.0``"
 
+#: ../../docs/server_manual/services/wfs.rst:65
+msgid ""
+"If no version is indicated in the request, then ``1.1.0`` is used by "
+"default."
+msgstr ""
+"Αν δεν δηλωθεί έκδοση στο αίτημα, τότε χρησιμοποιείται προεπιλεγμένα το "
+"``1.1.0``."
+
+#: ../../docs/server_manual/services/wfs.rst:68
+#: ../../docs/server_manual/services/wfs.rst:127
+#: ../../docs/server_manual/services/wfs.rst:146
+#: ../../docs/server_manual/services/wfs.rst:201
+#: ../../docs/server_manual/services/wfs.rst:260
+#: ../../docs/server_manual/services/wfs.rst:314
+#: ../../docs/server_manual/services/wfs.rst:338
+#: ../../docs/server_manual/services/wfs.rst:416
+#: ../../docs/server_manual/services/wfs.rst:461
+#: ../../docs/server_manual/services/wfs.rst:511
+#: ../../docs/server_manual/services/wfs.rst:535
+#: ../../docs/server_manual/services/wfs.rst:555
+#: ../../docs/server_manual/services/wfs.rst:595
+#: ../../docs/server_manual/services/wfs.rst:675
+msgid "URL example:"
+msgstr "Παράδειγμα URL:"
+
 #: ../../docs/server_manual/services/wfs.rst:81
 msgid "GetFeature"
 msgstr "GetFeature"
+
+#: ../../docs/server_manual/services/wfs.rst:83
+msgid ""
+"Standard parameters for the **GetFeature** request according to the OGC WFS "
+"1.0.0 and 1.1.0 specifications:"
+msgstr ""
+"Τυπικές παράμετροι για το αίτημα **GetFeature** σύμφωνα με τις προδιαγραφές "
+"OGC WFS 1.0.0 και 1.1.0:"
 
 #: ../../docs/server_manual/services/wfs.rst:1
 msgid ":ref:`TYPENAME <wfs_getfeature_typename>`"
@@ -149,9 +234,29 @@ msgstr ":ref:`EXP_FILTER <wfs_getfeature_expfilter>`"
 msgid "TYPENAME"
 msgstr "TYPENAME"
 
+#: ../../docs/server_manual/services/wfs.rst:124
+msgid ""
+"This parameter allows to specify layer names and is mandatory if "
+"``FEATUREID`` is not set."
+msgstr ""
+"Αυτή η παράμετρος επιτρέπει τον προσδιορισμό των ονομάτων επιπέδων και είναι"
+" υποχρεωτική αν δεν οριστεί το ``FEATUREID``."
+
 #: ../../docs/server_manual/services/wfs.rst:141
 msgid "FEATUREID"
 msgstr "FEATUREID"
+
+#: ../../docs/server_manual/services/wfs.rst:143
+msgid ""
+"This parameter allows to specify the ID of a specific feature and is formed "
+"like ``typename.fid,typename.fid,...``."
+msgstr ""
+"Αυτή η παράμετρος επιτρέπει τον προσδιορισμό του ID ενός συγκεκριμένου "
+"χαρακτηριστικού και σχηματίζεται όπως ``typename.fid,typename.fid,...``."
+
+#: ../../docs/server_manual/services/wfs.rst:156
+msgid "XML response:"
+msgstr "Απάντηση XML:"
 
 #: ../../docs/server_manual/services/wfs.rst:180
 msgid "OUTPUTFORMAT"
@@ -201,9 +306,21 @@ msgstr "``application/json``"
 msgid "RESULTTYPE"
 msgstr "RESULTTYPE"
 
+#: ../../docs/server_manual/services/wfs.rst:254
+msgid ""
+"This parameter may be used to specify the kind of result to return. "
+"Available values are:"
+msgstr ""
+"- ``results``: η προεπιλεγμένη συμπεριφορά - ``hits``: επιστρέφει μόνο ένα "
+"πλήθος χαρακτηριστικών"
+
 #: ../../docs/server_manual/services/wfs.rst:275
 msgid "PROPERTYNAME"
 msgstr "PROPERTYNAME"
+
+#: ../../docs/server_manual/services/wfs.rst:280
+msgid "Valid URL example:"
+msgstr "Αντίθετα, το επόμενο URL θα επιστρέψει εξαίρεση:"
 
 #: ../../docs/server_manual/services/wfs.rst:310
 msgid "MAXFEATURES"
@@ -217,13 +334,42 @@ msgstr "SRSNAME"
 msgid "FILTER"
 msgstr "FILTER"
 
+#: ../../docs/server_manual/services/wfs.rst:354
+msgid ""
+"This parameter allows to filter the response with the **Filter Encoding** "
+"language defined by the `OGC Filter Encoding standard "
+"<https://www.ogc.org/standards/filter>`_. For example:"
+msgstr ""
+"Σε περίπτωση πολλαπλών typenames, τα φίλτρα πρέπει να περικλείονται σε "
+"παρενθέσεις:"
+
+#: ../../docs/server_manual/services/wfs.rst:368
+msgid ""
+"In case of multiple typenames, filters have to be enclosed in parentheses:"
+msgstr "Φιλτράρισμα χαρακτηριστικών που τέμνουν ένα πολύγωνο:"
+
 #: ../../docs/server_manual/services/wfs.rst:408
 msgid "BBOX"
 msgstr "BBOX"
 
+#: ../../docs/server_manual/services/wfs.rst:410
+msgid ""
+"This parameter allows to specify the map extent with units according to the "
+"current CRS. Coordinates have to be separated by a comma."
+msgstr ""
+"Η παράμετρος ``SRSNAME`` μπορεί να προσδιορίσει το CRS της έκτασης. Αν δεν "
+"προσδιοριστεί, χρησιμοποιείται το CRS του επιπέδου."
+
 #: ../../docs/server_manual/services/wfs.rst:440
 msgid "SORTBY"
 msgstr "SORTBY"
+
+#: ../../docs/server_manual/services/wfs.rst:442
+msgid ""
+"This parameter allows to sort resulting features according to property "
+"values and has to be formed like ``propertyname SORTRULE``."
+msgstr ""
+"Διαθέσιμες τιμές για το ``SORTRULE`` σε περίπτωση φθίνουσας ταξινόμησης:"
 
 #: ../../docs/server_manual/services/wfs.rst:447
 msgid "``D``"
@@ -240,6 +386,10 @@ msgstr "``DESC``"
 #: ../../docs/server_manual/services/wfs.rst:450
 msgid "``+DESC``"
 msgstr "``+DESC``"
+
+#: ../../docs/server_manual/services/wfs.rst:453
+msgid "Available values for ``SORTRULE`` in case of ascending sorting:"
+msgstr "- ``A`` - ``+A`` - ``ASC`` - ``+ASC``"
 
 #: ../../docs/server_manual/services/wfs.rst:455
 msgid "``A``"
@@ -277,6 +427,13 @@ msgstr "``none``"
 msgid "STARTINDEX"
 msgstr "STARTINDEX"
 
+#: ../../docs/server_manual/services/wfs.rst:528
+msgid ""
+"This parameter is standard in WFS 2.0, but it's an extension for WFS 1.0.0."
+msgstr ""
+"Στην πραγματικότητα, μπορεί να χρησιμοποιηθεί για να παραλείψει ορισμένα "
+"χαρακτηριστικά στο σύνολο αποτελεσμάτων και σε συνδυασμό με"
+
 #: ../../docs/server_manual/services/wfs.rst:550
 msgid "EXP_FILTER"
 msgstr "EXP_FILTER"
@@ -296,3 +453,11 @@ msgstr ":ref:`OPERATION <wfs_transaction_operation>`"
 #: ../../docs/server_manual/services/wfs.rst:670
 msgid "OPERATION"
 msgstr "OPERATION"
+
+#: ../../docs/server_manual/services/wfs.rst:703
+msgid "with the *add.xml* document:"
+msgstr "Ενημέρωση χαρακτηριστικών"
+
+#: ../../docs/server_manual/services/wfs.rst:735
+msgid "with the *update.xml* document:"
+msgstr "Διαγραφή χαρακτηριστικών"

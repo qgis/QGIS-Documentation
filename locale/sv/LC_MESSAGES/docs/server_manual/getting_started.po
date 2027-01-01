@@ -6,8 +6,8 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# Daniel Nylander <po@danielnylander.se>, 2026
 # Transifex Bot <>, 2026
+# Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>, 2026\n"
 "Language-Team: Swedish (https://app.transifex.com/qgis/teams/6144/sv/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -49,10 +49,10 @@ msgid ""
 "configuration on Debian based systems (including Ubuntu and derivatives). "
 "However, many other distributions and OSs provide packages for QGIS Server."
 msgstr ""
-"Vi kommer att ge en kort och enkel installationsanvisning för en minimal "
-"fungerande konfiguration på Debian-baserade system (inklusive Ubuntu och "
-"derivat). Det finns dock många andra distributioner och operativsystem som "
-"tillhandahåller paket för QGIS Server."
+"Här ger vi en kort och enkel installationsanvisning för en minimalt "
+"fungerande konfiguration på Debianbaserade system, inklusive Ubuntu och "
+"avledda distributioner. Paket för QGIS Server finns dock även för många "
+"andra distributioner och operativsystem."
 
 #: ../../docs/server_manual/getting_started.rst:20
 msgid ""
@@ -60,9 +60,9 @@ msgid ""
 "requiring admin permissions. In Debian you can work as admin (``root``), "
 "without using ``sudo``."
 msgstr ""
-"I Ubuntu kan du använda din vanliga användare och lägga till ``sudo`` till "
-"kommandon som kräver administratörsbehörighet. I Debian kan du arbeta som "
-"administratör (``root``) utan att använda ```sudo``."
+"I Ubuntu kan du använda ditt vanliga användarkonto och lägga till ``sudo`` "
+"före kommandon som kräver administratörsbehörighet. I Debian kan du arbeta "
+"som administratör (``root``) utan att använda ``sudo``."
 
 #: ../../docs/server_manual/getting_started.rst:24
 msgid ""
@@ -81,8 +81,8 @@ msgid ""
 "Once the target version repository is configured and QGIS Server installed, "
 "you can test the installation with:"
 msgstr ""
-"När målversionsförvaret har konfigurerats och QGIS Server har installerats "
-"kan du testa installationen med:"
+"När arkivet för önskad version har konfigurerats och QGIS Server "
+"installerats kan du testa installationen med:"
 
 #: ../../docs/server_manual/getting_started.rst:35
 msgid "If you get the following output, the server is correctly installed."
@@ -102,10 +102,9 @@ msgid ""
 "the request has failed because there is no active http session. This is not "
 "a bug and indicates the server is functioning properly."
 msgstr ""
-"Som visas nedan rapporterar QGIS en Status 400-kod, som korrekt identifierar"
-" att begäran har misslyckats eftersom det inte finns någon aktiv http-"
-"session. Detta är inte en bugg och indikerar att servern fungerar som den "
-"ska."
+"Som visas nedan rapporterar QGIS statuskod 400, vilket korrekt anger att "
+"begäran misslyckades eftersom det inte finns någon aktiv HTTP-session. Det "
+"är inget fel utan visar att servern fungerar som den ska."
 
 #: ../../docs/server_manual/getting_started.rst:80
 msgid ""
@@ -120,8 +119,8 @@ msgid ""
 "Of course, you can use your favorite GIS software to open this file and take"
 " a look at the configuration and available layers."
 msgstr ""
-"Naturligtvis kan du använda din favorit GIS-programvara för att öppna den "
-"här filen och titta på konfigurationen och tillgängliga lager."
+"Du kan förstås använda ditt föredragna GIS-program för att öppna filen och "
+"granska konfigurationen och de tillgängliga lagren."
 
 #: ../../docs/server_manual/getting_started.rst:95
 msgid ""
@@ -197,22 +196,21 @@ msgid ""
 "commands change the owner of the respective directories and files to ``www-"
 "data``."
 msgstr ""
-"``www-data`` är Apache-användaren på Debian-baserade system och vi behöver "
-"Apache för att få tillgång till dessa platser eller filer. Kommandona "
-"``chown www-data...`` ändrar ägaren till respektive kataloger och filer till"
-" ``www-data``."
+"``www-data`` är Apache-användaren på Debian-baserade system och Apache "
+"behöver åtkomst till dessa platser eller filer. Kommandona ``chown www-"
+"data...`` ändrar ägare för respektive katalog och fil till ``www-data``."
 
 #: ../../docs/server_manual/getting_started.rst:191
 msgid ""
 "We can now enable the virtual host and the ``fcgid`` mod if it's not already"
 " done:"
 msgstr ""
-"Vi kan nu aktivera den virtuella värden och ``fcgid`` mod om det inte redan "
-"är gjort:"
+"Vi kan nu aktivera den virtuella värden och modulen ``fcgid`` om det inte "
+"redan är gjort:"
 
 #: ../../docs/server_manual/getting_started.rst:199
 msgid "Now restart Apache for the new configuration to be taken into account:"
-msgstr "Starta nu om Apache så att den nya konfigurationen tas i beaktande:"
+msgstr "Starta nu om Apache så att den nya konfigurationen börjar gälla:"
 
 #: ../../docs/server_manual/getting_started.rst:205
 #, python-format
@@ -222,10 +220,10 @@ msgid ""
 "We do that by adding ``127.0.0.1 qgis.demo`` in the `hosts "
 "<https://en.wikipedia.org/wiki/Hosts_%28file%29>`_ file."
 msgstr ""
-"Nu när Apache vet att han ska svara på förfrågningar till http://qgis.demo "
-"måste vi också konfigurera klientsystemet så att det vet vem ``qgis.demo`` "
-"är. Det gör vi genom att lägga till ``127.0.0.1 qgis.demo`` i filen `hosts "
-"<https://en.wikipedia.org/wiki/Hosts_%28file%29>`_."
+"Nu när Apache vet att den ska besvara förfrågningar till http://qgis.demo "
+"behöver vi också konfigurera klientsystemet så att det känner igen "
+"``qgis.demo``. Det gör vi genom att lägga till ``127.0.0.1 qgis.demo`` i "
+"filen `hosts <https://en.wikipedia.org/wiki/Hosts_%28file%29>`_."
 
 #: ../../docs/server_manual/getting_started.rst:217
 msgid ""
@@ -259,8 +257,8 @@ msgid ""
 "QGIS Server is now available at http://qgis.demo. To check, type in a "
 "browser, as in the simple case:"
 msgstr ""
-"QGIS Server är nu tillgänglig på http://qgis.demo. För att kontrollera, "
-"skriv in i en webbläsare, som i det enkla fallet:"
+"QGIS Server är nu tillgänglig på http://qgis.demo. Kontrollera det genom att"
+" skriva in adressen i en webbläsare, precis som i det enkla fallet:"
 
 #: ../../docs/server_manual/getting_started.rst:238
 msgid "NGINX HTTP Server"
@@ -274,7 +272,7 @@ msgid ""
 msgstr ""
 "Du kan också använda QGIS Server med `NGINX <https://nginx.org/en/docs/>`__."
 " Till skillnad från Apache startar NGINX inte automatiskt FastCGI-processer."
-" FastCGI-processerna ska startas av något annat."
+" De måste startas på annat sätt."
 
 #: ../../docs/server_manual/getting_started.rst:246
 msgid "Install NGINX:"
@@ -287,10 +285,10 @@ msgid ""
 "When you have no X server running and you need, for example, printing, you "
 "can use :ref:`xvfb <xvfb>`."
 msgstr ""
-"Som ett första alternativ kan du använda **spawn-fcgi** eller **fcgiwrap** "
-"för att starta och hantera QGIS Server-processerna. Officiella Debian-paket "
-"finns för båda. När du inte har någon X-server igång och du till exempel "
-"behöver skriva ut, kan du använda :ref:`xvfb <xvfb>`."
+"Ett alternativ är att använda **spawn-fcgi** eller **fcgiwrap** för att "
+"starta och hantera QGIS Server-processerna. Det finns officiella Debian-"
+"paket för båda. Om ingen X-server körs och du exempelvis behöver skriva ut "
+"kan du använda :ref:`xvfb <xvfb>`."
 
 #: ../../docs/server_manual/getting_started.rst:259
 msgid ""
@@ -299,11 +297,10 @@ msgid ""
 " that it requires no other components or processes. It’s meant to be simple,"
 " yet robust and efficient for production deployments."
 msgstr ""
-"Ett annat alternativ är att förlita sig på **Systemd**, init-systemet för "
-"GNU/Linux som de flesta Linux-distributioner använder idag. En av fördelarna"
-" med den här metoden är att den inte kräver några andra komponenter eller "
-"processer. Den är tänkt att vara enkel, men ändå robust och effektiv för "
-"produktionsinstallationer."
+"Ett annat alternativ är att använda **Systemd**, det init-system för "
+"GNU/Linux som de flesta Linux-distributioner använder i dag. En fördel med "
+"metoden är att den inte kräver några andra komponenter eller processer. Den "
+"är avsedd att vara enkel, robust och effektiv vid produktionsdrift."
 
 #: ../../docs/server_manual/getting_started.rst:266
 msgid "NGINX Configuration"
@@ -314,8 +311,8 @@ msgid ""
 "The **include fastcgi_params;** used in the previous configuration is "
 "important, as it adds the parameters from :file:`/etc/nginx/fastcgi_params`:"
 msgstr ""
-"Den **include fastcgi_params;** som används i den föregående konfigurationen"
-" är viktig, eftersom den lägger till parametrarna från "
+"Direktivet **include fastcgi_params;** i den föregående konfigurationen är "
+"viktigt eftersom det lägger till parametrarna från "
 ":file:`/etc/nginx/fastcgi_params`:"
 
 #: ../../docs/server_manual/getting_started.rst:298
@@ -326,9 +323,9 @@ msgid ""
 " below:"
 msgstr ""
 "Dessutom kan du använda vissa :ref:`qgis-server-envvar` för att konfigurera "
-"QGIS Server. I konfigurationsfilen för NGINX, :file:`/etc/nginx/nginx.conf`,"
-" måste du använda instruktionen ``fastcgi_param`` för att definiera dessa "
-"variabler enligt nedan:"
+"QGIS Server. I NGINX-konfigurationsfilen :file:`/etc/nginx/nginx.conf` måste"
+" du använda instruktionen ``fastcgi_param`` för att ange dessa variabler "
+"enligt nedan:"
 
 #: ../../docs/server_manual/getting_started.rst:313
 msgid "FastCGI wrappers"
@@ -345,15 +342,13 @@ msgid ""
 "between requests, resulting in much better performance. For that reason, "
 "spawn-fcgi is recommended for production use."
 msgstr ""
-"**fcgiwrap** är enklare att installera än **spawn-fcgi**, eftersom den redan"
-" är inkapslad i en Systemd-tjänst. Men det leder också till en lösning som "
-"är mycket långsammare än att använda spawn-fcgi. Med fcgiwrap skapas en ny "
-"QGIS Server-process vid varje begäran, vilket innebär att QGIS Server-"
-"initialiseringsprocessen, som inkluderar läsning och parsning av QGIS-"
-"projektfilen, görs vid varje begäran. Med spawn-fcgi förblir QGIS Server-"
-"processen vid liv mellan begäranden, vilket resulterar i mycket bättre "
-"prestanda. Av den anledningen rekommenderas spawn-fcgi för "
-"produktionsanvändning."
+"**fcgiwrap** är enklare att konfigurera än **spawn-fcgi** eftersom det redan"
+" ingår i en systemd-tjänst. Lösningen är dock mycket långsammare än med "
+"spawn-fcgi. Med fcgiwrap skapas en ny QGIS Server-process för varje begäran."
+" Det innebär att QGIS Server initieras på nytt vid varje begäran, inklusive "
+"läsning och tolkning av QGIS-projektfilen. Med spawn-fcgi fortsätter QGIS "
+"Server-processen att köras mellan begärandena, vilket ger mycket bättre "
+"prestanda. Därför rekommenderas spawn-fcgi för produktionsdrift."
 
 #: ../../docs/server_manual/getting_started.rst:327
 msgid "spawn-fcgi"
@@ -386,8 +381,8 @@ msgid ""
 "Finally, considering that there is no default service file for spawn-fcgi, "
 "you have to manually start QGIS Server in your terminal:"
 msgstr ""
-"Slutligen, med tanke på att det inte finns någon standardtjänstfil för "
-"spawn-fcgi, måste du starta QGIS Server manuellt i din terminal:"
+"Eftersom det inte finns någon standardtjänstfil för spawn-fcgi måste du till"
+" sist starta QGIS Server manuellt i terminalen:"
 
 #: ../../docs/server_manual/getting_started.rst:363
 #: ../../docs/server_manual/getting_started.rst:438
@@ -399,16 +394,16 @@ msgid ""
 "When using spawn-fcgi, you may directly define environment variables before "
 "running the server. For example: ``export QGIS_SERVER_LOG_STDERR=1``"
 msgstr ""
-"När du använder spawn-fcgi kan du direkt definiera miljövariabler innan du "
-"kör servern. Till exempel: ``export QGIS_SERVER_LOG_STDERR=1``"
+"När du använder spawn-fcgi kan du ange miljövariabler direkt innan du "
+"startar servern. Till exempel: ``export QGIS_SERVER_LOG_STDERR=1``"
 
 #: ../../docs/server_manual/getting_started.rst:371
 msgid ""
 "Of course, you can add an init script to start QGIS Server at boot time or "
 "whenever you want. For example with **systemd**:"
 msgstr ""
-"Naturligtvis kan du lägga till ett init-skript för att starta QGIS Server "
-"vid start eller när du vill. Till exempel med **systemd**:"
+"Du kan också lägga till ett init-skript som startar QGIS Server vid "
+"systemstart eller när du vill. Till exempel med **systemd**:"
 
 #: ../../docs/server_manual/getting_started.rst:374
 msgid ""
@@ -432,6 +427,15 @@ msgstr ""
 msgid "fcgiwrap"
 msgstr "fcgiwrap"
 
+#: ../../docs/server_manual/getting_started.rst:410
+msgid ""
+"Using `fcgiwrap <https://www.f5.com/products/nginx>`_ is much easier to "
+"setup than **spawn-fcgi** but it's much slower."
+msgstr ""
+"Det är mycket enklare att konfigurera `fcgiwrap "
+"<https://www.f5.com/products/nginx>`_ än **spawn-fcgi**, men det är mycket "
+"långsammare."
+
 #: ../../docs/server_manual/getting_started.rst:413
 msgid "You first have to install the corresponding package:"
 msgstr "Du måste först installera motsvarande paket:"
@@ -454,9 +458,9 @@ msgid ""
 "printing. In the case you already have a running X Server, you can use "
 "systemd services."
 msgstr ""
-"QGIS Server behöver en fungerande X Server för att kunna användas fullt ut, "
-"särskilt för utskrifter. Om du redan har en X-server som körs kan du använda"
-" systemd-tjänster."
+"QGIS Server behöver en X-server som körs för att kunna användas fullt ut, i "
+"synnerhet för utskrifter. Om du redan har en X-server som körs kan du "
+"använda systemd-tjänster."
 
 #: ../../docs/server_manual/getting_started.rst:447
 msgid ""
@@ -466,8 +470,8 @@ msgid ""
 " and a `Service unit "
 "<https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html>`_."
 msgstr ""
-"Den här metoden för att distribuera QGIS Server är beroende av två Systemd-"
-"enheter som ska konfigureras: en `Socket-enhet "
+"Den här metoden för att driftsätta QGIS Server bygger på två systemd-enheter"
+" som ska konfigureras, en `Socket-enhet "
 "<https://www.freedesktop.org/software/systemd/man/latest/systemd.socket.html>`_"
 " och en `Service-enhet "
 "<https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html>`_."
@@ -482,15 +486,15 @@ msgid ""
 "which is actually a template:"
 msgstr ""
 "Enheten **QGIS Server Socket** definierar och skapar en filsystemssocket som"
-" används av NGINX för att starta och kommunicera med QGIS Server. Socket-"
+" NGINX använder för att starta och kommunicera med QGIS Server. Socket-"
 "enheten måste konfigureras med ``Accept=false``, vilket innebär att anropen "
-"till systemanropet ``accept()`` delegeras till den process som skapas av "
-"Service-enheten. Den finns i :file:`/etc/systemd/system/qgis-"
-"server@.socket`, som faktiskt är en mall:"
+"till systemanropet ``accept()`` delegeras till processen som Service-enheten"
+" skapar. Den finns i :file:`/etc/systemd/system/qgis-server@.socket`, som är"
+" en mall:"
 
 #: ../../docs/server_manual/getting_started.rst:474
 msgid "Now enable and start sockets:"
-msgstr "Aktivera och starta nu socklar:"
+msgstr "Aktivera och starta nu socketarna:"
 
 #: ../../docs/server_manual/getting_started.rst:480
 msgid ""
@@ -501,10 +505,10 @@ msgid ""
 ":file:`/etc/systemd/system/qgis-server@.service`:"
 msgstr ""
 "Enheten **QGIS Server Service** definierar och startar QGIS Server-"
-"processen. Det viktiga är att serviceprocessens standardinmatning är "
-"ansluten till det uttag som definieras av Socket-enheten. Detta måste "
-"konfigureras med hjälp av ``StandardInput=socket`` i konfigurationen för "
-"serviceenheten som finns i :file:`/etc/systemd/system/qgis-server@.service`:"
+"processen. Det viktiga är att tjänsteprocessens standardindata är anslutna "
+"till den socket som socket-enheten definierar. Detta måste anges med "
+"``StandardInput=socket`` i konfigurationen för tjänsteenheten i "
+":file:`/etc/systemd/system/qgis-server@.service`:"
 
 #: ../../docs/server_manual/getting_started.rst:504
 msgid ""
@@ -524,21 +528,19 @@ msgid ""
 "Finally, for the NGINX HTTP server, let's introduce the configuration for "
 "this setup:"
 msgstr ""
-"Slutligen, för NGINX HTTP-servern, låt oss introducera konfigurationen för "
-"den här installationen:"
+"Slutligen lägger vi till konfigurationen för den här installationen i NGINX "
+"HTTP-servern:"
 
 #: ../../docs/server_manual/getting_started.rst:541
 msgid "Now restart NGINX for the new configuration to be taken into account:"
-msgstr ""
-"Starta nu om NGINX för att den nya konfigurationen ska tas med i "
-"beräkningen:"
+msgstr "Starta nu om NGINX så att den nya konfigurationen börjar gälla:"
 
 #: ../../docs/server_manual/getting_started.rst:547
 msgid ""
 "Thanks to Oslandia for sharing `their tutorial "
 "<https://oslandia.com/en/2018/11/23/deploying-qgis-server-with-systemd/>`_."
 msgstr ""
-"Tack till Oslandia för att de delade med sig av sin handledning "
+"Tack till Oslandia för att de delade med sig av `sin handledning "
 "<https://oslandia.com/en/2018/11/23/deploying-qgis-server-with-systemd/>`_."
 
 #: ../../docs/server_manual/getting_started.rst:552
@@ -551,9 +553,10 @@ msgid ""
 "printing. On servers it is usually recommended not to install it, so you may"
 " use ``xvfb`` to have a virtual X environment."
 msgstr ""
-"QGIS Server behöver en fungerande X-server för att kunna användas fullt ut, "
-"i synnerhet för utskrifter. På servrar rekommenderas det vanligtvis att inte"
-" installera det, så du kan använda ``xvfb`` för att ha en virtuell X-miljö."
+"QGIS Server behöver en X-server som körs för att kunna användas fullt ut, i "
+"synnerhet för utskrifter. På servrar rekommenderas det vanligtvis att inte "
+"installera en sådan, så du kan använda ``xvfb`` för att skapa en virtuell "
+"X-miljö."
 
 #: ../../docs/server_manual/getting_started.rst:557
 msgid ""
@@ -566,7 +569,7 @@ msgstr ""
 
 #: ../../docs/server_manual/getting_started.rst:560
 msgid "To install the package:"
-msgstr "För att installera paketet:"
+msgstr "Installera paketet med följande kommando:"
 
 #: ../../docs/server_manual/getting_started.rst:566
 msgid ""
@@ -585,8 +588,8 @@ msgid ""
 "Then, according to your HTTP server, you should configure the **DISPLAY** "
 "parameter or directly use **xvfb-run**."
 msgstr ""
-"Sedan ska du, beroende på din HTTP-server, konfigurera parametern "
-"**DISPLAY** eller direkt använda **xvfb-run**."
+"Beroende på vilken HTTP-server du använder ska du sedan konfigurera "
+"parametern **DISPLAY** eller använda **xvfb-run** direkt."
 
 #: ../../docs/server_manual/getting_started.rst:590
 msgid "Using Apache:"
@@ -598,7 +601,7 @@ msgstr "Lägg till i din *Fcgid*-konfiguration (se :ref:`httpserver`):"
 
 #: ../../docs/server_manual/getting_started.rst:598
 msgid "Restart Apache for the new configuration to be taken into account:"
-msgstr "Starta om Apache för att den nya konfigurationen ska tas i beaktande:"
+msgstr "Starta om Apache så att den nya konfigurationen börjar gälla:"
 
 #: ../../docs/server_manual/getting_started.rst:604
 msgid "Using NGINX"
@@ -628,7 +631,7 @@ msgstr ""
 
 #: ../../docs/server_manual/getting_started.rst:628
 msgid "A simple procedure is the following:"
-msgstr "Ett enkelt förfarande är följande:"
+msgstr "Ett enkelt tillvägagångssätt är följande:"
 
 #: ../../docs/server_manual/getting_started.rst:630
 msgid "Download and run the OSGeo4W installer"
@@ -639,13 +642,13 @@ msgid ""
 "Follow the \"Advanced Install\" and install the **QGIS Desktop**, **QGIS "
 "Server** **apache** and **mod_fcgid** packages."
 msgstr ""
-"Följ \"Advanced Install\" och installera paketen **QGIS Desktop**, **QGIS "
-"Server** **apache** och **mod_fcgid**."
+"Välj \"Advanced Install\" och installera paketen **QGIS Desktop**, **QGIS "
+"Server**, **apache** och **mod_fcgid**."
 
 #: ../../docs/server_manual/getting_started.rst:637
 msgid "Apache is not directly installed as a service on Windows. You need to:"
 msgstr ""
-"Apache installeras inte direkt som en tjänst i Windows. Du måste göra det:"
+"Apache installeras inte automatiskt som en tjänst i Windows. Gör så här:"
 
 #: ../../docs/server_manual/getting_started.rst:639
 msgid ""
@@ -659,15 +662,15 @@ msgstr ""
 
 #: ../../docs/server_manual/getting_started.rst:642
 msgid "In the console, run ``apache-install.bat``, which will output"
-msgstr "Kör ``apache-install.bat`` i konsolen, vilket ger följande resultat"
+msgstr "Kör ``apache-install.bat`` i konsolen. Det ger följande utdata"
 
 #: ../../docs/server_manual/getting_started.rst:653
 msgid ""
 "The service is started as you can notice in the report. But the server may "
 "fail to run due to missing custom configuration."
 msgstr ""
-"Tjänsten startas som du kan se i rapporten. Men servern kan misslyckas med "
-"att köras på grund av att anpassad konfiguration saknas."
+"Som du ser i rapporten startas tjänsten. Servern kan dock misslyckas med att"
+" starta om den anpassade konfigurationen saknas."
 
 #: ../../docs/server_manual/getting_started.rst:655
 msgid ""
@@ -676,6 +679,10 @@ msgid ""
 msgstr ""
 "Redigera filen :file:`C:\\\\OSGeo4w\\\\apps\\\\apache\\\\conf\\\\httpd.conf`"
 " med följande ändringar (flera andra kombinationer är möjliga):"
+
+#: ../../docs/server_manual/getting_started.rst:659
+msgid "Apache configuration update"
+msgstr "Uppdatering av Apache-konfigurationen"
 
 #: ../../docs/server_manual/getting_started.rst:662
 msgid "Purpose"
@@ -694,8 +701,8 @@ msgid ""
 "(Optional) Customize the address to listen to using an IP and/or port, You "
 "can and add as many entries as you wish."
 msgstr ""
-"(Valfritt) Anpassa adressen att lyssna på med hjälp av en IP och/eller port,"
-" Du kan och lägga till så många poster som du vill."
+"(Valfritt) Anpassa lyssningsadressen med en IP-adress och/eller port. Du kan"
+" lägga till så många poster du vill."
 
 #: ../../docs/server_manual/getting_started.rst:676
 msgid "Indicate where to find the script files"
@@ -703,13 +710,11 @@ msgstr "Ange var du hittar skriptfilerna"
 
 #: ../../docs/server_manual/getting_started.rst:685
 msgid "Provide permissions on the script folder"
-msgstr "Tillhandahålla behörigheter för skriptmappen"
+msgstr "Tilldela behörigheter för skriptmappen"
 
 #: ../../docs/server_manual/getting_started.rst:702
 msgid "Enable file extensions to use for script files. Uncomment and complete"
-msgstr ""
-"Aktivera filtillägg som ska användas för skriptfiler. Avkommentera och fyll "
-"i"
+msgstr "Aktivera filtillägg för skriptfiler. Avkommentera och fyll i"
 
 #: ../../docs/server_manual/getting_started.rst:710
 msgid "Add more OSGeo4W custom configuration variables"
@@ -736,26 +741,26 @@ msgid ""
 "Open browser window to testing a GetCapabilities request to QGIS Server. "
 "Replace ``localhost:8080`` with the IP and port you set to listen."
 msgstr ""
-"Öppna webbläsarfönstret för att testa en GetCapabilities-begäran till QGIS "
-"Server. Ersätt ``localhost:8080`` med den IP och port som du har ställt in "
-"för att lyssna."
+"Öppna ett webbläsarfönster för att testa en GetCapabilities-begäran till "
+"QGIS Server. Ersätt ``localhost:8080`` med den IP-adress och port som du har"
+" ställt in för att lyssna."
 
 #: ../../docs/server_manual/getting_started.rst:747
 msgid ""
 "A :file:`XML` file with the capabilities should be returned. Your server is "
 "ready to use."
 msgstr ""
-"En :file:`XML`-fil med funktionerna bör returneras. Din server är klar att "
-"användas."
+"En :file:`XML`-fil med tjänstens kapabiliteter bör returneras. Servern är nu"
+" klar att använda."
 
 #: ../../docs/server_manual/getting_started.rst:757
 msgid "Serve a project"
-msgstr "Servera ett projekt"
+msgstr "Tillhandahålla ett projekt"
 
 #: ../../docs/server_manual/getting_started.rst:759
 msgid "Now that QGIS Server is installed and running, we just have to use it."
 msgstr ""
-"Nu när QGIS Server är installerat och igång är det bara att använda det."
+"Nu när QGIS Server är installerad och körs är det bara att använda den."
 
 #: ../../docs/server_manual/getting_started.rst:761
 msgid ""
@@ -764,11 +769,10 @@ msgid ""
 "restrictions on CRS or even exclude some layers. Everything you need to know"
 " about that is described later in :ref:`Creatingwmsfromproject`."
 msgstr ""
-"Självklart behöver vi ett QGIS-projekt att arbeta med. Naturligtvis kan du "
-"anpassa ditt projekt helt och hållet genom att definiera kontaktinformation,"
-" ange vissa begränsningar för CRS eller till och med utesluta vissa lager. "
-"Allt du behöver veta om detta beskrivs senare i "
-":ref:`Creatingwmsfromproject`."
+"Vi behöver ett QGIS-projekt att arbeta med. Du kan anpassa projektet helt "
+"genom att ange kontaktinformation, begränsa vilka koordinatreferenssystem "
+"(CRS) som används eller utesluta vissa lager. Allt detta beskrivs längre "
+"fram i :ref:`Creatingwmsfromproject`."
 
 #: ../../docs/server_manual/getting_started.rst:766
 msgid ""
@@ -776,9 +780,9 @@ msgid ""
 "previously downloaded in :file:`/home/qgis/projects/world.qgs`, as described"
 " above."
 msgstr ""
-"Men nu ska vi använda ett enkelt projekt som redan är konfigurerat och "
-"tidigare nedladdat i :file:`/home/qgis/projects/world.qgs`, enligt "
-"beskrivningen ovan."
+"Nu ska vi dock använda ett enkelt projekt som redan har konfigurerats och "
+"laddats ner till :file:`/home/qgis/projects/world.qgs` enligt beskrivningen "
+"ovan."
 
 #: ../../docs/server_manual/getting_started.rst:769
 msgid ""
@@ -794,9 +798,9 @@ msgid ""
 " map with some of the previous layers thanks to QGIS Server by doing "
 "something like this in your web browser to retrieve the *countries* layer:"
 msgstr ""
-"Du behöver inte förstå hela begäran för tillfället, men du kan hämta en "
-"karta med några av de tidigare lagren tack vare QGIS Server genom att göra "
-"något liknande i din webbläsare för att hämta *countries*-lagret:"
+"Du behöver inte förstå hela begäran ännu. Du kan hämta en karta med några av"
+" de tidigare lagren från QGIS Server genom att göra så här i webbläsaren för"
+" att hämta lagret *countries*:"
 
 #: ../../docs/server_manual/getting_started.rst:781
 msgid ""
@@ -828,9 +832,9 @@ msgid ""
 " project by default instead of giving a **MAP** parameter (see :ref:`qgis-"
 "server-envvar`)."
 msgstr ""
-"Observera att du kan definiera miljövariabeln **QGIS_PROJECT_FILE** för att "
-"använda ett projekt som standard istället för att ange en **MAP**-parameter "
-"(se :ref:`qgis-server-envvar`)."
+"Observera att du kan ange miljövariabeln **QGIS_PROJECT_FILE** för att "
+"använda ett standardprojekt i stället för att ange en **MAP**-parameter (se "
+":ref:`qgis-server-envvar`)."
 
 #: ../../docs/server_manual/getting_started.rst:809
 msgid "For example with spawn-fcgi:"
@@ -849,12 +853,13 @@ msgid ""
 ":menuselection:`Project --> Properties...` dialog and provide some "
 "information about the OWS in the :guilabel:`Service Capabilities` tab."
 msgstr ""
-"För att tillhandahålla en ny QGIS Server WMS, WFS, OAPIF eller WCS måste du "
-"skapa en QGIS-projektfil med vissa data eller använda ett av dina nuvarande "
-"projekt. Definiera färger och stilar för lagren i QGIS och projektets CRS, "
-"om det inte redan är definierat. Gå sedan till menyn :guilabel:`QGIS Server`"
-" i dialogrutan :menuselection:`Projekt --> Egenskaper...` och ange lite "
-"information om OWS på fliken :guilabel:`Service Capabilities`."
+"För att tillhandahålla en ny WMS-, WFS-, OAPIF- eller WCS-tjänst med QGIS "
+"Server måste du skapa en QGIS-projektfil med data eller använda ett "
+"befintligt projekt. Ange lagrens färger och stilar i QGIS samt projektets "
+"koordinatreferenssystem (CRS), om det inte redan är angivet. Gå sedan till "
+":guilabel:`QGIS Server` i dialogrutan :menuselection:`Projekt --> "
+"Egenskaper...` och ange information om OWS på fliken :guilabel:`Service "
+"Capabilities`."
 
 #: ../../docs/server_manual/getting_started.rst:835
 msgid "Definitions for a QGIS Server WMS/WFS/WCS project"
@@ -901,11 +906,11 @@ msgid ""
 "<extent_selector>` widget helps you enter the extent as a ``xmin, xmax, "
 "ymin, ymax`` text or pick it from the map canvas, layers, bookmarks..."
 msgstr ""
-"Markera :guilabel:`Advertiserad utsträckning` för att definiera den "
-"utsträckning som annonseras i WMS GetCapabilities-svaret. Widgeten "
-":ref:`spatial extent selector <extent_selector>` hjälper dig att ange "
-"omfattningen som en ``xmin, xmax, ymin, ymax`` text eller plocka den från "
-"kartans canvas, lager, bokmärken..."
+"Markera :guilabel:`Advertised extent` för att ange det utbredningsområde som"
+" ska anges i WMS GetCapabilities-svaret. Kontrollen :ref:`spatial extent "
+"selector <extent_selector>` hjälper dig att ange området som text i formatet"
+" ``xmin, xmax, ymin, ymax`` eller välja det från kartvyn, lager eller "
+"bokmärken..."
 
 #: ../../docs/server_manual/getting_started.rst:862
 msgid ""
@@ -972,15 +977,15 @@ msgstr ""
 
 #: ../../docs/server_manual/getting_started.rst:888
 msgid ":guilabel:`Layer and Feature Options`"
-msgstr ":guilabel:`Lager- och funktionsalternativ`"
+msgstr ":guilabel:`Lager- och objektsalternativ`"
 
 #: ../../docs/server_manual/getting_started.rst:890
 msgid ""
 "You can receive requested GetFeatureInfo as plain text, XML and GML. The "
 "default is XML."
 msgstr ""
-"Du kan ta emot begärd GetFeatureInfo som vanlig text, XML och GML. Standard "
-"är XML."
+"Du kan ta emot svaret på GetFeatureInfo som oformaterad text, XML eller GML."
+" Standardformatet är XML."
 
 #: ../../docs/server_manual/getting_started.rst:892
 msgid ""
@@ -1017,10 +1022,9 @@ msgid ""
 "GetFeatureInfo response. See also the :ref:`WITH_GEOMETRY "
 "<wms_getfeatureinfo>` parameter."
 msgstr ""
-"Om du vill kan du kryssa i |checkbox| :guilabel:`Lägg till geometri i "
-"funktionssvaret`. Detta kommer att inkludera avgränsningsrutan för varje "
-"funktion i GetFeatureInfo-svaret. Se även parametern :ref:`WITH_GEOMETRY "
-"<wms_getfeatureinfo>`."
+"Om du vill kan du markera |checkbox| :guilabel:`Add geometry to feature "
+"response`. Då tas begränsningsboxen för varje objekt med i GetFeatureInfo-"
+"svaret. Se även parametern :ref:`WITH_GEOMETRY <wms_getfeatureinfo>`."
 
 #: ../../docs/server_manual/getting_started.rst:909
 msgid ""
@@ -1031,11 +1035,10 @@ msgid ""
 "the |checkbox| :guilabel:`Segmentize feature info geometry` to activate the "
 "option."
 msgstr ""
-"Eftersom många webbklienter inte kan visa cirkelbågar i geometrier har du "
-"möjlighet att segmentisera geometrin innan du skickar den till klienten i "
-"ett GetFeatureInfo-svar. Detta gör det möjligt för sådana klienter att "
-"fortfarande visa en funktions geometri (t.ex. för att markera funktionen). "
-"Du måste markera kryssrutan |checkbox| :guilabel:`Segmentize feature info "
+"Eftersom många webbklienter inte kan visa cirkelbågar i geometrier kan du "
+"segmentera geometrin innan den skickas till klienten i ett GetFeatureInfo-"
+"svar. Då kan sådana klienter ändå visa ett objekts geometri, exempelvis för "
+"att markera objektet. Markera |checkbox| :guilabel:`Segmentize feature info "
 "geometry` för att aktivera alternativet."
 
 #: ../../docs/server_manual/getting_started.rst:915
@@ -1055,10 +1058,10 @@ msgid ""
 "output. If the layer uses a Value Map for one of its attributes, this "
 "information will also be shown in the GetFeatureInfo output."
 msgstr ""
-"Om ett av dina lager använder :ref:`Map Tip display <maptips>` (dvs. för att"
-" visa text med hjälp av uttryck) kommer detta att listas i GetFeatureInfo-"
-"utmatningen. Om lagret använder en Value Map för ett av sina attribut kommer"
-" denna information också att visas i GetFeatureInfo-utmatningen."
+"Om ett av dina lager använder :ref:`Map Tip display <maptips>`, det vill "
+"säga visar text med hjälp av uttryck, tas denna text med i GetFeatureInfo-"
+"svaret. Om lagret använder en värdekarta för ett av sina attribut visas även"
+" den informationen i GetFeatureInfo-svaret."
 
 #: ../../docs/server_manual/getting_started.rst:924
 msgid ""
@@ -1082,11 +1085,11 @@ msgid ""
 "GetLegendGraphic` option if you want to also insert the layer groups (and "
 "subgroups) names into the layer tree, just like in QGIS Desktop legend."
 msgstr ""
-"När en lagergrupp skickas till ``GetLegendGraphic`` begäran, läggs alla dess"
-" bladlager till i legendbilden (dock utan gruppernas etiketter). Markera "
-"alternativet |checkbox| :guilabel:`Add layer groups in GetLegendGraphic` om "
-"du även vill infoga lagergruppernas (och undergruppernas) namn i "
-"lagerträdet, precis som i QGIS Desktop-förklaringen."
+"När en lagergrupp skickas med en ``GetLegendGraphic``-begäran läggs alla "
+"dess bladlager till i teckenförklaringen, dock utan gruppernas etiketter. "
+"Markera |checkbox| :guilabel:`Add layer groups in GetLegendGraphic` om du "
+"även vill infoga lagergruppernas och undergruppernas namn i lagerträdet, "
+"precis som i teckenförklaringen i QGIS Desktop."
 
 #: ../../docs/server_manual/getting_started.rst:935
 msgid ""
@@ -1099,15 +1102,14 @@ msgid ""
 " return title attribute for the group but not its name attribute, making it "
 "impossible to include groups in list of layers of GetMap request."
 msgstr ""
-"När QGIS-projektet innehåller lagergrupper listas de i WMS "
-"kapacitetsdokument tillsammans med lager. Om en grupp (dess namn som listas "
-"i capabilities) inkluderas i WMS GetMap ``LAYERS`` parameter tillsammans med"
-" namn på lager i den gruppen, skulle QGIS duplicera lagren: en gång för "
-"gruppen och en gång för det specifika lagret. Om du markerar alternativet "
-"|checkbox| :guilabel:`Skippa namnattribut för grupper`, kommer "
-"GetCapabilities endast att returnera titelattribut för gruppen men inte dess"
-" namnattribut, vilket gör det omöjligt att inkludera grupper i listan över "
-"lager i GetMap-begäran."
+"När ett QGIS-projekt innehåller lagergrupper listas de i WMS-"
+"kapabilitetsdokumentet tillsammans med lagren. Om en grupp, med det namn som"
+" anges i dokumentet, tas med i WMS GetMap-parametern ``LAYERS`` tillsammans "
+"med namnen på lagren i gruppen skulle QGIS duplicera lagren, en gång för "
+"gruppen och en gång för respektive lager. Om du markerar |checkbox| "
+":guilabel:`Skip name attribute for groups` returnerar GetCapabilities bara "
+"titelattributet för gruppen, inte dess namnattribut. Då går det inte att ta "
+"med grupper i lagerlistan i en GetMap-begäran."
 
 #: ../../docs/server_manual/getting_started.rst:943
 msgid ""
@@ -1136,9 +1138,9 @@ msgid ""
 "You can change the limit for atlas features to be printed in one request by "
 "setting the :guilabel:`Maximum features for Atlas print requests` field."
 msgstr ""
-"Du kan ändra gränsen för hur många atlasfunktioner som ska skrivas ut i en "
-"begäran genom att ange fältet :guilabel:`Maximum features for Atlas print "
-"requests`."
+"Du kan ändra gränsen för hur många objekt i en atlas som får skrivas ut i en"
+" enda begäran genom att ange fältet :guilabel:`Maximum features for Atlas "
+"print requests`."
 
 #: ../../docs/server_manual/getting_started.rst:954
 msgid ""
@@ -1147,10 +1149,10 @@ msgid ""
 "recommended value is the size of the largest symbol or line width in your "
 "QGIS project."
 msgstr ""
-"När QGIS Server används i tiled-läge (se :ref:`TILED-parametern "
-"<wms_tiled>`) kan du ställa in :guilabel:`Tile buffer in pixels`. Det "
-"rekommenderade värdet är storleken på den största symbolen eller "
-"linjebredden i ditt QGIS-projekt."
+"När QGIS Server används i kakelläge (se :ref:`TILED parameter <wms_tiled>`) "
+"kan du ange :guilabel:`Tile buffer in pixels`. Det rekommenderade värdet är "
+"storleken på den största symbolen eller den största linjebredden i QGIS-"
+"projektet."
 
 #: ../../docs/server_manual/getting_started.rst:957
 msgid ""
@@ -1159,15 +1161,15 @@ msgid ""
 "provide reference for size through either a :guilabel:`Default scale for "
 "legend` or :guilabel:`Default map units per mm in legend`."
 msgstr ""
-"Beroende på om kartan använder ett projicerat CRS eller ett geografiskt CRS "
-"och om det inte finns någon information för att utvärdera symbolerna med "
-"kartans enhetsstorlek, kan du ge en referens för storlek genom antingen "
-":guilabel:`Förvald skala för teckenförklaring` eller :guilabel:`Förvald "
-"kartans enheter per mm i teckenförklaring`."
+"Beroende på om kartan använder ett projicerat eller geografiskt "
+"koordinatreferenssystem och om det saknas information för att bedöma "
+"storleken på symboler i kartenheter kan du ange en storleksreferens med "
+"antingen :guilabel:`Default scale for legend` eller :guilabel:`Default map "
+"units per mm in legend`."
 
 #: ../../docs/server_manual/getting_started.rst:964
 msgid "WMTS capabilities"
-msgstr "WMTS kapacitet"
+msgstr "WMTS-kapabiliteter"
 
 #: ../../docs/server_manual/getting_started.rst:966
 msgid ""
@@ -1185,23 +1187,23 @@ msgid ""
 " tile matrices. Note that for ``EPSG:3857`` and ``EPSG:4326`` CRS, only the "
 "last level of the tile matrices can be edited."
 msgstr ""
-"Under :guilabel:`Rutnät`, för varje :ref:`restricted CRS <restricted_crs>`, "
-"kan du ange om plattmatriserna ska publiceras och konfigurera deras övre "
-"vänstra hörn, minsta och största skalor och den sista nivån i "
-"kakelmatriserna. Observera att för CRS ``EPSG:3857`` och ``EPSG:4326`` kan "
-"endast den sista nivån i plattmatriserna redigeras."
+"Under :guilabel:`Grids` kan du för varje :ref:`restricted CRS "
+"<restricted_crs>` ange om kakelmatriserna ska publiceras och konfigurera "
+"deras övre vänstra hörn, minsta och största skala samt sista nivå. För "
+"koordinatreferenssystemen ``EPSG:3857`` och ``EPSG:4326`` kan endast "
+"kakelmatrisernas sista nivå redigeras."
 
 #: ../../docs/server_manual/getting_started.rst:975
 msgid "You can also set a :guilabel:`Minimum scale` for the tiles display."
-msgstr "Du kan också ange en :guilabel:`Minsta skala` för visning av brickor."
+msgstr "Du kan också ange :guilabel:`Minimum scale` för visning av kartkakel."
 
 #: ../../docs/server_manual/getting_started.rst:977
 msgid ""
 "If you enter a URL in the :guilabel:`Advertised URL` field, QGIS Server will"
 " advertise this specific URL in the WMTS GetCapabilities response."
 msgstr ""
-"Om du anger en URL i fältet :guilabel:`Advertised URL`, kommer QGIS Server "
-"att annonsera denna specifika URL i WMTS GetCapabilities-svaret."
+"Om du anger en URL i fältet :guilabel:`Advertised URL` anger QGIS Server "
+"denna URL i WMTS GetCapabilities-svaret."
 
 #: ../../docs/server_manual/getting_started.rst:985
 msgid "Definitions in the WMTS tab"
@@ -1230,12 +1232,12 @@ msgid ""
 "If you enter a URL in the :guilabel:`Advertised URL` field, QGIS Server will"
 " advertise this specific URL in the WFS GetCapabilities response."
 msgstr ""
-"Om du anger en URL i fältet :guilabel:`Advertised URL`, kommer QGIS Server "
-"att annonsera denna specifika URL i WFS GetCapabilities-svaret."
+"Om du anger en URL i fältet :guilabel:`Advertised URL` anger QGIS Server "
+"denna URL i WFS GetCapabilities-svaret."
 
 #: ../../docs/server_manual/getting_started.rst:1005
 msgid "WCS capabilities"
-msgstr "WCS kapacitet"
+msgstr "WCS-kapabiliteter"
 
 #: ../../docs/server_manual/getting_started.rst:1007
 msgid ""
@@ -1252,8 +1254,8 @@ msgid ""
 "specific URL in the WCS GetCapabilities response."
 msgstr ""
 "Om du anger en URL i fältet :guilabel:`Advertised URL` i avsnittet "
-":guilabel:`WCS capabilities`, kommer QGIS Server att annonsera denna "
-"specifika URL i WCS GetCapabilities-svaret."
+":guilabel:`WCS capabilities` anger QGIS Server denna URL i WCS "
+"GetCapabilities-svaret."
 
 #: ../../docs/server_manual/getting_started.rst:1018
 msgid "Definitions in the WCS tab"
@@ -1262,6 +1264,67 @@ msgstr "Definitioner i fliken WCS"
 #: ../../docs/server_manual/getting_started.rst:1022
 msgid "Fine tuning your OWS"
 msgstr "Finjustera din OWS"
+
+#: ../../docs/server_manual/getting_started.rst:1024
+msgid ""
+"Apart from configuring metadata individually for each layer, in QGIS you can"
+" fine tune your group of WMS layers. This is useful if you want the group to"
+" appear as a single entity in the WMS GetCapabilities, instead of exposing "
+"only its child layers. By setting metadata at the group level, you can "
+"provide a clearer description of related layers and improve the usability of"
+" your service. To configure metadata for a group of layers:"
+msgstr ""
+"Utöver att konfigurera metadata för varje lager separat kan du finjustera en"
+" grupp WMS-lager i QGIS. Det är användbart om du vill att gruppen ska visas "
+"som en enda enhet i WMS GetCapabilities i stället för att bara dess "
+"underordnade lager visas. Genom att ange metadata på gruppnivå kan du ge en "
+"tydligare beskrivning av relaterade lager och göra tjänsten lättare att "
+"använda. Så här konfigurerar du metadata för en lagergrupp:"
+
+#: ../../docs/server_manual/getting_started.rst:1031
+msgid ""
+"In the :guilabel:`Layers` panel, right-click the desired layer group and "
+"select :guilabel:`Set Group WMS Data`."
+msgstr ""
+"Högerklicka på önskad lagergrupp i panelen :guilabel:`Layers` och välj "
+":guilabel:`Set Group WMS Data`."
+
+#: ../../docs/server_manual/getting_started.rst:1033
+msgid "In the dialog that opens, fill in the information:"
+msgstr "Fyll i uppgifterna i dialogrutan som öppnas."
+
+#: ../../docs/server_manual/getting_started.rst:1035
+msgid "a :guilabel:`Description`: the abstract of the layer group."
+msgstr "en :guilabel:`Description`: en sammanfattning av lagergruppen."
+
+#: ../../docs/server_manual/getting_started.rst:1036
+msgid "a :guilabel:`Attribution`: the attribution of the layer group."
+msgstr "en :guilabel:`Attribution`: upphovsangivelsen för lagergruppen."
+
+#: ../../docs/server_manual/getting_started.rst:1037
+msgid ""
+"a :guilabel:`Metadata URL`: the URL of a metadata document for the layer "
+"group."
+msgstr ""
+"en :guilabel:`Metadata URL`: webbadressen till ett metadatadokument för "
+"lagergruppen."
+
+#: ../../docs/server_manual/getting_started.rst:1038
+msgid ""
+"a :guilabel:`Legend URL`: the URL of a legend image for the layer group."
+msgstr ""
+"en :guilabel:`Legend URL`: webbadressen till en teckenförklaringsbild för "
+"lagergruppen."
+
+#: ../../docs/server_manual/getting_started.rst:1040
+msgid ""
+"Optionally, you can check |checkbox| :guilabel:`Compute TIME dimension from "
+"children` to have QGIS Server compute the TIME dimension for the group based"
+" on the TIME dimensions of its child layers."
+msgstr ""
+"Du kan också markera |checkbox| :guilabel:`Compute TIME dimension from "
+"children` så att QGIS Server beräknar gruppens TIME-dimension utifrån de "
+"ingående lagrens TIME-dimensioner."
 
 #: ../../docs/server_manual/getting_started.rst:1044
 msgid ""
@@ -1279,11 +1342,11 @@ msgstr ""
 
 #: ../../docs/server_manual/getting_started.rst:1050
 msgid ":guilabel:`Do not expose in WFS`"
-msgstr ":guilabel:`Exponeras inte i WFS`"
+msgstr ":guilabel:`Publiceras inte i WFS`"
 
 #: ../../docs/server_manual/getting_started.rst:1051
 msgid ":guilabel:`Do not expose in WMS`"
-msgstr ":guilabel:`Exponeras inte i WMS`"
+msgstr ":guilabel:`Publiceras inte i WMS`"
 
 #: ../../docs/server_manual/getting_started.rst:1053
 msgid ""
@@ -1315,6 +1378,16 @@ msgstr ""
 msgid "Integration with third parties"
 msgstr "Integration med tredje part"
 
+#: ../../docs/server_manual/getting_started.rst:1069
+msgid ""
+"QGIS Server provides standard OGC web services like `WMS, WFS, etc. "
+"<https://www.ogc.org/standards>`_ thus it can be used by a wide variety of "
+"end user tools."
+msgstr ""
+"QGIS Server tillhandahåller standardiserade OGC-webbtjänster som `WMS, WFS, "
+"etc. <https://www.ogc.org/standards>`_ och kan därför användas av många "
+"olika klientprogram."
+
 #: ../../docs/server_manual/getting_started.rst:1073
 msgid "Integration with QGIS Desktop"
 msgstr "Integration med QGIS Desktop"
@@ -1327,11 +1400,10 @@ msgid ""
 "(by using :menuselection:`Project --> Save to --> PostgreSQL` in QGIS "
 "Desktop)."
 msgstr ""
-"QGIS Desktop är kartdesignern där QGIS Server är kartservern. Kartorna eller"
-" QGIS-projekten kommer att serveras av QGIS Server för att tillhandahålla "
-"OGC-standarder. Dessa QGIS-projekt kan antingen vara filer eller poster i en"
-" databas (genom att använda :menuselection:`Project --> Save to --> "
-"PostgreSQL` i QGIS Desktop)."
+"I QGIS Desktop utformar du kartorna och i QGIS Server tillhandahåller du "
+"dem. QGIS Server publicerar kartorna eller QGIS-projekten enligt OGC-"
+"standarder. Projekten kan antingen vara filer eller poster i en databas "
+"(använd :menuselection:`Project --> Save to --> PostgreSQL` i QGIS Desktop)."
 
 #: ../../docs/server_manual/getting_started.rst:1080
 msgid ""
@@ -1340,15 +1412,25 @@ msgid ""
 "and restart QGIS Server). For now, automated processes (as server reloading "
 "over message queue service) are not implemented yet."
 msgstr ""
-"Dessutom måste ett särskilt uppdateringsarbetsflöde upprättas för att "
-"uppdatera ett projekt som används av en QGIS Server (dvs. kopiera "
-"projektfiler till serverplatsen och starta om QGIS Server). För närvarande "
-"är automatiserade processer (som serveromladdning via Message Queue Service)"
-" ännu inte implementerade."
+"Dessutom måste det finnas en särskild rutin för att uppdatera ett projekt "
+"som används av QGIS Server, det vill säga kopiera projektfilerna till "
+"servern och starta om QGIS Server. Automatiserade processer, som att ladda "
+"om servern via en meddelandekötjänst, har ännu inte implementerats."
 
 #: ../../docs/server_manual/getting_started.rst:1087
 msgid "Integration with MapProxy"
 msgstr "Integration med MapProxy"
+
+#: ../../docs/server_manual/getting_started.rst:1089
+msgid ""
+"`MapProxy <https://mapproxy.org/>`_ is a tile cache server and as it can "
+"read and serve any WMS/WMTS map server, it can be directly connected to QGIS"
+" server web services and improve end user experience."
+msgstr ""
+"`MapProxy <https://mapproxy.org/>`_ är en server för cachning av kartrutor. "
+"Eftersom den kan läsa och tillhandahålla data från valfri WMS/WMTS-"
+"kartserver kan den anslutas direkt till QGIS Servers webbtjänster och "
+"förbättra användarupplevelsen."
 
 #: ../../docs/server_manual/getting_started.rst:1095
 msgid "Integration with QWC2"
@@ -1362,8 +1444,8 @@ msgid ""
 "available like authentication or print service, the full list is available "
 "in this `repository <https://github.com/qwc-services>`_."
 msgstr ""
-"`QWC2 <https://github.com/qgis/qwc2>`_ är en responsiv webbapplikation som "
-"är dedikerad till QGIS Server. Det hjälper dig att bygga en mycket anpassad "
-"kartvisare med lagerval, funktionsinformation etc. Många tillägg finns också"
-" tillgängliga som autentisering eller utskriftstjänst, den fullständiga "
-"listan finns i detta `repository <https://github.com/qwc-services>`_."
+"`QWC2 <https://github.com/qgis/qwc2>`_ är en responsiv webbapplikation för "
+"QGIS Server. Med den kan du bygga en anpassad kartvisare med bland annat "
+"lagerval och objektinformation. Det finns också många insticksmoduler för "
+"exempelvis autentisering och utskriftstjänster. Hela listan finns i detta "
+"`arkiv <https://github.com/qwc-services>`_."

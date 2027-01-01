@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Prodromos Nikolaidis, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Prodromos Nikolaidis, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,119 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:2
+msgid "Lesson: Queries"
+msgstr "Μάθημα: Ερωτήματα"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:4
+msgid ""
+"When you write a ``SELECT ...`` command it is commonly known as a query - "
+"you are interrogating the database for information."
+msgstr ""
+"Όταν γράφετε μια εντολή ``SELECT ...`` είναι κοινώς γνωστό ως ερώτημα - "
+"ανακρίνετε τη βάση δεδομένων για πληροφορίες."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:7
+msgid ""
+"**The goal of this lesson:** To learn how to create queries that will return"
+" useful information."
+msgstr ""
+"**Ο στόχος αυτού του μαθήματος:** Να μάθετε πώς να δημιουργείτε ερωτήματα "
+"που θα επιστρέφουν χρήσιμες πληροφορίες."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:28
+msgid "Ordering Results"
+msgstr "Ταξινόμηση Αποτελεσμάτων"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:30
+msgid "Let's retrieve a list of people ordered by their house numbers:"
+msgstr ""
+"Ας ανακτήσουμε μια λίστα ανθρώπων ταξινομημένη σύμφωνα με τους αριθμούς των "
+"σπιτιών τους:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:36
+#: ../../docs/training_manual/database_concepts/queries.rst:54
+#: ../../docs/training_manual/database_concepts/queries.rst:192
+#: ../../docs/training_manual/database_concepts/queries.rst:217
+#: ../../docs/training_manual/database_concepts/queries.rst:242
+#: ../../docs/training_manual/database_concepts/queries.rst:259
+msgid "Result:"
+msgstr "Αποτέλεσμα:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:48
+msgid "You can sort the results by the values of more than one column:"
+msgstr ""
+"Μπορείτε να ταξινομήσετε τα αποτελέσματα σύμφωνα με τις τιμές περισσότερων "
+"από μία στηλών:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:68
+msgid "Filtering"
+msgstr "Φιλτράρισμα"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:70
+msgid ""
+"Often you won't want to see every single record in the database - especially"
+" if there are thousands of records and you are only interested in seeing one"
+" or two."
+msgstr ""
+"Συχνά δεν θέλετε να δείτε κάθε μεμονωμένη εγγραφή στη βάση δεδομένων - "
+"ειδικά αν υπάρχουν χιλιάδες εγγραφές και ενδιαφέρεστε μόνο να δείτε μία ή "
+"dύο."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:74
+msgid ""
+"Here is an example of a numerical filter which only returns objects whose "
+"``house_no`` is less than 50:"
+msgstr ""
+"Εδώ είναι ένα παράδειγμα αριθμητικού φίλτρου το οποίο επιστρέφει μόνο "
+"αντικείμενα των οποίων το ``house_no`` είναι μικρότερο από 50:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:100
+msgid "You can also filter based on text data:"
+msgstr "``ORDER BY``):"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:116
+msgid ""
+"If you want to search for a string of letters regardless of case, you can do"
+" a case in-sensitive search using the ``ILIKE`` clause:"
+msgstr ""
+"Εδώ χρησιμοποιήσαμε την πρόταση ``LIKE`` για να βρούμε όλα τα ονόματα με ένα"
+" ``s`` σε αυτά. Θα παρατηρήσετε ότι αυτό το ερώτημα είναι ευαίσθητο σε "
+"πεζά/κεφαλαία, επομένως η εγγραφή ``Sally Norman`` δεν έχει επιστραφεί."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:133
+msgid "Joins"
+msgstr ""
+"Αυτό το ερώτημα επέστρεψε κάθε αντικείμενο **people** με ένα ``r`` ή ``R`` "
+"στο όνομά τους."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:183
+msgid ""
+"Let's take a quick look at our data after those changes: we can reuse our "
+"query from the previous section:"
+msgstr "Πρώτα, ας κάνουμε λίγη ρύθμιση στα δεδομένα μας:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:274
+msgid "Try Yourself: :abbr:`★★☆ (Moderate level)`"
+msgstr "Δοκιμάστε Μόνοι Σας: :abbr:`★★☆ (Moderate level)`"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:276
+msgid ""
+"Summarise the people by street name and show the actual street names instead"
+" of the street_ids."
+msgstr ""
+"Δοκιμάστε μόνοι σας: :abbr:`★★☆ (Μέσο επίπεδο)` "
+"..............................................................................."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:289
+msgid "Result::"
+msgstr "Αποτέλεσμα::"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:304
+msgid "In Conclusion"
+msgstr "Συμπερασματικά"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:310
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"

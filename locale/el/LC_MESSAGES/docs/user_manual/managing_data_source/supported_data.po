@@ -7,6 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-13 19:39+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,21 +34,389 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:5
+msgid "Exploring Data Formats and Fields"
+msgstr "Εξερεύνηση μορφών δεδομένων και πεδίων"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:20
+msgid "Raster data"
+msgstr "Δεδομένα ψηφιδωτού"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:22
+msgid ""
+"GIS raster data are matrices of discrete cells that represent features / "
+"phenomena on, above or below the earth's surface. Each cell in the raster "
+"grid has the same size, and cells are usually rectangular (in QGIS they will"
+" always be rectangular). Typical raster datasets include remote sensing "
+"data, such as aerial photography, or satellite imagery and modelled data, "
+"such as elevation or temperature."
+msgstr ""
+"Τα ψηφιδωτά δεδομένα GIS είναι πίνακες διακριτών κελιών που αντιπροσωπεύουν "
+"χαρακτηριστικά / φαινόμενα στην, πάνω ή κάτω από την επιφάνεια της Γης. Κάθε"
+" κελί στο πλέγμα του ψηφιδωτού έχει το ίδιο μέγεθος, και τα κελιά είναι "
+"συνήθως ορθογώνια (στο QGIS θα είναι πάντα ορθογώνια). Τυπικά σύνολα "
+"ψηφιδωτών δεδομένων περιλαμβάνουν δεδομένα τηλεπισκόπησης, όπως "
+"αεροφωτογραφίες, ή δορυφορικές εικόνες και μοντελοποιημένα δεδομένα, όπως "
+"υψόμετρο ή θερμοκρασία."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:30
+msgid ""
+"Unlike vector data, raster data typically do not have an associated database"
+" record for each cell. They are geocoded by pixel resolution and the X/Y "
+"coordinate of a corner pixel of the raster layer. This allows QGIS to "
+"position the data correctly on the map canvas."
+msgstr ""
+"Σε αντίθεση με τα διανυσματικά δεδομένα, τα ψηφιδωτά δεδομένα συνήθως δεν "
+"έχουν μια συσχετισμένη εγγραφή στη βάση δεδομένων για κάθε κελί. "
+"Γεωκωδικοποιούνται με την ανάλυση των pixel και τις συντεταγμένες X/Y ενός "
+"pixel γωνίας του ψηφιδωτού επιπέδου. Αυτό επιτρέπει στο QGIS να τοποθετεί "
+"σωστά τα δεδομένα στον καμβά του χάρτη."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:36
+msgid ""
+"The GeoPackage format is convenient for storing raster data when working "
+"with QGIS. The popular and powerful GeoTiff format is a good alternative."
+msgstr ""
+"Η μορφή GeoPackage είναι βολική για την αποθήκευση ψηφιδωτών δεδομένων κατά "
+"την εργασία με το QGIS. Η δημοφιλής και ισχυρή μορφή GeoTiff είναι μια καλή "
+"εναλλακτική."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:40
+msgid ""
+"QGIS makes use of georeference information inside the raster layer (e.g., "
+"GeoTiff) or an associated *world file* to properly display the data."
+msgstr ""
+"Το QGIS χρησιμοποιεί πληροφορίες γεωαναφοράς μέσα στο ψηφιδωτό επίπεδο "
+"(π.χ., GeoTiff) ή ένα συσχετισμένο *world file* για να εμφανίσει σωστά τα "
+"δεδομένα."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:49
+msgid "Vector Data"
+msgstr "Διανυσματικά δεδομένα"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:51
+msgid ""
+"Many of the features and tools available in QGIS work the same, regardless "
+"of the vector data source. However, because of the differences in format "
+"specifications (GeoPackage, ESRI Shapefile, MapInfo and MicroStation file "
+"formats, AutoCAD DXF, PostgreSQL, SpatiaLite, Oracle Spatial, MS SQL Server,"
+" SAP HANA Spatial databases and many more), QGIS may handle some of their "
+"properties differently. Support is provided by the `GDAL vector drivers "
+"<https://gdal.org/en/latest/drivers/vector/index.html>`_. This section "
+"describes how to work with some of these specifics."
+msgstr ""
+"Πολλά από τα χαρακτηριστικά και τα εργαλεία που είναι διαθέσιμα στο QGIS "
+"λειτουργούν το ίδιο, ανεξάρτητα από την πηγή των διανυσματικών δεδομένων. "
+"Ωστόσο, λόγω των διαφορών στις προδιαγραφές των μορφών (GeoPackage, ESRI "
+"Shapefile, μορφές αρχείων MapInfo και MicroStation, AutoCAD DXF, PostgreSQL,"
+" SpatiaLite, Oracle Spatial, MS SQL Server, βάσεις δεδομένων SAP HANA "
+"Spatial και πολλές ακόμη), το QGIS μπορεί να χειρίζεται μερικές από τις "
+"ιδιότητές τους διαφορετικά. Η υποστήριξη παρέχεται από τα `GDAL vector "
+"drivers <https://gdal.org/en/latest/drivers/vector/index.html>`_. Αυτή η "
+"ενότητα περιγράφει πώς να δουλεύετε με μερικές από αυτές τις ιδιαιτερότητες."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:63
+msgid ""
+"QGIS supports (multi)point, (multi)line, (multi)polygon, CircularString, "
+"CompoundCurve, CurvePolygon, MultiCurve, MultiSurface feature types, all "
+"optionally with Z and/or M values."
+msgstr ""
+"Το QGIS υποστηρίζει τύπους χαρακτηριστικών (multi)point, (multi)line, "
+"(multi)polygon, CircularString, CompoundCurve, CurvePolygon, MultiCurve, "
+"MultiSurface, όλα προαιρετικά με τιμές Z και/ή M."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:67
+msgid ""
+"You should also note that some drivers don't support some of these feature "
+"types, like CircularString, CompoundCurve, CurvePolygon, MultiCurve, "
+"MultiSurface feature type. QGIS will convert them."
+msgstr ""
+"Πρέπει επίσης να σημειώσετε ότι ορισμένα drivers δεν υποστηρίζουν μερικούς "
+"από αυτούς τους τύπους χαρακτηριστικών, όπως CircularString, CompoundCurve, "
+"CurvePolygon, MultiCurve, MultiSurface. Το QGIS θα τους μετατρέψει."
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:75
 msgid "GeoPackage"
 msgstr "GeoPackage"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:76
+msgid ""
+"The `GeoPackage <https://www.geopackage.org/>`_ (GPKG) format is platform-"
+"independent, and is implemented as a SQLite database container, and can be "
+"used to store both vector and raster data. The format was defined by the "
+"Open Geospatial Consortium (OGC), and was published in 2014."
+msgstr ""
+"Η `GeoPackage <https://www.geopackage.org/>`_ (GPKG) μορφή είναι ανεξάρτητη "
+"πλατφόρμας, υλοποιείται ως container βάσης δεδομένων SQLite και μπορεί να "
+"χρησιμοποιηθεί για την αποθήκευση τόσο διανυσματικών όσο και ψηφιδωτών "
+"δεδομένων. Η μορφή ορίστηκε από τον Open Geospatial Consortium (OGC), και "
+"δημοσιεύτηκε το 2014."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:82
+msgid "GeoPackage can be used to store the following in a SQLite database:"
+msgstr ""
+"Το GeoPackage μπορεί να χρησιμοποιηθεί για την αποθήκευση των ακόλουθων σε "
+"μια βάση δεδομένων SQLite:"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:89
+msgid ""
+"Since QGIS version 3.8, GeoPackage can also store QGIS projects. GeoPackage "
+"layers can have JSON fields."
+msgstr ""
+"Από την έκδοση 3.8 του QGIS, το GeoPackage μπορεί επίσης να αποθηκεύει έργα "
+"QGIS. Τα επίπεδα GeoPackage μπορούν να έχουν πεδία JSON."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:92
+msgid "GeoPackage is the default format for vector data in QGIS."
+msgstr ""
+"Το GeoPackage είναι η προεπιλεγμένη μορφή για διανυσματικά δεδομένα στο "
+"QGIS."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:98
+msgid "ESRI Shapefile format"
+msgstr "Μορφή ESRI Shapefile"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:99
+msgid ""
+"The ESRI Shapefile format is still one of the most used vector file formats,"
+" even if it has some limitations compared to for instance GeoPackage and "
+"SpatiaLite."
+msgstr ""
+"Η μορφή ESRI Shapefile εξακολουθεί να είναι μία από τις πιο "
+"χρησιμοποιούμενες διανυσματικές μορφές αρχείων, ακόμη και αν έχει ορισμένους"
+" περιορισμούς σε σύγκριση με, για παράδειγμα, το GeoPackage και το "
+"SpatiaLite."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:103
+msgid ""
+"An ESRI Shapefile format dataset consists of several files. The following "
+"three are required:"
+msgstr ""
+"Ένα σύνολο δεδομένων μορφής ESRI Shapefile αποτελείται από αρκετά αρχεία. Τα"
+" ακόλουθα τρία απαιτούνται:"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:110
+msgid ""
+"An ESRI Shapefile format dataset can also include a file with a :file:`.prj`"
+" suffix, which contains projection information. While it is very useful to "
+"have a projection file, it is not mandatory. A Shapefile format dataset can "
+"contain additional files. For further details, see the the ESRI `technical "
+"specification <https://www.esri.com/content/dam/esrisites/sitecore-"
+"archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf>`_."
+msgstr ""
+"Ένα σύνολο δεδομένων μορφής ESRI Shapefile μπορεί επίσης να περιλαμβάνει ένα"
+" αρχείο με κατάληξη :file:`.prj`, το οποίο περιέχει πληροφορίες προβολής. Αν"
+" και είναι πολύ χρήσιμο να έχετε ένα αρχείο προβολής, δεν είναι υποχρεωτικό."
+" Ένα σύνολο δεδομένων μορφής Shapefile μπορεί να περιέχει πρόσθετα αρχεία. "
+"Για περισσότερες λεπτομέρειες, δείτε την ESRI `τεχνική προδιαγραφή "
+"<https://www.esri.com/content/dam/esrisites/sitecore-"
+"archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf>`_."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:118
+msgid ""
+"GDAL has read-write support for compressed ESRI Shapefile format "
+"(:file:`shz` and :file:`shp.zip`)."
+msgstr ""
+"Το GDAL έχει υποστήριξη ανάγνωσης-εγγραφής για τη συμπιεσμένη μορφή ESRI "
+"Shapefile (:file:`shz` και :file:`shp.zip`)."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:121
+msgid "**Improving Performance for ESRI Shapefile format datasets**"
+msgstr "**Βελτίωση της απόδοσης για σύνολα δεδομένων μορφής ESRI Shapefile**"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:123
+msgid ""
+"To improve the drawing performance for an ESRI Shapefile format dataset, you"
+" can create a spatial index. A spatial index will improve the speed of both "
+"zooming and panning. Spatial indexes used by QGIS have a :file:`.qix` "
+"extension."
+msgstr ""
+"Για να βελτιώσετε την απόδοση απεικόνισης ενός συνόλου δεδομένων μορφής ESRI"
+" Shapefile, μπορείτε να δημιουργήσετε ένα χωρικό ευρετήριο. Ένα χωρικό "
+"ευρετήριο θα βελτιώσει την ταχύτητα τόσο του ζουμ όσο και της μετακίνησης. "
+"Τα χωρικά ευρετήρια που χρησιμοποιεί το QGIS έχουν κατάληξη :file:`.qix`."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:128
+msgid "Use these steps to create the index:"
+msgstr "Χρησιμοποιήστε αυτά τα βήματα για να δημιουργήσετε το ευρετήριο:"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:139
+msgid ""
+"If you load an ESRI Shapefile format dataset with a :file:`.prj` file and "
+"QGIS is not able to read the coordinate reference system from that file, you"
+" will need to define the proper projection manually in the "
+":menuselection:`Layer Properties --> Source` tab of the layer by clicking "
+"the |setProjection| :sup:`Select CRS` button. This is due to the fact that "
+":file:`.prj` files often do not provide the complete projection parameters "
+"as used in QGIS and listed in the :guilabel:`CRS` dialog."
+msgstr ""
+"Για τον ίδιο λόγο, αν δημιουργήσετε ένα νέο σύνολο δεδομένων μορφής ESRI "
+"Shapefile με το QGIS, δημιουργούνται δύο διαφορετικά αρχεία προβολής: ένα "
+"αρχείο :file:`.prj` με περιορισμένες παραμέτρους προβολής, συμβατό με "
+"λογισμικό ESRI, και ένα αρχείο :file:`.qpj`, που παρέχει όλες τις "
+"παραμέτρους του CRS. Όποτε το QGIS βρίσκει ένα αρχείο :file:`.qpj`, αυτό θα "
+"χρησιμοποιηθεί αντί για το :file:`.prj`."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:770
 msgid "setProjection"
 msgstr "setProjection"
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:163
+msgid ""
+"Delimited text files are very common and widely used because of their "
+"simplicity and readability -- data can be viewed and edited in a plain text "
+"editor. A delimited text file is tabular data with columns separated by a "
+"defined character and rows separated by line breaks. The first row usually "
+"contains the column names. A common type of delimited text file is a CSV "
+"(Comma Separated Values), with columns separated by commas. Delimited text "
+"files can also contain positional information (see :ref:`csv_geometry`)."
+msgstr ""
+"Το QGIS σας επιτρέπει να φορτώσετε ένα αρχείο διαχωρισμένου κειμένου ως "
+"επίπεδο ή ως έναν συνηθισμένο πίνακα (δείτε το :ref:`browser_panel` ή το "
+":ref:`vector_loading_csv`). Πρώτα ελέγξτε ότι το αρχείο πληροί τις ακόλουθες"
+" απαιτήσεις:"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "Type"
+msgstr ""
+"Προαιρετικό - ``IDENTIFIER`` - [string] - Ένα μοναδικό αναγνωριστικό για το "
+"επίπεδο"
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "Name"
 msgstr "Όνομα"
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "Boolean"
+msgstr "Λογική τιμή"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "Date"
+msgstr "Ημερομηνία"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "Time"
+msgstr "Ώρα"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:279
+msgid ""
+"*You can find more information at* `GDAL CSV Driver "
+"<https://gdal.org/en/latest/drivers/vector/csv.html>`_."
+msgstr ""
+"Αντί να χρησιμοποιείτε ένα αρχείο CSVT για να προσδιορίζετε τους τύπους "
+"δεδομένων, το QGIS παρέχει τη δυνατότητα αυτόματης ανίχνευσης των τύπων "
+"πεδίων και αλλαγής των υποτιθέμενων τύπων πεδίων."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:298
+msgid ""
+"In order to process geographical information in a PostgreSQL database, the "
+"PostGIS extension must first be installed. PostGIS extends the capabilities "
+"of the PostgreSQL relational database by adding support for storing, "
+"indexing, and querying geospatial data."
+msgstr ""
+"Για να ενεργοποιήσετε την PostGIS στη βάση δεδομένων σας, πρέπει να "
+"ενεργοποιήσετε την επέκταση στη βάση (ανοίξτε τη βάση και εκτελέστε ``CREATE"
+" EXTENSION postgis;``). Οι βάσεις με ενεργοποιημένη PostGIS ονομάζονται "
+"συχνά και \"επίπεδο PostGIS\". Χρησιμοποιώντας την PostGIS, οι διανυσματικές"
+" λειτουργίες όπως η επιλογή και η αναγνώριση λειτουργούν με μεγαλύτερη "
+"ακρίβεια από ό,τι με τα επίπεδα GDAL στο QGIS."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:303
+msgid ""
+"To enable PostGIS in your database you have to activate the extension in "
+"your database (open database and run ``CREATE EXTENSION postgis;``). PostGIS"
+" enabled databases are also often named \"PostGIS layer\". Using PostGIS, "
+"vector functions such as select and identify work more accurately than they "
+"do with GDAL layers in QGIS."
+msgstr ""
+"Κανονικά, ένα επίπεδο PostGIS αναγνωρίζεται από μια εγγραφή στον πίνακα "
+"geometry_columns. Το QGIS μπορεί να φορτώσει επίπεδα που δεν έχουν εγγραφή "
+"στον πίνακα geometry_columns. Αυτό περιλαμβάνει τόσο πίνακες όσο και "
+"προβολές. Συμβουλευτείτε το εγχειρίδιο PostgreSQL για πληροφορίες σχετικά με"
+" τη δημιουργία προβολών."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:314
+msgid ""
+"Normally, a PostGIS layer is identified by an entry in the geometry_columns "
+"table. QGIS can load layers that do not have an entry in the "
+"geometry_columns table. This includes both tables and views. Refer to your "
+"PostgreSQL manual for information on creating views."
+msgstr ""
+"Αυτή η ενότητα περιέχει μερικές λεπτομέρειες για το πώς το QGIS αποκτά "
+"πρόσβαση στα επίπεδα PostgreSQL. Τις περισσότερες φορές, το QGIS απλώς θα "
+"σας παρέχει μια λίστα με τους πίνακες της βάσης δεδομένων που μπορούν να "
+"φορτωθούν, και θα τους φορτώνει κατόπιν αιτήματος. Ωστόσο, αν αντιμετωπίζετε"
+" πρόβλημα να φορτώσετε έναν πίνακα PostgreSQL στο QGIS, οι παρακάτω "
+"πληροφορίες μπορεί να σας βοηθήσουν να κατανοήσετε τα μηνύματα του QGIS και "
+"να σας δώσουν κατευθύνσεις για την τροποποίηση του πίνακα ή του ορισμού της "
+"προβολής PostgreSQL ώστε να επιτραπεί η φόρτωσή του από το QGIS."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:328
+msgid "A PostgreSQL database can also store QGIS projects."
+msgstr "Πρωτεύον κλειδί ................."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:333
+msgid ""
+"QGIS requires that PostgreSQL layers contain a column that can be used as a "
+"unique key for the layer. For tables, this usually means that the table "
+"needs a primary key, or a column with a unique constraint on it. In QGIS, "
+"this column needs to be of type int4 (an integer of size 4 bytes). "
+"Alternatively, the ctid column can be used as primary key. If a table lacks "
+"these items, the oid column will be used instead. Performance will be "
+"improved if the column is indexed (note that primary keys are automatically "
+"indexed in PostgreSQL)."
+msgstr ""
+"Το QGIS προσφέρει ένα πλαίσιο επιλογής **Select at id** που είναι "
+"ενεργοποιημένο προεπιλεγμένα. Αυτή η επιλογή λαμβάνει τα ids χωρίς τα "
+"χαρακτηριστικά, κάτι που είναι πιο γρήγορο στις περισσότερες περιπτώσεις."
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:347
 msgid "View"
 msgstr "Όψη"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:349
+msgid ""
+"If the PostgreSQL layer is a view, the same requirement exists, but views do"
+" not always have primary keys or columns with unique constraints on them. "
+"You have to define a primary key field (has to be integer) in the QGIS "
+"dialog before you can load the view. If a suitable column does not exist in "
+"the view, QGIS will not load the layer. If this occurs, the solution is to "
+"alter the view so that it does include a suitable column (a type of integer "
+"and either a primary key or with a unique constraint, preferably indexed)."
+msgstr ""
+"Όπως και για τον πίνακα, ένα πλαίσιο επιλογής **Select at id** είναι "
+"ενεργοποιημένο προεπιλεγμένα (δείτε παραπάνω για τη σημασία του πλαισίου). "
+"Μπορεί να έχει νόημα να απενεργοποιήσετε αυτή την επιλογή όταν "
+"χρησιμοποιείτε ακριβές προβολές."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:357
+msgid ""
+"As for table, a checkbox **Select at id** is activated by default (see above"
+" for the meaning of the checkbox). It can make sense to disable this option "
+"when you use expensive views."
+msgstr ""
+"Οι πίνακες εξωτερικής PostgreSQL δεν υποστηρίζονται ρητά από τον πάροχο "
+"PostgreSQL και θα αντιμετωπίζονται σαν προβολή."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:363
+msgid ""
+"PostgreSQL foreign tables are not explicitly supported by the PostgreSQL "
+"provider and will be handled like a view."
+msgstr ""
+"Πίνακας layer_style του QGIS και αντίγραφο ασφαλείας βάσης δεδομένων "
+"....................................................................."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:371
+msgid ""
+"If you want to make a backup of your PostgreSQL database using the "
+":file:`pg_dump` and :file:`pg_restore` commands, and the default layer "
+"styles as saved by QGIS fail to restore afterwards, you need to set the XML "
+"option to :file:`DOCUMENT` before the restore command:"
+msgstr ""
+"#. Κάντε ένα αντίγραφο PLAIN του πίνακα ``layer_style`` #. Ανοίξτε το αρχείο"
+" σε έναν επεξεργαστή κειμένου #. Αλλάξτε τη γραμμή ``SET xmloption = "
+"content;`` σε ``SET XML OPTION DOCUMENT;`` #. Αποθηκεύστε το αρχείο #. "
+"Χρησιμοποιήστε το psql για να επαναφέρετε τον πίνακα στη νέα βάση δεδομένων"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:762
 msgid "checkbox"
@@ -65,6 +434,15 @@ msgstr "shp2pgsql"
 msgid "ogr2ogr"
 msgstr "ogr2ogr"
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:460
+msgid ""
+"This will import the Shapefile format dataset :file:`alaska.shp` into the "
+"database *postgis* using the user *postgres* with the password *topsecret* "
+"on the host server *myhost.de*."
+msgstr ""
+"Σημειώστε ότι το GDAL πρέπει να είναι μεταγλωττισμένο με την PostgreSQL. "
+"Μπορείτε να το επαληθεύσετε πληκτρολογώντας (σε |nix|)::"
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:766
 msgid "nix"
 msgstr "nix"
@@ -72,6 +450,57 @@ msgstr "nix"
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:768
 msgid "osx"
 msgstr "osx"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:488
+msgid ""
+"Retrieving features from a PostgreSQL database can be time-consuming, "
+"especially over a network. You can improve the drawing performance of "
+"PostgreSQL layers by ensuring that a spatial index exists on each layer in "
+"the database. PostGIS supports creation of a GiST (Generalized Search Tree) "
+"index to speed up spatial searching (GiST index information is taken from "
+"the PostGIS documentation available at https://postgis.net)."
+msgstr ""
+"δημιουργήσετε ένα ευρετήριο για το επίπεδό σας. Θα πρέπει να αναπτύξετε την "
+"εγγραφή της βάσης και να επιλέξετε το επίπεδο, μετά δεξί κλικ και πατήστε "
+":menuselection:`Διαχείριση --> Δημιουργία χωρικού ευρετηρίου`."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:538
+msgid ""
+"If you want to save a vector layer using the SpatiaLite format, you can do "
+"this by following instructions at :ref:`general_saveas`. You select "
+"``SpatiaLite`` as :guilabel:`Format` and enter both :guilabel:`File name` "
+"and :guilabel:`Layer name`."
+msgstr ""
+"Επίσης, μπορείτε να επιλέξετε ``SQLite`` ως μορφή και μετά να προσθέσετε "
+"``SPATIALITE=YES`` στο πεδίο :menuselection:`Προσαρμοσμένες επιλογές --> "
+"Πηγή δεδομένων`. Αυτό λέει στο GDAL να δημιουργήσει μια βάση SpatiaLite. "
+"Δείτε επίσης https://gdal.org/en/latest/drivers/vector/sqlite.html."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:543
+msgid ""
+"Also, you can select ``SQLite`` as format and then add ``SPATIALITE=YES`` in"
+" the :menuselection:`Custom Options --> Data source` field. This tells GDAL "
+"to create a SpatiaLite database. See also "
+"https://gdal.org/en/latest/drivers/vector/sqlite.html."
+msgstr ""
+"Το QGIS υποστηρίζει επίσης επεξεργάσιμες προβολές στη SpatiaLite. Για τη "
+"διαχείριση δεδομένων SpatiaLite, μπορείτε επίσης να χρησιμοποιήσετε τον "
+"πίνακα :ref:`Browser <label_browserpanel>`."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:617
+msgid ""
+"If you'd like to use all of QGIS' feature editing capabilities, QGIS must be"
+" able to unambiguously identify each feature in a layer. Internally, QGIS "
+"uses a 64-bit signed integer to identify features, whereas the negative "
+"range is reserved for special purposes."
+msgstr ""
+"Ο πάροχος SAP HANA υποστηρίζει πρωτεύοντα κλειδιά πολλαπλών στηλών, αλλά αν "
+"θέλετε την καλύτερη απόδοση, το πρωτεύον κλειδί σας πρέπει να είναι μια "
+"ενιαία στήλη τύπου ``INTEGER``."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:659
+msgid "Field domain"
+msgstr "* :guilabel:`Πολιτική διαχωρισμού` * :guilabel:`Πολιτική συγχώνευσης`"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:774
 msgid "symbologyAdd"

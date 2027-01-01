@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,270 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:2
+msgid "Lesson: Spatial Queries"
+msgstr "Μάθημα: Χωρικά ερωτήματα"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:4
+msgid ""
+"Spatial queries are no different from other database queries. You can use "
+"the geometry column like any other database column. With the installation of"
+" PostGIS in our database, we have additional functions to query our "
+"database."
+msgstr ""
+"Τα χωρικά ερωτήματα δεν διαφέρουν από τα άλλα ερωτήματα βάσης δεδομένων. "
+"Μπορείτε να χρησιμοποιήσετε τη στήλη γεωμετρίας όπως οποιαδήποτε άλλη στήλη."
+" Με την εγκατάσταση του PostGIS στη βάση μας, έχουμε επιπλέον συναρτήσεις "
+"για να ερωτάμε τη βάση δεδομένων μας."
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:8
+msgid ""
+"**The goal for this lesson:** To see how spatial functions are implemented "
+"similarly to \"normal\" non-spatial functions."
+msgstr ""
+"**Ο στόχος αυτού του μαθήματος:** Να δείτε πώς υλοποιούνται οι χωρικές "
+"συναρτήσεις με παρόμοιο τρόπο όπως οι «κανονικές» μη χωρικές συναρτήσεις."
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:13
+msgid "Spatial Operators"
+msgstr "Χωρικοί τελεστές"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:15
+msgid ""
+"When you want to know which points are within a distance of 2 degrees to a "
+"point(X,Y) you can do this with:"
+msgstr ""
+"Όταν θέλετε να μάθετε ποια σημεία βρίσκονται σε απόσταση 2 μοιρών από ένα "
+"σημείο(X,Y), μπορείτε να το κάνετε με:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:24
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:67
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:160
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:200
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:301
+msgid "Result:"
+msgstr "Αποτέλεσμα:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:37
+msgid ""
+"How do we know that the query above returns all the points within 2 "
+"*degrees*? Why not 2 *meters*? Or any other unit, for that matter?"
+msgstr ""
+"Πώς ξέρουμε ότι το παραπάνω ερώτημα επιστρέφει όλα τα σημεία εντός 2 "
+"*μοιρών*; Γιατί όχι 2 *μέτρα*; Ή οποιαδήποτε άλλη μονάδα, για την υπόθεση;"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:43
+msgid ""
+"The units being used by the example query are degrees, because the CRS that "
+"the layer is using is WGS 84. This is a Geographic CRS, which means that its"
+" units are in degrees. A Projected CRS, like the UTM projections, is in "
+"meters."
+msgstr ""
+"Οι μονάδες που χρησιμοποιούνται από το παράδειγμα ερωτήματος είναι μοίρες, "
+"επειδή το CRS που χρησιμοποιεί το επίπεδο είναι WGS 84. Αυτό είναι ένα "
+"Γεωγραφικό CRS, που σημαίνει ότι οι μονάδες του είναι σε μοίρες. Ένα "
+"Προβαλλόμενο CRS, όπως οι προβολές UTM, είναι σε μέτρα."
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:47
+msgid ""
+"Remember that when you write a query, you need to know which units the "
+"layer's CRS is in. This will allow you to write a query that will return the"
+" results that you expect."
+msgstr ""
+"Θυμηθείτε ότι όταν γράφετε ένα ερώτημα, πρέπει να ξέρετε σε ποιες μονάδες "
+"είναι το CRS του επιπέδου. Αυτό θα σας επιτρέψει να γράψετε ένα ερώτημα που "
+"θα επιστρέψει τα αποτελέσματα που περιμένετε."
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:53
+msgid "Spatial Indexes"
+msgstr "Χωρικά ευρετήρια"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:55
+msgid ""
+"We also can define spatial indexes. A spatial index makes your spatial "
+"queries much faster. To create a spatial index on the geometry column use:"
+msgstr ""
+"Μπορούμε επίσης να ορίσουμε χωρικά ευρετήρια. Ένα χωρικό ευρετήριο κάνει τα "
+"χωρικά σας ερωτήματα πολύ πιο γρήγορα. Για να δημιουργήσετε ένα χωρικό "
+"ευρετήριο στη στήλη γεωμετρίας, χρησιμοποιήστε:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:93
+msgid "Try Yourself: :abbr:`★★☆ (Moderate level)`"
+msgstr "Δοκιμάστε μόνοι σας: :abbr:`★★☆ (Μέσο επίπεδο)`"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:94
+msgid "Modify the cities table so its geometry column is spatially indexed."
+msgstr ""
+"Τροποποιήστε τον πίνακα cities ώστε η στήλη γεωμετρίας του να έχει χωρικό "
+"ευρετήριο."
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:108
+msgid "PostGIS Spatial Functions Demo"
+msgstr "Επίδειξη χωρικών συναρτήσεων PostGIS"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:110
+msgid ""
+"In order to demo PostGIS spatial functions, we'll create a new database "
+"containing some (fictional) data."
+msgstr ""
+"Για να επιδείξουμε τις χωρικές συναρτήσεις PostGIS, θα δημιουργήσουμε μια "
+"νέα βάση δεδομένων που περιέχει κάποια (φανταστικά) δεδομένα."
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:113
+msgid "To start, create a new database (exit the psql shell first):"
+msgstr ""
+"Για να ξεκινήσετε, δημιουργήστε μια νέα βάση δεδομένων (βγείτε πρώτα από το "
+"κέλυφος psql):"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:119
+msgid "Remember to install the postgis extensions:"
+msgstr "Μην ξεχάσετε να εγκαταστήσετε τις επεκτάσεις postgis:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:135
+msgid ""
+"Load these three database layers into QGIS via the :guilabel:`Add PostGIS "
+"Layers` dialog, as usual. When you open their attribute tables, you'll note "
+"that they have both an ``id`` field and a ``gid`` field created by the "
+"PostGIS import."
+msgstr ""
+"Φορτώστε αυτά τα τρία επίπεδα βάσης δεδομένων στο QGIS μέσω του διαλόγου "
+":guilabel:`Add PostGIS Layers`, όπως συνήθως. Όταν ανοίξετε τους πίνακες "
+"χαρακτηριστικών τους, θα παρατηρήσετε ότι έχουν και ένα πεδίο ``id`` και ένα"
+" πεδίο ``gid`` που δημιουργήθηκαν από την εισαγωγή PostGIS."
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:140
+msgid ""
+"Now that the tables are imported, we can use PostGIS to query the data. Go "
+"back to your terminal (command line) and enter the psql prompt by running::"
+msgstr ""
+"Τώρα που οι πίνακες έχουν εισαχθεί, μπορούμε να χρησιμοποιήσουμε το PostGIS "
+"για να ερωτήσουμε τα δεδομένα. Επιστρέψτε στο τερματικό (γραμμή εντολών) και"
+" εισέλθετε στην προτροπή psql εκτελώντας::"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:145
+msgid ""
+"We'll demo some of these select statements by creating views from them, so "
+"that you can open them in QGIS and see the results."
+msgstr ""
+"Θα επιδείξουμε μερικές από αυτές τις εντολές SELECT δημιουργώντας προβολές "
+"από αυτές, ώστε να μπορείτε να τις ανοίξετε στο QGIS και να δείτε τα "
+"αποτελέσματα."
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:149
+msgid "Select by location"
+msgstr "Επιλογή κατά θέση"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:151
+msgid "Get all the buildings in the KwaZulu region:"
+msgstr "Πάρτε όλα τα κτίρια στην περιοχή KwaZulu:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:173
+msgid "Or, if we create a view from it:"
+msgstr "Ή, αν δημιουργήσουμε μια προβολή από αυτό:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:183
+msgid "Add the view as a layer and view it in QGIS:"
+msgstr "Προσθέστε την προβολή ως επίπεδο και δείτε την στο QGIS:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:191
+msgid "Show a list of all the names of regions adjoining the Hokkaido region:"
+msgstr ""
+"Εμφάνιση λίστας με όλα τα ονόματα των περιοχών που συνορεύουν με την περιοχή"
+" Hokkaido:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:211
+msgid "As a view:"
+msgstr "Ως προβολή:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:221
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:266
+msgid "In QGIS:"
+msgstr "Στο QGIS:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:226
+msgid ""
+"Note the missing region (Queensland). This may be due to a topology error. "
+"Artifacts such as this can alert us to potential problems in the data. To "
+"solve this enigma without getting caught up in the anomalies the data may "
+"have, we could use a buffer intersect instead:"
+msgstr ""
+"Προσέξτε την Missing περιοχή (Queensland). Αυτό μπορεί να οφείλεται σε "
+"σφάλμα τοπολογίας. Τέτοια αντικείμενα μπορεί να μας προειδοποιήσουν για "
+"πιθανά προβλήματα στα δεδομένα. Για να λύσουμε αυτό το αίνιγμα χωρίς να "
+"εμπλακούμε στις ανωμαλίες που μπορεί να έχουν τα δεδομένα, μπορούμε να "
+"χρησιμοποιήσουμε μια διασταύρωση ζώνης επιρροής (buffer) αντί αυτού:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:238
+msgid "This creates a buffer of 100 meters around the region Hokkaido."
+msgstr ""
+"Αυτό δημιουργεί μια ζώνη επιρροής 100 μέτρων γύρω από την περιοχή Hokkaido."
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:240
+msgid "The darker area is the buffer:"
+msgstr "Η πιο σκούρα περιοχή είναι η ζώνη επιρροής:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:245
+msgid "Select using the buffer:"
+msgstr "Επιλογή χρησιμοποιώντας τη ζώνη επιρροής:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:260
+msgid ""
+"In this query, the original buffer view is used as any other table would be."
+" It is given the alias ``a``, and its geometry field, ``a.geom``, is used to"
+" select any polygon in the ``region`` table (alias ``b``) that intersects "
+"it. However, Hokkaido itself is excluded from this select statement, because"
+" we don't want it; we only want the regions adjoining it."
+msgstr ""
+"Σε αυτό το ερώτημα, η αρχική προβολή ζώνης επιρροής χρησιμοποιείται όπως "
+"οποιοσδήποτε άλλος πίνακας. Στου δίνεται το ψευδώνυμο ``a``, και το πεδίο "
+"γεωμετρίας του, ``a.geom``, χρησιμοποιείται για να επιλέξει οποιοδήποτε "
+"πολύγωνο στον πίνακα ``region`` (ψευδώνυμο ``b``) που το διασταυρώνει. "
+"Ωστόσο, η ίδια η Hokkaido εξαιρείται από αυτή την εντολή επιλογής, επειδή "
+"δεν την θέλουμε. Θέλουμε μόνο τις περιοχές που την συνορεύουν."
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:271
+msgid ""
+"It is also possible to select all objects within a given distance, without "
+"the extra step of creating a buffer:"
+msgstr ""
+"Είναι επίσης δυνατό να επιλέξετε όλα τα αντικείμενα εντός μιας δεδομένης "
+"απόστασης, χωρίς το επιπλέον βήμα δημιουργίας ζώνης επιρροής:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:283
+msgid ""
+"This achieves the same result, without need for the interim buffer step:"
+msgstr ""
+"Αυτό επιτυγχάνει το ίδιο αποτέλεσμα, χωρίς την ανάγκη για το ενδιάμεσο βήμα "
+"ζώνης επιρροής:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:292
+msgid ""
+"Show a list of unique town names for all buildings in the Queensland region:"
+msgstr ""
+"Εμφάνιση λίστας μοναδικών ονομάτων πόλεων για όλα τα κτίρια στην περιοχή "
+"Queensland:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:375
+msgid "In Conclusion"
+msgstr "Συμπεράσματα"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:377
+msgid ""
+"You have seen how to query spatial objects using the new database functions "
+"from PostGIS."
+msgstr ""
+"Είδατε πώς να ερωτάτε χωρικά αντικείμενα χρησιμοποιώντας τις νέες "
+"συναρτήσεις βάσης δεδομένων από το PostGIS."
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:381
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:383
+msgid ""
+"Next we're going to investigate the structures of more complex geometries "
+"and how to create them using PostGIS."
+msgstr ""
+"Στο επόμενο βήμα θα διερευνήσουμε τις δομές πιο σύνθετων γεωμετριών και πώς "
+"να τις δημιουργήσουμε χρησιμοποιώντας το PostGIS."

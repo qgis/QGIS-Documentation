@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Prodromos Nikolaidis, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Prodromos Nikolaidis, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,135 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/qgis_server/install.rst:6
+msgid "Lesson: Install QGIS Server"
+msgstr "Μάθημα: Εγκατάσταση QGIS Server"
+
+#: ../../docs/training_manual/qgis_server/install.rst:8
+msgid ""
+"**The goal for this lesson:** To learn how to install **QGIS Server** on "
+"Debian Stretch. With negligible variations you can also follow it for any "
+"Debian based distribution like Ubuntu and its derivatives."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Να μάθετε πώς να εγκαταστήσετε το **QGIS "
+"Server** στο Debian Stretch. Με αμελητέες παραλλαγές μπορείτε επίσης να το "
+"ακολουθήσετε για οποιαδήποτε διανομή βασισμένη στο Debian όπως το Ubuntu και"
+" τα παράγωγά του."
+
+#: ../../docs/training_manual/qgis_server/install.rst:17
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Install from packages"
+msgstr ":abbr:`★★☆ (Moderate level)` Ακολουθήστε: Εγκατάσταση από πακέτα"
+
+#: ../../docs/training_manual/qgis_server/install.rst:19
+msgid ""
+"In this lesson we're going to do only the install from packages as shown "
+"`here <https://qgis.org/resources/installation-guide/#linux>`_ ."
+msgstr ""
+"Σε αυτό το μάθημα πρόκειται να κάνουμε μόνο την εγκατάσταση από πακέτα όπως "
+"φαίνεται `εδώ <https://qgis.org/resources/installation-guide/#linux>`_ ."
+
+#: ../../docs/training_manual/qgis_server/install.rst:22
+msgid "Install QGIS Server with:"
+msgstr "Εγκαταστήστε το QGIS Server με:"
+
+#: ../../docs/training_manual/qgis_server/install.rst:31
+msgid ""
+"QGIS Server should be used in production without QGIS Desktop (with the "
+"accompanying X Server) installed on the same machine."
+msgstr ""
+"Το QGIS Server θα πρέπει να χρησιμοποιείται σε παραγωγή χωρίς το QGIS "
+"Desktop (με τον συνοδευόμενο X Server) εγκατεστημένο στο ίδιο μηχάνημα."
+
+#: ../../docs/training_manual/qgis_server/install.rst:35
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: QGIS Server Executable"
+msgstr ":abbr:`★★☆ (Moderate level)` Ακολουθήστε: Εκτελέσιμο QGIS Server"
+
+#: ../../docs/training_manual/qgis_server/install.rst:37
+msgid ""
+"The QGIS Server executable is ``qgis_mapserv.fcgi``. You can check where it "
+"has been installed by running ``find / -name 'qgis_mapserv.fcgi'`` which "
+"should output something like ``/usr/lib/cgi-bin/qgis_mapserv.fcgi``."
+msgstr ""
+"Το εκτελέσιμο του QGIS Server είναι ``qgis_mapserv.fcgi``. Μπορείτε να "
+"ελέγξετε πού έχει εγκατασταθεί εκτελώντας ``find / -name "
+"'qgis_mapserv.fcgi'`` που θα πρέπει να εμφανίσει κάτι σαν ``/usr/lib/cgi-"
+"bin/qgis_mapserv.fcgi``."
+
+#: ../../docs/training_manual/qgis_server/install.rst:59
+msgid "We'll see later on how to make WMS requests."
+msgstr "Θα δούμε αργότερα πώς να κάνουμε αιτήματα WMS."
+
+#: ../../docs/training_manual/qgis_server/install.rst:62
+msgid ":abbr:`★★★ (Advanced level)` HTTP Server Configuration"
+msgstr ":abbr:`★★★ (Advanced level)` Διαμόρφωση HTTP διακομιστή"
+
+#: ../../docs/training_manual/qgis_server/install.rst:64
+msgid ""
+"In order to access on the installed QGIS server from an Internet Browser we "
+"need to use an HTTP server. The Apache HTTP Server installation process is "
+"detailed in :ref:`httpserver` section."
+msgstr ""
+"Προκειμένου να έχετε πρόσβαση στο εγκατεστημένο QGIS server από ένα "
+"πρόγραμμα περιήγησης στο Διαδίκτυο, χρειαζόμαστε να χρησιμοποιήσουμε έναν "
+"HTTP διακομιστή. Η διαδικασία εγκατάστασης του Apache HTTP Server "
+"περιγράφεται λεπτομερώς στην ενότητα :ref:`httpserver`."
+
+#: ../../docs/training_manual/qgis_server/install.rst:69
+msgid ""
+"If you installed QGIS Server without running an X Server (included in Linux "
+"Desktop) and if you also want to use the ``GetPrint`` command then you "
+"should install a fake X Server and tell QGIS Server to use it. You can do "
+"that by following the :ref:`Xvfb installation process <xvfb>`."
+msgstr ""
+"Αν εγκαταστήσατε το QGIS Server χωρίς να εκτελείτε έναν X Server (που "
+"περιλαμβάνεται στο Linux Desktop) και αν θέλετε επίσης να χρησιμοποιήσετε "
+"την εντολή ``GetPrint``, τότε θα πρέπει να εγκαταστήσετε έναν εικονικό X "
+"Server και να πείτε στο QGIS Server να τον χρησιμοποιήσει. Μπορείτε να το "
+"κάνετε αυτό ακολουθώντας τη :ref:`διαδικασία εγκατάστασης Xvfb <xvfb>`."
+
+#: ../../docs/training_manual/qgis_server/install.rst:76
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Create another virtual host"
+msgstr ""
+":abbr:`★★☆ (Moderate level)` Ακολουθήστε: Δημιουργία άλλου εικονικού host"
+
+#: ../../docs/training_manual/qgis_server/install.rst:78
+msgid ""
+"Let's create another Apache virtual host pointing to QGIS Server. You can "
+"choose whatever name you like (``coco.bango``, ``super.duper.training``, "
+"``example.com``, etc.) but for simplicity sake we're going to use "
+"``myhost``."
+msgstr ""
+"Ας δημιουργήσουμε έναν άλλον εικονικό host Apache που να δείχνει στο QGIS "
+"Server. Μπορείτε να επιλέξετε οποιοδήποτε όνομα σας αρέσει (``coco.bango``, "
+"``super.duper.training``, ``example.com``, κ.λπ.), αλλά για χάρη της "
+"απλότητας θα χρησιμοποιήσουμε το ``myhost``."
+
+#: ../../docs/training_manual/qgis_server/install.rst:125
+msgid "In Conclusion"
+msgstr "Συμπέρασμα"
+
+#: ../../docs/training_manual/qgis_server/install.rst:127
+msgid ""
+"You learned how to install different QGIS Server versions from packages, how"
+" to configure Apache with QGIS Server, on Debian based Linux distros."
+msgstr ""
+"Μάθατε πώς να εγκαταστήσετε διαφορετικές εκδόσεις του QGIS Server από "
+"πακέτα, πώς να διαμορφώσετε το Apache με το QGIS Server, σε διανομές Linux "
+"βασισμένες στο Debian."
+
+#: ../../docs/training_manual/qgis_server/install.rst:131
+msgid "What's Next?"
+msgstr "Τι Ακολουθεί;"
+
+#: ../../docs/training_manual/qgis_server/install.rst:133
+msgid ""
+"Now that you've installed QGIS Server and it's accessible through the HTTP "
+"protocol, we need to learn how to access some of the services it can offer. "
+"The topic of the next lesson is to learn how to access QGIS Server WMS "
+"services."
+msgstr ""
+"Τώρα που έχετε εγκαταστήσει το QGIS Server και είναι προσβάσιμο μέσω του "
+"πρωτοκόλλου HTTP, χρειάζεται να μάθουμε πώς να έχουμε πρόσβαση σε μερικές "
+"από τις υπηρεσίες που μπορεί να προσφέρει. Το θέμα του επόμενου μαθήματος "
+"είναι να μάθουμε πώς να έχουμε πρόσβαση στις υπηρεσίες WMS του QGIS Server."

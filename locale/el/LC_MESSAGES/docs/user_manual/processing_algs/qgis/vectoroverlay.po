@@ -7,20 +7,21 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -32,6 +33,74 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:2
+msgid "Vector overlay"
+msgstr "Επικάλυψη διανυσματικών επιπέδων"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:14
+msgid "Clip"
+msgstr "Αποκοπή"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:15
+msgid ""
+"Clips a vector layer using the features of an additional polygon layer."
+msgstr ""
+"Αποκόπτει ένα διανυσματικό επίπεδο χρησιμοποιώντας τα χαρακτηριστικά ενός "
+"επιπλέον επιπέδου πολυγώνων."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:18
+msgid ""
+"Only the parts of the features in the input layer that fall within the "
+"polygons of the overlay layer will be added to the resulting layer."
+msgstr ""
+"Μόνο τα τμήματα των χαρακτηριστικών του εισερχόμενου επιπέδου που πέφτουν "
+"εντός των πολυγώνων του επιπέδου επικάλυψης θα προστεθούν στο προκύπτον "
+"επίπεδο."
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:5
+msgid ""
+"This operation modifies only the features geometry. The attribute values of "
+"the features are **not modified**, although properties such as area or "
+"length of the features will be modified by the overlay operation. If such "
+"properties are stored as attributes, those attributes will have to be "
+"manually updated."
+msgstr ""
+"Αυτή η λειτουργία τροποποιεί μόνο τη γεωμετρία των χαρακτηριστικών. Οι τιμές"
+" χαρακτηριστικών των χαρακτηριστικών **δεν τροποποιούνται**, αν και "
+"ιδιότητες όπως η επιφάνεια ή το μήκος των χαρακτηριστικών θα τροποποιηθούν "
+"από τη λειτουργία επικάλυψης. Αν τέτοιες ιδιότητες αποθηκεύονται ως "
+"χαρακτηριστικά, αυτά τα χαρακτηριστικά θα χρειαστεί να ενημερωθούν "
+"χειροκίνητα."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:25
+msgid ""
+"This algorithm uses spatial indexes on the providers, prepared geometries "
+"and apply a clipping operation if the geometry isn't wholly contained by the"
+" mask geometry."
+msgstr ""
+"Αυτός ο αλγόριθμος χρησιμοποιεί χωρικούς δείκτες στους παρόχους, "
+"προετοιμασμένες γεωμετρίες και εφαρμόζει μια λειτουργία αποκοπής αν η "
+"γεωμετρία δεν περιέχεται εξ ολοκλήρου από τη γεωμετρία μάσκας."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:32
+msgid ""
+"Clipping operation between a two-feature input layer 'a' and a single "
+"feature overlay layer 'b' (left) - resulting in a new layer with the "
+"modified 'a' features (right)"
+msgstr ""
+"Λειτουργία αποκοπής μεταξύ ενός εισερχόμενου επιπέδου δύο χαρακτηριστικών "
+"'a' και ενός επιπέδου επικάλυψης ενός χαρακτηριστικού 'b' (αριστερά) - με "
+"αποτέλεσμα ένα νέο επίπεδο με τα τροποποιημένα χαρακτηριστικά 'a' (δεξιά)"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:36
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:126
+msgid ""
+"|checkbox| Allows :ref:`features in-place modification "
+"<processing_inplace_edit>` of point, line, and polygon features"
+msgstr ""
+"|checkbox| Επιτρέπει την :ref:`τροποποίηση χαρακτηριστικών επιτόπου "
+"<processing_inplace_edit>` σημείων, γραμμών και χαρακτηριστικών πολυγώνων"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1262
 msgid "checkbox"
@@ -67,7 +136,7 @@ msgstr "checkbox"
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1214
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1235
 msgid "Label"
-msgstr "Label"
+msgstr "Ετικέτα"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:52
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:86
@@ -100,6 +169,40 @@ msgstr "Label"
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1236
 msgid "Name"
 msgstr "Όνομα"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:53
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:87
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:146
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:184
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:206
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:261
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:297
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:349
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:396
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:454
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:510
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:539
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:596
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:620
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:640
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:687
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:739
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:758
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:808
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:842
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:902
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:937
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:966
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1041
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1077
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1106
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1180
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1216
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1237
+msgid "Type"
+msgstr ""
+"Προαιρετικό - ``IDENTIFIER`` - [string] - Ένα μοναδικό αναγνωριστικό για το "
+"επίπεδο"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:56
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:149
@@ -147,12 +250,161 @@ msgstr "``OVERLAY``"
 msgid "``OUTPUT``"
 msgstr "``OUTPUT``"
 
+#: ../../docs/user_manual/processing_algs/algs_include.rst:8
+msgid "The file encoding can also be changed here."
+msgstr "Η κωδικοποίηση αρχείου μπορεί επίσης να αλλάξει εδώ."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:78
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:197
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:288
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:387
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:530
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:631
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:749
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:833
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:957
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1097
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1228
+msgid "Outputs"
+msgstr "Έξοδοι"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:97
+msgid "**Algorithm ID**: ``native:clip``"
+msgstr "**Αναγνωριστικό Αλγορίθμου**: ``native:clip``"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:8
+msgid ""
+"The *algorithm id* is displayed when you hover over the algorithm in the "
+"Processing Toolbox. The *parameter dictionary* provides the parameter NAMEs "
+"and values. See :ref:`processing_console` for details on how to run "
+"processing algorithms from the Python console."
+msgstr ""
+"Το *αναγνωριστικό αλγορίθμου* εμφανίζεται όταν τοποθετήσετε το ποντίκι πάνω "
+"από τον αλγόριθμο στην Εργαλειοθήκη Επεξεργασίας. Η *λεξικό παραμέτρων* "
+"παρέχει τα ΟΝΟΜΑΤΑ και τις τιμές των παραμέτρων. Δείτε "
+":ref:`processing_console` για λεπτομέρειες σχετικά με το πώς να εκτελέσετε "
+"αλγόριθμους επεξεργασίας από την Python κονσόλα."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:107
+msgid "Difference"
+msgstr "Διαφορά"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:108
+msgid ""
+"Extracts features from the input layer that don't fall within the boundaries"
+" of the overlay layer."
+msgstr ""
+"Εξάγει χαρακτηριστικά από το εισερχόμενο επίπεδο που δεν πέφτουν εντός των "
+"ορίων του επιπέδου επικάλυψης."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:111
+msgid ""
+"Input layer features that partially overlap the overlay layer feature(s) are"
+" split along the boundary of those feature(s) and only the portions outside "
+"the overlay layer features are retained."
+msgstr ""
+"Τα χαρακτηριστικά του εισερχόμενου επιπέδου που επικαλύπτουν μερικώς το(α) "
+"χαρακτηριστικό(α) του επιπέδου επικάλυψης διαιρούνται κατά μήκος του ορίου "
+"αυτών των χαρακτηριστικών και διατηρούνται μόνο τα τμήματα εκτός των "
+"χαρακτηριστικών του επιπέδου επικάλυψης."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:122
+msgid ""
+"Difference operation between a two-features input layer 'a' and a single "
+"feature overlay layer 'b' (left) - resulting in a new layer with the "
+"modified 'a' features (right)"
+msgstr ""
+"Λειτουργία διαφοράς μεταξύ εισερχόμενου επιπέδου δύο χαρακτηριστικών 'a' και"
+" ενός επιπέδου επικάλυψης ενός χαρακτηριστικού 'b' (αριστερά) - με "
+"αποτέλεσμα ένα νέο επίπεδο με τα τροποποιημένα χαρακτηριστικά 'a' (δεξιά)"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:137
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:445
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:587
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:678
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:893
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1032
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1171
+msgid "Basic parameters"
+msgstr "Βασικές παράμετροι"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:175
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:501
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:611
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:730
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:928
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1068
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1207
+msgid "Advanced parameters"
+msgstr "Προχωρημένες παράμετροι"
+
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:189
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:522
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:949
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1089
 msgid "``GRID_SIZE``"
 msgstr "``GRID_SIZE``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:217
+msgid "**Algorithm ID**: ``native:difference``"
+msgstr "**Αναγνωριστικό Αλγορίθμου**: ``native:difference``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:227
+msgid "Difference (multiple)"
+msgstr "Διαφορά (πολλαπλά)"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:229
+msgid ""
+"Extracts features from the input layer that fall completely outside or only "
+"partially overlap the features from any of the overlay layer(s)."
+msgstr ""
+"Εξάγει χαρακτηριστικά από το εισερχόμενο επίπεδο που πέφτουν εντελώς εκτός ή"
+" μόνο μερικώς επικαλύπτουν τα χαρακτηριστικά από οποιοδήποτε από τα επίπεδα "
+"επικάλυψης."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:232
+msgid ""
+"For each overlay layer the difference is calculated between the result of "
+"all previous difference operations and this overlay layer. Input layer "
+"features that partially overlap feature(s) in the overlay layer are split "
+"along those features' boundary and only the portions outside the overlay "
+"layer features are retained."
+msgstr ""
+"Για κάθε επίπεδο επικάλυψης η διαφορά υπολογίζεται μεταξύ του αποτελέσματος "
+"του όλων των προηγούμενων λειτουργιών διαφοράς και αυτού του επιπέδου "
+"επικάλυψης. Τα χαρακτηριστικά του εισερχόμενου επιπέδου που επικαλύπτουν "
+"μερικώς το(α) χαρακτηριστικό(α) στο επίπεδο επικάλυψης διαιρούνται κατά "
+"μήκος του ορίου αυτών των χαρακτηριστικών και μόνο τα τμήματα εκτός των "
+"χαρακτηριστικών του επιπέδου επικάλυψης διατηρούνται."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:245
+msgid ""
+"Difference operation between a two-feature input layer 'a' and single "
+"feature overlay layers 'b' and 'c' (left) - resulting in a new layer with "
+"the modified 'a' features (right)"
+msgstr ""
+"Λειτουργία διαφοράς μεταξύ εισερχόμενου επιπέδου δύο χαρακτηριστικών 'a' και"
+" μεμονωμένων χαρακτηριστικών επιπέδων επικάλυψης ενός χαρακτηριστικού 'b' "
+"και 'c' (αριστερά) - με αποτέλεσμα ένα νέο επίπεδο με τα τροποποιημένα "
+"χαρακτηριστικά 'a' (δεξιά)"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:308
+msgid "**Algorithm ID**: ``native:multidifference``"
+msgstr "**Αναγνωριστικό Αλγορίθμου**: ``native:multidifference``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:318
+msgid "Extract/clip by extent"
+msgstr "Εξαγωγή/αποκοπή κατά έκταση"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:319
+msgid ""
+"Creates a new vector layer that only contains features which fall within a "
+"specified extent. Any features which intersect the extent will be included "
+"by default."
+msgstr ""
+"Δημιουργεί ένα νέο διανυσματικό επίπεδο που περιέχει μόνο χαρακτηριστικά τα "
+"οποία πέφτουν εντός μιας καθορισμένης έκτασης. Οποιαδήποτε χαρακτηριστικά τα"
+" οποία τέμνουν την έκταση θα περιλαμβάνονται από προεπιλογή."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:337
 msgid ":ref:`qgisclip`"
@@ -162,10 +414,157 @@ msgstr ":ref:`qgisclip`"
 msgid "``EXTENT``"
 msgstr "``EXTENT``"
 
+#: ../../docs/user_manual/processing_algs/algs_include.rst:3
+msgid "Available methods are:"
+msgstr "Οι διαθέσιμες μέθοδοι είναι:"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:420
+msgid ""
+"Features in the intersection layer are assigned the attributes of the "
+"overlapping features from both the input and overlay layers."
+msgstr ""
+"Εξάγει τα τμήματα των χαρακτηριστικών από το εισερχόμενο επίπεδο που "
+"επικαλύπτουν χαρακτηριστικά στο επίπεδο επικάλυψης."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:430
+msgid ""
+"Intersection operation between a two-feature input layer 'a' and a single "
+"feature overlay layer 'b' (left) - overlapping areas become a new two-"
+"feature layer with both layers' attributes (right)"
+msgstr ""
+"Τα χαρακτηριστικά στο επίπεδο τομής αναθέτουν τις ιδιότητες των "
+"επικαλυπτόμενων χαρακτηριστικών και από τα δύο, εισερχόμενο και επίπεδο "
+"επικάλυψης."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:437
+msgid ""
+"This algorithm drops existing primary keys or FID values and regenerates "
+"them in output layers."
+msgstr ""
+"**Προεπιλεγμένο μενού**: :menuselection:`Διανύσματα --> Εργαλεία "
+"γεωεπεξεργασίας`"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:560
+msgid "Intersection (multiple)"
+msgstr "**Αναγνωριστικό Αλγορίθμου**: ``native:intersection``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:564
+msgid ""
+"Features in the output layer are assigned the attributes of the overlapping "
+"features from both the input and overlay layers."
+msgstr ""
+"Εξάγει τα επικαλυπτόμενα τμήματα των χαρακτηριστικών στο εισερχόμενο και σε "
+"όλα τα επίπεδα επικάλυψης."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:574
+msgid ""
+"Intersection operation between a two-feature input layer 'a' and single "
+"feature overlay layers 'b' and 'c' (left) - overlapping areas become a new "
+"two-feature layer with all layers' attributes (right)"
+msgstr ""
+"Στα χαρακτηριστικά του επιπέδου εξόδου αναθέτονται οι ιδιότητες των "
+"επικαλυπτόμενων χαρακτηριστικών και από τα δύο, εισερχόμενο και επίπεδα "
+"επικάλυψης."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:579
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:672
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:796
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:884
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1023
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1162
+msgid ""
+"This algorithm drops existing primary keys or FID values and regenerate them"
+" in output layers."
+msgstr ""
+"Αυτό ο αλγόριθμος drops existing primary keys ή FID τιμές και regenerate "
+"them σε output επίπεδα."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:661
+msgid "Line intersections"
+msgstr "**Αναγνωριστικό Αλγορίθμου**: ``native:multiintersection``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:667
+msgid "Points of intersection"
+msgstr ""
+"Δημιουργεί χαρακτηριστικά σημείων στα οποία οι γραμμές από τα δύο επίπεδα "
+"τέμνονται."
+
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:694
 msgid "``INTERSECT``"
 msgstr "``INTERSECT``"
 
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:779
+msgid "Split with lines"
+msgstr "**Αναγνωριστικό Αλγορίθμου**: ``native:lineintersections``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:790
+msgid "Split lines"
+msgstr ""
+"Η έξοδος θα περιέχει πολλαπλές γεωμετρίες για τα διαιρεμένα χαρακτηριστικά."
+
 #: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:815
 msgid "``LINES``"
 msgstr "``LINES``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:867
+msgid ""
+"The attribute table of the symmetrical difference layer contains attributes "
+"and fields from both the input and overlay layers."
+msgstr ""
+"Δημιουργεί ένα επίπεδο που περιέχει χαρακτηριστικά και από τα δύο, "
+"εισερχόμενο και επίπεδο επικάλυψης αλλά με τις επικαλυπτόμενες περιοχές "
+"μεταξύ των δύο επιπέδων αφαιρεμένες."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:877
+msgid ""
+"Symmetrical difference operation between a two-features input layer 'a' and "
+"a single feature overlay layer 'b' (left) - resulting three-feature layer "
+"with both layers' attributes (right)"
+msgstr ""
+"Ο πίνακας ιδιοτήτων του επιπέδου συμμετρικής διαφοράς περιέχει ιδιότητες και"
+" πεδία και από τα δύο, εισερχόμενο και επίπεδο επικάλυψης."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:996
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1137
+msgid ""
+"Union operation with a single input layer with two overlapping features "
+"(left) - resulting in four features (middle) - features moved for clarity "
+"(right)"
+msgstr ""
+"Ελέγχει τις επικαλύψεις μεταξύ χαρακτηριστικών εντός του εισερχόμενου "
+"επιπέδου και δημιουργεί ξεχωριστά χαρακτηριστικά για επικαλυπτόμενα και μη "
+"επικαλυπτόμενα τμήματα. Η περιοχή επικάλυψης θα δημιουργήσει τόσα όμοια "
+"επικαλυπτόμενα χαρακτηριστικά όσα υπάρχουν χαρακτηριστικά που συμμετέχουν σε"
+" αυτή την επικάλυψη."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:999
+msgid ""
+"An overlay layer can also be used, in which case features from each layer "
+"are split at their overlap with features from the other one, creating a "
+"layer containing all the portions from both input and overlay layers. "
+"Features on the same layer will not split each other. The attribute table of"
+" the union layer is filled with attribute values from the respective "
+"original layer for non-overlapping features, and attribute values from both "
+"layers for overlapping features."
+msgstr ""
+"Λειτουργία ένωσης με ένα μόνο εισερχόμενο επίπεδο με δύο επικαλυπτόμενα "
+"χαρακτηριστικά (αριστερά) - με αποτέλεσμα τέσσερα χαρακτηριστικά (μέση) - "
+"μετακινημένα χαρακτηριστικά για σαφήνεια (δεξιά)"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1127
+msgid "Union (multiple)"
+msgstr "**Αναγνωριστικό Αλγορίθμου**: ``native:union``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectoroverlay.rst:1140
+msgid ""
+"Multiple overlay layers can also be used, in which case features from each "
+"layer are split at their overlap with features from all other layers, "
+"creating a layer containing all the portions from both input and overlay "
+"layers. Features on the same layer will not split each other. The attribute "
+"table of the Union layer is filled with attribute values from the respective"
+" original layer for non-overlapping features, and attribute values from "
+"overlay layers for overlapping features."
+msgstr ""
+"Λειτουργία ένωσης με ένα μόνο εισερχόμενο επίπεδο με δύο επικαλυπτόμενα "
+"χαρακτηριστικά (αριστερά) - με αποτέλεσμα τέσσερα χαρακτηριστικά (μέση) - "
+"μετακινημένα χαρακτηριστικά για σαφήνεια (δεξιά)"

@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,21 +33,220 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/training_manual/vector_classification/label_tool.rst:2
+msgid "Lesson: Labels"
+msgstr "Μάθημα: Ετικέτες"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:4
+msgid ""
+"Labels can be added to a map to show any information about an object. Any "
+"vector layer can have labels associated with it. These labels rely on the "
+"attribute data of a layer for their content."
+msgstr ""
+"Οι ετικέτες μπορούν να προστεθούν σε έναν χάρτη για να δείξουν οποιαδήποτε "
+"πληροφορία για ένα αντικείμενο. Οποιοδήποτε διανυσματικό επίπεδο μπορεί να "
+"έχει συνδεδεμένες ετικέτες. Αυτές οι ετικέτες βασίζονται στα δεδομένα "
+"χαρακτηριστικών ενός επιπέδου για το περιεχόμενό τους."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:8
+msgid ""
+"**The goal for this lesson:** To apply useful and good-looking labels to a "
+"layer."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Να εφαρμόσετε χρήσιμες και καλοφτιαγμένες "
+"ετικέτες σε ένα επίπεδο."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:13
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Using Labels"
+msgstr ":abbr:`★☆☆ (Basic level)` Ακολουθήστε: Χρήση Ετικετών"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:15
+msgid "First, ensure that the |labelingSingle| button is visible in the GUI:"
+msgstr ""
+"Πρώτα, βεβαιωθείτε ότι το κουμπί |labelingSingle| είναι ορατό στη διεπαφή:"
+
 #: ../../docs/training_manual/vector_classification/label_tool.rst:397
 msgid "labelingSingle"
 msgstr "labelingSingle"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:27
+msgid ""
+"You'll need to choose which field in the attributes will be used for the "
+"labels. In the previous lesson, you decided that the ``name`` field was the "
+"most suitable one for this purpose."
+msgstr ""
+"#. Αλλάξτε από :guilabel:`No Labels` σε |labelingSingle| :guilabel:`Single "
+"Labels`"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:45
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Changing Label Options"
+msgstr "Ο χάρτης θα πρέπει τώρα να έχει ετικέτες σαν αυτή:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:87
+msgid ""
+"Now we can address the positioning of the labels in relation to their point "
+"markers."
+msgstr ""
+"Θα δείτε ότι αυτό προσθέτει ένα έγχρωμο περίγραμμα στις ετικέτες των "
+"τοποθεσιών, κάνοντάς τις ευκολότερες στην επιλογή στον χάρτη:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:103
+msgid ""
+":abbr:`★★☆ (Moderate level)` Follow Along: Using Labels Instead of Layer "
+"Symbology"
+msgstr ""
+"Θα δείτε ότι οι ετικέτες δεν επικαλύπτονται πλέον τους δείκτες σημείων τους."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:111
+msgid ""
+"To name an example: on a map of the world, the point given for the European "
+"Union may be somewhere in Poland, for instance. To someone reading the map, "
+"seeing a point labeled *European Union* in Poland, it may seem that the "
+"capital of the European Union is therefore in Poland."
+msgstr ""
+"Σε πολλές περιπτώσεις, η θέση ενός σημείου δεν χρειάζεται να είναι πολύ "
+"συγκεκριμένη. Για παράδειγμα, τα περισσότερα σημεία στο επίπεδο ``places`` "
+"αναφέρονται σε ολόκληρες πόλεις ή προάστια, και το συγκεκριμένο σημείο που "
+"συσχετίζεται με τέτοια χαρακτηριστικά δεν είναι τόσο συγκεκριμένο σε μεγάλη "
+"κλίμακα. Στην πραγματικότητα, το να δίνετε ένα σημείο που είναι πολύ "
+"συγκεκριμένο είναι συχνά μπερδευτικό για κάποιον που διαβάζει έναν χάρτη."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:119
+msgid ""
+"In QGIS, you can do this by changing the position of the labels to be "
+"rendered directly over the points they refer to."
+msgstr ""
+"Επομένως, για να αποτρέψετε αυτού του είδους την παρεξήγηση, είναι συχνά "
+"χρήσιμο να απενεργοποιήσετε τα σύμβολα σημείων και να τα αντικαταστήσετε "
+"πλήρως με ετικέτες."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:127
+msgid ""
+"This will reveal the :guilabel:`Quadrant` options which you can use to set "
+"the position of the label in relation to the point marker. In this case, we "
+"want the label to be centered on the point, so choose the center quadrant:"
+msgstr ""
+"Αυτό θα αποκαλύψει τις επιλογές :guilabel:`Quadrant` τις οποίες μπορείτε να "
+"χρησιμοποιήσετε για να ορίσετε τη θέση της ετικέτας σε σχέση με τον δείκτη "
+"σημείου. Στην περίπτωση αυτή, θέλουμε η ετικέτα να είναι κεντραρισμένη στο "
+"σημείο, οπότε επιλέξτε το κεντρικό τεταρτημόριο:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:145
+msgid ""
+"If you were to zoom out on the map, you would see that some of the labels "
+"disappear at larger scales to avoid overlapping. Sometimes this is what you "
+"want when dealing with datasets that have many points, but at other times "
+"you will lose useful information this way. There is another possibility for "
+"handling cases like this, which we'll cover in a later exercise in this "
+"lesson. For now, zoom out and click on the |showUnplacedLabel| button in the"
+" toolbar and see what happens."
+msgstr ""
+"Αν μεγεθύνατε προς τα έξω στον χάρτη, θα βλέπατε ότι μερικές από τις "
+"ετικέτες εξαφανίζονται σε μεγαλύτερες κλίμακες για να αποφευχθεί η "
+"επικάλυψη. Μερικές φορές αυτό είναι που θέλετε όταν ασχολείστε με σύνολα "
+"δεδομένων που έχουν πολλά σημεία, αλλά άλλες φορές θα χάσετε χρήσιμες "
+"πληροφορίες με αυτόν τον τρόπο. Υπάρχει μια άλλη δυνατότητα για την "
+"αντιμετώπιση περιπτώσεων σαν αυτή, την οποία θα καλύψουμε σε μια "
+"μεταγενέστερη άσκηση σε αυτό το μάθημα. Για τώρα, μεγεθύνετε προς τα έξω και"
+" κάντε κλικ στο κουμπί |showUnplacedLabel| στη γραμμή εργαλείων και δείτε τι"
+" συμβαίνει."
 
 #: ../../docs/training_manual/vector_classification/label_tool.rst:414
 msgid "showUnplacedLabel"
 msgstr "showUnplacedLabel"
 
+#: ../../docs/training_manual/vector_classification/label_tool.rst:155
+msgid ":abbr:`★★☆ (Moderate level)` Try Yourself: Customize the Labels"
+msgstr ""
+":abbr:`★★☆ (Moderate level)` Δοκιμάστε το μόνοι σας: Προσαρμόστε τις "
+"Ετικέτες"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:163
+msgid ""
+"Your map should now show the marker points and the labels should be offset "
+"by 2mm. The style of the markers and labels should allow both to be clearly "
+"visible on the map:"
+msgstr ""
+"Ο χάρτης σας θα πρέπει τώρα να δείχνει τα σημεία δεικτών και οι ετικέτες θα "
+"πρέπει να έχουν μετατόπιση κατά 2mm. Το στυλ των δεικτών και των ετικετών θα"
+" πρέπει να επιτρέπει και τα δύο να είναι σαφώς ορατά στον χάρτη:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:177
+msgid "One possible solution has this final product:"
+msgstr "Μια πιθανή λύση έχει αυτό το τελικό προϊόν:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:182
+msgid "To arrive at this result:"
+msgstr "Για να φτάσετε σε αυτό το αποτέλεσμα:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:223
+msgid ""
+"You'll probably find that the text styling has used default values and the "
+"labels are consequently very hard to read. Update the :guilabel:`Text` to "
+"use a dark-grey or black :guilabel:`Color` and the :guilabel:`Buffer` to use"
+" a light-yellow :guilabel:`Color`."
+msgstr ""
+"#. Κρύψτε το επίπεδο ``places`` ώστε να μην σας αποσπά την προσοχή #. "
+"Ενεργοποιήστε το |labelingSingle| :guilabel:`Single Labels` για το επίπεδο "
+"``roads`` όπως κάνατε παραπάνω για το ``places`` #. Ορίστε το "
+":guilabel:`Size` της γραμματοσειράς σε ``10`` ώστε να μπορείτε να δείτε "
+"περισσότερες ετικέτες #. Μεγεθύνετε στην περιοχή της πόλης |majorUrbanName| "
+"#. Στην καρτέλα :guilabel:`Placement` της καρτέλας :guilabel:`Labels`, "
+"επιλέξτε τις ακόλουθες ρυθμίσεις:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:233
+msgid ""
+"You'll see that some of the road names appear more than once and that's not "
+"always necessary. To prevent this from happening:"
+msgstr "Ο χάρτης θα μοιάζει κάπως με αυτό, ανάλογα με την κλίμακα:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:245
+msgid ""
+"Another useful function is to prevent labels being drawn for features too "
+"short to be of notice."
+msgstr ""
+"και επιλέξτε :guilabel:`Merge connected lines to avoid duplicate labels` "
+"όπως φαίνεται:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:264
+msgid ""
+"As you can see, this hides some labels that were previously visible, because"
+" of the difficulty of making some of them follow twisting street lines while"
+" still being legible. It makes other labels much more useful since they "
+"track the roads rather than float in space between them. You can decide "
+"which of these options to use, depending on what you think seems more useful"
+" or what looks better."
+msgstr ""
+"#. Επιλέξτε την επιλογή :guilabel:`Curved` στο πάνελ :guilabel:`Placement` "
+"της καρτέλας :guilabel:`Labels`"
+
 #: ../../docs/training_manual/vector_classification/label_tool.rst:404
 msgid "openTable"
 msgstr "openTable"
 
+#: ../../docs/training_manual/vector_classification/label_tool.rst:279
+msgid ""
+"It has one *field* which is of interest to us now: ``place`` which defines "
+"the type of urban area for each *record*. We can use this data to influence "
+"the label styles."
+msgstr ""
+":abbr:`★★★ (Advanced level)` Ακολουθήστε: Ρυθμίσεις Οριζόμενες από Δεδομένα"
+
 #: ../../docs/training_manual/vector_classification/label_tool.rst:395
 msgid "dataDefine"
 msgstr "dataDefine"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:305
+msgid ""
+"Notice that the labels for all places whose ``place`` field matches ``town``"
+" are displayed in italics."
+msgstr "#. Κάντε κλικ στο :guilabel:`OK` δύο φορές:"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:313
+msgid ":abbr:`★★★ (Advanced level)` Try Yourself: Using Data Defined Settings"
+msgstr ""
+"Προσέξτε ότι οι ετικέτες για όλες τις τοποθεσίες των οποίων το πεδίο "
+"``place`` ταιριάζει με ``town`` εμφανίζονται με πλάγια γραφή."
 
 #: ../../docs/training_manual/vector_classification/label_tool.rst:416
 msgid "toggleEditing"
@@ -55,6 +255,12 @@ msgstr "toggleEditing"
 #: ../../docs/training_manual/vector_classification/label_tool.rst:402
 msgid "newAttribute"
 msgstr "newAttribute"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:352
+msgid ":abbr:`★★★ (Advanced level)` Further Possibilities With Labeling"
+msgstr ""
+"Τα αποτελέσματα σας, αν χρησιμοποιήσετε τις παραπάνω τιμές, θα πρέπει να "
+"είναι αυτό:"
 
 #: ../../docs/training_manual/vector_classification/label_tool.rst:362
 msgid ""
@@ -87,3 +293,19 @@ msgstr "rotateLabel"
 #: ../../docs/training_manual/vector_classification/label_tool.rst:393
 msgid "changeLabelProperties"
 msgstr "changeLabelProperties"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:369
+msgid "Feel free to explore more possibilities of the labeling system."
+msgstr ""
+"(Αυτά τα εργαλεία θα είναι ενεργά αν τα απαιτούμενα πεδία χαρακτηριστικών "
+"υπάρχουν και βρίσκεστε σε λειτουργία επεξεργασίας.)"
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:373
+msgid "In Conclusion"
+msgstr ""
+"Μη διστάσετε να εξερευνήσετε περισσότερες δυνατότητες του συστήματος "
+"επισήμανσης."
+
+#: ../../docs/training_manual/vector_classification/label_tool.rst:380
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"

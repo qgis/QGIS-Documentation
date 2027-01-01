@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,6 +33,10 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:6
+msgid "Spatial Analysis (Interpolation)"
+msgstr "Χωρική Ανάλυση (Παρεμβολή)"
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:9
 msgid "|gentleLogo|"
@@ -52,6 +57,334 @@ msgstr "Λέξεις-κλειδιά:"
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:15
 msgid "Overview"
 msgstr "Επισκόπηση"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:17
+msgid ""
+"**Spatial analysis** is the process of manipulating spatial information to "
+"extract new information and meaning from the original data. Usually spatial "
+"analysis is carried out with a Geographic Information System (GIS). A GIS "
+"usually provides spatial analysis tools for calculating feature statistics "
+"and carrying out geoprocessing activities as data interpolation. In "
+"hydrology, users will likely emphasize the importance of terrain analysis "
+"and hydrological modelling (modelling the movement of water over and in the "
+"earth). In wildlife management, users are interested in analytical functions"
+" dealing with wildlife point locations and their relationship to the "
+"environment. Each user will have different things they are interested in "
+"depending on the kind of work they do."
+msgstr ""
+"**Χωρική ανάλυση** είναι η διαδικασία χειρισμού χωρικών πληροφοριών για την "
+"εξαγωγή νέων πληροφοριών και νοήματος από τα αρχικά δεδομένα. Συνήθως η "
+"χωρική ανάλυση πραγματοποιείται με ένα Γεωγραφικό Σύστημα Πληροφοριών (GIS)."
+" Ένα GIS παρέχει συνήθως εργαλεία χωρικής ανάλυσης για τον υπολογισμό "
+"στατιστικών χαρακτηριστικών και την εκτέλεση γεωεπεξεργασίας όπως η "
+"παρεμβολή δεδομένων. Στην υδρολογία, οι χρήστες θα δώσουν πιθανώς έμφαση στη"
+" σημασία της ανάλυσης εδάφους και της υδρολογικής μοντελοποίησης "
+"(μοντελοποίηση της κίνησης του νερού στην και κάτω από την επιφάνεια της "
+"γης). Στη διαχείριση άγριας ζωής, οι χρήστες ενδιαφέρονται για αναλυτικές "
+"συναρτήσεις που ασχολούνται με τις θέσεις σημείων άγριας ζωής και τη σχέση "
+"τους με το περιβάλλον. Κάθε χρήστης θα έχει διαφορετικά πράγματα που τον "
+"ενδιαφέρουν ανάλογα με το είδος της εργασίας που κάνει."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:29
+msgid "Spatial interpolation in detail"
+msgstr "Η χωρική παρεμβολή σε λεπτομέρεια"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:31
+msgid ""
+"Spatial interpolation is the process of using points with known values to "
+"estimate values at other unknown points. For example, to make a "
+"precipitation (rainfall) map for your country, you will not find enough "
+"evenly spread weather stations to cover the entire region. Spatial "
+"interpolation can estimate the temperatures at locations without recorded "
+"data by using known temperature readings at nearby weather stations (see "
+":numref:`figure_temperature_map`). This type of interpolated surface is "
+"often called a **statistical surface**. Elevation data, precipitation, snow "
+"accumulation, water table and population density are other types of data "
+"that can be computed using interpolation."
+msgstr ""
+"Η χωρική παρεμβολή είναι η διαδικασία χρήσης σημείων με γνωστές τιμές για "
+"την εκτίμηση τιμών σε άλλα άγνωστα σημεία. Για παράδειγμα, για να "
+"δημιουργήσετε έναν χάρτη βροχόπτωσης (ύετου) για τη χώρα σας, δεν θα βρείτε "
+"αρκετούς ομοιόμορφα διασπαρμένους μετεωρολογικούς σταθμούς για να καλύψουν "
+"ολόκληρη την περιοχή. Η χωρική παρεμβολή μπορεί να εκτιμήσει τις "
+"θερμοκρασίες σε τοποθεσίες χωρίς καταγεγραμμένα δεδομένα χρησιμοποιώντας "
+"γνωστές μετρήσεις θερμοκρασίας σε κοντινούς μετεωρολογικούς σταθμούς (δείτε "
+":numref:`figure_temperature_map`). Αυτού του είδους η παρεμβολή επιφάνεια "
+"ονομάζεται συχνά **στατιστική επιφάνεια**. Δεδομένα υψομέτρου, βροχόπτωσης, "
+"χιονόπτωσης, υδάτινου ορίζοντα και πυκνότητας πληθυσμού είναι άλλοι τύποι "
+"δεδομένων που μπορούν να υπολογιστούν χρησιμοποιώντας παρεμβολή."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:47
+msgid "Temperature map interpolated from South African Weather Stations."
+msgstr ""
+"Χάρτης θερμοκρασίας παρεμβληθείς από Μετεωρολογικούς Σταθμούς της Νότιας "
+"Αφρικής."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:49
+msgid ""
+"Because of high cost and limited resources, data collection is usually "
+"conducted only in a limited number of selected point locations. In GIS, "
+"spatial interpolation of these points can be applied to create a raster "
+"surface with estimates made for all raster cells."
+msgstr ""
+"Λόγω του υψηλού κόστους και των περιορισμένων πόρων, η συλλογή δεδομένων "
+"πραγματοποιείται συνήθως μόνο σε έναν περιορισμένο αριθμό επιλεγμένων θέσεων"
+" σημείων. Στο GIS, η χωρική παρεμβολή αυτών των σημείων μπορεί να εφαρμοστεί"
+" για τη δημιουργία μιας ψηφιδωτής επιφάνειας με εκτιμήσεις που γίνονται για "
+"όλα τα ψηφιδωτά κελιά."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:54
+msgid ""
+"In order to generate a continuous map, for example, a digital elevation map "
+"from elevation points measured with a GPS device, a suitable interpolation "
+"method has to be used to optimally estimate the values at those locations "
+"where no samples or measurements were taken. The results of the "
+"interpolation analysis can then be used for analyses that cover the whole "
+"area and for modelling."
+msgstr ""
+"Για να δημιουργηθεί ένας συνεχής χάρτης, για παράδειγμα, ένας ψηφιακός "
+"χάρτης υψομέτρου από σημεία υψομέτρου που μετρήθηκαν με μια συσκευή GPS, "
+"πρέπει να χρησιμοποιηθεί μια κατάλληλη μέθοδος παρεμβολής για την βέλτιστη "
+"εκτίμηση των τιμών σε εκείνες τις τοποθεσίες όπου δεν ελήφθησαν δείγματα ή "
+"μετρήσεις. Τα αποτελέσματα της ανάλυσης παρεμβολής μπορούν στη συνέχεια να "
+"χρησιμοποιηθούν για αναλύσεις που καλύπτουν ολόκληρη την περιοχή και για "
+"μοντελοποίηση."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:60
+msgid ""
+"There are many interpolation methods. In this introduction we will present "
+"two widely used interpolation methods called **Inverse Distance Weighting** "
+"(IDW) and **Triangulated Irregular Networks** (TIN). If you are looking for "
+"additional interpolation methods, please refer to the 'Further Reading' "
+"section at the end of this topic."
+msgstr ""
+"Υπάρχουν πολλές μέθοδοι παρεμβολής. Σε αυτή την εισαγωγή θα παρουσιάσουμε "
+"δύο ευρέως χρησιμοποιούμενες μεθόδους παρεμβολής που ονομάζονται "
+"**Αντίστροφη Σταθμισμένη Απόσταση** (IDW) και **Τριγωνοποιημένα Ακανόνιστα "
+"Δίκτυα** (TIN). Αν ψάχνετε για πρόσθετες μεθόδους παρεμβολής, ανατρέξτε στην"
+" ενότητα 'Περαιτέρω ανάγνωση' στο τέλος αυτού του θέματος."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:67
+msgid "Inverse Distance Weighted (IDW)"
+msgstr "Αντίστροφη Σταθμισμένη Απόσταση (IDW)"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:69
+msgid ""
+"In the IDW interpolation method, the sample points are weighted during "
+"interpolation such that the influence of one point relative to another "
+"declines with distance from the unknown point you want to create (see "
+":numref:`figure_idw_interpolation`)."
+msgstr ""
+"Στη μέθοδο παρεμβολής IDW, τα σημεία δειγματοληψίας σταθμίζονται κατά την "
+"παρεμβολή έτσι ώστε η επιρροή ενός σημείου σε σχέση με ένα άλλο να μειώνεται"
+" με την απόσταση από το άγνωστο σημείο που θέλετε να δημιουργήσετε (δείτε "
+":numref:`figure_idw_interpolation`)."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:80
+msgid ""
+"Inverse Distance Weighted interpolation based on weighted sample point "
+"distance (left). Interpolated IDW surface from elevation vector points "
+"(right). Image Source: Mitas, L., Mitasova, H. (1999)."
+msgstr ""
+"Παρεμβολή Αντίστροφης Σταθμισμένης Απόστασης με βάση την σταθμισμένη "
+"απόσταση σημείου δειγματοληψίας (αριστερά). Παρεμβληθείσα IDW επιφάνεια από "
+"διανυσματικά σημεία υψομέτρου (δεξιά). Πηγή Εικόνας: Mitas, L., Mitasova, H."
+" (1999)."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:84
+msgid ""
+"Weighting is assigned to sample points through the use of a weighting "
+"coefficient that controls how the weighting influence will drop off as the "
+"distance from new point increases. The greater the weighting coefficient, "
+"the less the effect points will have if they are far from the unknown point "
+"during the interpolation process. As the coefficient increases, the value of"
+" the unknown point approaches the value of the nearest observational point."
+msgstr ""
+"Η στάθμιση ανατίθεται στα σημεία δειγματοληψίας μέσω της χρήσης ενός "
+"συντελεστή στάθμισης που ελέγχει πώς θα μειωθεί η επιρροή στάθμισης καθώς η "
+"απόσταση από το νέο σημείο αυξάνεται. Όσο μεγαλύτερος είναι ο συντελεστής "
+"στάθμισης, τόσο λιγότερη θα είναι η επίδραση των σημείων αν βρίσκονται "
+"μακριά από το άγνωστο σημείο κατά τη dιαδικασία παρεμβολής. Καθώς ο "
+"συντελεστής αυξάνεται, η τιμή του άγνωστου σημείου πλησιάζει την τιμή του "
+"πλησιέστερου σημείου παρατήρησης."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:91
+msgid ""
+"It is important to notice that the IDW interpolation method also has some "
+"disadvantages: the quality of the interpolation result can decrease, if the "
+"distribution of sample data points is uneven. Furthermore, maximum and "
+"minimum values in the interpolated surface can only occur at sample data "
+"points. This often results in small peaks and pits around the sample data "
+"points as shown in :numref:`figure_idw_interpolation`."
+msgstr ""
+"Είναι σημαντικό να σημειωθεί ότι η μέθοδος παρεμβολής IDW έχει επίσης "
+"ορισμένα μειονεκτήματα: η ποιότητα του αποτελέσματος παρεμβολής μπορεί να "
+"μειωθεί, αν η κατανομή των σημείων δεδομένων δειγματοληψίας είναι άνιση. "
+"Επιπλέον, οι μέγιστες και ελάχιστες τιμές στην παρεμβληθείσα επιφάνεια "
+"μπορούν να εμφανιστούν μόνο στα σημεία δεδομένων δειγματοληψίας. Αυτό συχνά "
+"οδηγεί σε μικρές κορυφές και σκαφίδια γύρω από τα σημεία δεδομένων "
+"δειγματοληψίας όπως φαίνεται στο :numref:`figure_idw_interpolation`."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:98
+msgid ""
+"In GIS, interpolation results are usually shown as a 2 dimensional raster "
+"layer. In :numref:`figure_idw_result`, you can see a typical IDW "
+"interpolation result, based on elevation sample points collected in the "
+"field with a GPS device."
+msgstr ""
+"Στο GIS, τα αποτελέσματα παρεμβολής εμφανίζονται συνήθως ως ψηφιδωτό επίπεδο"
+" 2 διαστάσεων. Στο :numref:`figure_idw_result`, μπορείτε να δείτε ένα τυπικό"
+" αποτέλεσμα παρεμβολής IDW, με βάση σημεία δειγματοληψίας υψομέτρου που "
+"συλλέχθηκαν στην ύπαιθρο με μια συσκευή GPS."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:108
+msgid ""
+"IDW interpolation result from irregularly collected elevation sample points "
+"(shown as black crosses)."
+msgstr ""
+"Αποτέλεσμα παρεμβολής IDW από άνισα συλλεγμένα σημεία δειγματοληψίας "
+"υψομέτρου (εμφανίζονται ως μαύροι σταυροί)."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:112
+msgid "Triangulated Irregular Network (TIN)"
+msgstr "Τριγωνοποιημένο Ακανόνιστο Δίκτυο (TIN)"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:114
+msgid ""
+"TIN interpolation is another popular tool in GIS. A common TIN algorithm is "
+"called **Delaunay triangulation**. It tries to create a surface formed by "
+"triangles of nearest neighbour points. To do this, circumcircles around "
+"selected sample points are created and their intersections are connected to "
+"a network of non overlapping and as compact as possible triangles (see "
+":numref:`figure_tin_interpolation`)."
+msgstr ""
+"Η παρεμβολή TIN είναι ένα άλλο δημοφιλές εργαλείο στο GIS. Ένας κοινός "
+"αλγόριθμος TIN ονομάζεται **τριγωνοποίηση Delaunay**. Προσπαθεί να "
+"δημιουργήσει μια επιφάνεια που σχηματίζεται από τρίγωνα πλησιέστερων "
+"γειτονικών σημείων. Για να το κάνει αυτό, δημιουργούνται περιγεγραμμένοι "
+"κύκλοι γύρω από επιλεγμένα σημεία δειγματοληψίας και οι τομές τους "
+"συνδέονται σε ένα δίκτυο μη επικαλυπτόμενων και όσο το δυνατόν πιο συμπαγών "
+"τριγώνων (δείτε :numref:`figure_tin_interpolation`)."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:126
+msgid ""
+"Delaunay triangulation with circumcircles around the red sample data. The "
+"resulting interpolated TIN surface created from elevation vector points is "
+"shown on the right. Image Source: Mitas, L., Mitasova, H. (1999)."
+msgstr ""
+"Τριγωνοποίηση Delaunay με περιγεγραμμένους κύκλους γύρω από τα κόκκινα "
+"δεδομένα δειγματοληψίας. Η παρεμβληθείσα TIN επιφάνεια που δημιουργήθηκε από"
+" διανυσματικά σημεία υψομέτρου εμφανίζεται στα δεξιά. Πηγή Εικόνας: Mitas, "
+"L., Mitasova, H. (1999)."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:130
+msgid ""
+"The main disadvantage of the TIN interpolation is that the surfaces are not "
+"smooth and may give a jagged appearance. This is caused by discontinuous "
+"slopes at the triangle edges and sample data points. In addition, "
+"triangulation is generally not suitable for extrapolation beyond the area "
+"with collected sample data points (see :numref:`figure_tin_result` )."
+msgstr ""
+"Το κύριο μειονέκτημα της παρεμβολής TIN είναι ότι οι επιφάνειες δεν είναι "
+"ομαλές και μπορεί να δώσουν μια ακανόνιστη εμφάνιση. Αυτό προκαλείται από "
+"ασυνεχή κλίση στις ακμές των τριγώνων και στα σημεία δεδομένων "
+"δειγματοληψίας. Επιπλέον, η τριγωνοποίηση γενικά δεν είναι κατάλληλη για "
+"εξαγωγή πέρα από την περιοχή με συλλεγμένα σημεία δεδομένων δειγματοληψίας "
+"(δείτε :numref:`figure_tin_result` )."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:142
+msgid ""
+"Delaunay TIN interpolation result from irregularly collected rainfall sample"
+" points (blue circles)"
+msgstr ""
+"Αποτέλεσμα παρεμβολής Delaunay TIN από άνισα συλλεγμένα σημεία "
+"δειγματοληψίας βροχόπτωσης (μπλε κύκλοι)"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:146
+msgid "Common problems / things to be aware of"
+msgstr "Κοινά προβλήματα / πράγματα που πρέπει να γνωρίζετε"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:148
+msgid ""
+"It is important to remember that there is no single interpolation method "
+"that can be applied to all situations. Some are more exact and useful than "
+"others but take longer to calculate. They all have advantages and "
+"disadvantages. In practice, selection of a particular interpolation method "
+"should depend upon the sample data, the type of surfaces to be generated and"
+" tolerance of estimation errors. Generally, a three step procedure is "
+"recommended:"
+msgstr ""
+"Είναι σημαντικό να θυμάστε ότι δεν υπάρχει μία μόνο μέθοδος παρεμβολής που "
+"μπορεί να εφαρμοστεί σε όλες τις περιπτώσεις. Ορισμένες είναι πιο ακριβείς "
+"και χρήσιμες από άλλες αλλά χρειάζονται περισσότερο χρόνο για υπολογισμό. "
+"Όλες έχουν πλεονεκτήματα και μειονεκτήματα. Στην πράξη, η επιλογή μιας "
+"συγκεκριμένης μεθόδου παρεμβολής θα πρέπει να εξαρτάται από τα δεδομένα "
+"δειγματοληψίας, τον τύπο των επιφανειών που πρόκειται να δημιουργηθούν και "
+"την ανοχή των σφαλμάτων εκτίμησης. Γενικά, συνιστάται μια διαδικασία τριών "
+"βημάτων:"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:166
+msgid "Other interpolation methods"
+msgstr "Άλλες μέθοδοι παρεμβολής"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:168
+msgid ""
+"Although we concentrated on IDW and TIN interpolation methods in this "
+"worksheet, there are more spatial interpolation methods provided in GIS, "
+"such as Regularized Splines with Tension (RST), Kriging or Trend Surface "
+"interpolation. See the additional reading section below for a web link."
+msgstr ""
+"Αν και εστιάσαμε στις μεθόδους παρεμβολής IDW και TIN σε αυτό το φύλλο "
+"εργασίας, υπάρχουν περισσότερες μέθοδοι χωρικής παρεμβολής που παρέχονται "
+"στο GIS, όπως Κανονικοποιημένα Splines με Τάση (RST), Kriging ή παρεμβολή "
+"Τάσης Επιφάνειας. Δείτε την παρακάτω ενότητα πρόσθετης ανάγνωσης για έναν "
+"διαδικτυακό σύνδεσμο."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:174
+msgid "What have we learned?"
+msgstr "Τι μάθαμε;"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:176
+msgid "Let's wrap up what we covered in this worksheet:"
+msgstr "Ας συνοψίσουμε όσα καλύψαμε σε αυτό το φύλλο εργασίας:"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:190
+msgid "Now you try!"
+msgstr "Τώρα δοκιμάστε εσείς!"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:192
+msgid "Here are some ideas for you to try with your learners:"
+msgstr ""
+"Ακολουθούν μερικές ιδέες για να δοκιμάσετε με τους εκπαιδευόμενούς σας:"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:207
+msgid "Something to think about"
+msgstr "Κάτι για σκέψη"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:209
+msgid ""
+"If you don't have a computer available, you can use a toposheet and a ruler "
+"to estimate elevation values between contour lines or rainfall values "
+"between fictional weather stations. For example, if rainfall at weather "
+"station A is 50 mm per month and at weather station B it is 90 mm, you can "
+"estimate, that the rainfall at half the distance between weather station A "
+"and B is 70 mm."
+msgstr ""
+"Αν δεν έχετε διαθέσιμο υπολογιστή, μπορείτε να χρησιμοποιήσετε ένα "
+"τοπογραφικό φύλλο και έναν χάρακα για να εκτιμήσετε τιμές υψομέτρου μεταξύ "
+"ισοϋψών καμπυλών ή τιμές βροχόπτωσης μεταξύ φανταστικών μετεωρολογικών "
+"σταθμών. Για παράδειγμα, αν η βροχόπτωση στον μετεωρολογικό σταθμό Α είναι "
+"50 mm ανά μήνα και στον μετεωρολογικό σταθμό Β είναι 90 mm, μπορείτε να "
+"εκτιμήσετε ότι η βροχόπτωση στο μισό της απόστασης μεταξύ του μετεωρολογικού"
+" σταθμού Α και Β είναι 70 mm."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:216
+msgid "Further reading"
+msgstr "Περαιτέρω ανάγνωση"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:218
+msgid "**Books**:"
+msgstr "**Βιβλία**:"
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:220
 msgid ""
@@ -78,3 +411,30 @@ msgstr ""
 "Mitas, L., Mitasova, H. (1999). Spatial Interpolation. In: P.Longley, M.F. "
 "Goodchild, D.J. Maguire, D.W.Rhind (Eds.), Geographical Information Systems:"
 " Principles, Techniques, Management and Applications, Wiley."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:228
+msgid "**Websites**:"
+msgstr "**Ιστοσελίδες**:"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:233
+msgid ""
+"The QGIS User Guide also has more detailed information on interpolation "
+"tools provided in QGIS."
+msgstr ""
+"Ο Οδηγός Χρήστη QGIS περιέχει επίσης πιο λεπτομερείς πληροφορίες για τα "
+"εργαλεία παρεμβολής που παρέχονται στο QGIS."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:237
+msgid "What's next?"
+msgstr "Τι ακολουθεί;"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:239
+msgid ""
+"This is the final worksheet in this series. We encourage you to explore QGIS"
+" and use the accompanying QGIS manual to discover all the other things you "
+"can do with GIS software!"
+msgstr ""
+"Αυτό είναι το τελευταίο φύλλο εργασίας σε αυτή τη σειρά. Σας ενθαρρύνουμε να"
+" εξερευνήσετε το QGIS και να χρησιμοποιήσετε το συνοδευτικό εγχειρίδιο QGIS "
+"για να ανακαλύψετε όλα τα άλλα πράγματα που μπορείτε να κάνετε με λογισμικό "
+"GIS!"

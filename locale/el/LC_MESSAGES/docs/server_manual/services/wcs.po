@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +34,24 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/server_manual/services/wcs.rst:4
+msgid ""
+"The **1.0.0** and **1.1.1** WCS standards implemented in QGIS Server provide"
+" a HTTP interface to access raster data, referred to as *coverage*, coming "
+"from a QGIS project."
+msgstr ""
+"Οι προδιαγραφές WCS **1.0.0** και **1.1.1**, που υλοποιούνται στο QGIS "
+"Server, παρέχουν μια διεπαφή HTTP για πρόσβαση σε ψηφιδωτά δεδομένα, που "
+"αναφέρονται ως *κάλυψη*, από ένα έργο QGIS."
+
+#: ../../docs/server_manual/services/wcs.rst:8
+msgid "Specifications:"
+msgstr "Προδιαγραφές:"
+
+#: ../../docs/server_manual/services/wcs.rst:13
+msgid "Standard requests provided by QGIS Server:"
+msgstr "Τα τυπικά αιτήματα που παρέχει ο QGIS Server:"
+
 #: ../../docs/server_manual/services/wcs.rst:1
 msgid ":ref:`GetCapabilities <wcs_getcapabilities>`"
 msgstr ":ref:`GetCapabilities <wcs_getcapabilities>`"
@@ -49,6 +68,14 @@ msgstr ":ref:`GetCoverage <wcs_getcoverage>`"
 msgid "GetCapabilities"
 msgstr "GetCapabilities"
 
+#: ../../docs/server_manual/services/wcs.rst:29
+msgid ""
+"Standard parameters for the **GetCapabilities** request according to the OGC"
+" WCS 1.1.1 specifications:"
+msgstr ""
+"Τυπικές παράμετροι για το αίτημα **GetCapabilities** σύμφωνα με τις "
+"προδιαγραφές OGC WCS 1.1.1:"
+
 #: ../../docs/server_manual/services/wcs.rst:1
 msgid ":ref:`SERVICE <services_basics_service>`"
 msgstr ":ref:`SERVICE <services_basics_service>`"
@@ -61,17 +88,64 @@ msgstr ":ref:`REQUEST <services_basics_request>`"
 msgid ":ref:`VERSION <wcs_version>`"
 msgstr ":ref:`VERSION <wcs_version>`"
 
+#: ../../docs/server_manual/services/wcs.rst:40
+#: ../../docs/server_manual/services/wcs.rst:113
+#: ../../docs/server_manual/services/wcs.rst:229
+msgid ""
+"In addition to the standard ones, QGIS Server supports the following extra "
+"parameters:"
+msgstr ""
+"Εκτός από τις τυπικές, το QGIS Server υποστηρίζει τις ακόλουθες επιπλέον "
+"παραμέτρους:"
+
 #: ../../docs/server_manual/services/wcs.rst:1
 msgid ":ref:`MAP <services_basics_map>`"
 msgstr ":ref:`MAP <services_basics_map>`"
+
+#: ../../docs/server_manual/services/wcs.rst:49
+#: ../../docs/server_manual/services/wcs.rst:248
+msgid "URL example:"
+msgstr "Παράδειγμα URL:"
+
+#: ../../docs/server_manual/services/wcs.rst:58
+msgid ""
+"XML document example when a single raster layer (named "
+"``T20QPD_20171123T144719_TCI``) is published in the QGIS project for the WCS"
+" service:"
+msgstr ""
+"Παράδειγμα εγγράφου XML όταν ένα ενιαίο ψηφιδωτό επίπεδο (με όνομα "
+"``T20QPD_20171123T144719_TCI``) δημοσιεύεται στο έργο QGIS για την υπηρεσία "
+"WCS:"
 
 #: ../../docs/server_manual/services/wcs.rst:87
 msgid "VERSION"
 msgstr "VERSION"
 
+#: ../../docs/server_manual/services/wcs.rst:89
+msgid ""
+"This parameter allows to specify the version of the service to use. "
+"Currently, the version values is not internally used and always fallback to "
+"``1.1.1``."
+msgstr ""
+"Αυτή η παράμετρος επιτρέπει τον προσδιορισμό της έκδοσης της υπηρεσίας που "
+"θα χρησιμοποιηθεί. Προς το παρόν, η τιμή έκδοσης δεν χρησιμοποιείται "
+"εσωτερικά και πάντα επιστρέφει στην ``1.1.1``."
+
 #: ../../docs/server_manual/services/wcs.rst:96
 msgid "DescribeCoverage"
 msgstr "DescribeCoverage"
+
+#: ../../docs/server_manual/services/wcs.rst:98
+msgid ""
+"This request allows to retrieve additional information about coverages like "
+"the format of the underlying datasource, the number of bands, ... Standard "
+"parameters for the **DescribeCoverage** request according to the OGC WCS "
+"1.1.1 specifications:"
+msgstr ""
+"Αυτό το αίτημα επιτρέπει την ανάκτηση επιπλέον πληροφοριών για τις καλύψεις,"
+" όπως η μορφή της υποκείμενης πηγής δεδομένων, ο αριθμός των ζωνών, ... "
+"Τυπικές παράμετροι για το αίτημα **DescribeCoverage** σύμφωνα με τις "
+"προδιαγραφές OGC WCS 1.1.1:"
 
 #: ../../docs/server_manual/services/wcs.rst:1
 msgid ":ref:`COVERAGE <wcs_describecoverage_coverage>`"
@@ -81,9 +155,35 @@ msgstr ":ref:`COVERAGE <wcs_describecoverage_coverage>`"
 msgid ":ref:`IDENTIFIER <wcs_describecoverage_identifier>`"
 msgstr ":ref:`IDENTIFIER <wcs_describecoverage_identifier>`"
 
+#: ../../docs/server_manual/services/wcs.rst:122
+msgid "The XML document for a 3 bands GeoTIFF raster layer looks like:"
+msgstr "Το έγγραφο XML για ένα ψηφιδωτό επίπεδο GeoTIFF 3 ζωνών μοιάζει με:"
+
 #: ../../docs/server_manual/services/wcs.rst:166
 msgid "COVERAGE"
 msgstr "COVERAGE"
+
+#: ../../docs/server_manual/services/wcs.rst:168
+msgid ""
+"This parameter, defined in WCS ``1.0.0``, allows to specify the layers to "
+"query for additional information. Names have to be separated by a comma."
+msgstr ""
+"Αυτή η παράμετρος, που ορίζεται στο WCS ``1.0.0``, επιτρέπει τον "
+"προσδιορισμό των επιπέδων που θα ερωτηθούν για επιπλέον πληροφορίες. Τα "
+"ονόματα πρέπει να διαχωρίζονται με κόμμα."
+
+#: ../../docs/server_manual/services/wcs.rst:171
+msgid ""
+"In addition, QGIS Server introduced an option to select layers by its short "
+"name. The short name of a layer may be configured through "
+":menuselection:`Properties --> Metadata` in layer menu. If the short name is"
+" defined, then it's used by default instead of the layer's name:"
+msgstr ""
+"Επιπλέον, ο QGIS Server εισήγαγε μια επιλογή για την επιλογή επιπέδων με το "
+"σύντομο όνομά τους. Το σύντομο όνομα ενός επιπέδου μπορεί να διαμορφωθεί "
+"μέσω του :menuselection:`Properties --> Metadata` στο μενού του επιπέδου. Αν"
+" έχει οριστεί το σύντομο όνομα, χρησιμοποιείται από προεπιλογή αντί του "
+"ονόματος του επιπέδου:"
 
 #: ../../docs/server_manual/services/wcs.rst:192
 msgid "IDENTIFIER"

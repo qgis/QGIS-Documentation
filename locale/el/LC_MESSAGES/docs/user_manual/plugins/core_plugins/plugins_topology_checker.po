@@ -7,6 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +34,56 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:6
+msgid "Topology Checker Plugin"
+msgstr "Πρόσθετο Ελέγχου Τοπολογίας"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:13
+msgid "The Topology Checker Plugin"
+msgstr "Το Πρόσθετο Ελέγχου Τοπολογίας"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:15
+msgid ""
+"Topology describes the relationships between points, lines and polygons that"
+" represent the features of a geographic region. With the Topology Checker "
+"plugin, you can look over your vector files and check the topology with "
+"several topology rules. These rules check with spatial relations whether "
+"your features 'Equal', 'Contain', 'Cover', are 'CoveredBy', 'Cross', are "
+"'Disjoint', 'Intersect', 'Overlap', 'Touch' or are 'Within' each other. It "
+"depends on your individual questions which topology rules you apply to your "
+"vector data (e.g., normally you won't accept overshoots in line layers, but "
+"if they depict dead-end streets you won't remove them from your vector "
+"layer)."
+msgstr ""
+"Η τοπολογία περιγράφει τις σχέσεις μεταξύ σημείων, γραμμών και πολυγώνων που"
+" αναπαριστούν τα χαρακτηριστικά μιας γεωγραφικής περιοχής. Με το πρόσθετο "
+"Topology Checker, μπορείτε να εξετάσετε τα διανυσματικά αρχεία σας και να "
+"ελέγξετε την τοπολογία με αρκετούς κανόνες τοπολογίας. Αυτοί οι κανόνες "
+"ελέγχουν με χωρικές σχέσεις αν τα χαρακτηριστικά σας είναι 'Equal', "
+"'Contain', 'Cover', είναι 'CoveredBy', 'Cross', είναι 'Disjoint', "
+"'Intersect', 'Overlap', 'Touch' ή είναι 'Within' το ένα του άλλου. Εξαρτάται"
+" από τα μεμονωμένα ερωτήματά σας ποιοι κανόνες τοπολογίας θα εφαρμόσετε στα "
+"διανυσματικά δεδομένα σας (π.χ., κανονικά δεν θα αποδέχεστε overshoots σε "
+"επίπεδα γραμμών, αλλά αν απεικονίζουν δρόμους χωρίς έξοδο δεν θα τους "
+"αφαιρούσατε από το διανυσματικό σας επίπεδο)."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:25
+msgid ""
+"QGIS has a built-in topological editing feature, which is great for creating"
+" new features without errors. But existing data errors and user-induced "
+"errors are hard to find. This plugin helps you find such errors through a "
+"list of rules."
+msgstr ""
+"Το QGIS έχει μια ενσωματωμένη λειτουργία τοπολογικής επεξεργασίας, η οποία "
+"είναι εξαιρετική για τη δημιουργία νέων χαρακτηριστικών χωρίς σφάλματα. "
+"Όμως, τα υπάρχοντα σφάλματα δεδομένων και τα σφάλματα που προκαλεί ο χρήστης"
+" είναι dύσκολο να βρεθούν. Αυτό το πρόσθετο σας βοηθά να βρείτε τέτοια "
+"σφάλματα μέσω μιας λίστας κανόνων."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:29
+msgid "To enable the :guilabel:`Topology checker` plugin:"
+msgstr "Για να ενεργοποιήσετε το πρόσθετο :guilabel:`Έλεγχος τοπολογίας`:"
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:137
 msgid "showPluginManager"
 msgstr "showPluginManager"
@@ -49,9 +100,43 @@ msgstr "checkbox"
 msgid "topologyChecker"
 msgstr "topologyChecker"
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:39
+msgid ""
+"After you enabled |topologyChecker| :guilabel:`Topology checker` open it and"
+" choose |options| :guilabel:`Configure` to create your topology rules."
+msgstr ""
+"Αφού ενεργοποιήσετε το |topologyChecker| :guilabel:`Έλεγχος τοπολογίας`, "
+"ανοίξτε το και επιλέξτε |options| :guilabel:`Διαμόρφωση` για να "
+"δημιουργήσετε τους κανόνες τοπολογίας σας."
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:133
 msgid "options"
 msgstr "options"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:42
+msgid "On **point layers** the following rules are available:"
+msgstr "Στα **επίπεδα σημείων** είναι διαθέσιμοι οι ακόλουθοι κανόνες:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:55
+msgid "On **line layers**, the following rules are available:"
+msgstr "Στα **επίπεδα γραμμών**, είναι διαθέσιμοι οι ακόλουθοι κανόνες:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:71
+msgid "On **polygon layers**, the following rules are available:"
+msgstr "Στα **επίπεδα πολυγώνων**, είναι διαθέσιμοι οι ακόλουθοι κανόνες:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:98
+msgid ""
+"When you create a :guilabel:`New rule` click on the |symbologyAdd| :sup:`Add"
+" rule` to include it to the :guilabel:`Current rules`. You can enable or "
+"disable individual rules by clicking on the checkbox. Right-clicking over a "
+"rule provides the following options:"
+msgstr ""
+"Όταν δημιουργείτε έναν :guilabel:`Νέο κανόνα` κάντε κλικ στο |symbologyAdd| "
+":sup:`Προσθήκη κανόνα` για να τον προσθέσετε στους :guilabel:`Τρέχοντες "
+"κανόνες`. Μπορείτε να ενεργοποιήσετε ή να απενεργοποιήσετε μεμονωμένους "
+"κανόνες κάνοντας κλικ στο πλαίσιο ελέγχου. Το δεξί κλικ πάνω σε έναν κανόνα "
+"παρέχει τις ακόλουθες επιλογές:"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:139
 msgid "symbologyAdd"
@@ -60,3 +145,35 @@ msgstr "symbologyAdd"
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:141
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:109
+msgid ""
+"Press :guilabel:`OK` and then choose from the :guilabel:`Topology checker` "
+"panel:"
+msgstr ""
+"Πατήστε :guilabel:`OK` και στη συνέχεια επιλέξτε από το πάνελ "
+":guilabel:`Έλεγχος τοπολογίας`:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:117
+msgid ""
+"Errors will show up in the table of results containing type of error, layer "
+"and feature ID. Use :guilabel:`Filter errors by rule` menu to filter the "
+"errors to a specific error type."
+msgstr ""
+"Τα σφάλματα θα εμφανιστούν στον πίνακα αποτελεσμάτων που περιέχει τύπο "
+"σφάλματος, επίπεδο και ID χαρακτηριστικού. Χρησιμοποιήστε το μενού "
+":guilabel:`Φιλτράρισμα σφαλμάτων κατά κανόνα` για να φιλτράρετε τα σφάλματα "
+"σε έναν συγκεκριμένο τύπο σφάλματος."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:120
+msgid ""
+"Check |checkbox|:guilabel:`Show errors on the canvas` to show error location"
+" on the canvas. Clicking a row in the table will zoom the map canvas to the "
+"concerned feature, where you can use :ref:`QGIS digitizing tools "
+"<editingvector>` to fix the error."
+msgstr ""
+"Επιλέξτε |checkbox|:guilabel:`Εμφάνιση σφαλμάτων στον καμβά` για να "
+"εμφανιστεί η θέση του σφάλματος στον καμβά. Κάνοντας κλικ σε μια σειρά του "
+"πίνακα, ο καμβάς χάρτη θα κάνει zoom στο σχετικό χαρακτηριστικό, όπου "
+"μπορείτε να χρησιμοποιήσετε :ref:`εργαλεία ψηφιοποίησης QGIS "
+"<editingvector>` για να διορθώσετε το σφάλμα."

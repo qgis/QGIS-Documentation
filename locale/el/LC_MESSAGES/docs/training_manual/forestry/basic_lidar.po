@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,138 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:2
+msgid "Lesson: DEM from LiDAR Data"
+msgstr "Μάθημα: DEM από δεδομένα LiDAR"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:4
+msgid ""
+"You can improve the look of your maps by using different background images. "
+"You could use the basic map or the aerial image you have been using before, "
+"but a hillshade raster of the terrain will look nicer in some situations."
+msgstr ""
+"Μπορείτε να βελτιώσετε την εμφάνιση των χαρτών σας χρησιμοποιώντας "
+"διαφορετικές εικόνες υποβάθρου. Μπορείτε να χρησιμοποιήσετε τον βασικό χάρτη"
+" ή την αεροφωτογραφία που χρησιμοποιούσατε προηγουμένως, αλλά ένα ψηφιδωτό "
+"σκίασης (hillshade) του εδάφους θα φαίνεται πιο ωραίο σε ορισμένες "
+"καταστάσεις."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:8
+msgid ""
+"You will use LAStools to extract a DEM from a LiDAR dataset and then create "
+"a hillshade raster to use in your map presentation later."
+msgstr ""
+"Θα χρησιμοποιήσετε το LAStools για να εξαγάγετε ένα DEM από ένα σύνολο "
+"δεδομένων LiDAR και μετά θα δημιουργήσετε ένα ψηφιδωτό σκίασης για να "
+"χρησιμοποιήσετε στην παρουσίαση του χάρτη σας αργότερα."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:11
+msgid ""
+"**The goal for this lesson:** Install LAStools and calculate a DEM from "
+"LiDAR data and a hillshade raster."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Εγκατάσταση του LAStools και υπολογισμός "
+"ενός DEM από δεδομένα LiDAR και ενός ψηφιδωτού σκίασης."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:16
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Installing Lastools"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Εγκατάσταση Lastools"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:18
+msgid ""
+"Managing LiDAR data within QGIS is possible using the Processing framework "
+"and the algorithms provided by `LAStools <https://rapidlasso.de/how-to-"
+"install-lastools-toolbox-in-qgis/>`_."
+msgstr ""
+"Η διαχείριση δεδομένων LiDAR εντός του QGIS είναι δυνατή χρησιμοποιώντας το "
+"πλαίσιο Processing και τους αλγορίθμους που παρέχονται από το `LAStools "
+"<https://rapidlasso.de/how-to-install-lastools-toolbox-in-qgis/>`_."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:21
+msgid ""
+"You can obtain a digital elevation model (DEM) from a LiDAR point cloud and "
+"then create a hillshade raster that is visually more intuitive for "
+"presentation purposes. First you will have to set up the "
+":guilabel:`Processing` framework settings to properly work with LAStools:"
+msgstr ""
+"Μπορείτε να αποκτήσετε ένα μοντέλο ψηφιακού υψομέτρου (DEM) από ένα νέφος "
+"σημείων LiDAR και μετά να δημιουργήσετε ένα ψηφιδωτό σκίασης που είναι "
+"οπτικά πιο διαισθητικό για σκοπούς παρουσίασης. Πρώτα θα χρειαστεί να "
+"ρυθμίσετε τις ρυθμίσεις του πλαισίου :guilabel:`Επεξεργασία` για να "
+"λειτουργεί σωστά με το LAStools:"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:41
+msgid ""
+"Now you need to install the LAStools to your computer. Get the newest "
+"*lastools* version `here "
+"<https://lastools.github.io/download/LAStools.zip>`_ and extract the content"
+" of the :file:`lastools.zip` file into a folder in your system, for example,"
+" :file:`C:\\\\lastools\\\\`. The path to the :file:`lastools` folder cannot "
+"have spaces or special characters."
+msgstr ""
+"Τώρα χρειάζεται να εγκαταστήσετε το LAStools στον υπολογιστή σας. Κατεβάστε "
+"την πιο πρόσφατη *lastools* έκδοση `εδώ "
+"<https://lastools.github.io/download/LAStools.zip>`_ και εξαγάγετε το "
+"περιεχόμενο του αρχείου :file:`lastools.zip` σε έναν φάκελο στο σύστημά σας,"
+" για παράδειγμα, :file:`C:\\\\lastools\\\\`. Η διαδρομή προς τον φάκελο "
+":file:`lastools` δεν μπορεί να έχει κενά ή ειδικούς χαρακτήρες."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:52
+msgid ""
+"The plugin and the actual algorithms are now installed in your computer and "
+"almost ready to use, you just need to set up the Processing framework to "
+"start using them:"
+msgstr ""
+"Το πρόσθετο και οι πραγματικοί αλγόριθμοι είναι τώρα εγκατεστημένοι στον "
+"υπολογιστή σας και σχεδόν έτοιμοι για χρήση· απλώς χρειάζεται να ρυθμίσετε "
+"το πλαίσιο Processing για να αρχίσετε να τα χρησιμοποιείτε:"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:59
+msgid "To setup the LAStools in QGIS:"
+msgstr "Για να ρυθμίσετε το LAStools στο QGIS:"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:74
+msgid ""
+"You have already used the :menuselection:`Processing` toolbox in "
+":doc:`../vector_analysis/spatial_statistics` to run some SAGA algorithms. "
+"Now you are going to use it to run LAStools programs:"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Υπολογισμός DEM με LAStools"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:95
+msgid ""
+"Now you can see the LiDAR data in the :guilabel:`just a little LAS and LAZ "
+"viewer` dialog window:"
+msgstr "* Κάντε κλικ στο :guilabel:`Εκτέλεση`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:100
+msgid ""
+"There are many things you can do within this viewer, but for now you can "
+"just click and drag on the viewer to pan the LiDAR point cloud to see what "
+"it looks like."
+msgstr ""
+"Τώρα μπορείτε να δείτε τα δεδομένα LiDAR στο παράθυρο διαλόγου "
+":guilabel:`just a little LAS and LAZ viewer`:"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:150
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Creating a Terrain Hillshade"
+msgstr ""
+"Το DEM αποτελέσματος προστίθεται στον χάρτη σας με το γενικό όνομα "
+":guilabel:`Output raster file`."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:165
+msgid ""
+"Despite the diagonal lines remaining in the hillshade raster result, you can"
+" clearly see an accurate relief of the area. You can even see the different "
+"soil drains that have been dug in the forests."
+msgstr ""
+"* Ανοίξτε το :menuselection:`Ψηφιδωτό --> Ανάλυση εδάφους --> Σκίαση`. * Ως "
+":guilabel:`Επίπεδο εξόδου`, περιηγηθείτε στο"
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:174
+msgid "In Conclusion"
+msgstr "* Αφήστε τις υπόλοιπες παραμέτρους με τις προεπιλεγμένες ρυθμίσεις."
+
+#: ../../docs/training_manual/forestry/basic_lidar.rst:183
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"

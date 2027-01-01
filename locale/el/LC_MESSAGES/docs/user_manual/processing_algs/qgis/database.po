@@ -8,20 +8,21 @@
 # Prodromos Nikolaidis, 2026
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-05-30 02:23+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -34,6 +35,24 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:13
+msgid "Export to PostgreSQL"
+msgstr "Εξαγωγή σε PostgreSQL"
+
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:14
+msgid ""
+"Exports a vector layer to a PostgreSQL database, creating a new relation. If"
+" a relation with the same name exists, it can be removed before the new "
+"relation is created. Prior to this a connection between QGIS and the "
+"PostgreSQL database has to be created (see eg "
+":ref:`vector_create_stored_connection`)."
+msgstr ""
+"Εξάγει ένα διανυσματικό επίπεδο σε μια βάση δεδομένων PostgreSQL, "
+"δημιουργώντας μια νέα σχέση. Αν μια σχέση με το ίδιο όνομα υπάρχει, μπορεί "
+"να αφαιρεθεί πριν από τη δημιουργία της νέας σχέσης. Πριν από αυτό πρέπει να"
+" δημιουργηθεί μια σύνδεση μεταξύ του QGIS και της βάσης δεδομένων PostgreSQL"
+" (βλ. π.χ. :ref:`vector_create_stored_connection`)."
+
 #: ../../docs/user_manual/processing_algs/qgis/database.rst:29
 #: ../../docs/user_manual/processing_algs/qgis/database.rst:158
 #: ../../docs/user_manual/processing_algs/qgis/database.rst:278
@@ -44,7 +63,7 @@ msgstr ""
 #: ../../docs/user_manual/processing_algs/qgis/database.rst:547
 #: ../../docs/user_manual/processing_algs/qgis/database.rst:602
 msgid "Label"
-msgstr "Label"
+msgstr "Ετικέτα"
 
 #: ../../docs/user_manual/processing_algs/qgis/database.rst:30
 #: ../../docs/user_manual/processing_algs/qgis/database.rst:159
@@ -57,6 +76,20 @@ msgstr "Label"
 #: ../../docs/user_manual/processing_algs/qgis/database.rst:603
 msgid "Name"
 msgstr "Όνομα"
+
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:31
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:160
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:280
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:343
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:414
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:451
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:495
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:549
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:604
+msgid "Type"
+msgstr ""
+"Προαιρετικό - ``IDENTIFIER`` - [string] - Ένα μοναδικό αναγνωριστικό για το "
+"επίπεδο"
 
 #: ../../docs/user_manual/processing_algs/qgis/database.rst:34
 #: ../../docs/user_manual/processing_algs/qgis/database.rst:163
@@ -122,6 +155,76 @@ msgstr "``DROP_STRING_LENGTH``"
 msgid "``FORCE_SINGLEPART``"
 msgstr "``FORCE_SINGLEPART``"
 
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:128
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:245
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:334
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:442
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:509
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:564
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:622
+msgid "Outputs"
+msgstr "Έξοδοι"
+
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:130
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:247
+msgid "The algorithm has no output."
+msgstr "Ο αλγόριθμος δεν έχει έξοδο."
+
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:135
+msgid "**Algorithm ID**: ``native:importintopostgis``"
+msgstr "**Αναγνωριστικό αλγορίθμου**: ``native:importintopostgis``"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:8
+msgid ""
+"The *algorithm id* is displayed when you hover over the algorithm in the "
+"Processing Toolbox. The *parameter dictionary* provides the parameter NAMEs "
+"and values. See :ref:`processing_console` for details on how to run "
+"processing algorithms from the Python console."
+msgstr ""
+"Το *αναγνωριστικό αλγορίθμου* εμφανίζεται όταν τοποθετήσετε το ποντίκι πάνω "
+"από τον αλγόριθμο στην Εργαλειοθήκη Επεξεργασίας. Η *λεξικό παραμέτρων* "
+"παρέχει τα ΟΝΟΜΑΤΑ και τις τιμές των παραμέτρων. Δείτε "
+":ref:`processing_console` για λεπτομέρειες σχετικά με το πώς να εκτελέσετε "
+"αλγόριθμους επεξεργασίας από την Python κονσόλα."
+
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:145
+msgid "Export to SpatiaLite"
+msgstr "Εξαγωγή σε SpatiaLite"
+
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:146
+msgid ""
+"Exports a vector layer to a SpatiaLite database. Prior to this a connection "
+"between QGIS and the SpatiaLite database has to be created (see eg "
+":ref:`label_spatialite`)."
+msgstr ""
+"Εξάγει ένα διανυσματικό επίπεδο σε μια βάση δεδομένων SpatiaLite. Πριν από "
+"αυτό πρέπει να δημιουργηθεί μια σύνδεση μεταξύ του QGIS και της βάσης "
+"δεδομένων SpatiaLite (βλ. π.χ. :ref:`label_spatialite`)."
+
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:252
+msgid "**Algorithm ID**: ``native:importintospatialite``"
+msgstr "**Αναγνωριστικό αλγορίθμου**: ``native:importintospatialite``"
+
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:262
+msgid "Package layers"
+msgstr "Πακετάρισμα επιπέδων"
+
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:263
+msgid "Adds layers to a GeoPackage."
+msgstr "Προσθέτει επίπεδα σε ένα GeoPackage."
+
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:265
+msgid ""
+"If the GeoPackage exists and ``Overwrite existing GeoPackage`` is checked, "
+"it will be overwritten (removed and recreated). If the GeoPackage exists and"
+" ``Overwrite existing GeoPackage`` is not checked, the layer will be "
+"appended."
+msgstr ""
+"Αν το GeoPackage υπάρχει και το ``Overwrite existing GeoPackage`` είναι "
+"επιλεγμένο, θα αντικατασταθεί (θα διαγραφεί και θα δημιουργηθεί εκ νέου). Αν"
+" το GeoPackage υπάρχει και το ``Overwrite existing GeoPackage`` δεν είναι "
+"επιλεγμένο, το επίπεδο θα προστεθεί."
+
 #: ../../docs/user_manual/processing_algs/qgis/database.rst:283
 msgid "``LAYERS``"
 msgstr "``LAYERS``"
@@ -143,6 +246,17 @@ msgstr "``OUTPUT``"
 msgid "``OUTPUT_LAYERS``"
 msgstr "``OUTPUT_LAYERS``"
 
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:353
+msgid "**Algorithm ID**: ``native:package``"
+msgstr "Εκτέλεση PostgreSQL και φόρτωση SQL"
+
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:6
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:377
+msgid "**Example**"
+msgstr ""
+"#. Ορίστε όλες τις τιμές ενός υπάρχοντος πεδίου σε μια σταθερή τιμή. Η "
+"συμβολοσειρά του ερωτήματος SQL θα είναι:"
+
 #: ../../docs/user_manual/processing_algs/qgis/database.rst:422
 #: ../../docs/user_manual/processing_algs/qgis/database.rst:503
 #: ../../docs/user_manual/processing_algs/qgis/database.rst:556
@@ -157,3 +271,17 @@ msgstr "``ID_FIELD``"
 #: ../../docs/user_manual/processing_algs/qgis/database.rst:435
 msgid "``GEOMETRY_FIELD``"
 msgstr "``GEOMETRY_FIELD``"
+
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:511
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:566
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:624
+msgid "No output is created. The SQL query is executed in place."
+msgstr "Κώδικας Python .............."
+
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:517
+msgid "**Algorithm ID**: ``native:postgisexecutesql``"
+msgstr "Εκτέλεση SQL SpatiaLite"
+
+#: ../../docs/user_manual/processing_algs/qgis/database.rst:572
+msgid "**Algorithm ID**: ``native:spatialiteexecutesql``"
+msgstr "Εκτέλεση SQL SpatiaLite (εγγεγραμμένη ΒΔ)"

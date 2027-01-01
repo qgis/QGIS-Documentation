@@ -6,20 +6,21 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -31,3 +32,129 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/processing/log.rst:2
+msgid "The processing log"
+msgstr "Το log επεξεργασίας"
+
+#: ../../docs/training_manual/processing/log.rst:6
+msgid ""
+"All the analysis performed with the processing framework is logged in QGIS "
+"logging system. This allows you to know more about what has been done with "
+"the processing tools, to solve problems when they happen, and also to re--"
+"run previous operations, since the logging system also implements some "
+"interactivity."
+msgstr ""
+"Όλες οι αναλύσεις που εκτελούνται με το πλαίσιο επεξεργασίας καταγράφονται "
+"στο σύστημα καταγραφής του QGIS. Αυτό σας επιτρέπει να μάθετε περισσότερα "
+"για το τι έχει γίνει με τα εργαλεία επεξεργασίας, να επιλύετε προβλήματα "
+"όταν εμφανίζονται και επίσης να επαναλαμβάνετε προηγούμενες λειτουργίες, "
+"επειδή το σύστημα καταγραφής υλοποιεί επίσης κάποια διαδραστικότητα."
+
+#: ../../docs/training_manual/processing/log.rst:11
+msgid ""
+"To open the log, click on the balloon at the bottom right, on the QGIS "
+"status bar. Some algorithms might leave here information about their "
+"execution. For instance, those algorithms that call an external application "
+"usually log the console output of that application to this entry. If you "
+"have a look at it, you will see that the output of the SAGA algorithm that "
+"we just run (and that fails to execute because input data was not correct) "
+"is stored here."
+msgstr ""
+"Για να ανοίξετε το log, κάντε κλικ στο μπαλόνι στην κάτω δεξιά γωνία, στη "
+"γραμμή κατάστασης του QGIS. Ορισμένοι αλγόριθμοι μπορεί να αφήσουν εδώ "
+"πληροφορίες για την εκτέλεσή τους. Για παράδειγμα, αυτοί οι αλγόριθμοι που "
+"καλούν μια εξωτερική εφαρμογή συνήθως καταγράφουν την έξοδο κονσόλας αυτής "
+"της εφαρμογής σε αυτή την καταχώρηση. Αν ρίξετε μια ματιά, θα δείτε ότι η "
+"έξοδος του αλγόριθμου SAGA που μόλις εκτελέσαμε (και ο οποίος απέτυχε να "
+"εκτελεστεί επειδή τα δεδομένα εισόδου δεν ήταν σωστά) είναι αποθηκευμένη "
+"εδώ."
+
+#: ../../docs/training_manual/processing/log.rst:18
+msgid ""
+"This is helpful to understand what is going on. Advanced users will be able "
+"to analyze that output to find out why the algorithm failed. If you are not "
+"an advanced user, this will be useful for others to help you diagnose the "
+"problem you are having, which might be a problem in the installation of the "
+"external software or an issue with the data you provided."
+msgstr ""
+"Αυτό βοηθά να καταλάβετε τι συμβαίνει. Οι προχωρημένοι χρήστες θα μπορέσουν "
+"να αναλύσουν αυτή την έξοδο για να βρουν γιατί απέτυχε ο αλγόριθμος. Αν δεν "
+"είστε προχωρημένος χρήστης, αυτό θα είναι χρήσιμο σε άλλους για να σας "
+"βοηθήσουν να διαγνώσετε το πρόβλημα που αντιμετωπίζετε, το οποίο μπορεί να "
+"οφείλεται σε πρόβλημα στην εγκατάσταση του εξωτερικού λογισμικού ή σε "
+"πρόβλημα με τα δεδομένα που παρείχατε."
+
+#: ../../docs/training_manual/processing/log.rst:23
+msgid ""
+"Even if the algorithm could be executed, some algorithms might leave "
+"warnings in case the result might not be right. For instance, when executing"
+" an interpolation algorithm with a very small amount of points, the "
+"algorithm can run and will produce a result, but it is likely that it will "
+"not be correct, since more points should be used. It's a good idea to "
+"regularly check for this type of warnings if you are not sure about some "
+"aspect of a given algorithm."
+msgstr ""
+"Ακόμη και αν ο αλγόριθμος μπορούσε να εκτελεστεί, ορισμένοι αλγόριθμοι "
+"μπορεί να αφήσουν προειδοποιήσεις σε περίπτωση που το αποτέλεσμα δεν είναι "
+"σωστό. Για παράδειγμα, κατά την εκτέλεση ενός αλγορίθμου παρεμβολής με πολύ "
+"μικρό αριθμό σημείων, ο αλγόριθμος μπορεί να εκτελεστεί και θα παράγει ένα "
+"αποτέλεσμα, αλλά είναι πιθανό να μην είναι σωστό, επειδή θα έπρεπε να "
+"χρησιμοποιηθούν περισσότερα σημεία. Είναι καλή ιδέα να ελέγχετε τακτικά για "
+"αυτού του τύπου τις προειδοποιήσεις αν δεν είστε βέβαιοι για κάποια πτυχή "
+"ενός δοσμένου αλγορίθμου."
+
+#: ../../docs/training_manual/processing/log.rst:28
+msgid ""
+"From the :menuselection:`Processing --> History...` menu, you'll find "
+"*algorithms* that are executed, regardless of they are executed from the GUI"
+" or from the console (which will be explained later in this manual). The "
+"execution is stored in this dialog as a console call. That means that every "
+"time you run an algorithm, a console command is added to the log, and you "
+"have the full history of your working session. Here is how that history "
+"looks like:"
+msgstr ""
+"Από το μενού :menuselection:`Επεξεργασία --> Ιστορικό...`, θα βρείτε "
+"*αλγόριθμους* που εκτελούνται, ανεξάρτητα από το αν εκτελούνται από τη GUI ή"
+" από την κονσόλα (η οποία θα εξηγηθεί αργότερα σε αυτό το εγχειρίδιο). Η "
+"εκτέλεση αποθηκεύεται σε αυτόν τον διάλογο ως κλήση κονσόλας. Αυτό σημαίνει "
+"ότι κάθε φορά που εκτελείτε έναν αλγόριθμο, προστίθεται μια εντολή κονσόλας "
+"στο log, και έχετε όλο το ιστορικό της συνεδρίας εργασίας σας. Ακολουθεί πώς"
+" φαίνεται αυτό το ιστορικό:"
+
+#: ../../docs/training_manual/processing/log.rst:37
+msgid ""
+"This can be very useful when starting working with the console, to learn "
+"about the syntax of algorithms. We will use it when we discuss how to run "
+"analysis commands from the console."
+msgstr ""
+"Αυτό μπορεί να είναι πολύ χρήσιμο όταν αρχίζετε να εργάζεστε με την κονσόλα,"
+" για να μάθετε τη σύνταξη των αλγορίθμων. Θα το χρησιμοποιήσουμε όταν "
+"συζητήσουμε πώς εκτελούνται οι εντολές ανάλυσης από την κονσόλα."
+
+#: ../../docs/training_manual/processing/log.rst:41
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε"
+
+#: ../../docs/training_manual/processing/log.rst:43
+msgid ""
+"The history is also interactive, and you can run any previous algorithm just"
+" by double-clicking on its entry. This is an easy way of replicating the "
+"work we already did before."
+msgstr ""
+"Το ιστορικό είναι επίσης διαδραστικό και μπορείτε να εκτελέσετε οποιονδήποτε"
+" προηγούμενο αλγόριθμο απλώς κάνοντας διπλό κλικ στην καταχώρησή του. Αυτός "
+"είναι ένας εύκολος τρόπος αναπαραγωγής της εργασίας που έχουμε ήδη κάνει "
+"προηγουμένως."
+
+#: ../../docs/training_manual/processing/log.rst:46
+msgid "For instance, try the following:"
+msgstr "Για παράδειγμα, δοκιμάστε τα εξής:"
+
+#: ../../docs/training_manual/processing/log.rst:56
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along"
+msgstr ":abbr:`★★☆ (Μέτριο επίπεδο)` Ακολουθήστε"
+
+#: ../../docs/training_manual/processing/log.rst:58
+msgid "You can also modify the algorithm."
+msgstr "Μπορείτε επίσης να τροποποιήσετε τον αλγόριθμο."

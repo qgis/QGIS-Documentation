@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,155 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/processing/interpolation.rst:2
+msgid "Interpolation"
+msgstr "Παρεμβολή"
+
+#: ../../docs/training_manual/processing/interpolation.rst:7
+msgid ""
+"In this lesson, we are going to interpolate points data to obtain a raster "
+"layer. Before doing it, we will have to do some data preparation, and after "
+"interpolating we will add some extra processing to modify the resulting "
+"layer, so we will have a complete analysis routine."
+msgstr ""
+"Σε αυτό το μάθημα, πρόκειται να κάνουμε παρεμβολή δεδομένων σημείων για να "
+"αποκτήσουμε ένα ψηφιδωτό επίπεδο. Πριν το κάνουμε, θα πρέπει να "
+"προετοιμάσουμε κάποια δεδομένα και, μετά την παρεμβολή, θα προσθέσουμε "
+"κάποια επιπλέον επεξεργασία για να τροποποιήσουμε το προκύπτον επίπεδο, ώστε"
+" να έχουμε μια ολοκληρωμένη ρουτίνα ανάλυσης."
+
+#: ../../docs/training_manual/processing/interpolation.rst:12
+msgid "Open the example data for this lesson, which should look like this."
+msgstr ""
+"Ανοίξτε τα δεδομένα παραδείγματος για αυτό το μάθημα, τα οποία θα πρέπει να "
+"μοιάζουν με αυτό."
+
+#: ../../docs/training_manual/processing/interpolation.rst:16
+msgid ""
+"The data correspond to crop yield data, as produced by a modern harvester, "
+"and we will use it to get a raster layer of crop yield. We do not plan to do"
+" any further analysis with that layer, but just to use it as a background "
+"layer for easily identifying the most productive areas and also those where "
+"productivity can be improved."
+msgstr ""
+"Τα δεδομένα αντιστοιχούν σε δεδομένα απόδοσης καλλιεργειών, όπως παράγονται "
+"από ένα σύγχρονο θεριστικό μηχάνημα, και θα τα χρησιμοποιήσουμε για να "
+"αποκτήσουμε ένα ψηφιδωτό επίπεδο απόδοσης καλλιεργειών. Δεν σκοπεύουμε να "
+"κάνουμε καμία περαιτέρω ανάλυση με αυτό το επίπεδο, αλλά απλώς να το "
+"χρησιμοποιήσουμε ως επίπεδο υποβάθρου για την εύκολη αναγνώριση των πιο "
+"παραγωγικών περιοχών και επίσης αυτών όπου η παραγωγικότητα μπορεί να "
+"βελτιωθεί."
+
+#: ../../docs/training_manual/processing/interpolation.rst:22
+msgid ""
+"The first thing to do is to clean--up the layer, since it contains redundant"
+" points. These are caused by the movement of the harvester, in places where "
+"it has to do a turn or it changes its speed for some reason. The "
+":guilabel:`Points filter` algorithm will be useful for this. We will use it "
+"twice, to remove points that can be considered outliers both in the upper "
+"and lower part of the distribution."
+msgstr ""
+"Το πρώτο που πρέπει να κάνουμε είναι ο καθαρισμός του επιπέδου, καθώς "
+"περιέχει περιττά σημεία. Αυτά προκαλούνται από την κίνηση του θεριστικού "
+"μηχανήματος, σε σημεία όπου πρέπει να κάνει στροφή ή αλλάζει την ταχύτητά "
+"του για κάποιο λόγο. Ο αλγόριθμος :guilabel:`Φίλτρο σημείων` θα είναι "
+"χρήσιμος για αυτό. Θα τον χρησιμοποιήσουμε δύο φορές, για να αφαιρέσουμε "
+"σημεία που μπορούν να θεωρηθούν ακραίες τιμές τόσο στο πάνω όσο και στο κάτω"
+" μέρος της κατανομής."
+
+#: ../../docs/training_manual/processing/interpolation.rst:28
+msgid "For the first execution, use the following parameter values."
+msgstr ""
+"Για την πρώτη εκτέλεση, χρησιμοποιήστε τις ακόλουθες τιμές παραμέτρων."
+
+#: ../../docs/training_manual/processing/interpolation.rst:32
+msgid "Now for the next one, use the configuration shown below."
+msgstr ""
+"Τώρα, για την επόμενη, χρησιμοποιήστε τη διαμόρφωση που φαίνεται παρακάτω."
+
+#: ../../docs/training_manual/processing/interpolation.rst:36
+msgid ""
+"Notice that we are not using the original layer as input, but the output of "
+"the previous run instead."
+msgstr ""
+"Προσέξτε ότι δεν χρησιμοποιούμε το αρχικό επίπεδο ως είσοδο, αλλά αντ' αυτού"
+" την έξοδο της προηγούμενης εκτέλεσης."
+
+#: ../../docs/training_manual/processing/interpolation.rst:39
+msgid ""
+"The final filter layer, with a reduced set of points, should look similar to"
+" the original one, but it contains a smaller number of points. You can check"
+" that by comparing their attribute tables."
+msgstr ""
+"Το τελικό επίπεδο φίλτρου, με μειωμένο σύνολο σημείων, θα πρέπει να μοιάζει "
+"με το αρχικό, αλλά περιέχει μικρότερο αριθμό σημείων. Μπορείτε να το "
+"ελέγξετε συγκρίνοντας τους πίνακες χαρακτηριστικών τους."
+
+#: ../../docs/training_manual/processing/interpolation.rst:43
+msgid ""
+"Now let's rasterize the layer using the :guilabel:`Rasterize` algorithm."
+msgstr ""
+"Τώρα ας ψηφιδοποιήσουμε το επίπεδο χρησιμοποιώντας τον αλγόριθμο "
+":guilabel:`Δημιουργία ψηφιδωτού`."
+
+#: ../../docs/training_manual/processing/interpolation.rst:47
+msgid ""
+"The ``Filtered points`` layer refers to the resulting one of the second "
+"filter. It has the same name as the one produced by the first filter, since "
+"the name is assigned by the algorithm, but you should not use the first one."
+" Since we will not be using it for anything else, you can safely remove it "
+"from your project to avoid confusion, and leave just the last filtered "
+"layer."
+msgstr ""
+"Το επίπεδο ``Filtered points`` αναφέρεται στο αποτέλεσμα του δεύτερου "
+"φίλτρου. Έχει το ίδιο όνομα με αυτό που παρήγαγε το πρώτο φίλτρο, καθώς το "
+"όνομα ανατίθεται από τον αλγόριθμο, αλλά δεν πρέπει να χρησιμοποιήσετε το "
+"πρώτο. Εφόσον δεν θα το χρησιμοποιήσουμε για τίποτα άλλο, μπορείτε να το "
+"αφαιρέσετε με ασφάλεια από το έργο σας για να αποφύγετε σύγχυση, και να "
+"κρατήσετε μόνο το τελευταίο φιλτραρισμένο επίπεδο."
+
+#: ../../docs/training_manual/processing/interpolation.rst:53
+msgid "The resulting raster layer looks like this."
+msgstr "Το προκύπτον ψηφιδωτό επίπεδο μοιάζει με αυτό."
+
+#: ../../docs/training_manual/processing/interpolation.rst:57
+msgid ""
+"It is already a raster layer, but it is missing data in some of its cells. "
+"It only contain valid values in those cells that contained a point from the "
+"vector layer that we have just rasterized, and a no--data value in all the "
+"other ones. To fill the missing values, we can use the :guilabel:`Close "
+"gaps` algorithm."
+msgstr ""
+"Είναι ήδη ένα ψηφιδωτό επίπεδο, αλλά λείπουν δεδομένα σε κάποια από τα κελιά"
+" του. Περιέχει έγκυρες τιμές μόνο στα κελιά που περιείχαν ένα σημείο από το "
+"διανυσματικό επίπεδο που μόλις ψηφιδοποιήσαμε, και μια τιμή no--data σε όλα "
+"τα άλλα. Για να συμπληρώσουμε τις ελλείπουσες τιμές, μπορούμε να "
+"χρησιμοποιήσουμε τον αλγόριθμο :guilabel:`Συμπλήρωση κενών`."
+
+#: ../../docs/training_manual/processing/interpolation.rst:64
+msgid "The layer without no--data values looks like this."
+msgstr "Το επίπεδο χωρίς τιμές no--data μοιάζει με αυτό."
+
+#: ../../docs/training_manual/processing/interpolation.rst:68
+msgid ""
+"To restrict the area covered by the data to just the region where crop yield"
+" was measured, we can clip the raster layer with the provided limits layer."
+msgstr ""
+"Για να περιορίσουμε την περιοχή που καλύπτεται από τα δεδομένα μόνο στην "
+"περιοχή όπου μετρήθηκε η απόδοση καλλιεργειών, μπορούμε να περικόψουμε το "
+"ψηφιδωτό επίπεδο με το παρεχόμενο επίπεδο ορίων."
+
+#: ../../docs/training_manual/processing/interpolation.rst:73
+msgid ""
+"And for a smoother result (less accurate but better for rendering in the "
+"background as a support layer), we can apply a :guilabel:`Gaussian filter` "
+"to the layer."
+msgstr ""
+"Και για ένα πιο ομαλό αποτέλεσμα (λιγότερο ακριβές αλλά καλύτερο για "
+"απεικόνιση στο παρασκήνιο ως επίπεδο υποστήριξης), μπορούμε να εφαρμόσουμε "
+"ένα :guilabel:`Φίλτρο Gauss` στο επίπεδο."
+
+#: ../../docs/training_manual/processing/interpolation.rst:78
+msgid "With the above parameters you will get the following result"
+msgstr "Με τις παραπάνω παραμέτρους θα πάρετε το ακόλουθο αποτέλεσμα"

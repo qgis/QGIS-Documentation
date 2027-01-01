@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,6 +33,322 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:2
+msgid "Lesson: Terrain Analysis"
+msgstr "Μάθημα: Ανάλυση εδάφους"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:4
+msgid ""
+"Certain types of rasters allow you to gain more insight into the terrain "
+"that they represent. Digital Elevation Models (DEMs) are particularly useful"
+" in this regard. In this lesson you will use terrain analysis tools to find "
+"out more about the study area for the proposed residential development from "
+"earlier."
+msgstr ""
+"Ορισμένοι τύποι ψηφιδωτών σας επιτρέπουν να αποκτήσετε βαθύτερη κατανόηση "
+"του εδάφους που αντιπροσωπεύουν. Ψηφιακά Μοντέλα Υψομέτρου (DEMs) είναι "
+"ιδιαίτερα χρήσιμα για αυτόν τον σκοπό. Σε αυτό το μάθημα θα χρησιμοποιήσετε "
+"εργαλεία ανάλυσης εδάφους για να μάθετε περισσότερα για την περιοχή μελέτης "
+"της προτεινόμενης οικιστικής ανάπτυξης από προηγουμένως."
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:12
+msgid ""
+"**The goal for this lesson:** To use terrain analysis tools to derive more "
+"information about the terrain."
+msgstr ""
+"**Ο στόχος αυτού του μαθήματος:** Να χρησιμοποιήσετε εργαλεία ανάλυσης "
+"εδάφους για να αντλήσετε περισσότερες πληροφορίες για το έδαφος."
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:16
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Calculating a Hillshade"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Υπολογισμός σκίασης"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:18
+msgid ""
+"We are going to use the same DEM layer as in the previous lesson. If you are"
+" starting this chapter from scratch, use the :guilabel:`Browser` panel and "
+"load the :file:`raster/SRTM/srtm_41_19.tif`."
+msgstr ""
+"Θα χρησιμοποιήσουμε το ίδιο επίπεδο DEM με το προηγούμενο μάθημα. Αν "
+"ξεκινάτε αυτό το κεφάλαιο από την αρχή, χρησιμοποιήστε το πάνελ "
+":guilabel:`Πρόγραμμα περιήγησης` και φορτώστε το "
+":file:`raster/SRTM/srtm_41_19.tif`."
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:23
+msgid ""
+"The DEM layer shows you the elevation of the terrain, but it can sometimes "
+"seem a little abstract. It contains all the 3D information about the terrain"
+" that you need, but it doesn't look like a 3D object. To get a better "
+"impression of the terrain, it is possible to calculate a *hillshade*, which "
+"is a raster that maps the terrain using light and shadow to create a "
+"3D-looking image."
+msgstr ""
+"Το επίπεδο DEM δείχνει το υψόμετρο του εδάφους, αλλά μερικές φορές μπορεί να"
+" φαίνεται λίγο αφηρημένο. Περιέχει όλες τις 3D πληροφορίες για το έδαφος που"
+" χρειάζεστε, αλλά δεν μοιάζει με 3D αντικείμενο. Για να έχετε καλύτερη "
+"εντύπωση του εδάφους, είναι δυνατός ο υπολογισμός μιας *hillshade*, η οποία "
+"είναι ένα ψηφιδωτό που απεικονίζει το έδαφος χρησιμοποιώντας φως και σκιά "
+"για να δημιουργήσει μια εικόνα που μοιάζει με 3D."
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:53
+msgid ""
+"You will now have a new layer called ``hillshade`` that looks like this:"
+msgstr ""
+"Τώρα θα έχετε ένα νέο επίπεδο με όνομα ``hillshade`` που μοιάζει με αυτό:"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:59
+msgid ""
+"That looks nice and 3D, but can we improve on this? On its own, the "
+"hillshade looks like a plaster cast. Can't we use it together with our "
+"other, more colorful rasters somehow? Of course we can, by using the "
+"hillshade as an overlay."
+msgstr ""
+"Φαίνεται ωραίο και 3D, αλλά μπορούμε να το βελτιώσουμε; Από μόνο του, η "
+"hillshade μοιάζει με γύψινο έκμα. Δεν μπορούμε να το χρησιμοποιήσουμε μαζί "
+"με τα άλλα, πιο έγχρωμα ψηφιδωτά με κάποιο τρόπο; Φυσικά μπορούμε, "
+"χρησιμοποιώντας την hillshade ως επικάλυψη."
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:65
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Using a Hillshade as an Overlay"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Χρήση σκίασης ως επικάλυψης"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:67
+msgid ""
+"A hillshade can provide very useful information about the sunlight at a "
+"given time of day. But it can also be used for aesthetic purposes, to make "
+"the map look better. The key to this is setting the hillshade to being "
+"mostly transparent."
+msgstr ""
+"Μια hillshade μπορεί να παρέχει πολύ χρήσιμες πληροφορίες για το ηλιακό φως "
+"σε μια δοσμένη ώρα της ημέρας. Μπορεί επίσης να χρησιμοποιηθεί για "
+"αισθητικούς σκοπούς, για να φαίνεται καλύτερα ο χάρτης. Το κλειδί είναι να "
+"οριστεί η hillshade να είναι σε μεγάλο βαθμό διαφανής."
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:117
+msgid ""
+"*Slope* informs about how steep the terrain is. If, for example, you want to"
+" build houses on the land there, then you need land that is relatively flat."
+msgstr ""
+"#. Ανοίξτε τον αλγόριθμο #. Επιλέξτε το ``srtm_41_19`` ως :guilabel:`Επίπεδο"
+" υψομέτρου` #. Διατηρήστε το :guilabel:`Συντελεστής Z` στο ``1.0`` #. "
+"Αποθηκεύστε την έξοδο ως αρχείο με όνομα ``slope.tif`` στον ίδιο φάκελο με "
+"το ``hillshade.tif`` #. Κάντε κλικ στο :guilabel:`Εκτέλεση`"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:131
+msgid ""
+"Now you'll see the slope of the terrain, each pixel holding the "
+"corresponding slope value. Black pixels show flat terrain and white pixels, "
+"steep terrain:"
+msgstr ""
+"*Προσανατολισμός* είναι η κατεύθυνση της πυξίδας την οποία κοιτάει η κλίση "
+"του εδάφους. Ένας προσανατολισμός 0 σημαίνει ότι η κλίση είναι προς βορρά, "
+"90 προς ανατολή, 180 προς νότο και 270 προς δύση."
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:141
+msgid ""
+"*Aspect* is the compass direction that the slope of the terrain faces. An "
+"aspect of 0 means that the slope is North-facing, 90 East-facing, 180 South-"
+"facing, and 270 West-facing."
+msgstr ""
+"Χρησιμοποιήστε τον αλγόριθμο :guilabel:`Προσανατολισμός` του "
+":menuselection:`Επεξεργασία --> Ανάλυση εδάφους ψηφιδωτών` για να πάρετε το "
+"``aspect.tif`` επίπεδο αποθηκευμένο μαζί με το ``slope.tif``."
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:145
+msgid ""
+"Since this study is taking place in the Southern Hemisphere, properties "
+"should ideally be built on a north-facing slope so that they can remain in "
+"the sunlight."
+msgstr "Ρυθμίστε τον διάλογο :guilabel:`Προσανατολισμός` σας ως εξής:"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:156
+msgid "Set your :guilabel:`Aspect` dialog up like this:"
+msgstr ""
+":abbr:`★★☆ (Μέτριο επίπεδο)` Ακολουθήστε: Εύρεση βόρειου προσανατολισμού"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:167
+msgid ""
+":abbr:`★★☆ (Moderate level)` Follow Along: Finding the north-facing aspect"
+msgstr "Η απάντηση βρίσκεται στην :guilabel:`Αριθμομηχανή ψηφιδωτών`."
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:174
+msgid "The answer lies with the :guilabel:`Raster calculator`."
+msgstr ""
+"* :menuselection:`Ψηφιδωτά --> Αριθμομηχανή ψηφιδωτών` * Στην επεξεργασία:"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:185
+msgid ""
+"Each tool is leading to the same results, but the syntax may be slightly "
+"different and the availability of operators may vary."
+msgstr "#. Ανοίξτε το εργαλείο κάνοντας διπλό κλικ σε αυτό."
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:188
+msgid ""
+"We will use :menuselection:`Raster Analysis --> Raster calculator` in the "
+"*Processing Toolbox*"
+msgstr ""
+"* Το πάνω αριστερό μέρος του διαλόγου απαριθμεί όλα τα φορτωμένα ψηφιδωτά "
+"επίπεδα ως ``name@N``, όπου ``name`` είναι το όνομα του επιπέδου και"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:217
+msgid "The dialog should look like:"
+msgstr "Το αποτέλεσμα σας θα είναι αυτό:"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:239
+msgid "Now that you have done the aspect, create two new layers from the DEM."
+msgstr "* Ρυθμίστε τον διάλογο :guilabel:`Αριθμομηχανή ψηφιδωτών` σας με:"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:263
+msgid "Your results:"
+msgstr "* 5 μοίρες:"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:277
+msgid ""
+":abbr:`★★☆ (Moderate level)` Follow Along: Combining Raster Analysis Results"
+msgstr ""
+"* ``aspect_north``: έδαφος με βόρειο προσανατολισμό * ``slope_lte2``: κλίση "
+"ίση ή κάτω από 2 μοίρες * ``slope_lte5``: κλίση ίση ή κάτω από 5 μοίρες"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:297
+msgid ""
+"Therefore, you need to find areas where the slope is at or below five "
+"degrees ``AND`` the terrain is facing north, ``OR`` the slope is at or below"
+" 2 degrees. Such terrain would be suitable for development."
+msgstr ""
+"#. Ανοίξτε ξανά την :guilabel:`Αριθμομηχανή ψηφιδωτών` #. Χρησιμοποιήστε "
+"αυτή την έκφραση στο :guilabel:`Έκφραση`::"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:315
+msgid "The result:"
+msgstr "Το αποτέλεσμα:"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:327
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Simplifying the Raster"
+msgstr ""
+"#. Ανοίξτε το εργαλείο :guilabel:`Σίτα` (:menuselection:`GDAL --> Ανάλυση "
+"ψηφιδωτών` στην"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:362
+msgid ""
+"This raster, like the one it is derived from, should only feature the values"
+" ``1`` and ``0``, but it has also a very large negative number. "
+"Investigation of the data shows that this number acts as a null value. Since"
+" we are only after areas that weren't filtered out, let us set these null "
+"values to zero."
+msgstr ""
+"Αυτό θα διατηρήσει όλες τις μη αρνητικές τιμές και θα ορίσει τους αρνητικούς"
+" αριθμούς στο μηδέν, αφήνοντας άθικτες όλες τις περιοχές με τιμή ``1``. #. "
+"Αποθηκεύστε την έξοδο υπό ``exercise_data/raster_analysis/`` ως"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:384
+msgid ""
+"This is what was expected: a simplified version of the earlier results. "
+"Remember that if the results you get from a tool aren't what you expected, "
+"viewing the metadata (and vector attributes, if applicable) can prove "
+"essential to solving the problem."
+msgstr ""
+"Επιστροφή στο επίπεδο ``aspect``. Τώρα γνωρίζουμε ότι έχει αριθμητικές τιμές"
+" σε ένα εύρος από 0 έως 360. Αυτό που θέλουμε να κάνουμε είναι να "
+"*ανακατηγοριοποιήσουμε* αυτό το επίπεδο σε άλλα διακριτά τιμές (από 1 έως "
+"4), ανάλογα με τον προσανατολισμό:"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:392
+msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Reclassifying the Raster"
+msgstr ""
+"* 1 = Βορράς (από 0 έως 45 και από 315 έως 360); * 2 = Ανατολή (από 45 έως "
+"135) * 3 = Νότος (από 135 έως 225) * 4 = Δύση (από 225 έως 315)"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:394
+msgid ""
+"We have used the *Raster calculator* to do calculations on raster layers. "
+"There is another powerful tool that we can use to extract information from "
+"existing layers."
+msgstr ""
+"Αυτή η λειτουργία μπορεί να επιτευχθεί με την αριθμομηχανή ψηφιδωτών, αλλά ο"
+" τύπος θα γινόταν πολύ πολύ μεγάλος."
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:399
+msgid ""
+"Back to the ``aspect`` layer. We know now that it has numerical values "
+"within a range from 0 through 360. What we want to do is to *reclassify* "
+"this layer to other discrete values (from 1 to 4), depending on the aspect:"
+msgstr ""
+"Το εναλλακτικό εργαλείο είναι το :guilabel:`Ανακατηγοριοποίηση με πίνακα` "
+"στο :menuselection:`Ανάλυση ψηφιδωτών` στην :guilabel:`Εργαλειοθήκη "
+"επεξεργασίας`."
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:410
+msgid ""
+"This operation can be achieved with the raster calculator, but the formula "
+"would become very very large."
+msgstr ""
+"Η μέθοδος που χρησιμοποιεί ο αλγόριθμος για να χειρίζεται τις τιμές "
+"κατωφλίου κάθε κλάσης ορίζεται από το :guilabel:`Όρια εύρους`. #. "
+"Αποθηκεύστε το επίπεδο ως :file:`reclassified.tif` στον"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:438
+msgid ""
+"If you compare the native ``aspect`` layer with the ``reclassified`` one, "
+"there are not big differences. But by looking at the legend, you can see "
+"that the values go from ``1`` to ``4``."
+msgstr ""
+"#. Κάντε κλικ στο κουμπί :guilabel:`Ταξινόμηση` για να ανακτήσει αυτόματα "
+"τις τιμές και να τους αναθέσει τυχαία χρώματα:"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:454
+msgid ""
+"The output should look like this (you can have different colors given that "
+"they have been randomly generated):"
+msgstr ""
+"Σε αντίθεση με τα διανυσματικά επίπεδα, τα ψηφιδωτά επίπεδα δεν έχουν πίνακα"
+" χαρακτηριστικών. Κάθε pixel περιέχει μία ή περισσότερες αριθμητικές τιμές "
+"(ψηφιδωτά μονής ή πολλαπλών ζωνών)."
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:460
+msgid ""
+"With this reclassification and the paletted style applied to the layer, you "
+"can immediately differentiate the aspect areas."
+msgstr ""
+"Όλα τα ψηφιδωτά επίπεδα που χρησιμοποιήσαμε σε αυτή την άσκηση αποτελούνται "
+"από μία μόνο ζώνη. Ανάλογα με το επίπεδο, οι τιμές των pixels μπορεί να "
+"αντιπροσωπεύουν υψόμετρο, προσανατολισμό ή τιμές κλίσης."
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:467
+msgid ""
+"Unlike vector layers, raster layers don't have an attribute table. Each "
+"pixel contains one or more numerical values (singleband or multiband "
+"rasters)."
+msgstr ""
+"#. Επιλέξτε το εργαλείο από τη γραμμή εργαλείων χαρακτηριστικών. #. Κάντε "
+"κλικ σε ένα τυχαίο σημείο του επιπέδου ``srtm_41_19``."
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:476
+msgid ""
+"How can we query the raster layer to get the value of a pixel? We can use "
+"the |identify| :sup:`Identify Features` button!"
+msgstr ""
+"#. Μπορείτε να αλλάξετε την έξοδο του πάνελ :guilabel:`Αποτελέσματα "
+"εντοπισμού` από την τρέχουσα λειτουργία ``tree`` σε ``table`` επιλέγοντας"
+
 #: ../../docs/training_manual/rasters/terrain_analysis.rst:558
 msgid "identify"
 msgstr "identify"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:495
+msgid ""
+"Clicking each pixel to get the value of the raster could become annoying "
+"after a while. We can use the *Value Tool* plugin to solve this problem."
+msgstr ""
+"#. Για να χρησιμοποιήσετε το πρόσθετο, απλώς επιλέξτε το πλαίσιο "
+":guilabel:`Ενεργοποίηση` και βεβαιωθείτε ότι το επίπεδο ``srtm_41_19`` είναι"
+" ενεργό (επιλεγμένο) στο πάνελ :guilabel:`Επίπεδα`. #. Μετακινήστε τον "
+"δείκτη πάνω στον χάρτη για να δείτε την τιμή των pixels."
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:532
+msgid "In Conclusion"
+msgstr "Συμπερασματικά"
+
+#: ../../docs/training_manual/rasters/terrain_analysis.rst:542
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"

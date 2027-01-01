@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,68 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:2
+msgid "A model within a model"
+msgstr "Ένα μοντέλο μέσα σε ένα άλλο μοντέλο"
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:16
+msgid ""
+"First, we will add the TWI model. For it to be available, it should have "
+"been saved on the models folder, since otherwise it will not be shown in the"
+" toolbox or the algorithms list in the modeler. Make sure you have it "
+"available."
+msgstr ""
+"Σε αυτή την περίπτωση, πρόκειται να επεκτείνουμε το υδρολογικό μας μοντέλο, "
+"προσθέτοντας την μέση τιμή TWI σε κάθε λεκάνη που δημιουργεί ως αποτέλεσμα. "
+"Για να το κάνουμε, πρέπει να υπολογίσουμε το TWI και να υπολογίσουμε τα "
+"στατιστικά. Επειδή έχουμε ήδη δημιουργήσει ένα μοντέλο για τον υπολογισμό "
+"του TWI από ένα DEM, είναι καλή ιδέα να επαναχρησιμοποιήσουμε αυτό το "
+"μοντέλο αντί να προσθέσουμε μεμονωμένα τους αλγορίθμους που περιέχει."
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:18
+msgid ""
+"Add it to the current model and use the input DEM as its input. The output "
+"is a temporary one, since we just want the TWI layer to compute the "
+"statistics. The only output of this model we are creating will still be the "
+"vector layer with the watersheds."
+msgstr ""
+"Ας ξεκινήσουμε με το μοντέλο που χρησιμοποιήσαμε ως σημείο εκκίνησης για το "
+"προηγούμενο μάθημα."
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:24
+msgid ""
+"Now we have a TWI layer that we can use along with the watersheds vector "
+"layer, to generate a new one which contains the values of the TWI "
+"corresponding to each watershed."
+msgstr ""
+"Προσθέστε το στο τρέχον μοντέλο και χρησιμοποιήστε το DEM εισόδου ως είσοδό "
+"του. Η έξοδος είναι προσωρινή, καθώς θέλουμε μόνο το επίπεδο TWI για να "
+"υπολογίσουμε τα στατιστικά. Η μόνη έξοδος αυτού του μοντέλου που "
+"δημιουργούμε θα εξακολουθήσει να είναι το διανυσματικό επίπεδο με τις "
+"λεκάνες απορροής."
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:30
+msgid ""
+"The output of the :guilabel:`Vectorize grid classes` algorithm was "
+"originally our final output, but now we just want it as an intermediate "
+"result. To change that, we have to edit the algorithm. Just double--click on"
+" it to see its parameters dialog, and delete the name of the output. That "
+"will make it a temporary output, as it is by default."
+msgstr ""
+"Τώρα έχουμε ένα επίπεδο TWI που μπορούμε να χρησιμοποιήσουμε μαζί με το "
+"διανυσματικό επίπεδο των λεκανών απορροής, για να δημιουργήσουμε ένα νέο το "
+"οποίο περιέχει τις τιμές του TWI που αντιστοιχούν σε κάθε λεκάνη απορροής."
+
+#: ../../docs/training_manual/processing/modeler_hydro_twi.rst:38
+msgid ""
+"As you see, using a model in another model is nothing special, and you can "
+"add it just like you add another algorithm, as long as the model is saved in"
+" the models folder and is available in the toolbox."
+msgstr ""
+"Η έξοδος του αλγορίθμου :guilabel:`Διανυσματικοποίηση κατηγοριών πλέγματος` "
+"ήταν αρχικά το τελικό μας αποτέλεσμα, αλλά τώρα τη θέλουμε απλώς ως "
+"ενδιάμεσο αποτέλεσμα. Για να το αλλάξουμε, πρέπει να επεξεργαστούμε τον "
+"αλγόριθμο. Απλώς κάντε διπλό κλικ πάνω του για να δείτε το παράθυρο διαλόγου"
+" παραμέτρων του και διαγράψτε το όνομα της εξόδου. Αυτό θα το κάνει "
+"προσωρινή έξοδο, όπως είναι από προεπιλογή."

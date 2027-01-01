@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,18 +33,199 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:2
+msgid "Lesson: Reprojecting and Transforming Data"
+msgstr "Μάθημα: Αναπροβολή και Μετασχηματισμός Δεδομένων"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:4
+msgid ""
+"Let us talk about Coordinate Reference Systems (CRSs) again. We have touched"
+" on this briefly before, but haven't discussed what it means practically."
+msgstr ""
+"Ας μιλήσουμε ξανά για τα Συστήματα Αναφοράς Συντεταγμένων (CRSs). Έχουμε "
+"αγγίξει αυτό το θέμα σύντομα πριν, αλλά δεν έχουμε συζητήσει τι σημαίνει "
+"πρακτικά."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:8
+msgid ""
+"**The goal for this lesson:** To reproject and transform vector datasets."
+msgstr ""
+"**Ο στόχος για αυτό το μάθημα:** Να αναπροβάλετε και να μετασχηματίσετε "
+"διανυσματικά σύνολα δεδομένων."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:11
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Projections"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Προβολές"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:13
+msgid ""
+"The CRS that all the data, as well as the map itself are in right now is "
+"called *WGS84*. This is a very common Geographic Coordinate System (GCS) for"
+" representing data. But there's a problem, as we will see."
+msgstr ""
+"Το CRS στο οποίο βρίσκονται όλα τα δεδομένα, καθώς και ο ίδιος ο χάρτης αυτή"
+" τη στιγμή, ονομάζεται *WGS84*. Αυτό είναι ένα πολύ κοινό Geographic "
+"Coordinate System (GCS) για αναπαράσταση δεδομένων. Αλλά υπάρχει ένα "
+"πρόβλημα, όπως θα δούμε."
+
 #: ../../docs/training_manual/vector_analysis/reproject_transform.rst:251
 msgid "zoomIn"
 msgstr "zoomIn"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:30
+msgid ""
+"Notice the scale changing? That's because you are moving away from the one "
+"point that you zoomed into at ``1:5 000 000``, which was at the center of "
+"your screen. All around that point, the scale is different."
+msgstr ""
+"Παρατηρείτε την αλλαγή της κλίμακας; Αυτό είναι επειδή απομακρύνεστε από το "
+"ένα σημείο στο οποίο κάνατε zoom στο ``1:5 000 000``, το οποίο ήταν στο "
+"κέντρο της οθόνης σας. Γύρω από αυτό το σημείο, η κλίμακα είναι διαφορετική."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:35
+msgid ""
+"To understand why, think about a globe of the Earth. It has lines running "
+"along it from North to South. These longitude lines are far apart at the "
+"equator, but they meet at the poles."
+msgstr ""
+"Για να καταλάβετε γιατί, σκεφτείτε μια υδρόγειο της Γης. Έχει γραμμές που "
+"τρέχουν κατά μήκος της από Βορρά προς Νότο. Αυτές οι γραμμές μήκους είναι "
+"πολύ μακριά η μία από την άλλη στον ισημερινό, αλλά συναντιούνται στους "
+"πόλους."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:40
+msgid ""
+"In a GCS, you are working on this sphere, but your screen is flat. When you "
+"try to represent the sphere on a flat surface, distortion occurs, similar to"
+" what would happen if you cut open a tennis ball and tried to flatten it "
+"out. What this means on a map is that the longitude lines stay equally far "
+"apart from each other, even at the poles (where they are supposed to meet). "
+"This means that, as you travel away from the equator on your map, the scale "
+"of the objects that you see gets larger and larger. What this means for us, "
+"practically, is that there is no constant scale on our map!"
+msgstr ""
+"Σε ένα GCS, εργάζεστε σε αυτή τη σφαίρα, αλλά η οθόνη σας είναι επίπεδη. "
+"Όταν προσπαθείτε να αναπαραστήσετε τη σφαίρα σε μια επίπεδη επιφάνεια, "
+"συμβαίνει παραμόρφωση, παρόμοια με αυτό που θα συνέβαινε αν κόβατε μια μπάλα"
+" τένις και προσπαθούσατε να την ισιώσετε. Αυτό που σημαίνει αυτό σε έναν "
+"χάρτη είναι ότι οι γραμμές μήκους παραμένουν εξίσου μακριά η μία από την "
+"άλλη, ακόμη και στους πόλους (όπου υποτίθεται ότι συναντιούνται). Αυτό "
+"σημαίνει ότι, καθώς ταξιδεύετε μακριά από τον ισημερινό στον χάρτη σας, η "
+"κλίμακα των αντικειμένων που βλέπετε γίνεται μεγαλύτερη και μεγαλύτερη. Αυτό"
+" που σημαίνει αυτό για εμάς, πρακτικά, είναι ότι δεν υπάρχει σταθερή κλίμακα"
+" στον χάρτη μας!"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:52
+msgid ""
+"To solve this, let's use a Projected Coordinate System (PCS) instead. A PCS "
+"\"projects\" or converts the data in a way that makes allowance for the "
+"scale change and corrects it. Therefore, to keep the scale constant, we "
+"should reproject our data to use a PCS."
+msgstr ""
+"Για να λύσουμε αυτό, ας χρησιμοποιήσουμε ένα Projected Coordinate System "
+"(PCS) αντί για αυτό. Ένα PCS \"προβάλλει\" ή μετατρέπει τα δεδομένα με έναν "
+"τρόπο που λαμβάνει υπόψη την αλλαγή κλίμακας και την διορθώνει. Επομένως, "
+"για να διατηρήσουμε την κλίμακα σταθερή, πρέπει να αναπροβάλουμε τα δεδομένα"
+" μας για να χρησιμοποιήσουμε ένα PCS."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:59
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: \"On the Fly\" Reprojection"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: \"On the Fly\" Αναπροβολή"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:61
+msgid ""
+"By default, QGIS reprojects data \"on the fly\". What this means is that "
+"even if the data itself is in another CRS, QGIS can project it as if it were"
+" in a CRS of your choice."
+msgstr ""
+"Από προεπιλογή, το QGIS αναπροβάλλει δεδομένα \"on the fly\". Αυτό που "
+"σημαίνει αυτό είναι ότι ακόμη και αν τα δεδομένα είναι σε άλλο CRS, το QGIS "
+"μπορεί να τα προβάλει σαν να ήταν σε ένα CRS της επιλογής σας."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:65
+msgid ""
+"You can change the CRS of the project by clicking on the |projectionEnabled|"
+" :sup:`Current projection` button in the bottom right corner of QGIS."
+msgstr ""
+"Μπορείτε να αλλάξετε το CRS του έργου κάνοντας κλικ στο κουμπί "
+"|projectionEnabled| :sup:`Current projection` στην κάτω δεξιά γωνία του "
+"QGIS."
 
 #: ../../docs/training_manual/vector_analysis/reproject_transform.rst:245
 msgid "projectionEnabled"
 msgstr "projectionEnabled"
 
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:94
+msgid "What do you notice?"
+msgstr ""
+":abbr:`★★☆ (Μέσο επίπεδο)` Ακολουθήστε: Αποθήκευση Συνόλου Δεδομένων σε Άλλο"
+" CRS"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:108
+msgid ""
+"Be aware that the 'on the fly' reprojection is related to the **project** "
+"and not to single layers. This means that a layer can have a different CRS "
+"from the project even if you see it in the *correct* position."
+msgstr ""
+"#. Προσθέστε το σύνολο δεδομένων ``buildings`` από το "
+":file:`training_data.gpkg` #. Κάντε δεξί κλικ στο επίπεδο ``buildings`` στο "
+"πάνελ :guilabel:`Layers` #. Επιλέξτε :menuselection:`Export --> Save "
+"Features As...` στο μενού που εμφανίζεται. Θα σας εμφανιστεί ο διάλογος "
+":guilabel:`Save Vector Layer as...`. #. Κάντε κλικ στο κουμπί "
+":guilabel:`Browse` δίπλα στο πεδίο"
+
 #: ../../docs/training_manual/vector_analysis/reproject_transform.rst:247
 msgid "setProjection"
 msgstr "setProjection"
 
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:145
+msgid ""
+"You can now compare the old and new projections of the layer and see that "
+"they are in two different CRS but they are still overlapping."
+msgstr ""
+"Υπάρχουν πολλές περισσότερες προβολές από αυτές που περιλαμβάνονται στο QGIS"
+" από προεπιλογή. Μπορείτε επίσης να δημιουργήσετε τις δικές σας προβολές."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:152
+msgid ""
+"There are many more projections than just those included in QGIS by default."
+" You can also create your own projections."
+msgstr ""
+"#. Κάντε κλικ στο κουμπί |symbologyAdd| :sup:`Add new CRS` για να "
+"δημιουργήσετε μια νέα προβολή #. Μια ενδιαφέρουσα προβολή προς χρήση "
+"ονομάζεται ``Van der Grinten I``. Εισαγάγετε το όνομά της στο πεδίο "
+":guilabel:`Name`."
+
 #: ../../docs/training_manual/vector_analysis/reproject_transform.rst:249
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:218
+msgid "In Conclusion"
+msgstr "Συμπερασματικά"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:220
+msgid ""
+"Different projections are useful for different purposes. By choosing the "
+"correct projection, you can ensure that the features on your map are being "
+"represented accurately."
+msgstr ""
+"Διαβάστε περαιτέρω πληροφορίες στο :ref:`Coordinate Reference Systems "
+"<gis_coord_ref_system>`."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:225
+msgid "Further Reading"
+msgstr "Τι Ακολουθεί;"
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:227
+msgid ""
+"Materials for the *Advanced* section of this lesson were taken from `this "
+"article <https://anitagraser.com/2012/03/18/beautiful-global-projections-"
+"adding-custom-projections-to-qgis/>`_."
+msgstr ""
+"Στο επόμενο μάθημα θα μάθετε πώς να αναλύετε διανυσματικά δεδομένα "
+"χρησιμοποιώντας τα διάφορα εργαλεία ανάλυσης διανυσμάτων του QGIS."
+
+#: ../../docs/training_manual/vector_analysis/reproject_transform.rst:233
+msgid "What's Next?"
+msgstr "Τι ακολουθεί;"

@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -31,3 +32,119 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/user_manual/processing/standalone.rst:4
+msgid "Using processing from the command line"
+msgstr "Χρήση της επεξεργασίας από τη γραμμή εντολών"
+
+#: ../../docs/user_manual/processing/standalone.rst:11
+msgid ""
+"QGIS comes with a tool called ``QGIS Processing Executor`` which allows you "
+"to run Processing algorithms and models (built-in or provided by plugins) "
+"directly from the command line without starting QGIS Desktop itself."
+msgstr ""
+"Το QGIS συνοδεύεται από ένα εργαλείο που ονομάζεται ``QGIS Processing "
+"Executor`` το οποίο σας επιτρέπει να εκτελέσετε αλγόριθμους και μοντέλα "
+"επεξεργασίας (ενσωματωμένα ή παρεχόμενα από πρόσθετα) απευθείας από τη "
+"γραμμή εντολών χωρίς να ξεκινήσετε το QGIS Desktop."
+
+#: ../../docs/user_manual/processing/standalone.rst:15
+msgid "From a command line tool, run ``qgis_process`` and you should get:"
+msgstr ""
+"Από ένα εργαλείο γραμμής εντολών, εκτελέστε ``qgis_process`` και θα πρέπει "
+"να δείτε:"
+
+#: ../../docs/user_manual/processing/standalone.rst:51
+msgid ""
+"Only installed plugins that advertise ``hasProcessingProvider=yes`` in their"
+" :file:`metadata.txt` file are recognized and can be activated or loaded by "
+"qgis_process tool."
+msgstr ""
+"Μόνο εγκατεστημένα πρόσθετα που διαφημίζουν ``hasProcessingProvider=yes`` "
+"στο αρχείο :file:`metadata.txt` τους αναγνωρίζονται και μπορούν να "
+"ενεργοποιηθούν ή να φορτωθούν από το εργαλείο qgis_process."
+
+#: ../../docs/user_manual/processing/standalone.rst:61
+msgid ""
+"The command ``list`` can be used to get a list of all available providers "
+"and algorithms."
+msgstr ""
+"Η εντολή ``list`` μπορεί να χρησιμοποιηθεί για να πάρετε μια λίστα με όλους "
+"τους διαθέσιμους παρόχους και αλγορίθμους."
+
+#: ../../docs/user_manual/processing/standalone.rst:68
+msgid ""
+"The command ``help`` can be used to get further information about commands "
+"or algorithms."
+msgstr ""
+"Η εντολή ``help`` μπορεί να χρησιμοποιηθεί για να πάρετε περαιτέρω "
+"πληροφορίες σχετικά με εντολές ή αλγορίθμους."
+
+#: ../../docs/user_manual/processing/standalone.rst:74
+msgid ""
+"The command ``run`` can be used to run an algorithm or model. Specify the "
+"name of the algorithm or a path to a model as first parameter."
+msgstr ""
+"Η εντολή ``run`` μπορεί να χρησιμοποιηθεί για να εκτελέσετε έναν αλγόριθμο ή"
+" ένα μοντέλο. Προσδιορίστε το όνομα του αλγορίθμου ή μια διαδρομή προς ένα "
+"μοντέλο ως πρώτο παράμετρο."
+
+#: ../../docs/user_manual/processing/standalone.rst:81
+msgid ""
+"Where a parameter accepts a list of values, set the same variable multiple "
+"times."
+msgstr ""
+"Όπου μια παράμετρος δέχεται μια λίστα τιμών, ορίστε την ίδια μεταβλητή "
+"πολλαπλές φορές."
+
+#: ../../docs/user_manual/processing/standalone.rst:87
+msgid ""
+"While running an algorithm a text-based feedback bar is shown, and the "
+"operation can be cancelled via :kbd:`CTRL+C`."
+msgstr ""
+"Κατά την εκτέλεση ενός αλγορίθμου, εμφανίζεται μια κορυφογραμμή "
+"ανατροφοδότησης βασισμένη σε κείμενο, και η λειτουργία μπορεί να ακυρωθεί "
+"μέσω :kbd:`CTRL+C`."
+
+#: ../../docs/user_manual/processing/standalone.rst:90
+msgid "The ``run`` command also supports further parameters."
+msgstr "Η εντολή ``run`` υποστηρίζει επίσης περαιτέρω παραμέτρους."
+
+#: ../../docs/user_manual/processing/standalone.rst:98
+msgid ""
+"Complex input parameters, i.e. parameter types which are themselves "
+"specified as a dictionary type object for algorithms, are supported by "
+"qgis_process. To indicate that parameters will be specified via stdin, the "
+"qgis_process command must follow the format (with a trailing ``-`` in place "
+"of the usual arguments list)."
+msgstr ""
+"Σύνθετες εισαγόμενες παράμετροι, δηλ. τύποι παραμέτρων που προσδιορίζονται "
+"ως αντικείμενο τύπου dictionary για αλγορίθμους, υποστηρίζονται από το "
+"qgis_process. Για να υποδείξετε ότι οι παράμετροι θα προσδιοριστούν μέσω "
+"stdin, η εντολή qgis_process πρέπει να ακολουθεί τη μορφή (με ένα trailing "
+"``-`` αντί για τη συνηθισμένη λίστα επιχειρημάτων)."
+
+#: ../../docs/user_manual/processing/standalone.rst:109
+msgid ""
+"The JSON object must contain an \"inputs\" key, which is a map of the input "
+"parameter values. E.g."
+msgstr ""
+"Το αντικείμενο JSON πρέπει να περιέχει ένα κλειδί \"inputs\", το οποίο είναι"
+" ένας χάρτης των τιμών των εισαγόμενων παραμέτρων. Π.χ."
+
+#: ../../docs/user_manual/processing/standalone.rst:116
+msgid ""
+"Additionally, extra settings like the distance units, area units, ellipsoid "
+"and project path can be included in this JSON object:"
+msgstr ""
+"Επιπλέον, επιπλέον ρυθμίσεις όπως οι μονάδες απόστασης, οι μονάδες "
+"επιφάνειας, η ελλειψοειδής και η διαδρομή έργου μπορούν να συμπεριληφθούν σε"
+" αυτό το αντικείμενο JSON:"
+
+#: ../../docs/user_manual/processing/standalone.rst:129
+msgid ""
+"Specifying input parameters via stdin implies automatically the :file:`JSON`"
+" output format for results."
+msgstr ""
+"Ο προσδιορισμός εισαγόμενων παραμέτρων μέσω stdin συνεπάγεται αυτόματα τη "
+":file:`JSON` μορφή εξόδου για τα αποτελέσματα."

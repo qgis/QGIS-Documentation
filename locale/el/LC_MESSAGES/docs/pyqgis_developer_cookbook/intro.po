@@ -7,20 +7,21 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -37,6 +38,168 @@ msgstr ""
 msgid "Introduction"
 msgstr "Εισαγωγή"
 
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:11
+msgid ""
+"This document is intended to be both a tutorial and a reference guide. While"
+" it does not list all possible use cases, it should give a good overview of "
+"the principal functionality."
+msgstr ""
+"Αυτό το έγγραφο προορίζεται να είναι τόσο ένας διδακτικός οδηγός (tutorial) "
+"όσο και ένας οδηγός αναφοράς. Αν και δεν απαριθμεί όλες τις πιθανές "
+"περιπτώσεις χρήσης, θα πρέπει να δίνει μια καλή επισκόπηση της κύριας "
+"λειτουργικότητας."
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:16
+msgid ""
+"Permission is granted to copy, distribute and/or modify this document under "
+"the terms of the GNU Free Documentation License, Version 1.3 or any later "
+"version published by the Free Software Foundation; with no Invariant "
+"Sections, no Front-Cover Texts, and no Back-Cover Texts."
+msgstr ""
+"Επιτρέπεται η αντιγραφή, διανομή και/ή τροποποίηση του παρόντος εγγράφου "
+"σύμφωνα με τους όρους της GNU Free Documentation License, Έκδοση 1.3 ή "
+"οποιασδήποτε μεταγενέστερης έκδοσης που δημοσιεύεται από το Free Software "
+"Foundation· χωρίς Μη Μεταβλητά Τμήματα (Invariant Sections), χωρίς Κείμενα "
+"Εξωφύλλου (Front-Cover Texts) και χωρίς Κείμενα Οπισθόφυλλου (Back-Cover "
+"Texts)."
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:21
+msgid "A copy of the license is included in the section :ref:`gnu_fdl`."
+msgstr "Ένα αντίγραφο της άδειας περιλαμβάνεται στην ενότητα :ref:`gnu_fdl`."
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:23
+msgid "This license also applies to all code snippets in this document."
+msgstr ""
+"Αυτή η άδεια εφαρμόζεται επίσης σε όλα τα αποσπάσματα κώδικα του παρόντος "
+"εγγράφου."
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:31
+msgid ""
+"Python support was first introduced in QGIS 0.9. There are several ways to "
+"use Python in QGIS Desktop (covered in the following sections):"
+msgstr ""
+"Η υποστήριξη Python εισήχθη για πρώτη φορά στο QGIS 0.9. Υπάρχουν αρκετοί "
+"τρόποι χρήσης της Python στο QGIS Desktop (οι οποίοι καλύπτονται στις "
+"ακόλουθες ενότητες):"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:42
+msgid ""
+"Python bindings are also available for QGIS Server, including Python plugins"
+" (see :ref:`server_plugins`) and Python bindings that can be used to embed "
+"QGIS Server into a Python application."
+msgstr ""
+"Διατίθενται επίσης Python bindings για το QGIS Server, συμπεριλαμβανομένων "
+"Python πρόσθετων (βλ. :ref:`server_plugins`) και Python bindings που μπορούν"
+" να χρησιμοποιηθούν για την ενσωμάτωση του QGIS Server σε μια εφαρμογή "
+"Python."
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:49
+msgid ""
+"There is a :api:`complete QGIS C++ API <>` reference that documents the "
+"classes from the QGIS libraries. :pyqgis:`The Pythonic QGIS API (pyqgis) <>`"
+" is nearly identical to the C++ API."
+msgstr ""
+"Υπάρχει μια αναφορά :api:`πλήρους QGIS C++ API <>` που τεκμηριώνει τις "
+"κλάσεις από τις βιβλιοθήκες του QGIS. :pyqgis:`Το Pythonic QGIS API (pyqgis)"
+" <>` είναι σχεδόν ταυτόσημο με το C++ API."
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:53
+msgid ""
+"Another good resource for learning how to perform common tasks is to "
+"download existing plugins from the `plugin repository "
+"<https://plugins.qgis.org/>`_ and examine their code."
+msgstr ""
+"Ένας ακόμη καλός πόρος για να μάθετε πώς να εκτελείτε συνήθεις εργασίες "
+"είναι να κάνετε λήψη υπαρχόντων πρόσθετων από το `αποθετήριο πρόσθετων "
+"<https://plugins.qgis.org/>`_ και να εξετάσετε τον κώδικά τους."
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:64
+msgid "Scripting in the Python Console"
+msgstr "Γραφή σεναρίων στην κονσόλα Python"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:66
+msgid ""
+"QGIS provides an integrated :ref:`Python console <console>` for scripting. "
+"It can be opened from the :menuselection:`Plugins --> Python Console` menu:"
+msgstr ""
+"Το QGIS παρέχει μια ενσωματωμένη :ref:`κονσόλα Python <console>` για τη "
+"γραφή σεναρίων. Μπορεί να ανοίξει από το μενού :menuselection:`Πρόσθετα --> "
+"Κονσόλα Python`:"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:73
+msgid "QGIS Python console"
+msgstr "Κονσόλα Python του QGIS"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:75
+msgid ""
+"The screenshot above illustrates how to get the layer currently selected in "
+"the layer list, show its ID and optionally, if it is a vector layer, show "
+"the feature count. For interaction with the QGIS environment, there is an "
+":data:`iface` variable, which is an instance of :class:`QgisInterface "
+"<qgis.gui.QgisInterface>`. This interface allows access to the map canvas, "
+"menus, toolbars and other parts of the QGIS application."
+msgstr ""
+"Το παραπάνω στιγμιότυπο οθόνης δείχνει πώς να αποκτήσετε το επίπεδο που "
+"είναι αυτή τη στιγμή επιλεγμένο στη λίστα επιπέδων, να εμφανίσετε το ID του "
+"και προαιρετικά, αν είναι διανυσματικό επίπεδο, να εμφανίσετε το πλήθος των "
+"χαρακτηριστικών του. Για την αλληλεπίδραση με το περιβάλλον του QGIS, "
+"υπάρχει μια μεταβλητή :data:`iface` η οποία είναι ένα στιγμιότυπο της "
+":class:`QgisInterface <qgis.gui.QgisInterface>`. Αυτή η διεπαφή επιτρέπει "
+"την πρόσβαση στον καμβά χάρτη, στα μενού, στις γραμμές εργαλείων και σε άλλα"
+" μέρη της εφαρμογής QGIS."
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:84
+msgid ""
+"For user convenience, the following statements are executed when the console"
+" is started (in the future it will be possible to set further initial "
+"commands)"
+msgstr ""
+"Για ευκολία του χρήστη, εκτελούνται οι ακόλουθες εντολές όταν ξεκινά η "
+"κονσόλα (στο μέλλον θα είναι δυνατό να οριστούν επιπλέον αρχικές εντολές)"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:93
+msgid ""
+"For those which use the console often, it may be useful to set a shortcut "
+"for triggering the console (within :menuselection:`Settings --> Keyboard "
+"shortcuts...`)"
+msgstr ""
+"Για όσους χρησιμοποιούν την κονσόλα συχνά, μπορεί να είναι χρήσιμο να "
+"ορίσουν μια συντόμευση για την εκκίνηση της κονσόλας (μέσω του "
+":menuselection:`Ρυθμίσεις --> Συντομεύσεις πληκτρολογίου...`)"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:100
+msgid "Python Plugins"
+msgstr "pair: Python; Πρόσθετα"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:108
+msgid ""
+"Many plugins covering various functionality have been written since the "
+"introduction of Python support. The plugin installer allows users to easily "
+"fetch, upgrade and remove Python plugins. See the `Python Plugins "
+"<https://plugins.qgis.org/>`_ page for more information about plugins and "
+"plugin development."
+msgstr ""
+"Η λειτουργικότητα του QGIS μπορεί να επεκταθεί με τη χρήση πρόσθετων. Τα "
+"πρόσθετα μπορούν να γραφτούν στην Python. Το κύριο πλεονέκτημα έναντι των "
+"πρόσθετων C++ είναι η απλότητα της dιανομής (δεν απαιτείται μεταγλώττιση για"
+" κάθε πλατφόρμα) και η ευκολότερη ανάπτυξη."
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:119
+msgid ""
+"Python plugins are also available for QGIS server. See :ref:`server_plugins`"
+" for further details."
+msgstr ""
+"Η δημιουργία πρόσθετων στην Python είναι απλή· δείτε το "
+":ref:`developing_plugins` για αναλυτικές οδηγίες."
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:135
+msgid "Running Python code when QGIS starts"
+msgstr "pair: Python; Εκκίνηση"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:137
+msgid "There are different methods to run Python code every time QGIS starts."
+msgstr "Εκτέλεση κώδικα Python κατά την εκκίνηση του QGIS"
+
 #: ../../docs/pyqgis_developer_cookbook/intro.rst:158
 msgid "Linux: :file:`.local/share/QGIS/QGIS3`"
 msgstr "Linux: :file:`.local/share/QGIS/QGIS3`"
@@ -48,3 +211,156 @@ msgstr "Windows: :file:`AppData\\\\Roaming\\\\QGIS\\\\QGIS3`"
 #: ../../docs/pyqgis_developer_cookbook/intro.rst:160
 msgid "macOS: :file:`Library/Application Support/QGIS/QGIS3`"
 msgstr "macOS: :file:`Library/Application Support/QGIS/QGIS3`"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:174
+msgid "The PYQGIS_STARTUP environment variable"
+msgstr "pair: Περιβάλλον; PYQGIS_STARTUP"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:180
+msgid ""
+"This code will run before QGIS initialization is complete. This method is "
+"very useful for cleaning sys.path, which may have undesirable paths, or for "
+"isolating/loading the initial environment without requiring a virtual "
+"environment, e.g. homebrew or MacPorts installs on Mac."
+msgstr ""
+"Μπορείτε να εκτελέσετε κώδικα Python ακριβώς πριν ολοκληρωθεί η αρχικοποίηση"
+" του QGIS ορίζοντας τη μεταβλητή περιβάλλοντος"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:191
+msgid "The ``--code`` parameter"
+msgstr "pair: Python; Προσαρμοσμένες εφαρμογές pair: Python; Αυτόνομα σενάρια"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:197
+msgid ""
+"Code provided via ``--code`` is executed late in the QGIS initialization "
+"phase, after the application components have been loaded."
+msgstr ""
+"Μπορείτε να παρέχετε προσαρμοσμένο κώδικα για εκτέλεση ως παράμετρο "
+"εκκίνησης στο QGIS. Για να το κάνετε αυτό, δημιουργήστε ένα αρχείο python, "
+"για παράδειγμα το ``qgis_init.py``, για εκτέλεση και εκκινήστε το QGIS από "
+"τη γραμμή εντολών χρησιμοποιώντας ``qgis --code qgis_init.py``."
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:209
+msgid ""
+"In the following example, ``myfile.tif`` will be available via ``sys.argv`` "
+"in Python but will not be loaded by QGIS. Whereas ``otherfile.tif`` will be "
+"loaded by QGIS but is not present in ``sys.argv``."
+msgstr ""
+"Για να παρέχετε πρόσθετα ορίσματα στο σενάριο ``--code`` ή για άλλο κώδικα "
+"python που εκτελείται, μπορείτε να χρησιμοποιήσετε το ορίσμα ``--py-args``. "
+"Κάθε ορίσμα που έρχεται μετά το ``--py-args`` και πριν από ένα ``--`` (αν "
+"υπάρχει) θα περαστεί στην Python αλλά θα αγνοηθεί από την ίδια την εφαρμογή "
+"QGIS."
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:218
+msgid ""
+"If you want access to every command line parameter from within Python, you "
+"can use ``QCoreApplication.arguments()``"
+msgstr ""
+"Στο ακόλουθο παράδειγμα, το ``myfile.tif`` θα είναι διαθέσιμο μέσω "
+"``sys.argv`` στην Python αλλά δεν θα φορτωθεί από το QGIS. Αντίθετα, "
+"``otherfile.tif`` θα φορτωθεί από το QGIS αλλά δεν υπάρχει στο ``sys.argv``."
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:235
+msgid ""
+"Or you may want to create an interactive application that uses GIS "
+"functionality --- perform measurements, export a map as PDF, ... The "
+":pyqgis:`qgis.gui <gui>` module provides various GUI components, most "
+"notably the map canvas widget that can be incorporated into the application "
+"with support for zooming, panning and/or any further custom map tools."
+msgstr ""
+"Είναι συχνά χρήσιμο να δημιουργήσετε σενάρια για την αυτοματοποίηση "
+"διαδικασιών. Με το PyQGIS, αυτό είναι απολύτως δυνατό --- εισαγάγετε την "
+"ενότητα :pyqgis:`qgis.core <core>`, αρχικοποιήστε την και είστε έτοιμοι για "
+"την επεξεργασία."
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:242
+msgid ""
+"PyQGIS custom applications or standalone scripts must be configured to "
+"locate the QGIS resources, such as projection information and providers for "
+"reading vector and raster layers. QGIS Resources are initialized by adding a"
+" few lines to the beginning of your application or script. The code to "
+"initialize QGIS for custom applications and standalone scripts is similar. "
+"Examples of each are provided below."
+msgstr ""
+"Ή ίσως θέλετε να δημιουργήσετε μια διαδραστική εφαρμογή που χρησιμοποιεί "
+"λειτουργικότητα GIS --- εκτελέστε μετρήσεις, εξαγάγετε έναν χάρτη ως PDF, "
+"... Η ενότητα :pyqgis:`qgis.gui <gui>` παρέχει διάφορα GUI στοιχεία, το πιο "
+"σημαντικό από τα οποία είναι το widget του καμβά χάρτη που μπορεί να "
+"ενσωματωθεί στην εφαρμογή με υποστήριξη zooming, panning και/ή οποιωνδήποτε "
+"περαιτέρω προσαρμοσμένων εργαλείων χάρτη."
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:261
+msgid ""
+"To start a standalone script, initialize the QGIS resources at the beginning"
+" of the script:"
+msgstr "Χρήση της PyQGIS σε αυτόνομα σενάρια"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:302
+msgid ""
+"After the prefix path is configured, we save a reference to "
+":class:`QgsApplication <qgis.core.QgsApplication>` in the variable ``qgs``. "
+"The second argument is set to :const:`False`, specifying that we do not plan"
+" to use the GUI since we are writing a standalone script. With "
+"``QgsApplication`` configured, we load the QGIS data providers and layer "
+"registry by calling the :meth:`initQgis() "
+"<qgis.core.QgsApplication.initQgis>` method."
+msgstr ""
+"Η διαδρομή εγκατάστασης του QGIS διαφέρει ανά πλατφόρμα· ο ευκολότερος "
+"τρόπος να τη βρείτε για το σύστημά σας είναι να χρησιμοποιήσετε την "
+":ref:`pythonconsole` από μέσα στο QGIS και να δείτε την έξοδο από την "
+"εκτέλεση του:"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:313
+msgid ""
+"With QGIS initialized, we are ready to write the rest of the script. "
+"Finally, we wrap up by calling :meth:`exitQgis() "
+"<qgis.core.QgsApplication.exitQgis>` to remove the data providers and layer "
+"registry from memory."
+msgstr ""
+"Αφού διαμορφωθεί το prefix path, αποθηκεύουμε μια αναφορά στη "
+":class:`QgsApplication <qgis.core.QgsApplication>` στη μεταβλητή ``qgs``. Το"
+" δεύτερο όρισμα ορίζεται στο :const:`False`, υποδεικνύοντας ότι δεν "
+"σκοπεύουμε να χρησιμοποιήσουμε το GUI αφού γράφουμε ένα αυτόνομο σενάριο. Με"
+" ``QgsApplication`` διαμορφωμένο, φορτώνουμε τα data providers του QGIS και "
+"το μητρώο επιπέδων καλώντας τη μέθοδο :meth:`initQgis() "
+"<qgis.core.QgsApplication.initQgis>`."
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:362
+msgid "Running Custom Applications"
+msgstr "pair: Προσαρμοσμένες εφαρμογές; Εκτέλεση"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:379
+msgid ""
+"Now, the path to the PyQGIS modules is known, but they depend on the "
+"``qgis_core`` and ``qgis_gui`` libraries (the Python modules serve only as "
+"wrappers). The path to these libraries may be unknown to the operating "
+"system, and then you will get an import error again (the message might vary "
+"depending on the system)::"
+msgstr ""
+"* σε Linux: :command:`export PYTHONPATH=/<qgispath>/share/qgis/python` * σε "
+"Windows: :command:`set PYTHONPATH=c:\\\\<qgispath>\\\\python` * σε macOS: "
+":command:`export PYTHONPATH=/<qgispath>/Contents/Resources/python`"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:397
+msgid ""
+"These commands can be put into a bootstrap script that will take care of the"
+" startup. When deploying custom applications using PyQGIS, there are usually"
+" two possibilities:"
+msgstr ""
+"* σε Linux: :command:`export LD_LIBRARY_PATH=/<qgispath>/lib` * σε Windows: "
+":command:`set "
+"PATH=C:\\\\<qgispath>\\\\bin;C:\\\\<qgispath>\\\\apps\\\\<qgisrelease>\\\\bin;%PATH%`"
+" όπου ``<qgisrelease>`` πρέπει να αντικατασταθεί με τον τύπο της έκδοσης που"
+" στοχεύετε (π.χ., ``qgis-ltr``, ``qgis``, ``qgis-dev``)"
+
+#: ../../docs/pyqgis_developer_cookbook/intro.rst:412
+msgid ""
+"The two deployment models can be mixed.  You can provide a standalone "
+"applications on Windows and macOS, but for Linux leave the installation of "
+"GIS up to the user and his package manager."
+msgstr ""
+"* να πακετάρεται το QGIS μαζί με την εφαρμογή σας. Η έκδοση της εφαρμογής "
+"μπορεί να είναι πιο δύσκολη και το πακέτο θα είναι μεγαλύτερο, αλλά ο "
+"χρήστης θα γλιτώσει από τον κόπο λήψης και εγκατάστασης επιπλέον κομματιών "
+"λογισμικού."

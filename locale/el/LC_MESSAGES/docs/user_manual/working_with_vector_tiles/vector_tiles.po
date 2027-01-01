@@ -7,20 +7,21 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Transifex Bot <>, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -33,9 +34,89 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:6
+msgid "Working with Vector Tiles"
+msgstr "Εργασία με Διανυσματικά Πλακίδια"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:14
+msgid "What are Vector Tiles?"
+msgstr "Τι είναι τα Διανυσματικά Πλακίδια;"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:16
+msgid ""
+"Vector tiles are packets of geographic data, packaged into pre-defined "
+"roughly-square shaped \"tiles\" for transfer over the web. They combine pre-"
+"rendered raster map tiles and vector map tiles. The vector tile server "
+"returns vector map data, which has been clipped to the boundaries of each "
+"tile, instead of a pre-rendered map image. The clipped tiles represent the "
+"zoom-levels of the vector tile service, derived from a pyramid approach. "
+"Using this structure, the data-transfer is reduced in comparison to un-tiled"
+" vector maps. Only data within the current map view, and at the current zoom"
+" level need to be transferred. Also, compared to a tiled raster map, data "
+"transfer is also greatly reduced, as vector data is typically much smaller "
+"than a rendered bitmap. Vector tiles do not have any styling information "
+"assigned so QGIS needs to apply a cartographic style in order to display the"
+" data."
+msgstr ""
+"Τα διανυσματικά πλακίδια είναι πακέτα γεωγραφικών δεδομένων, συσκευασμένα σε"
+" προκαθορισμένα περίπου-τετράγωνα σχήματα \"πλακιδίων\" για μεταφορά μέσω "
+"του web. Συνδυάζουν προ-αποδοθέντα ψηφιδωτά πλακίδια χάρτη και διανυσματικά "
+"πλακίδια χάρτη. Ο διακομιστής διανυσματικών πλακιδίων επιστρέφει "
+"διανυσματικά δεδομένα χάρτη, τα οποία έχουν κοπεί στα όρια κάθε πλακιδίου, "
+"αντί για μια προ-αποδοθείσα εικόνα χάρτη. Τα κομμένα πλακίδια "
+"αντιπροσωπεύουν τα επίπεδα ζूम της υπηρεσίας διανυσματικών πλακιδίων, "
+"παράγωγα από μια προσέγγιση πυραμίδας. Χρησιμοποιώντας αυτή τη δομή, η "
+"μεταφορά δεδομένων μειώνεται σε σύγκριση με μη-πλακοποιημένους "
+"διανυσματικούς χάρτες. Μόνο τα δεδομένα εντός της τρέχουσας προβολής χάρτη, "
+"και στο τρέχον επίπεδο ζूम χρειάζεται να μεταφερθούν. Επίσης, σε σύγκριση με"
+" έναν πλακοποιημένο ψηφιδωτό χάρτη, η μεταφορά δεδομένων μειώνεται επίσης "
+"σημαντικά, καθώς τα διανυσματικά δεδομένα είναι τυπικά πολύ μικρότερα από "
+"ένα rendered bitmap. Τα διανυσματικά πλακίδια δεν έχουν καμία πληροφορία "
+"στυλ ανατεθειμένη, οπότε το QGIS χρειάζεται να εφαρμόσει ένα χαρτογραφικό "
+"στυλ προκειμένου να εμφανίσει τα δεδομένα."
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:36
+msgid "Pyramid structure of vector tiles with zoom-levels"
+msgstr "Δομή πυραμίδας διανυσματικών πλακιδίων με επίπεδα ζूम"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:40
+msgid "Supported Formats"
+msgstr "Υποστηριζόμενες Μορφές"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:42
+msgid "There is support for vector tiles through:"
+msgstr "Υπάρχει υποστήριξη για διανυσματικά πλακίδια μέσω:"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:48
+msgid ""
+"To load a vector tiles dataset into QGIS, use the |addVectorTileLayer| "
+":guilabel:`Vector Tile` tab in the :guilabel:`Data Source Manager` dialog. "
+"Read :ref:`vector_tiles` for more details."
+msgstr ""
+"Για φόρτωση ενός συνόλου δεδομένων διανυσματικών πλακιδίων στο QGIS, "
+"χρησιμοποιήστε την καρτέλα |addVectorTileLayer| :guilabel:`Vector Tile` στο "
+"διάλογο :guilabel:`Data Source Manager`. Διαβάστε :ref:`vector_tiles` για "
+"περισσότερες λεπτομέρειες."
+
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:260
 msgid "addVectorTileLayer"
 msgstr "addVectorTileLayer"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:55
+msgid "Vector Tiles Dataset Properties"
+msgstr "Ιδιότητες Συνόλου Δεδομένων Διανυσματικών Πλακιδίων"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:57
+msgid ""
+"The vector tiles :guilabel:`Layer Properties` dialog provides the following "
+"sections:"
+msgstr ""
+"Ο διάλογος :guilabel:`Ιδιότητες Επιπέδου` διανυσματικών πλακιδίων παρέχει "
+"τις ακόλουθες ενότητες:"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:61
+msgid "|metadata| :ref:`Information <vectortilesinformationmenu>`"
+msgstr "|metadata| :ref:`Πληροφορίες <vectortilesinformationmenu>`"
 
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:268
 msgid "metadata"
@@ -48,6 +129,10 @@ msgstr "system"
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:278
 msgid "symbology"
 msgstr "symbology"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:64
+msgid "|labelingSingle| :ref:`Labels <vectortilesstylesmenu>` ([1]_)"
+msgstr "|labelingSingle| :ref:`Ετικέτες <vectortilesstylesmenu>` ([1]_)"
 
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:264
 msgid "labelingSingle"
@@ -65,9 +150,81 @@ msgstr "editMetadata"
 msgid "overlay"
 msgstr "overlay"
 
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:77
+msgid "Information Properties"
+msgstr "Ιδιότητες Πληροφοριών"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:79
+msgid ""
+"The :guilabel:`Information` tab is read-only and represents an interesting "
+"place to quickly grab summarized information and metadata on the current "
+"layer. Provided information are:"
+msgstr ""
+"Η καρτέλα :guilabel:`Πληροφορίες` είναι μόνο για ανάγνωση και αντιπροσωπεύει"
+" ένα ενδιαφέρον σημείο για γρήγορη λήψη συνοπτικών πληροφοριών και "
+"μεταδεδομένων για το τρέχον επίπεδο. Παρεχόμενες πληροφορίες:"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:96
+msgid "Source Properties"
+msgstr "Ιδιότητες Πηγής"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:98
+msgid ""
+"The |system| :guilabel:`Source` tab displays basic information about the "
+"selected vector tile, including:"
+msgstr ""
+"Η καρτέλα |system| :guilabel:`Πηγή` εμφανίζει βασικές πληροφορίες για το "
+"επιλεγμένο διανυσματικό πλακίδιο, συμπεριλαμβανομένων:"
+
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:276
 msgid "setProjection"
 msgstr "setProjection"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:119
+msgid "Vector Tiles Properties - Source Dialog"
+msgstr "Ιδιότητες Διανυσματικών Πλακιδίων - Διάλογος Πηγής"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:125
+msgid "Symbology and Labels Properties"
+msgstr "Ιδιότητες Συμβολογίας και Ετικετών"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:133
+msgid "Vector Tile Layer Symbology"
+msgstr "Συμβολογία Επιπέδου Διανυσματικού Πλακιδίου"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:138
+msgid ""
+"As vector tiles consist of point, line and polygon geometries, the "
+"respective symbols are available. To apply a cartographic style (with "
+"symbology and/or labels), you can either:"
+msgstr ""
+"Καθώς τα διανυσματικά πλακίδια αποτελούνται από γεωμετρίες σημείου, γραμμής "
+"και πολυγώνου, τα αντίστοιχα σύμβολα είναι διαθέσιμα. Για εφαρμογή "
+"χαρτογραφικού στυλ (με συμβολογία και/ή ετικέτες), μπορείτε είτε:"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:147
+msgid ""
+"In both cases, setting a style for a vector tile relies on a set of "
+":ref:`rules <rule_based_rendering>` applied to the features, indicating:"
+msgstr ""
+"And στις δύο περιπτώσεις, ο ορισμός στυλ για ένα διανυσματικό πλακίδιο "
+"βασίζεται σε ένα σύνολο :ref:`κανόνων <rule_based_rendering>` εφαρμοσμένων "
+"στα χαρακτηριστικά, που υποδεικνύουν:"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:157
+msgid ""
+"Each rule is added pressing the |symbologyAdd| :sup:`Add rule` button and "
+"selecting the type of symbols (:guilabel:`Marker`, :guilabel:`Line`, "
+":guilabel:`Fill`) corresponding to the features geometry type. You can as "
+"well |symbologyRemove| :sup:`Remove selected rules` or |symbologyEdit| "
+":sup:`Edit current rule`."
+msgstr ""
+"Κάθε κανόνας προστίθεται πατώντας το κουμπί |symbologyAdd| :sup:`Προσθήκη "
+"κανόνα` και επιλέγοντας τον τύπο συμβόλων (:guilabel:`Δείκτης`, "
+":guilabel:`Γραμμή`, :guilabel:`Συμπλήρωση`) αντίστοιχα με τον τύπο "
+"γεωμετρίας των χαρακτηριστικών. Μπορείτε επίσης να |symbologyRemove| "
+":sup:`Αφαίρεση επιλεγμένων κανόνων` ή |symbologyEdit| :sup:`Επεξεργασία "
+"τρέχοντος κανόνα`."
 
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:280
 msgid "symbologyAdd"
@@ -81,6 +238,25 @@ msgstr "symbologyRemove"
 msgid "symbologyEdit"
 msgstr "symbologyEdit"
 
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:162
+msgid ""
+"At the bottom the :guilabel:`Current Zoom` is shown. Check the |unchecked| "
+":guilabel:`Visible rules only` option at the top of the dialog to filter the"
+" list of rules to only those that are visible at the current zoom level. "
+"This makes it easier to work with complex vector styling and to locate "
+"troublesome rules. The |search| :guilabel:`Filter rules` text box also helps"
+" you easily find a rule, by searching the :guilabel:`Label`, "
+":guilabel:`Layer` and :guilabel:`Filter` fields."
+msgstr ""
+"Στο κάτω μέρος εμφανίζεται το :guilabel:`Τρέχον Ζूम`. Ελέγξτε την επιλογή "
+"|unchecked| :guilabel:`Μόνο ορατοί κανόνες` στην κορυφή του διαλόγου για "
+"φιλτράρισμα της λίστας κανόνων μόνο σε αυτούς που είναι ορατοί στο τρέχον "
+"επίπεδο ζूम. Αυτό διευκολύνει την εργασία με πολύπλοκη διανυσματική "
+"στυλιζαρίσματα και τον εντοπισμό προβληματικών κανόνων. Το πλαίσιο κειμένου "
+"|search| :guilabel:`Φίλτρο κανόνων` επίσης βοηθά να βρείτε εύκολα έναν "
+"κανόνα, αναζητώντας στα πεδία :guilabel:`Ετικέτα`, :guilabel:`Επίπεδο` και "
+":guilabel:`Φίλτρο`."
+
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:288
 msgid "unchecked"
 msgstr "unchecked"
@@ -89,6 +265,99 @@ msgstr "unchecked"
 msgid "search"
 msgstr "search"
 
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:169
+msgid ""
+"In :numref:`figure_vector_tile_symbology` we set up style for the "
+"OpenStreetMap ``landuse`` layer. For better visibility most of the rules are"
+" deselected."
+msgstr ""
+"Στο :numref:`figure_vector_tile_symbology` έχουμε ρυθμίσει στυλ για το "
+"επίπεδο OpenStreetMap ``landuse``. Για καλύτερη ορατότητα οι περισσότεροι "
+"κανόνες είναι αποεπιλεγμένοι."
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:175
+msgid ""
+"From the :guilabel:`Symbology` tab, you can also set some options that "
+"invariably act on all features of the layer:"
+msgstr ""
+"Από την καρτέλα :guilabel:`Συμβολογία`, μπορείτε επίσης να ορίσετε κάποια "
+"επιλογές που αναλλοίωτα ενεργούν σε όλα τα χαρακτηριστικά του επιπέδου:"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:187
+msgid "Styles"
+msgstr "Στυλ"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:189
+msgid ""
+"Available at the bottom of most of the tabs, the :menuselection:`Styles -->`"
+" menu provides shortcuts to save, load, create, switch styles to apply to "
+"the vector tiles. Vector tiles can have their style saved from QGIS as "
+":guilabel:`QML` files and they can be imported as:"
+msgstr ""
+"Διαθέσιμα στο κάτω μέρος των περισσότερων καρτελών, το μενού "
+":menuselection:`Στυλ -->` παρέχει συντομεύσεις για αποθήκευση, φόρτωση, "
+"δημιουργία, εναλλαγή στυλ για εφαρμογή στα διανυσματικά πλακίδια. Τα "
+"διανυσματικά πλακίδια μπορούν να έχουν το στυλ τους αποθηκευμένο από το QGIS"
+" ως αρχεία :guilabel:`QML` και μπορούν να εισαχθούν ως:"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:197
+msgid "More details at :ref:`save_layer_property`."
+msgstr "Περισσότερες λεπτομέρειες στο :ref:`save_layer_property`."
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:202
+msgid "Rendering Properties"
+msgstr "Ιδιότητες Fromδοσης"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:204
+msgid ""
+"Under |unchecked| :guilabel:`Scale dependent visibility`, you can set the "
+":guilabel:`Maximum (inclusive)` and :guilabel:`Minimum (exclusive)` scales, "
+"defining a range of scales in which features will be visible. Out of this "
+"range, they are hidden. The |mapIdentification| :sup:`Set to current canvas "
+"scale` button helps you use the current map canvas scale as boundary of the "
+"range visibility. See :ref:`label_scaledepend` for more information."
+msgstr ""
+"Κάτω από |unchecked| :guilabel:`Ορατότητα εξαρτώμενη από κλίμακα`, μπορείτε "
+"να ορίσετε τις κλίμακες :guilabel:`Μέγιστη (συμπερίληψη)` και "
+":guilabel:`Ελάχιστη (αποκλειστική)`, ορίζοντας ένα εύρος κλιμάκων στις "
+"οποίες θα είναι ορατά τα χαρακτηριστικά. Εκτός αυτού του εύρους, είναι "
+"κρυμμένα. Το κουμπί |mapIdentification| :sup:`Ορισμός στην τρέχουσα κλίμακα "
+"καμβά` σας βοηθά να χρησιμοποιήσετε την τρέχουσα κλίμακα καμβά χάρτη ως όριο"
+" του εύρους ορατότητας. Δείτε :ref:`label_scaledepend` για περισσότερες "
+"πληροφορίες."
+
 #: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:266
 msgid "mapIdentification"
 msgstr "mapIdentification"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:218
+msgid "Vector Tiles Properties - Rendering Dialog"
+msgstr "Ιδιότητες Διανυσματικών Πλακιδίων - Διάλογος Fromδοσης"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:225
+msgid "Metadata Properties"
+msgstr "Ιδιότητες Μεταδεδομένων"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:227
+msgid ""
+"The |editMetadata| :guilabel:`Metadata` tab provides you with options to "
+"create and edit a metadata report on your layer. See :ref:`metadatamenu` for"
+" more information."
+msgstr ""
+"Η καρτέλα |editMetadata| :guilabel:`Μεταδεδομένα` σας παρέχει επιλογές για "
+"δημιουργία και επεξεργασία μιας αναφοράς μεταδεδομένων για το επίπεδό σας. "
+"Δείτε :ref:`metadatamenu` για περισσότερες πληροφορίες."
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:235
+msgid "QGIS Server Properties"
+msgstr "Ιδιότητες QGIS Server"
+
+#: ../../docs/user_manual/working_with_vector_tiles/vector_tiles.rst:237
+msgid ""
+"The |overlay| :guilabel:`QGIS Server` tab helps you configure settings of "
+"the data when published by :ref:`QGIS Server <QGIS-Server-manual>`. The "
+"configuration concerns:"
+msgstr ""
+"Η καρτέλα |overlay| :guilabel:`QGIS Server` σας βοηθά να διαμορφώσετε "
+"ρυθμίσεις των δεδομένων όταν δημοσιεύονται από :ref:`QGIS Server <QGIS-"
+"Server-manual>`. Η διαμόρφωση αφορά:"

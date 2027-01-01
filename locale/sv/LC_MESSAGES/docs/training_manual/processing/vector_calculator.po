@@ -5,7 +5,6 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
 # 
 # Translators:
-# Harrissou Sant-anna, 2026
 # Daniel Nylander <po@danielnylander.se>, 2026
 # 
 #, fuzzy
@@ -30,7 +29,7 @@ msgid ""
 "<translation_guidelines>`. This page is currently translated at |translation"
 " progress|."
 msgstr ""
-"Översättning är en gemenskapsinsats :ref:`du kan gå med i "
+"Översättningen är ett gemensamt arbete som du kan :ref:`delta i "
 "<translation_guidelines>`. Den här sidan är för närvarande översatt till "
 "|translation progress|."
 
@@ -43,9 +42,23 @@ msgid ""
 "In this lesson we will see how to add new attributes to a vector layer based"
 " on a mathematical expression, using the vector calculator."
 msgstr ""
-"I den här lektionen ska vi se hur man lägger till nya attribut i ett "
-"vektorlager baserat på ett matematiskt uttryck med hjälp av "
-"vektorkalkylatorn."
+"I den här lektionen får du lära dig att lägga till nya attribut i ett "
+"vektorlager utifrån ett matematiskt uttryck med hjälp av vektorkalkylatorn."
+
+#: ../../docs/training_manual/processing/vector_calculator.rst:8
+msgid ""
+"We already know how to use the raster calculator to create new raster layers"
+" using mathematical expressions. A similar algorithm is available for vector"
+" layers, and generates a new layer with the same attributes of the input "
+"layer, plus an additional one with the result of the expression entered. The"
+" algorithm is called :guilabel:`Field calculator` and has the following "
+"parameters dialog."
+msgstr ""
+"Vi vet redan hur rasterkalkylatorn skapar nya rasterlager med matematiska "
+"uttryck. För vektorlager finns en liknande algoritm som skapar ett nytt "
+"lager med samma attribut som indatalagret och ett extra attribut med "
+"uttryckets resultat. Algoritmen heter :guilabel:`Field calculator` och har "
+"följande parameterdialogruta."
 
 #: ../../docs/training_manual/processing/vector_calculator.rst:15
 msgid ""
@@ -59,9 +72,27 @@ msgstr ""
 msgid "Here are a few examples of using that algorithm."
 msgstr "Här är några exempel på hur den algoritmen kan användas."
 
+#: ../../docs/training_manual/processing/vector_calculator.rst:19
+msgid ""
+"First, let's calculate the population density of white people in each "
+"polygon, which represents a census. We have two fields in the attributes "
+"table that we can use for that, namely ``WHITE`` and ``SHAPE_AREA``. We just"
+" have to divide them and multiply by one million (to have density per square"
+" km), so we can use the following formula in the corresponding field::"
+msgstr ""
+"Beräkna först befolkningstätheten för vita invånare i varje polygon som "
+"representerar ett folkräkningsområde. I attributtabellen finns fälten "
+"``WHITE`` och ``SHAPE_AREA``. Dividera det första med det andra och "
+"multiplicera med en miljon för att få tätheten per kvadratkilometer. Ange "
+"följande formel i motsvarande fält::"
+
 #: ../../docs/training_manual/processing/vector_calculator.rst:26
 msgid "The parameters dialog should be filled as shown below."
 msgstr "Dialogrutan för parametrar ska fyllas i enligt nedan."
+
+#: ../../docs/training_manual/processing/vector_calculator.rst:30
+msgid "This will generate a new field named ``WHITE_DENS``."
+msgstr "Det skapar ett nytt fält med namnet ``WHITE_DENS``."
 
 #: ../../docs/training_manual/processing/vector_calculator.rst:32
 msgid ""
@@ -69,9 +100,12 @@ msgid ""
 "to create a new one that indicates if male population is numerically "
 "predominant over female population."
 msgstr ""
-"Låt oss nu beräkna förhållandet mellan fälten \"MÄN\" och \"KVINNOR\" för "
-"att skapa ett nytt fält som anger om den manliga befolkningen är numeriskt "
-"dominerande över den kvinnliga befolkningen."
+"Beräkna nu förhållandet mellan fälten ``MALES`` och ``FEMALES`` för att "
+"skapa ett nytt fält som visar om männen är fler än kvinnorna."
+
+#: ../../docs/training_manual/processing/vector_calculator.rst:35
+msgid "Enter the following formula::"
+msgstr "Ange följande formel::"
 
 #: ../../docs/training_manual/processing/vector_calculator.rst:44
 msgid ""
@@ -98,3 +132,11 @@ msgstr ""
 #: ../../docs/training_manual/processing/vector_calculator.rst:52
 msgid "The parameters window should look like this."
 msgstr "Parameterfönstret bör se ut så här."
+
+#: ../../docs/training_manual/processing/vector_calculator.rst:56
+msgid ""
+"A python field calculator is available in the :guilabel:`Advanced Python "
+"field calculator`, which will not be detailed here."
+msgstr ""
+"En Python-fältkalkylator finns under :guilabel:`Advanced Python field "
+"calculator`. Den beskrivs inte närmare här."

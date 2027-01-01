@@ -6,20 +6,21 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-23 13:04+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -32,67 +33,154 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:864
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:863
 msgid "grassLogo"
 msgstr "grassLogo"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:874
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:873
 msgid "import"
 msgstr "import"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:884
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:883
 msgid "rasterGroup"
 msgstr "rasterGroup"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:886
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:885
 msgid "rasterLink"
 msgstr "rasterLink"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:892
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:891
 msgid "showPluginManager"
 msgstr "showPluginManager"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:858
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:857
 msgid "checkbox"
 msgstr "checkbox"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:868
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:867
 msgid "grassOpenMapset"
 msgstr "grassOpenMapset"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:866
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:865
 msgid "grassNewMapset"
 msgstr "grassNewMapset"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:862
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:861
 msgid "grassCloseMapset"
 msgstr "grassCloseMapset"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:872
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:871
 msgid "grassTools"
 msgstr "grassTools"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:870
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:869
 msgid "grassRegion"
 msgstr "grassRegion"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:860
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:859
 msgid "general"
 msgstr "general"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:882
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:881
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:880
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:879
 msgid "projectionEnabled"
 msgstr "projectionEnabled"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:304
+msgid "The GRASS vector data model"
+msgstr "Το διανυσματικό μοντέλο δεδομένων GRASS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:306
+msgid ""
+"It is important to understand the GRASS vector data model prior to "
+"digitizing. In general, GRASS uses a topological vector model. This means "
+"that areas are not represented as closed polygons, but by one or more "
+"boundaries. A boundary between two adjacent areas is digitized only once, "
+"and it is shared by both areas. Boundaries must be connected and closed "
+"without gaps. An area is identified (and labelled) by the **centroid** of "
+"the area."
+msgstr ""
+"Είναι σημαντικό να κατανοήσετε το διανυσματικό μοντέλο δεδομένων GRASS πριν "
+"από την ψηφιοποίηση. Γενικά, το GRASS χρησιμοποιεί ένα διανυσματικό μοντέλο "
+"τοπολογίας. Αυτό σημαίνει ότι οι περιοχές δεν αναπαρίστανται ως κλειστά "
+"πολύγωνα, αλλά από ένα ή περισσότερα όρια. Ένα όριο μεταξύ δύο γειτονικών "
+"περιοχών ψηφιοποιείται μόνο μία φορά και κοινοποιείται και από τις δύο "
+"περιοχές. Τα όρια πρέπει να είναι συνδεδεμένα και κλειστά χωρίς κενά. Μια "
+"περιοχή ταυτοποιείται (και επισημαίνεται) από το **βαρυκέντρο** της "
+"περιοχής."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:322
+msgid ""
+"It is possible to store several 'layers' in one vector dataset. For example,"
+" fields, forests and lakes can be stored in one vector. An adjacent forest "
+"and lake can share the same boundary, but they have separate attribute "
+"tables. It is also possible to attach attributes to boundaries. An example "
+"might be the case where the boundary between a lake and a forest is a road, "
+"so it can have a different attribute table."
+msgstr ""
+"Είναι δυνατό να αποθηκευτούν αρκετά 'επίπεδα' σε ένα διανυσματικό σύνολο "
+"δεδομένων. Για παράδειγμα, πεδία, δάση και λίμνες μπορούν να αποθηκευτούν σε"
+" ένα διανυσματικό. Ένα γειτονικό δάσος και μια λίμνη μπορούν να μοιράζονται "
+"το ίδιο όριο, αλλά έχουν ξεχωριστούς πίνακες χαρακτηριστικών. Είναι επίσης "
+"δυνατό να επισυνάπτονται χαρακτηριστικά στα όρια. Ένα παράδειγμα μπορεί να "
+"είναι η περίπτωση όπου το όριο μεταξύ μιας λίμνης και ενός δάσους είναι ένας"
+" δρόμος, οπότε μπορεί να έχει διαφορετικό πίνακα χαρακτηριστικών."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:328
+msgid ""
+"The 'layer' of the feature is defined by the 'layer' inside GRASS. 'Layer' "
+"is the number which defines if there is more than one layer inside the "
+"dataset (e.g., if the geometry is forest or lake). For now, it can be only a"
+" number. In the future, GRASS will also support names as fields in the user "
+"interface."
+msgstr ""
+"Το 'επίπεδο' του χαρακτηριστικού ορίζεται από το 'επίπεδο' μέσα στο GRASS. "
+"'Επίπεδο' είναι ο αριθμός που ορίζει αν υπάρχει περισσότερο από ένα επίπεδο "
+"μέσα στο σύνολο δεδομένων (π.χ., αν η γεωμετρία είναι δάσος ή λίμνη). Προς "
+"το παρόν, μπορεί να είναι μόνο ένας αριθμός. Στο μέλλον, το GRASS θα "
+"υποστηρίξει επίσης ονόματα ως πεδία στο περιβάλλον χρήστη."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:339
+msgid ""
+"Attributes in database tables are linked to geometry elements using a "
+"'category' value."
+msgstr ""
+"Τα χαρακτηριστικά σε πίνακες βάσεων δεδομένων συνδέονται με τα στοιχεία "
+"γεωμετρίας χρησιμοποιώντας μια τιμή 'κατηγορίας'."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:345
+msgid ""
+"'Category' (key, ID) is an integer attached to geometry primitives, and it "
+"is used as the link to one key column in the database table."
+msgstr ""
+"'Κατηγορία' (κλειδί, ID) είναι ένας ακέραιος που επισυνάπτεται στα "
+"γεωμετρικά στοιχεία, και είναι χρησιμοποιείται ως ο σύνδεσμος προς μια στήλη"
+" κλειδιού στον πίνακα της βάσης δεδομένων."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:361
+msgid "Creating a new GRASS vector layer"
+msgstr "Δημιουργία νέου διανυσματικού επιπέδου GRASS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:390
+msgid "Digitizing and editing a GRASS vector layer"
+msgstr "Ψηφιοποίηση και επεξεργασία διανυσματικού επιπέδου GRASS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:430
+msgid "Tool"
+msgstr "Εργαλείο"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:430
+msgid "Purpose"
+msgstr "- Υπάρχουσα διαμόρφωση - Αντικατάσταση"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:432
 msgid "|capturePoint|"
 msgstr "|capturePoint|"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:854
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:853
 msgid "capturePoint"
 msgstr "capturePoint"
 
@@ -100,7 +188,7 @@ msgstr "capturePoint"
 msgid "|captureLine|"
 msgstr "|captureLine|"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:852
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:851
 msgid "captureLine"
 msgstr "captureLine"
 
@@ -108,7 +196,7 @@ msgstr "captureLine"
 msgid "|captureBoundary|"
 msgstr "|captureBoundary|"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:848
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:847
 msgid "captureBoundary"
 msgstr "captureBoundary"
 
@@ -116,7 +204,7 @@ msgstr "captureBoundary"
 msgid "|captureCentroid|"
 msgstr "|captureCentroid|"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:850
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:849
 msgid "captureCentroid"
 msgstr "captureCentroid"
 
@@ -124,22 +212,364 @@ msgstr "captureCentroid"
 msgid "|capturePolygon|"
 msgstr "|capturePolygon|"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:856
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:855
 msgid "capturePolygon"
 msgstr "capturePolygon"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:876
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:453
+msgid ""
+"Category, often called cat, is sort of ID. The name comes from times when "
+"GRASS vectors had only singly attribute \"category\". Category is used as a "
+"link between geometry and attributes. A single geometry may have multiple "
+"categories and thus represent multiple features in different layers. "
+"Currently it is possible to assign only one category per layer using QGIS "
+"editing tools. New features have automatically assigned new unique category,"
+" except boundaries. Boundaries usually only form areas and do not represent "
+"linear features, it is however possible to define attributes for a boundary "
+"later, for example in different layer."
+msgstr ""
+"Κατηγορία, που συχνά ονομάζεται cat, είναι ένα είδος ID. Το όνομα προέρχεται"
+" από τις εποχές που τα διανυσματικά GRASS είχαν μόνο μεμονωμένο "
+"χαρακτηριστικό \"category\". Η κατηγορία χρησιμοποιείται ως σύνδεσμος μεταξύ"
+" γεωμετρίας και χαρακτηριστικών. Μια ενιαία γεωμετρία μπορεί να έχει "
+"πολλαπλές κατηγορίες και έτσι να αναπαριστά πολλαπλά χαρακτηριστικά σε "
+"διαφορετικά επίπεδα. Προς το παρόν είναι δυνατό να ανατεθεί μόνο μία "
+"κατηγορία ανά επίπεδο χρησιμοποιώντας τα εργαλεία επεξεργασίας QGIS. Νέα "
+"χαρακτηριστικά έχουν αυτόματα ανατεθεί νέα μοναδική κατηγορία, εκτός από τα "
+"όρια. Τα όρια συνήθως σχηματίζουν μόνο περιοχές και δεν αναπαριστούν "
+"γραμμικά χαρακτηριστικά, είναι όμως δυνατό να οριστούν χαρακτηριστικά για "
+"ένα όριο αργότερα, για παράδειγμα σε διαφορετικό επίπεδο."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:461
+msgid ""
+"New categories are always created only in currently being edited layer."
+msgstr ""
+"Νέες κατηγορίες δημιουργούνται πάντα μόνο στο τρέχον επεξεργαζόμενο επίπεδο."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:463
+msgid ""
+"It is not possible to assign more categories to geometry using QGIS editing,"
+" such data are properly represented as multiple features, and individual "
+"features, even from different layers, may be deleted."
+msgstr ""
+"Δεν είναι δυνατό να ανατεθούν περισσότερες κατηγορίες σε γεωμετρία "
+"χρησιμοποιώντας την επεξεργασία QGIS, τέτοια δεδομένα αναπαριστώνται σωστά "
+"ως πολλαπλά χαρακτηριστικά, και μεμονωμένα χαρακτηριστικά, ακόμη και από "
+"διαφορετικά επίπεδα, μπορεί να διαγραφούν."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:474
+msgid ""
+"If a geometry primitive does not have a category assigned, a new unique "
+"category is automatically assigned and new record in attribute table is "
+"created when an attribute of that geometry is changed."
+msgstr ""
+"Αν ένα γεωμετρικό primitive δεν έχει ανατεθεί κατηγορία, μια νέα μοναδική "
+"κατηγορία ανατίθεται αυτόματα και δημιουργείται νέα εγγραφή στον πίνακα "
+"χαρακτηριστικών όταν αλλάξει ένα χαρακτηριστικό αυτής της γεωμετρίας."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:489
+msgid ""
+"The topological symbology is essential for effective editing of topological "
+"data. When editing starts, a specialized 'GRASS Edit' renderer is set on the"
+" layer automatically and original renderer is restored when editing is "
+"closed. The style may be customized in layer properties 'Style' tab. The "
+"style can also be stored in project file or in separate file as any other "
+"style. If you customize the style, do not change its name, because it is "
+"used to reset the style when editing is started again."
+msgstr ""
+"Η τοπολογική συμβολογία είναι απαραίτητη για αποτελεσματική επεξεργασία "
+"τοπολογικών δεδομένων. Όταν ξεκινά η επεξεργασία, ένας εξειδικευμένος "
+"renderer 'GRASS Edit' ορίζεται αυτόματα στο επίπεδο και ο αρχικός renderer "
+"αποκαθίσταται όταν κλείσει η επεξεργασία. Το στυλ μπορεί να προσαρμοστεί "
+"στις ιδιότητες του επιπέδου στην καρτέλα 'Στυλ'. Το στυλ μπορεί επίσης να "
+"αποθηκευτεί στο αρχείο έργου ή σε ξεχωριστό αρχείο όπως οποιοδήποτε άλλο "
+"στυλ. Αν προσαρμόσετε το στυλ, μην αλλάξετε το όνομά του, επειδή "
+"χρησιμοποιείται για την επαναφορά του στυλ όταν ξεκινήσει ξανά η "
+"επεξεργασία."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:499
+msgid ""
+"The style is based on topological information which is temporarily added to "
+"attribute table as field 'topo_symbol'. The field is automatically removed "
+"when editing is closed."
+msgstr ""
+"Το στυλ βασίζεται σε τοπολογικές πληροφορίες που προστίθενται προσωρινά στον"
+" πίνακα χαρακτηριστικών ως πεδίο 'topo_symbol'. Το πεδίο αφαιρείται αυτόματα"
+" όταν κλείσει η επεξεργασία."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:506
+msgid "**Snapping**"
+msgstr "Ρυθμίσεις ψηφιοποίησης ......................"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:518
+msgid ""
+"Simultaneous editing of multiple layers within the same vector at the same "
+"time is not supported. This is mainly due to the impossibility of handling "
+"multiple undo stacks for a single data source."
+msgstr ""
+"Η ταυτόχρονη επεξεργασία πολλαπλών επιπέδων στο ίδιο διανυσματικό την ίδια "
+"στιγμή δεν υποστηρίζεται. Αυτό οφείλεται κυρίως στην αδυναμία διαχείρισης "
+"πολλαπλών στοίβων undo για μια ενιαία πηγή δεδομένων."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:875
 msgid "nix"
 msgstr "nix"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:878
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:877
 msgid "osx"
 msgstr "osx"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:888
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:550
+msgid ""
+"It is possible to switch on and off the visualization of the GRASS region in"
+" the QGIS canvas using the |grassRegion| :sup:`Display current GRASS region`"
+" button."
+msgstr ""
+"Είναι δυνατό να ενεργοποιήσετε και να απενεργοποιήσετε την οπτικοποίηση της "
+"περιοχής GRASS στον καμβά του QGIS χρησιμοποιώντας το κουμπί |grassRegion| "
+":sup:`Εμφάνιση τρέχουσας περιοχής GRASS`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:562
+msgid ""
+"The GRASS module :file:`g.region` provides a lot more parameters to define "
+"an appropriate region extent and resolution for your raster analysis. You "
+"can use these parameters with the GRASS Toolbox, described in section "
+":ref:`subsec_grass_toolbox`."
+msgstr ""
+"Η ενότητα GRASS :file:`g.region` παρέχει πολύ περισσότερες παραμέτρους για "
+"τον ορισμό ενός κατάλληλου εύρους και ανάλυσης περιοχής για την ψηφιδωτή "
+"ανάλυσή σας. Μπορείτε να χρησιμοποιήσετε αυτές τις παραμέτρους με την "
+"Εργαλειοθήκη GRASS, που περιγράφεται στην ενότητα "
+":ref:`subsec_grass_toolbox`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:585
+msgid "GRASS Toolbox and Module Tree"
+msgstr "Εργαλειοθήκη GRASS και Δέντρο Ενοτήτων"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:590
+msgid "Working with GRASS modules"
+msgstr "Εργασία με ενότητες GRASS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:592
+msgid ""
+"The GRASS plugin provides a user-friendly toolbox with about 200 of the "
+"available GRASS modules and functionalities."
+msgstr ""
+"Το πρόσθετο GRASS παρέχει μια φιλική προς τον χρήστη εργαλειοθήκη με περίπου"
+" 200 από τις διαθέσιμες ενότητες και λειτουργίες GRASS."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:599
+msgid ""
+"It is also possible to customize the GRASS Toolbox content. This procedure "
+"is described in section :ref:`sec_toolbox-customizing`."
+msgstr ""
+"Είναι επίσης δυνατό να προσαρμοστεί το περιεχόμενο της Εργαλειοθήκης GRASS. "
+"Αυτή η διαδικασία είναι περιγράφεται στην ενότητα :ref:`sec_toolbox-"
+"customizing`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:602
+msgid ""
+"As shown in :numref:`figure_grass_toolbox`, you can look for the appropriate"
+" GRASS module using the thematically grouped :guilabel:`Modules Tree` or the"
+" searchable :guilabel:`Modules List` tab."
+msgstr ""
+"Όπως φαίνεται στο :numref:`figure_grass_toolbox`, μπορείτε να ψάξετε για την"
+" κατάλληλη ενότητα GRASS χρησιμοποιώντας το θεματικά ομαδοποιημένο "
+":guilabel:`Δέντρο Ενοτήτων` ή την αναζητήσιμη καρτέλα :guilabel:`Λίστα "
+"Ενοτήτων`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:606
+msgid ""
+"By clicking on a graphical module icon, a new tab will be added to the "
+"Toolbox dialog, providing three new sub-tabs: :guilabel:`Options`, "
+":guilabel:`Output` and :guilabel:`Manual`."
+msgstr ""
+"Κάνοντας κλικ σε ένα εικονίδιο γραφικής ενότητας, θα προστεθεί μια νέα "
+"καρτέλα στο παράθυρο διαλόγου της Εργαλειοθήκης, παρέχοντας τρεις νέες "
+"υποκαρτέλες: :guilabel:`Επιλογές`, :guilabel:`Έξοδος` και "
+":guilabel:`Εγχειρίδιο`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:612
+msgid ""
+"The :guilabel:`Options` tab provides a simplified module dialog where you "
+"can usually select a raster or vector layer visualized in the QGIS canvas "
+"and enter further module-specific parameters to run the module."
+msgstr ""
+"Η καρτέλα :guilabel:`Επιλογές` παρέχει ένα απλοποιημένο παράθυρο διαλόγου "
+"ενότητας όπου μπορείτε συνήθως να επιλέξετε ένα ψηφιδωτό ή διανυσματικό "
+"επίπεδο που απεικονίζεται στον καμβά του QGIS και να εισάγετε πρόσθετες "
+"παραμέτρους συγκεκριμένες της ενότητας για να εκτελέσετε την ενότητα."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:621
+msgid "GRASS Toolbox Module Options"
+msgstr "Επιλογές ενότητας Εργαλειοθήκης GRASS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:641
+msgid "GRASS Toolbox Module Output"
+msgstr "Έξοδος ενότητας Εργαλειοθήκης GRASS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:643
+msgid ""
+"The :guilabel:`Output` tab provides information about the output status of "
+"the module. When you click the :guilabel:`Run` button, the module switches "
+"to the :guilabel:`Output` tab and you see information about the analysis "
+"process. If all works well, you will finally see a ``Successfully finished``"
+" message."
+msgstr ""
+"Η καρτέλα :guilabel:`Έξοδος` παρέχει πληροφορίες για την κατάσταση εξόδου "
+"της ενότητας. Όταν κάνετε κλικ στο κουμπί :guilabel:`Εκτέλεση`, η ενότητα "
+"αλλάζει στην καρτέλα :guilabel:`Έξοδος` και βλέπετε πληροφορίες για τη "
+"διαδικασία ανάλυσης. Αν όλα πάνε καλά, θα δείτε τελικά ένα μήνυμα "
+"``Successfully finished``."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:655
+msgid "GRASS Toolbox Module Manual"
+msgstr "Εγχειρίδιο ενότητας Εργαλειοθήκης GRASS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:657
+msgid ""
+"The :guilabel:`Manual` tab shows the HTML help page of the GRASS module. You"
+" can use it to check further module parameters and flags or to get a deeper "
+"knowledge about the purpose of the module. At the end of each module manual "
+"page, you see further links to the :file:`Main Help index`, the "
+":file:`Thematic index` and the :file:`Full index`. These links provide the "
+"same information as the module :file:`g.manual`."
+msgstr ""
+"Η καρτέλα :guilabel:`Εγχειρίδιο` εμφανίζει τη σελίδα βοήθειας HTML της "
+"ενότητας GRASS. Μπορείτε να τη χρησιμοποιήσετε για να ελέγξετε πρόσθετες "
+"παραμέτρους και σημαίες της ενότητας ή για να αποκτήσετε βαθύτερη γνώση "
+"σχετικά με τον σκοπό της ενότητας. Στο τέλος κάθε σελίδας εγχειριδίου "
+"ενότητας, βλέπετε πρόσθετους συνδέσμους προς το :file:`Main Help index`, το "
+":file:`Thematic index` και το :file:`Full index`. Αυτοί οι σύνδεσμοι "
+"παρέχουν τις ίδιες πληροφορίες με την ενότητα :file:`g.manual`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:669
+msgid ""
+"If you want to display your calculation results immediately in your map "
+"canvas, you can use the 'View Output' button at the bottom of the module "
+"tab."
+msgstr ""
+"Αν θέλετε να εμφανίσετε τα αποτελέσματα του υπολογισμού σας αμέσως στον "
+"καμβά του χάρτη, μπορείτε να χρησιμοποιήσετε το κουμπί 'Προβολή εξόδου' στο "
+"κάτω μέρος της καρτέλας της ενότητας."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:673
+msgid "GRASS module examples"
+msgstr "Παραδείγματα εντολών GRASS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:675
+msgid ""
+"The following examples will demonstrate the power of some of the GRASS "
+"modules."
+msgstr ""
+"Τα παρακάτω παραδείγματα θα επιδείξουν την ισχύ μερικών από τις ενότητες "
+"GRASS."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:887
 msgid "selectNumber"
 msgstr "selectNumber"
 
-#: ../../docs/user_manual/grass_integration/grass_integration.rst:890
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:699
+msgid ""
+"Since this is a large region, it will take a while to display. After it "
+"finishes rendering, you can open the layer properties window to change the "
+"line color so that the contours appear clearly over the elevation raster, as"
+" in :ref:`vector_properties_dialog`."
+msgstr ""
+"Επειδή πρόκειται για μεγάλη περιοχή, θα πάρει λίγο χρόνο για να εμφανιστεί. "
+"Αφού ολοκληρωθεί η απόδοση, μπορείτε να ανοίξετε το παράθυρο ιδιοτήτων του "
+"επιπέδου για να αλλάξετε το χρώμα της γραμμής ώστε οι καμπύλες να "
+"εμφανίζονται καθαρά πάνω από το ψηφιδωτό υψομέτρου, όπως στο "
+":ref:`vector_properties_dialog`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:703
+msgid ""
+"Next, zoom in to a small, mountainous area in the center of Alaska. Zooming "
+"in close, you will notice that the contours have sharp corners. GRASS offers"
+" the **v.generalize** tool to slightly alter vector maps while keeping their"
+" overall shape. The tool uses several different algorithms with different "
+"purposes. Some of the algorithms (i.e., Douglas Peuker and Vertex Reduction)"
+" simplify the line by removing some of the vertices. The resulting vector "
+"will load faster. This process is useful when you have a highly detailed "
+"vector, but you are creating a very small-scale map, so the detail is "
+"unnecessary."
+msgstr ""
+"Στη συνέχεια, ζουμάρετε σε μια μικρή, ορεινή περιοχή στο κέντρο της Αλάσκας."
+" Ζουμάροντας κοντά, θα παρατηρήσετε ότι οι καμπύλες έχουν απότομες γωνίες. "
+"Το GRASS προσφέρει το εργαλείο **v.generalize** για να τροποποιήσει ελαφρώς "
+"τους διανυσματικούς χάρτες διατηρώντας το συνολικό τους σχήμα. Το εργαλείο "
+"χρησιμοποιεί αρκετούς διαφορετικούς αλγόριθμους με διαφορετικούς σκοπούς. "
+"Μερικοί από τους αλγόριθμους (π.χ., Douglas Peuker και Vertex Reduction) "
+"απλοποιούν τη γραμμή αφαιρώντας μερικές από τις κορυφές της. Το τελικό "
+"διανυσματικό θα φορτωθεί πιο γρήγορα. Αυτή η διαδικασία είναι χρήσιμη όταν "
+"έχετε ένα πολύ λεπτομερές διανυσματικό, αλλά δημιουργείτε έναν πολύ μικρής "
+"κλίμακας χάρτη, οπότε η λεπτομέρεια είναι περιττή."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:714
+msgid ""
+"Note that QGIS has a :menuselection:`Vector --> Geometry Tools --> Simplify "
+"geometries` tool that works just like the GRASS **v.generalize** Douglas-"
+"Peuker algorithm."
+msgstr ""
+"Να σημειωθεί ότι το QGIS έχει ένα εργαλείο :menuselection:`Διανυσματικά --> "
+"Εργαλεία γεωμετρίας --> Απλοποίηση γεωμετριών` που λειτουργεί ακριβώς όπως ο"
+" αλγόριθμος **v.generalize** Douglas-Peuker του GRASS."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:744
+msgid "GRASS module v.generalize to smooth a vector map"
+msgstr "Ενότητα GRASS v.generalize για εξομάλυνση διανυσματικού χάρτη"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:748
+msgid ""
+"The procedure described above can be used in other equivalent situations. If"
+" you have a raster map of precipitation data, for example, then the same "
+"method will be used to create a vector map of isohyetal (constant rainfall) "
+"lines."
+msgstr ""
+"Η διαδικασία που περιγράφηκε παραπάνω μπορεί να χρησιμοποιηθεί σε άλλες "
+"ισοδύναμες καταστάσεις. Αν για παράδειγμα έχετε έναν ψηφιδωτό χάρτη "
+"δεδομένων κατακρήμνης, τότε η ίδια μέθοδος θα χρησιμοποιηθεί για τη "
+"δημιουργία διανυσματικού χάρτη ισοϋεών (σταθερής βροχόπτωσης) γραμμών."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:755
+msgid ""
+"Several methods are used to display elevation layers and give a 3-D effect "
+"to maps. The use of contour lines, as shown above, is one popular method "
+"often chosen to produce topographic maps. Another way to display a 3-D "
+"effect is by hillshading. The hillshade effect is created from a DEM "
+"(elevation) raster by first calculating the slope and aspect of each cell, "
+"then simulating the sun's position in the sky and giving a reflectance value"
+" to each cell. Thus, you get sun-facing slopes lighted; the slopes facing "
+"away from the sun (in shadow) are darkened."
+msgstr ""
+"Πολλές μέθοδοι χρησιμοποιούνται για την εμφάνιση επιπέδων υψομέτρου και τη "
+"δημιουργία αποτελέσματος 3-D στους χάρτες. Η χρήση ισοϋψών καμπυλών, όπως "
+"φαίνεται παραπάνω, είναι μία δημοφιλής μέθοδος που συχνά επιλέγεται για την "
+"παραγωγή τοπογραφικών χαρτών. Ένας άλλος τρόπος εμφάνισης αποτελέσματος 3-D "
+"είναι η hillshading. Η επίδραση hillshade δημιουργείται από ένα ψηφιδωτό DEM"
+" (υψομέτρου) υπολογίζοντας πρώτα την κλίση και την κατεύθυνση (aspect) του "
+"κάθε κελιού, στη συνέχεια προσομοιώνοντας τη θέση του ήλιου στον ουρανό και "
+"δίνοντας μια τιμή ανακλαστικότητας σε κάθε κελί. Έτσι, παίρνετε πλαγιές με "
+"φορά προς τον ήλιο φωτισμένες· οι πλαγιές με φορά μακριά από τον ήλιο (σε "
+"σκιά) σκοτεινιάζουν."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:784
+msgid ""
+"The next example shows how a GRASS module can aggregate raster data and add "
+"columns of statistics for each polygon in a vector map."
+msgstr ""
+"Στατιστικά ψηφιδωτού σε διανυσματικό χάρτη "
+".........................................."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:889
 msgid "selectString"
 msgstr "selectString"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:818
+msgid ""
+"Nearly all GRASS modules can be added to the GRASS Toolbox. An XML interface"
+" is provided to parse the pretty simple XML files that configure the "
+"modules' appearance and parameters inside the Toolbox."
+msgstr ""
+"Ένα δείγμα αρχείου XML για τη δημιουργία της ενότητας ``v.buffer`` "
+"(:file:`v.buffer.qgm`) μοιάζει με αυτό:"

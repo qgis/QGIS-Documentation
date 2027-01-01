@@ -6,20 +6,21 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2026
 # 
 #, fuzzy
 msgid ""
 msgstr ""
 "Project-Id-Version: QGIS Documentation 3.44\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-03-13 09:42+0100\n"
+"POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2026\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.17.0\n"
+"Generated-By: Babel 2.18.0\n"
 "Language: el\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
@@ -31,6 +32,164 @@ msgid ""
 msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:4
+msgid "Authentication System Overview"
+msgstr "Επισκόπηση αυθεντικοποίησης"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:16
+msgid "Anatomy of authentication system"
+msgstr "Ανατομία του συστήματος αυθεντικοποίησης"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:20
+msgid "Authentication database"
+msgstr "Βάση αυθεντικοποίησης"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:22
+msgid ""
+"The authentication system stores authentication configurations in an SQLite "
+"database file located, by default, at :file:`<profile directory>/qgis-"
+"auth.db`."
+msgstr ""
+"Το σύστημα αυθεντικοποίησης αποθηκεύει τις διαμορφώσεις αυθεντικοποίησης σε "
+"ένα αρχείο βάσης δεδομένων SQLite που βρίσκεται, προεπιλεγμένα, στο "
+":file:`<profile directory>/qgis-auth.db`."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:25
+msgid ""
+"This authentication database can be moved between QGIS installations without"
+" affecting other current QGIS user preferences, as it is completely separate"
+" from normal QGIS settings. A configuration ID (a random 7-character "
+"alphanumeric string) is generated when initially storing a configuration to "
+"the database. This represents the configuration, thereby allowing the ID to "
+"be stored in plain text application components, (such as project, plugin, or"
+" settings files) without disclosure of its associated credentials."
+msgstr ""
+"Αυτή η βάση δεδομένων αυθεντικοποίησης μπορεί να μετακινηθεί μεταξύ "
+"εγκαταστάσεων QGIS χωρίς να επηρεάσει άλλες τρέχουσες προτιμήσεις χρήστη "
+"QGIS, αφού είναι εντελώς ανεξάρτητη από τις κανονικές ρυθμίσεις QGIS. Ένα ID"
+" διαμόρφωσης (μια τυχαία αλφαριθμητική συμβολοσειρά 7 χαρακτήρων) "
+"δημιουργείται κατά την αρχική αποθήκευση μιας διαμόρφωσης στη βάση "
+"δεδομένων. Αυτό αντιπροσωπεύει τη διαμόρφωση, επιτρέποντας έτσι το ID να "
+"αποθηκευτεί σε απλό κείμενο σε στοιχεία εφαρμογής, (όπως αρχεία έργου, "
+"plugin ή ρυθμίσεων) χωρίς αποκάλυψη των συνοδευτικών διαπιστευτηρίων της."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:35
+msgid ""
+"The parent directory of the `qgis-auth.db` can be set using the following "
+"environment variable, ``QGIS_AUTH_DB_DIR_PATH``, or set on the command line "
+"during launch with the ``--authdbdirectory`` option."
+msgstr ""
+"Ο κατάλογος γονέας του `qgis-auth.db` μπορεί να οριστεί χρησιμοποιώντας την "
+"παρακάτω μεταβλητή περιβάλλοντος, ``QGIS_AUTH_DB_DIR_PATH``, ή να οριστεί "
+"στη γραμμή εντολών κατά την εκκίνηση με την επιλογή ``--authdbdirectory``."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:41
+msgid "Custom authentication databases"
+msgstr "Προσαρμοσμένες βάσεις αυθεντικοποίησης"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:43
+msgid ""
+"QGIS can be configured to use a custom authentication database instead of "
+"the above mentioned default SQLite one: any database supported by the Qt SQL"
+" module can be used (e.g. PostgreSQL, MySQL, etc), provided that the "
+"corresponding Qt SQL driver is available in the system."
+msgstr ""
+"Το QGIS μπορεί να διαμορφωθεί για να χρησιμοποιεί μια προσαρμοσμένη βάση "
+"δεδομένων αυθεντικοποίησης αντί για την παραπάνω αναφερόμενη προεπιλεγμένη "
+"SQLite: μπορεί να χρησιμοποιηθεί οποιαδήποτε βάση δεδομένων υποστηρίζεται "
+"από το module Qt SQL (π.χ. PostgreSQL, MySQL κ.λπ), υπό την προϋπόθεση ότι "
+"το αντίστοιχο Qt SQL driver είναι διαθέσιμο στο σύστημα."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:48
+msgid ""
+"This can be useful in scenarios where a user wants to share the same "
+"authentication database between multiple QGIS installations, or when a user "
+"wants to use a different authentication database than the default SQLite one"
+" or when a centralized authentication database is used by QGIS server."
+msgstr ""
+"Αυτό μπορεί να είναι χρήσιμο σε σενάρια όπου ένας χρήστης θέλει να "
+"μοιράζεται την ίδια βάση δεδομένων αυθεντικοποίησης μεταξύ πολλαπλών "
+"εγκαταστάσεων QGIS, ή όταν ένας χρήστης θέλει να χρησιμοποιήσει μια "
+"διαφορετική βάση δεδομένων αυθεντικοποίησης από την προεπιλεγμένη SQLite, ή "
+"όταν μια κεντρική βάση δεδομένων αυθεντικοποίησης χρησιμοποιείται από τον "
+"QGIS server."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:70
+msgid ""
+"The database must exist before starting QGIS, and the user must have the "
+"necessary permissions to connect to the database and to create the required "
+"tables if they do not exist."
+msgstr ""
+"Ο κωδικός στο URI αποθηκεύεται σε απλό κείμενο στη μεταβλητή περιβάλλοντος, "
+"οπότε συνιστάται να χρησιμοποιήσετε χρήστη χωρίς κωδικό ή χρήστη με "
+"περιορισμένα δικαιώματα για τη σύνδεση στη βάση δεδομένων."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:76
+msgid ""
+"The password in the URI is stored in plain text in the environment variable,"
+" so it is recommended to use a passwordless user or a user with limited "
+"permissions to connect to the database."
+msgstr ""
+"Οποιαδήποτε βάση δεδομένων που δεν βασίζεται σε SQLite θεωρείται μόνο για "
+"ανάγνωση (αυτό μπορεί να αλλάξει από Python plugins αν χρειαστεί)."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:82
+msgid ""
+"Any database not based on SQLite is considered to be read-only (this can be "
+"changed by Python plugins if necessary)."
+msgstr ""
+"Αυτό είναι μια προχωρημένη δυνατότητα, σχεδιασμένη να επιτρέπει σε μία ή "
+"περισσότερες προσαρμοσμένες βάσεις δεδομένων αυθεντικοποίησης ή ακόμη και "
+"προσαρμοσμένες Python υλοποιήσεις αποθηκευτικών χώρων διαπιστευτηρίων να "
+"χρησιμοποιούνται από το QGIS."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:85
+msgid ""
+"This is an advanced feature, designed to allow one or more custom "
+"authentication databases or even custom Python implementations of "
+"credentials storages to be used by QGIS."
+msgstr ""
+"Το σύστημα είναι επίσης σχεδιασμένο να επιτρέπει τη χρήση πολλαπλών βάσεων "
+"δεδομένων αυθεντικοποίησης, αλλά προς το παρόν δεν υπάρχει διεπαφή προς τον "
+"χρήστη για τη διαχείριση πολλαπλών αποθηκευτικών χώρων διαπιστευτηρίων, "
+"οπότε η χρήση της απαιτεί χειροκίνητη διαμόρφωση και διαχείριση, συνήθως από"
+" ένα Python plugin."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:106
+msgid ""
+"You can choose to save the password in the ``Wallet/Keyring`` of your "
+"computer."
+msgstr "Εισαγωγή νέου κύριου κωδικού"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:118
+msgid ""
+"A path to a file containing the master password can be set using the "
+"following environment variable, ``QGIS_AUTH_PASSWORD_FILE``."
+msgstr "Διαχείριση κύριου κωδικού ............................"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:135
+msgid ""
+"If the user forgets the master password, there is no way to retrieve or "
+"override it. There is also no means of retrieving encrypted information "
+"without knowing the master password."
+msgstr ""
+"Αν ένας χρήστης εισαγάγει λανθασμένα τον υπάρχοντα κωδικό του τρεις φορές, "
+"το παράθυρο θα προσφέρει τη διαγραφή της βάσης δεδομένων."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:139
+msgid ""
+"If a user inputs their existing password incorrectly three times, the dialog"
+" will offer to erase the database."
+msgstr "Προτροπή κωδικού μετά από τρεις άκυρες απόπειρες"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:147
+msgid "Password prompt after three invalid attempts"
+msgstr "Διαμορφώσεις αυθεντικοποίησης"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:163
+msgid "Configurations editor"
+msgstr "Για να δημιουργήσετε μια νέα διαμόρφωση αυθεντικοποίησης:"
 
 #: ../../docs/user_manual/auth_system/auth_overview.rst:460
 msgid "symbologyAdd"
@@ -51,3 +210,152 @@ msgstr "symbologyRemove"
 #: ../../docs/user_manual/auth_system/auth_overview.rst:458
 msgid "options"
 msgstr "options"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:230
+msgid ""
+"Plugins can be created for new authentication methods that do not require "
+"QGIS to be recompiled. Since the support for plugins is currently C++-only, "
+"QGIS will need to be restarted for the new dropped-in plugin to become "
+"available to the user. Ensure your plugin is compiled against the same "
+"target version of QGIS if you intend to add it to an existing target "
+"install."
+msgstr ""
+"Αυθεντικοποίηση API Header ........................... Η μέθοδος "
+"αυθεντικοποίησης API Header σας επιτρέπει να συνδεθείτε σε υπηρεσίες που "
+"απαιτούν προσαρμοσμένα HTTP headers, όπως κλειδιά API. Για παράδειγμα, αν "
+"μια υπηρεσία WMS απαιτεί ένα κλειδί API που αποστέλλεται ως header (π.χ. "
+"``X-API-KEY``), μπορείτε να χρησιμοποιήσετε αυτή τη μέθοδο για να το "
+"παρέχετε."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:253
+msgid "API Header authentication configs"
+msgstr "Αυθεντικοποίηση AWS S3 ........................"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:266
+msgid "AWS S3 authentication configs"
+msgstr "Απλή αυθεντικοποίηση ....................."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:279
+msgid "Basic HTTP authentication configs"
+msgstr "Αυθεντικοποίηση ESRI Token ..........................."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:303
+msgid "Identity-cert authentication configs"
+msgstr ""
+"Αυθεντικοποίηση MapTiler HMAC-SHA256 ...................................."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:308
+msgid ""
+"The MapTiler HMAC-SHA256 authentication method is used to connect to "
+"MapTiler services that require HMAC-SHA256 authorization."
+msgstr "Διαμορφώσεις αυθεντικοποίησης MapTiler HmacSha256"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:315
+msgid "MapTiler HmacSha256 authentication configs"
+msgstr "Αυθεντικοποίηση OAuth2 ......................."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:320
+msgid ""
+"The OAuth2 authentication method is used to connect to services that require"
+" OAuth2 2.0 authorization, allowing secure access using client credential "
+"and token-based authentication."
+msgstr ""
+"Υποστηρίζει τη χρήση του ``localhost`` ως host ανακατεύθυνσης, παρέχοντας "
+"συμβατότητα με υπηρεσίες που δεν δέχονται ανακατευθύνσεις "
+"``http://127.0.0.1`` (για παράδειγμα, το Microsoft SharePoint)."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:323
+msgid ""
+"It supports using ``localhost`` as the redirect host, providing "
+"compatibility with services that do not accept ``http://127.0.0.1`` "
+"redirects (for example, Microsoft SharePoint)."
+msgstr ""
+"Μια προχωρημένη επιλογή διαμόρφωσης OAuth2, :guilabel:`Πρόσθετα token "
+"header(s)`, επιτρέπει την προσάρτηση επιπλέον tokens που επιστρέφονται από "
+"το token endpoint του OAuth2 ως headers αιτήματος HTTP(S)."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:334
+msgid "OAuth2 authentication configs"
+msgstr "Αυθεντικοποίηση PKI-Paths ..........................."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:346
+msgid "PKI paths authentication configs"
+msgstr "Αυθεντικοποίηση PKI-PKCS#12 ............................."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:359
+msgid "PKI PKCS#12 file paths authentication configs"
+msgstr ""
+"Αυθεντικοποίηση Microsoft Planetary Computer "
+"............................................"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:414
+msgid "Using authentication configurations"
+msgstr "Χρήση διαμορφώσεων αυθεντικοποίησης"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:416
+msgid ""
+"Typically, an authentication configuration is selected in a configuration "
+"dialog for a network services (such as WMS). However, the selector widget "
+"can be embedded anywhere authentication is needed or in non-core "
+"functionality, like in third-party PyQGIS or C++ plugins."
+msgstr ""
+"Συνήθως, μια διαμόρφωση αυθεντικοποίησης επιλέγεται σε ένα παράθυρο "
+"διαμόρφωσης για δικτυακές υπηρεσίες (όπως WMS). Ωστόσο, το widget του "
+"επιλογέα μπορεί να ενσωματωθεί οπουδήποτε χρειάζεται αυθεντικοποίηση ή σε μη"
+" βασική λειτουργικότητα, όπως σε plugins PyQGIS ή C++ τρίτων."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:421
+msgid ""
+"When using the selector, :guilabel:`No authentication` is displayed in the "
+"pop-up menu control when nothing is selected, when there are no "
+"configurations to choose from, or when a previously assigned configuration "
+"can no longer be found in the database. Use the drop-down menu to select an "
+"existing authentication configuration or press |symbologyAdd| :sup:`Create a"
+" new authentication configuration` to create a configuration you could use. "
+"More details at :ref:`authentication`."
+msgstr ""
+"Όταν χρησιμοποιείτε τον επιλογέα, το :guilabel:`Χωρίς αυθεντικοποίηση` "
+"εμφανίζεται στο στοιχείο ελέγχου αναδυόμενου μενού όταν δεν έχει επιλεγεί "
+"τίποτα, όταν δεν υπάρχουν διαμορφώσεις για επιλογή, ή όταν μια προηγουμένως "
+"εκχωρημένη διαμόρφωση δεν μπορεί πλέον να βρεθεί στη βάση δεδομένων. "
+"Χρησιμοποιήστε το αναπτυσσόμενο μενού για να επιλέξετε μια υπάρχουσα "
+"διαμόρφωση αυθεντικοποίησης ή πατήστε |symbologyAdd| :sup:`Δημιουργία νέας "
+"διαμόρφωσης αυθεντικοποίησης` για να δημιουργήσετε μια διαμόρφωση που θα "
+"μπορούσατε να χρησιμοποιήσετε. Περισσότερες λεπτομέρειες στο "
+":ref:`authentication`."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:434
+msgid "Authentication configuration selector with selected config"
+msgstr "Επιλογέας διαμόρφωσης αυθεντικοποίησης με επιλεγμένη διαμόρφωση"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:437
+msgid "Python bindings"
+msgstr "Δεσμεύσεις Python"
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:439
+msgid ""
+"All classes and public functions have sip bindings, except "
+":api:`QgsAuthCrypto <classQgsAuthCrypto.html>`, since management of the "
+"master password hashing and auth database encryption should be handled by "
+"the main app, and not via Python."
+msgstr ""
+"Όλες οι κλάσεις και οι δημόσιες συναρτήσεις έχουν sip bindings, εκτός από το"
+" :api:`QgsAuthCrypto <classQgsAuthCrypto.html>`, αφού η διαχείριση του "
+"κατακερματισμού (hashing) του κύριου κωδικού και της κρυπτογράφησης της "
+"βάσης δεδομένων auth πρέπει να χειρίζεται από την κύρια εφαρμογή και όχι "
+"μέσω Python."
+
+#: ../../docs/user_manual/auth_system/auth_overview.rst:443
+msgid ""
+"Once the master password is entered, the API is open to access "
+"authentication configs in the authentication database, similar to how "
+"Firefox works. However, no wall against PyQGIS access has been defined. This"
+" may lead to issues where a user downloads/installs a malicious PyQGIS "
+"plugin or standalone app that gains access to authentication credentials."
+msgstr ""
+"Μόλις εισαχθεί ο κύριος κωδικός, το API είναι ανοιχτό για πρόσβαση στις "
+"διαμορφώσεις αυθεντικοποίησης στη βάση δεδομένων αυθεντικοποίησης, παρόμοια "
+"με το πώς λειτουργεί το Firefox. Ωστόσο, δεν έχει οριστεί κανένα εμπόδιο "
+"στην πρόσβαση PyQGIS. Αυτό μπορεί να οδηγήσει σε ζητήματα όπου ένας χρήστης "
+"κατεβάζει/εγκαθιστά ένα κακόβουλο plugin PyQGIS ή μια ανεξάρτητη εφαρμογή "
+"που αποκτά πρόσβαση στα διαπιστευτήρια αυθεντικοποίησης."
