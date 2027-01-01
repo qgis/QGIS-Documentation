@@ -7,7 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -164,6 +164,20 @@ msgstr ""
 "Στην πράξη, απλώς χρειάζεται να αναπαραστήσετε τις δειγματοληπτικές "
 "επιφάνειες ως σημεία που θα χρησιμοποιηθούν από τις ομάδες πεδίου αργότερα:"
 
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:53
+msgid ""
+"Open your :file:`digitizing_2012.qgs` project from the previous lesson."
+msgstr ""
+"Ανοίξτε το έργο :file:`digitizing_2012.qgs` από το προηγούμενο μάθημα."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:54
+msgid "Remove all the layers except ``forest_stands_2012``."
+msgstr "Αφαιρέστε όλα τα επίπεδα εκτός από ``forest_stands_2012``."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:55
+msgid "Save your project now as :file:`forest_inventory.qgs`"
+msgstr "Αποθηκεύστε τώρα το έργο σας ως :file:`forest_inventory.qgs`"
+
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:57
 msgid ""
 "Now you need to create a rectangular grid of points separated 80 meters from"
@@ -172,9 +186,79 @@ msgstr ""
 "Τώρα χρειάζεται να δημιουργήσετε ένα ορθογώνιο πλέγμα σημείων διαχωρισμένων "
 "κατά 80 μέτρα το ένα από το άλλο:"
 
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:59
+msgid ""
+"Open :menuselection:`Vector --> Research Tools` |regularPoints| "
+":guilabel:`Regular points`."
+msgstr ""
+"Ανοίξτε :menuselection:`Διανύσματα --> Εργαλεία έρευνας` |regularPoints| "
+":guilabel:`Κανονικά σημεία`."
+
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:216
 msgid "regularPoints"
 msgstr "regularPoints"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:60
+msgid ""
+"Press the drop-down button next to the :guilabel:`Input extent` field and "
+"from the :guilabel:`Calculate from Layer` menu, select "
+"``forest_stands_2012``."
+msgstr ""
+"Πατήστε το κουμπί αναπτυσσόμενου μενού δίπλα στο πεδίο :guilabel:`Έκταση "
+"εισόδου` και από το μενού :guilabel:`Υπολογισμός από επίπεδο`, επιλέξτε "
+"``forest_stands_2012``."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:62
+msgid ""
+"In the :guilabel:`Point spacing/count` settings, enter ``80`` ``meters``."
+msgstr ""
+"Στις ρυθμίσεις :guilabel:`Απόσταση/πλήθος σημείων`, εισαγάγετε ``80`` "
+"``meters``."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:63
+msgid ""
+"Check the :guilabel:`Use point spacing` box to indicate that the value "
+"represents the distance between the points."
+msgstr ""
+"Επιλέξτε το πλαίσιο :guilabel:`Χρήση απόστασης σημείων` για να υποδείξετε "
+"ότι η τιμή αντιπροσωπεύει την απόσταση μεταξύ των σημείων."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:65
+msgid ""
+"Under :guilabel:`Regular points`, save the output as "
+":file:`systematic_plots.shp` in the :file:`forestry\\\\sampling\\\\` folder."
+msgstr ""
+"Κάτω από :guilabel:`Κανονικά σημεία`, αποθηκεύστε το αποτέλεσμα ως "
+":file:`systematic_plots.shp` στον φάκελο :file:`forestry\\\\sampling\\\\`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:67
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:90
+msgid "Check :guilabel:`Open output file after running algorithm`."
+msgstr ""
+"Επιλέξτε :guilabel:`Άνοιγμα αρχείου εξόδου μετά την εκτέλεση του "
+"αλγορίθμου`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:68
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:91
+msgid "Press :guilabel:`Run`."
+msgstr "Πατήστε :guilabel:`Εκτέλεση`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:70
+msgid ""
+"The suggested :guilabel:`Regular points` creates the systematic points "
+"starting in the upper-left corner of the extent of the selected polygon "
+"layer. If you want to add some randomness to this regular points, you could "
+"use a randomly calculated number between 0 and 80 (80 is the distance "
+"between our points), and then write it as the :guilabel:`Initial inset from "
+"corner (LH side)` parameter in the tool's dialog."
+msgstr ""
+"Το προτεινόμενο :guilabel:`Κανονικά σημεία` δημιουργεί τα συστηματικά σημεία"
+" ξεκινώντας από την πάνω αριστερή γωνία της έκτασης του επιλεγμένου επιπέδου"
+" πολυγώνων. Αν θέλετε να προσθέσετε κάποια τυχαιότητα σε αυτά τα κανονικά "
+"σημεία, θα μπορούσατε να χρησιμοποιήσετε έναν τυχαία υπολογισμένο αριθμό "
+"μεταξύ 0 και 80 (το 80 είναι η απόσταση μεταξύ των σημείων μας) και στη "
+"συνέχεια να τον γράψετε ως την παράμετρο :guilabel:`Αρχική εσοχή από γωνία "
+"(κάτω αριστερή πλευρά)` στο παράθυρο διαλόγου του εργαλείου."
 
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:77
 msgid ""
@@ -188,9 +272,35 @@ msgstr ""
 "υπολογισμένο αριθμό μεταξύ 0 και 80 (το 80 είναι η απόσταση μεταξύ των "
 "σημείων μας) και μετά να το γράψετε ως την παράμετρο"
 
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:84
+msgid ""
+"From the Processing toolbox, open |gdal| :menuselection:`GDAL --> Vector "
+"geoprocessing --> Clip vector by mask layer`."
+msgstr ""
+"Από την εργαλειοθήκη Processing, ανοίξτε |gdal| :menuselection:`GDAL --> "
+"Γεωεπεξεργασία διανυσμάτων --> Κοπή διανυσματικού επιπέδου με μάσκα`."
+
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:210
 msgid "gdal"
 msgstr "gdal"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:86
+msgid "Select ``systematic_plots`` as the :guilabel:`Input layer`."
+msgstr "Επιλέξτε το ``systematic_plots`` ως :guilabel:`Επίπεδο εισόδου`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:87
+msgid "Set ``forest_stands_2012`` as the :guilabel:`Mask layer`."
+msgstr "Ορίστε το ``forest_stands_2012`` ως :guilabel:`Επίπεδο μάσκας`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:88
+msgid ""
+"Save the :guilabel:`Clipped (mask)` result as "
+":file:`systematic_plots_clip.shp` in the :file:`forestry\\\\sampling\\\\` "
+"folder."
+msgstr ""
+"Αποθηκεύστε το αποτέλεσμα :guilabel:`Κομμένο (μάσκα)` ως "
+":file:`systematic_plots_clip.shp` στον φάκελο "
+":file:`forestry\\\\sampling\\\\`."
 
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:93
 msgid ""
@@ -220,13 +330,45 @@ msgstr ""
 "το ``forest_stands_2012`` ως :guilabel:`Επίπεδο μάσκας`. #. Αποθηκεύστε το "
 "αποτέλεσμα :guilabel:`Κομμένο (μάσκα)` ως"
 
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:104
+msgid ""
+"Open the :menuselection:`Layer Properties -->` |labelingSingle| "
+":guilabel:`Labels` for the ``systematic_plots_clip`` layer."
+msgstr ""
+"Ανοίξτε τις :menuselection:`Ιδιότητες επιπέδου -->` |labelingSingle| "
+":guilabel:`Ετικέτες` για το επίπεδο ``systematic_plots_clip``."
+
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:214
 msgid "labelingSingle"
 msgstr "labelingSingle"
 
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:106
+msgid "Turn the top menu into |labelingSingle| :guilabel:`Single Labels`."
+msgstr ""
+"Μετατρέψτε το πάνω μενού σε |labelingSingle| :guilabel:`Απλές ετικέτες`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:107
+msgid "For the :guilabel:`Value` entry, select the field ``id``."
+msgstr "Για την καταχώρηση :guilabel:`Τιμή`, επιλέξτε το πεδίο ``id``."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:108
+msgid ""
+"Go to the |labelbuffer| :guilabel:`Buffer` tab, check the :guilabel:`Draw "
+"text buffer` and set the buffer :guilabel:`Size` to ``1``."
+msgstr ""
+"Μεταβείτε στην καρτέλα |labelbuffer| :guilabel:`Περίγραμμα`, επιλέξτε το "
+":guilabel:`Σχεδίαση περιγράμματος κειμένου` και ορίστε το "
+":guilabel:`Μέγεθος` του περιγράμματος σε ``1``."
+
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:212
 msgid "labelbuffer"
 msgstr "labelbuffer"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:110
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:134
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:171
+msgid "Click :guilabel:`OK`."
+msgstr "Κάντε κλικ στο :guilabel:`OK`."
 
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:112
 msgid ""
@@ -258,13 +400,59 @@ msgstr ""
 "καρτέλα |labelbuffer| :guilabel:`Περίγραμμα`, επιλέξτε το "
 ":guilabel:`Σχεδίαση περιγράμματος κειμένου` και ορίστε το"
 
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:123
+msgid "Go to the :guilabel:`Attribute table` for ``systematic_plots_clip``."
+msgstr ""
+"Μεταβείτε στον :guilabel:`Πίνακας χαρακτηριστικών` για το "
+"``systematic_plots_clip``."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:124
+msgid "Enable the |toggleEditing| edit mode."
+msgstr "Ενεργοποιήστε τη |toggleEditing| λειτουργία επεξεργασίας."
+
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:218
 msgid "toggleEditing"
 msgstr "toggleEditing"
 
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:125
+msgid "Open the |calculateField| :sup:`Field calculator`:"
+msgstr "Ανοίξτε την |calculateField| :sup:`Αριθμομηχανή πεδίων`:"
+
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:208
 msgid "calculateField"
 msgstr "calculateField"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:127
+msgid "Check :guilabel:`Create a new field`"
+msgstr "Επιλέξτε :guilabel:`Δημιουργία νέου πεδίου`"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:128
+msgid "Enter ``Plot_id`` as :guilabel:`Output field name`"
+msgstr "Εισαγάγετε το ``Plot_id`` ως :guilabel:`Όνομα πεδίου εξόδου`"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:129
+msgid "Set the :guilabel:`Output field type` to :guilabel:`Text (string)`."
+msgstr ""
+"Ορίστε τον :guilabel:`Τύπος πεδίου εξόδου` σε :guilabel:`Κείμενο (string)`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:130
+msgid ""
+"In the :guilabel:`Expression` field, write, copy or construct this formula "
+"``concat('P_', @row_number )``. Remember that you can also double click on "
+"the elements inside the :guilabel:`Function list`. The ``concat`` function "
+"can be found under :guilabel:`String` and ``@row_number`` is under the "
+":guilabel:`Variables` group."
+msgstr ""
+"Στο πεδίο :guilabel:`Έκφραση`, γράψτε, αντιγράψτε ή δημιουργήστε αυτόν τον "
+"τύπο ``concat('P_', @row_number )``. Θυμηθείτε ότι μπορείτε επίσης να κάνετε"
+" διπλό κλικ στα στοιχεία μέσα στη :guilabel:`Λίστα συναρτήσεων`. Η συνάρτηση"
+" ``concat`` βρίσκεται στην :guilabel:`Συμβολοσειρά` και το ``@row_number`` "
+"στην ομάδα :guilabel:`Μεταβλητές`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:135
+msgid "Disable the edit mode and save your changes."
+msgstr ""
+"Απενεργοποιήστε τη λειτουργία επεξεργασίας και αποθηκεύστε τις αλλαγές σας."
 
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:137
 msgid ""
@@ -275,6 +463,13 @@ msgstr ""
 "Ωστόσο, οι αριθμητικές τιμές στο πεδίο ``id`` δεν είναι τόσο καλές. Θα ήταν "
 "καλύτερο αν η ονομασία ήταν κάτι σαν ``p_1, p_2...``. Μπορείτε να "
 "δημιουργήσετε μια νέα στήλη για το επίπεδο ``systematic_plots_clip``:"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:145
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Exporting Sample Plots as GPX format"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Εξαγωγή δειγματοληπτικών "
+"επιφανειών σε μορφή GPX"
 
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:147
 msgid ""
@@ -293,6 +488,52 @@ msgstr ""
 "``concat('P_', @row_number )``. Θυμηθείτε ότι μπορείτε επίσης να κάνετε "
 "διπλό κλικ στα στοιχεία μέσα στη"
 
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:155
+msgid ""
+"Right-click ``systematic_plots_clip`` layer and select "
+":menuselection:`Export --> Save features as...`."
+msgstr ""
+"Κάντε δεξί κλικ στο επίπεδο ``systematic_plots_clip`` και επιλέξτε "
+":menuselection:`Εξαγωγή --> Αποθήκευση χαρακτηριστικών ως...`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:161
+msgid "In :guilabel:`Format` select :guilabel:`GPS eXchange Format [GPX]`."
+msgstr "Στο :guilabel:`Μορφή` επιλέξτε :guilabel:`GPS eXchange Format [GPX]`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:162
+msgid ""
+"Save the output :guilabel:`File name` as :file:`plots_wgs84.gpx` in the "
+":file:`forestry\\\\sampling\\\\` folder."
+msgstr ""
+"Αποθηκεύστε το :guilabel:`Όνομα αρχείου` εξόδου ως :file:`plots_wgs84.gpx` "
+"στον φάκελο :file:`forestry\\\\sampling\\\\`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:164
+msgid "In :guilabel:`CRS` select :guilabel:`Selected CRS`."
+msgstr "Στο :guilabel:`CRS` επιλέξτε :guilabel:`Επιλεγμένο CRS`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:165
+msgid "Browse for :guilabel:`EPSG:4326 - WGS 84`."
+msgstr "Αναζητήστε το :guilabel:`EPSG:4326 - WGS 84`."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:167
+msgid ""
+"The `GPX <https://gdal.org/en/latest/drivers/vector/gpx.html>`_ format "
+"accepts only this CRS, if you select a different one, QGIS will give no "
+"error but you will get an empty file."
+msgstr ""
+"Η μορφή `GPX <https://gdal.org/en/latest/drivers/vector/gpx.html>`_ δέχεται "
+"μόνο αυτό το CRS· αν επιλέξετε διαφορετικό, το QGIS δεν θα δώσει σφάλμα αλλά"
+" θα πάρετε ένα κενό αρχείο."
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:172
+msgid ""
+"In the dialog that opens, select only the ``waypoints`` layer (the rest of "
+"the layers are empty)."
+msgstr ""
+"Στο παράθυρο διαλόγου που ανοίγει, επιλέξτε μόνο το επίπεδο ``waypoints`` "
+"(τα υπόλοιπα επίπεδα είναι κενά)."
+
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:175
 msgid ""
 "The inventory sample plots are now in a standard format that can be managed "
@@ -307,6 +548,10 @@ msgid ""
 msgstr ""
 "#. Στο :guilabel:`Μορφή` επιλέξτε :guilabel:`GPS eXchange Format [GPX]`. #. "
 "Αποθηκεύστε το :guilabel:`Όνομα αρχείου` εξόδου ως"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:184
+msgid "Save your QGIS project now."
+msgstr "Αποθηκεύστε τώρα το έργο QGIS σας."
 
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:187
 msgid "In Conclusion"
@@ -328,3 +573,14 @@ msgstr ""
 #: ../../docs/training_manual/forestry/systematic_sampling.rst:195
 msgid "What's Next?"
 msgstr "Τι ακολουθεί;"
+
+#: ../../docs/training_manual/forestry/systematic_sampling.rst:197
+msgid ""
+"In the next lesson you will see how to use the Atlas capabilities in QGIS to"
+" automatically generate detailed maps that the field teams will be using to "
+"navigate to the sample plots assigned to them."
+msgstr ""
+"Στο επόμενο μάθημα θα δείτε πώς μπορείτε να χρησιμοποιήσετε τις δυνατότητες "
+"Atlas στο QGIS για την αυτόματη δημιουργία λεπτομερών χαρτών που οι ομάδες "
+"πεδίου θα χρησιμοποιούν για να μεταβαίνουν στις δειγματοληπτικές επιφάνειες "
+"που τους έχουν ανατεθεί."
