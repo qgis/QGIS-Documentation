@@ -100,7 +100,7 @@ layers from the same folder (:file:`exercise_data/shapefile`) to the map.
 
 Databases allow you to store a large volume of associated data in one file. You
 may already be familiar with a database management system (DBMS) such as
-Libreoffice Base or MS Access. GIS applications can also make use of databases.
+LibreOffice Base or MS Access. GIS applications can also make use of databases.
 GIS-specific DBMSes (such as PostGIS) have extra functions, because they need to
 handle spatial data.
 
@@ -120,7 +120,7 @@ connection to it:
 #. Click on the :guilabel:`New` button and browse to the :file:`training_data.gpkg`
    file in the :file:`exercise_data` folder you downloaded before.
 #. Select the file and press :guilabel:`Open`. The file path is now added to the
-   Geopackage connections list, and appears in the drop-down menu.
+   GeoPackage connections list, and appears in the drop-down menu.
 
 You are now ready to add any layer from this GeoPackage to QGIS.
 
@@ -161,7 +161,7 @@ the :guilabel:`Browser`.
    to connected databases or folders.
 
    For example, click on the drop-down icon next to the |geoPackage|
-   :guilabel:`GeoPackage` entry. You'll see the :file:`training-data.gpkg` file
+   :guilabel:`GeoPackage` entry. You'll see the :file:`training_data.gpkg` file
    we previously connected to (and its layers, if expanded).
 #. Right-click the |spatialite| :guilabel:`SpatiaLite` entry and select
    :guilabel:`New Connection...`.

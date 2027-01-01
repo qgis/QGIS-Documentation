@@ -13,7 +13,7 @@ Spatial Operators
 -------------------------------------------------------------------------------
 
 When you want to know which points are within a distance of 2 degrees to a
-point(X,Y) you can do this with:
+point (X,Y) you can do this with:
 
 .. code-block:: sql
 
@@ -30,7 +30,7 @@ Result:
     6 | Fault Towers |       34 |         3 | 072 812 31 28 | 01010008040C0
   (1 row)
 
-.. note::  geom value above was truncated for space on this page. If you
+.. note::  The geom value above was truncated for space on this page. If you
    want to see the point in human-readable coordinates, try something similar
    to what you did in the section "View a point as WKT", above.
 

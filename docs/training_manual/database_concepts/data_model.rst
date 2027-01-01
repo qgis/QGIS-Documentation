@@ -159,7 +159,7 @@ For help in using the shell, type::
 
   \?
 
-For help in using sql commands, type::
+For help in using SQL commands, type::
 
   \help
 
@@ -342,7 +342,7 @@ After adding the constraint, our table schema looks like this now:
 Create Indexes in SQL
 -------------------------------------------------------------------------------
 
-We want lightning fast searches on peoples names. To provide for this, we can
+We want lightning fast searches on people's names. To provide for this, we can
 create an index on the name column of our people table:
 
 .. code-block:: psql

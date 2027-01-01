@@ -203,13 +203,13 @@ Part of the difficulty of using WMS is finding a good (free) server.
 .. admonition:: Answer
    :class: dropdown
 
-   Spatineo is one of many places you can search for a OGC data.
+   Spatineo is one of many places you can search for OGC data.
    Type in the text area a name, keyword, location of your interest
    to see if you get some working results.
    For this lesson, you might want to filter the results to include WMS only.
 
    You may notice that many WMS servers are not always available.
-   Sometimes this  is temporary, sometimes it is permanent.
+   Sometimes this is temporary, sometimes it is permanent.
    An example of a WMS server that worked at the time of writing
    is the :guilabel:`MapServer Demonstration Server` WMS
    at https://demo.mapserver.org/cgi-bin/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities.

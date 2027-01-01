@@ -21,7 +21,7 @@ Forestry Sample Data
 
 The forestry related sample data (forestry map, forest data), has been provided
 by the `EVO-HAMK forestry school <https://www.hamk.fi/en/campus/evo/>`_.
-The datasets have been modified to adapt to the lessons needs.
+The datasets have been modified to adapt to the lessons' needs.
 
 The general sample data (aerial images, LiDAR data, basic maps) has been
 obtained from the National Land Survey of Finland open data service, and adapted

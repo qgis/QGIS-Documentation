@@ -501,7 +501,7 @@ Depending on the format of export, some of these options may be available:
 .. index:: Overwrite file, Append features
 
 When saving a vector layer into an existing file, depending on the capabilities
-of the output format (Geopackage, SpatiaLite, FileGDB...), the user can
+of the output format (GeoPackage, SpatiaLite, FileGDB...), the user can
 decide whether to:
 
 * overwrite the whole file

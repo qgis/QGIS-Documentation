@@ -3,7 +3,7 @@ Lesson: Creating Detailed Maps with the Atlas Tool
 
 The systematic sampling design is ready and the field teams have loaded the GPS
 coordinates in their navigation devices. They also have a field data form where
-they will collect the information measured at every sample plot. To easier find
+they will collect the information measured at every sample plot. To more easily find
 their way to every sample plot, they have requested a number of detail maps
 where some ground information can be clearly seen along with a smaller subset
 of sample plots and some information about the map area. You can use the Atlas
@@ -129,13 +129,13 @@ You have been working in :doc:`../basic_map/index` with symbology and in
 :doc:`../vector_classification/index` with labeling. Go back to those modules
 if you need to refresh about some of the available options and tools. Your goal
 is to get the plots locations and their name to be as clearly visible as
-possible but always allowing to see the background map elements. You can take
+possible while always allowing you to see the background map elements. You can take
 some guidance from this image:
 
 .. figure:: img/plots_zoom2_symbology.png
    :align: center
 
-You will use later the the green styling of the ``forest_stands_2012`` layer.
+Later, you will use the green styling of the ``forest_stands_2012`` layer.
 In order to keep it, and have a visualization of it that shows only the stand borders:
 
 #. Right click on ``forest_stands_2012`` and select :guilabel:`Duplicate`
@@ -187,7 +187,7 @@ That is what it will look like when printed.
 ---------------------------------------------------------------------------------
 
 As you probably noticed in the suggested map template images, there are plenty
-of room on the right side of the canvas. Lets see what else could go in there.
+of room on the right side of the canvas. Let's see what else could go in there.
 For the purposes of our map, a legend is not really necessary, but an overview
 map and some text boxes could add value to the map.
 
@@ -253,7 +253,7 @@ You can also add a North arrow to the overview map:
 
 #. Select the |northArrow| :sup:`Add North Arrow` tool.
 #. Click and drag a rectangle at the upper right corner of the overview map.
-#. In :guilabel:`Item properties` Check :guilabel:`SVG image`
+#. In :guilabel:`Item properties` check :guilabel:`SVG image`
 #. Browse :menuselection:`SVG Browser --> SVG Groups` for an arrow image.
 #. Under :guilabel:`Image rotation`, check the :guilabel:`Sync with map` and
    select :guilabel:`Map 1` (the overview map).
@@ -365,7 +365,7 @@ the Atlas use only the polygons you left in the layer.
 The coverage layer you are using does not yet have useful information that you
 could use to customize the content of the labels in your map. The first step is
 to create them, you can add for example a zone code for the polygon areas and a
-field with some remarks for the field teams to have into account:
+field with some remarks for the field teams to take into account:
 
 #. Open the :guilabel:`Attribute table` for the ``atlas_coverage`` layer.
 #. Enable editing.
@@ -397,7 +397,7 @@ labels to use the information from the ``atlas_coverage`` layer's attribute tabl
 #. Select the text label containing ``Detailed map...``.
 #. Set the :guilabel:`Font` size to ``12``.
 #. Set the cursor at the end of the text in the label.
-#. In  the :guilabel:`Item properties` tab, inside the :guilabel:`Main properties`
+#. In the :guilabel:`Item properties` tab, inside the :guilabel:`Main properties`
    click on :guilabel:`Insert or Edit an Expression...`.
 #. In the :guilabel:`Function list` double-click on the field :guilabel:`Zone` under
    :guilabel:`Field and Values`.
@@ -426,7 +426,7 @@ You can use the :menuselection:`Atlas --> Export Atlas as Images...` or
 :menuselection:`Atlas --> Export Atlas as PDF...`. Currently the SVG export
 format is not working properly and will give a poor result.
 
-Lets print the maps as a single PDF that you can send to the field office for printing:
+Let's print the maps as a single PDF that you can send to the field office for printing:
 
 #. Go to the :guilabel:`Atlas generation` tab on the right panel.
 #. Under the :guilabel:`Output` check the :guilabel:`Single file export when
@@ -434,7 +434,7 @@ Lets print the maps as a single PDF that you can send to the field office for pr
    is not checked you will get one file for every map.
 #. Open :menuselection:`Layout --> Export as PDF...`.
 #. Save the PDF file as :file:`inventory_2012_maps.pdf` in your
-   :file:`exercise_data\\forestry\\samplig\\map_creation\\` folder.
+   :file:`exercise_data\\forestry\\sampling\\map_creation\\` folder.
 #. Open the PDF file to check that everything went as expected.
 #. You could just as easily create separate images for every map (remember to
    uncheck the single file creation), here you can see the thumbnails of the

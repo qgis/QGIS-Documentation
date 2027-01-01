@@ -1,4 +1,4 @@
-Running our first algorithm. The  toolbox
+Running our first algorithm: The toolbox
 ============================================================
 
 
@@ -9,7 +9,7 @@ As we have already mentioned, the processing framework can run algorithms from
 other applications, but it also contains native algorithms that need no external
 software to be run. To start exploring the processing framework, we are going to
 run one of those native algorithms. In particular, we are going to calculate the
-centroids of set of polygons.
+centroids of a set of polygons.
 
 First, open the QGIS project corresponding to this lesson. It contains just a
 single layer with two polygons
@@ -77,7 +77,7 @@ You will get the following output.
 
 .. figure:: img/first_alg/canvas2.png
 
-The output has the same CRS as the input. Geoalgorithms assumes all input layers
+The output has the same CRS as the input. Geoalgorithms assume all input layers
 share the same CRS and do not perform any reprojection. Except in the case of
 some special algorithms (for instance, reprojection ones), the outputs will also
 have that same CRS. We will see more about this soon.

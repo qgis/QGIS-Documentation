@@ -30,8 +30,6 @@ Also, the date of creation will adapt dynamically.
    :guilabel:`Layout` part.
    Here we set some variables you can use all over the dynamic print
    layout.
-   Go to the :guilabel:`Layout` panel and scroll down to the
-   :guilabel:`Variables` section.
    The first variable will define the margin.
    Press the |symbologyAdd| button and type in the name
    ``sw_layout_margin``.
@@ -65,7 +63,7 @@ Also, the date of creation will adapt dynamically.
    for :guilabel:`Height` and choose :guilabel:`Edit ...`.
    Here fill in the formula::
 
-     @layout_pageheight -  @sw_layout_height_header -  @sw_layout_margin * 2
+     @layout_pageheight - @sw_layout_height_header - @sw_layout_margin * 2
 
 #. We will also create a grid containing the coordinates of the main
    canvas map extent.
@@ -112,7 +110,7 @@ Also, the date of creation will adapt dynamically.
    the header into different sections using the
    |addNodesShape| :sup:`Add Node Item`.
    Create a horizontal line and two vertical lines and name them
-   ``Horizontal line``, ``Vertical line 1`` ``Vertical line 2``.
+   ``Horizontal line``, ``Vertical line 1`` and ``Vertical line 2``.
 
    #. For the horizontal line:
 
@@ -123,7 +121,7 @@ Also, the date of creation will adapt dynamically.
 
       #. Set the expression for :guilabel:`Width` to::
 
-           @layout_pagewidth -  @sw_layout_margin * 3 - 53.5
+           @layout_pagewidth - @sw_layout_margin * 3 - 53.5
 
    #. For the first vertical line:
 
@@ -162,7 +160,7 @@ Also, the date of creation will adapt dynamically.
    Insert a label with the |label| :sup:`Add Label` button and
    enter the name ``project title (variable)``.
    In the :guilabel:`Main Properties` of the
-   :guilabel:`Items Properties` Panel enter the expression::
+   :guilabel:`Item Properties` Panel enter the expression::
 
      [%@project_title%]
 
@@ -178,7 +176,7 @@ Also, the date of creation will adapt dynamically.
 
    #. For :guilabel:`Width`, use the expression::
 
-        @layout_pagewidth - @sw_layout_margin *2 - 90
+        @layout_pagewidth - @sw_layout_margin * 2 - 90
 
    #. Enter ``11.25`` for :guilabel:`Height`
 
@@ -209,7 +207,7 @@ Also, the date of creation will adapt dynamically.
    First we will create some variables in the :guilabel:`Variables`
    menu of the :guilabel:`Item Properties`.
    Go to the :guilabel:`Layout` menu, click the |symbologyAdd| button
-   each time and enter the names ``o_department``, ``o_name`` ,
+   each time and enter the names ``o_department``, ``o_name``,
    ``o_adress`` and ``o_postcode``.
    In the second row enter the information about your organisation.
    We will use these variables in the :guilabel:`Main Properties`
@@ -285,7 +283,7 @@ Also, the date of creation will adapt dynamically.
    |scaleBar| :sup:`Add Scale Bar` and place it in the rectangle
    above the north arrow.
    In :guilabel:`Map` under the :guilabel:`Main Properties` choose
-   your ``main map(Map 1)``.
+   your ``main map (Map 1)``.
    This means that the scale changes automatically according to the
    extent you choose in the QGIS main canvas.
    Choose the :guilabel:`Style` :guilabel:`Numeric`.

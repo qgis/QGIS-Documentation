@@ -45,7 +45,7 @@ existing dataset. Therefore, you'll need to define your own new dataset first.
    type of geometry to be used when the vector dataset is created.
 
    The next field allows you to specify the Coordinate Reference System,
-   or CRS. CRS is a method of associating numerical coordinates with a
+   or CRS. A CRS is a method of associating numerical coordinates with a
    position on the surface of the Earth.
    See the User Manual on :ref:`Working with Projections <label_projections>`
    to learn more.
@@ -201,7 +201,7 @@ To enter edit mode for the ``school_property`` layer:
      :align: center
 
    In the table you will see the feature you just added.
-   While in edit mode you can update the attributes data by double click on the cell
+   While in edit mode you can update the attributes data by double clicking on the cell
    you want to update.
 
    .. figure:: img/feature_table.png
@@ -318,7 +318,7 @@ Our track is a little further to the south:
      :align: center
 
 #. If the *roads* layer is not yet in your map, then add the :file:`roads`
-   layer from the GeoPackage file :file:`training-data.gpkg` included in the
+   layer from the GeoPackage file :file:`training_data.gpkg` included in the
    :file:`exercise_data` folder of the training data you downloaded.
    You can read :ref:`load_geopackage` for a how-to.
 #. Create a new ESRI Shapefile line dataset called ``routes.shp`` in the
@@ -351,7 +351,7 @@ In Conclusion
 -------------------------------------------------------------------------------
 
 Now you know how to create features! This course doesn't cover adding point
-features, because that's not really necessary once you've worked with more
+features, because that's straightforward once you've worked with more
 complicated features (lines and polygons). It works exactly the same, except
 that you only click once where you want the point to be, give it attributes as
 usual, and then the feature is created.

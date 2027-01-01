@@ -64,7 +64,7 @@ To set snapping options:
 
 Topology features can sometimes need to be updated.
 In our study area, an area has been turned into forest, so the
-``landuse`` layer need an update.
+``landuse`` layer needs an update.
 We will therefore expand and join some forest features in this
 area:
 
@@ -295,7 +295,7 @@ We will use the tool to split a corner from a polygon.
 Now we will re-join the feature you just split out to the remaining
 part of the polygon:
 
-#. Experiment with  the |mergeFeatures|:sup:`Merge Selected Features`
+#. Experiment with the |mergeFeatures|:sup:`Merge Selected Features`
    and |mergeFeatureAttributes|
    :sup:`Merge Attributes of Selected Features` tools.
 #. Note the differences.

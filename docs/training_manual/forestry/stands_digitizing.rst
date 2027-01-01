@@ -24,7 +24,7 @@ photograph.
 
 If what you are using to digitize is a good map, as it is in our case, it is
 likely that the information is clearly displayed as lines with different colors
-for each type of element. Those colors can be relatively easy extracted as
+for each type of element. Those colors can be relatively easily extracted as
 individual images using an image processing software like `GIMP <https://www.gimp.org/>`_.
 Such separate images can be used to assist the digitizing, as you will see below.
 
@@ -85,7 +85,7 @@ original scanned map:
 
 You could do the same process with other elements in the image, for example
 extracting the black lines that represent roads or the brown ones that represent
-the terrain' contour lines. But for us, the forest stands is enough.
+the terrain's contour lines. But for us, the forest stands are enough.
 
 :abbr:`★☆☆ (Basic level)` Try Yourself: Georeference the Green Pixels Image
 -------------------------------------------------------------------------------
@@ -112,7 +112,7 @@ Check that the new raster is fitting nicely with the original map.
 
 Having in mind the digitizing tools in QGIS, you might already be thinking that
 it would be helpful to snap to those green pixels while digitizing. That is
-precisely what you are going to do next create points from those pixels to use
+precisely what you are going to do next: create points from those pixels to use
 them later to help you follow the forest stands' borders when digitizing, by
 using the snapping tools available in QGIS.
 
@@ -128,7 +128,7 @@ using the snapping tools available in QGIS.
 
    |
 
-#. Next option to get points out of those polygons is to get their centroids:
+#. The next option to get points out of those polygons is to get their centroids:
 
    #. Open :menuselection:`Vector --> Geometry Tools --> Centroids...`.
    #. Set :guilabel:`Input Layer` to |polygonLayer| ``rautjarvi_green_polygon``
@@ -155,7 +155,7 @@ using the snapping tools available in QGIS.
 
 It is not necessary to differentiate points from each other, you just need them
 to be there for the snapping tools to use them. You can use those points now to
-follow the original lines much easily than without them.
+follow the original lines much more easily than without them.
 
 :abbr:`★☆☆ (Basic level)` Follow Along: Digitize the Forest Stands
 -------------------------------------------------------------------------------
@@ -202,7 +202,7 @@ Now, if you remember past modules, we have to set up and activate the snapping o
    polygons, a pink square will appear on the point that will be snapped to.
 
 #. Finally, turn off the visibility of all the layers except ``forest_stands``
-   and ``rautjarvi_georef``. Make sure that the map image has not transparency any more.
+   and ``rautjarvi_georef``. Make sure that the map image does not have transparency any more.
 
 A few important things to note before you start digitizing:
 
@@ -301,7 +301,7 @@ Your result will look like this:
 :abbr:`★☆☆ (Basic level)` Follow Along: Joining the Forest Stand Data
 -------------------------------------------------------------------------------
 
-It is possible that the forest inventory data you have for you map is also
+It is possible that the forest inventory data you have for your map is also
 written in paper. In that case, you would have to first write that data to a text
 file or a spreadsheet. For this exercise, the information from the inventory for
 1994 (the same inventory as the map) is ready as a comma separated text (csv) file.

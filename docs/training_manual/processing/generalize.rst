@@ -3,7 +3,7 @@ Vector simplification and smoothing
 
 Module contributed by Paolo Cavallini - `Faunalia <https://www.faunalia.eu/en>`_
 
-.. note:: This chapter shows how simplify vectors, and smooth out sharp corners.
+.. note:: This chapter shows how to simplify vectors, and smooth out sharp corners.
 
 Sometimes we need a simplified version of a vector, to have a smaller file size
 and get rid of unnecessary details. Many tools do this in a very rough way, and

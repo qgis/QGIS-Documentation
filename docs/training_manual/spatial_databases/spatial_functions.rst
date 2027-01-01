@@ -45,9 +45,9 @@ commands.
 Installing under Windows
 -------------------------------------------------------------------------------
 
-Installing on Windows can be done from binary packages using a normal Windows installation dialogs.
+Installing on Windows can be done from binary packages using a normal Windows installation dialog.
 
-First Visit `the download page <https://www.postgresql.org/download/>`_. Then follow `this guide
+First visit `the download page <https://www.postgresql.org/download/>`_. Then follow `this guide
 <https://www.bostongis.com/PrinterFriendly.aspx?content_name=postgis_tut01>`_.
 
 More information about installing on Windows can be found on the `PostGIS
@@ -57,8 +57,7 @@ Installing on Other Platforms
 -------------------------------------------------------------------------------
 
 The `PostGIS website download <https://postgis.net/documentation/getting_started/>`_
-has information about installing on other platforms including macOS
-and on other Linux distributions
+has information about installing on macOS and Linux.
 
 Configuring Databases to use PostGIS
 -------------------------------------------------------------------------------
@@ -116,7 +115,7 @@ Three things to note:
 
 * We defined a point at position 1,1 (EPSG:4326 is assumed) using
   ``POINT(1 1)``,
-* We ran an sql statement, but not on any table, just on data entered from the
+* We ran an SQL statement, but not on any table, just on data entered from the
   SQL prompt,
 * The resulting row does not make much sense.
 
@@ -194,7 +193,7 @@ The result should be this:
   "spatial_ref_sys_pkey" PRIMARY KEY, btree (srid)
 
 You can use standard SQL queries (as we have learned from our introductory
-sections), to view and manipulate this table - though its not a good idea to
+sections), to view and manipulate this table - though it's not a good idea to
 update or delete any records unless you know what you are doing.
 
 One SRID you may be interested in is EPSG:4326 - the geographic / lat lon

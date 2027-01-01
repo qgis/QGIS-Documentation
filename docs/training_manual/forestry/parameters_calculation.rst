@@ -2,7 +2,7 @@ Lesson: Calculating the Forest Parameters
 ===============================================================================
 
 Estimating the parameters of the forest is the goal of the forest inventory.
-Continuing the example from previous lesson, you will use the inventory
+Continuing the example from the previous lesson, you will use the inventory
 information gathered in the field to calculate the forest parameters, for the
 whole forest first, and then for the stands you digitized before.
 
@@ -16,7 +16,7 @@ provided, gathered information about the forest at every sample plot.
 
 Most often the information will be collected into paper forms in the field,
 then typed to a spreadsheet. The sample plots information has been condensed
-into a :file:`.csv` file that can be easily open in QGIS.
+into a :file:`.csv` file that can be easily opened in QGIS.
 
 Continue with the QGIS project from the lesson about designing the inventory,
 you probably named it :file:`forest_inventory.qgs`.
@@ -50,7 +50,7 @@ Before you continue, convert the inventory results to a real spatial dataset:
 -------------------------------------------------------------------------------
 
 You can calculate the averages for this whole forest area from the inventory
-results for the some interesting parameters, like the volume and the number
+results for some interesting parameters, like the volume and the number
 of stems per hectare. Since the systematic sample plots represent equal areas,
 you can directly calculate the averages of the volumes and number of stems per
 hectare from the :file:`sample_plots_results` layer.
@@ -58,7 +58,7 @@ hectare from the :file:`sample_plots_results` layer.
 You can calculate the average of a field in a vector layer using the
 :guilabel:`Basic statistics` tool:
 
-#. Open :menuselection:`Vector --> Analysis Tools --> Basic statistics for Fields`.
+#. Open :menuselection:`Vector --> Analysis Tools --> Basic statistics for fields`.
 #. Select ``sample_plots_results`` as the :guilabel:`Input Vector Layer`.
 #. Select ``Vol`` as :guilabel:`Target field`.
 #. Click :guilabel:`OK`.
@@ -86,7 +86,7 @@ What you need is to get the averages of the sample plots that are falling
 within each of the forest stands. When you want to combine information based
 on their relative locations, you perform a spatial join:
 
-#. Open the  :menuselection:`Vector --> Data Management --> Join attributes
+#. Open the :menuselection:`Vector --> Data Management --> Join attributes
    by location` tool.
 #. Set ``forest_stands_2012`` as the :guilabel:`Target vector layer`.
    The layer you want the results for.

@@ -19,7 +19,7 @@ Now open the toolbox and open the dialog corresponding to the raster calculator.
 
 The dialog contains 2 parameters.
 
-- The layers to use for the analysis. This is a multiple input, that meaning that you can select as many layers as you want. Click on the button on the right--hand side and then select the layers that you want to use in the dialog that will appear.
+- The layers to use for the analysis. This is a multiple input, meaning you can select as many layers as you want. Click on the button on the right--hand side and then select the layers that you want to use in the dialog that will appear.
 - The formula to apply. The formula uses the layers selected in the above parameter, which are named using alphabet letters (``a, b, c...``) or ``g1, g2, g3...`` as variable names. That is, the formula ``a + 2 * b`` is the same as ``g1 + 2 * g2`` and will compute the sum of the value in the first layer plus two times the value in the second layer. The ordering of the layers is the same ordering that you see in the selection dialog.
 
 .. warning:: The calculator is case sensitive.
@@ -79,16 +79,16 @@ Here is the resulting layer.
 
 This technique is used frequently to *mask* values in a raster layer,
 and is useful whenever you want to perform calculations for a region
-other that the arbitrary rectangular region that is used by raster layer.
+other than the arbitrary rectangular region that is used by raster layer.
 For instance, an elevation histogram of a raster layer doesn't have much meaning.
-If it is instead computed using only values corresponding to a basin (as in he case above),
+If it is instead computed using only values corresponding to a basin (as in the case above),
 the result that we obtain is a meaningful one that actually gives information about the configuration of the basin.
 
 There are other interesting things about this algorithm that we have just run,
 apart from the no--data values and how they are handled.
 If you have a look at the extents of the layers that we have multiplied
 (you can do it double-clicking on the names of the layers in the table of contents and looking at the properties),
-you will see that they are not the same, since the extent covered by the flow accumulation layer is smaller that the extent of the full DEM.
+you will see that they are not the same, since the extent covered by the flow accumulation layer is smaller than the extent of the full DEM.
 
 That means that those layers do not match, and that they cannot be multiplied directly
 without homogenizing those sizes and extents by resampling one or both layers.
@@ -97,7 +97,7 @@ The output extent is the minimum covering extent calculated from the input layer
 
 In this case (and in most cases), this produces the desired results,
 but you should always be aware of the additional operations that are taking place, since they might affect the result.
-In cases when this behaviour might not be the desired, manual resampling should be applied in advance.
+In cases when this behaviour might not be desired, manual resampling should be applied in advance.
 In later chapters, we will see more about the behaviour of algorithms when using multiple raster layers.
 
 

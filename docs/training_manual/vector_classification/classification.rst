@@ -213,7 +213,7 @@ problem: they don't have a size field, so we'll have to make one.
 
 Now that we have the data, let's use them to render the ``landuse`` layer.
 
-#. Open the :guilabel:`Layer properties` dialog's
+#. Open the :guilabel:`Layer Properties` dialog's
    :guilabel:`Symbology` tab for the ``landuse`` layer
 #. Change the classification style from :guilabel:`Categorized` to
    :guilabel:`Graduated`
@@ -250,7 +250,7 @@ Now that we have the data, let's use them to render the ``landuse`` layer.
    :guilabel:`Save`.
    You will now be able to select the same colour ramp easily under
    :guilabel:`All Color Ramps`.
-#. Under :guilabel:`Mode` choose |equalCount| :sup:`Equal Count (Quantile)` .
+#. Under :guilabel:`Mode` choose |equalCount| :sup:`Equal Count (Quantile)`.
 #. Click :guilabel:`Classify`
 
    Now you will have something like this:
@@ -349,7 +349,7 @@ Let's now add our custom rules.
 
    #. We will catch the remaining features using a new rule labeled
       **Small non residential areas**. Instead of a filter expression,
-      Check the |radioButtonOn| :guilabel:`Else`.
+      check the |radioButtonOn| :guilabel:`Else`.
       Give this category a suitable pale green color.
 
       .. figure:: img/criterion_else.png

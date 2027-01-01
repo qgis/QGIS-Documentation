@@ -59,7 +59,7 @@ If you want to download data from another area, jump to the
 .. note:: Although OSM downloads have consistent data fields, the
     coverage and detail does vary.
     If you find that your chosen region does not contain information
-    on restaurants, for example, you may need to chose a different
+    on restaurants, for example, you may need to choose a different
     region.
 
 
@@ -76,8 +76,8 @@ We first need to load the data to work with.
    .. figure:: img/osm_swellendam.png
       :align: center
 
-#. In the :file:`training_data.gpkg` Geopackage database, you will
-   find most the datasets we will use in this chapter:
+#. In the :file:`training_data.gpkg` GeoPackage database, you will
+   find most of the datasets we will use in this chapter:
 
    #. ``buildings``
    #. ``roads``

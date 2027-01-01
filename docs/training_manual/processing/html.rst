@@ -7,7 +7,7 @@ HTML outputs
 
 All the outputs we have produced so far were layers (whether raster or vector).
 However, some algorithms generate outputs in the form of text and graphics.
-All this outputs are wrapped in HTML files and displayed in the so--called
+All these outputs are wrapped in HTML files and displayed in the so--called
 :guilabel:`Results viewer`, which is another element of the processing framework.
 
 Let's see one of those algorithms to understand how they work.
@@ -18,7 +18,7 @@ Open the project with the data to be used in this lesson and then open the
 .. figure:: img/html/paramdialog.png
 
 The algorithm is rather simple, and you just have to select the layer to use
-and one of its field (a numeric one). The output is of type HTML, but the
+and one of its fields (a numeric one). The output is of type HTML, but the
 corresponding box works exactly like the one that you can find in the case
 of a raster or vector output. You can enter a filepath or leave it blank
 to save to a temporary file. In this case, however, only the ``html`` and
@@ -31,7 +31,7 @@ once the algorithm is executed and the parameters dialog is closed.
 
 .. figure:: img/html/result.png
 
-This is the :guilabel:`Results viewer`. It keeps all the HTML result generated during
+This is the :guilabel:`Results viewer`. It keeps all the HTML results generated during
 the current session, easily accessible, so you can check them quickly whenever
 you need it. As it happens with layers, if you have saved the output to a
 temporary file, it will be deleted once you close QGIS. If you have saved

@@ -43,16 +43,16 @@ For the forest you are working with, the manager has decided that a systematic
 sampling design is the most appropriate for this forest and has decided that a
 fixed distance of 80 meters between the sample plots and sampling lines will
 yield reliable results (for this case, +- 5% average error at a probability
-of 68%). Variable size plots has been decided to be the most effective method
-for this inventory, for growing and mature stands, but a 4 meters fixed radius
+of 68%). Variable size plots have been decided to be the most effective method
+for this inventory, for growing and mature stands, but 4-meter fixed radius
 plots will be used for seedling stands.
 
-In practice, you simply need to represented the sample plots as points that
+In practice, you simply need to represent the sample plots as points that
 will be used by the field teams later:
 
 #. Open your :file:`digitizing_2012.qgs` project from the previous lesson.
 #. Remove all the layers except ``forest_stands_2012``.
-#. Save your project now as :file:`forest_inventory.qgs`
+#. Save your project now as :file:`forest_inventory.qgs`.
 
 Now you need to create a rectangular grid of points separated 80 meters from each other:
 
@@ -75,7 +75,7 @@ Now you need to create a rectangular grid of points separated 80 meters from eac
   corner (LH side)` parameter in the tool's dialog.
 
 You notice that the tool has used the whole extent of your stands layer to
-generate a rectangular grid of points. But you are only interested on those
+generate a rectangular grid of points. But you are only interested in those
 points that are actually inside your forest area (see the images below):
 
 .. figure:: img/grid_full_and_clip.png
@@ -148,7 +148,7 @@ The field teams will be probably using a GPS device to locate the sample plots
 you planned. The next step is to export the points you created to a format that
 your GPS can read. QGIS allows you to save your point and line vector data in
 `GPS eXchange Format (GPX) <https://en.wikipedia.org/wiki/GPS_Exchange_Format>`_,
-which is an standard GPS data format that can be read by most of the
+which is a standard GPS data format that can be read by most of the
 specialized software. You need to be careful with selecting the CRS when you
 save your data:
 
@@ -174,8 +174,8 @@ save your data:
 
 The inventory sample plots are now in a standard format that can be managed by
 most of the GPS software. The field teams can now upload the locations of the
-sample plots to their devices. That would be done by using the specific devices
-own software and the :file:`plots_wgs84.gpx` file you just saved. Other option
+sample plots to their devices. That would be done by using the specific devices'
+own software and the :file:`plots_wgs84.gpx` file you just saved. Another option
 would be to use the :guilabel:`GPS Tools` plugin but it would most likely
 involve setting the tool to work with your specific GPS device. If you are
 working with your own data and want to see how the tool works you can find out

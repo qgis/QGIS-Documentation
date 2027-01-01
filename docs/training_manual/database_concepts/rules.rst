@@ -2,7 +2,7 @@ Lesson: Rules
 ===============================================================================
 
 Rules allow the "query tree" of an incoming query to be rewritten. One common
-usage is to implement views, including updatable view. *- Wikipedia*
+usage is to implement views, including updatable views. *- Wikipedia*
 
 **The goal for this lesson:** To learn how to create new rules for the
 database.
@@ -10,7 +10,7 @@ database.
 Creating a logging rule
 -----------------------
 
-Say you want to log every change of ``phone_no`` in your ``people`` table in to a
+Say you want to log every change of ``phone_no`` in your ``people`` table into a
 ``people_log`` table. So you set up a new table:
 
 .. code-block:: sql
@@ -67,5 +67,5 @@ changes in other parts of the database.
 What's Next?
 -------------------------------------------------------------------------------
 
-The next module will introduce you to Spatial Database using PostgreSQL with PostGIS
+The next module will introduce you to Spatial Database using PostgreSQL with the PostGIS
 extension, which takes these database concepts and applies them to GIS data.

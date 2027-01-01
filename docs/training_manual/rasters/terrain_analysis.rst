@@ -354,13 +354,13 @@ Let us get rid of all these tiny unusable areas.
 
 #. View the metadata under the :guilabel:`Information` tab of the
    :guilabel:`Layer Properties` dialog.
-   Look the ``STATISTICS_MINIMUM`` value:
+   Look at the ``STATISTICS_MINIMUM`` value:
 
    .. figure:: img/sieve_metadata.png
       :align: center
 
    This raster, like the one it is derived from, should only feature
-   the values ``1`` and ``0``, but it has also a very large negative
+   the values ``1`` and ``0``, but it also has a very large negative
    number.
    Investigation of the data shows that this number acts as a null
    value.
@@ -436,7 +436,7 @@ in :menuselection:`Raster analysis` in the
 #. Click on :guilabel:`Run`
 
 If you compare the native ``aspect`` layer with the
-``reclassified`` one, there are not big differences.
+``reclassified`` one, there are no big differences.
 But by looking at the legend, you can see that the values go from
 ``1`` to ``4``.
 

@@ -22,10 +22,10 @@ then you can scan it in different parts but keep in mind that you will have to
 repeat preprocessing and georeferencing tasks for each part. So if possible,
 scan the map in as few parts as possible.
 
-If you are going to use a different map that the one provided with this manual,
+If you are going to use a different map than the one provided with this manual,
 use your own scanner to scan the map as an image file, a resolution of 300 DPI
 will do. If your map has colors, scan the image in color so that you can later
-use those colors to separate information from your map into different  layers
+use those colors to separate information from your map into different layers
 (for ex., forest stands, contour lines, roads...).
 
 For this exercise you will use a previously scanned map, you can find it as
@@ -83,7 +83,7 @@ Georeferencer's window.
 #. Zoom in to the left lower corner of the map and note that there is a cross-hair
    with a coordinate pair, X and Y, that as mentioned before are in ``KKJ / Finland
    zone 2`` CRS. You will use this point as the first ground control point for the
-   georeferencing your map.
+   georeferencing of your map.
 #. Select the :guilabel:`Add point` tool and click in the intersection of the
    cross-hairs (pan and zoom as needed).
 #. In the :guilabel:`Enter map coordinates` dialogue write the coordinates that
@@ -97,11 +97,11 @@ Georeferencer's window.
 
    The first coordinate for the georeferencing is now ready.
 
-#. Look for other black cross-hairs in the image, they are separated 1000
-   meters from each other both in North and East direction. You should be able
+#. Look for other black cross-hairs in the image. They are separated 1000
+   meters from each other both in the North and East directions. You should be able
    to calculate the coordinates of those points in relation to the first one.
 
-#. Zoom out in the image and move to the right or the top until you find other cross-hair,
+#. Zoom out in the image and move to the right or the top until you find another cross-hair,
    and estimate how many kilometres you have moved. Try to get ground control
    points as far from each other as possible.
 #. Digitize at least three more ground control points in the same way you did
@@ -130,7 +130,7 @@ Finally, georeference your map:
 #. Note that you named the file already as :file:`rautjarvi_georef.tif`
    when you edited the Georeferencer settings.
 
-   Now you can see the map in QGIS project as a georeferenced raster.
+   Now you can see the map in the QGIS project as a georeferenced raster.
    Note that the raster seems to be slightly rotated, but that is simply because
    the data is in ``KKJ / Finland zone 2`` and your project is in
    ``ETRS89 / TM35FIN(E,N)``.

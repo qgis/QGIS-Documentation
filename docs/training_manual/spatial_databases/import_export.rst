@@ -22,7 +22,7 @@ Under Windows, you have to perform the import process in two steps:
 .. code-block:: bash
 
   shp2pgsql -s <SRID> -c -D -I <path to shapefile> <schema>.<table> > import.sql
-  psql psql -d <databasename> -h <hostname> -U <username> -f import.sql
+  psql -d <databasename> -h <hostname> -U <username> -f import.sql
 
 You may encounter this error:
 

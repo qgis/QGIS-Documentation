@@ -165,7 +165,7 @@ districts to the following ones:
 
 #. Right-click on the ``Districts`` layer in the
    :guilabel:`Layers` panel.
-#. In the menu that appears,  select the :guilabel:`Filter...` menu
+#. In the menu that appears, select the :guilabel:`Filter...` menu
    item.
    The :guilabel:`Query Builder` dialog appears.
 
@@ -621,8 +621,8 @@ Vectorizing the raster
 ----------------------------------------------------------------------
 
 #. Click on the menu item
-   :menuselection:`Raster --> Conversion --> Polygonize (Raster to  Vector)...`
-#. Select the :file:`aspect_slope_rainfall` raster  as
+   :menuselection:`Raster --> Conversion --> Polygonize (Raster to Vector)...`
+#. Select the :file:`aspect_slope_rainfall` raster as
    :guilabel:`Input layer`
 #. Set :guilabel:`Name of the field to create` to ``suitable`` (the
    default field name is ``DN`` - Digital number data)
@@ -642,7 +642,6 @@ Vectorizing the raster
 
 All areas of the raster have been vectorized, so you need to select
 only the areas that have a value of ``1`` in the ``suitable`` field.
-(Digital Number.
 
 #. Open the :guilabel:`Query Builder` dialog (right-click -
    :guilabel:`Filter...`) for the new vector layer
@@ -800,7 +799,7 @@ Digitize the University of Cape Town
    Before you return to QGIS, take note of where the university is
    located, and what is nearby.
 
-#. Ensure that the ``Streets`` layer clicked on, and that the
+#. Ensure that the ``Streets`` layer is selected, and that the
    ``university`` layer is highlighted in the
    :guilabel:`Layers` panel
 #. Navigate to the :menuselection:`View --> Toolbars` menu item and

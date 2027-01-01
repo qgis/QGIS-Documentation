@@ -25,7 +25,7 @@ It contains two layers:
 * ``network_points``
 * ``network_lines``
 
-The ``network_lines`` layer has already a style that helps to
+The ``network_lines`` layer already has a style that helps to
 understand the road network.
 
 .. figure:: img/network_map.png
@@ -92,7 +92,7 @@ between two points.
    start and end points and the **cost**.
 
    We chose ``Shortest`` as :guilabel:`Path type to calculate`, so
-   the **cost** represent the **distance**, in layer units, between
+   the **cost** represents the **distance**, in layer units, between
    the two locations.
 
    In our case, the *shortest* distance between the chosen points is
@@ -268,7 +268,7 @@ In Conclusion
 Now you know how to use :guilabel:`Network analysis` algorithm
 to solve shortest and fastest path problems.
 
-We are now ready to perform some spatial statistic on vector layer data.
+We are now ready to perform some spatial statistics on vector layer data.
 Let's go!
 
 What's Next?

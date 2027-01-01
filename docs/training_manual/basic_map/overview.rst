@@ -59,15 +59,15 @@ or MapInfo files), databases (e.g. PostgreSQL, Oracle, SpatiaLite, GeoPackage or
 MS SQL Server) and WMS/WFS connections. You can also view your GRASS data.
 
 If you have saved a project, the Browser Panel will also give you quick access to
-all the layers stored in the same path of the project file under in the
+all the layers stored in the same path of the project file under the
 |qgsProjectFile| :guilabel:`Project Home` item.
 
-Moreover, you can set one or more folder as **Favorites**: search under your path
+Moreover, you can set one or more folders as **Favorites**: search under your path
 and once you have found the folder, right click on it and click on :guilabel:`Add as a Favorite`.
 You should then be able to see your folder in the |favorites| :guilabel:`Favorites` item.
 
 .. tip:: It can happen that the folders added to Favorite item have a really
-  long name: don't worry right-click on the path and choose :guilabel:`Rename Favorite...`
+  long name: don't worry, right-click on the path and choose :guilabel:`Rename Favorite...`
   to set another name.
 
 :abbr:`★☆☆ (Basic level)` Toolbars
@@ -109,7 +109,7 @@ wherever it is more comfortable for you.
 :abbr:`★☆☆ (Basic level)` The Locator Bar
 ...............................................................................
 
-Within this bar you can access to almost all the objects of QGIS: layers, layer
+Within this bar you can access almost all the objects of QGIS: layers, layer
 features, algorithms, spatial bookmarks, etc. Check all the different options in
 the :ref:`locator_options` section of the QGIS User Manual.
 
@@ -119,7 +119,7 @@ the :ref:`locator_options` section of the QGIS User Manual.
 :abbr:`★☆☆ (Basic level)` Try Yourself: 1
 -------------------------------------------------------------------------------
 
-Try to identify the four elements listed above on your own screen, without
+Try to identify the elements listed above on your own screen, without
 referring to the diagram above. See if you can identify their names and
 functions. You will become more familiar with these elements as you use them in
 the coming days.

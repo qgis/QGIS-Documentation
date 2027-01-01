@@ -32,11 +32,11 @@ map, rather than needing to search for a specific street in the
 #. Using the |identify| :sup:`Identify Features` tool, click on any
    street in the map.
 #. The :guilabel:`Identify Results` panel opens and shows a tree view
-   of the fields values and other general information about the
+   of the field values and other general information about the
    clicked feature.
 #. At the top of the panel, check the :guilabel:`Auto open form for single feature results`
    checkbox in the |options| :sup:`Identify Settings` menu.
-#. Now, click again on any street in the map. Along the previous
+#. Now, click again on any street in the map. Alongside the previous
    :guilabel:`Identify Results` dialog, you'll see the now-familiar
    form:
 
@@ -161,10 +161,10 @@ You can also design your own custom form completely from scratch.
 
 Now we want to create our own custom form for the attribute data
 capture phase.
-To do this, you need to have *QT Designer* installed (only needed for
+To do this, you need to have *Qt Designer* installed (only needed for
 the person who creates the forms).
 
-#. Start *QT Designer*.
+#. Start *Qt Designer*.
 #. In the dialog that appears, create a new dialog:
 
    .. figure:: img/qt_new_dialog.png

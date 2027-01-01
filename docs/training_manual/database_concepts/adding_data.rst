@@ -10,7 +10,7 @@ models.
 Insert statement
 -------------------------------------------------------------------------------
 
-How do you add data to a table? The sql ``INSERT`` statement provides the
+How do you add data to a table? The SQL ``INSERT`` statement provides the
 functionality for this:
 
 .. code-block:: sql

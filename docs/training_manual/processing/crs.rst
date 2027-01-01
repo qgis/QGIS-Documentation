@@ -16,7 +16,7 @@ some general rules about how they are handled by geoalgorithms when creating a n
 
 .. figure:: img/crs/crs_layer.png
 
-* If there are no input layer, it will use the project CRS, unless the algorithm
+* If there are no input layers, it will use the project CRS, unless the algorithm
   contains a specific CRS field (as it happened in the last lesson with the
   graticule algorithm)
 
@@ -30,8 +30,8 @@ Open the :guilabel:`Add geometry attributes` algorithm.
 
 .. figure:: img/crs/add_geom.png
 
-This algorithm add new columns to the attributes table of a vector layer.
-The content of the columns depend on the type of geometry of the layer.
+This algorithm adds new columns to the attributes table of a vector layer.
+The content of the columns depends on the type of geometry of the layer.
 In the case of points, it adds new columns with the X and Y coordinates
 of each point.
 
@@ -86,7 +86,7 @@ since we are just using one single layer at a time, but in an algorithm that
 needs several of them (such as a clip algorithm), layers that appear to match
 or overlay might be very far one from each other, since they might have different CRSs.
 
-Algorithms performs no reprojection (except in the reprojection algorithm
+Algorithms perform no reprojection (except in the reprojection algorithm
 that we will see next), so it is up to you to make sure that layers have
 matching CRS's.
 

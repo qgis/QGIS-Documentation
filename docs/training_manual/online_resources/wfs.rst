@@ -80,7 +80,7 @@ very long time to load because of this.
 :abbr:`★★☆ (Moderate level)` Follow Along: Querying a WFS Layer
 -------------------------------------------------------------------------------
 
-Although it is of possible to query a WFS layer after having loaded
+Although it is possible to query a WFS layer after having loaded
 it, it's often more efficient to query it before you load it. That way, you're
 only requesting the features you want, meaning that you use far less bandwidth.
 

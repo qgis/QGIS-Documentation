@@ -262,8 +262,8 @@ You'll notice that this happens:
 .. figure:: img/bad_roads_symbology.png
    :align: center
 
-Well, roads have now a *street* like symbology, but you see that lines are
-overlapping each others at each cross. That's not what we want at all!
+Well, the roads now have a *street* like symbology, but you see that lines are
+overlapping each other at each cross. That's not what we want at all!
 This happens because QGIS draws the features one by one, each with all its
 symbol layers. To prevent it, you can enable symbol levels: QGIS then draws
 the first level for all the features in the layer, then the next level for all
@@ -529,7 +529,7 @@ Let's give it a try!
    .. figure:: img/geometry_generator.png
       :align: center
 
-#. Before to start writing the spatial query we have to choose the Geometry Type
+#. Before starting to write the spatial query, we have to choose the Geometry Type
    in output. In this example we are going to create centroids for each feature,
    so change the Geometry Type to :guilabel:`Point / Multipoint`.
 #. Now let's write the query in the query panel::
@@ -553,7 +553,7 @@ symbology.
 :abbr:`★★★ (Advanced level)` Try Yourself:
 ...............................................................................
 
-Geometry generator are just another symbol level. Try to add another
+Geometry generator is just another symbol level. Try to add another
 :guilabel:`Simple fill` underneath the :guilabel:`Geometry generator` one.
 
 Change also the appearance of the Simple marker of the Geometry generator symbology.
@@ -568,11 +568,11 @@ The final result should look like this:
    :class: dropdown
 
    #. Click on the |symbologyAdd| button to add another Symbol level.
-   #. Move the new symbol at the bottom of the list clicking the |arrowDown| button.
+   #. Move the new symbol to the bottom of the list by clicking the |arrowDown| button.
    #. Choose a good color to fill the water polygons.
    #. Click on :guilabel:`Marker` of the Geometry generator symbology and change the
-      circle with another shape as your wish.
-   #. Try experimenting other options to get more useful results.
+      circle to another shape as you wish.
+   #. Try experimenting with other options to get more useful results.
 
 
 :abbr:`★★★ (Advanced level)` Follow Along: Creating a Custom SVG Fill
@@ -649,7 +649,7 @@ In QGIS:
    .. figure:: img/svg_symbol_settings.png
       :align: center
 
-Once you validate the dialog, features in ``landuse`` layer should now
+Once you validate the dialog, features in the ``landuse`` layer should now
 be covered by a set of symbols, showing a texture like the one on the
 following map. If textures are not visible, you may need to zoom in the map
 canvas or set in the layer properties a bigger :guilabel:`Texture width`.
@@ -660,12 +660,12 @@ canvas or set in the layer properties a bigger :guilabel:`Texture width`.
 :abbr:`★★☆ (Moderate level)` Follow Along: Masking
 -------------------------------------------------------------------------------
 
-Masking feature allows you to mask some symbol layer using another symbol layer or label.
+The masking feature allows you to mask some symbol layers using another symbol layer or label.
 
 In the following exercise, we want to configure rendering so that polygon labels will mask the black part
-of lines layer.
+of the lines layer.
 
-#. Load the :file:`selective_masking.qgs` from dataset in directory :file:`exercise_data/masking`.
+#. Load the :file:`selective_masking.qgs` from the dataset in the directory :file:`exercise_data/masking`.
 
 #. Open the :guilabel:`Layer Properties` window for the ``polys``
    layer.
@@ -726,7 +726,7 @@ For the sake of visibility, you can switch off ``polys`` layer visibility.
 
 #. Click the |symbologyAdd| :sup:`Add symbol layer` button and select the ``Mask`` :guilabel:`Symbol layer type`
 
-   A new hierarchy ``Mask`` (`symbol layer`) > ``Marker`` (`symbol`) > ``Simple Marker`` (`symbol layer`) appear below the root symbol ``Marker``.
+   A new hierarchy ``Mask`` (`symbol layer`) > ``Marker`` (`symbol`) > ``Simple Marker`` (`symbol layer`) appears below the root symbol ``Marker``.
 
    .. figure:: img/mask_hierarchy.png
       :align: center

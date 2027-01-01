@@ -5,13 +5,13 @@ Now that you've got a map, you need to be able to print it or to
 export it to a document.
 The reason is, a GIS map file is not an image. Rather, it saves the
 state of the GIS program, with references to all the layers, their
-labels,colors, etc.
+labels, colors, etc.
 So for someone who doesn't have the data or the same GIS program
 (such as QGIS), the map file will be useless.
 Luckily, QGIS can export its map file to a format that anyone's
 computer can read, as well as printing out the map if you have a
 printer connected.
-Both exporting and printing is handled via the *Print Layout*.
+Both exporting and printing are handled via the *Print Layout*.
 
 **The goal for this lesson:** To use the QGIS *Print Layout* to create
 a basic map with all the required settings.
@@ -253,7 +253,7 @@ You can also reorder the items:
    :width: 100%
 
 As the legend will likely be widened by the new layer names, you may
-wish to move and resize the legend and or map.
+wish to move and resize the legend and/or map.
 This is the result:
 
 .. figure:: img/map_composer_result.png

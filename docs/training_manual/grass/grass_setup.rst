@@ -4,7 +4,7 @@ Lesson: GRASS Setup
 Using GRASS in QGIS requires you to think of the interface in a slightly
 different way. Remember that you're not working in QGIS directly, but working
 in GRASS *via* QGIS. Hence, make sure you have installed QGIS Desktop with
-Grass support.
+GRASS support.
 
 |win| To open a QGIS session with GRASS available on Windows you have to click
 on the ``QGIS Desktop with GRASS`` icon.
@@ -69,7 +69,7 @@ For more information visit the `GRASS`_ website.
 #. Click :guilabel:`Next`.
 
    GRASS needs to create a ``Project``, which describes the maximum extent of the
-   geographic area you'll be working in, also known as Grass ``Region``.
+   geographic area you'll be working in, also known as GRASS ``Region``.
 
    .. note:: The Region is extremely important for GRASS because it describes the
      area in which all layers will be taken into account for GRASS. Everything
@@ -117,7 +117,7 @@ all GRASS tools.
 
 You have now a blank map and before you can start to use all the GRASS tools
 you have to load data into the GRASS database, specifically into the ``Mapset``.
-You cannot use GRASS tools with layer that are not loaded into a GRASS ``Mapset``.
+You cannot use GRASS tools with layers that are not loaded into a GRASS ``Mapset``.
 
 There are many different ways to load data in the GRASS database. Let's start
 with the first one.
@@ -146,7 +146,7 @@ You can easily **drag and drop** layers from a folder to the GRASS Mapset.
 Let's try to import the :file:`roads` layer into the ``grass_mapset`` Mapset
 of the ``SouthAfrica`` Project.
 
-Go to the Browser, and simply drag the :file:`roads` layer  from the
+Go to the Browser, and simply drag the :file:`roads` layer from the
 :file:`training_data.gpkg` GeoPackage file into the ``grass_mapset`` Mapset.
 
 .. figure:: img/grass_browser_import.png
@@ -155,7 +155,7 @@ Go to the Browser, and simply drag the :file:`roads` layer  from the
 That's it! If you expand the Mapset you will see the imported :file:`roads` layer.
 You can now load in QGIS the imported layer like all the other layers.
 
-.. tip:: You can also load layers from the Layer Legend Panel to Mapset in the
+.. tip:: You can also load layers from the Layer Legend Panel to the Mapset in the
   Browser Panel. This will speed up incredibly your workflow!
 
 
@@ -249,14 +249,14 @@ to avoid confusion.
 
    You can add layers (both vector and raster) into a GRASS Mapset by drag and
    drop them in the Browser (see :ref:`grass_browser`) or by using the
-   ``v.in.gdal.qgis`` for vector and ``r.in.gdal.qgis`` for raster layers.
+   ``v.in.ogr.qgis`` for vector and ``r.in.gdal.qgis`` for raster layers.
 
 :abbr:`★☆☆ (Basic level)` Open an existing GRASS Mapset
 -------------------------------------------------------------------------------
 If you have an existing GRASS Mapset you can easily reopen it in another session
 of QGIS.
 
-You have several method to open a GRASS Mapset, let's explore some of them.
+You have several methods to open a GRASS Mapset. Let's explore some of them.
 
 Let's close the Mapset by clicking on the :guilabel:`Close Mapset` button of the
 :guilabel:`GRASS Tools` window.

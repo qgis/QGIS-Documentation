@@ -10,7 +10,7 @@ Preparing Exercise Data
 
 The :ref:`sample data provided <data_downloadlink>` with the Training Manual
 refers to the town of |majorUrbanName| and its surroundings. |majorUrbanName| is
-located about 2 hours' east of Cape Town in the Western Cape of South Africa.
+located about 2 hours east of Cape Town in the Western Cape of South Africa.
 The dataset contains feature names in both English and Afrikaans.
 
 Anyone can use this dataset without difficulty, but you may prefer to use data
@@ -185,7 +185,7 @@ The `CGIAR-CGI <https://srtm.csi.cgiar.org/>`_ provides some SRTM DEM you can do
 from https://srtm.csi.cgiar.org/srtmdata/.
 
 You'll need images which cover the entire region you have chosen to use.
-To find the extent coordinates, in QGIS , |zoomToLayer| zoom to the extent of
+To find the extent coordinates, in QGIS, |zoomToLayer| zoom to the extent of
 the largest layer and pick the values in the |extents| :guilabel:`Extents`
 box of the status bar.
 Keep the :file:`GeoTiff` format. Once the form is filled, click on the
@@ -198,7 +198,7 @@ Create imagery tiff files
 --------------------------------------------------------------------------------
 
 
-In Module :ref:`tm_create_vector_data`, :ref:`tm_datasources` lesson shows
+In Module :ref:`tm_create_vector_data`, the :ref:`tm_datasources` lesson shows
 close-up images of three school sports fields
 which students are asked to digitize. You'll therefore need to reproduce these
 images using your new SRTM DEM tiff file(s). There is no obligation to use school

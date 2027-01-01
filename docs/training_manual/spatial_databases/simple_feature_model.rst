@@ -11,7 +11,7 @@ What is OGC
 -------------------------------------------------------------------------------
 
 The Open Geospatial Consortium (OGC), an international voluntary consensus
-standards organization, originated in 1994. In the OGC, more than 370+
+standards organization, originated in 1994. In the OGC, more than 370
 commercial, governmental, nonprofit and research organizations worldwide
 collaborate in an open consensus process encouraging development and
 implementation of standards for geospatial content and services, GIS data
@@ -116,7 +116,7 @@ about the EPSG).
 :abbr:`★☆☆ (Basic level)` Try Yourself:
 ...............................................................................
 
-Add an appropriate ``geometry_columns`` entry for your new cities layer
+Add an appropriate ``geometry_columns`` entry for your new cities layer.
 
 .. admonition:: Answer
    :class: dropdown

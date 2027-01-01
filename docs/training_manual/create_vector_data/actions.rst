@@ -206,7 +206,7 @@ let's tell QGIS to do that automatically for us!
    to use its search bar directly) is by giving your Internet browser
    the address
    ``https://www.google.com/search?q=SEARCH_PHRASE``,
-   where ``SEARCH_PHRASE``` is what you want to search for.
+   where ``SEARCH_PHRASE`` is what you want to search for.
    Since we don't know what phrase to search for yet, we will just
    enter the first part (without the search phrase).
 
