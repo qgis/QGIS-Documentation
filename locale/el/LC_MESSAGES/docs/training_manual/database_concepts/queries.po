@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Prodromos Nikolaidis, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -52,6 +52,18 @@ msgid ""
 msgstr ""
 "**Ο στόχος αυτού του μαθήματος:** Να μάθετε πώς να δημιουργείτε ερωτήματα "
 "που θα επιστρέφουν χρήσιμες πληροφορίες."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:10
+msgid ""
+"If you did not do so in the previous lesson, add the following people "
+"objects to your ``people`` table. If you receive any errors related to "
+"foreign key constraints, you will need to add the 'Main Road' object to your"
+" streets table first"
+msgstr ""
+"Αν δεν το κάνατε στο προηγούμενο μάθημα, προσθέστε τα παρακάτω αντικείμενα "
+"people στον πίνακα ``people`` σας. Αν λάβετε σφάλματα που σχετίζονται με "
+"περιορισμούς ξένων κλειδιών, θα χρειαστεί πρώτα να προσθέσετε το αντικείμενο"
+" 'Main Road' στον πίνακα streets σας"
 
 #: ../../docs/training_manual/database_concepts/queries.rst:28
 msgid "Ordering Results"
@@ -100,9 +112,27 @@ msgstr ""
 "Εδώ είναι ένα παράδειγμα αριθμητικού φίλτρου το οποίο επιστρέφει μόνο "
 "αντικείμενα των οποίων το ``house_no`` είναι μικρότερο από 50:"
 
+#: ../../docs/training_manual/database_concepts/queries.rst:87
+msgid ""
+"You can combine filters (defined using the ``WHERE`` clause) with sorting "
+"(defined using the ``ORDER BY`` clause):"
+msgstr ""
+"Μπορείτε να συνδυάσετε φίλτρα (που ορίζονται με την πρόταση ``WHERE``) με "
+"ταξινόμηση (που ορίζεται με την πρόταση ``ORDER BY``):"
+
 #: ../../docs/training_manual/database_concepts/queries.rst:100
 msgid "You can also filter based on text data:"
 msgstr "``ORDER BY``):"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:112
+msgid ""
+"Here we used the ``LIKE`` clause to find all names with an ``s`` in them. "
+"You'll notice that this query is case-sensitive, so the ``Sally Norman`` "
+"entry has not been returned."
+msgstr ""
+"Εδώ χρησιμοποιήσαμε την πρόταση ``LIKE`` για να βρούμε όλα τα ονόματα που "
+"περιέχουν ένα ``s``. Θα παρατηρήσετε ότι αυτό το ερώτημα διακρίνει "
+"πεζά/κεφαλαία, γι' αυτό η εγγραφή ``Sally Norman`` δεν έχει επιστραφεί."
 
 #: ../../docs/training_manual/database_concepts/queries.rst:116
 msgid ""
@@ -113,17 +143,132 @@ msgstr ""
 " ``s`` σε αυτά. Θα παρατηρήσετε ότι αυτό το ερώτημα είναι ευαίσθητο σε "
 "πεζά/κεφαλαία, επομένως η εγγραφή ``Sally Norman`` δεν έχει επιστραφεί."
 
+#: ../../docs/training_manual/database_concepts/queries.rst:129
+msgid ""
+"That query returned every **people** object with an ``r`` or ``R`` in their "
+"name."
+msgstr ""
+"Αυτό το ερώτημα επέστρεψε κάθε αντικείμενο **people** με ένα ``r`` ή ``R`` "
+"στο όνομά τους."
+
 #: ../../docs/training_manual/database_concepts/queries.rst:133
 msgid "Joins"
 msgstr ""
 "Αυτό το ερώτημα επέστρεψε κάθε αντικείμενο **people** με ένα ``r`` ή ``R`` "
 "στο όνομά τους."
 
+#: ../../docs/training_manual/database_concepts/queries.rst:135
+msgid ""
+"What if you want to see the person's details and their street's name instead"
+" of the ID? In order to do that, you need to join the two tables together in"
+" a single query. Lets look at an example:"
+msgstr ""
+"Τι θα γινόταν αν θέλατε να δείτε τα στοιχεία του ατόμου και το όνομα της "
+"οδού του αντί για το ID; Για να το κάνετε αυτό, πρέπει να συνδέσετε τους δύο"
+" πίνακες σε ένα ενιαίο ερώτημα. Ας δούμε ένα παράδειγμα:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:145
+msgid ""
+"With joins, you will always state the two tables the information is coming "
+"from, in this case people and streets. You also need to specify which two "
+"keys must match (foreign key & primary key). If you don't specify that, you "
+"will get a list of all possible combinations of people and streets, but no "
+"way to know who actually lives on which street!"
+msgstr ""
+"Με τις συνδέσεις, θα δηλώνετε πάντα τους δύο πίνακες από τους οποίους "
+"προέρχονται οι πληροφορίες, στην προκειμένη περίπτωση people και streets. "
+"Πρέπει επίσης να καθορίσετε ποια δύο κλειδιά πρέπει να ταιριάζουν (ξένο "
+"κλειδί & πρωτεύον κλειδί). Αν δεν το καθορίσετε, θα λάβετε μια λίστα με "
+"όλους τους δυνατούς συνδυασμούς ανθρώπων και οδών, αλλά κανέναν τρόπο να "
+"ξέρετε ποιος ζει σε ποια οδό!"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:151
+msgid "Here is what the correct output will look like:"
+msgstr "Εδώ είναι πώς θα μοιάζει το σωστό αποτέλεσμα:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:163
+msgid ""
+"We will revisit joins as we create more complex queries later. Just remember"
+" they provide a simple way to combine the information from two or more "
+"tables."
+msgstr ""
+"Θα επανέλθουμε στις συνδέσεις καθώς δημιουργούμε πιο σύνθετα ερωτήματα "
+"αργότερα. Απλά θυμηθείτε ότι παρέχουν έναν απλό τρόπο συνδυασμού των "
+"πληροφοριών από δύο ή περισσότερους πίνακες."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:167
+msgid "Sub-Select"
+msgstr "Υποερώτημα"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:169
+msgid ""
+"Sub-selections allow you to select objects from one table based on the data "
+"from another table which is linked via a foreign key relationship. In our "
+"case, we want to find people who live on a specific street."
+msgstr ""
+"Οι υποεπιλογές σας επιτρέπουν να επιλέγετε αντικείμενα από έναν πίνακα με "
+"βάση τα δεδομένα ενός άλλου πίνακα που συνδέεται μέσω σχέσης ξένου κλειδιού."
+" Στην περίπτωσή μας, θέλουμε να βρούμε ανθρώπους που ζουν σε μια "
+"συγκεκριμένη οδό."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:173
+msgid "First, let's do a little tweaking of our data:"
+msgstr "Πρώτα, ας κάνουμε λίγη ρύθμιση στα δεδομένα μας:"
+
 #: ../../docs/training_manual/database_concepts/queries.rst:183
 msgid ""
 "Let's take a quick look at our data after those changes: we can reuse our "
 "query from the previous section:"
 msgstr "Πρώτα, ας κάνουμε λίγη ρύθμιση στα δεδομένα μας:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:204
+msgid ""
+"Now let's show you a sub-selection on this data. We want to show only people"
+" who live in ``street_id`` number ``1``:"
+msgstr ""
+"Τώρα θα σας δείξουμε μια υποεπιλογή σε αυτά τα δεδομένα. Θέλουμε να "
+"εμφανίσουμε μόνο ανθρώπους που ζουν στην ``street_id`` αριθμός ``1``:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:227
+msgid ""
+"Although this is a very simple example and unnecessary with our small data-"
+"sets, it illustrates how useful and important sub-selections can be when "
+"querying large and complex data-sets."
+msgstr ""
+"Παρόλο που αυτό είναι ένα πολύ απλό παράδειγμα και περιττό με τα μικρά μας "
+"σύνολα δεδομένων, δείχνει πόσο χρήσιμες και σημαντικές μπορούν να είναι οι "
+"υποεπιλογές κατά την υποβολή ερωτημάτων σε μεγάλα και πολύπλοκα σύνολα "
+"δεδομένων."
+
+#: ../../docs/training_manual/database_concepts/queries.rst:232
+msgid "Aggregate Queries"
+msgstr "Συγκεντρωτικά Ερωτήματα"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:234
+msgid ""
+"One of the powerful features of a database is its ability to summarise the "
+"data in its tables. These summaries are called aggregate queries. Here is a "
+"typical example which tells us how many people objects are in our people "
+"table:"
+msgstr ""
+"Ένα από τα ισχυρά χαρακτηριστικά μιας βάσης δεδομένων είναι η δυνατότητά της"
+" να συνοψίζει τα δεδομένα στους πίνακές της. Αυτές οι συνοψίσεις ονομάζονται"
+" συγκεντρωτικά ερωτήματα. Εδώ είναι ένα τυπικό παράδειγμα που μας λέει πόσα "
+"αντικείμενα people υπάρχουν στον πίνακα people:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:251
+msgid "If we want the counts to be summarised by street name we can do this:"
+msgstr ""
+"Αν θέλουμε να συνοψιστούν τα πλήθη σύμφωνα με το όνομα της οδού, μπορούμε να"
+" το κάνουμε έτσι:"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:270
+msgid ""
+"Because we have not used an ``ORDER BY`` clause, the order of your results "
+"may not match what is shown here."
+msgstr ""
+"Επειδή δεν χρησιμοποιήσαμε πρόταση ``ORDER BY``, η σειρά των αποτελεσμάτων "
+"σας μπορεί να μην ταιριάζει με αυτό που εμφανίζεται εδώ."
 
 #: ../../docs/training_manual/database_concepts/queries.rst:274
 msgid "Try Yourself: :abbr:`★★☆ (Moderate level)`"
@@ -137,14 +282,49 @@ msgstr ""
 "Δοκιμάστε μόνοι σας: :abbr:`★★☆ (Μέσο επίπεδο)` "
 "..............................................................................."
 
+#: ../../docs/training_manual/database_concepts/queries.rst:279
+msgid "Answer"
+msgstr "Απάντηση"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:282
+msgid "Here is the correct SQL statement you should use::"
+msgstr "Εδώ είναι η σωστή εντολή SQL που πρέπει να χρησιμοποιήσετε::"
+
 #: ../../docs/training_manual/database_concepts/queries.rst:289
 msgid "Result::"
 msgstr "Αποτέλεσμα::"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:298
+msgid ""
+"You will notice that we have prefixed field names with table names (e.g. "
+"people.name and streets.name). This needs to be done whenever the field name"
+" is ambiguous (i.e. not unique across all tables in the database)."
+msgstr ""
+"Θα παρατηρήσετε ότι έχουμε προσθέσει μπροστά από τα ονόματα πεδίων τα "
+"ονόματα των πινάκων (π.χ. people.name και streets.name). Αυτό πρέπει να "
+"γίνεται κάθε φορά που το όνομα του πεδίου είναι ασαφές (δηλ. δεν είναι "
+"μοναδικό σε όλους τους πίνακες της βάσης δεδομένων)."
 
 #: ../../docs/training_manual/database_concepts/queries.rst:304
 msgid "In Conclusion"
 msgstr "Συμπερασματικά"
 
+#: ../../docs/training_manual/database_concepts/queries.rst:306
+msgid ""
+"You've seen how to use queries to return the data in your database in a way "
+"that allows you to extract useful information from it."
+msgstr ""
+"Είδατε πώς να χρησιμοποιείτε ερωτήματα για να επιστρέφουν τα δεδομένα της "
+"βάσης σας με τρόπο που σας επιτρέπει να εξάγετε χρήσιμες πληροφορίες από "
+"αυτά."
+
 #: ../../docs/training_manual/database_concepts/queries.rst:310
 msgid "What's Next?"
 msgstr "Τι ακολουθεί;"
+
+#: ../../docs/training_manual/database_concepts/queries.rst:312
+msgid ""
+"Next you'll see how to create views from the queries that you've written."
+msgstr ""
+"Στη συνέχεια θα δείτε πώς να δημιουργείτε προβολές από τα ερωτήματα που "
+"έχετε γράψει."
