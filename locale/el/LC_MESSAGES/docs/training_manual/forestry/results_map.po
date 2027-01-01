@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -84,10 +84,123 @@ msgstr ""
 "Ανοίξτε το έργο QGIS από το μάθημα υπολογισμού παραμέτρων, "
 ":file:`forest_inventory.qgs`. Διατηρήστε τουλάχιστον τα ακόλουθα επίπεδα:"
 
+#: ../../docs/training_manual/forestry/results_map.rst:22
+msgid "``forest_stands_2012_results``."
+msgstr "``forest_stands_2012_results``."
+
+#: ../../docs/training_manual/forestry/results_map.rst:23
+msgid "``basic_map``."
+msgstr "``basic_map``."
+
+#: ../../docs/training_manual/forestry/results_map.rst:24
+msgid "``rautjarvi_aerial``."
+msgstr "``rautjarvi_aerial``."
+
+#: ../../docs/training_manual/forestry/results_map.rst:25
+msgid ""
+"``lakes`` (if you don't have it, add it from the "
+":file:`exercise_data\\\\forestry\\\\` folder)."
+msgstr ""
+"``lakes`` (αν δεν το έχετε, προσθέστε το από τον φάκελο "
+":file:`exercise_data\\\\forestry\\\\`)."
+
+#: ../../docs/training_manual/forestry/results_map.rst:27
+msgid ""
+"You are going to present the average volumes of your forest stands in a map."
+" If you open the :guilabel:`Attribute table` for the "
+"``forest_stands_2012_results`` layer, you can see the ``NULL`` values for "
+"the stands without information. To be able to get also those stands into "
+"your symbology you should change the ``NULL`` values to, for example, "
+"``-999``, knowing that those negative numbers mean there is no data for "
+"those polygons."
+msgstr ""
+"Πρόκειται να παρουσιάσετε τους μέσους όρους όγκων των δασικών σας συστάσεων "
+"σε έναν χάρτη. Αν ανοίξετε τον :guilabel:`Attribute table` για το επίπεδο "
+"``forest_stands_2012_results``, μπορείτε να δείτε τις τιμές ``NULL`` για τις"
+" συστάσεις χωρίς πληροφορίες. Για να συμπεριλάβετε και αυτές τις συστάσεις "
+"στη συμβολογία σας, πρέπει να αλλάξετε τις τιμές ``NULL`` σε, για "
+"παράδειγμα, ``-999``, γνωρίζοντας ότι αυτοί οι αρνητικοί αριθμοί σημαίνουν "
+"ότι δεν υπάρχουν δεδομένα για αυτά τα πολύγωνα."
+
+#: ../../docs/training_manual/forestry/results_map.rst:34
+msgid "For the ``forest_stands_2012_results`` layer:"
+msgstr "Για το επίπεδο ``forest_stands_2012_results``:"
+
+#: ../../docs/training_manual/forestry/results_map.rst:36
+msgid "Open the :guilabel:`Attribute table` and enable editing."
+msgstr ""
+"Ανοίξτε τον :guilabel:`Attribute table` και ενεργοποιήστε την επεξεργασία."
+
+#: ../../docs/training_manual/forestry/results_map.rst:37
+msgid "Select the polygons with ``NULL`` values."
+msgstr "Επιλέξτε τα πολύγωνα με τιμές ``NULL``."
+
+#: ../../docs/training_manual/forestry/results_map.rst:38
+msgid ""
+"Use the calculator to update the values of the ``MEANVol`` field to ``-999``"
+" only for the selected features."
+msgstr ""
+"Χρησιμοποιήστε τον υπολογιστή πεδίων για να ενημερώσετε τις τιμές του πεδίου"
+" ``MEANVol`` σε ``-999`` μόνο για τα επιλεγμένα χαρακτηριστικά."
+
+#: ../../docs/training_manual/forestry/results_map.rst:40
+msgid "Disable editing and save the changes."
+msgstr "Απενεργοποιήστε την επεξεργασία και αποθηκεύστε τις αλλαγές."
+
+#: ../../docs/training_manual/forestry/results_map.rst:42
+msgid "Now you can use a saved style for this layer:"
+msgstr ""
+"Τώρα μπορείτε να χρησιμοποιήσετε ένα αποθηκευμένο στυλ για αυτό το επίπεδο:"
+
+#: ../../docs/training_manual/forestry/results_map.rst:44
+msgid "Go to the :guilabel:`Symbology` tab."
+msgstr "Μεταβείτε στην καρτέλα :guilabel:`Symbology`."
+
+#: ../../docs/training_manual/forestry/results_map.rst:45
+msgid "Click on :menuselection:`Style --> Load Style...`."
+msgstr "Κάντε κλικ στο :menuselection:`Style --> Load Style...`."
+
+#: ../../docs/training_manual/forestry/results_map.rst:46
+msgid ""
+"Select the :file:`forest_stands_2012_results.qml` from the "
+":file:`exercise_data\\\\forestry\\\\results\\\\` folder."
+msgstr ""
+"Επιλέξτε το :file:`forest_stands_2012_results.qml` από τον φάκελο "
+":file:`exercise_data\\\\forestry\\\\results\\\\`."
+
+#: ../../docs/training_manual/forestry/results_map.rst:47
+msgid "Click :guilabel:`OK`."
+msgstr "Κάντε κλικ στο :guilabel:`OK`."
+
 #: ../../docs/training_manual/forestry/results_map.rst:52
 msgid "Your map will look something like this:"
 msgstr ""
 ":abbr:`★☆☆ (Βασικό επίπεδο)` Δοκιμάστε: Διαφορετικές λειτουργίες ανάμειξης"
+
+#: ../../docs/training_manual/forestry/results_map.rst:59
+msgid ":abbr:`★☆☆ (Basic level)` Try Yourself: Try Different Blending Modes"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Δοκιμάστε μόνοι σας: Δοκιμάστε διαφορετικές "
+"λειτουργίες ανάμειξης"
+
+#: ../../docs/training_manual/forestry/results_map.rst:61
+msgid "The style you loaded:"
+msgstr "Το στυλ που φορτώσατε:"
+
+#: ../../docs/training_manual/forestry/results_map.rst:66
+msgid ""
+"is using the :guilabel:`Hard light` mode for the :guilabel:`Layer blending "
+"mode`. Note that the different modes apply different filters combining the "
+"underlying and overlying layers, in this case the hillshade raster and your "
+"forest stands are used. You can read about these modes in the :ref:`User "
+"Guide <blend-modes>`."
+msgstr ""
+"χρησιμοποιεί τη λειτουργία :guilabel:`Hard light` για το :guilabel:`Layer "
+"blending mode`. Σημειώστε ότι οι διαφορετικές λειτουργίες εφαρμόζουν "
+"διαφορετικά φίλτρα συνδυάζοντας τα υποκείμενα και τα υπερκείμενα επίπεδα· "
+"στην περίπτωση αυτή χρησιμοποιούνται το ψηφιδωτό hillshade και οι δασικές "
+"σας συστάσεις. Μπορείτε να διαβάσετε για αυτές τις λειτουργίες στον "
+":ref:`User Guide <blend-modes>`."
 
 #: ../../docs/training_manual/forestry/results_map.rst:71
 msgid ""
@@ -96,6 +209,14 @@ msgid ""
 msgstr ""
 ":abbr:`★☆☆ (Βασικό επίπεδο)` Δοκιμάστε μόνοι σας: Πρότυπο διάταξης για χάρτη"
 " αποτελεσμάτων"
+
+#: ../../docs/training_manual/forestry/results_map.rst:76
+msgid ""
+":abbr:`★☆☆ (Basic level)` Try Yourself: Using a Layout Template to Create "
+"the Map result"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Δοκιμάστε μόνοι σας: Χρήση προτύπου διάταξης "
+"για τη δημιουργία του χάρτη αποτελεσμάτων"
 
 #: ../../docs/training_manual/forestry/results_map.rst:78
 msgid ""
@@ -118,6 +239,25 @@ msgstr ""
 msgid "The map template you are using will give a map similar to this one:"
 msgstr "Αποθηκεύστε το έργο QGIS για μελλοντικές αναφορές."
 
+#: ../../docs/training_manual/forestry/results_map.rst:92
+msgid "Save your QGIS project for future references."
+msgstr "Αποθηκεύστε το έργο QGIS σας για μελλοντικές αναφορές."
+
 #: ../../docs/training_manual/forestry/results_map.rst:95
 msgid "In Conclusion"
 msgstr "Συμπερασματικά"
+
+#: ../../docs/training_manual/forestry/results_map.rst:97
+msgid ""
+"Through this module you have seen how a basic forest inventory can be "
+"planned and presented with QGIS. Many more forest analysis are possible with"
+" the variety of tools that you can access, but hopefully this manual has "
+"given you a good starting point to explore how you could achieve the "
+"specific results you need."
+msgstr ""
+"Μέσω αυτής της ενότητας είδατε πώς μπορεί να σχεδιαστεί και να παρουσιαστεί "
+"μια βασική δασική απογραφή με το QGIS. Πολλές περισσότερες δασικές αναλύσεις"
+" είναι δυνατές με την ποικιλία των εργαλείων που μπορείτε να "
+"χρησιμοποιήσετε, αλλά ελπίζουμε αυτό το εγχειρίδιο να σας έδωσε ένα καλό "
+"σημείο εκκίνησης για να εξερευνήσετε πώς θα μπορούσατε να επιτύχετε τα "
+"συγκεκριμένα αποτελέσματα που χρειάζεστε."
