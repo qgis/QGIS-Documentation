@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -120,6 +120,20 @@ msgstr ""
 msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Georeferencing the scanned map"
 msgstr ":abbr:`★☆☆ (Basic level)` Ακολουθήστε: Γεωαναφορά του σαρωμένου χάρτη"
 
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:37
+msgid ""
+"Open QGIS and set the project's CRS to ``EPSG:3067 - ETRS89 / TM35FIN(E,N)``"
+" in :menuselection:`Project --> Properties --> CRS`, which is the currently "
+"used CRS in Finland."
+msgstr ""
+"Ανοίξτε το QGIS και ορίστε το CRS του έργου στο ``EPSG:3067 - ETRS89 / "
+"TM35FIN(E,N)`` μέσω :menuselection:`Έργο --> Ιδιότητες --> CRS`, που είναι "
+"το CRS που χρησιμοποιείται επί του παρόντος στη Φινλανδία."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:44
+msgid "Save the QGIS project as :file:`map_digitizing.qgs`."
+msgstr "Αποθηκεύστε το έργο QGIS ως :file:`map_digitizing.qgs`."
+
 #: ../../docs/training_manual/forestry/map_georeferencing.rst:46
 msgid ""
 "You will use the georeferencing tool from QGIS named "
@@ -128,9 +142,31 @@ msgstr ""
 "Θα χρησιμοποιήσετε το εργαλείο γεωαναφοράς από το QGIS με όνομα "
 ":guilabel:`Georeferencer`. Για να γεωαναφέρετε τον χάρτη:"
 
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:49
+msgid ""
+"Open the georeference tool, :menuselection:`Layer -->` |georefRun| "
+":menuselection:`Georeferencer...`."
+msgstr ""
+"Ανοίξτε το εργαλείο γεωαναφοράς, :menuselection:`Επίπεδο -->` |georefRun| "
+":menuselection:`Georeferencer...`."
+
 #: ../../docs/training_manual/forestry/map_georeferencing.rst:172
 msgid "georefRun"
 msgstr "georefRun"
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:55
+msgid ""
+"Add the map image file, :file:`rautjarvi_map.tif`, as the image to "
+"georeference, :menuselection:`File --> Open raster`."
+msgstr ""
+"Προσθέστε το αρχείο εικόνας του χάρτη, :file:`rautjarvi_map.tif`, ως την "
+"εικόνα προς γεωαναφορά, :menuselection:`Αρχείο --> Άνοιγμα ψηφιδωτού`."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:57
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:76
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:96
+msgid "Click :guilabel:`OK`."
+msgstr "Κάντε κλικ στο :guilabel:`OK`."
 
 #: ../../docs/training_manual/forestry/map_georeferencing.rst:59
 msgid ""
@@ -140,13 +176,56 @@ msgstr ""
 "Στη συνέχεια θα πρέπει να ορίσετε τις ρυθμίσεις μετασχηματισμού για τη "
 "γεωαναφορά του χάρτη:"
 
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:61
+msgid "Open :menuselection:`Settings --> Transformation settings`."
+msgstr "Ανοίξτε :menuselection:`Ρυθμίσεις --> Ρυθμίσεις μετασχηματισμού`."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:62
+msgid ""
+"Set the :guilabel:`Transformation type` to ``Linear`` and the "
+":guilabel:`Resampling method` to ``Nearest neighbour``."
+msgstr ""
+"Ορίστε το πεδίο :guilabel:`Τύπος μετασχηματισμού` σε ``Linear`` και το πεδίο"
+" :guilabel:`Μέθοδος επαναδειγματοληψίας` σε ``Nearest neighbour``."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:64
+msgid ""
+"Press the |setProjection| :sup:`Select CRS` button next to the "
+":guilabel:`Target SRS` option and select the ``EPSG:2392 - KKJ / Finland "
+"zone 2`` CRS; it is the CRS that was used in Finland back in 1994 when this "
+"map was created."
+msgstr ""
+"Πατήστε το κουμπί |setProjection| :sup:`Επιλογή CRS` δίπλα στην επιλογή "
+":guilabel:`Στόχος SRS` και επιλέξτε το CRS ``EPSG:2392 - KKJ / Finland zone "
+"2``· είναι το CRS που χρησιμοποιήθηκε στη Φινλανδία το 1994, όταν "
+"δημιουργήθηκε αυτός ο χάρτης."
+
 #: ../../docs/training_manual/forestry/map_georeferencing.rst:174
 msgid "setProjection"
 msgstr "setProjection"
 
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:67
+msgid ""
+"Click the icon next to the :guilabel:`Output raster` box, go to the folder "
+"and create the folder :file:`exercise_data\\\\forestry\\\\digitizing` and "
+"name the file as :file:`rautjarvi_georef.tif`."
+msgstr ""
+"Κάντε κλικ στο εικονίδιο δίπλα στο πλαίσιο :guilabel:`Ψηφιδωτό εξόδου`, "
+"μεταβείτε στον φάκελο και δημιουργήστε τον φάκελο "
+":file:`exercise_data\\\\forestry\\\\digitizing` και δώστε στο αρχείο το "
+"όνομα :file:`rautjarvi_georef.tif`."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:70
+msgid "Check |checkbox| :guilabel:`Load in QGIS when done`"
+msgstr "Επιλέξτε |checkbox| :guilabel:`Φόρτωση στο QGIS όταν ολοκληρωθεί`"
+
 #: ../../docs/training_manual/forestry/map_georeferencing.rst:170
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:71
+msgid "Leave the rest of parameters as default."
+msgstr "Αφήστε τις υπόλοιπες παραμέτρους στις προεπιλεγμένες τιμές."
 
 #: ../../docs/training_manual/forestry/map_georeferencing.rst:78
 msgid ""
@@ -161,9 +240,71 @@ msgstr ""
 "μετακίνησης όπως συνήθως κάνετε στο QGIS για να ελέγξετε την εικόνα στο "
 "παράθυρο του Georeferencer."
 
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:83
+msgid ""
+"Zoom in to the left lower corner of the map and note that there is a cross-"
+"hair with a coordinate pair, X and Y, that as mentioned before are in ``KKJ "
+"/ Finland zone 2`` CRS. You will use this point as the first ground control "
+"point for the georeferencing your map."
+msgstr ""
+"Κάντε ζουμ στην κάτω αριστερή γωνία του χάρτη και σημειώστε ότι υπάρχει ένας"
+" σταυροειδής δείκτης με ένα ζεύγος συντεταγμένων, X και Y, που όπως "
+"αναφέρθηκε προηγουμένως είναι στο CRS ``KKJ / Finland zone 2``. Θα "
+"χρησιμοποιήσετε αυτό το σημείο ως το πρώτο σημείο ελέγχου εδάφους για τη "
+"γεωαναφορά του χάρτη σας."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:87
+msgid ""
+"Select the :guilabel:`Add point` tool and click in the intersection of the "
+"cross-hairs (pan and zoom as needed)."
+msgstr ""
+"Επιλέξτε το εργαλείο :guilabel:`Προσθήκη σημείου` και κάντε κλικ στην τομή "
+"των σταυροειδών δεικτών (μετακινήστε και κάντε ζουμ όπως χρειάζεται)."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:89
+msgid ""
+"In the :guilabel:`Enter map coordinates` dialogue write the coordinates that"
+" appear in the map (X: 2557000 and Y: 6786000) and their CRS (``EPSG:2392 - "
+"KKJ / Finland zone 2``)"
+msgstr ""
+"Στο παράθυρο διαλόγου :guilabel:`Εισαγωγή συντεταγμένων χάρτη` γράψτε τις "
+"συντεταγμένες που εμφανίζονται στον χάρτη (X: 2557000 και Y: 6786000) και το"
+" CRS τους (``EPSG:2392 - KKJ / Finland zone 2``)"
+
 #: ../../docs/training_manual/forestry/map_georeferencing.rst:98
 msgid "The first coordinate for the georeferencing is now ready."
 msgstr "Η πρώτη συντεταγμένη για τη γεωαναφορά είναι τώρα έτοιμη."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:100
+msgid ""
+"Look for other black cross-hairs in the image, they are separated 1000 "
+"meters from each other both in North and East direction. You should be able "
+"to calculate the coordinates of those points in relation to the first one."
+msgstr ""
+"Αναζητήστε άλλους μαύρους σταυροειδείς δείκτες στην εικόνα· απέχουν 1000 "
+"μέτρα το ένα από το άλλο, τόσο προς βορρά όσο και προς ανατολή. Θα πρέπει να"
+" μπορείτε να υπολογίσετε τις συντεταγμένες αυτών των σημείων σε σχέση με το "
+"πρώτο."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:104
+msgid ""
+"Zoom out in the image and move to the right or the top until you find other "
+"cross-hair, and estimate how many kilometres you have moved. Try to get "
+"ground control points as far from each other as possible."
+msgstr ""
+"Μειώστε το ζουμ στην εικόνα και μετακινηθείτε προς τα δεξιά ή προς τα πάνω "
+"μέχρι να βρείτε άλλον σταυροειδή δείκτη, και εκτιμήστε πόσα χιλιόμετρα έχετε"
+" μετακινηθεί. Προσπαθήστε τα σημεία ελέγχου εδάφους να απέχουν όσο το "
+"δυνατόν περισσότερο το ένα από το άλλο."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:107
+msgid ""
+"Digitize at least three more ground control points in the same way you did "
+"the first one. You should end up with something similar to this:"
+msgstr ""
+"Ψηφιοποιήστε τουλάχιστον άλλα τρία σημεία ελέγχου εδάφους με τον ίδιο τρόπο "
+"που ψηφιοποιήσατε το πρώτο. Θα πρέπει να καταλήξετε σε κάτι παρόμοιο με "
+"αυτό:"
 
 #: ../../docs/training_manual/forestry/map_georeferencing.rst:113
 msgid ""
@@ -192,9 +333,35 @@ msgstr ""
 "Μόλις είστε ευχαριστημένοι με τα σημεία ελέγχου σας, μπορείτε να τα "
 "αποθηκεύσετε για μελλοντική χρήση:"
 
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:123
+msgid "Go to :menuselection:`File --> Save GCP points as...`."
+msgstr ""
+"Μεταβείτε στο :menuselection:`Αρχείο --> Αποθήκευση σημείων GCP ως...`."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:124
+msgid ""
+"In the folder :file:`exercise_data\\\\forestry\\\\digitizing`, name the file"
+" :file:`rautjarvi_map.tif.points`."
+msgstr ""
+"Στον φάκελο :file:`exercise_data\\\\forestry\\\\digitizing`, δώστε στο "
+"αρχείο το όνομα :file:`rautjarvi_map.tif.points`."
+
 #: ../../docs/training_manual/forestry/map_georeferencing.rst:127
 msgid "Finally, georeference your map:"
 msgstr "Τέλος, γεωαναφέρετε τον χάρτη σας:"
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:129
+msgid "Go to :menuselection:`File --> Start georeferencing`."
+msgstr "Μεταβείτε στο :menuselection:`Αρχείο --> Έναρξη γεωαναφοράς`."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:130
+msgid ""
+"Note that you named the file already as :file:`rautjarvi_georef.tif` when "
+"you edited the Georeferencer settings."
+msgstr ""
+"Σημειώστε ότι έχετε ήδη δώσει στο αρχείο το όνομα "
+":file:`rautjarvi_georef.tif` όταν τροποποιούσατε τις ρυθμίσεις του "
+"Georeferencer."
 
 #: ../../docs/training_manual/forestry/map_georeferencing.rst:133
 msgid ""
@@ -207,6 +374,35 @@ msgstr ""
 "Σημειώστε ότι το ψηφιδωτό φαίνεται να είναι ελαφρώς περιστραμμένο, αλλά αυτό"
 " είναι απλά επειδή τα δεδομένα είναι στο ``KKJ / Finland zone 2`` και το "
 "έργο σας είναι στο ``ETRS89 / TM35FIN(E,N)``."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:138
+msgid "To check that your data is properly georeferenced, you can"
+msgstr ""
+"Για να ελέγξετε ότι τα δεδομένα σας έχουν γεωαναφερθεί σωστά, μπορείτε να"
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:140
+msgid ""
+"Open the aerial image in the :file:`exercise_data\\\\forestry` folder, named"
+" :file:`rautjarvi_aerial.tif`."
+msgstr ""
+"Ανοίξτε την αεροφωτογραφία στον φάκελο :file:`exercise_data\\\\forestry`, με"
+" όνομα :file:`rautjarvi_aerial.tif`."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:142
+msgid ""
+"Your map and this image should match quite well: set the map transparency to"
+" 50% and compare it to the aerial image."
+msgstr ""
+"Ο χάρτης σας και αυτή η εικόνα θα πρέπει να ταιριάζουν αρκετά καλά: ορίστε "
+"τη διαφάνεια του χάρτη στο 50% και συγκρίνετέ την με την αεροφωτογραφία."
+
+#: ../../docs/training_manual/forestry/map_georeferencing.rst:148
+msgid ""
+"Save the changes to your QGIS project, you will continue from this point for"
+" the next lesson."
+msgstr ""
+"Αποθηκεύστε τις αλλαγές στο έργο QGIS· από αυτό το σημείο θα συνεχίσετε στο "
+"επόμενο μάθημα."
 
 #: ../../docs/training_manual/forestry/map_georeferencing.rst:152
 msgid "In Conclusion"
