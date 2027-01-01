@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -134,9 +134,38 @@ msgstr ""
 "ενεργοποιήσουμε μόνο την καταχώρηση debug και θα τη συμπληρώσουμε με την "
 "τοποθεσία δόμησής μας:"
 
+#: ../../docs/developers_guide/qtcreator.rst:60
+msgid ""
+"Check |checkbox| :guilabel:`Select all kits` enabling the "
+":guilabel:`Desktop` entry"
+msgstr ""
+"Επιλέξτε |checkbox| :guilabel:`Επιλογή όλων των kit` ενεργοποιώντας την "
+"καταχώρηση :guilabel:`Desktop`"
+
 #: ../../docs/developers_guide/qtcreator.rst:231
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/developers_guide/qtcreator.rst:62
+msgid "Uncheck all but the |checkbox| :guilabel:`Debug` sub item"
+msgstr "Αποεπιλέξτε όλα εκτός από το |checkbox| :guilabel:`Debug` υποστοιχείο"
+
+#: ../../docs/developers_guide/qtcreator.rst:63
+msgid ""
+"Fill the path with the build directory. For our purpose, we create a "
+"specific build dir for QtCreator:"
+msgstr ""
+"Συμπληρώστε τη διαδρομή με τον κατάλογο δόμησης. Για τον σκοπό μας, "
+"δημιουργούμε έναν συγκεκριμένο κατάλογο δόμησης για το QtCreator:"
+
+#: ../../docs/developers_guide/qtcreator.rst:70
+msgid ""
+"It's probably a good idea to create separate build directories for different"
+" branches if you can afford the disk space."
+msgstr ""
+"Ίσως είναι καλή ιδέα να δημιουργήσετε ξεχωριστούς καταλόγους δόμησης για "
+"διαφορετικά branches, αν μπορείτε να αντέξετε τον απαιτούμενο χώρο στο "
+"δίσκο."
 
 #: ../../docs/developers_guide/qtcreator.rst:76
 msgid ""
@@ -183,6 +212,17 @@ msgstr ""
 " αλλά ανάλογα με τις ανάγκες σας, μπορεί να θέλετε να ενεργοποιήσετε "
 "περισσότερες δυνατότητες όπως:"
 
+#: ../../docs/developers_guide/qtcreator.rst:102
+msgid "**WITH_3D = ON** for 3D rendering"
+msgstr "**WITH_3D = ON** για απόδοση 3D"
+
+#: ../../docs/developers_guide/qtcreator.rst:103
+msgid ""
+"**WITH_CUSTOM_WIDGETS = ON** to add QGIS custom widgets for interface design"
+msgstr ""
+"**WITH_CUSTOM_WIDGETS = ON** για να προσθέσετε προσαρμοσμένα widgets του "
+"QGIS για το σχεδιασμό διεπαφής"
+
 #: ../../docs/developers_guide/qtcreator.rst:105
 msgid "Press :guilabel:`Apply Configuration Changes`."
 msgstr "Πατήστε :guilabel:`Εφαρμογή Αλλαγών Διαμόρφωσης`."
@@ -200,6 +240,10 @@ msgstr ""
 "και αυτό μπορεί να πάρει κάποιο χρόνο την πρώτη φορά, ανάλογα με τη συσκευή "
 "σας."
 
+#: ../../docs/developers_guide/qtcreator.rst:220
+msgid "build"
+msgstr "build"
+
 #: ../../docs/developers_guide/qtcreator.rst:112
 msgid ""
 "At the end of the compilation, you can run QGIS by pressing the |runInstall|"
@@ -207,6 +251,10 @@ msgid ""
 msgstr ""
 "Στο τέλος της μεταγλώττισης, μπορείτε να εκτελέσετε το QGIS πατώντας το "
 "κουμπί |runInstall| :sup:`Εκτέλεση`."
+
+#: ../../docs/developers_guide/qtcreator.rst:222
+msgid "runInstall"
+msgstr "runInstall"
 
 #: ../../docs/developers_guide/qtcreator.rst:115
 msgid ""
@@ -224,6 +272,37 @@ msgid ""
 msgstr ""
 "Μερικές φορές μπορεί να θέλετε να εγκαταστήσετε το QGIS ως εκτελέσιμο, εκτός"
 " του καταλόγου δόμησης."
+
+#: ../../docs/developers_guide/qtcreator.rst:126
+#, python-brace-format
+msgid ""
+"Set the ``CMAKE_INSTALL_PREFIX`` to somewhere you have write access to (we "
+"use :file:`${HOME}/apps`). This would avoid overwriting an existing QGIS "
+"installs (by your package manager for example)."
+msgstr ""
+"Ορίστε το ``CMAKE_INSTALL_PREFIX`` σε μια τοποθεσία στην οποία έχετε "
+"δικαιώματα εγγραφής (εμείς χρησιμοποιούμε το :file:`${HOME}/apps`). Αυτό θα "
+"αποφύγει την υπεργγραφή μιας υπάρχουσας εγκατάστασης του QGIS (για "
+"παράδειγμα από τον διαχειριστή πακέτων σας)."
+
+#: ../../docs/developers_guide/qtcreator.rst:132
+msgid "Press :guilabel:`Apply Configuration Changes` to update the settings"
+msgstr ""
+"Πατήστε :guilabel:`Εφαρμογή Αλλαγών Διαμόρφωσης` για να ενημερωθούν οι "
+"ρυθμίσεις"
+
+#: ../../docs/developers_guide/qtcreator.rst:133
+msgid "Press the |build| button"
+msgstr "Πατήστε το κουμπί |build|"
+
+#: ../../docs/developers_guide/qtcreator.rst:134
+#, python-brace-format
+msgid ""
+"When the build is complete, you'll find the :file:`qgis` executable in the "
+":file:`${HOME}/apps/bin` folder."
+msgstr ""
+"Όταν ολοκληρωθεί η δόμηση, θα βρείτε το εκτελέσιμο :file:`qgis` στον φάκελο "
+":file:`${HOME}/apps/bin`."
 
 #: ../../docs/developers_guide/qtcreator.rst:209
 msgid "Running and debugging"
@@ -246,3 +325,7 @@ msgstr ""
 "Τώρα εκκινήστε το QGIS κάτω από τον αποσφαλματωτή κάνοντας κλικ στο "
 "|runDebug| :sup:`Έναρξη Αποσφαλμάτωσης` στην κάτω αριστερή γωνία του "
 "παραθύρου."
+
+#: ../../docs/developers_guide/qtcreator.rst:221
+msgid "runDebug"
+msgstr "runDebug"
