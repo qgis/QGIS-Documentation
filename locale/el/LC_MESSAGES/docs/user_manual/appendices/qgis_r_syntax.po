@@ -7,7 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -90,6 +90,46 @@ msgstr ""
 "Όλα τα δεδομένα εισόδου και οι παράμετροι πρέπει να προσδιοριστούν. Υπάρχουν"
 " διάφοροι τύποι εισόδων:"
 
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:31
+msgid "vector: ``##Layer = vector``"
+msgstr "διανυσματικό επίπεδο: ``##Layer = vector``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:32
+msgid ""
+"vector field: ``##F = Field Layer`` (where `Layer` is the name of an input "
+"vector layer the field belongs to)"
+msgstr ""
+"διανυσματικό πεδίο: ``##F = Field Layer`` (όπου το `Layer` είναι το όνομα "
+"του διανυσματικού επιπέδου εισόδου στο οποίο ανήκει το πεδίο)"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:34
+msgid "raster: ``##r = raster``"
+msgstr "ψηφιδωτό: ``##r = raster``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:35
+msgid "table: ``##t = table``"
+msgstr "πίνακας: ``##t = table``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:36
+msgid "number: ``##Num = number``"
+msgstr "αριθμός: ``##Num = number``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:37
+msgid "string: ``##Str = string``"
+msgstr "συμβολοσειρά: ``##Str = string``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:38
+msgid "boolean: ``##Bol = boolean``"
+msgstr "λογική τιμή: ``##Bol = boolean``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:40
+msgid ""
+"elements in a dropdown menu. The items must be separated with semicolons "
+"``;``: ``##type=selection point;lines;point+lines``"
+msgstr ""
+"στοιχεία σε ένα αναπτυσσόμενο μενού. Τα στοιχεία πρέπει να διαχωρίζονται με "
+"``;``: ``##type=selection point;lines;point+lines``"
+
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:45
 msgid "Outputs"
 msgstr "Έξοδοι"
@@ -101,6 +141,32 @@ msgid ""
 msgstr ""
 "Όπως και για τις εισόδους, κάθε έξοδος πρέπει να οριστεί στην αρχή του "
 "σεναρίου:"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:49
+msgid "vector: ``##output= output vector``"
+msgstr "διανυσματικό επίπεδο: ``##output= output vector``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:50
+msgid "raster: ``##output= output raster``"
+msgstr "ψηφιδωτό: ``##output= output raster``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:51
+msgid "table: ``##output= output table``"
+msgstr "πίνακας: ``##output= output table``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:52
+msgid "plots: ``##output_plots_to_html`` (##showplots in earlier versions)"
+msgstr ""
+"γραφήματα: ``##output_plots_to_html`` (##showplots σε παλαιότερες εκδόσεις)"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:53
+msgid ""
+"To show R output in the *Result Viewer*, put ``>`` in front of the command "
+"whose output you would like to show."
+msgstr ""
+"Για να εμφανίσετε το αποτέλεσμα του R στην *Προβολή αποτελεσμάτων*, "
+"τοποθετήστε ``>`` μπροστά από την εντολή της οποίας το αποτέλεσμα θέλετε να "
+"εμφανίσετε."
 
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:62
 msgid "Syntax Summary for QGIS R scripts"
@@ -114,15 +180,190 @@ msgstr "Προσφέρονται αριθμός τύπων παραμέτρων 
 msgid "Input parameter types"
 msgstr "Τύποι παραμέτρων εισόδου"
 
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:73
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:126
+msgid "Parameter"
+msgstr "Παράμετρος"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:73
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:126
+msgid "Syntax example"
+msgstr "Παράδειγμα σύνταξης"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:73
+msgid "Returning objects"
+msgstr "Επιστρεφόμενα αντικείμενα"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:75
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:128
+msgid "vector"
+msgstr "διανυσματικό επίπεδο"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:75
+msgid "Layer = vector"
+msgstr "Layer = vector"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:75
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:77
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:79
+msgid ""
+"sf object (or SpatialDataFrame object, if ##load_vector_using_rgdal is "
+"specified)"
+msgstr ""
+"αντικείμενο sf (ή αντικείμενο SpatialDataFrame, αν έχει προσδιοριστεί το "
+"##load_vector_using_rgdal)"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:77
+msgid "vector point"
+msgstr "διανυσματικό σημείο"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:77
+msgid "Layer = vector point"
+msgstr "Layer = vector point"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:79
+msgid "vector line"
+msgstr "διανυσματική γραμμή"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:79
+msgid "Layer = vector line"
+msgstr "Layer = vector line"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:81
+msgid "vector polygon"
+msgstr "διανυσματικό πολύγωνο"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:81
+msgid "Layer = vector polygon"
+msgstr "Layer = vector polygon"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:81
+msgid ""
+"sf object (or SpatialPolygonsDataFrame object, if ##load_vector_using_rgdal "
+"is used)"
+msgstr ""
+"αντικείμενο sf (ή αντικείμενο SpatialPolygonsDataFrame, αν χρησιμοποιείται "
+"το ##load_vector_using_rgdal)"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:83
+msgid "multiple vector"
+msgstr "πολλαπλά διανυσματικά επίπεδα"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:83
+msgid "Layer = multiple vector"
+msgstr "Layer = multiple vector"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:83
+msgid ""
+"sf object (or SpatialDataFrame objects if ##load_vector_using_rgdal is "
+"specified)"
+msgstr ""
+"αντικείμενο sf (ή αντικείμενα SpatialDataFrame, αν έχει προσδιοριστεί το "
+"##load_vector_using_rgdal)"
+
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:85
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:132
 msgid "table"
 msgstr "πίνακας"
 
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:85
+msgid "Layer = table"
+msgstr "Layer = table"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:85
+msgid "dataframe conversion from csv, default object of ``read.csv`` function"
+msgstr ""
+"μετατροπή dataframe από csv, προεπιλεγμένο αντικείμενο της συνάρτησης "
+"``read.csv``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:87
+msgid "field"
+msgstr "πεδίο"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:87
+msgid "Field = Field Layer"
+msgstr "Field = Field Layer"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:87
+msgid "name of the Field selected, e.g. ``\"Area\"``"
+msgstr "όνομα του επιλεγμένου πεδίου Field, π.χ. ``\"Area\"``"
+
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:89
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:130
 msgid "raster"
 msgstr "raster"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:89
+msgid "Layer = raster"
+msgstr "Layer = raster"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:89
+msgid "RasterBrick object, default object of ``raster`` package"
+msgstr ""
+"αντικείμενο RasterBrick, προεπιλεγμένο αντικείμενο του πακέτου ``raster``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:91
+msgid "multiple raster"
+msgstr "πολλαπλά ψηφιδωτά"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:91
+msgid "Layer = multiple raster"
+msgstr "Layer = multiple raster"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:91
+msgid "RasterBrick objects, default object of ``raster`` package"
+msgstr ""
+"αντικείμενα RasterBrick, προεπιλεγμένο αντικείμενο του πακέτου ``raster``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:93
+msgid "number"
+msgstr "αριθμός"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:93
+msgid "N = number"
+msgstr "N = number"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:93
+msgid "integer or floating number chosen"
+msgstr "επιλεγμένος ακέραιος ή δεκαδικός αριθμός"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:95
+msgid "string"
+msgstr "συμβολοσειρά"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:95
+msgid "S = string"
+msgstr "S = string"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:95
+msgid "string added in the box"
+msgstr "συμβολοσειρά που προστέθηκε στο πλαίσιο"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:97
+msgid "longstring"
+msgstr "μεγάλη συμβολοσειρά"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:97
+msgid "LS = longstring"
+msgstr "LS = longstring"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:97
+msgid "string added in the box, could be longer then the normal string"
+msgstr ""
+"συμβολοσειρά που προστέθηκε στο πλαίσιο και μπορεί να είναι μεγαλύτερη από "
+"την κανονική συμβολοσειρά"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:99
+msgid "selection"
+msgstr "επιλογή"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:99
+msgid "S = selection first;second;third"
+msgstr "S = selection first;second;third"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:99
+msgid "string of the selected item chosen in the dropdown menu"
+msgstr "συμβολοσειρά του στοιχείου που επιλέχθηκε στο αναπτυσσόμενο μενού"
 
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:101
 msgid "crs"
@@ -132,13 +373,62 @@ msgstr "crs"
 msgid "C = crs"
 msgstr "C = crs"
 
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:101
+msgid "string of the resulting CRS chosen, in the format: ``\"EPSG:4326\"``"
+msgstr "συμβολοσειρά του επιλεγμένου ΣΑΣ (CRS), σε μορφή: ``\"EPSG:4326\"``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:103
+msgid "extent"
+msgstr "εύρος"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:103
+msgid "E = extent"
+msgstr "E = extent"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:103
+msgid ""
+"Extent object of the ``raster`` package, you can extract values as "
+"``E@xmin``"
+msgstr ""
+"αντικείμενο Extent του πακέτου ``raster``, από το οποίο μπορείτε να "
+"εξαγάγετε τιμές ως ``E@xmin``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:105
+msgid "point"
+msgstr "σημείο"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:105
+msgid "P = point"
+msgstr "P = point"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:105
+msgid "when clicked on the map, you have the coordinates of the point"
+msgstr "όταν κάνετε κλικ στον χάρτη, έχετε τις συντεταγμένες του σημείου"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:107
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:134
+msgid "file"
+msgstr "αρχείο"
+
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:107
 msgid "F = file"
 msgstr "F = file"
 
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:107
+msgid "path of the file chosen, e.g. \"/home/matteo/file.txt\""
+msgstr "διαδρομή του επιλεγμένου αρχείου, π.χ. \"/home/matteo/file.txt\""
+
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:109
 msgid "folder"
 msgstr "folder"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:109
+msgid "F = folder"
+msgstr "F = folder"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:109
+msgid "path of the folder chosen, e.g. \"/home/matteo/Downloads\""
+msgstr "διαδρομή του επιλεγμένου φακέλου, π.χ. \"/home/matteo/Downloads\""
 
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:112
 msgid "A parameter can be **OPTIONAL**, meaning that it can be ignored."
@@ -157,6 +447,31 @@ msgstr ""
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:123
 msgid "Output parameter types"
 msgstr "Τύποι παραμέτρων εξόδου"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:128
+msgid "Output = output vector"
+msgstr "Output = output vector"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:130
+msgid "Output = output raster"
+msgstr "Output = output raster"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:132
+msgid "Output = output table"
+msgstr "Output = output table"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:134
+msgid "Output = output file"
+msgstr "Output = output file"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:137
+msgid ""
+"You can save plots as ``png`` from the *Processing Result Viewer*, or you "
+"can choose to save the plot directly from the algorithm interface."
+msgstr ""
+"Μπορείτε να αποθηκεύσετε γραφήματα ως ``png`` από την *Προβολή αποτελεσμάτων"
+" της Επεξεργασίας*, ή να επιλέξετε να αποθηκεύσετε το γράφημα απευθείας από "
+"το περιβάλλον του αλγόριθμου."
 
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:144
 msgid "Script body"
@@ -196,6 +511,55 @@ msgstr ""
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:176
 msgid "Explanation (per line in the script):"
 msgstr "Επεξήγηση (ανά γραμμή στο σενάριο):"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:178
+msgid "``Point pattern analysis`` is the group of the algorithm"
+msgstr "``Point pattern analysis`` είναι η ομάδα του αλγόριθμου"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:179
+msgid "``Layer`` is the input **vector** layer"
+msgstr "``Layer`` είναι το **διανυσματικό** επίπεδο εισόδου"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:180
+msgid "``Size`` is a **numerical** parameter with a default value of 10"
+msgstr "``Size`` είναι μια **αριθμητική** παράμετρος με προεπιλεγμένη τιμή 10"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:181
+msgid ""
+"``Output`` is the **vector** layer that will be created by the algorithm"
+msgstr ""
+"``Output`` είναι το **διανυσματικό** επίπεδο που θα δημιουργηθεί από τον "
+"αλγόριθμο"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:183
+msgid "``library(sp)`` loads the **sp** library"
+msgstr "``library(sp)`` φορτώνει τη **sp** βιβλιοθήκη"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:184
+msgid "``spatpoly = as(Layer, \"Spatial\")`` translate to an sp object"
+msgstr "``spatpoly = as(Layer, \"Spatial\")`` μετατρέπει σε αντικείμενο sp"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:185
+msgid ""
+"Call the ``spsample`` function of the ``sp`` library and run it using the "
+"input defined above (``Layer`` and ``Size``)"
+msgstr ""
+"Καλέστε τη συνάρτηση ``spsample`` της βιβλιοθήκης ``sp`` και εκτελέστε την "
+"χρησιμοποιώντας την είσοδο που ορίστηκε παραπάνω (``Layer`` και ``Size``)"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:187
+msgid ""
+"Create a *SpatialPointsDataFrame* object using the "
+"``SpatialPointsDataFrame`` function"
+msgstr ""
+"Δημιουργήστε ένα αντικείμενο *SpatialPointsDataFrame* χρησιμοποιώντας τη "
+"συνάρτηση ``SpatialPointsDataFrame``"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:189
+msgid "Create the output vector layer using the ``st_as_sf`` function"
+msgstr ""
+"Δημιουργήστε το διανυσματικό επίπεδο εξόδου χρησιμοποιώντας τη συνάρτηση "
+"``st_as_sf``"
 
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:192
 msgid ""
@@ -285,6 +649,18 @@ msgstr ""
 msgid "The script is exactly the same as the one above except for two edits:"
 msgstr ""
 "Το σενάριο είναι ακριβώς το ίδιο με το παραπάνω εκτός από δύο αλλαγές:"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:286
+msgid "no output specified (the fourth line has been removed)"
+msgstr "δεν έχει προσδιοριστεί έξοδος (η τέταρτη γραμμή έχει αφαιρεθεί)"
+
+#: ../../docs/user_manual/appendices/qgis_r_syntax.rst:287
+msgid ""
+"the last line begins with ``>``, telling Processing to make the object "
+"available through the result viewer"
+msgstr ""
+"η τελευταία γραμμή ξεκινά με ``>``, υποδεικνύοντας στην Επεξεργασία να "
+"καταστήσει το αντικείμενο διαθέσιμο μέσω της προβολής αποτελεσμάτων"
 
 #: ../../docs/user_manual/appendices/qgis_r_syntax.rst:292
 msgid "Example with plot"
