@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -59,6 +59,16 @@ msgstr ""
 #: ../../docs/training_manual/database_concepts/data_model.rst:12
 msgid "Install PostgreSQL"
 msgstr "Εγκατάσταση PostgreSQL"
+
+#: ../../docs/training_manual/database_concepts/data_model.rst:14
+msgid ""
+"You can find PostgreSQL packages and installation instructions for your "
+"operating system at https://www.postgresql.org/download/. Please note that "
+"the documentation will assume users are running QGIS under Ubuntu."
+msgstr ""
+"Μπορείτε να βρείτε πακέτα PostgreSQL και οδηγίες εγκατάστασης για το "
+"λειτουργικό σας σύστημα στο https://www.postgresql.org/download/. Σημειώστε "
+"ότι η τεκμηρίωση θα υποθέτει ότι οι χρήστες εκτελούν το QGIS υπό Ubuntu."
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:19
 #: ../../docs/training_manual/database_concepts/data_model.rst:56
@@ -306,6 +316,11 @@ msgstr ""
 " ότι δίνετε στον πίνακα μια στήλη ID με τον ίδιο τύπο δεδομένων όπως "
 "παραπάνω."
 
+#: ../../docs/training_manual/database_concepts/data_model.rst:256
+#: ../../docs/training_manual/database_concepts/data_model.rst:385
+msgid "Answer"
+msgstr "Απάντηση"
+
 #: ../../docs/training_manual/database_concepts/data_model.rst:259
 msgid "The SQL required to create the correct people table is::"
 msgstr ""
@@ -339,6 +354,14 @@ msgstr ""
 #: ../../docs/training_manual/database_concepts/data_model.rst:295
 msgid "There are two ways to do this:"
 msgstr "Υπάρχουν δύο τρόποι για να το κάνετε αυτό:"
+
+#: ../../docs/training_manual/database_concepts/data_model.rst:297
+msgid "Add the key after the table has been created"
+msgstr "Προσθήκη του κλειδιού αφού δημιουργηθεί ο πίνακας"
+
+#: ../../docs/training_manual/database_concepts/data_model.rst:298
+msgid "Define the key at time of table creation"
+msgstr "Ορισμός του κλειδιού κατά τη δημιουργία του πίνακα"
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:300
 msgid "Our table has already been created, so let's do it the first way:"
@@ -412,6 +435,17 @@ msgstr ""
 "``streets`` θα άφηνε τον πίνακα ``people`` με αναφορές σε μη υπάρχοντα "
 "δεδομένα ``streets``."
 
+#: ../../docs/training_manual/database_concepts/data_model.rst:393
+msgid ""
+"It is possible to 'force' the ``streets`` table to be deleted by using the "
+"``CASCADE`` command, but this would also delete the ``people`` and any other"
+" table which had a relationship to the ``streets`` table. Use with caution!"
+msgstr ""
+"Είναι δυνατό να 'αναγκάσετε' τη διαγραφή του πίνακα ``streets`` "
+"χρησιμοποιώντας την εντολή ``CASCADE``, αλλά αυτό θα διέγραφε επίσης τον "
+"``people`` και οποιονδήποτε άλλο πίνακα είχε σχέση με τον πίνακα "
+"``streets``. Χρησιμοποιήστε το με προσοχή!"
+
 #: ../../docs/training_manual/database_concepts/data_model.rst:398
 msgid ""
 "If you used the same ``drop table`` command on the ``people`` table, it "
@@ -419,6 +453,16 @@ msgid ""
 msgstr ""
 "Αν χρησιμοποιούσατε την ίδια εντολή ``drop table`` στον πίνακα ``people``, "
 "θα ήταν επιτυχής:"
+
+#: ../../docs/training_manual/database_concepts/data_model.rst:406
+msgid ""
+"If you actually did enter that command and dropped the ``people`` table, now"
+" would be a good time to rebuild it, as you will need it in the next "
+"exercises."
+msgstr ""
+"Αν πράγματι εισαγάγατε αυτή την εντολή και διαγράψατε τον πίνακα ``people``,"
+" τώρα είναι καλή στιγμή να τον ξαναδημιουργήσετε, καθώς θα τον χρειαστείτε "
+"στις επόμενες ασκήσεις."
 
 #: ../../docs/training_manual/database_concepts/data_model.rst:411
 msgid "A word on pgAdmin III"
