@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -198,6 +198,18 @@ msgstr ""
 "πίνακα για να προσθέσουμε ίσως μια επιπλέον στήλη; Το DB Manager σάς "
 "επιτρέπει να το κάνετε αυτό απευθείας."
 
+#: ../../docs/training_manual/databases/db_manager.rst:81
+msgid "Select the table you want to edit in the tree"
+msgstr "Επιλέξτε τον πίνακα που θέλετε να επεξεργαστείτε στο δέντρο"
+
+#: ../../docs/training_manual/databases/db_manager.rst:82
+msgid ""
+"Select :menuselection:`Table --> Edit Table` from the menu, to open the "
+":guilabel:`Table Properties` dialog."
+msgstr ""
+"Επιλέξτε :menuselection:`Πίνακας --> Επεξεργασία Πίνακα` από το μενού, για "
+"να ανοίξετε το διάλογο :guilabel:`Ιδιότητες Πίνακα`."
+
 #: ../../docs/training_manual/databases/db_manager.rst:88
 msgid ""
 "You can use this dialog to Add Columns, Add geometry columns, edit existing "
@@ -236,6 +248,66 @@ msgstr ""
 "Τώρα που έχουμε περάσει από τη διαδικασία εργασίας με υπάρχοντες πίνακες στη"
 " βάση δεδομένων μας, ας χρησιμοποιήσουμε το DB Manager για να δημιουργήσουμε"
 " έναν νέο πίνακα."
+
+#: ../../docs/training_manual/databases/db_manager.rst:109
+msgid ""
+"If it is not already open, open the DB Manager window, and expand the tree "
+"until you see the list of tables already in your database."
+msgstr ""
+"Αν δεν είναι ήδη ανοιχτό, ανοίξτε το παράθυρο DB Manager και αναπτύξτε το "
+"δέντρο μέχρι να δείτε τη λίστα των πινάκων που ήδη υπάρχουν στη βάση "
+"δεδομένων σας."
+
+#: ../../docs/training_manual/databases/db_manager.rst:111
+msgid ""
+"From the menu select :guilabel:`Table --> Create Table` to bring up the "
+"Create Table dialog."
+msgstr ""
+"Από το μενού επιλέξτε :guilabel:`Πίνακας --> Δημιουργία Πίνακα` για να "
+"ανοίξετε το διάλογο Δημιουργίας Πίνακα."
+
+#: ../../docs/training_manual/databases/db_manager.rst:113
+msgid "Use the default ``Public`` schema and name the table ``places``."
+msgstr ""
+"Χρησιμοποιήστε το προεπιλεγμένο σχήμα ``Public`` και δώστε στον πίνακα το "
+"όνομα ``places``."
+
+#: ../../docs/training_manual/databases/db_manager.rst:114
+msgid ""
+"Add the ``id``, ``place_name``, and ``elevation`` fields as shown below"
+msgstr ""
+"Προσθέστε τα πεδία ``id``, ``place_name`` και ``elevation`` όπως φαίνεται "
+"παρακάτω"
+
+#: ../../docs/training_manual/databases/db_manager.rst:116
+msgid "Make sure the ``id`` field is set as the primary key."
+msgstr "Βεβαιωθείτε ότι το πεδίο ``id`` έχει οριστεί ως πρωτεύον κλειδί."
+
+#: ../../docs/training_manual/databases/db_manager.rst:117
+msgid ""
+"Click the checkbox to :guilabel:`Create geometry column` and make sure it is"
+" set to a ``POINT`` type and leave it named ``geom`` and specify ``4326`` as"
+" the :guilabel:`SRID`."
+msgstr ""
+"Κάντε κλικ στο πλαίσιο ελέγχου για :guilabel:`Δημιουργία στήλης γεωμετρίας` "
+"και βεβαιωθείτε ότι είναι ρυθμισμένο σε τύπο ``POINT`` και αφήστε το με "
+"όνομα ``geom`` και προσδιορίστε ``4326`` ως :guilabel:`SRID`."
+
+#: ../../docs/training_manual/databases/db_manager.rst:121
+msgid ""
+"Click the checkbox to :guilabel:`Create spatial index` and click "
+":guilabel:`Create` to create the table."
+msgstr ""
+"Κάντε κλικ στο πλαίσιο ελέγχου για :guilabel:`Δημιουργία χωρικού ευρετηρίου`"
+" και κάντε κλικ στο :guilabel:`Δημιουργία` για να δημιουργήσετε τον πίνακα."
+
+#: ../../docs/training_manual/databases/db_manager.rst:127
+msgid ""
+"Dismiss the dialog letting you know that the table was created and click "
+":guilabel:`Close` to close the Create Table Dialog."
+msgstr ""
+"Κλείστε το διάλογο που σας ενημερώνει ότι ο πίνακας δημιουργήθηκε και κάντε "
+"κλικ στο :guilabel:`Κλείσιμο` για να κλείσετε το διάλογο Δημιουργίας Πίνακα."
 
 #: ../../docs/training_manual/databases/db_manager.rst:130
 msgid ""
@@ -287,6 +359,15 @@ msgstr ""
 "Ας δούμε πώς μπορούμε να εκτελέσουμε μια εντολή *VACUUM ANALYZE* από το "
 "εσωτερικό του DB Manager."
 
+#: ../../docs/training_manual/databases/db_manager.rst:153
+msgid "Select one of your tables in the DB Manager Tree"
+msgstr "Επιλέξτε έναν από τους πίνακές σας στο Δέντρο του DB Manager"
+
+#: ../../docs/training_manual/databases/db_manager.rst:154
+msgid "Select :menuselection:`Table --> Run Vacuum Analyze` from the menu"
+msgstr ""
+"Επιλέξτε :menuselection:`Πίνακας --> Εκτέλεση Vacuum Analyze` από το μενού"
+
 #: ../../docs/training_manual/databases/db_manager.rst:156
 msgid ""
 "PostgreSQL will now perform the operation. Depending on how big your table "
@@ -325,6 +406,61 @@ msgstr ""
 " δει αυτό το είδος λειτουργικότητας στο παράθυρο :guilabel:`Browser`, αλλά "
 "ας το δούμε και πάλι εδώ με το DB Manager."
 
+#: ../../docs/training_manual/databases/db_manager.rst:173
+msgid "Select the ``lines`` table in the tree."
+msgstr "Επιλέξτε τον πίνακα ``lines`` στο δέντρο."
+
+#: ../../docs/training_manual/databases/db_manager.rst:174
+msgid "Select the :guilabel:`SQL window` button in the DB Manager toolbar."
+msgstr ""
+"Επιλέξτε το κουμπί :guilabel:`Παράθυρο SQL` στη γραμμή εργαλείων του DB "
+"Manager."
+
+#: ../../docs/training_manual/databases/db_manager.rst:179
+msgid "Compose the following :guilabel:`SQL query` in the space provided::"
+msgstr "Συνθέστε το παρακάτω :guilabel:`ερώτημα SQL` στο διαθέσιμο χώρο::"
+
+#: ../../docs/training_manual/databases/db_manager.rst:183
+msgid "Click the :guilabel:`Execute (F5)` button to run the query."
+msgstr ""
+"Κάντε κλικ στο κουμπί :guilabel:`Εκτέλεση (F5)` για να εκτελεστεί το "
+"ερώτημα."
+
+#: ../../docs/training_manual/databases/db_manager.rst:184
+msgid ""
+"You should now see the records that match in the :guilabel:`Result` panel."
+msgstr ""
+"Τώρα θα πρέπει να δείτε τις εγγραφές που ταιριάζουν στο παράθυρο "
+":guilabel:`Αποτέλεσμα`."
+
+#: ../../docs/training_manual/databases/db_manager.rst:190
+msgid ""
+"Click the checkbox for :guilabel:`Load as new layer` to add the results to "
+"your map."
+msgstr ""
+"Κάντε κλικ στο πλαίσιο ελέγχου για :guilabel:`Φόρτωση ως νέο επίπεδο` για να"
+" προσθέσετε τα αποτελέσματα στον χάρτη σας."
+
+#: ../../docs/training_manual/databases/db_manager.rst:192
+msgid ""
+"Select the ``id`` column as the :guilabel:`Column with unique integer "
+"values` and the ``geom`` column as the :guilabel:`Geometry column`."
+msgstr ""
+"Επιλέξτε τη στήλη ``id`` ως :guilabel:`Στήλη με μοναδικές ακέραιες τιμές` "
+"και τη στήλη ``geom`` ως :guilabel:`Στήλη γεωμετρίας`."
+
+#: ../../docs/training_manual/databases/db_manager.rst:195
+msgid "Enter ``roads_primary`` as the :guilabel:`Layer name (prefix)`."
+msgstr "Εισαγάγετε ``roads_primary`` ως :guilabel:`Όνομα επιπέδου (πρόθεμα)`."
+
+#: ../../docs/training_manual/databases/db_manager.rst:196
+msgid ""
+"Click :guilabel:`Load now!` to load the results as a new layer into your "
+"map."
+msgstr ""
+"Κάντε κλικ στο :guilabel:`Φόρτωση τώρα!` για να φορτώσετε τα αποτελέσματα ως"
+" νέο επίπεδο στον χάρτη σας."
+
 #: ../../docs/training_manual/databases/db_manager.rst:202
 msgid ""
 "The layers that matched your query are now displayed on your map. You can of"
@@ -348,6 +484,64 @@ msgstr ""
 "Έχουμε ήδη δει πώς να εισάγετε δεδομένα σε μια χωρική βάση δεδομένων "
 "χρησιμοποιώντας εργαλεία γραμμής εντολών, επομένως τώρα ας μάθουμε πώς να "
 "χρησιμοποιήσετε το DB Manager για να κάνετε imports."
+
+#: ../../docs/training_manual/databases/db_manager.rst:214
+msgid ""
+"Click the :guilabel:`Import layer/file` button on the toolbar in the DB "
+"Manager dialog."
+msgstr ""
+"Κάντε κλικ στο κουμπί :guilabel:`Εισαγωγή επιπέδου/αρχείου` στη γραμμή "
+"εργαλείων στον διάλογο του DB Manager."
+
+#: ../../docs/training_manual/databases/db_manager.rst:220
+msgid ""
+"Select the :file:`urban_33S.shp` file from "
+":file:`exercise_data/projected_data` as the input dataset"
+msgstr ""
+"Επιλέξτε το αρχείο :file:`urban_33S.shp` από "
+":file:`exercise_data/projected_data` ως σύνολο δεδομένων εισόδου"
+
+#: ../../docs/training_manual/databases/db_manager.rst:222
+msgid ""
+"Click the :guilabel:`Update Options` button to pre-fill some of the form "
+"values."
+msgstr ""
+"Κάντε κλικ στο κουμπί :guilabel:`Ενημέρωση Επιλογών` για να συμπληρώσετε "
+"προκαταρκτικά ορισμένες τιμές της φόρμας."
+
+#: ../../docs/training_manual/databases/db_manager.rst:224
+msgid "Make sure that the :guilabel:`Create new table` option is selected"
+msgstr ""
+"Βεβαιωθείτε ότι είναι επιλεγμένη η επιλογή :guilabel:`Δημιουργία νέου "
+"πίνακα`"
+
+#: ../../docs/training_manual/databases/db_manager.rst:225
+msgid ""
+"Specify the :guilabel:`Source SRID` as ``32722`` and the :guilabel:`Target "
+"SRID` as ``4326``"
+msgstr ""
+"Προσδιορίστε το :guilabel:`Προέλευσης SRID` ως ``32722`` και το "
+":guilabel:`Προορισμού SRID` ως ``4326``"
+
+#: ../../docs/training_manual/databases/db_manager.rst:227
+msgid "Enable the checkbox to :guilabel:`Create Spatial Index`"
+msgstr ""
+"Ενεργοποιήστε το πλαίσιο ελέγχου για :guilabel:`Δημιουργία Χωρικού "
+"Ευρετηρίου`"
+
+#: ../../docs/training_manual/databases/db_manager.rst:228
+msgid "Click :guilabel:`OK` to perform the import"
+msgstr "Κάντε κλικ στο :guilabel:`OK` για να εκτελέσετε την εισαγωγή"
+
+#: ../../docs/training_manual/databases/db_manager.rst:233
+msgid "Dismiss the dialog letting you know that the import was successful"
+msgstr "Κλείστε το διάλογο που σας ενημερώνει ότι η εισαγωγή ήταν επιτυχής"
+
+#: ../../docs/training_manual/databases/db_manager.rst:234
+msgid "Click the :guilabel:`Refresh` button on the DB Manager Toolbar"
+msgstr ""
+"Κάντε κλικ στο κουμπί :guilabel:`Ανανέωση` στη γραμμή εργαλείων του DB "
+"Manager"
 
 #: ../../docs/training_manual/databases/db_manager.rst:236
 msgid ""
@@ -379,12 +573,71 @@ msgstr ""
 "Φυσικά το DB Manager μπορεί επίσης να χρησιμοποιηθεί για να εξάγετε δεδομένα"
 " από τις χωρικές βάσεις δεδομένων σας, επομένως ας δούμε πώς γίνεται αυτό."
 
+#: ../../docs/training_manual/databases/db_manager.rst:254
+msgid ""
+"Select the ``lines`` layer in the Tree and click the :guilabel:`Export to "
+"File` button on the toolbar to open the :guilabel:`Export to vector file` "
+"dialog."
+msgstr ""
+"Επιλέξτε το επίπεδο ``lines`` στο Δέντρο και κάντε κλικ στο κουμπί "
+":guilabel:`Εξαγωγή σε Αρχείο` στη γραμμή εργαλείων για να ανοίξετε το "
+"διάλογο :guilabel:`Εξαγωγή σε διανυσματικό αρχείο`."
+
+#: ../../docs/training_manual/databases/db_manager.rst:257
+msgid ""
+"Click the :guilabel:`...` button to select the :guilabel:`Output file` and "
+"save the data to your :file:`exercise_data` directory as :file:`urban_4326`."
+msgstr ""
+"Κάντε κλικ στο κουμπί :guilabel:`...` για να επιλέξετε το "
+":guilabel:`Εξερχόμενο αρχείο` και αποθηκεύστε τα δεδομένα στον κατάλογο "
+":file:`exercise_data` σας ως :file:`urban_4326`."
+
+#: ../../docs/training_manual/databases/db_manager.rst:260
+msgid "Set the :guilabel:`Target SRID` as ``4326``."
+msgstr "Ορίστε το :guilabel:`Προορισμού SRID` ως ``4326``."
+
+#: ../../docs/training_manual/databases/db_manager.rst:261
+msgid "Click :guilabel:`OK` to initialize the export."
+msgstr "Κάντε κλικ στο :guilabel:`OK` για να ξεκινήσει η εξαγωγή."
+
+#: ../../docs/training_manual/databases/db_manager.rst:266
+msgid ""
+"Dismiss the dialog letting you know the export was successful and close the "
+"DB Manager."
+msgstr ""
+"Κλείστε το διάλογο που σας ενημερώνει ότι η εξαγωγή ήταν επιτυχής και "
+"κλείστε το DB Manager."
+
+#: ../../docs/training_manual/databases/db_manager.rst:269
+msgid "You can now inspect the shapefile you created with the Browser panel."
+msgstr ""
+"Τώρα μπορείτε να εξετάσετε το shapefile που δημιουργήσατε με το παράθυρο "
+"Browser."
+
 #: ../../docs/training_manual/databases/db_manager.rst:275
 msgid "In Conclusion"
 msgstr "Συμπερασματικά"
 
+#: ../../docs/training_manual/databases/db_manager.rst:277
+msgid ""
+"You have now seen how to use the DB Manager interface in QGIS to manage your"
+" spatial databases, to execute SQL queries against your data and how to "
+"import and export data."
+msgstr ""
+"Τώρα είδατε πώς να χρησιμοποιήσετε τη διεπαφή DB Manager στο QGIS για να "
+"διαχειριστείτε τις χωρικές βάσεις δεδομένων σας, να εκτελέσετε ερωτήματα SQL"
+" στα δεδομένα σας και πώς να εισάγετε και να εξάγετε δεδομένα."
+
 #: ../../docs/training_manual/databases/db_manager.rst:282
 msgid "What's Next?"
+msgstr ""
+"Στη συνέχεια, θα δούμε πώς να χρησιμοποιήσετε πολλές από αυτές τις ίδιες "
+"τεχνικές με βάσεις δεδομένων *SpatiaLite*."
+
+#: ../../docs/training_manual/databases/db_manager.rst:284
+msgid ""
+"Next, we will look at how to use many of these same techniques with "
+"*SpatiaLite* databases."
 msgstr ""
 "Στη συνέχεια, θα δούμε πώς να χρησιμοποιήσετε πολλές από αυτές τις ίδιες "
 "τεχνικές με βάσεις δεδομένων *SpatiaLite*."
