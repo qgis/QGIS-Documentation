@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -91,6 +91,30 @@ msgstr "Προσθήκη ενότητας"
 msgid "To add a new module:"
 msgstr "Για να προσθέσετε μια νέα ενότητα:"
 
+#: ../../docs/training_manual/appendix/contribute.rst:29
+msgid ""
+"First create a new directory (directly under the  top-level of the "
+":file:`qgis-training-manual` directory) with the name of the new module."
+msgstr ""
+"Πρώτα, δημιουργήστε έναν νέο φάκελο (απευθείας κάτω από το κορυφαίο επίπεδο "
+"του φακέλου :file:`qgis-training-manual`) με το όνομα της νέας ενότητας."
+
+#: ../../docs/training_manual/appendix/contribute.rst:31
+msgid ""
+"Under this new directory, create a file called :file:`index.rst`. Leave this"
+" file blank for now."
+msgstr ""
+"Μέσα σε αυτόν τον νέο φάκελο, δημιουργήστε ένα αρχείο με όνομα "
+":file:`index.rst`. Αφήστε το αρχείο κενό προς το παρόν."
+
+#: ../../docs/training_manual/appendix/contribute.rst:33
+msgid ""
+"Open the :file:`index.rst` file under the top-level directory. Its first "
+"lines are::"
+msgstr ""
+"Ανοίξτε το αρχείο :file:`index.rst` στον κορυφαίο φάκελο. Οι πρώτες γραμμές "
+"του είναι::"
+
 #: ../../docs/training_manual/appendix/contribute.rst:42
 msgid ""
 "You will note that this is a list of directory names, followed by the name "
@@ -102,6 +126,76 @@ msgstr ""
 " το όνομα ``index``. Αυτή κατευθύνει το κορυφαίο αρχείο ευρετηρίου στα "
 "αρχεία ευρετηρίου κάθε φακέλου. Η σειρά με την οποία αναφέρονται καθορίζει "
 "τη σειρά που θα έχουν στο έγγραφο."
+
+#: ../../docs/training_manual/appendix/contribute.rst:46
+msgid ""
+"Add the name of your new module (i.e., the name you gave the new directory),"
+" followed by ``/index``, to this list, wherever you want your module to "
+"appear."
+msgstr ""
+"Προσθέστε το όνομα της νέας ενότητας (δηλαδή το όνομα που δώσατε στον νέο "
+"φάκελο), ακολουθούμενο από ``/index``, σε αυτή τη λίστα, στο σημείο όπου "
+"θέλετε να εμφανίζεται η ενότητα σας."
+
+#: ../../docs/training_manual/appendix/contribute.rst:48
+msgid ""
+"Remember to keep the order of the modules logical, such that later modules "
+"build on the knowledge presented in earlier modules."
+msgstr ""
+"Θυμηθείτε να διατηρείτε λογική τη σειρά των ενοτήτων, ώστε οι μεταγενέστερες"
+" ενότητες να βασίζονται στη γνώση που παρουσιάζεται στις προηγούμενες."
+
+#: ../../docs/training_manual/appendix/contribute.rst:50
+#, python-brace-format
+msgid ""
+"Open your new module's own index file (:file:`{module_name}/index.rst`)."
+msgstr ""
+"Ανοίξτε το δικό σας αρχείο ευρετηρίου της νέας ενότητας "
+"(:file:`{module_name}/index.rst`)."
+
+#: ../../docs/training_manual/appendix/contribute.rst:51
+msgid "Along the top of the page, create the module heading:"
+msgstr "Στην κορυφή της σελίδας, δημιουργήστε την κεφαλίδα της ενότητας:"
+
+#: ../../docs/training_manual/appendix/contribute.rst:53
+msgid "write a first line of asterisks (``*``)."
+msgstr "Γράψτε μια πρώτη γραμμή από αστεράκια (``*``)."
+
+#: ../../docs/training_manual/appendix/contribute.rst:54
+msgid ""
+"Follow this with a line containing the markup phrase ``Module:``, followed "
+"by the name of your module."
+msgstr ""
+"Στη συνέχεια, γράψτε μια γραμμή με τη φράση σήμανσης ``Module:``, "
+"ακολουθούμενη από το όνομα της ενότητας σας."
+
+#: ../../docs/training_manual/appendix/contribute.rst:56
+msgid "End this off with another line of same number of asterisks."
+msgstr "Ολοκληρώστε με μια άλλη γραμμή με τον ίδιο αριθμό αστερακίων."
+
+#: ../../docs/training_manual/appendix/contribute.rst:58
+msgid ""
+"The underline and the overline should not be shorter than the line "
+"containing the module title."
+msgstr ""
+"Η γραμμή κάτω από τον τίτλο και η γραμμή πάνω από αυτόν δεν πρέπει να είναι "
+"μικρότερες από τη γραμμή του τίτλου της ενότητας."
+
+#: ../../docs/training_manual/appendix/contribute.rst:61
+msgid "Leave a line open beneath this."
+msgstr "Αφήστε μια κενή γραμμή κάτω από αυτό."
+
+#: ../../docs/training_manual/appendix/contribute.rst:62
+msgid ""
+"Write a short paragraph explaining the purpose and content of the module."
+msgstr ""
+"Γράψτε μια σύντομη παράγραφο που εξηγεί τον σκοπό και το περιεχόμενο της "
+"ενότητας."
+
+#: ../../docs/training_manual/appendix/contribute.rst:63
+msgid "Leave one line open, then add the following text::"
+msgstr ""
+"Αφήστε μία κενή γραμμή και στη συνέχεια προσθέστε το ακόλουθο κείμενο::"
 
 #: ../../docs/training_manual/appendix/contribute.rst:71
 msgid ""
@@ -123,9 +217,227 @@ msgstr "Προσθήκη μαθήματος"
 msgid "To add a lesson to a new or existing module:"
 msgstr "Για να προσθέσετε ένα μάθημα σε μια νέα ή υπάρχουσα ενότητα:"
 
+#: ../../docs/training_manual/appendix/contribute.rst:94
+msgid "Open the module directory."
+msgstr "Ανοίξτε τον φάκελο της ενότητας."
+
+#: ../../docs/training_manual/appendix/contribute.rst:95
+msgid ""
+"Open the :file:`index.rst` file (created above in the case of new modules)."
+msgstr ""
+"Ανοίξτε το αρχείο :file:`index.rst` (που δημιουργήθηκε παραπάνω στην "
+"περίπτωση νέων ενοτήτων)."
+
+#: ../../docs/training_manual/appendix/contribute.rst:96
+msgid ""
+"Ensure that the name of the planned lesson is listed underneath the "
+":file:`toctree` directive, as shown above."
+msgstr ""
+"Βεβαιωθείτε ότι το όνομα του προγραμματισμένου μαθήματος αναφέρεται κάτω από"
+" την οδηγία :file:`toctree`, όπως φαίνεται παραπάνω."
+
+#: ../../docs/training_manual/appendix/contribute.rst:98
+msgid "Create a new file under the module directory."
+msgstr "Δημιουργήστε ένα νέο αρχείο στον φάκελο της ενότητας."
+
+#: ../../docs/training_manual/appendix/contribute.rst:99
+msgid ""
+"Name this file exactly the same as the name you provided in the module's "
+":file:`index.rst` file, and add the extension :file:`.rst`."
+msgstr ""
+"Δώστε σε αυτό το αρχείο ακριβώς το ίδιο όνομα με αυτό που δώσατε στο αρχείο "
+":file:`index.rst` της ενότητας και προσθέστε την κατάληξη :file:`.rst`."
+
+#: ../../docs/training_manual/appendix/contribute.rst:102
+msgid ""
+"For editing purposes, a :file:`.rst` file works exactly like a normal text "
+"file (:file:`.txt`)."
+msgstr ""
+"Για σκοπούς επεξεργασίας, ένα αρχείο :file:`.rst` λειτουργεί ακριβώς όπως "
+"ένα κανονικό αρχείο κειμένου (:file:`.txt`)."
+
+#: ../../docs/training_manual/appendix/contribute.rst:105
+msgid ""
+"To begin writing the lesson, write the markup phrase ``Lesson``, followed by"
+" the lesson name."
+msgstr ""
+"Για να ξεκινήσετε να γράφετε το μάθημα, γράψτε τη φράση σήμανσης ``Lesson``,"
+" ακολουθούμενη από το όνομα του μαθήματος."
+
+#: ../../docs/training_manual/appendix/contribute.rst:107
+msgid ""
+"In the next line, write a line of equal signs (``=``), not shorter than the "
+"lesson title."
+msgstr ""
+"Στην επόμενη γραμμή, γράψτε μια γραμμή από σύμβολα ισότητας (``=``), όχι "
+"μικρότερη από τον τίτλο του μαθήματος."
+
+#: ../../docs/training_manual/appendix/contribute.rst:108
+msgid "Leave a line open after this."
+msgstr "Αφήστε μια κενή γραμμή μετά από αυτό."
+
+#: ../../docs/training_manual/appendix/contribute.rst:109
+msgid "Write a short description of the lesson's intended purpose."
+msgstr "Γράψτε μια σύντομη περιγραφή του προβλεπόμενου σκοπού του μαθήματος."
+
+#: ../../docs/training_manual/appendix/contribute.rst:110
+msgid ""
+"Include a general introduction to the subject matter. See the existing "
+"lessons in this manual for examples."
+msgstr ""
+"Συμπεριλάβετε μια γενική εισαγωγή στο θέμα. Δείτε τα υπάρχοντα μαθήματα σε "
+"αυτό το εγχειρίδιο για παραδείγματα."
+
+#: ../../docs/training_manual/appendix/contribute.rst:112
+msgid "Beneath this, start a new paragraph, beginning with this phrase::"
+msgstr ""
+"Κάτω από αυτό, ξεκινήστε μια νέα παράγραφο που αρχίζει με αυτή τη φράση::"
+
+#: ../../docs/training_manual/appendix/contribute.rst:116
+msgid "Briefly explain the intended outcome of completing this lesson."
+msgstr ""
+"Εξηγήστε συνοπτικά το αναμενόμενο αποτέλεσμα από την ολοκλήρωση αυτού του "
+"μαθήματος."
+
+#: ../../docs/training_manual/appendix/contribute.rst:117
+msgid ""
+"If you can't describe the goal of the lesson in one or two sentences, "
+"consider breaking the subject matter up into multiple lessons."
+msgstr ""
+"Αν δεν μπορείτε να περιγράψετε τον στόχο του μαθήματος σε μία ή δύο "
+"προτάσεις, εξετάστε το ενδεχόμενο να χωρίσετε το θέμα σε πολλαπλά μαθήματα."
+
+#: ../../docs/training_manual/appendix/contribute.rst:120
+msgid ""
+"Each lesson will be subdivided into multiple sections, which will be "
+"addressed next."
+msgstr ""
+"Κάθε μάθημα θα υποδιαιρεθεί σε πολλαπλά τμήματα, τα οποία θα εξεταστούν στη "
+"συνέχεια."
+
 #: ../../docs/training_manual/appendix/contribute.rst:123
 msgid "Adding a Section"
 msgstr "Υπάρχουν δύο τύποι τμημάτων: \"ακολούθησε\" και \"δοκίμασε το μόνος σου\"."
+
+#: ../../docs/training_manual/appendix/contribute.rst:125
+msgid "There are two types of sections: \"follow along\" and \"try yourself\"."
+msgstr ""
+"Υπάρχουν δύο τύποι τμημάτων: «ακολούθησε» και «δοκίμασε το μόνος σου»."
+
+#: ../../docs/training_manual/appendix/contribute.rst:127
+msgid ""
+"A \"follow along\" section is a detailed set of directions intended to teach"
+" the reader how to use a given aspect of QGIS. This is typically done by "
+"giving click-by-click directions as clearly as possible, interspersed with "
+"screenshots."
+msgstr ""
+"Ένα τμήμα «ακολούθησε» είναι ένα λεπτομερές σύνολο οδηγιών που σκοπό έχει να"
+" διδάξει στον αναγνώστη πώς να χρησιμοποιήσει μια συγκεκριμένη πτυχή του "
+"QGIS. Συνήθως, αυτό γίνεται δίνοντας αναλυτικές οδηγίες κλικ-κλικ όσο πιο "
+"καθαρά γίνεται, με στιγμιότυπα οθόνης ενδιάμεσα."
+
+#: ../../docs/training_manual/appendix/contribute.rst:131
+msgid ""
+"A \"try yourself\" section gives the reader a short assignment to try by "
+"themselves. It is usually associated with an entry in the answer box "
+"beneath, which will show or explain how to complete the assignment, and will"
+" show the expected outcome if possible."
+msgstr ""
+"Ένα τμήμα «δοκίμασε το μόνος σου» δίνει στον αναγνώστη μια σύντομη εργασία "
+"να δοκιμάσει μόνος του. Συνήθως συνδέεται με μια καταχώριση στο πλαίσιο "
+"απάντησης από κάτω, το οποίο θα δείχνει ή θα εξηγεί πώς να ολοκληρώσετε την "
+"εργασία και, αν είναι δυνατόν, θα δείχνει το αναμενόμενο αποτέλεσμα."
+
+#: ../../docs/training_manual/appendix/contribute.rst:136
+msgid ""
+"Every section comes with a difficulty level. An easy section is denoted by "
+"``★☆☆``, moderate by ``★★☆``, and advanced by ``★★★``."
+msgstr ""
+"Κάθε τμήμα έχει ένα επίπεδο δυσκολίας. Ένα εύκολο τμήμα σημειώνεται με "
+"``★☆☆``, ένα μέτριο με ``★★☆`` και ένα προχωρημένο με ``★★★``."
+
+#: ../../docs/training_manual/appendix/contribute.rst:140
+msgid "Adding a \"follow along\" section"
+msgstr "Προσθήκη τμήματος «ακολούθησε»"
+
+#: ../../docs/training_manual/appendix/contribute.rst:142
+#: ../../docs/training_manual/appendix/contribute.rst:158
+msgid ""
+"To start this section, write the markup phrase of the intended difficulty "
+"level (as shown above)."
+msgstr ""
+"Για να ξεκινήσετε αυτό το τμήμα, γράψτε τη φράση σήμανσης του επιθυμητού "
+"επιπέδου δυσκολίας (όπως φαίνεται παραπάνω)."
+
+#: ../../docs/training_manual/appendix/contribute.rst:144
+msgid "Leave a space and then write ``Follow Along:``."
+msgstr "Αφήστε ένα κενό και στη συνέχεια γράψτε ``Follow Along:``."
+
+#: ../../docs/training_manual/appendix/contribute.rst:145
+msgid ""
+"Leave another space and write the name of the section (use only an initial "
+"capital letter, as well as capitals for proper nouns)."
+msgstr ""
+"Αφήστε άλλο ένα κενό και γράψτε το όνομα του τμήματος (χρησιμοποιήστε "
+"κεφαλαίο μόνο στο πρώτο γράμμα και στα κύρια ονόματα)."
+
+#: ../../docs/training_manual/appendix/contribute.rst:147
+#: ../../docs/training_manual/appendix/contribute.rst:161
+msgid ""
+"In the next line, write a line of minuses/dashes (``-``), not shorter than "
+"the section title."
+msgstr ""
+"Στην επόμενη γραμμή, γράψτε μια γραμμή από παύλες (``-``), όχι μικρότερη από"
+" τον τίτλο του τμήματος."
+
+#: ../../docs/training_manual/appendix/contribute.rst:148
+msgid ""
+"Write a short introduction to the section, explaining its purpose. Then give"
+" detailed (click-by-click) instructions on the procedure to be demonstrated."
+msgstr ""
+"Γράψτε μια σύντομη εισαγωγή στο τμήμα, εξηγώντας τον σκοπό του. Στη "
+"συνέχεια, δώστε λεπτομερείς (κλικ-κλικ) οδηγίες για τη διαδικασία που θα "
+"επιδειχθεί."
+
+#: ../../docs/training_manual/appendix/contribute.rst:150
+msgid ""
+"In each section, include internal links, external links and screenshots as "
+"needed."
+msgstr ""
+"Σε κάθε τμήμα, συμπεριλάβετε εσωτερικούς και εξωτερικούς συνδέσμους καθώς "
+"και στιγμιότυπα οθόνης, όπου χρειάζεται."
+
+#: ../../docs/training_manual/appendix/contribute.rst:151
+msgid ""
+"Try to end each section with a short paragraph that concludes it and leads "
+"naturally to the next section, if possible."
+msgstr ""
+"Αν είναι δυνατόν, προσπαθήστε να τελειώνετε κάθε τμήμα με μια σύντομη "
+"παράγραφο που το ολοκληρώνει και οδηγεί φυσικά στο επόμενο τμήμα."
+
+#: ../../docs/training_manual/appendix/contribute.rst:155
+msgid "Adding a \"try yourself\" section"
+msgstr "Προσθήκη τμήματος «δοκίμασε το μόνος σου»"
+
+#: ../../docs/training_manual/appendix/contribute.rst:160
+msgid "Leave a space and then write ``Try Yourself:``."
+msgstr "Αφήστε ένα κενό και στη συνέχεια γράψτε ``Try Yourself:``."
+
+#: ../../docs/training_manual/appendix/contribute.rst:162
+msgid ""
+"Explain the exercise that you want the reader to complete. Refer to previous"
+" sections, lessons or modules if necessary."
+msgstr ""
+"Εξηγήστε την άσκηση που θέλετε να ολοκληρώσει ο αναγνώστης. Αναφερθείτε σε "
+"προηγούμενα τμήματα, μαθήματα ή ενότητες, αν χρειάζεται."
+
+#: ../../docs/training_manual/appendix/contribute.rst:164
+msgid ""
+"Include screenshots to clarify the requirements if a plain textual "
+"description is not clear."
+msgstr ""
+"Συμπεριλάβετε στιγμιότυπα οθόνης για να διευκρινίσετε τις απαιτήσεις, αν η "
+"απλή περιγραφή με κείμενο δεν είναι σαφής."
 
 #: ../../docs/training_manual/appendix/contribute.rst:167
 msgid ""
@@ -136,13 +448,96 @@ msgstr ""
 "#. Πρώτα, δημιουργήστε το προσαρμοσμένο αναπτυσσόμενο widget που περιέχει "
 "την απάντηση::"
 
+#: ../../docs/training_manual/appendix/contribute.rst:171
+msgid "First, create the custom collapsible widget that contains the answer::"
+msgstr ""
+"Πρώτα, δημιουργήστε το προσαρμοσμένο αναπτυσσόμενο widget που περιέχει την "
+"απάντηση::"
+
+#: ../../docs/training_manual/appendix/contribute.rst:176
+msgid ""
+"Keeping an indentation with regard to the above block, write the "
+"instructions on how to complete the assignment, using links and images where"
+" needed."
+msgstr ""
+"Διατηρώντας την εσοχή σε σχέση με το παραπάνω μπλοκ, γράψτε τις οδηγίες για "
+"την ολοκλήρωση της εργασίας, χρησιμοποιώντας συνδέσμους και εικόνες όπου "
+"χρειάζεται."
+
 #: ../../docs/training_manual/appendix/contribute.rst:181
 msgid "Add a Conclusion"
 msgstr "Για να ολοκληρώσετε ένα μάθημα:"
 
+#: ../../docs/training_manual/appendix/contribute.rst:183
+msgid "To end a lesson:"
+msgstr "Για να ολοκληρώσετε ένα μάθημα:"
+
+#: ../../docs/training_manual/appendix/contribute.rst:185
+msgid ""
+"Write the phrase ``In Conclusion``, followed by a new line of minuses/dashes"
+" (``-``)."
+msgstr ""
+"Γράψτε τη φράση ``In Conclusion``, ακολουθούμενη από μια νέα γραμμή από "
+"παύλες (``-``)."
+
+#: ../../docs/training_manual/appendix/contribute.rst:186
+msgid ""
+"Write a conclusion for the lesson, explaining which concepts have been "
+"covered in the lesson."
+msgstr ""
+"Γράψτε ένα συμπέρασμα για το μάθημα, εξηγώντας ποιες έννοιες καλύφθηκαν σε "
+"αυτό."
+
 #: ../../docs/training_manual/appendix/contribute.rst:189
 msgid "Add a Further Reading Section"
 msgstr "Αυτό το τμήμα είναι προαιρετικό."
+
+#: ../../docs/training_manual/appendix/contribute.rst:191
+msgid "This section is optional."
+msgstr "Αυτό το τμήμα είναι προαιρετικό."
+
+#: ../../docs/training_manual/appendix/contribute.rst:193
+msgid ""
+"Write the phrase ``Further Reading``, followed by a new line of "
+"minuses/dashes (``-``)."
+msgstr ""
+"Γράψτε τη φράση ``Further Reading``, ακολουθούμενη από μια νέα γραμμή από "
+"παύλες (``-``)."
+
+#: ../../docs/training_manual/appendix/contribute.rst:195
+msgid "Include links to appropriate external websites."
+msgstr "Συμπεριλάβετε συνδέσμους προς κατάλληλους εξωτερικούς ιστότοπους."
+
+#: ../../docs/training_manual/appendix/contribute.rst:198
+msgid "Add a What's Next Section"
+msgstr "Προσθήκη τμήματος «Τι ακολουθεί»"
+
+#: ../../docs/training_manual/appendix/contribute.rst:200
+msgid ""
+"Write the phrase ``What's Next?``, followed by a new line of minuses/dashes "
+"(``-``)."
+msgstr ""
+"Γράψτε τη φράση ``What's Next?``, ακολουθούμενη από μια νέα γραμμή από "
+"παύλες (``-``)."
+
+#: ../../docs/training_manual/appendix/contribute.rst:201
+msgid ""
+"Explain how this lesson has prepared students for the next lesson or module."
+msgstr ""
+"Εξηγήστε πώς αυτό το μάθημα προετοίμασε τους μαθητές για το επόμενο μάθημα ή"
+" την επόμενη ενότητα."
+
+#: ../../docs/training_manual/appendix/contribute.rst:202
+msgid ""
+"Remember to change the \"what's next\" section of the previous lesson if "
+"necessary, so that it refers to your new lesson. This will be necessary if "
+"you have inserted a new lesson among existing lessons, or after an existing "
+"lesson."
+msgstr ""
+"Θυμηθείτε να αλλάξετε το τμήμα «τι ακολουθεί» του προηγούμενου μαθήματος, αν"
+" χρειάζεται, ώστε να αναφέρεται στο νέο σας μάθημα. Αυτό θα χρειαστεί αν "
+"έχετε εισάγει ένα νέο μάθημα ανάμεσα σε υπάρχοντα μαθήματα ή μετά από ένα "
+"υπάρχον μάθημα."
 
 #: ../../docs/training_manual/appendix/contribute.rst:208
 msgid "Using Markup"
@@ -150,14 +545,162 @@ msgstr ""
 "Για να συμμορφωθείτε με τα πρότυπα αυτού του εγγράφου, θα χρειαστεί να "
 "προσθέσετε τυπική σήμανση στο κείμενό σας."
 
+#: ../../docs/training_manual/appendix/contribute.rst:210
+msgid ""
+"To adhere to the standards of this document, you will need to add standard "
+"markup to your text."
+msgstr ""
+"Για να συμμορφωθείτε με τα πρότυπα αυτού του εγγράφου, θα χρειαστεί να "
+"προσθέσετε τυπική σήμανση στο κείμενό σας."
+
+#: ../../docs/training_manual/appendix/contribute.rst:214
+msgid "New concepts"
+msgstr "Νέες έννοιες"
+
+#: ../../docs/training_manual/appendix/contribute.rst:216
+msgid ""
+"If you are explaining a new concept, you will need to write the new "
+"concept's name in italics by enclosing it in asterisks (``*``)."
+msgstr ""
+"Αν εξηγείτε μια νέα έννοια, πρέπει να γράψετε το όνομα της νέας έννοιας με "
+"πλάγια γραμματοσειρά, περικλείοντάς το σε αστεράκια (``*``)."
+
+#: ../../docs/training_manual/appendix/contribute.rst:224
+msgid "Emphasis"
+msgstr "Έμφαση"
+
+#: ../../docs/training_manual/appendix/contribute.rst:226
+msgid ""
+"To emphasize a crucial term which is not a new concept, write the term in "
+"bold by enclosing it in double asterisks (``**``)."
+msgstr ""
+"Για να τονίσετε έναν κρίσιμο όρο που δεν είναι νέα έννοια, γράψτε τον όρο με"
+" έντονη γραμματοσειρά, περικλείοντάς τον σε διπλά αστεράκια (``**``)."
+
+#: ../../docs/training_manual/appendix/contribute.rst:228
+msgid ""
+"Use this sparingly! If used too much, it can seem to the reader that you are"
+" shouting or being condescending."
+msgstr ""
+"Χρησιμοποιήστε το με φειδώ! Αν χρησιμοποιηθεί υπερβολικά, ο αναγνώστης "
+"μπορεί να θεωρήσει ότι φωνάζετε ή του μιλάτε με υποτιμητικό τρόπο."
+
+#: ../../docs/training_manual/appendix/contribute.rst:238
+msgid "Images"
+msgstr "Εικόνες"
+
+#: ../../docs/training_manual/appendix/contribute.rst:240
+msgid ""
+"When adding an image, save it to an :file:`img` folder next to the lesson "
+"file."
+msgstr ""
+"Όταν προσθέτετε μια εικόνα, αποθηκεύστε την στον φάκελο :file:`img` δίπλα "
+"στο αρχείο του μαθήματος."
+
+#: ../../docs/training_manual/appendix/contribute.rst:241
+msgid "Include it in the document like this::"
+msgstr "Συμπεριλάβετέ την στο έγγραφο ως εξής::"
+
+#: ../../docs/training_manual/appendix/contribute.rst:246
+msgid "Remember to leave a line open above and below the image markup."
+msgstr ""
+"Θυμηθείτε να αφήσετε μια κενή γραμμή πάνω και κάτω από τη σήμανση της "
+"εικόνας."
+
+#: ../../docs/training_manual/appendix/contribute.rst:249
+msgid "Internal links"
+msgstr "Εσωτερικοί σύνδεσμοι"
+
+#: ../../docs/training_manual/appendix/contribute.rst:251
+msgid ""
+"To create an anchor for a link, write the following line above the place "
+"where you want the link to point to::"
+msgstr ""
+"Για να δημιουργήσετε μια άγκυρα για έναν σύνδεσμο, γράψτε την ακόλουθη "
+"γραμμή πάνω από το σημείο στο οποίο θέλετε να δείχνει ο σύνδεσμος::"
+
+#: ../../docs/training_manual/appendix/contribute.rst:256
+msgid "Remember to leave a line open above and below this line."
+msgstr ""
+"Θυμηθείτε να αφήσετε μια κενή γραμμή πάνω και κάτω από αυτή τη γραμμή."
+
+#: ../../docs/training_manual/appendix/contribute.rst:257
+msgid "To create a link, refer to it as below::"
+msgstr ""
+"Για να δημιουργήσετε έναν σύνδεσμο, αναφερθείτε σε αυτόν όπως παρακάτω::"
+
 #: ../../docs/training_manual/appendix/contribute.rst:262
 msgid "External links"
 msgstr ""
 "* Για να δημιουργήσετε έναν εξωτερικό σύνδεσμο, γράψτε τον όπως αυτό::"
 
+#: ../../docs/training_manual/appendix/contribute.rst:264
+msgid "To create an external link, write it out like this::"
+msgstr "Για να δημιουργήσετε έναν εξωτερικό σύνδεσμο, γράψτε τον ως εξής::"
+
+#: ../../docs/training_manual/appendix/contribute.rst:269
+msgid "Using monospaced text"
+msgstr "Χρήση μονόχωρου κειμένου"
+
+#: ../../docs/training_manual/appendix/contribute.rst:271
+msgid ""
+"When you are writing text that the user needs to enter, a path name, or the "
+"name of a database element such as a table or column name, you must write it"
+" in ``monospaced text``. For example::"
+msgstr ""
+"Όταν γράφετε κείμενο που ο χρήστης πρέπει να εισάγει, ένα όνομα διαδρομής ή "
+"το όνομα ενός στοιχείου βάσης δεδομένων, όπως ένα όνομα πίνακα ή στήλης, "
+"πρέπει να το γράψετε σε ``monospaced text``. Για παράδειγμα::"
+
+#: ../../docs/training_manual/appendix/contribute.rst:278
+msgid "Labeling GUI items"
+msgstr "Επισήμανση στοιχείων της διεπαφής χρήστη"
+
+#: ../../docs/training_manual/appendix/contribute.rst:280
+msgid ""
+"If you are referring to a GUI item, such as a button, you must write its "
+"name in :guilabel:`the GUI label format`. For example::"
+msgstr ""
+"Αν αναφέρεστε σε ένα στοιχείο της διεπαφής χρήστη, όπως ένα κουμπί, πρέπει "
+"να γράψετε το όνομά του με :guilabel:`the GUI label format`. Για "
+"παράδειγμα::"
+
+#: ../../docs/training_manual/appendix/contribute.rst:285
+msgid ""
+"This also applies if you are mentioning the name of a tool without requiring"
+" the user to click a button."
+msgstr ""
+"Ισχύει επίσης όταν αναφέρετε το όνομα ενός εργαλείου χωρίς να απαιτείται ο "
+"χρήστης να κάνει κλικ σε ένα κουμπί."
+
 #: ../../docs/training_manual/appendix/contribute.rst:289
 msgid "Menu selections"
 msgstr "* Αν καθοδηγείτε έναν χρήστη μέσω μενού, πρέπει να χρησιμοποιήσετε το"
+
+#: ../../docs/training_manual/appendix/contribute.rst:291
+msgid ""
+"If you are guiding a user through menus, you must use the "
+":menuselection:`menu --> selection --> format`. For example::"
+msgstr ""
+"Όταν καθοδηγείτε έναν χρήστη μέσω των μενού, πρέπει να χρησιμοποιήσετε τη "
+"μορφή :menuselection:`menu --> selection --> format`. Για παράδειγμα::"
+
+#: ../../docs/training_manual/appendix/contribute.rst:298
+msgid "Adding notes"
+msgstr "Προσθήκη σημειώσεων"
+
+#: ../../docs/training_manual/appendix/contribute.rst:300
+msgid ""
+"You might need to add a note in the text, which explains extra details that "
+"can't easily be made part of the flow of the lesson. This is the markup::"
+msgstr ""
+"Μπορεί να χρειαστεί να προσθέσετε μια σημείωση στο κείμενο, η οποία εξηγεί "
+"επιπλέον λεπτομέρειες που δεν εντάσσονται εύκολα στη ροή του μαθήματος. Αυτή"
+" είναι η σήμανση::"
+
+#: ../../docs/training_manual/appendix/contribute.rst:313
+msgid "Adding a sponsorship/authorship note"
+msgstr "Προσθήκη σημείωσης χορηγίας/συγγραφής"
 
 #: ../../docs/training_manual/appendix/contribute.rst:315
 msgid ""
@@ -176,3 +719,37 @@ msgstr ""
 " στην ενότητα \"Συνεισφέροντες\" του Προλόγου, μαζί με το/τα όνομα/ονόματα "
 "των τμημάτων που προσθέσατε. Αν κάνατε μόνο βελτιώσεις, διορθώσεις και/ή "
 "προσθήκες, καταχωριστείτε ως επιμελητής."
+
+#: ../../docs/training_manual/appendix/contribute.rst:321
+msgid ""
+"If you have volunteered to write a module, lesson or section in your own "
+"capacity, and not on behalf of a sponsor, you may include an authorship note"
+" below the heading of the module, lesson or section that you authored. This "
+"must take the form ``This [module/lesson/section] contributed by [author "
+"name].`` Do not add further text, contact details, etc. Such details are to "
+"be added in the \"Contributors\" section of the Foreword, along with the "
+"name(s) of the part(s) you added. If you only made enhancements, corrections"
+" and/or additions, list yourself as an editor."
+msgstr ""
+"Αν έχετε γράψει οικειοθελώς μια ενότητα, ένα μάθημα ή ένα τμήμα με δική σας "
+"πρωτοβουλία και όχι εκ μέρους χορηγού, μπορείτε να συμπεριλάβετε μια "
+"σημείωση συγγραφής κάτω από την κεφαλίδα της ενότητας, του μαθήματος ή του "
+"τμήματος που γράψατε. Πρέπει να έχει τη μορφή ``This [module/lesson/section]"
+" contributed by [author name].`` Μην προσθέσετε περαιτέρω κείμενο, στοιχεία "
+"επικοινωνίας κ.λπ. Τα στοιχεία αυτά προστίθενται στην ενότητα "
+"«Συνεισφέροντες» του «Προλόγου», μαζί με το όνομα ή τα ονόματα των τμημάτων "
+"που προσθέσατε. Αν κάνατε μόνο βελτιώσεις, διορθώσεις και/ή προσθήκες, "
+"αναφέρετε τον εαυτό σας ως επιμελητή."
+
+#: ../../docs/training_manual/appendix/contribute.rst:331
+msgid "Thank You!"
+msgstr "Ευχαριστούμε!"
+
+#: ../../docs/training_manual/appendix/contribute.rst:333
+msgid ""
+"Thank you for contributing to this project! By so doing, you are making QGIS"
+" more accessible to users and adding value to the QGIS project as a whole."
+msgstr ""
+"Σας ευχαριστούμε που συνεισφέρετε σε αυτό το έργο! Με αυτόν τον τρόπο, "
+"κάνετε το QGIS πιο προσβάσιμο στους χρήστες και προσθέτετε αξία στο έργο "
+"QGIS στο σύνολό του."
