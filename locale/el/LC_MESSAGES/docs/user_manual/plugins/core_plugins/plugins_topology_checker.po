@@ -7,7 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -84,6 +84,18 @@ msgstr ""
 msgid "To enable the :guilabel:`Topology checker` plugin:"
 msgstr "Για να ενεργοποιήσετε το πρόσθετο :guilabel:`Έλεγχος τοπολογίας`:"
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:31
+msgid "Go to :guilabel:`Plugins` menu"
+msgstr "Μεταβείτε στο μενού :guilabel:`Πρόσθετα`"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:32
+msgid ""
+"Open |showPluginManager| :guilabel:`Manage and Install plugins` and choose "
+"|pluginInstalled| :guilabel:`Installed`"
+msgstr ""
+"Ανοίξτε το |showPluginManager| :guilabel:`Διαχείριση και εγκατάσταση "
+"πρόσθετων` και επιλέξτε το |pluginInstalled| :guilabel:`Εγκατεστημένα`"
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:137
 msgid "showPluginManager"
 msgstr "showPluginManager"
@@ -92,6 +104,11 @@ msgstr "showPluginManager"
 msgid "pluginInstalled"
 msgstr "pluginInstalled"
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:34
+msgid "Enable |checkbox| |topologyChecker| :guilabel:`Topology checker`"
+msgstr ""
+"Ενεργοποιήστε το |checkbox| |topologyChecker| :guilabel:`Έλεγχος τοπολογίας`"
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:131
 msgid "checkbox"
 msgstr "checkbox"
@@ -99,6 +116,15 @@ msgstr "checkbox"
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:143
 msgid "topologyChecker"
 msgstr "topologyChecker"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:35
+msgid ""
+"Close the :guilabel:`Plugin manager` dialog. A |topologyChecker| "
+":guilabel:`Topology checker` entry is added to the :guilabel:`Vector` menu."
+msgstr ""
+"Κλείστε το παράθυρο διαλόγου :guilabel:`Διαχείριση πρόσθετων`. Θα προστεθεί "
+"μια καταχώρηση |topologyChecker| :guilabel:`Έλεγχος τοπολογίας` στο μενού "
+":guilabel:`Διάνυσμα`."
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:39
 msgid ""
@@ -117,13 +143,212 @@ msgstr "options"
 msgid "On **point layers** the following rules are available:"
 msgstr "Στα **επίπεδα σημείων** είναι διαθέσιμοι οι ακόλουθοι κανόνες:"
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:44
+msgid ""
+":guilabel:`Must be covered by`: Here you can choose a vector layer from your"
+" project. Points that aren't covered by the given vector layer occur in the "
+"'Error' field."
+msgstr ""
+":guilabel:`Πρέπει να καλύπτονται από`: Εδώ μπορείτε να επιλέξετε ένα "
+"διανυσματικό επίπεδο από το έργο σας. Τα σημεία που δεν καλύπτονται από το "
+"δεδομένο διανυσματικό επίπεδο εμφανίζονται στο πεδίο 'Error'."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:46
+msgid ""
+":guilabel:`Must be covered by endpoints of`: Here you can choose a line "
+"layer from your project."
+msgstr ""
+":guilabel:`Πρέπει να καλύπτονται από τα σημεία τέλους`: Εδώ μπορείτε να "
+"επιλέξετε ένα επίπεδο γραμμών από το έργο σας."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:47
+msgid ""
+":guilabel:`Must be inside`: Here you can choose a polygon layer from your "
+"project. The points must be inside a polygon. Otherwise, QGIS writes an "
+"'Error' for the point."
+msgstr ""
+":guilabel:`Πρέπει να βρίσκονται μέσα σε`: Εδώ μπορείτε να επιλέξετε ένα "
+"επίπεδο πολυγώνων από το έργο σας. Τα σημεία πρέπει να βρίσκονται μέσα σε "
+"ένα πολύγωνο. Αλλιώς, το QGIS καταγράφει ένα 'Error' για το σημείο."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:49
+msgid ""
+":guilabel:`Must not have duplicates`: Whenever a point is represented twice "
+"or more, it will occur in the 'Error' field."
+msgstr ""
+":guilabel:`Δεν επιτρέπονται διπλά`: Όποτε ένα σημείο αναπαρίσταται δύο ή "
+"περισσότερες φορές, εμφανίζεται στο πεδίο 'Error'."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:51
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:61
+msgid ""
+":guilabel:`Must not have invalid geometries`: Checks whether the geometries "
+"are valid."
+msgstr ""
+":guilabel:`Δεν επιτρέπονται μη έγκυρες γεωμετρίες`: Ελέγχει αν οι γεωμετρίες"
+" είναι έγκυρες."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:52
+msgid ""
+":guilabel:`Must not have multi-part-geometries`: All multi-part points are "
+"written into the 'Error' field."
+msgstr ""
+":guilabel:`Δεν επιτρέπονται γεωμετρίες πολλαπλών τμημάτων`: Όλα τα σημεία "
+"πολλαπλών τμημάτων καταγράφονται στο πεδίο 'Error'."
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:55
 msgid "On **line layers**, the following rules are available:"
 msgstr "Στα **επίπεδα γραμμών**, είναι διαθέσιμοι οι ακόλουθοι κανόνες:"
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:57
+msgid ""
+":guilabel:`End points must be covered by`: Here you can select a point layer"
+" from your project."
+msgstr ""
+":guilabel:`Τα σημεία τέλους πρέπει να καλύπτονται από`: Εδώ μπορείτε να "
+"επιλέξετε ένα επίπεδο σημείων από το έργο σας."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:58
+msgid ""
+":guilabel:`Must not have dangles`: This will show the overshoots in the line"
+" layer."
+msgstr ""
+":guilabel:`Δεν επιτρέπονται κρεμαστοί κόμβοι`: Αυτό θα εμφανίσει τις "
+"προεκτάσεις στο επίπεδο γραμμών."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:59
+msgid ""
+":guilabel:`Must not have duplicates`: Whenever a line feature is represented"
+" twice or more, it will occur in the 'Error' field."
+msgstr ""
+":guilabel:`Δεν επιτρέπονται διπλά`: Όποτε ένα χαρακτηριστικό γραμμής "
+"αναπαρίσταται δύο ή περισσότερες φορές, εμφανίζεται στο πεδίο 'Error'."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:62
+msgid ""
+":guilabel:`Must not have multi-part geometries`: Sometimes, a geometry is "
+"actually a collection of simple (single-part) geometries. Such a geometry is"
+" called multi-part geometry. If it contains just one type of simple "
+"geometry, we call it multi-point, multi-linestring or multi-polygon. All "
+"multi-part lines are written into the 'Error' field."
+msgstr ""
+":guilabel:`Δεν επιτρέπονται γεωμετρίες πολλαπλών τμημάτων`: Μερικές φορές, "
+"μια γεωμετρία είναι στην πραγματικότητα μια συλλογή απλών γεωμετριών (ενός "
+"τμήματος). Μια τέτοια γεωμετρία ονομάζεται γεωμετρία πολλαπλών τμημάτων. Αν "
+"περιέχει μόνο έναν τύπο απλής γεωμετρίας, την ονομάζουμε multi-point, multi-"
+"linestring ή multi-polygon. Όλες οι γραμμές πολλαπλών τμημάτων καταγράφονται"
+" στο πεδίο 'Error'."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:67
+msgid ""
+":guilabel:`Must not have pseudos`: A line geometry's endpoint should be "
+"connected to the endpoints of two other geometries. If the endpoint is "
+"connected to only one other geometry's endpoint, the endpoint is called a "
+"pseudo node."
+msgstr ""
+":guilabel:`Δεν επιτρέπονται ψευδείς κόμβοι`: Το σημείο τέλους μιας "
+"γεωμετρίας γραμμής πρέπει να συνδέεται με τα σημεία τέλους δύο άλλων "
+"γεωμετριών. Αν το σημείο τέλους συνδέεται με το σημείο τέλους μόνο μιας "
+"άλλης γεωμετρίας, το σημείο τέλους ονομάζεται ψευδής κόμβος."
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:71
 msgid "On **polygon layers**, the following rules are available:"
 msgstr "Στα **επίπεδα πολυγώνων**, είναι διαθέσιμοι οι ακόλουθοι κανόνες:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:73
+msgid ""
+":guilabel:`Must contain`: Polygon layer must contain at least one point "
+"geometry from the second layer."
+msgstr ""
+":guilabel:`Πρέπει να περιέχει`: Το επίπεδο πολυγώνων πρέπει να περιέχει "
+"τουλάχιστον μία γεωμετρία σημείου από το δεύτερο επίπεδο."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:75
+msgid ""
+":guilabel:`Must not have duplicates`: Polygons from the same layer must not "
+"have identical geometries. Whenever a polygon feature is represented twice "
+"or more it will occur in the 'Error' field."
+msgstr ""
+":guilabel:`Δεν επιτρέπονται διπλά`: Τα πολύγωνα του ίδιου επιπέδου δεν "
+"πρέπει να έχουν ταυτόσημες γεωμετρίες. Όποτε ένα χαρακτηριστικό πολυγώνου "
+"αναπαρίσταται δύο ή περισσότερες φορές, εμφανίζεται στο πεδίο 'Error'."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:78
+msgid ""
+":guilabel:`Must not have gaps`: Adjacent polygons should not form gaps "
+"between them. Administrative boundaries could be mentioned as an example (US"
+" state polygons do not have any gaps between them...)."
+msgstr ""
+":guilabel:`Δεν επιτρέπονται κενά`: Τα γειτονικά πολύγωνα δεν πρέπει να "
+"σχηματίζουν κενά μεταξύ τους. Ένα παράδειγμα είναι τα διοικητικά όρια (τα "
+"πολύγωνα των πολιτειών των ΗΠΑ δεν έχουν κενά μεταξύ τους...)."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:81
+msgid ""
+":guilabel:`Must not have invalid geometries`: Checks whether the geometries "
+"are valid. Some of the rules that define a valid geometry are:"
+msgstr ""
+":guilabel:`Δεν επιτρέπονται μη έγκυρες γεωμετρίες`: Ελέγχει αν οι γεωμετρίες"
+" είναι έγκυρες. Κάποιοι από τους κανόνες που ορίζουν μια έγκυρη γεωμετρία "
+"είναι:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:84
+msgid "Polygon rings must close."
+msgstr "Οι δακτύλιοι των πολυγώνων πρέπει να είναι κλειστοί."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:85
+msgid ""
+"Rings that define holes should be inside rings that define exterior "
+"boundaries."
+msgstr ""
+"Οι δακτύλιοι που ορίζουν τρύπες πρέπει να βρίσκονται μέσα στους δακτυλίους "
+"που ορίζουν τα εξωτερικά όρια."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:86
+msgid ""
+"Rings may not self-intersect (they may neither touch nor cross one another)."
+msgstr ""
+"Οι δακτύλιοι δεν πρέπει να διασταυρώνονται με τον εαυτό τους (δεν πρέπει "
+"ούτε να αγγίζουν ούτε να διασταυρώνουν ο ένας τον άλλον)."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:87
+msgid "Rings may not touch other rings, except at a point."
+msgstr ""
+"Οι δακτύλιοι δεν μπορούν να αγγίζουν άλλους δακτυλίους, εκτός από ένα "
+"σημείο."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:89
+msgid ""
+":guilabel:`Must not have multi-part geometries`: Sometimes, a geometry is "
+"actually a collection of simple (single-part) geometries. Such a geometry is"
+" called multi-part geometry. If it contains just one type of simple "
+"geometry, we call it multi-point, multi-linestring or multi-polygon. For "
+"example, a country consisting of multiple islands can be represented as a "
+"multi-polygon."
+msgstr ""
+":guilabel:`Δεν επιτρέπονται γεωμετρίες πολλαπλών τμημάτων`: Μερικές φορές, "
+"μια γεωμετρία είναι στην πραγματικότητα μια συλλογή απλών γεωμετριών (ενός "
+"τμήματος). Μια τέτοια γεωμετρία ονομάζεται γεωμετρία πολλαπλών τμημάτων. Αν "
+"περιέχει μόνο έναν τύπο απλής γεωμετρίας, την ονομάζουμε multi-point, multi-"
+"linestring ή multi-polygon. Για παράδειγμα, μια χώρα που αποτελείται από "
+"πολλά νησιά μπορεί να αναπαρασταθεί ως multi-polygon."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:94
+msgid ""
+":guilabel:`Must not overlap`: Adjacent polygons should not share common "
+"area."
+msgstr ""
+":guilabel:`Δεν επιτρέπεται επικάλυψη`: Τα γειτονικά πολύγωνα δεν πρέπει να "
+"μοιράζονται κοινή περιοχή."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:95
+msgid ""
+":guilabel:`Must not overlap with`: Adjacent polygons from one layer should "
+"not share common area with polygons from another layer."
+msgstr ""
+":guilabel:`Δεν επιτρέπεται επικάλυψη με`: Τα γειτονικά πολύγωνα ενός "
+"επιπέδου δεν πρέπει να μοιράζονται κοινή περιοχή με πολύγωνα ενός άλλου "
+"επιπέδου."
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:98
 msgid ""
@@ -142,6 +367,28 @@ msgstr ""
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:103
+msgid ":guilabel:`Select All` the rules"
+msgstr ":guilabel:`Επιλογή όλων` των κανόνων"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:104
+msgid ":guilabel:`Activate` or :guilabel:`Deactivate` the selected rules"
+msgstr ""
+":guilabel:`Ενεργοποίηση` ή :guilabel:`Απενεργοποίηση` των επιλεγμένων "
+"κανόνων"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:105
+msgid ":guilabel:`Toggle activation` of selected rules"
+msgstr ":guilabel:`Εναλλαγή ενεργοποίησης` των επιλεγμένων κανόνων"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:106
+msgid ""
+":guilabel:`Delete` selected rules. This can also be achieved with the "
+"|symbologyRemove| :sup:`Delete selected rules` button."
+msgstr ""
+":guilabel:`Διαγραφή` επιλεγμένων κανόνων. Αυτό μπορεί να επιτευχθεί και με "
+"το κουμπί |symbologyRemove| :sup:`Διαγραφή επιλεγμένων κανόνων`."
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:141
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
@@ -153,6 +400,34 @@ msgid ""
 msgstr ""
 "Πατήστε :guilabel:`OK` και στη συνέχεια επιλέξτε από το πάνελ "
 ":guilabel:`Έλεγχος τοπολογίας`:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:111
+msgid ""
+"|validateAll| :sup:`Validate All`: applies the active rules to all the "
+"features of the involved layer(s)"
+msgstr ""
+"|validateAll| :sup:`Επικύρωση όλων`: εφαρμόζει τους ενεργούς κανόνες σε όλα "
+"τα χαρακτηριστικά του/των σχετικών επιπέδων"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:145
+msgid "validateAll"
+msgstr "validateAll"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:113
+msgid ""
+"or |validateExtent| :sup:`Validate Extent`: applies the active rules to the "
+"features of the involved layer(s), within the current map canvas. The button"
+" is kept pushed and the results will update as the map canvas extent "
+"changes."
+msgstr ""
+"ή |validateExtent| :sup:`Επικύρωση περιοχής χάρτη`: εφαρμόζει τους ενεργούς "
+"κανόνες στα χαρακτηριστικά του/των σχετικών επιπέδων, εντός της τρέχουσας "
+"περιοχής του καμβά χάρτη. Το κουμπί παραμένει πατημένο και τα αποτελέσματα "
+"ενημερώνονται καθώς αλλάζει η περιοχή του καμβά χάρτη."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:147
+msgid "validateExtent"
+msgstr "validateExtent"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_topology_checker.rst:117
 msgid ""
