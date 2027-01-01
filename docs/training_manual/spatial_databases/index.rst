@@ -5,7 +5,7 @@ Module: Spatial Database Concepts with PostGIS / PostgreSQL
 Spatial Databases allow the storage of the geometries of records inside a
 Database as well as providing functionality for querying and retrieving the
 records using these Geometries. In this module we will use PostGIS, an
-extension to PostgreSQL, to learn how to setup a spatial database, import data
+extension to PostgreSQL, to learn how to set up a spatial database, import data
 into the database and make use of the geographic functions that PostGIS offers.
 
 While working through this section, you may want to keep a copy of the **PostGIS
@@ -15,7 +15,7 @@ Another useful resource is the `online <https://postgis.net/documentation/>`_ Po
 documentation.
 
 There are also some more extensive tutorials on PostGIS and Spatial Databases
-created by Boundless that are now hosted on the PostGIS's website:
+created by Boundless that are now hosted on the PostGIS website:
 
 * `Introduction to PostGIS <https://postgis.net/workshops/postgis-intro/>`_
 * `PostGIS Database Tips and Tricks

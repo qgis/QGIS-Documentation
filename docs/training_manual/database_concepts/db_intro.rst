@@ -334,7 +334,7 @@ this:
    :align: center
 
 The ER Diagram helps us to express 'one to many' relationships. In this case
-the arrow symbol show that one street can have many people living on it.
+the arrow symbol shows that one street can have many people living on it.
 
 :abbr:`★★☆ (Moderate level)` Try Yourself:
 ...............................................................................

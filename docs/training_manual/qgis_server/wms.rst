@@ -15,7 +15,7 @@ is prepared see the :ref:`Creatingwmsfromproject` section.
 .. note::
 
  This module presents the URLs so that the audience can easily distinguish
- the parameters and parameters values. While the normal format is:
+ the parameters and parameter values. While the normal format is:
 
  ::
 
@@ -32,7 +32,7 @@ is prepared see the :ref:`Creatingwmsfromproject` section.
  Pasting them into Mozilla Firefox works properly but other web browsers
  like Chrome may add unwanted spaces between the ``field:parameter`` pairs.
  So, if you encounter this issue you can either use Firefox or modify
- the URLs so that they're in one line format.
+ the URLs so that they're in a one-line format.
 
 Let's make a WMS GetCapabilities request in the web browser or with curl:
 
@@ -56,8 +56,8 @@ e.g. what layers does it serve, the geographical coverage, in
 what format, what version of WMS etc.
 
 As QGIS is also a :ref:`ogc-wms` you can create a new WMS server connection
-with the help of the above GetCapabilities url. See the :ref:`wms-services`
-or the  :ref:`ogc-wms-servers` section on how to do it.
+with the help of the above GetCapabilities URL. See the :ref:`wms-services`
+or the :ref:`ogc-wms-servers` section on how to do it.
 
 By adding the ``countries`` WMS layer to your QGIS project you should get an image
 like the one below:
@@ -79,7 +79,7 @@ Logging
 -------
 
 When you're setting up a server, the logs are always important as they show
-you what's going on. We have setup in the :file:`*.conf` file the following logs:
+you what's going on. We have set up in the :file:`*.conf` file the following logs:
 
 * QGIS Server log at :file:`/logs/qgisserver.log`
 * ``qgisplatform.demo`` Apache access log at :file:`qgisplatform.demo.access.log`
@@ -104,7 +104,7 @@ of QGIS Server in the QGIS Server log etc.
 .. note::
 
  * If you look at the logs in the following sections you should get a better
-   understanding on what's happening.
+   understanding of what's happening.
  * By restarting Apache while looking in the QGIS Server log you can find
    some extra pointers on how things work.
 
@@ -137,7 +137,7 @@ The above request should output the following image:
 .. figure:: img/getmap_simple_request.jpg
    :align: center
 
-   Qgis Server response after a simple GetMap request
+   QGIS Server response after a simple GetMap request
 
 :abbr:`★★☆ (Moderate level)` Try Yourself: Change the Image and Layers parameters
 ------------------------------------------------------------------------------------
@@ -253,8 +253,8 @@ request that exemplifies this amazing feature is:
  http://qgisplatform.demo/cgi-bin/qgis_mapserv.fcgi
  ?map=/home/qgis/projects/world.qgs
  &SERVICE=WMS
- &VERSION=1.3.0&
- REQUEST=GetPrint
+ &VERSION=1.3.0
+ &REQUEST=GetPrint
  &FORMAT=pdf
  &TRANSPARENT=true
  &SRS=EPSG:3857
@@ -280,7 +280,7 @@ You can install it like this:
 * As user ``qgis`` go to the home directory with ``cd /home/qgis``.
 * Download the QWC project from `here <https://github.com/qgis/QGIS-Web-Client/archive/master.zip>`_ and unzip it.
 * Make a symbolic link to the ``/var/www/html`` directory as it's the ``DocumentRoot`` that
-  we've setup in the virtual host configuration. If you unzipped the archive under
+  we've set up in the virtual host configuration. If you unzipped the archive under
   :file:`/home/qgis/Downloads/QGIS-Web-Client-master` we can do that with
   ``sudo ln -s /home/qgis/Downloads/QGIS-Web-Client-master /var/www/html/``.
 * Access http://qgisplatform.demo/QGIS-Web-Client-master/site/qgiswebclient.html?map=/home/qgis/projects/world.qgs
@@ -300,7 +300,7 @@ help so that you can better discover the QWC possibilities.
 In Conclusion
 -------------------------------------------------------------------------------
 
-You learned how use QGIS Server to provide WMS Services.
+You learned how to use QGIS Server to provide WMS Services.
 
 What's Next?
 -------------------------------------------------------------------------------

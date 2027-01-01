@@ -3,7 +3,7 @@ The processing log
 
 .. note:: This lesson describes the processing log.
 
-All the analysis performed with the processing framework is logged in QGIS logging system.
+All the analysis performed with the processing framework is logged in the QGIS logging system.
 This allows you to know more about what has been done with the processing tools,
 to solve problems when they happen, and also to re--run previous operations,
 since the logging system also implements some interactivity.
@@ -23,14 +23,14 @@ which might be a problem in the installation of the external software or an issu
 Even if the algorithm could be executed, some algorithms might leave warnings in case the result might not be right.
 For instance, when executing an interpolation algorithm with a very small amount of points,
 the algorithm can run and will produce a result, but it is likely that it will not be correct, since more points should be used.
-It's a good idea to regularly check for this type of warnings if you are not sure about some aspect of a given algorithm.
+It's a good idea to regularly check for this type of warning if you are not sure about some aspect of a given algorithm.
 
 From the :menuselection:`Processing --> History...` menu, you'll find *algorithms* that are executed,
-regardless of they are executed from the GUI or from the console (which will be explained later in this manual).
+regardless of whether they are executed from the GUI or from the console (which will be explained later in this manual).
 The execution is stored in this dialog as a console call.
 That means that every time you run an algorithm, a console command is added to the log,
 and you have the full history of your working session.
-Here is how that history looks like:
+Here is what that history looks like:
 
 .. figure:: img/log/history.png
 

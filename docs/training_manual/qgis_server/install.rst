@@ -17,7 +17,7 @@ any Debian based distribution like Ubuntu and its derivatives.
 -------------------------------------------------------------------------------
 
 In this lesson we're going to do only the install from packages as shown
-`here <https://qgis.org/resources/installation-guide/#linux>`_ .
+`here <https://qgis.org/resources/installation-guide/#linux>`_.
 
 Install QGIS Server with:
 
@@ -77,14 +77,14 @@ The Apache HTTP Server installation process is detailed in :ref:`httpserver` sec
 
 Let's create another Apache virtual host pointing to QGIS Server. You can
 choose whatever name you like (``coco.bango``, ``super.duper.training``,
-``example.com``, etc.) but for simplicity sake we're going to use ``myhost``.
+``example.com``, etc.) but for simplicity's sake we're going to use ``myhost``.
 
 * Let's set up the ``myhost`` name to point to the localhost IP by adding
-  ``127.0.0.1 x`` to the :file:`/etc/hosts` with the following command:
+  ``127.0.0.1 myhost`` to :file:`/etc/hosts` with the following command:
   ``sh -c "echo '127.0.0.1 myhost' >> /etc/hosts"`` or by manually
   editing the file with ``gedit /etc/hosts``.
 * We can check that ``myhost`` points to the localhost by running in the terminal
-  the  ``ping myhost`` command which should output:
+  the ``ping myhost`` command which should output:
 
 .. code-block:: bash
 
@@ -94,7 +94,7 @@ choose whatever name you like (``coco.bango``, ``super.duper.training``,
    64 bytes from localhost (127.0.0.1): icmp_seq=2 ttl=64 time=0.029 ms
 
 * Let's try if we can access QGIS Server from the ``myhost`` site by doing:
-  ``curl http://myhost/cgi-bin/qgis_mapserv.fcgi`` or by accessing the url from
+  ``curl http://myhost/cgi-bin/qgis_mapserv.fcgi`` or by accessing the URL from
   your Debian box browser. You will probably get:
 
 .. code-block:: html
@@ -110,7 +110,7 @@ choose whatever name you like (``coco.bango``, ``super.duper.training``,
    </body></html>
 
 * Apache doesn't know that he's supposed to answer requests pointing to the server
-  named ``myhost``. In order to setup the virtual host the simplest way would
+  named ``myhost``. In order to set up the virtual host the simplest way would
   be to make a ``myhost.conf`` file in the :file:`/etc/apache2/sites-available`
   directory that has the same content as :file:`qgis.demo.conf` except
   for the ``ServerName`` line that should be ``ServerName myhost``. You could
@@ -118,7 +118,7 @@ choose whatever name you like (``coco.bango``, ``super.duper.training``,
   would be shared but this is optional.
 * Let's now enable the virtual host with ``a2ensite myhost.conf``
   and then reload the Apache service with ``service apache2 reload``.
-* If you try again to access the http://myhost/cgi-bin/qgis_mapserv.fcgi url
+* If you try again to access the http://myhost/cgi-bin/qgis_mapserv.fcgi URL
   you'll notice everything is working now!
 
 In Conclusion

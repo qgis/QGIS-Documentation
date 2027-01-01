@@ -41,11 +41,11 @@ This time the parameters window should look like this before pressing the :guila
 .. figure:: img/vector_calculator/ratio.png
 
 
-In earlier version, since both fields are of type integer, the result would be truncated to an integer.
-In this case the formula should be: ``1.0 *  "MALES"  /  "FEMALES"``, to indicate that we want floating point number a result.
+In earlier versions, since both fields are of type integer, the result would be truncated to an integer.
+In this case the formula should be: ``1.0 *  "MALES"  /  "FEMALES"``, to indicate that we want a floating point number as a result.
 
 We can use conditional functions to have a new field with ``male`` or ``female`` text strings
-instead of those ratio value, using the following formula::
+instead of those ratio values, using the following formula::
 
    CASE WHEN  "MALES" > "FEMALES"  THEN 'male' ELSE 'female' END
 

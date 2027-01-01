@@ -70,7 +70,7 @@ right corner of QGIS.
    :guilabel:`Filter` field.
    A few CRSs should appear in the
    :guilabel:`Predefined Reference Systems` field below.
-#. Select :guilabel:`WGS 84 / NSIDC EASE-Grid 2.0 Global | EPSG:6933`
+#. Select the :guilabel:`WGS 84 / NSIDC EASE-Grid 2.0 Global | EPSG:6933`
    entry by clicking on it, and then click :guilabel:`OK`.
 
    Notice how the shape of South Africa changes.
@@ -102,7 +102,7 @@ in different CRSs.
 
 Sometimes you need to export an existing dataset with another CRS.
 As we will see in the next lesson, if you need to make distance
-calculations on layer, it is always better to have the layer in a
+calculations on a layer, it is always better to have the layer in a
 projected coordinate system.
 
 Be aware that the 'on the fly' reprojection is related to the
@@ -143,7 +143,7 @@ You can easily export the layer with another CRS.
 #. Click :guilabel:`OK`
 
 You can now compare the old and new projections of the layer and see that they
-are in two different CRS but they are still overlapping.
+are in two different CRSs but they are still overlapping.
 
 
 :abbr:`★★★ (Advanced level)` Follow Along: Creating Your Own Projection

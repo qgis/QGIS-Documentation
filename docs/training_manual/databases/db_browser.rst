@@ -13,8 +13,8 @@ using the QGIS Browser interface.
 -----------------------------------------------------------------------------------------
 
 We have already briefly looked at how to add tables from a database as QGIS
-layers, now lets look at this in a bit more detail and look at the different
-ways this can be done in QGIS. Lets start by looking at the new Browser
+layers, now let's look at this in a bit more detail and look at the different
+ways this can be done in QGIS. Let's start by looking at the new Browser
 interface.
 
 * Start a new empty map in QGIS.

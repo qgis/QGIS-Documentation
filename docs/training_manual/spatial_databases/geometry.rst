@@ -27,7 +27,7 @@ Try Yourself: :abbr:`★★☆ (Moderate level)`
   table!
 * Also add a constraint to prevent any geometries being added that are
   not LINESTRINGS or null.
-* Create a spatial index on the new geometry column
+* Create a spatial index on the new geometry column.
 
 .. admonition:: Answer
   :class: dropdown

@@ -93,7 +93,7 @@ Your task is to digitize the missing forest stands.
 
 Before you start, spend some time reviewing the forest stands already
 digitized and the corresponding forest in the image. Try to get an idea about
-how the stands borders are decided, it helps if you have some forestry knowledge.
+how the stands' borders are decided. It helps if you have some forestry knowledge.
 
 Some points to consider:
 
@@ -173,7 +173,7 @@ that must be taken into account when doing the forest planning:
 * Two locations of a protected species of Siberian flying squirrel (Pteromys volans) have been identified.
   According to the regulation, an area of 15 meters around the spots must be left untouched.
 * A riparian forest of special interest that is growing along a stream in the area must be protected.
-  In a visit to the field, it was found that 20 meters to both sides of the stream must be protected.
+  On a visit to the field, it was found that 20 meters to both sides of the stream must be protected.
 
 You have a vector file containing the information about the squirrel locations
 and another containing the digitized stream running from the North area towards the lake.
@@ -209,7 +209,7 @@ the protected location should also be taken into account.
 
 |
 
-For the protection of the squirrels locations, you are going to add a new
+For the protection of the squirrels' locations, you are going to add a new
 attribute (column) to your new forest stands that will contain information
 about locations that have to be protected. This information will then be
 available whenever a forest operation is planned, and the field team will be
@@ -236,7 +236,7 @@ Now you have a new forest stands layer, :file:`stands_squirrel.shp`
 showing the protection information for the Siberian flying squirrel.
 
 #. Open the attribute table of the ``stands_squirrel`` layer
-#. Sort the table by clicking on :guilabel:`point_pr` field in the table header.
+#. Sort the table by clicking on the :guilabel:`point_pr` field in the table header.
 
    .. figure:: img/stands_squirrel_table.png
       :align: center
@@ -247,7 +247,7 @@ showing the protection information for the Siberian flying squirrel.
    that there are protection considerations to be taken into account.
    Then he or she can get the location from the ``squirrel`` dataset,
    and visit the area to mark the corresponding buffer around the location
-   so that the operators in the field can avoid disturbing the squirrels environment.
+   so that the operators in the field can avoid disturbing the squirrels' environment.
 
 .. Todo? Consider doing an intersection between the buffer and stands layers
  to actually delimitate area people should not go to?
@@ -277,7 +277,7 @@ In Conclusion
 You have seen how to interpret CIR images to digitize forest stands. Of course
 it would take some practice to make more accurate stands and usually using other
 information like soil maps would give better results, but you know now the basis
-for this type of task. And adding information from other datasets resulted to
+for this type of task. And adding information from other datasets turned out to
 be quite a trivial task.
 
 What's Next?

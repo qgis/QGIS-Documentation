@@ -26,7 +26,7 @@ Adding a Module
 
 To add a new module:
 
-#. First create a new directory (directly under the  top-level
+#. First create a new directory (directly under the top-level
    of the :file:`qgis-training-manual` directory) with the name of the new module.
 #. Under this new directory, create a file called :file:`index.rst`.
    Leave this file blank for now.
@@ -53,7 +53,7 @@ To add a new module:
    #. write a first line of asterisks (``*``).
    #. Follow this with a line containing the markup phrase ``Module:``,
       followed by the name of your module.
-   #. End this off with another line of same number of asterisks.
+   #. End this off with another line of the same number of asterisks.
 
    .. note:: The underline and the overline should not be shorter than the
     line containing the module title.

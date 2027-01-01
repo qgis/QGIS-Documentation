@@ -70,7 +70,7 @@ License
 The Free Quantum GIS Training Manual by Linfiniti Consulting CC. is based on
 an earlier version from Linfiniti and is licensed under a
 `Creative Commons Attribution 4.0 International <https://creativecommons.org/licenses/by/4.0/>`_.
-Permissions beyond the scope of this license may be available at below.
+Permissions beyond the scope of this license may be available below.
 
 
 We have published this QGIS training manual under a liberal license that allows
@@ -157,4 +157,4 @@ version which is part of the QGIS documentation website (https://www.qgis.org/re
 
 .. note::
    The documentation website contains links to both online and PDF versions of
-   the Training manual and other parts of the QGIS documentation.
+   the Training Manual and other parts of the QGIS documentation.

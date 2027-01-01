@@ -28,7 +28,7 @@ capabilities of GRASS.
 The :file:`g_aspect` layer is stored within the :guilabel:`grass_mapset` Mapset
 so you can remove the layer from the canvas and reload it whenever you want.
 
-:abbr:`★☆☆ (Basic level)` Follow Along: Get basic statistic of raster layer
+:abbr:`★☆☆ (Basic level)` Follow Along: Get basic statistics of raster layer
 -------------------------------------------------------------------------------
 
 We want to know some basic statistics of the ``g_dem`` raster layer.
@@ -53,20 +53,20 @@ We want to know some basic statistics of the ``g_dem`` raster layer.
 -------------------------------------------------------------------------------
 
 Reclassifying a raster layer is a very useful task. We just created the
-:file:`g_aspect` layer from the :file:`g_dem` one. The value range gets from 0
+:file:`g_aspect` layer from the :file:`g_dem` one. The value range goes from 0
 (North) passing through 90 (East), 180 (South), 270 (West) and finally to 360
 (North again). We can reclassify the :file:`g_aspect` layer to have just 4
 **categories** following specific *rules* (North = 1, East = 2, South = 3 and
 West = 4).
 
-Grass reclassify tool accepts a ``txt`` file with the defined rules. Writing the
+The GRASS reclassify tool accepts a ``txt`` file with the defined rules. Writing the
 rules is very simple and the GRASS Manual contains very good description.
 
 .. tip:: Each GRASS tool has its own Manual tab. Take the time to read the
-  description of the tool you are using to don't miss some useful parameters
+  description of the tool you are using so you don't miss some useful parameters.
 
 
-#. Load the :file:`g_aspect` layer or, if you don't have create it, go back to the
+#. Load the :file:`g_aspect` layer or, if you haven't created it, go back to the
    :ref:`grass_aspect` section.
 #. Look for the :guilabel:`r.reclass` module by searching for it in the
    :guilabel:`Filter` field of the :guilabel:`Modules List` tab
@@ -79,7 +79,7 @@ rules is very simple and the GRASS Manual contains very good description.
 
 #. Click on :guilabel:`View Output` to load the reclassified raster in the canvas
 
-   The new layer is made up by just 4 values (1, 2, 3, and 4) and it is easier to
+   The new layer is made up of just 4 values (1, 2, 3, and 4) and it is easier to
    manage and to process.
 
    .. figure:: img/grass_reclass_result.png
@@ -125,8 +125,8 @@ Try to reclassify the ``g_dem`` layer into 3 new categories:
 :abbr:`★★☆ (Moderate level)` Follow Along: The Mapcalc Tool
 ------------------------------------------------------------------------------
 
-The Mapcalc tools is similar to the Raster Calculator of QGIS. You can perform
-mathematical operation on one or more raster layers and the final result will
+The Mapcalc tool is similar to the Raster Calculator of QGIS. You can perform
+mathematical operations on one or more raster layers and the final result will
 be a new layer with the calculated values.
 
 The aim of the next exercise is to extract the values greater than 1000 from the
@@ -158,7 +158,7 @@ The aim of the next exercise is to extract the values greater than 1000 from the
    * :guilabel:`Delete selected item`: Removes the selected item from the current
      mapcalc sheet, but not from the mapset (if it is an existing raster)
    * :guilabel:`Open`: Open an existing file with the operation defined
-   * :guilabel:`Save`: Save all the operation in a file
+   * :guilabel:`Save`: Save all the operations in a file
    * :guilabel:`Save as`: Save all the operations as a new file on the disk.
 
 #. Using these tools, construct the following algorithm:

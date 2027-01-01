@@ -188,7 +188,7 @@ layers:
    and the ``Sampled Points`` layer as the target layer.
 #. Set their ``id`` field as unique field references
 #. Change the :guilabel:`Output matrix type` option into :guilabel:`Summary distance matrix`.
-#. set value of :guilabel:`Use only the nearest (k) target points` to ``2``.
+#. Set the value of :guilabel:`Use only the nearest (k) target points` to ``2``.
 #. If you want you can save the output layer as a file or just run the
    algorithm and save the temporary output layer later.
 

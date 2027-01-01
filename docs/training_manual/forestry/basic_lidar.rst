@@ -12,7 +12,7 @@ hillshade raster to use in your map presentation later.
 data and a hillshade raster.
 
 
-:abbr:`★☆☆ (Basic level)` Follow Along: Installing Lastools
+:abbr:`★☆☆ (Basic level)` Follow Along: Installing LAStools
 -------------------------------------------------------------------------------
 
 Managing LiDAR data within QGIS is possible using the Processing framework and
@@ -45,8 +45,8 @@ system, for example, :file:`C:\\lastools\\`. The path to the :file:`lastools`
 folder cannot have spaces or special characters.
 
 .. note:: Read the :file:`LICENSE.txt` file inside the :file:`lastools` folder.
-  Some of the LAStools are open source and other are closed source and require
-  licensing for most commercial and governmental use.  For education and
+  Some of the LAStools are open source and others are closed source and require
+  licensing for most commercial and governmental use. For education and
   evaluation purposes you can use and test LAStools as much as you need to.
 
 The plugin and the actual algorithms are now installed in your computer and
@@ -56,7 +56,7 @@ almost ready to use, you just need to set up the Processing framework to start u
 * Set the project's CRS to :guilabel:`ETRS89 / ETRS-TM35FIN`.
 * Save the project as :file:`forest_lidar.qgs`.
 
-To setup the LAStools in QGIS:
+To set up the LAStools in QGIS:
 
 * Go to :menuselection:`Processing --> Options and configuration`.
 * In the :guilabel:`Processing options` dialog, go to :guilabel:`Providers` and
@@ -173,7 +173,7 @@ soil drains that have been dug in the forests.
 In Conclusion
 -------------------------------------------------------------------------------
 
-Using LiDAR data to get a DEM, specially in forested areas, gives good results
+Using LiDAR data to get a DEM, especially in forested areas, gives good results
 with not much effort. You could also use ready LiDAR derived DEMs or other
 sources like the `SRTM 9m resolution DEMs <https://srtm.csi.cgiar.org/srtmdata/>`_.
 Either way, you can use them to create a hillshade raster to use in your map
@@ -182,5 +182,5 @@ presentations.
 What's Next?
 -------------------------------------------------------------------------------
 
-In the next, and final step in this module, lesson you will use the hillshade
+In the next and final lesson of this module, you will use the hillshade
 raster and the forest inventory results to create a map presentation of the results.

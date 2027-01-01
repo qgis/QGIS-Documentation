@@ -55,7 +55,7 @@ The resulting raster layer looks like this.
 .. figure:: img/interpolation/rasterized.png
 
 It is already a raster layer, but it is missing data in some of its cells.
-It only contain valid values in those cells that contained a point from the
+It only contains valid values in those cells that contained a point from the
 vector layer that we have just rasterized, and a no--data value in all the
 other ones. To fill the missing values, we can use the :guilabel:`Close gaps` algorithm.
 

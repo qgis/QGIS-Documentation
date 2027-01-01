@@ -91,7 +91,7 @@ providers:
 * The ogr provider from the GDAL library supports a `wide variety of formats
   <https://gdal.org/en/latest/drivers/vector/index.html>`_,
   also called drivers in GDAL speak.
-  Examples are ESRI Shapefile, Geopackage, Flatgeobuf, Geojson, ...
+  Examples are ESRI Shapefile, GeoPackage, Flatgeobuf, Geojson, ...
   For single-file formats the filepath usually suffices as uri.
   For geopackages or dxf, a pipe separated suffix allows to specify the layer to load.
 
@@ -103,7 +103,7 @@ providers:
       vlayer = QgsVectorLayer(uri, "layer_name_you_like", "ogr")
       QgsProject.instance().addMapLayer(vlayer)
 
-  * for Geopackage (note the internal options in data source uri):
+  * for GeoPackage (note the internal options in data source uri):
 
     .. testcode:: loadlayer
 

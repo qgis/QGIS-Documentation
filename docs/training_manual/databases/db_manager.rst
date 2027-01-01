@@ -40,16 +40,16 @@ them effectively.
 DB Manager can also be used to manage the tables within your
 database.
 We have already looked at various ways to create and manage tables on
-the command line, but now lets look at how to do this in DB Manager.
+the command line, but now let's look at how to do this in DB Manager.
 
-First, its useful to just look at a table's metadata by clicking on
+First, it's useful to just look at a table's metadata by clicking on
 its name in tree and looking in the :guilabel:`Info` tab.
 
 .. figure:: img/table_info.png
    :align: center
 
 In this panel you can see the :guilabel:`General Info` about the
-table as well the information that the PostGIS extension maintains
+table as well as the information that the PostGIS extension maintains
 about the geometry and spatial reference system.
 
 If you scroll down in the :guilabel:`Info` tab, you can see more
@@ -59,7 +59,7 @@ and :guilabel:`Indexes` for the table you are viewing.
 .. figure:: img/table_info_fields.png
    :align: center
 
-Its also very useful to use DB Manager to simply look at the records
+It's also very useful to use DB Manager to simply look at the records
 in the database in much the same way you might do this by viewing the
 attribute table of a layer in the Layer Tree.
 You can browse the data by selecting the :guilabel:`Table` tab.
@@ -73,7 +73,7 @@ data in a map preview.
 Right-clicking on a layer in the tree and clicking
 :guilabel:`Add to Canvas` will add this layer to your map.
 
-So far we have only been viewing the database its schemas and tables
+So far we have only been viewing the database, its schemas and tables
 and their metadata, but what if we wanted to alter the table to add
 an additional column perhaps?
 DB Manager allows you to do this directly.
@@ -145,7 +145,7 @@ Database tables can often become quite large and tables which are
 being modified frequently can end up leaving around remnants of
 records that are no longer needed by PostgreSQL.
 The *VACUUM* command takes care of doing a kind of garbage collection
-to compact and optional analyze your tables for better performance.
+to compact and optionally analyze your tables for better performance.
 
 Let us take a look at how we can perform a *VACUUM ANALYZE* command
 from within DB Manager.
@@ -167,7 +167,7 @@ You can find more information about the VACUUM ANALYZE process in the
 DB Manager also provides a way for you to write queries against your
 database tables and to view the results.
 We have already seen this type of functionality in the
-:guilabel:`Browser` panel, but lets look at it again here with DB
+:guilabel:`Browser` panel, but let's look at it again here with DB
 Manager.
 
 #. Select the ``lines`` table in the tree.
@@ -231,7 +231,7 @@ do imports.
       :align: center
 
 #. Dismiss the dialog letting you know that the import was successful
-#. Click the :guilabel:`Refresh` button on the DB Manager Toolbar
+#. Click the :guilabel:`Refresh` button on the DB Manager toolbar
 
 You can now inspect the table in your database by clicking on it in
 the Tree.
@@ -241,7 +241,7 @@ Verify that the data has been reprojected by checking that the
 .. figure:: img/urban_info.png
    :align: center
 
-Right clicking on the table in the Tree and a selecting
+Right-clicking on the table in the Tree and selecting
 :guilabel:`Add to Canvas` will add the table as a layer in your map.
 
 
@@ -249,7 +249,7 @@ Exporting Data from a Database with DB Manager
 -------------------------------------------------------------------------------
 
 Of course DB Manager can also be used to export data from your spatial
-databases, so lets take a look at how that is done.
+databases, so let's take a look at how that is done.
 
 #. Select the ``lines`` layer in the Tree and click the
    :guilabel:`Export to File` button on the toolbar to open the

@@ -10,7 +10,7 @@ useful information.
 .. note:: If you did not do so in the previous lesson, add the following people
   objects to your ``people`` table. If you receive any errors related to
   foreign key constraints, you will need to add the 'Main Road' object to your
-  streets table first
+  streets table first.
 
 .. code-block:: sql
 
@@ -114,7 +114,7 @@ You'll notice that this query is case-sensitive, so the ``Sally Norman`` entry
 has not been returned.
 
 If you want to search for a string of letters regardless of case, you can do a
-case in-sensitive search using the ``ILIKE`` clause:
+case-insensitive search using the ``ILIKE`` clause:
 
 .. code-block:: sql
 
@@ -134,7 +134,7 @@ Joins
 
 What if you want to see the person's details and their street's name instead of
 the ID? In order to do that, you need to join the two tables together in a single
-query. Lets look at an example:
+query. Let's look at an example:
 
 .. code-block:: sql
 

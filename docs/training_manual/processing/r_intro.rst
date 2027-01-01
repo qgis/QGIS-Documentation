@@ -30,8 +30,8 @@ R icon) at the top of the Processing Toolbox.
 You can also create the script in for instance a text editor and save it in
 your R scripts folder (:file:`processing/rscripts`).
 When it has been saved there, it will be available for editing by
-right-clicking on the script name in the processing toolbox and then choose
-:guilabel:`Edit Script...`).
+right-clicking on the script name in the processing toolbox and then choosing
+:guilabel:`Edit Script...`.
 
 .. figure:: img/r_intro/r_intro_1.png
 
@@ -212,8 +212,8 @@ Now you can add the body of the function:
     pts=spsample(Layer, Size, type="random")
 
    The function uses the *Layer* to constrain the placement of the
-   points (if it is a line layer, a points will have to be on one of
-   the lines in the layer, if it is a polygon layer, a point will
+   points (if it is a line layer, a point will have to be on one of
+   the lines in the layer; if it is a polygon layer, a point will
    have to be within a polygon).
    The number of points is taken from the *Size* parameter.
    The sampling method is *random*.

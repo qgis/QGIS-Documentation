@@ -73,7 +73,7 @@ Refer back to the module on vector analysis.
 
 Although unnecessary for our current problem, it's useful to know about the
 opposite conversion from the one performed above. Convert to raster the
-:file:`suitable_terrain.shp` vector file you just created in previous step.
+:file:`suitable_terrain.shp` vector file you just created in the previous step.
 
 * Click on :menuselection:`Raster --> Conversion --> Rasterize (Vector to
   Raster)` to start this tool, then set it up as in the screenshot below:

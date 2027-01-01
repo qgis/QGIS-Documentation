@@ -63,7 +63,7 @@ It is also possible to search through the now available data providers
 :abbr:`★☆☆ (Basic level)` Follow Along: The QuickOSM Plugin
 -------------------------------------------------------------------------------
 
-With an incredible simple interface, the QuickOSM plugin allows you to download
+With an incredibly simple interface, the QuickOSM plugin allows you to download
 `OpenStreetMap <https://www.openstreetmap.org/>`_ data.
 
 :abbr:`★☆☆ (Basic level)` Follow Along: Using the Quick Query
@@ -102,7 +102,7 @@ canvas.
    :align: center
    :width: 60 %
 
-.. warning:: QuickOSM creates temporary layer when downloading the data. If you
+.. warning:: QuickOSM creates temporary layers when downloading the data. If you
   want to save them permanently, click on the |indicatorMemory| icon next to the
   layer and choose the options you prefer. Alternatively you can open the
   :guilabel:`Advanced` menu in QuickOSM and choose where to save the data in the
@@ -111,16 +111,16 @@ canvas.
 :abbr:`★★★ (Advanced level)` Follow Along: The QuickOSM Query engine
 ...............................................................................
 
-The quickest way to download data from QuickOSM plugin is using the :guilabel:`Quick query`
+The quickest way to download data from the QuickOSM plugin is using the :guilabel:`Quick query`
 tab and set some small parameters. But if you need some more specific data?
 
-If you are an OpenStreetMap query master you can use QuickOSM plugin also with
+If you are an OpenStreetMap query master you can use the QuickOSM plugin also with
 your personal queries.
 
 QuickOSM has an incredible data parser that, together with the amazing query engine
 of Overpass, lets you download data with your specific needs.
 
-For example: we want to download the mountain peaks that belongs into a specific
+For example: we want to download the mountain peaks that belong to a specific
 mountain area known as `Dolomites <https://en.wikipedia.org/wiki/Dolomites>`_.
 
 You cannot achieve this task with the :guilabel:`Quick query` tab, you have to
@@ -159,8 +159,8 @@ be more specific and write your own query. Let's try to do this.
     <print mode="skeleton" order="quadtile"/>
     </osm-script>
 
-   .. note:: This query is written in a ``xml`` like language. If you are more
-     used to the ``Overpass QL`` you can write the query in this language.
+   .. note:: This query is written in an ``xml`` like language. If you are more
+     used to ``Overpass QL`` you can write the query in that language instead.
 
 #. And click on :guilabel:`Run Query`:
 
@@ -175,7 +175,7 @@ The mountain peaks layer will be downloaded and shown in QGIS:
 
 You can write complex queries using the `Overpass Query language
 <https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL>`_.
-Take a look at some example and try to explore the query language.
+Take a look at some examples and try to explore the query language.
 
 :abbr:`★☆☆ (Basic level)` Follow Along: The DataPlotly Plugin
 -------------------------------------------------------------------------------
@@ -230,7 +230,7 @@ different plot types with different variables on the same page. Let's do this!
    :guilabel:`Y Field`
 #. In the lower part of the panel, change the :guilabel:`Type of Plot` from
    :guilabel:`SinglePlot` to :guilabel:`SubPlots` and let the default option
-   :guilabel:`Plot in Rows` selected.
+   :guilabel:`Plot in Rows` be selected.
 
    .. figure:: img/dataplotly_boxplot.png
       :align: center

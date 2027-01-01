@@ -18,7 +18,7 @@ SpatiaLite databases using the QGIS Browser interface.
 -------------------------------------------------------------------------------------------
 
 Using the Browser panel, we can create a new SpatiaLite database and
-get it setup for use in QGIS.
+get it set up for use in QGIS.
 
 #. Right click on the :guilabel:`SpatiaLite` entry in the Browser tree
    and select :guilabel:`Create Database`.
@@ -43,7 +43,7 @@ Let's go ahead and do that.
 #. Give the layer the name ``places``.
 #. Tick the checkbox next to
    :guilabel:`Create an auto-incrementing primary key`.
-#. Add two attributes as shown in below
+#. Add two attributes as shown below
 #. Click :guilabel:`OK` to create the table.
 
    .. figure:: img/new_layer_setup.png

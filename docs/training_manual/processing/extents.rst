@@ -45,7 +45,7 @@ dialog shown below.
 .. figure:: img/extents/layer.png
 
 Here you can select the extent of the canvas (the extent covered by the current zoom),
-or the extension any of the available layers. Select it and click on *OK*,
+or the extent of any of the available layers. Select it and click on *OK*,
 and the text box will be automatically filled with the corresponding values.
 
 The second option is :guilabel:`Select extent on canvas`. In this case, the algorithm
@@ -82,11 +82,11 @@ original vector layer.
 .. figure:: img/extents/result.png
 
 In some cases, the last option, :guilabel:`Use min covering extent from input layers`,
-might not be available. This will happen in those algorithm that do not have
+might not be available. This will happen in those algorithms that do not have
 input layers, but just parameters of other types. In that case, you will have
 to enter the value manually or use any of the other options.
 
-Notice that, when a selection exist, the extent of the layer is that of the
+Notice that, when a selection exists, the extent of the layer is that of the
 whole set of features, and the selection is not used to compute the extent,
 even though the rasterization is executed on the selected items only.
 In that case, you might want to actually create a new layer from the

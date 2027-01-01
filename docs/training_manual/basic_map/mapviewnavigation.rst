@@ -60,22 +60,22 @@ Next, let's zoom in and take a closer look at the layers we imported.
 As you pan, zoom in, or zoom out, QGIS saves these views in a history.  This allows
 you to backtrack to a previous view.
 
-#. In the `Map Navigation Toolbar`, click on |zoomLast| :sup:`Zoom Last` button to
+#. In the `Map Navigation Toolbar`, click |zoomLast| :sup:`Zoom Last` to
    go to your previous view.
-#. Click on |zoomNext| :sup:`Zoom Next` button to proceed to move forward in your
+#. Click |zoomNext| :sup:`Zoom Next` to proceed to move forward in your
    history.
 
 Sometimes after exploring the data, we need to reset our view to the extent of all
 the layers.  Instead of trying to use the Zoom Out tool multiple times, QGIS provides
 us with a button to do that action for us.
 
-#. Click on the |zoomFullExtent| :sup:`Zoom Full Extent` button.
+#. Click |zoomFullExtent| :sup:`Zoom Full Extent`.
 
 As you zoomed in and out, notice that the :guilabel:`Scale` value in the Status Bar
 changes.
 The :guilabel:`Scale` value represents the Map Scale.
 In general, the number to the right of :guilabel:`:` represents how many times
-smaller the object you are seeing in the Map Canvas is to the actual object in
+smaller the object you are seeing in the Map Canvas is compared to the actual object in
 the real world.
 
 .. figure:: img/map_scale.png

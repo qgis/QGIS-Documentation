@@ -479,7 +479,7 @@ and a drop-down :menuselection:`...` button for additional options
   The file is saved in the default ``TEMP`` folder on the machine,
   if :ref:`not overridden <overidden_temp_folder>`.
 
-* :guilabel:`Save to Geopackage…`: the output layer will be saved as a named table
+* :guilabel:`Save to GeoPackage…`: the output layer will be saved as a named table
   of a new or existing GeoPackage database
 * :guilabel:`Save to Database Table…`: the output layer will be saved as a new table
   in a database such as GeoPackage, SpatiaLite, PostgreSQL or MS SQL Server.

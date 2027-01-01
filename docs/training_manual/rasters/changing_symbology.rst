@@ -3,7 +3,7 @@ Lesson: Changing Raster Symbology
 
 Not all raster data are aerial photos.
 There are many other forms of raster data, and in many of those cases,
-it is essential to symbolize the them so that they becomes properly
+it is essential to symbolize them so that they become properly
 visible and useful.
 
 **The goal for this lesson:** To change the symbology for a raster
@@ -64,7 +64,7 @@ Let's explore some of the features of this renderer.
    :align: center
 
 The default :guilabel:`Color gradient` is set to ``Black to white``,
-meaning that low pixel values are black and while high values are
+meaning that low pixel values are black and high values are
 white.
 Try to invert this setting to ``White to black`` and see the results.
 
@@ -169,7 +169,7 @@ To set these pixels as transparent, go to
 In Conclusion
 ----------------------------------------------------------------------
 
-These are some the basic functions to get you started with raster
+These are some basic functions to get you started with raster
 symbology.
 QGIS also gives you many other options, such as symbolizing a layer
 using paletted/unique values, representing different bands with

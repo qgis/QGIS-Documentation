@@ -115,7 +115,7 @@ tool.
 Another useful tool is the :guilabel:`Zoom to Feature` tool, that tells QGIS to
 zoom to the feature of interest.
 
-#. In the :guilabel:`Attribute Table`, right-click on  any cell in the
+#. In the :guilabel:`Attribute Table`, right-click on any cell in the
    row that has the attribute value ``r2855697`` for the field ``full_id``.
 #. In the context menu, click on :guilabel:`Zoom to Feature`
 

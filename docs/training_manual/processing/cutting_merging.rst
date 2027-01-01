@@ -25,9 +25,9 @@ Both of them are easily solvable with the appropriate geoalgorithms.
 First, we create a rectangle defining the area that we want. To do it,
 we create a layer containing the bounding box of the layer with the limits
 of the city area, and then we buffer it, so as to have a raster layer that
-covers a bit more that the strictly necessary.
+covers a bit more than strictly necessary.
 
-To calculate the bounding box , we can use the :guilabel:`Extract layer extent` algorithm
+To calculate the bounding box, we can use the :guilabel:`Extract layer extent` algorithm
 
 .. figure:: img/cutting_merging/bbox.png
 
@@ -47,7 +47,7 @@ the city limits first, and then calculate the extent rectangle, saving one step.
 
 .. figure:: img/cutting_merging/buffer_squared.png
 
-You will notice that the rasters has a different projection from the vector.
+You will notice that the rasters have a different projection from the vector.
 We should therefore reproject them before proceeding further, using the
 :guilabel:`Warp (reproject)` tool.
 
@@ -67,8 +67,8 @@ Once the layers have been cropped, they can be merged using the SAGA :guilabel:`
 
 .. note:: You can save time merging first and then cropping, and you will avoid
  calling the clipping algorithm twice. However, if there are several layers to
- merge and they have a rather big size, you will end up with a large layer than
- it can later be difficult to process. In that case, you might have to call the
+ merge and they have a rather big size, you will end up with a large layer that
+ can later be difficult to process. In that case, you might have to call the
  clipping algorithm several times, which might be time consuming, but don't worry,
  we will soon see that there are some additional tools to automate that operation.
  In this example, we just have two layers, so you shouldn't worry about that now.

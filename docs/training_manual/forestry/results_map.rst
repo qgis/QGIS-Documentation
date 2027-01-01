@@ -1,13 +1,13 @@
 Lesson: Map Presentation
 ===============================================================================
 
-In the previous lessons you have imported an old forest inventor as a GIS project,
+In the previous lessons you have imported an old forest inventory as a GIS project,
 updated it to the current situation, designed a forest inventory, created maps
 for the field work and calculated forest parameters from the field measurements.
 
 It is often important to create maps with the results of a GIS project. A map
 presenting the results of the forest inventory will make it easier for anyone
-to have a good idea of what the results are in a quick glance, without looking
+to have a good idea of what the results are at a quick glance, without looking
 at the specific numbers.
 
 **The goal for this lesson:** Create a map to present the inventory results
@@ -72,10 +72,10 @@ Try with different modes and see the differences in your map. Then choose the
 one you like better for your final map.
 
 
-:abbr:`★☆☆ (Basic level)` Try Yourself: Using a Layout Template to Create the Map result
+:abbr:`★☆☆ (Basic level)` Try Yourself: Using a Layout Template to Create the Map Result
 ------------------------------------------------------------------------------------------
 
-Use a template prepared in advanced to present the results. The template
+Use a template prepared in advance to present the results. The template
 :file:`forest_map.qpt` is located in the :file:`exercise_data\\forestry\\results\\`
 folder. Load it using the :menuselection:`Project --> Layout Manager...` dialog.
 
@@ -89,12 +89,12 @@ The map template you are using will give a map similar to this one:
 .. figure:: img/final_map.png
    :align: center
 
-Save your QGIS project for future references.
+Save your QGIS project for future reference.
 
 In Conclusion
 -------------------------------------------------------------------------------
 
 Through this module you have seen how a basic forest inventory can be planned
-and presented with QGIS. Many more forest analysis are possible with the variety
+and presented with QGIS. Many more forest analyses are possible with the variety
 of tools that you can access, but hopefully this manual has given you a good
 starting point to explore how you could achieve the specific results you need.

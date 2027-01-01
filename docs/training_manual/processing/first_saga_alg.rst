@@ -6,7 +6,7 @@ Running an external algorithm
  third-party application, particularly SAGA, which is one of the main
  algorithm providers.
 
-All the algorithms that we have run so far are part of processing framework.
+All the algorithms that we have run so far are part of the processing framework.
 That is, they are *native* algorithms implemented in the plugin and run by QGIS
 just like the plugin itself is run. However, one of the greatest features of the
 processing framework is that it can use algorithms from external applications
@@ -80,7 +80,7 @@ QGIS project, and an error message like this will be shown.
 
 .. figure:: img/first_saga_alg/missing_result.png
 
-This kind of problems might happen, even if SAGA (or any other application that
+These kinds of problems might happen, even if SAGA (or any other application that
 we are calling from the processing framework) is correctly installed, and it is
 important to know how to deal with them. Let's produce one of those error messages.
 
@@ -89,7 +89,7 @@ Open the *Create graticule* algorithm and use the following values.
 .. figure:: img/first_saga_alg/create_graticule.png
 
 
-We are using  width and height values that is larger than the specified extent,
+We are using width and height values that are larger than the specified extent,
 so SAGA cannot produce any output. In other words, the parameter values are wrong,
 but they are not checked until SAGA gets them and tries to create the graticule.
 Since it cannot create it, it will not produce the expected layer, and you will
@@ -98,7 +98,7 @@ see the error message shown above.
 .. note:: In SAGA >= 2.2.3, the command will adjust automatically wrong input data,
  so you'll not get an error. To provoke an error, use negative values for division.
 
-Understanding this kind of problems will help you solve them and find an explanation
+Understanding these kinds of problems will help you solve them and find an explanation
 to what is happening. As you can see in the error message, a test is performed
 to check that the connection with SAGA is working correctly, indicating you
 that there might be a problem in how the algorithm was executed. This applies

@@ -19,7 +19,7 @@ and :guilabel:`Plugin Manager`.
 
 #. Click in the box next to this plugin and uncheck it to deactivate it.
 #. Click :guilabel:`Close`.
-#. Looking at the menu, you will notice that the :guilabel:`Processing` menu is
+#. Looking at the menu, you will notice that the :guilabel:`Processing` menu
    is now gone. This means that many of the processing functions you have been
    using before have disappeared! For example look at the :menuselection:`Vector
    -->` and :menuselection:`Raster -->` menus. This is because they are part of

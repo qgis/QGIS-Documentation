@@ -20,7 +20,7 @@ QGIS.
 
 Raster data can be loaded with the same methods we used for vector
 data.
-However we suggest to use the :guilabel:`Browser` Panel.
+However, we suggest using the :guilabel:`Browser` Panel.
 
 #. Open the :guilabel:`Browser` Panel and expand the
    :file:`exercise_data/raster` folder.
@@ -126,13 +126,13 @@ use the merge algorithm.
 
 .. note:: Depending on how many raster files you are merging and their
    resolution, the new raster file created can be really big.
-   Consider instead to create a raster catalog as described in the
+   Consider instead creating a raster catalog as described in the
    :ref:`Create a Virtual Raster <tm_virtual_raster>` section.
 
 #. Click on the :guilabel:`Merge` algorithm from the
    :menuselection:`GDAL --> Raster miscellaneous` menu.
-#. As we did for the
-   :ref:`Create a Virtual raster <tm_virtual_raster>`, use the
+#. As we did for
+   :ref:`Create a Virtual Raster <tm_virtual_raster>`, use the
    :guilabel:`...` button to choose which layers you want to merge.
 
    You can also specify a Virtual raster as input, and then all of the
