@@ -6,6 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: Harrissou Sant-anna, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -32,10 +33,402 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:5
+msgid "DB Manager Plugin"
+msgstr "Πρόσθετο DB Manager"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:7
+msgid ""
+"The DB Manager Plugin is intended to be the main tool to integrate and "
+"manage spatial database formats supported by QGIS (PostgreSQL, SpatiaLite, "
+"GeoPackage, Oracle Spatial, Virtual layers) in one user interface. The "
+"|dbManager| :sup:`DB Manager` Plugin provides several features. You can drag"
+" layers from the QGIS Browser into the DB Manager, and it will import your "
+"layer into your spatial database. You can drag and drop tables between "
+"spatial databases and they will get imported."
+msgstr ""
+"Το πρόσθετο DB Manager προορίζεται να είναι το κύριο εργαλείο για την "
+"ενσωμάτωση και διαχείριση των μορφών χωρικών βάσεων δεδομένων που "
+"υποστηρίζονται από το QGIS (PostgreSQL, SpatiaLite, GeoPackage, Oracle "
+"Spatial, Virtual layers) σε μία ενιαία διεπαφή χρήστη. Το |dbManager| "
+":sup:`DB Manager` πρόσθετο παρέχει αρκετές δυνατότητες. Μπορείτε να σύρετε "
+"στρώματα από το QGIS Browser στον DB Manager· αυτό θα εισαγάγει το στρώμα "
+"σας στη χωρική βάση δεδομένων. Μπορείτε επίσης να σύρετε και να αποθέσετε "
+"πίνακες μεταξύ χωρικών βάσεων δεδομένων και θα εισαχθούν."
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:189
 msgid "dbManager"
 msgstr "dbManager"
 
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:22
+msgid "DB Manager dialog"
+msgstr "Διάλογος DB Manager"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:25
+msgid ""
+"The :menuselection:`Database` menu allows you to connect to an existing "
+"database, to start the SQL window and to exit the DB Manager Plugin. Once "
+"you are connected to an existing database, the menus :menuselection:`Schema`"
+" (relevant for DBMSs, such as PostgreSQL) and :menuselection:`Table` will "
+"appear."
+msgstr ""
+"Το μενού :menuselection:`Βάση δεδομένων` σάς επιτρέπει να συνδεθείτε σε μια "
+"υπάρχουσα βάση δεδομένων, να ξεκινήσετε το παράθυρο SQL και να εξέλθετε από "
+"το πρόσθετο DB Manager. Αφού συνδεθείτε σε μια υπάρχουσα βάση δεδομένων, θα "
+"εμφανιστούν τα μενού :menuselection:`Σχήμα` (σχετικό για DBMS, όπως το "
+"PostgreSQL) και :menuselection:`Πίνακας`."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:32
+msgid ""
+"The :menuselection:`Schema` menu includes tools to create and delete (only "
+"if empty) schemas and, if topology is available (e.g. with PostGIS "
+"topology), to start a :guilabel:`TopoViewer`."
+msgstr ""
+"Το μενού :menuselection:`Σχήμα` περιλαμβάνει εργαλεία για τη δημιουργία και "
+"διαγραφή (μόνο αν είναι άδειο) σχημάτων και, αν είναι διαθέσιμη τοπολογία "
+"(π.χ. με τοπολογία PostGIS), για την εκκίνηση ενός :guilabel:`TopoViewer`."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:36
+msgid ""
+"The :menuselection:`Table` menu allows you to create and edit tables and to "
+"delete tables and views. It is also possible to empty tables and to move "
+"tables between schemas. You can :guilabel:`Run Vacuum Analyze` for the "
+"selected table. *Vacuum* reclaims space and makes it available for reuse, "
+"and *analyze* updates statistics that is used to determine the most "
+"efficient way to execute a query. :guilabel:`Change Logging...` allows you "
+"to add change logging support to a table. Finally, you can :guilabel:`Import"
+" Layer/File...` and :guilabel:`Export to File...`."
+msgstr ""
+"Το μενού :menuselection:`Πίνακας` σάς επιτρέπει να δημιουργείτε και να "
+"επεξεργάζεστε πίνακες, καθώς και να διαγράφετε πίνακες και προβολές. Είναι "
+"επίσης δυνατό να αδειάσετε πίνακες και να μετακινήσετε πίνακες μεταξύ "
+"σχημάτων. Μπορείτε να χρησιμοποιήσετε το :guilabel:`Εκτέλεση Vacuum Analyze`"
+" για τον επιλεγμένο πίνακα. *Vacuum* ανακτά χώρο και τον καθιστά διαθέσιμο "
+"για επαναχρησιμοποίηση, ενώ το *analyze* ενημερώνει τα στατιστικά που "
+"χρησιμοποιούνται για τον προσδιορισμό του πιο αποδοτικού τρόπου εκτέλεσης "
+"ενός ερωτήματος. Το :guilabel:`Καταγραφή αλλαγών...` σάς επιτρέπει να "
+"προσθέσετε υποστήριξη καταγραφής αλλαγών σε έναν πίνακα. Τέλος, μπορείτε να "
+"χρησιμοποιήσετε τα :guilabel:`Εισαγωγή στρώματος/Αρχείου...` και "
+":guilabel:`Εξαγωγή σε αρχείο...`."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:50
+msgid ""
+"Using the DB Manager it is possible to add comments for tables and columns "
+"of a PostgreSQL Database."
+msgstr ""
+"Με τη χρήση του DB Manager είναι δυνατό να προσθέσετε σχόλια για πίνακες και"
+" στήλες μιας βάσης δεδομένων PostgreSQL."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:53
+msgid ""
+"The :guilabel:`Providers` window lists all existing databases supported by "
+"QGIS. With a double-click, you can connect to the database. With the right "
+"mouse button, you can rename and delete existing schemas and tables. Tables "
+"can also be added to the QGIS canvas with the context menu."
+msgstr ""
+"Το παράθυρο :guilabel:`Πάροχοι` παραθέτει όλες τις υπάρχουσες βάσεις "
+"δεδομένων που υποστηρίζονται από το QGIS. Με διπλό κλικ, μπορείτε να "
+"συνδεθείτε στη βάση δεδομένων. Με το δεξί κουμπί του ποντικιού, μπορείτε να "
+"μετονομάσετε και να διαγράψετε υπάρχοντα σχήματα και πίνακες. Πίνακες "
+"μπορούν επίσης να προστεθούν στον καμβά του QGIS με το μενού περιβάλλοντος."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:60
+msgid ""
+"If connected to a database, the **main** window of the DB Manager offers "
+"four tabs. The :guilabel:`Info` tab provides information about the table and"
+" its geometry, as well as about existing fields, constraints and indexes. It"
+" allows you to create a spatial index on a the selected table. The "
+":guilabel:`Table` tab shows the table, and the :guilabel:`Preview` tab "
+"renders the geometries as preview. When you open an :guilabel:`SQL Window`, "
+"it will be placed in a new tab."
+msgstr ""
+"Αν είστε συνδεδεμένοι σε μια βάση δεδομένων, το **κύριο** παράθυρο του DB "
+"Manager προσφέρει τέσσερις καρτέλες. Η καρτέλα :guilabel:`Πληροφορίες` "
+"παρέχει πληροφορίες για τον πίνακα και τη γεωμετρία του, καθώς και για "
+"υπάρχοντα πεδία, περιορισμούς και ευρετήρια. Σάς επιτρέπει να δημιουργήσετε "
+"ένα χωρικό ευρετήριο στον επιλεγμένο πίνακα. Η καρτέλα :guilabel:`Πίνακας` "
+"εμφανίζει τον πίνακα, και η καρτέλα :guilabel:`Προεπισκόπηση` απεικονίζει "
+"τις γεωμετρίες ως προεπισκόπηση. Όταν ανοίξετε ένα :guilabel:`Παράθυρο SQL`,"
+" αυτό θα τοποθετηθεί σε μια νέα καρτέλα."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:71
+msgid "Working with the SQL Window"
+msgstr "Εργασία με το Παράθυρο SQL"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:73
+msgid ""
+"You can use the DB Manager to execute SQL queries against your spatial "
+"database. Queries can be saved and loaded, and there the :guilabel:`SQL "
+"Query Builder` will help you formulate your queries. You can even view "
+"spatial output by checking :guilabel:`Load as new layer` and specifying "
+":guilabel:`Column(s) with unique values` (IDs), :guilabel:`Geometry column` "
+"and :guilabel:`Layer name (prefix)`. It is possible to highlight a portion "
+"of the SQL to only execute that portion when pressing :kbd:`Ctrl+R` or "
+"clicking the :guilabel:`Execute` button."
+msgstr ""
+"Μπορείτε να χρησιμοποιήσετε το DB Manager για την εκτέλεση ερωτημάτων SQL "
+"στη χωρική βάση δεδομένων σας. Τα ερωτήματα μπορούν να αποθηκευτούν και να "
+"φορτωθούν, και εκεί το :guilabel:`Δημιουργός ερωτήματος SQL` θα σας βοηθήσει"
+" να διατυπώσετε τα ερωτήματά σας. Μπορείτε ακόμη να προβάλετε χωρικά "
+"αποτελέσματα επιλέγοντας :guilabel:`Φόρτωση ως νέο στρώμα` και "
+"προσδιορίζοντας :guilabel:`Στήλη(ες) με μοναδικές τιμές` (IDs), "
+":guilabel:`Στήλη γεωμετρίας` και :guilabel:`Όνομα στρώματος (πρόθημα)`. "
+"Είναι δυνατό να επισημάνετε ένα τμήμα της SQL για να εκτελεστεί μόνο αυτό το"
+" τμήμα όταν πατήσετε :kbd:`Ctrl+R` ή κάνετε κλικ στο κουμπί "
+":guilabel:`Εκτέλεση`."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:84
+msgid ""
+"QGIS also adds support for the ``REGEXP`` function in some providers. This "
+"allows users to use regular expressions in SQL filters or expressions, for "
+"example:"
+msgstr ""
+"Το QGIS προσθέτει επίσης υποστήριξη για τη συνάρτηση ``REGEXP`` σε "
+"ορισμένους παρόχους. Αυτό επιτρέπει στους χρήστες να χρησιμοποιούν κανονικές"
+" εκφράσεις σε φίλτρα ή εκφράσεις SQL, για παράδειγμα:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:91
+msgid ""
+"This returns all features where the ``name`` field starts with the letter A."
+msgstr ""
+"Αυτό επιστρέφει όλα τα χαρακτηριστικά όπου το πεδίο ``name`` ξεκινά με το "
+"γράμμα A."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:93
+msgid ""
+"After executing your query, you can select specific cells in the result set."
+" Use the :kbd:`Ctrl+C` shortcut to copy the selected cells to the clipboard."
+" The copied data is available as a formatted table. This allows you to paste"
+" the data into other applications, such as spreadsheet where it will show up"
+" as a table."
+msgstr ""
+"Μετά την εκτέλεση του ερωτήματός σας, μπορείτε να επιλέξετε συγκεκριμένα "
+"κελιά στο σύνολο αποτελεσμάτων. Χρησιμοποιήστε τη συντόμευση :kbd:`Ctrl+C` "
+"για να αντιγράψετε τα επιλεγμένα κελιά στο πρόχειρο. Τα αντιγραμμένα "
+"δεδομένα είναι διαθέσιμα ως μορφοποιημένος πίνακας. Αυτό σάς επιτρέπει να "
+"επικολλήσετε τα δεδομένα σε άλλες εφαρμογές, όπως ένα λογιστικό φύλλο όπου "
+"θα εμφανιστούν ως πίνακας."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:99
+msgid ""
+"The :guilabel:`Query History` button stores the last 20 queries of each "
+"database and provider."
+msgstr ""
+"Το κουμπί :guilabel:`Ιστορικό ερωτημάτων` αποθηκεύει τα τελευταία 20 "
+"ερωτήματα κάθε βάσης δεδομένων και παρόχου."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:102
+msgid "Double clicking on an entry will add the string to the SQL window."
+msgstr ""
+"Με διπλό κλικ σε μια καταχώριση, η συμβολοσειρά θα προστεθεί στο παράθυρο "
+"SQL."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:109
+msgid "Executing SQL queries in the DB Manager SQL window"
+msgstr "Εκτέλεση ερωτημάτων SQL στο παράθυρο SQL του DB Manager"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:113
+msgid ""
+"The SQL Window can also be used to create Virtual Layers. In that case, "
+"instead of selecting a database, select **QGIS Layers** under **Virtual "
+"Layers** before opening the SQL Window. See :ref:`vector_virtual_layers` for"
+" instructions on the SQL syntax to use."
+msgstr ""
+"Το Παράθυρο SQL μπορεί επίσης να χρησιμοποιηθεί για τη δημιουργία Εικονικών "
+"στρωμάτων. Στην περίπτωση αυτή, αντί να επιλέξετε μια βάση δεδομένων, "
+"επιλέξτε **Στρώματα QGIS** κάτω από **Εικονικά στρώματα** πριν ανοίξετε το "
+"Παράθυρο SQL. Δείτε το :ref:`vector_virtual_layers` για οδηγίες σχετικά με "
+"τη σύνταξη SQL που πρέπει να χρησιμοποιήσετε."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:121
+msgid "Import Vector Layer"
+msgstr "Εισαγωγή διανυσματικού στρώματος"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:123
+msgid ""
+"You can import layer or file into your database. Here are the parameters you"
+" can set for the import process:"
+msgstr ""
+"Μπορείτε να εισαγάγετε ένα στρώμα ή αρχείο στη βάση δεδομένων σας. "
+"Ακολουθούν οι παράμετροι που μπορείτε να ορίσετε για τη διαδικασία "
+"εισαγωγής:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:126
+msgid ""
+":guilabel:`Input`: Select the layer or file to import. Using the dropdown "
+"menu, select from the list of loaded layers in QGIS or click on the "
+":guilabel:`...` button to select a file from disk. Check the |checkbox| "
+":guilabel:`Import only selected features` to import only the selected "
+"features of the layer."
+msgstr ""
+":guilabel:`Είσοδος`: Επιλέξτε το στρώμα ή το αρχείο που θέλετε να "
+"εισαγάγετε. Χρησιμοποιώντας το αναπτυσσόμενο μενού, επιλέξτε από τη λίστα "
+"των φορτωμένων στρωμάτων στο QGIS ή κάντε κλικ στο κουμπί :guilabel:`...` "
+"για να επιλέξετε ένα αρχείο από το δίσκο. Επιλέξτε το |checkbox| "
+":guilabel:`Εισαγωγή μόνο των επιλεγμένων χαρακτηριστικών` για να εισαχθούν "
+"μόνο τα επιλεγμένα χαρακτηριστικά του στρώματος."
+
 #: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:187
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:131
+msgid ""
+":guilabel:`Output table`: Choose the :guilabel:`Schema` and provide a name "
+"for the new table."
+msgstr ""
+":guilabel:`Πίνακας εξόδου`: Επιλέξτε το :guilabel:`Σχήμα` και δώστε ένα "
+"όνομα για τον νέο πίνακα."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:132
+msgid ":guilabel:`Options`: Here are some options for the import process:"
+msgstr ""
+":guilabel:`Επιλογές`: Ακολουθούν ορισμένες επιλογές για τη διαδικασία "
+"εισαγωγής:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:134
+msgid ""
+"|checkbox| :guilabel:`Primary key`: Provide naming for the primary key "
+"field. By default, it is named ``id``."
+msgstr ""
+"|checkbox| :guilabel:`Πρωτεύον κλειδί`: Ορίστε την ονομασία για το πεδίο του"
+" πρωτεύοντος κλειδιού. Από προεπιλογή, ονομάζεται ``id``."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:136
+msgid ""
+"|checkbox| :guilabel:`Geometry column`: Provide naming for the geometry "
+"column. By default, it is named ``geom``."
+msgstr ""
+"|checkbox| :guilabel:`Στήλη γεωμετρίας`: Ορίστε την ονομασία για τη στήλη "
+"γεωμετρίας. Από προεπιλογή, ονομάζεται ``geom``."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:138
+msgid ""
+"|checkbox| :guilabel:`Source SRID`: Define the SRID for the geometry column."
+" By default, it uses the layer's CRS."
+msgstr ""
+"|checkbox| :guilabel:`SRID πηγής`: Καθορίστε το SRID για τη στήλη "
+"γεωμετρίας. Από προεπιλογή, χρησιμοποιείται το CRS του στρώματος."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:140
+msgid ""
+"|checkbox| :guilabel:`Target SRID`: Define the target SRID to reproject the "
+"geometries during the import process. By default, it uses the layer's CRS."
+msgstr ""
+"|checkbox| :guilabel:`SRID προορισμού`: Καθορίστε το SRID προορισμού για την"
+" αναπροβολή των γεωμετριών κατά τη διαδικασία εισαγωγής. Από προεπιλογή, "
+"χρησιμοποιείται το CRS του στρώματος."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:142
+msgid ""
+"|checkbox| :guilabel:`Encoding`: Define the encoding of the source data. By "
+"default, it uses ``Automatic``. It is QGIS's automatic detection mode that "
+"attempts to guess the file's character encoding based on available metadata "
+"or system locale."
+msgstr ""
+"|checkbox| :guilabel:`Κωδικοποίηση`: Καθορίστε την κωδικοποίηση των "
+"δεδομένων προέλευσης. Από προεπιλογή, χρησιμοποιείται το ``Automatic``. "
+"Είναι η λειτουργία αυτόματης ανίχνευσης του QGIS που προσπαθεί να μαντέψει "
+"την κωδικοποίηση χαρακτήρων του αρχείου με βάση διαθέσιμα μεταδεδομένα ή τις"
+" ρυθμίσεις τοπικής γλώσσας του συστήματος."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:144
+msgid ""
+"|checkbox| :guilabel:`Replace destination table (if exists)`: If a table "
+"with the same name already exists in the selected schema, it will be "
+"replaced."
+msgstr ""
+"|checkbox| :guilabel:`Αντικατάσταση πίνακα προορισμού (αν υπάρχει)`: Αν ήδη "
+"υπάρχει πίνακας με το ίδιο όνομα στο επιλεγμένο σχήμα, αυτός θα "
+"αντικατασταθεί."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:146
+msgid ""
+"|checkbox| :guilabel:`Do not promote to multi-part`: Geometries will be "
+"imported as single-part geometries."
+msgstr ""
+"|checkbox| :guilabel:`Μην προωθήσετε σε πολλαπλά τμήματα`: Οι γεωμετρίες θα "
+"εισαχθούν ως γεωμετρίες με ένα μόνο τμήμα."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:147
+msgid ""
+"|checkbox| :guilabel:`Convert field names to lower case`: All field names "
+"will be converted to lower case."
+msgstr ""
+"|checkbox| :guilabel:`Μετατροπή ονομάτων πεδίων σε πεζά`: Όλα τα ονόματα "
+"πεδίων θα μετατραπούν σε πεζά."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:148
+msgid ""
+"|checkbox| :guilabel:`Create spatial index`: A spatial index will be created"
+" on the geometry column after import."
+msgstr ""
+"|checkbox| :guilabel:`Δημιουργία χωρικού ευρετηρίου`: Θα δημιουργηθεί ένα "
+"χωρικό ευρετήριο στη στήλη γεωμετρίας μετά την εισαγωγή."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:149
+msgid ""
+"|checkbox| :guilabel:`Comment`: Add comments to table. Only available for "
+"PostgreSQL databases."
+msgstr ""
+"|checkbox| :guilabel:`Σχόλιο`: Προσθήκη σχολίων στον πίνακα. Διαθέσιμο μόνο "
+"για βάσεις δεδομένων PostgreSQL."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:155
+msgid "Importing a vector layer into a spatial database using DB Manager"
+msgstr ""
+"Εισαγωγή διανυσματικού στρώματος σε χωρική βάση δεδομένων χρησιμοποιώντας "
+"τον DB Manager"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:159
+msgid "Export to Vector File"
+msgstr "Εξαγωγή σε διανυσματικό αρχείο"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:161
+msgid ""
+"To export a table from your database to a vector file, select the desired "
+":guilabel:`Format` and :guilabel:`Save as` location. Under "
+":guilabel:`Options`, you can set the following parameters:"
+msgstr ""
+"Για να εξάγετε έναν πίνακα από τη βάση δεδομένων σας σε ένα διανυσματικό "
+"αρχείο, επιλέξτε την επιθυμητή :guilabel:`Μορφή` και την τοποθεσία "
+":guilabel:`Αποθήκευση ως`. Κάτω από τις :guilabel:`Επιλογές`, μπορείτε να "
+"ορίσετε τις ακόλουθες παραμέτρους:"
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:165
+msgid ""
+"|checkbox| :guilabel:`Source SRID`: Define the source SRID of the geometry "
+"column. By default, it uses the layer's CRS."
+msgstr ""
+"|checkbox| :guilabel:`SRID πηγής`: Καθορίστε το SRID προέλευσης της στήλης "
+"γεωμετρίας. Από προεπιλογή, χρησιμοποιείται το CRS του στρώματος."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:167
+msgid ""
+"|checkbox| :guilabel:`Target SRID`: Define the target SRID to reproject the "
+"geometries during the export process. By default, it uses the layer's CRS."
+msgstr ""
+"|checkbox| :guilabel:`SRID προορισμού`: Καθορίστε το SRID προορισμού για την"
+" αναπροβολή των γεωμετριών κατά τη διαδικασία εξαγωγής. Από προεπιλογή, "
+"χρησιμοποιείται το CRS του στρώματος."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:169
+msgid ""
+"|checkbox| :guilabel:`Encoding`: Define the encoding of the output data."
+msgstr ""
+"|checkbox| :guilabel:`Κωδικοποίηση`: Καθορίστε την κωδικοποίηση των "
+"δεδομένων εξόδου."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:170
+msgid ""
+"|checkbox| :guilabel:`Replace destination table (if exists)`: If a table "
+"with the same name already exists at the selected location, it will be "
+"replaced."
+msgstr ""
+"|checkbox| :guilabel:`Αντικατάσταση πίνακα προορισμού (αν υπάρχει)`: Αν ήδη "
+"υπάρχει πίνακας με το ίδιο όνομα στην επιλεγμένη τοποθεσία, αυτός θα "
+"αντικατασταθεί."
+
+#: ../../docs/user_manual/plugins/core_plugins/plugins_db_manager.rst:177
+msgid "Exporting a table to a vector file using DB Manager"
+msgstr "Εξαγωγή πίνακα σε διανυσματικό αρχείο χρησιμοποιώντας τον DB Manager"
