@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -57,6 +57,60 @@ msgstr ""
 msgid ":abbr:`★★☆ (Moderate level)` Try Yourself:"
 msgstr ":abbr:`★★☆ (Μέσο επίπεδο)` Δοκιμάστε:"
 
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:13
+msgid "Save your current map (:file:`raster_analysis.qgs`)."
+msgstr "Αποθηκεύστε τον τρέχοντα χάρτη σας (:file:`raster_analysis.qgs`)."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:14
+msgid ""
+"Open the map which you created during the vector analysis earlier (you "
+"should have saved the file as :file:`analysis.qgs`)."
+msgstr ""
+"Ανοίξτε τον χάρτη που δημιουργήσατε κατά την προηγούμενη διανυσματική "
+"ανάλυση (θα έπρεπε να έχετε αποθηκεύσει το αρχείο ως :file:`analysis.qgs`)."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:16
+msgid "In the :guilabel:`Layers` panel, enable these layers:"
+msgstr "Στο πάνελ :guilabel:`Επίπεδα`, ενεργοποιήστε αυτά τα επίπεδα:"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:18
+msgid "``hillshade``,"
+msgstr "``hillshade``,"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:19
+msgid "``solution`` (or ``buildings_over_100``)"
+msgstr "``solution`` (ή ``buildings_over_100``)"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:21
+msgid ""
+"In addition to these layers, which should already be loaded in the map from "
+"when you worked on it before, also add the :file:`suitable_terrain.shp` "
+"dataset."
+msgstr ""
+"Εκτός από αυτά τα επίπεδα, τα οποία θα έπρεπε ήδη να είναι φορτωμένα στον "
+"χάρτη από την προηγούμενη εργασία σας πάνω σε αυτόν, προσθέστε επίσης το "
+"σύνολο δεδομένων :file:`suitable_terrain.shp`."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:24
+msgid ""
+"If you are missing some layers, you should find them in "
+":file:`exercise_data/residential_development/`"
+msgstr ""
+"Αν σας λείπουν κάποια επίπεδα, θα τα βρείτε στο "
+":file:`exercise_data/residential_development/`"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:26
+msgid ""
+"Use the :guilabel:`Intersection` tool (:menuselection:`Vector --> "
+"Geoprocessing Tools`) to create a new vector layer called "
+":file:`new_solution.shp` which contains only those buildings which intersect"
+" the ``suitable_terrain`` layer."
+msgstr ""
+"Χρησιμοποιήστε το εργαλείο :guilabel:`Intersection` (:menuselection:`Vector "
+"--> Geoprocessing Tools`) για να δημιουργήσετε ένα νέο διανυσματικό επίπεδο "
+"με όνομα :file:`new_solution.shp` το οποίο περιέχει μόνο τα κτίρια που "
+"τέμνουν το επίπεδο ``suitable_terrain``."
+
 #: ../../docs/training_manual/complete_analysis/analysis_combination.rst:30
 msgid ""
 "You should now have a layer showing certain buildings as your solution, for "
@@ -84,6 +138,11 @@ msgstr ""
 "ορισμένα από τα κτίρια; Είναι όλα κατάλληλα απλώς και μόνο επειδή τέμνουν το"
 " επίπεδο ``suitable_terrain``; Γιατί ή γιατί όχι; Ποια θα κρίνατε ότι είναι "
 "ακατάλληλα;"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:47
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:68
+msgid "Answer"
+msgstr "Απάντηση"
 
 #: ../../docs/training_manual/complete_analysis/analysis_combination.rst:50
 msgid ""
@@ -162,9 +221,67 @@ msgstr ""
 msgid "To demonstrate:"
 msgstr "Για επίδειξη:"
 
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:95
+msgid ""
+"Go to :menuselection:`Vector --> Geoprocessing Tools --> Buffer(s)` to open "
+"the Buffer(s) dialog."
+msgstr ""
+"Μεταβείτε στο :menuselection:`Vector --> Geoprocessing Tools --> Buffer(s)` "
+"για να ανοίξετε τον διάλογο Buffer(s)."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:97
+msgid "Set it up like this:"
+msgstr "Ρυθμίστε το ως εξής:"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:102
+msgid ""
+"Use the ``suitable_terrain`` layer with ``10`` segments and a buffer "
+"distance of ``-100``. (The distance is automatically in meters because your "
+"map is using a projected CRS.)"
+msgstr ""
+"Χρησιμοποιήστε το επίπεδο ``suitable_terrain`` με ``10`` τμήματα και "
+"απόσταση ζώνης επιρροής ``-100``. (Η απόσταση δίνεται αυτόματα σε μέτρα "
+"επειδή ο χάρτης σας χρησιμοποιεί προβεβλημένο CRS.)"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:105
+msgid ""
+"Save the output in :file:`exercise_data/residential_development/` as "
+":file:`suitable_terrain_continuous100m.shp`."
+msgstr ""
+"Αποθηκεύστε το αποτέλεσμα στο :file:`exercise_data/residential_development/`"
+" ως :file:`suitable_terrain_continuous100m.shp`."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:107
+msgid ""
+"If necessary, move the new layer above your original ``suitable_terrain`` "
+"layer."
+msgstr ""
+"Αν χρειάζεται, μετακινήστε το νέο επίπεδο πάνω από το αρχικό επίπεδο "
+"``suitable_terrain``."
+
 #: ../../docs/training_manual/complete_analysis/analysis_combination.rst:110
 msgid "Your results will look like something like this:"
 msgstr "Τα αποτελέσματά σας θα μοιάζουν με κάτι σαν αυτό:"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:115
+msgid ""
+"Now use the :guilabel:`Select by Location` tool (:menuselection:`Vector --> "
+"Research Tools --> Select by location`)."
+msgstr ""
+"Τώρα χρησιμοποιήστε το εργαλείο :guilabel:`Select by Location` "
+"(:menuselection:`Vector --> Research Tools --> Select by location`)."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:117
+msgid "Set up like this:"
+msgstr "Διαμορφώστε το ως εξής:"
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:122
+msgid ""
+"Select features in ``new_solution`` that intersect features in "
+"``suitable_terrain_continuous100m.shp``."
+msgstr ""
+"Επιλέξτε χαρακτηριστικά στο ``new_solution`` που τέμνουν χαρακτηριστικά στο "
+"``suitable_terrain_continuous100m.shp``."
 
 #: ../../docs/training_manual/complete_analysis/analysis_combination.rst:125
 msgid "This is the result:"
@@ -181,6 +298,14 @@ msgstr ""
 " μέρει έξω από το νέο επίπεδο ``suitable_terrain_continuous100m``, "
 "βρίσκονται καλά εντός του αρχικού επιπέδου ``suitable_terrain`` και επομένως"
 " ικανοποιούν όλες τις απαιτήσεις μας."
+
+#: ../../docs/training_manual/complete_analysis/analysis_combination.rst:135
+msgid ""
+"Save the selection under :file:`exercise_data/residential_development/` as "
+":file:`final_answer.shp`."
+msgstr ""
+"Αποθηκεύστε την επιλογή στο :file:`exercise_data/residential_development/` "
+"ως :file:`final_answer.shp`."
 
 #: ../../docs/training_manual/complete_analysis/analysis_combination.rst:139
 msgid "In Conclusion"
