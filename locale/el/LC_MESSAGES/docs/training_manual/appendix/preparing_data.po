@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -37,6 +37,62 @@ msgstr ""
 msgid "Preparing Exercise Data"
 msgstr "Προετοιμασία Δεδομένων Άσκησης"
 
+#: ../../docs/training_manual/appendix/preparing_data.rst:6
+msgid ""
+"This process is intended for course conveners, or more experienced QGIS "
+"users who wish to create localised sample data sets for their course. "
+"Default data sets are provided with the Training Manual, but you may follow "
+"these instructions if you wish to replace the default data sets."
+msgstr ""
+"Αυτή η διαδικασία απευθύνεται στους συντονιστές μαθημάτων ή σε πιο έμπειρους"
+" χρήστες του QGIS που θέλουν να δημιουργήσουν τοπικά προσαρμοσμένα σύνολα "
+"δειγματοληπτικών δεδομένων για το μάθημά τους. Τα προεπιλεγμένα σύνολα "
+"δεδομένων παρέχονται με το Εγχειρίδιο Εκπαίδευσης, αλλά μπορείτε να "
+"ακολουθήσετε αυτές τις οδηγίες αν θέλετε να αντικαταστήσετε τα προεπιλεγμένα"
+" σύνολα δεδομένων."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:11
+msgid ""
+"The :ref:`sample data provided <data_downloadlink>` with the Training Manual"
+" refers to the town of |majorUrbanName| and its surroundings. "
+"|majorUrbanName| is located about 2 hours' east of Cape Town in the Western "
+"Cape of South Africa. The dataset contains feature names in both English and"
+" Afrikaans."
+msgstr ""
+"Τα :ref:`sample data provided <data_downloadlink>` με το Εγχειρίδιο "
+"Εκπαίδευσης αναφέρονται στην πόλη |majorUrbanName| και στα περίχωρά της. Η "
+"|majorUrbanName| βρίσκεται περίπου 2 ώρες ανατολικά του Cape Town, στην "
+"περιοχή Western Cape της South Africa. Το σύνολο δεδομένων περιέχει "
+"ονομασίες χαρακτηριστικών τόσο στα αγγλικά όσο και στα αφρικάανς."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:16
+msgid ""
+"Anyone can use this dataset without difficulty, but you may prefer to use "
+"data from your own country or home town. If you choose to do so, your "
+"localised data will be used in all lessons from Module 3 to Module 7.2. "
+"Later modules use more complex data sources which may or may not be "
+"available for your region."
+msgstr ""
+"Οποιοσδήποτε μπορεί να χρησιμοποιήσει αυτό το σύνολο δεδομένων χωρίς "
+"δυσκολία, αλλά ίσως προτιμάτε να χρησιμοποιήσετε δεδομένα από τη δική σας "
+"χώρα ή την πόλη καταγωγής σας. Αν το επιλέξετε, τα τοπικά προσαρμοσμένα "
+"δεδομένα θα χρησιμοποιηθούν σε όλα τα μαθήματα από την Ενότητα 3 έως την "
+"Ενότητα 7.2. Οι μεταγενέστερες ενότητες χρησιμοποιούν πιο σύνθετες πηγές "
+"δεδομένων, οι οποίες ενδέχεται ή όχι να είναι διαθέσιμες για την περιοχή "
+"σας."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:21
+msgid ""
+"These instructions assume you have a good knowledge of QGIS and are not "
+"intended to be used as teaching material."
+msgstr ""
+"Αυτές οι οδηγίες προϋποθέτουν ότι έχετε καλή γνώση του QGIS και δεν "
+"προορίζονται να χρησιμοποιηθούν ως διδακτικό υλικό."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:25
+msgid "Create OSM based vector files"
+msgstr "Δημιουργία διανυσματικών αρχείων με βάση το OSM"
+
 #: ../../docs/training_manual/appendix/preparing_data.rst:27
 msgid ""
 "If you wish to replace the default data set with localised data for your "
@@ -48,6 +104,156 @@ msgstr ""
 "#. Ανοίξτε ένα νέο έργο QGIS #. Επιλέξτε :menuselection:`Layer --> Data "
 "Source Manager` για να ανοίξετε τον διάλογο :guilabel:`Data Source Manager` "
 "#. Στην καρτέλα :guilabel:`Browser`, αναπτύξτε το αναπτυσσόμενο μενού"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:33
+msgid "Open a new QGIS project"
+msgstr "Ανοίξτε ένα νέο έργο QGIS"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:34
+msgid ""
+"Select :menuselection:`Layer --> Data Source Manager` to open the "
+":guilabel:`Data Source Manager` dialog"
+msgstr ""
+"Επιλέξτε :menuselection:`Layer --> Data Source Manager` για να ανοίξετε τον "
+"διάλογο :guilabel:`Data Source Manager`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:36
+msgid ""
+"In the :guilabel:`Browser` tab, expand the :guilabel:`XYZ Tiles` drop-down "
+"menu and double-click the :guilabel:`OpenStreetMap` item."
+msgstr ""
+"Στην καρτέλα :guilabel:`Browser`, αναπτύξτε το αναπτυσσόμενο μενού "
+":guilabel:`XYZ Tiles` και κάντε διπλό κλικ στο στοιχείο "
+":guilabel:`OpenStreetMap`."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:43
+msgid "A map of the world is now visible on the map canvas."
+msgstr "Τώρα είναι ορατός ένας χάρτης του κόσμου στον καμβά χάρτη."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:44
+msgid "Close the :guilabel:`Data Source Manager` dialog"
+msgstr "Κλείστε τον διάλογο :guilabel:`Data Source Manager`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:45
+msgid "Move to the area you'd like to use as study area"
+msgstr ""
+"Μεταβείτε στην περιοχή που θέλετε να χρησιμοποιήσετε ως περιοχή μελέτης"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:51
+msgid ""
+"Now that we have the area we'll extract the data from, let's enable the "
+"extraction tools."
+msgstr ""
+"Τώρα που έχουμε την περιοχή από την οποία θα εξάγουμε τα δεδομένα, ας "
+"ενεργοποιήσουμε τα εργαλεία εξαγωγής."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:54
+msgid "Go to :menuselection:`Plugins --> Manage/Install Plugins...`"
+msgstr ""
+"Μεταβείτε στο μενού :menuselection:`Plugins --> Manage/Install Plugins...`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:55
+msgid "In the :guilabel:`All` tab, type ``QuickOSM`` in the search box"
+msgstr ""
+"Στην καρτέλα :guilabel:`All`, πληκτρολογήστε ``QuickOSM`` στο πλαίσιο "
+"αναζήτησης"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:56
+msgid ""
+"Select the QuickOSM plugin, press :guilabel:`Install Plugin` and then "
+":guilabel:`Close` the dialog."
+msgstr ""
+"Επιλέξτε το πρόσθετο QuickOSM, πατήστε :guilabel:`Install Plugin` και στη "
+"συνέχεια πατήστε :guilabel:`Close` για να κλείσετε τον διάλογο."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:62
+msgid ""
+"Execute the new plugin from :menuselection:`Vector --> QuickOSM --> "
+"QuickOSM...` menu"
+msgstr ""
+"Εκτελέστε το νέο πρόσθετο από το μενού :menuselection:`Vector --> QuickOSM "
+"--> QuickOSM...`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:63
+msgid ""
+"In the :guilabel:`Quick query` tab, select ``building`` in the "
+":guilabel:`Key` drop-down menu"
+msgstr ""
+"Στην καρτέλα :guilabel:`Quick query`, επιλέξτε ``building`` στο "
+"αναπτυσσόμενο μενού :guilabel:`Key`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:65
+msgid ""
+"Leave the :guilabel:`Value` field empty, meaning that you are querying all "
+"buildings."
+msgstr ""
+"Αφήστε το πεδίο :guilabel:`Value` κενό, πράγμα που σημαίνει ότι κάνετε "
+"ερώτημα για όλα τα κτίρια."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:67
+msgid "Select :guilabel:`Canvas Extent` in the next drop-down menu"
+msgstr "Επιλέξτε :guilabel:`Canvas Extent` στο επόμενο αναπτυσσόμενο μενού"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:68
+msgid ""
+"Expand the :guilabel:`Advanced` group below and uncheck all geometry types "
+"on the right except :guilabel:`Multipolygons`."
+msgstr ""
+"Αναπτύξτε την ομάδα :guilabel:`Advanced` παρακάτω και αποεπιλέξτε όλους τους"
+" τύπους γεωμετρίας στα δεξιά, εκτός από :guilabel:`Multipolygons`."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:70
+msgid "Press :guilabel:`Run query`"
+msgstr "Πατήστε :guilabel:`Run query`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:75
+msgid ""
+"A new ``building`` layer is added to the :guilabel:`Layers` panel, showing "
+"buildings in the selected extent."
+msgstr ""
+"Ένα νέο επίπεδο ``building`` προστίθεται στο πάνελ :guilabel:`Layers`, που "
+"εμφανίζει τα κτίρια στην επιλεγμένη περιοχή."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:77
+msgid "Proceed as above to extract other data:"
+msgstr "Συνεχίστε όπως παραπάνω για να εξαγάγετε άλλα δεδομένα:"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:79
+msgid "``Key = landuse`` and ``Multipolygons`` geometry type."
+msgstr "``Key = landuse`` και τύπος γεωμετρίας ``Multipolygons``."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:80
+msgid ""
+"``Key = boundary``, ``Value = protected_area`` and ``Multipolygons`` "
+"geometry type."
+msgstr ""
+"``Key = boundary``, ``Value = protected_area`` και τύπος γεωμετρίας "
+"``Multipolygons``."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:82
+msgid ""
+"``Key = natural``, ``Value = water`` and ``Multipolygons`` geometry type."
+msgstr ""
+"``Key = natural``, ``Value = water`` και τύπος γεωμετρίας ``Multipolygons``."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:83
+msgid ""
+"``Key = highway`` and check ``Lines`` and ``Multilines`` geometry types."
+msgstr ""
+"``Key = highway`` και επιλέξτε τους τύπους γεωμετρίας ``Lines`` και "
+"``Multilines``."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:84
+msgid ""
+"``Key = waterway``, ``Value = river`` and check ``Lines`` and ``Multilines``"
+" geometry types."
+msgstr ""
+"``Key = waterway``, ``Value = river`` και επιλέξτε τους τύπους γεωμετρίας "
+"``Lines`` και ``Multilines``."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:86
+msgid "``Key = place`` and ``Points`` geometry type."
+msgstr "``Key = place`` και τύπος γεωμετρίας ``Points``."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:88
 msgid ""
@@ -77,6 +283,96 @@ msgstr ""
 "#. Κάντε κλικ στο εικονίδιο |indicatorMemory| δίπλα στο επίπεδο ``place`` "
 "για να ανοίξετε τον διάλογο :guilabel:`Save Scratch Layer`."
 
+#: ../../docs/training_manual/appendix/preparing_data.rst:101
+msgid "To convert the ``place`` temporary layer to another format:"
+msgstr "Για να μετατρέψετε το προσωρινό επίπεδο ``place`` σε άλλη μορφή:"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:103
+msgid ""
+"Click the |indicatorMemory| icon next to the ``place`` layer to open the "
+":guilabel:`Save Scratch Layer` dialog."
+msgstr ""
+"Κάντε κλικ στο εικονίδιο |indicatorMemory| δίπλα στο επίπεδο ``place`` για "
+"να ανοίξετε τον διάλογο :guilabel:`Save Scratch Layer`."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:106
+msgid ""
+"If you need to change any of the temporary layer's properties (CRS, extent, "
+"fields...), use the :menuselection:`Export --> Save Features as...` "
+"contextual menu instead, and ensure the :guilabel:`Add saved file to map` "
+"option is checked. This adds a new layer."
+msgstr ""
+"Αν χρειαστεί να αλλάξετε οποιαδήποτε από τις ιδιότητες του προσωρινού "
+"επιπέδου (CRS, extent, fields...), χρησιμοποιήστε το μενού περιβάλλοντος "
+":menuselection:`Export --> Save Features as...` και βεβαιωθείτε ότι η "
+"επιλογή :guilabel:`Add saved file to map` είναι επιλεγμένη. Αυτό προσθέτει "
+"ένα νέο επίπεδο."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:111
+msgid "Select the :guilabel:`ESRI Shapefile` format"
+msgstr "Επιλέξτε τη μορφή :guilabel:`ESRI Shapefile`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:112
+msgid ""
+"Use the :guilabel:`...` button to browse to the "
+":file:`exercise_data/shapefile/` folder and save the file as "
+":file:`places.shp`."
+msgstr ""
+"Χρησιμοποιήστε το κουμπί :guilabel:`...` για να περιηγηθείτε στον φάκελο "
+":file:`exercise_data/shapefile/` και αποθηκεύστε το αρχείο ως "
+":file:`places.shp`."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:118
+#: ../../docs/training_manual/appendix/preparing_data.rst:149
+#: ../../docs/training_manual/appendix/preparing_data.rst:165
+msgid "Press :guilabel:`OK`"
+msgstr "Πατήστε :guilabel:`OK`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:120
+msgid ""
+"In the :guilabel:`Layers` panel, the temporary ``place`` layer is replaced "
+"with the saved ``places`` shapefile layer and the temporary icon next to it "
+"removed."
+msgstr ""
+"Στο πάνελ :guilabel:`Layers`, το προσωρινό επίπεδο ``place`` αντικαθίσταται "
+"από το αποθηκευμένο επίπεδο shapefile ``places`` και το προσωρινό εικονίδιο "
+"δίπλα του αφαιρείται."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:123
+msgid ""
+"Double-click the layer to open its :menuselection:`Layer Properties --> "
+"Source` tab and update the :guilabel:`Layer name` property to match the file"
+" name."
+msgstr ""
+"Κάντε διπλό κλικ στο επίπεδο για να ανοίξετε την καρτέλα "
+":menuselection:`Layer Properties --> Source` και ενημερώστε την ιδιότητα "
+":guilabel:`Layer name` ώστε να ταιριάζει με το όνομα του αρχείου."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:127
+msgid "Repeat the process for other layers, renaming them as follows:"
+msgstr ""
+"Επαναλάβετε τη διαδικασία για τα άλλα επίπεδα, μετονομάζοντάς τα ως εξής:"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:129
+msgid "``natural_water`` into ``water``"
+msgstr "``natural_water`` σε ``water``"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:130
+msgid "``waterway_river`` into ``rivers``"
+msgstr "``waterway_river`` σε ``rivers``"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:131
+msgid "``boundary_protected_area`` into ``protected_areas``"
+msgstr "``boundary_protected_area`` σε ``protected_areas``"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:133
+msgid ""
+"Each resulting data set should be saved in the "
+":file:`exercise_data/shapefile/` directory."
+msgstr ""
+"Κάθε προκύπτον σύνολο δεδομένων πρέπει να αποθηκευτεί στον κατάλογο "
+":file:`exercise_data/shapefile/`."
+
 #: ../../docs/training_manual/appendix/preparing_data.rst:136
 msgid ""
 "The next step is to create a GeoPackage file from the ``building`` layer to "
@@ -86,10 +382,66 @@ msgstr ""
 "του #. Επαναλάβετε τη διαδικασία με το επίπεδο ``highway``, αποθηκεύοντάς το"
 " ως ``roads`` στην ίδια βάση δεδομένων GeoPackage."
 
+#: ../../docs/training_manual/appendix/preparing_data.rst:139
+msgid "Click the |indicatorMemory| icon next to the ``building`` layer"
+msgstr ""
+"Κάντε κλικ στο εικονίδιο |indicatorMemory| δίπλα στο επίπεδο ``building``"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:140
+msgid "Select the :guilabel:`GeoPackage` format"
+msgstr "Επιλέξτε τη μορφή :guilabel:`GeoPackage`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:141
+msgid ""
+"Save the file as :file:`training_data.gpkg` under the :file:`exercise_data/`"
+" folder"
+msgstr ""
+"Αποθηκεύστε το αρχείο ως :file:`training_data.gpkg` στον φάκελο "
+":file:`exercise_data/`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:143
+msgid ""
+"By default, the :guilabel:`Layer name` is filled as the file name. Replace "
+"it with ``buildings``."
+msgstr ""
+"Προεπιλεγμένα, το :guilabel:`Layer name` συμπληρώνεται με το όνομα του "
+"αρχείου. Αντικαταστήστε το με ``buildings``."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:150
+msgid "Rename the layer in its properties dialog"
+msgstr "Μετονομάστε το επίπεδο στον διάλογο ιδιοτήτων του"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:151
+msgid ""
+"Repeat the process with the ``highway`` layer, saving it as ``roads`` in the"
+" same GeoPackage database."
+msgstr ""
+"Επαναλάβετε τη διαδικασία με το επίπεδο ``highway``, αποθηκεύοντάς το ως "
+"``roads`` στην ίδια βάση δεδομένων GeoPackage."
+
 #: ../../docs/training_manual/appendix/preparing_data.rst:154
 msgid ""
 "The last step is to save the remaining temporary file as a SpatiaLite file."
 msgstr "συμπληρώνεται με το όνομα αρχείου. Μην το αλλάξετε."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:156
+msgid "Click the |indicatorMemory| icon next to the ``landuse`` layer"
+msgstr ""
+"Κάντε κλικ στο εικονίδιο |indicatorMemory| δίπλα στο επίπεδο ``landuse``"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:157
+msgid "Select the :guilabel:`SpatiaLite` format"
+msgstr "Επιλέξτε τη μορφή :guilabel:`SpatiaLite`"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:158
+msgid ""
+"Save the file as :file:`landuse.sqlite` under the :file:`exercise_data/` "
+"folder. By default, the :guilabel:`Layer name` is filled as the file name. "
+"Do not change it."
+msgstr ""
+"Αποθηκεύστε το αρχείο ως :file:`landuse.sqlite` στον φάκελο "
+":file:`exercise_data/`. Προεπιλεγμένα, το :guilabel:`Layer name` "
+"συμπληρώνεται με το όνομα του αρχείου. Μην το αλλάξετε."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:167
 msgid ""
@@ -100,6 +452,37 @@ msgstr ""
 "Το σημαντικό πράγμα είναι ότι έχετε 7 διανυσματικά επίπεδα που ταιριάζουν με"
 " αυτά που παρουσιάζονται παραπάνω και ότι όλα αυτά τα επίπεδα έχουν κάποια "
 "δεδομένα."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:174
+msgid ""
+"The important thing is that you have 7 vector layers matching those shown "
+"above and that all those layers have some data."
+msgstr ""
+"Το σημαντικό πράγμα είναι ότι έχετε 7 διανυσματικά επίπεδα που ταιριάζουν με"
+" αυτά που παρουσιάζονται παραπάνω και ότι όλα αυτά τα επίπεδα έχουν κάποια "
+"δεδομένα."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:178
+msgid "Create SRTM DEM tiff files"
+msgstr "Δημιουργία αρχείων tiff SRTM DEM"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:180
+msgid ""
+"For modules :ref:`tm_create_vector_data` and :ref:`tm_rasters`, you'll also "
+"need raster images (SRTM DEM) which cover the region you have selected for "
+"your course."
+msgstr ""
+"Για τις ενότητες :ref:`tm_create_vector_data` και :ref:`tm_rasters`, θα "
+"χρειαστείτε επίσης ψηφιδωτές εικόνες (SRTM DEM) που καλύπτουν την περιοχή "
+"που έχετε επιλέξει για το μάθημά σας."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:184
+msgid ""
+"The `CGIAR-CGI <https://srtm.csi.cgiar.org/>`_ provides some SRTM DEM you "
+"can download from https://srtm.csi.cgiar.org/srtmdata/."
+msgstr ""
+"Η `CGIAR-CGI <https://srtm.csi.cgiar.org/>`_ παρέχει ορισμένα δεδομένα SRTM "
+"DEM που μπορείτε να κατεβάσετε από https://srtm.csi.cgiar.org/srtmdata/."
 
 #: ../../docs/training_manual/appendix/preparing_data.rst:187
 msgid ""
@@ -122,6 +505,98 @@ msgstr "zoomToLayer"
 msgid "extents"
 msgstr "extents"
 
+#: ../../docs/training_manual/appendix/preparing_data.rst:194
+msgid ""
+"Once you have downloaded the required file(s), they should be saved in the "
+":file:`exercise_data` directory, under :file:`raster/SRTM` subfolders."
+msgstr ""
+"Μόλις έχετε κατεβάσει το/τα απαιτούμενο(α) αρχείο(α), θα πρέπει να "
+"αποθηκευτούν στον φάκελο :file:`exercise_data`, κάτω από τους υποφακέλους "
+":file:`raster/SRTM`."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:198
+msgid "Create imagery tiff files"
+msgstr "Δημιουργία αρχείων tiff εικόνων"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:201
+msgid ""
+"In Module :ref:`tm_create_vector_data`, :ref:`tm_datasources` lesson shows "
+"close-up images of three school sports fields which students are asked to "
+"digitize. You'll therefore need to reproduce these images using your new "
+"SRTM DEM tiff file(s). There is no obligation to use school sports fields: "
+"any three school land-use types can be used (e.g. different school "
+"buildings, playgrounds or car parks)."
+msgstr ""
+"Στο άρθρωμα :ref:`tm_create_vector_data`, το μάθημα :ref:`tm_datasources` "
+"παρουσιάζει εικόνες από κοντά τριών σχολικών γηπέδων αθλητισμού, τα οποία "
+"καλούνται οι μαθητές να ψηφιοποιήσουν. Ως εκ τούτου, θα χρειαστείτε να "
+"αναπαράγετε αυτές τις εικόνες χρησιμοποιώντας το/τα νέο(α) αρχείο(α) SRTM "
+"DEM tiff. Δεν υπάρχει υποχρέωση να χρησιμοποιήσετε γήπεδα αθλητισμού στο "
+"σχολείο: μπορούν να χρησιμοποιηθούν οποιαδήποτε τρία είδη χρήσης γης στο "
+"σχολείο (π.χ. διαφορετικά σχολικά κτίρια, αυλές παιχνιδιού ή χώροι "
+"στάθμευσης)."
+
 #: ../../docs/training_manual/appendix/preparing_data.rst:208
 msgid "For reference, the image in the example data is:"
 msgstr "Αντικατάσταση tokens"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:215
+msgid "Replace tokens"
+msgstr "Αντικατάσταση tokens"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:217
+msgid ""
+"Having created your localized dataset, the final step is to replace the "
+"tokens in the :file:`substitutions.txt` file so that the appropriate names "
+"will appear in your localized version of the Training Manual."
+msgstr ""
+"Αφού δημιουργήσετε το τοπικά προσαρμοσμένο σύνολο δεδομένων, το τελικό βήμα "
+"είναι να αντικαταστήσετε τα tokens στο αρχείο :file:`substitutions.txt`, "
+"ώστε να εμφανιστούν οι κατάλληλες ονομασίες στην τοπικά προσαρμοσμένη έκδοση"
+" του Εγχειριδίου Εκπαίδευσης."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:221
+msgid "The tokens you need to replace are as follows:"
+msgstr "Τα tokens που χρειάζεται να αντικαταστήσετε είναι τα εξής:"
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:223
+msgid ""
+"``majorUrbanName``: this defaults to \"Swellendam\". Replace with the name "
+"of the major town in your region."
+msgstr ""
+"``majorUrbanName``: η προεπιλεγμένη τιμή είναι \"Swellendam\". "
+"Αντικαταστήστε την με το όνομα της κύριας πόλης στην περιοχή σας."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:225
+msgid ""
+"``schoolAreaType1``: this defaults to \"athletics field\". Replace with the "
+"name of the largest school area type in your region."
+msgstr ""
+"``schoolAreaType1``: η προεπιλεγμένη τιμή είναι \"athletics field\". "
+"Αντικαταστήστε την με το όνομα του μεγαλύτερου είδους σχολικής έκτασης στην "
+"περιοχή σας."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:227
+msgid ""
+"``largeLandUseArea``: this defaults to \"Bontebok National Park\". Replace "
+"with the name of a large landuse polygon in your region."
+msgstr ""
+"``largeLandUseArea``: η προεπιλεγμένη τιμή είναι \"Bontebok National Park\"."
+" Αντικαταστήστε την με το όνομα ενός μεγάλου πολυγώνου χρήσης γης στην "
+"περιοχή σας."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:229
+msgid ""
+"``srtmFileName``: this defaults to :file:`srtm_41_19.tif`. Replace this with"
+" the filename of your SRTM DEM file."
+msgstr ""
+"``srtmFileName``: η προεπιλεγμένη τιμή είναι :file:`srtm_41_19.tif`. "
+"Αντικαταστήστε την με το όνομα του αρχείου SRTM DEM που χρησιμοποιείτε."
+
+#: ../../docs/training_manual/appendix/preparing_data.rst:231
+msgid ""
+"``localCRS``: this defaults to ``WGS 84 / UTM 34S``. You should replace this"
+" with the correct CRS for your region."
+msgstr ""
+"``localCRS``: η προεπιλεγμένη τιμή είναι ``WGS 84 / UTM 34S``. Πρέπει να την"
+" αντικαταστήσετε με το σωστό CRS για την περιοχή σας."
