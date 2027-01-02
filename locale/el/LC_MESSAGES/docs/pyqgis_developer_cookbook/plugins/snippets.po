@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -37,9 +37,68 @@ msgstr ""
 msgid "Code Snippets"
 msgstr "Αποσπάσματα Κώδικα"
 
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:28
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Τα αποσπάσματα κώδικα σε αυτή τη σελίδα χρειάζονται τις ακόλουθες εισαγωγές "
+"αν βρίσκεστε εκτός της κονσόλας pyqgis:"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:60
+msgid "This section features code snippets to facilitate plugin development."
+msgstr ""
+"from qgis.PyQt.QtCore import Qt from qgis.PyQt.QtWidgets import ( "
+"QMessageBox, QAction, QHBoxLayout, QComboBox, ) from qgis.PyQt.QtGui import "
+"QIcon"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:65
+msgid "How to call a method by a key shortcut"
+msgstr ""
+"Αυτή η ενότητα παρουσιάζει αποσπάσματα κώδικα για να διευκολύνει την "
+"ανάπτυξη πρόσθετων."
+
 #: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:67
 msgid "In the plug-in add to the :func:`initGui()`"
 msgstr "Πώς να καλέσετε μια μέθοδο με συντόμευση πληκτρολογίου"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:76
+msgid "To :func:`unload()` add"
+msgstr ""
+"self.key_action = QAction(\"Test Plugin\", self.iface.mainWindow()) "
+"self.iface.registerMainWindowAction(self.key_action, \"Ctrl+I\")  # action "
+"triggered by Ctrl+I self.iface.addPluginToMenu(\"&Test plugins\", "
+"self.key_action) "
+"self.key_action.triggered.connect(self.key_action_triggered)"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:82
+msgid "The method that is called when CTRL+I is pressed"
+msgstr ""
+"self.iface.unregisterMainWindowAction(self.key_action) "
+"self.iface.removePluginMenu(\"&Test plugins\", self.key_action)"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:89
+msgid ""
+"It is also possible to allow users to customize key shortcuts for the "
+"provided actions. This is done by adding:"
+msgstr ""
+"def key_action_triggered(self): "
+"QMessageBox.information(self.iface.mainWindow(),\"Ok\", \"You pressed "
+"Ctrl+I\")"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:102
+msgid "How to reuse QGIS icons"
+msgstr ""
+"# and in the unload() function "
+"QgsGui.shortcutsManager().unregisterAction(self.key_action)"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:104
+msgid ""
+"Because they are well-known and convey a clear message to the users, you may"
+" want sometimes to reuse QGIS icons in your plugin instead of drawing and "
+"setting a new one. Use the :meth:`getThemeIcon() "
+"<qgis.core.QgsApplication.getThemeIcon>` method."
+msgstr "Πώς να επαναχρησιμοποιήσετε τα εικονίδια QGIS"
 
 #: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:108
 msgid ""
@@ -67,6 +126,23 @@ msgstr ""
 ":source:`mActionFileOpen.svg <images/themes/default/mActionFileOpen.svg>` "
 "εικονίδιο που είναι διαθέσιμο στο αποθετήριο κώδικα QGIS:"
 
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:130
+msgid "Interface for plugin in the options dialog"
+msgstr ""
+":meth:`iconPath() <qgis.core.QgsApplication.iconPath>` είναι μια άλλη "
+"μέθοδος για να καλέσετε εικονίδια QGIS. Βρείτε παραδείγματα κλήσεων σε "
+"εικονίδια θέματος στο `QGIS embedded images - Cheatsheet "
+"<https://geotribu.fr/toc_nav_ignored/qgis_resources_preview_table/>`_."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:132
+msgid ""
+"You can add a custom plugin options tab to :menuselection:`Settings --> "
+"Options`. This is preferable over adding a specific main menu entry for your"
+" plugin's options, as it keeps all of the QGIS application settings and "
+"plugin settings in a single place which is easy for users to discover and "
+"navigate."
+msgstr "Διεπαφή για πρόσθετο στο διάλογο επιλογών"
+
 #: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:137
 msgid ""
 "The following snippet will just add a new blank tab for the plugin's "
@@ -82,7 +158,83 @@ msgstr ""
 "ρυθμίσεις πρόσθετων σε ένα μόνο μέρος που είναι εύκολο για τους χρήστες να "
 "ανακαλύψουν και να περιηγηθούν."
 
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:165
+msgid ""
+"Finally we are adding the imports and modifying the ``__init__`` function:"
+msgstr ""
+"def __init__(self, parent): super().__init__(parent) layout = QHBoxLayout() "
+"layout.setContentsMargins(0, 0, 0, 0) self.setLayout(layout)"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:196
+msgid "**Add custom tabs to layer properties dialog**"
+msgstr ""
+"**Προσθήκη προσαρμοσμένων καρτελών στο παράθυρο διαλόγου ιδιοτήτων "
+"επιπέδου**"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:198
+msgid ""
+"You can apply a similar logic to add the plugin custom option to the layer "
+"properties dialog using the classes :class:`QgsMapLayerConfigWidgetFactory "
+"<qgis.gui.QgsMapLayerConfigWidgetFactory>` and "
+":class:`QgsMapLayerConfigWidget <qgis.gui.QgsMapLayerConfigWidget>`."
+msgstr ""
+"Μπορείτε να εφαρμόσετε παρόμοια λογική για να προσθέσετε την προσαρμοσμένη "
+"επιλογή του πρόσθετου στο παράθυρο διαλόγου ιδιοτήτων επιπέδου "
+"χρησιμοποιώντας τις κλάσεις :class:`QgsMapLayerConfigWidgetFactory "
+"<qgis.gui.QgsMapLayerConfigWidgetFactory>` και "
+":class:`QgsMapLayerConfigWidget <qgis.gui.QgsMapLayerConfigWidget>`."
+
 #: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:207
 msgid "Embed custom widgets for layers in the layer tree"
 msgstr ""
 "και :class:`QgsMapLayerConfigWidget <qgis.gui.QgsMapLayerConfigWidget>`."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:209
+msgid ""
+"Beside usual layer symbology elements displayed next or below the layer "
+"entry in the :guilabel:`Layers` panel, you can add your own widgets, "
+"allowing for quick access to some actions that are often used with a layer "
+"(setup filtering, selection, style, refreshing a layer with a button widget,"
+" create a layer based time slider or just show extra layer information in a "
+"Label there, or ...). These so-called **Layer tree embedded widgets** are "
+"made available through the layer's properties :guilabel:`Legend` tab for "
+"individual layers."
+msgstr "Ενσωματώστε προσαρμοσμένα widget για επίπεδα στο δέντρο επιπέδων"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:217
+msgid ""
+"The following code snippet creates a drop-down in the legend which shows you"
+" the layer-styles available for the layer, allowing to quickly switch "
+"between the different layer styles."
+msgstr ""
+"Εκτός από τα συνήθη στοιχεία συμβολογίας επιπέδου που εμφανίζονται δίπλα ή "
+"κάτω από την εγγραφή επιπέδου στο πάνελ :guilabel:`Layers`, μπορείτε να "
+"προσθέσετε τα δικά σας widget, επιτρέποντας γρήγορη πρόσβαση σε μερικές "
+"ενέργειες που χρησιμοποιούνται συχνά με ένα επίπεδο (ρύθμιση φιλτραρίσματος,"
+" επιλογή, στυλ, ανανέωση ενός επιπέδου με ένα widget κουμπιού, δημιουργία "
+"ένα επίπεδο βασισμένο χρονοδιακόπτη ή απλά εμφάνιση επιπλέον πληροφοριών "
+"επιπέδου σε μια Ετικέτα εκεί, ή ...). Αυτά τα λεγόμενα **Layer tree embedded"
+" widgets** είναι διαθέσιμα μέσω της καρτέλας ιδιοτήτων :guilabel:`Legend` "
+"του επιπέδου για μεμονωμένα επίπεδα."
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:258
+msgid ""
+"Then from a given layer's :guilabel:`Legend` properties tab, drag the "
+"``Layer style chooser`` from the :guilabel:`Available widgets` to "
+":guilabel:`Used widgets` to enable the widget in the layer tree. Embedded "
+"widgets are ALWAYS displayed at the top of their associated layer node "
+"subitems."
+msgstr ""
+"provider = LayerStyleWidgetProvider() "
+"QgsGui.layerTreeEmbeddedWidgetRegistry().addProvider(provider)"
+
+#: ../../docs/pyqgis_developer_cookbook/plugins/snippets.rst:264
+msgid ""
+"If you want to use the widgets from within e.g. a plugin, you can add them "
+"like this:"
+msgstr ""
+"Στη συνέχεια από την καρτέλα ιδιοτήτων :guilabel:`Legend` ενός δοθέντος "
+"επιπέδου, σύρετε το ``Layer style chooser`` από το :guilabel:`Available "
+"widgets` στο :guilabel:`Used widgets` για να ενεργοποιήσετε το widget στο "
+"δέντρο επιπέδων. Τα ενσωματωμένα widget εμφανίζονται ΠΑΝΤΑ στην κορυφή των "
+"υποστοιχείων του σχετικού κόμβου επιπέδου."
