@@ -7,7 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -42,6 +42,25 @@ msgstr "Σχεδιασμός φωτοβολταϊκού πάρκου"
 msgid "Module contributed by Paolo Cavallini - `Faunalia`_"
 msgstr "Ενότητα που συνεισέφερε ο Paolo Cavallini - `Faunalia`_"
 
+#: ../../docs/training_manual/processing/solar.rst:6
+msgid ""
+"This chapter shows how to use several criteria to locate the areas suitable "
+"for installing a photovoltaic power station"
+msgstr ""
+"Αυτό το κεφάλαιο δείχνει πώς να χρησιμοποιήσετε πολλαπλά κριτήρια για να "
+"εντοπίσετε τις περιοχές που είναι κατάλληλες για την εγκατάσταση ενός "
+"φωτοβολταϊκού σταθμού παραγωγής ενέργειας"
+
+#: ../../docs/training_manual/processing/solar.rst:8
+msgid "First of all, create an aspect map from DTM:"
+msgstr ""
+"για τον εντοπισμό των περιοχών που είναι κατάλληλες για την εγκατάσταση ενός"
+" φωτοβολταϊκού σταθμού παραγωγής ενέργειας"
+
+#: ../../docs/training_manual/processing/solar.rst:10
+msgid ":menuselection:`GRASS --> r.aspect` [Data type: int; cell size:100]"
+msgstr ":menuselection:`GRASS --> r.aspect` [Data type: int; cell size:100]"
+
 #: ../../docs/training_manual/processing/solar.rst:12
 msgid ""
 "In GRASS, aspect is calculated in degrees, counterclockwise starting from "
@@ -55,9 +74,40 @@ msgstr ""
 msgid ":menuselection:`GRASS --> r.reclass`"
 msgstr ":menuselection:`GRASS --> r.reclass`"
 
+#: ../../docs/training_manual/processing/solar.rst:16
+msgid "with the following rules::"
+msgstr "- :menuselection:`GRASS --> r.reclass`"
+
+#: ../../docs/training_manual/processing/solar.rst:21
+msgid ""
+"You can use the text file ``reclass_south.txt`` provided. Note that with "
+"these simple text files we can create also very complex reclassifications."
+msgstr "225 thru 315 = 1 south * = NULL"
+
+#: ../../docs/training_manual/processing/solar.rst:23
+msgid ""
+"We want to build a large farm, so we select only large (> 100 ha) contiguous"
+" areas:"
+msgstr ""
+"Μπορείτε να χρησιμοποιήσετε το παρεχόμενο αρχείο κειμένου "
+"``reclass_south.txt``. Προσέξτε ότι με αυτά τα απλά αρχεία κειμένου μπορούμε"
+" να δημιουργήσουμε και πολύ σύνθετες επαναταξινομήσεις."
+
 #: ../../docs/training_manual/processing/solar.rst:25
 msgid ":menuselection:`GRASS --> r.reclass.greater`"
 msgstr ":menuselection:`GRASS --> r.reclass.greater`"
+
+#: ../../docs/training_manual/processing/solar.rst:27
+msgid "Finally, we convert to a vector:"
+msgstr "- :menuselection:`GRASS --> r.reclass.greater`"
+
+#: ../../docs/training_manual/processing/solar.rst:29
+msgid ""
+":menuselection:`GRASS --> r.to.vect` [Feature type: area; Smooth corners: "
+"yes]"
+msgstr ""
+":menuselection:`GRASS --> r.to.vect` [Feature type: area; Smooth corners: "
+"yes]"
 
 #: ../../docs/training_manual/processing/solar.rst:31
 msgid ""
