@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -67,6 +67,102 @@ msgstr ""
 "δοκιμών του Qt) και της CTest (ένα πλαίσιο για τη μεταγλώττιση και την "
 "εκτέλεση δοκιμών ως μέρος της διαδικασίας δόμησης της CMake). Ας δούμε μια "
 "επισκόπηση της διαδικασίας πριν μπούμε στις λεπτομέρειες:"
+
+#: ../../docs/developers_guide/unittesting.rst:26
+msgid ""
+"There is some code you want to test, e.g. a class or function. Extreme "
+"programming advocates suggest that the code should not even be written yet "
+"when you start building your tests, and then as you implement your code you "
+"can immediately validate each new functional part you add with your test. In"
+" practice you will probably need to write tests for pre-existing code in "
+"QGIS since we are starting with a testing framework well after much "
+"application logic has already been implemented."
+msgstr ""
+"Υπάρχει κάποιος κώδικας που θέλετε να δοκιμάσετε, π.χ. μια κλάση ή μια "
+"συνάρτηση. Οι υποστηρικτές του extreme programming προτείνουν ο κώδικας να "
+"μην έχει καν γραφτεί ακόμη όταν ξεκινάτε να χτίζετε τις δοκιμές σας και, στη"
+" συνέχεια, καθώς υλοποιείτε τον κώδικα σας, μπορείτε να επικυρώνετε αμέσως "
+"κάθε νέο λειτουργικό τμήμα που προσθέτετε με τη δοκιμή σας. Στην πράξη "
+"πιθανότατα θα χρειαστεί να γράψετε δοκιμές για προϋπάρχοντα κώδικα στο QGIS,"
+" καθώς ξεκινάμε με ένα πλαίσιο δοκιμών πολύ αφού έχει ήδη υλοποιηθεί μεγάλο "
+"μέρος της λογικής της εφαρμογής."
+
+#: ../../docs/developers_guide/unittesting.rst:34
+msgid ""
+"You create a unit test. This happens under ``<QGIS Source "
+"Dir>/tests/src/core`` in the case of the core lib. The test is basically a "
+"client that creates an instance of a class and calls some methods on that "
+"class. It will check the return from each method to make sure it matches the"
+" expected value. If any one of the calls fails, the unit will fail."
+msgstr ""
+"Δημιουργείτε μια δοκιμή μονάδας. Αυτό γίνεται κάτω από ``<QGIS Source "
+"Dir>/tests/src/core`` στην περίπτωση της βασικής βιβλιοθήκης. Η δοκιμή είναι"
+" ουσιαστικά ένας πελάτης που δημιουργεί ένα στιγμιότυπο μιας κλάσης και "
+"καλεί μερικές μεθόδους αυτής της κλάσης. Θα ελέγξει την επιστροφή από κάθε "
+"μέθοδο για να βεβαιωθεί ότι ταιριάζει με την αναμενόμενη τιμή. Αν "
+"οποιαδήποτε από τις κλήσεις αποτύχει, η μονάδα θα αποτύχει."
+
+#: ../../docs/developers_guide/unittesting.rst:40
+msgid ""
+"You include QtTestLib macros in your test class. This macro is processed by "
+"the Qt meta object compiler (moc) and expands your test class into a "
+"runnable application."
+msgstr ""
+"Περιλαμβάνετε μακροεντολές QtTestLib στην κλάση δοκιμής σας. Αυτή η "
+"μακροεντολή επεξεργάζεται από τον μεταγλωττιστή μετα-αντικειμένων του Qt "
+"(moc) και αναπτύσσει την κλάση δοκιμής σας σε μια εκτελέσιμη εφαρμογή."
+
+#: ../../docs/developers_guide/unittesting.rst:44
+msgid ""
+"You add a section to the CMakeLists.txt in your tests directory that will "
+"build your test."
+msgstr ""
+"Προσθέτετε μια ενότητα στο CMakeLists.txt στον κατάλογο των δοκιμών σας που "
+"θα μεταγλωττίσει τη δοκιμή σας."
+
+#: ../../docs/developers_guide/unittesting.rst:47
+msgid ""
+"You ensure you have ``ENABLE_TESTING`` enabled in ccmake / cmakesetup. This "
+"will ensure your tests actually get compiled when you type make."
+msgstr ""
+"Βεβαιώνεστε ότι έχετε ενεργοποιήσει το ``ENABLE_TESTING`` στο ccmake / "
+"cmakesetup. Αυτό θα διασφαλίσει ότι οι δοκιμές σας όντως θα μεταγλωττιστούν "
+"όταν πληκτρολογείτε make."
+
+#: ../../docs/developers_guide/unittesting.rst:50
+msgid ""
+"You optionally add test data to ``<QGIS Source Dir>/tests/testdata`` if your"
+" test is data driven (e.g. needs to load a shapefile). These test data "
+"should be as small as possible and wherever possible you should use the "
+"existing datasets already there. Your tests should never modify this data in"
+" situ, but rather make a temporary copy somewhere if needed."
+msgstr ""
+"Προαιρετικά προσθέτετε δεδομένα δοκιμής στο ``<QGIS Source "
+"Dir>/tests/testdata`` αν η δοκιμή σας βασίζεται σε δεδομένα (π.χ. χρειάζεται"
+" να φορτώσει ένα shapefile). Αυτά τα δεδομένα δοκιμής πρέπει να είναι όσο το"
+" δυνατόν μικρότερα και, όπου είναι δυνατόν, πρέπει να χρησιμοποιήσετε τα "
+"υπάρχοντα σύνολα δεδομένων που ήδη υπάρχουν εκεί. Οι δοκιμές σας δεν πρέπει "
+"ποτέ να τροποποιούν αυτά τα δεδομένα στη θέση τους, αλλά μάλλον να "
+"δημιουργούν ένα προσωρινό αντίγραφο κάπου αν χρειαστεί."
+
+#: ../../docs/developers_guide/unittesting.rst:56
+msgid ""
+"You compile your sources and install. Do this using normal ``make && (sudo)"
+"  make install`` procedure."
+msgstr ""
+"Μεταγλωττίζετε τους πηγαίους κώδικες σας και εγκαθιστάτε. Κάντε το αυτό "
+"χρησιμοποιώντας την κανονική διαδικασία ``make && (sudo)  make install``."
+
+#: ../../docs/developers_guide/unittesting.rst:59
+msgid ""
+"You run your tests. This is normally done simply by doing ``make test`` "
+"after the ``make install`` step, though we will explain other approaches "
+"that offer more fine grained control over running tests."
+msgstr ""
+"Εκτελείτε τις δοκιμές σας. Αυτό γίνεται κανονικά απλά εκτελώντας ``make "
+"test`` μετά το βήμα ``make install``, αν και θα εξηγήσουμε άλλες "
+"προσεγγίσεις που προσφέρουν πιο λεπτομερή έλεγχο επί της εκτέλεσης των "
+"δοκιμών."
 
 #: ../../docs/developers_guide/unittesting.rst:64
 msgid ""
@@ -223,6 +319,50 @@ msgstr ""
 "παλινδρόμησης πρέπει να υλοποιούνται ώστε να αναπαράγουν τις συνθήκες ενός "
 "συγκεκριμένου σφάλματος. Για παράδειγμα:"
 
+#: ../../docs/developers_guide/unittesting.rst:198
+msgid ""
+"We received a report by email that the cell count by rasters was off by 1, "
+"throwing off all the statistics for the raster bands."
+msgstr ""
+"Λάβαμε μια αναφορά με email ότι ο αριθμός των κελιών στα ψηφιδωτά ήταν εκτός"
+" κατά 1, ανατρέποντας όλα τα στατιστικά για τις ζώνες ψηφιδωτού."
+
+#: ../../docs/developers_guide/unittesting.rst:200
+msgid ""
+"We opened a bug report (`ticket #832 <https://issues.qgis.org/issues/832>`_)"
+msgstr ""
+"Ανοίξαμε μια αναφορά σφάλματος (`αναφορά #832 "
+"<https://issues.qgis.org/issues/832>`_)"
+
+#: ../../docs/developers_guide/unittesting.rst:201
+msgid ""
+"We created a regression test that replicated the bug using a small test "
+"dataset (a 10x10 raster)."
+msgstr ""
+"Δημιουργήσαμε μια δοκιμή παλινδρόμησης που αναπαρήγαγε το σφάλμα "
+"χρησιμοποιώντας ένα μικρό σύνολο δεδομένων δοκιμής (ένα ψηφιδωτό 10x10)."
+
+#: ../../docs/developers_guide/unittesting.rst:203
+msgid ""
+"We ran the test, verifying that it did indeed fail (the cell count was 99 "
+"instead of 100)."
+msgstr ""
+"Εκτελέσαμε τη δοκιμή, επιβεβαιώνοντας ότι όντως απέτυχε (ο αριθμός των "
+"κελιών ήταν 99 αντί για 100)."
+
+#: ../../docs/developers_guide/unittesting.rst:205
+msgid ""
+"Then we went to fix the bug and reran the unit test and the regression test "
+"passed. We committed the regression test along with the bug fix. Now if "
+"anybody breaks this in the source code again in the future, we can "
+"immediately identify that the code has regressed."
+msgstr ""
+"Στη συνέχεια προχωρήσαμε να διορθώσουμε το σφάλμα και επαναλάβαμε τη δοκιμή "
+"μονάδας· η δοκιμή παλινδρόμησης πέρασε. Κάναμε commit τη δοκιμή "
+"παλινδρόμησης μαζί με τη διόρθωση του σφάλματος. Τώρα, αν οποιοσδήποτε "
+"σπάσει αυτό ξανά στον πηγαίο κώδικα στο μέλλον, μπορούμε να εντοπίσουμε "
+"αμέσως ότι ο κώδικας έχει παλινδρομήσει."
+
 #: ../../docs/developers_guide/unittesting.rst:210
 msgid ""
 "Better yet, before committing any changes in the future, running our tests "
@@ -302,6 +442,37 @@ msgstr ""
 msgid "The above init function illustrates a couple of interesting things."
 msgstr "Η παραπάνω συνάρτηση init παρουσιάζει μερικά ενδιαφέροντα πράγματα."
 
+#: ../../docs/developers_guide/unittesting.rst:292
+msgid ""
+"We needed to manually set the QGIS application data path so that resources "
+"such as :file:`srs.db` can be found properly."
+msgstr ""
+"Χρειάστηκε να ορίσουμε μη αυτόματα τη διαδρομή δεδομένων της εφαρμογής QGIS "
+"ώστε πόροι όπως το :file:`srs.db` να μπορούν να βρεθούν σωστά."
+
+#: ../../docs/developers_guide/unittesting.rst:294
+msgid ""
+"Secondly, this is a data driven test so we needed to provide a way to "
+"generically locate the :file:`tenbytenraster.asc` file. This was achieved by"
+" using the compiler define ``TEST_DATA_PATH``. The define is created in the "
+"``CMakeLists.txt`` configuration file under :file:`<QGIS Source "
+"Root>/tests/CMakeLists.txt` and is available to all QGIS unit tests. If you "
+"need test data for your test, commit it under :file:`<QGIS Source "
+"Root>/tests/testdata`. You should only commit very small datasets here. If "
+"your test needs to modify the test data, it should make a copy of it first."
+msgstr ""
+"Δεύτερον, αυτή είναι μια δοκιμή που βασίζεται σε δεδομένα, οπότε χρειάστηκε "
+"να παρέχουμε έναν τρόπο να εντοπίζουμε γενικά το αρχείο "
+":file:`tenbytenraster.asc`. Αυτό επιτεύχθηκε χρησιμοποιώντας το ορισθέν του "
+"μεταγλωττιστή ``TEST_DATA_PATH``. Το ορισθέν δημιουργείται στο αρχείο "
+"διαμόρφωσης ``CMakeLists.txt`` κάτω από :file:`<QGIS Source "
+"Root>/tests/CMakeLists.txt` και είναι διαθέσιμο σε όλες τις δοκιμές μονάδας "
+"του QGIS. Αν χρειάζεστε δεδομένα δοκιμής για τη δοκιμή σας, κάντε commit σε "
+"αυτά κάτω από :file:`<QGIS Source Root>/tests/testdata`. Πρέπει να κάνετε "
+"commit μόνο πολύ μικρά σύνολα δεδομένων εδώ. Αν η δοκιμή σας χρειάζεται να "
+"τροποποιήσει τα δεδομένα δοκιμής, πρέπει πρώτα να δημιουργήσει ένα αντίγραφό"
+" τους."
+
 #: ../../docs/developers_guide/unittesting.rst:304
 msgid ""
 "Qt also provides some other interesting mechanisms for data driven testing, "
@@ -373,6 +544,15 @@ msgstr "QVERIFY ( *condition* )"
 msgid "QWARN ( *message* )"
 msgstr "QWARN ( *message* )"
 
+#: ../../docs/developers_guide/unittesting.rst:326
+msgid ""
+"Some of these macros are useful only when using the Qt framework for data "
+"driven testing (see the Qt docs for more detail)."
+msgstr ""
+"Ορισμένες από αυτές τις μακροεντολές είναι χρήσιμες μόνο όταν χρησιμοποιείτε"
+" το πλαίσιο του Qt για δοκιμή που βασίζεται σε δεδομένα (δείτε την "
+"τεκμηρίωση του Qt για περισσότερες λεπτομέρειες)."
+
 #: ../../docs/developers_guide/unittesting.rst:336
 msgid ""
 "Normally your functional tests would cover all the range of functionality of"
@@ -415,6 +595,22 @@ msgstr ""
 "Με όλες τις συναρτήσεις δοκιμής μονάδας υλοποιημένες, υπάρχει ένα τελευταίο "
 "πράγμα που πρέπει να προσθέσουμε στην κλάση δοκιμής μας:"
 
+#: ../../docs/developers_guide/unittesting.rst:369
+msgid "Comparing images for rendering tests"
+msgstr "Σύγκριση εικόνων για δοκιμές απεικόνισης"
+
+#: ../../docs/developers_guide/unittesting.rst:371
+msgid ""
+"Rendering images on different environments can produce subtle differences "
+"due to platform-specific implementations (e.g. different font rendering and "
+"antialiasing algorithms), to the fonts available on the system and for other"
+" obscure reasons."
+msgstr ""
+"Η απεικόνιση εικόνων σε διαφορετικά περιβάλλοντα μπορεί να παράγει λεπτές "
+"διαφορές λόγω πλατφορμικά εξειδικευμένων υλοποιήσεων (π.χ. διαφορετικοί "
+"αλγόριθμοι απεικόνισης και antialiasing γραμματοσειρών), στις γραμματοσειρές"
+" που είναι διαθέσιμες στο σύστημα και για άλλους ασαφείς λόγους."
+
 #: ../../docs/developers_guide/unittesting.rst:375
 msgid ""
 "When a rendering test runs on Travis and fails, look for the dash link at "
@@ -448,6 +644,32 @@ msgstr ""
 "απεικονισμένες έναντι των αναμενόμενων εικόνων, μαζί με μια εικόνα "
 "\"διαφοράς\" που επισημαίνει με κόκκινο οποιαδήποτε pixel δεν ταίριαξαν με "
 "την εικόνα αναφοράς."
+
+#: ../../docs/developers_guide/unittesting.rst:392
+msgid ""
+"A utility script to generate mask images is available as "
+"``scripts/generate_test_mask_image.py``. This script is used by passing it "
+"the path of a reference image (e.g. "
+"``tests/testdata/control_images/annotations/expected_annotation_fillstyle/expected_annotation_fillstyle.png``)"
+" and the path to your rendered image."
+msgstr ""
+"Ένα βοηθητικό script για τη δημιουργία εικόνων μάσκας είναι διαθέσιμο ως "
+"``scripts/generate_test_mask_image.py``. Αυτό το script χρησιμοποιείται "
+"δίνοντάς του τη διαδρομή μιας εικόνας αναφοράς (π.χ. "
+"``tests/testdata/control_images/annotations/expected_annotation_fillstyle/expected_annotation_fillstyle.png``)"
+" και τη διαδρομή προς την απεικονισμένη εικόνα σας."
+
+#: ../../docs/developers_guide/unittesting.rst:397
+msgid "E.g."
+msgstr "Π.χ."
+
+#: ../../docs/developers_guide/unittesting.rst:403
+msgid ""
+"You can shortcut the path to the reference image by passing a partial part "
+"of the test name instead, e.g."
+msgstr ""
+"Μπορείτε να συντομεύσετε τη διαδρομή προς την εικόνα αναφοράς δίνοντας αντί "
+"για αυτή ένα μερικό μέρος του ονόματος της δοκιμής, π.χ."
 
 #: ../../docs/developers_guide/unittesting.rst:410
 msgid ""
@@ -493,6 +715,115 @@ msgstr ""
 "Επειδή αυτά τα pixel αγνοούνται, βεβαιωθείτε ότι αυτές οι λευκές εικόνες δεν"
 " καλύπτουν κανένα σημαντικό τμήμα της εικόνας αναφοράς -- διαφορετικά η "
 "δοκιμή μονάδας σας θα είναι άνευ νοήματος!"
+
+#: ../../docs/developers_guide/unittesting.rst:428
+msgid ""
+"To compare images in QGIS unit tests you should use the class "
+"``QgsMultiRenderChecker`` or one of its subclasses."
+msgstr ""
+"Για να συγκρίνετε εικόνες στις δοκιμές μονάδας του QGIS πρέπει να "
+"χρησιμοποιήσετε την κλάση ``QgsMultiRenderChecker`` ή μία από τις υποκλάσεις"
+" της."
+
+#: ../../docs/developers_guide/unittesting.rst:431
+msgid "To improve tests robustness here are few tips:"
+msgstr ""
+"Για να βελτιώσετε την αξιοπιστία των δοκιμών, ακολουθούν μερικές συμβουλές:"
+
+#: ../../docs/developers_guide/unittesting.rst:433
+msgid ""
+"Disable antialiasing if you can, as this minimizes cross-platform rendering "
+"differences."
+msgstr ""
+"Απενεργοποιήστε το antialiasing αν μπορείτε, καθώς αυτό ελαχιστοποιεί τις "
+"διαφορές απεικόνισης μεταξύ πλατφορμών."
+
+#: ../../docs/developers_guide/unittesting.rst:435
+msgid ""
+"Make sure your reference images are \"chunky\"... i.e. don't have 1 px wide "
+"lines or other fine features, and use large, bold fonts (14 points or more "
+"is recommended)."
+msgstr ""
+"Βεβαιωθείτε ότι οι εικόνες αναφοράς σας είναι \"chunky\"... δηλαδή δεν έχουν"
+" γραμμές πλάτους 1 px ή άλλες λεπτές λεπτομέρειες, και χρησιμοποιήστε "
+"μεγάλες, έντονες γραμματοσειρές (συνιστώνται 14 σημεία ή περισσότερο)."
+
+#: ../../docs/developers_guide/unittesting.rst:438
+msgid ""
+"Sometimes tests generate slightly different sized images (e.g. legend "
+"rendering tests, where the image size is dependent on font rendering size - "
+"which is subject to cross-platform differences). To account for this, use "
+"``QgsMultiRenderChecker::setSizeTolerance()`` and specify the maximum number"
+" of pixels that the rendered image width and height differ from the "
+"reference image."
+msgstr ""
+"Πολλές φορές οι δοκιμές παράγουν εικόνες ελαφρώς διαφορετικού μεγέθους (π.χ."
+" δοκιμές απεικόνισης υπομνήματος, όπου το μέγεθος της εικόνας εξαρτάται από "
+"το μέγεθος απεικόνισης της γραμματοσειράς - το οποίο υπόκειται σε διαφορές "
+"μεταξύ πλατφορμών). Για να το λαμβάνετε αυτό υπόψη, χρησιμοποιήστε "
+"``QgsMultiRenderChecker::setSizeTolerance()`` και προσδιορίστε τον μέγιστο "
+"αριθμό pixel κατά τον οποίο το πλάτος και το ύψος της απεικονισμένης εικόνας"
+" διαφέρουν από την εικόνα αναφοράς."
+
+#: ../../docs/developers_guide/unittesting.rst:444
+msgid ""
+"Don't use transparent backgrounds in reference images (CDash does not "
+"support them). Instead, use ``QgsMultiRenderChecker::drawBackground()`` to "
+"draw a checkboard pattern for the reference image background."
+msgstr ""
+"Μην χρησιμοποιείτε διαφανή παρασκήνια στις εικόνες αναφοράς (η CDash δεν τα "
+"υποστηρίζει). Αντί για αυτό, χρησιμοποιήστε "
+"``QgsMultiRenderChecker::drawBackground()`` για να σχεδιάσετε ένα μοτίβο "
+"σκακιέρας για το παρασκήνιο της εικόνας αναφοράς."
+
+#: ../../docs/developers_guide/unittesting.rst:447
+msgid ""
+"When fonts are required, use the font specified in "
+"``QgsFontUtils::standardTestFontFamily()`` (\"QGIS Vera Sans\")."
+msgstr ""
+"Όταν απαιτούνται γραμματοσειρές, χρησιμοποιήστε τη γραμματοσειρά που "
+"προσδιορίζεται στο ``QgsFontUtils::standardTestFontFamily()`` (\"QGIS Vera "
+"Sans\")."
+
+#: ../../docs/developers_guide/unittesting.rst:450
+msgid ""
+"If travis reports errors for new images (for instance due to antialiasing or"
+" font differences), the script :source:`parse_dash_results.py "
+"<scripts/parse_dash_results.py>` can help you when you are updating the "
+"local test masks."
+msgstr ""
+"Αν το travis αναφέρει σφάλματα για νέες εικόνες (για παράδειγμα λόγω "
+"διαφορών antialiasing ή γραμματοσειρών), το script "
+":source:`parse_dash_results.py <scripts/parse_dash_results.py>` μπορεί να "
+"σας βοηθήσει όταν ενημερώνετε τις τοπικές μάσκες δοκιμής."
+
+#: ../../docs/developers_guide/unittesting.rst:456
+msgid "Adding your unit test to CMakeLists.txt"
+msgstr "Προσθήκη της δοκιμής μονάδας σας στο CMakeLists.txt"
+
+#: ../../docs/developers_guide/unittesting.rst:459
+msgid ""
+"Adding your unit test to the build system is simply a matter of editing the "
+":file:`CMakeLists.txt` in the test directory, cloning one of the existing "
+"test blocks, and then replacing your test class name into it. For example:"
+msgstr ""
+"Η προσθήκη της δοκιμής μονάδας σας στο σύστημα δόμησης είναι απλώς ζήτημα "
+"επεξεργασίας του :file:`CMakeLists.txt` στον κατάλογο της δοκιμής, "
+"κλωνοποίησης ενός από τα υπάρχοντα μπλοκ δοκιμής και, στη συνέχεια, "
+"αντικατάστασης του ονόματος της κλάσης δοκιμής σας σε αυτό. Για παράδειγμα:"
+
+#: ../../docs/developers_guide/unittesting.rst:470
+msgid "The ADD_QGIS_TEST macro explained"
+msgstr "Η επεξήγηση της μακροεντολής ADD_QGIS_TEST"
+
+#: ../../docs/developers_guide/unittesting.rst:472
+msgid ""
+"We'll run through these lines briefly to explain what they do, but if you "
+"are not interested, just do the step explained in the above section."
+msgstr ""
+"Θα περάσουμε γρήγορα από αυτές τις γραμμές για να εξηγήσουμε τι κάνουν, αλλά"
+" αν δεν σας ενδιαφέρει, απλώς ακολουθήστε το βήμα που εξηγείται στην "
+"παραπάνω ενότητα."
 
 #: ../../docs/developers_guide/unittesting.rst:507
 msgid ""
@@ -573,11 +904,63 @@ msgstr ""
 "μέλλον ώστε οι δοκιμές να μπορούν να εκτελούνται απευθείας από μέσα στο "
 "δέντρο πηγαίου κώδικα."
 
+#: ../../docs/developers_guide/unittesting.rst:586
+msgid "Building your unit test"
+msgstr "Δόμηση της δοκιμής μονάδας σας"
+
+#: ../../docs/developers_guide/unittesting.rst:588
+msgid ""
+"To build the unit test you need only to make sure that ``ENABLE_TESTS=true``"
+" in the cmake configuration. There are two ways to do this:"
+msgstr ""
+"Για να δομήσετε τη δοκιμή μονάδας αρκεί να βεβαιωθείτε ότι υπάρχει "
+"``ENABLE_TESTS=true`` στη διαμόρφωση της cmake. Υπάρχουν δύο τρόποι για να "
+"το κάνετε αυτό:"
+
+#: ../../docs/developers_guide/unittesting.rst:591
+msgid ""
+"Run ``ccmake ..`` ( or ``cmakesetup ..`` under windows) and interactively "
+"set the ``ENABLE_TESTS`` flag to ``ON``."
+msgstr ""
+"Εκτελέστε ``ccmake ..`` ( ή ``cmakesetup ..`` στα Windows) και ορίστε "
+"διαδραστικά τη σημαία ``ENABLE_TESTS`` στην τιμή ``ON``."
+
+#: ../../docs/developers_guide/unittesting.rst:593
+msgid "Add a command line flag to cmake e.g. ``cmake -DENABLE_TESTS=true ..``"
+msgstr ""
+"Προσθέστε μια σημαία γραμμής εντολών στην cmake π.χ. ``cmake "
+"-DENABLE_TESTS=true ..``"
+
+#: ../../docs/developers_guide/unittesting.rst:595
+msgid ""
+"Other than that, just build QGIS as per normal and the tests should build "
+"too."
+msgstr ""
+"Εκτός από αυτό, απλώς δομήστε το QGIS όπως συνήθως και οι δοκιμές θα πρέπει "
+"επίσης να δομηθούν."
+
 #: ../../docs/developers_guide/unittesting.rst:599
 msgid "Run your tests"
 msgstr ""
 "Πέρα από αυτό, απλώς δομήστε το QGIS όπως συνήθως και οι δοκιμές θα δομηθούν"
 " επίσης."
+
+#: ../../docs/developers_guide/unittesting.rst:602
+msgid ""
+"The simplest way to run the tests is as part of your normal build process:"
+msgstr ""
+"Ο απλούστερος τρόπος να εκτελέσετε τις δοκιμές είναι ως μέρος της κανονικής "
+"διαδικασίας δόμησής σας:"
+
+#: ../../docs/developers_guide/unittesting.rst:608
+msgid ""
+"The ``make test`` command will invoke CTest which will run each test that "
+"was registered using the ADD_TEST CMake directive described above. Typical "
+"output from ``make test`` will look like this:"
+msgstr ""
+"Η εντολή ``make test`` θα καλέσει την CTest η οποία θα εκτελέσει κάθε δοκιμή"
+" που καταχωρήθηκε χρησιμοποιώντας την οδηγία CMake ADD_TEST που περιγράφηκε "
+"παραπάνω. Τυπική έξοδος από το ``make test`` θα μοιάζει με αυτή:"
 
 #: ../../docs/developers_guide/unittesting.rst:628
 msgid ""
@@ -588,6 +971,33 @@ msgstr ""
 "Η εντολή ``make test`` θα καλέσει την CTest η οποία θα εκτελέσει κάθε δοκιμή"
 " που καταχωρήθηκε χρησιμοποιώντας την οδηγία CMake ADD_TEST που περιγράφηκε "
 "παραπάνω. Τυπική έξοδος από το ``make test`` θα μοιάζει με αυτή:"
+
+#: ../../docs/developers_guide/unittesting.rst:673
+msgid "Running individual tests"
+msgstr "Εκτέλεση μεμονωμένων δοκιμών"
+
+#: ../../docs/developers_guide/unittesting.rst:675
+msgid ""
+"C++ tests are ordinary applications. You can run them from the build folder "
+"like any executable."
+msgstr ""
+"Οι δοκιμές C++ είναι συνηθισμένες εφαρμογές. Μπορείτε να τις εκτελέσετε από "
+"τον φάκελο δόμησης όπως οποιοδήποτε εκτελέσιμο."
+
+#: ../../docs/developers_guide/unittesting.rst:691
+msgid ""
+"These tests also take `command line arguments "
+"<https://doc.qt.io/archives/qt-5.15/qtest-overview.html#qt-test-command-"
+"line-arguments>`_. This makes it possible to run a specific subset of tests:"
+msgstr ""
+"Αυτές οι δοκιμές δέχονται επίσης `ορίσματα γραμμής εντολών "
+"<https://doc.qt.io/archives/qt-5.15/qtest-overview.html#qt-test-command-"
+"line-arguments>`_. Αυτό καθιστά δυνατή την εκτέλεση ενός συγκεκριμένου "
+"υποσυνόλου δοκιμών:"
+
+#: ../../docs/developers_guide/unittesting.rst:707
+msgid "Sandboxing test run"
+msgstr "Απομόνωση εκτέλεσης δοκιμής"
 
 #: ../../docs/developers_guide/unittesting.rst:709
 msgid ""
@@ -608,9 +1018,25 @@ msgstr ""
 "στα Windows). Πολλά αρχεία μπορούν να δημιουργηθούν σε αυτόν τον κατάλογο "
 "κατά την εκτέλεση της δοκιμής."
 
+#: ../../docs/developers_guide/unittesting.rst:715
+msgid "On Linux you could do it with:"
+msgstr "Στο Linux θα μπορούσατε να το κάνετε με:"
+
 #: ../../docs/developers_guide/unittesting.rst:724
 msgid "Debugging unit tests"
 msgstr "Στο Linux θα μπορούσατε να το κάνετε με:"
+
+#: ../../docs/developers_guide/unittesting.rst:727
+msgid "C++ Tests"
+msgstr "Δοκιμές C++"
+
+#: ../../docs/developers_guide/unittesting.rst:729
+msgid ""
+"For C++ unit tests, QtCreator automatically adds run targets, so you can "
+"start them from the debugger."
+msgstr ""
+"Για τις δοκιμές μονάδας C++, το QtCreator προσθέτει αυτόματα targets "
+"εκτέλεσης, οπότε μπορείτε να τα ξεκινήσετε από τον debugger."
 
 #: ../../docs/developers_guide/unittesting.rst:732
 msgid ""
@@ -621,9 +1047,39 @@ msgstr ""
 "Για τις δοκιμές μονάδας C++, το QtCreator προσθέτει αυτόματα targets "
 "εκτέλεσης, οπότε μπορείτε να τα ξεκινήσετε από τον debugger."
 
+#: ../../docs/developers_guide/unittesting.rst:737
+msgid "Python Tests"
+msgstr "Δοκιμές Python"
+
+#: ../../docs/developers_guide/unittesting.rst:739
+msgid ""
+"It's also possible to start Python unit tests from QtCreator with GDB. For "
+"this, you need to go to :guilabel:`Projects` and choose :guilabel:`Run` "
+"under :guilabel:`Build & Run`. Then add a new ``Run configuration`` with the"
+" executable ``/usr/bin/python3`` and the Command line arguments set to the "
+"path of the unit test python file, e.g. "
+":file:`/home/user/dev/qgis/QGIS/tests/src/python/test_qgsattributeformeditorwidget.py`."
+msgstr ""
+"Είναι επίσης δυνατό να ξεκινήσετε τις δοκιμές μονάδας Python από το "
+"QtCreator με το GDB. Για αυτό, πρέπει να πάτε στο :guilabel:`Έργα` και να "
+"επιλέξετε :guilabel:`Εκτέλεση` κάτω από :guilabel:`Δόμηση & Εκτέλεση`. Στη "
+"συνέχεια προσθέστε μια νέα ``Run configuration`` με το εκτελέσιμο "
+"``/usr/bin/python3`` και τα ορίσματα γραμμής εντολών να ορίζονται στη "
+"διαδρομή του αρχείου python της δοκιμής μονάδας, π.χ. "
+":file:`/home/user/dev/qgis/QGIS/tests/src/python/test_qgsattributeformeditorwidget.py`."
+
+#: ../../docs/developers_guide/unittesting.rst:747
+msgid "Now also change the ``Run Environment`` and add 3 new variables:"
+msgstr ""
+"Τώρα αλλάξτε επίσης το ``Run Environment`` και προσθέστε 3 νέες μεταβλητές:"
+
 #: ../../docs/developers_guide/unittesting.rst:750
 msgid "Variable"
 msgstr "Variable"
+
+#: ../../docs/developers_guide/unittesting.rst:750
+msgid "Value"
+msgstr "Τιμή"
 
 #: ../../docs/developers_guide/unittesting.rst:752
 msgid "PYTHONPATH"
@@ -651,8 +1107,32 @@ msgstr "LD_LIBRARY_PATH"
 msgid "[build]/output/lib"
 msgstr "[build]/output/lib"
 
+#: ../../docs/developers_guide/unittesting.rst:759
+msgid ""
+"Replace ``[build]`` with your build directory and ``[source]`` with your "
+"source directory."
+msgstr ""
+"Αντικαταστήστε το ``[build]`` με τον φάκελο δόμησής σας και το ``[source]`` "
+"με τον φάκελο πηγαίου κώδικα σας."
+
 #: ../../docs/developers_guide/unittesting.rst:763
 msgid "Have fun"
 msgstr ""
 "Αντικαταστήστε το ``[build]`` με τον φάκελο δόμησής σας και το ``[source]`` "
 "με τον φάκελο πηγαίου κώδικα σας."
+
+#: ../../docs/developers_guide/unittesting.rst:765
+msgid ""
+"Well that concludes this section on writing unit tests in QGIS. We hope you "
+"will get into the habit of writing tests to test new functionality and to "
+"check for regressions. Some aspects of the test system (in particular the "
+":file:`CMakeLists.txt` parts) are still being worked on so that the testing "
+"framework works in a truly platform independent way."
+msgstr ""
+"Λοιπόν, αυτό ολοκληρώνει αυτή την ενότητα για τη συγγραφή δοκιμών μονάδας "
+"στο QGIS. Ελπίζουμε ότι θα αποκτήσετε τη συνήθεια να γράφετε δοκιμές για να "
+"ελέγχετε τη νέα λειτουργικότητα και να ελέγχετε για παλινδρομήσεις. "
+"Ορισμένες πτυχές του συστήματος δοκιμής (ιδιαίτερα τα μέρη "
+":file:`CMakeLists.txt`) εξακολουθούν να υπόκεινται σε εργασία ώστε το "
+"πλαίσιο δοκιμής να λειτουργεί με πραγματικά ανεξάρτητο τρόπο από την "
+"πλατφόρμα."
