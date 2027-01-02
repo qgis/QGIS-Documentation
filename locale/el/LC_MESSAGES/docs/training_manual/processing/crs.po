@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -37,6 +37,14 @@ msgstr ""
 msgid "CRSs. Reprojecting"
 msgstr "CRSs. Επαναπροβολή"
 
+#: ../../docs/training_manual/processing/crs.rst:5
+msgid ""
+"In this lesson we will discuss how Processing uses CRSs. We will also see a "
+"very useful algorithm: reprojecting."
+msgstr ""
+"Σε αυτό το μάθημα θα δούμε πώς η Επεξεργασία χρησιμοποιεί τα CRS. Θα δούμε "
+"επίσης έναν πολύ χρήσιμο αλγόριθμο: την επαναπροβολή."
+
 #: ../../docs/training_manual/processing/crs.rst:9
 msgid ""
 "CRS's are a great source of confusion for QGIS Processing users, so here are"
@@ -46,6 +54,30 @@ msgstr ""
 "Τα CRS είναι μεγάλη πηγή σύγχυσης για τους χρήστες της Επεξεργασίας του "
 "QGIS, οπότε εδώ είναι μερικοί γενικοί κανόνες για το πώς χειρίζονται από "
 "τους γεωαλγόριθμους κατά τη δημιουργία ενός νέου επιπέδου."
+
+#: ../../docs/training_manual/processing/crs.rst:12
+msgid ""
+"If there are input layers, it will use the CRS of the first layer. This is "
+"assumed to be the CRS of all input layers, since they should have the same "
+"one. If you use layers with unmatching CRS's, QGIS will warn you about it. "
+"Notice that the CRS of input layers is shown along with its name in the "
+"parameters dialog."
+msgstr ""
+"Αν υπάρχουν επίπεδα εισόδου, θα χρησιμοποιήσει το CRS του πρώτου επιπέδου. "
+"Αυτό θεωρείται ότι είναι το CRS όλων των επιπέδων εισόδου, αφού θα πρέπει να"
+" έχουν το ίδιο. Αν χρησιμοποιήσετε επίπεδα με CRS που δεν ταιριάζουν, το "
+"QGIS θα σας προειδοποιήσει γι' αυτό. Προσέξτε ότι το CRS των επιπέδων "
+"εισόδου εμφανίζεται μαζί με το όνομά τους στο παράθυρο παραμέτρων."
+
+#: ../../docs/training_manual/processing/crs.rst:19
+msgid ""
+"If there are no input layer, it will use the project CRS, unless the "
+"algorithm contains a specific CRS field (as it happened in the last lesson "
+"with the graticule algorithm)"
+msgstr ""
+"Αν δεν υπάρχει επίπεδο εισόδου, θα χρησιμοποιήσει το CRS του έργου, εκτός αν"
+" ο αλγόριθμος περιέχει ένα συγκεκριμένο πεδίο CRS (όπως συνέβη στο "
+"προηγούμενο μάθημα με τον αλγόριθμο πλέγματος)"
 
 #: ../../docs/training_manual/processing/crs.rst:23
 msgid ""
