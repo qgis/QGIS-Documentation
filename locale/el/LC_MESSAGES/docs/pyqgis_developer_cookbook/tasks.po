@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -37,9 +37,108 @@ msgstr ""
 msgid "Tasks - doing heavy work in the background"
 msgstr "Εργασίες - βαριά εργασία στο παρασκήνιο"
 
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:17
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Τα αποσπάσματα κώδικα σε αυτή τη σελίδα χρειάζονται τις ακόλουθες εισαγωγές "
+"αν βρίσκεστε εκτός της κονσόλας pyqgis:"
+
 #: ../../docs/pyqgis_developer_cookbook/tasks.rst:39
 msgid "Introduction"
 msgstr "Εισαγωγή"
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:41
+msgid ""
+"Background processing using threads is a way to maintain a responsive user "
+"interface when heavy processing is going on. Tasks can be used to achieve "
+"threading in QGIS."
+msgstr "Εισαγωγή"
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:45
+msgid ""
+"A task (:class:`QgsTask <qgis.core.QgsTask>`) is a container for the code to"
+" be performed in the background, and the task manager "
+"(:class:`QgsTaskManager <qgis.core.QgsTaskManager>`) is used to control the "
+"running of the tasks. These classes simplify background processing in QGIS "
+"by providing mechanisms for signaling, progress reporting and access to the "
+"status for background processes. Tasks can be grouped using subtasks."
+msgstr ""
+"Η επεξεργασία στο παρασκήνιο με τη χρήση νημάτων (threads) είναι ένας τρόπος"
+" διατήρησης μιας αντιδραστικής διεπαφής χρήστη όταν εκτελείται βαριά "
+"επεξεργασία. Οι εργασίες μπορούν να χρησιμοποιηθούν για την επίτευξη "
+"threading στο QGIS."
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:53
+msgid ""
+"The global task manager (found with :meth:`QgsApplication.taskManager() "
+"<qgis.core.QgsApplication.taskManager>`) is normally used. This means that "
+"your tasks may not be the only tasks that are controlled by the task "
+"manager."
+msgstr ""
+"Μια εργασία (:class:`QgsTask <qgis.core.QgsTask>`) είναι ένα δοχείο για τον "
+"κώδικα που θα εκτελεστεί στο παρασκήνιο, και ο διαχειριστής εργασιών "
+"(:class:`QgsTaskManager <qgis.core.QgsTaskManager>`) χρησιμοποιείται για τον"
+" έλεγχο της εκτέλεσης των εργασιών. Αυτές οι κλάσεις απλοποιούν την "
+"επεξεργασία στο παρασκήνιο στο QGIS παρέχοντας μηχανισμούς για σηματοδότηση,"
+" αναφορά προόδου και πρόσβαση στην κατάσταση για τις διαδικασίες στο "
+"παρασκήνιο. Οι εργασίες μπορούν να ομαδοποιηθούν χρησιμοποιώντας "
+"υποεργασίες."
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:57
+msgid "There are several ways to create a QGIS task:"
+msgstr ""
+"Χρησιμοποιείται συνήθως ο παγκόσμιος διαχειριστής εργασιών (που βρίσκεται με"
+" :meth:`QgsApplication.taskManager() "
+"<qgis.core.QgsApplication.taskManager>`). Αυτό σημαίνει ότι οι εργασίες σας "
+"μπορεί να μην είναι οι μόνες που ελέγχει ο διαχειριστής εργασιών."
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:59
+msgid "Create your own task by extending :class:`QgsTask <qgis.core.QgsTask>`"
+msgstr ""
+"Δημιουργήστε τη δική σας εργασία επεκτείνοντας το :class:`QgsTask "
+"<qgis.core.QgsTask>`"
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:66
+msgid "Create a task from a function"
+msgstr "Δημιουργία εργασίας από μια συνάρτηση"
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:81
+msgid "Create a task from a processing algorithm"
+msgstr "Δημιουργία εργασίας από έναν αλγόριθμο επεξεργασίας"
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:95
+msgid ""
+"Any background task (regardless of how it is created) must NEVER use any "
+"QObject that lives on the main thread, such as accessing QgsVectorLayer, "
+"QgsProject or perform any GUI based operations like creating new widgets or "
+"interacting with existing widgets. Qt widgets must only be accessed or "
+"modified from the main thread. Data that is used in a task must be copied "
+"before the task is started. Attempting to use them from background threads "
+"will result in crashes."
+msgstr ""
+"buffer_alg = "
+"QgsApplication.instance().processingRegistry().algorithmById('native:buffer')"
+" task = QgsProcessingAlgRunnerTask(buffer_alg, params, context, feedback)"
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:104
+msgid ""
+"Moreover always make sure that :class:`context "
+"<qgis.core.QgsProcessingContext>` and :class:`feedback "
+"<qgis.core.QgsProcessingFeedback>` live for at least as long as the tasks "
+"that use them. QGIS will crash if, upon completion of a task, "
+"*QgsTaskManager* fails to access the *context* and *feedback* against which "
+"the task was scheduled."
+msgstr ""
+"Οποιαδήποτε εργασία στο παρασκήνιο (ανεξάρτητα από το πώς δημιουργήθηκε) ΔΕΝ"
+" ΠΡΕΠΕΙ ΠΟΤΕ να χρησιμοποιεί οποιοδήποτε QObject που ζει στο κύριο νήμα, "
+"όπως την πρόσβαση σε QgsVectorLayer, QgsProject ή την εκτέλεση οποιωνδήποτε "
+"GUI βασισμένων λειτουργιών όπως τη δημιουργία νέων widgets ή την "
+"αλληλεπίδραση με υπάρχοντα widgets. Τα Qt widgets πρέπει να προσπελάζονται ή"
+" να τροποποιούνται μόνο από το κύριο νήμα. Τα δεδομένα που χρησιμοποιούνται "
+"σε μια εργασία πρέπει να αντιγράφονται πριν ξεκινήσει η εργασία. Η "
+"προσπάθεια χρήσης τους από νήματα παρασκηνίου θα έχει ως αποτέλεσμα crashes."
 
 #: ../../docs/pyqgis_developer_cookbook/tasks.rst:111
 msgid ""
@@ -106,9 +205,45 @@ msgstr ""
 "<qgis.core.QgsTask>`. Αν ένα επίπεδο στο οποίο βασίζεται μια εργασία δεν "
 "είναι διαθέσιμο, η εργασία θα ακυρωθεί."
 
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:140
+msgid ""
+"The status of tasks can be monitored using :class:`QgsTask "
+"<qgis.core.QgsTask>` and :class:`QgsTaskManager <qgis.core.QgsTaskManager>` "
+"signals and functions."
+msgstr ""
+"Μόλις δημιουργηθεί η εργασία, μπορεί να προγραμματιστεί για εκτέλεση "
+"χρησιμοποιώντας τη συνάρτηση :meth:`addTask() "
+"<qgis.core.QgsTaskManager.addTask>` του διαχειριστή εργασιών. Η προσθήκη "
+"μιας εργασία στον διαχειριστή μεταφέρει αυτόματα την κατοχή της εργασίας "
+"στον διαχειριστή, και ο διαχειριστής θα καθαρίσει και θα διαγράψει τις "
+"εργασίες μετά την εκτέλεσή τους. Ο προγραμματισμός των εργασιών επηρεάζεται "
+"από την προτεραιότητα της εργασίας, που ορίζεται στο :meth:`addTask() "
+"<qgis.core.QgsTaskManager.addTask>`."
+
 #: ../../docs/pyqgis_developer_cookbook/tasks.rst:145
 msgid "Examples"
-msgstr "Παραδείγματα"
+msgstr ""
+"Η κατάσταση των εργασιών μπορεί να παρακολουθηθεί χρησιμοποιώντας τα σήματα "
+"και τις συναρτήσεις των :class:`QgsTask <qgis.core.QgsTask>` και "
+":class:`QgsTaskManager <qgis.core.QgsTaskManager>`."
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:148
+msgid "Extending QgsTask"
+msgstr "Επέκταση QgsTask"
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:150
+msgid ""
+"In this example ``RandomIntegerSumTask`` extends :class:`QgsTask "
+"<qgis.core.QgsTask>` and will generate 100 random integers between 0 and 500"
+" during a specified period of time. If the random number is 42, the task is "
+"aborted and an exception is raised. Several instances of "
+"``RandomIntegerSumTask`` (with subtasks) are generated and added to the task"
+" manager, demonstrating two types of dependencies."
+msgstr "Επέκταση QgsTask ................."
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:299
+msgid "Task from function"
+msgstr "Εργασία από συνάρτηση"
 
 #: ../../docs/pyqgis_developer_cookbook/tasks.rst:301
 msgid ""
@@ -119,3 +254,22 @@ msgid ""
 "``doSomething`` function in this example has an additional named parameter "
 "``wait_time``."
 msgstr "Εργασία από συνάρτηση ....................."
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:403
+msgid "Task from a processing algorithm"
+msgstr "Εργασία από έναν αλγόριθμο επεξεργασίας"
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:405
+msgid ""
+"Create a task that uses the algorithm :ref:`qgis:randompointsinextent "
+"<qgisrandompointsinextent>` to generate 50000 random points inside a "
+"specified extent.  The result is added to the project in a safe way."
+msgstr "Εργασία από αλγόριθμο επεξεργασίας .................................."
+
+#: ../../docs/pyqgis_developer_cookbook/tasks.rst:456
+msgid "See also: https://www.opengis.ch/2018/06/22/threads-in-pyqgis3/."
+msgstr ""
+"Δημιουργήστε μια εργασία που χρησιμοποιεί τον αλγόριθμο "
+":ref:`qgis:randompointsinextent <qgisrandompointsinextent>` για να "
+"dημιουργήσει 50000 τυχαία σημεία μέσα σε μια συγκεκριμένη έκταση.  Το "
+"αποτέλεσμα προστίθεται στο έργο με ασφαλή τρόπο."
