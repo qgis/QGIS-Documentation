@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -36,6 +36,11 @@ msgstr ""
 #: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:25
 msgid "Loading Layers"
 msgstr "Άνοιξε επίπεδα"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:27
+msgid "The code snippets on this page need the following imports:"
+msgstr ""
+"Τα αποσπάσματα κώδικα σε αυτή τη σελίδα χρειάζονται τις ακόλουθες εισαγωγές:"
 
 #: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:41
 msgid ""
@@ -101,6 +106,153 @@ msgid ""
 msgstr ""
 "Η ακόλουθη λίστα δείχνει πώς μπορείτε να έχετε πρόσβαση σε διάφορες πηγές "
 "δεδομένων χρησιμοποιώντας παρόχους διανυσματικών δεδομένων:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:91
+msgid ""
+"The ogr provider from the GDAL library supports a `wide variety of formats "
+"<https://gdal.org/en/latest/drivers/vector/index.html>`_, also called "
+"drivers in GDAL speak. Examples are ESRI Shapefile, Geopackage, Flatgeobuf, "
+"Geojson, ... For single-file formats the filepath usually suffices as uri. "
+"For geopackages or dxf, a pipe separated suffix allows to specify the layer "
+"to load."
+msgstr ""
+"Ο πάροχος ogr από την βιβλιοθήκη GDAL υποστηρίζει μια `wide variety of "
+"formats <https://gdal.org/en/latest/drivers/vector/index.html>`_, που "
+"ονομάζονται οδηγοί στην ορολογία του GDAL. Παραδείγματα είναι ESRI "
+"Shapefile, Geopackage, Flatgeobuf, Geojson, ... Για μορφές μονών αρχείων, η "
+"διαδρομή αρχείου συνήθως αρκεί ως uri. Για geopackages ή dxf, ένα suffix "
+"διαχωρισμένο με pipe επιτρέπει τον προσδιορισμό του επιπέδου προς φόρτωση."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:98
+msgid "for ESRI Shapefile:"
+msgstr "για ESRI Shapefile:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:106
+msgid "for Geopackage (note the internal options in data source uri):"
+msgstr ""
+"για Geopackage (σημειώστε τις εσωτερικές επιλογές στο uri πηγής δεδομένων):"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:114
+msgid ""
+"Note that if your GeoPackage contains relationships between layers. Simply "
+"using :meth:`addMapLayer <qgis.core.QgsProject.addMapLayer>` does not "
+"automatically create these relationships between the layers in your QGIS "
+"project. Add the following code to automatically find the relationships in "
+"the database and add appropriate ones to the project properties."
+msgstr ""
+"Σημειώστε ότι αν το GeoPackage σας περιέχει σχέσεις μεταξύ επιπέδων. Απλά "
+"χρησιμοποιώντας :meth:`addMapLayer <qgis.core.QgsProject.addMapLayer>` δεν "
+"δημιουργούνται αυτόματα αυτές οι σχέσεις μεταξύ των επιπέδων στο έργο σας "
+"του QGIS. Προσθέστε τον ακόλουθο κώδικα για να βρείτε αυτόματα τις σχέσεις "
+"στη βάση δεδομένων και να προσθέσετε κατάλληλες στις ιδιότητες του έργου."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:136
+msgid "for dxf (note the internal options in data source uri):"
+msgstr "για dxf (σημειώστε τις εσωτερικές επιλογές στο uri πηγής δεδομένων):"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:147
+msgid ""
+"PostGIS database - data source is a string with all information needed to "
+"create a connection to PostgreSQL database."
+msgstr ""
+"Βάση δεδομένων PostGIS - η πηγή δεδομένων είναι μια συμβολοσειρά με όλες τις"
+" πληροφορίες που χρειάζονται για τη δημιουργία σύνδεσης με τη βάση δεδομένων"
+" PostgreSQL."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:150
+msgid ""
+":class:`QgsDataSourceUri <qgis.core.QgsDataSourceUri>` class can generate "
+"this string for you. Note that QGIS has to be compiled with Postgres "
+"support, otherwise this provider isn't available:"
+msgstr ""
+"Η κλάση :class:`QgsDataSourceUri <qgis.core.QgsDataSourceUri>` μπορεί να "
+"δημιουργήσει αυτή τη συμβολοσειρά για εσάς. Σημειώστε ότι το QGIS πρέπει να "
+"έχει μεταγλωττιστεί με υποστήριξη Postgres, διαφορετικά αυτός ο πάροχος δεν "
+"είναι διαθέσιμος:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:165
+msgid ""
+"The ``False`` argument passed to ``uri.uri(False)`` prevents the expansion "
+"of the authentication configuration parameters, if you are not using any "
+"authentication configuration this argument does not make any difference."
+msgstr ""
+"Το όρισμα ``False`` που περνάται στο ``uri.uri(False)`` αποτρέπει την "
+"επέκταση των παραμέτρων διαμόρφωσης ταυτοποίησης· αν δεν χρησιμοποιείτε "
+"καμία διαμόρφωση ταυτοποίησης, αυτό το όρισμα δεν κάνει καμία διαφορά."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:172
+msgid ""
+"CSV or other delimited text files --- to open a file with a semicolon as a "
+"delimiter, with field \"x\" for X coordinate and field \"y\" for Y "
+"coordinate you would use something like this:"
+msgstr ""
+"Αρχεία CSV ή άλλα διαχωρισμένα κείμενα --- για να ανοίξετε ένα αρχείο με "
+"ερωτηματικό ως διαχωριστικό, με πεδίο \"x\" για την συντεταγμένη X και πεδίο"
+" \"y\" για την συντεταγμένη Y θα χρησιμοποιούσατε κάτι σαν αυτό:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:182
+msgid ""
+"The provider string is structured as a URL, so the path must be prefixed "
+"with ``file://``. Also it allows WKT (well known text) formatted geometries "
+"as an alternative to ``x`` and ``y`` fields, and allows the coordinate "
+"reference system to be specified. For example:"
+msgstr ""
+"Η συμβολοσειρά παρόχου είναι δομημένη ως URL, οπότε η διαδρομή πρέπει να "
+"έχει πρόθεμα ``file://``. Επίσης επιτρέπει γεωμετρίες μορφής WKT (well known"
+" text) ως εναλλακτική των πεδίων ``x`` και ``y``, και επιτρέπει τον "
+"προσδιορισμό του συστήματος αναφοράς συντεταγμένων. Για παράδειγμα:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:194
+msgid ""
+"GPX files --- the \"gpx\" data provider reads tracks, routes and waypoints "
+"from gpx files. To open a file, the type (track/route/waypoint) needs to be "
+"specified as part of the url:"
+msgstr ""
+"Αρχεία GPX --- ο πάροχος δεδομένων \"gpx\" διαβάζει ίχνη, διαδρομές και "
+"σημεία ενδιάμεσων από αρχεία gpx. Για να ανοίξετε ένα αρχείο, ο τύπος "
+"(track/route/waypoint) πρέπει να προσδιοριστεί ως μέρος του url:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:207
+msgid ""
+"SpatiaLite database --- Similarly to PostGIS databases, "
+":class:`QgsDataSourceUri <qgis.core.QgsDataSourceUri>` can be used for "
+"generation of data source identifier:"
+msgstr ""
+"Βάση δεδομένων SpatiaLite --- Ομοίως με τις βάσεις δεδομένων PostGIS, η "
+":class:`QgsDataSourceUri <qgis.core.QgsDataSourceUri>` μπορεί να "
+"χρησιμοποιηθεί για τη δημιουργία αναγνωριστικού πηγής δεδομένων:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:227
+msgid ""
+"MySQL WKB-based geometries, through GDAL --- data source is the connection "
+"string to the table:"
+msgstr ""
+"Γεωμετρίες MySQL βασισμένες σε WKB, μέσω GDAL --- η πηγή δεδομένων είναι η "
+"συμβολοσειρά σύνδεσης προς τον πίνακα:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:239
+msgid ""
+"WFS connection: the connection is defined with a URI and using the ``WFS`` "
+"provider:"
+msgstr ""
+"Σύνδεση WFS: η σύνδεση ορίζεται με ένα URI και χρησιμοποιώντας τον πάροχο "
+"``WFS``:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:246
+msgid "The uri can be created using the standard ``urllib`` library:"
+msgstr "import urllib"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:261
+msgid ""
+"You can change the data source of an existing layer by calling "
+":meth:`setDataSource() <qgis.core.QgsMapLayer.setDataSource>` on a "
+":class:`QgsVectorLayer <qgis.core.QgsVectorLayer>` instance, as in the "
+"following example:"
+msgstr ""
+"Μπορείτε να αλλάξετε την πηγή δεδομένων ενός υπάρχοντος επιπέδου καλώντας "
+":meth:`setDataSource() <qgis.core.QgsMapLayer.setDataSource>` σε ένα "
+"αντικείμενο :class:`QgsVectorLayer <qgis.core.QgsVectorLayer>`, όπως στο "
+"ακόλουθο παράδειγμα:"
 
 #: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:282
 msgid "Raster Layers"
@@ -187,6 +339,95 @@ msgstr ""
 "χρησιμοποιηθεί για την κατασκευή του URI ώστε να διασφαλιστεί ότι οι ειδικοί"
 " χαρακτήρες κωδικοποιούνται σωστά."
 
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:386
+msgid ""
+"**url** (required) : WCS Server URL. Do not use VERSION in URL, because each"
+" version of WCS is using different parameter name for **GetCapabilities** "
+"version, see param version."
+msgstr ""
+"**url** (υποχρεωτικό) : URL διακομιστή WCS. Μην χρησιμοποιείτε VERSION στο "
+"URL, επειδή κάθε έκδοση του WCS χρησιμοποιεί διαφορετικό όνομα παραμέτρου "
+"για την έκδοση **GetCapabilities**, δείτε την παράμετρο version."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:389
+msgid "**identifier** (required) : Coverage name"
+msgstr "**identifier** (υποχρεωτικό) : Όνομα κάλυψης"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:390
+msgid ""
+"**time** (optional) : time position or time period "
+"(beginPosition/endPosition[/timeResolution])"
+msgstr ""
+"**time** (προαιρετικό) : θέση χρόνου ή χρονική περίοδος "
+"(beginPosition/endPosition[/timeResolution])"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:392
+msgid ""
+"**format** (optional) : Supported format name. Default is the first "
+"supported format with tif in name or the first supported format."
+msgstr ""
+"**format** (προαιρετικό) : Υποστηριζόμενο όνομα μορφής. Προεπιλογή είναι η "
+"πρώτη υποστηριζόμενη μορφή με tif στο όνομα ή η πρώτη υποστηριζόμενη μορφή."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:394
+msgid ""
+"**crs** (optional) : CRS in form AUTHORITY:ID, e.g. EPSG:4326. Default is "
+"EPSG:4326 if supported or the first supported CRS."
+msgstr ""
+"**crs** (προαιρετικό) : CRS στη μορφή AUTHORITY:ID, π.χ. EPSG:4326. "
+"Προεπιλογή είναι το EPSG:4326 αν υποστηρίζεται ή το πρώτο υποστηριζόμενο "
+"CRS."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:396
+msgid "**username** (optional) : Username for basic authentication."
+msgstr "**username** (προαιρετικό) : Όνομα χρήστη για βασική ταυτοποίηση."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:397
+msgid "**password** (optional) : Password for basic authentication."
+msgstr "**password** (προαιρετικό) : Κωδικός για βασική ταυτοποίηση."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:398
+msgid ""
+"**IgnoreGetMapUrl** (optional, hack) : If specified (set to 1), ignore "
+"GetCoverage URL advertised by GetCapabilities. May be necessary if a server "
+"is not configured properly."
+msgstr ""
+"**IgnoreGetMapUrl** (προαιρετικό, hack) : Αν προσδιοριστεί (οριστεί σε 1), "
+"αγνοήστε το URL GetCoverage που διαφημίζεται από το GetCapabilities. Μπορεί "
+"να είναι απαραίτητο αν ένας διακομιστής δεν είναι σωστά διαμορφωμένος."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:401
+msgid ""
+"**InvertAxisOrientation** (optional, hack) : If specified (set to 1), switch"
+" axis in GetCoverage request. May be necessary for geographic CRS if a "
+"server is using wrong axis order."
+msgstr ""
+"**InvertAxisOrientation** (προαιρετικό, hack) : Αν προσδιοριστεί (οριστεί σε"
+" 1), αντιστρέψτε τον άξονα στο αίτημα GetCoverage. Μπορεί να είναι "
+"απαραίτητο για γεωγραφικό CRS αν ένας διακομιστής χρησιμοποιεί λάθος σειρά "
+"αξόνων."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:404
+msgid ""
+"**IgnoreAxisOrientation** (optional, hack) : If specified (set to 1), do not"
+" invert axis orientation according to WCS standard for geographic CRS."
+msgstr ""
+"**IgnoreAxisOrientation** (προαιρετικό, hack) : Αν προσδιοριστεί (οριστεί σε"
+" 1), μην αντιστρέψετε τον προσανατολισμό των αξόνων σύμφωνα με το WCS "
+"standard για γεωγραφικό CRS."
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:406
+msgid ""
+"**cache** (optional) : cache load control, as described in "
+"QNetworkRequest::CacheLoadControl, but request is resend as PreferCache if "
+"failed with AlwaysCache. Allowed values: AlwaysCache, PreferCache, "
+"PreferNetwork, AlwaysNetwork. Default is AlwaysCache."
+msgstr ""
+"**cache** (προαιρετικό) : έλεγχος φόρτωσης cache, όπως περιγράφεται στο "
+"QNetworkRequest::CacheLoadControl, αλλά το request ξαναστέλνεται ως "
+"PreferCache αν αποτύχει με AlwaysCache. Επιτρεπτές τιμές: AlwaysCache, "
+"PreferCache, PreferNetwork, AlwaysNetwork. Προεπιλογή είναι το AlwaysCache."
+
 #: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:414
 msgid ""
 "Alternatively you can load a raster layer from WMS server. However currently"
@@ -196,6 +437,10 @@ msgstr ""
 "Εναλλακτικά, μπορείτε να φορτώσετε ένα ψηφιδωτό επίπεδο από διακομιστή WMS. "
 "Ωστόσο, προς το παρόν δεν είναι δυνατό να έχετε πρόσβαση στην απόκριση "
 "GetCapabilities από το API --- πρέπει να γνωρίζετε ποια επίπεδα θέλετε:"
+
+#: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:428
+msgid "QgsProject instance"
+msgstr "QgsProject"
 
 #: ../../docs/pyqgis_developer_cookbook/loadlayer.rst:430
 msgid ""
