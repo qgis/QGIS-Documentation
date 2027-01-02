@@ -7,7 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -38,6 +38,20 @@ msgstr ""
 msgid "Accessing the Table Of Contents (TOC)"
 msgstr "Πρόσβαση στον Πίνακα Περιεχομένων (TOC)"
 
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:26
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Τα αποσπάσματα κώδικα σε αυτή τη σελίδα χρειάζονται τις ακόλουθες εισαγωγές "
+"αν βρίσκεστε εκτός της κονσόλας pyqgis:"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:41
+msgid ""
+"You can use different classes to access all the loaded layers in the TOC and"
+" use them to retrieve information:"
+msgstr "from qgis.core import ( QgsProject, QgsVectorLayer, )"
+
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:44
 msgid ":class:`QgsProject <qgis.core.QgsProject>`"
 msgstr ":class:`QgsProject <qgis.core.QgsProject>`"
@@ -45,6 +59,18 @@ msgstr ":class:`QgsProject <qgis.core.QgsProject>`"
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:45
 msgid ":class:`QgsLayerTreeGroup <qgis.core.QgsLayerTreeGroup>`"
 msgstr ":class:`QgsLayerTreeGroup <qgis.core.QgsLayerTreeGroup>`"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:48
+msgid "The QgsProject class"
+msgstr ""
+"* :class:`QgsProject <qgis.core.QgsProject>` * :class:`QgsLayerTreeGroup "
+"<qgis.core.QgsLayerTreeGroup>`"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:50
+msgid ""
+"You can use :class:`QgsProject <qgis.core.QgsProject>` to retrieve "
+"information about the TOC and all the layers loaded."
+msgstr "Η κλάση QgsProject"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:53
 msgid ""
@@ -63,6 +89,14 @@ msgstr ""
 "<qgis.core.QgsProject>` και να χρησιμοποιήσετε τις μεθόδους του για να "
 "πάρετε τα φορτωμένα επίπεδα."
 
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:69
+msgid ""
+"The dictionary ``keys`` are the unique layer ids while the ``values`` are "
+"the related objects."
+msgstr ""
+"{'countries_89ae1b0f_f41b_4f42_bca4_caf55ddbe4b6': <QgsVectorLayer: "
+"'countries' (ogr)>}"
+
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:72
 msgid ""
 "It is now straightforward to obtain any other information about the layers:"
@@ -70,9 +104,82 @@ msgstr ""
 "Τα ``keys`` του λεξικού είναι τα μοναδικά id των επιπέδων, ενώ τα ``values``"
 " είναι τα σχετικά αντικείμενα."
 
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:90
+msgid "You can also query the TOC using the name of the layer:"
+msgstr "{'countries': <QgsVectorLayer: 'countries' (ogr)>}"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:96
+msgid ""
+"A list with all the matching layers is returned, so we index with ``[0]`` to"
+" get the first layer with this name."
+msgstr ""
+"Επιστρέφεται μια λίστα με όλα τα ταιριαστά επίπεδα, οπότε χρησιμοποιούμε "
+"δείκτη με ``[0]`` για να πάρουμε το πρώτο επίπεδο με αυτό το όνομα."
+
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:101
 msgid "QgsLayerTreeGroup class"
 msgstr "QgsLayerTreeGroup class"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:103
+msgid ""
+"The layer tree is a classical tree structure built of nodes. There are "
+"currently two types of nodes: group nodes (:class:`QgsLayerTreeGroup "
+"<qgis.core.QgsLayerTreeGroup>`) and layer nodes (:class:`QgsLayerTreeLayer "
+"<qgis.core.QgsLayerTreeLayer>`)."
+msgstr "Η κλάση QgsLayerTreeGroup"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:107
+msgid ""
+"for more information you can read these blog posts of Martin Dobias: `Part 1"
+" <https://www.lutraconsulting.co.uk/blogs/qgis-layer-tree-api-part-1/>`_ "
+"`Part 2 <https://www.lutraconsulting.co.uk/blogs/qgis-layer-tree-api-"
+"part-2/>`_ `Part 3 <https://www.lutraconsulting.co.uk/blogs/qgis-layer-tree-"
+"api-part-3/>`_"
+msgstr ""
+"για περισσότερες πληροφορίες μπορείτε να διαβάσετε αυτές τις αναρτήσεις "
+"ιστολογίου του Martin Dobias: `Μέρος 1 "
+"<https://www.lutraconsulting.co.uk/blogs/qgis-layer-tree-api-part-1/>`_ "
+"`Μέρος 2 <https://www.lutraconsulting.co.uk/blogs/qgis-layer-tree-api-"
+"part-2/>`_ `Μέρος 3 <https://www.lutraconsulting.co.uk/blogs/qgis-layer-"
+"tree-api-part-3/>`_"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:112
+msgid ""
+"The project layer tree can be accessed easily with the method "
+":meth:`layerTreeRoot() <qgis.core.QgsProject.layerTreeRoot>` of the "
+":class:`QgsProject <qgis.core.QgsProject>` class:"
+msgstr ""
+"αναρτήσεις blog του Martin Dobias: `Μέρος 1 "
+"<https://www.lutraconsulting.co.uk/blogs/qgis-layer-tree-api-part-1/>`_ "
+"`Μέρος 2 <https://www.lutraconsulting.co.uk/blogs/qgis-layer-tree-api-"
+"part-2/>`_ `Μέρος 3 <https://www.lutraconsulting.co.uk/blogs/qgis-layer-"
+"tree-api-part-3/>`_"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:120
+msgid "``root`` is a group node and has *children*:"
+msgstr "root = QgsProject.instance().layerTreeRoot()"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:126
+msgid ""
+"A list of direct children is returned. Sub group children should be accessed"
+" from their own direct parent."
+msgstr "root.children()"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:129
+msgid "We can retrieve one of the children:"
+msgstr ""
+"Επιστρέφεται μια λίστα με τα άμεσα παιδιά. Τα παιδιά υπο-ομάδων πρέπει να "
+"προσπελαστούν από τον δικό τους άμεσο γονέα."
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:140
+msgid "Layers can also be retrieved using their (unique) ``id``:"
+msgstr "<QgsLayerTreeLayer: countries>"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:148
+msgid "And groups can also be searched using their names:"
+msgstr ""
+"ids = root.findLayerIds() # access the first layer of the ids list "
+"root.findLayer(ids[0])"
 
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:155
 msgid ""
@@ -80,7 +187,97 @@ msgid ""
 "useful methods that can be used to obtain more information about the TOC:"
 msgstr "root.findGroup('Group Name')"
 
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:168
+msgid ""
+"Now let’s add some layers to the project’s layer tree. There are two ways of"
+" doing that:"
+msgstr "[<QgsVectorLayer: 'countries' (ogr)>]"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:171
+msgid ""
+"**Explicit addition** using the :meth:`addLayer() "
+"<qgis.core.QgsLayerTreeGroup.addLayer>` or :meth:`insertLayer() "
+"<qgis.core.QgsLayerTreeGroup.insertLayer>` functions:"
+msgstr ""
+"**Ρητή προσθήκη** χρησιμοποιώντας τις συναρτήσεις :meth:`addLayer() "
+"<qgis.core.QgsLayerTreeGroup.addLayer>` ή :meth:`insertLayer() "
+"<qgis.core.QgsLayerTreeGroup.insertLayer>`:"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:184
+msgid ""
+"**Implicit addition**: since the project's layer tree is connected to the "
+"layer registry it is enough to add a layer to the map layer registry:"
+msgstr ""
+"**Άμεση προσθήκη**: επειδή το δέντρο επιπέδων του έργου είναι συνδεδεμένο με"
+" το μητρώο επιπέδων, αρκεί να προσθέσετε ένα επίπεδο στο μητρώο επιπέδων "
+"χάρτη:"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:192
+msgid ""
+"You can switch between :class:`QgsVectorLayer <qgis.core.QgsVectorLayer>` "
+"and :class:`QgsLayerTreeLayer <qgis.core.QgsLayerTreeLayer>` easily:"
+msgstr "QgsProject.instance().addMapLayer(layer1)"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:208
+msgid ""
+"Groups can be added with the :meth:`addGroup() "
+"<qgis.core.QgsLayerTreeGroup.addGroup>` method. In the example below, the "
+"former will add a group to the end of the TOC while for the latter you can "
+"add another group within an existing one:"
+msgstr ""
+"Layer node: <QgsLayerTreeLayer: countries> Map layer: <QgsVectorLayer: "
+"'countries' (ogr)>"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:219
+msgid "To moving nodes and groups there are many useful methods."
+msgstr ""
+"node_group1 = root.addGroup('Simple Group') # add a sub-group to Simple "
+"Group node_subgroup1 = node_group1.addGroup(\"I'm a sub group\")"
+
 #: ../../docs/pyqgis_developer_cookbook/legend.rst:221
 msgid "Moving an existing node is done in three steps:"
 msgstr ""
 "Για την μετακίνηση κόμβων και ομάδων υπάρχουν πολλές χρήσιμες μέθοδοι."
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:223
+msgid "cloning the existing node"
+msgstr "κλωνοποίηση του υπάρχοντος κόμβου"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:224
+msgid "moving the cloned node to the desired position"
+msgstr "μετακίνηση του κλωνοποιημένου κόμβου στην επιθυμητή θέση"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:225
+msgid "deleting the original node"
+msgstr "διαγραφή του αρχικού κόμβου"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:236
+msgid ""
+"It is a little bit more *complicated* to move a layer around in the legend:"
+msgstr ""
+"# clone the group cloned_group1 = node_group1.clone() # move the node (along"
+" with sub-groups and layers) to the top root.insertChildNode(0, "
+"cloned_group1) # remove the original node root.removeChildNode(node_group1)"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:253
+msgid "or moving it to an existing group:"
+msgstr ""
+"# get a QgsVectorLayer vl = "
+"QgsProject.instance().mapLayersByName(\"countries\")[0] # create a "
+"QgsLayerTreeLayer object from vl by its id myvl = root.findLayer(vl.id()) # "
+"clone the myvl QgsLayerTreeLayer object myvlclone = myvl.clone() # get the "
+"parent. If None (layer is not in group) returns '' parent = myvl.parent() # "
+"move the cloned layer to the top (0) parent.insertChildNode(0, myvlclone) # "
+"remove the original myvl root.removeChildNode(myvl)"
+
+#: ../../docs/pyqgis_developer_cookbook/legend.rst:273
+msgid "Some other methods that can be used to modify the groups and layers:"
+msgstr ""
+"# get a QgsVectorLayer vl = "
+"QgsProject.instance().mapLayersByName(\"countries\")[0] # create a "
+"QgsLayerTreeLayer object from vl by its id myvl = root.findLayer(vl.id()) # "
+"clone the myvl QgsLayerTreeLayer object myvlclone = myvl.clone() # create a "
+"new group group1 = root.addGroup(\"Group1\") # get the parent. If None "
+"(layer is not in group) returns '' parent = myvl.parent() # move the cloned "
+"layer to the top (0) group1.insertChildNode(0, myvlclone) # remove the "
+"QgsLayerTreeLayer from its parent parent.removeChildNode(myvl)"
