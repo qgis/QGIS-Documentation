@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -77,6 +77,16 @@ msgstr ""
 msgid "Result:"
 msgstr "Αποτέλεσμα:"
 
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:33
+msgid ""
+"geom value above was truncated for space on this page. If you want to see "
+"the point in human-readable coordinates, try something similar to what you "
+"did in the section \"View a point as WKT\", above."
+msgstr ""
+"Η τιμή geom παραπάνω κόπηκε για εξοικονόμηση χώρου σε αυτή τη σελίδα. Αν "
+"θέλετε να δείτε το σημείο σε αναγνώσιμες συντεταγμένες, δοκιμάστε κάτι "
+"παρόμοιο με αυτό που κάνατε στην ενότητα \"View a point as WKT\", παραπάνω."
+
 #: ../../docs/training_manual/spatial_databases/spatial_queries.rst:37
 msgid ""
 "How do we know that the query above returns all the points within 2 "
@@ -84,6 +94,11 @@ msgid ""
 msgstr ""
 "Πώς ξέρουμε ότι το παραπάνω ερώτημα επιστρέφει όλα τα σημεία εντός 2 "
 "*μοιρών*; Γιατί όχι 2 *μέτρα*; Ή οποιαδήποτε άλλη μονάδα, για την υπόθεση;"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:40
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:96
+msgid "Answer"
+msgstr "Απάντηση"
 
 #: ../../docs/training_manual/spatial_databases/spatial_queries.rst:43
 msgid ""
@@ -152,6 +167,33 @@ msgstr ""
 msgid "Remember to install the postgis extensions:"
 msgstr "Μην ξεχάσετε να εγκαταστήσετε τις επεκτάσεις postgis:"
 
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:125
+msgid ""
+"Next, import the data provided in the :file:`exercise_data/postgis/` "
+"directory. Refer back to the previous lesson for instructions, but remember "
+"that you'll need to create a new PostGIS connection to the new database. You"
+" can import from the terminal or via DB Manager. Import the files into the "
+"following database tables:"
+msgstr ""
+"Στη συνέχεια, εισαγάγετε τα δεδομένα που παρέχονται στον φάκελο "
+":file:`exercise_data/postgis/`. Αναφερθείτε στο προηγούμενο μάθημα για "
+"οδηγίες, αλλά θυμηθείτε ότι θα χρειαστεί να δημιουργήσετε μια νέα σύνδεση "
+"PostGIS στη νέα βάση δεδομένων. Μπορείτε να εισαγάγετε από το τερματικό ή "
+"μέσω του DB Manager. Εισαγάγετε τα αρχεία στους παρακάτω πίνακες βάσης "
+"δεδομένων:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:131
+msgid ":file:`points.shp` into ``building``"
+msgstr ":file:`points.shp` σε ``building``"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:132
+msgid ":file:`lines.shp` into ``road``"
+msgstr ":file:`lines.shp` σε ``road``"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:133
+msgid ":file:`polygons.shp` into ``region``"
+msgstr ":file:`polygons.shp` σε ``region``"
+
 #: ../../docs/training_manual/spatial_databases/spatial_queries.rst:135
 msgid ""
 "Load these three database layers into QGIS via the :guilabel:`Add PostGIS "
@@ -184,7 +226,7 @@ msgstr ""
 
 #: ../../docs/training_manual/spatial_databases/spatial_queries.rst:149
 msgid "Select by location"
-msgstr "Επιλογή κατά θέση"
+msgstr "Επιλογή κατά τοποθεσία"
 
 #: ../../docs/training_manual/spatial_databases/spatial_queries.rst:151
 msgid "Get all the buildings in the KwaZulu region:"
@@ -197,6 +239,10 @@ msgstr "Ή, αν δημιουργήσουμε μια προβολή από αυ�
 #: ../../docs/training_manual/spatial_databases/spatial_queries.rst:183
 msgid "Add the view as a layer and view it in QGIS:"
 msgstr "Προσθέστε την προβολή ως επίπεδο και δείτε την στο QGIS:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:189
+msgid "Select neighbors"
+msgstr "Επιλογή γειτόνων"
 
 #: ../../docs/training_manual/spatial_databases/spatial_queries.rst:191
 msgid "Show a list of all the names of regions adjoining the Hokkaido region:"
@@ -269,12 +315,20 @@ msgstr ""
 "Αυτό επιτυγχάνει το ίδιο αποτέλεσμα, χωρίς την ανάγκη για το ενδιάμεσο βήμα "
 "ζώνης επιρροής:"
 
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:290
+msgid "Select unique values"
+msgstr "Επιλογή μοναδικών τιμών"
+
 #: ../../docs/training_manual/spatial_databases/spatial_queries.rst:292
 msgid ""
 "Show a list of unique town names for all buildings in the Queensland region:"
 msgstr ""
 "Εμφάνιση λίστας μοναδικών ονομάτων πόλεων για όλα τα κτίρια στην περιοχή "
 "Queensland:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_queries.rst:314
+msgid "Further examples ..."
+msgstr "Περισσότερα παραδείγματα ..."
 
 #: ../../docs/training_manual/spatial_databases/spatial_queries.rst:375
 msgid "In Conclusion"
