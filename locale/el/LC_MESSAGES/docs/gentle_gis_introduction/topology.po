@@ -7,7 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2027
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2027\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -63,8 +63,8 @@ msgid ""
 "Vector, topology, topology rules, topology errors, search radius, snapping "
 "distance, simple feature"
 msgstr ""
-"Διανυσματικό, τοπολογία, κανόνες τοπολογίας, σφάλματα τοπολογίας, ακτίνα "
-"αναζήτησης, απόσταση προσκόλλησης, απλό χαρακτηριστικό"
+"Διανυσματικά δεδομένα, τοπολογία, κανόνες τοπολογίας, τοπολογικά σφάλματα, "
+"ακτίνα αναζήτησης, απόσταση snapping, απλό γεωγραφικό στοιχείο"
 
 #: ../../docs/gentle_gis_introduction/topology.rst:14
 msgid "Overview"
@@ -245,8 +245,8 @@ msgstr ""
 #: ../../docs/gentle_gis_introduction/topology.rst:96
 msgid "Area edges of a municipality map must not have gaps (slivers)."
 msgstr ""
-"Οι ακμές των περιοχών σε έναν χάρτη δήμου δεν πρέπει να έχουν κενά "
-"(slivers)."
+"Οι ακμές των περιοχών σε έναν χάρτη δήμου δεν πρέπει να έχουν κενά (λεπτές "
+"σχισμές)."
 
 #: ../../docs/gentle_gis_introduction/topology.rst:97
 msgid ""
@@ -254,7 +254,8 @@ msgid ""
 "overshoots of the border lines are not allowed."
 msgstr ""
 "Τα πολύγωνα που δείχνουν όρια ιδιοκτησίας πρέπει να είναι κλειστά. Δεν "
-"επιτρέπονται undershoots ή overshoots στις γραμμές ορίων."
+"επιτρέπονται ατελείς ή υπερβάλλουσες συνδέσεις (undershoots/overshoots) των "
+"γραμμών συνόρου."
 
 #: ../../docs/gentle_gis_introduction/topology.rst:99
 msgid ""
@@ -296,10 +297,10 @@ msgid ""
 msgstr ""
 "Μια άλλη τοπολογική επιλογή σας επιτρέπει να αποτρέψετε** επικαλύψεις "
 "πολυγώνων** κατά την ψηφιοποίηση (δείτε :numref:`figure_topological_tools` "
-"(2)). Αν έχετε ήδη ένα πολύγωνο, με αυτή την επιλογή είναι δυνατό να "
-"ψηφιοποιήσετε ένα δεύτερο γειτονικό πολύγωνο ώστε και τα δύο πολύγωνα να "
-"επικαλύπτονται και το QGIS στη συνέχεια να κόψει το δεύτερο πολύγωνο στο "
-"κοινό όριο."
+"(2)). Αν έχετε ήδη ένα πολύγωνο, είναι δυνατό με αυτή την επιλογή να "
+"ψηφιοποιήσετε ένα δεύτερο γειτονικό πολύγωνο, ώστε και τα δύο πολύγωνα να "
+"επικαλύπτονται και το QGIS στη συνέχεια να αποκόψει το δεύτερο πολύγωνο στο "
+"κοινό σύνορο."
 
 #: ../../docs/gentle_gis_introduction/topology.rst:123
 msgid ""
@@ -410,17 +411,16 @@ msgstr "Ας συνοψίσουμε όσα καλύψαμε σε αυτό το �
 msgid ""
 "**Topology** shows the spatial relation of neighbouring vector features."
 msgstr ""
-"**Η τοπολογία** δείχνει τη χωρική σχέση των γειτονικών διανυσματικών "
-"χαρακτηριστικών."
+"**Τοπολογία** δείχνει τη χωρική σχέση γειτονικών διανυσματικών στοιχείων."
 
 #: ../../docs/gentle_gis_introduction/topology.rst:175
 msgid "Topology in GIS is provided by **topological tools**."
-msgstr "Η τοπολογία σε ένα GIS παρέχεται από **τοπολογικά εργαλεία**."
+msgstr "Η τοπολογία στα GIS παρέχεται από **τοπολογικά εργαλεία**."
 
 #: ../../docs/gentle_gis_introduction/topology.rst:176
 msgid "Topology can be used to **detect and correct digitizing errors**."
 msgstr ""
-"Η τοπολογία μπορεί να χρησιμοποιηθεί για τον **εντοπισμό και τη διόρθωση "
+"Η τοπολογία μπορεί να χρησιμοποιηθεί για **τον εντοπισμό και τη διόρθωση "
 "σφαλμάτων ψηφιοποίησης**."
 
 #: ../../docs/gentle_gis_introduction/topology.rst:177
@@ -435,16 +435,16 @@ msgid ""
 "**Snapping distance** and **search radius** help us to digitise "
 "topologically correct vector data."
 msgstr ""
-"**Η απόσταση προσκόλλησης** και **η ακτίνα αναζήτησης** μας βοηθούν να "
-"ψηφιοποιήσουμε διανυσματικά δεδομένα με σωστή τοπολογία."
+"**Απόσταση snapping** και **ακτίνα αναζήτησης** μας βοηθούν να "
+"ψηφιοποιήσουμε τοπολογικά σωστά διανυσματικά δεδομένα."
 
 #: ../../docs/gentle_gis_introduction/topology.rst:180
 msgid ""
 "**Simple feature** data is not a true topological data format but it is "
 "commonly used by GIS applications."
 msgstr ""
-"Τα δεδομένα **απλού χαρακτηριστικού** δεν είναι μια πραγματική τοπολογική "
-"μορφή δεδομένων, αλλά χρησιμοποιούνται συνήθως από εφαρμογές GIS."
+"Τα δεδομένα **simple feature** δεν αποτελούν πραγματική τοπολογική μορφή "
+"δεδομένων, αλλά χρησιμοποιούνται ευρέως από εφαρμογές GIS."
 
 #: ../../docs/gentle_gis_introduction/topology.rst:184
 msgid "Now you try!"
@@ -460,9 +460,9 @@ msgid ""
 "Mark your local bus stops on a toposheet map and then task your learners to "
 "find the shortest route between two stops."
 msgstr ""
-"Σημειώστε τις τοπικές σας στάσεις λεωφορείων σε έναν τοπογραφικό χάρτη και "
-"στη συνέχεια αναθέστε στους μαθητευόμενούς σας να βρουν τη συντομότερη "
-"διαδρομή μεταξύ δύο στάσεων."
+"Σημειώστε τις τοπικές στάσεις λεωφορείων σε έναν τοπογραφικό χάρτη και στη "
+"συνέχεια αναθέστε στους μαθητές σας να βρουν τη συντομότερη διαδρομή μεταξύ "
+"δύο στάσεων."
 
 #: ../../docs/gentle_gis_introduction/topology.rst:190
 msgid ""
@@ -471,11 +471,11 @@ msgid ""
 "and what tools can your learners use in QGIS to make sure that the new road "
 "layer is topologically correct?"
 msgstr ""
-"Σκεφτείτε πώς θα δημιουργήσετε διανυσματικά χαρακτηριστικά σε ένα GIS για να"
-" αναπαραστήσετε ένα τοπολογικό οδικό δίκτυο της πόλης σας. Ποιοι κανόνες "
-"τοπολογίας είναι σημαντικοί και ποια εργαλεία μπορούν να χρησιμοποιήσουν οι "
-"μαθητευόμενοί σας στο QGIS για να βεβαιωθείτε ότι το νέο επίπεδο δρόμων "
-"είναι τοπολογικά σωστό;"
+"Σκεφτείτε πώς θα δημιουργούσατε διανυσματικά στοιχεία σε ένα GIS για να "
+"αναπαραστήσετε ένα τοπολογικό οδικό δίκτυο της πόλης σας. Ποιοι τοπολογικοί "
+"κανόνες είναι σημαντικοί και ποια εργαλεία μπορούν να χρησιμοποιήσουν οι "
+"μαθητές σας στο QGIS για να βεβαιωθούν ότι το νέο οδικό επίπεδο είναι "
+"τοπολογικά σωστό;"
 
 #: ../../docs/gentle_gis_introduction/topology.rst:196
 msgid "Something to think about"
