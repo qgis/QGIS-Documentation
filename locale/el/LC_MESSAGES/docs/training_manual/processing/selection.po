@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -37,6 +37,17 @@ msgstr ""
 msgid "Selection"
 msgstr "Επιλογή"
 
+#: ../../docs/training_manual/processing/selection.rst:4
+msgid ""
+"In this lesson we will see how processing algorithms handle selections in "
+"vector layers that are used as inputs, and how to create a selection using a"
+" particular type of algorithm."
+msgstr ""
+"Σε αυτό το μάθημα θα δούμε πώς οι αλγόριθμοι processing διαχειρίζονται τις "
+"επιλογές σε διανυσματικά επίπεδα που χρησιμοποιούνται ως είσοδοι, και πώς να"
+" δημιουργήσετε μια επιλογή χρησιμοποιώντας έναν συγκεκριμένο τύπο "
+"αλγορίθμου."
+
 #: ../../docs/training_manual/processing/selection.rst:6
 msgid ""
 "Unlike other analysis plugins in QGIS, you will not find in processing "
@@ -48,6 +59,16 @@ msgstr ""
 "χειρίζονται τις επιλογές σε διανυσματικά επίπεδα που χρησιμοποιούνται ως "
 "είσοδοι, και πώς να δημιουργήσετε μια επιλογή χρησιμοποιώντας έναν "
 "συγκεκριμένο τύπο αλγορίθμου."
+
+#: ../../docs/training_manual/processing/selection.rst:8
+msgid "If the layer has a selection, only selected features are used."
+msgstr ""
+"Αν το επίπεδο έχει μια επιλογή, χρησιμοποιούνται μόνο τα επιλεγμένα "
+"χαρακτηριστικά."
+
+#: ../../docs/training_manual/processing/selection.rst:9
+msgid "If there is no selection, all features are used."
+msgstr "Αν δεν υπάρχει επιλογή, χρησιμοποιούνται όλα τα χαρακτηριστικά."
 
 #: ../../docs/training_manual/processing/selection.rst:11
 msgid ""
@@ -83,10 +104,28 @@ msgstr ""
 "επιλογή, κάτι που θα προκαλέσει το τελικό επίπεδο να περιέχει όλα τα σημεία "
 "από το αρχικό επίπεδο."
 
+#: ../../docs/training_manual/processing/selection.rst:19
+msgid "Open the :guilabel:`Random selection` algorithm."
+msgstr ""
+"Για να κάνετε μια επιλογή, μπορείτε να χρησιμοποιήσετε οποιαδήποτε από τις "
+"διαθέσιμες μεθόδους και εργαλεία στο QGIS. Ωστόσο, μπορείτε επίσης να "
+"χρησιμοποιήσετε έναν γεωαλγόριθμο για να το κάνετε. Οι αλγόριθμοι για τη "
+"δημιουργία επιλογής βρίσκονται στην εργαλειοθήκη υπό *Vector/Selection*"
+
 #: ../../docs/training_manual/processing/selection.rst:23
 msgid ""
 "Leaving the default values, it will select 10 points from the current layer."
 msgstr "Ανοίξτε τον αλγόριθμο :guilabel:`Random selection`."
+
+#: ../../docs/training_manual/processing/selection.rst:27
+msgid ""
+"You will notice that this algorithm does not produce any output, but "
+"modifies the input layer (not the layer itself, but its selection). This is "
+"an uncommon behaviour, since all the other algorithms will produce new "
+"layers and not alter the input layers."
+msgstr ""
+"Αφήνοντας τις προεπιλεγμένες τιμές, θα επιλέξει 10 σημεία από το τρέχον "
+"επίπεδο."
 
 #: ../../docs/training_manual/processing/selection.rst:29
 msgid ""
@@ -117,3 +156,21 @@ msgstr ""
 "χρησιμοποιούνται μόνο επιλέγοντας ένα επίπεδο που είναι ανοιχτό στο QGIS, "
 "και όχι με την επιλογή αρχείου που μπορείτε να βρείτε στο αντίστοιχο πλαίσιο"
 " τιμής παραμέτρου."
+
+#: ../../docs/training_manual/processing/selection.rst:33
+msgid ""
+"By now, just remember that selections can be made using processing "
+"geoalgorithms, and that algorithms will only use the selected features if a "
+"selection exists, or all features otherwise."
+msgstr ""
+"Η επιλογή που μόλις κάναμε, όπως οι περισσότερες από αυτές που "
+"δημιουργούνται από τους υπόλοιπους αλγόριθμους επιλογής, μπορεί επίσης να "
+"γίνει χειροκίνητα από το QGIS, οπότε μπορεί να αναρωτιέστε ποιο είναι το "
+"νόημα της χρήσης ενός αλγορίθμου για αυτό. Αν και τώρα αυτό μπορεί να μην "
+"έχει πολύ νόημα για εσάς, θα δούμε αργότερα πώς να δημιουργήσετε μοντέλα και"
+" σενάρια. Αν θέλετε να κάνετε μια επιλογή στη μέση ενός μοντέλου (το οποίο "
+"ορίζει μια ροή εργασίας επεξεργασίας), μόνο ένας γεωαλγόριθμος μπορεί να "
+"προστεθεί σε ένα μοντέλο, και άλλα στοιχεία και λειτουργίες του QGIS δεν "
+"μπορούν να προστεθούν. Αυτός είναι ο λόγος που κάποιοι αλγόριθμοι "
+"επεξεργασίας διπλασιάζουν τη λειτουργικότητα που είναι επίσης διαθέσιμη σε "
+"άλλα στοιχεία του QGIS."
