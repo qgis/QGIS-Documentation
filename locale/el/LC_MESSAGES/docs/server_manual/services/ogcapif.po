@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-07-03 19:09+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +33,10 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/server_manual/services/ogcapif.rst:4
+msgid "OGC API Features"
+msgstr "OGC API Features"
+
 #: ../../docs/server_manual/services/ogcapif.rst:6
 msgid ""
 "OGC API Features (OAPIF) is the first implementation of the new generation "
@@ -43,6 +47,14 @@ msgstr ""
 "πρωτοκόλλων OGC. Περιγράφεται από το έγγραφο `OGC API - Features - Part 1: "
 "Core <https://docs.ogc.org/is/17-069r3/17-069r3.html>`_."
 
+#: ../../docs/server_manual/services/ogcapif.rst:11
+msgid ""
+"The API can be reached on typical installations via "
+"``http://localhost/qgisserver/wfs3``."
+msgstr ""
+"Το API είναι προσβάσιμο σε τυπικές εγκαταστάσεις μέσω του "
+"``http://localhost/qgisserver/wfs3``."
+
 #: ../../docs/server_manual/services/ogcapif.rst:13
 msgid ""
 "Here is a quick informal summary of the most important differences between "
@@ -50,6 +62,47 @@ msgid ""
 msgstr ""
 "Εδώ είναι μια γρήγορη, άτυπη περίληψη των πιο σημαντικών διαφορών μεταξύ του"
 " γνωστού πρωτοκόλλου WFS και του OAPIF:"
+
+#: ../../docs/server_manual/services/ogcapif.rst:16
+msgid ""
+"OAPIF is based on a `REST "
+"<https://en.wikipedia.org/wiki/Representational_state_transfer>`_ API"
+msgstr ""
+"Το OAPIF βασίζεται σε ένα API `REST "
+"<https://en.wikipedia.org/wiki/Representational_state_transfer>`_"
+
+#: ../../docs/server_manual/services/ogcapif.rst:19
+msgid ""
+"OAPIF must follow the `OPENAPI "
+"<https://en.wikipedia.org/wiki/OpenAPI_Specification>`_ specifications"
+msgstr ""
+"Το OAPIF πρέπει να ακολουθεί τις προδιαγραφές `OPENAPI "
+"<https://en.wikipedia.org/wiki/OpenAPI_Specification>`_"
+
+#: ../../docs/server_manual/services/ogcapif.rst:22
+msgid ""
+"OAPIF supports multiple output formats but it does not dictate any (only "
+"GeoJSON and HTML are currently available in QGIS OAPIF) and it uses `content"
+" negotiation <https://en.wikipedia.org/wiki/Content_negotiation>`_ to "
+"determine which format is to be served to the client"
+msgstr ""
+"Το OAPIF υποστηρίζει πολλές μορφές εξόδου αλλά δεν επιβάλλει καμία (μόνο το "
+"GeoJSON και το HTML είναι προς το παρόν διαθέσιμα στο QGIS OAPIF) και "
+"χρησιμοποιεί `content negotiation "
+"<https://en.wikipedia.org/wiki/Content_negotiation>`_ για να προσδιορίσει "
+"ποια μορφή θα σερβιριστεί στον πελάτη"
+
+#: ../../docs/server_manual/services/ogcapif.rst:27
+msgid "JSON and HTML are first class citizens in OAPIF"
+msgstr "Το JSON και το HTML είναι πολίτες πρώτης κατηγορίας στο OAPIF"
+
+#: ../../docs/server_manual/services/ogcapif.rst:28
+msgid "OAPIF is self-documenting (through the ``/api`` endpoint)"
+msgstr "Το OAPIF είναι αυτοτεκμηριούμενο (μέσω του endpoint ``/api``)"
+
+#: ../../docs/server_manual/services/ogcapif.rst:29
+msgid "OAPIF is fully navigable (through links) and browsable"
+msgstr "Το OAPIF είναι πλήρως πλοηγήσιμο (μέσω συνδέσμων) και περιηγήσιμο"
 
 #: ../../docs/server_manual/services/ogcapif.rst:33
 msgid ""
@@ -90,6 +143,14 @@ msgstr ""
 "Η υλοποίηση του OGC API Features στον QGIS Server υποστηρίζει προς το παρόν "
 "τις ακόλουθες μορφές αναπαράστασης (εξόδου) πόρων:"
 
+#: ../../docs/server_manual/services/ogcapif.rst:55
+msgid "HTML"
+msgstr "HTML"
+
+#: ../../docs/server_manual/services/ogcapif.rst:56
+msgid "JSON"
+msgstr "JSON"
+
 #: ../../docs/server_manual/services/ogcapif.rst:58
 msgid ""
 "The format that is actually served will depend on content negotiation, but a"
@@ -104,12 +165,34 @@ msgstr ""
 msgid "Supported format specifier extensions are:"
 msgstr "Οι υποστηριζόμενες επεκτάσεις προσδιοριστή μορφής είναι:"
 
+#: ../../docs/server_manual/services/ogcapif.rst:64
+msgid "``.json``"
+msgstr "``.json``"
+
+#: ../../docs/server_manual/services/ogcapif.rst:65
+msgid "``.html``"
+msgstr "``.html``"
+
 #: ../../docs/server_manual/services/ogcapif.rst:67
 msgid ""
 "Additional format specifier aliases may be defined by specific endpoints:"
 msgstr ""
 "Πρόσθετα ψευδώνυμα προσδιοριστή μορφής μπορεί να οριστούν από συγκεκριμένα "
 "endpoints:"
+
+#: ../../docs/server_manual/services/ogcapif.rst:70
+msgid "``.openapi``: alias for ``.json`` supported by the **API** endpoint"
+msgstr ""
+"``.openapi``: ψευδώνυμο για το ``.json`` που υποστηρίζεται από το endpoint "
+"**API**"
+
+#: ../../docs/server_manual/services/ogcapif.rst:71
+msgid ""
+"``.geojson``: alias for ``.json`` supported by the **Features** and "
+"**Feature** endpoints"
+msgstr ""
+"``.geojson``: ψευδώνυμο για το ``.json``, υποστηριζόμενο από τα endpoints "
+"**Features** και **Feature**"
 
 #: ../../docs/server_manual/services/ogcapif.rst:77
 msgid "Endpoints"
@@ -134,13 +217,110 @@ msgid "Name"
 msgstr "Όνομα"
 
 #: ../../docs/server_manual/services/ogcapif.rst:1
+msgid "Path"
+msgstr "Διαδρομή"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+msgid "Description"
+msgstr "Περιγραφή"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
 #: ../../docs/server_manual/services/ogcapif.rst:108
 msgid "Landing Page"
 msgstr "Αρχική σελίδα"
 
 #: ../../docs/server_manual/services/ogcapif.rst:1
+msgid "``/``"
+msgstr "``/``"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+msgid ""
+"General information about the service and provides links to all available "
+"endpoints"
+msgstr ""
+"Γενικές πληροφορίες για την υπηρεσία και παρέχει συνδέσμους προς όλα τα "
+"διαθέσιμα endpoints"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+msgid "Conformance"
+msgstr "Συμμόρφωση"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+msgid "``/conformance``"
+msgstr "``/conformance``"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+msgid "Information about the conformance of the service to the standards"
+msgstr "Πληροφορίες για τη συμμόρφωση της υπηρεσίας με τα πρότυπα"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+msgid "API"
+msgstr "API"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+msgid "``/api``"
+msgstr "``/api``"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+msgid ""
+"Full description of the endpoints provided by the service and the returned "
+"documents structure"
+msgstr ""
+"Πλήρης περιγραφή των endpoints που παρέχει η υπηρεσία και της δομής των "
+"εγγράφων που επιστρέφονται"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+msgid "Collections"
+msgstr "Συλλογές"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+msgid "``/collections``"
+msgstr "``/collections``"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+msgid "List of all collections (i.e. 'vector layers') provided by the service"
+msgstr ""
+"Λίστα όλων των συλλογών (δηλ. 'επίπεδα διανυσμάτων') που παρέχονται από την "
+"υπηρεσία"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+msgid "Collection"
+msgstr "Συλλογή"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+#, python-brace-format
+msgid "``/collections/{collectionId}``"
+msgstr "``/collections/{collectionId}``"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+msgid "Information about a collection (name, metadata, extent etc.)"
+msgstr "Πληροφορίες για μια συλλογή (όνομα, μεταδεδομένα, εύρος κ.λπ.)"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
 msgid "Features"
-msgstr "Δυνατότητες"
+msgstr "Χαρακτηριστικά"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+#, python-brace-format
+msgid "``/collections/{collectionId}/items``"
+msgstr "``/collections/{collectionId}/items``"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+msgid "List of the features provided by the collection"
+msgstr "Λίστα των χαρακτηριστικών που παρέχει η συλλογή"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+msgid "Feature"
+msgstr "Χαρακτηριστικό"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+#, python-brace-format
+msgid "``/collections/{collectionId}/items/{featureId}``"
+msgstr "``/collections/{collectionId}/items/{featureId}``"
+
+#: ../../docs/server_manual/services/ogcapif.rst:1
+msgid "Information about a single feature"
+msgstr "Πληροφορίες για ένα μεμονωμένο χαρακτηριστικό"
 
 #: ../../docs/server_manual/services/ogcapif.rst:104
 msgid ""
@@ -161,6 +341,28 @@ msgstr ""
 "Το κύριο endpoint είναι η **Αρχική σελίδα**. Από αυτή τη σελίδα είναι δυνατό"
 " να πλοηγηθείτε σε όλα τα διαθέσιμα endpoints της υπηρεσίας. Η **Αρχική "
 "σελίδα** πρέπει να παρέχει συνδέσμους προς"
+
+#: ../../docs/server_manual/services/ogcapif.rst:114
+msgid ""
+"the API definition (path ``/api`` link relations ``service-desc`` and "
+"``service-doc``),"
+msgstr ""
+"τον ορισμό του API (διαδρομή ``/api``, link relations ``service-desc`` και "
+"``service-doc``),"
+
+#: ../../docs/server_manual/services/ogcapif.rst:116
+msgid ""
+"the Conformance declaration (path ``/conformance``, link relation "
+"``conformance``), and"
+msgstr ""
+"τη δήλωση συμμόρφωσης (Conformance) (διαδρομή ``/conformance``, link "
+"relation ``conformance``), και"
+
+#: ../../docs/server_manual/services/ogcapif.rst:118
+msgid "the Collections (path ``/collections``, link relation ``data``)."
+msgstr ""
+"τις Συλλογές (Collections) (διαδρομή ``/collections``, link relation "
+"``data``)."
 
 #: ../../docs/server_manual/services/ogcapif.rst:125
 msgid "Server OAPIF landing page"
@@ -415,6 +617,22 @@ msgstr ""
 msgid "The order of the comma separated elements is:"
 msgstr "Η σειρά των στοιχείων διαχωρισμένων με κόμμα είναι:"
 
+#: ../../docs/server_manual/services/ogcapif.rst:305
+msgid "Lower left corner, WGS 84 longitude"
+msgstr "Κάτω αριστερή γωνία, γεωγραφικό μήκος WGS 84"
+
+#: ../../docs/server_manual/services/ogcapif.rst:306
+msgid "Lower left corner, WGS 84 latitude"
+msgstr "Κάτω αριστερή γωνία, γεωγραφικό πλάτος WGS 84"
+
+#: ../../docs/server_manual/services/ogcapif.rst:307
+msgid "Upper right corner, WGS 84 longitude"
+msgstr "Πάνω δεξιά γωνία, γεωγραφικό μήκος WGS 84"
+
+#: ../../docs/server_manual/services/ogcapif.rst:308
+msgid "Upper right corner, WGS 84 latitude"
+msgstr "Πάνω δεξιά γωνία, γεωγραφικό πλάτος WGS 84"
+
 #: ../../docs/server_manual/services/ogcapif.rst:311
 msgid ""
 "The OGC specifications also allow a 6 item bbox specifier where the third "
@@ -515,13 +733,111 @@ msgstr "επιστρέφει μόνο την ιδιότητα ``name``"
 msgid "Customize the HTML pages"
 msgstr "Προσαρμογή HTML σελίδων"
 
+#: ../../docs/server_manual/services/ogcapif.rst:394
+msgid ""
+"The HTML representation uses a set of HTML templates to generate the "
+"response. The template is parsed by a template engine called `inja "
+"<https://github.com/pantor/inja/>`_. The templates can be customized by "
+"overriding them (see: :ref:`server_oapif_template_override`). The template "
+"has access to the same data that are available to the ``JSON`` "
+"representation and a few additional functions are available to the template:"
+msgstr ""
+"Η αναπαράσταση HTML χρησιμοποιεί ένα σύνολο προτύπων HTML για την παραγωγή "
+"της απόκρισης. Το πρότυπο αναλύεται από μια μηχανή προτύπων που ονομάζεται "
+"`inja <https://github.com/pantor/inja/>`_. Τα πρότυπα μπορούν να "
+"προσαρμοστούν με την παράκαμψή τους (βλέπε: "
+":ref:`server_oapif_template_override`). Το πρότυπο έχει πρόσβαση στα ίδια "
+"δεδομένα που είναι διαθέσιμα στην αναπαράσταση ``JSON`` και στο πρότυπο "
+"είναι διαθέσιμες μερικές πρόσθετες συναρτήσεις:"
+
 #: ../../docs/server_manual/services/ogcapif.rst:406
 msgid "Custom template functions"
 msgstr "Προσαρμοσμένες συναρτήσεις"
 
+#: ../../docs/server_manual/services/ogcapif.rst:408
+msgid "``escape( string )``: escapes XHTML tag angle brackets"
+msgstr ""
+"``escape( string )``: μετατρέπει σε entities τις γωνιαίες αγκύλες των "
+"ετικετών XHTML"
+
+#: ../../docs/server_manual/services/ogcapif.rst:409
+msgid "``path_append( path )``: appends a directory path to the current url"
+msgstr ""
+"``path_append( path )``: προσθέτει μια διαδρομή καταλόγου στην τρέχουσα URL"
+
+#: ../../docs/server_manual/services/ogcapif.rst:410
+msgid ""
+"``path_chomp( n )``: removes the specified number \"n\" of directory "
+"components from the current url path"
+msgstr ""
+"``path_chomp( n )``: αφαιρεί τον καθορισμένο αριθμό \"n\" συνιστωσών "
+"καταλόγου από την τρέχουσα διαδρομή URL"
+
+#: ../../docs/server_manual/services/ogcapif.rst:412
+msgid "``json_dump( )``: prints the JSON data passed to the template"
+msgstr "``json_dump( )``: τυπώνει τα δεδομένα JSON που περάστηκαν στο πρότυπο"
+
+#: ../../docs/server_manual/services/ogcapif.rst:413
+msgid ""
+"``static( path )``: returns the full URL to the specified static path. For "
+"example: \"static( \"/style/black.css\" )\" with a root path "
+"\"http://localhost/qgisserver/wfs3\" will return "
+"\"http://localhost/qgisserver/wfs3/static/style/black.css\"."
+msgstr ""
+"``static( path )``: επιστρέφει την πλήρη URL για την καθορισμένη στατική "
+"διαδρομή. Για παράδειγμα: \"static( \"/style/black.css\" )\" με ρίζα "
+"διαδρομής \"http://localhost/qgisserver/wfs3\" θα επιστρέψει "
+"\"http://localhost/qgisserver/wfs3/static/style/black.css\"."
+
+#: ../../docs/server_manual/services/ogcapif.rst:417
+msgid ""
+"``links_filter( links, key, value )``: Returns filtered links from a link "
+"list"
+msgstr ""
+"``links_filter( links, key, value )``: Επιστρέφει φιλτραρισμένους συνδέσμους"
+" από μια λίστα συνδέσμων"
+
+#: ../../docs/server_manual/services/ogcapif.rst:419
+msgid ""
+"``content_type_name( content_type )``: Returns a short name from a content "
+"type, for example \"text/html\" will return \"HTML\""
+msgstr ""
+"``content_type_name( content_type )``: Επιστρέφει ένα σύντομο όνομα από έναν"
+" τύπο περιεχομένου, για παράδειγμα \"text/html\" θα επιστρέψει \"HTML\""
+
+#: ../../docs/server_manual/services/ogcapif.rst:421
+msgid ""
+"``nl2br( text )``: Returns the input text with all newlines replaced by "
+"\"<br>\" tags"
+msgstr ""
+"``nl2br( text )``: Επιστρέφει το εισερχόμενο κείμενο με όλες τις αλλαγές "
+"γραμμής να αντικαθίστανται από ετικέτες \"<br>\""
+
+#: ../../docs/server_manual/services/ogcapif.rst:423
+msgid ""
+"``starts_with( string, prefix )``: returns true if a string begins with the "
+"provided string prefix, false otherwise"
+msgstr ""
+"``starts_with( string, prefix )``: επιστρέφει true αν μια συμβολοσειρά "
+"ξεκινά με το δοθέν prefix string, false διαφορετικά"
+
 #: ../../docs/server_manual/services/ogcapif.rst:430
 msgid "Template overrides"
 msgstr "Παράκαμψη templates"
+
+#: ../../docs/server_manual/services/ogcapif.rst:432
+msgid ""
+"Templates and static assets are stored in subdirectories of the QGIS server "
+"default API resource directory "
+"(:file:`/usr/share/qgis/resources/server/api/` on a Linux system), the base "
+"directory can be customized by changing the environment variable "
+"``QGIS_SERVER_API_RESOURCES_DIRECTORY``."
+msgstr ""
+"Τα πρότυπα και τα στατικά στοιχεία αποθηκεύονται σε υποκαταλόγους του "
+"προεπιλεγμένου καταλόγου πόρων API του διακομιστή QGIS "
+"(:file:`/usr/share/qgis/resources/server/api/` σε σύστημα Linux), ο βασικός "
+"κατάλογος μπορεί να προσαρμοστεί αλλάζοντας τη μεταβλητή περιβάλλοντος "
+"``QGIS_SERVER_API_RESOURCES_DIRECTORY``."
 
 #: ../../docs/server_manual/services/ogcapif.rst:438
 msgid "A typical Linux installation will have the following directory tree:"
