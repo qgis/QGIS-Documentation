@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-12 22:04+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -76,6 +76,76 @@ msgid ""
 msgstr ""
 "Αν θέλετε να προσθέσετε το υπάρχον πρόσθετό σας στην Processing, χρειάζεται "
 "να προσθέσετε κάποιο κώδικα."
+
+#: ../../docs/pyqgis_developer_cookbook/processing.rst:39
+msgid "In your :file:`metadata.txt` file, you need to add a variable:"
+msgstr ""
+"Στο αρχείο :file:`metadata.txt` σας, πρέπει να προσθέσετε μια μεταβλητή:"
+
+#: ../../docs/pyqgis_developer_cookbook/processing.rst:45
+msgid ""
+"In the Python file where your plugin is setup with the ``initGui`` method, "
+"you need to adapt some lines like this:"
+msgstr ""
+"Στο Python αρχείο όπου το plugin σας είναι ρυθμισμένο με τη μέθοδο "
+"``initGui``, πρέπει να προσαρμόσετε μερικές γραμμές σαν αυτή:"
+
+#: ../../docs/pyqgis_developer_cookbook/processing.rst:69
+msgid ""
+"You can create a folder :file:`processing_provider` with three files in it:"
+msgstr ""
+"Μπορείτε να δημιουργήσετε έναν φάκελο :file:`processing_provider` με τρία "
+"αρχεία σε αυτόν:"
+
+#: ../../docs/pyqgis_developer_cookbook/processing.rst:71
+msgid ""
+":file:`__init__.py` with nothing in it. This is necessary to make a valid "
+"Python package."
+msgstr ""
+":file:`__init__.py` χωρίς τίποτα σε αυτό. Αυτό είναι απαραίτητο για να "
+"δημιουργηθεί ένα έγκυρο Python πακέτο."
+
+#: ../../docs/pyqgis_developer_cookbook/processing.rst:73
+msgid ""
+":file:`provider.py` which will create the Processing provider and expose "
+"your algorithms."
+msgstr ""
+":file:`provider.py` το οποίο θα δημιουργήσει τον Processing provider και θα "
+"εκθέσει τους αλγορίθμους σας."
+
+#: ../../docs/pyqgis_developer_cookbook/processing.rst:116
+msgid ""
+":file:`example_processing_algorithm.py` which contains the example algorithm"
+" file. Copy/paste the content of the :source:`script template file "
+"<python/plugins/processing/script/ScriptTemplate.py>` and update it "
+"according to your needs."
+msgstr ""
+":file:`example_processing_algorithm.py` το οποίο περιέχει το αρχείο "
+"παραδείγματος αλγορίθμου. Αντιγράψτε/επικολλήστε το περιεχόμενο του "
+":source:`script template file "
+"<python/plugins/processing/script/ScriptTemplate.py>` και ενημερώστε το "
+"σύμφωνα με τις ανάγκες σας."
+
+#: ../../docs/pyqgis_developer_cookbook/processing.rst:121
+msgid "You should have a tree similar to this:"
+msgstr ""
+"<python/plugins/processing/script/ScriptTemplate.py>` και ενημερώστε το "
+"σύμφωνα με τις ανάγκες σας."
+
+#: ../../docs/pyqgis_developer_cookbook/processing.rst:134
+msgid ""
+"Now you can reload your plugin in QGIS and you should see your example "
+"script in the Processing toolbox and modeler."
+msgstr ""
+"Τώρα μπορείτε να επαναφορτώσετε το plugin σας στο QGIS και θα πρέπει να "
+"δείτε το παράδειγμα script σας στο Processing toolbox και στο modeler."
+
+#: ../../docs/pyqgis_developer_cookbook/processing.rst:138
+msgid "Creating a custom algorithm"
+msgstr ""
+"#. Τώρα μπορείτε να επαναφορτώσετε το πρόσθετό σας στο QGIS και θα πρέπει να"
+" δείτε το παράδειγμα σεναρίου σας στην εργαλειοθήκη επεξεργασίας και τον "
+"μοντελοποιητή."
 
 #: ../../docs/pyqgis_developer_cookbook/processing.rst:140
 msgid "Here's a simple example of a custom buffer algorithm:"
