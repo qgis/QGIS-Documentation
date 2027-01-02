@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -36,6 +36,14 @@ msgstr ""
 #: ../../docs/pyqgis_developer_cookbook/communicating.rst:13
 msgid "Communicating with the user"
 msgstr "Επικοινωνία με τον χρήστη"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:15
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Τα αποσπάσματα κώδικα σε αυτή τη σελίδα χρειάζονται τις ακόλουθες εισαγωγές "
+"αν βρίσκεστε εκτός της κονσόλας pyqgis:"
 
 #: ../../docs/pyqgis_developer_cookbook/communicating.rst:41
 msgid ""
@@ -95,6 +103,22 @@ msgstr ""
 "προειδοποίησης ή πληροφοριών, χρησιμοποιώντας την απαρίθμηση "
 ":class:`Qgis.MessageLevel <qgis.core.Qgis.MessageLevel>`. Μπορείτε να "
 "χρησιμοποιήσετε έως 4 διαφορετικά επίπεδα:"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:90
+msgid "Info"
+msgstr "Πληροφορίες"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:91
+msgid "Warning"
+msgstr "Προειδοποίηση"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:92
+msgid "Critical"
+msgstr "Κρίσιμο"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:93
+msgid "Success"
+msgstr "Επιτυχία"
 
 #: ../../docs/pyqgis_developer_cookbook/communicating.rst:99
 msgid "QGIS Message bar (info)"
@@ -164,6 +188,38 @@ msgstr ""
 " του κώδικά σας. Ο καθένας έχει τη συγκεκριμένη τοποθεσία εξόδου του. "
 "Εξετάστε το ενδεχόμενο να χρησιμοποιήσετε τον σωστό τρόπο καταγραφής για τον"
 " σκοπό σας:"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:218
+msgid ""
+":class:`QgsMessageLog <qgis.core.QgsMessageLog>` is for messages to "
+"communicate issues to the user. The output of the QgsMessageLog is shown in "
+"the Log Messages Panel."
+msgstr ""
+":class:`QgsMessageLog <qgis.core.QgsMessageLog>` προορίζεται για μηνύματα "
+"που επικοινωνούν προβλήματα προς τον χρήστη. Η έξοδος του QgsMessageLog "
+"εμφανίζεται στο Πάνελ Μηνυμάτων Καταγραφής."
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:221
+msgid ""
+"The python built in **logging** module is for debugging on the level of the "
+"QGIS Python API (PyQGIS). It is recommended for Python script developers "
+"that need to debug their python code, e.g. feature ids or geometries"
+msgstr ""
+"Η ενσωματωμένη στη Python ενότητα **logging** προορίζεται για αποσφαλμάτωση "
+"στο επίπεδο του QGIS Python API (PyQGIS). Συνιστάται για προγραμματιστές "
+"σεναρίων Python που χρειάζονται να αποσφαλματώσουν τον κώδικά τους σε "
+"Python, π.χ. ids χαρακτηριστικών ή γεωμετρίες"
+
+#: ../../docs/pyqgis_developer_cookbook/communicating.rst:224
+msgid ""
+":class:`QgsLogger <qgis.core.QgsLogger>` is for messages for *QGIS internal*"
+" debugging / developers (i.e. you suspect something is triggered by some "
+"broken code). Messages are only visible with developer versions of QGIS."
+msgstr ""
+":class:`QgsLogger <qgis.core.QgsLogger>` προορίζεται για μηνύματα για "
+"αποσφαλμάτωση / προγραμματιστές *εσωτερικού του QGIS* (δηλ. υποπτεύεστε ότι "
+"κάτι προκαλείται από χαλασμένο κώδικα). Τα μηνύματα είναι ορατά μόνο σε "
+"εκδόσεις προγραμματιστή του QGIS."
 
 #: ../../docs/pyqgis_developer_cookbook/communicating.rst:228
 msgid ""
