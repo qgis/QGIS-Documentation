@@ -7,7 +7,7 @@
 # Translators:
 # Prodromos Nikolaidis, 2026
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-12 13:54+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -37,6 +37,19 @@ msgstr ""
 #: ../../docs/user_manual/processing/configuration.rst:5
 msgid "Configuring the Processing Framework"
 msgstr "Διαμόρφωση του Πλαισίου Επεξεργασίας"
+
+#: ../../docs/user_manual/processing/configuration.rst:12
+msgid ""
+"The Processing Options menu (:menuselection:`Settings --> Options -->` "
+"|processingAlgorithm| :guilabel:`Processing` tab) allows you to configure "
+"how algorithms work. Configuration parameters are structured in separate "
+"blocks that you can select on the left-hand side of the dialog."
+msgstr ""
+"Το μενού Επιλογών Επεξεργασίας (:menuselection:`Ρυθμίσεις --> Επιλογές -->` "
+"καρτέλα |processingAlgorithm| :guilabel:`Επεξεργασία`) σας επιτρέπει να "
+"διαμορφώσετε πώς λειτουργούν οι αλγόριθμοι. Οι παράμετροι διαμόρφωσης είναι "
+"δομημένες σε ξεχωριστά μπλοκ που μπορείτε να επιλέξετε στην αριστερή πλευρά "
+"του παραθύρου."
 
 #: ../../docs/user_manual/processing/configuration.rst:197
 msgid "processingAlgorithm"
@@ -65,13 +78,320 @@ msgstr ""
 ":ref:`εκτέλεση αλγορίθμου <alg_override_setting>` ή για :ref:`μεμονωμένες "
 "παραμέτρους <alg_parameter_types>`."
 
+#: ../../docs/user_manual/processing/configuration.rst:35
+msgid ""
+":guilabel:`Default output raster layer extension` is by default ``tif``"
+msgstr ""
+":guilabel:`Προεπιλεγμένη Επέκταση Εξόδου Ψηφιδωτού Επιπέδου` είναι εξ "
+"ορισμού ``tif``"
+
+#: ../../docs/user_manual/processing/configuration.rst:36
+msgid ""
+":guilabel:`Default output vector layer extension` is by default ``gpkg``"
+msgstr ""
+":guilabel:`Προεπιλεγμένη Επέκταση Εξόδου Διανυσματικού Επιπέδου` είναι εξ "
+"ορισμού ``gpkg``"
+
+#: ../../docs/user_manual/processing/configuration.rst:37
+msgid ":guilabel:`Invalid features filtering` when executing algorithm:"
+msgstr ""
+":guilabel:`Φιλτράρισμα Άκυρων Χαρακτηριστικών` κατά την εκτέλεση αλγορίθμου:"
+
+#: ../../docs/user_manual/processing/configuration.rst:39
+msgid ""
+":guilabel:`Do not filter (better performance)`: all the features (with valid"
+" and invalid geometries) are processed, but the result may be erroneous "
+"depending on how the geometry invalidity affects the operations"
+msgstr ""
+":guilabel:`Μη φιλτράρισμα (καλύτερη απόδοση)`: επεξεργάζονται όλα τα "
+"χαρακτηριστικά (με έγκυρες και άκυρες γεωμετρίες), αλλά το αποτέλεσμα μπορεί"
+" να είναι εσφαλμένο ανάλογα με το πώς η ακυρότητα της γεωμετρίας επηρεάζει "
+"τις λειτουργίες"
+
+#: ../../docs/user_manual/processing/configuration.rst:42
+msgid ""
+":guilabel:`Skip (ignore) features with invalid geometries`, meaning that "
+"only a subset of your dataset (the valid geometry features) will be "
+"processed"
+msgstr ""
+":guilabel:`Παράλειψη (αγνόηση) χαρακτηριστικών με άκυρες γεωμετρίες`, που "
+"σημαίνει ότι θα επεξεργαστεί μόνο ένα υποσύνολο του συνόλου δεδομένων σας "
+"(τα χαρακτηριστικά με έγκυρη γεωμετρία)"
+
+#: ../../docs/user_manual/processing/configuration.rst:45
+msgid ""
+":guilabel:`Stop algorithm execution when a geometry is invalid`: you'll need"
+" to track and fix the invalid geometries if you want the algorithm to "
+"process the whole layer. Algorithms like :ref:`qgischeckvalidity` or "
+":ref:`qgisfixgeometries` can help you achieve this."
+msgstr ""
+":guilabel:`Διακοπή εκτέλεσης αλγορίθμου όταν μια γεωμετρία είναι άκυρη`: θα "
+"χρειαστεί να εντοπίσετε και να διορθώσετε τις άκυρες γεωμετρίες αν θέλετε ο "
+"αλγόριθμος να επεξεργαστεί ολόκληρο το επίπεδο. Αλγόριθμοι όπως "
+":ref:`qgischeckvalidity` ή :ref:`qgisfixgeometries` μπορούν να σας βοηθήσουν"
+" να το πετύχετε."
+
+#: ../../docs/user_manual/processing/configuration.rst:50
+msgid ""
+"The :guilabel:`Invalid features filtering` setting can be overridden on a "
+"per-input basis, at algorithm runtime."
+msgstr ""
+"Η ρύθμιση :guilabel:`Φιλτράρισμα Άκυρων Χαρακτηριστικών` μπορεί να "
+"παρακαμφθεί ανά εισαγωγή, κατά το runtime του αλγορίθμου."
+
+#: ../../docs/user_manual/processing/configuration.rst:52
+msgid ""
+":guilabel:`Keep dialog open after running algorithm`. Once an algorithm has "
+"finished execution and its output layers are loaded into the QGIS project, "
+"the algorithm dialog is closed. If you want to keep it open (to run the "
+"algorithm again with different parameters, or to better check the output "
+"that is written to the log tab), check this option."
+msgstr ""
+":guilabel:`Διατήρηση ανοιχτού του παραθύρου μετά την εκτέλεση αλγορίθμου`. "
+"Μόλις ένας αλγόριθμος ολοκληρώσει την εκτέλεση και τα εξαγόμενα επίπεδά του "
+"φορτωθούν στο έργο του QGIS, το παράθυρο του αλγορίθμου κλείνει. Αν θέλετε "
+"να το διατηρήσετε ανοιχτό (για να εκτελέσετε ξανά τον αλγόριθμο με "
+"διαφορετικές παραμέτρους ή για να ελέγξετε καλύτερα το αποτέλεσμα που "
+"γράφεται στην καρτέλα καταγραφής), επιλέξτε αυτή την επιλογή."
+
+#: ../../docs/user_manual/processing/configuration.rst:57
+msgid ":guilabel:`Max Threads`"
+msgstr ":guilabel:`Μέγ. Νήματα`"
+
+#: ../../docs/user_manual/processing/configuration.rst:58
+msgid ""
+":guilabel:`Output folder` for non temporary outputs: If no folder path is "
+"provided for the Processing execution outputs, this is the folder in which "
+"they will be saved. Default is :file:`processing` under the user home "
+"directory (e.g., :file:`C:\\\\Users\\\\<YOURUSERNAME>\\\\processing\\\\` on "
+"Windows)."
+msgstr ""
+":guilabel:`Φάκελος Εξόδου` για μη προσωρινές εξόδους: Αν δεν δοθεί διαδρομή "
+"φακέλου για τις εξόδους εκτέλεσης της Επεξεργασίας, αυτός είναι ο φάκελος "
+"στον οποίο θα αποθηκευτούν. Προεπιλογή είναι το :file:`processing` κάτω από "
+"τον προσωπικό κατάλογο του χρήστη (π.χ., "
+":file:`C:\\\\Users\\\\<YOURUSERNAME>\\\\processing\\\\` στα Windows)."
+
+#: ../../docs/user_manual/processing/configuration.rst:65
+msgid ""
+":guilabel:`Override temporary output folder path`: Temporary outputs are "
+"saved by default in the :file:`tmp` folder on the machine. This option helps"
+" you set a different place for storage."
+msgstr ""
+":guilabel:`Παράκαμψη Διαδρομής Φακέλου Προσωρινής Εξόδου`: Οι προσωρινές "
+"έξοδοι αποθηκεύονται εξ ορισμού στον φάκελο :file:`tmp` στο μηχάνημα. Αυτή η"
+" επιλογή σας βοηθά να ορίσετε διαφορετικό σημείο αποθήκευσης."
+
+#: ../../docs/user_manual/processing/configuration.rst:68
+msgid ""
+":guilabel:`Prefer output filename for layer names`. The name of each "
+"resulting layer created by an algorithm is defined by the algorithm itself. "
+"In some cases, a fixed name might be used, meaning that the same output name"
+" will be used, no matter which input layer is used. In other cases, the name"
+" might depend on the name of the input layer or some of the parameters used "
+"to run the algorithm. If this checkbox is checked, the name will be taken "
+"from the output filename instead. Notice that, if the output is saved to a "
+"temporary file, the filename of this temporary file is usually a long and "
+"meaningless one intended to avoid collision with other already existing "
+"filenames."
+msgstr ""
+":guilabel:`Προτίμηση Ονόματος Αρχείου Εξόδου για Ονόματα Επιπέδων`. Το όνομα"
+" κάθε επιπέδου που δημιουργείται από έναν αλγόριθμο ορίζεται από τον ίδιο "
+"τον αλγόριθμο. Σε ορισμένες περιπτώσεις μπορεί να χρησιμοποιηθεί ένα σταθερό"
+" όνομα, που σημαίνει ότι θα χρησιμοποιηθεί το ίδιο όνομα εξόδου, ανεξάρτητα "
+"από το ποιο επίπεδο εισόδου χρησιμοποιείται. Σε άλλες περιπτώσεις, το όνομα "
+"μπορεί να εξαρτάται από το όνομα του επιπέδου εισόδου ή από ορισμένες "
+"παραμέτρους που χρησιμοποιήθηκαν για την εκτέλεση του αλγορίθμου. Αν αυτό το"
+" πλαίσιο ελέγχου είναι επιλεγμένο, το όνομα θα ληφθεί από το όνομα του "
+"αρχείου εξόδου αντί αυτού. Σημειώστε ότι, αν το αποτέλεσμα αποθηκευτεί σε "
+"προσωρινό αρχείο, το όνομα αρχείου αυτού του προσωρινού αρχείου είναι "
+"συνήθως ένα μακρύ και άχρηστο όνομα που προορίζεται να αποφύγει σύγκρουση με"
+" άλλα ήδη υπάρχοντα ονόματα αρχείων."
+
+#: ../../docs/user_manual/processing/configuration.rst:80
+msgid ""
+":guilabel:`Results group name`. If you want to obtain all processing result "
+"layers in a group in the :guilabel:`Layers` panel, set a group name for this"
+" parameter. The group may exist already or not. QGIS will add all output "
+"layers to such a group. By default, this parameter is empty, so all output "
+"layers are added to different places in the :guilabel:`Layers` panel, "
+"depending on the item that is active when running an algorithm. Note that "
+"output layers will be loaded to the :guilabel:`Layers` panel only if "
+":guilabel:`Open output file after running algorithm` is checked in the "
+"algorithm dialog."
+msgstr ""
+":guilabel:`Όνομα Ομάδας Αποτελεσμάτων`. Αν θέλετε να έχετε όλα τα επίπεδα "
+"αποτελεσμάτων επεξεργασίας σε μια ομάδα στο πάνελ :guilabel:`Επίπεδα`, "
+"ορίστε ένα όνομα ομάδας για αυτή την παράμετρο. Η ομάδα μπορεί να υπάρχει "
+"ήδη ή όχι. Το QGIS θα προσθέσει όλα τα εξαγόμενα επίπεδα σε μια τέτοια "
+"ομάδα. Εξ ορισμού, αυτή η παράμετρος είναι κενή, οπότε όλα τα εξαγόμενα "
+"επίπεδα προστίθενται σε διαφορετικά σημεία στο πάνελ :guilabel:`Επίπεδα`, "
+"ανάλογα με το στοιχείο που είναι ενεργό κατά την εκτέλεση ενός αλγορίθμου. "
+"Σημειώστε ότι τα εξαγόμενα επίπεδα θα φορτωθούν στο πάνελ "
+":guilabel:`Επίπεδα` μόνο αν είναι επιλεγμένο το :guilabel:`Άνοιγμα Αρχείου "
+"Εξόδου μετά την εκτέλεση αλγορίθμου` στο παράθυρο του αλγορίθμου."
+
+#: ../../docs/user_manual/processing/configuration.rst:90
+msgid ""
+":guilabel:`Show algorithms with known issues`: By default, QGIS avoids "
+"display of broken algorithms (generally from third-party providers). If "
+"checked, they will be available in the Processing toolbox, with a warning "
+"icon and a tooltip explaining they have issues. Use at your own risks."
+msgstr ""
+":guilabel:`Εμφάνιση Αλγορίθμων με Γνωστά Προβλήματα`: Εξ ορισμού, το QGIS "
+"αποφεύγει την εμφάνιση χαλασμένων αλγορίθμων (γενικά από τρίτους παρόχους). "
+"Αν είναι επιλεγμένο, θα είναι διαθέσιμοι στην εργαλειοθήκη Επεξεργασίας, με "
+"ένα εικονίδιο προειδοποίησης και μια υπόδειξη που εξηγεί ότι έχουν "
+"προβλήματα. Χρησιμοποιήστε με δική σας ευθύνη."
+
+#: ../../docs/user_manual/processing/configuration.rst:94
+msgid ""
+":guilabel:`Show feature count for output vector layers`. Since calculating "
+"the feature count might take some time in certain data formats, this option "
+"is off by default."
+msgstr ""
+":guilabel:`Εμφάνιση Αριθμού Χαρακτηριστικών για Διανυσματικά Επίπεδα "
+"Εξόδου`. Δεδομένου ότι ο υπολογισμός του αριθμού χαρακτηριστικών μπορεί να "
+"πάρει κάποιο χρόνο σε ορισμένες μορφές δεδομένων, αυτή η επιλογή είναι "
+"απενεργοποιημένη εξ ορισμού."
+
+#: ../../docs/user_manual/processing/configuration.rst:97
+msgid ":guilabel:`Show layer CRS definition in selection boxes`"
+msgstr ":guilabel:`Εμφάνιση Ορισμού CRS Επιπέδου στα Πλαίσια Επιλογής`"
+
+#: ../../docs/user_manual/processing/configuration.rst:98
+msgid ":guilabel:`Show tooltip when there are disabled providers`"
+msgstr ""
+":guilabel:`Εμφάνιση Υπόδειξης Όταν Υπάρχουν Απενεργοποιημένοι Πάροχοι`"
+
+#: ../../docs/user_manual/processing/configuration.rst:99
+msgid ""
+":guilabel:`Style for line layers`, :guilabel:`Style for point layers`, "
+":guilabel:`Style for polygons layers` and :guilabel:`Style for raster "
+"layers` are used for setting the default rendering style for output layers "
+"(that is, layers generated by processing algorithms). Just create the style "
+"you want using QGIS, save it to a file, and then enter the path to that file"
+" in the settings so the algorithms can use it. Whenever a layer is loaded by"
+" Processing and added to the QGIS canvas, it will be rendered with that "
+"style."
+msgstr ""
+":guilabel:`Στυλ για Επίπεδα Γραμμών`, :guilabel:`Στυλ για Επίπεδα Σημείων`, "
+":guilabel:`Στυλ για Επίπεδα Πολυγώνων` και :guilabel:`Στυλ για Ψηφιδωτά "
+"Επίπεδα` χρησιμοποιούνται για τον ορισμό του προεπιλεγμένου στυλ απόδοσης "
+"για τα εξαγόμενα επίπεδα (δηλαδή, τα επίπεδα που δημιουργούνται από "
+"αλγόριθμους επεξεργασίας). Απλά δημιουργήστε το στυλ που θέλετε "
+"χρησιμοποιώντας το QGIS, αποθηκεύστε το σε ένα αρχείο και μετά εισαγάγετε τη"
+" διαδρομή προς αυτό το αρχείο στις ρυθμίσεις ώστε οι αλγόριθμοι να μπορούν "
+"να το χρησιμοποιήσουν. Όποτε ένα επίπεδο φορτώνεται από την Επεξεργασία και "
+"προστίθεται στον καμβά του QGIS, θα αποδίδεται με αυτό το στυλ."
+
+#: ../../docs/user_manual/processing/configuration.rst:110
+msgid ""
+"Rendering styles can be configured individually for each algorithm and each "
+"one of its outputs. Just right-click on the name of the algorithm in the "
+"toolbox and select :guilabel:`Edit rendering styles for outputs`. You will "
+"see a dialog like the one shown next."
+msgstr "Στυλ Απόδοσης"
+
+#: ../../docs/user_manual/processing/configuration.rst:121
+msgid "Rendering Styles"
+msgstr ""
+"Επιλέξτε το αρχείο στυλ (:file:`.qml`) που θέλετε για κάθε έξοδο και πατήστε"
+" :guilabel:`OK`. * :guilabel:`Warn before executing if parameter CRS's do "
+"not match`: Από προεπιλογή, οι εγγενείς αλγόριθμοι του QGIS (δηλαδή, αυτοί "
+"που απαριθμούνται στην ομάδα |menu| :menuselection:`Menus --> QGIS (native "
+"C++)`) αναπροβάλλουν διαφανώς τα επίπεδα εισόδου στο CRS του πρώτου πριν από"
+" την εκτέλεση. Επιλέξτε αυτή την επιλογή για να λάβετε μια ειδοποίηση από τα"
+" άλλα εργαλεία που δεν υποστηρίζουν αναπροβολή, όταν τα CRS των εισόδων δεν "
+"είναι πανομοιότυπα. Οι πάροχοι τρίτων δεν αφορά."
+
+#: ../../docs/user_manual/processing/configuration.rst:123
+msgid ""
+"Select the style file (:file:`.qml`) that you want for each output and press"
+" :guilabel:`OK`."
+msgstr ""
+"Επιλέξτε το αρχείο στυλ (:file:`.qml`) που θέλετε για κάθε έξοδο και πατήστε"
+" :guilabel:`OK`."
+
+#: ../../docs/user_manual/processing/configuration.rst:125
+msgid ""
+":guilabel:`Warn before executing if parameter CRS's do not match`: By "
+"default, QGIS native algorithms (i.e. the ones listed under the |menu| "
+":menuselection:`Menus --> QGIS (native C++)` group) transparently reproject "
+"the input layers to the first one's CRS before execution. Check this option "
+"to get a notification from the other tools that do not support reprojection,"
+" when the inputs CRS are not identical. Third-party providers are not "
+"concerned."
+msgstr ""
+":guilabel:`Προειδοποίηση πριν την εκτέλεση αν τα CRS των παραμέτρων δεν "
+"ταιριάζουν`: Εξ ορισμού, οι εγγενείς αλγόριθμοι του QGIS (δηλαδή, αυτοί που "
+"παρατίθενται στην ομάδα |menu| :menuselection:`Μενού --> QGIS (native C++)`)"
+" αναπροβάλλουν διαφανώς τα επίπεδα εισόδου στο CRS του πρώτου πριν την "
+"εκτέλεση. Επιλέξτε αυτή την επιλογή για να λάβετε μια ειδοποίηση από τα άλλα"
+" εργαλεία που δεν υποστηρίζουν αναπροβολή, όταν τα CRS των εισαγωγών δεν "
+"είναι πανομοιότυπα. Οι πάροχοι τρίτων δεν επηρεάζονται."
+
 #: ../../docs/user_manual/processing/configuration.rst:195
 msgid "menu"
 msgstr "menu"
 
 #: ../../docs/user_manual/processing/configuration.rst:133
 msgid "Menus"
-msgstr "Μενού"
+msgstr ""
+"Το μπλοκ |menu| :guilabel:`Menus` ελέγχει αν ένας αλγόριθμος, σενάριο ή "
+"μοντέλο (ενσωματωμένο ή παρεχόμενο από πρόσθετα) πρέπει να γίνεται διαθέσιμο"
+" μέσω ενός αφιερωμένου μενού ή γραμμής εργαλείων (μαζί με την Εργαλειοθήκη "
+"Επεξεργασίας). Για κάθε στοιχείο του κάθε ενεργοποιημένου παρόχου, μπορείτε "
+"να:"
+
+#: ../../docs/user_manual/processing/configuration.rst:135
+msgid ""
+"The |menu| :guilabel:`Menus` block controls whether an algorithm, script or "
+"model (built-in or provided by plugins) should be made available through a "
+"dedicated menu or toolbar (along with the Processing Toolbox). For each item"
+" of each provider, you can:"
+msgstr ""
+"Το μπλοκ |menu| :guilabel:`Μενού` ελέγχει αν ένας αλγόριθμος, σενάριο ή "
+"μοντέλο (ενσωματωμένο ή παρέχεται από πρόσθετα) πρέπει να καταστεί διαθέσιμο"
+" μέσω ενός αφιερωμένου μενού ή γραμμής εργαλείων (μαζί με την Εργαλειοθήκη "
+"Επεξεργασίας). Για κάθε στοιχείο κάθε παρόχου, μπορείτε να:"
+
+#: ../../docs/user_manual/processing/configuration.rst:140
+msgid ""
+":guilabel:`Add button in toolbar`, making it available in the "
+":guilabel:`Processing Algorithms` toolbar"
+msgstr ""
+":guilabel:`Προσθήκη Κουμπιού στη Γραμμή Εργαλείων`, καθιστώντας το διαθέσιμο"
+" στη γραμμή εργαλείων :guilabel:`Αλγόριθμοι Επεξεργασίας`"
+
+#: ../../docs/user_manual/processing/configuration.rst:142
+msgid "assign an :guilabel:`Icon` to the algorithm"
+msgstr "να αναθέσετε ένα :guilabel:`Εικονίδιο` στον αλγόριθμο"
+
+#: ../../docs/user_manual/processing/configuration.rst:143
+msgid ""
+"set a :guilabel:`Menu path`: the algorithm will then be available through an"
+" existing or a custom menu, e.g. ``Vect&or/MyTopAlgorithms`` will add a "
+"shortcut in a :menuselection:`MyTopAlgorithms` sub-menu of the default "
+":menuselection:`Vector` menu."
+msgstr ""
+"να ορίσετε μια :guilabel:`Διαδρομή Μενού`: ο αλγόριθμος θα είναι τότε "
+"διαθέσιμος μέσω ενός υπάρχοντος ή προσαρμοσμένου μενού, π.χ. "
+"``Vect&or/MyTopAlgorithms`` θα προσθέσει μια συντόμευση σε ένα υπομενού "
+":menuselection:`MyTopAlgorithms` του προεπιλεγμένου μενού "
+":menuselection:`Διανύσματα`."
+
+#: ../../docs/user_manual/processing/configuration.rst:147
+msgid ""
+"Restart QGIS to apply the settings. At any time, your changes can be "
+":guilabel:`Reset to defaults`."
+msgstr ""
+"Στα μπλοκ |processingModel| :guilabel:`Models` και |pythonFile| "
+":guilabel:`Scripts`, παρέχεται μια προεπιλεγμένη διαδρομή, που ορίζεται κάτω"
+" από τον ενεργό φάκελο :ref:`User profile <user_profiles>`, για την "
+"αποθήκευση μοντέλων και σεναρίων αντίστοιχα. Όπως και με τις άλλες επιλογές,"
+" μπορείτε να τροποποιήσετε τη διαδρομή, π.χ., για να οδηγήσει σε ένα "
+"απομακρυσμένο ή κοινόχρηστο φάκελο για όλους τους χρήστες σας."
 
 #: ../../docs/user_manual/processing/configuration.rst:151
 msgid "Models and Scripts"
@@ -97,6 +417,106 @@ msgstr "processingModel"
 msgid "pythonFile"
 msgstr "pythonFile"
 
+#: ../../docs/user_manual/processing/configuration.rst:160
+msgid "Providers"
+msgstr ""
+"Οι πάροχοι αλγορίθμων μπορούν να προστεθούν μέσω του παραθύρου διαλόγου "
+":menuselection:`Plugins Manager`. Οι κεντρικοί πάροχοι ενεργοποιούνται κατά "
+"την ενεργοποίηση του αντίστοιχου πρόσθετού τους και είναι έτοιμοι για χρήση."
+" Για τον :guilabel:`GRASS Processing Provider`, μπορεί να χρειαστεί να "
+"ορίσετε ορισμένες επιπλέον ρυθμίσεις κάτω από την καταχώρηση "
+":guilabel:`GRASS`:"
+
+#: ../../docs/user_manual/processing/configuration.rst:162
+msgid ""
+"You will also find a block for algorithm |processingAlgorithm| "
+":guilabel:`Providers`. This is the place where installed providers expose "
+"their settings."
+msgstr ""
+"* |checkbox| :guilabel:`For raster layers, use r.external (faster) instead "
+"of r.in.gdal` * |checkbox| :guilabel:`For vector layers, use v.external "
+"(faster) instead of v.in.ogr` * :guilabel:`Location of GRASS docs`: από "
+"προεπιλογή, και ανάλογα με το λειτουργικό σας σύστημα, το QGIS χρησιμοποιεί "
+"μια προγραμματισμένη λίστα διαδρομών για την εύρεση της τοπικής τεκμηρίωσης "
+"GRASS και το άνοιγμα της όποτε πατάτε το κουμπί :guilabel:`Help` ενός "
+"παραθύρου διαλόγου αλγορίθμου GRASS. Συμπληρώνοντας αυτή την επιλογή θα "
+"παρακαμφθεί η προεπιλεγμένη διαδρομή, επιτρέποντάς σας να χρησιμοποιήσετε "
+"μια προσαρμοσμένη θέση, ή απομακρυσμένη τεκμηρίωση. * |checkbox| "
+":guilabel:`Log console output` * |checkbox| :guilabel:`Log execution "
+"commands`"
+
+#: ../../docs/user_manual/processing/configuration.rst:165
+msgid "By default, QGIS is installed with two algorithm providers:"
+msgstr "Από προεπιλογή, το QGIS εγκαθίσταται με δύο παρόχους αλγορίθμων:"
+
+#: ../../docs/user_manual/processing/configuration.rst:167
+msgid ""
+":guilabel:`GDAL` whose algorithms you may :guilabel:`Activate` (or not) in "
+"this dialog. Read more about the :ref:`GDAL algorithms <gdal_algorithms>`."
+msgstr ""
+":guilabel:`GDAL` των οποίων οι αλγόριθμοι μπορείτε να "
+":guilabel:`Ενεργοποιήσετε` (ή όχι) σε αυτό το παράθυρο διαλόγου. Διαβάστε "
+"περισσότερα για τους :ref:`αλγόριθμους GDAL <gdal_algorithms>`."
+
+#: ../../docs/user_manual/processing/configuration.rst:169
+msgid ""
+":guilabel:`GRASS` whose algorithms require the installation of the "
+":guilabel:`GRASS GIS Processing Provider` from the :guilabel:`Plugins "
+"Manager`. You could then set some dedicated settings such as:"
+msgstr ""
+":guilabel:`GRASS` των οποίων οι αλγόριθμοι απαιτούν την εγκατάσταση του "
+":guilabel:`GRASS GIS Processing Provider` από τον :guilabel:`Διαχειριστή "
+"Πρόσθετων`. Στη συνέχεια μπορείτε να ορίσετε κάποιες ειδικές ρυθμίσεις όπως:"
+
+#: ../../docs/user_manual/processing/configuration.rst:173
+msgid ""
+"|checkbox| :guilabel:`For raster layers, use r.external (faster) instead of "
+"r.in.gdal`"
+msgstr ""
+"|checkbox| :guilabel:`Για ψηφιδωτά επίπεδα, χρήση r.external (πιο γρήγορο) "
+"αντί του r.in.gdal`"
+
 #: ../../docs/user_manual/processing/configuration.rst:193
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/processing/configuration.rst:174
+msgid ""
+"|checkbox| :guilabel:`For vector layers, use v.external (faster) instead of "
+"v.in.ogr`"
+msgstr ""
+"|checkbox| :guilabel:`Για διανυσματικά επίπεδα, χρήση v.external (πιο "
+"γρήγορο) αντί του v.in.ogr`"
+
+#: ../../docs/user_manual/processing/configuration.rst:175
+msgid ""
+":guilabel:`Location of GRASS docs`: by default, and depending on your OS, "
+"QGIS utilizes a hardcoded list of paths for finding the local GRASS "
+"documentation and opening it whenever you hit the :guilabel:`Help` button of"
+" a GRASS algorithm dialog. Filling this option will override the default "
+"path, allowing you to use a custom location, or remote documentation."
+msgstr ""
+":guilabel:`Θέση εγγράφων GRASS`: από προεπιλογή, και ανάλογα με το "
+"λειτουργικό σας σύστημα, το QGIS χρησιμοποιεί μια προκαθορισμένη λίστα "
+"διαδρομών για να βρει τα τοπικά έγγραφα GRASS και να τα ανοίξει κάθε φορά "
+"που πατάτε το κουμπί :guilabel:`Βοήθεια` ενός παραθύρου διαλόγου αλγορίθμου "
+"GRASS. Η συμπλήρωση αυτής της επιλογής θα υπερισχύσει της προεπιλεγμένης "
+"διαδρομής, επιτρέποντάς σας να χρησιμοποιήσετε μια προσαρμοσμένη θέση ή "
+"απομακρυσμένα έγγραφα."
+
+#: ../../docs/user_manual/processing/configuration.rst:180
+msgid "|checkbox| :guilabel:`Log console output`"
+msgstr "|checkbox| :guilabel:`Καταγραφή εξόδου κονσόλας`"
+
+#: ../../docs/user_manual/processing/configuration.rst:181
+msgid "|checkbox| :guilabel:`Log execution commands`"
+msgstr "|checkbox| :guilabel:`Καταγραφή εντολών εκτέλεσης`"
+
+#: ../../docs/user_manual/processing/configuration.rst:183
+msgid ""
+"Installed plugins that provide Processing algorithms may also have their "
+"provider listed in this group, with custom settings."
+msgstr ""
+"Εγκατεστημένα πρόσθετα που παρέχουν αλγόριθμους Processing μπορεί επίσης να "
+"έχουν τον πάροχό τους καταχωρισμένο σε αυτή την ομάδα, με προσαρμοσμένες "
+"ρυθμίσεις."
