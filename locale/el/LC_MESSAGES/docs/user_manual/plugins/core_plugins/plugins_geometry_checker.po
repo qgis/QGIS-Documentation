@@ -71,10 +71,10 @@ msgid ""
 " :guilabel:`Only selected features` checkbox can be used to restrict the "
 "checking to the geometries of the selected features."
 msgstr ""
-":guilabel:`Εισαγόμενα διανυσματικά επίπεδα`: για να επιλέξετε τα επίπεδα που"
-" θα ελεγχθούν. Ένα πλαίσιο ελέγχου |checkbox| :guilabel:`Μόνο επιλεγμένα "
-"χαρακτηριστικά` μπορεί να χρησιμοποιηθεί για να περιορίσετε τον έλεγχο στις "
-"γεωμετρίες των επιλεγμένων χαρακτηριστικών."
+":guilabel:`Εισερχόμενα στρώματα διανυσματικών δεδομένων`: για την επιλογή "
+"των στρωμάτων που θα ελεγχθούν. Ένα πλαίσιο ελέγχου |checkbox| "
+":guilabel:`Μόνο επιλεγμένα χαρακτηριστικά` μπορεί να χρησιμοποιηθεί για τον "
+"περιορισμό του ελέγχου στις γεωμετρίες των επιλεγμένων χαρακτηριστικών."
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:164
 msgid "checkbox"
@@ -85,8 +85,8 @@ msgid ""
 ":guilabel:`Allowed geometry types` gives the chance to restrict the geometry"
 " type of the input layer(s) to:"
 msgstr ""
-":guilabel:`Επιτρεπτοί τύποι γεωμετρίας` σάς δίνει τη δυνατότητα να "
-"περιορίσετε τον τύπο γεωμετρίας του(ων) εισαγόμενου(ων) επιπέδου(ων) σε:"
+":guilabel:`Επιτρεπόμενοι τύποι γεωμετρίας` δίνει τη δυνατότητα περιορισμού "
+"του τύπου γεωμετρίας του(ων) εισερχόμενου(ων) στρώματος(ατος) σε:"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:25
 msgid "|checkbox| Point"
@@ -148,29 +148,27 @@ msgstr ""
 msgid ""
 "|checkbox| :guilabel:`Polygons and multipolygons may not contain any holes`"
 msgstr ""
-"|checkbox| :guilabel:`Τα πολύγωνα και τα πολλαπλά πολύγωνα δεν μπορεί να "
+"|checkbox| :guilabel:`Τα πολύγωνα και τα πολλαπλά πολύγωνα δεν μπορούν να "
 "περιέχουν τρύπες`"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:44
 msgid ""
 "|checkbox| :guilabel:`Multipart objects must consist of more than one part`"
 msgstr ""
-"|checkbox| :guilabel:`Τα πολλαπλά αντικείμενα πρέπει να αποτελούνται από "
-"περισσότερα από ένα μέρη`"
+"|checkbox| :guilabel:`Τα αντικείμενα πολλαπλών τμημάτων πρέπει να "
+"αποτελούνται από περισσότερα από ένα τμήματα`"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:45
 msgid "|checkbox| :guilabel:`Lines must not have dangles`"
-msgstr ""
-"|checkbox| :guilabel:`Οι γραμμές δεν πρέπει να έχουν dangles (μη "
-"συνδεδεμένες άκρες)`"
+msgstr "|checkbox| :guilabel:`Οι γραμμές δεν πρέπει να έχουν κρεμαστά άκρα`"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:47
 msgid ""
 ":guilabel:`Geometry conditions`. Allows you to add some condition to "
 "validate the geometries with:"
 msgstr ""
-":guilabel:`Συνθήκες γεωμετρίας`. Σάς επιτρέπει να προσθέσετε κάποια συνθήκη "
-"για να επικυρώσετε τις γεωμετρίες με:"
+":guilabel:`Συνθήκες γεωμετρίας`. Σας επιτρέπει να προσθέσετε κάποια συνθήκη "
+"για την επικύρωση των γεωμετριών με:"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:50
 msgid ""
@@ -187,15 +185,15 @@ msgstr "selectNumber"
 msgid ""
 "|checkbox| :guilabel:`Minimum angle between segment (deg)` |selectNumber|"
 msgstr ""
-"|checkbox| :guilabel:`Ελάχιστη γωνία μεταξύ τμήματος (μοίρες)` "
+"|checkbox| :guilabel:`Ελάχιστη γωνία μεταξύ τμημάτων (μοίρες)` "
 "|selectNumber|"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:52
 msgid ""
 "|checkbox| :guilabel:`Minimal polygon area (map units sqr.)` |selectNumber|"
 msgstr ""
-"|checkbox| :guilabel:`Ελάχιστο εμβαδόν πολυγώνου (τετραγωνικές μονάδες "
-"χάρτη)` |selectNumber|"
+"|checkbox| :guilabel:`Ελάχιστο εμβαδόν πολυγώνου (τετρ. μονάδες χάρτη)` "
+"|selectNumber|"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:53
 msgid ""
@@ -203,9 +201,9 @@ msgid ""
 "thinness` |selectNumber| and a |checkbox| :guilabel:`Max. area (map units "
 "sqr.)` |selectNumber|"
 msgstr ""
-"|checkbox| :guilabel:`Χωρίς λεπτά πολύγωνα (slivers)` με ένα "
-":guilabel:`Μέγιστο λεπτότητα` |selectNumber| και ένα |checkbox| "
-":guilabel:`Μέγ. εμβαδόν (τετραγωνικές μονάδες χάρτη)` |selectNumber|"
+"|checkbox| :guilabel:`Χωρίς πολύ λεπτά πολύγωνα` με :guilabel:`Μέγιστη "
+"λεπτότητα` |selectNumber| και |checkbox| :guilabel:`Μέγ. εμβαδόν (τετρ. "
+"μονάδες χάρτη)` |selectNumber|"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:57
 msgid ""
@@ -255,7 +253,7 @@ msgid ""
 "|selectString|"
 msgstr ""
 "|checkbox| :guilabel:`Οι γραμμές δεν πρέπει να τέμνονται με χαρακτηριστικά "
-"του επιπέδου` |selectString|"
+"του στρώματος` |selectString|"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:178
 msgid "selectString"
@@ -266,8 +264,8 @@ msgid ""
 "|checkbox| :guilabel:`Polygons must follow boundaries of layer` "
 "|selectString|"
 msgstr ""
-"|checkbox| :guilabel:`Τα πολύγωνα πρέπει να ακολουθούν τα όρια του επιπέδου`"
-" |selectString|"
+"|checkbox| :guilabel:`Τα πολύγωνα πρέπει να ακολουθούν τα όρια του "
+"στρώματος` |selectString|"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:71
 msgid ""
@@ -275,15 +273,16 @@ msgid ""
 "layer units."
 msgstr ""
 ":guilabel:`Ανοχή`. Μπορείτε να ορίσετε την ανοχή του ελέγχου στις μονάδες "
-"του επιπέδου χάρτη."
+"του στρώματος χάρτη."
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:73
 msgid ":guilabel:`Output vector layer` gives the choice to:"
-msgstr ":guilabel:`Εξερχόμενο διανυσματικό επίπεδο` σάς δίνει την επιλογή να:"
+msgstr ""
+":guilabel:`Στρώμα εξόδου διανυσματικών δεδομένων` δίνει την επιλογή να:"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:75
 msgid "|radioButtonOn| :guilabel:`Modify input layer`"
-msgstr "|radioButtonOn| :guilabel:`Τροποποίηση εισαγόμενου επιπέδου`"
+msgstr "|radioButtonOn| :guilabel:`Τροποποίηση εισερχόμενου στρώματος`"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:174
 msgid "radioButtonOn"
@@ -291,7 +290,7 @@ msgstr "radioButtonOn"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:76
 msgid "|radioButtonOn| :guilabel:`Create new layers`"
-msgstr "|radioButtonOn| :guilabel:`Δημιουργία νέων επιπέδων`"
+msgstr "|radioButtonOn| :guilabel:`Δημιουργία νέων στρωμάτων`"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:78
 msgid ""
@@ -338,8 +337,8 @@ msgid ""
 "Silver polygon: this error come from very small polygon (with small area) "
 "with a large perimeter"
 msgstr ""
-"Λεπτό πολύγωνο (sliver): αυτό το σφάλμα προέρχεται από πολύ μικρό πολύγωνο "
-"(με μικρό εμβαδόν) με μεγάλο περίμετρο"
+"Λεπτό πολύγωνο: αυτό το σφάλμα προέρχεται από ένα πολύ μικρό πολύγωνο (με "
+"μικρό εμβαδόν) με μεγάλο περίμετρο"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:100
 msgid "Duplicates features"
@@ -431,7 +430,7 @@ msgstr "fromSelectedFeature"
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:135
 msgid "|success| :guilabel:`Fix selected errors using default resolution`"
 msgstr ""
-"|success| :guilabel:`Διόρθωση επιλεγμένων σφαλμάτων με την προεπιλεγμένη "
+"|success| :guilabel:`Διόρθωση επιλεγμένων σφαλμάτων με προεπιλεγμένη "
 "επίλυση`"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:180
@@ -443,7 +442,7 @@ msgid ""
 "|success| :guilabel:`Fix selected errors, prompt for resolution method` You "
 "will see a window to choose the resolution's method among which:"
 msgstr ""
-"|success| :guilabel:`Διόρθωση επιλεγμένων σφαλμάτων, ερώτηση για τη μέθοδο "
+"|success| :guilabel:`Διόρθωση επιλεγμένων σφαλμάτων, ερώτηση για μέθοδο "
 "επίλυσης` Θα δείτε ένα παράθυρο για να επιλέξετε τη μέθοδο επίλυσης μεταξύ "
 "των εξής:"
 
@@ -460,8 +459,8 @@ msgid ""
 "Merge with neighboring polygon with identical attribute value, if any, or "
 "leave as is"
 msgstr ""
-"Συγχώνευση με το γειτονικό πολύγωνο με ίδια τιμή χαρακτηριστικού, αν "
-"υπάρχει, ή αφήστε το ως έχει"
+"Συγχώνευση με το γειτονικό πολύγωνο με πανομοιότυπη τιμή χαρακτηριστικού, αν"
+" υπάρχει, ή αφήστε το ως έχει"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:143
 msgid "Delete feature"
@@ -476,7 +475,7 @@ msgid ""
 "|options| :guilabel:`Error resolution settings` allows you to change the "
 "default resolution method depending on the error type"
 msgstr ""
-"|options| :guilabel:`Ρυθμίσεις επίλυσης σφαλμάτων` σάς επιτρέπει να αλλάξετε"
+"|options| :guilabel:`Ρυθμίσεις επίλυσης σφαλμάτων` σας επιτρέπει να αλλάξετε"
 " την προεπιλεγμένη μέθοδο επίλυσης ανάλογα με τον τύπο του σφάλματος"
 
 #: ../../docs/user_manual/plugins/core_plugins/plugins_geometry_checker.rst:170
