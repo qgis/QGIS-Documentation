@@ -7,7 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -51,6 +51,16 @@ msgid "**The goal for this lesson:** To get started with an example map."
 msgstr ""
 "**Ο στόχος για αυτό το μάθημα:** Να ξεκινήσετε με έναν χάρτη παραδείγματος."
 
+#: ../../docs/training_manual/basic_map/preparation.rst:9
+msgid ""
+"Before starting this exercise, QGIS must be installed on your computer. "
+"Also, you should have downloaded the :ref:`sample data <data_downloadlink>` "
+"to use."
+msgstr ""
+"Πριν ξεκινήσετε αυτή την άσκηση, το QGIS πρέπει να είναι εγκατεστημένο στον "
+"υπολογιστή σας. Επίσης, θα πρέπει να έχετε κατεβάσει τα :ref:`sample data "
+"<data_downloadlink>` για να τα χρησιμοποιήσετε."
+
 #: ../../docs/training_manual/basic_map/preparation.rst:13
 msgid ""
 "Launch QGIS from its desktop shortcut, menu item, etc., depending on how you"
@@ -58,6 +68,21 @@ msgid ""
 msgstr ""
 "Εκκινήστε το QGIS από τη συντόμευση στην επιφάνεια εργασίας, το στοιχείο "
 "μενού κ.λπ., ανάλογα με το πώς διαμορφώσατε την εγκατάστασή του."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:16
+msgid ""
+"The screenshots for this course were taken in QGIS 3.4 running on Linux. "
+"Depending on your setup, the screens you encounter may well appear somewhat "
+"different. However, all the same buttons will still be available, and the "
+"instructions will work on any OS. You will need QGIS 3.4 (the latest version"
+" at time of writing) to use this course."
+msgstr ""
+"Τα στιγμιότυπα οθόνης για αυτό το μάθημα λήφθηκαν με το QGIS 3.4 που "
+"εκτελείται σε Linux. Ανάλογα με τη διαμόρφωσή σας, οι οθόνες που θα "
+"συναντήσετε μπορεί να εμφανίζονται κάπως διαφορετικές. Ωστόσο, όλα τα ίδια "
+"κουμπιά θα είναι διαθέσιμα και οι οδηγίες θα λειτουργούν σε οποιοδήποτε "
+"λειτουργικό σύστημα. Θα χρειαστείτε το QGIS 3.4 (την τελευταία έκδοση τη "
+"στιγμή της συγγραφής) για να χρησιμοποιήσετε αυτό το μάθημα."
 
 #: ../../docs/training_manual/basic_map/preparation.rst:22
 msgid "Let's get started right away!"
@@ -67,13 +92,81 @@ msgstr "Ας ξεκινήσουμε αμέσως!"
 msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Prepare a map"
 msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Προετοιμασία χάρτη"
 
+#: ../../docs/training_manual/basic_map/preparation.rst:29
+msgid "Open QGIS. You will have a new, blank map."
+msgstr "Ανοίξτε το QGIS. Θα έχετε έναν νέο, κενό χάρτη."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:35
+msgid ""
+"The :guilabel:`Data Source Manager` dialog allows you to choose the data to "
+"load depending on the data type. We'll use it to load our dataset: click the"
+" |dataSourceManager| :sup:`Open Data Source Manager` button."
+msgstr ""
+"Το παράθυρο διαλόγου :guilabel:`Data Source Manager` σας επιτρέπει να "
+"επιλέξετε τα δεδομένα που θα φορτωθούν ανάλογα με τον τύπο των δεδομένων. Θα"
+" το χρησιμοποιήσουμε για να φορτώσουμε το σύνολο δεδομένων μας: κάντε κλικ "
+"στο κουμπί |dataSourceManager| :sup:`Open Data Source Manager`."
+
 #: ../../docs/training_manual/basic_map/preparation.rst:269
 msgid "dataSourceManager"
 msgstr "dataSourceManager"
 
+#: ../../docs/training_manual/basic_map/preparation.rst:39
+msgid ""
+"If you can't find the icon, check that the :guilabel:`Data Source Manager` "
+"toolbar is enabled in the :menuselection:`View --> Toolbars` menu."
+msgstr ""
+"Αν δεν μπορείτε να βρείτε το εικονίδιο, ελέγξτε ότι η γραμμή εργαλείων"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:46
+msgid "Load the :file:`protected_areas.shp` vector dataset:"
+msgstr ""
+"Φορτώστε το διανυσματικό σύνολο δεδομένων :file:`protected_areas.shp`:"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:48
+msgid "Click on the :guilabel:`Vector` tab."
+msgstr "Κάντε κλικ στην καρτέλα :guilabel:`Vector`."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:49
+msgid "Enable the |radioButtonOn|:guilabel:`File` source type."
+msgstr "Ενεργοποιήστε τον τύπο προέλευσης |radioButtonOn|:guilabel:`File`."
+
 #: ../../docs/training_manual/basic_map/preparation.rst:283
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:50
+msgid ""
+"Press the :guilabel:`...` button next to :guilabel:`Vector Dataset(s)`."
+msgstr ""
+"Πατήστε το κουμπί :guilabel:`...` δίπλα στο :guilabel:`Vector Dataset(s)`."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:51
+msgid ""
+"Select the :file:`exercise_data/shapefile/protected_areas.shp` file in your "
+"training directory."
+msgstr ""
+"Επιλέξτε το αρχείο :file:`exercise_data/shapefile/protected_areas.shp` στον "
+"κατάλογο εκπαίδευσής σας."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:53
+msgid ""
+"Click :guilabel:`Open`. You will see the original dialog, with the file path"
+" filled in."
+msgstr ""
+"Κάντε κλικ στο :guilabel:`Open`. Θα δείτε το αρχικό παράθυρο διαλόγου, με τη"
+" διαδρομή του αρχείου συμπληρωμένη."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:59
+msgid ""
+"Click :guilabel:`Add` here as well. The data you specified will now load: "
+"you can see a ``protected_areas`` item in the :guilabel:`Layers` panel "
+"(bottom left) with its features shown in the main map canvas."
+msgstr ""
+"Κάντε κλικ επίσης στο :guilabel:`Add` εδώ. Τα δεδομένα που προσδιορίσατε θα "
+"φορτωθούν τώρα: μπορείτε να δείτε ένα στοιχείο ``protected_areas`` στον "
+"πίνακα :guilabel:`Layers` (κάτω αριστερά) με τα χαρακτηριστικά του να "
+"εμφανίζονται στον κύριο καμβά χάρτη."
 
 #: ../../docs/training_manual/basic_map/preparation.rst:67
 msgid ""
@@ -83,9 +176,21 @@ msgstr ""
 "Συγχαρητήρια! Τώρα έχετε έναν βασικό χάρτη. Τώρα είναι μια καλή στιγμή να "
 "αποθηκεύσετε την εργασία σας."
 
+#: ../../docs/training_manual/basic_map/preparation.rst:70
+msgid "Click on the :guilabel:`Save As` button: |fileSaveAs|"
+msgstr "Κάντε κλικ στο κουμπί :guilabel:`Save As`: |fileSaveAs|"
+
 #: ../../docs/training_manual/basic_map/preparation.rst:275
 msgid "fileSaveAs"
 msgstr "fileSaveAs"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:71
+msgid ""
+"Save the map under a :file:`solution` folder next to :file:`exercise_data` "
+"and call it :file:`basic_map.qgz`."
+msgstr ""
+"Αποθηκεύστε τον χάρτη σε έναν φάκελο :file:`solution` δίπλα στο "
+":file:`exercise_data` και ονομάστε το :file:`basic_map.qgz`."
 
 #: ../../docs/training_manual/basic_map/preparation.rst:77
 msgid ":abbr:`★☆☆ (Basic level)` Try Yourself:"
@@ -99,6 +204,11 @@ msgstr ""
 "Επαναλάβετε τα παραπάνω βήματα για να προσθέσετε τα επίπεδα "
 ":file:`places.shp` και :file:`rivers.shp` από τον ίδιο φάκελο "
 "(:file:`exercise_data/shapefile`) στον χάρτη."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:82
+#: ../../docs/training_manual/basic_map/preparation.rst:197
+msgid "Answer"
+msgstr "Απάντηση"
 
 #: ../../docs/training_manual/basic_map/preparation.rst:85
 msgid ""
@@ -167,13 +277,80 @@ msgstr ""
 "Για να φορτώσετε ένα επίπεδο από ένα GeoPackage, θα χρειαστεί πρώτα να "
 "δημιουργήσετε τη σύνδεση με αυτό:"
 
+#: ../../docs/training_manual/basic_map/preparation.rst:118
+msgid ""
+"Click on the |dataSourceManager| :sup:`Open Data Source Manager` button."
+msgstr ""
+"Κάντε κλικ στο κουμπί |dataSourceManager| :sup:`Open Data Source Manager`."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:119
+msgid ""
+"On the left click on the |newGeoPackageLayer| :guilabel:`GeoPackage` tab."
+msgstr ""
+"Αριστερά, κάντε κλικ στην καρτέλα |newGeoPackageLayer| "
+":guilabel:`GeoPackage`."
+
 #: ../../docs/training_manual/basic_map/preparation.rst:279
 msgid "newGeoPackageLayer"
 msgstr "newGeoPackageLayer"
 
+#: ../../docs/training_manual/basic_map/preparation.rst:120
+msgid ""
+"Click on the :guilabel:`New` button and browse to the "
+":file:`training_data.gpkg` file in the :file:`exercise_data` folder you "
+"downloaded before."
+msgstr ""
+"Κάντε κλικ στο κουμπί :guilabel:`New` και περιηγηθείτε στο αρχείο "
+":file:`training_data.gpkg` στον φάκελο :file:`exercise_data` που κατεβάσατε "
+"προηγουμένως."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:122
+msgid ""
+"Select the file and press :guilabel:`Open`. The file path is now added to "
+"the Geopackage connections list, and appears in the drop-down menu."
+msgstr ""
+"Επιλέξτε το αρχείο και πατήστε :guilabel:`Open`. Η διαδρομή του αρχείου "
+"προστίθεται τώρα στη λίστα συνδέσεων Geopackage και εμφανίζεται στο "
+"αναπτυσσόμενο μενού."
+
 #: ../../docs/training_manual/basic_map/preparation.rst:125
 msgid "You are now ready to add any layer from this GeoPackage to QGIS."
 msgstr "#. Κάντε κλικ στο κουμπί :guilabel:`Νέο` και περιηγηθείτε στο αρχείο"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:127
+msgid ""
+"Click on the :guilabel:`Connect` button. In the central part of the window "
+"you should now see the list of all the layers contained in the GeoPackage "
+"file."
+msgstr ""
+"Κάντε κλικ στο κουμπί :guilabel:`Connect`. Στο κεντρικό μέρος του παραθύρου "
+"θα πρέπει τώρα να δείτε τη λίστα όλων των επιπέδων που περιέχονται στο "
+"αρχείο GeoPackage."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:130
+msgid "Select the ``roads`` layer and click on the :guilabel:`Add` button."
+msgstr ""
+"Επιλέξτε το επίπεδο ``roads`` και κάντε κλικ στο κουμπί :guilabel:`Add`."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:135
+msgid ""
+"A ``roads`` layer is added to the :guilabel:`Layers` panel with features "
+"displayed on the map canvas."
+msgstr ""
+"Ένα επίπεδο ``roads`` προστίθεται στον πίνακα :guilabel:`Layers` με τα "
+"χαρακτηριστικά του να εμφανίζονται στον καμβά χάρτη."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:137
+msgid "Click on :guilabel:`Close`."
+msgstr "Κάντε κλικ στο :guilabel:`Close`."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:139
+msgid "Congratulations! You have loaded the first layer from a GeoPackage."
+msgstr ""
+"#. Κάντε κλικ στο κουμπί :guilabel:`Σύνδεση`. Στο κεντρικό μέρος του "
+"παραθύρου θα πρέπει τώρα να δείτε τη λίστα όλων των επιπέδων που περιέχονται"
+" στο αρχείο GeoPackage. #. Επιλέξτε το επίπεδο ``roads`` και κάντε κλικ στο "
+"κουμπί"
 
 #: ../../docs/training_manual/basic_map/preparation.rst:145
 msgid ""
@@ -184,6 +361,14 @@ msgstr ""
 "χαρακτηριστικά να εμφανίζονται στον καμβά χάρτη. #. Κάντε κλικ στο "
 ":guilabel:`Κλείσιμο`."
 
+#: ../../docs/training_manual/basic_map/preparation.rst:147
+msgid ""
+"QGIS provides access to many other database formats. Like GeoPackage, the "
+"SpatiaLite database format is an extension of the SQLite library. And adding"
+" a layer from a SpatiaLite provider follows the same rules as described "
+"above: Create the connection --> Enable it --> Add the layer(s)."
+msgstr "Συγχαρητήρια! Φορτώσατε το πρώτο επίπεδο από ένα GeoPackage."
+
 #: ../../docs/training_manual/basic_map/preparation.rst:152
 msgid ""
 "While this is one way to add SpatiaLite data to your map, let's explore "
@@ -192,25 +377,119 @@ msgstr ""
 ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Φόρτωση διανυσματικών δεδομένων "
 "από βάση δεδομένων SpatiaLite με το Browser"
 
+#: ../../docs/training_manual/basic_map/preparation.rst:156
+msgid ""
+"Click the |dataSourceManager| icon to open the :guilabel:`Data Source "
+"Manager` window."
+msgstr ""
+"Κάντε κλικ στο εικονίδιο |dataSourceManager| για να ανοίξετε το παράθυρο "
+":guilabel:`Data Source Manager`."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:158
+msgid "Click on the |fileOpen| :guilabel:`Browser` tab."
+msgstr "Κάντε κλικ στην καρτέλα |fileOpen| :guilabel:`Browser`."
+
 #: ../../docs/training_manual/basic_map/preparation.rst:273
 msgid "fileOpen"
 msgstr "fileOpen"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:159
+msgid ""
+"In this tab you can see all the storage disks connected to your computer as "
+"well as entries for most of the tabs in the left. These allow quick access "
+"to connected databases or folders."
+msgstr ""
+"Σε αυτή την καρτέλα μπορείτε να δείτε όλους τους δίσκους αποθήκευσης που "
+"είναι συνδεδεμένοι στον υπολογιστή σας, καθώς και εγγραφές για τις "
+"περισσότερες καρτέλες στα αριστερά. Αυτές επιτρέπουν γρήγορη πρόσβαση σε "
+"συνδεδεμένες βάσεις δεδομένων ή φακέλους."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:163
+msgid ""
+"For example, click on the drop-down icon next to the |geoPackage| "
+":guilabel:`GeoPackage` entry. You'll see the :file:`training-data.gpkg` file"
+" we previously connected to (and its layers, if expanded)."
+msgstr ""
+"Για παράδειγμα, κάντε κλικ στο εικονίδιο αναπτυσσόμενου μενού δίπλα στην "
+"εγγραφή |geoPackage| :guilabel:`GeoPackage`. Θα δείτε το αρχείο "
+":file:`training-data.gpkg` με το οποίο συνδεθήκαμε προηγουμένως (και τα "
+"επίπεδά του, αν αναπτυχθεί)."
 
 #: ../../docs/training_manual/basic_map/preparation.rst:277
 msgid "geoPackage"
 msgstr "geoPackage"
 
+#: ../../docs/training_manual/basic_map/preparation.rst:166
+msgid ""
+"Right-click the |spatialite| :guilabel:`SpatiaLite` entry and select "
+":guilabel:`New Connection...`."
+msgstr ""
+"Κάντε δεξί κλικ στην εγγραφή |spatialite| :guilabel:`SpatiaLite` και "
+"επιλέξτε :guilabel:`New Connection...`."
+
 #: ../../docs/training_manual/basic_map/preparation.rst:285
 msgid "spatialite"
 msgstr "spatialite"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:168
+msgid ""
+"Navigate to the :file:`exercise_data` folder, select the "
+":file:`landuse.sqlite` file and click :guilabel:`Open`."
+msgstr ""
+"Περιηγηθείτε στον φάκελο :file:`exercise_data`, επιλέξτε το αρχείο "
+":file:`landuse.sqlite` και κάντε κλικ στο :guilabel:`Open`."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:171
+msgid ""
+"Notice that a |dbSchema| :guilabel:`landuse.sqlite` entry has been added "
+"under the :guilabel:`SpatiaLite` one."
+msgstr ""
+"Προσέξτε ότι έχει προστεθεί μια εγγραφή |dbSchema| "
+":guilabel:`landuse.sqlite` κάτω από την :guilabel:`SpatiaLite`."
 
 #: ../../docs/training_manual/basic_map/preparation.rst:271
 msgid "dbSchema"
 msgstr "dbSchema"
 
+#: ../../docs/training_manual/basic_map/preparation.rst:173
+msgid "Expand the |dbSchema| :guilabel:`landuse.sqlite` entry."
+msgstr "Αναπτύξτε την εγγραφή |dbSchema| :guilabel:`landuse.sqlite`."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:174
+msgid ""
+"Double-click the |polygonLayer| ``landuse`` layer or select and drag-and-"
+"drop it onto the map canvas. A new layer is added to the :guilabel:`Layers` "
+"panel and its features are displayed on the map canvas."
+msgstr ""
+"Κάντε διπλό κλικ στο επίπεδο |polygonLayer| ``landuse`` ή επιλέξτε και "
+"σύρετε-αποθέστε το στον καμβά χάρτη. Ένα νέο επίπεδο προστίθεται στον πίνακα"
+" :guilabel:`Layers` και τα χαρακτηριστικά του εμφανίζονται στον καμβά χάρτη."
+
 #: ../../docs/training_manual/basic_map/preparation.rst:281
 msgid "polygonLayer"
 msgstr "polygonLayer"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:181
+msgid ""
+"Enable the :guilabel:`Browser` panel in :menuselection:`View --> Panels -->`"
+" and use it to add your data. It's a handy shortcut for the "
+":menuselection:`Data Source Manager --> Browser` tab, with the same "
+"functionality."
+msgstr ""
+"Ενεργοποιήστε τον πίνακα :guilabel:`Browser` στο :menuselection:`View --> "
+"Panels -->` και χρησιμοποιήστε τον για να προσθέσετε τα δεδομένα σας. Είναι "
+"ένας βολικός συντομευτικός δρόμος για την καρτέλα :menuselection:`Data "
+"Source Manager --> Browser`, με την ίδια λειτουργικότητα."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:185
+msgid ""
+"Remember to save your project frequently! The project file doesn't contain "
+"any of the data itself, but it remembers which layers you loaded into your "
+"map."
+msgstr ""
+"Να θυμάστε να αποθηκεύετε συχνά το έργο σας! Το αρχείο του έργου δεν "
+"περιέχει τα ίδια τα δεδομένα, αλλά θυμάται ποια επίπεδα έχετε φορτώσει στον "
+"χάρτη σας."
 
 #: ../../docs/training_manual/basic_map/preparation.rst:189
 msgid ":abbr:`★★☆ (Moderate level)` Try Yourself: Load More Vector Data"
@@ -223,6 +502,49 @@ msgid ""
 msgstr ""
 "περιέχει τα ίδια τα δεδομένα, αλλά θυμάται ποια επίπεδα έχετε φορτώσει στον "
 "χάρτη σας."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:194
+msgid "``buildings``"
+msgstr "``buildings``"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:195
+msgid "``water``"
+msgstr "``water``"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:200
+msgid "Your map should have seven layers:"
+msgstr ""
+"Φορτώστε τα ακόλουθα σύνολα δεδομένων από τον φάκελο :file:`exercise_data` "
+"στον χάρτη σας χρησιμοποιώντας οποιαδήποτε από τις μεθόδους που εξηγήθηκαν "
+"παραπάνω:"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:202
+msgid "``protected_areas``"
+msgstr "``protected_areas``"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:203
+msgid "``places``"
+msgstr "``places``"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:204
+msgid "``rivers``"
+msgstr "``rivers``"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:205
+msgid "``roads``"
+msgstr "``roads``"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:206
+msgid "``landuse``"
+msgstr "``landuse``"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:207
+msgid "``buildings`` (taken from :file:`training_data.gpkg`) and"
+msgstr "``buildings`` (από :file:`training_data.gpkg`) και"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:208
+msgid "``water`` (taken from :file:`exercise_data/shapefile`)."
+msgstr "``water`` (από :file:`exercise_data/shapefile`)."
 
 #: ../../docs/training_manual/basic_map/preparation.rst:212
 msgid "Follow Along: Reordering the Layers"
@@ -238,6 +560,16 @@ msgstr ""
 "* ``protected_areas`` * ``places`` * ``rivers`` * ``roads`` * ``landuse`` * "
 "``buildings`` (από :file:`training_data.gpkg`) και * ``water`` (από "
 ":file:`exercise_data/shapefile`)."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:219
+msgid ""
+"You can alter this behavior using the :guilabel:`Control rendering order` "
+"checkbox beneath the :guilabel:`Layer Order` panel. We will however not "
+"discuss this feature yet."
+msgstr ""
+"Μπορείτε να αλλάξετε αυτή τη συμπεριφορά χρησιμοποιώντας το πλαίσιο ελέγχου "
+":guilabel:`Control rendering order` κάτω από τον πίνακα :guilabel:`Layer "
+"Order`. Ωστόσο, δεν θα συζητήσουμε ακόμη αυτή τη δυνατότητα."
 
 #: ../../docs/training_manual/basic_map/preparation.rst:223
 msgid ""
@@ -255,6 +587,27 @@ msgstr ""
 msgid "For example, this layer order..."
 msgstr ""
 "πλαίσιο επιλογής :guilabel:`Έλεγχος σειράς απόδοσης` κάτω από το πάνελ"
+
+#: ../../docs/training_manual/basic_map/preparation.rst:232
+msgid ""
+"... would result in roads and places being hidden as they run *underneath* "
+"the polygons of the landuse layer."
+msgstr "λειτουργία ακόμα."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:235
+msgid "To resolve this problem:"
+msgstr ""
+"Η σειρά με την οποία τα επίπεδα έχουν φορτωθεί στον χάρτη πιθανότατα δεν "
+"είναι λογική σε αυτό το στάδιο. Είναι πιθανό το επίπεδο δρόμων να είναι "
+"εντελώς κρυμμένο επειδή άλλα επίπεδα είναι πάνω από αυτό."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:237
+msgid "Click and drag on a layer in the Layers list."
+msgstr "Κάντε κλικ και σύρετε ένα επίπεδο στη λίστα των επιπέδων."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:238
+msgid "Reorder them to look like this:"
+msgstr "Αναδιατάξτε τα ώστε να μοιάζουν με αυτό:"
 
 #: ../../docs/training_manual/basic_map/preparation.rst:243
 msgid ""
@@ -278,4 +631,14 @@ msgstr ""
 
 #: ../../docs/training_manual/basic_map/preparation.rst:255
 msgid "What's Next?"
-msgstr "Τι ακολουθεί;"
+msgstr ""
+"Θα δείτε ότι ο χάρτης τώρα έχει περισσότερο νόημα οπτικά, με τους δρόμους "
+"και τα κτίρια να εμφανίζονται πάνω από τις περιοχές χρήσης γης."
+
+#: ../../docs/training_manual/basic_map/preparation.rst:257
+msgid ""
+"Now you're familiar with the basic function of the :guilabel:`Open Data "
+"Source Manager` button, but what about all the others? How does this "
+"interface work? Before we go on, let's take a look at some basic interaction"
+" with the QGIS interface. This is the topic of the next lesson."
+msgstr "Συμπερασματικά"
