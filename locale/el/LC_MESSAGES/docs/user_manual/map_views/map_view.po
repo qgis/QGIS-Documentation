@@ -7,7 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-30 15:13+0000\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -34,9 +34,68 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/map_views/map_view.rst:6
+msgid "2D Map View"
+msgstr "2D Χάρτης Προβολή"
+
+#: ../../docs/user_manual/map_views/map_view.rst:14
+msgid ""
+"The 2D map view (also called **Map canvas**) is the central place where maps"
+" are displayed. QGIS opens by default with a single map view (called ``main "
+"map``), showing layers in 2D, and tightly bound to the :guilabel:`Layers` "
+"panel. That window reflects the rendering (symbology, labeling, "
+"visibilities...) you applied to the loaded layers."
+msgstr ""
+"Η 2D προβολή χάρτη (που ονομάζεται επίσης **Map canvas**) είναι ο κεντρικός "
+"χώρος όπου εμφανίζονται οι χάρτες. Το QGIS ανοίγει προεπιλεγμένα με μια "
+"ενιαία προβολή χάρτη (που ονομάζεται ``main map``), εμφανίζοντας επίπεδα σε "
+"2D, και είναι στενά δεμένο με τον πίνακα :guilabel:`Layers`. Αυτό το "
+"παράθυρο αντικατοπτρίζει την απόδοση (συμβολογία, επισήμανση, ορατότητες...)"
+" που εφαρμόσατε στα φορτωμένα επίπεδα."
+
 #: ../../docs/user_manual/map_views/map_view.rst:26
 msgid "QGIS GUI"
 msgstr "QGIS GUI"
+
+#: ../../docs/user_manual/map_views/map_view.rst:33
+msgid "Exploring the map view"
+msgstr "Εξερεύνηση της προβολής χάρτη"
+
+#: ../../docs/user_manual/map_views/map_view.rst:35
+msgid ""
+"When you add a layer (see e.g. :ref:`opening_data`), QGIS automatically "
+"looks for its CRS. If a different CRS is set by default for the project (see"
+" :ref:`project_crs`) then the layer extent is \"on-the-fly\" translated to "
+"that CRS, and the map view is zoomed to that extent if you start with a "
+"blank QGIS project. If there are already layers in the project, no map "
+"canvas resize is performed, so only features falling within the current map "
+"canvas extent will be visible."
+msgstr ""
+"Όταν προσθέτετε ένα επίπεδο (δείτε π.χ. :ref:`opening_data`), το QGIS "
+"αυτόματα αναζητά το CRS του. Αν ένα διαφορετικό CRS οριστεί προεπιλεγμένα "
+"για το έργο (δείτε :ref:`project_crs`) τότε η έκταση του επιπέδου είναι "
+"\"on-the-fly\" μεταφρασμένη σε αυτό το CRS, και η προβολή χάρτη είναι zoomed"
+" σε αυτή την έκταση αν ξεκινάτε με ένα κενό έργο QGIS. Αν υπάρχουν ήδη "
+"επίπεδα στο έργο, δεν εκτελείται resize του map canvas, επομένως μόνο "
+"χαρακτηριστικά που πέφτουν εντός της τρέχουσας έκτασης του map canvas θα "
+"είναι ορατά."
+
+#: ../../docs/user_manual/map_views/map_view.rst:44
+msgid ""
+"Click on the map view and you should be able to interact with it, panning or"
+" zooming to different areas of the map. Dedicated tools are provided in the "
+":guilabel:`Navigation Toolbar` and in the :menuselection:`View` menu, with "
+"handful shortcuts from the keyboard or the mouse buttons."
+msgstr ""
+"Κάντε κλικ στην προβολή χάρτη και θα πρέπει να μπορείτε να αλληλεπιδράσετε "
+"μαζί της, pan ή zoom σε διαφορετικές περιοχές του χάρτη. Ειδικά εργαλεία "
+"παρέχονται στη :guilabel:`Navigation Toolbar` και στο μενού "
+":menuselection:`View`, με μερικές συντομεύσεις από το πληκτρολόγιο ή τα "
+"κουμπιά του ποντικιού."
+
+#: ../../docs/user_manual/map_views/map_view.rst:51
+msgid "Map canvas navigation tools"
+msgstr "Εργαλεία πλοήγησης καμβά χάρτη"
 
 #: ../../docs/user_manual/map_views/map_view.rst:56
 #: ../../docs/user_manual/map_views/map_view.rst:776
@@ -48,105 +107,899 @@ msgstr "Εργαλείο"
 msgid "Usage"
 msgstr "Χρήση"
 
+#: ../../docs/user_manual/map_views/map_view.rst:58
+msgid "|pan| :sup:`Pan Map`"
+msgstr "|pan| :sup:`Pan Map`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1434
 msgid "pan"
 msgstr "pan"
+
+#: ../../docs/user_manual/map_views/map_view.rst:59
+msgid ""
+"Single left click: the map is centered on the clicked point, at the same "
+"scale"
+msgstr ""
+"Απλό αριστερό κλικ: ο χάρτης κεντράρεται στο σημείο που κάνατε κλικ, στην "
+"ίδια κλίμακα"
+
+#: ../../docs/user_manual/map_views/map_view.rst:60
+msgid "Hold down the left mouse button and drag the map canvas."
+msgstr ""
+"Κρατήστε πατημένο το αριστερό κουμπί του ποντικιού και σύρτε τον καμβά "
+"χάρτη."
+
+#: ../../docs/user_manual/map_views/map_view.rst:62
+msgid "|zoomIn| :sup:`Zoom In`"
+msgstr "|zoomIn| :sup:`Zoom In`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1495
 msgid "zoomIn"
 msgstr "zoomIn"
 
+#: ../../docs/user_manual/map_views/map_view.rst:63
+msgid ""
+"Single left click: the map is centered on the clicked point, while the scale"
+" gets doubled"
+msgstr ""
+"Απλό αριστερό κλικ: ο χάρτης κεντράρεται στο σημείο που κάνατε κλικ, ενώ η "
+"κλίμακα διπλασιάζεται"
+
+#: ../../docs/user_manual/map_views/map_view.rst:65
+msgid ""
+"Drag a rectangle on the map canvas with the left mouse button to zoom in to "
+"an area."
+msgstr ""
+"Σύρτε ένα ορθογώνιο στον καμβά χάρτη με το αριστερό κουμπί του ποντικιού για"
+" να μεγεθύνετε σε μια περιοχή."
+
+#: ../../docs/user_manual/map_views/map_view.rst:67
+msgid ""
+"Hold the :kbd:`Alt` key to switch to the |zoomOut| :sup:`Zoom Out` tool."
+msgstr ""
+"Κρατήστε πατημένο το πλήκτρο :kbd:`Alt` για να εναλλάξετε στο εργαλείο "
+"|zoomOut| :sup:`Σμίκρυνση`."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1501
 msgid "zoomOut"
 msgstr "zoomOut"
+
+#: ../../docs/user_manual/map_views/map_view.rst:69
+msgid "|zoomOut| :sup:`Zoom Out`"
+msgstr "|zoomOut| :sup:`Zoom Out`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:70
+msgid ""
+"Single left click: the map is centered on the clicked point, while the scale"
+" gets halved"
+msgstr ""
+"Απλό αριστερό κλικ: ο χάρτης κεντράρεται στο σημείο που κάνατε κλικ, ενώ η "
+"κλίμακα υποδιπλασιάζεται"
+
+#: ../../docs/user_manual/map_views/map_view.rst:72
+msgid ""
+"Drag a rectangle on the map canvas with the left mouse button to zoom out "
+"from an area."
+msgstr ""
+"Σύρτε ένα ορθογώνιο στον καμβά χάρτη με το αριστερό κουμπί του ποντικιού για"
+" να σμικρύνετε από μια περιοχή."
+
+#: ../../docs/user_manual/map_views/map_view.rst:74
+msgid "Hold the :kbd:`Alt` key to switch to the |zoomIn| :sup:`Zoom In` tool."
+msgstr ""
+"Κρατήστε πατημένο το πλήκτρο :kbd:`Alt` για να εναλλάξετε στο εργαλείο "
+"|zoomIn| :sup:`Μεγέθυνση`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:76
+msgid "|panToSelected| :sup:`Pan Map to Selection`"
+msgstr "|panToSelected| :sup:`Pan Map to Selection`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1436
 msgid "panToSelected"
 msgstr "panToSelected"
 
+#: ../../docs/user_manual/map_views/map_view.rst:77
+msgid ""
+"Pan the map to the selected features of all the selected layers in the "
+":guilabel:`Layers` panel."
+msgstr ""
+"Μετακινήστε τον χάρτη στα επιλεγμένα χαρακτηριστικά όλων των επιλεγμένων "
+"επιπέδων στο πάνελ :guilabel:`Επίπεδα`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:79
+msgid "|zoomToSelected| :sup:`Zoom To Selection`"
+msgstr "|zoomToSelected| :sup:`Zoom To Selection`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1507
 msgid "zoomToSelected"
 msgstr "zoomToSelected"
+
+#: ../../docs/user_manual/map_views/map_view.rst:80
+msgid ""
+"Zoom to the selected features of all the selected layers in the "
+":guilabel:`Layers` panel."
+msgstr ""
+"Μεγεθύνετε στα επιλεγμένα χαρακτηριστικά όλων των επιλεγμένων επιπέδων στο "
+"πάνελ :guilabel:`Επίπεδα`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:83
+#: ../../docs/user_manual/map_views/map_view.rst:88
+#: ../../docs/user_manual/map_views/map_view.rst:100
+msgid "*Also available in the layer contextual menu*"
+msgstr "*Επίσης διαθέσιμο στο contextual μενού του επιπέδου*"
+
+#: ../../docs/user_manual/map_views/map_view.rst:84
+msgid "|zoomToLayer| :sup:`Zoom To Layer(s)`"
+msgstr "|zoomToLayer| :sup:`Zoom To Layer(s)`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1505
 msgid "zoomToLayer"
 msgstr "zoomToLayer"
 
+#: ../../docs/user_manual/map_views/map_view.rst:85
+msgid ""
+"Zoom to the extent of all the selected layers in the :guilabel:`Layers` "
+"panel."
+msgstr ""
+"Μεγεθύνετε στο εύρος όλων των επιλεγμένων επιπέδων στο πάνελ "
+":guilabel:`Επίπεδα`."
+
 #: ../../docs/user_manual/map_views/map_view.rst:89
 msgid "|zoomFullExtent| :sup:`Zoom Full`"
-msgstr "|zoomFullExtent| :sup:`Πλήρης μεγέθυνση`"
+msgstr "|zoomFullExtent| :sup:`Zoom Full`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1493
 msgid "zoomFullExtent"
 msgstr "zoomFullExtent"
 
+#: ../../docs/user_manual/map_views/map_view.rst:90
+msgid ""
+"Zoom to the extent of all the layers in the project or to the :ref:`project "
+"full extent <project_full_extent>`."
+msgstr ""
+"Μεγεθύνετε στο εύρος όλων των επιπέδων του έργου ή στο :ref:`πλήρες εύρος "
+"του έργου <project_full_extent>`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:92
+msgid "|zoomLast| :sup:`Zoom Last`"
+msgstr "|zoomLast| :sup:`Zoom Last`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1497
 msgid "zoomLast"
 msgstr "zoomLast"
+
+#: ../../docs/user_manual/map_views/map_view.rst:93
+msgid "Zoom the map to the previous extent in history."
+msgstr "Μεγεθύνετε τον χάρτη στο προηγούμενο εύρος του ιστορικού."
+
+#: ../../docs/user_manual/map_views/map_view.rst:94
+msgid "|zoomNext| :sup:`Zoom Next`"
+msgstr "|zoomNext| :sup:`Zoom Next`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1499
 msgid "zoomNext"
 msgstr "zoomNext"
 
+#: ../../docs/user_manual/map_views/map_view.rst:95
+msgid "Zoom the map to the next extent in history."
+msgstr "Μεγεθύνετε τον χάρτη στο επόμενο εύρος του ιστορικού."
+
+#: ../../docs/user_manual/map_views/map_view.rst:96
+msgid "|zoomActual| :sup:`Zoom to Native Resolution`"
+msgstr "|zoomActual| :sup:`Zoom to Native Resolution`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1491
 msgid "zoomActual"
 msgstr "zoomActual"
+
+#: ../../docs/user_manual/map_views/map_view.rst:97
+msgid ""
+"Zoom the map to a level where one pixel of the active raster layer covers "
+"one screen pixel."
+msgstr ""
+"Μεγεθύνετε τον χάρτη σε ένα επίπεδο όπου ένα pixel του ενεργού ψηφιδωτού "
+"επιπέδου καλύπτει ένα pixel οθόνης."
+
+#: ../../docs/user_manual/map_views/map_view.rst:101
+msgid "Mouse wheel"
+msgstr "Ροδέλα ποντικιού"
+
+#: ../../docs/user_manual/map_views/map_view.rst:102
+msgid "Pan map: Hold and drag the mouse wheel."
+msgstr "Μετακίνηση χάρτη: Κρατήστε και σύρτε τη ροδέλα του ποντικιού."
+
+#: ../../docs/user_manual/map_views/map_view.rst:103
+msgid ""
+"Zoom: Roll the mouse wheel to zoom in or zoom out. With :kbd:`Ctrl` key "
+"pressed while rolling the mouse wheel results in a finer zoom."
+msgstr ""
+"Μεγέθυνση: Γυρίστε τη ροδέλα του ποντικιού για μεγέθυνση ή σμίκρυνση. Με "
+"πατημένο το πλήκτρο :kbd:`Ctrl` ενώ γυρίζετε τη ροδέλα του ποντικιού "
+"προκύπτει πιο λεπτομερής μεγέθυνση."
+
+#: ../../docs/user_manual/map_views/map_view.rst:106
+msgid ""
+"Press the back or forward button to browse the map canvas zoom history."
+msgstr ""
+"Πατήστε το κουμπί πίσω ή μπροστά για να περιηγηθείτε στο ιστορικό μεγέθυνσης"
+" του καμβά χάρτη."
+
+#: ../../docs/user_manual/map_views/map_view.rst:107
+msgid "Keyboard"
+msgstr "Πληκτρολόγιο"
+
+#: ../../docs/user_manual/map_views/map_view.rst:108
+msgid ""
+"Pan map: Hold down the :kbd:`Space` key and move the mouse. Press the arrow "
+"keys to pan up, down, left and right."
+msgstr ""
+"Μετακίνηση χάρτη: Κρατήστε πατημένο το πλήκτρο :kbd:`Space` και μετακινήστε "
+"το ποντίκι. Πατήστε τα πλήκτρα βελών για μετακίνηση πάνω, κάτω, αριστερά και"
+" δεξιά."
+
+#: ../../docs/user_manual/map_views/map_view.rst:110
+msgid "Zoom in: Press :kbd:`PgUp` or :kbd:`Ctrl++`"
+msgstr "Μεγέθυνση: Πατήστε :kbd:`PgUp` ή :kbd:`Ctrl++`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:111
+msgid "Zoom out: Press :kbd:`PgDown` or :kbd:`Ctrl+-`"
+msgstr "Σμίκρυνση: Πατήστε :kbd:`PgDown` ή :kbd:`Ctrl+-`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:112
+msgid ""
+"Zoom to area: When certain map tools are active (Identify, Measure...), hold"
+" down :kbd:`Shift` and drag a rectangle on the map to zoom to that area. Not"
+" compatible with active selection or edit tools."
+msgstr ""
+"Μεγέθυνση σε περιοχή: Όταν είναι ενεργά ορισμένα εργαλεία χάρτη (Αναγνώριση,"
+" Μέτρηση...), κρατήστε πατημένο το :kbd:`Shift` και σύρτε ένα ορθογώνιο στον"
+" χάρτη για να μεγεθύνετε σε αυτή την περιοχή. Δεν είναι συμβατό με ενεργά "
+"εργαλεία επιλογής ή επεξεργασίας."
+
+#: ../../docs/user_manual/map_views/map_view.rst:116
+msgid ""
+"Right-click over the map and you should be able to |editCopy| "
+":guilabel:`Copy coordinates` of the clicked point in the map CRS, in WGS84 "
+"or in a custom CRS. The copied information can then be pasted in an "
+"expression, a script, text editor or spreadsheet..."
+msgstr ""
+"Κάντε δεξί κλικ πάνω στο χάρτη και θα πρέπει να μπορείτε να |editCopy| "
+":guilabel:`Copy coordinates` του σημείου που κάνατε κλικ στο CRS του χάρτη, "
+"στο WGS84 ή σε ένα προσαρμοσμένο CRS. Οι αντιγραμμένες πληροφορίες μπορούν "
+"στη συνέχεια να επικολληθούν σε μια έκφραση, σεναρίο, text editor ή "
+"spreadsheet..."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1404
 msgid "editCopy"
 msgstr "editCopy"
 
+#: ../../docs/user_manual/map_views/map_view.rst:127
+msgid "Controlling map rendering"
+msgstr "Έλεγχος απόδοσης χάρτη"
+
+#: ../../docs/user_manual/map_views/map_view.rst:129
+msgid ""
+"By default, QGIS renders all visible layers whenever the map canvas is "
+"refreshed. The events that trigger a refresh of the map canvas include:"
+msgstr ""
+"Προεπιλεγμένα, το QGIS αποδίδει όλα τα ορατά επίπεδα κάθε φορά που το map "
+"canvas ανανεώνεται. Τα γεγονότα που προκαλούν μια ανανέωση του map canvas "
+"περιλαμβάνουν:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:132
+msgid "changing the visibility of a layer"
+msgstr "αλλαγή της ορατότητας ενός επιπέδου"
+
+#: ../../docs/user_manual/map_views/map_view.rst:133
+msgid "modifying symbology of a visible layer"
+msgstr "τροποποίηση συμπολογίας ενός ορατού επιπέδου"
+
+#: ../../docs/user_manual/map_views/map_view.rst:134
+msgid "adding a layer"
+msgstr "προσθήκη ενός επιπέδου"
+
+#: ../../docs/user_manual/map_views/map_view.rst:135
+msgid "panning or zooming"
+msgstr "μετακίνηση ή ζούμαρισμα"
+
+#: ../../docs/user_manual/map_views/map_view.rst:136
+msgid "resizing the QGIS window"
+msgstr "αλλαγή μεγέθους του παραθύρου του QGIS"
+
+#: ../../docs/user_manual/map_views/map_view.rst:138
+msgid "QGIS allows you to control the rendering process in a number of ways."
+msgstr ""
+"Το QGIS σας επιτρέπει να ελέγχετε τη διαδικασία απόδοσης με πολλούς τρόπους."
+
+#: ../../docs/user_manual/map_views/map_view.rst:140
+msgid "at the :ref:`global level <rendering_options>`"
+msgstr "στο :ref:`καθολικό επίπεδο <rendering_options>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:141
+msgid ""
+"per layer, using e.g. the :ref:`scale dependent rendering "
+"<label_scaledepend>`"
+msgstr ""
+"ανά επίπεδο, χρησιμοποιώντας π.χ. την :ref:`scale dependent rendering "
+"<label_scaledepend>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:142
+msgid "or with dedicated tools in the GUI."
+msgstr "ή με αφιερωμένα εργαλεία στο GUI."
+
+#: ../../docs/user_manual/map_views/map_view.rst:144
+msgid ""
+"To stop the map drawing, press the :kbd:`Esc` key. This will halt the "
+"refresh of the map canvas and leave the map partially drawn. It may however "
+"take a bit of time after pressing :kbd:`Esc` for the map drawing to halt."
+msgstr ""
+"Για να σταματήσετε το drawing του χάρτη, πατήστε το κλειδί :kbd:`Esc`. Αυτό "
+"θα διακόψει την ανανέωση του map canvas και θα αφήσει τον χάρτη μερικώς "
+"ζωγραφισμένο. Ωστόσο, μπορεί να πάρει λίγο χρόνο μετά το πάτημα του "
+":kbd:`Esc` για να σταματήσει το drawing του χάρτη."
+
+#: ../../docs/user_manual/map_views/map_view.rst:148
+msgid ""
+"To suspend rendering, click the |checkbox| :guilabel:`Render` checkbox in "
+"the bottom-right corner of the status bar. When |checkbox| "
+":guilabel:`Render` is unchecked, QGIS does not redraw the canvas in response"
+" to any of the usual triggers mentioned earlier. Examples of when you might "
+"want to suspend rendering include:"
+msgstr ""
+"Για να αναστείλετε την απόδοση, κάντε κλικ στο |checkbox| :guilabel:`Render`"
+" checkbox στην κάτω δεξιά γωνία της status bar. Όταν το |checkbox| "
+":guilabel:`Render` είναι unchecked, το QGIS δεν redrawει το canvas σε "
+"απόκριση σε οποιοδήποτε από τα συνηθισμένα triggers που αναφέρθηκαν "
+"νωρίτερα. Παραδείγματα όταν μπορεί να θέλετε να αναστείλετε την απόδοση "
+"περιλαμβάνουν:"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1396
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/map_views/map_view.rst:154
+msgid "adding many layers and symbolizing them prior to drawing"
+msgstr "προσθήκη πολλών επιπέδων και συμβολοποίησής τους πριν το σχέδιο"
+
+#: ../../docs/user_manual/map_views/map_view.rst:155
+msgid ""
+"adding one or more large layers and setting scale dependency before drawing"
+msgstr ""
+"προσθήκη ενός ή περισσότερων μεγάλων επιπέδων και ορισμός εξάρτησης κλίμακας"
+" πριν το σχέδιο"
+
+#: ../../docs/user_manual/map_views/map_view.rst:156
+msgid ""
+"adding one or more large layers and zooming to a specific view before "
+"drawing"
+msgstr ""
+"προσθήκη ενός ή περισσότερων μεγάλων επιπέδων και ζούμαρισμα σε μια "
+"συγκεκριμένη προβολή πριν το σχέδιο"
+
+#: ../../docs/user_manual/map_views/map_view.rst:157
+msgid "any combination of the above"
+msgstr "οποιοσδήποτε συνδυασμός των παραπάνω"
+
+#: ../../docs/user_manual/map_views/map_view.rst:159
+msgid ""
+"Checking the |checkbox| :guilabel:`Render` checkbox enables rendering and "
+"causes an immediate refresh of the map canvas."
+msgstr ""
+"Το τsekάρισμα του |checkbox| :guilabel:`Render` checkbox ενεργοποιεί την "
+"απόδοση και προκαλεί μια άμεση ανανέωση του map canvas."
+
+#: ../../docs/user_manual/map_views/map_view.rst:166
+msgid "Time-based control on the map canvas"
+msgstr "Χρονικός έλεγχος στο map canvas"
+
+#: ../../docs/user_manual/map_views/map_view.rst:168
+msgid ""
+"QGIS can handle temporal control on loaded layers, i.e. modify the map "
+"canvas rendering based on a time variation. To achieve this, you need:"
+msgstr ""
+"Το QGIS μπορεί να χειριστεί χρονικό έλεγχο στα φορτωμένα επίπεδα, δηλ. να "
+"τροποποιήσει το map canvas απόδοση βάσει χρονικής μεταβολής. Για να το "
+"επιτύχετε, χρειάζεστε:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:171
+msgid ""
+"Layers that have dynamic temporal properties set. QGIS supports temporal "
+"control for different data providers, with custom settings. It's mainly "
+"about setting the time range in which the layer would display:"
+msgstr ""
+"Επίπεδα που έχουν οριστεί δυναμικές χρονικές ιδιότητες. Το QGIS υποστηρίζει "
+"χρονικό έλεγχο για διαφορετικούς παρόχους δεδομένων, με προσαρμοσμένες "
+"ρυθμίσεις. Αφορά κυρίως τον ορισμό του χρονικού εύρους στο οποίο θα "
+"εμφανίζεται το επίπεδο:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:175
+msgid ""
+":ref:`raster layers <raster_temporal>`: controls whether to display or not "
+"the layer."
+msgstr ""
+":ref:`raster layers <raster_temporal>`: ελέγχει αν θα εμφανιστεί ή όχι το "
+"επίπεδο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:177
+msgid ""
+":ref:`WMTS layers <wmts_temporal>`: controls whether the data should be "
+"rendered based on a static time range or following a dynamic temporal range"
+msgstr ""
+":ref:`WMTS layers <wmts_temporal>`: ελέγχει αν τα δεδομένα πρέπει να "
+"αποδοθούν με βάση ένα στατικό χρονικό εύρος ή ακολουθώντας ένα δυναμικό "
+"χρονικό εύρος"
+
+#: ../../docs/user_manual/map_views/map_view.rst:179
+msgid ""
+":ref:`vector layers <vectortemporalmenu>`: features are filtered based on "
+"time values associated to their attributes"
+msgstr ""
+":ref:`vector layers <vectortemporalmenu>`: τα χαρακτηριστικά φιλτράρονται με"
+" βάση τις τιμές χρόνου που σχετίζονται με τις ιδιότητές τους"
+
+#: ../../docs/user_manual/map_views/map_view.rst:181
+msgid ""
+":ref:`mesh layers <meshtemporal>`: displays dynamically the active dataset "
+"groups values"
+msgstr ""
+":ref:`mesh layers <meshtemporal>`: εμφανίζει δυναμικά τις τιμές των ενεργών "
+"ομάδων dataset"
+
+#: ../../docs/user_manual/map_views/map_view.rst:184
+msgid ""
+"When dynamic temporal options are enabled for a layer, an "
+"|indicatorTemporal| icon is displayed next to the layer in the "
+":guilabel:`Layers` panel to remind you that the layer is temporally "
+"controlled. Click the icon to update the temporal settings."
+msgstr ""
+"Όταν οι δυναμικές χρονικές επιλογές είναι ενεργοποιημένες για ένα επίπεδο, "
+"ένα |indicatorTemporal| εικονίδιο εμφανίζεται δίπλα στο επίπεδο στο πίνακα "
+":guilabel:`Layers` για να σας υπενθυμίσει ότι το επίπεδο είναι χρονικά "
+"ελεγχόμενο. Κάντε κλικ στο εικονίδιο για να ενημερώσετε τις χρονικές "
+"ρυθμίσεις."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1414
 msgid "indicatorTemporal"
 msgstr "indicatorTemporal"
 
+#: ../../docs/user_manual/map_views/map_view.rst:189
+msgid ""
+"Enable the temporal navigation of the map canvas using the :ref:`Temporal "
+"controller panel <temporal_controller>`. The panel is activated:"
+msgstr ""
+"Ενεργοποιήστε την χρονική πλοήγηση του καμβά χάρτη χρησιμοποιώντας το "
+":ref:`Temporal controller panel <temporal_controller>`. Το πανέλ "
+"ενεργοποιείται:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:192
+msgid ""
+"using the |temporal| :sup:`Temporal controller panel` icon located in the "
+":guilabel:`Map Navigation` toolbar"
+msgstr ""
+"χρησιμοποιώντας το εικονίδιο |temporal| :sup:`Temporal controller panel` που"
+" βρίσκεται στη γραμμή εργαλείων :guilabel:`Map Navigation`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1471
 msgid "temporal"
 msgstr "temporal"
+
+#: ../../docs/user_manual/map_views/map_view.rst:194
+msgid ""
+"or from the :menuselection:`View --> Panels --> Temporal controller panel` "
+"menu"
+msgstr ""
+"ή από το μενού :menuselection:`View --> Panels --> Temporal controller "
+"panel`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:196
+msgid ""
+"or from the :menuselection:`View --> Data Filtering --> Temporal controller "
+"panel` menu"
+msgstr ""
+"ή από το μενού :menuselection:`View --> Data Filtering --> Temporal "
+"controller panel`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:202
+msgid "The temporal controller panel"
+msgstr "Το temporal controller panel"
+
+#: ../../docs/user_manual/map_views/map_view.rst:204
+msgid "The :guilabel:`Temporal controller` panel has the following modes:"
+msgstr ""
+"Το panel :guilabel:`Temporal controller` έχει τις ακόλουθες λειτουργίες:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:209
+msgid "Temporal Controller Panel in navigation mode"
+msgstr "Temporal Controller Panel σε λειτουργία πλοήγησης"
+
+#: ../../docs/user_manual/map_views/map_view.rst:211
+msgid ""
+"|temporalNavigationOff| :sup:`Turn off temporal navigation`: all the "
+"temporal settings are disabled and visible layers are rendered as usual"
+msgstr ""
+"|temporalNavigationOff| :sup:`Turn off temporal navigation`: όλες οι "
+"χρονικές ρυθμίσεις είναι απενεργοποιημένες και τα ορατά επίπεδα αποδίδονται "
+"όπως συνήθως"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1479
 msgid "temporalNavigationOff"
 msgstr "temporalNavigationOff"
 
+#: ../../docs/user_manual/map_views/map_view.rst:213
+msgid ""
+"|temporalNavigationFixedRange| :sup:`Fixed range temporal navigation`: a "
+"time range is set and only layers (or features) whose temporal range "
+"overlaps with this range are displayed on the map."
+msgstr ""
+"|temporalNavigationFixedRange| :sup:`Fixed range temporal navigation`: "
+"ορίζεται ένα χρονικό εύρος και εμφανίζονται στον χάρτη μόνο τα επίπεδα (ή "
+"χαρακτηριστικά) των οποίων το χρονικό εύρος επικαλύπτει αυτό το εύρος."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1475
 msgid "temporalNavigationFixedRange"
 msgstr "temporalNavigationFixedRange"
+
+#: ../../docs/user_manual/map_views/map_view.rst:216
+msgid ""
+"|temporalNavigationAnimated| :sup:`Animated temporal navigation`: a time "
+"range is set, split into steps, and only layers (or features) whose temporal"
+" range overlaps with each frame are displayed on the map"
+msgstr ""
+"|temporalNavigationAnimated| :sup:`Animated temporal navigation`: ορίζεται "
+"ένα χρονικό εύρος, διαιρεμένο σε βήματα, και εμφανίζονται στον χάρτη μόνο τα"
+" επίπεδα (ή χαρακτηριστικά) των οποίων το χρονικό εύρος επικαλύπτει κάθε "
+"καρέ"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1473
 msgid "temporalNavigationAnimated"
 msgstr "temporalNavigationAnimated"
 
+#: ../../docs/user_manual/map_views/map_view.rst:219
+msgid ""
+"|temporalNavigationMovie| :sup:`Animated movie`: a total number of frames is"
+" set for the animation, with the map settings advancing at each step, "
+"displaying the progression frame by frame without any time-based filtering "
+"of data."
+msgstr ""
+"|temporalNavigationMovie| :sup:`Animated movie`: ορίζεται ένας συνολικός "
+"αριθμός καρέ για την animation, με τις ρυθμίσεις χάρτη να προχωρούν σε κάθε "
+"βήμα, εμφανίζοντας την πρόοδο καρέ-καρέ χωρίς κανένα φιλτράρισμα δεδομένων "
+"βασισμένο στο χρόνο."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1477
 msgid "temporalNavigationMovie"
 msgstr "temporalNavigationMovie"
+
+#: ../../docs/user_manual/map_views/map_view.rst:223
+msgid "|settings| :sup:`Settings` for general control of the animation"
+msgstr "|settings| :sup:`Settings` για γενικό έλεγχο της animation"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1459
 msgid "settings"
 msgstr "settings"
 
+#: ../../docs/user_manual/map_views/map_view.rst:225
+msgid ":guilabel:`Frames rate`: number of steps that are shown per second"
+msgstr ""
+":guilabel:`Ρυθμός καρέ`: αριθμός βημάτων που εμφανίζονται ανά δευτερόλεπτο"
+
+#: ../../docs/user_manual/map_views/map_view.rst:227
+msgid ""
+"|unchecked| :guilabel:`Cumulative range`: all animation frames will have the"
+" same start date-time but different end dates and times. This is useful if "
+"you wish to accumulate data in your temporal visualization instead of "
+"showing a ‘moving time window’ across your data."
+msgstr ""
+"|unchecked| :guilabel:`Σωρευτικό εύρος`: όλα τα καρέ της animation θα έχουν "
+"την ίδια αρχική ημερομηνία-ώρα αλλά διαφορετικές τελικές ημερομηνίες και "
+"ώρες. Αυτό είναι χρήσιμο αν θέλετε να συσσωρεύσετε δεδομένα στην χρονική σας"
+" απεικόνιση αντί να εμφανίζετε ένα ‘μετακινούμενο χρονικό παράθυρο’ στα "
+"δεδομένα σας."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1489
 msgid "unchecked"
 msgstr "unchecked"
+
+#: ../../docs/user_manual/map_views/map_view.rst:235
+msgid "Animating a temporal navigation"
+msgstr "Animating a temporal navigation"
+
+#: ../../docs/user_manual/map_views/map_view.rst:237
+msgid ""
+"An animation is based on a varying set of visible layers at particular times"
+" within a time range. To create a temporal animation:"
+msgstr ""
+"Ένα animation βασίζεται σε ένα μεταβαλλόμενο σύνολο ορατών επιπέδων σε "
+"συγκεκριμένες χρονικές στιγμές εντός ενός χρονικού εύρους. Για να "
+"δημιουργήσετε ένα χρονικό animation:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:241
+msgid ""
+"Toggle on the |temporalNavigationAnimated| :sup:`Animated temporal "
+"navigation`, displaying the animation player widget"
+msgstr ""
+"Ενεργοποιήστε το |temporalNavigationAnimated| :sup:`Κινούμενη χρονική "
+"πλοήγηση`, εμφανίζοντας το widget αναπαραγωγής animation"
+
+#: ../../docs/user_manual/map_views/map_view.rst:243
+msgid ""
+"Enter the :guilabel:`Time range` to consider. Using the |refresh| button, "
+"this can be defined as:"
+msgstr ""
+"Εισαγάγετε το :guilabel:`Χρονικό εύρος` που θα ληφθεί υπόψη. Χρησιμοποιώντας"
+" το κουμπί |refresh|, αυτό μπορεί να οριστεί ως:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1444
 msgid "refresh"
 msgstr "refresh"
 
+#: ../../docs/user_manual/map_views/map_view.rst:246
+msgid ":guilabel:`Set to full range` of all the time enabled layers"
+msgstr ""
+":guilabel:`Ορισμός σε πλήρες εύρος` όλων των επιπέδων με ενεργοποιημένο "
+"χρόνο"
+
+#: ../../docs/user_manual/map_views/map_view.rst:247
+msgid ""
+":guilabel:`Set to preset project range` as defined in the :ref:`project "
+"properties <project_temporal>`"
+msgstr ""
+":guilabel:`Ορισμός σε προκαθορισμένο εύρος έργου` όπως ορίζεται στις "
+":ref:`project properties <project_temporal>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:249
+msgid ""
+":guilabel:`Set to single layer's range` taken from a time-enabled layer"
+msgstr ""
+":guilabel:`Ορισμός στο εύρος ενός επιπέδου` που λαμβάνεται από ένα επίπεδο "
+"με ενεργοποιημένο χρόνο"
+
+#: ../../docs/user_manual/map_views/map_view.rst:250
+msgid ""
+"Fill in the time :guilabel:`Step` to split the time range. Different units "
+"are supported, from ``seconds`` to ``centuries``. A ``source timestamps`` "
+"option is also available as step: when selected, this causes the temporal "
+"navigation to step between all available time ranges from layers in the "
+"project. It’s useful when a project contains layers with non-contiguous "
+"available times, such as a WMS-T service which provides images that are "
+"available at irregular dates. This option will allow you to only step "
+"between time ranges where the next available image is shown."
+msgstr ""
+"Συμπληρώστε το χρονικό :guilabel:`Βήμα` για να διαιρέσετε το χρονικό εύρος. "
+"Υποστηρίζονται διαφορετικές μονάδες, από ``seconds`` έως ``centuries``. Μια "
+"επιλογή ``source timestamps`` είναι επίσης διαθέσιμη ως βήμα: όταν επιλεγεί,"
+" αυτό προκαλεί την χρονική πλοήγηση να κάνει βήματα μεταξύ όλων των "
+"διαθέσιμων χρονικών εύρων από επίπεδα στο έργο. Είναι χρήσιμο όταν ένα έργο "
+"περιέχει επίπεδα με μη συνεχόμενους διαθέσιμους χρόνους, όπως μια υπηρεσία "
+"WMS-T που παρέχει εικόνες διαθέσιμες σε ακανόνιστες ημερομηνίες. Αυτή η "
+"επιλογή θα σας επιτρέψει να κάνετε βήματα μόνο μεταξύ χρονικών εύρων όπου "
+"εμφανίζεται η επόμενη διαθέσιμη εικόνα."
+
+#: ../../docs/user_manual/map_views/map_view.rst:259
+msgid ""
+"Click the |play| button to preview the animation. QGIS will generate scenes "
+"using the layers rendering at the set times. Layers display depends on "
+"whether they overlap any individual time frame."
+msgstr ""
+"Κάντε κλικ στο κουμπί |play| για προεπισκόπηση της animation. Το QGIS θα "
+"δημιουργήσει σκηνές χρησιμοποιώντας την απεικόνιση των επιπέδων στις "
+"καθορισμένες ώρες. Η εμφάνιση των επιπέδων εξαρτάται από το αν επικαλύπτουν "
+"οποιοδήποτε μεμονωμένο καρέ χρόνου."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1438
 msgid "play"
 msgstr "play"
+
+#: ../../docs/user_manual/map_views/map_view.rst:268
+msgid "Temporal navigation through a layer"
+msgstr "Temporal navigation through a layer"
+
+#: ../../docs/user_manual/map_views/map_view.rst:270
+msgid ""
+"The animation can also be previewed by moving the time slider. Checking the "
+"|unchecked| :guilabel:`Loop` checkbox will repeatedly run the animation "
+"while clicking |play| stops a running animation. A full set of video player "
+"buttons is available."
+msgstr ""
+"Το animation μπορεί επίσης να προεπισκοπηθεί μετακινώντας το χρονοslider. Το"
+" τsekάρισμα του |unchecked| :guilabel:`Loop` checkbox θα εκτελέσει "
+"επανειλημμένα το animation ενώ το κλικ στο |play| σταματά ένα εκτελούμενο "
+"animation. Ένα πλήρες σύνολο κουμπιών video player είναι διαθέσιμο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:275
+msgid ""
+"Horizontal scrolling using the mouse wheel (where supported) with the cursor"
+" on the map canvas will also allow you to navigate, or “scrub”, the temporal"
+" navigation slider backwards and forwards."
+msgstr ""
+"Η οριζόντια κύλιση χρησιμοποιώντας τη ροδέλα του ποντικιού (όπου "
+"υποστηρίζεται) με τον κέρσορα στο map canvas θα σας επιτρέψει επίσης να "
+"περιηγηθείτε, ή \"scrub\", το χρονικό navigation slider προς τα πίσω και "
+"μπροστά."
+
+#: ../../docs/user_manual/map_views/map_view.rst:279
+msgid ""
+"Click the |fileSave| :sup:`Export animation` button if you want to generate "
+"a series of images representing the scene. They can be later combined in a "
+"video editor software:"
+msgstr ""
+"Κάντε κλικ στο κουμπί |fileSave| :sup:`Εξαγωγή animation` αν θέλετε να "
+"δημιουργήσετε μια σειρά εικόνων που αντιπροσωπεύουν τη σκηνή. Μπορούν "
+"αργότερα να συνδυαστούν σε λογισμικό επεξεργασίας βίντεο:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1408
 msgid "fileSave"
 msgstr "fileSave"
 
+#: ../../docs/user_manual/map_views/map_view.rst:286
+msgid "Exporting map canvas animation scenes to images"
+msgstr "Exporting map canvas animation scenes to images"
+
+#: ../../docs/user_manual/map_views/map_view.rst:288
+msgid ""
+"The filename :guilabel:`Template`: the ``####`` are replaced with frame "
+"sequence number"
+msgstr ""
+"Το όνομα αρχείου :guilabel:`Πρότυπο`: τα ``####`` αντικαθίστανται με τον "
+"αριθμό ακολουθίας καρέ"
+
+#: ../../docs/user_manual/map_views/map_view.rst:290
+msgid "The :guilabel:`Output directory`"
+msgstr "Το :guilabel:`Φάκελος εξόδου`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:291
+msgid "Under :guilabel:`Map settings`, you can:"
+msgstr "Στην ενότητα :guilabel:`Ρυθμίσεις χάρτη`, μπορείτε:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:293
+msgid "redefine the :ref:`spatial extent <extent_selector>` to use"
+msgstr ""
+"επαναορίστε το :ref:`spatial extent <extent_selector>` που θα χρησιμοποιηθεί"
+
+#: ../../docs/user_manual/map_views/map_view.rst:294
+msgid ""
+"control the :guilabel:`Resolution` of the image (:guilabel:`Output width` "
+"and :guilabel:`Output height`)"
+msgstr ""
+"ελέγξτε την :guilabel:`Ανάλυση` της εικόνας (:guilabel:`Πλάτος εξόδου` και "
+":guilabel:`Ύψος εξόδου`)"
+
+#: ../../docs/user_manual/map_views/map_view.rst:296
+msgid ""
+":guilabel:`Draw active decorations`: whether active :ref:`decorations "
+"<decorations>` should be kept in the output"
+msgstr ""
+":guilabel:`Σχέδιο ενεργών διακοσμήσεων`: αν οι ενεργές :ref:`decorations "
+"<decorations>` πρέπει να διατηρηθούν στην έξοδο"
+
+#: ../../docs/user_manual/map_views/map_view.rst:298
+msgid "Under :guilabel:`Temporal settings`, you can redefine:"
+msgstr ""
+"Στην ενότητα :guilabel:`Χρονικές ρυθμίσεις`, μπορείτε να επαναορίσετε:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:300
+msgid "the time :guilabel:`Range` for the animation"
+msgstr "το χρονικό :guilabel:`Εύρος` για την animation"
+
+#: ../../docs/user_manual/map_views/map_view.rst:301
+msgid "the :guilabel:`Step (frame length)` in the unit of your choice"
+msgstr "το :guilabel:`Βήμα (μήκος καρέ)` στη μονάδα της επιλογής σας"
+
+#: ../../docs/user_manual/map_views/map_view.rst:306
+msgid "The Elevation Controller panel"
+msgstr "Το Elevation Controller panel"
+
+#: ../../docs/user_manual/map_views/map_view.rst:308
+msgid ""
+"|elevation| :guilabel:`Elevation Controller` allows you to handle elevation "
+"z-range data in 2D maps. This option currently supports point cloud layers "
+"and raster DEMs. Use the panel to visualize and interact with elevation data"
+" in the map canvas."
+msgstr ""
+"|elevation| :guilabel:`Elevation Controller` σας επιτρέπει να χειριστείτε "
+"δεδομένα elevation z-range σε 2D χάρτες. Αυτή η επιλογή υποστηρίζει επί του "
+"παρόντος point cloud επίπεδα και raster DEMs. Χρησιμοποιήστε το panel για να"
+" οπτικοποιήσετε και να αλληλεπιδράσετε με δεδομένα υψομέτρου στο map canvas."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1406
 msgid "elevation"
 msgstr "elevation"
+
+#: ../../docs/user_manual/map_views/map_view.rst:312
+msgid ""
+"Activate the |elevation| :guilabel:`Elevation Controller` panel in the map "
+"canvas by clicking on the :guilabel:`Data Filtering` in the :guilabel:`View`"
+" menu. The |elevation| :guilabel:`Elevation Controller` appears as a range "
+"slider on the left side of the map canvas. At the top of the slider, there "
+"is a |settings| :sup:`Settings` menu where you can:"
+msgstr ""
+"Ενεργοποιήστε το panel |elevation| :guilabel:`Elevation Controller` στο map "
+"canvas κάνοντας κλικ στο :guilabel:`Data Filtering` στο μενού "
+":guilabel:`View`. Το |elevation| :guilabel:`Elevation Controller` "
+"εμφανίζεται ως range slider στην αριστερή πλευρά του map canvas. Στην κορυφή"
+" του slider, υπάρχει ένα μενού |settings| :sup:`Settings` όπου μπορείτε:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:318
+msgid ""
+"Set the :guilabel:`Fixed Range Size` value to lock the elevation range to a "
+"specific size. This setting is saved within the project and retained across "
+"sessions, ensuring consistency for your elevation filter. Use the |checkbox|"
+" :guilabel:`Invert Direction` option to reverse the elevation filter slider,"
+" so that it moves from high values at the bottom to low values at the top."
+msgstr ""
+"Ορίστε την τιμή :guilabel:`Σταθερό μέγεθος εύρους` για να κλειδώσετε το "
+"εύρος υψομέτρου σε συγκεκριμένο μέγεθος. Αυτή η ρύθμιση αποθηκεύεται μέσα "
+"στο έργο και διατηρείται μεταξύ συνεδριών, διασφαλίζοντας συνέπεια για το "
+"φίλτρο υψομέτρου σας. Χρησιμοποιήστε την επιλογή |checkbox| "
+":guilabel:`Αντιστροφή κατεύθυνσης` για να αντιστρέψετε το slider του φίλτρου"
+" υψομέτρου, ώστε να κινείται από υψηλές τιμές στο κάτω μέρος προς χαμηλές "
+"τιμές στην κορυφή."
+
+#: ../../docs/user_manual/map_views/map_view.rst:322
+msgid ""
+":guilabel:`Set Elevation Range` to open the project elevation tab, where you"
+" can set dedicated lower and upper bounds for the elevation range"
+msgstr ""
+":guilabel:`Ορισμός εύρους υψομέτρου` για να ανοίξετε την καρτέλα υψομέτρου "
+"του έργου, όπου μπορείτε να ορίσετε συγκεκριμένα κατώτερα και ανώτερα όρια "
+"για το εύρος υψομέτρου"
+
+#: ../../docs/user_manual/map_views/map_view.rst:323
+msgid ""
+":guilabel:`Disable Elevation Filter` to remove the elevation filter from the"
+" map canvas"
+msgstr ""
+":guilabel:`Απενεργοποίηση φίλτρου υψομέτρου` για να αφαιρέσετε το φίλτρο "
+"υψομέτρου από τον καμβά χάρτη"
+
+#: ../../docs/user_manual/map_views/map_view.rst:331
+msgid "Bookmarking extents on the map"
+msgstr "Bookmarking extents on the map"
+
+#: ../../docs/user_manual/map_views/map_view.rst:333
+msgid ""
+"Spatial Bookmarks allow you to \"bookmark\" a geographic location and return"
+" to it later. By default, bookmarks are saved in the user's profile (as "
+":guilabel:`User Bookmarks`), meaning that they are available from any "
+"project the user opens. They can also be saved for a single project (named "
+":guilabel:`Project Bookmarks`) and stored within the project file, which can"
+" be helpful if the project is to be shared with other users."
+msgstr ""
+"Τα Spatial Bookmarks σας επιτρέπουν να \"bookmark\" μια γεωγραφική τοποθεσία"
+" και να επιστρέψετε σε αυτή αργότερα. Προεπιλεγμένα, τα bookmarks "
+"αποθηκεύονται στο προφίλ του χρήστη (ως :guilabel:`User Bookmarks`), "
+"σημαίνοντας ότι είναι διαθέσιμα από οποιοδήποτε έργο ανοίγει ο χρήστης. "
+"Μπορούν επίσης να αποθηκευτούν για ένα μεμονωμένο έργο (ονομαζόμενο "
+":guilabel:`Project Bookmarks`) και αποθηκεύονται εντός του project file, το "
+"οποίο μπορεί να είναι χρήσιμο αν το έργο πρόκειται να κοινοποιηθεί με άλλους"
+" χρήστες."
+
+#: ../../docs/user_manual/map_views/map_view.rst:341
+msgid "Creating a Bookmark"
+msgstr "Δημιουργία ενός Bookmark"
+
+#: ../../docs/user_manual/map_views/map_view.rst:343
+msgid "To create a bookmark:"
+msgstr "Για να δημιουργήσετε ένα bookmark:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:345
+msgid "Zoom and pan to the area of interest."
+msgstr "Κάντε ζούμ και μετακίνηση (pan) στην περιοχή ενδιαφέροντος."
+
+#: ../../docs/user_manual/map_views/map_view.rst:346
+msgid ""
+"Select the menu option :menuselection:`View -->` |newBookmark| "
+":menuselection:`New Spatial Bookmark...`, press :kbd:`Ctrl+B` or right-click"
+" the |showBookmarks| :guilabel:`Spatial Bookmarks` entry in the "
+":guilabel:`Browser` panel and select :guilabel:`New Spatial Bookmark`. The "
+":guilabel:`Bookmark Editor` dialog opens."
+msgstr ""
+"Επιλέξτε την επιλογή μενού :menuselection:`Προβολή -->` |newBookmark| "
+":menuselection:`Νέος χωρικός σελιδοδείκτης...`, πατήστε :kbd:`Ctrl+B` ή "
+"κάντε δεξί κλικ στην καταχώριση |showBookmarks| :guilabel:`Χωρικοί "
+"σελιδοδείκτες` στο πάνελ :guilabel:`Πρόγραμμα περιήγησης` και επιλέξτε "
+":guilabel:`Νέος χωρικός σελιδοδείκτης`. Ανοίγει ο διάλογος "
+":guilabel:`Επεξεργαστής σελιδοδεικτών`."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1426
 msgid "newBookmark"
@@ -156,13 +1009,174 @@ msgstr "newBookmark"
 msgid "showBookmarks"
 msgstr "showBookmarks"
 
+#: ../../docs/user_manual/map_views/map_view.rst:358
+msgid "The Bookmark Editor Dialog"
+msgstr "The Bookmark Editor Dialog"
+
+#: ../../docs/user_manual/map_views/map_view.rst:360
+msgid "Enter a descriptive name for the bookmark"
+msgstr "Εισαγάγετε ένα περιγραφικό όνομα για τον σελιδοδείκτη"
+
+#: ../../docs/user_manual/map_views/map_view.rst:361
+msgid "Enter or select a group name in which to store related bookmarks"
+msgstr ""
+"Εισαγάγετε ή επιλέξτε ένα όνομα ομάδας στο οποίο θα αποθηκευτούν οι σχετικοί"
+" σελιδοδείκτες"
+
+#: ../../docs/user_manual/map_views/map_view.rst:362
+msgid ""
+"Select the extent of the area you wish to save, using the :ref:`extent "
+"selector <extent_selector>` widget"
+msgstr ""
+"Επιλέξτε την έκταση της περιοχής που θέλετε να αποθηκεύσετε, χρησιμοποιώντας"
+" το widget :ref:`επιλογέα έκτασης <extent_selector>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:364
+msgid "Change the map :guilabel:`Rotation`"
+msgstr "Αλλάξτε την :guilabel:`Περιστροφή` του χάρτη"
+
+#: ../../docs/user_manual/map_views/map_view.rst:365
+msgid "Indicate the :guilabel:`CRS` to use for the extent"
+msgstr "Υποδείξτε το :guilabel:`CRS` που θα χρησιμοποιηθεί για την έκταση"
+
+#: ../../docs/user_manual/map_views/map_view.rst:366
+msgid ""
+"Select whether the bookmark will be :guilabel:`Saved in` :guilabel:`User "
+"Bookmarks` or :guilabel:`Project Bookmarks` (by default, this drop-down list"
+" is set to :guilabel:`User Bookmarks`)"
+msgstr ""
+"Επιλέξτε πού θα αποθηκευτεί ο σελιδοδείκτης: :guilabel:`Αποθηκεύεται σε` "
+":guilabel:`Σελιδοδείκτες Χρήστη` ή :guilabel:`Σελιδοδείκτες Έργου` (εξ "
+"ορισμού, αυτή η αναπτυσσόμενη λίστα είναι ορισμένη στους "
+":guilabel:`Σελιδοδείκτες Χρήστη`)"
+
+#: ../../docs/user_manual/map_views/map_view.rst:369
+msgid "Press :guilabel:`Save` to add the bookmark to the list"
+msgstr ""
+"Πατήστε :guilabel:`Αποθήκευση` για να προσθέσετε τον σελιδοδείκτη στη λίστα"
+
+#: ../../docs/user_manual/map_views/map_view.rst:371
+msgid "Note that you can have multiple bookmarks with the same name."
+msgstr "Σημειώστε ότι μπορείτε να έχετε πολλά bookmarks με το ίδιο όνομα."
+
+#: ../../docs/user_manual/map_views/map_view.rst:374
+msgid "Working with Bookmarks"
+msgstr "Εργασία με Bookmarks"
+
+#: ../../docs/user_manual/map_views/map_view.rst:376
+msgid ""
+"To use and manage bookmarks, you can either use the :guilabel:`Spatial "
+"Bookmarks` panel or :guilabel:`Browser`:"
+msgstr ""
+"Για να χρησιμοποιήσετε και να διαχειριστείτε bookmarks, μπορείτε είτε να "
+"χρησιμοποιήσετε το panel :guilabel:`Spatial Bookmarks` ή "
+":guilabel:`Browser`:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:379
+msgid ""
+"Select :menuselection:`View -->` |showBookmarks| :menuselection:`Show "
+"Spatial Bookmark Manager` or press :kbd:`Ctrl+7` to open the "
+":guilabel:`Spatial Bookmark Manager` panel."
+msgstr ""
+"Επιλέξτε :menuselection:`Προβολή -->` |showBookmarks| "
+":menuselection:`Εμφάνιση Διαχείρισης Χωρικών Σελιδοδεικτών` ή πατήστε "
+":kbd:`Ctrl+7` για να ανοίξετε το πάνελ :guilabel:`Διαχείριση Χωρικών "
+"Σελιδοδεικτών`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:381
+msgid ""
+"Select :menuselection:`View -->` |showBookmarks| :menuselection:`Show "
+"Spatial Bookmarks` or press :kbd:`Ctrl+Shift+B` to show the |showBookmarks| "
+":guilabel:`Spatial Bookmarks` entry in the :guilabel:`Browser` panel."
+msgstr ""
+"Επιλέξτε :menuselection:`Προβολή -->` |showBookmarks| "
+":menuselection:`Εμφάνιση Χωρικών Σελιδοδεικτών` ή πατήστε "
+":kbd:`Ctrl+Shift+B` για να εμφανίσετε την καταχώρηση |showBookmarks| "
+":guilabel:`Χωρικοί Σελιδοδείκτες` στο πάνελ :guilabel:`Πρόγραμμα "
+"Περιήγησης`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:385
+msgid "You can perform the following tasks:"
+msgstr "Μπορείτε να εκτελέσετε τις ακόλουθες εργασίες:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:387
+msgid "Managing bookmark actions"
+msgstr "Διαχείριση ενεργειών σελιδοδεικτών"
+
+#: ../../docs/user_manual/map_views/map_view.rst:392
+msgid "Task"
+msgstr "Εργασία"
+
+#: ../../docs/user_manual/map_views/map_view.rst:393
+msgid "Spatial Bookmark Manager"
+msgstr "Διαχείριση Χωρικών Σελιδοδεικτών"
+
+#: ../../docs/user_manual/map_views/map_view.rst:394
+msgid "Browser"
+msgstr "Πρόγραμμα Περιήγησης"
+
+#: ../../docs/user_manual/map_views/map_view.rst:395
+msgid "**Zoom to a Bookmark**"
+msgstr "**Ζουμ σε Σελιδοδείκτη**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:396
+msgid ""
+"Double-click on it, or select the bookmark and press the |zoomToBookmark| "
+":guilabel:`Zoom to bookmark` button."
+msgstr ""
+"Κάντε διπλό κλικ πάνω του, ή επιλέξτε τον σελιδοδείκτη και πατήστε το κουμπί"
+" |zoomToBookmark| :guilabel:`Ζουμ σε σελιδοδείκτη`."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1503
 msgid "zoomToBookmark"
 msgstr "zoomToBookmark"
 
+#: ../../docs/user_manual/map_views/map_view.rst:398
+msgid ""
+"Double-click on it, drag and drop it to the map canvas, or right-click the "
+"bookmark and select :guilabel:`Zoom to Bookmark`."
+msgstr ""
+"Κάντε διπλό κλικ πάνω του, σύρετε και αφήστε το στον καμβά του χάρτη, ή "
+"κάντε δεξί κλικ στον σελιδοδείκτη και επιλέξτε :guilabel:`Ζουμ σε "
+"Σελιδοδείκτη`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:400
+msgid "**Delete a bookmark**"
+msgstr "**Διαγραφή Σελιδοδείκτη**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:401
+msgid ""
+"Select the bookmark and click the |deleteSelected| :guilabel:`Delete "
+"bookmark` button. Confirm your choice."
+msgstr ""
+"Επιλέξτε τον σελιδοδείκτη και κάντε κλικ στο κουμπί |deleteSelected| "
+":guilabel:`Διαγραφή σελιδοδείκτη`. Επιβεβαιώστε την επιλογή σας."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1402
 msgid "deleteSelected"
 msgstr "deleteSelected"
+
+#: ../../docs/user_manual/map_views/map_view.rst:403
+msgid ""
+"Right-click the bookmark and select :guilabel:`Delete Spatial Bookmark`. "
+"Confirm your choice."
+msgstr ""
+"Κάντε δεξί κλικ στον σελιδοδείκτη και επιλέξτε :guilabel:`Διαγραφή Χωρικού "
+"Σελιδοδείκτη`. Επιβεβαιώστε την επιλογή σας."
+
+#: ../../docs/user_manual/map_views/map_view.rst:405
+msgid "**Export bookmarks to XML**"
+msgstr "**Εξαγωγή Σελιδοδεικτών σε XML**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:406
+msgid ""
+"Click the |sharing| :guilabel:`Import/Export Bookmarks` button and select "
+"|sharingExport| :guilabel:`Export`. All the bookmarks (user or project) are "
+"saved in an xml file."
+msgstr ""
+"Κάντε κλικ στο κουμπί |sharing| :guilabel:`Εισαγωγή/Εξαγωγή Σελιδοδεικτών` "
+"και επιλέξτε |sharingExport| :guilabel:`Εξαγωγή`. Όλοι οι σελιδοδείκτες "
+"(χρήστη ή έργου) αποθηκεύονται σε ένα αρχείο xml."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1461
 msgid "sharing"
@@ -172,93 +1186,1351 @@ msgstr "sharing"
 msgid "sharingExport"
 msgstr "sharingExport"
 
+#: ../../docs/user_manual/map_views/map_view.rst:409
+msgid ""
+"Select one or more folders (user or project) or subfolders (groups), then "
+"right-click and select |sharingExport| :guilabel:`Export Spatial "
+"Bookmarks...`. The selected bookmark subset is saved."
+msgstr ""
+"Επιλέξτε έναν ή περισσότερους φακέλους (χρήστη ή έργου) ή υποφακέλους "
+"(ομάδες), μετά κάντε δεξί κλικ και επιλέξτε |sharingExport| "
+":guilabel:`Εξαγωγή Χωρικών Σελιδοδεικτών...`. Αποθηκεύεται το επιλεγμένο "
+"υποσύνολο σελιδοδεικτών."
+
+#: ../../docs/user_manual/map_views/map_view.rst:412
+msgid "**Import bookmarks from XML**"
+msgstr "**Εισαγωγή Σελιδοδεικτών από XML**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:413
+msgid ""
+"Click the |sharing| :guilabel:`Import/Export Bookmarks` button and select "
+"|sharingImport| :guilabel:`Import`. All bookmarks in the XML file are "
+"imported as user bookmarks."
+msgstr ""
+"Κάντε κλικ στο κουμπί |sharing| :guilabel:`Εισαγωγή/Εξαγωγή Σελιδοδεικτών` "
+"και επιλέξτε |sharingImport| :guilabel:`Εισαγωγή`. Όλοι οι σελιδοδείκτες στο"
+" αρχείο XML εισάγονται ως σελιδοδείκτες χρήστη."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1465
 msgid "sharingImport"
 msgstr "sharingImport"
+
+#: ../../docs/user_manual/map_views/map_view.rst:416
+msgid ""
+"Right-click the :guilabel:`Spatial Bookmarks` entry or one of its folders "
+"(user or project) or subfolders (groups) to determine where to import the "
+"bookmarks, then select |sharingImport| :guilabel:`Import Spatial Bookmarks`."
+" If performed on the :guilabel:`Spatial Bookmarks` entry, the bookmarks are "
+"added to :guilabel:`User Bookmarks`."
+msgstr ""
+"Κάντε δεξί κλικ στην καταχώρηση :guilabel:`Χωρικοί Σελιδοδείκτες` ή σε έναν "
+"από τους φακέλους της (χρήστη ή έργου) ή στους υποφακέλους (ομάδες) για να "
+"προσδιορίσετε πού θα εισαχθούν οι σελιδοδείκτες, μετά επιλέξτε "
+"|sharingImport| :guilabel:`Εισαγωγή Χωρικών Σελιδοδεικτών`. Αν εκτελεστεί "
+"στην καταχώρηση :guilabel:`Χωρικοί Σελιδοδείκτες`, οι σελιδοδείκτες "
+"προστίθενται στους :guilabel:`Σελιδοδείκτες Χρήστη`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:421
+msgid "**Edit bookmark**"
+msgstr "**Επεξεργασία Σελιδοδείκτη**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:422
+msgid ""
+"You can change a bookmark by changing the values in the table. You can edit "
+"the name, the group, the extent and if it is stored in the project or not."
+msgstr ""
+"Μπορείτε να αλλάξετε ένα σελιδοδείκτη αλλάζοντας τις τιμές στον πίνακα. "
+"Μπορείτε να επεξεργαστείτε το όνομα, την ομάδα, την έκταση και αν είναι "
+"αποθηκευμένος στο έργο ή όχι."
+
+#: ../../docs/user_manual/map_views/map_view.rst:425
+msgid ""
+"Right-click the desired bookmark and select :guilabel:`Edit Spatial "
+"Bookmark...`. The :guilabel:`Bookmark Editor` will open, allowing you to "
+"redefine every aspect of the bookmark as if you were creating it for the "
+"first time."
+msgstr ""
+"Κάντε δεξί κλικ στον επιθυμητό σελιδοδείκτη και επιλέξτε "
+":guilabel:`Επεξεργασία Χωρικού Σελιδοδείκτη...`. Θα ανοίξει ο "
+":guilabel:`Επεξεργαστής Σελιδοδεικτών`, επιτρέποντάς σας να επαναορίσετε "
+"κάθε πτυχή του σελιδοδείκτη σαν να τον δημιουργούσατε για πρώτη φορά."
+
+#: ../../docs/user_manual/map_views/map_view.rst:430
+msgid ""
+"You can also drag and drop the bookmark between folders (user and project) "
+"and subfolders (groups)."
+msgstr ""
+"Μπορείτε επίσης να σύρετε και να αποθέσετε το bookmark μεταξύ φακέλων "
+"(χρήστη και έργου) και υποφακέλων (ομάδες)."
+
+#: ../../docs/user_manual/map_views/map_view.rst:433
+msgid ""
+"You can manage bookmark actions by right-click on the desired bookmark in "
+"the :guilabel:`Spatial Bookmarks Manager`. You can also zoom to bookmarks by"
+" typing the bookmark name in the :ref:`locator <label_statusbar>`."
+msgstr ""
+"Μπορείτε να διαχειριστείτε bookmark actions κάνοντας δεξί κλικ στο επιθυμητό"
+" bookmark στο :guilabel:`Spatial Bookmarks Manager`. Μπορείτε επίσης να "
+"κάνετε zoom σε bookmarks πληκτρολογώντας το όνομα του bookmark στο "
+":ref:`locator <label_statusbar>`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:441
+msgid "Decorating the map"
+msgstr "Decorating the map"
+
+#: ../../docs/user_manual/map_views/map_view.rst:443
+msgid ""
+"Decorations include Grid, Title Label, Copyright Label, Image, North Arrow, "
+"Scale Bar and Layout Extents. They are used to 'decorate' the map by adding "
+"cartographic elements."
+msgstr ""
+"Οι Decoraations περιλαμβάνουν Grid, Title Label, Copyright Label, Image, "
+"North Arrow, Scale Bar και Layout Extents. Χρησιμοποιούνται για να "
+"'decorate' τον χάρτη προσθέτοντας καρτογραφικά στοιχεία."
+
+#: ../../docs/user_manual/map_views/map_view.rst:450
+msgid "Grid"
+msgstr "Grid"
+
+#: ../../docs/user_manual/map_views/map_view.rst:452
+msgid ""
+"|addGrid| :guilabel:`Grid` allows you to add a coordinate grid and "
+"coordinate annotations to the map canvas."
+msgstr ""
+"|addGrid| :guilabel:`Grid` σας επιτρέπει να προσθέσετε ένα coordinate grid "
+"και coordinate annotations στο map canvas."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1382
 msgid "addGrid"
 msgstr "addGrid"
 
+#: ../../docs/user_manual/map_views/map_view.rst:455
+msgid ""
+"Select menu option :menuselection:`View --> Decorations --> Grid...` to open"
+" the dialog."
+msgstr ""
+"Επιλέξτε την επιλογή μενού :menuselection:`Προβολή --> Διακοσμήσεις --> "
+"Πλέγμα...` για να ανοίξετε τον διάλογο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:462
+msgid "The Grid Dialog"
+msgstr "The Grid Dialog"
+
+#: ../../docs/user_manual/map_views/map_view.rst:464
+msgid ""
+"Tick |checkbox| :guilabel:`Enable grid` and set grid definitions according "
+"to the layers loaded in the map canvas:"
+msgstr ""
+"Επιλέξτε το |checkbox| :guilabel:`Ενεργοποίηση πλέγματος` και ορίστε τους "
+"ορισμούς του πλέγματος σύμφωνα με τα επίπεδα που είναι φορτωμένα στον καμβά "
+"χάρτη:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:467
+msgid ""
+"The :guilabel:`Grid type`: it can be :guilabel:`Line` or :guilabel:`Marker`"
+msgstr ""
+"Ο :guilabel:`Τύπος Πλέγματος`: μπορεί να είναι :guilabel:`Γραμμή` ή "
+":guilabel:`Δείκτης`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:468
+msgid ""
+"The associated :ref:`Line symbol <vector_line_symbols>` or :ref:`marker "
+"symbol <vector_marker_symbols>` used to represent the grid marks"
+msgstr ""
+"Το συσχετισμένο :ref:`σύμβολο γραμμής <vector_line_symbols>` ή :ref:`σύμβολο"
+" δείκτη <vector_marker_symbols>` που χρησιμοποιείται για την αναπαράσταση "
+"των σημάτων πλέγματος"
+
+#: ../../docs/user_manual/map_views/map_view.rst:470
+msgid ""
+"The :guilabel:`Interval X` and :guilabel:`Interval Y` between the grid "
+"marks, in map units"
+msgstr ""
+"Το :guilabel:`Διάστημα X` και :guilabel:`Διάστημα Y` μεταξύ των σημάτων "
+"πλέγματος, σε μονάδες χάρτη"
+
+#: ../../docs/user_manual/map_views/map_view.rst:472
+msgid ""
+"An :guilabel:`Offset X` and :guilabel:`Offset Y` distance of the grid marks "
+"from the bottom left corner of the map canvas, in map units"
+msgstr ""
+"Μια απόσταση :guilabel:`Μετατόπιση X` και :guilabel:`Μετατόπιση Y` των "
+"σημάτων πλέγματος από την κάτω αριστερή γωνία του καμβά χάρτη, σε μονάδες "
+"χάρτη"
+
+#: ../../docs/user_manual/map_views/map_view.rst:474
+msgid "The interval and offset parameters can be set based on the:"
+msgstr ""
+"Οι παράμετροι διαστήματος και μετατόπισης μπορούν να οριστούν με βάση το:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:476
+msgid ""
+":guilabel:`Canvas Extents`: generates a grid with an interval that is "
+"approximately 1/5 of the canvas width"
+msgstr ""
+":guilabel:`Εύρη Καμβά`: δημιουργεί ένα πλέγμα με διάστημα που είναι περίπου "
+"1/5 του πλάτους του καμβά"
+
+#: ../../docs/user_manual/map_views/map_view.rst:478
+msgid ":guilabel:`Active Raster Layer` resolution"
+msgstr "ανάλυση :guilabel:`Ενεργού Επιπέδου Raster`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:479
+msgid ""
+"Tick |checkbox| :guilabel:`Draw annotations` to display the coordinates of "
+"the grid marks and set:"
+msgstr ""
+"Επιλέξτε το |checkbox| :guilabel:`Σχεδίαση Σημειωμάτων` για να εμφανίσετε "
+"τις συντεταγμένες των σημάτων πλέγματος και να ορίσετε:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:482
+msgid ""
+"The :guilabel:`Annotation direction`, ie how the labels would be placed "
+"relative to their grid line. It can be:"
+msgstr ""
+"Η :guilabel:`Κατεύθυνση Σημειώματος`, tức, πώς θα τοποθετούνταν οι ετικέτες "
+"σε σχέση με τη γραμμή πλέγματος τους. Μπορεί να είναι:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:485
+msgid ":guilabel:`Horizontal` or :guilabel:`Vertical` for all the labels"
+msgstr ":guilabel:`Οριζόντια` ή :guilabel:`Κατακόρυφη` για όλες τις ετικέτες"
+
+#: ../../docs/user_manual/map_views/map_view.rst:486
+msgid ""
+":guilabel:`Horizontal and Vertical`, ie each label is parallel to the grid "
+"mark it refers to"
+msgstr ""
+":guilabel:`Οριζόντια και Κατακόρυφη`, tức, κάθε ετικέτα είναι παράλληλη με "
+"το σήμα πλέγματος στο οποίο αναφέρεται"
+
+#: ../../docs/user_manual/map_views/map_view.rst:488
+msgid ""
+":guilabel:`Boundary direction`, ie each label follows the canvas boundary, "
+"and is perpendicular to the grid mark it refers to"
+msgstr ""
+":guilabel:`Κατεύθυνση Ορίου`, tức, κάθε ετικέτα ακολουθεί το όριο του καμβά,"
+" και είναι κάθετη στο σήμα πλέγματος στο οποίο αναφέρεται"
+
+#: ../../docs/user_manual/map_views/map_view.rst:490
+msgid ""
+"The :guilabel:`Annotation font` (text formatting, buffer, shadow...) using "
+"the :ref:`font selector widget <font_selector>`"
+msgstr ""
+"Η :guilabel:`Γραμματοσειρά Σημειώματος` (μορφοποίηση κειμένου, buffer, "
+"σκιά...) χρησιμοποιώντας το :ref:`widget επιλογέα γραμματοσειράς "
+"<font_selector>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:492
+msgid ""
+"The :guilabel:`Distance to map frame`, margin between annotations and map "
+"canvas limits. Convenient when :ref:`exporting the map canvas "
+"<exportingmapcanvas>` eg to an image format or PDF, and avoid annotations to"
+" be on the \"paper\" limits."
+msgstr ""
+"Η :guilabel:`Απόσταση από το Πλαίσιο Χάρτη`, το περιθώριο μεταξύ των "
+"σημειωμάτων και των ορίων του καμβά χάρτη. Βολικό όταν :ref:`εξάγετε τον "
+"καμβά χάρτη <exportingmapcanvas>` π.χ. σε μορφή εικόνας ή PDF, και για να "
+"αποφύγετε τα σημειώματα να είναι στα όρια του \"χαρτιού\"."
+
+#: ../../docs/user_manual/map_views/map_view.rst:495
+msgid "The :guilabel:`Coordinate precision`"
+msgstr "Η :guilabel:`Ακρίβεια Συντεταγμένων`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:497
+#: ../../docs/user_manual/map_views/map_view.rst:537
+#: ../../docs/user_manual/map_views/map_view.rst:576
+#: ../../docs/user_manual/map_views/map_view.rst:683
+msgid ""
+"Click :guilabel:`Apply` to verify that it looks as expected or "
+":guilabel:`OK` if you're satisfied."
+msgstr ""
+"Κάντε κλικ στο :guilabel:`Εφαρμογή` για να επαληθεύσετε ότι φαίνεται όπως "
+"αναμενόταν ή στο :guilabel:`OK` αν είστε ικανοποιημένοι."
+
+#: ../../docs/user_manual/map_views/map_view.rst:504
+msgid "Title Label"
+msgstr "Title Label"
+
+#: ../../docs/user_manual/map_views/map_view.rst:506
+msgid ""
+"|titleLabel| :guilabel:`Title Label` allows you to decorate your map with a "
+"**Title**."
+msgstr ""
+"|titleLabel| :guilabel:`Title Label` σας επιτρέπει να decorate τον χάρτη σας"
+" με έναν **Title**."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1485
 msgid "titleLabel"
 msgstr "titleLabel"
+
+#: ../../docs/user_manual/map_views/map_view.rst:508
+msgid "To add a Title Label decoration:"
+msgstr "Για να προσθέσετε μια Title Label decoration:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:510
+msgid ""
+"Select menu option :menuselection:`View --> Decorations --> Title Label...` "
+"to open the dialog."
+msgstr ""
+"Επιλέξτε την επιλογή μενού :menuselection:`Προβολή --> Διακοσμήσεις --> "
+"Ετικέτα Τίτλου...` για να ανοίξετε τον διάλογο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:518
+msgid "The Title Decoration Dialog"
+msgstr "The Title Decoration Dialog"
+
+#: ../../docs/user_manual/map_views/map_view.rst:520
+msgid "Make sure |checkbox| :guilabel:`Enable Title Label` is checked"
+msgstr ""
+"Βεβαιωθείτε ότι είναι επιλεγμένο το |checkbox| :guilabel:`Ενεργοποίηση "
+"Ετικέτας Τίτλου`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:521
+msgid ""
+"Enter the title text you want to place on the map. You can make it dynamic "
+"using the :guilabel:`Insert or Edit an Expression...` button."
+msgstr ""
+"Εισαγάγετε το κείμενο τίτλου που θέλετε να τοποθετήσετε στον χάρτη. Μπορείτε"
+" να το κάνετε δυναμικό χρησιμοποιώντας το κουμπί :guilabel:`Εισαγωγή ή "
+"Επεξεργασία Έκφρασης...`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:524
+#: ../../docs/user_manual/map_views/map_view.rst:565
+msgid ""
+"Choose the :guilabel:`Font` for the label using the :ref:`font selector "
+"widget <font_selector>` with full access to QGIS :ref:`text formatting "
+"<text_format>` options. Quickly set the font color and opacity by clicking "
+"the black arrow to the right of the font combo box."
+msgstr ""
+"Επιλέξτε τη :guilabel:`Γραμματοσειρά` για την ετικέτα χρησιμοποιώντας το "
+":ref:`widget επιλογέα γραμματοσειράς <font_selector>` με πλήρη πρόσβαση στις"
+" επιλογές :ref:`μορφοποίησης κειμένου <text_format>` του QGIS. Γρήγορα "
+"ορίστε το χρώμα και την αδιαφάνεια της γραμματοσειράς κάνοντας κλικ στο "
+"μαύρο βέλος δεξιά από το combo box της γραμματοσειράς."
+
+#: ../../docs/user_manual/map_views/map_view.rst:528
+msgid ""
+"Select the :ref:`color <color-selector>` to apply to the title's "
+":guilabel:`Background bar color`."
+msgstr ""
+"Επιλέξτε το :ref:`χρώμα <color-selector>` που θα εφαρμοστεί στο "
+":guilabel:`Χρώμα Μπάρας Φόντου` του τίτλου."
+
+#: ../../docs/user_manual/map_views/map_view.rst:530
+msgid ""
+"Choose the :guilabel:`Placement` of the label in the canvas: options are "
+":guilabel:`Top left`, :guilabel:`Top Center` (default), :guilabel:`Top "
+"Right`, :guilabel:`Bottom left`, :guilabel:`Bottom Center` and "
+":guilabel:`Bottom Right`."
+msgstr ""
+"Επιλέξτε την :guilabel:`Τοποθέτηση` της ετικέτας στον καμβά: οι επιλογές "
+"είναι :guilabel:`Πάνω Αριστερά`, :guilabel:`Πάνω Κέντρο` (προεπιλογή), "
+":guilabel:`Πάνω Δεξιά`, :guilabel:`Κάτω Αριστερά`, :guilabel:`Κάτω Κέντρο` "
+"και :guilabel:`Κάτω Δεξιά`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:534
+#: ../../docs/user_manual/map_views/map_view.rst:573
+msgid ""
+"Refine the placement of the item by setting a horizontal and/or vertical "
+":guilabel:`Margin from Edge`. These values can be in **Millimeters** or "
+"**Pixels** or set as a **Percentage** of the width or height of the map "
+"canvas."
+msgstr ""
+"Βελτιώστε την τοποθέτηση του στοιχείου ορίζοντας ένα οριζόντιο και/ή κάθετο "
+":guilabel:`Περιθώριο από την άκρη`. Αυτές οι τιμές μπορούν να είναι σε "
+"**Χιλιοστά** ή **Pixel** ή να οριστούν ως **Ποσοστό** του πλάτους ή του "
+"ύψους του καμβά χάρτη."
+
+#: ../../docs/user_manual/map_views/map_view.rst:544
+msgid "Copyright Label"
+msgstr ""
+"|copyrightLabel| :guilabel:`Copyright Label` μπορεί να χρησιμοποιηθεί για να"
+" decorate το χάρτη σας με μια ετικέτα **Copyright**."
+
+#: ../../docs/user_manual/map_views/map_view.rst:546
+msgid ""
+"|copyrightLabel| :guilabel:`Copyright Label` can be used to decorate your "
+"map with a **Copyright** label."
+msgstr "Για να προσθέσετε αυτή τη decoration:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1398
 msgid "copyrightLabel"
 msgstr "copyrightLabel"
 
+#: ../../docs/user_manual/map_views/map_view.rst:549
+msgid "To add this decoration:"
+msgstr ""
+"#. Επιλέξτε την επιλογή μενού :menuselection:`View --> Decorations --> "
+"Copyright Label...` για να ανοίξετε το διάλογο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:551
+msgid ""
+"Select menu option :menuselection:`View --> Decorations --> Copyright "
+"Label...` to open the dialog."
+msgstr ""
+"Επιλέξτε την επιλογή μενού :menuselection:`Προβολή --> Διακοσμήσεις --> "
+"Ετικέτα πνευματικών δικαιωμάτων...` για να ανοίξετε το διάλογο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:559
+msgid "The Copyright Decoration Dialog"
+msgstr ""
+"#. Βεβαιωθείτε ότι το |checkbox| :guilabel:`Enable Copyright Label` είναι "
+"checked #. Εισάγετε το κείμενο copyright που θέλετε να placements στο χάρτη."
+" Μπορείτε να το κάνετε dynamic χρησιμοποιώντας το κουμπί :guilabel:`Insert "
+"or Edit an Expression...` #. Επιλέξτε τη :guilabel:`Font` για την ετικέτα "
+"χρησιμοποιώντας το :ref:`font selector widget <font_selector>` με πλήρη "
+"πρόσβαση στις QGIS :ref:`text formatting <text_format>` επιλογές. Γρήγορα "
+"ορίστε το font color και opacity κάνοντας κλικ στο μαύρο βέλος στα δεξιά του"
+" font combo box. #. Επιλέξτε το :guilabel:`Placement` της ετικέτας στο "
+"canvas: οι επιλογές είναι"
+
+#: ../../docs/user_manual/map_views/map_view.rst:561
+msgid "Make sure |checkbox| :guilabel:`Enable Copyright Label` is checked"
+msgstr ""
+"Βεβαιωθείτε ότι είναι επιλεγμένο |checkbox| :guilabel:`Ενεργοποίηση ετικέτας"
+" πνευματικών δικαιωμάτων`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:562
+msgid ""
+"Enter the copyright text you want to place on the map. You can make it "
+"dynamic using the :guilabel:`Insert or Edit an Expression...` button."
+msgstr ""
+"Εισαγάγετε το κείμενο πνευματικών δικαιωμάτων που θέλετε να τοποθετήσετε "
+"στον χάρτη. Μπορείτε να το κάνετε δυναμικό χρησιμοποιώντας το κουμπί "
+":guilabel:`Εισαγωγή ή επεξεργασία έκφρασης...`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:569
+msgid ""
+"Choose the :guilabel:`Placement` of the label in the canvas: options are "
+":guilabel:`Top left`, :guilabel:`Top Center`, :guilabel:`Top Right`, "
+":guilabel:`Bottom left`, :guilabel:`Bottom Center`, and :guilabel:`Bottom "
+"Right` (default for Copyright decoration)"
+msgstr ""
+"Επιλέξτε την :guilabel:`Τοποθέτηση` της ετικέτας στον καμβά: οι επιλογές "
+"είναι :guilabel:`Πάνω αριστερά`, :guilabel:`Πάνω κέντρο`, :guilabel:`Πάνω "
+"δεξιά`, :guilabel:`Κάτω αριστερά`, :guilabel:`Κάτω κέντρο` και "
+":guilabel:`Κάτω δεξιά` (προεπιλογή για τη διακόσμηση Copyright)"
+
+#: ../../docs/user_manual/map_views/map_view.rst:583
+msgid "Image Decoration"
+msgstr ""
+"|addImage| :guilabel:`Image` σας επιτρέπει να προσθέσετε μια εικόνα (logo, "
+"legend, ..) στο map canvas."
+
+#: ../../docs/user_manual/map_views/map_view.rst:585
+msgid ""
+"|addImage| :guilabel:`Image` allows you to add an image (logo, legend, ..) "
+"on the map canvas."
+msgstr "Για να προσθέσετε μια εικόνα:"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1384
 msgid "addImage"
 msgstr "addImage"
+
+#: ../../docs/user_manual/map_views/map_view.rst:587
+msgid "To add an image:"
+msgstr ""
+"#. Επιλέξτε την επιλογή μενού :menuselection:`View --> Decorations --> "
+"Image...` για να ανοίξετε το διάλογο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:589
+msgid ""
+"Select menu option :menuselection:`View --> Decorations --> Image...` to "
+"open the dialog."
+msgstr ""
+"Επιλέξτε την επιλογή μενού :menuselection:`Προβολή --> Διακοσμήσεις --> "
+"Εικόνα...` για να ανοίξετε το διάλογο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:597
+msgid "The Image Decoration Dialog"
+msgstr ""
+"#. Βεβαιωθείτε ότι το |checkbox| :guilabel:`Enable Image` είναι checked #. "
+"Επιλέξτε ένα bitmap (π.χ. png ή jpg) ή SVG εικόνα χρησιμοποιώντας το κουμπί "
+":guilabel:`...` :sup:`Browse` #. Αν έχετε επιλέξει μια parameter enabled SVG"
+" τότε μπορείτε επίσης να ορίσετε ένα χρώμα :guilabel:`Fill` ή "
+":guilabel:`Stroke` (outline). Για bitmap εικόνες, οι ρυθμίσεις χρώματος "
+"είναι απενεργοποιημένες. #. Ορίστε ένα :guilabel:`Size` της εικόνας σε mm. "
+"Το πλάτος της επιλεγμένης εικόνας χρησιμοποιείται για να την resize σε δοθέν"
+" :guilabel:`Size`. #. Επιλέξτε πού θέλετε να placements την εικόνα στο map "
+"canvas με το combo box :guilabel:`Placement`. Η προεπιλεγμένη θέση είναι "
+":guilabel:`Top Left`. #. Ορίστε τα :guilabel:`Horizontal` και "
+":guilabel:`Vertical Margin from (Canvas) Edge`. Αυτές οι τιμές μπορεί να "
+"οριστούν σε **Millimeters**, **Pixels** ή ως **Percentage** του πλάτους ή "
+"ύψους του map canvas. #. Κάντε κλικ :guilabel:`Apply` για να επαληθεύσετε "
+"ότι φαίνεται όπως αναμένεται και :guilabel:`OK` αν είστε ικανοποιημένοι."
+
+#: ../../docs/user_manual/map_views/map_view.rst:599
+msgid "Make sure |checkbox| :guilabel:`Enable Image` is checked"
+msgstr ""
+"Βεβαιωθείτε ότι είναι επιλεγμένο |checkbox| :guilabel:`Ενεργοποίηση εικόνας`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:600
+msgid ""
+"Select a bitmap (e.g. png or jpg) or SVG image using the :guilabel:`...` "
+":sup:`Browse` button"
+msgstr ""
+"Επιλέξτε ένα bitmap (π.χ. png ή jpg) ή μια εικόνα SVG χρησιμοποιώντας το "
+"κουμπί :guilabel:`...` :sup:`Αναζήτηση`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:602
+msgid ""
+"If you have chosen a parameter enabled SVG then you can also set a "
+":guilabel:`Fill` or :guilabel:`Stroke` (outline) color. For bitmap images, "
+"the color settings are disabled."
+msgstr ""
+"Αν έχετε επιλέξει μια SVG με υποστήριξη παραμέτρων, τότε μπορείτε επίσης να "
+"ορίσετε χρώμα :guilabel:`Γέμισμα` ή :guilabel:`Περίγραμμα` (outline). Για "
+"τις εικόνες bitmap, οι ρυθμίσεις χρώματος είναι απενεργοποιημένες."
+
+#: ../../docs/user_manual/map_views/map_view.rst:605
+msgid ""
+"Set a :guilabel:`Size` of the image in mm. The width of selected image is "
+"used to resize it to given :guilabel:`Size`."
+msgstr ""
+"Ορίστε ένα :guilabel:`Μέγεθος` της εικόνας σε mm. Το πλάτος της επιλεγμένης "
+"εικόνας χρησιμοποιείται για να την επαναμεγεθύνει στο δοθέν "
+":guilabel:`Μέγεθος`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:607
+msgid ""
+"Choose where you want to place the image on the map canvas with the "
+":guilabel:`Placement` combo box. The default position is :guilabel:`Top "
+"Left`."
+msgstr ""
+"Επιλέξτε πού θέλετε να τοποθετήσετε την εικόνα στον καμβά χάρτη με το combo "
+"box :guilabel:`Τοποθέτηση`. Η προεπιλεγμένη θέση είναι :guilabel:`Πάνω "
+"αριστερά`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:609
+msgid ""
+"Set the :guilabel:`Horizontal` and :guilabel:`Vertical Margin from (Canvas) "
+"Edge`. These values can be set in **Millimeters**, **Pixels** or as a "
+"**Percentage** of the width or height of the map canvas."
+msgstr ""
+"Ορίστε το :guilabel:`Οριζόντιο` και :guilabel:`Κάθετο Περιθώριο από (Καμβά) "
+"Άκρη`. Αυτές οι τιμές μπορούν να οριστούν σε **Χιλιοστά**, **Pixel** ή ως "
+"**Ποσοστό** του πλάτους ή του ύψους του καμβά χάρτη."
+
+#: ../../docs/user_manual/map_views/map_view.rst:612
+#: ../../docs/user_manual/map_views/map_view.rst:643
+#: ../../docs/user_manual/map_views/map_view.rst:721
+msgid ""
+"Click :guilabel:`Apply` to verify that it looks as expected and "
+":guilabel:`OK` if you're satisfied."
+msgstr ""
+"Κάντε κλικ :guilabel:`Εφαρμογή` για να επαληθεύσετε ότι φαίνεται όπως "
+"αναμένεται και :guilabel:`OK` αν είστε ικανοποιημένοι."
+
+#: ../../docs/user_manual/map_views/map_view.rst:619
+msgid "North Arrow"
+msgstr ""
+"#. Επιλέξτε την επιλογή μενού :menuselection:`View --> Decorations --> North"
+" Arrow...` για να ανοίξετε το διάλογο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:621
+msgid ""
+"|northArrow| :guilabel:`North Arrow` allows you to add a north arrow on the "
+"map canvas."
+msgstr "The North Arrow Dialog"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1430
 msgid "northArrow"
 msgstr "northArrow"
 
+#: ../../docs/user_manual/map_views/map_view.rst:623
+msgid "To add a north arrow:"
+msgstr ""
+"#. Βεβαιωθείτε ότι το |checkbox| :guilabel:`Enable north arrow` είναι "
+"checked #. Προαιρετικά αλλάξτε το χρώμα και το μέγεθος, ή επιλέξτε ένα "
+"custom SVG #. Προαιρετικά αλλάξτε τη γωνία ή επιλέξτε **Automatic** για να "
+"αφήσετε το QGIS να προσδιορίσει την κατεύθυνση #. Προαιρετικά επιλέξτε την "
+"τοποθέτηση από το Placement combo box #. Προαιρετικά βελτιώστε την "
+"τοποθέτηση του βέλους ορίζοντας ένα οριζόντιο και/ή κάθετο `Margin from "
+"(Canvas) Edge`. Αυτές οι τιμές μπορεί να είναι σε **Millimeters** ή "
+"**Pixels** ή ορισμένες ως **Percentage** του πλάτους ή ύψους του map canvas."
+" #. Κάντε κλικ :guilabel:`Apply` για να επαληθεύσετε ότι φαίνεται όπως "
+"αναμένεται και :guilabel:`OK` αν είστε ικανοποιημένοι."
+
+#: ../../docs/user_manual/map_views/map_view.rst:625
+msgid ""
+"Select menu option :menuselection:`View --> Decorations --> North Arrow...` "
+"to open the dialog."
+msgstr ""
+"Επιλέξτε την επιλογή μενού :menuselection:`Προβολή --> Διακοσμήσεις --> "
+"Βόρειο βέλος...` για να ανοίξετε το διάλογο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:633
+msgid "The North Arrow Dialog"
+msgstr ""
+"|scaleBar| :guilabel:`Scale Bar` προσθέτει ένα απλό scale bar στο map "
+"canvas. Μπορείτε να ελέγξετε το style και την τοποθέτηση, καθώς και την "
+"επισήμανση της bar. Το scale bar σέβεται την ενεργή :ref:`project's distance"
+" unit <measurements_ellipsoid>` όπως ορίζεται στο :menuselection:`Project "
+"properties --> General --> Units for distance measurement`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:635
+msgid "Make sure |checkbox| :guilabel:`Enable north arrow` is checked"
+msgstr ""
+"Βεβαιωθείτε ότι είναι επιλεγμένο |checkbox| :guilabel:`Ενεργοποίηση βόρειου "
+"βέλους`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:636
+msgid "Optionally change the color and size, or choose a custom SVG"
+msgstr ""
+"Προαιρετικά αλλάξτε το χρώμα και το μέγεθος, ή επιλέξτε μια προσαρμοσμένη "
+"SVG"
+
+#: ../../docs/user_manual/map_views/map_view.rst:637
+msgid ""
+"Optionally change the angle or choose **Automatic** to let QGIS determine "
+"the direction"
+msgstr ""
+"Προαιρετικά αλλάξτε την γωνία ή επιλέξτε **Αυτόματο** για να αφήσετε το QGIS"
+" να καθορίσει την κατεύθυνση"
+
+#: ../../docs/user_manual/map_views/map_view.rst:639
+msgid "Optionally choose the placement from the Placement combo box"
+msgstr "Προαιρετικά επιλέξτε την τοποθέτηση από το combo box Placement"
+
+#: ../../docs/user_manual/map_views/map_view.rst:640
+msgid ""
+"Optionally refine the placement of the arrow by setting a horizontal and/or "
+"vertical `Margin from (Canvas) Edge`. These values can be in **Millimeters**"
+" or **Pixels** or set as a **Percentage** of the width or height of the map "
+"canvas."
+msgstr ""
+"Προαιρετικά βελτιώστε την τοποθέτηση του βέλους ορίζοντας ένα οριζόντιο "
+"και/ή κάθετο `Margin from (Canvas) Edge`. Αυτές οι τιμές μπορούν να είναι σε"
+" **Χιλιοστά** ή **Pixel** ή να οριστούν ως **Ποσοστό** του πλάτους ή του "
+"ύψους του καμβά χάρτη."
+
+#: ../../docs/user_manual/map_views/map_view.rst:650
+msgid "Scale Bar"
+msgstr ""
+"#. Επιλέξτε την επιλογή μενού :menuselection:`View --> Decorations --> Scale"
+" Bar...` για να ανοίξετε το διάλογο"
+
+#: ../../docs/user_manual/map_views/map_view.rst:652
+msgid ""
+"|scaleBar| :guilabel:`Scale Bar` adds a simple scale bar to the map canvas. "
+"You can control the style and placement, as well as the labelling of the "
+"bar. The scale bar respects the active :ref:`project's distance unit "
+"<measurements_ellipsoid>` as defined in :menuselection:`Project properties "
+"--> General --> Units for distance measurement`."
+msgstr "The Scale Bar Dialog"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1450
 msgid "scaleBar"
 msgstr "scaleBar"
+
+#: ../../docs/user_manual/map_views/map_view.rst:657
+msgid "To add a scale bar:"
+msgstr ""
+"#. Βεβαιωθείτε ότι το |checkbox| :guilabel:`Enable scale bar` είναι checked "
+"#. Επιλέξτε ένα style από το combo box :guilabel:`Scale bar style` "
+"|selectString| #. Επιλέξτε το :guilabel:`Color of bar` |selectColor| "
+"επιλέγοντας ένα fill color (προεπιλογή: μαύρο) και ένα outline color "
+"(προεπιλογή: λευκό). Το scale bar fill και outline μπορούν να γίνουν opaque "
+"κάνοντας κλικ στο down arrow στα δεξιά της color input. #. Επιλέξτε τη font "
+"για το scale bar από το combo box :guilabel:`Font of bar` |selectString| #. "
+"Ορίστε το :guilabel:`Size of bar` στην ενεργή μονάδα #. Προαιρετικά "
+"τsekάρετε το |checkbox| :guilabel:`Automatically snap to round number on "
+"resize` για να εμφανίσετε εύκολα αναγνώσιμες τιμές #. Επιλέξτε την "
+"τοποθέτηση από το combo box :guilabel:`Placement` |selectString| #. Μπορείτε"
+" να βελτιώσετε την τοποθέτηση του στοιχείου ορίζοντας ένα οριζόντιο και/ή "
+"κάθετο `Margin from (Canvas) Edge`. Αυτές οι τιμές μπορεί να είναι σε "
+"**Millimeters** ή **Pixels** ή ορισμένες ως **Percentage** του πλάτους ή "
+"ύψους του map canvas. #. Κάντε κλικ :guilabel:`Apply` για να επαληθεύσετε "
+"ότι φαίνεται όπως αναμένεται ή :guilabel:`OK` αν είστε ικανοποιημένοι."
+
+#: ../../docs/user_manual/map_views/map_view.rst:659
+msgid ""
+"Select menu option :menuselection:`View --> Decorations --> Scale Bar...` to"
+" open the dialog"
+msgstr ""
+"Επιλέξτε την επιλογή μενού :menuselection:`Προβολή --> Διακοσμήσεις --> "
+"Γραφική κλίμακας...` για να ανοίξετε το διάλογο"
+
+#: ../../docs/user_manual/map_views/map_view.rst:667
+msgid "The Scale Bar Dialog"
+msgstr ""
+"|addMap| :guilabel:`Layout Extents` προσθέτει τις εκτάσεις των :ref:`map "
+"item(s) <layout_map_item>` σε print layout(s) στο canvas. Όταν είναι "
+"ενεργοποιημένο, οι εκτάσεις όλων των map items μέσα σε όλα τα print layouts "
+"είναι εμφανίζονται χρησιμοποιώντας ένα ελαφρώς dotted border με ετικέτα το "
+"όνομα του print layout και map item. Μπορείτε να ελέγξετε το style και την "
+"επισήμανση των εμφάνιζόμενων layout extents. Αυτή η decoration είναι χρήσιμη"
+" όταν βελτιώνετε τη θέση map στοιχείων όπως ετικέτες, και χρειάζεστε να "
+"γνωρίζετε την πραγματική ορατή περιοχή των print layouts."
+
+#: ../../docs/user_manual/map_views/map_view.rst:669
+msgid "Make sure |checkbox| :guilabel:`Enable scale bar` is checked"
+msgstr ""
+"Βεβαιωθείτε ότι είναι επιλεγμένο |checkbox| :guilabel:`Ενεργοποίηση γραφικής"
+" κλίμακας`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:670
+msgid ""
+"Choose a style from the :guilabel:`Scale bar style` |selectString| combo box"
+msgstr ""
+"Επιλέξτε ένα στυλ από το combo box :guilabel:`Στυλ γραφικής κλίμακας` "
+"|selectString|"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1455
 msgid "selectString"
 msgstr "selectString"
 
+#: ../../docs/user_manual/map_views/map_view.rst:671
+msgid ""
+"Select the :guilabel:`Color of bar` |selectColor| by choosing a fill color "
+"(default: black) and an outline color (default: white). The scale bar fill "
+"and outline can be made opaque by clicking on the down arrow to the right of"
+" the color input."
+msgstr ""
+"Επιλέξτε το :guilabel:`Χρώμα μπάρας` |selectColor| επιλέγοντας ένα χρώμα "
+"γεμίσματος (προεπιλογή: μαύρο) και ένα χρώμα περιγράμματος (προεπιλογή: "
+"άσπρο). Το γέμισμα και το περίγραμμα της γραφικής κλίμακας μπορούν να γίνουν"
+" αδιαφανή κάνοντας κλικ στο κάτω βέλος στα δεξιά του πεδίου χρώματος."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1454
 msgid "selectColor"
 msgstr "selectColor"
+
+#: ../../docs/user_manual/map_views/map_view.rst:675
+msgid ""
+"Select the font for the scale bar from the :guilabel:`Font of bar` "
+"|selectString| combo box"
+msgstr ""
+"Επιλέξτε τη γραμματοσειρά για τη γραφική κλίμακας από το combo box "
+":guilabel:`Γραμματοσειρά μπάρας` |selectString|"
+
+#: ../../docs/user_manual/map_views/map_view.rst:676
+msgid "Set the :guilabel:`Size of bar` in the active unit"
+msgstr "Ορίστε το :guilabel:`Μέγεθος μπάρας` στην ενεργή μονάδα"
+
+#: ../../docs/user_manual/map_views/map_view.rst:677
+msgid ""
+"Optionally check |checkbox| :guilabel:`Automatically snap to round number on"
+" resize` to display easy-to-read values"
+msgstr ""
+"Προαιρετικά επιλέξτε το |checkbox| :guilabel:`Automatically snap to round "
+"number on resize` για να εμφανίζονται εύκολα αναγνώσιμες τιμές"
+
+#: ../../docs/user_manual/map_views/map_view.rst:679
+msgid ""
+"Choose the placement from the :guilabel:`Placement` |selectString| combo box"
+msgstr ""
+"Επιλέξτε τη διάταξη από το combo box :guilabel:`Placement` |selectString|"
+
+#: ../../docs/user_manual/map_views/map_view.rst:680
+msgid ""
+"You can refine the placement of the item by setting a horizontal and/or "
+"vertical `Margin from (Canvas) Edge`. These values can be in **Millimeters**"
+" or **Pixels** or set as a **Percentage** of the width or height of the map "
+"canvas."
+msgstr ""
+"Μπορείτε να βελτιώσετε τη διάταξη του στοιχείου ορίζοντας ένα οριζόντιο "
+"και/ή κατακόρυφο `Margin from (Canvas) Edge`. Αυτές οι τιμές μπορούν να "
+"είναι σε **Millimeters** ή **Pixels** ή να οριστούν ως **Percentage** του "
+"πλάτους ή του ύψους του καμβά χάρτη."
+
+#: ../../docs/user_manual/map_views/map_view.rst:689
+msgid "Layout Extents"
+msgstr "Για να προσθέσετε layout extent(s):"
+
+#: ../../docs/user_manual/map_views/map_view.rst:691
+msgid ""
+"|addMap| :guilabel:`Layout Extents` adds the extents of :ref:`map item(s) "
+"<layout_map_item>` in print layout(s) to the canvas. When enabled, the "
+"extents of all map items within all print layouts are shown using a lightly "
+"dotted border labeled with the name of the print layout and map item. You "
+"can control the style and labeling of the displayed layout extents. This "
+"decoration is useful when you are tweaking the positioning of map elements "
+"such as labels, and need to know the actual visible region of print layouts."
+msgstr ""
+"#. Επιλέξτε :menuselection:`View --> Decorations --> Layout Extents` για να "
+"ανοίξετε το διάλογο"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1386
 msgid "addMap"
 msgstr "addMap"
 
+#: ../../docs/user_manual/map_views/map_view.rst:703
+msgid ""
+"Example of layout extents displayed in a QGIS project with two print "
+"layouts. The print layout named 'Sights' contains two map items, while the "
+"other print layout contains one map item."
+msgstr "The Layout Extents Dialog"
+
+#: ../../docs/user_manual/map_views/map_view.rst:707
+msgid "To add layout extent(s):"
+msgstr ""
+"#. Βεβαιωθείτε ότι το |checkbox| :guilabel:`Show layout extents` είναι "
+"checked. #. Προαιρετικά αλλάξτε το symbol και την επισήμανση των extents. #."
+" Κάντε κλικ :guilabel:`Apply` για να επαληθεύσετε ότι φαίνεται όπως "
+"αναμένεται και :guilabel:`OK` αν είστε ικανοποιημένοι."
+
+#: ../../docs/user_manual/map_views/map_view.rst:709
+msgid ""
+"Select :menuselection:`View --> Decorations --> Layout Extents` to open the "
+"dialog"
+msgstr ""
+"Επιλέξτε :menuselection:`View --> Decorations --> Layout Extents` για να "
+"ανοίξετε το παράθυρο διαλόγου"
+
+#: ../../docs/user_manual/map_views/map_view.rst:717
+msgid "The Layout Extents Dialog"
+msgstr ""
+"Όταν αποθηκεύετε ένα QGIS project file, οποιεσδήποτε αλλαγές έχετε κάνει σε "
+"Grid, North Arrow, Scale Bar, Copyright και Layout Extents θα αποθηκευτούν "
+"στο έργο και θα επαναφερθούν την επόμενη φορά που θα φορτώσετε το έργο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:719
+msgid "Make sure |checkbox| :guilabel:`Show layout extents` is checked."
+msgstr ""
+"Βεβαιωθείτε ότι είναι επιλεγμένο το |checkbox| :guilabel:`Show layout "
+"extents`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:720
+msgid "Optionally change the symbol and labeling of the extents."
+msgstr "Προαιρετικά αλλάξτε το σύμβολο και την επισήμανση των extents."
+
+#: ../../docs/user_manual/map_views/map_view.rst:727
+msgid "**Decorations Settings**"
+msgstr "Annotation Tools"
+
+#: ../../docs/user_manual/map_views/map_view.rst:729
+msgid ""
+"When you save a QGIS project file, any changes you have made to Grid, North "
+"Arrow, Scale Bar, Copyright and Layout Extents will be saved in the project "
+"and restored the next time you load the project."
+msgstr ""
+"Οι Annotations είναι ένας άλλος τύπος στοιχείων που προστίθενται στο map "
+"canvas για να παρέχουν πρόσθετες πληροφορίες που δεν μπορούν να "
+"απεικονιστούν από τα rendered layers. Αντίθετα από :ref:`labels "
+"<vector_labels_tab>` που βασίζονται σε attribute values αποθηκευμένες σε "
+"vector layers, οι annotations είναι ανεξάρτητες λεπτομέρειες, αποθηκευμένες "
+"εντός του project file itself."
+
+#: ../../docs/user_manual/map_views/map_view.rst:740
+msgid "Annotation Tools"
+msgstr ""
+"* **Feature annotations**: είναι πραγματικά georeferenced χαρακτηριστικά "
+"κειμένου, marker, γραμμής ή πολυγώνου τύπου αποθηκευμένα εντός ενός ειδικού "
+"layer type που ονομάζεται \"annotation layer\". Είναι δεμένα με μια "
+"συγκεκριμένη γεωγραφική τοποθεσία, σημαίνοντας ότι όταν μετακινείτε τον "
+"χάρτη σας, αλλάζετε την κλίμακα ή αλλάζετε προβολή δεν θα προκαλέσετε τις "
+"annotations σας να jump γύρω από τον χάρτη. Αντίθετα, θα κλειδωθούν στη θέση"
+" που τις σχεδιάσατε. * **Balloon annotations**: αυτά είναι μεμονωμένες HTML "
+"ή form annotations μέσα σε μια φούσκα. Μπορούν να συσχετιστούν με "
+"οποιοδήποτε επίπεδο για την ορατότητά τους και σχεδιάζονται στην κορυφή του "
+"map canvas. Το μέγεθος εξαρτάται από την κλίμακα του map canvas, και η θέση "
+"του μπορεί να anchored."
+
+#: ../../docs/user_manual/map_views/map_view.rst:742
+msgid ""
+"Annotations are another type of elements added onto the map canvas to "
+"provide additional information that can not be depicted by the rendered "
+"layers. Unlike :ref:`labels <vector_labels_tab>` that rely on attribute "
+"values stored in vector layers, annotations are independent details, stored "
+"within the project file itself."
+msgstr ""
+"Μπορείτε να εκτυπώσετε ή να εξάγετε annotations με τον χάρτη σας σε διάφορες"
+" μορφές χρησιμοποιώντας:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:748
+msgid "Two families of annotations are available in QGIS:"
+msgstr ""
+"* map canvas export tools διαθέσιμα στο μενού :menuselection:`Project` * "
+":ref:`print layout <create-output>`, στην οποία περίπτωση χρειάζεστε να "
+"τsekάρετε"
+
+#: ../../docs/user_manual/map_views/map_view.rst:750
+msgid ""
+"**Feature annotations**: they are actual georeferenced features of text, "
+"marker, line or polygon type stored within a special layer type called "
+"\"annotation layer\". They are tied to a particular geographic location, "
+"meaning that moving your map, changing the scale or changing projection "
+"won’t cause your annotations to jump around the map. Rather, they’ll be "
+"locked in place to the location you’ve drawn them."
+msgstr ""
+"**Feature annotations**: είναι πραγματικά georeferenced χαρακτηριστικά τύπου"
+" κειμένου, marker, γραμμής ή πολυγώνου αποθηκευμένα μέσα σε έναν ειδικό τύπο"
+" επιπέδου που ονομάζεται \"annotation layer\". Είναι δεμένα με μια "
+"συγκεκριμένη γεωγραφική τοποθεσία, που σημαίνει ότι η μετακίνηση του χάρτη, "
+"η αλλαγή της κλίμακας ή η αλλαγή προβολής δεν θα προκαλέσουν τα annotations "
+"να πηδούν γύρω από τον χάρτη. Αντίθετα, θα κλειδώσουν στη θέση όπου τα "
+"σχεδιάσατε."
+
+#: ../../docs/user_manual/map_views/map_view.rst:755
+msgid ""
+"**Balloon annotations**: these are individual HTML or form annotations "
+"inside a bubble. They can be associated to any layer for their visibility "
+"and drawn on top of the map canvas. The size is dependent from the map "
+"canvas scale, and its position can be anchored."
+msgstr ""
+"**Balloon annotations**: είναι μεμονωμένα HTML ή form annotations μέσα σε "
+"μια φυσαλίδα. Μπορούν να συσχετιστούν με οποιοδήποτε επίπεδο για την "
+"ορατότητά τους και να σχεδιαστούν πάνω από τον καμβά χάρτη. Το μέγεθος "
+"εξαρτάται από την κλίμακα του καμβά χάρτη και η θέση του μπορεί να "
+"αγκυρωθεί."
+
+#: ../../docs/user_manual/map_views/map_view.rst:759
+msgid "**Layout the map with annotations**"
+msgstr "**Διάταξη του χάρτη με annotations**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:761
+msgid ""
+"You can print or export annotations with your map to various formats using:"
+msgstr ""
+"| Εργαλείο                                                     | Χρήση"
+"                                                               | Πεδίο"
+"                  |"
+
+#: ../../docs/user_manual/map_views/map_view.rst:763
+msgid "map canvas export tools available in the :menuselection:`Project` menu"
+msgstr ""
+"εργαλεία εξαγωγής καμβά χάρτη διαθέσιμα στο μενού :menuselection:`Project`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:764
+msgid ""
+":ref:`print layout <create-output>`, in which case you need to check "
+":guilabel:`Draw map canvas items` in the corresponding map item properties"
+msgstr ""
+":ref:`print layout <create-output>`, στην περίπτωση αυτή πρέπει να επιλέξετε"
+" το :guilabel:`Draw map canvas items` στις αντίστοιχες ιδιότητες του "
+"στοιχείου χάρτη"
+
+#: ../../docs/user_manual/map_views/map_view.rst:768
+msgid ""
+"The :guilabel:`Annotations Toolbar` provides a set of tools to create and "
+"interact with both families of annotations."
+msgstr ""
+"| :sup:`Main Annotation Layer Properties`                      | Ελέγξτε τις"
+" ρυθμίσεις του Main Annotation Layer                       | "
+"<annotation_layer>`    |"
+
+#: ../../docs/user_manual/map_views/map_view.rst:771
+msgid "The Annotations Toolbar actions"
+msgstr "Οι ενέργειες της Annotations Toolbar"
+
+#: ../../docs/user_manual/map_views/map_view.rst:776
+msgid "Scope"
+msgstr "Πεδίο εφαρμογής"
+
+#: ../../docs/user_manual/map_views/map_view.rst:778
+msgid "|createAnnotationLayer| :sup:`New Annotation Layer`"
+msgstr "|createAnnotationLayer| :sup:`New Annotation Layer`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1400
 msgid "createAnnotationLayer"
 msgstr "createAnnotationLayer"
+
+#: ../../docs/user_manual/map_views/map_view.rst:778
+msgid "Create a new layer to store annotations"
+msgstr "Δημιουργήστε ένα νέο επίπεδο για αποθήκευση annotations"
+
+#: ../../docs/user_manual/map_views/map_view.rst:778
+msgid ":ref:`Feature annotations <annotation_layer>`"
+msgstr ":ref:`Σημειώσεις χαρακτηριστικών <annotation_layer>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:780
+msgid ":sup:`Main Annotation Layer Properties`"
+msgstr ":sup:`Main Annotation Layer Properties`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:780
+msgid "Control settings of the Main Annotation Layer"
+msgstr "Ελέγξτε τις ρυθμίσεις του Main Annotation Layer"
+
+#: ../../docs/user_manual/map_views/map_view.rst:782
+msgid "|select| :sup:`Modify Annotations`"
+msgstr "|select| :sup:`Modify Annotations`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1452
 msgid "select"
 msgstr "select"
 
+#: ../../docs/user_manual/map_views/map_view.rst:782
+msgid "Select, move, resize and modify symbology properties of annotations"
+msgstr ""
+"Επιλέξτε, μετακινήστε, αλλάξτε μέγεθος και τροποποιήστε τις ιδιότητες "
+"συμπολογίας των annotations"
+
+#: ../../docs/user_manual/map_views/map_view.rst:784
+#: ../../docs/user_manual/map_views/map_view.rst:896
+msgid "|addPolygon| :sup:`Create Polygon Annotation`"
+msgstr "|addPolygon| :sup:`Create Polygon Annotation`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1390
 msgid "addPolygon"
 msgstr "addPolygon"
+
+#: ../../docs/user_manual/map_views/map_view.rst:784
+msgid "Create an annotation as a polygon feature"
+msgstr "Δημιουργήστε ένα annotation ως χαρακτηριστικό πολυγώνου"
+
+#: ../../docs/user_manual/map_views/map_view.rst:786
+#: ../../docs/user_manual/map_views/map_view.rst:899
+msgid "|addPolyline| :sup:`Create Line Annotation`"
+msgstr "|addPolyline| :sup:`Create Line Annotation`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1392
 msgid "addPolyline"
 msgstr "addPolyline"
 
+#: ../../docs/user_manual/map_views/map_view.rst:786
+msgid "Create an annotation as a polyline feature"
+msgstr "Δημιουργήστε ένα annotation ως χαρακτηριστικό πολυγραμμής"
+
+#: ../../docs/user_manual/map_views/map_view.rst:788
+#: ../../docs/user_manual/map_views/map_view.rst:902
+msgid "|addMarker| :sup:`Create Marker Annotation`"
+msgstr "|addMarker| :sup:`Create Marker Annotation`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1388
 msgid "addMarker"
 msgstr "addMarker"
+
+#: ../../docs/user_manual/map_views/map_view.rst:788
+msgid "Create an annotation as a point feature"
+msgstr "Δημιουργία σχολιασμού ως χαρακτηριστικού σημείου"
+
+#: ../../docs/user_manual/map_views/map_view.rst:790
+#: ../../docs/user_manual/map_views/map_view.rst:905
+msgid "|actionText| :sup:`Create Text Annotation at Point`"
+msgstr "|actionText| :sup:`Δημιουργία Σχολιασμού Κειμένου σε Σημείο`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1380
 msgid "actionText"
 msgstr "actionText"
 
+#: ../../docs/user_manual/map_views/map_view.rst:790
+msgid "Create an annotation as a text label anchored at a point"
+msgstr "Δημιουργία σχολιασμού ως ετικέτας κειμένου αγκιστρωμένης σε σημείο"
+
+#: ../../docs/user_manual/map_views/map_view.rst:792
+#: ../../docs/user_manual/map_views/map_view.rst:907
+msgid "|textAlongLine| :sup:`Create Text Annotation along Line`"
+msgstr ""
+"|textAlongLine| :sup:`Δημιουργία Σχολιασμού Κειμένου κατά Μήκος Γραμμής`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1481
 msgid "textAlongLine"
 msgstr "textAlongLine"
+
+#: ../../docs/user_manual/map_views/map_view.rst:792
+msgid "Create an annotation as a curved text along a line feature"
+msgstr ""
+"Δημιουργία σχολιασμού ως καμπύλου κειμένου κατά μήκος γραμμικού "
+"χαρακτηριστικού"
+
+#: ../../docs/user_manual/map_views/map_view.rst:794
+msgid "|textInsideRect| :sup:`Create Text Annotation in Rectangle`"
+msgstr "|textInsideRect| :sup:`Δημιουργία Σχολιασμού Κειμένου σε Ορθογώνιο`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1483
 msgid "textInsideRect"
 msgstr "textInsideRect"
 
+#: ../../docs/user_manual/map_views/map_view.rst:794
+msgid "Create an annotation as a text label in a rectangular text box"
+msgstr ""
+"Δημιουργία σχολιασμού ως ετικέτας κειμένου σε ορθογώνιο πλαίσιο κειμένου"
+
+#: ../../docs/user_manual/map_views/map_view.rst:796
+#: ../../docs/user_manual/map_views/map_view.rst:914
+msgid "|addImage| :sup:`Create Picture Annotation`"
+msgstr "|addImage| :sup:`Δημιουργία Σχολιασμού Εικόνας`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:796
+msgid "Create an annotation representing an :file:`.SVG` or raster image"
+msgstr ""
+"Δημιουργία σχολιασμού που αναπαριστά μια εικόνα :file:`.SVG` ή ψηφιδωτή"
+
+#: ../../docs/user_manual/map_views/map_view.rst:798
+msgid "|htmlAnnotation| :sup:`HTML Annotation`"
+msgstr "|htmlAnnotation| :sup:`Σχολιασμός HTML`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1412
 msgid "htmlAnnotation"
 msgstr "htmlAnnotation"
+
+#: ../../docs/user_manual/map_views/map_view.rst:798
+msgid "Select and create annotation with a :file:`HTML` formatted text"
+msgstr "Επιλέξτε και δημιουργήστε σχολιασμό με κείμενο μορφής :file:`HTML`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:798
+msgid ":ref:`Balloon annotations <balloon_annotations>`"
+msgstr ":ref:`Σχολιασμοί μπαλονιού <balloon_annotations>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:800
+msgid "|formAnnotation| :sup:`Form Annotation`"
+msgstr "|formAnnotation| :sup:`Σχολιασμός Φόρμας`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1410
 msgid "formAnnotation"
 msgstr "formAnnotation"
 
+#: ../../docs/user_manual/map_views/map_view.rst:800
+msgid ""
+"Select and create annotation showing attributes of a vector layer in a "
+"custom form file"
+msgstr ""
+"Επιλέξτε και δημιουργήστε σχολιασμό που εμφανίζει ιδιότητες διανυσματικού "
+"επιπέδου σε αρχείο προσαρμοσμένης φόρμας"
+
+#: ../../docs/user_manual/map_views/map_view.rst:806
+msgid ""
+"Starting with QGIS 3.40, it is no longer possible to create balloon "
+"annotations of SVG or text type. When loading old projects, any of these "
+"annotations will automatically be converted to the newer picture and "
+"rectangular text annotation item types."
+msgstr "Δύο τύποι annotation layer είναι διαθέσιμοι στο QGIS:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:813
+msgid "Feature Annotations"
+msgstr ""
+"* Ένα κοινό :guilabel:`Annotation Layer`: μπορείτε να δημιουργήσετε ένα "
+"χρησιμοποιώντας το εργαλείο |createAnnotationLayer| :sup:`New Annotation "
+"Layer`. Αναφέρεται στο panel :guilabel:`Layers`, επιτρέποντάς σας να "
+"ελέγξετε την visibility των features του, να το μετακινήσετε για να "
+"εμφανιστεί πάνω ή κάτω από συγκεκριμένα επίπεδα στο χάρτη σας, όπως "
+"οποιοδήποτε κοινό layer. Κάντε διπλό κλικ στο layer και μπορείτε να "
+"αποκτήσετε πρόσβαση στις ιδιότητές του. * Το :guilabel:`Main Annotation "
+"Layer`: Προεπιλεγμένα, αυτό είναι το μέρος όπου αποθηκεύονται οι annotations"
+" όταν δεν υπάρχει annotation layer στο έργο ή είναι επιλεγμένο κατά τη "
+"δημιουργία. Αυτό το layer πάντα drawn στην πολύ κορυφή του χάρτη σας και δεν"
+" θα το δείτε να αναφέρεται στο panel :guilabel:`Layers` δίπλα στα άλλα "
+"επίπεδα στο έργο σας, σημαίνοντας ότι τα features του είναι πάντα ορατά. Το "
+"entry :guilabel:`Main Annotation Layer Properties` στη"
+
+#: ../../docs/user_manual/map_views/map_view.rst:815
+msgid ""
+"Feature annotations are stored in **annotation layers**. Unlike conventional"
+" layers, an annotation layer is available only in the current project and "
+"can contain features of different types (text, marker, line, polygon, "
+"picture). The layer has no attributes and no symbology associated, but "
+"instead each feature can be symbolized on an item-by-item basis, through "
+":guilabel:`Layer Styling` panel."
+msgstr "Layer Properties ................"
+
+#: ../../docs/user_manual/map_views/map_view.rst:821
+msgid "Two types of annotation layer are available in QGIS:"
+msgstr ""
+"Το properties dialog ενός annotation layer παρέχει τις ακόλουθες καρτέλες:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:823
+msgid ""
+"A common :guilabel:`Annotation Layer`: you can create one using the "
+"|createAnnotationLayer| :sup:`New Annotation Layer` tool. It is listed in "
+"the :guilabel:`Layers` panel, allowing you to control its features' "
+"visibility, move it to show above or below particular layers in your map, "
+"like any common layer. Double-click the layer and you can access its "
+"properties."
+msgstr ""
+"Ένα κοινό :guilabel:`Επίπεδο Σχολιασμού`: μπορείτε να δημιουργήσετε ένα "
+"χρησιμοποιώντας το εργαλείο |createAnnotationLayer| :sup:`Νέο Επίπεδο "
+"Σχολιασμού`. Εμφανίζεται στο πάνελ :guilabel:`Επίπεδα`, επιτρέποντάς σας να "
+"ελέγχετε την ορατότητα των χαρακτηριστικών του, να το μετακινείτε για να "
+"εμφανίζεται πάνω ή κάτω από συγκεκριμένα επίπεδα του χάρτη σας, όπως "
+"οποιοδήποτε κοινό επίπεδο. Κάντε διπλό κλικ στο επίπεδο και μπορείτε να "
+"αποκτήσετε πρόσβαση στις ιδιότητές του."
+
+#: ../../docs/user_manual/map_views/map_view.rst:828
+msgid ""
+"The :guilabel:`Main Annotation Layer`: By default, this is where annotations"
+" are stored when no annotation layer is available in the project or is "
+"selected at creation time. This layer is always drawn on the very top of "
+"your map and you won't see it listed in the :guilabel:`Layers` panel "
+"alongside the other layers in your project, meaning that its features are "
+"always visible. The :guilabel:`Main Annotation Layer Properties` entry on "
+"the :guilabel:`Annotations` toolbar helps you open its properties dialog."
+msgstr ""
+"Το :guilabel:`Κύριο Επίπεδο Σχολιασμού`: Από προεπιλογή, εδώ αποθηκεύονται "
+"οι σχολιασμοί όταν δεν υπάρχει επίπεδο σχολιασμού στο έργο ή δεν έχει "
+"επιλεγεί κατά τη δημιουργία. Αυτό το επίπεδο σχεδιάζεται πάντα στην κορυφή "
+"του χάρτη σας και δεν θα το δείτε να αναφέρεται στο πάνελ "
+":guilabel:`Επίπεδα` δίπλα στα άλλα επίπεδα του έργου σας, πράγμα που "
+"σημαίνει ότι τα χαρακτηριστικά του είναι πάντα ορατά. Η καταχώριση "
+":guilabel:`Ιδιότητες Κύριου Επιπέδου Σχολιασμού` στη γραμμή εργαλείων "
+":guilabel:`Σχολιασμοί` σας βοηθά να ανοίξετε το παράθυρο διαλόγου ιδιοτήτων "
+"του."
+
+#: ../../docs/user_manual/map_views/map_view.rst:837
+msgid "Layer Properties"
+msgstr "Ιδιότητες Επιπέδου"
+
+#: ../../docs/user_manual/map_views/map_view.rst:839
+msgid ""
+"The properties dialog of an annotation layer provides the following tabs:"
+msgstr "* :guilabel:`Rendering`:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:841
+msgid ""
+":guilabel:`Information`: a read-only dialog representing an interesting "
+"place to quickly grab summarized information and metadata on the current "
+"layer. This may include the layer extent, count of items per annotation type"
+" and total count, CRS details, ..."
+msgstr ""
+":guilabel:`Πληροφορίες`: ένα παράθυρο διαλόγου μόνο για ανάγνωση που "
+"αντιπροσωπεύει ένα χρήσιμο σημείο για γρήγορη λήψη συνοψισμένων πληροφοριών "
+"και μεταδεδομένων για το τρέχον επίπεδο. Μπορεί να περιλαμβάνει το εύρος του"
+" επιπέδου, τον αριθμό στοιχείων ανά τύπο σχολιασμού και τη συνολική "
+"καταμέτρηση, λεπτομέρειες CRS, ..."
+
+#: ../../docs/user_manual/map_views/map_view.rst:845
+msgid ""
+":guilabel:`Source`: defines general settings for the annotation layer. You "
+"can:"
+msgstr ""
+":guilabel:`Πηγή`: ορίζει γενικές ρυθμίσεις για το επίπεδο σχολιασμού. "
+"Μπορείτε να:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:847
+msgid ""
+"Set a :guilabel:`Layer name` that will be used to identify the layer in the "
+"project (in the :guilabel:`Layers Panel`, with expressions, ...)"
+msgstr ""
+"Ορίστε ένα :guilabel:`Όνομα Επιπέδου` που θα χρησιμοποιηθεί για την "
+"αναγνώριση του επιπέδου στο έργο (στο :guilabel:`Πάνελ Επιπέδων`, με "
+"εκφράσεις, ...)"
+
+#: ../../docs/user_manual/map_views/map_view.rst:849
+msgid ""
+"Display the layer's :ref:`Assigned Coordinate Reference System (CRS) "
+"<layer_crs>`: you can change the layer's CRS, selecting a recently used one "
+"in the drop-down list or clicking on |setProjection| :sup:`Select CRS` "
+"button (see :ref:`crs_selector`). Use this process only if the CRS applied "
+"to the layer is a wrong one or if none was applied."
+msgstr ""
+"Εμφανίστε το :ref:`ανατεθειμένο Σύστημα Αναφοράς Συντεταγμένων (CRS) "
+"<layer_crs>` του επιπέδου: μπορείτε να αλλάξετε το CRS του επιπέδου, "
+"επιλέγοντας ένα πρόσφατα χρησιμοποιημένο από την αναπτυσσόμενη λίστα ή "
+"κάνοντας κλικ στο κουμπί |setProjection| :sup:`Επιλογή CRS` (δείτε "
+":ref:`crs_selector`). Χρησιμοποιήστε αυτή τη διαδικασία μόνο αν το CRS που "
+"εφαρμόστηκε στο επίπεδο είναι λανθασμένο ή αν δεν εφαρμόστηκε κανένα."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1457
 msgid "setProjection"
 msgstr "setProjection"
 
+#: ../../docs/user_manual/map_views/map_view.rst:857
+msgid ":guilabel:`Rendering`:"
+msgstr ":guilabel:`Απόδοση`:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:859
+msgid ""
+"You can set the :guilabel:`Maximum (inclusive)` and :guilabel:`Minimum "
+"(exclusive)` scale, defining a range of scale in which features will be "
+"visible. Out of this range, they are hidden. The |mapIdentification| "
+":sup:`Set to current canvas scale` button helps you use the current map "
+"canvas scale as boundary of the range visibility. See "
+":ref:`label_scaledepend` for more information."
+msgstr ""
+"Μπορείτε να ορίσετε την κλίμακα :guilabel:`Μέγιστη (συμπεριλαμβανομένης)` "
+"και :guilabel:`Ελάχιστη (εξαιρουμένης)`, ορίζοντας ένα εύρος κλίμακας στο "
+"οποίο θα είναι ορατά τα χαρακτηριστικά. Εκτός αυτού του εύρους, είναι "
+"κρυμμένα. Το κουμπί |mapIdentification| :sup:`Ορισμός στην τρέχουσα κλίμακα "
+"καμβά` σας βοηθά να χρησιμοποιήσετε την τρέχουσα κλίμακα του καμβά χάρτη ως "
+"όριο της ορατότητας του εύρους. Δείτε το :ref:`label_scaledepend` για "
+"περισσότερες πληροφορίες."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1416
 msgid "mapIdentification"
 msgstr "mapIdentification"
+
+#: ../../docs/user_manual/map_views/map_view.rst:865
+msgid ""
+":guilabel:`Linked layer`: allows you to optionally set a linked visibility "
+"layer for the annotation layer. If set, then the annotations will only be "
+"drawn when the linked layer is visible in the map."
+msgstr ""
+":guilabel:`Συνδεδεμένο επίπεδο`: σας επιτρέπει προαιρετικά να ορίσετε ένα "
+"συνδεδεμένο επίπεδο ορατότητας για το επίπεδο σχολιασμού. Αν οριστεί, οι "
+"σχολιασμοί θα σχεδιάζονται μόνο όταν το συνδεδεμένο επίπεδο είναι ορατό στον"
+" χάρτη."
+
+#: ../../docs/user_manual/map_views/map_view.rst:869
+msgid ""
+":guilabel:`Opacity`: You can make the underlying layer in the map canvas "
+"visible with this tool. Use the slider to adapt the visibility of your "
+"vector layer to your needs. You can also make a precise definition of the "
+"percentage of visibility in the menu beside the slider."
+msgstr ""
+":guilabel:`Αδιαφάνεια`: Μπορείτε να κάνετε ορατό το υποκείμενο επίπεδο στον "
+"καμβά χάρτη με αυτό το εργαλείο. Χρησιμοποιήστε το ρυθμιστικό για να "
+"προσαρμόσετε την ορατότητα του διανυσματικού σας επιπέδου στις ανάγκες σας. "
+"Μπορείτε επίσης να ορίσετε ακριβώς το ποσοστό ορατότητας στο μενού δίπλα στο"
+" ρυθμιστικό."
+
+#: ../../docs/user_manual/map_views/map_view.rst:873
+msgid ""
+":guilabel:`Blending mode` at the :guilabel:`Layer` level: You can achieve "
+"special rendering effects with these tools that you may previously only know"
+" from graphics programs. The pixels of your overlaying and underlying layers"
+" are mixed through the settings described in :ref:`blend-modes`."
+msgstr ""
+":guilabel:`Λειτουργία blending` στο επίπεδο :guilabel:`Επίπεδο`: Μπορείτε να"
+" πετύχετε ειδικά εφέ απεικόνισης με αυτά τα εργαλεία που ίσως γνωρίζατε μόνο"
+" από προγράμματα γραφικών. Τα pixels των επικαλυπτόμενων και υποκείμενων "
+"επιπέδων σας αναμειγνύονται μέσω των ρυθμίσεων που περιγράφονται στο "
+":ref:`blend-modes`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:877
+msgid ""
+"Apply :ref:`paint effects <draw_effects>` on all the layer features with the"
+" :guilabel:`Draw Effects` button."
+msgstr ""
+"Εφαρμόστε :ref:`paint effects <draw_effects>` σε όλα τα χαρακτηριστικά του "
+"επιπέδου με το κουμπί :guilabel:`Σχέδιο εφέ`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:880
+msgid ""
+"Some of these options are accessible from the feature annotation "
+":guilabel:`Symbology` properties."
+msgstr ""
+"Ορισμένες από αυτές τις επιλογές είναι προσβάσιμες από τις ιδιότητες "
+":guilabel:`Συμβολολογία` της σημείωσης χαρακτηριστικού."
+
+#: ../../docs/user_manual/map_views/map_view.rst:884
+msgid "Interacting with features"
+msgstr "Αλληλεπίδραση με χαρακτηριστικά"
+
+#: ../../docs/user_manual/map_views/map_view.rst:886
+msgid ""
+"The Feature annotations have dedicated tools for creation depending on their"
+" type."
+msgstr ""
+"| Κείμενο     | |actionText| :sup:`Create Text Annotation at Point` | "
+"Αριστερό κλικ στο map canvas."
+"                                                       | |          "
+"+-----------------------------------------------------+-------------------------------------------------------------------------------------+"
+" |          | |textAlongLine| :sup:`Create Text Annotation        | Αριστερό"
+" κλικ για να προσθέσετε vertices στο text basement line geometry,"
+"                      | |          | along Line`"
+"                                         | και δεξί κλικ για να τελειώσετε."
+"                                                             | |          |"
+"                                                     | Όπως παραπάνω, "
+"ψηφιοποίηση features capabilities είναι επίσης διαθέσιμες."
+"                      | |          "
+"+-----------------------------------------------------+-------------------------------------------------------------------------------------+"
+" |          | |textInsideRect| :sup:`Create Text Annotation       | Draw το "
+"ορθογώνιο box του κειμένου, κάνοντας αριστερό κλικ για να προσθέσετε μια "
+"πρώτη γωνία          | |          | In Rectangle`"
+"                                       | και αριστερό κλικ ξανά για να "
+"προσθέσετε την αντίθετη.                                    |"
+
+#: ../../docs/user_manual/map_views/map_view.rst:888
+msgid "Creating feature annotation"
+msgstr "Δημιουργία σημείωσης χαρακτηριστικού"
+
+#: ../../docs/user_manual/map_views/map_view.rst:893
+msgid "Family / based on"
+msgstr "Οικογένεια / βασισμένο σε"
+
+#: ../../docs/user_manual/map_views/map_view.rst:893
+msgid "Annotation tool"
+msgstr "Εργαλείο σημείωσης"
 
 #: ../../docs/user_manual/map_views/map_view.rst:893
 msgid "Procedure"
@@ -268,17 +2540,680 @@ msgstr "Διαδικασία"
 msgid "Geometry"
 msgstr "Γεωμετρία"
 
+#: ../../docs/user_manual/map_views/map_view.rst:896
+msgid "This is like digitizing a point, line or polygon vector feature."
+msgstr ""
+"Αυτό είναι σαν να ψηφιοποιείτε ένα vector χαρακτηριστικό σημείου, γραμμής ή "
+"πολυγώνου."
+
+#: ../../docs/user_manual/map_views/map_view.rst:898
+msgid ""
+"All the usual shortcuts for creating features apply when creating annotation"
+" items. A line or polygon annotation is drawn by left-clicking once for each"
+" vertex, with a final right mouse click to complete the shape. Snapping can "
+"be enabled while you draw, you can use the :guilabel:`Advanced Digitizing "
+"Tools` to precisely place vertices, and even switch the :ref:`drawing tools "
+"<drawing_methods>` to for example the streaming mode for completely free-"
+"form shapes."
+msgstr ""
+"Όλες οι συνηθισμένες συντομεύσεις για τη δημιουργία χαρακτηριστικών ισχύουν "
+"όταν δημιουργείτε στοιχεία σημείωσης. Μια σημείωση γραμμής ή πολυγώνου "
+"σχεδιάζεται κάνοντας αριστερό κλικ μία φορά για κάθε κορυφή, με ένα τελικό "
+"δεξί κλικ του ποντικιού για να ολοκληρωθεί το σχήμα. Το snapping μπορεί να "
+"ενεργοποιηθεί ενώ σχεδιάζετε, μπορείτε να χρησιμοποιήσετε τα "
+":guilabel:`Advanced Digitizing Tools` για να τοποθετήσετε με ακρίβεια τις "
+"κορυφές, και ακόμα και να αλλάξετε τα :ref:`drawing tools <drawing_methods>`"
+" π.χ. στη λειτουργία streaming για εντελώς ελεύθερα σχήματα."
+
+#: ../../docs/user_manual/map_views/map_view.rst:905
+msgid "Text"
+msgstr "Κείμενο"
+
+#: ../../docs/user_manual/map_views/map_view.rst:905
+msgid "Left-click on the map canvas."
+msgstr "Αριστερό κλικ στον καμβά χάρτη."
+
+#: ../../docs/user_manual/map_views/map_view.rst:907
+msgid ""
+"Left-click to add vertices to the text basement line geometry, and right-"
+"click to end. As above, digitizing features capabilities are also available."
+msgstr ""
+"Αριστερό κλικ για προσθήκη κορυφών στη γεωμετρία της βασικής γραμμής του "
+"κειμένου, και δεξί κλικ για τέλος. Όπως παραπάνω, οι δυνατότητες "
+"ψηφιοποίησης χαρακτηριστικών είναι επίσης διαθέσιμες."
+
+#: ../../docs/user_manual/map_views/map_view.rst:911
+msgid "|textInsideRect| :sup:`Create Text Annotation In Rectangle`"
+msgstr "|textInsideRect| :sup:`Δημιουργία σημείωσης κειμένου σε ορθογώνιο`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:911
+msgid ""
+"Draw the rectangle box of the text, by left-clicking to add a first corner "
+"and left-clicking again to add the opposite one."
+msgstr ""
+"Σχεδιάστε το ορθογώνιο πλαίσιο του κειμένου, κάνοντας αριστερό κλικ για να "
+"προσθέσετε μια πρώτη γωνία και αριστερό κλικ ξανά για να προσθέσετε την "
+"απέναντι."
+
+#: ../../docs/user_manual/map_views/map_view.rst:914
+msgid "Picture"
+msgstr "Εικόνα"
+
+#: ../../docs/user_manual/map_views/map_view.rst:914
+msgid ""
+"Draw the rectangle box of the picture, by left-clicking to add a first "
+"corner and left-clicking again to add the opposite one. Then pick an image "
+"or SVG file from the file explorer."
+msgstr ""
+"Σχεδιάστε το ορθογώνιο πλαίσιο της εικόνας, κάνοντας αριστερό κλικ για να "
+"προσθέσετε μια πρώτη γωνία και αριστερό κλικ ξανά για να προσθέσετε την "
+"απέναντι. Στη συνέχεια, επιλέξτε μια εικόνα ή αρχείο SVG από τον file "
+"explorer."
+
+#: ../../docs/user_manual/map_views/map_view.rst:919
+msgid ""
+"Unlike common layers, an annotation layer does not need to be active before "
+"you select its features. Simply grab the |select| :sup:`Modify Annotations` "
+"tool and you will be able to interact with any feature annotation:"
+msgstr "Feature symbology ................."
+
+#: ../../docs/user_manual/map_views/map_view.rst:923
+msgid ""
+"**Selection**: left-click on the annotation. By default, annotations are "
+"rendered in the order of creation, meaning that recent annotations will be "
+"placed on top of older. You may need to play with the Z-index property of "
+"features in order to select ones they would sit above."
+msgstr ""
+"**Επιλογή**: αριστερό κλικ στην σημείωση. Προεπιλεγμένα, οι σημειώσεις "
+"απεικονίζονται με τη σειρά δημιουργίας, που σημαίνει ότι οι πρόσφατες "
+"σημειώσεις θα τοποθετηθούν πάνω από τις παλαιότερες. Μπορεί να χρειαστεί να "
+"παίξετε με την ιδιότητα Z-index των χαρακτηριστικών για να επιλέξετε αυτές "
+"που θα κάθονται πάνω από αυτές."
+
+#: ../../docs/user_manual/map_views/map_view.rst:928
+msgid ""
+"**Moving**: Left click on a selected annotation item to start moving it. A "
+"right-click or pressing :kbd:`Esc` key cancels the move, while a second left"
+" click will confirm the move. The displacement can also be controlled "
+"pressing the cursor keys:"
+msgstr ""
+"**Μετακίνηση**: Αριστερό κλικ σε ένα επιλεγμένο στοιχείο σημείωσης για να "
+"αρχίσει η μετακίνησή του. Ένα δεξί κλικ ή το πάτημα του πλήκτρου :kbd:`Esc` "
+"ακυρώνει την μετακίνηση, ενώ ένα δεύτερο αριστερό κλικ θα επιβεβαιώσει την "
+"μετακίνηση. Η μετατόπιση μπορεί επίσης να ελεγχθεί πατώντας τα πλήκτρα "
+"δρομέα:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:933
+msgid ":kbd:`Shift+key` for big movement"
+msgstr ":kbd:`Shift+key` για μεγάλη μετακίνηση"
+
+#: ../../docs/user_manual/map_views/map_view.rst:934
+msgid ":kbd:`Alt+key` for ``1 px`` movement"
+msgstr ":kbd:`Alt+key` για μετακίνηση ``1 px``"
+
+#: ../../docs/user_manual/map_views/map_view.rst:935
+msgid ""
+"**Geometry modification**: move over an annotation and purple squares are "
+"displayed on nodes of its underlying geometry. Left-click on the square, "
+"move and click again. For linear or polygonal annotations, double-clicking a"
+" segment will add a new vertex."
+msgstr ""
+"**Τροποποίηση γεωμετρίας**: μετακινήστε πάνω από μια σημείωση και μωβ "
+"τετράγωνα εμφανίζονται στους κόμβους της υποκείμενης γεωμετρίας της. "
+"Αριστερό κλικ στο τετράγωνο, μετακίνηση και κλικ ξανά. Για γραμμικές ή "
+"πολυγωνικές σημειώσεις, το διπλό κλικ σε ένα τμήμα θα προσθέσει μια νέα "
+"κορυφή."
+
+#: ../../docs/user_manual/map_views/map_view.rst:939
+msgid ""
+"**Delete**: Pressing the :kbd:`Del` or :kbd:`Backspace` key while an "
+"annotation is selected will delete that annotation"
+msgstr ""
+"**Διαγραφή**: Το πάτημα του πλήκτρου :kbd:`Del` ή :kbd:`Backspace` ενώ μια "
+"σημείωση είναι επιλεγμένη θα διαγράψει αυτή την σημείωση"
+
+#: ../../docs/user_manual/map_views/map_view.rst:941
+msgid ":ref:`Change feature symbology <annotation_feature_symbology>`"
+msgstr ":ref:`Change feature symbology <annotation_feature_symbology>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:946
+msgid "Feature symbology"
+msgstr "Συμπολογία Χαρακτηριστικών"
+
+#: ../../docs/user_manual/map_views/map_view.rst:948
+msgid ""
+"A selected annotation will display its :guilabel:`Symbology` properties in "
+"the :guilabel:`Layer styling` panel."
+msgstr "* Για text annotation at point, είναι επίσης δυνατό να:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:951
+msgid ""
+"For polygon, polyline and marker annotations, you can modify the appearance "
+"using full capabilities of the :ref:`symbol properties <symbol-selector>`"
+msgstr ""
+"Για σημειώσεις πολυγώνου, πολυγραμμής και δείκτη, μπορείτε να τροποποιήσετε "
+"την εμφάνιση χρησιμοποιώντας πλήρεις δυνατότητες των :ref:`ιδιοτήτων "
+"συμβόλου <symbol-selector>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:953
+msgid ""
+"For text-based annotations, an area with text editing tools helps you "
+"construct the string to display. It can be multiline, use HTML formatting "
+"and rely on QGIS expression functions. You can moreover modify the "
+"appearance using full capabilities of the :ref:`text format properties "
+"<text_format>`."
+msgstr ""
+"Για κειμενικές σημειώσεις, μια περιοχή με εργαλεία επεξεργασίας κειμένου σας"
+" βοηθά να κατασκευάσετε τη συμβολοσειρά προς εμφάνιση. Μπορεί να είναι "
+"πολλαπλών γραμμών, να χρησιμοποιεί μορφοποίηση HTML και να βασίζεται σε "
+"συναρτήσεις εκφράσεων του QGIS. Επιπλέον, μπορείτε να τροποποιήσετε την "
+"εμφάνιση χρησιμοποιώντας πλήρεις δυνατότητες των :ref:`ιδιοτήτων μορφής "
+"κειμένου <text_format>`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:958
+msgid "Depending on the type of annotation, additional options are available."
+msgstr ""
+"* ορίσετε την κειμένου :guilabel:`Horizontal alignment` (αριστερά, κέντρο, "
+"δεξιά ή justify) και :guilabel:`Vertical alignment` (top, vertical center ή "
+"bottom) στο ορθογώνιο box * διαμορφώστε για το ορθογώνιο, την απόσταση "
+":guilabel:`Margins` στις μονάδες της επιλογής σας, τα χρώματα "
+":guilabel:`Frame` και :guilabel:`Background`. * Picture annotations σας "
+"επιτρέπουν να εμφανίσετε μια :guilabel:`Raster image` ή μια :guilabel:`SVG "
+"image`, χρησιμοποιώντας το :ref:`embedded_file_selector`. Η τοποθέτηση και "
+"το μέγεθος της εικόνας μπορούν να οριστούν ως:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:960
+msgid "For text annotation at point, it is also possible to:"
+msgstr "Για κειμενική σημείωση σε σημείο, είναι επίσης δυνατό να:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:962
+msgid ""
+"set the text :guilabel:`Alignment` (left, center or right of the anchor "
+"point)"
+msgstr ""
+"να ορίσετε την :guilabel:`Ευθυγράμμιση` του κειμένου (αριστερά, κέντρο ή "
+"δεξιά του σημείου άγκυρας)"
+
+#: ../../docs/user_manual/map_views/map_view.rst:963
+msgid ""
+"configure whether the text should :guilabel:`Ignore map rotation` or "
+":guilabel:`Rotate with map`. In both cases, a custom :guilabel:`Angle` can "
+"be set for the feature orientation."
+msgstr ""
+"να διαμορφώσετε αν το κείμενο πρέπει να :guilabel:`Αγνοεί την Περιστροφή "
+"Χάρτη` ή :guilabel:`Περιστρέφεται με τον Χάρτη`. Και στις δύο περιπτώσεις, "
+"μπορεί να οριστεί μια προσαρμοσμένη :guilabel:`Γωνία` για τον προσανατολισμό"
+" του χαρακτηριστικού."
+
+#: ../../docs/user_manual/map_views/map_view.rst:965
+msgid ""
+"For text annotation along a line, configure an :guilabel:`Offset from line` "
+"in the unit of your choice"
+msgstr ""
+"Για κειμενική σημείωση κατά μήκος γραμμής, διαμορφώστε μια "
+":guilabel:`Μετατόπιση από Γραμμή` στη μονάδα της επιλογής σας"
+
+#: ../../docs/user_manual/map_views/map_view.rst:967
+msgid "For text annotation in rectangle, it is also possible to:"
+msgstr "Για κειμενική σημείωση σε ορθογώνιο, είναι επίσης δυνατό να:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:969
+msgid ""
+"set the text :guilabel:`Horizontal alignment` (left, center, right or "
+"justify) and :guilabel:`Vertical alignment` (top, vertical center or bottom)"
+" in the rectangle box"
+msgstr ""
+"να ορίσετε την :guilabel:`Οριζόντια Ευθυγράμμιση` του κειμένου (αριστερά, "
+"κέντρο, δεξιά ή πλήρης στοίχιση) και την :guilabel:`Κατακόρυφη Ευθυγράμμιση`"
+" (πάνω, κατακόρυφο κέντρο ή κάτω) στο ορθογώνιο πλαίσιο"
+
+#: ../../docs/user_manual/map_views/map_view.rst:971
+msgid ""
+"configure for the rectangle, the :guilabel:`Margins` distance in the units "
+"of your choice, the :guilabel:`Frame` and :guilabel:`Background` colors."
+msgstr ""
+"να διαμορφώσετε για το ορθογώνιο την απόσταση :guilabel:`Περιθωρίων` στις "
+"μονάδες της επιλογής σας, τα χρώματα :guilabel:`Πλαισίου` και "
+":guilabel:`Φόντου`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:973
+msgid ""
+"Picture annotations allow you to display a :guilabel:`Raster image` or an "
+":guilabel:`SVG image`, using the :ref:`embedded_file_selector`. The "
+"placement and size of the picture can be set as:"
+msgstr ""
+"Οι εικονικές σημειώσεις σας επιτρέπουν να εμφανίσετε μια :guilabel:`Ψηφιδωτή"
+" Εικόνα` ή μια :guilabel:`Εικόνα SVG`, χρησιμοποιώντας τον "
+":ref:`embedded_file_selector`. Η θέση και το μέγεθος της εικόνας μπορούν να "
+"οριστούν ως:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:977
+msgid ""
+":guilabel:`Scale dependent size`: the picture scales with the map, appearing"
+" larger when zooming in and smaller when zooming out. The size is defined by"
+" a single reference size in map units (e.g. meters or degrees, depending on "
+"the layer’s CRS). With |checkbox| :guilabel:`Lock aspect ratio`, you can "
+"keep the annotation size proportional to the embedded picture size, or "
+"stretch the picture to fill the annotation extent."
+msgstr ""
+":guilabel:`Μέγεθος ανάλογο της Κλίμακας`: η εικόνα κλιμακώνεται με τον "
+"χάρτη, εμφανιζόμενη μεγαλύτερη κατά το ζουμ-in και μικρότερη κατά το ζουμ-"
+"out. Το μέγεθος ορίζεται από ένα ενιαίο αναφορικό μέγεθος σε μονάδες χάρτη "
+"(π.χ. μέτρα ή μοίρες, ανάλογα με το CRS του επιπέδου). Με το |checkbox| "
+":guilabel:`Κλείδωμα Αναλογίας Διαστάσεων`, μπορείτε να διατηρήσετε το "
+"μέγεθος της σημείωσης ανάλογο του μεγέθους της ενσωματωμένης εικόνας, ή να "
+"τεντώσετε την εικόνα ώστε να γεμίσει την έκταση της σημείωσης."
+
+#: ../../docs/user_manual/map_views/map_view.rst:983
+msgid ""
+":guilabel:`Fixed size`: the picture annotation maintains a constant size in "
+"screen or output units (e.g. pixels or millimeters), regardless of the map "
+"scale. The :guilabel:`Width` and :guilabel:`Height` of the annotation can be"
+" filled separatey or adjusted proportionally to the embedded picture size."
+msgstr ""
+":guilabel:`Σταθερό Μέγεθος`: η εικονική σημείωση διατηρεί σταθερό μέγεθος σε"
+" μονάδες οθόνης ή εξόδου (π.χ. pixel ή χιλιοστά), ανεξάρτητα από την κλίμακα"
+" του χάρτη. Το :guilabel:`Πλάτος` και το :guilabel:`Ύψος` της σημείωσης "
+"μπορούν να συμπληρωθούν ξεχωριστά ή να προσαρμοστούν αναλογικά στο μέγεθος "
+"της ενσωματωμένης εικόνας."
+
+#: ../../docs/user_manual/map_views/map_view.rst:987
+msgid ""
+":guilabel:`Relative to map`: the picture annotation will always be rendered "
+"at the same position relative to the map canvas bounds, regardless of the "
+"map scale. The :guilabel:`Width` and :guilabel:`Height` of the annotation "
+"can be filled separatey or adjusted proportionally to the embedded picture "
+"size."
+msgstr ""
+":guilabel:`Σχετικό με τον Χάρτη`: η εικονική σημείωση θα αποδίδεται πάντα "
+"στην ίδια θέση σε σχέση με τα όρια του καμβά χάρτη, ανεξάρτητα από την "
+"κλίμακα του χάρτη. Το :guilabel:`Πλάτος` και το :guilabel:`Ύψος` της "
+"σημείωσης μπορούν να συμπληρωθούν ξεχωριστά ή να προσαρμοστούν αναλογικά στο"
+" μέγεθος της ενσωματωμένης εικόνας."
+
+#: ../../docs/user_manual/map_views/map_view.rst:992
+msgid ""
+"Moreover, you can enable display of the :guilabel:`Frame` and "
+":guilabel:`Background` of the rectangle box, and configure them using "
+":ref:`fill symbols <vector_fill_symbols>`."
+msgstr ""
+"θα σας κάνει να πάρετε την παλιά-στυλ balloon annotation εμφάνισή τους."
+
+#: ../../docs/user_manual/map_views/map_view.rst:995
+msgid ""
+"For text at point, text inside rectangle and picture annotations, you can "
+":guilabel:`Show callout` when the picture or text anchor point is offset "
+"from its default placement. To create a callout for an annotation:"
+msgstr ""
+"Για κείμενο σε σημείο, κείμενο μέσα σε ορθογώνιο και εικονικές σημειώσεις, "
+"μπορείτε να :guilabel:`Εμφάνιση Κλήσης` όταν το σημείο άγκυρας της εικόνας ή"
+" του κειμένου είναι μετατοπισμένο από την προεπιλεγμένη τοποθέτησή του. Για "
+"να δημιουργήσετε μια κλήση για μια σημείωση:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:999
+msgid "Select the annotation item"
+msgstr "Επιλέξτε το στοιχείο σημείωσης"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1000
+msgid ""
+"Move the anchor point, i.e., click the central and green :kbd:`X` node and "
+"click at the new placement"
+msgstr ""
+"Μετακινήστε το σημείο άγκυρας, δηλαδή, κάντε κλικ στον κεντρικό και πράσινο "
+"κόμβο :kbd:`X` και κάντε κλικ στη νέα τοποθέτηση"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1001
+msgid ""
+"In the annotation properties, press the :guilabel:`...` button to configure "
+"the :ref:`callout properties <labels_callouts>`."
+msgstr ""
+"Στις ιδιότητες της σημείωσης, πατήστε το κουμπί :guilabel:`...` για να "
+"διαμορφώσετε τις :ref:`ιδιότητες κλήσης <labels_callouts>`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1004
+msgid ""
+"Applying a balloon callout to a text or picture annotation will make you get"
+" their old-style balloon annotation display."
+msgstr ""
+"Η εφαρμογή μιας φουσκάλας-κλήσης σε κειμενική ή εικονική σημείωση θα σας "
+"δώσει την παλιά εμφάνιση σημείωσης-φουσκάλας τους."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1007
+msgid ""
+"Configure a |unchecked| :guilabel:`Reference scale`: indicates the map scale"
+" at which symbol or text sizes which use paper-based units (such as "
+"millimeters or points) relate to. The sizes will be scaled accordingly "
+"whenever the map is viewed at a different scale. For instance, a line "
+"feature wide of 2mm at 1:2000 :guilabel:`Reference scale` will be rendered "
+"using 4mm when the map is viewed at 1:1000."
+msgstr ""
+"Διαμορφώστε μια |unchecked| :guilabel:`Αναφορική Κλίμακα`: υποδεικνύει την "
+"κλίμακα χάρτη στην οποία αναφέρονται τα μεγέθη συμβόλων ή κειμένου που "
+"χρησιμοποιούν μονάδες βασισμένες στο χαρτί (όπως χιλιοστά ή σημεία). Τα "
+"μεγέθη θα κλιμακωθούν αναλόγως όποτε ο χάρτης προβάλλεται σε διαφορετική "
+"κλίμακα. Για παράδειγμα, ένα γραμμικό χαρακτηριστικό πλάτους 2mm στην "
+":guilabel:`Αναφορική Κλίμακα` 1:2000 θα αποδοθεί με 4mm όταν ο χάρτης "
+"προβάλλεται στο 1:1000."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1012
+msgid ""
+"Set a :guilabel:`Z-index`: a feature with a higher index is placed on top of"
+" features with lower index. A convenient setting for both feature display "
+"and selection."
+msgstr ""
+"Ορίστε ένα :guilabel:`Z-index`: ένα χαρακτηριστικό με υψηλότερο δείκτη "
+"τοποθετείται πάνω από χαρακτηριστικά με χαμηλότερο δείκτη. Μια βολική "
+"ρύθμιση τόσο για την εμφάνιση όσο και για την επιλογή χαρακτηριστικών."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1015
+msgid ""
+"Modify some of the :ref:`Layer rendering <annotationslayer_rendering>` "
+"settings"
+msgstr ""
+"Τροποποιήστε μερικές από τις :ref:`ρυθμίσεις Απόδοσης Επιπέδου "
+"<annotationslayer_rendering>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1020
+msgid "Balloon annotations"
+msgstr "Example of a HTML balloon annotation"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1022
+msgid ""
+"You can add balloon annotations through :menuselection:`Edit --> Add "
+"Annotation -->` menu or from the :guilabel:`Annotations Toolbar`:"
+msgstr ""
+"Για να προσθέσετε μια balloon annotation, επιλέξτε το corresponding tool και"
+" κάντε κλικ στο map canvas. Προστίθεται μια κενή φούσκα. Κάντε διπλό κλικ σε"
+" αυτή και ανοίγει ένα διάλογο με διάφορες επιλογές. Αυτός ο διάλογος είναι "
+"σχεδόν ο ίδιος για όλους τους τύπους annotations:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1025
+msgid ""
+"|htmlAnnotation| :sup:`HTML Annotation` to display a HTML-formatted string "
+"or a whole :file:`HTML` file as an annotation."
+msgstr ""
+"|htmlAnnotation| :sup:`Κειμενική Σημείωση HTML` για να εμφανίσετε μια "
+"συμβολοσειρά μορφοποιημένη σε HTML ή ένα ολόκληρο αρχείο :file:`HTML` ως "
+"σημείωση."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1027
+msgid ""
+"|formAnnotation| :sup:`Form Annotation`: useful to display attributes of a "
+"vector layer in a customized :file:`.ui` file. This is similar to the "
+":ref:`custom attribute forms <provide_ui_file>`, but displayed in an "
+"annotation item."
+msgstr ""
+"|formAnnotation| :sup:`Σημείωση Φόρμας`: χρήσιμη για να εμφανίσετε ιδιότητες"
+" ενός διανυσματικού επιπέδου σε ένα προσαρμοσμένο αρχείο :file:`.ui`. Αυτό "
+"είναι παρόμοιο με τις :ref:`προσαρμοσμένες φόρμες ιδιοτήτων "
+"<provide_ui_file>`, αλλά εμφανίζεται σε ένα στοιχείο σημείωσης."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1037
+msgid "Example of a HTML balloon annotation"
+msgstr ""
+"* :guilabel:`Frame style`: ορίζει το frame background color, transparency, "
+"stroke color ή width της φούσκας χρησιμοποιώντας QGIS symbols. * "
+":guilabel:`Contents margins`: ορίζει εσωτερικά περιθώρια του annotation "
+"frame. * |checkbox| :guilabel:`Live update` σας επιτρέπει να live preview "
+"τις αλλαγές σας."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1040
+msgid ""
+"To add a balloon annotation, select the corresponding tool and click on the "
+"map canvas. An empty balloon is added. Double-click on it and a dialog opens"
+" with various options. This dialog is almost the same for all the annotation"
+" types:"
+msgstr "Όταν ένα balloon annotation tool είναι ενεργό, μπορείτε επίσης να:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1044
+msgid ""
+":guilabel:`File`: Fill it with the path to a :file:`.html` or :file:`.ui` "
+"file, depending on the type of annotation, to serve as contents of the "
+"annotation."
+msgstr ""
+":guilabel:`Αρχείο`: Συμπληρώστε το με τη διαδρομή προς ένα αρχείο "
+":file:`.html` ή :file:`.ui`, ανάλογα με τον τύπο της σημείωσης, για να "
+"χρησιμεύσει ως περιεχόμενα της σημείωσης."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1046
+msgid ""
+":guilabel:`Source`: Only available for HTML annotations, it allows to serve "
+"the annotation with a plain or HTML-formatted text instead of a file."
+msgstr ""
+":guilabel:`Source`: Διαθέσιμο μόνο για HTML annotations, επιτρέπει να "
+"σερβίρετε το annotation με απλό ή HTML-μορφοποιημένο κείμενο αντί για "
+"αρχείο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1048
+msgid ""
+"|checkbox| :guilabel:`Fixed map position`: when unchecked, the balloon "
+"placement is based on a screen position (instead of the map), meaning that "
+"it's always shown regardless of the map canvas extent."
+msgstr ""
+"|checkbox| :guilabel:`Fixed map position`: όταν είναι απενεργοποιημένο, η "
+"διάταξη του balloon βασίζεται σε θέση οθόνης (αντί για τον χάρτη), που "
+"σημαίνει ότι εμφανίζεται πάντα ανεξάρτητα από την έκταση του καμβά χάρτη."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1051
+msgid ""
+":guilabel:`Linked layer`: associates the annotation with a map layer, making"
+" it visible only when that layer is visible."
+msgstr ""
+":guilabel:`Linked layer`: συσχετίζει το annotation με ένα επίπεδο χάρτη, "
+"κάνοντάς το ορατό μόνο όταν είναι ορατό αυτό το επίπεδο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1053
+msgid ""
+":guilabel:`Map marker`: using :ref:`QGIS symbols <symbol-selector>`, sets "
+"the symbol to display at the balloon anchor position (shown only when "
+":guilabel:`Fixed map position` is checked)."
+msgstr ""
+":guilabel:`Map marker`: χρησιμοποιώντας :ref:`QGIS symbols <symbol-"
+"selector>`, ορίζει το σύμβολο που θα εμφανιστεί στη θέση αγκύρωσης του "
+"balloon (εμφανίζεται μόνο όταν είναι επιλεγμένο το :guilabel:`Fixed map "
+"position`)."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1056
+msgid ""
+":guilabel:`Frame style`: sets the frame background color, transparency, "
+"stroke color or width of the balloon using QGIS symbols."
+msgstr ""
+":guilabel:`Frame style`: ορίζει το χρώμα φόντου του πλαισίου, τη διαφάνεια, "
+"το χρώμα ή το πλάτος της γραμμής περιγράμματος του balloon χρησιμοποιώντας "
+"σύμβολα QGIS."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1058
+msgid ""
+":guilabel:`Contents margins`: sets interior margins of the annotation frame."
+msgstr ""
+":guilabel:`Contents margins`: ορίζει τα εσωτερικά περιθώρια του πλαισίου του"
+" annotation."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1059
+msgid ""
+"|checkbox| :guilabel:`Live update` allows you to live preview your changes."
+msgstr ""
+"|checkbox| :guilabel:`Live update` σας επιτρέπει να κάνετε live "
+"προεπισκόπηση των αλλαγών σας."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1061
+msgid "When a balloon annotation tool is active, you can also:"
+msgstr "pair: Tools; Measure"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1063
+msgid "Select an annotation"
+msgstr "Επιλέξτε ένα annotation"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1064
+msgid "Resize an annotation"
+msgstr "Αλλάξτε το μέγεθος ενός annotation"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1065
+msgid ""
+"Move an annotation by map position (by dragging the map marker) or by moving"
+" only the balloon."
+msgstr ""
+"Μετακινήστε ένα annotation με τη θέση χάρτη (σύροντας το map marker) ή "
+"μετακινώντας μόνο το balloon."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1066
+msgid ""
+"Delete an annotation: select it and either press the :kbd:`Del` or "
+":kbd:`Backspace` button, or double-click it and press the :guilabel:`Delete`"
+" button in the properties dialog."
+msgstr ""
+"Διαγράψτε ένα annotation: επιλέξτε το και πατήστε είτε το κουμπί :kbd:`Del` "
+"είτε :kbd:`Backspace`, ή κάντε διπλό κλικ και πατήστε το κουμπί "
+":guilabel:`Delete` στο παράθυρο διαλόγου ιδιοτήτων."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1068
+msgid "Right-click and in the contextual menu:"
+msgstr "Δεξί κλικ και στο συμφραζόμενο μενού:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1070
+msgid ""
+"|editCopy| :guilabel:`Copy coordinate` of the annotation's map marker in "
+"various CRS"
+msgstr ""
+"|editCopy| :guilabel:`Copy coordinate` του map marker του annotation σε "
+"διάφορα CRS"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1071
+msgid ""
+"|toggleEditing| :guilabel:`Edit` properties of the annotation. Same as "
+"double-clicking the annotation."
+msgstr ""
+"|toggleEditing| :guilabel:`Edit` ιδιότητες του annotation. Όμοιο με το διπλό"
+" κλικ στο annotation."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1487
 msgid "toggleEditing"
 msgstr "toggleEditing"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1072
+msgid "|deleteSelected| :guilabel:`Delete` the annotation"
+msgstr "|deleteSelected| :guilabel:`Delete` το annotation"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1080
+msgid "Measuring"
+msgstr ""
+"* interactive measurement tools |measure| * μέτρηση στο |calculateField| "
+":sup:`Field Calculator` * derived measurements στο :ref:`identify` εργαλείο "
+"* το vector analysis tool: :menuselection:`Vector --> Geometry Tools --> "
+"Export/Add Geometry Columns`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1083
+msgid "General information"
+msgstr ""
+"Η μέτρηση λειτουργεί εντός projected coordinate systems (π.χ., UTM) και "
+"unprojected data. Τα πρώτα τρία measuring tools συμπεριφέρονται ισότιμα με "
+"τις global project settings:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1085
+msgid "QGIS provides four means of measuring geometries:"
+msgstr ""
+"* Σε αντίθεση με τα περισσότερα άλλα GIS, το προεπιλεγμένο measurement "
+"metric είναι ellipsoidal, χρησιμοποιώντας το ellipsoid που ορίζεται στο"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1087
+msgid "interactive measurement tools |measure|"
+msgstr "διαδραστικά εργαλεία μέτρησης |measure|"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1418
 msgid "measure"
 msgstr "measure"
 
+#: ../../docs/user_manual/map_views/map_view.rst:1088
+msgid "measuring in the |calculateField| :sup:`Field Calculator`"
+msgstr "μέτρηση στο |calculateField| :sup:`Field Calculator`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1394
 msgid "calculateField"
 msgstr "calculateField"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1089
+msgid "derived measurements in the :ref:`identify` tool"
+msgstr "παράγωγες μετρήσεις στο εργαλείο :ref:`identify`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1090
+msgid ""
+"the vector analysis tool: :menuselection:`Vector --> Geometry Tools --> "
+"Export/Add Geometry Columns`"
+msgstr ""
+"το εργαλείο διανυσματικής ανάλυσης: :menuselection:`Vector --> Geometry "
+"Tools --> Export/Add Geometry Columns`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1093
+msgid ""
+"Measuring works within projected coordinate systems (e.g., UTM) and "
+"unprojected data. The first three measuring tools behave equally to global "
+"project settings:"
+msgstr ""
+"Ωστόσο, ούτε το identify tool ούτε ο field calculator θα transform τα "
+"δεδομένα σας στο project CRS πριν τη μέτρηση. Αν θέλετε να το επιτύχετε "
+"αυτό, έχετε να χρησιμοποιήσετε το vector analysis tool: "
+":menuselection:`Vector --> Geometry Tools --> Add Geometry Attributes...`. "
+"Εδώ, η μέτρηση είναι planimetric, εκτός αν επιλέξετε την ellipsoidal "
+"μέτρηση."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1096
+msgid ""
+"Unlike most other GIS, the default measurement metric is ellipsoidal, using "
+"the ellipsoid defined in :menuselection:`Project --> Properties... --> "
+"General`. This is true both when geographic and projected coordinate systems"
+" are defined for the project."
+msgstr ""
+"Σε αντίθεση με τα περισσότερα άλλα GIS, η προεπιλεγμένη μετρική μέτρησης "
+"είναι ελλειψοειδής, χρησιμοποιώντας το ελλειψοειδές που ορίζεται στο "
+":menuselection:`Project --> Properties... --> General`. Ισχύει και όταν "
+"ορίζονται γεωγραφικά και προβεβλημένα συστήματα συντεταγμένων για το έργο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1100
+msgid ""
+"If you want to calculate the projected/planimetric area or distance using "
+"cartesian maths, the measurement ellipsoid has to be set to "
+"\"None/Planimetric\" (:menuselection:`Project --> Properties... --> "
+"General`). However, with a geographic (ie unprojected) CRS defined for the "
+"data and project, area and distance measurement will be ellipsoidal."
+msgstr ""
+"Αν θέλετε να υπολογίσετε την προβεβλημένη/planimetric έκταση ή απόσταση "
+"χρησιμοποιώντας καρτεσιανά μαθηματικά, το ελλειψοειδές μέτρησης πρέπει να "
+"οριστεί σε \"None/Planimetric\" (:menuselection:`Project --> Properties... "
+"--> General`). Ωστόσο, με ένα γεωγραφικό (δηλ. μη προβεβλημένο) CRS ορισμένο"
+" για τα δεδομένα και το έργο, η μέτρηση περιοχής και απόστασης θα είναι "
+"ελλειψοειδής."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1106
+msgid ""
+"However, neither the identify tool nor the field calculator will transform "
+"your data to the project CRS before measuring. If you want to achieve this, "
+"you have to use the vector analysis tool: :menuselection:`Vector --> "
+"Geometry Tools --> Add Geometry Attributes...`. Here, measurement is "
+"planimetric, unless you choose the ellipsoidal measurement."
+msgstr ""
+"Για το :guilabel:`Measure Line` και το :guilabel:`Measure Area` οι μετρήσεις"
+" μπορούν να γίνουν σε |radioButtonOn| :guilabel:`Cartesian` ή "
+"|radioButtonOn| :guilabel:`Ellipsoidal` measure."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1113
+msgid "Measure length, areas, bearings and angles interactively"
+msgstr ""
+"Κατά τη μέτρηση length ή area, κάνοντας κλικ στο κουμπί "
+":guilabel:`Configuration` στο κάτω μέρος του widget ανοίγει το μενού "
+":menuselection:`Settings --> Options --> Map Tools`, όπου μπορείτε να "
+"επιλέξετε το rubberband color, την precision των μετρήσεων και τη unit "
+"behavior. Μπορείτε επίσης να επιλέξετε τις προτιμώμενες measurement ή angle "
+"units, αλλά κρατήστε υπόψη ότι αυτές οι τιμές είναι overridden στο τρέχον "
+"έργο από την επιλογή που έγινε στο μενού"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1115
+msgid ""
+"Click the |measure| icon in the Attribute toolbar to begin measurements. The"
+" down arrow near the icon switches between |measure| length, |measureArea| "
+"area, |measureBearing| bearing or |measureAngle| angle. The default unit "
+"used in the dialog is the one set in :menuselection:`Project --> "
+"Properties... --> General` menu."
+msgstr "measurement widget."
 
 #: ../../docs/user_manual/map_views/map_view.rst:1422
 msgid "measureArea"
@@ -292,30 +3227,556 @@ msgstr "measureBearing"
 msgid "measureAngle"
 msgstr "measureAngle"
 
+#: ../../docs/user_manual/map_views/map_view.rst:1121
+msgid ""
+"For the :guilabel:`Measure Line` and the :guilabel:`Measure Area` the "
+"measurements can be done in |radioButtonOn| :guilabel:`Cartesian` or "
+"|radioButtonOn| :guilabel:`Ellipsoidal` measure."
+msgstr ""
+"Όλα τα measuring modules χρησιμοποιούν τις snapping settings από το "
+"digitizing module (δείτε την ενότητα :ref:`snapping_tolerance`). Έτσι, αν "
+"θέλετε να μετρήσετε ακριβώς κατά μήκος μιας line feature, ή γύρω από μια "
+"polygon feature, πρώτα ορίστε την layer snapping tolerance. Τώρα, κατά τη "
+"χρήση των measuring tools, κάθε mouse click (εντός της tolerance setting) θα"
+" snap σε αυτό το layer."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1442
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1125
+msgid "**Configuring the measure tool**"
+msgstr "**Διαμόρφωση του εργαλείου μέτρησης**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1127
+msgid ""
+"While measuring length or area, clicking the :guilabel:`Configuration` "
+"button at the bottom of the widget opens the :menuselection:`Settings --> "
+"Options --> Map Tools` menu, where you can select the rubberband color, the "
+"precision of the measurements and the unit behavior. You can also choose "
+"your preferred measurement or angle units, but keep in mind that those "
+"values are overridden in the current project by the selection made in the "
+":menuselection:`Project --> Properties... --> General` menu, and by the "
+"selection made in the measurement widget."
+msgstr ""
+"Ενώ μετράτε μήκος ή περιοχή, κάνοντας κλικ στο κουμπί "
+":guilabel:`Configuration` στο κάτω μέρος του widget ανοίγει το μενού "
+":menuselection:`Settings --> Options --> Map Tools`, όπου μπορείτε να "
+"επιλέξετε το χρώμα του rubberband, την ακρίβεια των μετρήσεων και τη "
+"συμπεριφορά των μονάδων. Μπορείτε επίσης να επιλέξετε τις προτιμώμενες "
+"μονάδες μέτρησης ή γωνίας, αλλά έχετε υπόψη ότι αυτές οι τιμές "
+"υπερκαλύπτονται στο τρέχον έργο από την επιλογή που έγινε στο μενού "
+":menuselection:`Project --> Properties... --> General` και από την επιλογή "
+"που έγινε στο widget μέτρησης."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1136
+msgid ""
+"All measuring modules use the snapping settings from the digitizing module "
+"(see section :ref:`snapping_tolerance`). So, if you want to measure exactly "
+"along a line feature, or around a polygon feature, first set its layer "
+"snapping tolerance. Now, when using the measuring tools, each mouse click "
+"(within the tolerance setting) will snap to that layer."
+msgstr ""
+"Σημειώστε ότι μπορείτε να χρησιμοποιήσετε τη drop-down λίστα κοντά στο total"
+" για να αλλάξετε τις :ref:`measurement units <measurements_ellipsoid>` "
+"διαδραστικά ενώ εργάζεστε με το measure tool. Αυτή η unit διατηρείται για το"
+" widget μέχρι να δημιουργηθεί ένα νέο έργο ή να ανοίξει ένα άλλο έργο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1148
+msgid ""
+"The |measure| :sup:`Measure Line` measures distances between given points. "
+"The tool then allows you to click points on the map. Each segment length, as"
+" well as the total, shows up in the measure window. In the measure window, "
+"you will see coordinates for all your points and distances. Keep in mind "
+"that the first row will contain only coordinates, as it represents your "
+"starting point. Now it is possible to copy all your line measurements at "
+"once to the clipboard using the :guilabel:`Copy` button. Clicking the "
+":guilabel:`Configuration` button you will access to :guilabel:`Measure Tool "
+"Copy Settings` where you can set up :ref:`copy options "
+"<measure_copy_settings>`. To stop measuring, click the right mouse button."
+msgstr "Measure Distance"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1159
+msgid ""
+"Note that you can use the drop-down list near the total to change the "
+":ref:`measurement units <measurements_ellipsoid>` interactively while "
+"working with the measure tool. This unit is retained for the widget until a "
+"new project is created or another project is opened."
+msgstr ""
+"|measureArea| :sup:`Measure Area`: Οι Areas μπορούν επίσης να μετρηθούν. Στο"
+" measure window, το accumulated area size εμφανίζεται. Δεξί κλικ για να "
+"σταματήσετε το drawing. Η ενότητα Info είναι επίσης διαθέσιμη καθώς και η "
+"δυνατότητα εναλλαγής μεταξύ different :ref:`area units "
+"<measurements_ellipsoid>`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1165
+msgid ""
+"The :guilabel:`Info` section in the dialog explains how calculations are "
+"made according to the CRS settings available."
+msgstr "Measure Area"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1174
+msgid "Measure Distance"
+msgstr ""
+"|measureBearing| :sup:`Measure Bearing`: Μπορείτε επίσης να μετρήσετε "
+"bearings. Ο κέρσορας γίνεται cross-shaped. Κάντε κλικ για να drawn το πρώτο "
+"σημείο του bearing, Στη συνέχεια μετακινήστε τον κέρσορα για να drawn το "
+"δεύτερο σημείο. Η μέτρηση εμφανίζεται σε ένα pop-up διάλογο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1176
+msgid ""
+"|measureArea| :sup:`Measure Area`: Areas can also be measured. In the "
+"measure window, the accumulated area size appears. Right-click to stop "
+"drawing. The Info section is also available as well as the ability to switch"
+" between different :ref:`area units <measurements_ellipsoid>`."
+msgstr "Measure Bearing"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1186
+msgid "Measure Area"
+msgstr ""
+"|measureAngle| :sup:`Measure Angle`: Μπορείτε επίσης να μετρήσετε angles. Ο "
+"κέρσορας γίνεται cross-shaped. Κάντε κλικ για να drawn το πρώτο segment της "
+"γωνίας που θέλετε να μετρήσετε, Στη συνέχεια μετακινήστε τον κέρσορα για να "
+"drawn την επιθυμητή γωνία. Η μέτρηση εμφανίζεται σε ένα pop-up διάλογο."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1188
+msgid ""
+"|measureBearing| :sup:`Measure Bearing`: You can also measure bearings. The "
+"cursor becomes cross-shaped. Click to draw the first point of the bearing, "
+"then move the cursor to draw the second point. The measurement is displayed "
+"in a pop-up dialog."
+msgstr "Measure Angle"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1199
+msgid "Measure Bearing"
+msgstr "Setting additional map views"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1201
+msgid ""
+"|measureAngle| :sup:`Measure Angle`: You can also measure angles. The cursor"
+" becomes cross-shaped. Click to draw the first segment of the angle you wish"
+" to measure, then move the cursor to draw the desired angle. The measurement"
+" is displayed in a pop-up dialog."
+msgstr ""
+"Είναι επίσης δυνατό να ανοίξετε additional map views των οποίων το "
+"περιεχόμενο θα μπορούσε να diverge from the :guilabel:`Layers` panel current"
+" state. To add a new map view, go to :menuselection:`View -->` |newMap| "
+":menuselection:`New Map View`. A new floating widget, mimicking the main map"
+" view's rendering, is added to QGIS. You can add as many map views as you "
+"need. They can be kept floating, placed side by side or stacked on top of "
+"each other."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1212
+msgid "Measure Angle"
+msgstr "Multiple map views with different settings"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1218
+msgid "Setting additional map views"
+msgstr ""
+"At the top of an additional map canvas, there's a toolbar with the following"
+" capabilities:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1220
+msgid ""
+"It is also possible to open additional map views whose content could diverge"
+" from the :guilabel:`Layers` panel current state. To add a new map view, go "
+"to :menuselection:`View -->` |newMap| :menuselection:`New Map View`. A new "
+"floating widget, mimicking the main map view's rendering, is added to QGIS. "
+"You can add as many map views as you need. They can be kept floating, placed"
+" side by side or stacked on top of each other."
+msgstr ""
+"* |zoomFullExtent| :sup:`Zoom Full`, |zoomToSelected| :sup:`Zoom to "
+"Selection` and |zoomToLayer| :sup:`Zoom to Layer(s)` to navigate within the "
+"view * |showPresets| :sup:`Set View Theme` to select the :ref:`map theme "
+"<map_themes>` to display in the map view. If set to ``(none)``, the view "
+"will follow the :guilabel:`Layers` panel changes. * |options| :sup:`View "
+"settings` to configure the map view:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1428
 msgid "newMap"
 msgstr "newMap"
 
+#: ../../docs/user_manual/map_views/map_view.rst:1234
+msgid "Multiple map views with different settings"
+msgstr ""
+"* |radioButtonOn| :guilabel:`Synchronize view center with main map`: syncs "
+"the center of the map views without changing the scale. This allows you to "
+"have an overview style or magnified map which follows the main canvas "
+"center. * |radioButtonOff| :guilabel:`Synchronize view to selection`: same "
+"as zoom to selection * :guilabel:`Scale` * :guilabel:`Rotation` * "
+":guilabel:`Magnification` * |unchecked| :guilabel:`Synchronize scale` with "
+"the main map scale. A :guilabel:`Scale factor` can then be applied, allowing"
+" you to have a view which is e.g. always 2x the scale of the main canvas. * "
+"|checkbox| :guilabel:`Show annotations` * |checkbox| :guilabel:`Show cursor "
+"position` * |unchecked| :guilabel:`Show main canvas extent` * |checkbox| "
+":guilabel:`Show labels`: allows to hide labels regardless they are set in "
+"the displayed layers' properties * :guilabel:`Change map CRS...` * "
+":guilabel:`Rename view...`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1236
+msgid ""
+"At the top of an additional map canvas, there's a toolbar with the following"
+" capabilities:"
+msgstr "Exporting the map view"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1239
+msgid ""
+"|zoomFullExtent| :sup:`Zoom Full`, |zoomToSelected| :sup:`Zoom to Selection`"
+" and |zoomToLayer| :sup:`Zoom to Layer(s)` to navigate within the view"
+msgstr ""
+"|zoomFullExtent| :sup:`Zoom Full`, |zoomToSelected| :sup:`Zoom to Selection`"
+" και |zoomToLayer| :sup:`Zoom to Layer(s)` για πλοήγηση εντός της προβολής"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1241
+msgid ""
+"|showPresets| :sup:`Set View Theme` to select the :ref:`map theme "
+"<map_themes>` to display in the map view. If set to ``(none)``, the view "
+"will follow the :guilabel:`Layers` panel changes."
+msgstr ""
+"|showPresets| :sup:`Set View Theme` για να επιλέξετε το :ref:`θέμα χάρτη "
+"<map_themes>` προς εμφάνιση στην προβολή χάρτη. Αν οριστεί σε ``(none)``, η "
+"προβολή θα ακολουθεί τις αλλαγές του πανέλ :guilabel:`Layers`."
+
 #: ../../docs/user_manual/map_views/map_view.rst:1469
 msgid "showPresets"
 msgstr "showPresets"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1244
+msgid "|options| :sup:`View settings` to configure the map view:"
+msgstr ""
+"|options| :sup:`Ρυθμίσεις Προβολής` για τη διαμόρφωση της προβολής χάρτη:"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1432
 msgid "options"
 msgstr "options"
 
+#: ../../docs/user_manual/map_views/map_view.rst:1246
+msgid ""
+"|radioButtonOn| :guilabel:`Synchronize view center with main map`: syncs the"
+" center of the map views without changing the scale. This allows you to have"
+" an overview style or magnified map which follows the main canvas center."
+msgstr ""
+"|radioButtonOn| :guilabel:`Συγχρονισμός κέντρου προβολής με τον κύριο "
+"χάρτη`: συγχρονίζει το κέντρο των προβολών χάρτη χωρίς αλλαγή της κλίμακας. "
+"Αυτό σάς επιτρέπει να έχετε μια προβολή τύπου επισκόπησης ή μεγεθυμένο χάρτη"
+" που ακολουθεί το κέντρο του κύριου καμβά."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1250
+msgid ""
+"|radioButtonOff| :guilabel:`Synchronize view to selection`: same as zoom to "
+"selection"
+msgstr ""
+"|radioButtonOff| :guilabel:`Συγχρονισμός προβολής στην επιλογή`: το ίδιο με "
+"το ζουμ στην επιλογή"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1440
 msgid "radioButtonOff"
 msgstr "radioButtonOff"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1252
+msgid ":guilabel:`Scale`"
+msgstr ":guilabel:`Κλίμακα`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1253
+msgid ":guilabel:`Rotation`"
+msgstr ":guilabel:`Περιστροφή`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1254
+msgid ":guilabel:`Magnification`"
+msgstr ":guilabel:`Μεγέθυνση`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1255
+msgid ""
+"|unchecked| :guilabel:`Synchronize scale` with the main map scale. A "
+":guilabel:`Scale factor` can then be applied, allowing you to have a view "
+"which is e.g. always 2x the scale of the main canvas."
+msgstr ""
+"|unchecked| :guilabel:`Συγχρονισμός κλίμακας` με την κλίμακα του κύριου "
+"χάρτη. Στη συνέχεια μπορεί να εφαρμοστεί ένας :guilabel:`Παράγοντας "
+"Κλίμακας`, επιτρέποντάς σας να έχετε μια προβολή που π.χ. είναι πάντα 2x της"
+" κλίμακας του κύριου καμβά."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1258
+msgid "|checkbox| :guilabel:`Show annotations`"
+msgstr "|checkbox| :guilabel:`Εμφάνιση Σημειωμάτων`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1259
+msgid "|checkbox| :guilabel:`Show cursor position`"
+msgstr "|checkbox| :guilabel:`Εμφάνιση Θέσης Δείκτη`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1260
+msgid "|unchecked| :guilabel:`Show main canvas extent`"
+msgstr "|unchecked| :guilabel:`Εμφάνιση Εύρους Κύριου Καμβά`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1261
+msgid ""
+"|checkbox| :guilabel:`Show labels`: allows to hide labels regardless they "
+"are set in the displayed layers' properties"
+msgstr ""
+"|checkbox| :guilabel:`Εμφάνιση Ετικετών`: επιτρέπει την απόκρυψη των "
+"ετικετών ανεξαρτήτως αν έχουν οριστεί στις ιδιότητες των εμφανιζόμενων "
+"επιπέδων"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1263
+msgid ":guilabel:`Change map CRS...`"
+msgstr ":guilabel:`Αλλαγή CRS Χάρτη...`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1264
+msgid ":guilabel:`Rename view...`"
+msgstr ":guilabel:`Μετονομασία Προβολής...`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1270
+msgid "Exporting the map view"
+msgstr "To export the map canvas with the current rendering:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1272
+msgid ""
+"Maps you make can be layout and exported to various formats using the "
+"advanced capabilities of the :ref:`print layout or report "
+"<label_printlayout>`. It's also possible to directly export the current "
+"rendering, without a layout. This quick \"screenshot\" of the map view has "
+"some convenient features."
+msgstr ""
+"#. Go to :menuselection:`Project --> Import/Export` #. Depending on your "
+"output format, select either"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1279
+msgid "**Exported maps can leak the location of individual points**"
+msgstr ""
+"**Οι εξαγόμενοι χάρτες μπορούν να διαρρεύσουν την τοποθεσία μεμονωμένων "
+"σημείων**"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1281
+msgid ""
+"Be careful when exporting a map of sensitive point locations: the anti-"
+"aliased edges of the symbols encode the sub-pixel position of each point. "
+"See :ref:`more details here<export_privacy>`."
+msgstr ""
+"* |saveMapAsImage| :guilabel:`Export Map to Image...` * or |saveAsPDF| "
+":guilabel:`Export Map to PDF...`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1285
+msgid "To export the map canvas with the current rendering:"
+msgstr ""
+"The two tools provide you with a common set of options. In the dialog that "
+"opens:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1287
+msgid "Go to :menuselection:`Project --> Import/Export`"
+msgstr "Πηγαίνετε στο :menuselection:`Έργο --> Εισαγωγή/Εξαγωγή`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1288
+msgid "Depending on your output format, select either"
+msgstr "Ανάλογα με τη μορφή εξόδου σας, επιλέξτε είτε"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1290
+msgid "|saveMapAsImage| :guilabel:`Export Map to Image...`"
+msgstr "|saveMapAsImage| :guilabel:`Εξαγωγή Χάρτη σε Εικόνα...`"
 
 #: ../../docs/user_manual/map_views/map_view.rst:1448
 msgid "saveMapAsImage"
 msgstr "saveMapAsImage"
 
+#: ../../docs/user_manual/map_views/map_view.rst:1291
+msgid "or |saveAsPDF| :guilabel:`Export Map to PDF...`"
+msgstr "ή |saveAsPDF| :guilabel:`Εξαγωγή Χάρτη σε PDF...`"
+
 #: ../../docs/user_manual/map_views/map_view.rst:1446
 msgid "saveAsPDF"
 msgstr "saveAsPDF"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1293
+msgid ""
+"The two tools provide you with a common set of options. In the dialog that "
+"opens:"
+msgstr ""
+"resize the extent to export (from the center). #. Set the "
+":guilabel:`Resolution` of the output #. Control the :guilabel:`Output width`"
+" and :guilabel:`Output height` in pixels of the image: based by default on "
+"the current resolution and extent, they can be customized and will resize "
+"the map extent (from the center). The size ratio can be locked, which may be"
+" particularly convenient when drawing the extent on the canvas. #. "
+"|checkbox| :guilabel:`Draw active decorations`: in use"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1301
+msgid "The Save Map as Image dialog"
+msgstr ""
+"arrow...) are exported with the map #. |checkbox| :guilabel:`Draw "
+"annotations` to export any :ref:`annotation <sec_annotations>` #. |checkbox|"
+" :guilabel:`Append georeference information (embedded or via world file)`: "
+"depending on the output format, a world file of the same name (with "
+"extension ``PNGW`` for ``PNG`` images, ``JPGW`` for ``JPG``, ...) is saved "
+"in the same folder as your image. The ``PDF`` format embeds the information "
+"in the PDF file. #. When exporting to PDF, more options are available in the"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1303
+msgid ""
+"Choose the :guilabel:`Extent` to export: it can be the current view extent "
+"(the default), the extent of a layer or a custom extent drawn over the map "
+"canvas. Coordinates of the selected area are displayed and manually "
+"editable."
+msgstr ""
+"Επιλέξτε το :guilabel:`Εύρος` για εξαγωγή: μπορεί να είναι το τρέχον εύρος "
+"προβολής (το προεπιλεγμένο), το εύρος ενός επιπέδου ή ένα προσαρμοσμένο "
+"εύρος που σχεδιάζεται πάνω από τον καμβά χάρτη. Οι συντεταγμένες της "
+"επιλεγμένης περιοχής εμφανίζονται και μπορούν να επεξεργαστούν χειροκίνητα."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1307
+msgid ""
+"Enter the :guilabel:`Scale` of the map or select it from the "
+":ref:`predefined scales <predefinedscales>`: changing the scale will resize "
+"the extent to export (from the center)."
+msgstr ""
+"Εισαγάγετε την :guilabel:`Κλίμακα` του χάρτη ή επιλέξτε την από τις "
+":ref:`προκαθορισμένες κλίμακες <predefinedscales>`: η αλλαγή της κλίμακας θα"
+" αλλάξει το μέγεθος του εύρους εξαγωγής (από το κέντρο)."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1310
+msgid "Set the :guilabel:`Resolution` of the output"
+msgstr "Ορίστε την :guilabel:`Ανάλυση` της εξόδου"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1311
+msgid ""
+"Control the :guilabel:`Output width` and :guilabel:`Output height` in pixels"
+" of the image: based by default on the current resolution and extent, they "
+"can be customized and will resize the map extent (from the center). The size"
+" ratio can be locked, which may be particularly convenient when drawing the "
+"extent on the canvas."
+msgstr ""
+"Ελέγξτε το :guilabel:`Πλάτος Εξόδου` και το :guilabel:`Ύψος Εξόδου` σε pixel"
+" της εικόνας: με προεπιλογή βασίζονται στην τρέχουσα ανάλυση και το εύρος, "
+"μπορούν να προσαρμοστούν και θα αλλάξουν το μέγεθος του εύρους του χάρτη "
+"(από το κέντρο). Η αναλογία μεγέθους μπορεί να κλειδωθεί, κάτι που μπορεί να"
+" είναι ιδιαίτερα βολικό όταν σχεδιάζετε το εύρος στον καμβά."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1317
+msgid ""
+"|checkbox| :guilabel:`Draw active decorations`: in use :ref:`decorations "
+"<decorations>` (scale bar, title, grid, north arrow...) are exported with "
+"the map"
+msgstr ""
+"|checkbox| :guilabel:`Σχεδίαση ενεργών διακοσμήσεων`: οι σε χρήση "
+":ref:`διακοσμήσεις <decorations>` (γραμμική κλίμακα, τίτλος, πλέγμα, βέλος "
+"βορρά...) εξάγονται μαζί με τον χάρτη"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1320
+msgid ""
+"|checkbox| :guilabel:`Draw annotations` to export any :ref:`annotation "
+"<sec_annotations>`"
+msgstr ""
+"|checkbox| :guilabel:`Σχεδίαση Σημειωμάτων` για εξαγωγή οποιουδήποτε "
+":ref:`σημειώματος <sec_annotations>`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1322
+msgid ""
+"|checkbox| :guilabel:`Append georeference information (embedded or via world"
+" file)`: depending on the output format, a world file of the same name (with"
+" extension ``PNGW`` for ``PNG`` images, ``JPGW`` for ``JPG``, ...) is saved "
+"in the same folder as your image. The ``PDF`` format embeds the information "
+"in the PDF file."
+msgstr ""
+"|checkbox| :guilabel:`Προσθήκη πληροφοριών γεωαναφοράς (ενσωματωμένες ή μέσω"
+" world file)`: ανάλογα με τη μορφή εξόδου, ένα world file με το ίδιο όνομα "
+"(με επέκταση ``PNGW`` για εικόνες ``PNG``, ``JPGW`` για ``JPG``, ...) "
+"αποθηκεύεται στον ίδιο φάκελο με την εικόνα σας. Η μορφή ``PDF`` ενσωματώνει"
+" τις πληροφορίες στο αρχείο PDF."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1327
+msgid ""
+"When exporting to PDF, more options are available in the :guilabel:`Save map"
+" as PDF...` dialog:"
+msgstr ""
+"Κατά την εξαγωγή σε PDF, περισσότερες επιλογές είναι διαθέσιμες στο διάλογο "
+":guilabel:`Αποθήκευση χάρτη ως PDF...`:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1335
+msgid "The Save Map as PDF dialog"
+msgstr ""
+"A Geospatial PDF file can also be used as a data source. For more on "
+"Geospatial PDF support in QGIS, see https://north-"
+"road.com/2019/09/03/qgis-3-10-loves-geospatialpdf/."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1337
+msgid ""
+"|checkbox| :guilabel:`Export RDF metadata` of the document such as the "
+"title, author, date, description..."
+msgstr ""
+"|checkbox| :guilabel:`Εξαγωγή μεταδεδομένων RDF` του εγγράφου, όπως ο "
+"τίτλος, ο συγγραφέας, η ημερομηνία, η περιγραφή..."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1339
+msgid ""
+"|unchecked| :guilabel:`Create Geospatial PDF`: Generate a `georeferenced PDF"
+" file <https://gdal.org/en/latest/drivers/raster/pdf.html>`_. You can:"
+msgstr ""
+"|unchecked| :guilabel:`Δημιουργία Geospatial PDF`: Δημιουργήστε ένα "
+"`γεωαναφορεμένο αρχείο PDF "
+"<https://gdal.org/en/latest/drivers/raster/pdf.html>`_. Μπορείτε:"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1343
+msgid "Choose the Geospatial PDF :guilabel:`Format`"
+msgstr "Επιλέξτε τη :guilabel:`Μορφή` του Geospatial PDF"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1344
+msgid ""
+"|checkbox| :guilabel:`Include vector feature information` in the Geospatial "
+"PDF file: will include all the geometry and attribute information from "
+"features visible within the map in the output Geospatial PDF file."
+msgstr ""
+"|checkbox| :guilabel:`Συμπερίληψη πληροφοριών διανυσματικών χαρακτηριστικών`"
+" στο αρχείο Geospatial PDF: θα συμπεριλάβει όλες τις πληροφορίες γεωμετρίας "
+"και ιδιοτήτων από τα χαρακτηριστικά που είναι ορατά εντός του χάρτη στο "
+"αποτέλεσμα αρχείο Geospatial PDF."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1351
+msgid ""
+"A Geospatial PDF file can also be used as a data source. For more on "
+"Geospatial PDF support in QGIS, see https://north-"
+"road.com/2019/09/03/qgis-3-10-loves-geospatialpdf/."
+msgstr "When exporting to image, it's also possible to"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1355
+msgid ":guilabel:`Rasterize map`"
+msgstr ":guilabel:`Μετατροπή χάρτη σε raster`"
+
+#: ../../docs/user_manual/map_views/map_view.rst:1356
+msgid ""
+"|checkbox| :guilabel:`Simplify geometries to reduce output file size`: "
+"Geometries will be simplified while exporting the map by removing vertices "
+"that are not discernibly different at the export resolution (e.g. if the "
+"export resolution is ``300 dpi``, vertices that are less than ``1/600 inch``"
+" apart will be removed). This can reduce the size and complexity of the "
+"export file (very large files can fail to load in other applications)."
+msgstr ""
+"|checkbox| :guilabel:`Απλοποίηση γεωμετριών για μείωση του μεγέθους του "
+"αρχείου εξόδου`: Οι γεωμετρίες θα απλοποιηθούν κατά την εξαγωγή του χάρτη "
+"αφαιρώντας κορυφές που δεν διακρίνονται διαφορετικά στην ανάλυση εξαγωγής "
+"(π.χ. αν η ανάλυση εξαγωγής είναι ``300 dpi``, οι κορυφές που απέχουν "
+"λιγότερο από ``1/600 inch`` θα αφαιρεθούν). Αυτό μπορεί να μειώσει το "
+"μέγεθος και την πολυπλοκότητα του αρχείου εξαγωγής (πολύ μεγάλα αρχεία "
+"μπορεί να αποτύχουν να φορτωθούν σε άλλες εφαρμογές)."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1363
+msgid ""
+"Set the :guilabel:`Text export`: controls whether text labels are always or "
+"preferably exported as :ref:`text or outline objects <render_labels_text>`."
+msgstr ""
+"Ορίστε το :guilabel:`Εξαγωγή κειμένου`: ελέγχει αν οι ετικέτες κειμένου "
+"εξάγονται πάντα ή προτιμησιακά ως :ref:`κείμενο ή περιγραμματικά αντικείμενα"
+" <render_labels_text>`."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1366
+msgid "Click :guilabel:`Save` to select file location, name and format."
+msgstr ""
+"Κάντε κλικ :guilabel:`Αποθήκευση` για να επιλέξετε τοποθεσία αρχείου, όνομα "
+"και μορφή."
+
+#: ../../docs/user_manual/map_views/map_view.rst:1368
+msgid ""
+"When exporting to image, it's also possible to :guilabel:`Copy to clipboard`"
+" the expected result of the above settings and paste the map in another "
+"application such as LibreOffice, GIMP..."
+msgstr ""
+"Κατά την εξαγωγή σε εικόνα, είναι επίσης δυνατό να :guilabel:`Αντιγραφή στο "
+"πρόχειρο` το αναμενόμενο αποτέλεσμα των παραπάνω ρυθμίσεων και να "
+"επικολλήσετε τον χάρτη σε άλλη εφαρμογή όπως LibreOffice, GIMP..."
