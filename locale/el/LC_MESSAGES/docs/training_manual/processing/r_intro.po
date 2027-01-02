@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -99,6 +99,14 @@ msgstr ""
 "του σεναρίου στην εργαλειοθήκη επεξεργασίας και έπειτα επιλέξτε "
 ":guilabel:`Edit Script...`)."
 
+#: ../../docs/training_manual/processing/r_intro.rst:39
+msgid ""
+"If you cannot see R in Processing, you have to activate it in "
+":menuselection:`Processing --> Options --> Providers`"
+msgstr ""
+"Αν δεν βλέπετε την R στο Processing, πρέπει να την ενεργοποιήσετε στο "
+":menuselection:`Processing --> Options --> Providers`"
+
 #: ../../docs/training_manual/processing/r_intro.rst:42
 msgid ""
 "It opens a :guilabel:`R Script Editor` in which you have to specify some "
@@ -142,6 +150,14 @@ msgstr ""
 "Εσείς **πρέπει** να ορίσετε ορισμένες παραμέτρους **πριν** από το σώμα του "
 "σεναρίου:"
 
+#: ../../docs/training_manual/processing/r_intro.rst:65
+msgid ""
+"The name of the group (`plots` in this case) in which you want to put your "
+"script (if the group does not exist, it will be created)::"
+msgstr ""
+"Το όνομα της ομάδας (`plots` στην περίπτωση αυτή) στην οποία θέλετε να "
+"βάλετε το script σας (αν η ομάδα δεν υπάρχει, θα δημιουργηθεί)::"
+
 #: ../../docs/training_manual/processing/r_intro.rst:70
 msgid ""
 "You will find your script in the **plots** R group in the Processing "
@@ -149,6 +165,33 @@ msgid ""
 msgstr ""
 "Θα βρείτε το σενάριό σας στην ομάδα **plots** R στην εργαλειοθήκη "
 "επεξεργασίας."
+
+#: ../../docs/training_manual/processing/r_intro.rst:72
+msgid ""
+"You have to tell Processing that you want to display a plot (in this "
+"example)::"
+msgstr ""
+"Πρέπει να πείτε στο Processing ότι θέλετε να εμφανίσετε ένα γράφημα (σε αυτό"
+" το παράδειγμα)::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:76
+msgid ""
+"You will then find a link to the plot in the **Result Viewer** panel (can be"
+" turned on / off in :menuselection:`View --> Panels` and with "
+":menuselection:`Processing --> Results Viewer`)."
+msgstr ""
+"Θα βρείτε τότε έναν σύνδεσμο στο γράφημα στο πανέλ **Result Viewer** (μπορεί"
+" να ενεργοποιηθεί / απενεργοποιηθεί στο :menuselection:`View --> Panels` και"
+" με :menuselection:`Processing --> Results Viewer`)."
+
+#: ../../docs/training_manual/processing/r_intro.rst:80
+msgid ""
+"You also need to tell Processing about your input data. In this example we "
+"want to create a plot from a field of a vector layer::"
+msgstr ""
+"Χρειάζεται επίσης να πείτε στο Processing για τα δεδομένα εισόδου σας. Σε "
+"αυτό το παράδειγμα θέλουμε να δημιουργήσουμε ένα γράφημα από ένα πεδίο ενός "
+"διανυσματικού επιπέδου::"
 
 #: ../../docs/training_manual/processing/r_intro.rst:85
 msgid ""
@@ -159,6 +202,14 @@ msgstr ""
 "*Layer* δεν είναι σημαντικό, αυτό που έχει σημασία είναι η παράμετρος "
 "**vector**."
 
+#: ../../docs/training_manual/processing/r_intro.rst:88
+msgid ""
+"Finally, you have to specify the input field of the vector layer (using the "
+"name you have provided above - *Layer*)::"
+msgstr ""
+"Τέλος, πρέπει να προσδιορίσετε το πεδίο εισόδου του διανυσματικού επιπέδου "
+"(χρησιμοποιώντας το όνομα που έχετε δώσει παραπάνω - *Layer*)::"
+
 #: ../../docs/training_manual/processing/r_intro.rst:93
 msgid ""
 "Processing now knows that you need a field of *Layer*, and that you will "
@@ -166,6 +217,12 @@ msgid ""
 msgstr ""
 "Η επεξεργασία τώρα γνωρίζει ότι χρειάζεστε ένα πεδίο του *Layer* και ότι θα "
 "το ονομάσετε **X**."
+
+#: ../../docs/training_manual/processing/r_intro.rst:96
+msgid "It is also possible to define the name of your script using ``name``::"
+msgstr ""
+"Είναι επίσης δυνατό να ορίσετε το όνομα του script σας χρησιμοποιώντας "
+"``name``::"
 
 #: ../../docs/training_manual/processing/r_intro.rst:100
 msgid "If not defined, the file name will be used as the name of the script."
@@ -251,6 +308,14 @@ msgstr ""
 "Τώρα μπορείτε να συμπληρώσετε τις απαιτούμενες παραμέτρους στο παράθυρο του "
 "αλγορίθμου επεξεργασίας:"
 
+#: ../../docs/training_manual/processing/r_intro.rst:146
+msgid "for **Layer** choose ``sample_points``"
+msgstr "για **Layer** επιλέξτε ``sample_points``"
+
+#: ../../docs/training_manual/processing/r_intro.rst:147
+msgid "for the **X** field choose ``value``"
+msgstr "για το πεδίο **X** επιλέξτε ``value``"
+
 #: ../../docs/training_manual/processing/r_intro.rst:149
 msgid "Click on :guilabel:`Run`."
 msgstr "Κάντε κλικ στο :guilabel:`Run`."
@@ -314,9 +379,51 @@ msgstr ""
 "Όπως και πριν, πρέπει να ορίσουμε ορισμένες παραμέτρους πριν από το σώμα του"
 " σεναρίου:"
 
+#: ../../docs/training_manual/processing/r_intro.rst:184
+msgid ""
+"Specify the name of the group in which you want to put your script, in this "
+"case *Point pattern analysis*::"
+msgstr ""
+"Προσδιορίστε το όνομα της ομάδας στην οποία θέλετε να βάλετε το script σας, "
+"στην περίπτωση αυτή *Point pattern analysis*::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:188
+msgid ""
+"Define an input parameter (a vector layer) that will constrain the placement"
+" of the random points::"
+msgstr ""
+"Ορίστε μια παράμετρο εισόδου (ένα διανυσματικό επίπεδο) που θα περιορίσει "
+"την τοποθέτηση των τυχαίων σημείων::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:193
+msgid ""
+"Set an input parameter for the number of points that are going to be created"
+" (``Size``, with a default value of ``10``)::"
+msgstr ""
+"Ορίστε μια παράμετρο εισόδου για τον αριθμό των σημείων που πρόκειται να "
+"δημιουργηθούν (``Size``, με προεπιλεγμένη τιμή ``10``)::"
+
+#: ../../docs/training_manual/processing/r_intro.rst:198
+msgid ""
+"Since a default value (``10``) is defined, the user can change this number "
+"or can leave the parameter without a number."
+msgstr ""
+"Δεδομένου ότι έχει οριστεί μια προεπιλεγμένη τιμή (``10``), ο χρήστης μπορεί"
+" να αλλάξει αυτόν τον αριθμό ή να αφήσει την παράμετρο χωρίς αριθμό."
+
+#: ../../docs/training_manual/processing/r_intro.rst:201
+msgid "Specify that there is an output vector layer (called ``Output``)::"
+msgstr ""
+"Προσδιορίστε ότι υπάρχει ένα διανυσματικό επίπεδο εξόδου (που ονομάζεται "
+"``Output``)::"
+
 #: ../../docs/training_manual/processing/r_intro.rst:208
 msgid "Now you can add the body of the function:"
 msgstr "Τώρα μπορείτε να προσθέσετε το σώμα της συνάρτησης:"
+
+#: ../../docs/training_manual/processing/r_intro.rst:210
+msgid "Use the ``spsample`` function::"
+msgstr "Χρησιμοποιήστε τη συνάρτηση ``spsample``::"
 
 #: ../../docs/training_manual/processing/r_intro.rst:214
 msgid ""
@@ -331,6 +438,10 @@ msgstr ""
 "από τις γραμμές του επιπέδου, αν είναι επίπεδο πολυγώνων, ένα σημείο θα "
 "πρέπει να βρίσκεται μέσα σε ένα πολύγωνο). Ο αριθμός των σημείων λαμβάνεται "
 "από την παράμετρο *Size*. Η μέθοδος δειγματοληψίας είναι *random*."
+
+#: ../../docs/training_manual/processing/r_intro.rst:221
+msgid "Generate the output (the ``Output`` parameter)::"
+msgstr "Δημιουργήστε την έξοδο (την παράμετρο ``Output``)::"
 
 #: ../../docs/training_manual/processing/r_intro.rst:236
 msgid "Save it and run it, clicking on the run button."
@@ -363,3 +474,19 @@ msgid ""
 msgstr ""
 "Η επεξεργασία (με το ``Processing R Provider plugin``) χρησιμοποιεί ειδική "
 "σύνταξη για να πάρει τα αποτελέσματα από το R:"
+
+#: ../../docs/training_manual/processing/r_intro.rst:256
+msgid ""
+"``>`` before your command, as in ``>lillie.test(Layer[[Field]])`` means the "
+"result should be sent to R output (Result viewer)"
+msgstr ""
+"``>`` πριν από την εντολή σας, όπως στο ``>lillie.test(Layer[[Field]])``, "
+"σημαίνει ότι το αποτέλεσμα πρέπει να σταλεί στην έξοδο R (Result viewer)"
+
+#: ../../docs/training_manual/processing/r_intro.rst:258
+msgid ""
+"``+`` after a plot enables overlay plots. For example ``plot(Layer[[X]], "
+"Layer[[Y]]) + abline(h=mean(Layer[[X]]))``"
+msgstr ""
+"``+`` μετά από ένα γράφημα ενεργοποιεί τα overlay γραφήματα. Για παράδειγμα "
+"``plot(Layer[[X]], Layer[[Y]]) + abline(h=mean(Layer[[X]]))``"
