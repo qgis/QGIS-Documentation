@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-19 21:53+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -41,9 +41,29 @@ msgstr "Διανυσματική κάλυψη"
 msgid "Dissolve coverage"
 msgstr "**Αναγνωριστικό Αλγορίθμου**: ``native:coverageclean``"
 
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:15
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:81
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:167
+msgid "``Added in 3.36``"
+msgstr "``Added in 3.36``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:17
+msgid ""
+"Operates on a coverage (represented as a set of polygon features with "
+"exactly matching edge geometry) to dissolve (union) the geometries. It "
+"provides a heavily optimized approach for unioning these features compared "
+"with the standard Dissolve tools."
+msgstr "Διαλύση κάλυψης"
+
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:21
 msgid ":ref:`qgisdissolve`"
 msgstr ":ref:`qgisdissolve`"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:24
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:98
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:180
+msgid "Parameters"
+msgstr "Παράμετροι"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:31
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:58
@@ -70,15 +90,49 @@ msgstr "Όνομα"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:189
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:222
 msgid "Type"
-msgstr ""
-"Προαιρετικό - ``IDENTIFIER`` - [string] - Ένα μοναδικό αναγνωριστικό για το "
-"επίπεδο"
+msgstr "Τύπος"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:34
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:61
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:108
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:147
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:190
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:223
+msgid "Description"
+msgstr "Περιγραφή"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:35
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:109
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:191
+msgid "**Input layer**"
+msgstr "**Εισερχόμενο Επίπεδο**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:36
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:110
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:192
 msgid "``INPUT``"
 msgstr "``INPUT``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:37
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:41
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:64
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:111
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:127
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:150
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:193
+msgid "[vector: polygon]"
+msgstr "[vector: polygon]"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:38
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:112
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:194
+msgid "Input polygon vector layer"
+msgstr "Εισερχόμενο διανυσματικό επίπεδο πολυγώνων"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:39
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:62
+msgid "**Dissolved**"
+msgstr "**Διαλυμένο**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:40
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:63
@@ -87,6 +141,41 @@ msgstr "``INPUT``"
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:225
 msgid "``OUTPUT``"
 msgstr "``OUTPUT``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:43
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:129
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:205
+msgid "Default: ``[Create temporary layer]``"
+msgstr "Προεπιλογή: ``[Create temporary layer]``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:44
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:130
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:206
+msgid ""
+"Specify the output vector layer. :ref:`One of <output_parameter_widget>`:"
+msgstr ""
+"Ορίστε το διανυσματικό επίπεδο εξόδου. :ref:`Ένα από "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:3
+#: ../../docs/user_manual/processing_algs/algs_include.rst:4
+msgid "Create Temporary Layer (``TEMPORARY_OUTPUT``)"
+msgstr "Δημιουργία Προσωρινού Επιπέδου (``TEMPORARY_OUTPUT``)"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:4
+#: ../../docs/user_manual/processing_algs/algs_include.rst:5
+msgid "Save to File…"
+msgstr "Αποθήκευση σε Αρχείο…"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:5
+#: ../../docs/user_manual/processing_algs/algs_include.rst:6
+msgid "Save to Geopackage…"
+msgstr "Αποθήκευση σε Geopackage…"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:6
+#: ../../docs/user_manual/processing_algs/algs_include.rst:7
+msgid "Save to Database Table…"
+msgstr "Αποθήκευση σε Πίνακα Βάσης Δεδομένων…"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 #: ../../docs/user_manual/processing_algs/algs_include.rst:9
@@ -99,6 +188,22 @@ msgstr "Η κωδικοποίηση αρχείου μπορεί επίσης ν�
 msgid "Outputs"
 msgstr "Έξοδοι"
 
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:65
+msgid "The output polygon vector layer with dissolved geometries."
+msgstr "Το διανυσματικό επίπεδο πολυγώνων εξόδου με διαλυμένες γεωμετρίες."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:68
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:154
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:234
+msgid "Python code"
+msgstr "Κώδικας Python"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:70
+msgid "**Algorithm ID**: ``native:coverageunion``"
+msgstr ""
+"- ``OUTPUT`` - [vector: polygon] - Το διανυσματικό επίπεδο εξόδου πολυγώνων "
+"με διαλυμένες γεωμετρίες."
+
 #: ../../docs/user_manual/processing_algs/algs_include.rst:8
 msgid ""
 "The *algorithm id* is displayed when you hover over the algorithm in the "
@@ -106,11 +211,11 @@ msgid ""
 "and values. See :ref:`processing_console` for details on how to run "
 "processing algorithms from the Python console."
 msgstr ""
-"Το *αναγνωριστικό αλγορίθμου* εμφανίζεται όταν τοποθετήσετε το ποντίκι πάνω "
-"από τον αλγόριθμο στην Εργαλειοθήκη Επεξεργασίας. Η *λεξικό παραμέτρων* "
-"παρέχει τα ΟΝΟΜΑΤΑ και τις τιμές των παραμέτρων. Δείτε "
-":ref:`processing_console` για λεπτομέρειες σχετικά με το πώς να εκτελέσετε "
-"αλγόριθμους επεξεργασίας από την Python κονσόλα."
+"Το *algorithm id* εμφανίζεται όταν τοποθετείτε τον δείκτη πάνω από τον "
+"αλγόριθμο στο Processing Toolbox. Το *parameter dictionary* παρέχει τα NAMEs"
+" και τις τιμές των παραμέτρων. Δείτε την :ref:`processing_console` για "
+"λεπτομέρειες σχετικά με το πώς να εκτελείτε αλγόριθμους επεξεργασίας από την"
+" Python console."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:80
 msgid "Simplify coverage"
@@ -118,17 +223,97 @@ msgstr ""
 "- ``OUTPUT`` - [vector: line] - Επίπεδο γραμμών που περιέχει τις εξαγόμενες "
 "ακμές της κάλυψης."
 
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:83
+msgid ""
+"Operates on a coverage (represented as a set of polygon features with "
+"exactly matching edge geometry) to apply a Visvalingam–Whyatt simplification"
+" to the edges, reducing complexity in proportion with the provided "
+"tolerance, while retaining a valid coverage (i.e. no edges will cross or "
+"touch after the simplification). Geometries will never be removed, but they "
+"may be simplified down to just a triangle. Also, some geometries (such as "
+"polygons which have too few non-repeated points) will be returned unchanged."
+msgstr "Κώδικας Python ..........."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:89
+msgid ""
+"If the input dataset is not a valid coverage due to overlaps, it will still "
+"be simplified, but invalid topology such as crossing edges will still be "
+"invalid."
+msgstr "**Αναγνωριστικό Αλγορίθμου**: ``native:coverageedges``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:92
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:173
+msgid ""
+"Running this algorithm requires QGIS installed with GEOS_ >= 3.12 (see "
+":menuselection:`Help --> About` menu)."
+msgstr ""
+"Η εκτέλεση αυτού του αλγορίθμου απαιτεί QGIS εγκατεστημένο με GEOS_ >= 3.12 "
+"(δείτε το μενού :menuselection:`Βοήθεια --> Σχετικά`)."
+
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:95
 msgid ":ref:`qgissimplifygeometries`, :ref:`qgissmoothgeometry`"
 msgstr ":ref:`qgissimplifygeometries`, :ref:`qgissmoothgeometry`"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:113
+msgid "**Tolerance**"
+msgstr "**Ανοχή**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:114
 msgid "``TOLERANCE``"
 msgstr "``TOLERANCE``"
 
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:115
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:197
+msgid "[numeric: double]"
+msgstr "[numeric: double]"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:117
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:199
+msgid "Default: 0.0"
+msgstr "Προεπιλογή: 0.0"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:118
+msgid ""
+"The maximum distance (in unit of choice) between two consecutive vertices to"
+" get merged."
+msgstr ""
+"Η μέγιστη απόσταση (σε μονάδα επιλογής) μεταξύ δύο διαδοχικών κορυφών που "
+"πρόκειται να συγχωνευτούν."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:119
+msgid "**Preserve boundary**"
+msgstr "**Διατήρηση Ορίου**"
+
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:120
 msgid "``PRESERVE_BOUNDARY``"
 msgstr "``PRESERVE_BOUNDARY``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:121
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:230
+msgid "[boolean]"
+msgstr "[λογικό]"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:123
+msgid "Default: False"
+msgstr "Προεπιλογή: False"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:124
+msgid ""
+"When enabled, the outside edges of the coverage will be preserved without "
+"simplification"
+msgstr ""
+"Όταν είναι ενεργοποιημένο, οι εξωτερικές ακμές της κάλυψης θα διατηρηθούν "
+"χωρίς απλοποίηση"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:125
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:148
+msgid "**Simplified**"
+msgstr "**Απλοποιημένο**"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:151
+msgid "The output polygon vector layer, with a lower number of vertices."
+msgstr ""
+"Η εξαγόμενη διανυσματική στρώση πολυγώνων, με μικρότερο αριθμό κορυφών."
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:156
 msgid "**Algorithm ID**: ``native:coveragesimplify``"
@@ -148,14 +333,63 @@ msgstr ""
 "- ``OUTPUT`` - [vector: polygon] - Το διανυσματικό επίπεδο εξόδου πολυγώνων,"
 " με μικρότερο αριθμό κορυφών."
 
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:176
+msgid ""
+":ref:`qgischeckvalidity`, :ref:`qgischeckgeometrygap`, "
+":ref:`qgischeckgeometryoverlap`"
+msgstr ""
+":ref:`qgischeckvalidity`, :ref:`qgischeckgeometrygap`, "
+":ref:`qgischeckgeometryoverlap`"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:195
+msgid "**Gap width**"
+msgstr "**Πλάτος κενού**"
+
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:196
 msgid "``GAP_WIDTH``"
 msgstr "``GAP_WIDTH``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:200
+msgid "The maximum width of gap to detect"
+msgstr "Το μέγιστο πλάτος κενού προς ανίχνευση"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:201
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:224
+msgid "**Invalid edges**"
+msgstr "**Μη έγκυρες ακμές**"
 
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:202
 msgid "``INVALID_EDGES``"
 msgstr "``INVALID_EDGES``"
 
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:203
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:226
+msgid "[vector: line]"
+msgstr "[vector: γραμμή]"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:3
+msgid "Skip Output"
+msgstr "Παράλειψη εξόδου"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:227
+msgid ""
+"The output line vector layer showing error edges for each invalid polygon."
+msgstr ""
+"Η εξαγόμενη διανυσματική στρώση γραμμών που εμφανίζει τις σφαλματικές ακμές "
+"για κάθε μη έγκυρο πολύγωνο."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:228
+msgid "**Validity result**"
+msgstr "**Αποτέλεσμα εγκυρότητας**"
+
 #: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:229
 msgid "``IS_VALID``"
 msgstr "``IS_VALID``"
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:231
+msgid "Returns whether the coverage is valid or not."
+msgstr "Επιστρέφει αν η κάλυψη είναι έγκυρη ή όχι."
+
+#: ../../docs/user_manual/processing_algs/qgis/vectorcoverage.rst:236
+msgid "**Algorithm ID**: ``native:coveragevalidate``"
+msgstr "Άκυρες ακμές"
