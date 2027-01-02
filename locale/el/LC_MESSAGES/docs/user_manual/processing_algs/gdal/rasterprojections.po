@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -53,6 +53,18 @@ msgstr ""
 "Αυτός ο αλγόριθμος προέρχεται από το `βοηθητικό πρόγραμμα GDAL edit "
 "<https://gdal.org/en/latest/programs/gdal_edit.html>`_."
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:20
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:80
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:155
+msgid "**Default menu**: :menuselection:`Raster --> Projections`"
+msgstr "**Προεπιλεγμένο μενού**: :menuselection:`Raster --> Projections`"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:23
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:83
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:158
+msgid "Parameters"
+msgstr "Παράμετροι"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:30
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:51
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:90
@@ -85,14 +97,57 @@ msgstr ""
 "Προαιρετικό - ``IDENTIFIER`` - [string] - Ένα μοναδικό αναγνωριστικό για το "
 "επίπεδο"
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:33
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:54
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:93
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:121
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:171
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:243
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:325
+msgid "Description"
+msgstr "Περιγραφή"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:34
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:172
+msgid "**Input layer**"
+msgstr "**Εισερχόμενο επίπεδο**"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:35
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:95
 msgid "``INPUT_LAYER``"
 msgstr "``INPUT_LAYER``"
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:36
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:57
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:96
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:174
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:222
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:328
+msgid "[raster]"
+msgstr "[raster]"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:37
+msgid "Input raster layer"
+msgstr "Εισερχόμενο ψηφιδωτό επίπεδο"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:38
+msgid "**Desired CRS**"
+msgstr "**Επιθυμητό CRS**"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:39
 msgid "``CRS``"
 msgstr "``CRS``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:40
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:180
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:186
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:289
+msgid "[crs]"
+msgstr "[crs]"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:41
+msgid "The projection (CRS) of the output layer"
+msgstr "Η προβολή (CRS) του επιπέδου εξόδου"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:44
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:111
@@ -100,11 +155,25 @@ msgstr "``CRS``"
 msgid "Outputs"
 msgstr "Έξοδοι"
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:55
+msgid "**Layer with projection**"
+msgstr "**Επίπεδο με προβολή**"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:56
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:221
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:327
 msgid "``OUTPUT``"
 msgstr "``OUTPUT``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:58
+msgid "The output raster layer (with the new projection information)"
+msgstr "Το ψηφιδωτό επίπεδο εξόδου (με τις νέες πληροφορίες προβολής)"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:61
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:135
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:334
+msgid "Python code"
+msgstr "Κώδικας Python"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:63
 msgid "**Algorithm ID**: ``gdal:assignprojection``"
@@ -143,17 +212,83 @@ msgstr ""
 "Αυτός ο αλγόριθμος προέρχεται από το `βοηθητικό πρόγραμμα GDAL srsinfo "
 "<https://gdal.org/en/latest/programs/gdalsrsinfo.html>`_."
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:94
+msgid "**Input file**"
+msgstr "**Εισερχόμενο αρχείο**"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:97
+msgid ""
+"Input raster The raster layer has to be file based, as the algorithm uses "
+"the path to the raster file as the location of the generated :file:`.wld` "
+"file. Using a non-file raster layer will lead to an error."
+msgstr ""
+"Εισερχόμενο ψηφιδωτό Το ψηφιδωτό επίπεδο πρέπει να είναι βασισμένο σε "
+"αρχείο, καθώς ο αλγόριθμος χρησιμοποιεί τη διαδρομή του αρχείου ψηφιδωτού ως"
+" τη θέση του δημιουργούμενου αρχείου :file:`.wld`. Η χρήση μη-αρχείου "
+"ψηφιδωτού επιπέδου θα οδηγήσει σε σφάλμα."
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:102
+msgid "**Create also .prj file**"
+msgstr "**Δημιουργία και αρχείου .prj**"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:103
 msgid "``PRJ_FILE_CREATE``"
 msgstr "``PRJ_FILE_CREATE``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:104
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:299
+msgid "[boolean]"
+msgstr "[boolean]"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:106
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:301
+msgid "Default: False"
+msgstr "Προεπιλογή: False"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:107
+msgid ""
+"If this is activated a :file:`.prj` file containing the projection "
+"information is also created."
+msgstr ""
+"Αν αυτό ενεργοποιηθεί, δημιουργείται επίσης ένα αρχείο :file:`.prj` που "
+"περιέχει τις πληροφορίες προβολής."
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:122
+msgid "**World file**"
+msgstr "**Αρχείο world**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:123
 msgid "``WORLD_FILE``"
 msgstr "``WORLD_FILE``"
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:124
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:129
+msgid "[file]"
+msgstr "[file]"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:125
+msgid ""
+"Text file with extension :file:`.wld` containing transformation parameters "
+"for the raster file."
+msgstr ""
+"Αρχείο κειμένου με επέκταση :file:`.wld` που περιέχει παραμέτρους "
+"μετασχηματισμού για το αρχείο ψηφιδωτού."
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:127
+msgid "**ESRI Shapefile prj file**"
+msgstr "**Αρχείο ESRI Shapefile prj**"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:128
 msgid "``PRJ_FILE``"
 msgstr "``PRJ_FILE``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:130
+msgid ""
+"Text file with :file:`.prj` extension that describes the CRS. Will be "
+"``None`` if :guilabel:`Create also .prj file` is False."
+msgstr ""
+"Αρχείο κειμένου με επέκταση :file:`.prj` που περιγράφει το CRS. Θα είναι "
+"``None`` αν το :guilabel:`Δημιουργία και αρχείου .prj` είναι False."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:137
 msgid "**Algorithm ID**: ``gdal:extractprojection``"
@@ -188,29 +323,217 @@ msgstr "Βασικές παράμετροι"
 msgid "``INPUT``"
 msgstr "``INPUT``"
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:175
+msgid "Input raster layer to reproject"
+msgstr "Εισερχόμενο ψηφιδωτό επίπεδο προς επαναπροβολή"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:176
+msgid "**Source CRS**"
+msgstr "**CRS πηγής**"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:178
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:184
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:204
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:214
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:246
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:273
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:287
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:307
+msgid "Optional"
+msgstr "Προαιρετικό"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:179
 msgid "``SOURCE_CRS``"
 msgstr "``SOURCE_CRS``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:181
+msgid "Defines the CRS of the input raster layer"
+msgstr "Ορίζει το CRS του εισερχόμενου ψηφιδωτού επιπέδου"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:182
+msgid "**Target CRS**"
+msgstr "**CRS στόχου**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:185
 msgid "``TARGET_CRS``"
 msgstr "``TARGET_CRS``"
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:188
+msgid "Default: ``EPSG:4326``"
+msgstr "Προεπιλογή: ``EPSG:4326``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:189
+msgid "The CRS of the output layer"
+msgstr "Το CRS του επιπέδου εξόδου"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:190
+msgid "**Resampling method to use**"
+msgstr "**Μέθοδος επαναδειγματοληψίας προς χρήση**"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:191
 msgid "``RESAMPLING``"
 msgstr "``RESAMPLING``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:192
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:261
+msgid "[enumeration]"
+msgstr "[enumeration]"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:194
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:263
+msgid "Default: 0"
+msgstr "Προεπιλογή: 0"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:195
+msgid "Pixel value resampling method to use. Options:"
+msgstr ""
+"Μέθοδος επαναδειγματοληψίας τιμής εικονοστοιχείου προς χρήση. Επιλογές:"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:6
+msgid "0 --- Nearest Neighbour"
+msgstr "0 --- Πλησιέστερος Γείτονας"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:7
+msgid "1 --- Bilinear (2x2 kernel)"
+msgstr "1 --- Διγραμμική (πυρήνας 2x2)"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:8
+msgid "2 --- Cubic (4x4 kernel)"
+msgstr "2 --- Κυβική (πυρήνας 4x4)"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:9
+msgid "3 --- Cubic B-Spline (4x4 kernel)"
+msgstr "3 --- Κυβική B-Spline (πυρήνας 4x4)"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:10
+msgid "4 --- Lanczos (6x6 kernel)"
+msgstr "4 --- Lanczos (πυρήνας 6x6)"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:11
+msgid "5 --- Average"
+msgstr "5 --- Μέσος Όρος"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:12
+msgid "6 --- Mode"
+msgstr "6 --- Μόδα"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:13
+msgid "7 --- Maximum"
+msgstr "7 --- Μέγιστο"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:14
+msgid "8 --- Minimum"
+msgstr "8 --- Ελάχιστο"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:15
+msgid "9 --- Median"
+msgstr "9 --- Διάμεσος"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:16
+msgid "10 --- First quartile (Q1)"
+msgstr "10 --- Πρώτο τεταρτημόριο (Q1)"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:17
+msgid "11 --- Third quartile (Q3)"
+msgstr "11 --- Τρίτο τεταρτημόριο (Q3)"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:202
+msgid "**NoData value for output bands**"
+msgstr "**Τιμή NoData για τις ζώνες εξόδου**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:205
 msgid "``NODATA``"
 msgstr "``NODATA``"
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:206
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:216
+msgid "[numeric: double]"
+msgstr "[numeric: double]"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:208
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:218
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:311
+msgid "Default: Not set"
+msgstr "Προεπιλογή: Δεν έχει οριστεί"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:209
+msgid ""
+"Sets NoData value for output bands. If not provided, then NoData values will"
+" be copied from the source dataset."
+msgstr ""
+"Ορίζει τιμή NoData για τις ζώνες εξόδου. Αν δεν δοθεί, οι τιμές NoData θα "
+"αντιγραφούν από το προερχόμενο σύνολο δεδομένων."
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:212
+msgid "**Output file resolution in target georeferenced units**"
+msgstr "**Ανάλυση αρχείου εξόδου σε γεωαναφορισμένες μονάδες στόχου**"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:215
 msgid "``TARGET_RESOLUTION``"
 msgstr "``TARGET_RESOLUTION``"
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:219
+msgid "Defines the output file resolution of reprojection result"
+msgstr "Ορίζει την ανάλυση του αρχείου εξόδου του αποτελέσματος επαναπροβολής"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:220
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:326
+msgid "**Reprojected**"
+msgstr "**Επαναπροβληθέν**"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:224
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:330
+msgid "Default: ``[Save to temporary file]``"
+msgstr "Προεπιλογή: ``[Save to temporary file]``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:225
+msgid ""
+"Specification of the output raster layer. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Προσδιορισμός του ψηφιδωτού επιπέδου εξόδου. :ref:`Ένα από "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:3
+msgid "Save to a Temporary File"
+msgstr "Αποθήκευση σε προσωρινό αρχείο"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:4
+msgid "Save to File…"
+msgstr "Αποθήκευση σε αρχείο…"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:233
 msgid "Advanced parameters"
 msgstr "Προχωρημένες παράμετροι"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:244
+msgid "**Additional creation options**"
+msgstr "**Πρόσθετες επιλογές δημιουργίας**"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:247
+msgid "``CREATION_OPTIONS`` (for QGIS <= 3.42, this was ``OPTIONS``)"
+msgstr "``CREATION_OPTIONS`` (για QGIS <= 3.42, αυτό ήταν ``OPTIONS``)"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:248
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:309
+msgid "[string]"
+msgstr "[string]"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:250
+msgid "Default: ''"
+msgstr "Προεπιλογή: ''"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:251
+msgid ""
+"For adding one or more creation options that control the raster to be "
+"created (colors, block size, file compression...). For convenience, you can "
+"rely on predefined profiles (see :ref:`GDAL driver options section "
+"<gdal_createoptions>`)."
+msgstr ""
+"Για προσθήκη μίας ή περισσότερων επιλογών δημιουργίας που ελέγχουν το "
+"ψηφιδωτό που θα δημιουργηθεί (χρώματα, μέγεθος block, συμπίεση αρχείου...). "
+"Για ευκολία, μπορείτε να βασιστείτε σε προκαθορισμένα προφίλ (δείτε την "
+":ref:`ενότητα επιλογών προγράμματος οδήγησης GDAL <gdal_createoptions>`)."
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:257
 msgid ""
@@ -220,9 +543,69 @@ msgstr ""
 "Επεξεργασία δέσμης και Σχεδιαστής Μοντέλων: διαχωρίστε πολλαπλές επιλογές με"
 " τον χαρακτήρα pipe (``|``)."
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:259
+msgid "**Output data type**"
+msgstr "**Τύπος δεδομένων εξόδου**"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:260
 msgid "``DATA_TYPE``"
 msgstr "``DATA_TYPE``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:264
+msgid "Defines the format of the output raster file. Options:"
+msgstr "Ορίζει τη μορφή του αρχείου ψηφιδωτού εξόδου. Επιλογές:"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:8
+msgid "0 --- Use Input Layer Data Type"
+msgstr "0 --- Χρήση Τύπου Δεδομένων Επιπέδου Εισόδου"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:9
+msgid "1 --- Byte        (Eight bit unsigned integer (quint8))"
+msgstr "1 --- Byte        (Οκτάbit αναλόγως μη προσήμου ακεραίου (quint8))"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:10
+msgid "2 --- Int16       (Sixteen bit signed integer (qint16))"
+msgstr "2 --- Int16       (Δεκαέξι bit προσήμου ακεραίου (qint16))"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:11
+msgid "3 --- UInt16      (Sixteen bit unsigned integer (quint16))"
+msgstr "3 --- UInt16      (Δεκαέξι bit μη προσήμου ακεραίου (quint16))"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:12
+msgid "4 --- UInt32      (Thirty two bit unsigned integer (quint32))"
+msgstr "4 --- UInt32      (Τριάντα δύο bit μη προσήμου ακεραίου (quint32))"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:13
+msgid "5 --- Int32       (Thirty two bit signed integer (qint32))"
+msgstr "5 --- Int32       (Τριάντα δύο bit προσήμου ακεραίου (qint32))"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:14
+msgid "6 --- Float32     (Thirty two bit floating point (float))"
+msgstr "6 --- Float32     (Τριάντα δύο bit κινητής υποδιαστολής (float))"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:15
+msgid "7 --- Float64     (Sixty four bit floating point (double))"
+msgstr "7 --- Float64     (Εξήντα τέσσερα bit κινητής υποδιαστολής (double))"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:16
+msgid "8 --- CInt16      (Complex Int16)"
+msgstr "8 --- CInt16      (Σύνθετος Int16)"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:17
+msgid "9 --- CInt32      (Complex Int32)"
+msgstr "9 --- CInt32      (Σύνθετος Int32)"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:18
+msgid "10 --- CFloat32   (Complex Float32)"
+msgstr "10 --- CFloat32   (Σύνθετος Float32)"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:19
+msgid "11 --- CFloat64   (Complex Float64)"
+msgstr "11 --- CFloat64   (Σύνθετος Float64)"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:20
+msgid "12 --- Int8       (Eight bit signed integer (qint8))"
+msgstr "12 --- Int8       (Οκτάbit προσήμου ακεραίου (qint8))"
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:22
 msgid ""
@@ -232,25 +615,126 @@ msgstr ""
 "Οι διαθέσιμες επιλογές εξαρτώνται από την έκδοση GDAL που είναι χτισμένη με "
 "το QGIS (δείτε το μενού :menuselection:`Help --> About`)"
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:271
+msgid "**Georeferenced extents of output file to be created**"
+msgstr "**Γεωαναφορισμένα όρια του προς δημιουργία αρχείου εξόδου**"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:274
 msgid "``TARGET_EXTENT``"
 msgstr "``TARGET_EXTENT``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:275
+msgid "[extent]"
+msgstr "[extent]"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:276
+msgid ""
+"Sets the georeferenced extent of the output file to be created (in the "
+":guilabel:`Target CRS` by default. In the :guilabel:`CRS of the target "
+"raster extent`, if specified)."
+msgstr ""
+"Ορίζει τα γεωαναφορισμένα όρια του προς δημιουργία αρχείου εξόδου (στο "
+":guilabel:`CRS στόχου` από προεπιλογή. Στο :guilabel:`CRS των ορίων του "
+"στοχευμένου ψηφιδωτού`, αν έχει καθοριστεί)."
 
 #: ../../docs/user_manual/processing_algs/algs_include.rst:3
 msgid "Available methods are:"
 msgstr "Οι διαθέσιμες μέθοδοι είναι:"
 
+#: ../../docs/user_manual/processing_algs/algs_include.rst:5
+msgid ""
+"Calculate from layer…: uses extent of a layer loaded in the current project"
+msgstr ""
+"Υπολογισμός από επίπεδο…: χρησιμοποιεί την έκταση ενός επιπέδου που "
+"φορτώνεται στο τρέχον έργο"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:6
+msgid ""
+"Calculate from layout map…: uses extent of a :ref:`layout map item "
+"<layout_map_item>` in the active project"
+msgstr ""
+"Υπολογισμός από χάρτη διάταξης…: χρησιμοποιεί την έκταση ενός "
+":ref:`στοιχείου χάρτη διάταξης <layout_map_item>` στο ενεργό έργο"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:8
+msgid ""
+"Calculate from bookmark…: uses extent of a saved :ref:`bookmark "
+"<sec_bookmarks>`"
+msgstr ""
+"Υπολογισμός από σελιδοδείκτη…: χρησιμοποιεί την έκταση ενός αποθηκευμένου "
+":ref:`σελιδοδείκτη <sec_bookmarks>`"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:9
+msgid "Use map canvas extent"
+msgstr "Χρήση έκτασης καμβά χάρτη"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:10
+msgid ""
+"Draw on canvas: click and drag a rectangle delimiting the area to take into "
+"account"
+msgstr ""
+"Σχεδίαση στον καμβά: κάντε κλικ και σύρτε ένα ορθογώνιο που οριοθετεί την "
+"περιοχή που θα ληφθεί υπόψη"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:11
+msgid "Enter the coordinates as ``xmin, xmax, ymin, ymax``"
+msgstr "Εισαγωγή των συντεταγμένων ως ``xmin, xmax, ymin, ymax``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:285
+msgid "**CRS of the target raster extent**"
+msgstr "**CRS των ορίων του στοχευμένου ψηφιδωτού**"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:288
 msgid "``TARGET_EXTENT_CRS``"
 msgstr "``TARGET_EXTENT_CRS``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:290
+msgid ""
+"Specifies the CRS in which to interpret the coordinates given for the extent"
+" of the output file. This must not be confused with the target CRS of the "
+"output dataset. It is instead a convenience e.g. when knowing the output "
+"coordinates in a geodetic long/lat CRS, but wanting a result in a projected "
+"coordinate system."
+msgstr ""
+"Προσδιορίζει το CRS στο οποίο θα ερμηνευθούν οι συντεταγμένες που δόθηκαν "
+"για τα όρια του αρχείου εξόδου. Αυτό δεν πρέπει να συγχέεται με το CRS "
+"στόχου του συνόλου δεδομένων εξόδου. Είναι αντίθετα μια ευκολία π.χ. όταν "
+"γνωρίζετε τις συντεταγμένες εξόδου σε ένα γεωδαιτικό CRS long/lat, αλλά "
+"επιθυμείτε ένα αποτέλεσμα σε προβεβλημένο σύστημα συντεταγμένων."
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:297
+msgid "**Use multithreaded warping implementation**"
+msgstr "**Χρήση πολυνηματωμένης υλοποίησης warp**"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:298
 msgid "``MULTITHREADING``"
 msgstr "``MULTITHREADING``"
 
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:302
+msgid ""
+"Two threads will be used to process chunks of the image and perform "
+"input/output operations simultaneously. Note that the computation itself is "
+"not multithreaded."
+msgstr ""
+"Θα χρησιμοποιηθούν δύο νήματα για την επεξεργασία τμημάτων της εικόνας και "
+"την εκτέλεση λειτουργιών εισόδου/εξόδου ταυτόχρονα. Σημειώστε ότι ο ίδιος ο "
+"υπολογισμός δεν είναι πολυνηματωμένος."
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:305
+msgid "**Additional command-line parameters**"
+msgstr "**Πρόσθετες παράμετροι γραμμής εντολών**"
+
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:308
 msgid "``EXTRA``"
 msgstr "``EXTRA``"
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:312
+msgid "Add extra GDAL command line options."
+msgstr "Προσθέτει επιπλέον επιλογές γραμμής εντολών GDAL."
+
+#: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:331
+msgid "Reprojected output raster layer"
+msgstr "Επαναπροβληθέν ψηφιδωτό επίπεδο εξόδου"
 
 #: ../../docs/user_manual/processing_algs/gdal/rasterprojections.rst:336
 msgid "**Algorithm ID**: ``gdal:warpreproject``"
