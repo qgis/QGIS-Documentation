@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -36,6 +36,49 @@ msgstr ""
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:13
 msgid "Using the Map Canvas"
 msgstr "Χρήση του καμβά χάρτη"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:15
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Τα αποσπάσματα κώδικα σε αυτή τη σελίδα χρειάζονται τις ακόλουθες εισαγωγές "
+"αν βρίσκεστε εκτός της κονσόλας pyqgis:"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:50
+msgid ""
+"The Map canvas widget is probably the most important widget within QGIS "
+"because it shows the map composed from overlaid map layers and allows "
+"interaction with the map and layers. The canvas always shows a part of the "
+"map defined by the current canvas extent. The interaction is done through "
+"the use of **map tools**: there are tools for panning, zooming, identifying "
+"layers, measuring, vector editing and others. Similar to other graphics "
+"programs, there is always one tool active and the user can switch between "
+"the available tools."
+msgstr ""
+"from qgis.gui import ( QgsMapCanvas, QgsVertexMarker, QgsMapCanvasItem, "
+"QgsMapMouseEvent, QgsRubberBand, )"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:58
+msgid ""
+"The map canvas is implemented with the :class:`QgsMapCanvas "
+"<qgis.gui.QgsMapCanvas>` class in the :pyqgis:`qgis.gui <gui>` module. The "
+"implementation is based on the Qt Graphics View framework. This framework "
+"generally provides a surface and a view where custom graphics items are "
+"placed and user can interact with them.  We will assume that you are "
+"familiar enough with Qt to understand the concepts of the graphics scene, "
+"view and items. If not, please read the `overview of the framework "
+"<https://doc.qt.io/archives/qt-5.15/graphicsview.html>`_."
+msgstr ""
+"Ο καμβάς χάρτη υλοποιείται με την κλάση :class:`QgsMapCanvas "
+"<qgis.gui.QgsMapCanvas>` στο module :pyqgis:`qgis.gui <gui>`. Η υλοποίηση "
+"βασίζεται στο framework Qt Graphics View. Αυτό το framework συνήθως παρέχει "
+"μια επιφάνεια και μια προβολή όπου τοποθετούνται προσαρμοσμένα graphics "
+"items και ο χρήστης μπορεί να αλληλεπιδράσει μαζί τους.  Υποθέτουμε ότι "
+"είστε αρκετά εξοικειωμένοι με το Qt ώστε να κατανοείτε τις έννοιες της "
+"γραφικής σκηνής, της προβολής και των στοιχείων. Αν όχι, παρακαλούμε "
+"διαβάστε την `επισκόπηση του framework "
+"<https://doc.qt.io/archives/qt-5.15/graphicsview.html>`_."
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:67
 msgid ""
@@ -75,6 +118,83 @@ msgstr ""
 "Εκτός από αυτό το στοιχείο που δρά ως φόντο, μπορεί να υπάρχουν και άλλα "
 "**στοιχεία καμβά χάρτη**."
 
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:82
+msgid "To summarize, the map canvas architecture consists of three concepts:"
+msgstr ""
+"Τυπικά στοιχεία καμβά χάρτη είναι οι rubber bands (που χρησιμοποιούνται για "
+"μέτρηση, επεξεργασία διανυσματικών κ.ά.) ή οι δείκτες κορυφών. Τα στοιχεία "
+"του καμβά χρησιμοποιούνται συνήθως για να δώσουν οπτική ανατροφοδότηση στα "
+"εργαλεία χάρτη, για παράδειγμα, όταν δημιουργείται ένα νέο πολύγωνο, το "
+"εργαλείο χάρτη δημιουργεί ένα στοιχείο καμβά rubber band που δείχνει το "
+"τρέχον σχήμα του πολυγώνου. Όλα τα στοιχεία καμβά χάρτη είναι υποκλάσεις του"
+" :class:`QgsMapCanvasItem <qgis.gui.QgsMapCanvasItem>` που προσθέτει "
+"επιπλέον λειτουργικότητα στα βασικά αντικείμενα ``QGraphicsItem``."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:84
+msgid "map canvas --- for viewing of the map"
+msgstr "map canvas --- για προβολή του χάρτη"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:85
+msgid ""
+"map canvas items --- additional items that can be displayed on the map "
+"canvas"
+msgstr ""
+"map canvas items --- πρόσθετα στοιχεία που μπορούν να εμφανιστούν στον καμβά"
+" χάρτη"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:86
+msgid "map tools --- for interaction with the map canvas"
+msgstr "map tools --- για αλληλεπίδραση με τον καμβά χάρτη"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:91
+msgid "Embedding Map Canvas"
+msgstr ""
+"* καμβάς χάρτη --- για προβολή του χάρτη * στοιχεία καμβά χάρτη --- επιπλέον"
+" στοιχεία που μπορούν να εμφανιστούν στον καμβά χάρτη * εργαλεία χάρτη --- "
+"για αλληλεπίδραση με τον καμβά χάρτη"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:93
+msgid ""
+"Map canvas is a widget like any other Qt widget, so using it is as simple as"
+" creating and showing it."
+msgstr "Ενσωμάτωση καμβά χάρτη"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:101
+msgid ""
+"This produces a standalone window with map canvas. It can be also embedded "
+"into an existing widget or window. When using :file:`.ui` files and Qt "
+"Designer, place a ``QWidget`` on the form and promote it to a new class: set"
+" ``QgsMapCanvas`` as class name and set ``qgis.gui`` as header file. The "
+"``pyuic5`` utility will take care of it. This is a very convenient way of "
+"embedding the canvas. The other possibility is to manually write the code to"
+" construct map canvas and other widgets (as children of a main window or "
+"dialog) and create a layout."
+msgstr "canvas = QgsMapCanvas() canvas.show()"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:109
+msgid ""
+"By default, map canvas has black background and does not use anti-aliasing. "
+"To set white background and enable anti-aliasing for smooth rendering"
+msgstr ""
+"Αυτό παράγει ένα αυτόνομο παράθυρο με καμβά χάρτη. Μπορεί επίσης να "
+"ενσωματωθεί σε ένα υπάρχον widget ή παράθυρο. Όταν χρησιμοποιείτε αρχεία "
+":file:`.ui` και το Qt Designer, τοποθετήστε ένα ``QWidget`` στη φόρμα και "
+"προωθήστε το σε μια νέα κλάση: ορίστε το ``QgsMapCanvas`` ως όνομα κλάσης "
+"και το ``qgis.gui`` ως αρχείο κεφαλίδας. Η βοηθητική εφαρμογή ``pyuic5`` θα "
+"φροντίσει για αυτό. Αυτός είναι ένας πολύ βολικός τρόπος ενσωμάτωσης του "
+"καμβά. Η άλλη δυνατότητα είναι να γράψετε χειροκίνητα τον κώδικα για την "
+"κατασκευή του καμβά χάρτη και άλλων widgets (ως παιδιά ενός κύριου παραθύρου"
+" ή διαλόγου) και να δημιουργήσετε μια διάταξη."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:117
+msgid ""
+"(In case you are wondering, ``Qt`` comes from ``PyQt.QtCore`` module and "
+"``Qt.white`` is one of the predefined ``QColor`` instances.)"
+msgstr ""
+"(Σε περίπτωση που αναρωτιέστε, ``Qt`` προέρχεται από το module "
+"``PyQt.QtCore`` και ``Qt.white`` είναι ένα από τα προκαθορισμένα instances "
+"``QColor``.)"
+
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:120
 msgid ""
 "Now it is time to add some map layers. We will first open a layer and add it"
@@ -84,6 +204,85 @@ msgstr ""
 "(Σε περίπτωση που αναρωτιέστε, το ``Qt`` προέρχεται από την ενότητα "
 "``PyQt.QtCore`` και το ``Qt.GlobalColor.white`` είναι ένα από τα "
 "προκαθορισμένα instances του ``QColor``.)"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:139
+msgid ""
+"After executing these commands, the canvas should show the layer you have "
+"loaded."
+msgstr "# set the map canvas layer set canvas.setLayers([vlayer])"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:145
+msgid "Rubber Bands and Vertex Markers"
+msgstr ""
+"Μετά την εκτέλεση αυτών των εντολών, ο καμβάς πρέπει να δείχνει το επίπεδο "
+"που έχετε φορτώσει."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:147
+msgid ""
+"To show some additional data on top of the map in canvas, use map canvas "
+"items. It is possible to create custom canvas item classes (covered below), "
+"however there are two useful canvas item classes for convenience: "
+":class:`QgsRubberBand <qgis.gui.QgsRubberBand>` for drawing polylines or "
+"polygons, and :class:`QgsVertexMarker <qgis.gui.QgsVertexMarker>` for "
+"drawing points. They both work with map coordinates, so the shape is "
+"moved/scaled automatically when the canvas is being panned or zoomed."
+msgstr "Rubber Bands και Δείκτες Κορυφών"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:155
+msgid "To show a polyline:"
+msgstr ""
+"Για να εμφανίσετε κάποια επιπλέον δεδομένα πάνω από τον χάρτη στον καμβά, "
+"χρησιμοποιήστε στοιχεία καμβά χάρτη. Είναι δυνατό να δημιουργήσετε "
+"προσαρμοσμένες κλάσεις στοιχείων καμβά (καλύπτονται παρακάτω), ωστόσο "
+"υπάρχουν δύο χρήσιμες κλάσεις στοιχείων καμβά για ευκολία: "
+":class:`QgsRubberBand <qgis.gui.QgsRubberBand>` για σχεδίαση πολυγραμμών ή "
+"πολυγώνων, και :class:`QgsVertexMarker <qgis.gui.QgsVertexMarker>` για "
+"σχεδίαση σημείων. Και τα δύο δουλεύουν με συντεταγμένες χάρτη, ώστε το σχήμα"
+" μετακινείται/κλιμακώνεται αυτόματα όταν ο καμβάς μετακινείται ή γίνεται "
+"ζουμ."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:163
+msgid "To show a polygon"
+msgstr ""
+"r = QgsRubberBand(canvas, QgsWkbTypes.LineGeometry)  # line points = "
+"[QgsPoint(-100, 45), QgsPoint(10, 60), QgsPoint(120, 45)] "
+"r.setToGeometry(QgsGeometry.fromPolyline(points), None)"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:171
+msgid ""
+"Note that points for polygon is not a plain list: in fact, it is a list of "
+"rings containing linear rings of the polygon: first ring is the outer "
+"border, further (optional) rings correspond to holes in the polygon."
+msgstr ""
+"r = QgsRubberBand(canvas, QgsWkbTypes.PolygonGeometry)  # polygon points = "
+"[[QgsPointXY(-100, 35), QgsPointXY(10, 50), QgsPointXY(120, 35)]] "
+"r.setToGeometry(QgsGeometry.fromPolygonXY(points), None)"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:175
+msgid ""
+"Rubber bands allow some customization, namely to change their color and line"
+" width"
+msgstr ""
+"Σημειώστε ότι τα σημεία για το πολύγωνο δεν είναι μια απλή λίστα: στην "
+"πραγματικότητα, είναι μια λίστα από δακτυλίους που περιέχουν γραμμικούς "
+"δακτυλίους του πολυγώνου: ο πρώτος δακτύλιος είναι το εξωτερικό περίγραμμα, "
+"ενώ οι επιπλέον (προαιρετικοί) δακτύλιοι αντιστοιχούν σε τρύπες στο "
+"πολύγωνο."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:183
+msgid ""
+"The canvas items are bound to the canvas scene. To temporarily hide them "
+"(and show them again), use the :func:`hide` and :func:`show` combo. To "
+"completely remove the item, you have to remove it from the scene of the "
+"canvas"
+msgstr "r.setColor(QColor(0, 0, 255)) r.setWidth(3)"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:191
+msgid ""
+"(in C++ it's possible to just delete the item, however in Python ``del r`` "
+"would just delete the reference and the object will still exist as it is "
+"owned by the canvas)"
+msgstr "canvas.scene().removeItem(r)"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:195
 msgid ""
@@ -96,6 +295,78 @@ msgstr ""
 " εντολή ``del r`` θα διαγράψει απλώς την αναφορά και το αντικείμενο θα "
 "εξακολουθεί να υπάρχει καθώς ανήκει στον καμβά)"
 
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:199
+msgid "You can use the vertex marker like this:"
+msgstr ""
+"Η rubber band μπορεί επίσης να χρησιμοποιηθεί για τη σχεδίαση σημείων, αλλά "
+"η κλάση :class:`QgsVertexMarker <qgis.gui.QgsVertexMarker>` ταιριάζει "
+"καλύτερα σε αυτό (:class:`QgsRubberBand <qgis.gui.QgsRubberBand>` θα "
+"σχεδίαζε μόνο ένα ορθογώνιο γύρω από το επιθυμητό σημείο)."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:206
+msgid ""
+"This will draw a red cross on position **[10,45]**. It is possible to "
+"customize the icon type, size, color and pen width"
+msgstr "m = QgsVertexMarker(canvas) m.setCenter(QgsPointXY(10,40))"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:216
+msgid ""
+"For temporary hiding of vertex markers and removing them from canvas, use "
+"the same methods as for rubber bands."
+msgstr ""
+"m.setColor(QColor(0, 255, 0)) m.setIconSize(5) "
+"m.setIconType(QgsVertexMarker.ICON_BOX) # or ICON_CROSS, ICON_X "
+"m.setPenWidth(3)"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:222
+msgid "Using Map Tools with Canvas"
+msgstr ""
+"Για την προσωρινή απόκρυψη των δεικτών κορυφών και την αφαίρεσή τους από τον"
+" καμβά, χρησιμοποιήστε τις ίδιες μεθόδους όπως και για τις rubber bands."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:224
+msgid ""
+"The following example constructs a window that contains a map canvas and "
+"basic map tools for map panning and zooming. Actions are created for "
+"activation of each tool: panning is done with :class:`QgsMapToolPan "
+"<qgis.gui.QgsMapToolPan>`, zooming in/out with a pair of "
+":class:`QgsMapToolZoom <qgis.gui.QgsMapToolZoom>` instances. The actions are"
+" set as checkable and later assigned to the tools to allow automatic "
+"handling of checked/unchecked state of the actions -- when a map tool gets "
+"activated, its action is marked as selected and the action of the previous "
+"map tool is deselected. The map tools are activated using "
+":meth:`setMapTool() <qgis.gui.QgsMapCanvas.setMapTool>` method."
+msgstr "Χρήση εργαλείων χάρτη με καμβά"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:288
+msgid ""
+"You can try the above code in the Python console editor. To invoke the "
+"canvas window, add the following lines to instantiate the ``MyWnd`` class. "
+"They will render the currently selected layer on the newly created canvas"
+msgstr "def pan(self): self.canvas.setMapTool(self.toolPan)"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:300
+msgid "Select a feature using QgsMapToolIdentifyFeature"
+msgstr "w = MyWnd(iface.activeLayer()) w.show()"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:302
+msgid ""
+"You can use the map tool :class:`QgsMapToolIdentifyFeature "
+"<qgis.gui.QgsMapToolIdentifyFeature>` for asking to the user to select a "
+"feature that will be sent to a callback function."
+msgstr "Επιλογή χαρακτηριστικού με QgsMapToolIdentifyFeature"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:324
+msgid "Add items to map canvas contextual menu"
+msgstr "# activation of the map tool canvas.setMapTool(feature_identifier)"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:326
+msgid ""
+"Interaction with map canvas can also be done through entries you may add to "
+"its contextual menu using the :attr:`contextMenuAboutToShow "
+"<qgis.gui.QgsMapCanvas.contextMenuAboutToShow>` signal."
+msgstr "Προσθήκη στοιχείων στο συμφραζόμενο μενού"
+
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:330
 msgid ""
 "The following code adds :menuselection:`My menu --> My Action` action next "
@@ -106,11 +377,26 @@ msgstr ""
 ":attr:`contextMenuAboutToShow "
 "<qgis.gui.QgsMapCanvas.contextMenuAboutToShow>` σήμα."
 
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:349
+msgid "Writing Custom Map Tools"
+msgstr ""
+"canvas.contextMenuAboutToShow.connect(populateContextMenu) canvas.show()"
+
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:351
 msgid ""
 "You can write your custom tools, to implement a custom behavior to actions "
 "performed by users on the canvas."
 msgstr "Συγγραφή προσαρμοσμένων εργαλείων χάρτη"
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:354
+msgid ""
+"Map tools should inherit from the :class:`QgsMapTool <qgis.gui.QgsMapTool>`,"
+" class or any derived class, and selected as active tools in the canvas "
+"using the :meth:`setMapTool() <qgis.gui.QgsMapCanvas.setMapTool>` method as "
+"we have already seen."
+msgstr ""
+"Μπορείτε να γράψετε τα δικά σας εργαλεία, για να υλοποιήσετε μια "
+"προσαρμοσμένη συμπεριφορά στις ενέργειες που εκτελούν οι χρήστες στον καμβά."
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:359
 msgid ""
@@ -124,6 +410,11 @@ msgstr ""
 "<qgis.gui.QgsMapTool>`, κλάση ή από οποιαδήποτε παραγόμενη κλάση, και να "
 "επιλέγονται ως ενεργά εργαλεία στον καμβά χρησιμοποιώντας τη μέθοδο "
 ":meth:`setMapTool() <qgis.gui.QgsMapCanvas.setMapTool>` όπως έχουμε ήδη δει."
+
+#: ../../docs/pyqgis_developer_cookbook/canvas.rst:433
+msgid "Writing Custom Map Canvas Items"
+msgstr ""
+"def deactivate(self): QgsMapTool.deactivate(self) self.deactivated.emit()"
 
 #: ../../docs/pyqgis_developer_cookbook/canvas.rst:435
 msgid "Here is an example of a custom canvas item that draws a circle:"
