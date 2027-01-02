@@ -7,7 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -84,6 +84,18 @@ msgstr ""
 "χρησιμοποιήσαμε για τα διανυσματικά δεδομένα. Ωστόσο, προτείνουμε να "
 "χρησιμοποιήσετε το πάνελ :guilabel:`Browser`."
 
+#: ../../docs/training_manual/rasters/data_manipulation.rst:25
+msgid ""
+"Open the :guilabel:`Browser` Panel and expand the "
+":file:`exercise_data/raster` folder."
+msgstr ""
+"Ανοίξτε το παράθυρο :guilabel:`Πρόγραμμα περιήγησης` και αναπτύξτε τον "
+"φάκελο :file:`exercise_data/raster`."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:27
+msgid "Load all the data in this folder:"
+msgstr "Φορτώστε όλα τα δεδομένα σε αυτόν τον φάκελο:"
+
 #: ../../docs/training_manual/rasters/data_manipulation.rst:29
 msgid ":file:`3320C_2010_314_RGB_LATLNG.tif`"
 msgstr ":file:`3320C_2010_314_RGB_LATLNG.tif`"
@@ -150,11 +162,109 @@ msgstr ""
 "Για να δημιουργήσουμε έναν κατάλογο θα χρησιμοποιήσουμε το "
 ":menuselection:`Processing --> Toolbox`."
 
+#: ../../docs/training_manual/rasters/data_manipulation.rst:63
+msgid ""
+"Open the :guilabel:`Build virtual raster` algorithm from the "
+":menuselection:`GDAL --> Raster miscellaneous`;"
+msgstr ""
+"Ανοίξτε τον αλγόριθμο :guilabel:`Δημιουργία εικονικού ψηφιδωτού` από το "
+":menuselection:`GDAL --> Διάφορα ψηφιδωτού`;"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:65
+msgid ""
+"In the dialog that appears, click on the :guilabel:`...` button next to the "
+":guilabel:`Input layers` parameter and check all the layers or use the "
+":guilabel:`Select All` button;"
+msgstr ""
+"Στο παράθυρο διαλόγου που εμφανίζεται, κάντε κλικ στο κουμπί :guilabel:`...`"
+" δίπλα στην παράμετρο :guilabel:`Εισερχόμενα επίπεδα` και επιλέξτε όλα τα "
+"επίπεδα ή χρησιμοποιήστε το κουμπί :guilabel:`Επιλογή όλων`;"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:68
+msgid ""
+"Uncheck :guilabel:`Place each input file into a separate band`. Notice the "
+"code that is generated at the bottom of the dialog under :guilabel:`GDAL/OGR"
+" console call`. This is the command that will be executed when you click "
+":guilabel:`Run`. The text updates as you change different options in the "
+"dialog."
+msgstr ""
+"Αποεπιλέξτε :guilabel:`Τοποθέτηση κάθε εισερχόμενου αρχείου σε ξεχωριστή "
+"ζώνη`. Προσέξτε τον κώδικα που δημιουργείται στο κάτω μέρος του διαλόγου "
+"κάτω από :guilabel:`Κλήση κονσόλας GDAL/OGR`. Αυτή είναι η εντολή που θα "
+"εκτελεστεί όταν κάνετε κλικ στο :guilabel:`Εκτέλεση`. Το κείμενο "
+"ενημερώνεται καθώς αλλάζετε διάφορες επιλογές στο παράθυρο διαλόγου."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:74
+msgid ""
+"Keep in mind that you can copy and paste the text in the ``OSGeo Shell`` "
+"(Windows user) or ``Terminal`` (Linux and OSX users) to run the command. You"
+" can also create a script for each GDAL command. This is very handy when the"
+" procedure is taking a long time or when you want to schedule specific "
+"tasks. Use the :guilabel:`Help` button to get more help on the syntax of the"
+" command."
+msgstr ""
+"Να θυμάστε ότι μπορείτε να αντιγράψετε και να επικολλήσετε το κείμενο στο "
+"``OSGeo Shell`` (χρήστες Windows) ή στο ``Terminal`` (χρήστες Linux και OSX)"
+" για να εκτελέσετε την εντολή. Μπορείτε επίσης να δημιουργήσετε ένα σενάριο "
+"για κάθε εντολή GDAL. Αυτό είναι πολύ χρήσιμο όταν η διαδικασία διαρκεί πολύ"
+" ή όταν θέλετε να προγραμματίσετε συγκεκριμένες εργασίες. Χρησιμοποιήστε το "
+"κουμπί :guilabel:`Βοήθεια` για περισσότερη βοήθεια σχετικά με τη σύνταξη της"
+" εντολής."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:83
+msgid "Finally click on :guilabel:`Run`."
+msgstr "Τέλος, κάντε κλικ στο :guilabel:`Εκτέλεση`."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:85
+msgid ""
+"As you know from the previous modules, :guilabel:`Processing` creates "
+"temporary layers by default. To save the file, click on the :guilabel:`...` "
+"button under :guilabel:`Virtual`."
+msgstr ""
+"Όπως γνωρίζετε από τις προηγούμενες ενότητες, το :guilabel:`Processing` "
+"δημιουργεί προεπιλεγμένα προσωρινά επίπεδα. Για να αποθηκεύσετε το αρχείο, "
+"κάντε κλικ στο κουμπί :guilabel:`...` κάτω από :guilabel:`Εικονικό`."
+
 #: ../../docs/training_manual/rasters/data_manipulation.rst:93
 msgid ""
 "You can now remove the original four rasters from the :guilabel:`Layers` "
 "Panel and leave only the output virtual catalog raster."
 msgstr ":abbr:`★★★ (Προχωρημένο επίπεδο)` Μετασχηματισμός Ψηφιδωτών Δεδομένων"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:99
+msgid ":abbr:`★★★ (Advanced level)` Transforming Raster Data"
+msgstr ""
+"Οι παραπάνω μέθοδοι σας επιτρέπουν να συγχωνεύσετε εικονικά datasets "
+"χρησιμοποιώντας έναν κατάλογο, και να τα επαναπροβάλετε \"on the fly\". "
+"Ωστόσο, αν στήνετε δεδομένα που θα χρησιμοποιήσετε για αρκετό καιρό, μπορεί "
+"να είναι πιο αποδοτικό να δημιουργήσετε νέα ψηφιδωτά που είναι ήδη "
+"συγχωνευμένα και επαναπροβεβλημένα. Αυτό βελτιώνει την απόδοση κατά τη χρήση"
+" των ψηφιδωτών σε έναν χάρτη, αλλά μπορεί να πάρει κάποιο χρόνο για αρχική "
+"ρύθμιση."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:101
+msgid ""
+"The above methods allow you to virtually merge datasets using a catalog, and"
+" to reproject them \"on the fly\". However, if you are setting up data that "
+"you'll be using for quite a while, it may be more efficient to create new "
+"rasters that are already merged and reprojected. This improves performance "
+"while using the rasters in a map, but it may take some time to set up "
+"initially."
+msgstr ""
+"Επαναπροβολή ψηφιδωτών "
+"......................................................................"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:110
+msgid "Reprojecting rasters"
+msgstr "Επαναπροβολή ψηφιδωτών"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:112
+msgid ""
+"Open :guilabel:`Warp (reproject)` from :menuselection:`GDAL --> Raster "
+"projections`."
+msgstr ""
+"Μπορείτε επίσης να επαναπροβάλετε εικονικά ψηφιδωτά (καταλόγους), να "
+"ενεργοποιήσετε επεξεργασία πολλαπλών νημάτων, και άλλα."
 
 #: ../../docs/training_manual/rasters/data_manipulation.rst:115
 msgid ""
@@ -163,6 +273,10 @@ msgid ""
 msgstr ""
 "Συγχώνευση ψηφιδωτών "
 "......................................................................"
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:122
+msgid "Merging rasters"
+msgstr "Συγχώνευση ψηφιδωτών"
 
 #: ../../docs/training_manual/rasters/data_manipulation.rst:124
 msgid ""
@@ -173,12 +287,73 @@ msgstr ""
 "πραγματικά μεγάλο. Εξετάστε αντί αυτού να δημιουργήσετε έναν κατάλογο "
 "ψηφιδωτών όπως περιγράφεται στην ενότητα"
 
+#: ../../docs/training_manual/rasters/data_manipulation.rst:127
+msgid ""
+"Depending on how many raster files you are merging and their resolution, the"
+" new raster file created can be really big. Consider instead to create a "
+"raster catalog as described in the :ref:`Create a Virtual Raster "
+"<tm_virtual_raster>` section."
+msgstr ""
+"Ανάλογα με το πόσα αρχεία ψηφιδωτού συγχωνεύετε και την ανάλυσή τους, το νέο"
+" αρχείο ψηφιδωτού που θα δημιουργηθεί μπορεί να είναι πραγματικά μεγάλο. "
+"Εξετάστε αντί αυτού τη δημιουργία ενός καταλόγου ψηφιδωτού όπως περιγράφεται"
+" στην ενότητα :ref:`Δημιουργία εικονικού ψηφιδωτού <tm_virtual_raster>`."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:132
+msgid ""
+"Click on the :guilabel:`Merge` algorithm from the :menuselection:`GDAL --> "
+"Raster miscellaneous` menu."
+msgstr ""
+"Κάντε κλικ στον αλγόριθμο :guilabel:`Συγχώνευση` από το μενού "
+":menuselection:`GDAL --> Διάφορα ψηφιδωτού`."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:134
+msgid ""
+"As we did for the :ref:`Create a Virtual raster <tm_virtual_raster>`, use "
+"the :guilabel:`...` button to choose which layers you want to merge."
+msgstr ""
+"Όπως κάναμε για το :ref:`Δημιουργία εικονικού ψηφιδωτού "
+"<tm_virtual_raster>`, χρησιμοποιήστε το κουμπί :guilabel:`...` για να "
+"επιλέξετε ποια επίπεδα θέλετε να συγχωνεύσετε."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:138
+msgid ""
+"You can also specify a Virtual raster as input, and then all of the rasters "
+"that it consists of will be processed."
+msgstr ""
+"Μπορείτε επίσης να καθορίσετε ένα εικονικό ψηφιδωτό ως είσοδο, και τότε όλα "
+"τα ψηφιδωτά από τα οποία αποτελείται θα επεξεργαστούν."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:140
+msgid ""
+"If you know the GDAL library, you can also add your own options by opening "
+"the :guilabel:`Advanced parameters` menu."
+msgstr ""
+"Αν γνωρίζετε τη βιβλιοθήκη GDAL, μπορείτε επίσης να προσθέσετε τις δικές σας"
+" επιλογές ανοίγοντας το μενού :guilabel:`Προχωρημένες παράμετροι`."
+
 #: ../../docs/training_manual/rasters/data_manipulation.rst:147
 msgid "In Conclusion"
 msgstr ""
 "Το QGIS διευκολύνει την ενσωμάτωση ψηφιδωτών δεδομένων στα υπάρχοντα έργα "
 "σας."
 
+#: ../../docs/training_manual/rasters/data_manipulation.rst:149
+msgid "QGIS makes it easy to include raster data into your existing projects."
+msgstr "Τι ακολουθεί;"
+
 #: ../../docs/training_manual/rasters/data_manipulation.rst:152
 msgid "What's Next?"
-msgstr "Τι ακολουθεί;"
+msgstr ""
+"Στη συνέχεια, θα χρησιμοποιήσουμε ψηφιδωτά δεδομένα που δεν είναι "
+"αεροφωτογραφίες, και θα δούμε πώς η συμβολογία είναι χρήσιμη και στην "
+"περίπτωση των ψηφιδωτών."
+
+#: ../../docs/training_manual/rasters/data_manipulation.rst:154
+msgid ""
+"Next, we'll use raster data that isn't aerial imagery, and see how "
+"symbolization is useful in the case of rasters as well."
+msgstr ""
+"Στη συνέχεια, θα χρησιμοποιήσουμε δεδομένα ψηφιδωτού που δεν είναι "
+"αεροφωτογραφίες και θα δούμε πώς η συμβολογία είναι χρήσιμη και στην "
+"περίπτωση των ψηφιδωτών."
