@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -37,6 +37,14 @@ msgstr ""
 msgid "Reading And Storing Settings"
 msgstr "Διαχείριση ρυθμίσεων"
 
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:18
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Τα αποσπάσματα κώδικα σε αυτή τη σελίδα χρειάζονται τις ακόλουθες εισαγωγές "
+"αν βρίσκεστε εκτός της κονσόλας pyqgis:"
+
 #: ../../docs/pyqgis_developer_cookbook/settings.rst:33
 msgid ""
 "Many times it is useful for a plugin to save some variables so that the user"
@@ -46,9 +54,82 @@ msgstr ""
 " ώστε ο χρήστης να μην χρειάζεται να τις εισάγει ή να τις επιλέγει ξανά την "
 "επόμενη φορά που θα εκτελεστεί το πρόσθετο."
 
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:36
+msgid ""
+"These variables can be saved and retrieved with help of Qt and QGIS API. For"
+" each variable, you should pick a key that will be used to access the "
+"variable --- for user's favourite color you could use key "
+"\"favourite_color\" or any other meaningful string. It is recommended to "
+"give some structure to naming of keys."
+msgstr ""
+"Αυτές οι μεταβλητές μπορούν να αποθηκευτούν και να ανακτηθούν με τη βοήθεια "
+"της Qt και του QGIS API. Για κάθε μεταβλητή, πρέπει να επιλέξετε ένα κλειδί "
+"που θα χρησιμοποιηθεί για πρόσβαση στη μεταβλητή --- για το αγαπημένο χρώμα "
+"του χρήστη θα μπορούσατε να χρησιμοποιήσετε το κλειδί \"favourite_color\" ή "
+"οποιαδήποτε άλλη ουσιαστική συμβολοσειρά. Συνιστάται να δώσετε κάποια δομή "
+"στην ονοματοδοσία των κλειδιών."
+
 #: ../../docs/pyqgis_developer_cookbook/settings.rst:41
 msgid "We can differentiate between several types of settings:"
 msgstr "Μπορούμε να διακρίνουμε μεταξύ αρκετών τύπων ρυθμίσεων:"
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:45
+msgid ""
+"**global settings** --- they are bound to the user at a particular machine. "
+"QGIS itself stores a lot of global settings, for example, main window size "
+"or default snapping tolerance. Settings are handled using the "
+":class:`QgsSettings <qgis.core.QgsSettings>` class, through for example the "
+":meth:`setValue() <qgis.core.QgsSettings.setValue>` and :meth:`value() "
+"<qgis.core.QgsSettings.value>` methods."
+msgstr ""
+"**καθολικές ρυθμίσεις** --- συνδέονται με τον χρήστη σε ένα συγκεκριμένο "
+"μηχάνημα. Το ίδιο το QGIS αποθηκεύει πολλές καθολικές ρυθμίσεις, για "
+"παράδειγμα, το μέγεθος του κύριου παραθύρου ή την προεπιλεγμένη ανοχή snap. "
+"Οι ρυθμίσεις χειρίζονται χρησιμοποιώντας την κλάση :class:`QgsSettings "
+"<qgis.core.QgsSettings>`, μέσω για παράδειγμα των μεθόδων :meth:`setValue() "
+"<qgis.core.QgsSettings.setValue>` και :meth:`value() "
+"<qgis.core.QgsSettings.value>`."
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:52
+msgid "Here you can see an example of how these methods are used."
+msgstr ""
+"Εδώ μπορείτε να δείτε ένα παράδειγμα του πώς χρησιμοποιούνται αυτές οι "
+"μέθοδοι."
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:73
+msgid ""
+"The second parameter of the :meth:`value() <qgis.core.QgsSettings.value>` "
+"method is optional and specifies the default value that is returned if there"
+" is no previous value set for the passed setting name."
+msgstr ""
+"Η δεύτερη παράμετρος της μεθόδου :meth:`value() "
+"<qgis.core.QgsSettings.value>` είναι προαιρετική και προσδιορίζει την "
+"προεπιλεγμένη τιμή που επιστρέφεται αν δεν έχει οριστεί προηγούμενη τιμή για"
+" το δοθέν όνομα ρύθμισης."
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:77
+msgid ""
+"For a method to pre-configure the default values of the global settings "
+"through the  :file:`qgis_global_settings.ini` file, see "
+":ref:`deploying_organization` for further details."
+msgstr ""
+"Για μια μέθοδο προ-διαμόρφωσης των προεπιλεγμένων τιμών των καθολικών "
+"ρυθμίσεων μέσω του  :file:`qgis_global_settings.ini` αρχείου, δείτε "
+":ref:`deploying_organization` για περισσότερες λεπτομέρειες."
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:83
+msgid ""
+"**project settings** --- vary between different projects and therefore they "
+"are connected with a project file. Map canvas background color or "
+"destination coordinate reference system (CRS) are examples --- white "
+"background and WGS84 might be suitable for one project, while yellow "
+"background and UTM projection are better for another one."
+msgstr ""
+"**ρυθμίσεις έργου** --- ποικίλλουν μεταξύ διαφορετικών έργων και επομένως "
+"συνδέονται με ένα αρχείο έργου. Το χρώμα φόντου του καμβά χάρτη ή το σύστημα"
+" αναφοράς συντεταγμένων προορισμού (CRS) είναι παραδείγματα --- άσπρο φόντο "
+"και WGS84 μπορεί να είναι κατάλληλα για ένα έργο, ενώ κίτρινο φόντο και "
+"προβολή UTM είναι καλύτερα για ένα άλλο."
 
 #: ../../docs/pyqgis_developer_cookbook/settings.rst:89
 msgid "An example of usage follows."
@@ -66,3 +147,27 @@ msgstr ""
 "δεδομένων (integer, string, list), αλλά υπάρχουν αρκετές μέθοδοι για την "
 "ανάγνωση της τιμής της ρύθμισης πίσω, και η αντίστοιχη πρέπει να επιλεγεί "
 "για κάθε τύπο δεδομένων."
+
+#: ../../docs/pyqgis_developer_cookbook/settings.rst:126
+msgid ""
+"**map layer settings** --- these settings are related to a particular "
+"instance of a map layer with a project. They are *not* connected with "
+"underlying data source of a layer, so if you create two map layer instances "
+"of one shapefile, they will not share the settings. The settings are stored "
+"inside the project file, so if the user opens the project again, the layer-"
+"related settings will be there again. The value for a given setting is "
+"retrieved using the :meth:`customProperty() "
+"<qgis.core.QgsMapLayer.customProperty>` method, and can be set using the "
+":meth:`setCustomProperty() <qgis.core.QgsMapLayer.setCustomProperty>` one."
+msgstr ""
+"**ρυθμίσεις επιπέδου χάρτη** --- αυτές οι ρυθμίσεις σχετίζονται με μια "
+"συγκεκριμένη instance ενός επιπέδου χάρτη με ένα έργο. Δεν είναι "
+"*συνδεδεμένες* με την υποκείμενη πηγή δεδομένων ενός επιπέδου, οπότε αν "
+"δημιουργήσετε δύο instances επιπέδου χάρτη από ένα shapefile, δεν θα "
+"μοιράζονται τις ρυθμίσεις. Οι ρυθμίσεις αποθηκεύονται μέσα στο αρχείο του "
+"έργου, οπότε αν ο χρήστης ανοίξει ξανά το έργο, οι ρυθμίσεις που σχετίζονται"
+" με το επίπεδο θα είναι και πάλι εκεί. Η τιμή για μια δοθείσα ρύθμιση "
+"ανακτάται χρησιμοποιώντας τη μέθοδο :meth:`customProperty() "
+"<qgis.core.QgsMapLayer.customProperty>` και μπορεί να οριστεί "
+"χρησιμοποιώντας τη :meth:`setCustomProperty() "
+"<qgis.core.QgsMapLayer.setCustomProperty>`."
