@@ -7,7 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -50,9 +50,24 @@ msgstr "gentleLogo"
 msgid "Objectives:"
 msgstr "Στόχοι:"
 
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:7
+msgid "Understanding the use of buffering in vector spatial analysis."
+msgstr ""
+"Κατανόηση της χρήσης της δημιουργίας ζωνών επιρροής στην χωρική ανάλυση "
+"διανυσματικών δεδομένων."
+
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:9
 msgid "Keywords:"
 msgstr "Λέξεις-κλειδιά:"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:9
+msgid ""
+"Vector, buffer zone, spatial analysis, buffer distance, dissolve boundary, "
+"outward and inward buffer, multiple buffer"
+msgstr ""
+"Διανυσματικά δεδομένα, ζώνη επιρροής, χωρική ανάλυση, απόσταση ζώνης "
+"επιρροής, διαλυμένο περίγραμμα, ζώνη επιρροής προς τα έξω και προς τα μέσα, "
+"πολλαπλή ζώνη επιρροής"
 
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:13
 msgid "Overview"
@@ -191,13 +206,65 @@ msgid "Buffering rivers with different buffer distances."
 msgstr ""
 "Δημιουργία ζωνών επιρροής σε ποταμούς με διαφορετικές αποστάσεις ζώνης."
 
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:101
+msgid "Different buffer distances to rivers based on adjacent land use."
+msgstr ""
+"Διαφορετικές αποστάσεις ζωνών επιρροής σε ποταμούς ανάλογα με τη χρήση γης "
+"στην παρακείμενη περιοχή."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:104
+msgid "River"
+msgstr "Ποταμός"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:104
+msgid "Adjacent land use"
+msgstr "Χρήση γης στην παρακείμενη περιοχή"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:104
+msgid "Buffer distance (meters)"
+msgstr "Απόσταση ζώνης επιρροής (μέτρα)"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:106
+msgid "Breede River"
+msgstr "Ποταμός Breede"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:106
+msgid "Intensive vegetable cultivation"
+msgstr "Εντατική καλλιέργεια λαχανικών"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:106
+msgid "100"
+msgstr "100"
+
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:108
 msgid "Komati"
 msgstr "Komati"
 
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:108
+msgid "Intensive cotton cultivation"
+msgstr "Εντατική καλλιέργεια βαμβακιού"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:108
+msgid "150"
+msgstr "150"
+
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:110
 msgid "Oranje"
 msgstr "Oranje"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:110
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:112
+msgid "Organic farming"
+msgstr "Βιολογική καλλιέργεια"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:110
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:112
+msgid "50"
+msgstr "50"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:112
+msgid "Telle river"
+msgstr "Ποταμός Telle"
 
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:115
 msgid ""
@@ -358,6 +425,40 @@ msgstr ""
 msgid "Typical spatial overlay examples are:"
 msgstr "Τυπικά παραδείγματα χωρικής επικάλυψης είναι:"
 
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:198
+msgid ""
+"**Intersection**: The output layer contains all areas where both layers "
+"overlap (intersect)."
+msgstr ""
+"**Τομή**: Το επίπεδο αποτελεσμάτων περιέχει όλες τις περιοχές όπου τα δύο "
+"επίπεδα επικαλύπτονται (τέμνονται)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:200
+msgid ""
+"**Union**: the output layer contains all areas of the two input layers "
+"combined."
+msgstr ""
+"**Ένωση**: το επίπεδο αποτελεσμάτων περιέχει όλες τις περιοχές των δύο "
+"εισερχόμενων επιπέδων συνδυασμένα."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:201
+msgid ""
+"**Symmetrical difference**: The output layer contains all areas of the input"
+" layers except those areas where the two layers overlap (intersect)."
+msgstr ""
+"**Συμμετρική διαφορά**: Το επίπεδο αποτελεσμάτων περιέχει όλες τις περιοχές "
+"των εισερχόμενων επιπέδων, εκτός από τις περιοχές όπου τα δύο επίπεδα "
+"επικαλύπτονται (τέμνονται)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:203
+msgid ""
+"**Difference**: The output layer contains all areas of the first input layer"
+" that do not overlap (intersect) with the second input layer."
+msgstr ""
+"**Διαφορά**: Το επίπεδο αποτελεσμάτων περιέχει όλες τις περιοχές του πρώτου "
+"εισερχόμενου επιπέδου που δεν επικαλύπτονται (δεν τέμνονται) με το δεύτερο "
+"εισερχόμενο επίπεδο."
+
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:207
 msgid "What have we learned?"
 msgstr "Τι έχουμε μάθει;"
@@ -365,6 +466,63 @@ msgstr "Τι έχουμε μάθει;"
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:209
 msgid "Let's wrap up what we covered in this worksheet:"
 msgstr "Ας συνοψίσουμε όσα καλύψαμε σε αυτό το φύλλο εργασίας:"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:211
+msgid "**Buffer zones** describe areas around real world features."
+msgstr ""
+"**Οι ζώνες επιρροής** περιγράφουν περιοχές γύρω από χαρακτηριστικά του "
+"πραγματικού κόσμου."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:212
+msgid "Buffer zones are always **vector polygons**."
+msgstr "Οι ζώνες επιρροής είναι πάντα **διανυσματικά πολύγωνα**."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:213
+msgid "A feature can have **multiple** buffer zones."
+msgstr "Ένα χαρακτηριστικό μπορεί να έχει **πολλαπλές** ζώνες επιρροής."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:214
+msgid "The size of a buffer zone is defined by a **buffer distance**."
+msgstr ""
+"Το μέγεθος μιας ζώνης επιρροής ορίζεται από μια **απόσταση ζώνης επιρροής**."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:215
+msgid ""
+"A buffer distance has to be an **integer** or **floating point** value."
+msgstr ""
+"Μια απόσταση ζώνης επιρροής πρέπει να είναι **ακέραια** ή **δεκαδική "
+"(κινητής υποδιαστολής)** τιμή."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:216
+msgid ""
+"A buffer distance can be different for each feature within a vector layer."
+msgstr ""
+"Μια απόσταση ζώνης επιρροής μπορεί να διαφέρει για κάθε χαρακτηριστικό μέσα "
+"σε ένα διανυσματικό επίπεδο."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:217
+msgid ""
+"Polygons can be buffered **inward** or **outward** from the polygon "
+"boundary."
+msgstr ""
+"Τα πολύγωνα μπορούν να δεχτούν ζώνη επιρροής **προς τα μέσα** ή **προς τα "
+"έξω** από το περίγραμμά τους."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:218
+msgid ""
+"Buffer zones can be created with **intact** or **dissolved** boundaries."
+msgstr ""
+"Οι ζώνες επιρροής μπορούν να δημιουργηθούν με **άθικτα** ή **διαλυμένα** "
+"περιγράμματα."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:219
+msgid ""
+"Besides buffering, a GIS usually provides a variety of vector analysis tools"
+" to solve spatial tasks."
+msgstr ""
+"Εκτός από τη δημιουργία ζωνών επιρροής, ένα GIS παρέχει συνήθως μια ποικιλία"
+" εργαλείων ανάλυσης διανυσματικών δεδομένων για την επίλυση χωρικών "
+"εργασιών."
 
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:223
 msgid "Now you try!"
@@ -374,6 +532,55 @@ msgstr "Τώρα δοκιμάστε!"
 msgid "Here are some ideas for you to try with your learners:"
 msgstr ""
 "Ακολουθούν μερικές ιδέες για να δοκιμάσετε με τους εκπαιδευόμενούς σας:"
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:227
+msgid ""
+"Because of dramatic traffic increase, the town planners want to widen the "
+"main road and add a second lane. Create a buffer around the road to find "
+"properties that fall within the buffer zone (see "
+":numref:`figure_buffer_road`)."
+msgstr ""
+"Λόγω της δραματικής αύξησης της κυκλοφορίας, οι πολεοδόμοι θέλουν να "
+"διευρύνουν τον κύριο δρόμο και να προσθέσουν μια δεύτερη λωρίδα. "
+"Δημιουργήστε μια ζώνη επιρροής γύρω από τον δρόμο για να βρείτε τα ακίνητα "
+"που εμπίπτουν εντός της ζώνης επιρροής (δείτε :numref:`figure_buffer_road`)."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:230
+msgid ""
+"For controlling protesting groups, the police want to establish a neutral "
+"zone to keep protesters at least 100 meters from a building. Create a buffer"
+" around a building and colour it so that event planners can see where the "
+"buffer area is."
+msgstr ""
+"Για τον έλεγχο των διαδηλωτικών ομάδων, η αστυνομία θέλει να δημιουργήσει "
+"μια ουδέτερη ζώνη ώστε οι διαδηλωτές να απέχουν τουλάχιστον 100 μέτρα από "
+"ένα κτίριο. Δημιουργήστε μια ζώνη επιρροής γύρω από ένα κτίριο και "
+"χρωματίστε την ώστε οι υπεύθυνοι διοργάνωσης εκδηλώσεων να βλέπουν την "
+"περιοχή της ζώνης επιρροής."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:234
+msgid ""
+"A truck factory plans to expand. The siting criteria stipulate that a "
+"potential site must be within 1 km of a heavy-duty road. Create a buffer "
+"along a main road so that you can see where potential sites are."
+msgstr ""
+"Ένα εργοστάσιο φορτηγών σχεδιάζει να επεκταθεί. Τα κριτήρια χωροθέτησης "
+"ορίζουν ότι μια δυνητική τοποθεσία πρέπει να βρίσκεται εντός 1 km από έναν "
+"δρόμο ταχείας κυκλοφορίας. Δημιουργήστε μια ζώνη επιρροής κατά μήκος ενός "
+"κύριου δρόμου ώστε να βλέπετε πού βρίσκονται οι δυνητικές τοποθεσίες."
+
+#: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:237
+msgid ""
+"Imagine that the city wants to introduce a law stipulating that no bottle "
+"stores may be within a 1000 meter buffer zone of a school or a church. "
+"Create a 1 km buffer around your school and then go and see if there would "
+"be any bottle stores too close to your school."
+msgstr ""
+"Φανταστείτε ότι η πόλη θέλει να εισαγάγει έναν νόμο σύμφωνα με τον οποίο "
+"κανένα κατάστημα πώλησης μπουκαλιών δεν μπορεί να βρίσκεται εντός ζώνης "
+"επιρροής 1000 μέτρων από ένα σχολείο ή μια εκκλησία. Δημιουργήστε μια ζώνη "
+"επιρροής 1 km γύρω από το σχολείο σας και στη συνέχεια πηγαίνετε να δείτε αν"
+" υπάρχουν καταστήματα πολύ κοντά στο σχολείο σας."
 
 #: ../../docs/gentle_gis_introduction/vector_spatial_analysis_buffers.rst:248
 msgid ""
