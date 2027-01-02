@@ -7,7 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -47,6 +47,33 @@ msgstr ""
 "Εκτός από τα στοιχεία χάρτη ή υπομνήματος στη διάταξη εκτύπωσης, μπορεί να "
 "θέλετε να διακοσμήσετε τη δημιουργία σας με εικόνες ή σημειώσεις. Το QGIS "
 "παρέχει διαφορετικά εργαλεία για να το πετύχετε:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:15
+msgid ""
+"the :ref:`picture item <layout_picture_item>`: decorates the layout with an "
+"image raster or SVG file (e.g. logos, pictures, north arrows, ...)"
+msgstr ""
+"το :ref:`στοιχείο εικόνας <layout_picture_item>`: διακοσμεί τη διάταξη με "
+"ένα αρχείο εικόνας raster ή SVG (π.χ. λογότυπα, εικόνες, βέλη βορρά, ...)"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:17
+msgid ""
+"the :ref:`north arrow item <layout_northarrow_item>`: a picture item "
+"predefined with a north arrow image"
+msgstr ""
+"το :ref:`στοιχείο βέλους βορρά <layout_northarrow_item>`: ένα στοιχείο "
+"εικόνας προκαθορισμένο με εικόνα βέλους βορρά"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:19
+msgid ""
+"the :ref:`marker item <layout_marker_item>`: decorates the layout with QGIS "
+"vector :ref:`symbols <symbol-selector>`. It can be used to place markers "
+"over a map item or for creation of advanced custom legends."
+msgstr ""
+"το :ref:`στοιχείο δείκτη <layout_marker_item>`: διακοσμεί τη διάταξη με "
+"διανυσματικά :ref:`σύμβολα <symbol-selector>` του QGIS. Μπορεί να "
+"χρησιμοποιηθεί για την τοποθέτηση δεικτών πάνω από ένα στοιχείο χάρτη ή για "
+"τη δημιουργία προηγμένων προσαρμοσμένων υπομνημάτων."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:26
 msgid "The Picture Item"
@@ -89,13 +116,71 @@ msgstr ""
 msgid "Main properties"
 msgstr "Κύριες ιδιότητες"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:51
+msgid "Picture Item Properties panel"
+msgstr "Πάνελ ιδιοτήτων στοιχείου εικόνας"
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:53
 msgid "The picture item supports two types of images:"
 msgstr "Το στοιχείο εικόνας υποστηρίζει δύο τύπους εικόνων:"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:55
+msgid ""
+":guilabel:`Raster Image`: a file selector widget can be used to fetch the "
+"data. Use the :guilabel:`...` :sup:`Browse` button to select a file on your "
+"computer or enter the path directly in the text field. You can even provide "
+"a remote URL that points to a picture. The associated image can also be "
+":ref:`embedded <embedded_file_selector>` in the layout."
+msgstr ""
+":guilabel:`Εικόνα raster`: μπορεί να χρησιμοποιηθεί ένα widget επιλογής "
+"αρχείου για τη λήψη των δεδομένων. Χρησιμοποιήστε το κουμπί :guilabel:`...` "
+":sup:`Περιήγηση` για να επιλέξετε ένα αρχείο στον υπολογιστή σας ή να "
+"εισαγάγετε απευθείας τη διαδρομή στο πεδίο κειμένου. Μπορείτε επίσης να "
+"καθορίσετε μια απομακρυσμένη διεύθυνση URL που δείχνει σε μια εικόνα. Η "
+"συσχετιζόμενη εικόνα μπορεί επίσης να :ref:`ενσωματωθεί "
+"<embedded_file_selector>` στη διάταξη."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:62
+msgid ""
+"Use the |dataDefine| :sup:`data defined override` button to set the image "
+"source from a feature attribute or using a regular expression."
+msgstr ""
+"Χρησιμοποιήστε το κουμπί |dataDefine| :sup:`Παράκαμψη ορισμού δεδομένων` για"
+" να ορίσετε την πηγή της εικόνας από μια ιδιότητα χαρακτηριστικού ή "
+"χρησιμοποιώντας μια κανονική έκφραση."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:226
 msgid "dataDefine"
 msgstr "dataDefine"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:64
+msgid ""
+":guilabel:`SVG Image`: using by default the SVG libraries provided in "
+":menuselection:`Settings --> Options --> System --> SVG Paths`. You can "
+"however use any other file, and the file selection follows the same rules as"
+" for the raster image. The SVG parameters can as well be set dynamic."
+msgstr ""
+":guilabel:`Εικόνα SVG`: χρησιμοποιούνται προεπιλεγμένα οι βιβλιοθήκες SVG "
+"που παρέχονται στο :menuselection:`Ρυθμίσεις --> Επιλογές --> Σύστημα --> "
+"Διαδρομές SVG`. Μπορείτε ωστόσο να χρησιμοποιήσετε οποιοδήποτε άλλο αρχείο "
+"και η επιλογή αρχείου ακολουθεί τους ίδιους κανόνες όπως για την εικόνα "
+"raster. Οι παράμετροι SVG μπορούν επίσης να οριστούν δυναμικά."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:71
+msgid ""
+"The QGIS provided (default) :file:`.SVG` files are customizable, meaning "
+"that you can easily apply other :guilabel:`Fill color`, :guilabel:`Stroke "
+"color` (including opacity) and :guilabel:`Stroke width` than the original, "
+"using their corresponding feature in the :guilabel:`SVG Parameters` group. "
+"These properties can also be :ref:`data-defined <data_defined>`."
+msgstr ""
+"Τα :file:`.SVG` αρχεία που παρέχει το QGIS (προεπιλεγμένα) είναι "
+"παραμετροποιήσιμα, που σημαίνει ότι μπορείτε εύκολα να εφαρμόσετε άλλα "
+":guilabel:`Χρώμα γεμίσματος`, :guilabel:`Χρώμα περιγράμματος` "
+"(συμπεριλαμβανομένης της αδιαφάνειας) και :guilabel:`Πάχος περιγράμματος` "
+"αντί για τα αρχικά, χρησιμοποιώντας την αντίστοιχη δυνατότητα στην ομάδα "
+":guilabel:`Παράμετροι SVG`. Αυτές οι ιδιότητες μπορούν επίσης να είναι "
+":ref:`ορισμένες από δεδομένα <data_defined>`."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:78
 msgid ""
@@ -119,6 +204,19 @@ msgstr "`stroke-opacity=\"param(outline-opacity)\"`"
 msgid "More details at :ref:`svg_symbol`."
 msgstr "Περισσότερες λεπτομέρειες στο :ref:`svg_symbol`."
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:87
+msgid ""
+"Drag-and-drop an image file (raster or SVG) into the layout page will create"
+" a layout picture item with corresponding settings."
+msgstr ""
+"Η μεταφορά και απόθεση ενός αρχείου εικόνας (raster ή SVG) στη σελίδα της "
+"διάταξης θα δημιουργήσει ένα στοιχείο εικόνας διάταξης με τις αντίστοιχες "
+"ρυθμίσεις."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:92
+msgid "Size and placement"
+msgstr "Μέγεθος και θέση"
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:99
 msgid "Layout pictures size and placement properties"
 msgstr "Ιδιότητες μεγέθους και θέσης εικόνων διάταξης"
@@ -130,6 +228,47 @@ msgid ""
 msgstr ""
 "Με την επιλογή :guilabel:`Λειτουργία αλλαγής μεγέθους`, μπορείτε να ορίσετε "
 "πώς προβάλεται η εικόνα όταν αλλάζει το μέγεθος του πλαισίου:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:104
+msgid ""
+"``Zoom``: enlarges/reduces the image to the frame while maintaining the "
+"aspect ratio of picture"
+msgstr ""
+"``Zoom``: μεγεθύνει/μικραίνει την εικόνα στο πλαίσιο διατηρώντας την "
+"αναλογία διαστάσεων της εικόνας"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:106
+msgid "``Stretch``: stretches the image to fit inside the frame"
+msgstr "``Stretch``: τεντώνει την εικόνα ώστε να χωράει μέσα στο πλαίσιο"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:107
+msgid ""
+"``Clip``: use this mode for raster images only, it sets the size of the "
+"image to the original image size without scaling, and the frame is used to "
+"clip the image. So only the part of the image that is inside the frame will "
+"be visible."
+msgstr ""
+"``Clip``: χρησιμοποιήστε αυτή τη λειτουργία μόνο για εικόνες raster· ορίζει "
+"το μέγεθος της εικόνας στο αρχικό μέγεθος της εικόνας χωρίς κλιμάκωση και το"
+" πλαίσιο χρησιμοποιείται για να αποκόψει την εικόνα. Έτσι, θα είναι ορατό "
+"μόνο το μέρος της εικόνας που βρίσκεται μέσα στο πλαίσιο."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:112
+msgid ""
+"``Zoom and resize frame``: enlarges the image to fit the frame, and then "
+"resizes frame to fit the resulting image dimensions"
+msgstr ""
+"``Zoom and resize frame``: μεγεθύνει την εικόνα ώστε να ταιριάζει στο "
+"πλαίσιο και στη συνέχεια αλλάζει το μέγεθος του πλαισίου ώστε να ταιριάζει "
+"στις προκύπτουσες διαστάσεις της εικόνας"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:114
+msgid ""
+"``Resize frame to image size``: sets the size of the frame to match the "
+"original size of the image (no scaling)"
+msgstr ""
+"``Resize frame to image size``: ορίζει το μέγεθος του πλαισίου ώστε να "
+"ταιριάζει με το αρχικό μέγεθος της εικόνας (χωρίς κλιμάκωση)"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:117
 msgid ""
@@ -143,6 +282,10 @@ msgstr ""
 "είναι απενεργοποιημένες. Η :guilabel:`Θέση` σας επιτρέπει να επιλέξετε τη "
 "θέση της εικόνας μέσα στο πλαίσιο της (πάνω/μεσαία/κάτω και "
 "αριστερά/κέντρο/δεξιά)."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:126
+msgid "Image rotation"
+msgstr "Περιστροφή εικόνας"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:128
 msgid ""
@@ -162,6 +305,18 @@ msgstr ""
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:224
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:135
+msgid ""
+"**Grid north**: the direction of a grid line which is parallel to the "
+"central meridian of the national/local grid"
+msgstr ""
+"**Βορράς πλέγματος**: η κατεύθυνση μιας γραμμής του πλέγματος που είναι "
+"παράλληλη προς τον κεντρικό μεσημβρινό του εθνικού/τοπικού πλέγματος"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:137
+msgid "**True north**: direction of a meridian of longitude."
+msgstr "**Αληθής βορράς**: κατεύθυνση ενός μεσημβρινού μήκους."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:139
 msgid ""
@@ -203,12 +358,39 @@ msgstr ""
 " τις ίδιες ιδιότητες με το :ref:`στοιχείο εικόνας <layout_picture_item>`. Οι"
 " κύριες διαφορές είναι:"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:164
+msgid ""
+"A default north arrow is used when adding the item, instead of a blank frame"
+msgstr ""
+"Όταν προσθέτετε το στοιχείο, χρησιμοποιείται προεπιλεγμένα ένα βέλος βορρά "
+"αντί για ένα κενό πλαίσιο"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:166
+msgid ""
+"The north arrow item is synced with a map item by default: the "
+":guilabel:`Sync with map` property is the map over which the north arrow "
+"item is drawn. If none, it falls back to the :ref:`reference map "
+"<reference_map>`."
+msgstr ""
+"Το στοιχείο βέλους βορρά συγχρονίζεται προεπιλεγμένα με ένα στοιχείο χάρτη: "
+"η ιδιότητα :guilabel:`Συγχρονισμός με χάρτη` είναι ο χάρτης πάνω από τον "
+"οποίο σχεδιάζεται το στοιχείο βέλους βορρά. Αν δεν υπάρχει, καταφεύγει στον "
+":ref:`χάρτη αναφοράς <reference_map>`."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:173
 msgid ""
 "Many of the north arrows do not have an 'N' added in the north arrow. This "
 "is done on purpose, since there are languages that do not use an 'N' for "
 "North."
 msgstr "Διαθέσιμα βέλη βορρά για επιλογή στην παρεχόμενη βιβλιοθήκη SVG"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:183
+msgid "North arrows available for selection in provided SVG library"
+msgstr "Διαθέσιμα βέλη βορρά για επιλογή στην παρεχόμενη βιβλιοθήκη SVG"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:188
+msgid "The Marker Item"
+msgstr "Το στοιχείο δείκτη"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:190
 msgid ""
@@ -225,3 +407,40 @@ msgstr ""
 #: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:222
 msgid "addMarker"
 msgstr "addMarker"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:196
+msgid ""
+"The marker item can be customized from the :guilabel:`Item Properties` "
+"panel. Other than the :ref:`items common properties "
+"<item_common_properties>`, you can also:"
+msgstr ""
+"Το στοιχείο δείκτη μπορεί να προσαρμοστεί από το πάνελ :guilabel:`Ιδιότητες "
+"στοιχείου`. Εκτός από τις :ref:`κοινές ιδιότητες στοιχείων "
+"<item_common_properties>`, μπορείτε επίσης να:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:200
+msgid ""
+"modify the :guilabel:`Symbol`, relying on all the symbol :ref:`widget "
+"capabilities <symbol-selector>`"
+msgstr ""
+"να τροποποιήσετε το :guilabel:`Σύμβολο`, αξιοποιώντας όλες τις "
+":ref:`δυνατότητες widget <symbol-selector>` του συμβόλου"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:202
+msgid ""
+"sync the marker item rotation with the map's (see "
+":ref:`layout_images_rotation`), acting as a north arrow. The map rotation is"
+" added to any existing marker symbol level rotation (so .e.g if you have to "
+"rotate the triangle marker 90° to get it pointing straight up, it will still"
+" work nicely in north arrow mode!)"
+msgstr ""
+"να συγχρονίσετε την περιστροφή του στοιχείου δείκτη με αυτήν του χάρτη (βλ. "
+":ref:`layout_images_rotation`), λειτουργώντας ως βέλος βορρά. Η περιστροφή "
+"του χάρτη προστίθεται σε οποιαδήποτε υπάρχουσα περιστροφή συμβόλου δείκτη "
+"(δηλ. αν χρειαστεί να περιστρέψετε τον τριγωνικό δείκτη 90° για να δείχνει "
+"ευθεία προς τα πάνω, θα λειτουργεί ακόμα μια χαρά στη λειτουργία βέλους "
+"βορρά!)"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_image.rst:212
+msgid "The marker item custom properties"
+msgstr "Οι προσαρμοσμένες ιδιότητες του στοιχείου δείκτη"
