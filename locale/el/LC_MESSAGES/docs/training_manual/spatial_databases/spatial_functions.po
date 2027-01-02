@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Prodromos Nikolaidis, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -53,6 +53,21 @@ msgstr ""
 "**Ο στόχος για αυτό το μάθημα:** Να εγκαταστήσετε τις χωρικές συναρτήσεις "
 "και να επιδείξετε σύντομα τα αποτελέσματά τους."
 
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:10
+msgid ""
+"We will assume the use of PostGIS version 2.1 or newer in this exercise. The"
+" installation and database configuration are different for older versions, "
+"but the rest of this material in this module will still work. Consult the "
+"documentation for your platform for help with installation and database "
+"configuration."
+msgstr ""
+"Θα υποθέσουμε τη χρήση της έκδοσης PostGIS 2.1 ή νεότερης σε αυτή την "
+"άσκηση. Η εγκατάσταση και η διαμόρφωση της βάσης δεδομένων είναι "
+"διαφορετικές για παλαιότερες εκδόσεις, αλλά το υπόλοιπο αυτού του υλικού σε "
+"αυτό το module θα εξακολουθεί να λειτουργεί. Συμβουλευτείτε την τεκμηρίωση "
+"για την πλατφόρμα σας για βοήθεια με την εγκατάσταση και τη διαμόρφωση της "
+"βάσης δεδομένων."
+
 #: ../../docs/training_manual/spatial_databases/spatial_functions.rst:17
 msgid "Installing under Ubuntu"
 msgstr "Εγκατάσταση σε Ubuntu"
@@ -64,6 +79,18 @@ msgstr "Το PostGIS εγκαθίσταται εύκολα από το apt."
 #: ../../docs/training_manual/spatial_databases/spatial_functions.rst:26
 msgid "Really, it's that easy..."
 msgstr "Πράγματι, είναι τόσο εύκολο..."
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:28
+msgid ""
+"The exact versions that will be installed depend on which version of Ubuntu "
+"you are using and which repositories you have configured. After installing "
+"you can check the version by issuing a ``select PostGIS_full_version();`` "
+"query with psql or another tool."
+msgstr ""
+"Οι ακριβείς εκδόσεις που θα εγκατασταθούν εξαρτώνται από την έκδοση Ubuntu "
+"που χρησιμοποιείτε και από τα αποθετήρια που έχετε διαμορφώσει. Αφού "
+"εγκαταστήσετε, μπορείτε να ελέγξετε την έκδοση εκδίδοντας ένα ερώτημα "
+"``select PostGIS_full_version();`` με psql ή άλλο εργαλείο."
 
 #: ../../docs/training_manual/spatial_databases/spatial_functions.rst:32
 msgid ""
@@ -138,6 +165,16 @@ msgstr ""
 "εντολής με psql, χρησιμοποιώντας τη βάση δεδομένων address από την "
 "προηγούμενη άσκησή μας."
 
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:75
+msgid ""
+"Depending on your version, you could find more instructions on how to "
+"spatially enable a database at "
+"https://postgis.net/docs/postgis_administration.html#create_spatial_db."
+msgstr ""
+"Ανάλογα με την έκδοσή σας, μπορείτε να βρείτε περισσότερες οδηγίες για το "
+"πώς να ενεργοποιήσετε χωρικά μια βάση δεδομένων στο "
+"https://postgis.net/docs/postgis_administration.html#create_spatial_db."
+
 #: ../../docs/training_manual/spatial_databases/spatial_functions.rst:80
 msgid "Looking at the installed PostGIS functions"
 msgstr "Προβολή των εγκατεστημένων συναρτήσεων PostGIS"
@@ -195,6 +232,26 @@ msgstr "Αποτέλεσμα:"
 #: ../../docs/training_manual/spatial_databases/spatial_functions.rst:115
 msgid "Three things to note:"
 msgstr "Τρία πράγματα που πρέπει να σημειωθούν:"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:117
+msgid ""
+"We defined a point at position 1,1 (EPSG:4326 is assumed) using ``POINT(1 "
+"1)``,"
+msgstr ""
+"Ορίσαμε ένα σημείο στη θέση 1,1 (υποτίθεται EPSG:4326) χρησιμοποιώντας "
+"``POINT(1 1)``,"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:119
+msgid ""
+"We ran an sql statement, but not on any table, just on data entered from the"
+" SQL prompt,"
+msgstr ""
+"Εκτελέσαμε μια εντολή sql, αλλά όχι σε κανέναν πίνακα, απλώς σε δεδομένα που"
+" εισήχθησαν από το SQL prompt,"
+
+#: ../../docs/training_manual/spatial_databases/spatial_functions.rst:121
+msgid "The resulting row does not make much sense."
+msgstr "Η προκύπτουσα γραμμή δεν βγάζει πολύ νόημα."
 
 #: ../../docs/training_manual/spatial_databases/spatial_functions.rst:123
 msgid ""
