@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Prodromos Nikolaidis, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -47,6 +47,17 @@ msgstr ""
 "Server** στο Debian Stretch. Με αμελητέες παραλλαγές μπορείτε επίσης να το "
 "ακολουθήσετε για οποιαδήποτε διανομή βασισμένη στο Debian όπως το Ubuntu και"
 " τα παράγωγά του."
+
+#: ../../docs/training_manual/qgis_server/install.rst:12
+msgid ""
+"In Ubuntu you can use your regular user, prepending ``sudo`` to commands "
+"requiring admin permissions. In Debian you can work as admin (``root``), "
+"without using ``sudo``."
+msgstr ""
+"Στο Ubuntu μπορείτε να χρησιμοποιήσετε τον κανονικό σας χρήστη, προσθέτοντας"
+" ``sudo`` μπροστά από εντολές που απαιτούν δικαιώματα διαχειριστή. Στο "
+"Debian μπορείτε να εργαστείτε ως διαχειριστής (``root``), χωρίς να "
+"χρησιμοποιήσετε ``sudo``."
 
 #: ../../docs/training_manual/qgis_server/install.rst:17
 msgid ":abbr:`★★☆ (Moderate level)` Follow Along: Install from packages"
@@ -86,6 +97,16 @@ msgstr ""
 "ελέγξετε πού έχει εγκατασταθεί εκτελώντας ``find / -name "
 "'qgis_mapserv.fcgi'`` που θα πρέπει να εμφανίσει κάτι σαν ``/usr/lib/cgi-"
 "bin/qgis_mapserv.fcgi``."
+
+#: ../../docs/training_manual/qgis_server/install.rst:41
+msgid ""
+"Optionally, if you want to do a command line test at this time you can run "
+"the ``/usr/lib/cgi-bin/qgis_mapserv.fcgi --version`` command which should "
+"output something like:"
+msgstr ""
+"Προαιρετικά, αν θέλετε να κάνετε τώρα ένα τεστ γραμμής εντολών μπορείτε να "
+"εκτελέσετε την εντολή ``/usr/lib/cgi-bin/qgis_mapserv.fcgi --version`` που "
+"θα πρέπει να εμφανίσει κάτι σαν:"
 
 #: ../../docs/training_manual/qgis_server/install.rst:59
 msgid "We'll see later on how to make WMS requests."
@@ -135,6 +156,73 @@ msgstr ""
 "Server. Μπορείτε να επιλέξετε οποιοδήποτε όνομα σας αρέσει (``coco.bango``, "
 "``super.duper.training``, ``example.com``, κ.λπ.), αλλά για χάρη της "
 "απλότητας θα χρησιμοποιήσουμε το ``myhost``."
+
+#: ../../docs/training_manual/qgis_server/install.rst:82
+msgid ""
+"Let's set up the ``myhost`` name to point to the localhost IP by adding "
+"``127.0.0.1 x`` to the :file:`/etc/hosts` with the following command: ``sh "
+"-c \"echo '127.0.0.1 myhost' >> /etc/hosts\"`` or by manually editing the "
+"file with ``gedit /etc/hosts``."
+msgstr ""
+"Ας ορίσουμε το όνομα ``myhost`` να δείχνει στην IP του localhost "
+"προσθέτοντας ``127.0.0.1 x`` στο :file:`/etc/hosts` με την ακόλουθη εντολή: "
+"``sh -c \"echo '127.0.0.1 myhost' >> /etc/hosts\"`` ή επεξεργαζόμενοι με το "
+"χέρι το αρχείο με ``gedit /etc/hosts``."
+
+#: ../../docs/training_manual/qgis_server/install.rst:86
+msgid ""
+"We can check that ``myhost`` points to the localhost by running in the "
+"terminal the  ``ping myhost`` command which should output:"
+msgstr ""
+"Μπορούμε να ελέγξουμε ότι το ``myhost`` δείχνει στο localhost εκτελώντας στο"
+" τερματικό την  ``ping myhost`` εντολή που θα πρέπει να εμφανίσει:"
+
+#: ../../docs/training_manual/qgis_server/install.rst:96
+msgid ""
+"Let's try if we can access QGIS Server from the ``myhost`` site by doing: "
+"``curl http://myhost/cgi-bin/qgis_mapserv.fcgi`` or by accessing the url "
+"from your Debian box browser. You will probably get:"
+msgstr ""
+"Ας δοκιμάσουμε αν μπορούμε να έχουμε πρόσβαση στο QGIS Server από το site "
+"``myhost`` εκτελώντας: ``curl http://myhost/cgi-bin/qgis_mapserv.fcgi`` ή "
+"έχοντας πρόσβαση στο url από το πρόγραμμα περιήγησης του Debian box σας. "
+"Πιθανότατα θα λάβετε:"
+
+#: ../../docs/training_manual/qgis_server/install.rst:112
+msgid ""
+"Apache doesn't know that he's supposed to answer requests pointing to the "
+"server named ``myhost``. In order to setup the virtual host the simplest way"
+" would be to make a ``myhost.conf`` file in the :file:`/etc/apache2/sites-"
+"available` directory that has the same content as :file:`qgis.demo.conf` "
+"except for the ``ServerName`` line that should be ``ServerName myhost``. You"
+" could also change where the logs go as otherwise the logs for the two "
+"virtual hosts would be shared but this is optional."
+msgstr ""
+"Ο Apache δεν γνωρίζει ότι υποτίθεται να απαντά σε αιτήματα που δείχνουν στον"
+" διακομιστή με όνομα ``myhost``. Για να ρυθμίσετε τον εικονικό διακομιστή ο "
+"απλούστερος τρόπος θα ήταν να δημιουργήσετε ένα αρχείο ``myhost.conf`` στον "
+"κατάλογο :file:`/etc/apache2/sites-available` που έχει το ίδιο περιεχόμενο "
+"με το :file:`qgis.demo.conf` εκτός από τη γραμμή ``ServerName`` που πρέπει "
+"να είναι ``ServerName myhost``. Μπορείτε επίσης να αλλάξετε πού πηγαίνουν τα"
+" αρχεία καταγραφής, καθώς διαφορετικά τα αρχεία καταγραφής των δύο εικονικών"
+" διακομιστών θα μοιράζονται, αλλά αυτό είναι προαιρετικό."
+
+#: ../../docs/training_manual/qgis_server/install.rst:119
+msgid ""
+"Let's now enable the virtual host with ``a2ensite myhost.conf`` and then "
+"reload the Apache service with ``service apache2 reload``."
+msgstr ""
+"Ας ενεργοποιήσουμε τώρα τον εικονικό διακομιστή με ``a2ensite myhost.conf`` "
+"και μετά ας επαναφορτίσουμε την υπηρεσία Apache με ``service apache2 "
+"reload``."
+
+#: ../../docs/training_manual/qgis_server/install.rst:121
+msgid ""
+"If you try again to access the http://myhost/cgi-bin/qgis_mapserv.fcgi url "
+"you'll notice everything is working now!"
+msgstr ""
+"Αν δοκιμάσετε ξανά να έχετε πρόσβαση στο url http://myhost/cgi-"
+"bin/qgis_mapserv.fcgi θα παρατηρήσετε ότι όλα λειτουργούν τώρα!"
 
 #: ../../docs/training_manual/qgis_server/install.rst:125
 msgid "In Conclusion"
