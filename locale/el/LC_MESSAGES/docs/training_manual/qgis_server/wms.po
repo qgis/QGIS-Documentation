@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:55+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -178,6 +178,26 @@ msgstr ""
 "δείχνουν τι συμβαίνει. Έχουμε ρυθμίσει στο αρχείο :file:`*.conf` τις "
 "παρακάτω καταγραφές:"
 
+#: ../../docs/training_manual/qgis_server/wms.rst:84
+msgid "QGIS Server log at :file:`/logs/qgisserver.log`"
+msgstr "Καταγραφή QGIS Server στο :file:`/logs/qgisserver.log`"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:85
+msgid ""
+"``qgisplatform.demo`` Apache access log at "
+":file:`qgisplatform.demo.access.log`"
+msgstr ""
+"``qgisplatform.demo`` Apache καταγραφή πρόσβασης στο "
+":file:`qgisplatform.demo.access.log`"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:86
+msgid ""
+"``qgisplatform.demo`` Apache error log at "
+":file:`qgisplatform.demo.error.log`"
+msgstr ""
+"``qgisplatform.demo`` Apache καταγραφή σφαλμάτων στο "
+":file:`qgisplatform.demo.error.log`"
+
 #: ../../docs/training_manual/qgis_server/wms.rst:88
 msgid ""
 "The log files are simply text files so you can use a text editor to check "
@@ -215,6 +235,23 @@ msgstr ""
 "του QGIS Server, θα δείτε όλες τις αιτήσεις που στέλνει το QGIS στον Server "
 "στο αρχείο πρόσβασης, τα σφάλματα του QGIS Server στο αρχείο καταγραφής του "
 "QGIS Server κ.λπ."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:106
+msgid ""
+"If you look at the logs in the following sections you should get a better "
+"understanding on what's happening."
+msgstr ""
+"Αν κοιτάξετε τις καταγραφές στις ακόλουθες ενότητες, θα αποκτήσετε μια "
+"καλύτερη κατανόηση για το τι συμβαίνει."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:108
+msgid ""
+"By restarting Apache while looking in the QGIS Server log you can find some "
+"extra pointers on how things work."
+msgstr ""
+"Κάνοντας επανεκκίνηση του Apache ενώ κοιτάτε την καταγραφή του QGIS Server, "
+"μπορείτε να βρείτε κάποια επιπλέον στοιχεία για το πώς λειτουργούν τα "
+"πράγματα."
 
 #: ../../docs/training_manual/qgis_server/wms.rst:112
 msgid "GetMap requests"
@@ -433,6 +470,44 @@ msgstr ""
 msgid "You can install it like this:"
 msgstr "Μπορείτε να το εγκαταστήσετε ως εξής:"
 
+#: ../../docs/training_manual/qgis_server/wms.rst:280
+msgid "As user ``qgis`` go to the home directory with ``cd /home/qgis``."
+msgstr ""
+"Ως χρήστης ``qgis`` πηγαίνετε στον προσωπικό κατάλογο με ``cd /home/qgis``."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:281
+msgid ""
+"Download the QWC project from `here <https://github.com/qgis/QGIS-Web-"
+"Client/archive/master.zip>`_ and unzip it."
+msgstr ""
+"Κατεβάστε το έργο QWC από `here <https://github.com/qgis/QGIS-Web-"
+"Client/archive/master.zip>`_ και αποσυμπιέστε το."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:282
+msgid ""
+"Make a symbolic link to the ``/var/www/html`` directory as it's the "
+"``DocumentRoot`` that we've setup in the virtual host configuration. If you "
+"unzipped the archive under :file:`/home/qgis/Downloads/QGIS-Web-Client-"
+"master` we can do that with ``sudo ln -s /home/qgis/Downloads/QGIS-Web-"
+"Client-master /var/www/html/``."
+msgstr ""
+"Δημιουργήστε έναν συμβολικό σύνδεσμο προς τον κατάλογο ``/var/www/html`` "
+"καθώς είναι το ``DocumentRoot`` που έχουμε ρυθμίσει στη διαμόρφωση του "
+"εικονικού host. Αν έχετε αποσυμπιέσει το αρχείο κάτω από το "
+":file:`/home/qgis/Downloads/QGIS-Web-Client-master` μπορούμε να το κάνουμε "
+"αυτό με ``sudo ln -s /home/qgis/Downloads/QGIS-Web-Client-master "
+"/var/www/html/``."
+
+#: ../../docs/training_manual/qgis_server/wms.rst:286
+msgid ""
+"Access http://qgisplatform.demo/QGIS-Web-Client-"
+"master/site/qgiswebclient.html?map=/home/qgis/projects/world.qgs from your "
+"Web browser."
+msgstr ""
+"Πρόσβαση στο http://qgisplatform.demo/QGIS-Web-Client-"
+"master/site/qgiswebclient.html?map=/home/qgis/projects/world.qgs από το "
+"πρόγραμμα περιήγησής σας."
+
 #: ../../docs/training_manual/qgis_server/wms.rst:289
 msgid "Now you should be able to see the Map as in the following figure:"
 msgstr "Τώρα πρέπει να μπορείτε να δείτε τον χάρτη όπως στο παρακάτω σχήμα:"
@@ -465,3 +540,10 @@ msgstr ""
 #: ../../docs/training_manual/qgis_server/wms.rst:306
 msgid "What's Next?"
 msgstr "Τι ακολουθεί;"
+
+#: ../../docs/training_manual/qgis_server/wms.rst:308
+msgid ""
+"Next, you'll see how to use QGIS as a frontend for the famous GRASS GIS."
+msgstr ""
+"Στη συνέχεια, θα δείτε πώς να χρησιμοποιήσετε το QGIS ως γραφική διεπαφή για"
+" το γνωστό GRASS GIS."
