@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,6 +33,19 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/style_library/3d_symbols.rst:5
+msgid "Creating 3D Symbols"
+msgstr "Δημιουργία 3D συμβόλων"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:12
+msgid ""
+"The :guilabel:`Style Manager` helps you create and store 3D symbols for "
+"every geometry type to render in the :ref:`3D map view <label_3dmapview>`."
+msgstr ""
+"Ο :guilabel:`Διαχειριστής στυλ` σας βοηθά να δημιουργείτε και να αποθηκεύετε"
+" 3D σύμβολα για κάθε τύπο γεωμετρίας προς απόδοση στην :ref:`προβολή 3D "
+"χάρτη <label_3dmapview>`."
+
 #: ../../docs/user_manual/style_library/3d_symbols.rst:15
 msgid ""
 "As of the other items, enable the |3d| :guilabel:`3D Symbols` tab and expand"
@@ -49,6 +62,18 @@ msgstr "3d"
 msgid "symbologyAdd"
 msgstr "symbologyAdd"
 
+#: ../../docs/user_manual/style_library/3d_symbols.rst:18
+msgid ":ref:`3D point symbols <3d_pointlayers>`"
+msgstr ":ref:`3D σύμβολα σημείων <3d_pointlayers>`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:19
+msgid ":ref:`3D line symbols <3d_linelayers>`"
+msgstr ":ref:`3D σύμβολα γραμμών <3d_linelayers>`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:20
+msgid ":ref:`3D polygon symbols <3d_polygonlayers>`"
+msgstr ":ref:`3D σύμβολα πολυγώνων <3d_polygonlayers>`"
+
 #: ../../docs/user_manual/style_library/3d_symbols.rst:26
 msgid "Point Layers"
 msgstr "Επίπεδα Σημείων"
@@ -57,6 +82,119 @@ msgstr "Επίπεδα Σημείων"
 msgid "Properties of a 3D point symbol"
 msgstr "Ιδιότητες 3D σημειακού συμβόλου"
 
+#: ../../docs/user_manual/style_library/3d_symbols.rst:35
+msgid ""
+"You can define different types of 3D :guilabel:`Shape` to use for point "
+"symbols. They are mainly defined by their dimensions whose unit refers to "
+"the CRS of the project. Available types are:"
+msgstr ""
+"Μπορείτε να ορίσετε διαφορετικούς τύπους 3D :guilabel:`Σχήματος` για χρήση "
+"σε σύμβολα σημείων. Ορίζονται κυρίως από τις διαστάσεις τους, της οποίας η "
+"μονάδα αναφέρεται στο CRS του έργου. Οι διαθέσιμοι τύποι είναι:"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:39
+msgid ":guilabel:`Sphere` defined by a :guilabel:`Radius`"
+msgstr ":guilabel:`Σφαίρα` που ορίζεται από μια :guilabel:`Ακτίνα`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:40
+msgid ""
+":guilabel:`Cylinder` defined by a :guilabel:`Radius` and :guilabel:`Length`"
+msgstr ""
+":guilabel:`Κύλινδρος` που ορίζεται από μια :guilabel:`Ακτίνα` και ένα "
+":guilabel:`Μήκος`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:41
+msgid ":guilabel:`Cube` defined by a :guilabel:`Size`"
+msgstr ":guilabel:`Κύβος` που ορίζεται από ένα :guilabel:`Μέγεθος`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:42
+msgid ""
+":guilabel:`Cone` defined by a :guilabel:`Top radius`, a :guilabel:`Bottom "
+"radius` and a :guilabel:`Length`"
+msgstr ""
+":guilabel:`Κώνος` που ορίζεται από μια :guilabel:`Κορυφαία ακτίνα`, μια "
+":guilabel:`Βασική ακτίνα` και ένα :guilabel:`Μήκος`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:44
+msgid ":guilabel:`Plane` defined by a :guilabel:`Size`"
+msgstr ":guilabel:`Επίπεδο` που ορίζεται από ένα :guilabel:`Μέγεθος`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:45
+msgid ""
+":guilabel:`Torus` defined by a :guilabel:`Radius` and a :guilabel:`Minor "
+"radius`"
+msgstr ""
+":guilabel:`Τόρος` που ορίζεται από μια :guilabel:`Ακτίνα` και μια "
+":guilabel:`Μικρή ακτίνα`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:46
+msgid ""
+":guilabel:`3D Model`, using a 3D model file: supported formats include "
+"wavefront :file:`.obj`, :file:`.glTF` and :file:`.fbx`. Models can be a file"
+" on disk, a remote URL or :ref:`embedded in the project "
+"<embedded_file_selector>`. Community-created models are shared on the `QGIS "
+"Hub <https://hub.qgis.org/wavefronts>`_."
+msgstr ""
+":guilabel:`3D Μοντέλο`, χρησιμοποιώντας ένα αρχείο 3D μοντέλου: οι "
+"υποστηριζόμενες μορφές περιλαμβάνουν wavefront :file:`.obj`, :file:`.glTF` "
+"και :file:`.fbx`. Τα μοντέλα μπορεί να είναι ένα αρχείο στο δίσκο, ένα "
+"απομακρυσμένο URL ή :ref:`ενσωματωμένο στο έργο <embedded_file_selector>`. "
+"Τα μοντέλα που δημιουργούνται από την κοινότητα κοινοποιούνται στο `QGIS Hub"
+" <https://hub.qgis.org/wavefronts>`_."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:51
+msgid ""
+":guilabel:`Billboard`, defined by the :guilabel:`Billboard height` and the "
+":guilabel:`Billboard symbol` (usually based on a :ref:`marker symbol "
+"<vector_marker_symbols>`). The symbol will have a stable size. Convenient "
+"for visualizing 3D point clouds Shapes."
+msgstr ""
+":guilabel:`Billboard`, που ορίζεται από το :guilabel:`Ύψος billboard` και το"
+" :guilabel:`Σύμβολο billboard` (συνήθως βασισμένο σε ένα :ref:`σύμβολο "
+"δείκτη <vector_marker_symbols>`). Το σύμβολο θα έχει σταθερό μέγεθος. Βολικό"
+" για την οπτικοποίηση σχημάτων 3D νέφους σημείων."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:55
+msgid ""
+"The :guilabel:`Altitude clamping` can be set to :guilabel:`Absolute`, "
+":guilabel:`Relative` or :guilabel:`Terrain`. The :guilabel:`Absolute` "
+"setting can be used when height values of the 3d vectors are provided as "
+"absolute measures from 0. :guilabel:`Relative` and :guilabel:`Terrain` add "
+"given elevation values to the underlying terrain elevation."
+msgstr ""
+"Το :guilabel:`Περίκοψη υψομέτρου` μπορεί να οριστεί σε :guilabel:`Απόλυτο`, "
+":guilabel:`Σχετικό` ή :guilabel:`Έδαφος`. Η ρύθμιση :guilabel:`Απόλυτο` "
+"μπορεί να χρησιμοποιηθεί όταν οι τιμές ύψους των 3d διανυσμάτων δίνονται ως "
+"απόλυτα μεγέθη από το 0. Τα :guilabel:`Σχετικό` και :guilabel:`Έδαφος` "
+"προσθέτουν τις δοθείσες τιμές υψομέτρου στο υποκείμενο υψόμετρο του εδάφους."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:60
+#: ../../docs/user_manual/style_library/3d_symbols.rst:91
+#: ../../docs/user_manual/style_library/3d_symbols.rst:136
+msgid "The :ref:`shading <shading_texture>` properties can be defined."
+msgstr "Οι :ref:`ιδιότητες σκίασης <shading_texture>` μπορούν να οριστούν."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:61
+msgid ""
+"Under the :guilabel:`Transformations` frame, you can apply affine "
+"transformation to the symbol:"
+msgstr ""
+"Στο πλαίσιο :guilabel:`Μετασχηματισμοί`, μπορείτε να εφαρμόσετε συγγενή "
+"μετασχηματισμό στο σύμβολο:"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:64
+msgid ":guilabel:`Translation` to move objects in x, y and z axis."
+msgstr ""
+":guilabel:`Μετατόπιση` για μετακίνηση αντικειμένων στους άξονες x, y και z."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:65
+msgid ":guilabel:`Scale` to resize the 3D shapes"
+msgstr ":guilabel:`Κλιμάκωση` για αλλαγή μεγέθους των 3D σχημάτων"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:66
+msgid ":guilabel:`Rotation` around the x-, y- and z-axis."
+msgstr ":guilabel:`Περιστροφή` γύρω από τους άξονες x-, y- και z."
+
 #: ../../docs/user_manual/style_library/3d_symbols.rst:72
 msgid "Line layers"
 msgstr "Επίπεδα Γραμμών"
@@ -64,6 +202,40 @@ msgstr "Επίπεδα Γραμμών"
 #: ../../docs/user_manual/style_library/3d_symbols.rst:79
 msgid "Properties of a 3D line symbol"
 msgstr "Ιδιότητες 3D γραμμικού συμβόλου"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:81
+msgid ""
+"Beneath the :guilabel:`Width` and :guilabel:`Height` settings you can define"
+" the :guilabel:`Extrusion` of the vector lines. If the lines do not have "
+"z-values, you can define the 3d volumes with this setting."
+msgstr ""
+"Κάτω από τις ρυθμίσεις :guilabel:`Πλάτος` και :guilabel:`Ύψος`, μπορείτε να "
+"ορίσετε την :guilabel:`Εξώθηση` των διανυσματικών γραμμών. Αν οι γραμμές δεν"
+" έχουν τιμές z, μπορείτε να ορίσετε τους 3d όγκους με αυτή τη ρύθμιση."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:84
+msgid ""
+"With the :guilabel:`Altitude clamping` you define the position of the 3D "
+"lines relative to the underlying terrain surface, if you have included "
+"raster elevation data or other 3D vectors."
+msgstr ""
+"Με το :guilabel:`Περίκοψη υψομέτρου` ορίζετε τη θέση των 3D γραμμών σε σχέση"
+" με την υποκείμενη επιφάνεια του εδάφους, αν έχετε συμπεριλάβει raster "
+"δεδομένα υψομέτρου ή άλλα 3D διανύσματα."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:87
+msgid ""
+"The :guilabel:`Altitude binding` defines how the feature is clamped to the "
+"terrain. Either every :guilabel:`Vertex` of the feature will be clamped to "
+"the terrain or this will be done by the :guilabel:`Centroid`."
+msgstr ""
+"Το :guilabel:`Δέσιμο υψομέτρου` ορίζει πώς το χαρακτηριστικό περικόπτεται "
+"στο έδαφος. Είτε κάθε :guilabel:`Κορυφή` του χαρακτηριστικού θα περικοπεί "
+"στο έδαφος είτε αυτό θα γίνει από το :guilabel:`Κεντροειδές`."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:90
+msgid "It is possible to |checkbox|:guilabel:`Render as simple 3D lines`."
+msgstr "Είναι δυνατό το |checkbox|:guilabel:`Απόδοση ως απλές 3D γραμμές`."
 
 #: ../../docs/user_manual/style_library/3d_symbols.rst:206
 msgid "checkbox"
@@ -77,13 +249,130 @@ msgstr "Επίπεδα Πολυγώνων"
 msgid "Properties of a 3D polygon symbol"
 msgstr "Ιδιότητες 3D πολυγωνικού συμβόλου"
 
+#: ../../docs/user_manual/style_library/3d_symbols.rst:105
+msgid ""
+"As for the other ones, :guilabel:`Height` can be defined in CRS units. You "
+"can also use the |dataDefine| button to overwrite the value with a custom "
+"expression, a variable or an entry of the attribute table"
+msgstr ""
+"Όπως και οι υπόλοιπες, το :guilabel:`Ύψος` μπορεί να οριστεί σε μονάδες CRS."
+" Μπορείτε επίσης να χρησιμοποιήσετε το κουμπί |dataDefine| για να "
+"αντικαταστήσετε την τιμή με μια προσαρμοσμένη έκφραση, μια μεταβλητή ή μια "
+"εγγραφή του πίνακα χαρακτηριστικών"
+
 #: ../../docs/user_manual/style_library/3d_symbols.rst:208
 msgid "dataDefine"
 msgstr "dataDefine"
 
+#: ../../docs/user_manual/style_library/3d_symbols.rst:109
+msgid ""
+"Again, :guilabel:`Extrusion` is possible for missing z-values. Also for the "
+"extrusion you can use the |dataDefine| button in order to use the values of "
+"the vector layer and have different results for each polygon:"
+msgstr ""
+"Και πάλι, η :guilabel:`Εξώθηση` είναι δυνατή για τις τιμές z που λείπουν. "
+"Επίσης, για την εξώθηση μπορείτε να χρησιμοποιήσετε το κουμπί |dataDefine| "
+"προκειμένου να χρησιμοποιήσετε τις τιμές του διανυσματικού επιπέδου και να "
+"έχετε διαφορετικά αποτελέσματα για κάθε πολύγωνο:"
+
 #: ../../docs/user_manual/style_library/3d_symbols.rst:116
 msgid "Data Defined Extrusion"
 msgstr "Δεδομένα Ορισμένης Εξώθησης"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:118
+msgid ""
+"The :guilabel:`Altitude clamping`, :guilabel:`Altitude binding` can be "
+"defined as explained above."
+msgstr ""
+"Οι :guilabel:`Προσήλωση υψομέτρου`, :guilabel:`Δέσμευση υψομέτρου` μπορούν "
+"να οριστούν όπως εξηγήθηκε παραπάνω."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:120
+msgid "The :guilabel:`Culling mode` to apply to the symbol; it can be:"
+msgstr ""
+"Η :guilabel:`Λειτουργία culling` να εφαρμοστεί στο σύμβολο· μπορεί να είναι:"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:122
+msgid ""
+":guilabel:`No Culling`: this can help to avoid seemingly missing surfaces "
+"when polygonZ/multipatch data do not have consistent ordering of vertices "
+"(e.g. all clock-wise or counter clock-wise)"
+msgstr ""
+":guilabel:`Χωρίς culling`: αυτό μπορεί να βοηθήσει στην αποφυγή φαινομενικά "
+"ελλιπών επιφανειών όταν τα δεδομένα polygonZ/multipatch δεν έχουν συνεπή "
+"σειρά κορυφών (π.χ. όλες δεξιόστροφες ή όλες αριστερόστροφες)"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:125
+msgid ":guilabel:`Front`"
+msgstr ":guilabel:`Μπροστινό`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:126
+msgid "or :guilabel:`Back`"
+msgstr "ή :guilabel:`Πίσω`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:127
+msgid ""
+"The :guilabel:`Rendered facade` determines the faces to display. Possible "
+"values are :guilabel:`No facades`, :guilabel:`Walls`, :guilabel:`Roofs`, or "
+":guilabel:`Walls and roofs`"
+msgstr ""
+"Η :guilabel:`Απεικονιζόμενη πρόσοψη` καθορίζει τις όψεις προς εμφάνιση. Οι "
+"πιθανές τιμές είναι :guilabel:`Χωρίς προσόψεις`, :guilabel:`Τοίχοι`, "
+":guilabel:`Στέγες`, ή :guilabel:`Τοίχοι και στέγες`"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:130
+msgid ""
+"|checkbox| :guilabel:`Add back faces`: for each triangle, creates both front"
+" and back face with correct normals - at the expense of increased number of "
+"vertex data. This option can be used to fix shading issues (e.g., due to "
+"data with inconsistent order of vertices)."
+msgstr ""
+"|checkbox| :guilabel:`Προσθήκη πίσω όψεων`: για κάθε τρίγωνο, δημιουργεί "
+"τόσο την μπροστινή όσο και την πίσω όψη με σωστά κανονικά - με κόστος τον "
+"αυξημένο αριθμό δεδομένων κορυφών. Αυτή η επιλογή μπορεί να χρησιμοποιηθεί "
+"για τη διόρθωση προβλημάτων σκίασης (π.χ., λόγω δεδομένων με ασυνεπή σειρά "
+"κορυφών)."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:134
+msgid ""
+"|checkbox| :guilabel:`Invert normals (experimental)`: can be useful for "
+"fixing clockwise/counter-clockwise face vertex orders"
+msgstr ""
+"|checkbox| :guilabel:`Αντιστροφή κανονικών (πειραματικό)`: μπορεί να είναι "
+"χρήσιμο για τη διόρθωση των σειρών κορυφών όψεων δεξιόστροφα/αριστερόστροφα"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:137
+msgid ""
+"Display of the |checkbox| :guilabel:`Edges` of the symbols can be enabled "
+"and assigned a :guilabel:`Width` and :guilabel:`Color`."
+msgstr ""
+"Η εμφάνιση των |checkbox| :guilabel:`Ακμών` των συμβόλων μπορεί να "
+"ενεργοποιηθεί και να τους ανατεθεί ένα :guilabel:`Πλάτος` και ένα "
+":guilabel:`Χρώμα`."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:140
+msgid "**Combination for best rendering of 3D data**"
+msgstr "**Συνδυασμός για καλύτερη απόδοση δεδομένων 3D**"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:142
+msgid ""
+":guilabel:`Culling mode`, :guilabel:`Add back faces` and :guilabel:`Invert "
+"normals` are all meant to fix the look of 3D data if it does not look right."
+" Typically when loading some data, it is best to first try ``culling "
+"mode=back`` and ``add back faces=disabled`` - it is the most efficient. If "
+"the rendering does not look correct, try ``add back faces=enabled`` and keep"
+" ``culling mode=no culling``. Other combinations are more advanced and "
+"useful only in some scenarios based on how mixed up is the input dataset."
+msgstr ""
+":guilabel:`Λειτουργία culling`, :guilabel:`Προσθήκη πίσω όψεων` και "
+":guilabel:`Αντιστροφή κανονικών` έχουν όλα σκοπό να διορθώσουν την εμφάνιση "
+"των δεδομένων 3D αν δεν φαίνεται σωστά. Συνήθως, κατά τη φόρτωση δεδομένων, "
+"είναι καλύτερο να δοκιμάσετε πρώτα ``culling mode=back`` και ``add back "
+"faces=disabled`` - είναι το πιο αποδοτικό. Αν η απόδοση δεν φαίνεται σωστή, "
+"δοκιμάστε ``add back faces=enabled`` και κρατήστε ``culling mode=no "
+"culling``. Άλλοι συνδυασμοί είναι πιο προχωρημένοι και χρήσιμοι μόνο σε "
+"ορισμένα σενάρια ανάλογα με το πόσο ανακατεμένο είναι το εισερχόμενο σύνολο "
+"δεδομένων."
 
 #: ../../docs/user_manual/style_library/3d_symbols.rst:153
 msgid "Shading the texture"
@@ -108,3 +397,95 @@ msgid ""
 msgstr ""
 "Διάφορες τεχνικές σκίασης χρησιμοποιούνται στο QGIS και η διαθεσιμότητά τους"
 " εξαρτάται από τον τύπο γεωμετρίας του συμβόλου:"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:163
+msgid ""
+":guilabel:`Realistic (Phong)`: describes the way a surface reflects light as"
+" a combination of the :guilabel:`Diffuse` reflection of rough surfaces with "
+"the :guilabel:`Specular` reflection of shiny surfaces "
+"(:guilabel:`Shininess`). It also includes an :guilabel:`Ambient` option to "
+"account for the small amount of light that is scattered about the entire "
+"scene. Use the :guilabel:`Opacity` slider to render semi-transparent objects"
+" in 3D. Read more at `Phong reflection description "
+"<https://en.wikipedia.org/wiki/Phong_reflection_model>`_."
+msgstr ""
+":guilabel:`Ρεαλιστικό (Phong)`: περιγράφει τον τρόπο με τον οποίο μια "
+"επιφάνεια ανακλά το φως ως συνδυασμό της :guilabel:`Διάχυτης` ανάκλασης "
+"τραχέων επιφανειών με την :guilabel:`Κατοπτρική` ανάκλαση λείων επιφανειών "
+"(:guilabel:`Λαμπρότητα`). Περιλαμβάνει επίσης μια επιλογή "
+":guilabel:`Περιβάλλοντος` για να ληφθεί υπόψη η μικρή ποσότητα φωτός που "
+"διασκορπίζεται σε ολόκληρη τη σκηνή. Χρησιμοποιήστε το ρυθμιστικό "
+":guilabel:`Αδιαφάνεια` για να αποδώσετε ημιδιαφανή αντικείμενα σε 3D. "
+"Διαβάστε περισσότερα στο `περιγραφή ανάκλασης Phong "
+"<https://en.wikipedia.org/wiki/Phong_reflection_model>`_."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:170
+msgid ""
+":guilabel:`Realistic Textured (Phong)`: same as the :guilabel:`Realistic "
+"(Phong)` except that an image is used as :guilabel:`Diffuse Texture`. The "
+"image can be a file on disk, a remote URL or :ref:`embedded in the project "
+"<embedded_file_selector>`. The :guilabel:`Texture scale` and "
+":guilabel:`Texture rotation` are required. Use the :guilabel:`Opacity` "
+"slider to render semi-transparent objects in 3D."
+msgstr ""
+":guilabel:`Ρεαλιστικό με υφή (Phong)`: ίδιο με το :guilabel:`Ρεαλιστικό "
+"(Phong)` εκτός ότι μια εικόνα χρησιμοποιείται ως :guilabel:`Διάχυτη υφή`. Η "
+"εικόνα μπορεί να είναι ένα αρχείο στο δίσκο, ένα απομακρυσμένο URL ή "
+":ref:`ενσωματωμένο στο έργο <embedded_file_selector>`. Τα "
+":guilabel:`Κλιμάκωση υφής` και :guilabel:`Περιστροφή υφής` είναι "
+"υποχρεωτικά. Χρησιμοποιήστε το ρυθμιστικό :guilabel:`Αδιαφάνεια` για να "
+"αποδώσετε ημιδιαφανή αντικείμενα σε 3D."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:176
+msgid ""
+":guilabel:`CAD (Gooch)`: this technique allows shading to occur only in mid-"
+"tones so that edge lines and highlights remain visually prominent. Along "
+"with the :guilabel:`Diffuse`, :guilabel:`Specular`, :guilabel:`Shininess` "
+"options, you need to provide a :guilabel:`Warm` color (for surface facing "
+"toward the light) and a :guilabel:`Cool` color (for the ones facing away). "
+"Also, the relative contributions to the cool and warm colors by the diffuse "
+"color are controlled by :guilabel:`Alpha` and :guilabel:`Beta` properties "
+"respectively. See also `Gooch shading "
+"<https://en.wikipedia.org/wiki/Gooch_shading>`_."
+msgstr ""
+":guilabel:`CAD (Gooch)`: αυτή η τεχνική επιτρέπει τη σκίαση να συμβαίνει "
+"μόνο στους ενδιάμεσους τόνους ώστε οι γραμμές ακμών και οι τονισμοί να "
+"παραμένουν οπτικά εμφανή. Μαζί με τις επιλογές :guilabel:`Διάχυτη`, "
+":guilabel:`Κατοπτρική`, :guilabel:`Λαμπρότητα`, πρέπει να παρέχετε ένα "
+":guilabel:`Θερμό` χρώμα (για την επιφάνεια που βλέπει προς το φως) και ένα "
+":guilabel:`Ψυχρό` χρώμα (για αυτές που βλέπουν μακριά). Επίσης, οι σχετικές "
+"συνεισφορές στα ψυχρά και θερμά χρώματα από το διάχυτο χρώμα ελέγχονται από "
+"τις ιδιότητες :guilabel:`Alpha` και :guilabel:`Beta` αντίστοιχα. Δείτε "
+"επίσης `σκίαση Gooch <https://en.wikipedia.org/wiki/Gooch_shading>`_."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:184
+msgid ""
+":guilabel:`Metal Roughness`: a physically based rendering material that "
+"provides an accurate representation of how light interacts with surfaces. "
+"Options are available for setting the material :guilabel:`Base color`, "
+":guilabel:`Metalness` and :guilabel:`Roughness`."
+msgstr ""
+":guilabel:`Τραχύτητα μετάλλου`: ένα υλικό απόδοσης βασισμένο στη φυσική που "
+"παρέχει ακριβή αναπαράσταση του τρόπου αλληλεπίδρασης του φωτός με τις "
+"επιφάνειες. Υπάρχουν επιλογές για τον ορισμό του :guilabel:`Βασικού "
+"χρώματος`, της :guilabel:`Μεταλλικότητας` και της :guilabel:`Τραχύτητας` του"
+" υλικού."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:188
+msgid ":guilabel:`Embedded Textures` with 3D models shape"
+msgstr ":guilabel:`Ενσωματωμένες υφές` με το σχήμα μοντέλων 3D"
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:192
+msgid "Application example"
+msgstr ""
+"Για να περάσετε από τις ρυθμίσεις που εξηγήθηκαν παραπάνω μπορείτε να ρίξετε"
+" μια ματιά στο https://app.merginmaps.com/projects/saber/luxembourg/tree."
+
+#: ../../docs/user_manual/style_library/3d_symbols.rst:194
+msgid ""
+"To go through the settings explained above you can have a look at "
+"https://app.merginmaps.com/projects/saber/luxembourg/tree."
+msgstr ""
+"This will be automatically updated by the find_set_subst.py script. If you "
+"need to create a new substitution manually, please add it also to the "
+"substitutions.txt file in the source folder."
