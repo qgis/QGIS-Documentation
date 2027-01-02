@@ -7,7 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -50,9 +50,21 @@ msgstr "gentleLogo"
 msgid "Objectives:"
 msgstr "Στόχοι:"
 
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:9
+msgid "Understanding of interpolation as part of spatial analysis"
+msgstr "Κατανόηση της παρεμβολής ως μέρος της χωρικής ανάλυσης"
+
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:11
 msgid "Keywords:"
 msgstr "Λέξεις-κλειδιά:"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:11
+msgid ""
+"Point data, interpolation method, Inverse Distance Weighted, Triangulated "
+"Irregular Network"
+msgstr ""
+"Δεδομένα σημείου, μέθοδος παρεμβολής, Αντίστροφη Σταθμισμένη Απόσταση, "
+"Τριγωνοποιημένο Ακανόνιστο Δίκτυο"
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:15
 msgid "Overview"
@@ -323,6 +335,40 @@ msgstr ""
 "την ανοχή των σφαλμάτων εκτίμησης. Γενικά, συνιστάται μια διαδικασία τριών "
 "βημάτων:"
 
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:155
+msgid ""
+"Evaluate the sample data. Do this to get an idea on how data are distributed"
+" in the area, as this may provide hints on which interpolation method to "
+"use."
+msgstr ""
+"Αξιολογήστε τα δεδομένα δειγματοληψίας. Κάντε το αυτό για να αποκτήσετε μια "
+"ιδέα για το πώς κατανέμονται τα δεδομένα στην περιοχή, καθώς αυτό μπορεί να "
+"δώσει ενδείξεις για το ποια μέθοδος παρεμβολής να χρησιμοποιήσετε."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:157
+msgid ""
+"Apply an interpolation method which is most suitable to both the sample data"
+" and the study objectives. When you are in doubt, try several methods, if "
+"available."
+msgstr ""
+"Εφαρμόστε μια μέθοδο παρεμβολής που ταιριάζει καλύτερα τόσο στα δεδομένα "
+"δειγματοληψίας όσο και στους στόχους της μελέτης. Όταν έχετε αμφιβολία, "
+"δοκιμάστε αρκετές μεθόδους, αν είναι διαθέσιμες."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:160
+msgid ""
+"Compare the results and find the best result and the most suitable method. "
+"This may look like a time consuming process at the beginning. However, as "
+"you gain experience and knowledge of different interpolation methods, the "
+"time required for generating the most suitable surface will be greatly "
+"reduced."
+msgstr ""
+"Συγκρίνετε τα αποτελέσματα και βρείτε το καλύτερο αποτέλεσμα και την πιο "
+"κατάλληλη μέθοδο. Στην αρχή αυτό μπορεί να φαίνεται μια χρονοβόρα "
+"διαδικασία. Ωστόσο, καθώς αποκτάτε εμπειρία και γνώση των διαφορετικών "
+"μεθόδων παρεμβολής, ο χρόνος που απαιτείται για τη δημιουργία της πιο "
+"κατάλληλης επιφάνειας θα μειωθεί σημαντικά."
+
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:166
 msgid "Other interpolation methods"
 msgstr "Άλλες μέθοδοι παρεμβολής"
@@ -348,6 +394,46 @@ msgstr "Τι μάθαμε;"
 msgid "Let's wrap up what we covered in this worksheet:"
 msgstr "Ας συνοψίσουμε όσα καλύψαμε σε αυτό το φύλλο εργασίας:"
 
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:178
+msgid ""
+"**Interpolation** uses vector points with known values to estimate values at"
+" unknown locations to create a raster surface covering an entire area."
+msgstr ""
+"**Η παρεμβολή** χρησιμοποιεί διανυσματικά σημεία με γνωστές τιμές για να "
+"εκτιμήσει τιμές σε άγνωστες τοποθεσίες, δημιουργώντας μια ψηφιδωτή επιφάνεια"
+" που καλύπτει ολόκληρη την περιοχή."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:180
+msgid "The interpolation result is typically a **raster** layer."
+msgstr "Το αποτέλεσμα της παρεμβολής είναι συνήθως ένα **ψηφιδωτό** επίπεδο."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:181
+msgid ""
+"It is important to **find a suitable interpolation method** to optimally "
+"estimate values for unknown locations."
+msgstr ""
+"Είναι σημαντικό να **βρείτε μια κατάλληλη μέθοδο παρεμβολής** για να "
+"εκτιμήσετε βέλτιστα τις τιμές σε άγνωστες τοποθεσίες."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:183
+msgid ""
+"**IDW interpolation** gives weights to sample points, such that the "
+"influence of one point on another declines with distance from the new point "
+"being estimated."
+msgstr ""
+"**Η παρεμβολή IDW** δίνει βάρη στα σημεία δειγματοληψίας, έτσι ώστε η "
+"επιρροή ενός σημείου σε ένα άλλο να μειώνεται με την απόσταση από το νέο "
+"σημείο που εκτιμάται."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:186
+msgid ""
+"**TIN interpolation** uses sample points to create a surface formed by "
+"triangles based on nearest neighbour point information."
+msgstr ""
+"**Η παρεμβολή TIN** χρησιμοποιεί σημεία δειγματοληψίας για να δημιουργήσει "
+"μια επιφάνεια που σχηματίζεται από τρίγωνα με βάση τις πληροφορίες των "
+"πλησιέστερων γειτονικών σημείων."
+
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:190
 msgid "Now you try!"
 msgstr "Τώρα δοκιμάστε εσείς!"
@@ -356,6 +442,39 @@ msgstr "Τώρα δοκιμάστε εσείς!"
 msgid "Here are some ideas for you to try with your learners:"
 msgstr ""
 "Ακολουθούν μερικές ιδέες για να δοκιμάσετε με τους εκπαιδευόμενούς σας:"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:194
+msgid ""
+"The Department of Agriculture plans to cultivate new land in your area but "
+"apart from the character of the soils, they want to know if the rainfall is "
+"sufficient for a good harvest. All the information they have available comes"
+" from a few weather stations around the area. Create an interpolated surface"
+" with your learners that shows which areas are likely to receive the highest"
+" rainfall."
+msgstr ""
+"Το Υπουργείο Γεωργίας σχεδιάζει να καλλιεργήσει νέα γη στην περιοχή σας "
+"αλλά, εκτός από τον χαρακτήρα των εδαφών, θέλει να γνωρίζει αν η βροχόπτωση "
+"είναι επαρκής για καλή σοδειά. Όλες οι διαθέσιμες πληροφορίες προέρχονται "
+"από μερικούς μετεωρολογικούς σταθμούς γύρω από την περιοχή. Δημιουργήστε με "
+"τους μαθητευόμενούς σας μια παρεμβληθείσα επιφάνεια που δείχνει ποιες "
+"περιοχές είναι πιθανό να δεχθούν την υψηλότερη βροχόπτωση."
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:199
+msgid ""
+"The tourist office wants to publish information about the weather conditions"
+" in January and February. They have temperature, rainfall and wind strength "
+"data and ask you to interpolate their data to estimate places where tourists"
+" will probably have optimal weather conditions with mild temperatures, no "
+"rainfall and little wind strength. Can you identify the areas in your region"
+" that meet these criteria?"
+msgstr ""
+"Το τουριστικό γραφείο θέλει να δημοσιεύσει πληροφορίες για τις καιρικές "
+"συνθήκες τον Ιανουάριο και τον Φεβρουάριο. Διαθέτουν δεδομένα θερμοκρασίας, "
+"βροχόπτωσης και έντασης ανέμου και σας ζητούν να παρεμβάλετε τα δεδομένα "
+"τους για να εκτιμήσετε τις τοποθεσίες όπου οι τουρίστες θα έχουν πιθανώς "
+"βέλτιστες καιρικές συνθήκες με ήπιες θερμοκρασίες, χωρίς βροχόπτωση και λίγη"
+" ένταση ανέμου. Μπορείτε να εντοπίσετε τις περιοχές στην περιοχή σας που "
+"πληρούν αυτά τα κριτήρια;"
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:207
 msgid "Something to think about"
@@ -415,6 +534,14 @@ msgstr ""
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:228
 msgid "**Websites**:"
 msgstr "**Ιστοσελίδες**:"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:230
+msgid "https://en.wikipedia.org/wiki/Interpolation"
+msgstr "https://en.wikipedia.org/wiki/Interpolation"
+
+#: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:231
+msgid "https://en.wikipedia.org/wiki/Delaunay_triangulation"
+msgstr "https://en.wikipedia.org/wiki/Delaunay_triangulation"
 
 #: ../../docs/gentle_gis_introduction/spatial_analysis_interpolation.rst:233
 msgid ""
