@@ -7,7 +7,7 @@
 # Translators:
 # Transifex Bot <>, 2026
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-13 19:39+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -158,6 +158,22 @@ msgstr ""
 "Το GeoPackage μπορεί να χρησιμοποιηθεί για την αποθήκευση των ακόλουθων σε "
 "μια βάση δεδομένων SQLite:"
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:84
+msgid "**vector** features"
+msgstr "**διανυσματικά** στοιχεία"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:85
+msgid "**tile matrix sets of imagery** and **raster** maps"
+msgstr "**σύνολα tile matrix εικόνων** και **raster** χάρτες"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:86
+msgid "attributes (non-spatial data)"
+msgstr "ιδιότητες (μη χωρικά δεδομένα)"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:87
+msgid "extensions"
+msgstr "επεκτάσεις"
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:89
 msgid ""
 "Since QGIS version 3.8, GeoPackage can also store QGIS projects. GeoPackage "
@@ -194,6 +210,18 @@ msgid ""
 msgstr ""
 "Ένα σύνολο δεδομένων μορφής ESRI Shapefile αποτελείται από αρκετά αρχεία. Τα"
 " ακόλουθα τρία απαιτούνται:"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:106
+msgid ":file:`.shp` file containing the feature geometries"
+msgstr "αρχείο :file:`.shp` που περιέχει τις γεωμετρίες των στοιχείων"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:107
+msgid ":file:`.dbf` file containing the attributes in dBase format"
+msgstr "αρχείο :file:`.dbf` που περιέχει τις ιδιότητες σε μορφή dBase"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:108
+msgid ":file:`.shx` index file"
+msgstr "αρχείο ευρετηρίου :file:`.shx`"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:110
 msgid ""
@@ -240,6 +268,41 @@ msgstr ""
 msgid "Use these steps to create the index:"
 msgstr "Χρησιμοποιήστε αυτά τα βήματα για να δημιουργήσετε το ευρετήριο:"
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:130
+msgid "Load an ESRI Shapefile format dataset (see :ref:`browser_panel`)"
+msgstr ""
+"Φορτώστε ένα dataset σε μορφή ESRI Shapefile (δείτε :ref:`browser_panel`)"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:131
+msgid ""
+"Open the :guilabel:`Layer Properties` dialog by double-clicking on the layer"
+" name in the legend or by right-clicking and choosing "
+":menuselection:`Properties...` from the context menu"
+msgstr ""
+"Ανοίξτε τον διάλογο :guilabel:`Ιδιότητες Επιπέδου` κάνοντας διπλό κλικ στο "
+"όνομα του επιπέδου στο υπόμνημα ή κάνοντας δεξί κλικ και επιλέγοντας "
+":menuselection:`Ιδιότητες...` από το μεσυμφραζόμενο μενού"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:134
+msgid ""
+"In the :guilabel:`Source` tab, click the :guilabel:`Create Spatial Index` "
+"button"
+msgstr ""
+"Στην καρτέλα :guilabel:`Πηγή`, κάντε κλικ στο κουμπί :guilabel:`Δημιουργία "
+"Χωρικού Ευρετηρίου`"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:137
+msgid "**Problem loading a .prj file**"
+msgstr ""
+"Αν φορτώσετε ένα σύνολο δεδομένων μορφής ESRI Shapefile με ένα αρχείο "
+":file:`.prj` και το QGIS δεν μπορεί να διαβάσει το σύστημα αναφοράς "
+"συντεταγμένων από αυτό το αρχείο, θα χρειαστεί να ορίσετε μη αυτόματα την "
+"κατάλληλη προβολή στην καρτέλα :menuselection:`Ιδιότητες επιπέδου --> Πηγή` "
+"του επιπέδου κάνοντας κλικ στο κουμπί |setProjection| :sup:`Επιλογή CRS`. "
+"Αυτό οφείλεται στο ότι τα αρχεία :file:`.prj` συχνά δεν παρέχουν τις πλήρεις"
+" παραμέτρους προβολής όπως χρησιμοποιούνται στο QGIS και αναφέρονται στο "
+"διάλογο :guilabel:`CRS`."
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:139
 msgid ""
 "If you load an ESRI Shapefile format dataset with a :file:`.prj` file and "
@@ -261,6 +324,29 @@ msgstr ""
 msgid "setProjection"
 msgstr "setProjection"
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:148
+msgid ""
+"For the same reason, if you create a new ESRI Shapefile format dataset with "
+"QGIS, two different projection files are created: a :file:`.prj` file with "
+"limited projection parameters, compatible with ESRI software, and a "
+":file:`.qpj` file, providing all the parameters of the CRS. Whenever QGIS "
+"finds a :file:`.qpj` file, it will be used instead of the :file:`.prj`."
+msgstr "see: Τιμές διαχωρισμένες με κόμμα; CSV"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:161
+msgid "Delimited Text Files"
+msgstr ""
+"Τα αρχεία διαχωρισμένου κειμένου είναι πολύ κοινά και ευρέως "
+"χρησιμοποιούμενα λόγω της απλότητας και της αναγνωσιμότητάς τους -- τα "
+"δεδομένα μπορούν να προβληθούν και να επεξεργαστούν σε έναν απλό επεξεργαστή"
+" κειμένου. Ένα αρχείο διαχωρισμένου κειμένου είναι πινακοποιημένα δεδομένα "
+"με στήλες διαχωρισμένες από έναν ορισμένο χαρακτήρα και γραμμές "
+"διαχωρισμένες από αλλαγές γραμμής. Η πρώτη γραμμή περιέχει συνήθως τα "
+"ονόματα των στηλών. Ένας κοινός τύπος αρχείου διαχωρισμένου κειμένου είναι "
+"ένα CSV (Comma Separated Values), με στήλες διαχωρισμένες από κόμματα. Τα "
+"αρχεία διαχωρισμένου κειμένου μπορούν επίσης να περιέχουν πληροφορίες θέσης "
+"(δείτε :ref:`csv_geometry`)."
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:163
 msgid ""
 "Delimited text files are very common and widely used because of their "
@@ -276,27 +362,297 @@ msgstr ""
 ":ref:`vector_loading_csv`). Πρώτα ελέγξτε ότι το αρχείο πληροί τις ακόλουθες"
 " απαιτήσεις:"
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:174
+msgid ""
+"QGIS allows you to load a delimited text file as a layer or an ordinary "
+"table (see :ref:`browser_panel` or :ref:`vector_loading_csv`). First check "
+"that the file meets the following requirements:"
+msgstr ""
+"#. Το αρχείο πρέπει να έχει μια γραμμή κεφαλίδας με διαχωρισμένα ονόματα "
+"πεδίων. Αυτό πρέπει να είναι η πρώτη γραμμή των δεδομένων (ιδανικά η πρώτη "
+"γραμμή στο αρχείο κειμένου). #. Αν η γεωμετρία πρέπει να είναι ενεργή, το "
+"αρχείο πρέπει να περιέχει πεδία που ορίζουν τη γεωμετρία. Αυτά τα πεδία "
+"μπορούν να έχουν οποιοδήποτε όνομα. #. Τα πεδία των συντεταγμένων X και Y "
+"(αν η γεωμετρία ορίζεται από συντεταγμένες) πρέπει να προσδιορίζονται ως "
+"αριθμοί. Το σύστημα συντεταγμένων δεν είναι σημαντικό. #. Αν έχετε ένα "
+"αρχείο CSV με μη συμβολοσειρικές στήλες, μπορείτε να έχετε ένα συνοδευτικό "
+"αρχείο CSVT (δείτε την ενότητα :ref:`csvt_files`)."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:178
+msgid ""
+"The file must have a delimited header row of field names. This must be the "
+"first line of the data (ideally the first row in the text file)."
+msgstr ""
+"Το αρχείο πρέπει να έχει μια διαχωρισμένη γραμμή κεφαλίδας με ονόματα "
+"πεδίων. Αυτό πρέπει να είναι η πρώτη γραμμή των δεδομένων (ιδανικά η πρώτη "
+"γραμμή στο αρχείο κειμένου)."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:181
+msgid ""
+"If geometry should be enabled, the file must contain field(s) that define "
+"the geometry. These field(s) can have any name."
+msgstr ""
+"Αν η γεωμετρία πρέπει να είναι ενεργοποιημένη, το αρχείο πρέπει να περιέχει "
+"πεδίο(α) που ορίζουν τη γεωμετρία. Αυτά τα πεδίο(α) μπορούν να έχουν "
+"οποιοδήποτε όνομα."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:183
+msgid ""
+"The X and Y coordinates fields (if geometry is defined by coordinates) must "
+"be specified as numbers. The coordinate system is not important."
+msgstr ""
+"Τα πεδία συντεταγμένων X και Y (αν η γεωμετρία ορίζεται από συντεταγμένες) "
+"πρέπει να προσδιορίζονται ως αριθμοί. Το σύστημα συντεταγμένων δεν είναι "
+"σημαντικό."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:186
+msgid ""
+"If you have a CSV file with non-string columns, you can have an accompanying"
+" CSVT file (see section :ref:`csvt_files`)."
+msgstr ""
+"Αν έχετε ένα αρχείο CSV με μη-string στήλες, μπορείτε να έχετε ένα "
+"συνοδευτικό αρχείο CSVT (δείτε την ενότητα :ref:`csvt_files`)."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:189
+msgid ""
+"The elevation point data file :file:`elevp.csv` in the QGIS sample dataset "
+"(see section :ref:`label_sampledata`) is an example of a valid text file:"
+msgstr "::"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:201
+msgid "Some things to note about the text file:"
+msgstr ""
+"#. Το παράδειγμα αρχείου κειμένου χρησιμοποιεί ``;`` (ημιτελεία) ως "
+"διαχωριστικό (οποιοσδήποτε χαρακτήρας μπορεί να χρησιμοποιηθεί για τον "
+"διαχωρισμό των πεδίων). #. Η πρώτη γραμμή είναι η γραμμή κεφαλίδας. Περιέχει"
+" τα πεδία ``X``,"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:203
+msgid ""
+"The example text file uses ``;`` (semicolon) as delimiter (any character can"
+" be used to delimit the fields)."
+msgstr ""
+"Το παράδειγμα αρχείου κειμένου χρησιμοποιεί ``;`` (νω-τελεία) ως "
+"διαχωριστικό (οποιοσδήποτε χαρακτήρας μπορεί να χρησιμοποιηθεί για τον "
+"διαχωρισμό των πεδίων)."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:205
+msgid ""
+"The first row is the header row. It contains the fields ``X``, ``Y`` and "
+"``ELEV``."
+msgstr ""
+"Η πρώτη γραμμή είναι η γραμμή κεφαλίδας. Περιέχει τα πεδία ``X``, ``Y`` και "
+"``ELEV``."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:207
+msgid "No quotes (``\"``) are used to delimit text fields"
+msgstr ""
+"Δεν χρησιμοποιούνται εισαγωγικά (``\"``) για τον διαχωρισμό των πεδίων "
+"κειμένου"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:208
+msgid "The X coordinates are contained in the ``X`` field"
+msgstr "Οι συντεταγμένες X περιέχονται στο πεδίο ``X``"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:209
+msgid "The Y coordinates are contained in the ``Y`` field"
+msgstr "Οι συντεταγμένες Y περιέχονται στο πεδίο ``Y``"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:214
+msgid "Storing geometry information in delimited text files"
+msgstr "Αποθήκευση πληροφοριών γεωμετρίας σε διαχωρισμένα αρχεία κειμένου"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:216
+msgid ""
+"Delimited text files can contain geometry information in two main forms:"
+msgstr ""
+"* Ως συντεταγμένες σε ξεχωριστές στήλες (π.χ. ``Xcol``, ``Ycol``... ), για "
+"δεδομένα γεωμετρίας σημείου; * Ως αναπαράσταση well-known text (WKT) της "
+"γεωμετρίας σε μία στήλη, για οποιονδήποτε τύπο γεωμετρίας."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:219
+msgid ""
+"As coordinates in separate columns (eg. ``Xcol``, ``Ycol``... ), for point "
+"geometry data;"
+msgstr ""
+"Ως συντεταγμένες σε ξεχωριστές στήλες (π.χ. ``Xcol``, ``Ycol``... ), για "
+"δεδομένα γεωμετρίας σημείου;"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:221
+msgid ""
+"As well-known text (WKT) representation of geometry in a single column, for "
+"any geometry type."
+msgstr ""
+"Ως αναπαράσταση well-known text (WKT) της γεωμετρίας σε μια ενιαία στήλη, "
+"για οποιονδήποτε τύπο γεωμετρίας."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:224
+msgid ""
+"Features with curved geometries (CircularString, CurvePolygon and "
+"CompoundCurve) are supported. Here are some examples of geometry types in a "
+"delimited text file with geometries coded as WKT::"
+msgstr ""
+"Label;WKT_geom LineString;LINESTRING(10.0 20.0, 11.0 21.0, 13.0 25.5) "
+"CircularString;CIRCULARSTRING(268 415,227 505,227 406) "
+"CurvePolygon;CURVEPOLYGON(CIRCULARSTRING(1 3, 3 5, 4 7, 7 3, 1 3)) "
+"CompoundCurve;COMPOUNDCURVE((5 3, 5 13), CIRCULARSTRING(5 13, 7 15, 9 13), "
+"(9 13, 9 3), CIRCULARSTRING(9 3, 7 1, 5 3))"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:236
+msgid "Delimited text files also support Z and M coordinates in geometries::"
+msgstr "LINESTRINGZ(10.0 20.0 30.0, 11.0 21.0 31.0, 11.0 22.0 30.0)"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:245
+msgid "Using CSVT file to control field formatting"
+msgstr "Χρήση αρχείου CSVT για τον έλεγχο της μορφοποίησης των πεδίων"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:247
+msgid ""
+"When loading CSV files, the GDAL driver assumes all fields are strings (i.e."
+" text) unless it is told otherwise. You can create a CSVT file to tell GDAL "
+"(and QGIS) the data type of the different columns:"
+msgstr ""
+"\"Ακέραιος αριθμός\", \"Integer\", 4 \"Λογική τιμή\", \"Integer(Boolean)\", "
+"true \"Δεκαδικός αριθμός\", \"Real\", 3.456 \"Ημερομηνία\", \"Date (YYYY-MM-"
+"DD)\", 2016-07-28 \"Ώρα\", \"Time (HH:MM:SS+nn)\", 18:33:12+00 \"Ημερομηνία "
+"& Ώρα\", \"DateTime (YYYY-MM-DD HH:MM:SS+nn)\", 2016-07-28 18:33:12+00 "
+"\"CoordX\", \"CoordX\", 8.8249 \"CoordY\", \"CoordY\", 47.2274 \"Point(X)\","
+" \"Point(X)\", 8.8249 \"Point(Y)\", \"Point(Y)\", 47.2274 \"WKT\", \"WKT\", "
+"POINT(15 20)"
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "Type"
-msgstr ""
-"Προαιρετικό - ``IDENTIFIER`` - [string] - Ένα μοναδικό αναγνωριστικό για το "
-"επίπεδο"
+msgstr "Τύπος"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "Name"
 msgstr "Όνομα"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "Example"
+msgstr "Παράδειγμα"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "Whole number"
+msgstr "Ακέραιος αριθμός"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "Integer"
+msgstr "Ακέραιος"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "4"
+msgstr "4"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "Boolean"
 msgstr "Λογική τιμή"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "Integer(Boolean)"
+msgstr "Ακέραιος(Λογική)"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "true"
+msgstr "true"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "Decimal number"
+msgstr "Δεκαδικός αριθμός"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "Real"
+msgstr "Πραγματικός"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "3.456"
+msgstr "3.456"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "Date"
 msgstr "Ημερομηνία"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "Date (YYYY-MM-DD)"
+msgstr "Ημερομηνία (YYYY-MM-DD)"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "2016-07-28"
+msgstr "2016-07-28"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
 msgid "Time"
 msgstr "Ώρα"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "Time (HH:MM:SS+nn)"
+msgstr "Ώρα (HH:MM:SS+nn)"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "18:33:12+00"
+msgstr "18:33:12+00"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "Date & Time"
+msgstr "Ημερομηνία & Ώρα"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "DateTime (YYYY-MM-DD HH:MM:SS+nn)"
+msgstr "ΗμερομηνίαΏρα (YYYY-MM-DD HH:MM:SS+nn)"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "2016-07-28 18:33:12+00"
+msgstr "2016-07-28 18:33:12+00"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "CoordX"
+msgstr "CoordX"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "8.8249"
+msgstr "8.8249"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "CoordY"
+msgstr "CoordY"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "47.2274"
+msgstr "47.2274"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "Point(X)"
+msgstr "Point(X)"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "Point(Y)"
+msgstr "Point(Y)"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "WKT"
+msgstr "WKT"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:1
+msgid "POINT(15 20)"
+msgstr "POINT(15 20)"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:267
+msgid ""
+"The CSVT file is a **ONE line** plain text file with the data types in "
+"quotes and separated by commas, e.g.::"
+msgstr "\"Integer\",\"Real\",\"String\""
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:272
+msgid "You can even specify width and precision of each column, e.g.::"
+msgstr "\"Integer(6)\",\"Real(5.5)\",\"String(22)\""
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:276
+msgid ""
+"This file is saved in the same folder as the :file:`.csv` file, with the "
+"same name, but :file:`.csvt` as the extension."
+msgstr ""
+"*Μπορείτε να βρείτε περισσότερες πληροφορίες στο* `GDAL CSV Driver "
+"<https://gdal.org/en/latest/drivers/vector/csv.html>`_."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:279
 msgid ""
@@ -306,6 +662,26 @@ msgstr ""
 "Αντί να χρησιμοποιείτε ένα αρχείο CSVT για να προσδιορίζετε τους τύπους "
 "δεδομένων, το QGIS παρέχει τη δυνατότητα αυτόματης ανίχνευσης των τύπων "
 "πεδίων και αλλαγής των υποτιθέμενων τύπων πεδίων."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:284
+msgid "**Detect Field Types**"
+msgstr "**Ανίχνευση Τύπων Πεδίων**"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:286
+msgid ""
+"Instead of using a CSVT file to tell the data types, QGIS provides the "
+"possibility to automatically detect the field types and to change the "
+"assumed field types."
+msgstr "Βάση δεδομένων PostgreSQL"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:295
+msgid "PostgreSQL Database"
+msgstr ""
+"Για να επεξεργαστείτε γεωγραφικές πληροφορίες σε μια βάση δεδομένων "
+"PostgreSQL, πρέπει πρώτα να εγκατασταθεί η επέκταση PostGIS. Η PostGIS "
+"επεκτείνει τις δυνατότητες της σχεσιακής βάσης δεδομένων PostgreSQL "
+"προσθέτοντας υποστήριξη για την αποθήκευση, τον ευρετηριασμό και την "
+"αναζήτηση γεωχωρικών δεδομένων."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:298
 msgid ""
@@ -335,6 +711,10 @@ msgstr ""
 "προβολές. Συμβουλευτείτε το εγχειρίδιο PostgreSQL για πληροφορίες σχετικά με"
 " τη δημιουργία προβολών."
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:312
+msgid "**PostGIS Layers**"
+msgstr "**Επίπεδα PostGIS**"
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:314
 msgid ""
 "Normally, a PostGIS layer is identified by an entry in the geometry_columns "
@@ -351,9 +731,23 @@ msgstr ""
 "να σας δώσουν κατευθύνσεις για την τροποποίηση του πίνακα ή του ορισμού της "
 "προβολής PostgreSQL ώστε να επιτραπεί η φόρτωσή του από το QGIS."
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:319
+msgid ""
+"This section contains some details on how QGIS accesses PostgreSQL layers. "
+"Most of the time, QGIS should simply provide you with a list of database "
+"tables that can be loaded, and it will load them on request. However, if you"
+" have trouble loading a PostgreSQL table into QGIS, the information below "
+"may help you understand QGIS messages and give you directions for modifying "
+"the PostgreSQL table or view definition to allow QGIS to load it."
+msgstr "Μια βάση δεδομένων PostgreSQL μπορεί επίσης να αποθηκεύει έργα QGIS."
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:328
 msgid "A PostgreSQL database can also store QGIS projects."
 msgstr "Πρωτεύον κλειδί ................."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:331
+msgid "Primary key"
+msgstr "Πρωτεύον κλειδί"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:333
 msgid ""
@@ -369,6 +763,12 @@ msgstr ""
 "Το QGIS προσφέρει ένα πλαίσιο επιλογής **Select at id** που είναι "
 "ενεργοποιημένο προεπιλεγμένα. Αυτή η επιλογή λαμβάνει τα ids χωρίς τα "
 "χαρακτηριστικά, κάτι που είναι πιο γρήγορο στις περισσότερες περιπτώσεις."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:342
+msgid ""
+"QGIS offers a checkbox **Select at id** that is activated by default. This "
+"option gets the ids without the attributes, which is faster in most cases."
+msgstr "Προβολή ........."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:347
 msgid "View"
@@ -398,6 +798,10 @@ msgstr ""
 "Οι πίνακες εξωτερικής PostgreSQL δεν υποστηρίζονται ρητά από τον πάροχο "
 "PostgreSQL και θα αντιμετωπίζονται σαν προβολή."
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:361
+msgid "**PostgreSQL foreign table**"
+msgstr "**Ξένος πίνακας PostgreSQL**"
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:363
 msgid ""
 "PostgreSQL foreign tables are not explicitly supported by the PostgreSQL "
@@ -405,6 +809,10 @@ msgid ""
 msgstr ""
 "Πίνακας layer_style του QGIS και αντίγραφο ασφαλείας βάσης δεδομένων "
 "....................................................................."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:369
+msgid "QGIS layer_style table and database backup"
+msgstr "Πίνακας layer_style του QGIS και αντίγραφο ασφαλείας βάσης δεδομένων"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:371
 msgid ""
@@ -418,9 +826,89 @@ msgstr ""
 "content;`` σε ``SET XML OPTION DOCUMENT;`` #. Αποθηκεύστε το αρχείο #. "
 "Χρησιμοποιήστε το psql για να επαναφέρετε τον πίνακα στη νέα βάση δεδομένων"
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:376
+msgid "Make a PLAIN backup of the ``layer_style`` table"
+msgstr "Δημιουργήστε ένα PLAIN αντίγραφο ασφαλείας του πίνακα ``layer_style``"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:377
+msgid "Open the file within a text editor"
+msgstr "Ανοίξτε το αρχείο σε ένα πρόγραμμα επεξεργασίας κειμένου"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:378
+msgid ""
+"Change the line ``SET xmloption = content;`` into ``SET XML OPTION "
+"DOCUMENT;``"
+msgstr ""
+"Αλλάξτε τη γραμμή ``SET xmloption = content;`` σε ``SET XML OPTION "
+"DOCUMENT;``"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:379
+msgid "Save the file"
+msgstr "Αποθηκεύστε το αρχείο"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:380
+msgid "Use psql to restore the table in the new database"
+msgstr ""
+"Χρησιμοποιήστε το psql για να επαναφέρετε τον πίνακα στη νέα βάση δεδομένων"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:384
+msgid "Filter database side"
+msgstr "Φιλτράρισμα πλευράς βάσης δεδομένων"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:386
+msgid ""
+"QGIS allows to filter features already on server side. Check "
+":menuselection:`Settings --> Options --> Data Sources -->` |checkbox| "
+":menuselection:`Execute expressions on server-side if possible` to do so. "
+"Only supported expressions will be sent to the database. Expressions using "
+"unsupported operators or functions will gracefully fallback to local "
+"evaluation."
+msgstr ""
+"Υποστήριξη τύπων δεδομένων PostgreSQL "
+"......................................."
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:762
 msgid "checkbox"
 msgstr "checkbox"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:395
+msgid "Support of PostgreSQL data types"
+msgstr "Υποστήριξη τύπων δεδομένων PostgreSQL"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:397
+msgid ""
+"Data types supported by the PostgreSQL provider include: integer, float, "
+"boolean, binary object, varchar, geometry, timestamp, array, hstore and "
+"json."
+msgstr "single: PostgreSQL; PostGIS; shp2pgsql"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:406
+msgid "Importing Data into PostgreSQL"
+msgstr "Εισαγωγή Δεδομένων στην PostgreSQL"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:408
+msgid ""
+"Data can be imported into PostgreSQL using several tools, including the "
+"Browser, DB Manager plugin and the command line tools shp2pgsql and ogr2ogr."
+msgstr ""
+"Τα δεδομένα μπορούν να εισαχθούν στην PostgreSQL χρησιμοποιώντας διάφορα "
+"εργαλεία, συμπεριλαμβανομένων του Browser, του πρόσθετου DB Manager και των "
+"εργαλείων γραμμής εντολών shp2pgsql και ogr2ogr."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:413
+msgid "DB Manager"
+msgstr "DB Manager"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:415
+msgid ""
+"QGIS comes with a core plugin named |dbManager| :sup:`DB Manager`. It can be"
+" used to load data, and it includes support for schemas. See section "
+":ref:`dbmanager` for more information."
+msgstr ""
+"Το QGIS συνοδεύεται από ένα βασικό πρόσθετο με όνομα |dbManager| :sup:`DB "
+"Manager`. Μπορεί να χρησιμοποιηθεί για φόρτωση δεδομένων και περιλαμβάνει "
+"υποστήριξη για σχήματα. Δείτε την ενότητα :ref:`dbmanager` για περισσότερες "
+"πληροφορίες."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:764
 msgid "dbManager"
@@ -430,9 +918,56 @@ msgstr "dbManager"
 msgid "shp2pgsql"
 msgstr "shp2pgsql"
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:422
+msgid ""
+"PostGIS includes a utility called **shp2pgsql**, that can be used to import "
+"Shapefile format datasets into a PostGIS-enabled database. For example, to "
+"import a Shapefile format dataset named :file:`lakes.shp` into a PostgreSQL "
+"database named ``gis_data``, use the following command::"
+msgstr "shp2pgsql -s 2964 lakes.shp lakes_new | psql gis_data"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:430
+msgid ""
+"This creates a new layer named ``lakes_new`` in the ``gis_data`` database. "
+"The new layer will have a spatial reference identifier (SRID) of 2964. See "
+"section :ref:`label_projections` for more information about spatial "
+"reference systems and projections."
+msgstr ""
+"Υπάρχει επίσης ένα εργαλείο για την εξαγωγή συνόλων δεδομένων PostgreSQL με "
+"γεωγραφικά δεδομένα σε μορφή Shapefile: **pgsql2shp**. Διανέμεται μαζί με τη"
+" διανομή PostGIS σας."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:439
+msgid "**Exporting datasets from PostgreSQL**"
+msgstr "**Εξαγωγή συνόλων δεδομένων από την PostgreSQL**"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:441
+msgid ""
+"There is also a tool for exporting PostgreSQL datasets with geographic data "
+"to Shapefile format: **pgsql2shp**. It is shipped within your PostGIS "
+"distribution."
+msgstr "single: PostgreSQL; PostGIS; ogr2ogr"
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:449
 msgid "ogr2ogr"
 msgstr "ogr2ogr"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:451
+msgid ""
+"In addition to **shp2pgsql** and **DB Manager**, there is another tool for "
+"feeding geographical data in PostgreSQL: **ogr2ogr**. It is part of your "
+"GDAL installation."
+msgstr ""
+"Εκτός από **shp2pgsql** και **DB Manager**, υπάρχει ένα άλλο εργαλείο για "
+"τροφοδοσία γεωγραφικών δεδομένων στην PostgreSQL: **ogr2ogr**. Αποτελεί "
+"μέρος της εγκατάστασης του GDAL."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:455
+msgid ""
+"To import a Shapefile format dataset into PostgreSQL, do the following::"
+msgstr ""
+"ogr2ogr -f \"PostgreSQL\" PG:\"dbname=postgis host=myhost.de user=postgres "
+"password=topsecret\" alaska.shp"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:460
 msgid ""
@@ -443,13 +978,38 @@ msgstr ""
 "Σημειώστε ότι το GDAL πρέπει να είναι μεταγλωττισμένο με την PostgreSQL. "
 "Μπορείτε να το επαληθεύσετε πληκτρολογώντας (σε |nix|)::"
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:464
+msgid ""
+"Note that GDAL must be built with PostgreSQL. You can verify this by typing "
+"(in |nix|)::"
+msgstr "ogrinfo --formats | grep -i post"
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:766
 msgid "nix"
 msgstr "nix"
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:470
+msgid ""
+"If you prefer to use the PostgreSQL's **COPY** command instead of the "
+"default **INSERT INTO** method, you can export the following environment "
+"variable (at least available on |nix| and |osx|)::"
+msgstr "export PG_USE_COPY=YES"
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:768
 msgid "osx"
 msgstr "osx"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:476
+msgid ""
+"**ogr2ogr** does not create spatial indexes like **shp2pgsl** does. You need"
+" to create them manually, using the normal SQL command **CREATE INDEX** "
+"afterwards, as an extra step (as described in the next section "
+":ref:`vector_improving_performance`)."
+msgstr "single: PostgreSQL; PostGIS; Χωρικό ευρετήριο"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:486
+msgid "Improving Performance"
+msgstr "Βελτίωση Απόδοσης"
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:488
 msgid ""
@@ -463,6 +1023,47 @@ msgstr ""
 "δημιουργήσετε ένα ευρετήριο για το επίπεδό σας. Θα πρέπει να αναπτύξετε την "
 "εγγραφή της βάσης και να επιλέξετε το επίπεδο, μετά δεξί κλικ και πατήστε "
 ":menuselection:`Διαχείριση --> Δημιουργία χωρικού ευρετηρίου`."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:495
+msgid ""
+"You can use the DBManager to create an index for your layer. You should "
+"first select the layer and click on :menuselection:`Table --> Edit table`, "
+"go to :menuselection:`Indexes` tab and click on :guilabel:`Add Spatial "
+"Index`."
+msgstr ""
+"Μπορείτε να χρησιμοποιήσετε το DBManager για να δημιουργήσετε έναν δείκτη "
+"για το επίπεδο σας. Πρώτα πρέπει να επιλέξετε το επίπεδο και να κάνετε κλικ "
+"στο :menuselection:`Πίνακας --> Επεξεργασία πίνακα`, να πάτε στην καρτέλα "
+":menuselection:`Δείκτες` και να κάνετε κλικ στο :guilabel:`Προσθήκη Χωρικού "
+"Δείκτη`."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:501
+msgid "The syntax for creating a GiST index is::"
+msgstr ""
+"CREATE INDEX [indexname] ON [tablename] USING GIST ( [geometryfield] "
+"GIST_GEOMETRY_OPS );"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:507
+msgid ""
+"Note that for large tables, creating the index can take a long time. Once "
+"the index is created, you should perform a ``VACUUM ANALYZE``. See the "
+"PostGIS documentation (POSTGIS-PROJECT in :ref:`literature_and_web`) for "
+"more information."
+msgstr "Το ακόλουθο παράδειγμα δημιουργεί ένα ευρετήριο GiST::"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:512
+msgid "The following example creates a GiST index::"
+msgstr ""
+"gsherman@madison:~/current$ psql gis_data Welcome to psql 8.3.0, the "
+"PostgreSQL interactive terminal."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:536
+msgid "SpatiaLite Layers"
+msgstr ""
+"Αν θέλετε να αποθηκεύσετε ένα διανυσματικό επίπεδο χρησιμοποιώντας τη μορφή "
+"SpatiaLite, μπορείτε να το κάνετε ακολουθώντας τις οδηγίες στο "
+":ref:`general_saveas`. Επιλέγετε ``SpatiaLite`` ως :guilabel:`Μορφή` και "
+"εισαγάγετε το :guilabel:`Όνομα αρχείου` και το :guilabel:`Όνομα επιπέδου`."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:538
 msgid ""
@@ -487,6 +1088,161 @@ msgstr ""
 "διαχείριση δεδομένων SpatiaLite, μπορείτε επίσης να χρησιμοποιήσετε τον "
 "πίνακα :ref:`Browser <label_browserpanel>`."
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:549
+msgid ""
+"QGIS also supports editable views in SpatiaLite. For SpatiaLite data "
+"management, you can also use the core plugin :ref:`DB Manager <dbmanager>`."
+msgstr ""
+"Το QGIS υποστηρίζει επίσης επεξεργάσιμες προβολές στην SpatiaLite. Για τη "
+"διαχείριση δεδομένων SpatiaLite, μπορείτε επίσης να χρησιμοποιήσετε το "
+"βασικό πρόσθετο :ref:`DB Manager <dbmanager>`."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:553
+msgid ""
+"If you want to create a new SpatiaLite layer, please refer to section "
+":ref:`vector_create_spatialite`."
+msgstr "Ειδικές παράμετροι GeoJSON"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:560
+msgid "GeoJSON specific parameters"
+msgstr ""
+"Όταν κάνετε :ref:`εξαγωγή επιπέδων <general_saveas>` σε GeoJSON, υπάρχουν "
+"μερικές συγκεκριμένες επιλογές :guilabel:`Επιλογές επιπέδου` διαθέσιμες. "
+"Αυτές οι επιλογές προέρχονται από το GDAL που είναι υπεύθυνο για την εγγραφή"
+" του αρχείου:"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:562
+msgid ""
+"When :ref:`exporting layers <general_saveas>` to GeoJSON, there are some "
+"specific :guilabel:`Layer Options` available. These options come from GDAL "
+"which is responsible for the writing of the file:"
+msgstr ""
+"* :guilabel:`COORDINATE_PRECISION` ο μέγιστος αριθμός ψηφίων μετά τον "
+"δεκαδικό διαχωριστικό που θα γραφτούν στις συντεταγμένες. Προεπιλογή 15 "
+"(σημείωση: για συντεταγμένες Lat Lon θεωρούνται αρκετά τα 6). Θα γίνει "
+"περικοπή για την αφαίρεση των μηδενικών στο τέλος. * :guilabel:`RFC7946` "
+"προεπιλεγμένα θα χρησιμοποιηθεί το GeoJSON 2008. Αν τεθεί σε YES, θα "
+"χρησιμοποιηθεί το ενημερωμένο πρότυπο RFC 7946. Προεπιλογή είναι NO (δηλαδή "
+"GeoJSON 2008). Δείτε "
+"https://gdal.org/en/latest/drivers/vector/geojson.html#rfc-7946-write-"
+"support για τις κύριες διαφορές, εν συντομία: επιτρέπεται μόνο το EPSG:4326,"
+" οι άλλες crs θα μετασχηματιστούν, τα πολύγωνα θα γραφτούν ώστε να "
+"ακολουθούν τον κανόνα του δεξιού χεριού για τον προσανατολισμό, οι τιμές "
+"ενός πίνακα \"bbox\" είναι [west, south, east, north], όχι [minx, miny, "
+"maxx, maxy]. Ορισμένα ονόματα μελών επέκτασης απαγορεύονται στα αντικείμενα "
+"FeatureCollection, Feature και Geometry, η προεπιλεγμένη ακρίβεια "
+"συντεταγμένων είναι 7 δεκαδικά ψηφία * :guilabel:`WRITE_BBOX` τεθειμένο σε "
+"YES για να συμπεριληφθεί το οριοθετούμενο πλαίσιο των γεωμετριών στο επίπεδο"
+" του χαρακτηριστικού και της συλλογής χαρακτηριστικών"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:566
+msgid ""
+":guilabel:`COORDINATE_PRECISION` the maximum number of digits after the "
+"decimal separator to write in coordinates. Defaults to 15 (note: for Lat Lon"
+" coordinates 6 is considered enough). Truncation will occur to remove "
+"trailing zeros."
+msgstr ""
+":guilabel:`COORDINATE_PRECISION` ο μέγιστος αριθμός ψηφίων μετά το δεκαδικό "
+"separator που θα γραφτούν στις συντεταγμένες. Προεπιλογή 15 (σημείωση: για "
+"συντεταγμένες Lat Lon το 6 θεωρείται αρκετό). Θα γίνει περικοπή για αφαίρεση"
+" των μηδενικών στο τέλος."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:570
+msgid ""
+":guilabel:`RFC7946` by default GeoJSON 2008 will be used. If set to YES, the"
+" updated RFC 7946 standard will be used. Default is NO (thus GeoJSON 2008). "
+"See https://gdal.org/en/latest/drivers/vector/geojson.html#rfc-7946-write-"
+"support for the main differences, in short: only EPSG:4326 is allowed, other"
+" crs's will be transformed, polygons will be written such as to follow the "
+"right-hand rule for orientation, values of a \"bbox\" array are [west, "
+"south, east, north], not [minx, miny, maxx, maxy]. Some extension member "
+"names are forbidden in FeatureCollection, Feature and Geometry objects, the "
+"default coordinate precision is 7 decimal digits"
+msgstr ""
+":guilabel:`RFC7946` εξ ορισμού θα χρησιμοποιηθεί το GeoJSON 2008. Αν οριστεί"
+" σε YES, θα χρησιμοποιηθεί το ενημερωμένο πρότυπο RFC 7946. Προεπιλογή είναι"
+" το NO (δηλαδή GeoJSON 2008). Δείτε "
+"https://gdal.org/en/latest/drivers/vector/geojson.html#rfc-7946-write-"
+"support για τις κύριες διαφορές, εν συντομία: επιτρέπεται μόνο το EPSG:4326,"
+" τα άλλα crs θα μετασχηματιστούν, τα πολύγωνα θα γραφτούν ώστε να ακολουθούν"
+" τον κανόνα του δεξιού χεριού για τον προσανατολισμό, οι τιμές ενός πίνακα "
+"\"bbox\" είναι [west, south, east, north], όχι [minx, miny, maxx, maxy]. "
+"Ορισμένα ονόματα μελών επέκτασης απαγορεύονται στα αντικείμενα "
+"FeatureCollection, Feature και Geometry, η προεπιλεγμένη ακρίβεια "
+"συντεταγμένων είναι 7 δεκαδικά ψηφία"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:581
+msgid ""
+":guilabel:`WRITE_BBOX` set to YES to include the bounding box of the "
+"geometries at the feature and feature collection level"
+msgstr ""
+":guilabel:`WRITE_BBOX` ορισμένο σε YES για να συμπεριλάβει το bounding box "
+"των γεωμετριών στο επίπεδο του χαρακτηριστικού και της συλλογής "
+"χαρακτηριστικών"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:584
+msgid ""
+"Besides GeoJSON there is also an option to export to \"GeoJSON - Newline "
+"Delimited\" (see https://gdal.org/en/latest/drivers/vector/geojsonseq.html)."
+" Instead of a FeatureCollection with Features, you can stream one type "
+"(probably only Features) sequentially separated with newlines."
+msgstr "Επίπεδα SAP HANA Spatial"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:590
+msgid ""
+"GeoJSON - Newline Delimited has some specific Layer options available too:"
+msgstr ""
+"Αυτή η ενότητα περιέχει μερικές λεπτομέρειες για το πώς το QGIS αποκτά "
+"πρόσβαση στα επίπεδα SAP HANA. Τις περισσότερες φορές, το QGIS απλώς θα σας "
+"παρέχει μια λίστα με τους πίνακες και τις προβολές της βάσης δεδομένων που "
+"μπορούν να φορτωθούν, και θα τα φορτώνει κατόπιν αιτήματος. Ωστόσο, αν "
+"αντιμετωπίζετε πρόβλημα να φορτώσετε έναν πίνακα ή προβολή SAP HANA στο "
+"QGIS, οι παρακάτω πληροφορίες μπορεί να σας βοηθήσουν να κατανοήσετε την "
+"κύρια αιτία και να βοηθήσουν στην επίλυση του προβλήματος."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:592
+msgid ":guilabel:`COORDINATE_PRECISION` see above (same as for GeoJSON)"
+msgstr ":guilabel:`COORDINATE_PRECISION` δείτε παραπάνω (ίδιο με το GeoJSON)"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:593
+msgid ""
+":guilabel:`RS` whether to start records with the RS=0x1E character. The "
+"difference is how the features are separated: only by a newline (LF) "
+"character (Newline Delimited JSON, geojsonl) or by also prepending a record-"
+"separator (RS) character (giving GeoJSON Text Sequences, geojsons). Default "
+"to NO. Files are given the :file:`.json` extension if extension is not "
+"provided."
+msgstr ""
+":guilabel:`RS` για το αν οι εγγραφές πρέπει να ξεκινούν με τον χαρακτήρα "
+"RS=0x1E. Η διαφορά είναι πώς διαχωρίζονται τα χαρακτηριστικά: μόνο με "
+"χαρακτήρα αλλαγής γραμμής (LF) (Newline Delimited JSON, geojsonl) ή "
+"προσθέτοντας επίσης έναν χαρακτήρα διαχωριστή εγγραφής (RS) (δίνοντας "
+"GeoJSON Text Sequences, geojsons). Προεπιλογή στο ΟΧΙ. Τα αρχεία παίρνουν "
+"την επέκταση :file:`.json` αν δεν δοθεί επέκταση."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:606
+msgid "SAP HANA Spatial Layers"
+msgstr ""
+"Επομένως, ο πάροχος SAP HANA απαιτεί ένα μοναδικό κλειδί που μπορεί να "
+"αντιστοιχιστεί σε έναν θετικό ακέραιο 64 bit για να υποστηρίξει πλήρως τις "
+"δυνατότητες επεξεργασίας χαρακτηριστικών του QGIS. Αν δεν είναι δυνατό να "
+"δημιουργηθεί μια τέτοια αντιστοίχιση, μπορεί να εξακολουθείτε να βλέπετε τα "
+"χαρακτηριστικά, αλλά η επεξεργασία μπορεί να μην λειτουργεί."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:608
+msgid ""
+"This section contains some details on how QGIS accesses SAP HANA layers. "
+"Most of the time, QGIS should simply provide you with a list of database "
+"tables and views that can be loaded, and it will load them on request. "
+"However, if you have trouble loading an SAP HANA table or view into QGIS, "
+"the information below may help you understand the root cause and assist in "
+"resolving the issue."
+msgstr "Προσθήκη πινάκων .................."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:615
+msgid "Feature Identification"
+msgstr "Αναγνώριση Χαρακτηριστικού"
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:617
 msgid ""
 "If you'd like to use all of QGIS' feature editing capabilities, QGIS must be"
@@ -498,9 +1254,194 @@ msgstr ""
 "θέλετε την καλύτερη απόδοση, το πρωτεύον κλειδί σας πρέπει να είναι μια "
 "ενιαία στήλη τύπου ``INTEGER``."
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:622
+msgid ""
+"Therefore, the SAP HANA provider requires a unique key that can be mapped to"
+" a positive 64-bit integer to fully support QGIS' feature editing "
+"capabilities. If it is not possible to create such a mapping, you might "
+"still view the features, but editing might not work."
+msgstr "Προσθήκη προβολών ....................."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:628
+msgid "Adding tables"
+msgstr "Προσθήκη πινάκων"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:630
+msgid ""
+"When adding a table as a layer, the SAP HANA provider uses the table's "
+"primary key to map it to a unique feature id. Therefore, to have full "
+"feature editing support, you need to have a primary key to your table "
+"definition."
+msgstr ""
+"Για να έχετε πλήρη υποστήριξη επεξεργασίας χαρακτηριστικών, η προβολή πρέπει"
+" να είναι ενημερώσιμη (ελέγξτε τη στήλη ``IS_READ_ONLY`` στην συστημική "
+"προβολή ``SYS.VIEWS`` για την υπό εξέταση προβολή) και πρέπει να παρέχετε μη"
+" αυτόματα στο QGIS μία ή περισσότερες στήλες που αναγνωρίζουν ένα "
+"χαρακτηριστικό. Οι στήλες μπορούν να δοθούν χρησιμοποιώντας το "
+":menuselection:`Επίπεδο --> Προσθήκη επιπέδου --> Προσθήκη επιπέδου SAP HANA"
+" Spatial` και μετά επιλέγοντας τις στήλες στην στήλη :guilabel:`Feature id`."
+" Για καλύτερη απόδοση, η τιμή :guilabel:`Feature id` πρέπει να είναι μια "
+"ενιαία στήλη ``INTEGER``."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:634
+msgid ""
+"The SAP HANA provider supports multi-column primary keys, but if you'd like "
+"to get the best performance, your primary key should be a single column of "
+"type ``INTEGER``."
+msgstr ""
+"Ο πάροχος SAP HANA υποστηρίζει πρωτεύοντα κλειδιά πολλαπλών στηλών, αλλά αν "
+"θέλετε την καλύτερη απόδοση, το πρωτεύον κλειδί σας πρέπει να είναι μία "
+"στήλη τύπου ``INTEGER``."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:639
+msgid "Adding views"
+msgstr "Προσθήκη προβολών"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:641
+msgid ""
+"When adding a view as a layer, the SAP HANA provider cannot automatically "
+"identify columns that unambiguously identify a feature. Furthermore, some "
+"views are read-only and cannot be edited."
+msgstr ""
+"* :guilabel:`Νέος Τομέας Εύρους...`: δημιουργεί έναν νέο τομέα για τον "
+"περιορισμό των τιμών του πεδίου σε ένα συγκεκριμένο αριθμητικό εύρος. * "
+":guilabel:`Νέος Τομέας Κωδικοποιημένων Τιμών...`: δημιουργεί έναν νέο τομέα "
+"για τον περιορισμό των τιμών του πεδίου σε μια προκαθορισμένη λίστα "
+"αποδεκτών τιμών. * :guilabel:`Νέος Τομέας Glob...`: δημιουργεί έναν νέο "
+"τομέα για τον περιορισμό των τιμών του πεδίου σε αντιστοίχιση με ένα μοτίβο "
+"κανονικής έκφρασης."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:645
+msgid ""
+"To have full feature editing support, the view must be updatable (check "
+"column ``IS_READ_ONLY`` in system view ``SYS.VIEWS`` for the view in "
+"question) and you must manually provide QGIS with one or more columns that "
+"identify a feature. The columns can be given by using :menuselection:`Layer "
+"--> Add Layer --> Add SAP HANA Spatial Layer` and then selecting the columns"
+" in the :guilabel:`Feature id` column. For best performance, the "
+":guilabel:`Feature id` value should be a single ``INTEGER`` column."
+msgstr ""
+"Για πλήρη υποστήριξη επεξεργασίας χαρακτηριστικών, η προβολή πρέπει να είναι"
+" ενημερώσιμη (ελέγξτε τη στήλη ``IS_READ_ONLY`` στην συστηματική προβολή "
+"``SYS.VIEWS`` για την υπό εξέταση προβολή) και πρέπει να παρέχετε μη "
+"αυτόματα στο QGIS μία ή περισσότερες στήλες που αναγνωρίζουν ένα "
+"χαρακτηριστικό. Οι στήλες μπορούν να δοθούν χρησιμοποιώντας "
+":menuselection:`Επίπεδο --> Προσθήκη Επιπέδου --> Προσθήκη Χωρικού Επιπέδου "
+"SAP HANA` και στη συνέχεια επιλέγοντας τις στήλες στην στήλη "
+":guilabel:`Feature id`. Για καλύτερη απόδοση, η τιμή του :guilabel:`Feature "
+"id` πρέπει να είναι μία στήλη ``INTEGER``."
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:659
 msgid "Field domain"
 msgstr "* :guilabel:`Πολιτική διαχωρισμού` * :guilabel:`Πολιτική συγχώνευσης`"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:661
+msgid ""
+"Field domains are rules that define acceptable values for a field in a "
+"database table. This is applicable when working with data sources that "
+"support field domains, such as GeoPackage and ESRI File Geodatabase. Field "
+"domains can be managed from the contextual menu of a field in the "
+":guilabel:`Browser` panel. The following types are available:"
+msgstr ""
+"* Κάτω από το :guilabel:`Εύρος`, μπορείτε να ορίσετε τις ακόλουθες επιλογές:"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:667
+msgid ""
+":guilabel:`New Range Domain...`: creates a new domain to restrict field "
+"values to a specified numeric range."
+msgstr ""
+":guilabel:`Νέος Τομέας Εύρους...`: δημιουργεί έναν νέο τομέα για τον "
+"περιορισμό των τιμών πεδίου σε ένα καθορισμένο αριθμητικό εύρος."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:669
+msgid ""
+":guilabel:`New Coded Values Domain...`: creates a new domain to restrict "
+"field values to a predefined list of acceptable values."
+msgstr ""
+":guilabel:`Νέος Τομέας Κωδικοποιημένων Τιμών...`: δημιουργεί έναν νέο τομέα "
+"για τον περιορισμό των τιμών πεδίου σε μια προκαθορισμένη λίστα αποδεκτών "
+"τιμών."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:671
+msgid ""
+":guilabel:`New Glob Domain...`: creates a new domain to restrict field "
+"values to matching a regular expression pattern."
+msgstr ""
+":guilabel:`Νέος Τομέας Glob...`: δημιουργεί έναν νέο τομέα για τον "
+"περιορισμό των τιμών πεδίου ώστε να ταιριάζουν με ένα μοτίβο κανονικής "
+"έκφρασης."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:674
+msgid ""
+"When creating a field domain, following options are provided in the dialog:"
+msgstr ""
+"* :guilabel:`Τιμές`: κάντε κλικ στο |symbologyAdd| :sup:`Προσθήκη γραμμής` ή"
+" |symbologyRemove| :sup:`Αφαίρεση γραμμής` για να διαχειριστείτε τη λίστα "
+"των αποδεκτών τιμών για το πεδίο. * :guilabel:`Μοτίβο`: ορίστε το "
+":guilabel:`Μοτίβο Glob` χρησιμοποιώντας χαρακτήρες μπαλαντέρ."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:676
+msgid ":guilabel:`Name`: set the name of the new field domain."
+msgstr ":guilabel:`Όνομα`: ορίστε το όνομα του νέου τομέα πεδίου."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:677
+msgid ""
+":guilabel:`Description`: provide a description for the new field domain."
+msgstr ":guilabel:`Περιγραφή`: δώστε μια περιγραφή για τον νέο τομέα πεδίου."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:678
+msgid ""
+":guilabel:`Field type`: select the data type of the field domain (e.g., "
+"Boolean, Text, Integer, Decimal)."
+msgstr ""
+":guilabel:`Τύπος Πεδίου`: επιλέξτε τον τύπο δεδομένων του τομέα πεδίου "
+"(π.χ., Boolean, Text, Integer, Decimal)."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:680
+msgid ""
+"Additional :ref:`Policies <policies>`, only available for ESRI File "
+"Geodatabase format:"
+msgstr ""
+"Πρόσθετες :ref:`Πολιτικές <policies>`, διαθέσιμες μόνο για τη μορφή ESRI "
+"File Geodatabase:"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:682
+msgid ":guilabel:`Split policy`"
+msgstr ":guilabel:`Πολιτική Διαίρεσης`"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:683
+msgid ":guilabel:`Merge policy`"
+msgstr ":guilabel:`Πολιτική Συγχώνευσης`"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:685
+msgid "Under :guilabel:`Range`, you can set the following options:"
+msgstr "Υπό το :guilabel:`Εύρος`, μπορείτε να ορίσετε τις ακόλουθες επιλογές:"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:687
+msgid ":guilabel:`Minimum`: set the minimum acceptable value for the field."
+msgstr ":guilabel:`Ελάχιστο`: ορίστε την ελάχιστη αποδεκτή τιμή για το πεδίο."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:688
+msgid ":guilabel:`Maximum`: set the maximum acceptable value for the field."
+msgstr ":guilabel:`Μέγιστο`: ορίστε τη μέγιστη αποδεκτή τιμή για το πεδίο."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:689
+msgid ""
+"Check the |checkbox| :guilabel:`Inclusive` if you want to include the "
+"boundary values in the acceptable range."
+msgstr ""
+"Επιλέξτε το |checkbox| :guilabel:`Περιλαμβανόμενα` αν θέλετε να "
+"συμπεριλάβετε τις τιμές ορίου στο αποδεκτό εύρος."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:691
+msgid ""
+":guilabel:`Values`: click the |symbologyAdd| :sup:`Add row` or "
+"|symbologyRemove| :sup:`Remove row` to manage the list of acceptable values "
+"for the field."
+msgstr ""
+":guilabel:`Τιμές`: κάντε κλικ στο |symbologyAdd| :sup:`Προσθήκη γραμμής` ή "
+"|symbologyRemove| :sup:`Αφαίρεση γραμμής` για να διαχειριστείτε τη λίστα των"
+" αποδεκτών τιμών για το πεδίο."
 
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:774
 msgid "symbologyAdd"
@@ -510,6 +1451,107 @@ msgstr "symbologyAdd"
 msgid "symbologyRemove"
 msgstr "symbologyRemove"
 
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:693
+msgid ""
+":guilabel:`Pattern`: define the :guilabel:`Glob pattern` using wildcard "
+"characters."
+msgstr ""
+":guilabel:`Μοτίβο`: ορίστε το :guilabel:`Μοτίβο Glob` χρησιμοποιώντας "
+"χαρακτήρες μπαλαντέρ."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:696
+msgid ""
+"When loading vector layers into QGIS, fields with |sourceFields| "
+":guilabel:`Field Domains` (such as those defined in a GeoPackage or ESRI "
+"File Geodatabase) are automatically detected. These domains are database-"
+"level constraints, meaning they are enforced by the database itself and "
+"apply across different applications, not just QGIS."
+msgstr "Επίλυση στην PostgreSQL"
+
 #: ../../docs/user_manual/managing_data_source/supported_data.rst:772
 msgid "sourceFields"
 msgstr "sourceFields"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:705
+msgid "Layers crossing 180° longitude"
+msgstr ""
+"Μια λύση παράκαμψης είναι να μετασχηματίσετε τις τιμές του γεωγραφικού "
+"μήκους χρησιμοποιώντας την PostgreSQL και τη λειτουργία `ST_ShiftLongitude "
+"<https://postgis.net/docs/ST_ShiftLongitude.html>`_. Αυτή η λειτουργία "
+"διαβάζει κάθε σημείο/κορυφή σε κάθε συστατικό κάθε χαρακτηριστικού σε μια "
+"γεωμετρία, και μετακινεί τη συντεταγμένη του γεωγραφικού μήκους από -180..0°"
+" σε 180..360° και αντιστρόφως αν είναι μεταξύ αυτών των εύρων. Αυτή η "
+"λειτουργία είναι συμμετρική, οπότε το αποτέλεσμα είναι μια αναπαράσταση "
+"0..360° των δεδομένων -180..180° και μια αναπαράσταση -180..180° των "
+"δεδομένων 0..360°."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:707
+msgid ""
+"Many GIS packages don't wrap layers with a geographic reference system "
+"(lat/lon) crossing the 180 degrees longitude line. As result, if we open "
+"such a layer in QGIS, we could see two widely separated locations, that "
+"should appear near each other. In :numref:`Figure_vector_crossing`, the tiny"
+" point on the far left of the map canvas (Chatham Islands) should be within "
+"the grid, to the right of the New Zealand main islands."
+msgstr ""
+"Διασχίζοντας το γεωγραφικό μήκος 180° εφαρμόζοντας τη λειτουργία "
+"**ST_ShiftLongitude**"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:720
+msgid "Map in lat/lon crossing the 180° longitude line"
+msgstr ""
+"#. :ref:`Εισαγωγή δεδομένων στην PostgreSQL "
+"<vector_import_data_in_postgis>`. #. Χρησιμοποιήστε το περιβάλλον γραμμής "
+"εντολών PostgreSQL για να εκδώσετε την ακόλουθη εντολή:"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:723
+msgid "Solving in PostgreSQL"
+msgstr ""
+"#. Αν όλα πήγαν καλά, θα πρέπει να λάβετε μια επιβεβαίωση για τον αριθμό των"
+" χαρακτηριστικών που ενημερώθηκαν. Μετά θα μπορείτε να φορτώσετε τον χάρτη "
+"και να δείτε τη διαφορά (Figure_vector_crossing_map_)."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:725
+msgid ""
+"A work-around is to transform the longitude values using PostgreSQL and the "
+"`ST_ShiftLongitude <https://postgis.net/docs/ST_ShiftLongitude.html>`_ "
+"function. This function reads every point/vertex in every component of every"
+" feature in a geometry, and shifts its longitude coordinate from -180..0° to"
+" 180..360° and vice versa if between these ranges. This function is "
+"symmetrical so the result is a 0..360° representation of a -180..180° data "
+"and a -180..180° representation of a 0..360° data."
+msgstr ""
+"This will be automatically updated by the find_set_subst.py script. If you "
+"need to create a new substitution manually, please add it also to the "
+"substitutions.txt file in the source folder."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:738
+msgid "Crossing 180° longitude applying the **ST_ShiftLongitude** function"
+msgstr ""
+"Διασχίζοντας τον μεσημβρινό 180° εφαρμόζοντας τη συνάρτηση "
+"**ST_ShiftLongitude**"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:741
+msgid ""
+"Import data into PostgreSQL (:ref:`vector_import_data_in_postgis`) using, "
+"for example, the DB Manager plugin."
+msgstr ""
+"Εισαγωγή δεδομένων στην PostgreSQL (:ref:`vector_import_data_in_postgis`) "
+"χρησιμοποιώντας, για παράδειγμα, το πρόσθετο DB Manager."
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:743
+msgid ""
+"Use the PostgreSQL command line interface to issue the following command:"
+msgstr ""
+"Χρησιμοποιήστε τη γραμμή εντολών της PostgreSQL για να εκδώσετε την ακόλουθη"
+" εντολή:"
+
+#: ../../docs/user_manual/managing_data_source/supported_data.rst:750
+msgid ""
+"If everything went well, you should receive a confirmation about the number "
+"of features that were updated. Then you'll be able to load the map and see "
+"the difference (Figure_vector_crossing_map_)."
+msgstr ""
+"Αν όλα πήγαν καλά, θα πρέπει να λάβετε μια επιβεβαίωση για τον αριθμό των "
+"χαρακτηριστικών που ενημερώθηκαν. Στη συνέχεια θα μπορείτε να φορτώσετε τον "
+"χάρτη και να δείτε τη διαφορά (Figure_vector_crossing_map_)."
