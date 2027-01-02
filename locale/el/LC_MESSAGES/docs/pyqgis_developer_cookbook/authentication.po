@@ -7,7 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-05-13 19:45+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -37,6 +37,14 @@ msgstr ""
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:13
 msgid "Authentication infrastructure"
 msgstr "Υποδομή ταυτοποίησης"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:14
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Τα αποσπάσματα κώδικα σε αυτή τη σελίδα χρειάζονται τις ακόλουθες εισαγωγές "
+"αν βρίσκεστε εκτός της κονσόλας pyqgis:"
 
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:50
 msgid "Introduction"
@@ -120,13 +128,78 @@ msgstr ""
 "Παρακάτω δίνονται μερικοί ορισμοί των πιο συνηθισμένων αντικειμένων που "
 "αντιμετωπίζονται σε αυτό το κεφάλαιο."
 
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:86
+msgid "Master Password"
+msgstr "Master Password"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:88
+msgid ""
+"Password to allow access and decrypt credential stored in the QGIS "
+"Authentication DB"
+msgstr ""
+"Κωδικός που επιτρέπει την πρόσβαση και την αποκρυπτογράφηση των "
+"διαπιστευτηρίων που είναι αποθηκευμένα στην Βάση Δεδομένων Πιστοποίησης του "
+"QGIS"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:90
+msgid "Authentication Database"
+msgstr "Authentication Database"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:92
+msgid ""
+"A :term:`Master Password` encrypted SQLite db :file:`qgis-auth.db` where "
+":term:`Authentication Configuration` are stored. e.g user/password, personal"
+" certificates and keys, Certificate Authorities"
+msgstr ""
+"Μια SQLite db κρυπτογραφημένη με :term:`Master Password` :file:`qgis-"
+"auth.db` όπου αποθηκεύονται οι :term:`Authentication Configuration`. π.χ. "
+"user/password, προσωπικά πιστοποιητικά και κλειδιά, Αρχές Πιστοποίησης"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:95
+msgid "Authentication DB"
+msgstr "Authentication DB"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:97
+msgid ":term:`Authentication Database`"
+msgstr ":term:`Authentication Database`"
+
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:98
 msgid "Authentication Configuration"
-msgstr "Διαμόρφωση ελέγχου ταυτότητας"
+msgstr "Authentication Configuration"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:100
+msgid ""
+"A set of authentication data depending on :term:`Authentication Method`. e.g"
+" Basic authentication method stores the couple of user/password."
+msgstr ""
+"Ένα σύνολο δεδομένων πιστοποίησης ανάλογα με το :term:`Authentication "
+"Method`. π.χ. η μέθοδος βασικής πιστοποίησης αποθηκεύει το ζεύγος "
+"user/password."
 
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:102
 msgid "Authentication Config"
 msgstr "Authentication Config"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:104
+msgid ":term:`Authentication Configuration`"
+msgstr ":term:`Authentication Configuration`"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:105
+msgid "Authentication Method"
+msgstr "Authentication Method"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:107
+msgid ""
+"A specific method used to get authenticated. Each method has its own "
+"protocol used to gain the authenticated level. Each method is implemented as"
+" shared library loaded dynamically during QGIS authentication infrastructure"
+" init."
+msgstr ""
+"Μια συγκεκριμένη μέθοδος που χρησιμοποιείται για να αποκτήσετε πιστοποίηση. "
+"Κάθε μέθοδος έχει το δικό της πρωτόκολλο που χρησιμοποιείται για να "
+"αποκτήσετε το επίπεδο πιστοποίησης. Κάθε μέθοδος υλοποιείται ως κοινόχρηστη "
+"βιβλιοθήκη που φορτώνεται δυναμικά κατά την αρχικοποίηση της υποδομής "
+"πιστοποίησης του QGIS."
 
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:116
 msgid "QgsAuthManager the entry point"
@@ -212,6 +285,10 @@ msgstr ""
 "ταυτοποίησης. Παρακάτω ένα χρήσιμο απόσπασμα για την αποθήκευση "
 "διαπιστευτηρίων PKI-path για έναν υποθετικό χρήστη alice:"
 
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:207
+msgid "Available Authentication methods"
+msgstr "Διαθέσιμες Μέθοδοι Πιστοποίησης"
+
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:209
 msgid ""
 ":term:`Authentication Method` libraries are loaded dynamically during "
@@ -224,6 +301,121 @@ msgstr ""
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:217
 msgid "Method"
 msgstr "Μέθοδος"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:218
+msgid "Description"
+msgstr "Περιγραφή"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:219
+msgid "Target providers"
+msgstr "Στοχευόμενοι πάροχοι"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:220
+msgid "``Basic``"
+msgstr "``Basic``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:221
+msgid "User and password authentication"
+msgstr "Πιστοποίηση χρήστη και κωδικού"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:222
+msgid "postgres, oracle, ows, wfs, wcs, wms, ogr, gdal, proxy"
+msgstr "postgres, oracle, ows, wfs, wcs, wms, ogr, gdal, proxy"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:223
+msgid "``APIHeader``"
+msgstr "``APIHeader``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:224
+msgid "HTTP headers"
+msgstr "Επικεφαλίδες HTTP"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:225
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:240
+msgid "ows, wfs, wcs, wms"
+msgstr "ows, wfs, wcs, wms"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:226
+msgid "``AWSS3``"
+msgstr "``AWSS3``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:227
+msgid "AWS Simple Storage Service"
+msgstr "AWS Simple Storage Service"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:228
+msgid "awss3"
+msgstr "awss3"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:229
+msgid "``EsriToken``"
+msgstr "``EsriToken``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:230
+msgid "ESRI token based authentication for ArcGIS REST servers"
+msgstr "Πιστοποίηση με token ESRI για διακομιστές ArcGIS REST"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:231
+msgid "arcgismapserver, arcgisfeatureserver"
+msgstr "arcgismapserver, arcgisfeatureserver"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:232
+msgid "``Identity-Cert``"
+msgstr "``Identity-Cert``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:233
+msgid "Identity certificate authentication"
+msgstr "Πιστοποίηση πιστοποιητικού ταυτότητας"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:234
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:243
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:246
+msgid "ows, wfs, wcs, wms, postgres"
+msgstr "ows, wfs, wcs, wms, postgres"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:235
+msgid "``MapTilerHmacSha256``"
+msgstr "``MapTilerHmacSha256``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:236
+msgid "MapTiler HMAC-SHA256"
+msgstr "MapTiler HMAC-SHA256"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:237
+msgid "wms, vectortile, xyzvectortiles"
+msgstr "wms, vectortile, xyzvectortiles"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:238
+msgid "``OAuth2``"
+msgstr "``OAuth2``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:239
+msgid "OAuth2 authentication"
+msgstr "Πιστοποίηση OAuth2"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:241
+msgid "``PKI-Paths``"
+msgstr "``PKI-Paths``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:242
+msgid "PKI paths authentication"
+msgstr "Πιστοποίηση διαδρομών PKI"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:244
+msgid "``PKI-PKCS#12``"
+msgstr "``PKI-PKCS#12``"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:245
+msgid "PKI PKCS#12 authentication"
+msgstr "Πιστοποίηση PKI PKCS#12"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:252
+msgid "Populate Authorities"
+msgstr "Συμπλήρωση Αρχών"
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:270
+msgid "Manage PKI bundles with QgsPkiBundle"
+msgstr "Διαχείριση PKI bundles με QgsPkiBundle"
 
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:272
 msgid ""
@@ -347,6 +539,10 @@ msgid ""
 msgstr ""
 "Η παράμετρος ``False`` είναι σημαντική για να αποφευχθεί η πλήρης επέκταση "
 "του URI του αναγνωριστικού ``authcfg`` που υπάρχει στο URI."
+
+#: ../../docs/pyqgis_developer_cookbook/authentication.rst:394
+msgid "PKI examples with other data providers"
+msgstr "Παραδείγματα PKI με άλλους παρόχους δεδομένων"
 
 #: ../../docs/pyqgis_developer_cookbook/authentication.rst:396
 msgid ""
