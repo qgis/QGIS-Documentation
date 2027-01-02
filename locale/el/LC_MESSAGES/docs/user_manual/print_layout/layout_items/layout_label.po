@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -93,6 +93,36 @@ msgstr ""
 "HTML. Τα δυναμικά μέρη μιας ετικέτας χρειάζεται να περιβάλλονται από ``[%`` "
 "και ``%]`` προκειμένου να ερμηνευθούν και να αξιολογηθούν ως τέτοια."
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:42
+msgid ""
+"To use expressions in labels, you can click on :guilabel:`Insert/Edit "
+"Expression...` button, write your formula as usual and when the dialog is "
+"applied, QGIS automatically adds the surrounding characters."
+msgstr ""
+"Για να χρησιμοποιήσετε εκφράσεις στις ετικέτες, μπορείτε να κάνετε κλικ στο "
+"κουμπί :guilabel:`Εισαγωγή/Επεξεργασία έκφρασης...`, να γράψετε τον τύπο σας"
+" όπως συνήθως και, όταν εφαρμοστεί ο διάλογος, το QGIS προσθέτει αυτόματα "
+"τους περιβάλλοντες χαρακτήρες."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:46
+msgid ""
+"When you click the :guilabel:`Insert/Edit Expression...` button with no "
+"selection made in the textbox, the new expression will be appended to the "
+"existing text. However, if you want to modify an existing expression, the "
+"behavior changes based on your selection: If some text is selected and the "
+"selection is within an expression (between '[%' and '%]'), or if no text is "
+"selected but the cursor is inside an expression, the whole expression will "
+"be selected. In all other cases, the selection will remain as is."
+msgstr ""
+"Όταν κάνετε κλικ στο κουμπί :guilabel:`Εισαγωγή/Επεξεργασία έκφρασης...` "
+"χωρίς επιλογή στο πλαίσιο κειμένου, η νέα έκφραση θα προστεθεί στο υπάρχον "
+"κείμενο. Ωστόσο, αν θέλετε να τροποποιήσετε μια υπάρχουσα έκφραση, η "
+"συμπεριφορά αλλάζει ανάλογα με την επιλογή σας: αν έχει επιλεγεί κάποιο "
+"κείμενο και η επιλογή βρίσκεται εντός μιας έκφρασης (μεταξύ '[%' και '%]'), "
+"ή αν δεν έχει επιλεγεί κείμενο αλλά ο δρομέας βρίσκεται μέσα σε μια έκφραση,"
+" ολόκληρη η έκφραση θα επιλεγεί. Σε όλες τις άλλες περιπτώσεις, η επιλογή θα"
+" παραμείνει ως έχει."
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:53
 msgid ""
 "Because maps are usually filled with some common textual information (date, "
@@ -103,6 +133,41 @@ msgstr ""
 "Επειδή οι χάρτες γεμίζουν συνήθως με κάποια κοινά κειμενικά στοιχεία "
 "(ημερομηνία, συγγραφέας, τίτλος, αριθμός σελίδας, ...), το QGIS παρέχει "
 "άμεση πρόσβαση στις αντίστοιχες εκφράσεις ή μεταβλητές: πατήστε το κουμπί"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:58
+msgid ""
+"The top menu :menuselection:`Add Item --> Add Dynamic Text -->` can be used "
+"to create a new label item filled with the selected predefined expression."
+msgstr ""
+"Το επάνω μενού :menuselection:`Προσθήκη στοιχείου --> Προσθήκη δυναμικού "
+"κειμένου -->` μπορεί να χρησιμοποιηθεί για τη δημιουργία ενός νέου στοιχείου"
+" ετικέτας γεμάτου με την επιλεγμένη προκαθορισμένη έκφραση."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:61
+msgid ""
+"It's possible to turn a dynamic label into static: press the drop-down arrow"
+" next to the :guilabel:`Insert/Edit Expression...` button and select "
+":guilabel:`Convert to Static`. Any dynamic parts of the label's contents "
+"will be evaluated and replaced with their current values. You can then "
+"manually tweak the resulting text when needed."
+msgstr ""
+"Είναι δυνατό να μετατραπεί μια δυναμική ετικέτα σε στατική: πατήστε το "
+"αναπτυσσόμενο βέλος δίπλα στο κουμπί :guilabel:`Εισαγωγή/Επεξεργασία "
+"έκφρασης...` και επιλέξτε :guilabel:`Μετατροπή σε στατική`. Τα δυναμικά μέρη"
+" του περιεχομένου της ετικέτας θα αξιολογηθούν και θα αντικατασταθούν με τις"
+" τρέχουσες τιμές τους. Στη συνέχεια μπορείτε να τροποποιήσετε χειροκίνητα το"
+" προκύπτον κείμενο, όποτε χρειάζεται."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:67
+msgid ""
+"Labels can be interpreted as HTML code: check |checkbox| :guilabel:`Render "
+"as HTML`. You can now insert HTML tags or styles, URL, a clickable image "
+"that links to a web page, or something more complex..."
+msgstr ""
+"Οι ετικέτες μπορούν να ερμηνευτούν ως HTML κώδικας: επιλέξτε |checkbox| "
+":guilabel:`Απόδοση ως HTML`. Μπορείτε πλέον να εισάγετε HTML ετικέτες ή "
+"στυλ, URL, μια εικόνα με δυνατότητα κλικ που συνδέεται με μια ιστοσελίδα, ή "
+"κάτι πιο σύνθετο..."
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:244
 msgid "checkbox"
@@ -123,6 +188,59 @@ msgstr "Αξιοποίηση μιας ετικέτας με στυλ HTML"
 #: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:109
 msgid "Appearance"
 msgstr "Εμφάνιση"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:111
+msgid ""
+"Define font and style of the text by clicking on the :guilabel:`Font` "
+"button. In the :guilabel:`Label Font` menu you can use some of the options "
+"for :ref:`Formatting the label text <text_format>`."
+msgstr ""
+"Ορίστε τη γραμματοσειρά και το στυλ του κειμένου κάνοντας κλικ στο κουμπί "
+":guilabel:`Γραμματοσειρά`. Στο μενού :guilabel:`Γραμματοσειρά ετικέτας` "
+"μπορείτε να χρησιμοποιήσετε μερικές από τις επιλογές για :ref:`Μορφοποίηση "
+"του κειμένου ετικέτας <text_format>`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:114
+msgid ""
+"You can specify different horizontal and vertical margins in ``mm``. This is"
+" the margin from the edge of the layout item. The label can be positioned "
+"outside the bounds of the label e.g. to align label items with other items. "
+"In this case you have to use negative values for the margin."
+msgstr ""
+"Μπορείτε να ορίσετε διαφορετικά οριζόντια και κατακόρυφα περιθώρια σε "
+"``mm``. Πρόκειται για το περιθώριο από την άκρη του στοιχείου διάταξης. Η "
+"ετικέτα μπορεί να τοποθετηθεί εκτός των ορίων της, π.χ. για να "
+"ευθυγραμμιστούν τα στοιχεία ετικετών με άλλα στοιχεία. Στην περίπτωση αυτή "
+"πρέπει να χρησιμοποιήσετε αρνητικές τιμές για το περιθώριο."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:118
+msgid ""
+"Using the text alignment is another way to position your label. It can be:"
+msgstr ""
+"Η χρήση της στοίχισης του κειμένου είναι ένας ακόμη τρόπος τοποθέτησης της "
+"ετικέτας σας. Μπορεί να είναι:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:120
+msgid ""
+":guilabel:`Left`, :guilabel:`Center`, :guilabel:`Right` or "
+":guilabel:`Justify` for :guilabel:`Horizontal alignment`"
+msgstr ""
+":guilabel:`Αριστερά`, :guilabel:`Κέντρο`, :guilabel:`Δεξιά` ή "
+":guilabel:`Πλήρης στοίχιση` για :guilabel:`Οριζόντια στοίχιση`"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:122
+msgid ""
+"and :guilabel:`Top`, :guilabel:`Vertical Center`, :guilabel:`Bottom` for "
+":guilabel:`Vertical alignment`."
+msgstr ""
+"και :guilabel:`Πάνω`, :guilabel:`Κατακόρυφο κέντρο`, :guilabel:`Κάτω` για "
+":guilabel:`Κατακόρυφη στοίχιση`."
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:125
+msgid "**Resize the layout label item to fit its contents**"
+msgstr ""
+"**Αλλαγή μεγέθους του στοιχείου ετικέτας διάταξης ώστε να ταιριάζει στο "
+"περιεχόμενό του**"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:127
 msgid ""
@@ -168,15 +286,66 @@ msgstr ""
 "ότι ο κώδικας, ή τουλάχιστον το υπολογιζόμενο μέρος, πρέπει να περιβάλλεται "
 "από ``[%`` και ``%]`` στο πλαίσιο :guilabel:`Κύριες ιδιότητες`:"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:152
+msgid "Display a title with the current atlas feature value in \"field1\":"
+msgstr ""
+"Εμφάνιση τίτλου με την τρέχουσα τιμή του χαρακτηριστικού atlas στο πεδίο "
+"\"field1\":"
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:158
 msgid "or, written in the :guilabel:`Main properties` section:"
 msgstr "ή, γραμμένο στην ενότητα :guilabel:`Κύριες ιδιότητες`:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:164
+msgid "Add a pagination for processed atlas features (eg, ``Page 1/10``):"
+msgstr ""
+"Προσθήκη αρίθμησης σελίδας για τα επεξεργασμένα χαρακτηριστικά atlas (π.χ. "
+"``Page 1/10``):"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:170
+msgid ""
+"Return the name of the airports of the current atlas region feature, based "
+"on their common attributes:"
+msgstr ""
+"Επιστροφή του ονόματος των αεροδρομίων του τρέχοντος χαρακτηριστικού "
+"περιοχής atlas, με βάση τα κοινά χαρακτηριστικά τους:"
 
 #: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:182
 msgid "Or, if an :ref:`attributes relation <vector_relations>` is set:"
 msgstr ""
 "Ή, αν έχει οριστεί μια :ref:`σχέση χαρακτηριστικών <vector_relations>`:"
 
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:192
+msgid ""
+"Return the name of the airports contained in the current atlas region "
+"feature, based on their spatial relationship:"
+msgstr ""
+"Επιστροφή του ονόματος των αεροδρομίων που περιέχονται στο τρέχον "
+"χαρακτηριστικό περιοχής atlas, με βάση τη χωρική τους σχέση:"
+
 #: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:204
 msgid "OR::"
 msgstr "Ή::"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:211
+msgid "Return the lower X coordinate of the ``Map 1`` item's extent:"
+msgstr ""
+"Επιστροφή της κάτω συντεταγμένης X της έκτασης του στοιχείου ``Map 1``:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:217
+msgid ""
+"Retrieve the name of the layers in the current layout ``Map 1`` item, and "
+"formats in one name by line:"
+msgstr ""
+"Ανάκτηση του ονόματος των επιπέδων στο τρέχον στοιχείο ``Map 1`` της "
+"διάταξης και μορφοποίηση σε ένα όνομα ανά γραμμή:"
+
+#: ../../docs/user_manual/print_layout/layout_items/layout_label.rst:230
+msgid ""
+"Display the list of layers with their license strings (usage rights) in a "
+"layout ``Map 1`` item. You need to fill the layers' :ref:`Access metadata "
+"<metadatamenu>` properties first."
+msgstr ""
+"Εμφάνιση της λίστας των επιπέδων με τις συμβολοσειρές άδειας (δικαιώματα "
+"χρήσης) σε ένα στοιχείο ``Map 1`` διάταξης. Πρώτα πρέπει να συμπληρώσετε τις"
+" ιδιότητες :ref:`Πρόσβαση στα μεταδεδομένα <metadatamenu>` των επιπέδων."
