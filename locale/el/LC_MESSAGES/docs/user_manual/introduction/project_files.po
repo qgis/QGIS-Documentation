@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -67,6 +67,20 @@ msgstr "fileSave"
 #: ../../docs/user_manual/introduction/project_files.rst:241
 msgid "fileSaveAs"
 msgstr "fileSaveAs"
+
+#: ../../docs/user_manual/introduction/project_files.rst:34
+msgid ""
+"If the project has been modified the ``*`` symbol will appear in the title "
+"bar and QGIS will, by default, ask you if you would like to save the "
+"changes. This behavior is controlled by the |checkbox| :guilabel:`Prompt to "
+"save project and data source changes when required` setting under "
+":menuselection:`Settings --> Options --> General`."
+msgstr ""
+"Αν το έργο έχει τροποποιηθεί, το σύμβολο ``*`` θα εμφανιστεί στη γραμμή "
+"τίτλου και το QGIS θα, από προεπιλογή, θα σας ρωτήσει αν θέλετε να "
+"αποθηκεύσετε τις αλλαγές. Αυτή η συμπεριφορά ελέγχεται από τη ρύθμιση "
+"|checkbox| :guilabel:`Prompt to save project and data source changes when "
+"required` υπό το :menuselection:`Settings --> Options --> General`."
 
 #: ../../docs/user_manual/introduction/project_files.rst:231
 msgid "checkbox"
@@ -170,13 +184,75 @@ msgstr "Άνοιγμα ενός νέου έργου στο QGIS"
 msgid "The information saved in a project file includes:"
 msgstr "Οι πληροφορίες που αποθηκεύονται σε ένα αρχείο έργου περιλαμβάνουν:"
 
+#: ../../docs/user_manual/introduction/project_files.rst:83
+msgid "Layers added"
+msgstr "Προστεθέντα επίπεδα"
+
+#: ../../docs/user_manual/introduction/project_files.rst:84
+msgid "Which layers can be queried"
+msgstr "Ποια επίπεδα μπορούν να ερωτηθούν"
+
+#: ../../docs/user_manual/introduction/project_files.rst:85
+msgid "Layer properties, including symbolization and styles"
+msgstr "Ιδιότητες επιπέδου, συμπεριλαμβανομένης της συμβολογίας και των στυλ"
+
 #: ../../docs/user_manual/introduction/project_files.rst:86
 msgid "Layer notes"
 msgstr "Σημειώσεις επιπέδου"
 
+#: ../../docs/user_manual/introduction/project_files.rst:87
+msgid "2D and 3D map views"
+msgstr "Προβολές χάρτη 2D και 3D"
+
+#: ../../docs/user_manual/introduction/project_files.rst:88
+msgid "Projection for each map view"
+msgstr "Προβολή για κάθε προβολή χάρτη"
+
+#: ../../docs/user_manual/introduction/project_files.rst:89
+msgid "Last viewed extent for each map"
+msgstr "Τελευταία προβληθείσα έκταση για κάθε χάρτη"
+
+#: ../../docs/user_manual/introduction/project_files.rst:90
+msgid "Print layouts"
+msgstr "Διατάξεις εκτύπωσης"
+
+#: ../../docs/user_manual/introduction/project_files.rst:91
+msgid "Print layout elements with settings"
+msgstr "Στοιχεία διάταξης εκτύπωσης με ρυθμίσεις"
+
+#: ../../docs/user_manual/introduction/project_files.rst:92
+msgid "Print layout atlas settings"
+msgstr "Ρυθμίσεις άτλαντα διάταξης εκτύπωσης"
+
 #: ../../docs/user_manual/introduction/project_files.rst:93
 msgid "Digitizing settings"
 msgstr "**Εργαλείο Μέτρησης**"
+
+#: ../../docs/user_manual/introduction/project_files.rst:94
+msgid "Table Relations"
+msgstr "Σχέσεις Πινάκων"
+
+#: ../../docs/user_manual/introduction/project_files.rst:95
+msgid "Project Macros"
+msgstr "Μακροεντολές Έργου"
+
+#: ../../docs/user_manual/introduction/project_files.rst:96
+msgid "Project default styles"
+msgstr "Προεπιλεγμένα στυλ Έργου"
+
+#: ../../docs/user_manual/introduction/project_files.rst:97
+msgid "Plugins settings"
+msgstr "Ρυθμίσεις Πρόσθετων"
+
+#: ../../docs/user_manual/introduction/project_files.rst:98
+msgid ""
+"QGIS Server settings from the OWS settings tab in the Project properties"
+msgstr ""
+"Ρυθμίσεις QGIS Server από την καρτέλα ρυθμίσεων OWS στις ιδιότητες του Έργου"
+
+#: ../../docs/user_manual/introduction/project_files.rst:99
+msgid "Queries stored in the DB Manager"
+msgstr "Ερωτήματα αποθηκευμένα στον DB Manager"
 
 #: ../../docs/user_manual/introduction/project_files.rst:101
 msgid ""
@@ -190,6 +266,28 @@ msgstr ""
 " ξέρετε τι κάνετε. Η μορφή του αρχείου έργου έχει ενημερωθεί αρκετές φορές. "
 "Τα αρχεία έργου από παλαιότερες εκδόσεις του QGIS μπορεί να μην λειτουργούν "
 "πλέον σωστά."
+
+#: ../../docs/user_manual/introduction/project_files.rst:109
+msgid ""
+"By default, QGIS will warn you of version differences. This behavior is "
+"controlled in the :guilabel:`General` tab of :menuselection:`Settings --> "
+"Options` (|checkbox| :guilabel:`Warn when opening a project file saved with "
+"an older version of QGIS`)."
+msgstr ""
+"Από προεπιλογή, το QGIS θα σας προειδοποιήσει για διαφορές έκδοσης. Αυτή η "
+"συμπεριφορά ελέγχεται στην καρτέλα :guilabel:`General` του "
+":menuselection:`Settings --> Options` (|checkbox| :guilabel:`Warn when "
+"opening a project file saved with an older version of QGIS`)."
+
+#: ../../docs/user_manual/introduction/project_files.rst:115
+msgid ""
+"Whenever you save a ``.qgs`` project file in QGIS, a backup of the file is "
+"created in the same directory as the project file, with the extension "
+"``.qgs~``."
+msgstr ""
+"Όποτε αποθηκεύετε ένα αρχείο έργου ``.qgs`` στο QGIS, δημιουργείται ένα "
+"αντίγραφο ασφαλείας του αρχείου στον ίδιο κατάλογο με το αρχείο έργου, με "
+"την επέκταση ``.qgs~``."
 
 #: ../../docs/user_manual/introduction/project_files.rst:119
 msgid ""
@@ -211,6 +309,50 @@ msgstr ""
 "Τα έργα μπορούν επίσης να αποθηκευτούν και να φορτωθούν από μια βάση "
 "δεδομένων PostgreSQL, GeoPackage ή Oracle χρησιμοποιώντας τα ακόλουθα "
 "στοιχεία μενού :guilabel:`Project`:"
+
+#: ../../docs/user_manual/introduction/project_files.rst:134
+msgid ""
+"Projects can also be saved/loaded to/from a PostgreSQL, GeoPackage or Oracle"
+" database using the following Project menu items:"
+msgstr ""
+"Τα έργα μπορούν επίσης να αποθηκευτούν και να φορτωθούν από μια βάση "
+"δεδομένων PostgreSQL, GeoPackage ή Oracle χρησιμοποιώντας τα ακόλουθα "
+"στοιχεία μενού :guilabel:`Project`:"
+
+#: ../../docs/user_manual/introduction/project_files.rst:137
+msgid ":menuselection:`Project --> Open from`"
+msgstr ":menuselection:`Project --> Open from`"
+
+#: ../../docs/user_manual/introduction/project_files.rst:138
+msgid ":menuselection:`Project --> Save to`"
+msgstr ":menuselection:`Project --> Save to`"
+
+#: ../../docs/user_manual/introduction/project_files.rst:140
+msgid ""
+"Both menu items have a sub-menu with a list of extra project storage "
+"implementations (PostgreSQL, GeoPackage and Oracle). Clicking the action "
+"will open a dialog to pick a GeoPackage connection and project, a PostgreSQL"
+" connection, schema and project or Oracle connection, owner and project."
+msgstr ""
+"Και τα δύο στοιχεία μενού έχουν ένα υπομενού με μια λίστα από επιπλέον "
+"υλοποιήσεις αποθήκευσης έργου (PostgreSQL, GeoPackage και Oracle). Κάνοντας "
+"κλικ στην ενέργεια θα ανοίξει ένα παράθυρο διαλόγου όπου μπορείτε να "
+"επιλέξετε μια σύνδεση GeoPackage και έργο, μια σύνδεση PostgreSQL, σχήμα και"
+" έργο ή μια σύνδεση Oracle, κάτοχο και έργο."
+
+#: ../../docs/user_manual/introduction/project_files.rst:146
+msgid ""
+"Projects stored in GeoPackage, PostgreSQL or Oracle can also be loaded "
+"through the QGIS browser panel, either by double-clicking them or by "
+"dragging them to the map canvas."
+msgstr ""
+"Τα έργα που είναι αποθηκευμένα σε GeoPackage, PostgreSQL ή Oracle μπορούν "
+"επίσης να φορτωθούν μέσω του πάνελ περιήγησης του QGIS, είτε κάνοντας διπλό "
+"κλικ πάνω τους είτε σύροντάς τα στον καμβά χάρτη."
+
+#: ../../docs/user_manual/introduction/project_files.rst:154
+msgid "Handling broken file paths"
+msgstr "Χειρισμός σπασμένων διαδρομών αρχείων"
 
 #: ../../docs/user_manual/introduction/project_files.rst:156
 msgid ""
@@ -234,9 +376,69 @@ msgstr ""
 " επίπεδο!` δίπλα του στο πάνελ :guilabel:`Layers`, ή :guilabel:`Repair Data "
 "Source...` στο μενού περιβάλλοντος του επιπέδου."
 
+#: ../../docs/user_manual/introduction/project_files.rst:162
+msgid ""
+"Double-click in the :guilabel:`Datasource` field, adjust the path of each "
+"layer and click :guilabel:`Apply changes`;"
+msgstr ""
+"Κάντε διπλό κλικ στο πεδίο :guilabel:`Datasource`, προσαρμόστε τη διαδρομή "
+"του κάθε επιπέδου και κάντε κλικ στο :guilabel:`Apply changes`;"
+
+#: ../../docs/user_manual/introduction/project_files.rst:164
+msgid ""
+"Select a row, press :guilabel:`Browse` to indicate the correct location and "
+"click :guilabel:`Apply changes`;"
+msgstr ""
+"Επιλέξτε μια γραμμή, πατήστε :guilabel:`Browse` για να υποδείξετε τη σωστή "
+"τοποθεσία και κάντε κλικ στο :guilabel:`Apply changes`;"
+
+#: ../../docs/user_manual/introduction/project_files.rst:166
+msgid ""
+"Press :guilabel:`Auto-Find` to browse the folders and try to automatically "
+"fix all or selected broken path(s). Be aware that the browsing may take some"
+" time. Then click :guilabel:`Apply changes`."
+msgstr ""
+"Πατήστε :guilabel:`Auto-Find` για να περιηγηθείτε στους φακέλους και να "
+"προσπαθήσετε να διορθώσετε αυτόματα όλες ή τις επιλεγμένες σπασμένη(-ές) "
+"διαδρομή(-ές). Να έχετε υπόψη ότι η περιήγηση μπορεί να πάρει κάποιο χρόνο. "
+"Στη συνέχεια κάντε κλικ στο :guilabel:`Apply changes`."
+
+#: ../../docs/user_manual/introduction/project_files.rst:169
+msgid ""
+"Ignore the message and open your project with the broken path(s) by clicking"
+" :guilabel:`Keep Unavailable Layers`. Your layer is then displayed in the "
+":guilabel:`Layers` panel, but without any data until you fix the path using "
+"the |indicatorBadLayer| :sup:`Unavailable layer!` icon next to it in the "
+":guilabel:`Layers` panel, or :guilabel:`Repair Data Source...` in the layer "
+"contextual menu."
+msgstr ""
+"Αγνοήστε το μήνυμα και ανοίξτε το έργο σας με τη(ς) σπασμένη(-ές) "
+"διαδρομή(-ές) κάνοντας κλικ στο :guilabel:`Keep Unavailable Layers`. Το "
+"επίπεδο σας θα εμφανιστεί τότε στο πάνελ :guilabel:`Layers`, αλλά χωρίς "
+"κανένα δεδομένο μέχρι να διορθώσετε τη διαδρομή χρησιμοποιώντας το εικονίδιο"
+" |indicatorBadLayer| :sup:`Μη διαθέσιμο επίπεδο!` δίπλα του στο πάνελ "
+":guilabel:`Layers`, ή :guilabel:`Repair Data Source...` στο μενού "
+"περιβάλλοντος του επιπέδου."
+
 #: ../../docs/user_manual/introduction/project_files.rst:243
 msgid "indicatorBadLayer"
 msgstr "indicatorBadLayer"
+
+#: ../../docs/user_manual/introduction/project_files.rst:176
+msgid ""
+"With the :guilabel:`Repair Data Source...` tool, once a layer path has been "
+"fixed, QGIS scans through all other broken paths and tries to auto-fix those"
+" that have the same broken file path."
+msgstr ""
+"Με το εργαλείο :guilabel:`Repair Data Source...`, μόλις διορθωθεί η διαδρομή"
+" ενός επιπέδου, το QGIS σαρώνει όλες τις άλλες σπασμένες διαδρομές και "
+"προσπαθεί να αυτοδιορθώσει αυτές που έχουν την ίδια σπασμένη διαδρομή "
+"αρχείου."
+
+#: ../../docs/user_manual/introduction/project_files.rst:179
+msgid ""
+"|deleteSelected| :guilabel:`Remove Unavailable Layers` from the project."
+msgstr "|deleteSelected| :guilabel:`Remove Unavailable Layers` από το έργο."
 
 #: ../../docs/user_manual/introduction/project_files.rst:233
 msgid "deleteSelected"
@@ -264,9 +466,65 @@ msgstr ""
 "Δείτε την :ref:`exportingmapcanvas` για περισσότερες λεπτομέρειες. * Εξαγωγή"
 " σε αρχεία PDF:"
 
+#: ../../docs/user_manual/introduction/project_files.rst:197
+msgid ""
+"Creating images: :menuselection:`Project --> Import/Export -->` "
+"|saveMapAsImage| :menuselection:`Export Map to Image...` outputs the map "
+"canvas rendering to an image format (PNG, JPG, TIFF...) at custom scale, "
+"resolution and size. Including georeference information in the exported "
+"image is possible, simply enable |checkbox| :guilabel:`Append georeference "
+"information (embedded or via world file)`. See :ref:`exportingmapcanvas` for"
+" more details."
+msgstr ""
+"Δημιουργία εικόνων: :menuselection:`Project --> Import/Export -->` "
+"|saveMapAsImage| :menuselection:`Export Map to Image...` αποδίδει τον καμβά "
+"χάρτη σε μορφή εικόνας (PNG, JPG, TIFF...) σε προσαρμοσμένη κλίμακα, ανάλυση"
+" και μέγεθος. Είναι δυνατό να συμπεριληφθούν πληροφορίες γεωαναφοράς στην "
+"εξαγόμενη εικόνα, απλώς ενεργοποιήστε |checkbox| :guilabel:`Append "
+"georeference information (embedded or via world file)`. Δείτε την "
+":ref:`exportingmapcanvas` για περισσότερες λεπτομέρειες."
+
 #: ../../docs/user_manual/introduction/project_files.rst:247
 msgid "saveMapAsImage"
 msgstr "saveMapAsImage"
+
+#: ../../docs/user_manual/introduction/project_files.rst:205
+msgid ""
+"Exporting to PDF files: :menuselection:`Project --> Import/Export --> Export"
+" Map to PDF...` outputs the map canvas rendering to PDF at custom scale, "
+"resolution, and with some advanced settings (simplification, georeferencing,"
+" ...). See :ref:`exportingmapcanvas` for more details."
+msgstr ""
+"Εξαγωγή σε αρχεία PDF: :menuselection:`Project --> Import/Export --> Export "
+"Map to PDF...` αποδίδει τον καμβά χάρτη σε PDF σε προσαρμοσμένη κλίμακα, "
+"ανάλυση, και με μερικές προχωρημένες ρυθμίσεις (απλοποίηση, γεωαναφορά, "
+"...). Δείτε την :ref:`exportingmapcanvas` για περισσότερες λεπτομέρειες."
+
+#: ../../docs/user_manual/introduction/project_files.rst:211
+msgid ""
+"Exporting to DXF files: :menuselection:`Project --> Import/Export --> Export"
+" Project to DXF...` opens a dialog where you can define the 'Symbology "
+"mode', the 'Symbology scale' and vector layers you want to export to DXF. "
+"Through the 'Symbology mode', symbols from the original QGIS Symbology can "
+"be exported with high fidelity (see section :ref:`create_dxf_files`)."
+msgstr ""
+"Εξαγωγή σε αρχεία DXF: :menuselection:`Project --> Import/Export --> Export "
+"Project to DXF...` ανοίγει ένα παράθυρο διαλόγου όπου μπορείτε να ορίσετε τη"
+" 'Symbology mode', τη 'Symbology scale' και τα διανυσματικά επίπεδα που "
+"θέλετε να εξαγάγετε σε DXF. Μέσω της 'Symbology mode', τα σύμβολα από την "
+"αρχική Συμβολογία του QGIS μπορούν να εξαχθούν με υψηλή πιστότητα (δείτε την"
+" ενότητα :ref:`create_dxf_files`)."
+
+#: ../../docs/user_manual/introduction/project_files.rst:218
+msgid ""
+"Designing maps: :menuselection:`Project -->` |newLayout| :menuselection:`New"
+" Print Layout...` opens a dialog where you can layout and print the current "
+"map canvas (see section :ref:`label_printlayout`)."
+msgstr ""
+"Σχεδιασμός χαρτών: :menuselection:`Project -->` |newLayout| "
+":menuselection:`New Print Layout...` ανοίγει ένα παράθυρο διαλόγου όπου "
+"μπορείτε να διατάξετε και να εκτυπώσετε τον τρέχοντα καμβά χάρτη (δείτε την "
+"ενότητα :ref:`label_printlayout`)."
 
 #: ../../docs/user_manual/introduction/project_files.rst:245
 msgid "newLayout"
