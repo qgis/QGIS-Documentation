@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -87,6 +87,37 @@ msgstr ""
 "``places``, ``landuse`` και ``protected_areas``, προσαρμόζοντας τη "
 "συμβολογία:"
 
+#: ../../docs/training_manual/online_resources/wms.rst:31
+msgid ""
+"Load these layers into a new map, or use your original map with only these "
+"layers visible."
+msgstr ""
+"Φορτώστε αυτά τα επίπεδα σε ένα νέο χάρτη, ή χρησιμοποιήστε τον πρωτότυπο "
+"χάρτη σας με ορατά μόνο αυτά τα επίπεδα."
+
+#: ../../docs/training_manual/online_resources/wms.rst:33
+msgid ""
+"Before starting to add the WMS layer, deactivate \"on the fly\" projection "
+"(:menuselection:`Project --> Properties... --> CRS` tab, check :guilabel:`No"
+" CRS (or unknown/non-Earth projection)`. This may cause the layers to no "
+"longer overlap properly, but don't worry: we'll fix that later."
+msgstr ""
+"Πριν ξεκινήσετε να προσθέτετε το WMS επίπεδο, απενεργοποιήστε την προβολή "
+"\"on the fly\" (:menuselection:`Έργο --> Ιδιότητες... --> καρτέλα CRS`, "
+"σημειώστε :guilabel:`Χωρίς CRS (ή άγνωστη/μη γήινη προβολή)`). Αυτό μπορεί "
+"να προκαλέσει τα επίπεδα να μην επικαλύπτονται σωστά πλέον, αλλά μην "
+"ανησυχείτε: θα το διορθώσουμε αργότερα."
+
+#: ../../docs/training_manual/online_resources/wms.rst:38
+msgid ""
+"To add WMS layers, click on the |dataSourceManager| button to open the "
+":guilabel:`Data Source Manager` dialog and enable the |addWmsLayer| "
+":guilabel:`WMS/WMTS` tab."
+msgstr ""
+"Για να προσθέσετε WMS επίπεδα, κάντε κλικ στο κουμπί |dataSourceManager| για"
+" να ανοίξετε τον διάλογο :guilabel:`Διαχειριστής πηγών δεδομένων` και "
+"ενεργοποιήστε την καρτέλα |addWmsLayer| :guilabel:`WMS/WMTS`."
+
 #: ../../docs/training_manual/online_resources/wms.rst:276
 msgid "dataSourceManager"
 msgstr "dataSourceManager"
@@ -110,6 +141,13 @@ msgstr ""
 " είναι παρόμοια, με τη διαφορά ότι τα επίπεδα βρίσκονται σε απομακρυσμένο "
 "διακομιστή."
 
+#: ../../docs/training_manual/online_resources/wms.rst:51
+msgid ""
+"To create a new connection to a WMS, click on the :guilabel:`New` button."
+msgstr ""
+"Για να δημιουργήσετε μια νέα σύνδεση σε ένα WMS, κάντε κλικ στο κουμπί "
+":guilabel:`Νέο`."
+
 #: ../../docs/training_manual/online_resources/wms.rst:53
 msgid ""
 "You'll need a WMS address to continue. There are several free WMS servers "
@@ -123,9 +161,51 @@ msgstr ""
 " το σύνολο δεδομένων `OpenStreetMap "
 "<https://wiki.openstreetmap.org/wiki/Main_Page>`_."
 
+#: ../../docs/training_manual/online_resources/wms.rst:58
+msgid "To make use of this WMS, set it up in your current dialog, like this:"
+msgstr ""
+"Για να χρησιμοποιήσετε αυτό το WMS, ρυθμίστε το στον τρέχον διάλογό σας, ως "
+"εξής:"
+
+#: ../../docs/training_manual/online_resources/wms.rst:63
+msgid "The value of the :guilabel:`Name` field should be ``terrestris``."
+msgstr "Η τιμή του πεδίου :guilabel:`Όνομα` πρέπει να είναι ``terrestris``."
+
+#: ../../docs/training_manual/online_resources/wms.rst:64
+msgid ""
+"The value of the :guilabel:`URL` field should be "
+"``https://ows.terrestris.de/osm/service``."
+msgstr ""
+"Η τιμή του πεδίου :guilabel:`URL` πρέπει να είναι "
+"``https://ows.terrestris.de/osm/service``."
+
+#: ../../docs/training_manual/online_resources/wms.rst:66
+msgid "Click :guilabel:`OK`. You should see the new WMS server listed:"
+msgstr ""
+"Κάντε κλικ στο :guilabel:`OK`. Θα πρέπει να δείτε τον νέο WMS server στη "
+"λίστα:"
+
+#: ../../docs/training_manual/online_resources/wms.rst:71
+msgid ""
+"Click :guilabel:`Connect`. In the list below, you should now see these new "
+"entries loaded:"
+msgstr ""
+"Κάντε κλικ στο :guilabel:`Σύνδεση`. Στη λίστα παρακάτω, θα πρέπει να δείτε "
+"αυτά τα νέα στοιχεία να φορτώνονται:"
+
 #: ../../docs/training_manual/online_resources/wms.rst:77
 msgid "These are all the layers hosted by this WMS server."
 msgstr "Αυτά είναι όλα τα επίπεδα που φιλοξενεί αυτός ο διακομιστής WMS."
+
+#: ../../docs/training_manual/online_resources/wms.rst:79
+msgid ""
+"Click once on the ``OSM-WMS`` layer. This will display the default "
+":guilabel:`Coordinate Reference System` in use and the number of CRSes "
+"supported by the dataset:"
+msgstr ""
+"Κάντε κλικ μία φορά στο επίπεδο ``OSM-WMS``. Αυτό θα εμφανίσει το "
+"προεπιλεγμένο :guilabel:`Σύστημα αναφοράς συντεταγμένων` που χρησιμοποιείται"
+" και τον αριθμό των CRSes που υποστηρίζονται από το dataset:"
 
 #: ../../docs/training_manual/online_resources/wms.rst:86
 msgid ""
@@ -135,13 +215,111 @@ msgstr ""
 "Δεδομένου ότι δεν χρησιμοποιούμε το ``EPSG:4326 - WGS 84`` για τον χάρτη "
 "μας, ας βρούμε ένα που να καλύπτει τις ανάγκες μας."
 
+#: ../../docs/training_manual/online_resources/wms.rst:89
+msgid ""
+"Click the |setProjection|:sup:`Select CRS` button. You will see a standard "
+":guilabel:`Coordinate Reference System Selector` dialog showing all the CRS "
+"the data is published with."
+msgstr ""
+"Κάντε κλικ στο κουμπί |setProjection|:sup:`Επιλογή CRS`. Θα δείτε έναν "
+"τυπικό διάλογο :guilabel:`Επιλογέας συστήματος αναφοράς συντεταγμένων` που "
+"εμφανίζει όλα τα CRS με τα οποία δημοσιεύονται τα δεδομένα."
+
 #: ../../docs/training_manual/online_resources/wms.rst:281
 msgid "setProjection"
 msgstr "setProjection"
 
+#: ../../docs/training_manual/online_resources/wms.rst:92
+msgid ""
+"We want a *projected* CRS, so let's choose :guilabel:`WGS 84 / Pseudo-"
+"Mercator` with ``EPSG:3857``. You can use the top |search| "
+":guilabel:`Filter` widget."
+msgstr ""
+"Θέλουμε ένα *προβαλλόμενο* CRS, οπότε ας επιλέξουμε :guilabel:`WGS 84 / "
+"Pseudo-Mercator` με ``EPSG:3857``. Μπορείτε να χρησιμοποιήσετε το επάνω "
+"widget |search| :guilabel:`Φίλτρο`."
+
 #: ../../docs/training_manual/online_resources/wms.rst:279
 msgid "search"
 msgstr "search"
+
+#: ../../docs/training_manual/online_resources/wms.rst:98
+msgid ""
+"Click :guilabel:`OK`. The Coordinate Reference System associated with the "
+"entry has changed."
+msgstr ""
+"Κάντε κλικ στο :guilabel:`OK`. Το Σύστημα αναφοράς συντεταγμένων που "
+"συσχετίζεται με την εγγραφή έχει αλλάξει."
+
+#: ../../docs/training_manual/online_resources/wms.rst:101
+msgid ""
+"Click :guilabel:`Add` to load the layer in your project using "
+":guilabel:`Layer name` (default is ``OpenStreetMap WMS - by terrestris``)."
+msgstr ""
+"Κάντε κλικ στο :guilabel:`Προσθήκη` για να φορτώσετε το επίπεδο στο έργο σας"
+" χρησιμοποιώντας :guilabel:`Όνομα επιπέδου` (προεπιλογή είναι "
+"``OpenStreetMap WMS - by terrestris``)."
+
+#: ../../docs/training_manual/online_resources/wms.rst:103
+msgid ""
+"Close the :guilabel:`Data Source Manager` dialog if not done automatically"
+msgstr ""
+"Κλείστε τον διάλογο :guilabel:`Διαχειριστής πηγών δεδομένων` αν δεν γίνει "
+"αυτόματα"
+
+#: ../../docs/training_manual/online_resources/wms.rst:104
+msgid ""
+"In the :guilabel:`Layers` panel, click and drag it to the bottom of the "
+"list."
+msgstr ""
+"Στο πάνελ :guilabel:`Επίπεδα`, κάντε κλικ και σύρτε το στο κάτω μέρος της "
+"λίστας."
+
+#: ../../docs/training_manual/online_resources/wms.rst:105
+msgid ""
+"Zoom out in order to get a global view of the layers. You will notice that "
+"your layers aren't located correctly (near west of Africa). This is because "
+"\"on the fly\" projection is disabled."
+msgstr ""
+"Κάντε αποζούμ για να αποκτήσετε μια παγκόσμια προβολή των επιπέδων. Θα "
+"παρατηρήσετε ότι τα επίπεδά σας δεν βρίσκονται στη σωστή θέση (κοντά στη "
+"δυτική Αφρική). Αυτό συμβαίνει επειδή η προβολή \"on the fly\" είναι "
+"απενεργοποιημένη."
+
+#: ../../docs/training_manual/online_resources/wms.rst:113
+msgid ""
+"Let's enable the reprojection again, but using the same projection as the "
+"``OpenStreetMap WMS`` layer, which is :guilabel:`WGS 84 / Pseudo Mercator`."
+msgstr ""
+"Ας ενεργοποιήσουμε ξανά την αναπροβολή, αλλά χρησιμοποιώντας την ίδια "
+"προβολή με το επίπεδο ``OpenStreetMap WMS``, που είναι :guilabel:`WGS 84 / "
+"Pseudo Mercator`."
+
+#: ../../docs/training_manual/online_resources/wms.rst:116
+msgid "Open the :menuselection:`Project --> Properties... --> CRS` tab"
+msgstr "Ανοίξτε την καρτέλα :menuselection:`Έργο --> Ιδιότητες... --> CRS`"
+
+#: ../../docs/training_manual/online_resources/wms.rst:117
+msgid "Uncheck :guilabel:`No CRS (or unknown/non-Earth projection)`"
+msgstr "Αποεπιλέξτε το :guilabel:`Χωρίς CRS (ή άγνωστη/μη γήινη προβολή)`"
+
+#: ../../docs/training_manual/online_resources/wms.rst:118
+msgid "Choose :guilabel:`WGS 84 / Pseudo Mercator` from the list."
+msgstr "Επιλέξτε :guilabel:`WGS 84 / Pseudo Mercator` από τη λίστα."
+
+#: ../../docs/training_manual/online_resources/wms.rst:123
+msgid "Click :guilabel:`OK`."
+msgstr "Κάντε κλικ στο :guilabel:`OK`."
+
+#: ../../docs/training_manual/online_resources/wms.rst:124
+msgid ""
+"Now right-click on one of your own layers in the :guilabel:`Layers` panel "
+"and click :guilabel:`Zoom to layer(s)`. You should see the |majorUrbanName| "
+"area:"
+msgstr ""
+"Τώρα κάντε δεξί κλικ σε ένα από τα δικά σας επίπεδα στο πάνελ "
+":guilabel:`Επίπεδα` και κάντε κλικ στο :guilabel:`Ζούμ στο(ς) επίπεδο(α)`. "
+"Θα πρέπει να δείτε την περιοχή |majorUrbanName|:"
 
 #: ../../docs/training_manual/online_resources/wms.rst:132
 msgid ""
@@ -150,6 +328,10 @@ msgid ""
 msgstr ""
 "Η φύση και οι περιορισμοί της WMS "
 "..............................................................................."
+
+#: ../../docs/training_manual/online_resources/wms.rst:136
+msgid "The nature and limitations of WMS"
+msgstr "Η φύση και οι περιορισμοί του WMS"
 
 #: ../../docs/training_manual/online_resources/wms.rst:138
 msgid ""
@@ -191,6 +373,17 @@ msgstr ""
 "αυτήν μια Web Feature Service (WFS), η οποία σας δίνει διανυσματικά επίπεδα "
 "ξεχωριστά, και όχι ως μέρος ενός χάρτη τύπου WMS."
 
+#: ../../docs/training_manual/online_resources/wms.rst:154
+msgid ""
+"On the other hand, you can't change the symbology if you don't like it, and "
+"if things change on the WMS server, then they'll change on your map as well."
+" This is why you sometimes want to use a Web Feature Service (WFS) instead, "
+"which gives you vector layers separately, and not as part of a WMS-style "
+"map."
+msgstr ""
+"Αυτό θα καλυφθεί στο επόμενο μάθημα, ωστόσο. Πρώτα, ας προσθέσουμε ένα ακόμα"
+" επίπεδο WMS."
+
 #: ../../docs/training_manual/online_resources/wms.rst:159
 msgid ""
 "This will be covered in the next lesson, however. First, let's add another "
@@ -199,12 +392,118 @@ msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Δοκιμάστε μό�
 
 #: ../../docs/training_manual/online_resources/wms.rst:164
 msgid ":abbr:`★☆☆ (Basic level)` Try Yourself:"
-msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Δοκιμάστε μόνοι σας:"
+msgstr ""
+"#. Προσθέστε τον διακομιστή WMS ``eAtlas`` σε αυτή τη διεύθυνση URL: "
+"``https://maps.eatlas.org.au/maps/wms`` #. Φορτώστε ένα επίπεδο ``World: "
+"Hillshading`` στον χάρτη. #. Μπορεί να θέλετε να ορίσετε την "
+":guilabel:`Κωδικοποίηση` του σε :guilabel:`JPEG` και την επιλογή "
+":guilabel:`Μέγεθος πλακιδίου` του σε ``200`` επί ``200``, ώστε να φορτώνει "
+"πιο γρήγορα. #. Ο χάρτης σας πρέπει να μοιάζει με αυτόν (ενδέχεται να "
+"χρειαστεί να επαναταξινομήσετε τα επίπεδα και να εφαρμόσετε κάποια "
+"διαφάνεια):"
+
+#: ../../docs/training_manual/online_resources/wms.rst:166
+msgid ""
+"Add the ``eAtlas`` WMS server at this URL: "
+"``https://maps.eatlas.org.au/maps/wms``"
+msgstr ""
+"Προσθέστε τον WMS server ``eAtlas`` σε αυτό το URL: "
+"``https://maps.eatlas.org.au/maps/wms``"
+
+#: ../../docs/training_manual/online_resources/wms.rst:167
+msgid "Load a ``World: Hillshading`` layer into the map."
+msgstr "Φορτώστε ένα επίπεδο ``World: Hillshading`` στον χάρτη."
+
+#: ../../docs/training_manual/online_resources/wms.rst:168
+msgid ""
+"You might want to set its :guilabel:`Encoding` to :guilabel:`JPEG` and its "
+":guilabel:`Tile size` option to ``200`` by ``200``, so that it loads faster."
+msgstr ""
+"Μπορεί να θέλετε να ορίσετε το :guilabel:`Encoding` του σε :guilabel:`JPEG` "
+"και την επιλογή :guilabel:`Tile size` σε ``200`` επί ``200``, ώστε να "
+"φορτώνει πιο γρήγορα."
+
+#: ../../docs/training_manual/online_resources/wms.rst:170
+msgid ""
+"Your map should look like this (you may need to re-order the layers, and "
+"apply some transparency):"
+msgstr ""
+"Ο χάρτης σας θα πρέπει να μοιάζει με αυτό (ενδέχεται να χρειαστεί να "
+"επαναταξινομήσετε τα επίπεδα και να εφαρμόσετε κάποια διαφάνεια):"
+
+#: ../../docs/training_manual/online_resources/wms.rst:176
+#: ../../docs/training_manual/online_resources/wms.rst:203
+#: ../../docs/training_manual/online_resources/wms.rst:228
+msgid "Answer"
+msgstr "Απάντηση"
+
+#: ../../docs/training_manual/online_resources/wms.rst:179
+msgid ""
+"Go to the Data Source Manager, WMS / WMTS tab and create a new connection "
+"entry"
+msgstr ""
+"Πηγαίνετε στον Data Source Manager, καρτέλα WMS / WMTS και δημιουργήστε μια "
+"νέα εγγραφή σύνδεσης"
+
+#: ../../docs/training_manual/online_resources/wms.rst:180
+msgid ""
+"Use the |search| text box to filter the list of layers and select the "
+"corresponding layer"
+msgstr ""
+"Χρησιμοποιήστε το πλαίσιο κειμένου |search| για να φιλτράρετε τη λίστα των "
+"επιπέδων και να επιλέξετε το αντίστοιχο επίπεδο"
+
+#: ../../docs/training_manual/online_resources/wms.rst:181
+msgid ""
+"Remember to check/turn its CRS into :guilabel:`EPSG:3857 - WGS 84 / Pseudo "
+"Mercator` as the rest of the map."
+msgstr ""
+"Θυμηθείτε να ελέγξετε/αλλάξετε το CRS του σε :guilabel:`EPSG:3857 - WGS 84 /"
+" Pseudo Mercator` όπως και το υπόλοιπο του χάρτη."
+
+#: ../../docs/training_manual/online_resources/wms.rst:188
+msgid ""
+"After the layer is loaded, you can modify its :guilabel:`Opacity` value "
+"(under the :guilabel:`Transparency` properties tab)"
+msgstr ""
+"Μετά τη φόρτωση του επιπέδου, μπορείτε να τροποποιήσετε την τιμή "
+":guilabel:`Opacity` του (υπό την καρτέλα ιδιοτήτων :guilabel:`Transparency`)"
 
 #: ../../docs/training_manual/online_resources/wms.rst:192
 #: ../../docs/training_manual/online_resources/wms.rst:223
 msgid ":abbr:`★★★ (Advanced level)` Try Yourself:"
 msgstr "#. Ελέγξτε ότι τα επίπεδα συμβόλου σας μοιάζουν με κάτι σαν αυτό:"
+
+#: ../../docs/training_manual/online_resources/wms.rst:194
+msgid "Part of the difficulty of using WMS is finding a good (free) server."
+msgstr ""
+"* Βρείτε μια νέα WMS στο `directory.spatineo.com "
+"<https://directory.spatineo.com/>`_ (ή αλλού στο Διαδίκτυο). Δεν πρέπει να "
+"έχει συναφή τέλη ή περιορισμούς, και πρέπει να καλύπτει την περιοχή μελέτης "
+"|majorUrbanName|."
+
+#: ../../docs/training_manual/online_resources/wms.rst:196
+msgid ""
+"Find a new WMS at `directory.spatineo.com "
+"<https://directory.spatineo.com/>`_ (or elsewhere online). It must not have "
+"associated fees or restrictions, and must have coverage over the "
+"|majorUrbanName| study area."
+msgstr ""
+"Βρείτε ένα νέο WMS στο `directory.spatineo.com "
+"<https://directory.spatineo.com/>`_ (ή αλλού online). Δεν πρέπει να έχει "
+"συνδεδεμένα τέλη ή περιορισμούς και πρέπει να έχει κάλυψη πάνω από την "
+"περιοχή μελέτης |majorUrbanName|."
+
+#: ../../docs/training_manual/online_resources/wms.rst:200
+msgid ""
+"Remember that what you need in order to use a WMS is only its URL (and "
+"preferably some sort of description)."
+msgstr ""
+"Η Spatineo είναι ένας από τους πολλούς τόπους όπου μπορείτε να αναζητήσετε "
+"δεδομένα OGC. Πληκτρολογήστε στο πεδίο κειμένου ένα όνομα, μια λέξη-κλειδί ή"
+" την τοποθεσία ενδιαφέροντος σας για να δείτε αν θα λάβετε κάποια "
+"λειτουργικά αποτελέσματα. Για αυτό το μάθημα, ίσως θέλετε να φιλτράρετε τα "
+"αποτελέσματα ώστε να περιλαμβάνουν μόνο WMS."
 
 #: ../../docs/training_manual/online_resources/wms.rst:206
 msgid ""
@@ -223,23 +522,96 @@ msgstr ""
 "τις απαιτήσεις. Να θυμάστε, ωστόσο, ότι αυτό είναι απλώς ένα παράδειγμα. "
 "Υπάρχουν πολλοί άλλοι διακομιστές WMS για επιλογή."
 
+#: ../../docs/training_manual/online_resources/wms.rst:211
+msgid ""
+"You may notice that many WMS servers are not always available. Sometimes "
+"this  is temporary, sometimes it is permanent. An example of a WMS server "
+"that worked at the time of writing is the :guilabel:`MapServer Demonstration"
+" Server` WMS at https://demo.mapserver.org/cgi-"
+"bin/wms?SERVICE=WMS&VERSION=1.3.0&REQUEST=GetCapabilities. It does not "
+"require fees or have access constraints, and it is global. Therefore, it "
+"does satisfy the requirements. Keep in mind, however, that this is merely an"
+" example. There are many other WMS servers to choose from."
+msgstr ":abbr:`★★★ (Προχωρημένο επίπεδο)` Δοκιμάστε μόνοι σας:"
+
+#: ../../docs/training_manual/online_resources/wms.rst:225
+msgid ""
+"Add the ``bluemarble`` layer from the :guilabel:`MapServer Demonstration "
+"Server`. Is that a suitable dataset for our study area?"
+msgstr ""
+"Προσθέστε το επίπεδο ``bluemarble`` από το :guilabel:`MapServer "
+"Demonstration Server`. Είναι αυτό ένα κατάλληλο dataset για την περιοχή "
+"μελέτης μας;"
+
+#: ../../docs/training_manual/online_resources/wms.rst:231
+msgid ""
+"Hide all other WMS layers to prevent them from rendering unnecessarily in "
+"the background."
+msgstr ""
+"Αποκρύψτε όλα τα άλλα επίπεδα WMS για να αποτρέψετε την περιττή απόδοσή τους"
+" στο παρασκήνιο."
+
+#: ../../docs/training_manual/online_resources/wms.rst:232
+msgid ""
+"Use the same approach as before to add the new server and the appropriate "
+"layer as hosted on that server:"
+msgstr ""
+"Χρησιμοποιήστε την ίδια προσέγγιση όπως πριν για να προσθέσετε το νέο server"
+" και το κατάλληλο επίπεδο όπως φιλοξενείται σε αυτόν τον server:"
+
+#: ../../docs/training_manual/online_resources/wms.rst:238
+msgid ""
+"If you zoom into the |majorUrbanName| area, you'll notice that this dataset "
+"has a low resolution:"
+msgstr ""
+"Αν ζουμάρετε στην περιοχή |majorUrbanName|, θα παρατηρήσετε ότι αυτό το "
+"dataset έχει χαμηλή ανάλυση:"
+
+#: ../../docs/training_manual/online_resources/wms.rst:243
+msgid ""
+"Therefore, it's better not to use this data for the current map. The Blue "
+"Marble data is more suitable at global or national scales"
+msgstr "Συμπεράσματα"
+
 #: ../../docs/training_manual/online_resources/wms.rst:248
 msgid "In Conclusion"
 msgstr ""
 "Χρησιμοποιώντας μια WMS, μπορείτε να προσθέσετε στατικούς χάρτες ως υπόβαθρα"
 " για τα υπάρχοντα δεδομένα χάρτη σας."
 
+#: ../../docs/training_manual/online_resources/wms.rst:250
+msgid ""
+"Using a WMS, you can add inactive maps as backdrops for your existing map "
+"data."
+msgstr "Περαιτέρω ανάγνωση"
+
 #: ../../docs/training_manual/online_resources/wms.rst:253
 msgid "Further Reading"
-msgstr "Τι Ακολουθεί;"
+msgstr ""
+"* `Κατάλογος Spatineo <https://directory.spatineo.com/>`_ * `Λίστα "
+"διακομιστών WMS του OpenStreetMap.org "
+"<https://wiki.openstreetmap.org/wiki/WMS>`_"
 
 #: ../../docs/training_manual/online_resources/wms.rst:255
 msgid "`Spatineo Directory <https://directory.spatineo.com/>`_"
 msgstr "`Spatineo Directory <https://directory.spatineo.com/>`_"
 
+#: ../../docs/training_manual/online_resources/wms.rst:256
+msgid ""
+"`OpenStreetMap.org list of WMS servers "
+"<https://wiki.openstreetmap.org/wiki/WMS>`_"
+msgstr ""
+"`Λίστα εξυπηρετητών WMS του OpenStreetMap.org "
+"<https://wiki.openstreetmap.org/wiki/WMS>`_"
+
 #: ../../docs/training_manual/online_resources/wms.rst:260
 msgid "What's Next?"
-msgstr "Τι ακολουθεί;"
+msgstr ""
+"Τώρα που έχετε προσθέσει έναν στατικό χάρτη ως υπόβαθρο, θα χαρείτε να "
+"μάθετε ότι είναι επίσης δυνατό να προσθέσετε χαρακτηριστικά (όπως τα άλλα "
+"διανυσματικά επίπεδα που προσθέσατε πριν). Η προσθήκη χαρακτηριστικών από "
+"απομακρυσμένους διακομιστές είναι δυνατή χρησιμοποιώντας μια Web Feature "
+"Service (WFS). Αυτό είναι το θέμα του επόμενου μαθήματος."
 
 #: ../../docs/training_manual/online_resources/wms.rst:262
 msgid ""
