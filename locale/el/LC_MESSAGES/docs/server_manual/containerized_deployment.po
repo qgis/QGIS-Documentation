@@ -7,7 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-09-04 13:13+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -47,6 +47,38 @@ msgstr ""
 "την πιο απλή (απλές εικόνες Docker) έως την πιο εξελιγμένη (Kubernetes και "
 "ούτω καθεξής)."
 
+#: ../../docs/server_manual/containerized_deployment.rst:14
+msgid ""
+"This kind of deployment needs the `docker application "
+"<https://www.docker.com>`_ to be installed and running. Check this `tutorial"
+" <https://www.docker.com/101-tutorial>`_."
+msgstr ""
+"Αυτός ο τύπος ανάπτυξης χρειάζεται να είναι εγκατεστημένη και να εκτελείται "
+"η `docker application <https://www.docker.com>`_. Δείτε αυτό το `tutorial "
+"<https://www.docker.com/101-tutorial>`_."
+
+#: ../../docs/server_manual/containerized_deployment.rst:19
+msgid ""
+"Docker run pre packaged application (aka images) which can be retrieved as "
+"sources (Dockerfile and resources) to build or already built from registries"
+" (private or public)."
+msgstr ""
+"Το Docker run είναι μια προπακεταρισμένη εφαρμογή (aka images) η οποία "
+"μπορεί να ανακτηθεί ως πηγές (Dockerfile και πόροι) για δόμηση ή ήδη "
+"δομημένη από μητρώα (ιδιωτικά ή δημόσια)."
+
+#: ../../docs/server_manual/containerized_deployment.rst:23
+msgid ""
+"QGIS Debian-Ubuntu package downloads need a valid gpg authentication key. "
+"Please refer to the `installation pages "
+"<https://www.qgis.org/resources/installation-guide/#debian--ubuntu>`_ to "
+"update the following Dockerfile."
+msgstr ""
+"Οι λήψεις πακέτων QGIS Debian-Ubuntu χρειάζονται ένα έγκυρο κλειδί "
+"πιστοποίησης gpg. Αναφερθείτε στις `installation pages "
+"<https://www.qgis.org/resources/installation-guide/#debian--ubuntu>`_ για να"
+" ενημερώσετε το παρακάτω Dockerfile."
+
 #: ../../docs/server_manual/containerized_deployment.rst:30
 msgid "Simple docker images"
 msgstr "Απλές εικόνες Docker"
@@ -60,6 +92,18 @@ msgstr ""
 "Επειδή η εικόνα docker δεν υπάρχει σε δημόσιο μητρώο. θα χρειαστεί να την "
 "χτίσετε. Για να το κάνετε αυτό δημιουργήστε έναν φάκελο :file:`qgis-server` "
 "και μέσα στον φάκελό του:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:35
+msgid "create a file :file:`Dockerfile` with this content:"
+msgstr "δημιουργήστε ένα αρχείο :file:`Dockerfile` με αυτό το περιεχόμενο:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:90
+msgid "create a file :file:`cmd.sh` with this content:"
+msgstr "δημιουργήστε ένα αρχείο :file:`cmd.sh` με αυτό το περιεχόμενο:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:101
+msgid "build the image with:"
+msgstr "δομήστε την εικόνα με:"
 
 #: ../../docs/server_manual/containerized_deployment.rst:109
 msgid "First run"
@@ -89,6 +133,22 @@ msgstr ""
 "συμμορφωθείτε με τις ακόλουθες επεξηγήσεις, μετονομάστε το σε "
 ":file:`osm.qgs`."
 
+#: ../../docs/server_manual/containerized_deployment.rst:120
+msgid ""
+"You may need to add advertised URLs under the :guilabel:`QGIS Server` tab of"
+" the :menuselection:`Project --> Properties` if the GetCapabilites are "
+"broken. For example if your server is exposed on port 8080, you will put "
+"this for advertised URL ``http://localhost:8080/qgis-server/``. More "
+"information available in section :ref:`Creatingwmsfromproject` and "
+"subsequent."
+msgstr ""
+"Μπορεί να χρειαστεί να προσθέσετε διαφημιζόμενες URL στην καρτέλα "
+":guilabel:`QGIS Server` του :menuselection:`Project --> Properties` αν οι "
+"GetCapabilites είναι κατεστραμμένες. Για παράδειγμα, αν ο εξυπηρετητής σας "
+"εκτίθεται στην πόρτα 8080, θα βάλετε αυτό για διαφημιζόμενη URL "
+"``http://localhost:8080/qgis-server/``. Περισσότερες πληροφορίες στην "
+"ενότητα :ref:`Creatingwmsfromproject` και στα επόμενα."
+
 #: ../../docs/server_manual/containerized_deployment.rst:127
 msgid "Now, you can run the server with:"
 msgstr "Τώρα, μπορείτε να εκτελέσετε τον διακομιστή με:"
@@ -96,6 +156,40 @@ msgstr "Τώρα, μπορείτε να εκτελέσετε τον διακομ
 #: ../../docs/server_manual/containerized_deployment.rst:137
 msgid "Options used:"
 msgstr "Χρησιμοποιούμενες επιλογές:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:139
+msgid "**-d**: run in the background"
+msgstr "**-d**: εκτέλεση στο παρασκήνιο"
+
+#: ../../docs/server_manual/containerized_deployment.rst:140
+msgid "**--rm**: remove the container when it is stopped"
+msgstr "**--rm**: αφαίρεση του container όταν σταματήσει"
+
+#: ../../docs/server_manual/containerized_deployment.rst:141
+msgid "**--name**: name of the container to be created"
+msgstr "**--name**: όνομα του container που θα δημιουργηθεί"
+
+#: ../../docs/server_manual/containerized_deployment.rst:142
+msgid "**--net**: (previously created) sub network"
+msgstr "**--net**: (που δημιουργήθηκε προηγουμένως) υποδίκτυο"
+
+#: ../../docs/server_manual/containerized_deployment.rst:143
+msgid "**--hostname**: container hostname, for later referencing"
+msgstr ""
+"**--hostname**: όνομα κεντρικού υπολογιστή (hostname) του container, για "
+"μελλοντική αναφορά"
+
+#: ../../docs/server_manual/containerized_deployment.rst:144
+msgid "**-v**: local data directory to be mounted in the container"
+msgstr "**-v**: τοπικός κατάλογος δεδομένων που θα προσαρτηθεί στο container"
+
+#: ../../docs/server_manual/containerized_deployment.rst:145
+msgid "**-p**: host/container port mapping"
+msgstr "**-p**: αντιστοίχιση θύρας host/container"
+
+#: ../../docs/server_manual/containerized_deployment.rst:146
+msgid "**-e**: environment variable to be used in the container"
+msgstr "**-e**: μεταβλητή περιβάλλοντος που θα χρησιμοποιηθεί στο container"
 
 #: ../../docs/server_manual/containerized_deployment.rst:149
 msgid ""
@@ -330,10 +424,18 @@ msgstr ""
 "deployments (διαχειρίζονται pods, i.e. docker images) και services για να "
 "εκθέσουν τα deployments σε εσωτερικούς ή εξωτερικούς σκοπούς."
 
+#: ../../docs/server_manual/containerized_deployment.rst:361
+msgid "Deployment manifests"
+msgstr "Deployment manifests"
+
 #: ../../docs/server_manual/containerized_deployment.rst:363
 msgid "Create a file :file:`deployments.yaml` with this content:"
 msgstr ""
 "Δημιουργήστε ένα αρχείο :file:`deployments.yaml` με αυτό το περιεχόμενο:"
+
+#: ../../docs/server_manual/containerized_deployment.rst:459
+msgid "Service manifests"
+msgstr "Service manifests"
 
 #: ../../docs/server_manual/containerized_deployment.rst:461
 msgid "Create a file :file:`services.yaml` with this content:"
