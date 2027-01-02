@@ -7,7 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# mic pai, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: mic pai, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -79,9 +79,25 @@ msgstr ""
 "Για να εκκινήσετε το GRASS από το εσωτερικό του QGIS, πρέπει να το "
 "ενεργοποιήσετε όπως με οποιοδήποτε άλλο πρόσθετο:"
 
+#: ../../docs/training_manual/grass/grass_setup.rst:20
+msgid "First, open a new QGIS project."
+msgstr "Πρώτα, ανοίξτε ένα νέο έργο QGIS."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:21
+msgid ""
+"In the :guilabel:`Plugin Manager`, enable |grassTools| :guilabel:`GRASS 8` "
+"in the list:"
+msgstr ""
+"Στη :guilabel:`Διαχείριση Προσθέτων`, ενεργοποιήστε το |grassTools| "
+":guilabel:`GRASS 8` στη λίστα:"
+
 #: ../../docs/training_manual/grass/grass_setup.rst:331
 msgid "grassTools"
 msgstr "grassTools"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:27
+msgid "The GRASS toolbar and the GRASS panel will appear:"
+msgstr "Η γραμμή εργαλείων GRASS και το παράθυρο GRASS θα εμφανιστούν:"
 
 #: ../../docs/training_manual/grass/grass_setup.rst:32
 msgid "GRASS Toolbar and Panel"
@@ -99,13 +115,109 @@ msgstr ""
 " σε ένα περιβάλλον βάσης δεδομένων, που σημαίνει ότι πρέπει να εισαγάγετε "
 "όλα τα δεδομένα που θέλετε να χρησιμοποιήσετε σε μια βάση δεδομένων GRASS."
 
+#: ../../docs/training_manual/grass/grass_setup.rst:38
+msgid ""
+"The GRASS database has a straightforward structure, even if at a first look "
+"it seems very complicated. The most important thing you should know is that "
+"the upper level of the database is the ``Location``. Each ``Location`` can "
+"contain different ``Mapset``: in **every** ``Mapset`` you will find the "
+"``PERMANENT`` Mapset because it is created by default by GRASS. Each "
+"``Mapset`` contains the data (raster, vector, etc) in a particular "
+"structure, but don't worry, GRASS will take care of this for you."
+msgstr ""
+"Η βάση δεδομένων GRASS έχει μια απλή δομή, ακόμη κι αν με την πρώτη ματιά "
+"φαίνεται πολύ περίπλοκη. Το πιο σημαντικό που πρέπει να γνωρίζετε είναι ότι "
+"το ανώτερο επίπεδο της βάσης δεδομένων είναι το ``Location``. Κάθε "
+"``Location`` μπορεί να περιέχει διαφορετικά ``Mapset``: σε **κάθε** "
+"``Mapset`` θα βρείτε το ``PERMANENT`` Mapset επειδή δημιουργείται από "
+"προεπιλογή από το GRASS. Κάθε ``Mapset`` περιέχει τα δεδομένα (ψηφιδωτά, "
+"διανυσματικά, κ.λπ.) σε μια συγκεκριμένη δομή, αλλά μην ανησυχείτε, το GRASS"
+" θα φροντίσει για αυτό για εσάς."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:46
+msgid ""
+"Just remember: ``Location`` contains ``Mapset`` that contains the data. For "
+"more information visit the `GRASS website <https://grass.osgeo.org/grass-"
+"stable/manuals/grass_database.html>`_."
+msgstr ""
+"Απλά θυμηθείτε: το ``Location`` περιέχει ``Mapset`` που περιέχουν τα "
+"δεδομένα. Για περισσότερες πληροφορίες επισκεφθείτε την `ιστοσελίδα GRASS "
+"<https://grass.osgeo.org/grass-stable/manuals/grass_database.html>`_."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:52
+msgid "GRASS database structure (from GRASS docs)"
+msgstr "Δομή βάσης δεδομένων GRASS (από την τεκμηρίωση GRASS)"
+
 #: ../../docs/training_manual/grass/grass_setup.rst:55
 msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Start a New GRASS Project"
 msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Έναρξη Νέου Έργου GRASS"
 
+#: ../../docs/training_manual/grass/grass_setup.rst:57
+msgid "Click on the :menuselection:`Plugins --> GRASS --> New Mapset` menu:"
+msgstr ""
+"Κάντε κλικ στο μενού :menuselection:`Plugins --> GRASS --> Νέο Mapset`:"
+
 #: ../../docs/training_manual/grass/grass_setup.rst:62
 msgid "You'll be asked to choose the location of the GRASS database."
 msgstr "Θα σας ζητηθεί να επιλέξετε την τοποθεσία της βάσης δεδομένων GRASS."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:64
+msgid ""
+"Set it as the directory that will be used by GRASS to set up its database:"
+msgstr ""
+"Ορίστε το ως τον κατάλογο που θα χρησιμοποιήσει το GRASS για να δημιουργήσει"
+" τη βάση δεδομένων του:"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:69
+#: ../../docs/training_manual/grass/grass_setup.rst:84
+#: ../../docs/training_manual/grass/grass_setup.rst:90
+#: ../../docs/training_manual/grass/grass_setup.rst:97
+msgid "Click :guilabel:`Next`."
+msgstr "Κάντε κλικ στο :guilabel:`Επόμενο`."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:71
+msgid ""
+"GRASS needs to create a ``Location``, which describes the maximum extent of "
+"the geographic area you'll be working in, also known as Grass ``Region``."
+msgstr ""
+"Το GRASS χρειάζεται να δημιουργήσει ένα ``Location``, το οποίο περιγράφει τη"
+" μέγιστη έκταση της γεωγραφικής περιοχής στην οποία θα εργαστείτε, γνωστή "
+"και ως Grass ``Region``."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:74
+msgid ""
+"the Region is extremely important for GRASS because it describes the area in"
+" which all layers will be taken into account for GRASS. Everything that is "
+"outside will not be considered. Don't worry, you can always change the "
+"extent of the GRASS Region after the Location has been created"
+msgstr ""
+"η Region είναι εξαιρετικά σημαντική για το GRASS επειδή περιγράφει την "
+"περιοχή στην οποία θα ληφθούν υπόψη όλα τα επίπεδα για το GRASS. Ό,τι "
+"βρίσκεται εκτός δεν θα ληφθεί υπόψη. Μην ανησυχείτε, μπορείτε πάντα να "
+"αλλάξετε την έκταση της GRASS Region αφού δημιουργηθεί το Location"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:79
+msgid "Call the new location ``SouthAfrica``:"
+msgstr "Ονομάστε το νέο location ``SouthAfrica``:"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:85
+msgid "We'll be working with ``WGS 84``, so search for and select this CRS:"
+msgstr ""
+"Θα εργαστούμε με ``WGS 84``, οπότε αναζητήστε και επιλέξτε αυτό το CRS:"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:91
+msgid ""
+"Now select the region ``South Africa`` from the dropdown and click "
+":guilabel:`Set`:"
+msgstr ""
+"Τώρα επιλέξτε την περιοχή ``South Africa`` από την αναπτυσσόμενη λίστα και "
+"κάντε κλικ στο :guilabel:`Ορισμός`:"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:98
+msgid "Create a mapset, which is the map file that you'll be working with."
+msgstr ""
+"Δημιουργήστε ένα mapset, το οποίο είναι το αρχείο χάρτη με το οποίο θα "
+"εργαστείτε."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:103
 msgid ""
@@ -114,6 +226,14 @@ msgid ""
 msgstr ""
 "Μόλις τελειώσετε, θα δείτε ένα διάλογο με μια σύνοψη όλων των πληροφοριών "
 "που εισάγατε."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:109
+msgid "Click :guilabel:`Finish`."
+msgstr "Κάντε κλικ στο :guilabel:`Τέλος`."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:110
+msgid "Click :guilabel:`OK` on the success dialog."
+msgstr "Κάντε κλικ στο :guilabel:`OK` στο διάλογο επιτυχίας."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:112
 msgid ""
@@ -149,6 +269,13 @@ msgstr ""
 "Υπάρχουν πολλοί διαφορετικοί τρόποι φόρτωσης δεδομένων στη βάση δεδομένων "
 "GRASS. Ας αρχίσουμε με τον πρώτο."
 
+#: ../../docs/training_manual/grass/grass_setup.rst:129
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Load data using the QGIS Browser"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Φόρτωση δεδομένων χρησιμοποιώντας "
+"το QGIS Browser"
+
 #: ../../docs/training_manual/grass/grass_setup.rst:131
 msgid ""
 "In section :ref:`browser_panel_tm` we saw that the easiest and quickest way "
@@ -173,6 +300,14 @@ msgstr ""
 msgid "grassMapsetOpen"
 msgstr "grassMapsetOpen"
 
+#: ../../docs/training_manual/grass/grass_setup.rst:141
+msgid ""
+"You will see a replication of the GRASS Location as normal folder: GRASS "
+"``Mapset`` data are those within the |grassLogo| folder"
+msgstr ""
+"Θα δείτε ένα αντίγραφο του GRASS Location ως κανονικό φάκελο: τα δεδομένα "
+"GRASS ``Mapset`` είναι αυτά που βρίσκονται μέσα στον φάκελο |grassLogo|"
+
 #: ../../docs/training_manual/grass/grass_setup.rst:327
 msgid "grassLogo"
 msgstr "grassLogo"
@@ -183,6 +318,14 @@ msgid ""
 msgstr ""
 "Μπορείτε εύκολα να **σύρετε και αποθέσετε** επίπεδα από έναν φάκελο στο "
 "GRASS Mapset."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:146
+msgid ""
+"Let's try to import the :file:`roads` layer into the ``grass_mapset`` Mapset"
+" of the ``SouthAfrica`` Location."
+msgstr ""
+"Ας δοκιμάσουμε να εισαγάγουμε το επίπεδο :file:`roads` στο ``grass_mapset`` "
+"Mapset του ``SouthAfrica`` Location."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:149
 msgid ""
@@ -202,6 +345,21 @@ msgstr ""
 ":file:`roads`. Μπορείτε τώρα να φορτώσετε στο QGIS το εισαγμένο επίπεδο όπως"
 " όλα τα άλλα επίπεδα."
 
+#: ../../docs/training_manual/grass/grass_setup.rst:158
+msgid ""
+"You can also load layers from the Layer Legend Panel to Mapset in the "
+"Browser Panel. This will speed up incredibly your workflow!"
+msgstr ""
+"Μπορείτε επίσης να φορτώσετε επίπεδα από το πάνελ Layer Legend στο Mapset "
+"στο πάνελ Browser. Αυτό θα επιταχύνει εκπληκτικά τη ροή εργασίας σας!"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:163
+msgid ""
+":abbr:`★☆☆ (Basic level)` Follow Along: Load data using the GRASS Panel"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Φόρτωση δεδομένων χρησιμοποιώντας "
+"το Παράθυρο GRASS"
+
 #: ../../docs/training_manual/grass/grass_setup.rst:165
 msgid ""
 "We will use now the *long* method to load the :file:`rivers.shp` layer into "
@@ -209,6 +367,36 @@ msgid ""
 msgstr ""
 "Θα χρησιμοποιήσουμε τώρα τη *μεγάλη* μέθοδο για να φορτώσουμε το επίπεδο "
 ":file:`rivers.shp` στο ίδιο Mapset."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:168
+msgid ""
+"Load data into QGIS as usual. Use the :file:`rivers.shp` dataset (found in "
+"the :file:`exercise_data/shapefile/` folder)"
+msgstr ""
+"Φορτώστε δεδομένα στο QGIS όπως συνήθως. Χρησιμοποιήστε το dataset "
+":file:`rivers.shp` (που βρίσκεται στον φάκελο "
+":file:`exercise_data/shapefile/`)"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:170
+msgid ""
+"As soon as it is loaded, click on the :guilabel:`Filter` box of the ``GRASS "
+"Panel`` and find the vector import tool by entering the term "
+"``v.in.ogr.qgis`` (available under :menuselection:`File management --> "
+"Import into GRASS --> Import vector into GRASS`):"
+msgstr ""
+"Μόλις φορτωθεί, κάντε κλικ στο πλαίσιο :guilabel:`Φίλτρο` του ``GRASS "
+"Panel`` και βρείτε το εργαλείο εισαγωγής διανυσματικών δεδομένων "
+"πληκτρολογώντας τον όρο ``v.in.ogr.qgis`` (διαθέσιμο στην "
+":menuselection:`Διαχείριση αρχείων --> Εισαγωγή στο GRASS --> Εισαγωγή "
+"διανυσματικών στο GRASS`):"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:175
+msgid ""
+"There are 2 similar tools: ``v.in.ogr.qgis`` and ``v.in.ogr.qgis.loc``. We "
+"are looking for the **first** one."
+msgstr ""
+"Υπάρχουν 2 παρόμοια εργαλεία: ``v.in.ogr.qgis`` και ``v.in.ogr.qgis.loc``. "
+"Αναζητούμε το **πρώτο**."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:181
 msgid ""
@@ -221,6 +409,54 @@ msgstr ""
 "ίδιο το εργάλειο. Επιλέξτε το επίπεδο ``rivers`` στο πλαίσιο "
 ":guilabel:`Loaded Layer` και πληκτρολογήστε και δώστε του όνομα "
 ":file:`g_rivers` για να αποφύγετε σύγχυση."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:186
+msgid ""
+"Once you've found this tool, click on it to bring up the tool itself. Choose"
+" the ``rivers`` layer in the :guilabel:`Loaded Layer` box and type and name "
+"it :file:`g_rivers` to prevent confusion:"
+msgstr ""
+"Μόλις βρείτε αυτό το εργαλείο, κάντε κλικ σε αυτό για να ανοίξει. Επιλέξτε "
+"το επίπεδο ``rivers`` στο πλαίσιο :guilabel:`Φορτωμένο Επίπεδο` και "
+"πληκτρολογήστε και δώστε του όνομα :file:`g_rivers` για να αποφύγετε "
+"σύγχυση:"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:193
+msgid ""
+":abbr:`★★★ (Advanced level)` Note the extra import options provided under "
+":guilabel:`Advanced Options`. These include the ability to add a WHERE "
+"clause for the SQL query used for importing the data."
+msgstr ""
+":abbr:`★★★ (Προχωρημένο επίπεδο)` Σημειώστε τις πρόσθετες επιλογές εισαγωγής"
+" που παρέχονται στην :guilabel:`Προχωρημένες Επιλογές`. Περιλαμβάνουν τη "
+"δυνατότητα προσθήκης ρήτρας WHERE για το ερώτημα SQL που χρησιμοποιείται για"
+" την εισαγωγή των δεδομένων."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:197
+msgid "Click :guilabel:`Run` to begin the import."
+msgstr "Κάντε κλικ στο :guilabel:`Εκτέλεση` για να ξεκινήσετε την εισαγωγή."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:198
+msgid ""
+"When it's done, click the :guilabel:`View output` button to see the newly "
+"imported GRASS layer in the map."
+msgstr ""
+"Όταν τελειώσει, κάντε κλικ στο κουμπί :guilabel:`Προβολή αποτελέσματος` για "
+"να δείτε το νεοεισαγμένο επίπεδο GRASS στον χάρτη."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:200
+msgid ""
+"Close first the import tool (click the :guilabel:`Close` button to the "
+"immediate right of :guilabel:`View output`), then close the :guilabel:`GRASS"
+" Tools` window."
+msgstr ""
+"Κλείστε πρώτα το εργαλείο εισαγωγής (κάντε κλικ στο κουμπί "
+":guilabel:`Κλείσιμο` αμέσως δεξιά του :guilabel:`Προβολή αποτελέσματος`), "
+"στη συνέχεια κλείστε το παράθυρο :guilabel:`Εργαλεία GRASS`."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:203
+msgid "Remove the original ``rivers`` layer."
+msgstr "Αφαιρέστε το πρωτότυπο επίπεδο ``rivers``."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:205
 msgid ""
@@ -246,6 +482,103 @@ msgid "We are going to import in the GRASS Mapset the layer |srtmFileName|."
 msgstr ""
 "Αν έχετε επίπεδα σε διαφορετικό CRS πρέπει να τα επαναπροβάλετε στο ίδιο CRS"
 " του GRASS Mapset."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:215
+msgid ""
+"the raster layer is already in the correct CRS, ``WGS 84``. If you have "
+"layers in different CRS you must reproject them in the same CRS of the GRASS"
+" Mapset"
+msgstr ""
+"το ψηφιδωτό επίπεδο είναι ήδη στο σωστό CRS, ``WGS 84``. Αν έχετε επίπεδα σε"
+" διαφορετικό CRS πρέπει να τα επαναπροβάλετε στο ίδιο CRS του GRASS Mapset"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:220
+msgid "Load the |srtmFileName| layer in QGIS"
+msgstr "Φορτώστε το επίπεδο |srtmFileName| στο QGIS"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:221
+msgid "Open the :guilabel:`GRASS Tools` dialog again."
+msgstr "Ανοίξτε ξανά τον διάλογο :guilabel:`Εργαλεία GRASS`."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:222
+msgid "Click on the :guilabel:`Modules` tab."
+msgstr "Κάντε κλικ στην καρτέλα :guilabel:`Ενότητες`."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:223
+msgid ""
+"Search for ``r.in.gdal.qgis`` (available under :menuselection:`File "
+"management --> Import into GRASS --> Import raster into GRASS --> Import "
+"raster into GRASS from QGIS view`) and double click the tool to open the "
+"tool's dialog."
+msgstr ""
+"Αναζητήστε το ``r.in.gdal.qgis`` (διαθέσιμο στην :menuselection:`Διαχείριση "
+"αρχείων --> Εισαγωγή στο GRASS --> Εισαγωγή ψηφιδωτού στο GRASS --> Εισαγωγή"
+" ψηφιδωτού στο GRASS από την προβολή QGIS`) και κάντε διπλό κλικ στο "
+"εργαλείο για να ανοίξει ο διάλογός του."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:226
+msgid ""
+"Set it up so that the input layer is |srtmFileName| and the output is "
+":file:`g_dem`."
+msgstr ""
+"Ρυθμίστε το ώστε το εισερχόμενο επίπεδο να είναι |srtmFileName| και το "
+"αποτέλεσμα να είναι :file:`g_dem`."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:231
+msgid "Click :guilabel:`Run`."
+msgstr "Κάντε κλικ στο :guilabel:`Εκτέλεση`."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:232
+msgid "When the process is done, click :guilabel:`View output`."
+msgstr ""
+"Όταν ολοκληρωθεί η διαδικασία, κάντε κλικ στο :guilabel:`Προβολή "
+"αποτελέσματος`."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:233
+msgid ""
+":guilabel:`Close` the current tab, and then :guilabel:`Close` the whole "
+"dialog."
+msgstr ""
+":guilabel:`Κλείσιμο` της τρέχουσας καρτέλας και, στη συνέχεια, "
+":guilabel:`Κλείσιμο` ολόκληρου του διαλόγου."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:239
+msgid "You may now remove the original |srtmFileName| layer."
+msgstr "Μπορείτε τώρα να αφαιρέσετε το πρωτότυπο επίπεδο |srtmFileName|."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:243
+msgid ":abbr:`★☆☆ (Basic level)` Try Yourself: Add Layers to Mapset"
+msgstr ""
+":abbr:`★☆☆ (Βασικό επίπεδο)` Δοκιμάστε μόνοι σας: Προσθήκη Επιπέδων στο "
+"Mapset"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:244
+msgid ""
+"Try to import in the GRASS Mapset the vector layers :file:`water.shp` and "
+":file:`places.shp` from the :file:`exercise_data/shapefile/` folder. As we "
+"did for :file:`rivers` rename the imported layer as :file:`g_water` and "
+":file:`g_places` to avoid confusion"
+msgstr ""
+"Προσπαθήστε να εισαγάγετε στο GRASS Mapset τα διανυσματικά επίπεδα "
+":file:`water.shp` και :file:`places.shp` από τον φάκελο "
+":file:`exercise_data/shapefile/`. Όπως κάναμε για το :file:`rivers`, "
+"μετονομάστε το εισαγμένο επίπεδο σε :file:`g_water` και :file:`g_places` για"
+" να αποφύγετε σύγχυση"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:249
+msgid "Answer"
+msgstr "Απάντηση"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:252
+msgid ""
+"You can add layers (both vector and raster) into a GRASS Mapset by drag and "
+"drop them in the Browser (see :ref:`grass_browser`) or by using the "
+"``v.in.gdal.qgis`` for vector and ``r.in.gdal.qgis`` for raster layers."
+msgstr ""
+"Μπορείτε να προσθέσετε επίπεδα (τόσο διανυσματικά όσο και ψηφιδωτά) σε ένα "
+"GRASS Mapset σύροντας και αφήνοντας τα στο Browser (δείτε "
+":ref:`grass_browser`) ή χρησιμοποιώντας το ``v.in.gdal.qgis`` για "
+"διανυσματικά και το ``r.in.gdal.qgis`` για ψηφιδωτά επίπεδα."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:257
 msgid ":abbr:`★☆☆ (Basic level)` Open an existing GRASS Mapset"
@@ -276,6 +609,34 @@ msgstr ""
 ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Χρήση του πρόσθετου GRASS "
 "..............................................................................."
 
+#: ../../docs/training_manual/grass/grass_setup.rst:268
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Using the GRASS plugin"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Χρήση του πρόσθετου GRASS"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:270
+msgid "Click on the :menuselection:`Plugins --> GRASS --> Open Mapset` menu."
+msgstr ""
+"Κάντε κλικ στο μενού :menuselection:`Plugins --> GRASS --> Άνοιγμα Mapset`."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:272
+msgid ""
+"Browse to the GRASS database folder: be careful! You must choose the parent "
+"folder, not the GRASS Mapset one. Indeed GRASS will read all the "
+"``Locations`` of the database and all the ``Mapsets`` of each ``Location``:"
+msgstr ""
+"Πηγαίνετε στον φάκελο της βάσης δεδομένων GRASS: προσέξτε! Πρέπει να "
+"επιλέξετε τον γονικό φάκελο, όχι αυτόν του GRASS Mapset. Πράγματι, το GRASS "
+"θα διαβάσει όλα τα ``Locations`` της βάσης δεδομένων και όλα τα ``Mapsets`` "
+"κάθε ``Location``:"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:279
+msgid ""
+"Choose the ``Location`` ``SouthAfrica`` and the ``Mapset`` ``grass_mapset`` "
+"that we have created before."
+msgstr ""
+"Επιλέξτε το ``Location`` ``SouthAfrica`` και το ``Mapset`` ``grass_mapset`` "
+"που δημιουργήσαμε προηγουμένως."
+
 #: ../../docs/training_manual/grass/grass_setup.rst:282
 msgid ""
 "That's it! The GRASS Panel will become active meaning that the Mapset has "
@@ -284,14 +645,70 @@ msgstr ""
 ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Χρήση του QGIS Browser "
 "..............................................................................."
 
+#: ../../docs/training_manual/grass/grass_setup.rst:287
+msgid ":abbr:`★☆☆ (Basic level)` Follow Along: Using the QGIS Browser"
+msgstr ":abbr:`★☆☆ (Βασικό επίπεδο)` Ακολουθήστε: Χρήση του QGIS Browser"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:289
+msgid "Even faster and easier is opening a ``Mapset`` using the QGIS Browser:"
+msgstr ""
+"Ακόμη πιο γρήγορα και εύκολα είναι το άνοιγμα ενός ``Mapset`` "
+"χρησιμοποιώντας το QGIS Browser:"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:291
+msgid ""
+"Close the Mapset (if it is open) by clicking on the :guilabel:`Close Mapset`"
+" button of the :guilabel:`GRASS Tools` window."
+msgstr ""
+"Κλείστε το Mapset (αν είναι ανοιχτό) κάνοντας κλικ στο κουμπί "
+":guilabel:`Κλείσιμο Mapset` του παραθύρου :guilabel:`Εργαλεία GRASS`."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:293
+msgid "In the QGIS Browser, browse to the folder of the GRASS database."
+msgstr "Στο QGIS Browser, πηγαίνετε στον φάκελο της βάσης δεδομένων GRASS."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:294
+msgid ""
+"Right click on the Mapset (remember, the Mapset has the |grassLogo| GRASS "
+"icon next to it). You will see some options."
+msgstr ""
+"Κάντε δεξί κλικ στο Mapset (θυμηθείτε, το Mapset έχει το εικονίδιο GRASS "
+"|grassLogo| δίπλα του). Θα δείτε μερικές επιλογές."
+
+#: ../../docs/training_manual/grass/grass_setup.rst:296
+msgid "Click on :guilabel:`Open mapset`:"
+msgstr "Κάντε κλικ στο :guilabel:`Άνοιγμα mapset`:"
+
 #: ../../docs/training_manual/grass/grass_setup.rst:301
 msgid "The Mapset is now open and ready to use!"
 msgstr ""
 "Προσπαθήστε να τα εξερευνήσετε και να δείτε όλες τις χρήσιμες επιλογές."
 
+#: ../../docs/training_manual/grass/grass_setup.rst:303
+msgid ""
+"Right click on a GRASS Mapset offers you a lot of different settings. Try to"
+" explore them and see all the useful options."
+msgstr ""
+"Το δεξί κλικ σε ένα GRASS Mapset σας προσφέρει πολλές διαφορετικές "
+"ρυθμίσεις. Προσπαθήστε να τις εξερευνήσετε και να δείτε όλες τις χρήσιμες "
+"επιλογές."
+
 #: ../../docs/training_manual/grass/grass_setup.rst:307
 msgid "In Conclusion"
 msgstr "Συμπερασματικά"
+
+#: ../../docs/training_manual/grass/grass_setup.rst:309
+msgid ""
+"The GRASS workflow for ingesting data is somewhat different from the QGIS "
+"method because GRASS loads its data into a spatial database structure. "
+"However, by using QGIS as a frontend, you can make the setup of a GRASS "
+"mapset easier by using existing layers in QGIS as data sources for GRASS."
+msgstr ""
+"Η ροή εργασίας του GRASS για την εισαγωγή δεδομένων διαφέρει κάπως από τη "
+"μέθοδο του QGIS επειδή το GRASS φορτώνει τα δεδομένα του σε μια δομή χωρικής"
+" βάσης δεδομένων. Ωστόσο, χρησιμοποιώντας το QGIS ως frontend, μπορείτε να "
+"κάνετε πιο εύκολη τη ρύθμιση ενός GRASS mapset χρησιμοποιώντας υπάρχοντα "
+"επίπεδα στο QGIS ως πηγές δεδομένων για το GRASS."
 
 #: ../../docs/training_manual/grass/grass_setup.rst:315
 msgid "What's Next?"
