@@ -93,7 +93,7 @@ msgid ""
 msgstr ""
 "Αντί να ενσωματώνετε τον κώδικα σε μια οδηγία ``.. code-block:: python`` (η "
 "οποία θα επισήμαινε αυτόματα τη σύνταξη του κώδικα), τώρα πρέπει να τον "
-"ενσωματώνετε σε ένα ``.. testcode::``. Δηλαδή, αντί για  αυτό::"
+"ενσωματώνετε σε ένα ``.. testcode::``. Δηλαδή, αντί για  this::"
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:44
 msgid "You now use this::"
@@ -233,7 +233,7 @@ msgstr "Πώς να δοκιμάσετε τα αποσπάσματα τοπικ�
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:140
 msgid "Instructions are valid for Linux system."
-msgstr "Οι οδηγίες είναι έγκυρες για σύστημα Linux."
+msgstr "Οι οδηγίες ισχύουν για σύστημα Linux."
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:142
 msgid ""
@@ -248,13 +248,13 @@ msgid ""
 "Use your system *QGIS* installation with *Sphinx* from a Python virtual "
 "environment::"
 msgstr ""
-"Χρησιμοποιήστε την εγκατάσταση *QGIS* του συστήματός σας με το *Sphinx* από "
-"ένα εικονικό περιβάλλον Python::"
+"Χρησιμοποιήστε την εγκατάσταση *QGIS* του συστήματός σας με *Sphinx* από ένα"
+" εικονικό περιβάλλον Python::"
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:150
 msgid "Use a manually built installation of *QGIS*. You'd need to:"
 msgstr ""
-"Χρησιμοποιήστε μια χειροκίνητα μεταγλωττισμένη εγκατάσταση του *QGIS*. Θα "
+"Χρησιμοποιήστε μια χειροκίνητα κατασκευασμένη εγκατάσταση του *QGIS*. Θα "
 "χρειαστεί να:"
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:152
@@ -262,13 +262,13 @@ msgid ""
 "Create a custom ``Makefile`` extension on top of the :file:`venv.mk` file, "
 "for example a :file:`user.mk` file with the following content::"
 msgstr ""
-"Δημιουργήστε μια προσαρμοσμένη επέκταση ``Makefile`` βασισμένη στο αρχείο "
+"Δημιουργήστε μια προσαρμοσμένη επέκταση ``Makefile`` πάνω από το αρχείο "
 ":file:`venv.mk`, για παράδειγμα ένα αρχείο :file:`user.mk` με το ακόλουθο "
 "περιεχόμενο::"
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:160
 msgid "Or ::"
-msgstr "Ή ::"
+msgstr "include venv.mk"
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:167
 msgid "Then, use it to run target ``doctest``::"
@@ -278,12 +278,10 @@ msgstr ""
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:171
 msgid "Run target ``doctest`` inside the official *QGIS* docker image::"
 msgstr ""
-"Εκτελέστε τον στόχο ``doctest`` μέσα στην επίσημη εικόνα docker του *QGIS*::"
+"Εκτελέστε τον στόχο ``doctest`` μέσα στο επίσημο docker image του *QGIS*::"
 
 #: ../../docs/documentation_guidelines/cookbook_guidelines.rst:175
 msgid ""
 "You have to install `Docker <https://www.docker.com/>`_ first because this "
 "uses a docker image with QGIS in it."
-msgstr ""
-"Πρέπει πρώτα να εγκαταστήσετε το `Docker <https://www.docker.com/>`_ επειδή "
-"αυτό χρησιμοποιεί μια εικόνα docker με το QGIS σε αυτήν."
+msgstr "make -f docker.mk doctest"
