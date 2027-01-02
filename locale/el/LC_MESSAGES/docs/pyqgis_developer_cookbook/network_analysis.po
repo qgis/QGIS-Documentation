@@ -7,7 +7,7 @@
 # Translators:
 # Prodromos Nikolaidis, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -38,13 +38,51 @@ msgstr ""
 msgid "Network analysis library"
 msgstr "Βιβλιοθήκη ανάλυσης δικτύου"
 
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:20
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Τα αποσπάσματα κώδικα σε αυτή τη σελίδα χρειάζονται τις παρακάτω εισαγωγές "
+"αν βρίσκεστε εκτός της κονσόλας pyqgis:"
+
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:34
 msgid "The network analysis library can be used to:"
 msgstr "Η βιβλιοθήκη ανάλυσης δικτύου μπορεί να χρησιμοποιηθεί για:"
 
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:36
+msgid ""
+"create mathematical graph from geographical data (polyline vector layers)"
+msgstr ""
+"δημιουργία μαθηματικού γράφου από γεωγραφικά δεδομένα (επίπεδα διανυσμάτων "
+"πολυγραμμών)"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:37
+msgid ""
+"implement basic methods from graph theory (currently only Dijkstra's "
+"algorithm)"
+msgstr ""
+"υλοποίηση βασικών μεθόδων από τη θεωρία γράφων (προς το παρόν μόνο ο "
+"αλγόριθμος του Dijkstra)"
+
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:39
 msgid "Briefly, a typical use case can be described as:"
 msgstr "Συνοπτικά, μια τυπική περίπτωση χρήσης περιγράφεται ως εξής:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:41
+msgid "create graph from geodata (usually polyline vector layer)"
+msgstr ""
+"δημιουργία γράφου από γεωχωρικά δεδομένα (συνήθως επίπεδο διανυσμάτων "
+"πολυγραμμών)"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:42
+msgid "run graph analysis"
+msgstr "εκτέλεση ανάλυσης γράφου"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:43
+msgid "use analysis results (for example, visualize them)"
+msgstr ""
+"χρήση των αποτελεσμάτων της ανάλυσης (για παράδειγμα, οπτικοποίησή τους)"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:46
 msgid "Building a graph"
@@ -151,6 +189,17 @@ msgstr ""
 msgid "It's time to dive into the process."
 msgstr "Ήρθε η ώρα να εμβαθύνουμε στη διαδικασία."
 
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:89
+msgid ""
+"First of all, to use this library we should import the analysis module:"
+msgstr ""
+"Πρώτα από όλα, για να χρησιμοποιήσετε αυτή τη βιβλιοθήκη πρέπει να εισάγετε "
+"την ενότητα analysis:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:95
+msgid "Then some examples for creating a director:"
+msgstr "Στη συνέχεια, μερικά παραδείγματα δημιουργίας ενός director:"
+
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:116
 msgid ""
 "To construct a director, we should pass a vector layer that will be used as "
@@ -165,6 +214,67 @@ msgstr ""
 "(μονόδρομη ή αμφίδρομη κίνηση, άμεση ή αντίστροφη κατεύθυνση). Η κλήση "
 "μοιάζει με αυτή (βρείτε περισσότερες λεπτομέρειες για τις παραμέτρους στο "
 ":class:`qgis.analysis.QgsVectorLayerDirector`):"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:133
+msgid ""
+"It is necessary then to create a strategy for calculating edge properties"
+msgstr ""
+"Στη συνέχεια είναι απαραίτητο να δημιουργήσετε μια στρατηγική για τον "
+"υπολογισμό των ιδιοτήτων ακμών"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:145
+msgid "And tell the director about this strategy"
+msgstr "Και να ενημερώσετε τον director για αυτή τη στρατηγική"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:152
+msgid ""
+"Now we can use the builder, which will create the graph, using the "
+":class:`QgsGraphBuilder <qgis.analysis.QgsGraphBuilder>` class constructor."
+msgstr ""
+"Τώρα μπορούμε να χρησιμοποιήσουμε τον builder, ο οποίος θα δημιουργήσει τον "
+"γράφο, χρησιμοποιώντας τον κατασκευαστή της κλάσης :class:`QgsGraphBuilder "
+"<qgis.analysis.QgsGraphBuilder>`."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:160
+msgid ""
+"Also we can define several points, which will be used in the analysis. For "
+"example:"
+msgstr ""
+"Επίσης μπορούμε να ορίσουμε διάφορα σημεία, που θα χρησιμοποιηθούν στην "
+"ανάλυση. Για παράδειγμα:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:168
+msgid ""
+"Now all is in place so we can build the graph and \"tie\" these points to "
+"it:"
+msgstr ""
+"Τώρα όλα είναι στη θέση τους ώστε να μπορέσουμε να δημιουργήσουμε τον γράφο "
+"και να \"συνδέσουμε\" αυτά τα σημεία με αυτόν:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:174
+msgid ""
+"Building the graph can take some time (which depends on the number of "
+"features in a layer and layer size). ``tiedPoints`` is a list with "
+"coordinates of \"tied\" points."
+msgstr ""
+"Η δημιουργία του γράφου μπορεί να πάρει κάποιο χρόνο (που εξαρτάται από τον "
+"αριθμό των χαρακτηριστικών σε ένα επίπεδο και το μέγεθος του επιπέδου). Το "
+"``tiedPoints`` είναι μια λίστα με συντεταγμένες των \"συνδεδεμένων\" "
+"σημείων."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:177
+msgid ""
+"When the build operation is finished we can get the graph and use it for the"
+" analysis:"
+msgstr ""
+"Όταν ολοκληρωθεί η λειτουργία δημιουργίας μπορούμε να αποκτήσουμε τον γράφο "
+"και να τον χρησιμοποιήσουμε για την ανάλυση:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:183
+msgid "With the next code we can get the vertex indexes of our points:"
+msgstr ""
+"Με τον επόμενο κώδικα μπορούμε να αποκτήσουμε τους δείκτες κορυφών των "
+"σημείων μας:"
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:192
 msgid "Graph analysis"
@@ -200,6 +310,23 @@ msgstr ""
 "Το δέντρο συντομότερης διαδρομής είναι ένα κατευθυνόμενο σταθμισμένο γράφημα"
 " (ή, πιο συγκεκριμένα, ένα δέντρο) με τις ακόλουθες ιδιότητες:"
 
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:205
+msgid "only one vertex has no incoming edges — the root of the tree"
+msgstr "μόνο μία κορυφή δεν έχει εισερχόμενες ακμές — η ρίζα του δέντρου"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:206
+msgid "all other vertices have only one incoming edge"
+msgstr "όλες οι άλλες κορυφές έχουν μόνο μία εισερχόμενη ακμή"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:207
+msgid ""
+"if vertex B is reachable from vertex A, then the path from A to B is the "
+"single available path and it is optimal (shortest) on this graph"
+msgstr ""
+"αν η κορυφή B είναι προσβάσιμη από την κορυφή A, τότε το μονοπάτι από A προς"
+" B είναι το μοναδικό διαθέσιμο μονοπάτι και είναι βέλτιστο (μικρότερο) σε "
+"αυτόν τον γράφο"
+
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:210
 msgid ""
 "To get the shortest path tree use the methods :meth:`shortestTree() "
@@ -230,6 +357,22 @@ msgstr ""
 "αντικείμενο γραφήματος (:class:`QgsGraph <qgis.analysis.QgsGraph>`) και "
 "δέχεται τρεις μεταβλητές:"
 
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:222
+msgid "``source`` --- input graph"
+msgstr "``source`` --- γράφος εισόδου"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:223
+msgid ""
+"``startVertexIdx`` --- index of the point on the tree (the root of the tree)"
+msgstr ""
+"``startVertexIdx`` --- δείκτης του σημείου στο δέντρο (η ρίζα του δέντρου)"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:224
+msgid "``criterionNum`` --- number of edge property to use (started from 0)."
+msgstr ""
+"``criterionNum`` --- αριθμός της ιδιότητας ακμής προς χρήση (ξεκινώντας από "
+"0)."
+
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:230
 msgid ""
 "The :meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>` method has "
@@ -237,6 +380,23 @@ msgid ""
 msgstr ""
 "Η μέθοδος :meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>` έχει "
 "τα ίδια ορίσματα, αλλά επιστρέφει ένα tuple από πίνακες:"
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:233
+msgid ""
+"In the first array, element `n` contains index of the incoming edge or -1 if"
+" there are no incoming edges."
+msgstr ""
+"Στον πρώτο πίνακα, το στοιχείο `n` περιέχει τον δείκτη της εισερχόμενης "
+"ακμής ή -1 αν δεν υπάρχουν εισερχόμενες ακμές."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:235
+msgid ""
+"In the second array, element `n` contains the distance from the root of the "
+"tree to vertex `n` or DOUBLE_MAX if vertex `n` is unreachable from the root."
+msgstr ""
+"Στον δεύτερο πίνακα, το στοιχείο `n` περιέχει την απόσταση από τη ρίζα του "
+"δέντρου έως την κορυφή `n` ή DOUBLE_MAX αν η κορυφή `n` είναι μη προσβάσιμη "
+"από τη ρίζα."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:242
 msgid ""
@@ -252,6 +412,15 @@ msgstr ""
 "μέθοδο :meth:`dijkstra() <qgis.analysis.QgsGraphAnalyzer.dijkstra>` "
 "(επιλέξτε ένα διανυσματικό επίπεδο linestring στο πάνελ :guilabel:`Layers` "
 "και αντικαταστήστε τις συντεταγμένες με τις δικές σας)."
+
+#: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:247
+msgid ""
+"Use this code only as an example, it creates a lot of :class:`QgsRubberBand "
+"<qgis.gui.QgsRubberBand>` objects and may be slow on large datasets."
+msgstr ""
+"Χρησιμοποιήστε αυτόν τον κώδικα μόνο ως παράδειγμα· δημιουργεί πολλά "
+"αντικείμενα :class:`QgsRubberBand <qgis.gui.QgsRubberBand>` και μπορεί να "
+"είναι αργός σε μεγάλα σύνολα δεδομένων."
 
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:252
 #: ../../docs/pyqgis_developer_cookbook/network_analysis.rst:371
