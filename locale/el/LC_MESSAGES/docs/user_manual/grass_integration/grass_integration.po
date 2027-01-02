@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-23 13:04+0000\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -33,13 +33,192 @@ msgstr ""
 "Η μετάφραση αποτελεί μια ομαδική προσπάθεια :ref:`you can join `. Η παρούσα "
 "ιστοσελίδα μεταφράζεται τώρα στο |translation progress|."
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:6
+msgid "GRASS GIS Integration"
+msgstr "Ενοποίηση GRASS GIS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:13
+msgid ""
+"GRASS integration provides access to GRASS GIS databases and functionalities"
+" (see GRASS-PROJECT in :ref:`literature_and_web`). The integration consists "
+"of two parts: provider and plugin. The provider allows to browse, manage and"
+" visualize GRASS raster and vector layers. The plugin can be used to create "
+"new GRASS locations and mapsets, change GRASS region, create and edit vector"
+" layers and analyze GRASS 2-D and 3-D data with more than 400 GRASS modules."
+" In this section, we'll introduce the provider and plugin functionalities "
+"and give some examples of managing and working with GRASS data."
+msgstr ""
+"Η ενοποίηση GRASS παρέχει πρόσβαση στις βάσεις δεδομένων και τις λειτουργίες"
+" του GRASS GIS (δείτε GRASS-PROJECT στο :ref:`literature_and_web`). Η "
+"ενοποίηση αποτελείται από δύο μέρη: τον πάροχο και το πρόσθετο. Ο πάροχος "
+"επιτρέπει την περιήγηση, τη διαχείριση και την οπτικοποίηση των ράστερ και "
+"διανυσματικών επιπέδων GRASS. Το πρόσθετο μπορεί να χρησιμοποιηθεί για τη "
+"δημιουργία νέων τοποθεσιών και mapset GRASS, την αλλαγή της περιοχής GRASS, "
+"τη δημιουργία και επεξεργασία διανυσματικών επιπέδων και την ανάλυση "
+"δεδομένων GRASS 2-D και 3-D με περισσότερα από 400 εργαλεία GRASS. Σε αυτή "
+"την ενότητα, θα παρουσιάσουμε τις λειτουργίες του πάροχου και του πρόσθετου "
+"και θα δώσουμε μερικά παραδείγματα διαχείρισης και εργασίας με δεδομένα "
+"GRASS."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:21
+msgid ""
+"The provider supports GRASS version 6 and 7, the plugin supports GRASS 6 and"
+" 7 (starting from QGIS 2.12). QGIS distribution may contain provider/plugin "
+"for either GRASS 6 or GRASS 7 or for both versions at the same time "
+"(binaries have different file names). Only one version of the "
+"provider/plugin may be loaded on runtime however."
+msgstr ""
+"Ο πάροχος υποστηρίζει τις εκδόσεις GRASS 6 και 7, το πρόσθετο υποστηρίζει τα"
+" GRASS 6 και 7 (από το QGIS 2.12 και μετά). Η διανομή του QGIS μπορεί να "
+"περιέχει πάροχο/πρόσθετο για το GRASS 6 ή το GRASS 7 ή και για τις δύο "
+"εκδόσεις ταυτόχρονα (τα δυαδικά αρχεία έχουν διαφορετικά ονόματα αρχείων). "
+"Ωστόσο, κατά την εκτέλεση μπορεί να φορτωθεί μόνο μία έκδοση του "
+"πάροχου/πρόσθετου."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:28
+msgid "Demo dataset"
+msgstr "Σύνολο δεδομένων επίδειξης"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:30
+msgid ""
+"As an example, we will use the QGIS Alaska dataset (see section "
+":ref:`label_sampledata`). It includes a small sample GRASS :file:`LOCATION` "
+"with three vector layers and one raster elevation map. Create a new folder "
+"called :file:`grassdata`, download the QGIS 'Alaska' dataset "
+":file:`qgis\\_sample\\_data.zip` from https://qgis.org/downloads-list/#data "
+"and unzip the file into :file:`grassdata`."
+msgstr ""
+"Ως παράδειγμα, θα χρησιμοποιήσουμε το σύνολο δεδομένων QGIS Alaska (δείτε "
+"την ενότητα :ref:`label_sampledata`). Περιλαμβάνει μια μικρή δειγματοληπτική"
+" GRASS :file:`LOCATION` με τρία διανυσματικά επίπεδα και έναν ράστερ χάρτη "
+"υψομέτρων. Δημιουργήστε έναν νέο φάκελο με όνομα :file:`grassdata`, "
+"κατεβάστε το σύνολο δεδομένων QGIS 'Alaska' :file:`qgis\\_sample\\_data.zip`"
+" από https://qgis.org/downloads-list/#data και αποσυμπιέστε το αρχείο μέσα "
+"στο :file:`grassdata`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:36
+msgid ""
+"More sample GRASS :file:`LOCATIONs` are available at the GRASS_ website."
+msgstr ""
+"Περισσότερες δειγματοληπτικές GRASS :file:`LOCATIONs` είναι διαθέσιμες στην "
+"ιστοσελίδα GRASS_."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:43
+msgid "Loading GRASS raster and vector layers"
+msgstr "Φόρτωση ράστερ και διανυσματικών επιπέδων GRASS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:45
+msgid ""
+"If the provider is loaded in QGIS, the location item with GRASS |grassLogo| "
+"icon is added in the browser tree under each folder item which contains "
+"GRASS location. Go to the folder :file:`grassdata` and expand location "
+":file:`alaska` and mapset :file:`demo`."
+msgstr ""
+"Αν ο πάροχος είναι φορτωμένος στο QGIS, το στοιχείο τοποθεσίας με το "
+"εικονίδιο GRASS |grassLogo| προστίθεται στο δέντρο του προγράμματος "
+"περιήγησης κάτω από κάθε στοιχείο φακέλου που περιέχει τοποθεσία GRASS. "
+"Μεταβείτε στον φάκελο :file:`grassdata` και αναπτύξτε την τοποθεσία "
+":file:`alaska` και το mapset :file:`demo`."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:863
 msgid "grassLogo"
 msgstr "grassLogo"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:50
+msgid ""
+"You can load GRASS raster and vector layers like any other layer from the "
+"browser either by double click on layer item or by dragging and dropping to "
+"map canvas or legend."
+msgstr ""
+"Μπορείτε να φορτώσετε ράστερ και διανυσματικά επίπεδα GRASS όπως οποιοδήποτε"
+" άλλο επίπεδο από το πρόγραμμα περιήγησης, είτε με διπλό κλικ στο στοιχείο "
+"του επιπέδου είτε με σύρσιμο και απόθεση στον καμβά του χάρτη ή στο "
+"υπόμνημα."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:53
+msgid "**GRASS Data Loading**"
+msgstr "**Φόρτωση δεδομένων GRASS**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:55
+msgid ""
+"If you don't see GRASS location item, verify in :menuselection:`Help --> "
+"About --> Providers` if GRASS vector provider is loaded."
+msgstr ""
+"Αν δεν βλέπετε το στοιχείο τοποθεσίας GRASS, ελέγξτε στο "
+":menuselection:`Βοήθεια --> Σχετικά με --> Πάροχοι` αν είναι φορτωμένος ο "
+"διανυσματικός πάροχος GRASS."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:62
+msgid "Importing data into a GRASS LOCATION via drag and drop"
+msgstr "Εισαγωγή δεδομένων σε μια GRASS LOCATION με σύρσιμο και απόθεση"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:64
+msgid ""
+"This section gives an example of how to import raster and vector data into a"
+" GRASS mapset."
+msgstr ""
+"Αυτή η ενότητα δίνει ένα παράδειγμα του πώς να εισαγάγετε ράστερ και "
+"διανυσματικά δεδομένα σε ένα GRASS mapset."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:66
+msgid "In QGIS browser navigate to the mapset you want to import data into."
+msgstr ""
+"Στο πρόγραμμα περιήγησης του QGIS, περιηγηθείτε στο mapset στο οποίο θέλετε "
+"να εισαγάγετε δεδομένα."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:67
+msgid ""
+"In QGIS browser find a layer you want to import to GRASS, note that you can "
+"open another instance of the browser (:guilabel:`Browser Panel (2)`) if "
+"source data are too far from the mapset in the tree."
+msgstr ""
+"Στο πρόγραμμα περιήγησης του QGIS, βρείτε ένα επίπεδο που θέλετε να "
+"εισαγάγετε στο GRASS· σημειώστε ότι μπορείτε να ανοίξετε μια άλλη instance "
+"του προγράμματος περιήγησης (:guilabel:`Πάνελ περιήγησης (2)`) αν τα "
+"δεδομένα προέλευσης απέχουν πολύ από το mapset στο δέντρο."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:70
+msgid ""
+"Drag a layer and drop it on the target mapset. The import may take some time"
+" for larger layers, you will see animated icon |import| in front of new "
+"layer item until the import finishes."
+msgstr ""
+"Σύρτε ένα επίπεδο και αφήστε το στο στόχο mapset. Η εισαγωγή μπορεί να πάρει"
+" κάποιο χρόνο για μεγαλύτερα επίπεδα· θα δείτε το κινούμενο εικονίδιο "
+"|import| μπροστά από το στοιχείο του νέου επιπέδου μέχρι να ολοκληρωθεί η "
+"εισαγωγή."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:873
 msgid "import"
 msgstr "import"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:74
+msgid ""
+"When raster data are in different CRS, they can be reprojected using an "
+":guilabel:`Approximate` (fast) or :guilabel:`Exact` (precise) "
+"transformation. If a link to the source raster is created (using "
+"``r.external``), the source data are in the same CRS and the format is known"
+" to GDAL, the source data CRS will be used. You can set these options in the"
+" :guilabel:`Browser` tab in :ref:`grass_options`."
+msgstr ""
+"Όταν τα ράστερ δεδομένα είναι σε διαφορετικά CRS, μπορούν να επαναπροβληθούν"
+" χρησιμοποιώντας έναν μετασχηματισμό :guilabel:`Προσεγγιστικό` (γρήγορο) ή "
+":guilabel:`Ακριβές` (ακριβές). Αν δημιουργηθεί σύνδεσμος προς το ράστερ "
+"προέλευσης (χρησιμοποιώντας ``r.external``), τα δεδομένα προέλευσης είναι "
+"στο ίδιο CRS και η μορφή είναι γνωστή στο GDAL, θα χρησιμοποιηθεί το CRS των"
+" δεδομένων προέλευσης. Μπορείτε να ορίσετε αυτές τις επιλογές στην καρτέλα "
+":guilabel:`Περιήγηση` στο :ref:`grass_options`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:80
+msgid ""
+"If a source raster has more bands, a new GRASS map is created for each layer"
+" with **.<band number>** suffix and group of all maps with |rasterGroup| "
+"icon is created. External rasters have a different icon |rasterLink|."
+msgstr ""
+"Αν ένα ράστερ προέλευσης έχει περισσότερες ζώνες, δημιουργείται ένας νέος "
+"χάρτης GRASS για κάθε επίπεδο με κατάληξη **.<band number>** και "
+"δημιουργείται μια ομάδα όλων των χαρτών με το εικονίδιο |rasterGroup|. Τα "
+"εξωτερικά ράστερ έχουν διαφορετικό εικονίδιο |rasterLink|."
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:883
 msgid "rasterGroup"
@@ -49,6 +228,68 @@ msgstr "rasterGroup"
 msgid "rasterLink"
 msgstr "rasterLink"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:87
+msgid "Managing GRASS data in QGIS Browser"
+msgstr "Διαχείριση δεδομένων GRASS στο πρόγραμμα περιήγησης του QGIS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:89
+msgid ""
+"Copying maps: GRASS maps may be copied between mapsets within the same "
+"location using drag and drop."
+msgstr ""
+"Αντιγραφή χαρτών: Οι χάρτες GRASS μπορούν να αντιγραφούν μεταξύ mapset μέσα "
+"στην ίδια τοποθεσία χρησιμοποιώντας σύρσιμο και απόθεση."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:90
+msgid ""
+"Deleting maps: Right click on a GRASS map and select :guilabel:`Delete` from"
+" context menu."
+msgstr ""
+"Διαγραφή χαρτών: Κάντε δεξί κλικ σε έναν χάρτη GRASS και επιλέξτε "
+":guilabel:`Διαγραφή` από το μενού περιβάλλοντος."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:91
+msgid ""
+"Renaming maps: Right click on a GRASS map and select :guilabel:`Rename` from"
+" context menu."
+msgstr ""
+"Μετονομασία χαρτών: Κάντε δεξί κλικ σε έναν χάρτη GRASS και επιλέξτε "
+":guilabel:`Μετονομασία` από το μενού περιβάλλοντος."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:96
+msgid "GRASS Options"
+msgstr "Επιλογές GRASS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:98
+msgid ""
+"GRASS options may be set in :guilabel:`GRASS Options` dialog, which can be "
+"opened by right clicking on the location or mapset item in the browser and "
+"then choosing :guilabel:`GRASS Options`."
+msgstr ""
+"Οι επιλογές GRASS μπορούν να οριστούν στο παράθυρο διαλόγου "
+":guilabel:`Επιλογές GRASS`, το οποίο μπορεί να ανοίξει με δεξί κλικ στο "
+"στοιχείο της τοποθεσίας ή του mapset στο πρόγραμμα περιήγησης και στη "
+"συνέχεια επιλέγοντας :guilabel:`Επιλογές GRASS`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:104
+msgid "Starting the GRASS plugin"
+msgstr "Έναρξη του πρόσθετου GRASS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:106
+msgid ""
+"To use GRASS functionalities in QGIS, you must select and load the GRASS "
+"plugin using the Plugin Manager. To do this, go to the menu "
+":menuselection:`Plugins -->` |showPluginManager| :menuselection:`Manage and "
+"Install Plugins...`, select |checkbox| :guilabel:`GRASS` and click "
+":guilabel:`OK`."
+msgstr ""
+"Για να χρησιμοποιήσετε τις λειτουργίες GRASS στο QGIS, πρέπει να επιλέξετε "
+"και να φορτώσετε το πρόσθετο GRASS χρησιμοποιώντας τη Διαχείριση Προσθέτων. "
+"Για να το κάνετε αυτό, μεταβείτε στο μενού :menuselection:`Πρόσθετα -->` "
+"|showPluginManager| :menuselection:`Διαχείριση και Εγκατάσταση "
+"Προσθέτων...`, επιλέξτε |checkbox| :guilabel:`GRASS` και κάντε κλικ στο "
+":guilabel:`OK`."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:891
 msgid "showPluginManager"
 msgstr "showPluginManager"
@@ -57,37 +298,533 @@ msgstr "showPluginManager"
 msgid "checkbox"
 msgstr "checkbox"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:111
+msgid ""
+"The following main features are provided with the GRASS menu "
+"(:menuselection:`Plugins --> GRASS`) when you start the GRASS plugin:"
+msgstr ""
+"Οι ακόλουθες κύριες λειτουργίες παρέχονται με το μενού GRASS "
+"(:menuselection:`Πρόσθετα --> GRASS`) όταν ξεκινάτε το πρόσθετο GRASS:"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:114
+msgid "|grassOpenMapset| :sup:`Open Mapset`"
+msgstr "|grassOpenMapset| :sup:`Άνοιγμα mapset`"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:867
 msgid "grassOpenMapset"
 msgstr "grassOpenMapset"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:115
+msgid "|grassNewMapset| :sup:`New Mapset`"
+msgstr "|grassNewMapset| :sup:`Νέο mapset`"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:865
 msgid "grassNewMapset"
 msgstr "grassNewMapset"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:116
+msgid "|grassCloseMapset| :sup:`Close Mapset`"
+msgstr "|grassCloseMapset| :sup:`Κλείσιμο mapset`"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:861
 msgid "grassCloseMapset"
 msgstr "grassCloseMapset"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:117
+msgid "|grassTools| :sup:`Open GRASS Tools`"
+msgstr "|grassTools| :sup:`Άνοιγμα Εργαλείων GRASS`"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:871
 msgid "grassTools"
 msgstr "grassTools"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:118
+msgid "|grassRegion| :sup:`Display Current GRASS Region`"
+msgstr "|grassRegion| :sup:`Εμφάνιση Τρέχουσας Περιοχής GRASS`"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:869
 msgid "grassRegion"
 msgstr "grassRegion"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:119
+msgid "|general| :sup:`GRASS Options`"
+msgstr "|general| :sup:`Επιλογές GRASS`"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:859
 msgid "general"
 msgstr "general"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:122
+msgid "Opening GRASS mapset"
+msgstr "Άνοιγμα GRASS mapset"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:124
+msgid ""
+"A GRASS mapset must be opened to get access to GRASS Tools in the plugin "
+"(the tools are disabled if no mapset is open). You can open a mapset from "
+"the browser: right click on mapset item and then choose :guilabel:`Open "
+"mapset` from context menu."
+msgstr ""
+"Ένα GRASS mapset πρέπει να ανοίξει για να έχετε πρόσβαση στα Εργαλεία GRASS "
+"στο πρόσθετο (τα εργαλεία είναι απενεργοποιημένα αν δεν είναι ανοιχτό κανένα"
+" mapset). Μπορείτε να ανοίξετε ένα mapset από το πρόγραμμα περιήγησης: κάντε"
+" δεξί κλικ στο στοιχείο mapset και επιλέξτε :guilabel:`Άνοιγμα mapset` από "
+"το μενού περιβάλλοντος."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:131
+msgid "GRASS LOCATION and MAPSET"
+msgstr "GRASS LOCATION και MAPSET"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:133
+msgid ""
+"GRASS data are stored in a directory referred to as GISDBASE. This "
+"directory, often called :file:`grassdata`, must be created before you start "
+"working with the GRASS plugin in QGIS. Within this directory, the GRASS GIS "
+"data are organized by projects stored in subdirectories called "
+":file:`LOCATIONs`. Each :file:`LOCATION` is defined by its coordinate "
+"system, map projection and geographical boundaries. Each :file:`LOCATION` "
+"can have several :file:`MAPSETs` (subdirectories of the :file:`LOCATION`) "
+"that are used to subdivide the project into different topics or sub-regions,"
+" or as workspaces for individual team members (see Neteler & Mitasova 2008 "
+"in :ref:`literature_and_web`). In order to analyze vector and raster layers "
+"with GRASS modules, you generally have to import them into a GRASS "
+":file:`LOCATION`. (This is not strictly true -- with the GRASS modules "
+":file:`r.external` and :file:`v.external` you can create read-only links to "
+"external GDAL-supported datasets without importing them. This is not the "
+"usual way for beginners to work with GRASS, therefore this functionality "
+"will not be described here.)"
+msgstr ""
+"Τα δεδομένα GRASS αποθηκεύονται σε έναν κατάλογο που ονομάζεται GISDBASE. Ο "
+"κατάλογος αυτός, που συχνά ονομάζεται :file:`grassdata`, πρέπει να "
+"δημιουργηθεί πριν ξεκινήσετε να εργάζεστε με το πρόσθετο GRASS στο QGIS. "
+"Μέσα σε αυτόν τον κατάλογο, τα δεδομένα GRASS GIS οργανώνονται σε έργα που "
+"αποθηκεύονται σε υποκαταλόγους που ονομάζονται :file:`LOCATIONs`. Κάθε "
+":file:`LOCATION` ορίζεται από το σύστημά του συντεταγμένων, την προβολή "
+"χάρτη και τα γεωγραφικά του όρια. Κάθε :file:`LOCATION` μπορεί να έχει πολλά"
+" :file:`MAPSETs` (υποκαταλόγους του :file:`LOCATION`) που χρησιμοποιούνται "
+"για τον διαχωρισμό του έργου σε διαφορετικά θέματα ή υποπεριοχές, ή ως χώροι"
+" εργασίας για μεμονωμένα μέλη της ομάδας (δείτε Neteler & Mitasova 2008 στο "
+":ref:`literature_and_web`). Για να αναλύσετε διάνυσματικά και ψηφιδωτά "
+"επίπεδα με ενότητες GRASS, γενικά πρέπει να τα εισαγάγετε σε ένα GRASS "
+":file:`LOCATION`. (Αυτό δεν είναι απολύτως αληθές -- με τις ενότητες GRASS "
+":file:`r.external` και :file:`v.external` μπορείτε να δημιουργήσετε "
+"συνδέσμους μόνο για ανάγνωση σε εξωτερικά σύνολα δεδομένων που "
+"υποστηρίζονται από το GDAL χωρίς να τα εισαγάγετε. Αυτός δεν είναι ο "
+"συνηθισμένος τρόπος εργασίας με το GRASS για αρχάριους, επομένως αυτή η "
+"λειτουργία δεν θα περιγραφεί εδώ.)"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:153
+msgid "GRASS data in the alaska LOCATION"
+msgstr "Δεδομένα GRASS στο LOCATION alaska"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:158
+msgid "Importing data into a GRASS LOCATION"
+msgstr "Εισαγωγή δεδομένων σε ένα GRASS LOCATION"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:160
+msgid ""
+"See section :ref:`import_data_dnd` to find how data can be easily imported "
+"by dragging and dropping in the browser."
+msgstr ""
+"Δείτε την ενότητα :ref:`import_data_dnd` για να βρείτε πώς τα δεδομένα "
+"μπορούν να εισαχθούν εύκολα με σύρσιμο και απόθεση στο πρόγραμμα περιήγησης."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:163
+msgid ""
+"This section gives an example of how to import raster and vector data into "
+"the 'alaska' GRASS :file:`LOCATION` provided by the QGIS 'Alaska' dataset in"
+" traditional way, using standard GRASS modules. Therefore, we use the "
+"landcover raster map :file:`landcover.img` and the vector GML file "
+":file:`lakes.gml` from the QGIS 'Alaska' dataset (see "
+":ref:`label_sampledata`)."
+msgstr ""
+"Αυτή η ενότητα δίνει ένα παράδειγμα του πώς να εισαγάγετε ψηφιδωτά και "
+"διανυσματικά δεδομένα στο 'alaska' GRASS :file:`LOCATION` που παρέχεται από "
+"το σύνολο δεδομένων QGIS 'Alaska' με τον παραδοσιακό τρόπο, χρησιμοποιώντας "
+"τυπικές ενότητες GRASS. Επομένως, χρησιμοποιούμε τον ψηφιδωτό χάρτη κάλυψης "
+"γης :file:`landcover.img` και το διανυσματικό αρχείο GML :file:`lakes.gml` "
+"από το σύνολο δεδομένων QGIS 'Alaska' (δείτε :ref:`label_sampledata`)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:169
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:215
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:284
+msgid "Start QGIS and make sure the GRASS plugin is loaded."
+msgstr ""
+"Ξεκινήστε το QGIS και βεβαιωθείτε ότι το πρόσθετο GRASS είναι φορτωμένο."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:170
+msgid ""
+"In the GRASS toolbar, click the |grassOpenMapset| :sup:`Open MAPSET` icon to"
+" bring up the :guilabel:`MAPSET` wizard."
+msgstr ""
+"Στη γραμμή εργαλείων GRASS, κάντε κλικ στο εικονίδιο |grassOpenMapset| "
+":sup:`Άνοιγμα MAPSET` για να εμφανιστεί ο οδηγός :guilabel:`MAPSET`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:172
+msgid ""
+"Select as GRASS database the folder :file:`grassdata` in the QGIS Alaska "
+"dataset, as :file:`LOCATION` 'alaska', as :file:`MAPSET` 'demo' and click "
+":guilabel:`OK`."
+msgstr ""
+"Επιλέξτε ως βάση δεδομένων GRASS τον φάκελο :file:`grassdata` στο σύνολο "
+"δεδομένων QGIS Alaska, ως :file:`LOCATION` 'alaska', ως :file:`MAPSET` "
+"'demo' και κάντε κλικ στο :guilabel:`OK`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:175
+msgid ""
+"Now click the |grassTools| :sup:`Open GRASS tools` icon. The GRASS Toolbox "
+"(see section :ref:`subsec_grass_toolbox`) dialog appears."
+msgstr ""
+"Τώρα κάντε κλικ στο εικονίδιο |grassTools| :sup:`Άνοιγμα εργαλείων GRASS`. "
+"Εμφανίζεται το παράθυρο διαλόγου GRASS Toolbox (δείτε την ενότητα "
+":ref:`subsec_grass_toolbox`)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:177
+msgid ""
+"To import the raster map :file:`landcover.img`, click the module "
+":file:`r.in.gdal` in the :guilabel:`Modules Tree` tab. This GRASS module "
+"allows you to import GDAL-supported raster files into a GRASS "
+":file:`LOCATION`. The module dialog for :file:`r.in.gdal` appears."
+msgstr ""
+"Για να εισαγάγετε τον ψηφιδωτό χάρτη :file:`landcover.img`, κάντε κλικ στην "
+"ενότητα :file:`r.in.gdal` στην καρτέλα :guilabel:`Δέντρο ενοτήτων`. Αυτή η "
+"ενότητα GRASS σάς επιτρέπει να εισαγάγετε ψηφιδωτά αρχεία που υποστηρίζονται"
+" από το GDAL σε ένα GRASS :file:`LOCATION`. Εμφανίζεται το παράθυρο διαλόγου"
+" της ενότητας :file:`r.in.gdal`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:181
+msgid ""
+"Browse to the folder :file:`raster` in the QGIS 'Alaska' dataset and select "
+"the file :file:`landcover.img`."
+msgstr ""
+"Μεταβείτε στον φάκελο :file:`raster` στο σύνολο δεδομένων QGIS 'Alaska' και "
+"επιλέξτε το αρχείο :file:`landcover.img`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:183
+msgid ""
+"As raster output name, define :file:`landcover_grass` and click "
+":guilabel:`Run`. In the :guilabel:`Output` tab, you see the currently "
+"running GRASS command ``r.in.gdal -o input=/path/to/landcover.img "
+"output=landcover_grass``."
+msgstr ""
+"Ως όνομα εξόδου raster, ορίστε :file:`landcover_grass` και κάντε κλικ στο "
+":guilabel:`Εκτέλεση`. Στην καρτέλα :guilabel:`Έξοδος`, βλέπετε την τρέχουσα "
+"εκτελούμενη εντολή GRASS ``r.in.gdal -o input=/path/to/landcover.img "
+"output=landcover_grass``."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:187
+msgid ""
+"When it says **Successfully finished**, click :guilabel:`View Output`. The "
+":file:`landcover_grass` raster layer is now imported into GRASS and will be "
+"visualized in the QGIS canvas."
+msgstr ""
+"Όταν εμφανιστεί **Successfully finished**, κάντε κλικ στο :guilabel:`Προβολή"
+" εξόδου`. Το ψηφιδωτό επίπεδο :file:`landcover_grass` έχει εισαχθεί τώρα στο"
+" GRASS και θα απεικονιστεί στον καμβά του QGIS."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:190
+msgid ""
+"To import the vector GML file :file:`lakes.gml`, click the module "
+":file:`v.in.ogr` in the :guilabel:`Modules Tree` tab. This GRASS module "
+"allows you to import OGR-supported vector files into a GRASS "
+":file:`LOCATION`. The module dialog for :file:`v.in.ogr` appears."
+msgstr ""
+"Για να εισαγάγετε το διανυσματικό αρχείο GML :file:`lakes.gml`, κάντε κλικ "
+"στην ενότητα :file:`v.in.ogr` στην καρτέλα :guilabel:`Δέντρο ενοτήτων`. Αυτή"
+" η ενότητα GRASS σάς επιτρέπει να εισαγάγετε διανυσματικά αρχεία που "
+"υποστηρίζονται από το OGR σε ένα GRASS :file:`LOCATION`. Εμφανίζεται το "
+"παράθυρο διαλόγου της ενότητας :file:`v.in.ogr`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:194
+msgid ""
+"Browse to the folder :file:`gml` in the QGIS 'Alaska' dataset and select the"
+" file :file:`lakes.gml` as OGR file."
+msgstr ""
+"Μεταβείτε στον φάκελο :file:`gml` στο σύνολο δεδομένων QGIS 'Alaska' και "
+"επιλέξτε το αρχείο :file:`lakes.gml` ως αρχείο OGR."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:196
+msgid ""
+"As vector output name, define :file:`lakes_grass` and click :guilabel:`Run`."
+" You don't have to care about the other options in this example. In the "
+":guilabel:`Output` tab you see the currently running GRASS command "
+"``v.in.ogr -o dsn=/path/to/lakes.gml output=lakes\\_grass``."
+msgstr ""
+"Ως όνομα εξόδου διανυσματικού, ορίστε :file:`lakes_grass` και κάντε κλικ στο"
+" :guilabel:`Run`. Δεν χρειάζεται να ανησυχείτε για τις άλλες επιλογές σε "
+"αυτό το παράδειγμα. Στην καρτέλα :guilabel:`Output` βλέπετε την τρέχουσα "
+"εκτελούμενη εντολή GRASS ``v.in.ogr -o dsn=/path/to/lakes.gml "
+"output=lakes\\_grass``."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:200
+msgid ""
+"When it says **Successfully finished**, click :guilabel:`View Output`. The "
+":file:`lakes_grass` vector layer is now imported into GRASS and will be "
+"visualized in the QGIS canvas."
+msgstr ""
+"Όταν εμφανιστεί **Successfully finished**, κάντε κλικ στο :guilabel:`View "
+"Output`. Το διανυσματικό επίπεδο :file:`lakes_grass` έχει τώρα εισαχθεί στο "
+"GRASS και θα απεικονιστεί στον καμβά του QGIS."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:207
+msgid "Creating a new GRASS LOCATION"
+msgstr "Δημιουργία νέου GRASS LOCATION"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:209
+msgid ""
+"As an example, here is the sample GRASS :file:`LOCATION alaska`, which is "
+"projected in the Albers Equal Area projection using feet as units. This "
+"sample GRASS :file:`LOCATION alaska` will be used for all examples and "
+"exercises in the following GRASS-related sections. It is useful to download "
+"and install the dataset on your computer (see :ref:`label_sampledata`)."
+msgstr ""
+"Ως παράδειγμα, εδώ είναι το δείγμα GRASS :file:`LOCATION alaska`, το οποίο "
+"είναι προβεβλημένο στην προβολή Albers Equal Area χρησιμοποιώντας τα πόδια "
+"ως μονάδες. Αυτό το δείγμα GRASS :file:`LOCATION alaska` θα χρησιμοποιηθεί "
+"για όλα τα παραδείγματα και τις ασκήσεις στις επόμενες ενότητες που "
+"σχετίζονται με το GRASS. Είναι χρήσιμο να κατεβάσετε και να εγκαταστήσετε το"
+" σύνολο δεδομένων στον υπολογιστή σας (δείτε :ref:`label_sampledata`)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:216
+msgid ""
+"Visualize the :file:`alaska.shp` shapefile (see section :ref:`loading_file`)"
+" from the QGIS Alaska dataset (see :ref:`label_sampledata`)."
+msgstr ""
+"Απεικονίστε το shapefile :file:`alaska.shp` (δείτε την ενότητα "
+":ref:`loading_file`) από το σύνολο δεδομένων QGIS Alaska (δείτε "
+":ref:`label_sampledata`)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:218
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:285
+msgid ""
+"In the GRASS toolbar, click on the |grassNewMapset| :sup:`New mapset` icon "
+"to bring up the :guilabel:`MAPSET` wizard."
+msgstr ""
+"Στη γραμμή εργαλείων GRASS, κάντε κλικ στο εικονίδιο |grassNewMapset| "
+":sup:`New mapset` για να εμφανιστεί ο οδηγός :guilabel:`MAPSET`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:220
+msgid ""
+"Select an existing GRASS database (GISDBASE) folder :file:`grassdata`, or "
+"create one for the new :file:`LOCATION` using a file manager on your "
+"computer. Then click :guilabel:`Next`."
+msgstr ""
+"Επιλέξτε έναν υπάρχοντα φάκελο βάσης δεδομένων GRASS (GISDBASE) "
+":file:`grassdata`, ή δημιουργήστε έναν για το νέο :file:`LOCATION` "
+"χρησιμοποιώντας έναν διαχειριστή αρχείων στον υπολογιστή σας. Στη συνέχεια "
+"κάντε κλικ στο :guilabel:`Next`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:223
+msgid ""
+"We can use this wizard to create a new :file:`MAPSET` within an existing "
+":file:`LOCATION` (see section :ref:`sec_add_mapset`) or to create a new "
+":file:`LOCATION` altogether. Select |radioButtonOn| :guilabel:`Create new "
+"location` (see :numref:`figure_grass_new_location`)."
+msgstr ""
+"Μπορούμε να χρησιμοποιήσουμε αυτόν τον οδηγό για να δημιουργήσουμε ένα νέο "
+":file:`MAPSET` εντός ενός υπάρχοντος :file:`LOCATION` (δείτε την ενότητα "
+":ref:`sec_add_mapset`) ή για να δημιουργήσουμε εξ ολοκλήρου ένα νέο "
+":file:`LOCATION`. Επιλέξτε |radioButtonOn| :guilabel:`Create new location` "
+"(δείτε :numref:`figure_grass_new_location`)."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:881
 msgid "radioButtonOn"
 msgstr "radioButtonOn"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:227
+msgid ""
+"Enter a name for the :file:`LOCATION` -- we used 'alaska' -- and click "
+":guilabel:`Next`."
+msgstr ""
+"Εισαγάγετε ένα όνομα για το :file:`LOCATION` -- εμείς χρησιμοποιήσαμε "
+"'alaska' -- και κάντε κλικ στο :guilabel:`Next`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:228
+msgid ""
+"Define the projection by clicking on the radio button |radioButtonOn| "
+":guilabel:`Projection` to enable the projection list."
+msgstr ""
+"Ορίστε την προβολή κάνοντας κλικ στο κουμπί επιλογής |radioButtonOn| "
+":guilabel:`Projection` για να ενεργοποιήσετε τη λίστα προβολών."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:230
+msgid ""
+"We are using Albers Equal Area Alaska (feet) projection. Since we happen to "
+"know that it is represented by the EPSG ID 2964, we enter it in the search "
+"box. (Note: If you want to repeat this process for another :file:`LOCATION` "
+"and projection and haven't memorized the EPSG ID, click on the "
+"|projectionEnabled| :sup:`CRS Status` icon in the lower right-hand corner of"
+" the status bar (see section :ref:`label_projections`))."
+msgstr ""
+"Χρησιμοποιούμε την προβολή Albers Equal Area Alaska (feet). Εφόσον "
+"γνωρίζουμε ότι αντιπροσωπεύεται από το EPSG ID 2964, το εισάγουμε στο "
+"πλαίσιο αναζήτησης. (Σημείωση: Αν θέλετε να επαναλάβετε αυτή τη διαδικασία "
+"για άλλο :file:`LOCATION` και προβολή και δεν έχετε απομνημονεύσει το EPSG "
+"ID, κάντε κλικ στο εικονίδιο |projectionEnabled| :sup:`CRS Status` στην κάτω"
+" δεξιά γωνία της γραμμής κατάστασης (δείτε την ενότητα "
+":ref:`label_projections`))."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:879
 msgid "projectionEnabled"
 msgstr "projectionEnabled"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:236
+msgid "In :guilabel:`Filter`, insert 2964 to select the projection."
+msgstr "Στο :guilabel:`Filter`, εισαγάγετε 2964 για να επιλέξετε την προβολή."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:237
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:242
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:290
+msgid "Click :guilabel:`Next`."
+msgstr "Κάντε κλικ στο :guilabel:`Next`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:238
+msgid ""
+"To define the default region, we have to enter the :file:`LOCATION` bounds "
+"in the north, south, east, and west directions. Here, we simply click on the"
+" button :guilabel:`Set Current QGIS Extent`, to apply the extent of the "
+"loaded layer :file:`alaska.shp` as the GRASS default region extent."
+msgstr ""
+"Για να ορίσετε την προεπιλεγμένη περιοχή, πρέπει να εισαγάγετε τα όρια του "
+":file:`LOCATION` στις κατευθύνσεις βορρά, νότου, ανατολής και δύσης. Εδώ, "
+"απλώς κάντε κλικ στο κουμπί :guilabel:`Set Current QGIS Extent`, για να "
+"εφαρμόσετε την έκταση του φορτωμένου επιπέδου :file:`alaska.shp` ως την "
+"προεπιλεγμένη έκταση περιοχής GRASS."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:243
+msgid ""
+"We also need to define a :file:`MAPSET` within our new :file:`LOCATION` "
+"(this is necessary when creating a new :file:`LOCATION`). You can name it "
+"whatever you like - we used 'demo'. GRASS automatically creates a special "
+":file:`MAPSET` called :file:`PERMANENT`, designed to store the core data for"
+" the project, its default spatial extent and coordinate system definitions "
+"(see Neteler & Mitasova 2008 in :ref:`literature_and_web`)."
+msgstr ""
+"Χρειάζεται επίσης να ορίσετε ένα :file:`MAPSET` εντός του νέου "
+":file:`LOCATION` μας (αυτό είναι απαραίτητο όταν δημιουργείτε ένα νέο "
+":file:`LOCATION`). Μπορείτε να το ονομάσετε όπως θέλετε - εμείς "
+"χρησιμοποιήσαμε 'demo'. Το GRASS δημιουργεί αυτόματα ένα ειδικό "
+":file:`MAPSET` με όνομα :file:`PERMANENT`, σχεδιασμένο να αποθηκεύει τα "
+"βασικά δεδομένα του έργου, την προεπιλεγμένη χωρική του έκταση και τους "
+"ορισμούς του συστήματος συντεταγμένων (δείτε Neteler & Mitasova 2008 στο "
+":ref:`literature_and_web`)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:249
+msgid ""
+"Check out the summary to make sure it's correct and click "
+":guilabel:`Finish`."
+msgstr ""
+"Ελέγξτε την περίληψη για να βεβαιωθείτε ότι είναι σωστή και κάντε κλικ στο "
+":guilabel:`Finish`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:250
+msgid ""
+"The new :file:`LOCATION`, 'alaska', and two :file:`MAPSETs`, 'demo' and "
+"'PERMANENT', are created. The currently opened working set is 'demo', as you"
+" defined."
+msgstr ""
+"Δημιουργούνται το νέο :file:`LOCATION`, 'alaska', και δύο :file:`MAPSETs`, "
+"'demo' και 'PERMANENT'. Το τρέχον ανοιχτό working set είναι το 'demo', όπως "
+"το ορίσατε."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:252
+msgid ""
+"Notice that some of the tools in the GRASS toolbar that were disabled are "
+"now enabled."
+msgstr ""
+"Προσέξτε ότι ορισμένα από τα εργαλεία στη γραμμή εργαλείων GRASS που ήταν "
+"απενεργοποιημένα τώρα είναι ενεργοποιημένα."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:261
+msgid "Creating a new GRASS LOCATION or a new MAPSET in QGIS"
+msgstr "Δημιουργία νέου GRASS LOCATION ή νέου MAPSET στο QGIS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:263
+msgid ""
+"If that seemed like a lot of steps, it's really not all that bad and a very "
+"quick way to create a :file:`LOCATION`. The :file:`LOCATION` 'alaska' is now"
+" ready for data import (see section :ref:`sec_import_loc_data`). You can "
+"also use the already-existing vector and raster data in the sample GRASS "
+":file:`LOCATION` 'alaska', included in the QGIS 'Alaska' dataset "
+":ref:`label_sampledata`, and move on to section :ref:`label_vectmodel`."
+msgstr ""
+"Αν σας φάνηκαν πολλά βήματα, στην πραγματικότητα δεν είναι και τόσο άσχημα· "
+"είναι και ένας πολύ γρήγορος τρόπος για να δημιουργήσετε ένα "
+":file:`LOCATION`. Το :file:`LOCATION` 'alaska' είναι τώρα έτοιμο για "
+"εισαγωγή δεδομένων (δείτε την ενότητα :ref:`sec_import_loc_data`). Μπορείτε "
+"επίσης να χρησιμοποιήσετε τα ήδη υπάρχοντα διανυσματικά και raster δεδομένα "
+"στο δείγμα GRASS :file:`LOCATION` 'alaska', που περιλαμβάνεται στο σύνολο "
+"δεδομένων QGIS 'Alaska' :ref:`label_sampledata`, και να προχωρήσετε στην "
+"ενότητα :ref:`label_vectmodel`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:273
+msgid "Adding a new MAPSET"
+msgstr "Προσθήκη νέου MAPSET"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:275
+msgid ""
+"A user has write access only to a GRASS :file:`MAPSET` which he or she "
+"created. This means that besides access to your own :file:`MAPSET`, you can "
+"read maps in other users' :file:`MAPSETs` (and they can read yours), but you"
+" can modify or remove only the maps in your own :file:`MAPSET`."
+msgstr ""
+"Ένας χρήστης έχει δικαίωμα εγγραφής μόνο σε ένα GRASS :file:`MAPSET` που "
+"δημιούργησε ο ίδιος. Αυτό σημαίνει ότι, εκτός από την πρόσβαση στο δικό σας "
+":file:`MAPSET`, μπορείτε να διαβάζετε χάρτες στα :file:`MAPSETs` άλλων "
+"χρηστών (και αυτοί μπορούν να διαβάζουν τα δικά σας), αλλά μπορείτε να "
+"τροποποιήσετε ή να αφαιρέσετε μόνο τους χάρτες στο δικό σας :file:`MAPSET`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:280
+msgid ""
+"All :file:`MAPSETs` include a :file:`WIND` file that stores the current "
+"boundary coordinate values and the currently selected raster resolution (see"
+" Neteler & Mitasova 2008 in :ref:`literature_and_web`, and section "
+":ref:`sec_grass_region`)."
+msgstr ""
+"Όλα τα :file:`MAPSETs` περιλαμβάνουν ένα αρχείο :file:`WIND` που αποθηκεύει "
+"τις τρέχουσες τιμές συντεταγμένων των ορίων και την τρέχουσα επιλεγμένη "
+"ανάλυση raster (δείτε Neteler & Mitasova 2008 στο :ref:`literature_and_web`,"
+" και την ενότητα :ref:`sec_grass_region`)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:287
+msgid ""
+"Select the GRASS database (GISDBASE) folder :file:`grassdata` with the "
+":file:`LOCATION` 'alaska', where we want to add a further :file:`MAPSET` "
+"called 'test'."
+msgstr ""
+"Επιλέξτε τον φάκελο βάσης δεδομένων GRASS (GISDBASE) :file:`grassdata` με το"
+" :file:`LOCATION` 'alaska', όπου θέλουμε να προσθέσουμε ένα επιπλέον "
+":file:`MAPSET` με όνομα 'test'."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:291
+msgid ""
+"We can use this wizard to create a new :file:`MAPSET` within an existing "
+":file:`LOCATION` or to create a new :file:`LOCATION` altogether. Click on "
+"the radio button |radioButtonOn| :guilabel:`Select location` (see "
+":numref:`figure_grass_new_location`) and click :guilabel:`Next`."
+msgstr ""
+"Μπορούμε να χρησιμοποιήσουμε αυτόν τον οδηγό για να δημιουργήσουμε ένα νέο "
+":file:`MAPSET` μέσα σε ένα υπάρχον :file:`LOCATION` ή για να δημιουργήσουμε "
+"εξαρχής ένα νέο :file:`LOCATION`. Κάντε κλικ στο κουμπί επιλογής "
+"|radioButtonOn| :guilabel:`Select location` (δείτε "
+":numref:`figure_grass_new_location`) και κάντε κλικ στο :guilabel:`Next`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:295
+msgid ""
+"Enter the name :file:`test` for the new :file:`MAPSET`. Below in the wizard,"
+" you see a list of existing :file:`MAPSETs` and corresponding owners."
+msgstr ""
+"Εισαγάγετε το όνομα :file:`test` για το νέο :file:`MAPSET`. Κάτω στον οδηγό,"
+" βλέπετε μια λίστα με τα υπάρχοντα :file:`MAPSETs` και τους αντίστοιχους "
+"ιδιοκτήτες τους."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:297
+msgid ""
+"Click :guilabel:`Next`, check out the summary to make sure it's all correct "
+"and click :guilabel:`Finish`."
+msgstr ""
+"Κάντε κλικ στο :guilabel:`Next`, ελέγξτε την περίληψη για να βεβαιωθείτε ότι"
+" όλα είναι σωστά και κάντε κλικ στο :guilabel:`Finish`."
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:304
 msgid "The GRASS vector data model"
@@ -111,6 +848,29 @@ msgstr ""
 "περιοχές. Τα όρια πρέπει να είναι συνδεδεμένα και κλειστά χωρίς κενά. Μια "
 "περιοχή ταυτοποιείται (και επισημαίνεται) από το **βαρυκέντρο** της "
 "περιοχής."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:313
+msgid ""
+"Besides boundaries and centroids, a vector map can also contain points and "
+"lines. All these geometry elements can be mixed in one vector and will be "
+"represented in different so-called 'layers' inside one GRASS vector map. So "
+"in GRASS, a layer is not a vector or raster map but a level inside a vector "
+"layer. This is important to distinguish carefully. (Although it is possible "
+"to mix geometry elements, it is unusual and, even in GRASS, only used in "
+"special cases such as vector network analysis. Normally, you should prefer "
+"to store different geometry elements in different layers.)"
+msgstr ""
+"Εκτός από όρια και κεντροειδή, ένας διανυσματικός χάρτης μπορεί επίσης να "
+"περιέχει σημεία και γραμμές. Όλα αυτά τα γεωμετρικά στοιχεία μπορούν να "
+"αναμειχθούν σε ένα διάνυσμα και θα αναπαρασταθούν σε διαφορετικά λεγόμενα "
+"'επίπεδα' μέσα σε έναν διανυσματικό χάρτη GRASS. Έτσι, στο GRASS, ένα "
+"επίπεδο δεν είναι ένας διανυσματικός ή ψηφιδωτός χάρτης αλλά ένα επίπεδο "
+"μέσα σε ένα διανυσματικό επίπεδο. Αυτό είναι σημαντικό να το διακρίνετε "
+"προσεκτικά. (Αν και είναι δυνατό να αναμειχθούν γεωμετρικά στοιχεία, είναι "
+"ασυνήθιστο και, ακόμα και στο GRASS, χρησιμοποιείται μόνο σε ειδικές "
+"περιπτώσεις όπως η ανάλυση διανυσματικών δικτύων. Κανονικά, θα πρέπει να "
+"προτιμάτε να αποθηκεύετε διαφορετικά γεωμετρικά στοιχεία σε διαφορετικά "
+"επίπεδα.)"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:322
 msgid ""
@@ -143,6 +903,16 @@ msgstr ""
 "το παρόν, μπορεί να είναι μόνο ένας αριθμός. Στο μέλλον, το GRASS θα "
 "υποστηρίξει επίσης ονόματα ως πεδία στο περιβάλλον χρήστη."
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:333
+msgid ""
+"Attributes can be stored inside the GRASS :file:`LOCATION` as dBase,  "
+"SQLite3 or in external database tables, for example, PostgreSQL, MySQL, "
+"Oracle, etc."
+msgstr ""
+"Οι ιδιότητες (attributes) μπορούν να αποθηκευτούν μέσα στο GRASS "
+":file:`LOCATION` ως dBase, SQLite3 ή σε εξωτερικούς πίνακες βάσης δεδομένων,"
+" για παράδειγμα PostgreSQL, MySQL, Oracle, κ.λπ."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:339
 msgid ""
 "Attributes in database tables are linked to geometry elements using a "
@@ -160,13 +930,198 @@ msgstr ""
 "γεωμετρικά στοιχεία, και είναι χρησιμοποιείται ως ο σύνδεσμος προς μια στήλη"
 " κλειδιού στον πίνακα της βάσης δεδομένων."
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:348
+msgid "**Learning the GRASS Vector Model**"
+msgstr "**Μάθηση του διανυσματικού μοντέλου GRASS**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:350
+msgid ""
+"The best way to learn the GRASS vector model and its capabilities is to "
+"download one of the many GRASS tutorials where the vector model is described"
+" more deeply. See https://grass.osgeo.org/learn/manuals/ for more "
+"information, books and tutorials in several languages."
+msgstr ""
+"Ο καλύτερος τρόπος για να μάθετε το διανυσματικό μοντέλο του GRASS και τις "
+"δυνατότητές του είναι να κατεβάσετε ένα από τα πολλά σεμινάρια GRASS όπου το"
+" διανυσματικό μοντέλο περιγράφεται πιο αναλυτικά. Δείτε το "
+"https://grass.osgeo.org/learn/manuals/ για περισσότερες πληροφορίες, βιβλία "
+"και σεμινάρια σε αρκετές γλώσσες."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:361
 msgid "Creating a new GRASS vector layer"
 msgstr "Δημιουργία νέου διανυσματικού επιπέδου GRASS"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:363
+msgid ""
+"To create a new GRASS vector layer, select one of following items from "
+"mapset context menu in the browser:"
+msgstr ""
+"Για να δημιουργήσετε ένα νέο διανυσματικό επίπεδο GRASS, επιλέξτε ένα από τα"
+" παρακάτω στοιχεία από το μενού περιβάλλοντος του mapset στον browser:"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:366
+msgid "New Point Layer"
+msgstr "Νέο σημειακό επίπεδο"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:367
+msgid "New Line Layer"
+msgstr "Νέο γραμμικό επίπεδο"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:368
+msgid "New Polygon Layer"
+msgstr "Νέο επίπεδο πολυγώνων"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:370
+msgid ""
+"and enter a name in the dialog. A new vector map will be created and layer "
+"will be added to canvas and editing started. Selecting type of the layer "
+"does not restrict geometry types which can be digitized in the vector map. "
+"In GRASS, it is possible to organize all sorts of geometry types (point, "
+"line and polygon) in one vector map. The type is only used to add the layer "
+"to the canvas, because QGIS requires a layer to have a specific type."
+msgstr ""
+"και εισαγάγετε ένα όνομα στο διάλογο. Θα δημιουργηθεί ένας νέος "
+"διανυσματικός χάρτης, το επίπεδο θα προστεθεί στον καμβά και θα ξεκινήσει η "
+"επεξεργασία. Η επιλογή του τύπου του επιπέδου δεν περιορίζει τους τύπους "
+"γεωμετρίας που μπορούν να ψηφιοποιηθούν στον διανυσματικό χάρτη. Στο GRASS, "
+"είναι δυνατό να οργανώσετε όλα τα είδη τύπων γεωμετρίας (σημείο, γραμμή και "
+"πολύγωνο) σε έναν διανυσματικό χάρτη. Ο τύπος χρησιμοποιείται μόνο για να "
+"προστεθεί το επίπεδο στον καμβά, επειδή το QGIS απαιτεί ένα επίπεδο να έχει "
+"συγκεκριμένο τύπο."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:376
+msgid ""
+"It is also possible to add layers to existing vector maps selecting one of "
+"the items described above from context menu of existing vector map."
+msgstr ""
+"Είναι επίσης δυνατό να προσθέσετε επίπεδα σε υπάρχοντες διανυσματικούς "
+"χάρτες επιλέγοντας ένα από τα παραπάνω περιγραφόμενα στοιχεία από το μενού "
+"περιβάλλοντος του υπάρχοντος διανυσματικού χάρτη."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:379
+msgid ""
+"In GRASS, it is possible to organize all sorts of geometry types (point, "
+"line and area) in one layer, because GRASS uses a topological vector model, "
+"so you don't need to select the geometry type when creating a new GRASS "
+"vector. This is different from shapefile creation with QGIS, because "
+"shapefiles use the Simple Feature vector model (see section "
+":ref:`sec_create_vector`)."
+msgstr ""
+"Στο GRASS, είναι δυνατό να οργανώσετε όλα τα είδη τύπων γεωμετρίας (σημείο, "
+"γραμμή και περιοχή) σε ένα επίπεδο, επειδή το GRASS χρησιμοποιεί ένα "
+"τοπολογικό διανυσματικό μοντέλο, οπότε δεν χρειάζεται να επιλέξετε τον τύπο "
+"γεωμετρίας κατά τη δημιουργία ενός νέου διανυσματικού GRASS. Αυτό διαφέρει "
+"από τη δημιουργία shapefile με το QGIS, επειδή τα shapefiles χρησιμοποιούν "
+"το διανυσματικό μοντέλο Simple Feature (δείτε την ενότητα "
+":ref:`sec_create_vector`)."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:390
 msgid "Digitizing and editing a GRASS vector layer"
 msgstr "Ψηφιοποίηση και επεξεργασία διανυσματικού επιπέδου GRASS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:392
+msgid ""
+"GRASS vector layers can be digitized using the standard QGIS digitizing "
+"tools. There are however some particularities, which you should know about, "
+"due to"
+msgstr ""
+"Τα διανυσματικά επίπεδα GRASS μπορούν να ψηφιοποιηθούν χρησιμοποιώντας τα "
+"τυπικά εργαλεία ψηφιοποίησης του QGIS. Υπάρχουν ωστόσο ορισμένες "
+"ιδιαιτερότητες, για τις οποίες πρέπει να γνωρίζετε, λόγω"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:395
+msgid "GRASS topological model versus QGIS simple feature"
+msgstr "Τοπολογικό μοντέλο GRASS έναντι απλού χαρακτηριστικού QGIS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:396
+msgid "complexity of GRASS model"
+msgstr "Πολυπλοκότητα του μοντέλου GRASS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:398
+msgid "multiple layers in single maps"
+msgstr "Πολλαπλά επίπεδα σε μεμονωμένους χάρτες"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:399
+msgid "multiple geometry types in single map"
+msgstr "Πολλαπλοί τύποι γεωμετρίας σε μεμονωμένο χάρτη"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:400
+msgid "geometry sharing by multiple features from multiple layers"
+msgstr "Κοινή χρήση γεωμετρίας από πολλαπλά χαρακτηριστικά πολλαπλών επιπέδων"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:402
+msgid "The particularities are discussed in the following sections."
+msgstr "Οι ιδιαιτερότητες συζητούνται στις ακόλουθες ενότητες."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:404
+msgid "**Save, discard changes, undo, redo**"
+msgstr "**Αποθήκευση, απόρριψη αλλαγών, αναίρεση, επανάληψη**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:406
+msgid ""
+"All the changes done during editing are immediately written to vector map "
+"and related attribute tables."
+msgstr ""
+"Όλες οι αλλαγές που γίνονται κατά την επεξεργασία γράφονται άμεσα στον "
+"διανυσματικό χάρτη και στους σχετικούς πίνακες ιδιοτήτων."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:408
+msgid ""
+"Changes are written after each operation, it is however, possible to do "
+"undo/redo or discard all changes when closing editing. If undo or discard "
+"changes is used, original state is rewritten in vector map and attribute "
+"tables."
+msgstr ""
+"Οι αλλαγές γράφονται μετά από κάθε λειτουργία, ωστόσο είναι δυνατό να κάνετε"
+" undo/redo ή να απορρίψετε όλες τις αλλαγές κατά το κλείσιμο της "
+"επεξεργασίας. Αν χρησιμοποιηθεί undo ή απόρριψη αλλαγών, η πρωτότυπη "
+"κατάσταση ξαναγράφεται στον διανυσματικό χάρτη και στους πίνακες ιδιοτήτων."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:412
+msgid "There are two main reasons for this behaviour:"
+msgstr "Υπάρχουν δύο κύριοι λόγοι για αυτή τη συμπεριφορά:"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:414
+msgid ""
+"It is the nature of GRASS vectors coming from conviction that user wants to "
+"do what he is doing and it is better to have data saved when the work is "
+"suddenly interrupted (for example, blackout)"
+msgstr ""
+"Είναι στη φύση των διανυσματικών δεδομένων GRASS, που προέρχεται από την "
+"πεποίθηση ότι ο χρήστης θέλει να κάνει αυτό που κάνει και είναι προτιμότερο "
+"τα δεδομένα να αποθηκεύονται όταν η εργασία διακοπεί ξαφνικά (για "
+"παράδειγμα, διακοπή ρεύματος)"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:417
+msgid ""
+"Necessity for effective editing of topological data is visualized "
+"information about topological correctness, such information can only be "
+"acquired from GRASS vector map if changes are written to the map."
+msgstr ""
+"Η ανάγκη για αποτελεσματική επεξεργασία τοπολογικών δεδομένων είναι η "
+"οπτικοποιημένη πληροφορία σχετικά με την τοπολογική ορθότητα· τέτοια "
+"πληροφορία μπορεί να αποκτηθεί από τον διανυσματικό χάρτη GRASS μόνο αν οι "
+"αλλαγές γράφονται στον χάρτη."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:421
+msgid "**Toolbar**"
+msgstr "**Γραμμή εργαλείων**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:423
+msgid ""
+"The 'Digitizing Toolbar' has some specific tools when a GRASS layer is "
+"edited:"
+msgstr ""
+"Η 'Γραμμή εργαλείων ψηφιοποίησης' έχει μερικά συγκεκριμένα εργαλεία όταν "
+"επεξεργάζεστε ένα επίπεδο GRASS:"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:427
+msgid "GRASS Digitizing Tools"
+msgstr "Εργαλεία ψηφιοποίησης GRASS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:430
+msgid "Icon"
+msgstr "Εικονίδιο"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:430
 msgid "Tool"
@@ -174,7 +1129,7 @@ msgstr "Εργαλείο"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:430
 msgid "Purpose"
-msgstr "- Υπάρχουσα διαμόρφωση - Αντικατάσταση"
+msgstr "Σκοπός"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:432
 msgid "|capturePoint|"
@@ -184,6 +1139,14 @@ msgstr "|capturePoint|"
 msgid "capturePoint"
 msgstr "capturePoint"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:432
+msgid "New Point"
+msgstr "Νέο σημείο"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:432
+msgid "Digitize new point"
+msgstr "Ψηφιοποίηση νέου σημείου"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:434
 msgid "|captureLine|"
 msgstr "|captureLine|"
@@ -191,6 +1154,14 @@ msgstr "|captureLine|"
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:851
 msgid "captureLine"
 msgstr "captureLine"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:434
+msgid "New Line"
+msgstr "Νέα γραμμή"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:434
+msgid "Digitize new line"
+msgstr "Ψηφιοποίηση νέας γραμμής"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:436
 msgid "|captureBoundary|"
@@ -200,6 +1171,14 @@ msgstr "|captureBoundary|"
 msgid "captureBoundary"
 msgstr "captureBoundary"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:436
+msgid "New Boundary"
+msgstr "Νέο όριο"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:436
+msgid "Digitize new boundary"
+msgstr "Ψηφιοποίηση νέου ορίου"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:438
 msgid "|captureCentroid|"
 msgstr "|captureCentroid|"
@@ -208,6 +1187,14 @@ msgstr "|captureCentroid|"
 msgid "captureCentroid"
 msgstr "captureCentroid"
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:438
+msgid "New Centroid"
+msgstr "Νέο κέντρο"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:438
+msgid "Digitize new centroid (label existing area)"
+msgstr "Ψηφιοποίηση νέου κέντρου (ετικέτα υπάρχουσας περιοχής)"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:440
 msgid "|capturePolygon|"
 msgstr "|capturePolygon|"
@@ -215,6 +1202,36 @@ msgstr "|capturePolygon|"
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:855
 msgid "capturePolygon"
 msgstr "capturePolygon"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:440
+msgid "New Closed Boundary"
+msgstr "Νέο κλειστό όριο"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:440
+msgid "Digitize new closed boundary"
+msgstr "Ψηφιοποίηση νέου κλειστού ορίου"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:443
+msgid "**Digitizing polygons in GRASS**"
+msgstr "**Ψηφιοποίηση πολυγώνων στο GRASS**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:445
+msgid ""
+"If you want to create a polygon in GRASS, you first digitize the boundary of"
+" the polygon. Then you add a centroid (label point) into the closed "
+"boundary. The reason for this is that a topological vector model links the "
+"attribute information of a polygon always to the centroid and not to the "
+"boundary."
+msgstr ""
+"Αν θέλετε να δημιουργήσετε ένα πολύγωνο στο GRASS, πρώτα ψηφιοποιείτε το "
+"όριο του πολυγώνου. Στη συνέχεια προσθέτετε ένα κέντρο (σημείο ετικέτας) "
+"μέσα στο κλειστό όριο. Ο λόγος είναι ότι ένα τοπολογικό διανυσματικό μοντέλο"
+" συνδέει πάντα τις πληροφορίες ιδιοτήτων ενός πολυγώνου με το κέντρο και όχι"
+" με το όριο."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:451
+msgid "**Category**"
+msgstr "**Κατηγορία**"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:453
 msgid ""
@@ -257,6 +1274,27 @@ msgstr ""
 "ως πολλαπλά χαρακτηριστικά, και μεμονωμένα χαρακτηριστικά, ακόμη και από "
 "διαφορετικά επίπεδα, μπορεί να διαγραφούν."
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:467
+msgid "**Attributes**"
+msgstr "**Ιδιότητες**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:469
+msgid ""
+"Attributes of currently edited layer can only be modified. If the vector map"
+" contains more layers, features of other layers will have all attributes set"
+" to '<not editable (layer #)>' to warn you that such attribute is not "
+"editable. The reason is, that other layers may have and usually have "
+"different set of fields while QGIS only supports one fixed set of fields per"
+" layer."
+msgstr ""
+"Οι ιδιότητες του τρέχοντος επεξεργάσιμου επιπέδου μπορούν να τροποποιηθούν "
+"μόνο. Αν ο διανυσματικός χάρτης περιέχει περισσότερα επίπεδα, τα στοιχεία "
+"των άλλων επιπέδων θα έχουν όλες τις ιδιότητες ορισμένες ως '<not editable "
+"(layer #)>' για να σας προειδοποιήσουν ότι τέτοια ιδιότητα δεν είναι "
+"επεξεργάσιμη. Ο λόγος είναι ότι τα άλλα επίπεδα μπορεί και συνήθως έχουν "
+"διαφορετικό σύνολο πεδίων, ενώ το QGIS υποστηρίζει μόνο ένα σταθερό σύνολο "
+"πεδίων ανά επίπεδο."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:474
 msgid ""
 "If a geometry primitive does not have a category assigned, a new unique "
@@ -266,6 +1304,23 @@ msgstr ""
 "Αν ένα γεωμετρικό primitive δεν έχει ανατεθεί κατηγορία, μια νέα μοναδική "
 "κατηγορία ανατίθεται αυτόματα και δημιουργείται νέα εγγραφή στον πίνακα "
 "χαρακτηριστικών όταν αλλάξει ένα χαρακτηριστικό αυτής της γεωμετρίας."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:479
+msgid ""
+"If you want to do bulk update of attributes in table, for example using "
+"'Field Calculator' (:ref:`vector_field_calculator`), and there are features "
+"without category which you don't want to update (typically boundaries), you "
+"can filter them out by setting 'Advanced Filter' to ``cat is not null``."
+msgstr ""
+"Αν θέλετε να κάνετε μαζική ενημέρωση των ιδιοτήτων σε πίνακα, για παράδειγμα"
+" χρησιμοποιώντας τον 'Field Calculator' (:ref:`vector_field_calculator`), "
+"και υπάρχουν στοιχεία χωρίς κατηγορία τα οποία δεν θέλετε να ενημερώσετε "
+"(συνήθως όρια), μπορείτε να τα εξαιρέσετε ορίζοντας το 'Advanced Filter' σε "
+"``cat is not null``."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:484
+msgid "**Editing style**"
+msgstr "**Στυλ επεξεργασίας**"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:489
 msgid ""
@@ -287,6 +1342,15 @@ msgstr ""
 "χρησιμοποιείται για την επαναφορά του στυλ όταν ξεκινήσει ξανά η "
 "επεξεργασία."
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:496
+msgid ""
+"Do not save project file when the layer is edited, the layer would be stored"
+" with 'Edit Style' which has no meaning if layer is not edited."
+msgstr ""
+"Μην αποθηκεύετε το αρχείο του έργου όταν επεξεργάζεστε το επίπεδο, καθώς το "
+"επίπεδο θα αποθηκευτεί με 'Edit Style', κάτι που δεν έχει νόημα αν το "
+"επίπεδο δεν έχει επεξεργαστεί."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:499
 msgid ""
 "The style is based on topological information which is temporarily added to "
@@ -297,9 +1361,42 @@ msgstr ""
 " πίνακα χαρακτηριστικών ως πεδίο 'topo_symbol'. Το πεδίο αφαιρείται αυτόματα"
 " όταν κλείσει η επεξεργασία."
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:502
+msgid ""
+"Do not remove 'topo_symbol' field from attribute table, that would make "
+"features invisible because the renderer is based on that column."
+msgstr ""
+"Μην αφαιρείτε το πεδίο 'topo_symbol' από τον πίνακα χαρακτηριστικών, γιατί "
+"αυτό θα έκανε τα χαρακτηριστικά αόρατα, δεδομένου ότι ο renderer βασίζεται "
+"σε αυτή τη στήλη."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:506
 msgid "**Snapping**"
-msgstr "Ρυθμίσεις ψηφιοποίησης ......................"
+msgstr "**Συγκράτηση**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:508
+msgid ""
+"To form an area, vertices of connected boundaries must have **exactly** the "
+"same coordinates. This can be achieved using snapping tool only if canvas "
+"and vector map have the same CRS. Otherwise, due conversion from map "
+"coordinates to canvas and back, the coordinate may become slightly different"
+" due to representation error and CRS transformations."
+msgstr ""
+"Για να σχηματιστεί μια περιοχή, οι κορυφές των συνδεδεμένων ορίων πρέπει να "
+"έχουν **ακριβώς** τις ίδιες συντεταγμένες. Αυτό μπορεί να επιτευχθεί "
+"χρησιμοποιώντας το εργαλείο συγκράτησης μόνο αν ο καμβάς και ο διανυσματικός"
+" χάρτης έχουν το ίδιο CRS. Αλλιώς, λόγω της μετατροπής από τις συντεταγμένες"
+" του χάρτη στον καμβά και πίσω, η συντεταγμένη μπορεί να γίνει ελαφρώς "
+"διαφορετική λόγω σφάλματος αναπαράστασης και μετασχηματισμών CRS."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:513
+msgid "Use layer's CRS also for canvas when editing."
+msgstr ""
+"Χρησιμοποιήστε το CRS του επιπέδου και για τον καμβά κατά την επεξεργασία."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:516
+msgid "**Limitations**"
+msgstr "**Περιορισμοί**"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:518
 msgid ""
@@ -311,6 +1408,17 @@ msgstr ""
 "στιγμή δεν υποστηρίζεται. Αυτό οφείλεται κυρίως στην αδυναμία διαχείρισης "
 "πολλαπλών στοίβων undo για μια ενιαία πηγή δεδομένων."
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:522
+msgid ""
+"|nix| |osx| On Linux and macOS only one GRASS layer can be edited at time. "
+"This is due to a bug in GRASS which does not allow to close database drivers"
+" in random order. This is being solved with GRASS developers."
+msgstr ""
+"|nix| |osx| Στο Linux και στο macOS, μόνο ένα επίπεδο GRASS μπορεί να "
+"επεξεργαστεί κάθε φορά. Αυτό οφείλεται σε ένα σφάλμα του GRASS που δεν "
+"επιτρέπει το κλείσιμο των προγραμμάτων οδήγησης βάσης δεδομένων με τυχαία "
+"σειρά. Το πρόβλημα επιλύεται από τους προγραμματιστές του GRASS."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:875
 msgid "nix"
 msgstr "nix"
@@ -318,6 +1426,45 @@ msgstr "nix"
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:877
 msgid "osx"
 msgstr "osx"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:527
+msgid "**GRASS Edit Permissions**"
+msgstr "**Δικαιώματα επεξεργασίας GRASS**"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:529
+msgid ""
+"You must be the owner of the GRASS :file:`MAPSET` you want to edit. It is "
+"impossible to edit data layers in a :file:`MAPSET` that is not yours, even "
+"if you have write permission."
+msgstr ""
+"Πρέπει να είστε ο κάτοχος του GRASS :file:`MAPSET` που θέλετε να "
+"επεξεργαστείτε. Είναι αδύνατο να επεξεργαστείτε επίπεδα δεδομένων σε ένα "
+":file:`MAPSET` που δεν σας ανήκει, ακόμα κι αν έχετε δικαίωμα εγγραφής."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:539
+msgid "The GRASS region tool"
+msgstr "Το εργαλείο περιοχής GRASS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:542
+msgid ""
+"The region definition (setting a spatial working window) in GRASS is "
+"important for working with raster layers. Vector analysis is by default not "
+"limited to any defined region definitions. But all newly created rasters "
+"will have the spatial extension and resolution of the currently defined "
+"GRASS region, regardless of their original extension and resolution. The "
+"current GRASS region is stored in the :file:`$LOCATION/$MAPSET/WIND` file, "
+"and it defines north, south, east and west bounds, number of columns and "
+"rows, horizontal and vertical spatial resolution."
+msgstr ""
+"Ο ορισμός της περιοχής (ρύθμιση ενός χωρικού παραθύρου εργασίας) στο GRASS "
+"είναι σημαντικός για την εργασία με ψηφιδωτά επίπεδα. Η διανυσματική "
+"ανάλυση, από προεπιλογή, δεν περιορίζεται από κανέναν ορισμένο ορισμό "
+"περιοχής. Ωστόσο, όλα τα νεοδημιουργημένα ψηφιδωτά θα έχουν την χωρική "
+"έκταση και ανάλυση της τρέχουσας ορισμένης περιοχής GRASS, ανεξάρτητα από "
+"την αρχική έκταση και ανάλυσή τους. Η τρέχουσα περιοχή GRASS αποθηκεύεται "
+"στο αρχείο :file:`$LOCATION/$MAPSET/WIND` και ορίζει τα όρια βορρά, νότου, "
+"ανατολής και δύσης, τον αριθμό στηλών και γραμμών, καθώς και την οριζόντια "
+"και κατακόρυφη χωρική ανάλυση."
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:550
 msgid ""
@@ -328,6 +1475,20 @@ msgstr ""
 "Είναι δυνατό να ενεργοποιήσετε και να απενεργοποιήσετε την οπτικοποίηση της "
 "περιοχής GRASS στον καμβά του QGIS χρησιμοποιώντας το κουμπί |grassRegion| "
 ":sup:`Εμφάνιση τρέχουσας περιοχής GRASS`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:556
+msgid ""
+"The region can be modified in 'Region' tab in 'GRASS Tolls' dock widget. "
+"Type in the new region bounds and resolution, and click :guilabel:`Apply`. "
+"If you click on :guilabel:`Select the extent by dragging on canvas` you can "
+"select a new region interactively with your mouse on the QGIS canvas "
+"dragging a rectangle."
+msgstr ""
+"Η περιοχή μπορεί να τροποποιηθεί στην καρτέλα 'Region' στο dock widget "
+"'GRASS Tolls'. Πληκτρολογήστε τα νέα όρια και την ανάλυση της περιοχής και "
+"κάντε κλικ στο :guilabel:`Εφαρμογή`. Αν κάντε κλικ στο :guilabel:`Επιλογή "
+"της έκτασης με σύρσιμο στον καμβά`, μπορείτε να επιλέξετε διαδραστικά μια "
+"νέα περιοχή με το ποντίκι στον καμβά του QGIS σύροντας ένα ορθογώνιο."
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:562
 msgid ""
@@ -341,6 +1502,29 @@ msgstr ""
 "ανάλυσή σας. Μπορείτε να χρησιμοποιήσετε αυτές τις παραμέτρους με την "
 "Εργαλειοθήκη GRASS, που περιγράφεται στην ενότητα "
 ":ref:`subsec_grass_toolbox`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:571
+msgid "The GRASS Toolbox"
+msgstr "Η GRASS Toolbox"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:573
+msgid ""
+"The |grassTools| :sup:`Open GRASS Tools` box provides GRASS module "
+"functionalities to work with data inside a selected GRASS :file:`LOCATION` "
+"and :file:`MAPSET`. To use the GRASS Toolbox you need to open a "
+":file:`LOCATION` and :file:`MAPSET` that you have write permission for "
+"(usually granted, if you created the :file:`MAPSET`). This is necessary, "
+"because new raster or vector layers created during analysis need to be "
+"written to the currently selected :file:`LOCATION` and :file:`MAPSET`."
+msgstr ""
+"Το πλαίσιο |grassTools| :sup:`Άνοιγμα Εργαλείων GRASS` παρέχει τις "
+"λειτουργίες των ενοτήτων GRASS για εργασία με δεδομένα μέσα σε ένα "
+"επιλεγμένο GRASS :file:`LOCATION` και :file:`MAPSET`. Για να χρησιμοποιήσετε"
+" τη GRASS Toolbox, πρέπει να ανοίξετε ένα :file:`LOCATION` και ένα "
+":file:`MAPSET` για τα οποία έχετε δικαίωμα εγγραφής (συνήθως παραχωρείται αν"
+" έχετε δημιουργήσει το :file:`MAPSET`). Αυτό είναι απαραίτητο, επειδή τα νέα"
+" ψηφιδωτά ή διανυσματικά επίπεδα που δημιουργούνται κατά την ανάλυση πρέπει "
+"να εγγραφούν στο τρέχον επιλεγμένο :file:`LOCATION` και :file:`MAPSET`."
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:585
 msgid "GRASS Toolbox and Module Tree"
@@ -357,6 +1541,16 @@ msgid ""
 msgstr ""
 "Το πρόσθετο GRASS παρέχει μια φιλική προς τον χρήστη εργαλειοθήκη με περίπου"
 " 200 από τις διαθέσιμες ενότητες και λειτουργίες GRASS."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:595
+msgid ""
+"A complete list of GRASS modules available in the graphical Toolbox in QGIS "
+"is available in the GRASS wiki at https://grasswiki.osgeo.org/wiki/GRASS-"
+"QGIS_relevant_module_list."
+msgstr ""
+"Μια πλήρης λίστα των ενοτήτων GRASS που είναι διαθέσιμες στο γραφικό Toolbox"
+" στο QGIS είναι διαθέσιμη στο GRASS wiki στη διεύθυνση "
+"https://grasswiki.osgeo.org/wiki/GRASS-QGIS_relevant_module_list."
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:599
 msgid ""
@@ -389,6 +1583,10 @@ msgstr ""
 "υποκαρτέλες: :guilabel:`Επιλογές`, :guilabel:`Έξοδος` και "
 ":guilabel:`Εγχειρίδιο`."
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:610
+msgid "**Options**"
+msgstr "**Επιλογές**"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:612
 msgid ""
 "The :guilabel:`Options` tab provides a simplified module dialog where you "
@@ -403,6 +1601,40 @@ msgstr ""
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:621
 msgid "GRASS Toolbox Module Options"
 msgstr "Επιλογές ενότητας Εργαλειοθήκης GRASS"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:623
+msgid ""
+"The provided module parameters are often not complete to keep the dialog "
+"simple. If you want to use further module parameters and flags, you need to "
+"start the GRASS shell and run the module in the command line."
+msgstr ""
+"Οι παρεχόμενες παράμετροι της ενότητας είναι συχνά ελλιπείς, για να "
+"διατηρείται το παράθυρο διαλόγου απλό. Αν θέλετε να χρησιμοποιήσετε επιπλέον"
+" παραμέτρους και σημαίες της ενότητας, πρέπει να ξεκινήσετε το GRASS shell "
+"και να εκτελέσετε την ενότητα στη γραμμή εντολών."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:627
+msgid ""
+"A new feature since QGIS 1.8 is the support for a :guilabel:`Show Advanced "
+"Options` button below the simplified module dialog in the "
+":guilabel:`Options` tab. At the moment, it is only added to the module "
+":file:`v.in.ascii` as an example of use, but it will probably be part of "
+"more or all modules in the GRASS Toolbox in future versions of QGIS. This "
+"allows you to use the complete GRASS module options without the need to "
+"switch to the GRASS shell."
+msgstr ""
+"Μια νέα δυνατότητα από το QGIS 1.8 είναι η υποστήριξη ενός κουμπιού "
+":guilabel:`Εμφάνιση προηγμένων επιλογών` κάτω από το απλοποιημένο παράθυρο "
+"διαλόγου της ενότητας στην καρτέλα :guilabel:`Επιλογές`. Προς το παρόν, "
+"προστίθεται μόνο στην ενότητα :file:`v.in.ascii` ως παράδειγμα χρήσης, αλλά "
+"πιθανώς θα αποτελεί μέρος περισσότερων ή όλων των ενοτήτων στη GRASS Toolbox"
+" στις μελλοντικές εκδόσεις του QGIS. Αυτό σάς επιτρέπει να χρησιμοποιείτε "
+"όλες τις επιλογές της ενότητας GRASS χωρίς να χρειάζεται να μεταβείτε στο "
+"GRASS shell."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:634
+msgid "**Output**"
+msgstr "**Έξοδος**"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:641
 msgid "GRASS Toolbox Module Output"
@@ -421,6 +1653,10 @@ msgstr ""
 "αλλάζει στην καρτέλα :guilabel:`Έξοδος` και βλέπετε πληροφορίες για τη "
 "διαδικασία ανάλυσης. Αν όλα πάνε καλά, θα δείτε τελικά ένα μήνυμα "
 "``Successfully finished``."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:648
+msgid "**Manual**"
+msgstr "**Εγχειρίδιο**"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:655
 msgid "GRASS Toolbox Module Manual"
@@ -442,6 +1678,10 @@ msgstr ""
 "ενότητας, βλέπετε πρόσθετους συνδέσμους προς το :file:`Main Help index`, το "
 ":file:`Thematic index` και το :file:`Full index`. Αυτοί οι σύνδεσμοι "
 "παρέχουν τις ίδιες πληροφορίες με την ενότητα :file:`g.manual`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:667
+msgid "**Display results immediately**"
+msgstr "**Εμφάνιση αποτελεσμάτων αμέσως**"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:669
 msgid ""
@@ -465,9 +1705,85 @@ msgstr ""
 "Τα παρακάτω παραδείγματα θα επιδείξουν την ισχύ μερικών από τις ενότητες "
 "GRASS."
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:678
+msgid "Creating contour lines"
+msgstr "Δημιουργία ισοϋψών καμπυλών"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:680
+msgid ""
+"The first example creates a vector contour map from an elevation raster "
+"(DEM). Here, it is assumed that you have the Alaska :file:`LOCATION` set up "
+"as explained in section :ref:`sec_import_loc_data`."
+msgstr ""
+"Το πρώτο παράδειγμα δημιουργεί έναν διανυσματικό χάρτη ισοϋψών καμπυλών από "
+"ένα ψηφιδωτό υψομέτρων (DEM). Εδώ, θεωρείται ότι έχετε ρυθμίσει το Alaska "
+":file:`LOCATION` όπως εξηγείται στην ενότητα :ref:`sec_import_loc_data`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:684
+msgid ""
+"First, open the location by clicking the |grassOpenMapset| :sup:`Open "
+"mapset` button and choosing the Alaska location."
+msgstr ""
+"Πρώτα, ανοίξτε το LOCATION κάνοντας κλικ στο κουμπί |grassOpenMapset| "
+":sup:`Άνοιγμα mapset` και επιλέγοντας το Alaska LOCATION."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:686
+msgid ""
+"Now open the Toolbox with the |grassTools| :sup:`Open GRASS tools` button."
+msgstr ""
+"Τώρα ανοίξτε το Toolbox με το κουμπί |grassTools| :sup:`Άνοιγμα εργαλείων "
+"GRASS`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:687
+msgid ""
+"In the list of tool categories, double-click :menuselection:`Raster --> "
+"Surface Management --> Generate vector contour lines`."
+msgstr ""
+"Στη λίστα των κατηγοριών εργαλείων, κάντε διπλό κλικ στο "
+":menuselection:`Raster --> Surface Management --> Generate vector contour "
+"lines`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:689
+msgid ""
+"Now a single click on the tool **r.contour** will open the tool dialog as "
+"explained above (see :ref:`grass_modules`)."
+msgstr ""
+"Τώρα, ένα απλό κλικ στο εργαλείο **r.contour** θα ανοίξει τον διάλογο του "
+"εργαλείου όπως εξηγήθηκε παραπάνω (δείτε :ref:`grass_modules`)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:691
+msgid "In the :guilabel:`Name of input raster map` enter ``gtopo30``."
+msgstr "Στο :guilabel:`Name of input raster map` εισαγάγετε ``gtopo30``."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:692
+msgid ""
+"Type into the :guilabel:`Increment between Contour levels` |selectNumber| "
+"the value 100. (This will create contour lines at intervals of 100 meters.)"
+msgstr ""
+"Στο :guilabel:`Increment between Contour levels` |selectNumber| "
+"πληκτρολογήστε την τιμή 100. (Αυτό θα δημιουργήσει ισοϋψείς καμπύλες σε "
+"διαστήματα των 100 μέτρων.)"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:887
 msgid "selectNumber"
 msgstr "selectNumber"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:694
+msgid ""
+"Type into the :guilabel:`Name for output vector map` the name ``ctour_100``."
+msgstr ""
+"Στο :guilabel:`Name for output vector map` δώστε το όνομα ``ctour_100``."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:695
+msgid ""
+"Click :guilabel:`Run` to start the process. Wait for several moments until "
+"the message ``Successfully finished`` appears in the output window. Then "
+"click :guilabel:`View Output` and :guilabel:`Close`."
+msgstr ""
+"Κάντε κλικ στο :guilabel:`Run` για να ξεκινήσει η διαδικασία. Περιμένετε για"
+" μερικές στιγμές μέχρι να εμφανιστεί το μήνυμα ``Successfully finished`` στο"
+" παράθυρο εξόδου. Στη συνέχεια κάντε κλικ στα :guilabel:`View Output` και "
+":guilabel:`Close`."
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:699
 msgid ""
@@ -505,6 +1821,10 @@ msgstr ""
 "έχετε ένα πολύ λεπτομερές διανυσματικό, αλλά δημιουργείτε έναν πολύ μικρής "
 "κλίμακας χάρτη, οπότε η λεπτομέρεια είναι περιττή."
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:712
+msgid "**The simplify tool**"
+msgstr "**Το εργαλείο απλοποίησης**"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:714
 msgid ""
 "Note that QGIS has a :menuselection:`Vector --> Geometry Tools --> Simplify "
@@ -515,9 +1835,81 @@ msgstr ""
 "Εργαλεία γεωμετρίας --> Απλοποίηση γεωμετριών` που λειτουργεί ακριβώς όπως ο"
 " αλγόριθμος **v.generalize** Douglas-Peuker του GRASS."
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:718
+msgid ""
+"However, the purpose of this example is different. The contour lines created"
+" by ``r.contour`` have sharp angles that should be smoothed. Among the "
+"**v.generalize** algorithms, there is Chaiken's, which does just that (also "
+"Hermite splines). Be aware that these algorithms can **add** additional "
+"vertices to the vector, causing it to load even more slowly."
+msgstr ""
+"Ωστόσο, ο σκοπός αυτού του παραδείγματος είναι διαφορετικός. Οι ισοϋψείς "
+"καμπύλες που δημιουργούνται από το ``r.contour`` έχουν οξείες γωνίες που "
+"πρέπει να εξομαλυνθούν. Μεταξύ των αλγορίθμων **v.generalize**, υπάρχει ο "
+"Chaiken, που κάνει ακριβώς αυτό (επίσης οι σπλάιν Hermite). Να έχετε υπόψη "
+"ότι αυτοί οι αλγόριθμοι μπορούν να **προσθέσουν** επιπλέον κορυφές στο "
+"διάνυσμα, κάνοντας το να φορτώνει ακόμη πιο αργά."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:724
+msgid ""
+"Open the GRASS Toolbox and double-click the categories "
+":menuselection:`Vector --> Develop map --> Generalization`, then click on "
+"the **v.generalize** module to open its options window."
+msgstr ""
+"Ανοίξτε το GRASS Toolbox και κάντε διπλό κλικ στις κατηγορίες "
+":menuselection:`Vector --> Develop map --> Generalization`, στη συνέχεια "
+"κάντε κλικ στην ενότητα **v.generalize** για να ανοίξετε το παράθυρο "
+"επιλογών της."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:727
+msgid ""
+"Check that the 'ctour_100' vector appears as the :guilabel:`Name of input "
+"vector`."
+msgstr ""
+"Ελέγξτε ότι το διάνυσμα 'ctour_100' εμφανίζεται ως :guilabel:`Name of input "
+"vector`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:728
+msgid ""
+"From the list of algorithms, choose Chaiken's. Leave all other options at "
+"their default, and scroll down to the last row to enter in the field "
+":guilabel:`Name for output vector map` 'ctour_100_smooth', and click "
+":guilabel:`Run`."
+msgstr ""
+"Από τη λίστα των αλγορίθμων, επιλέξτε τον Chaiken. Αφήστε όλες τις άλλες "
+"επιλογές στις προεπιλεγμένες τιμές τους, μετακινηθείτε προς τα κάτω μέχρι "
+"την τελευταία γραμμή για να εισαγάγετε στο πεδίο :guilabel:`Name for output "
+"vector map` το 'ctour_100_smooth', και κάντε κλικ στο :guilabel:`Run`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:731
+msgid ""
+"The process takes several moments. Once ``Successfully finished`` appears in"
+" the output windows, click :guilabel:`View Output` and then "
+":guilabel:`Close`."
+msgstr ""
+"Η διαδικασία διαρκεί μερικές στιγμές. Μόλις εμφανιστεί το ``Successfully "
+"finished`` στα παράθυρα εξόδου, κάντε κλικ στο :guilabel:`View Output` και "
+"μετά στο :guilabel:`Close`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:733
+msgid ""
+"You may change the color of the vector to display it clearly on the raster "
+"background and to contrast with the original contour lines. You will notice "
+"that the new contour lines have smoother corners than the original while "
+"staying faithful to the original overall shape."
+msgstr ""
+"Μπορείτε να αλλάξετε το χρώμα του διανύσματος για να προβάλλεται καθαρά στο "
+"raster υπόβαθρο και να αντιτίθεται στις αρχικές ισοϋψείς καμπύλες. Θα "
+"παρατηρήσετε ότι οι νέες ισοϋψείς καμπύλες έχουν πιο ομαλές γωνίες από τις "
+"αρχικές, παραμένοντας πιστές στο συνολικό σχήμα του αρχικού."
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:744
 msgid "GRASS module v.generalize to smooth a vector map"
 msgstr "Ενότητα GRASS v.generalize για εξομάλυνση διανυσματικού χάρτη"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:746
+msgid "**Other uses for r.contour**"
+msgstr "**Άλλες χρήσεις για το r.contour**"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:748
 msgid ""
@@ -530,6 +1922,10 @@ msgstr ""
 "ισοδύναμες καταστάσεις. Αν για παράδειγμα έχετε έναν ψηφιδωτό χάρτη "
 "δεδομένων κατακρήμνης, τότε η ίδια μέθοδος θα χρησιμοποιηθεί για τη "
 "δημιουργία διανυσματικού χάρτη ισοϋεών (σταθερής βροχόπτωσης) γραμμών."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:753
+msgid "Creating a Hillshade 3-D effect"
+msgstr "Δημιουργία τρισδιάστατου εφέ σκίασης ανάγλυφου (Hillshade)"
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:755
 msgid ""
@@ -553,6 +1949,69 @@ msgstr ""
 "φορά προς τον ήλιο φωτισμένες· οι πλαγιές με φορά μακριά από τον ήλιο (σε "
 "σκιά) σκοτεινιάζουν."
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:763
+msgid ""
+"Begin this example by loading the ``gtopo30`` elevation raster. Start the "
+"GRASS Toolbox, and under the Raster category, double-click to open "
+":menuselection:`Spatial analysis --> Terrain analysis`."
+msgstr ""
+"Ξεκινήστε αυτό το παράδειγμα φορτώνοντας το raster υψομέτρου ``gtopo30``. "
+"Εκκινήστε το GRASS Toolbox και, στην κατηγορία Raster, κάντε διπλό κλικ για "
+"να ανοίξετε :menuselection:`Spatial analysis --> Terrain analysis`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:766
+msgid "Then click **r.shaded.relief** to open the module."
+msgstr ""
+"Στη συνέχεια κάντε κλικ στο **r.shaded.relief** για να ανοίξετε την ενότητα."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:767
+msgid "Change the :guilabel:`azimuth angle` |selectNumber| 270 to 315."
+msgstr "Αλλάξτε το :guilabel:`azimuth angle` |selectNumber| από 270 σε 315."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:768
+msgid ""
+"Enter ``gtopo30_shade`` for the new hillshade raster, and click "
+":guilabel:`Run`."
+msgstr ""
+"Εισαγάγετε ``gtopo30_shade`` για το νέο raster σκίασης και κάντε κλικ στο "
+":guilabel:`Run`."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:769
+msgid ""
+"When the process completes, add the hillshade raster to the map. You should "
+"see it displayed in grayscale."
+msgstr ""
+"Όταν ολοκληρωθεί η διαδικασία, προσθέστε το raster σκίασης στον χάρτη. Θα "
+"πρέπει να το δείτε προβεβλημένο σε κλίμακα του γκρι."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:771
+msgid ""
+"To view both the hillshading and the colors of the ``gtopo30`` together, "
+"move the hillshade map below the ``gtopo30`` map in the table of contents, "
+"then open the :menuselection:`Properties` window of ``gtopo30``, switch to "
+"the :guilabel:`Transparency` tab and set its transparency level to about "
+"25%."
+msgstr ""
+"Για να προβάλετε μαζί τη σκίαση και τα χρώματα του ``gtopo30``, μετακινήστε "
+"τον χάρτη σκίασης κάτω από τον χάρτη ``gtopo30`` στον πίνακα περιεχομένων, "
+"στη συνέχεια ανοίξτε το παράθυρο :menuselection:`Properties` του "
+"``gtopo30``, μεταβείτε στην καρτέλα :guilabel:`Transparency` και ορίστε το "
+"επίπεδο διαφάνειας σε περίπου 25%."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:776
+msgid ""
+"You should now have the ``gtopo30`` elevation with its colormap and "
+"transparency setting displayed **above** the grayscale hillshade map. In "
+"order to see the visual effects of the hillshading, turn off the "
+"``gtopo30_shade`` map, then turn it back on."
+msgstr ""
+"καρτέλα :guilabel:`Διαφάνεια` και ορίστε το επίπεδό της διαφάνειας στο "
+"περίπου 25%."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:782
+msgid "Raster statistics in a vector map"
+msgstr "Στατιστικά raster σε χάρτη διανυσμάτων"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:784
 msgid ""
 "The next example shows how a GRASS module can aggregate raster data and add "
@@ -561,9 +2020,106 @@ msgstr ""
 "Στατιστικά ψηφιδωτού σε διανυσματικό χάρτη "
 ".........................................."
 
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:787
+msgid ""
+"Again using the Alaska data, refer to :ref:`sec_import_loc_data` to import "
+"the :file:`shapefiles/trees.shp` file into GRASS."
+msgstr ""
+"Χρησιμοποιώντας ξανά τα δεδομένα της Αλάσκας, αναφερθείτε στο "
+":ref:`sec_import_loc_data` για να εισαγάγετε το αρχείο "
+":file:`shapefiles/trees.shp` στην GRASS."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:789
+msgid ""
+"Now an intermediate step is required: centroids must be added to the "
+"imported trees map to make it a complete GRASS area vector (including both "
+"boundaries and centroids)."
+msgstr ""
+"Τώρα απαιτείται ένα ενδιάμεσο βήμα: τα κέντρα πρέπει να προστεθούν στον "
+"εισαγόμενο χάρτη δέντρων για να γίνει ένα πλήρες διανυσματικό GRASS area "
+"(συμπεριλαμβανομένων τόσο των ορίων όσο και των κέντρων)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:792
+msgid ""
+"From the Toolbox, choose :menuselection:`Vector --> Manage features`, and "
+"open the module **v.centroids**."
+msgstr ""
+"Από το Toolbox, επιλέξτε :menuselection:`Vector --> Manage features` και "
+"ανοίξτε την ενότητα **v.centroids**."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:794
+msgid ""
+"Enter as the :guilabel:`output vector map` 'forest_areas' and run the "
+"module."
+msgstr ""
+"Εισαγάγετε ως :guilabel:`output vector map` 'forest_areas' και εκτελέστε το "
+"module."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:795
+msgid ""
+"Now load the ``forest_areas`` vector and display the types of forests - "
+"deciduous, evergreen, mixed - in different colors: In the layer "
+":guilabel:`Properties` window, :guilabel:`Symbology` tab, choose from "
+":guilabel:`Legend type` |selectString| 'Unique value' and set the "
+":guilabel:`Classification field` to 'VEGDESC'. (Refer to the explanation of "
+"the symbology tab in :ref:`vector_style_menu` of the vector section.)"
+msgstr ""
+"Τώρα φορτώστε το διάνυσμα ``forest_areas`` και εμφανίστε τους τύπους δασών -"
+" φυλλοβόλα, αειθαλή, μικτά - με διαφορετικά χρώματα: Στο παράθυρο "
+":guilabel:`Properties` του επιπέδου, στην καρτέλα :guilabel:`Symbology`, "
+"επιλέξτε από :guilabel:`Legend type` |selectString| 'Unique value' και "
+"ορίστε το :guilabel:`Classification field` σε 'VEGDESC'. (Αναφερθείτε στην "
+"εξήγηση της καρτέλας συμβολογίας στο :ref:`vector_style_menu` της ενότητας "
+"διανυσμάτων.)"
+
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:889
 msgid "selectString"
 msgstr "selectString"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:801
+msgid ""
+"Next, reopen the GRASS Toolbox and open :menuselection:`Vector --> Vector "
+"update` by other maps."
+msgstr ""
+"Στη συνέχεια, ανοίξτε ξανά το GRASS Toolbox και ανοίξτε "
+":menuselection:`Vector --> Vector update` από άλλους χάρτες."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:803
+msgid ""
+"Click on the **v.rast.stats** module. Enter ``gtopo30`` and "
+"``forest_areas``."
+msgstr ""
+"Κάντε κλικ στο module **v.rast.stats**. Εισαγάγετε ``gtopo30`` και "
+"``forest_areas``."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:804
+msgid ""
+"Only one additional parameter is needed: Enter :guilabel:`column prefix` "
+"``elev``, and click :guilabel:`Run`. This is a computationally heavy "
+"operation, which will run for a long time (probably up to two hours)."
+msgstr ""
+"Απαιτείται μόνο μια επιπλέον παράμετρος: Εισαγάγετε :guilabel:`column "
+"prefix` ``elev`` και κάντε κλικ στο :guilabel:`Run`. Αυτή είναι μια "
+"υπολογιστικά βαριά λειτουργία, η οποία θα εκτελεστεί για πολύ χρόνο (πιθανώς"
+" έως δύο ώρες)."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:807
+msgid ""
+"Finally, open the ``forest_areas`` attribute table, and verify that several "
+"new columns have been added, including ``elev_min``, ``elev_max``, "
+"``elev_mean``, etc., for each forest polygon."
+msgstr ""
+"Τέλος, ανοίξτε τον πίνακα ιδιοτήτων ``forest_areas`` και επαληθεύστε ότι "
+"έχουν προστεθεί αρκετές νέες στήλες, συμπεριλαμβανομένων ``elev_min``, "
+"``elev_max``, ``elev_mean``, κ.λπ., για κάθε δασικό πολύγωνο."
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:816
+msgid "Customizing the GRASS Toolbox"
+msgstr ""
+"Σχεδόν όλες οι ενότητες GRASS μπορούν να προστεθούν στην Εργαλειοθήκη GRASS."
+" Παρέχεται μια διεπαφή XML για την ανάλυση των πολύ απλών αρχείων XML που "
+"διαμορφώνουν την εμφάνιση και τις παραμέτρους των ενοτήτων' μέσα στην "
+"Εργαλειοθήκη."
 
 #: ../../docs/user_manual/grass_integration/grass_integration.rst:818
 msgid ""
@@ -573,3 +2129,20 @@ msgid ""
 msgstr ""
 "Ένα δείγμα αρχείου XML για τη δημιουργία της ενότητας ``v.buffer`` "
 "(:file:`v.buffer.qgm`) μοιάζει με αυτό:"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:822
+msgid ""
+"A sample XML file for generating the module ``v.buffer`` (v.buffer.qgm) "
+"looks like this:"
+msgstr ""
+"Ένα δείγμα αρχείου XML για τη δημιουργία του module ``v.buffer`` "
+"(v.buffer.qgm) έχει την ακόλουθη μορφή:"
+
+#: ../../docs/user_manual/grass_integration/grass_integration.rst:837
+msgid ""
+"The parser reads this definition and creates a new tab inside the Toolbox "
+"when you select the module."
+msgstr ""
+"This will be automatically updated by the find_set_subst.py script. If you "
+"need to create a new substitution manually, please add it also to the "
+"substitutions.txt file in the source folder."
