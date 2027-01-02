@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -37,6 +37,115 @@ msgstr ""
 msgid "Map Rendering and Printing"
 msgstr "Απόδοση Χάρτη και Εκτύπωση"
 
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:16
+msgid "The code snippets on this page need the following imports:"
+msgstr ""
+"Τα αποσπάσματα κώδικα σε αυτή τη σελίδα χρειάζονται τις ακόλουθες εισαγωγές:"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:60
+msgid ""
+"There are generally two approaches when input data should be rendered as a "
+"map: either do it quick way using `QgsMapRendererJob` or produce more fine-"
+"tuned output by composing the map with the :class:`QgsLayout "
+"<qgis.core.QgsLayout>` class."
+msgstr "from qgis.PyQt.QtCore import ( QPointF, QRectF, QSize, )"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:67
+msgid "Simple Rendering"
+msgstr ""
+"Γενικά υπάρχουν δύο προσεγγίσεις όταν τα δεδομένα εισόδου πρέπει να "
+"αποδοθούν ως χάρτης: είτε το κάνετε γρήγορα χρησιμοποιώντας το "
+"`QgsMapRendererJob` είτε παράγετε πιο προσεκτικά ρυθμισμένη έξοδο "
+"συνθέτοντας τον χάρτη με την κλάση :class:`QgsLayout <qgis.core.QgsLayout>`."
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:69
+msgid ""
+"The rendering is done creating a :class:`QgsMapSettings "
+"<qgis.core.QgsMapSettings>` object to define the rendering settings, and "
+"then constructing a :class:`QgsMapRendererJob <qgis.core.QgsMapRendererJob>`"
+" with those settings. The latter is then used to create the resulting image."
+msgstr "Απλή Απόδοση"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:73
+msgid "Here's an example:"
+msgstr ""
+"Η απόδοση γίνεται δημιουργώντας ένα αντικείμενο :class:`QgsMapSettings "
+"<qgis.core.QgsMapSettings>` για να ορίσετε τις ρυθμίσεις απόδοσης, και στη "
+"συνέχεια κατασκευάζοντας ένα :class:`QgsMapRendererJob "
+"<qgis.core.QgsMapRendererJob>` με αυτές τις ρυθμίσεις. Το τελευταίο "
+"χρησιμοποιείται στη συνέχεια για να δημιουργήσει την τελική εικόνα."
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:107
+msgid "Rendering layers with different CRS"
+msgstr ""
+"# The following loop is not normally required, we # are using it here "
+"because this is a standalone example. from qgis.PyQt.QtCore import "
+"QEventLoop loop = QEventLoop() render.finished.connect(loop.quit) "
+"loop.exec()"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:109
+msgid ""
+"If you have more than one layer and they have a different CRS, the simple "
+"example above will probably not work: to get the right values from the "
+"extent calculations you have to explicitly set the destination CRS"
+msgstr "Απόδοση επιπέδων με διαφορετικό CRS"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:124
+msgid "Output using print layout"
+msgstr ""
+"layers = [iface.activeLayer()] settings = QgsMapSettings() "
+"settings.setLayers(layers) settings.setDestinationCrs(layers[0].crs())"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:126
+msgid ""
+"Print layout is a very handy tool if you would like to do a more "
+"sophisticated output than the simple rendering shown above. It is possible "
+"to create complex map layouts consisting of map views, labels, legend, "
+"tables and other elements that are usually present on paper maps. The "
+"layouts can be then exported to PDF, SVG, raster images or directly printed "
+"on a printer."
+msgstr "Έξοδος χρησιμοποιώντας διάταξη εκτύπωσης"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:132
+msgid ""
+"The layout consists of a bunch of classes. They all belong to the core "
+"library. QGIS application has a convenient GUI for placement of the "
+"elements, though it is not available in the GUI library. If you are not "
+"familiar with `Qt Graphics View framework "
+"<https://doc.qt.io/archives/qt-5.15/graphicsview.html>`_, then you are "
+"encouraged to check the documentation now, because the layout is based on "
+"it."
+msgstr ""
+"Η διάταξη αποτελείται από ένα πλήθος κλάσεων. Όλες ανήκουν στην core "
+"βιβλιοθήκη. Η εφαρμογή QGIS διαθέτει ένα βολικό GUI για την τοποθέτηση των "
+"στοιχείων, αν και δεν είναι διαθέσιμο στη GUI βιβλιοθήκη. Αν δεν είστε "
+"εξοικειωμένοι με το `Qt Graphics View framework "
+"<https://doc.qt.io/archives/qt-5.15/graphicsview.html>`_, σας συνιστούμε να "
+"ελέγξετε την τεκμηρίωση τώρα, δεδομένου ότι η διάταξη βασίζεται σε αυτό."
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:139
+msgid ""
+"The central class of the layout is the :class:`QgsLayout "
+"<qgis.core.QgsLayout>` class, which is derived from the Qt `QGraphicsScene "
+"<https://doc.qt.io/archives/qt-5.15/qgraphicsscene.html>`_ class. Let us "
+"create an instance of it:"
+msgstr ""
+"Η κεντρική κλάση της διάταξης είναι η κλάση :class:`QgsLayout "
+"<qgis.core.QgsLayout>`, η οποία προέρχεται από την κλάση Qt `QGraphicsScene "
+"<https://doc.qt.io/archives/qt-5.15/qgraphicsscene.html>`. Ας δημιουργήσουμε"
+" ένα instance της:"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:149
+msgid ""
+"This initializes the layout with some default settings, specifically by "
+"adding an empty A4 page to the layout. You can create layouts without "
+"calling the :meth:`initializeDefaults() "
+"<qgis.core.QgsLayout.initializeDefaults>` method, but you'll need to take "
+"care of adding pages to the layout yourself."
+msgstr ""
+"project = QgsProject.instance() layout = QgsPrintLayout(project) "
+"layout.initializeDefaults()"
+
 #: ../../docs/pyqgis_developer_cookbook/composer.rst:154
 msgid ""
 "The previous code creates a \"temporary\" layout that is not visible in the "
@@ -51,9 +160,68 @@ msgstr ""
 ":meth:`initializeDefaults() <qgis.core.QgsLayout.initializeDefaults>`, αλλά "
 "θα χρειαστεί να φροντίσετε να προσθέσετε μόνοι σας σελίδες στη διάταξη."
 
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:165
+msgid ""
+"Now we can add various elements (map, label, ...) to the layout. All these "
+"objects are represented by classes that inherit from the base "
+":class:`QgsLayoutItem <qgis.core.QgsLayoutItem>` class."
+msgstr "layout.setName(\"MyLayout\") project.layoutManager().addLayout(layout)"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:168
+msgid ""
+"Here's a description of some of the main layout items that can be added to a"
+" layout."
+msgstr ""
+"Τώρα μπορούμε να προσθέσουμε διάφορα στοιχεία (χάρτης, ετικέτα, ...) στη "
+"dιάταξη. Όλα αυτά τα αντικείμενα αντιπροσωπεύονται από κλάσεις που "
+"κληρονομούν από την βασική κλάση :class:`QgsLayoutItem "
+"<qgis.core.QgsLayoutItem>`."
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:170
+msgid ""
+"map --- Here we create a map of a custom size and render the current map "
+"canvas"
+msgstr ""
+"map --- Εδώ δημιουργούμε έναν χάρτη προσαρμοσμένου μεγέθους και αποδίδουμε "
+"τον τρέχοντα καμβά χάρτη"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:182
+msgid ""
+"label --- allows displaying labels. It is possible to modify its font, "
+"color, alignment and margin"
+msgstr ""
+"label --- επιτρέπει την εμφάνιση ετικετών. Είναι δυνατό να τροποποιήσετε τη "
+"γραμματοσειρά, το χρώμα, την στοίχιση και το περιθώριό του"
+
 #: ../../docs/pyqgis_developer_cookbook/composer.rst:192
 msgid "legend"
 msgstr "legend"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:200
+msgid "scale bar"
+msgstr "γραμμική κλίμακα"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:210
+msgid "nodes based shape"
+msgstr "σχήμα βασισμένο σε κόμβους"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:241
+msgid "Once an item is added to the layout, it can be moved and resized:"
+msgstr "* arrow * picture * basic shape * table"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:248
+msgid ""
+"A frame is drawn around each item by default. You can remove it as follows:"
+msgstr ""
+"item.attemptMove(QgsLayoutPoint(1.4, 1.8, QgsUnitTypes.LayoutCentimeters)) "
+"item.attemptResize(QgsLayoutSize(2.8, 2.2, QgsUnitTypes.LayoutCentimeters))"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:255
+msgid ""
+"Besides creating the layout items by hand, QGIS has support for layout "
+"templates which are essentially compositions with all their items saved to a"
+" .qpt file (with XML syntax)."
+msgstr "# for a composer label label.setFrameEnabled(False)"
 
 #: ../../docs/pyqgis_developer_cookbook/composer.rst:259
 msgid ""
@@ -64,3 +232,90 @@ msgstr ""
 "Εκτός από τη δημιουργία στοιχείων διάταξης με το χέρι, το QGIS υποστηρίζει "
 "πρότυπα διάταξης τα οποία είναι ουσιαστικά συνθέσεις με όλα τα στοιχεία τους"
 " αποθηκευμένα σε ένα αρχείο .qpt (με συντακτικό XML)."
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:263
+msgid "Checking layout validity"
+msgstr ""
+"Μόλις η σύνθεση είναι έτοιμη (τα στοιχεία διάταξης έχουν δημιουργηθεί και "
+"προστεθεί στη σύνθεση), μπορούμε να προχωρήσουμε στην παραγωγή ψηφιδωτής "
+"και/ή διανυσματικής εξόδου."
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:265
+msgid ""
+"A layout is a made of a set of interconnected items and it can happen that "
+"these connections are broken during modifications (a legend connected to a "
+"removed map, an image item with missing source file,...) or you may want to "
+"apply custom constraints to the layout items. The "
+":class:`QgsAbstractValidityCheck <qgis.core.QgsAbstractValidityCheck>` helps"
+" you achieve this."
+msgstr "Έλεγχος εγκυρότητας διάταξης"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:270
+msgid "A basic check looks like:"
+msgstr ""
+"Μια διάταξη αποτελείται από ένα σύνολο διασυνδεδεμένων στοιχείων και μπορεί "
+"να συμβεί να σπάσουν αυτές οι συνδέσεις κατά τις τροποποιήσεις (ένα υπόμνημα"
+" συνδεδεμένο με έναν αφαιρεμένο χάρτη, ένα στοιχείο εικόνας με λείπον αρχείο"
+" πηγής,...) ή μπορεί να θέλετε να εφαρμόσετε προσαρμοσμένους περιορισμούς "
+"στα στοιχεία διάταξης. Η κλάση :class:`QgsAbstractValidityCheck "
+"<qgis.core.QgsAbstractValidityCheck>` σας βοηθά να το επιτύχετε αυτό."
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:279
+msgid ""
+"Here's a check which throws a warning whenever a layout map item is set to "
+"the web mercator projection:"
+msgstr ""
+"@check.register(type=QgsAbstractValidityCheck.TypeLayoutCheck) def "
+"my_layout_check(context, feedback): results = ... return results"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:297
+msgid ""
+"And here's a more complex example, which throws a warning if any layout map "
+"items are set to a CRS which is only valid outside of the extent shown in "
+"that map item:"
+msgstr "return results"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:324
+msgid "Exporting the layout"
+msgstr "return results"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:326
+msgid ""
+"To export a layout, the :class:`QgsLayoutExporter "
+"<qgis.core.QgsLayoutExporter>` class must be used."
+msgstr "Εξαγωγή της διάταξης"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:336
+msgid ""
+"Use :meth:`exportToSvg() <qgis.core.QgsLayoutExporter.exportToSvg>` or "
+":meth:`exportToImage() <qgis.core.QgsLayoutExporter.exportToImage>` in case "
+"you want to export to respectively an SVG or image file instead of a PDF "
+"file."
+msgstr ""
+"exporter = QgsLayoutExporter(layout) exporter.exportToPdf(pdf_path, "
+"QgsLayoutExporter.PdfExportSettings())"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:340
+msgid "Exporting a layout atlas"
+msgstr ""
+"Χρησιμοποιήστε :meth:`exportToSvg() "
+"<qgis.core.QgsLayoutExporter.exportToSvg>` ή :meth:`exportToImage() "
+"<qgis.core.QgsLayoutExporter.exportToImage>` σε περίπτωση που θέλετε να "
+"εξαγάγετε αντίστοιχα σε ένα αρχείο SVG ή εικόνα αντί για ένα αρχείο PDF."
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:342
+msgid ""
+"If you want to export all pages from a layout that has the atlas option "
+"configured and enabled, you need to use the :meth:`atlas() "
+"<qgis.core.QgsPrintLayout.atlas>` method in the exporter "
+"(:class:`QgsLayoutExporter <qgis.core.QgsLayoutExporter>`) with small "
+"adjustments. In the following example, the pages are exported to PNG images:"
+msgstr "Εξαγωγή ενός άτλαντα διάταξης"
+
+#: ../../docs/pyqgis_developer_cookbook/composer.rst:352
+msgid ""
+"Notice that the outputs will be saved in the base path folder, using the "
+"output filename expression configured on atlas."
+msgstr ""
+"exporter.exportToImage(layout.atlas(), base_path, 'png', "
+"QgsLayoutExporter.ImageExportSettings())"
