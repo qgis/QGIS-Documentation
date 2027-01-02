@@ -7,7 +7,7 @@
 # Translators:
 # Harrissou Sant-anna, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-13 21:12+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -43,6 +43,18 @@ msgid "There are two options for writing Processing algorithms using Python."
 msgstr ""
 "Υπάρχουν δύο επιλογές για τη συγγραφή αλγορίθμων Επεξεργασίας "
 "χρησιμοποιώντας Python."
+
+#: ../../docs/user_manual/processing/scripts.rst:15
+msgid ""
+":ref:`Extending <scripts_extend>` :class:`QgsProcessingAlgorithm "
+"<qgis.core.QgsProcessingAlgorithm>`"
+msgstr ""
+":ref:`Επέκταση <scripts_extend>` :class:`QgsProcessingAlgorithm "
+"<qgis.core.QgsProcessingAlgorithm>`"
+
+#: ../../docs/user_manual/processing/scripts.rst:17
+msgid ":ref:`Using the @alg decorator <scripts_alg>`"
+msgstr ":ref:`Χρήση του διακοσμητή @alg <scripts_alg>`"
 
 #: ../../docs/user_manual/processing/scripts.rst:19
 msgid ""
@@ -81,13 +93,104 @@ msgstr "Επέκταση του QgsProcessingAlgorithm"
 msgid "The following code"
 msgstr "Ο ακόλουθος κώδικας"
 
+#: ../../docs/user_manual/processing/scripts.rst:39
+msgid "takes a vector layer as input"
+msgstr "δέχεται ένα επίπεδο διανυσμάτων ως είσοδο"
+
+#: ../../docs/user_manual/processing/scripts.rst:40
+msgid "counts the number of features"
+msgstr "μετρά τον αριθμό των χαρακτηριστικών"
+
+#: ../../docs/user_manual/processing/scripts.rst:41
+msgid "does a buffer operation"
+msgstr "κάνει μια λειτουργία buffer"
+
+#: ../../docs/user_manual/processing/scripts.rst:42
+msgid "creates a raster layer from the result of the buffer operation"
+msgstr ""
+"δημιουργεί ένα επίπεδο raster από το αποτέλεσμα της λειτουργίας buffer"
+
+#: ../../docs/user_manual/processing/scripts.rst:43
+#: ../../docs/user_manual/processing/scripts.rst:316
+msgid "returns the buffer layer, raster layer and number of features"
+msgstr ""
+"επιστρέφει το επίπεδο buffer, το επίπεδο raster και τον αριθμό των "
+"χαρακτηριστικών"
+
 #: ../../docs/user_manual/processing/scripts.rst:233
 msgid "Processing algorithm standard functions:"
 msgstr "Τυπικές συναρτήσεις αλγορίθμου Επεξεργασίας:"
 
+#: ../../docs/user_manual/processing/scripts.rst:238
+msgid "createInstance (mandatory)"
+msgstr "createInstance (υποχρεωτικό)"
+
+#: ../../docs/user_manual/processing/scripts.rst:236
+msgid ""
+"Must return a new copy of your algorithm. If you change the name of the "
+"class, make sure you also update the value returned here to match!"
+msgstr ""
+"Πρέπει να επιστρέφετε ένα νέο αντίγραφο του αλγορίθμου σας. Αν αλλάξετε το "
+"όνομα της κλάσης, φροντίστε να ενημερώνετε και την τιμή που επιστρέφεται "
+"εδώ, ώστε να ταιριάζει!"
+
+#: ../../docs/user_manual/processing/scripts.rst:241
+msgid "name (mandatory)"
+msgstr "name (υποχρεωτικό)"
+
+#: ../../docs/user_manual/processing/scripts.rst:241
+msgid "Returns the unique algorithm name, used for identifying the algorithm."
+msgstr ""
+"Επιστρέφει το μοναδικό όνομα του αλγορίθμου, που χρησιμοποιείται για την "
+"ταυτοποίηση του αλγορίθμου."
+
+#: ../../docs/user_manual/processing/scripts.rst:244
+msgid "displayName (mandatory)"
+msgstr "displayName (υποχρεωτικό)"
+
+#: ../../docs/user_manual/processing/scripts.rst:244
+msgid "Returns the translated algorithm name."
+msgstr "Returns the translated algorithm name."
+
+#: ../../docs/user_manual/processing/scripts.rst:247
+msgid "group"
+msgstr "ομάδα"
+
+#: ../../docs/user_manual/processing/scripts.rst:247
+msgid "Returns the name of the group this algorithm belongs to."
+msgstr "Returns the name of the group this algorithm belongs to."
+
+#: ../../docs/user_manual/processing/scripts.rst:250
+msgid "groupId"
+msgstr "groupId"
+
+#: ../../docs/user_manual/processing/scripts.rst:250
+msgid "Returns the unique ID of the group this algorithm belongs to."
+msgstr "Returns the unique ID of the group this algorithm belongs to."
+
 #: ../../docs/user_manual/processing/scripts.rst:253
 msgid "shortHelpString"
 msgstr "shortHelpString"
+
+#: ../../docs/user_manual/processing/scripts.rst:253
+msgid "Returns a localised short help string for the algorithm."
+msgstr "Returns a localised short help string for the algorithm."
+
+#: ../../docs/user_manual/processing/scripts.rst:263
+msgid "initAlgorithm (mandatory)"
+msgstr "initAlgorithm (υποχρεωτικό)"
+
+#: ../../docs/user_manual/processing/scripts.rst:256
+msgid "Here we define the inputs and outputs of the algorithm."
+msgstr "Here we define the inputs and outputs of the algorithm."
+
+#: ../../docs/user_manual/processing/scripts.rst:258
+msgid ""
+"``INPUT`` and ``OUTPUT`` are recommended names for the main input and main "
+"output parameters, respectively."
+msgstr ""
+"Τα ``INPUT`` και ``OUTPUT`` είναι συνιστώμενα ονόματα για τις κύριες "
+"παραμέτρους εισόδου και εξόδου, αντίστοιχα."
 
 #: ../../docs/user_manual/processing/scripts.rst:261
 msgid ""
@@ -98,6 +201,14 @@ msgstr ""
 "Αν μια παράμετρος εξαρτάται από μια άλλη, ``parentParameterName`` "
 "χρησιμοποιείται για να ορίσει αυτή τη σχέση (μπορεί να είναι το πεδίο / η "
 "ζώνη ενός επιπέδου ή οι μονάδες απόστασης ενός επιπέδου)."
+
+#: ../../docs/user_manual/processing/scripts.rst:292
+msgid "processAlgorithm (mandatory)"
+msgstr "processAlgorithm (υποχρεωτικό)"
+
+#: ../../docs/user_manual/processing/scripts.rst:266
+msgid "This is where the processing takes place."
+msgstr "Εδώ πραγματοποιείται η επεξεργασία."
 
 #: ../../docs/user_manual/processing/scripts.rst:268
 msgid ""
@@ -190,6 +301,23 @@ msgstr ""
 msgid "The following code uses the @alg decorator to"
 msgstr "Ο ακόλουθος κώδικας χρησιμοποιεί τον decorator @alg για"
 
+#: ../../docs/user_manual/processing/scripts.rst:312
+msgid "use a vector layer as input"
+msgstr "χρήση ενός επιπέδου διανυσμάτων ως εισόδου"
+
+#: ../../docs/user_manual/processing/scripts.rst:313
+msgid "count the number of features"
+msgstr "μέτρηση του αριθμού των χαρακτηριστικών"
+
+#: ../../docs/user_manual/processing/scripts.rst:314
+msgid "do a buffer operation"
+msgstr "εκτέλεση μιας λειτουργίας buffer"
+
+#: ../../docs/user_manual/processing/scripts.rst:315
+msgid "create a raster layer from the result of the buffer operation"
+msgstr ""
+"δημιουργία ενός επιπέδου raster από το αποτέλεσμα της λειτουργίας buffer"
+
 #: ../../docs/user_manual/processing/scripts.rst:383
 msgid ""
 "As you can see, it involves two algorithms ('native:buffer' and "
@@ -224,6 +352,28 @@ msgstr ""
 "Αυτές οι γραμμές είναι όλες κλήσεις των συναρτήσεων του decorator ``@alg`` "
 "που βοηθούν στην απλοποίηση της κωδικοποίησης του αλγορίθμου."
 
+#: ../../docs/user_manual/processing/scripts.rst:398
+msgid ""
+"The @alg decorator is used to define the name and location of the algorithm "
+"in the Toolbox."
+msgstr ""
+"Το διακοσμητικό @alg χρησιμοποιείται για τον ορισμό του ονόματος και της "
+"θέσης του αλγορίθμου στο Toolbox."
+
+#: ../../docs/user_manual/processing/scripts.rst:400
+msgid ""
+"The @alg.input decorator is used to define the inputs of the algorithm."
+msgstr ""
+"Το διακοσμητικό @alg.input χρησιμοποιείται για τον ορισμό των εισόδων του "
+"αλγορίθμου."
+
+#: ../../docs/user_manual/processing/scripts.rst:401
+msgid ""
+"The @alg.output decorator is used to define the outputs of the algorithm."
+msgstr ""
+"Το διακοσμητικό @alg.output χρησιμοποιείται για τον ορισμό των εξόδων του "
+"αλγορίθμου."
+
 #: ../../docs/user_manual/processing/scripts.rst:403
 msgid ""
 "For existing parameters and their correspondence, read "
@@ -244,6 +394,22 @@ msgstr ""
 "Όταν δηλώνετε μια έξοδο που αντιπροσωπεύει ένα επίπεδο (ψηφιδωτό ή "
 "διανυσματικό), ο αλγόριθμος θα προσπαθήσει να το προσθέσει στο QGIS μόλις "
 "ολοκληρωθεί."
+
+#: ../../docs/user_manual/processing/scripts.rst:412
+msgid ""
+"Raster layer output: QgsProcessingParameterRasterDestination / "
+"alg.RASTER_LAYER_DEST."
+msgstr ""
+"Έξοδος ψηφιδωτού επιπέδου: QgsProcessingParameterRasterDestination / "
+"alg.RASTER_LAYER_DEST."
+
+#: ../../docs/user_manual/processing/scripts.rst:414
+msgid ""
+"Vector layer output: QgsProcessingParameterVectorDestination / "
+"alg.VECTOR_LAYER_DEST."
+msgstr ""
+"Έξοδος διανυσματικού επιπέδου: QgsProcessingParameterVectorDestination / "
+"alg.VECTOR_LAYER_DEST."
 
 #: ../../docs/user_manual/processing/scripts.rst:417
 msgid ""
@@ -417,6 +583,31 @@ msgstr ""
 " άλλους χρήστες του QGIS. Η τήρηση αυτών των απλών κανόνων θα διασφαλίσει τη"
 " συνέπεια μεταξύ των διαφορετικών στοιχείων της Επεξεργασίας, όπως η "
 "εργαλειοθήκη, ο σχεδιαστής μοντέλων ή το περιβάλλον ομαδικής επεξεργασίας."
+
+#: ../../docs/user_manual/processing/scripts.rst:498
+msgid ""
+"Do not load resulting layers. Let Processing handle your results and load "
+"your layers if needed."
+msgstr ""
+"Μην φορτώνετε τα προκύπτοντα επίπεδα. Αφήστε την Επεξεργασία να διαχειριστεί"
+" τα αποτελέσματά σας και να φορτώσει τα επίπεδά σας αν χρειάζεται."
+
+#: ../../docs/user_manual/processing/scripts.rst:500
+msgid "Always declare the outputs your algorithm creates."
+msgstr "Πάντα να δηλώνετε τις εξόδους που δημιουργεί ο αλγόριθμός σας."
+
+#: ../../docs/user_manual/processing/scripts.rst:501
+msgid ""
+"Do not show message boxes or use any GUI element from the script. If you "
+"want to communicate with the user, use the methods of the feedback object "
+"(:class:`QgsProcessingFeedback <qgis.core.QgsProcessingFeedback>`) or throw "
+"a :class:`QgsProcessingException <qgis.core.QgsProcessingException>`."
+msgstr ""
+"Μην εμφανίζετε message boxes ή χρησιμοποιείτε οποιοδήποτε στοιχείο GUI από "
+"το σενάριο. Αν θέλετε να επικοινωνήσετε με τον χρήστη, χρησιμοποιήστε τις "
+"μεθόδους του αντικειμένου feedback (:class:`QgsProcessingFeedback "
+"<qgis.core.QgsProcessingFeedback>`) ή πετάξτε ένα "
+":class:`QgsProcessingException <qgis.core.QgsProcessingException>`."
 
 #: ../../docs/user_manual/processing/scripts.rst:507
 msgid ""
