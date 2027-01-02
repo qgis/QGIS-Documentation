@@ -6,7 +6,7 @@
 # 
 # Translators:
 # Harrissou Sant-anna, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -15,7 +15,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-04-19 21:53+0000\n"
 "PO-Revision-Date: 2026-03-13 09:54+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -47,6 +47,12 @@ msgid ""
 msgstr ""
 "Κατεβάζει ένα URL στο σύστημα αρχείων με ένα αίτημα HTTP(S) GET ή POST."
 
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:17
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:114
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:224
+msgid "Parameters"
+msgstr "Παράμετροι"
+
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:20
 msgid "Basic parameters"
 msgstr "Βασικές παράμετροι"
@@ -58,7 +64,7 @@ msgstr "Βασικές παράμετροι"
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:181
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:231
 msgid "Label"
-msgstr "Ετικέτα"
+msgstr "Label"
 
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:28
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:56
@@ -76,15 +82,52 @@ msgstr "Όνομα"
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:183
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:233
 msgid "Type"
-msgstr ""
-"Προαιρετικό - ``IDENTIFIER`` - [string] - Ένα μοναδικό αναγνωριστικό για το "
-"επίπεδο"
+msgstr "Τύπος"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:30
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:58
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:86
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:124
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:184
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:234
+msgid "Description"
+msgstr "Περιγραφή"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:31
+msgid "**URL**"
+msgstr "**URL**"
 
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:32
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:126
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:236
 msgid "``URL``"
 msgstr "``URL``"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:33
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:37
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:72
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:89
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:127
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:142
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:163
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:191
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:195
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:199
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:203
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:237
+msgid "[string]"
+msgstr "[string]"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:34
+msgid "The URL of the file to download."
+msgstr "Το URL του αρχείου προς λήψη."
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:35
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:87
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:159
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:185
+msgid "**File destination**"
+msgstr "**Προορισμός αρχείου**"
 
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:36
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:88
@@ -93,20 +136,104 @@ msgstr "``URL``"
 msgid "``OUTPUT``"
 msgstr "``OUTPUT``"
 
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:39
+msgid "Default: ``[Save to temporary file]``"
+msgstr "Προεπιλογή: ``[Save to temporary file]``"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:40
+msgid ""
+"Specification of the file destination. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Προσδιορισμός του προορισμού του αρχείου. :ref:`Ένα από "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:3
+#: ../../docs/user_manual/processing_algs/algs_include.rst:4
+msgid "Save to a Temporary File"
+msgstr "Αποθήκευση σε προσωρινό αρχείο"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:4
+#: ../../docs/user_manual/processing_algs/algs_include.rst:5
+msgid "Save to File…"
+msgstr "Αποθήκευση σε αρχείο…"
+
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:48
 msgid "Advanced parameters"
 msgstr "Προχωρημένες παράμετροι"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:59
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:129
+msgid "**Method**"
+msgstr "**Μέθοδος**"
 
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:60
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:130
 msgid "``METHOD``"
 msgstr "``METHOD``"
 
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:61
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:131
+msgid "[enumeration]"
+msgstr "[enumeration]"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:63
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:133
+msgid "Default: 0"
+msgstr "Προεπιλογή: 0"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:64
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:134
+msgid "The HTTP method to use for the request. Options are:"
+msgstr ""
+"Η μέθοδος HTTP που θα χρησιμοποιηθεί για το αίτημα. Οι επιλογές είναι:"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:66
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:136
+msgid "0 --- GET"
+msgstr "0 --- GET"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:67
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:137
+msgid "1 --- POST"
+msgstr "1 --- POST"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:68
+msgid "**Data**"
+msgstr "**Δεδομένα**"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:70
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:140
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:147
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:161
+msgid "Optional"
+msgstr "Προαιρετικό"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:71
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:141
+msgid "``DATA``"
+msgstr "``DATA``"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:73
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:144
+msgid "The data to add in the body if the request is a POST."
+msgstr "Τα δεδομένα που θα προστεθούν στο σώμα αν το αίτημα είναι POST."
+
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:76
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:174
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:241
 msgid "Outputs"
 msgstr "Έξοδοι"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:90
+msgid "The location of the downloaded file"
+msgstr "Η τοποθεσία του ληφθέντος αρχείου"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:93
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:207
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:246
+msgid "Python code"
+msgstr "Κώδικας Python"
 
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:95
 msgid "**Algorithm ID**: ``native:filedownloader``"
@@ -119,11 +246,167 @@ msgid ""
 "and values. See :ref:`processing_console` for details on how to run "
 "processing algorithms from the Python console."
 msgstr ""
-"Το *αναγνωριστικό αλγορίθμου* εμφανίζεται όταν τοποθετήσετε το ποντίκι πάνω "
-"από τον αλγόριθμο στην Εργαλειοθήκη Επεξεργασίας. Η *λεξικό παραμέτρων* "
-"παρέχει τα ΟΝΟΜΑΤΑ και τις τιμές των παραμέτρων. Δείτε "
-":ref:`processing_console` για λεπτομέρειες σχετικά με το πώς να εκτελέσετε "
-"αλγόριθμους επεξεργασίας από την Python κονσόλα."
+"Το *algorithm id* εμφανίζεται όταν μετακινείτε τον δείκτη πάνω από τον "
+"αλγόριθμο στο Processing Toolbox. Το *parameter dictionary* παρέχει τα NAMEs"
+" και τις τιμές των παραμέτρων. Δείτε το :ref:`processing_console` για "
+"λεπτομέρειες σχετικά με την εκτέλεση αλγορίθμων επεξεργασίας από την κονσόλα"
+" Python."
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:105
+msgid "HTTP(S) POST/GET request"
+msgstr "Αίτημα HTTP(S) POST/GET"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:106
+msgid "``Added in 3.40``"
+msgstr "``Added in 3.40``"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:108
+msgid ""
+"Performs a HTTP(S) POST/GET request and returns the HTTP status code and the"
+" reply data. If an error occurs then the error code and the message will be "
+"returned. Optionally, the result can be written to a file on the disk. By "
+"default the algorithm will warn on errors. Optionally, the algorithm can be "
+"set to treat HTTP errors as failures."
+msgstr ""
+"Εκτελεί ένα αίτημα HTTP(S) POST/GET και επιστρέφει τον κωδικό κατάστασης "
+"HTTP και τα δεδομένα της απάντησης. Αν προκύψει σφάλμα, θα επιστραφούν ο "
+"κωδικός σφάλματος και το μήνυμα. Προαιρετικά, το αποτέλεσμα μπορεί να "
+"γραφτεί σε ένα αρχείο στο δίσκο. Από προεπιλογή, ο αλγόριθμος θα "
+"προειδοποιεί για σφάλματα. Προαιρετικά, ο αλγόριθμος μπορεί να ρυθμιστεί "
+"ώστε να αντιμετωπίζει τα σφάλματα HTTP ως αποτυχίες."
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:125
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:235
+msgid "**URL or file path**"
+msgstr "**URL ή διαδρομή αρχείου**"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:128
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:238
+msgid "The URL or path of the file to open."
+msgstr "Το URL ή η διαδρομή του αρχείου που θα ανοίξει."
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:138
+msgid "**POST Data**"
+msgstr "**Δεδομένα POST**"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:145
+msgid "**Authentication**"
+msgstr "**Αυθεντικοποίηση**"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:148
+msgid "``AUTH_CONFIG``"
+msgstr "``AUTH_CONFIG``"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:149
+msgid "[authconfig]"
+msgstr "[authconfig]"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:151
+msgid "Default: No authentication"
+msgstr "Προεπιλογή: Χωρίς αυθεντικοποίηση"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:152
+msgid "An authentication configuration to pass"
+msgstr "Μια διαμόρφωση αυθεντικοποίησης προς περαίωση"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:153
+msgid "**Consider HTTP errors as failures**"
+msgstr "**Θεώρηση σφαλμάτων HTTP ως αποτυχίες**"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:154
+msgid "``FAIL_ON_ERROR``"
+msgstr "``FAIL_ON_ERROR``"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:155
+msgid "[boolean]"
+msgstr "[boolean]"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:157
+msgid "Default: False"
+msgstr "Προεπιλογή: False"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:158
+msgid "If set, the algorithm will fail on encountering an HTTP error."
+msgstr ""
+"Αν οριστεί, ο αλγόριθμος θα αποτύχει κατά την συνάντηση σφάλματος HTTP."
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:165
+msgid "Default: ``[Skip Output]``"
+msgstr "Προεπιλογή: ``[Skip Output]``"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:166
+msgid ""
+"The result can be written to a file instead of being returned as a string. "
+"Specification of the file destination. :ref:`One of "
+"<output_parameter_widget>`:"
+msgstr ""
+"Το αποτέλεσμα μπορεί να γραφτεί σε αρχείο αντί να επιστραφεί ως "
+"συμβολοσειρά. Προδιαγραφή του προορισμού αρχείου. :ref:`Ένα από "
+"<output_parameter_widget>`:"
+
+#: ../../docs/user_manual/processing_algs/algs_include.rst:3
+msgid "Skip Output"
+msgstr "Παράλειψη εξόδου"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:187
+msgid "[file]"
+msgstr "[file]"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:188
+msgid "The downloaded file with the returned result"
+msgstr "Το ληφθέν αρχείο με το επιστρεφόμενο αποτέλεσμα"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:189
+msgid "**HTTP Status**"
+msgstr "**Κατάσταση HTTP**"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:190
+msgid "``STATUS_CODE``"
+msgstr "``STATUS_CODE``"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:192
+msgid "The HTTP Status"
+msgstr "Η κατάσταση HTTP"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:193
+msgid "**Network error code**"
+msgstr "**Κωδικός σφάλματος δικτύου**"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:194
+msgid "``ERROR_CODE``"
+msgstr "``ERROR_CODE``"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:196
+msgid "The error code when it fails (like as well on 404 HTTP Status etc.)"
+msgstr ""
+"Ο κωδικός σφάλματος όταν αποτύχει (όπως και σε κατάσταση HTTP 404 κ.λπ.)"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:197
+msgid "**Network error message**"
+msgstr "**Μήνυμα σφάλματος δικτύου**"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:198
+msgid "``ERROR_MESSAGE``"
+msgstr "``ERROR_MESSAGE``"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:200
+msgid "A string containing the error message in case of failure"
+msgstr ""
+"Μια συμβολοσειρά που περιέχει το μήνυμα σφάλματος σε περίπτωση αποτυχίας"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:201
+msgid "**Result data**"
+msgstr "**Δεδομένα αποτελέσματος**"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:202
+msgid "``RESULT_DATA``"
+msgstr "``RESULT_DATA``"
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:204
+msgid "A string containing the result data in case of success"
+msgstr ""
+"Μια συμβολοσειρά που περιέχει τα δεδομένα αποτελέσματος σε περίπτωση "
+"επιτυχίας"
 
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:209
 msgid "**Algorithm ID**: ``native:httprequest``"
@@ -135,6 +418,16 @@ msgstr ""
 "Ανοίγει αρχεία στην προεπιλεγμένη συσχετισμένη εφαρμογή τους, ή URL στο "
 "προεπιλεγμένο πρόγραμμα περιήγησης του χρήστη."
 
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:220
+msgid ""
+"Opens files in their default associated application, or URLs in the user's "
+"default web browser."
+msgstr "Παράμετροι .........."
+
 #: ../../docs/user_manual/processing_algs/qgis/filetools.rst:243
 msgid "The algorithm has no output."
 msgstr "Κώδικας Python .............."
+
+#: ../../docs/user_manual/processing_algs/qgis/filetools.rst:248
+msgid "**Algorithm ID**: ``native:openurl``"
+msgstr "**Αναγνωριστικό αλγορίθμου**: ``native:openurl``"
