@@ -7,7 +7,7 @@
 # Translators:
 # Prodromos Nikolaidis, 2026
 # Transifex Bot <>, 2026
-# mic pai, 2026
+# Michail Paignigiannis, 2027
 # 
 #, fuzzy
 msgid ""
@@ -16,7 +16,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-03-13 09:42+0100\n"
 "PO-Revision-Date: 2026-03-13 09:53+0000\n"
-"Last-Translator: mic pai, 2026\n"
+"Last-Translator: Michail Paignigiannis, 2027\n"
 "Language-Team: Greek (https://app.transifex.com/qgis/teams/6144/el/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
@@ -38,9 +38,232 @@ msgstr ""
 msgid "Expressions, Filtering and Calculating Values"
 msgstr "Εκφράσεις, Φιλτράρισμα και Υπολογισμός Τιμών"
 
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:16
+msgid ""
+"The code snippets on this page need the following imports if you're outside "
+"the pyqgis console:"
+msgstr ""
+"Τα αποσπάσματα κώδικα σε αυτή τη σελίδα χρειάζονται τις παρακάτω εισαγωγές "
+"αν βρίσκεστε εκτός της κονσόλας pyqgis:"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:40
+msgid ""
+"QGIS has some support for parsing of SQL-like expressions. Only a small "
+"subset of SQL syntax is supported. The expressions can be evaluated either "
+"as boolean predicates (returning :const:`True` or :const:`False`) or as "
+"functions (returning a scalar value). See :ref:`vector_expressions` in the "
+"User Manual for a complete list of available functions."
+msgstr ""
+"from qgis.core import ( edit, QgsExpression, QgsExpressionContext, "
+"QgsFeature, QgsFeatureRequest, QgsField, QgsFields, QgsVectorLayer, "
+"QgsPointXY, QgsGeometry, QgsProject, QgsExpressionContextUtils )"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:46
+msgid "Three basic types are supported:"
+msgstr ""
+"Το QGIS έχει κάποια υποστήριξη για την ανάλυση εκφράσεων παρόμοιων με SQL. "
+"Υποστηρίζεται μόνο ένα μικρό υποσύνολο της σύνταξης SQL. Οι εκφράσεις "
+"μπορούν να αξιολογηθούν είτε ως boolean κατηγορήματα (επιστρέφοντας "
+":const:`True` ή :const:`False`) είτε ως συναρτήσεις (επιστρέφοντας μια "
+"scalar τιμή). Δείτε το :ref:`vector_expressions` στο Εγχειρίδιο Χρήστη για "
+"μια πλήρη λίστα των διαθέσιμων συναρτήσεων."
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:48
+msgid ""
+"number --- both whole numbers and decimal numbers, e.g. ``123``, ``3.14``"
+msgstr ""
+"αριθμός --- τόσο ακέραιοι όσο και δεκαδικοί αριθμοί, π.χ. ``123``, ``3.14``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:49
+msgid ""
+"string --- they have to be enclosed in single quotes: ``'hello world'``"
+msgstr ""
+"συμβολοσειρά (string) --- πρέπει να περικλείονται σε μονές εισαγωγές: "
+"``'hello world'``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:50
+msgid ""
+"column reference --- when evaluating, the reference is substituted with the "
+"actual value of the field. The names are not escaped."
+msgstr ""
+"αναφορά στήλης --- κατά την αξιολόγηση, η αναφορά αντικαθίσταται με την "
+"πραγματική τιμή του πεδίου. Τα ονόματα δεν ξεφεύγουν από escape."
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:53
+msgid "The following operations are available:"
+msgstr ""
+"* αριθμός --- τόσο ακέριοι όσο και δεκαδικοί αριθμοί, π.χ. ``123``, ``3.14``"
+" * συμβολοσειρά --- πρέπει να περικλείονται σε μονές εισαγωγές: ``'hello "
+"world'`` * αναφορά στήλης --- κατά την αξιολόγηση, η αναφορά αντικαθίσταται "
+"με την πραγματική τιμή του πεδίου. Τα ονόματα δεν είναι escaped."
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:55
+msgid "arithmetic operators: ``+``, ``-``, ``*``, ``/``, ``^``"
+msgstr "αριθμητικοί τελεστές: ``+``, ``-``, ``*``, ``/``, ``^``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:56
+msgid "parentheses: for enforcing the operator precedence: ``(1 + 1) * 3``"
+msgstr ""
+"παρενθέσεις: για την επιβολή της προτεραιότητας των τελεστών: ``(1 + 1) * "
+"3``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:57
+msgid "unary plus and minus: ``-12``, ``+5``"
+msgstr "πρόσημα συν και μείον (unary): ``-12``, ``+5``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:58
+msgid ""
+"mathematical functions: ``sqrt``, ``sin``, ``cos``, ``tan``, ``asin``, "
+"``acos``, ``atan``"
+msgstr ""
+"μαθηματικές συναρτήσεις: ``sqrt``, ``sin``, ``cos``, ``tan``, ``asin``, "
+"``acos``, ``atan``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:60
+msgid ""
+"conversion functions: ``to_int``, ``to_real``, ``to_string``, ``to_date``"
+msgstr ""
+"συναρτήσεις μετατροπής: ``to_int``, ``to_real``, ``to_string``, ``to_date``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:61
+msgid "geometry functions: ``$area``, ``$length``"
+msgstr "συναρτήσεις γεωμετρίας: ``$area``, ``$length``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:62
+msgid ""
+"geometry handling functions: ``$x``, ``$y``, ``$geometry``, "
+"``num_geometries``, ``centroid``"
+msgstr ""
+"συναρτήσεις χειρισμού γεωμετρίας: ``$x``, ``$y``, ``$geometry``, "
+"``num_geometries``, ``centroid``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:64
+msgid "And the following predicates are supported:"
+msgstr ""
+"* αριθμητικοί τελεστές: ``+``, ``-``, ``*``, ``/``, ``^`` * παρένθεση: για "
+"την επιβολή της προτεραιότητας τελεστών: ``(1 + 1) * 3`` * μοναδικοί "
+"τελεστές plus και minus: ``-12``, ``+5`` * μαθηματικές συναρτήσεις: "
+"``sqrt``, ``sin``, ``cos``, ``tan``, ``asin``, ``acos``, ``atan`` * "
+"συναρτήσεις μετατροπής: ``to_int``, ``to_real``, ``to_string``, ``to_date`` "
+"* συναρτήσεις γεωμετρίας: ``$area``, ``$length`` * συναρτήσεις χειρισμού "
+"γεωμετρίας: ``$x``, ``$y``, ``$geometry``, ``num_geometries``, ``centroid``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:66
+msgid "comparison: ``=``, ``!=``, ``>``, ``>=``, ``<``, ``<=``"
+msgstr "σύγκριση: ``=``, ``!=``, ``>``, ``>=``, ``<``, ``<=``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:67
+msgid ""
+"pattern matching: ``LIKE`` (using % and _), ``~`` (regular expressions)"
+msgstr ""
+"αντιστοίχιση μοτίβου: ``LIKE`` (χρησιμοποιώντας % και _), ``~`` (κανονικές "
+"εκφράσεις)"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:68
+msgid "logical predicates: ``AND``, ``OR``, ``NOT``"
+msgstr "λογικές προϋποθέσεις: ``AND``, ``OR``, ``NOT``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:69
+msgid "NULL value checking: ``IS NULL``, ``IS NOT NULL``"
+msgstr "έλεγχος τιμής NULL: ``IS NULL``, ``IS NOT NULL``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:71
+msgid "Examples of predicates:"
+msgstr ""
+"* σύγκριση: ``=``, ``!=``, ``>``, ``>=``, ``<``, ``<=`` * αντιστοίχιση "
+"μοτίβου: ``LIKE`` (χρησιμοποιώντας % και _), ``~`` (κανονικές εκφράσεις) * "
+"λογικά κατηγορήματα: ``AND``, ``OR``, ``NOT`` * έλεγχος τιμής NULL: ``IS "
+"NULL``, ``IS NOT NULL``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:73
+msgid "``1 + 2 = 3``"
+msgstr "``1 + 2 = 3``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:74
+msgid "``sin(angle) > 0``"
+msgstr "``sin(angle) > 0``"
+
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:75
 msgid "``'Hello' LIKE 'He%'``"
 msgstr "``'Hello' LIKE 'He%'``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:76
+msgid "``(x > 10 AND y > 10) OR z = 0``"
+msgstr "``(x > 10 AND y > 10) OR z = 0``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:78
+msgid "Examples of scalar expressions:"
+msgstr ""
+"* ``1 + 2 = 3`` * ``sin(angle) > 0`` * ``'Hello' LIKE 'He%'`` * ``(x > 10 "
+"AND y > 10) OR z = 0``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:80
+msgid "``2 ^ 10``"
+msgstr "``2 ^ 10``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:81
+msgid "``sqrt(val)``"
+msgstr "``sqrt(val)``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:82
+msgid "``$length + 1``"
+msgstr "``$length + 1``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:87
+msgid "Parsing Expressions"
+msgstr "* ``2 ^ 10`` * ``sqrt(val)`` * ``$length + 1``"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:89
+msgid ""
+"The following example shows how to check if a given expression can be parsed"
+" correctly:"
+msgstr "Ανάλυση Εκφράσεων"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:104
+msgid "Evaluating Expressions"
+msgstr ""
+"assert(exp.parserErrorString() == '\\\n"
+"Incomplete expression. You might not have finished the full expression.')"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:106
+msgid ""
+"Expressions can be used in different contexts, for example to filter "
+"features or to compute new field values. In any case, the expression has to "
+"be evaluated. That means that its value is computed by performing the "
+"specified computational steps, which can range from simple arithmetic to "
+"aggregate expressions."
+msgstr "Αξιολόγηση Εκφράσεων"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:113
+msgid "Basic Expressions"
+msgstr ""
+"Οι εκφράσεις μπορούν να χρησιμοποιηθούν σε διαφορετικά contexts, για "
+"παράδειγμα για να φιλτράρουν χαρακτηριστικά ή να υπολογίσουν νέες τιμές "
+"πεδίων. Σε κάθε περίπτωση, η έκφραση πρέπει να αξιολογηθεί. Αυτό σημαίνει "
+"ότι η τιμή της υπολογίζεται εκτελώντας τα καθορισμένα υπολογιστικά βήματα, "
+"τα οποία μπορεί να κυμαίνονται από απλή αριθμητική έως aggregate εκφράσεις."
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:115
+msgid "This basic expression evaluates a simple arithmetic operation:"
+msgstr "Βασικές Εκφράσεις"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:128
+msgid ""
+"Expression can also be used for comparison, evaluating to 1 (:const:`True`) "
+"or 0 (:const:`False`)"
+msgstr "<QgsExpression: '2 * 3'> 6"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:139
+msgid "Expressions with features"
+msgstr "exp = QgsExpression('1 + 1 = 2') exp.evaluate() # 1"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:141
+msgid ""
+"To evaluate an expression against a feature, a :class:`QgsExpressionContext "
+"<qgis.core.QgsExpressionContext>` object has to be created and passed to the"
+" evaluate function in order to allow the expression to access the feature's "
+"field values."
+msgstr "Εκφράσεις με χαρακτηριστικά"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:145
 msgid ""
@@ -52,6 +275,28 @@ msgstr ""
 "<qgis.core.QgsExpressionContext>` και να περαστεί στη συνάρτηση evaluate "
 "ώστε να επιτραπεί στην έκφραση να έχει πρόσβαση στις τιμές των πεδίων του "
 "χαρακτηριστικού."
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:164
+msgid ""
+"The following is a more complete example of how to use expressions in the "
+"context of a vector layer, in order to compute new field values:"
+msgstr ""
+"exp = QgsExpression('\"Column\"') context = QgsExpressionContext() "
+"context.setFeature(feature) exp.evaluate(context) # 99"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:231
+msgid "Filtering a layer with expressions"
+msgstr "876.5"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:233
+msgid ""
+"The following example can be used to filter a layer and return any feature "
+"that matches a predicate."
+msgstr "Φιλτράρισμα επιπέδου με εκφράσεις"
+
+#: ../../docs/pyqgis_developer_cookbook/expressions.rst:264
+msgid "Handling expression errors"
+msgstr "7"
 
 #: ../../docs/pyqgis_developer_cookbook/expressions.rst:266
 msgid ""
